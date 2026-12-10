@@ -165,15 +165,15 @@ def build_html_dashboard(
     <p>Généré le {today} · {len(compact_rows):,} sections classifiées · Coût API cumulé : ${stats['total_spent_usd']:.2f} · Passe 2 frontier : {stats['pass2_sections']:,} sections</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-    <a class="nav-btn" style="background:#064e3b;border-color:#10b981;color:#d1fae5" href="linter.html">🔎 Erreurs objectives (Apolitique)</a>
-    <a class="nav-btn" style="background:#064e3b;border-color:#10b981;color:#d1fae5" href="proofs.html">📐 Contradictions &amp; vides (Apolitique)</a>
-    <a class="nav-btn" style="background:#064e3b;border-color:#10b981;color:#d1fae5" href="axioms.html">⚖️ Flou &amp; contentieux (Apolitique)</a>
+    <a class="nav-btn" style="background:#064e3b;border-color:#10b981;color:#d1fae5" href="https://anonyme2704.github.io/compilateur-droit-fr/">🇫🇷 Compilateur Droit FR (Apolitique)</a>
+    <a class="nav-btn" style="background:#064e3b;border-color:#10b981;color:#d1fae5" href="https://anonyme2704.github.io/compilateur-droit-fr/ig2.html">🏛️ IG 2.0 &amp; RegData (Apolitique)</a>
+    <a class="nav-btn" style="background:#1e3a8a;border-color:#eab308;color:#fef08a" href="https://anonyme2704.github.io/audit-droit-ue/">🇪🇺 Audit Droit UE (Apolitique)</a>
   </div>
 </header>
 <main>
   <div style="background:#fff7ed;border-left:4px solid #c2410c;padding:11px 16px;border-radius:8px;font-size:13.5px;line-height:1.45;margin-bottom:16px;color:#431407">
     <b>Volet propositions de simplification libérale :</b> cette vue présente des pistes politiques d'allègement normatif (grille d'inspiration Milei : <i>À supprimer</i>, <i>Facultatif</i>, <i>Indispensable</i>).
-    Pour la partie strictement <b>technique, objective et apolitique</b> (erreurs à corriger, contradictions prouvées, décrets manquants), utilisez les 3 onglets verts <b>Apolitique</b> ci-dessus.
+    Les travaux strictement <b>techniques, objectifs et apolitiques</b> disposent désormais de leurs propres dépôts indépendants : <a href="https://anonyme2704.github.io/compilateur-droit-fr/" style="color:#065f46;font-weight:600">compilateur-droit-fr</a> (droit français) et <a href="https://anonyme2704.github.io/audit-droit-ue/" style="color:#1e3a8a;font-weight:600">audit-droit-ue</a> (droit européen).
   </div>
   <div class="kpis" id="kpis"></div>
   <div class="filters">
