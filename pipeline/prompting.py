@@ -395,6 +395,7 @@ def build_user_prompt(
     empirical_known: bool = False,
     linter_alerts: list[str] | None = None,
     ambiguity_score_max: int = 0,
+    eu_context: str = "",
     previous_verdict: str = "",
 ) -> str:
     trunc_note = " [SECTION TRONQUÉE — échantillon stratifié]" if truncated else ""
@@ -414,6 +415,11 @@ def build_user_prompt(
         v4_lines += f"- Anomalies objectives déjà détectées par le compilateur V4 sur cette section : {joined}\n"
     if ambiguity_score_max >= 15:
         v4_lines += f"- Indice de flou rédactionnel maximal (V4) : {ambiguity_score_max}/45\n"
+    if eu_context:
+        v4_lines += (
+            "- Référentiel droit européen (CELLAR local, comparaison anti-surtransposition) :\n"
+            f"{eu_context}\n"
+        )
 
     rev_block = (
         f"\n[RELECTURE CHIRURGICALE PASSE 2]\n"

@@ -849,6 +849,54 @@ class TestLegiMileiV2(unittest.TestCase):
         self.assertIn("Commission nationale de la transition", rep["constitutive_entities"][0]["entity_name"])
         self.assertEqual(rep["summary"]["parliament_reports_no_sanction_total"], 1)
 
+    def test_eu_context_anti_surtransposition_injector(self):
+        from pipeline import eu_context
+
+        with tempfile.TemporaryDirectory() as td:
+            eu_dir = Path(td)
+            # Faux cache CELLAR (1 directive en vigueur + 1 directive abrogée)
+            (eu_dir / "celex_metadata_cache.json").write_text(
+                json.dumps({
+                    "32014L0024": {"in_force": True, "end_date": "", "title_fr": "Directive 2014/24/UE Marchés publics"},
+                    "31982L0501": {"in_force": False, "end_date": "1999-02-03", "title_fr": "Directive 82/501/CEE Seveso I"},
+                }),
+                encoding="utf-8",
+            )
+            (eu_dir / "32014L0024_Marches_Pub.xhtml").write_text(
+                '<html><body><p class="oj-ti-art">Article 46</p>'
+                '<p>Les États membres peuvent prévoir l\'allotissement afin de faciliter l\'accès des PME.</p>'
+                '<p>Fait à Strasbourg</p></body></html>',
+                encoding="utf-8",
+            )
+            eu_context._load_local_eu_index.cache_clear()
+            try:
+                ctx = eu_context.build_eu_context_for_payload(
+                    "En application de l'article 46 de la directive 2014/24/UE et de la directive 82/501/CEE.",
+                    eu_dir=eu_dir,
+                )
+            finally:
+                eu_context._load_local_eu_index.cache_clear()
+
+            self.assertIn("32014L0024", ctx)
+            self.assertIn("CLAUSE OPTIONNELLE", ctx)
+            self.assertIn("PME", ctx)
+            self.assertIn("31982L0501", ctx)
+            self.assertIn("OFFICIELLEMENT ABROGÉ", ctx)
+
+            # Vérifie l'injection dans le prompt utilisateur V3.5
+            up = prompting.build_user_prompt(
+                code_titre="Code de la commande publique",
+                breadcrumb="Livre I > Allotissement",
+                section_id="LEGISCTA00001",
+                nb_articles=2,
+                nature_dominante="Législative (L.)",
+                payload="Art. L. 2113-10...",
+                truncated=False,
+                eu_context=ctx,
+            )
+            self.assertIn("anti-surtransposition", up)
+            self.assertIn("32014L0024", up)
+
 
 if __name__ == "__main__":
     unittest.main()

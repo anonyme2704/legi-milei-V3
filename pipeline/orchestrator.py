@@ -16,6 +16,7 @@ from typing import Callable
 
 from . import codes as _codes
 from . import db
+from . import eu_context as _eu_ctx
 from .config import (
     DB_PATH,
     GRID_VERSION,
@@ -275,6 +276,7 @@ def prepare_items_for_slugs(
 
     for e in final_entries:
         sid = e["section_id"]
+        eu_ctx = _eu_ctx.build_eu_context_for_payload(e["payload"])
         user_prompt = build_user_prompt(
             code_titre=e["code_titre"],
             breadcrumb=e["path"],
@@ -293,6 +295,7 @@ def prepare_items_for_slugs(
             empirical_known=empirical_available,
             linter_alerts=e["linter_alerts"] or None,
             ambiguity_score_max=e["ambiguity_score_max"],
+            eu_context=eu_ctx,
         )
         est_in_tok = estimate_tokens(user_prompt)
 
