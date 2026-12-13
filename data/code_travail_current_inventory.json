@@ -1,0 +1,733 @@
+{
+  "source_archive": "Freemium_legi_global_20261108-140000.tar.gz",
+  "total_articles_vigueur": 11479,
+  "total_words": 1048342,
+  "by_prefix": {
+    "L": 4393,
+    "D": 1528,
+    "R": 5536,
+    "AUTRE": 22
+  },
+  "total_ig2_restrictions": 1129,
+  "parties": [
+    {
+      "partie": "0",
+      "label": "Partie 0",
+      "articles": 22,
+      "words": 34334,
+      "must": 27,
+      "must_not": 5,
+      "prior_auth": 0,
+      "L": 0,
+      "R": 0,
+      "D": 0
+    },
+    {
+      "partie": "1",
+      "label": "Partie 1 : Les relations individuelles de travail",
+      "articles": 1680,
+      "words": 138854,
+      "must": 122,
+      "must_not": 22,
+      "prior_auth": 82,
+      "L": 906,
+      "R": 530,
+      "D": 244
+    },
+    {
+      "partie": "2",
+      "label": "Partie 2 : Les relations collectives de travail",
+      "articles": 1689,
+      "words": 151312,
+      "must": 111,
+      "must_not": 11,
+      "prior_auth": 2,
+      "L": 987,
+      "R": 559,
+      "D": 143
+    },
+    {
+      "partie": "3",
+      "label": "Partie 3 : Durée du travail, salaire, intéressement, participation et épargne salariale",
+      "articles": 1328,
+      "words": 108532,
+      "must": 67,
+      "must_not": 13,
+      "prior_auth": 7,
+      "L": 702,
+      "R": 367,
+      "D": 259
+    },
+    {
+      "partie": "4",
+      "label": "Partie 4 : Santé et sécurité au travail",
+      "articles": 2578,
+      "words": 208945,
+      "must": 182,
+      "must_not": 102,
+      "prior_auth": 21,
+      "L": 339,
+      "R": 2044,
+      "D": 195
+    },
+    {
+      "partie": "5",
+      "label": "Partie 5 : L'emploi",
+      "articles": 1594,
+      "words": 157377,
+      "must": 77,
+      "must_not": 23,
+      "prior_auth": 2,
+      "L": 473,
+      "R": 822,
+      "D": 299
+    },
+    {
+      "partie": "6",
+      "label": "Partie 6 : La formation professionnelle tout au long de la vie",
+      "articles": 1410,
+      "words": 150469,
+      "must": 77,
+      "must_not": 15,
+      "prior_auth": 4,
+      "L": 507,
+      "R": 648,
+      "D": 255
+    },
+    {
+      "partie": "7",
+      "label": "Partie 7 : Dispositions particulières à certaines professions et activités",
+      "articles": 799,
+      "words": 62482,
+      "must": 59,
+      "must_not": 10,
+      "prior_auth": 43,
+      "L": 320,
+      "R": 396,
+      "D": 83
+    },
+    {
+      "partie": "8",
+      "label": "Partie 8 : Contrôle de l'application de la législation du travail",
+      "articles": 377,
+      "words": 35425,
+      "must": 27,
+      "must_not": 9,
+      "prior_auth": 9,
+      "L": 158,
+      "R": 170,
+      "D": 49
+    },
+    {
+      "partie": "9",
+      "label": "Partie 9",
+      "articles": 2,
+      "words": 612,
+      "must": 0,
+      "must_not": 0,
+      "prior_auth": 0,
+      "L": 1,
+      "R": 0,
+      "D": 1
+    }
+  ],
+  "livres": [
+    {
+      "code": "P0-L0",
+      "label": "Partie réglementaire > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale",
+      "articles": 22,
+      "words": 34334
+    },
+    {
+      "code": "P1-L0",
+      "label": "Partie législative > Chapitre préliminaire : Dialogue social.",
+      "articles": 1,
+      "words": 164
+    },
+    {
+      "code": "P1-L1",
+      "label": "Partie législative > Première partie : Les relations individuelles de travail",
+      "articles": 89,
+      "words": 6490
+    },
+    {
+      "code": "P1-L2",
+      "label": "Partie législative > Première partie : Les relations individuelles de travail",
+      "articles": 1099,
+      "words": 96361
+    },
+    {
+      "code": "P1-L3",
+      "label": "Partie réglementaire > Première partie : Les relations individuelles de travail",
+      "articles": 37,
+      "words": 2186
+    },
+    {
+      "code": "P1-L4",
+      "label": "Partie législative ancienne > Livre Ier : Conventions relatives au travail",
+      "articles": 409,
+      "words": 30187
+    },
+    {
+      "code": "P1-L5",
+      "label": "Partie législative > Première partie : Les relations individuelles de travail",
+      "articles": 45,
+      "words": 3466
+    },
+    {
+      "code": "P2-L0",
+      "label": "Partie législative > Chapitre préliminaire : Dialogue social.",
+      "articles": 1,
+      "words": 54
+    },
+    {
+      "code": "P2-L1",
+      "label": "Partie législative > Deuxième partie : Les relations collectives de travail",
+      "articles": 336,
+      "words": 29170
+    },
+    {
+      "code": "P2-L2",
+      "label": "Partie législative > Deuxième partie : Les relations collectives de travail",
+      "articles": 333,
+      "words": 33224
+    },
+    {
+      "code": "P2-L3",
+      "label": "Partie législative > Deuxième partie : Les relations collectives de travail",
+      "articles": 769,
+      "words": 70084
+    },
+    {
+      "code": "P2-L4",
+      "label": "Partie réglementaire > Deuxième partie : Les relations collectives de travail",
+      "articles": 97,
+      "words": 9882
+    },
+    {
+      "code": "P2-L5",
+      "label": "Partie législative > Deuxième partie : Les relations collectives de travail",
+      "articles": 112,
+      "words": 6483
+    },
+    {
+      "code": "P2-L6",
+      "label": "Partie législative > Deuxième partie : Les relations collectives de travail",
+      "articles": 41,
+      "words": 2415
+    },
+    {
+      "code": "P3-L0",
+      "label": "Partie législative > Chapitre préliminaire : Dialogue social.",
+      "articles": 1,
+      "words": 148
+    },
+    {
+      "code": "P3-L1",
+      "label": "Partie législative > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale",
+      "articles": 710,
+      "words": 52090
+    },
+    {
+      "code": "P3-L2",
+      "label": "Partie législative > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale",
+      "articles": 257,
+      "words": 20242
+    },
+    {
+      "code": "P3-L3",
+      "label": "Partie législative > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale",
+      "articles": 319,
+      "words": 33251
+    },
+    {
+      "code": "P3-L4",
+      "label": "Partie législative > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale",
+      "articles": 35,
+      "words": 1970
+    },
+    {
+      "code": "P3-L5",
+      "label": "Partie législative ancienne > Livre III : Placement et emploi",
+      "articles": 5,
+      "words": 773
+    },
+    {
+      "code": "P3-L6",
+      "label": "Partie réglementaire ancienne - Décrets en Conseil d'Etat > Livre III : Placement et emploi",
+      "articles": 1,
+      "words": 58
+    },
+    {
+      "code": "P4-L1",
+      "label": "Partie législative > Quatrième partie : Santé et sécurité au travail",
+      "articles": 266,
+      "words": 24067
+    },
+    {
+      "code": "P4-L2",
+      "label": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail",
+      "articles": 257,
+      "words": 12771
+    },
+    {
+      "code": "P4-L3",
+      "label": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail",
+      "articles": 325,
+      "words": 22256
+    },
+    {
+      "code": "P4-L4",
+      "label": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail",
+      "articles": 583,
+      "words": 55233
+    },
+    {
+      "code": "P4-L5",
+      "label": "Partie législative > Quatrième partie : Santé et sécurité au travail",
+      "articles": 482,
+      "words": 31612
+    },
+    {
+      "code": "P4-L6",
+      "label": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail",
+      "articles": 451,
+      "words": 47849
+    },
+    {
+      "code": "P4-L7",
+      "label": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail",
+      "articles": 200,
+      "words": 14198
+    },
+    {
+      "code": "P4-L8",
+      "label": "Partie législative > Quatrième partie : Santé et sécurité au travail",
+      "articles": 14,
+      "words": 959
+    },
+    {
+      "code": "P5-L1",
+      "label": "Partie législative > Cinquième partie : L'emploi",
+      "articles": 606,
+      "words": 58098
+    },
+    {
+      "code": "P5-L2",
+      "label": "Partie législative > Cinquième partie : L'emploi",
+      "articles": 258,
+      "words": 27224
+    },
+    {
+      "code": "P5-L3",
+      "label": "Partie législative > Cinquième partie : L'emploi",
+      "articles": 254,
+      "words": 32714
+    },
+    {
+      "code": "P5-L4",
+      "label": "Partie législative > Cinquième partie : L'emploi",
+      "articles": 302,
+      "words": 27736
+    },
+    {
+      "code": "P5-L5",
+      "label": "Partie législative > Cinquième partie : L'emploi",
+      "articles": 174,
+      "words": 11605
+    },
+    {
+      "code": "P6-L1",
+      "label": "Partie législative > Sixième partie : La formation professionnelle tout au long de la vie",
+      "articles": 195,
+      "words": 27208
+    },
+    {
+      "code": "P6-L2",
+      "label": "Partie législative > Sixième partie : La formation professionnelle tout au long de la vie",
+      "articles": 301,
+      "words": 28977
+    },
+    {
+      "code": "P6-L3",
+      "label": "Partie législative > Sixième partie : La formation professionnelle tout au long de la vie",
+      "articles": 777,
+      "words": 79718
+    },
+    {
+      "code": "P6-L4",
+      "label": "Partie législative > Sixième partie : La formation professionnelle tout au long de la vie",
+      "articles": 38,
+      "words": 3685
+    },
+    {
+      "code": "P6-L5",
+      "label": "Partie législative > Sixième partie : La formation professionnelle tout au long de la vie",
+      "articles": 99,
+      "words": 10881
+    },
+    {
+      "code": "P7-L1",
+      "label": "Partie législative > Septième partie : Dispositions particulières à certaines professions et activités",
+      "articles": 322,
+      "words": 22732
+    },
+    {
+      "code": "P7-L2",
+      "label": "Partie réglementaire > Septième partie : Dispositions particulières à certaines professions et activités",
+      "articles": 92,
+      "words": 7606
+    },
+    {
+      "code": "P7-L3",
+      "label": "Partie législative > Septième partie : Dispositions particulières à certaines professions et activités",
+      "articles": 300,
+      "words": 27114
+    },
+    {
+      "code": "P7-L4",
+      "label": "Partie réglementaire > Septième partie : Dispositions particulières à certaines professions et activités",
+      "articles": 78,
+      "words": 4726
+    },
+    {
+      "code": "P7-L5",
+      "label": "Partie législative > Septième partie : Dispositions particulières à certaines professions et activités",
+      "articles": 7,
+      "words": 304
+    },
+    {
+      "code": "P8-L0",
+      "label": "Partie législative ancienne > Livre VIII : Dispositions spéciales à l'outre-mer",
+      "articles": 3,
+      "words": 757
+    },
+    {
+      "code": "P8-L1",
+      "label": "Partie réglementaire > Huitième partie : Contrôle de l'application de la législation du travail",
+      "articles": 148,
+      "words": 12384
+    },
+    {
+      "code": "P8-L2",
+      "label": "Partie réglementaire > Huitième partie : Contrôle de l'application de la législation du travail",
+      "articles": 215,
+      "words": 21782
+    },
+    {
+      "code": "P8-L3",
+      "label": "Partie législative > Huitième partie : Contrôle de l'application de la législation du travail",
+      "articles": 11,
+      "words": 502
+    },
+    {
+      "code": "P9-L8",
+      "label": "Partie réglementaire ancienne - Décrets simples > Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente",
+      "articles": 2,
+      "words": 612
+    }
+  ],
+  "titres_all_count": 103,
+  "top_60_titres": [
+    {
+      "path": "Partie législative > Première partie : Les relations individuelles de travail > Livre II : Le contrat de travail",
+      "articles": 671,
+      "words": 59760
+    },
+    {
+      "path": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail > Livre IV : Prévention de certains risques d'exposition",
+      "articles": 570,
+      "words": 58074
+    },
+    {
+      "path": "Partie législative > Deuxième partie : Les relations collectives de travail > Livre III : Les institutions représentatives du personnel",
+      "articles": 494,
+      "words": 40838
+    },
+    {
+      "path": "Partie réglementaire > Sixième partie : La formation professionnelle tout au long de la vie > Livre III : La formation professionnelle continue",
+      "articles": 481,
+      "words": 51583
+    },
+    {
+      "path": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail > Livre V : Prévention des risques liés à certaines activités ou opérations",
+      "articles": 434,
+      "words": 28574
+    },
+    {
+      "path": "Partie réglementaire > Première partie : Les relations individuelles de travail > Livre II : Le contrat de travail",
+      "articles": 430,
+      "words": 36682
+    },
+    {
+      "path": "Partie réglementaire > Cinquième partie : L'emploi > Livre Ier : Les dispositifs en faveur de l'emploi",
+      "articles": 430,
+      "words": 41239
+    },
+    {
+      "path": "Partie législative > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale > Livre Ier : Durée du travail, repos et congés",
+      "articles": 418,
+      "words": 31963
+    },
+    {
+      "path": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail > Livre VI : Institutions et organismes de prévention",
+      "articles": 369,
+      "words": 37470
+    },
+    {
+      "path": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail > Livre III : Equipements de travail et moyens de protection",
+      "articles": 312,
+      "words": 43206
+    },
+    {
+      "path": "Partie législative > Sixième partie : La formation professionnelle tout au long de la vie > Livre III : La formation professionnelle continue",
+      "articles": 297,
+      "words": 30157
+    },
+    {
+      "path": "Partie réglementaire > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale > Livre Ier : Durée du travail, repos et congés",
+      "articles": 292,
+      "words": 20127
+    },
+    {
+      "path": "Partie réglementaire > Première partie : Les relations individuelles de travail > Livre IV : La résolution des litiges - Le conseil de prud'hommes",
+      "articles": 291,
+      "words": 25252
+    },
+    {
+      "path": "Partie réglementaire > Deuxième partie : Les relations collectives de travail > Livre III : Les institutions représentatives du personnel",
+      "articles": 273,
+      "words": 29118
+    },
+    {
+      "path": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail > Livre II : Dispositions applicables aux lieux de travail",
+      "articles": 254,
+      "words": 12493
+    },
+    {
+      "path": "Partie législative > Deuxième partie : Les relations collectives de travail > Livre II : La négociation collective - Les conventions et accords collectifs de travail",
+      "articles": 216,
+      "words": 22155
+    },
+    {
+      "path": "Partie réglementaire > Deuxième partie : Les relations collectives de travail > Livre Ier : Les syndicats professionnels",
+      "articles": 192,
+      "words": 16357
+    },
+    {
+      "path": "Partie réglementaire > Septième partie : Dispositions particulières à certaines professions et activités > Livre Ier : Journalistes professionnels, professions du spectacle, de la publicité et de la mode",
+      "articles": 189,
+      "words": 14458
+    },
+    {
+      "path": "Partie réglementaire > Cinquième partie : L'emploi > Livre IV : Le demandeur d'emploi",
+      "articles": 187,
+      "words": 15268
+    },
+    {
+      "path": "Partie réglementaire > Sixième partie : La formation professionnelle tout au long de la vie > Livre II : L'apprentissage",
+      "articles": 187,
+      "words": 17677
+    },
+    {
+      "path": "Partie réglementaire > Cinquième partie : L'emploi > Livre II : Dispositions applicables à certaines catégories de travailleurs",
+      "articles": 180,
+      "words": 19718
+    },
+    {
+      "path": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail > Livre Ier : Dispositions générales",
+      "articles": 178,
+      "words": 14814
+    },
+    {
+      "path": "Partie réglementaire > Cinquième partie : L'emploi > Livre III : Service public de l'emploi et placement",
+      "articles": 178,
+      "words": 22469
+    },
+    {
+      "path": "Partie législative > Cinquième partie : L'emploi > Livre Ier : Les dispositifs en faveur de l'emploi",
+      "articles": 176,
+      "words": 16859
+    },
+    {
+      "path": "Partie réglementaire > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale > Livre III : Dividende du travail : intéressement, participation et épargne salariale",
+      "articles": 176,
+      "words": 15712
+    },
+    {
+      "path": "Partie réglementaire > Septième partie : Dispositions particulières à certaines professions et activités > Livre III : Voyageurs, représentants ou placiers, gérants de succursales et conjoints salariés du chef d'entreprise",
+      "articles": 174,
+      "words": 16968
+    },
+    {
+      "path": "Partie législative > Deuxième partie : Les relations collectives de travail > Livre Ier : Les syndicats professionnels",
+      "articles": 146,
+      "words": 12577
+    },
+    {
+      "path": "Partie réglementaire > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale > Livre II : Salaire et avantages divers",
+      "articles": 145,
+      "words": 10441
+    },
+    {
+      "path": "Partie réglementaire > Cinquième partie : L'emploi > Livre V : Dispositions relatives à l'outre-mer",
+      "articles": 145,
+      "words": 9133
+    },
+    {
+      "path": "Partie législative > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale > LIVRE III : INTÉRESSEMENT, PARTICIPATION ET ÉPARGNE SALARIALE",
+      "articles": 143,
+      "words": 17539
+    },
+    {
+      "path": "Partie réglementaire > Sixième partie : La formation professionnelle tout au long de la vie > Livre Ier : Principes généraux et organisation institutionnelle de la formation professionnelle",
+      "articles": 143,
+      "words": 21287
+    },
+    {
+      "path": "Partie législative > Septième partie : Dispositions particulières à certaines professions et activités > Livre Ier : Journalistes professionnels professions du spectacle, de la publicité et de la mode",
+      "articles": 130,
+      "words": 7991
+    },
+    {
+      "path": "Partie législative > Septième partie : Dispositions particulières à certaines professions et activités > LIVRE III : VOYAGEURS, REPRÉSENTANTS OU PLACIERS, GÉRANTS DE SUCCURSALES ET CONJOINTS SALARIÉS DU CHEF D'ENTREPRISE",
+      "articles": 126,
+      "words": 10146
+    },
+    {
+      "path": "Partie réglementaire > Quatrième partie : Santé et sécurité au travail > Livre VII : Contrôle",
+      "articles": 120,
+      "words": 8213
+    },
+    {
+      "path": "Partie législative > Cinquième partie : L'emploi > Livre IV : Le demandeur d'emploi",
+      "articles": 115,
+      "words": 12468
+    },
+    {
+      "path": "Partie législative > Sixième partie : La formation professionnelle tout au long de la vie > Livre II : L'apprentissage",
+      "articles": 114,
+      "words": 11300
+    },
+    {
+      "path": "Partie législative > Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale > Livre II : Salaire et avantages divers",
+      "articles": 113,
+      "words": 8360
+    },
+    {
+      "path": "Partie réglementaire > Deuxième partie : Les relations collectives de travail > Livre II : La négociation collective - Les conventions et accords collectifs de travail",
+      "articles": 112,
+      "words": 10846
+    },
+    {
+      "path": "Partie législative > Première partie : Les relations individuelles de travail > Livre IV : La résolution des litiges - Le conseil de prud'hommes",
+      "articles": 112,
+      "words": 6974
+    },
+    {
+      "path": "Partie réglementaire > Huitième partie : Contrôle de l'application de la législation du travail > Livre Ier : Inspection du travail",
+      "articles": 108,
+      "words": 8336
+    },
+    {
+      "path": "Partie législative > Huitième partie : Contrôle de l'application de la législation du travail > Livre II : Lutte contre le travail illégal",
+      "articles": 108,
+      "words": 11238
+    },
+    {
+      "path": "Partie réglementaire > Huitième partie : Contrôle de l'application de la législation du travail > Livre II : Lutte contre le travail illégal",
+      "articles": 107,
+      "words": 10544
+    },
+    {
+      "path": "Partie législative > Quatrième partie : Santé et sécurité au travail > Livre Ier : Dispositions générales",
+      "articles": 88,
+      "words": 9253
+    },
+    {
+      "path": "Partie législative > Quatrième partie : Santé et sécurité au travail > Livre VI : Institutions et organismes de prévention",
+      "articles": 82,
+      "words": 10379
+    },
+    {
+      "path": "Partie législative > Cinquième partie : L'emploi > Livre II : Dispositions applicables à certaines catégories de travailleurs",
+      "articles": 78,
+      "words": 7506
+    },
+    {
+      "path": "Partie législative > Quatrième partie : Santé et sécurité au travail > Livre VII : Contrôle",
+      "articles": 77,
+      "words": 5794
+    },
+    {
+      "path": "Partie législative > Cinquième partie : L'emploi > Livre III : Service public de l'emploi et placement",
+      "articles": 76,
+      "words": 10245
+    },
+    {
+      "path": "Partie législative > Deuxième partie : Les relations collectives de travail > Livre IV : Les salariés protégés",
+      "articles": 73,
+      "words": 7917
+    },
+    {
+      "path": "Partie réglementaire > Sixième partie : La formation professionnelle tout au long de la vie > Livre V : Dispositions relatives à l'outre-mer",
+      "articles": 71,
+      "words": 8896
+    },
+    {
+      "path": "Partie réglementaire > Deuxième partie : Les relations collectives de travail > Livre V : Les conflits collectifs",
+      "articles": 68,
+      "words": 4174
+    },
+    {
+      "path": "Partie législative > Première partie : Les relations individuelles de travail > Livre Ier : Dispositions préliminaires",
+      "articles": 67,
+      "words": 5227
+    },
+    {
+      "path": "Partie réglementaire > Septième partie : Dispositions particulières à certaines professions et activités > Livre II : Concierges et employés d'immeubles à usage d'habitation, employés de maison et services à la personne",
+      "articles": 59,
+      "words": 5082
+    },
+    {
+      "path": "Partie législative > Sixième partie : La formation professionnelle tout au long de la vie > LIVRE Ier : PRINCIPES GÉNÉRAUX ET ORGANISATION INSTITUTIONNELLE DE LA FORMATION PROFESSIONNELLE",
+      "articles": 53,
+      "words": 8016
+    },
+    {
+      "path": "Partie législative > Quatrième partie : Santé et sécurité au travail > Livre V : Prévention des risques liés à certaines activités ou opérations",
+      "articles": 48,
+      "words": 3038
+    },
+    {
+      "path": "Partie législative > Deuxième partie : Les relations collectives de travail > Livre V : Les conflits collectifs",
+      "articles": 44,
+      "words": 2309
+    },
+    {
+      "path": "Partie législative > Huitième partie : Contrôle de l'application de la législation du travail > Livre Ier : Inspection du travail",
+      "articles": 39,
+      "words": 3530
+    },
+    {
+      "path": "Partie législative > Septième partie : Dispositions particulières à certaines professions et activités > Livre II : Concierges et employés d'immeubles à usage d'habitation, employés de maison et services à la personne",
+      "articles": 33,
+      "words": 2524
+    },
+    {
+      "path": "Partie réglementaire > Deuxième partie : Les relations collectives de travail > Livre VI : Dispositions relatives à l'outre-mer",
+      "articles": 30,
+      "words": 1709
+    },
+    {
+      "path": "Partie réglementaire > Septième partie : Dispositions particulières à certaines professions et activités > Livre IV : Travailleurs à domicile",
+      "articles": 30,
+      "words": 1830
+    },
+    {
+      "path": "Partie législative > Cinquième partie : L'emploi > Livre V : Dispositions relatives à l'outre-mer",
+      "articles": 29,
+      "words": 2472
+    }
+  ]
+}

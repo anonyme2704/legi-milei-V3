@@ -1,0 +1,454 @@
+{
+  "directives_count": 30,
+  "directives": [
+    {
+      "celex": "32003L0088",
+      "short": "Temps_Travail_2003_88",
+      "desc": "Temps de travail (48h, repos 11h/35h, 4 semaines congés, nuit)",
+      "articles_parsed": 29,
+      "words_full": 5860,
+      "flexibility_articles_count": 11,
+      "flexibility_articles_sample": [
+        "1",
+        "10",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ]
+    },
+    {
+      "celex": "31998L0059",
+      "short": "Licenciements_Coll_98_59",
+      "desc": "Licenciements collectifs (seuils 20/100/300, consultation, notification 30j)",
+      "articles_parsed": 10,
+      "words_full": 2041,
+      "flexibility_articles_count": 5,
+      "flexibility_articles_sample": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "celex": "32001L0023",
+      "short": "Transfert_Entreprise_2001_23",
+      "desc": "Transfert d'entreprise (maintien des contrats)",
+      "articles_parsed": 14,
+      "words_full": 3279,
+      "flexibility_articles_count": 4,
+      "flexibility_articles_sample": [
+        "3",
+        "4",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "celex": "32019L1152",
+      "short": "Conditions_Transparentes_2019_1152",
+      "desc": "Conditions de travail transparentes et prévisibles (info 7j, essai max 6 mois, cumul)",
+      "articles_parsed": 26,
+      "words_full": 9686,
+      "flexibility_articles_count": 12,
+      "flexibility_articles_sample": [
+        "1",
+        "5",
+        "6",
+        "8",
+        "9",
+        "10",
+        "12",
+        "14",
+        "15",
+        "18",
+        "20",
+        "21"
+      ]
+    },
+    {
+      "celex": "32022L2041",
+      "short": "Salaires_Minimaux_2022_2041",
+      "desc": "Salaires minimaux adéquats (sans obligation de SMIC légal — art. 1 § 4)",
+      "articles_parsed": 19,
+      "words_full": 10484,
+      "flexibility_articles_count": 3,
+      "flexibility_articles_sample": [
+        "5",
+        "10",
+        "16"
+      ]
+    },
+    {
+      "celex": "31999L0070",
+      "short": "CDD_1999_70",
+      "desc": "Travail à durée déterminée (clause 5 : prévention abus CDD successifs)",
+      "articles_parsed": 4,
+      "words_full": 3660,
+      "flexibility_articles_count": 2,
+      "flexibility_articles_sample": [
+        "2",
+        "4"
+      ]
+    },
+    {
+      "celex": "31997L0081",
+      "short": "Temps_Partiel_97_81",
+      "desc": "Travail à temps partiel (non-discrimination prorata temporis)",
+      "articles_parsed": 4,
+      "words_full": 3749,
+      "flexibility_articles_count": 1,
+      "flexibility_articles_sample": [
+        "2"
+      ]
+    },
+    {
+      "celex": "32008L0104",
+      "short": "Interim_2008_104",
+      "desc": "Travail intérimaire (égalité de traitement, libre accès CDI)",
+      "articles_parsed": 14,
+      "words_full": 4022,
+      "flexibility_articles_count": 3,
+      "flexibility_articles_sample": [
+        "1",
+        "5",
+        "7"
+      ]
+    },
+    {
+      "celex": "32002L0014",
+      "short": "Info_Consultation_2002_14",
+      "desc": "Information et consultation des travailleurs (seuil 50 salariés)",
+      "articles_parsed": 14,
+      "words_full": 3552,
+      "flexibility_articles_count": 2,
+      "flexibility_articles_sample": [
+        "3",
+        "5"
+      ]
+    },
+    {
+      "celex": "32009L0038",
+      "short": "CEE_2009_38",
+      "desc": "Comité d'entreprise européen (groupes >= 1 000 EEE)",
+      "articles_parsed": 19,
+      "words_full": 9754,
+      "flexibility_articles_count": 2,
+      "flexibility_articles_sample": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "celex": "31989L0391",
+      "short": "Sante_Securite_89_391",
+      "desc": "Directive-cadre santé et sécurité au travail (évaluation risques, prévention)",
+      "articles_parsed": 19,
+      "words_full": 5197,
+      "flexibility_articles_count": 2,
+      "flexibility_articles_sample": [
+        "5",
+        "7"
+      ]
+    },
+    {
+      "celex": "31994L0033",
+      "short": "Jeunes_Travail_94_33",
+      "desc": "Protection des jeunes au travail (âge minimal 15 ans, repos, travaux interdits)",
+      "articles_parsed": 18,
+      "words_full": 5208,
+      "flexibility_articles_count": 9,
+      "flexibility_articles_sample": [
+        "2",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "13"
+      ]
+    },
+    {
+      "celex": "31992L0085",
+      "short": "Maternite_92_85",
+      "desc": "Travailleuses enceintes/allaitantes (14 semaines maternité, protection licenciement)",
+      "articles_parsed": 15,
+      "words_full": 3896,
+      "flexibility_articles_count": 2,
+      "flexibility_articles_sample": [
+        "1",
+        "11"
+      ]
+    },
+    {
+      "celex": "32019L1158",
+      "short": "Equilibre_Vie_Pro_2019_1158",
+      "desc": "Équilibre vie pro/perso (10j paternité, 4 mois parental, 5j aidant)",
+      "articles_parsed": 22,
+      "words_full": 9416,
+      "flexibility_articles_count": 9,
+      "flexibility_articles_sample": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "12",
+        "16",
+        "20"
+      ]
+    },
+    {
+      "celex": "32000L0078",
+      "short": "Egalite_Emploi_2000_78",
+      "desc": "Égalité de traitement en matière d'emploi (non-discrimination, handicap)",
+      "articles_parsed": 21,
+      "words_full": 5402,
+      "flexibility_articles_count": 6,
+      "flexibility_articles_sample": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "10",
+        "18"
+      ]
+    },
+    {
+      "celex": "32006L0054",
+      "short": "Egalite_FH_2006_54",
+      "desc": "Égalité femmes/hommes (accès emploi, rémunération, harcèlement)",
+      "articles_parsed": 36,
+      "words_full": 9463,
+      "flexibility_articles_count": 8,
+      "flexibility_articles_sample": [
+        "3",
+        "8",
+        "11",
+        "14",
+        "16",
+        "19",
+        "27",
+        "33"
+      ]
+    },
+    {
+      "celex": "32023L0970",
+      "short": "Transparence_Salariale_2023_970",
+      "desc": "Transparence des rémunérations (écarts >= 5 %, reporting >= 100)",
+      "articles_parsed": 37,
+      "words_full": 16241,
+      "flexibility_articles_count": 8,
+      "flexibility_articles_sample": [
+        "6",
+        "9",
+        "12",
+        "18",
+        "21",
+        "27",
+        "29",
+        "33"
+      ]
+    },
+    {
+      "celex": "31996L0071",
+      "short": "Detachement_96_71",
+      "desc": "Détachement de travailleurs (noyau dur + révision 2018/957)",
+      "articles_parsed": 9,
+      "words_full": 3466,
+      "flexibility_articles_count": 3,
+      "flexibility_articles_sample": [
+        "1",
+        "3",
+        "6"
+      ]
+    },
+    {
+      "celex": "32008L0094",
+      "short": "Insolvabilite_2008_94",
+      "desc": "Protection des salariés en cas d'insolvabilité de l'employeur (AGS)",
+      "articles_parsed": 18,
+      "words_full": 2967,
+      "flexibility_articles_count": 5,
+      "flexibility_articles_sample": [
+        "1",
+        "4",
+        "6",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "celex": "32019L1937",
+      "short": "Lanceurs_Alerte_2019_1937",
+      "desc": "Protection des lanceurs d'alerte (canal interne >= 50 salariés)",
+      "articles_parsed": 29,
+      "words_full": 31001,
+      "flexibility_articles_count": 8,
+      "flexibility_articles_sample": [
+        "3",
+        "8",
+        "11",
+        "15",
+        "16",
+        "20",
+        "25",
+        "26"
+      ]
+    },
+    {
+      "celex": "32024L2831",
+      "short": "Travail_Plateformes_2024_2831",
+      "desc": "Travail via plateforme (présomption réfragable de salariat, gestion algorithmique) — transposition au 2 déc. 2026",
+      "articles_parsed": 32,
+      "words_full": 19756,
+      "flexibility_articles_count": 8,
+      "flexibility_articles_sample": [
+        "5",
+        "11",
+        "13",
+        "17",
+        "23",
+        "26",
+        "28",
+        "29"
+      ]
+    },
+    {
+      "celex": "32000L0043",
+      "short": "Egalite_Race_2000_43",
+      "desc": "Égalité de traitement sans distinction de race ou d'origine ethnique",
+      "articles_parsed": 19,
+      "words_full": 3738,
+      "flexibility_articles_count": 3,
+      "flexibility_articles_sample": [
+        "4",
+        "6",
+        "8"
+      ]
+    },
+    {
+      "celex": "32001L0086",
+      "short": "Implication_SE_2001_86",
+      "desc": "Implication des travailleurs dans la société européenne (SE)",
+      "articles_parsed": 17,
+      "words_full": 6723,
+      "flexibility_articles_count": 4,
+      "flexibility_articles_sample": [
+        "3",
+        "7",
+        "13",
+        "17"
+      ]
+    },
+    {
+      "celex": "32004L0037",
+      "short": "Cancerogenes_2004_37",
+      "desc": "Agents cancérigènes, mutagènes et reprotoxiques (listes d'exposition 40 ans)",
+      "articles_parsed": 22,
+      "words_full": 5067,
+      "flexibility_articles_count": 1,
+      "flexibility_articles_sample": [
+        "1"
+      ]
+    },
+    {
+      "celex": "31991L0383",
+      "short": "Sante_CDD_Interim_91_383",
+      "desc": "Santé-sécurité des travailleurs en CDD et intérimaires (information, formation, surveillance)",
+      "articles_parsed": 11,
+      "words_full": 1689,
+      "flexibility_articles_count": 2,
+      "flexibility_articles_sample": [
+        "5",
+        "7"
+      ]
+    },
+    {
+      "celex": "32009L0052",
+      "short": "Sanctions_Emploi_Irregulier_2009_52",
+      "desc": "Sanctions contre l'emploi de ressortissants de pays tiers en séjour irrégulier",
+      "articles_parsed": 19,
+      "words_full": 6121,
+      "flexibility_articles_count": 5,
+      "flexibility_articles_sample": [
+        "4",
+        "5",
+        "7",
+        "8",
+        "12"
+      ]
+    },
+    {
+      "celex": "32014L0067",
+      "short": "Execution_Detachement_2014_67",
+      "desc": "Exécution de la directive détachement (déclarations, responsabilité du donneur d'ordre)",
+      "articles_parsed": 26,
+      "words_full": 12629,
+      "flexibility_articles_count": 5,
+      "flexibility_articles_sample": [
+        "8",
+        "9",
+        "12",
+        "13",
+        "21"
+      ]
+    },
+    {
+      "celex": "32011R0492",
+      "short": "Libre_Circulation_Reg_492_2011",
+      "desc": "Libre circulation des travailleurs (égalité de traitement fondée sur la nationalité)",
+      "articles_parsed": 42,
+      "words_full": 5188,
+      "flexibility_articles_count": 0,
+      "flexibility_articles_sample": []
+    },
+    {
+      "celex": "32018L0957",
+      "short": "Revision_Detachement_2018_957",
+      "desc": "Révision de la directive détachement (rémunération, détachement de longue durée > 12/18 mois)",
+      "articles_parsed": 5,
+      "words_full": 6520,
+      "flexibility_articles_count": 1,
+      "flexibility_articles_sample": [
+        "1"
+      ]
+    },
+    {
+      "celex": "32009L0148",
+      "short": "Amiante_2009_148",
+      "desc": "Protection contre l'amiante (notification préalable, registres 40 ans)",
+      "articles_parsed": 26,
+      "words_full": 5575,
+      "flexibility_articles_count": 3,
+      "flexibility_articles_sample": [
+        "1",
+        "6",
+        "18"
+      ]
+    }
+  ],
+  "verbatim_floor_checks": {
+    "2022_2041_no_smic_obligation": "xclusivement par voie de conventions collectives, l’obligation de mettre en place un salaire minimum légal; ou b) l’obligation de déclarer toute convention collective d’application générale. 5. Les actes par lesquels un État membre met en œuvre l",
+    "2003_88_opt_out_art22": "itions diverses 1. Un État membre a la faculté de ne pas appliquer l'article 6 tout en respectant les principes généraux de la protection de la sécurité et de la santé des travailleurs et à condition qu'il assure, par ",
+    "2003_88_4_weeks_leave": "essaires pour que tout travailleur bénéficie d'un congé annuel payé d'au moins quatre semaines, conformément aux conditions d'obtention et d'octroi prévues par les législations et/ou pratiques nationales. 2. La période minimale de con",
+    "2002_14_threshold_50": " par les États membres, aux entreprises employant au moins 50 travailleurs ou aux établissements employant au moins 20 travailleurs. (20) Ceci prend en compte et ne porte pas atteinte à d'autres mesures et pratique",
+    "2019_1152_probation_6m": "lorsque la relation de travail fait l’objet d’une période d’essai telle qu’elle est définie dans le droit national ou la pratique nationale, cette période n’excède pas six mois. 2. En cas de relation de travail à durée déterminée, les États membres veillent à ce que la durée de la période d’essai soit proportionnée",
+    "1999_70_clause5_cdd": " de non-discrimination et d'établir un cadre pour prévenir les abus découlant de l'utilisation de relations de travail ou de contrats à durée déterminée successifs; (15) l'acte approprié pour la mise en oeuv",
+    "1998_59_thresholds": "res: i) soit, pour une période de trente jours: - au moins égal à 10 dans les établissements employant habituellement plus de 20 et moins de 100 travailleurs, - au moins égal à 10 % du nombre des travailleurs",
+    "2019_1158_paternity_10d": "gislation nationale, aient le droit de prendre un congé de paternité de dix jours ouvrables, lequel doit être pris à l'occasion de la naissance de l'enfant du travailleur. Les États membres peuvent décider si le congé de ",
+    "1992_85_maternity_14w": "end nécessaire un droit à un congé de maternité d'au moins quatorze semaines continues, réparties avant et/ou après l'accouchement, et obligatoire un congé de maternité d'au moins deux semaines, réparties avant et/ou",
+    "2019_1937_threshold_50": " pour l’intérêt public. Toutes les entreprises de 50 travailleurs ou plus devraient être soumises à l’obligation d’établir des canaux de signalement interne, quelle que soit la nature de leurs activités, en foncti",
+    "2023_970_reporting_100": ". (38) Les employeurs dont les effectifs comptent au moins 100 travailleurs devraient communiquer régulièrement des données sur la rémunération, comme le prévoit la présente directive. Ces informations devraient êtr"
+  }
+}
