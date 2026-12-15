@@ -1,0 +1,750 @@
+{
+  "title": "Code de l'organisation judiciaire (COJ) minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:19",
+  "before_after": {
+    "old_articles": 986,
+    "new_articles": 45,
+    "articles_reduction_pct": 95.44,
+    "old_words": 120932,
+    "new_words": 1076,
+    "words_reduction_pct": 99.11
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 4,
+    "eu_requirements_total": 4,
+    "eu_anchors_verified": 4,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitution": 20,
+      "Plancher UE + Souplesse": 2,
+      "Plancher UE": 2,
+      "Constitution + Souplesse": 1,
+      "Souplesse libérale": 18,
+      "Ordre public minimal": 2
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "COJ-01",
+      "act": "32023R2844",
+      "ref": "Règl. (UE) 2023/2844, art. 1er",
+      "titre": "Numérisation de la coopération judiciaire et portail électronique",
+      "ancre": "numérisation de la coopération judiciaire",
+      "articles": [
+        4
+      ],
+      "mots_code": [
+        "2023/2844",
+        "portail numérique"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "COJ-02",
+      "act": "32023R2844",
+      "ref": "Règl. (UE) 2023/2844, art. 5",
+      "titre": "Audiences par visioconférence sécurisée",
+      "ancre": "visioconférence",
+      "articles": [
+        4
+      ],
+      "mots_code": [
+        "visioconférence",
+        "2023/2844"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "COJ-03",
+      "act": "32012R1215",
+      "ref": "Règl. (UE) 1215/2012 (Bruxelles I bis), art. 36 & 39",
+      "titre": "Reconnaissance et exécution directes des jugements civils et commerciaux sans exequatur",
+      "ancre": "matière civile et commerciale",
+      "articles": [
+        5
+      ],
+      "mots_code": [
+        "1215/2012",
+        "matière civile et commerciale"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "COJ-04",
+      "act": "32012R1215",
+      "ref": "Règl. (UE) 1215/2012, art. 39",
+      "titre": "Force exécutoire directe dans tout État membre",
+      "ancre": "exécutoire",
+      "articles": [
+        5
+      ],
+      "mots_code": [
+        "exécutoires",
+        "exequatur"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-COJ-01",
+      "titre": "Architecture judiciaire lisible à 3 niveaux (TJ, Cour d'appel, Cassation) + TAE compétitifs",
+      "articles": [
+        13,
+        14,
+        15,
+        21,
+        22
+      ],
+      "impact": "Fin de l'émiettement juridictionnel et chambres internationales en anglais pour la place de Paris."
+    },
+    {
+      "id": "FLEX-COJ-02",
+      "titre": "Justice de proximité en 60 jours (< 10 000 €) & délais civils ciblés à 6 mois",
+      "articles": [
+        2,
+        14,
+        26
+      ],
+      "impact": "Indemnisation forfaitaire rapide en cas de lenteur anormale de l'État."
+    },
+    {
+      "id": "FLEX-COJ-03",
+      "titre": "Autonomie budgétaire des tribunaux & recrutement d'assistants juridiques autour du juge",
+      "articles": [
+        9,
+        12,
+        31
+      ],
+      "impact": "Les magistrats jugent au lieu de faire de l'administration ; délais publiés en open data."
+    },
+    {
+      "id": "FLEX-COJ-04",
+      "titre": "Justice 100 % numérique (Règl. 2023/2844) & open data gratuit des décisions et Kbis/greffes",
+      "articles": [
+        4,
+        6,
+        29
+      ],
+      "impact": "Fin des rentes opaques sur les registres légaux et transparence jurisprudentielle."
+    },
+    {
+      "id": "FLEX-COJ-05",
+      "titre": "Médiation et arbitrage encouragés (homologation numérique en 15 jours)",
+      "articles": [
+        8
+      ],
+      "impact": "Désengorgement massif des tribunaux civils et commerciaux."
+    },
+    {
+      "id": "FLEX-COJ-06",
+      "titre": "Expertises judiciaires plafonnées à 4 mois & sanction des appels dilatoires",
+      "articles": [
+        27,
+        28,
+        32
+      ],
+      "impact": "Fin des procès bloqués 3 ans par des expertises ou des appels abusifs."
+    },
+    {
+      "id": "FLEX-COJ-07",
+      "titre": "Reconnaissance directe des jugements UE sans exequatur (Bruxelles I bis 1215/2012)",
+      "articles": [
+        5,
+        35
+      ],
+      "impact": "Fluidité juridique pour les PME exportatrices en Europe."
+    },
+    {
+      "id": "FLEX-COJ-08",
+      "titre": "Respect strict du domaine organique (Art. 64 Const.) et PFRLR mineurs (CC 2002-461 DC)",
+      "articles": [
+        1,
+        17,
+        19,
+        43
+      ],
+      "impact": "100 % adoptable par loi ordinaire sans risque de censure constitutionnelle."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-COJ-01",
+      "source": "Art. 64 Constitution — Frontière loi ordinaire / loi organique sur le statut des magistrats",
+      "articles": [
+        11,
+        31,
+        43
+      ],
+      "risque": "Le statut des magistrats judiciaires relève de la loi organique.",
+      "option": "L'article 43 renvoie explicitement à la loi organique pour le statut, garantissant que le COJ minimal est 100 % adoptable par simple loi ordinaire."
+    },
+    {
+      "id": "RISK-COJ-02",
+      "source": "Greffiers des tribunaux de commerce — Gratuité API des données publiques légales",
+      "articles": [
+        29
+      ],
+      "risque": "Remise en cause de la rente tarifaire sur les extraits Kbis payants.",
+      "option": "Conforme à la directive Open Data (2019/1024, High-Value Datasets « entreprises ») qui impose déjà la mise à disposition gratuite par API."
+    },
+    {
+      "id": "RISK-COJ-03",
+      "source": "PFRLR Justice des mineurs (CC 2002-461 DC)",
+      "articles": [
+        19
+      ],
+      "risque": "Toute suppression de juridictions spécialisées pour les mineurs serait censurée.",
+      "option": "L'article 19 préserve explicitement le juge des enfants et le tribunal pour enfants."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 & 2: inamovibilité siège & délai raisonnable 6m / indemnisation",
+      "passed": true,
+      "detail": "Art. 64 Const."
+    },
+    {
+      "name": "Art.4 & 5: Règl. 2023/2844 numérique & Bruxelles I bis 1215/2012 sans exequatur",
+      "passed": true,
+      "detail": "Socle UE"
+    },
+    {
+      "name": "Art.8 & 9: médiation/arbitrage 15j & autonomie budgétaire tribunaux",
+      "passed": true,
+      "detail": "Efficacité"
+    },
+    {
+      "name": "Art.13 à 15: TJ unique, proximité 60j (< 10 000 €) & TAE en anglais",
+      "passed": true,
+      "detail": "Architecture 3 niveaux"
+    },
+    {
+      "name": "Art.17 & 19: JLD Art. 66 & justice mineurs spécialisée",
+      "passed": true,
+      "detail": "Constitution"
+    },
+    {
+      "name": "Art.27, 29, 43 & 44: expertises 4m, API greffes, Art. 64 & abrogation 986 art.",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Indépendance de l'autorité judiciaire et impartialité",
+      "nature": "Constitution",
+      "base": "Art. 64 & 66 Const. ; Art. 16 DDHC",
+      "texte": "La justice judiciaire est rendue au nom du peuple français par des juridictions indépendantes et impartiales, gardiennes de la liberté individuelle et de la propriété privée ; les magistrats du siège sont inamovibles.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Délai raisonnable effectif et indemnisation en cas de lenteur anormale",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Art. 6 § 1 CEDH ; Responsabilité de l'État pour fonctionnement défectueux",
+      "texte": "Les décisions de justice sont rendues dans un délai raisonnable (objectif six mois en matière civile et commerciale courante, trois mois en urgence). Tout dépassement manifestement excessif engage la responsabilité de l'État et ouvre droit à une indemnisation forfaitaire rapide.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Gratuité du service public de la justice et publicité des audiences",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "L'accès aux juridictions judiciaires est gratuit ; les audiences sont publiques sauf protection de la vie privée, des mineurs ou du secret des affaires.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Justice 100 % numérique et visioconférence (Règl. UE 2023/2844)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire)",
+      "texte": "Conformément au règlement (UE) 2023/2844, la saisine, l'échange des pièces, les notifications et la tenue d'audiences par visioconférence sécurisée s'effectuent sur un portail numérique judiciaire unique, interopérable et accessible aux justiciables et avocats.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [
+        "Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Reconnaissance et exécution directes des jugements en Europe (Bruxelles I bis 1215/2012)",
+      "nature": "Plancher UE",
+      "base": "Règl. (UE) 1215/2012 (Bruxelles I bis — compétence judiciaire et exécution des décisions)",
+      "texte": "Conformément au règlement (UE) n° 1215/2012, les décisions rendues en matière civile et commerciale dans un État membre sont reconnues et exécutoires de plein droit en France sans procédure d'exequatur.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [
+        "Règl. (UE) 1215/2012 (Bruxelles I bis — compétence judiciaire et exécution des décisions)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Open data intégral et gratuit des décisions judiciaires",
+      "nature": "Constitution + Souplesse",
+      "base": "Prévisibilité du droit et égalité d'accès à la jurisprudence",
+      "texte": "L'ensemble des jugements et arrêts rendus par les juridictions judiciaires est publié gratuitement en open data dans les quinze jours suivant leur prononcé, après anonymisation des données personnelles.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Langage clair et motivation structurée",
+      "nature": "Souplesse libérale",
+      "base": "Décisions compréhensibles par les citoyens et chefs d'entreprise",
+      "texte": "Chaque décision judiciaire est rédigée en langage clair, structuré et dépourvu de formules archaïques inutiles.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Médiation, conciliation et arbitrage librement favorisés",
+      "nature": "Souplesse libérale",
+      "base": "Désengorgement massif des tribunaux civils et commerciaux",
+      "texte": "Les parties peuvent librement recourir à la médiation, à la conciliation ou à l'arbitrage dans tous les litiges civils, commerciaux et professionnels dont elles ont la libre disposition ; l'accord issu d'une médiation reçoit force exécutoire par simple homologation numérique en quinze jours.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Autonomie budgétaire et recrutement d'équipes autour du juge",
+      "nature": "Souplesse libérale",
+      "base": "Libérer les magistrats des tâches administratives par des assistants juridiques",
+      "texte": "Chaque président de juridiction gère librement son budget opérationnel et recrute des assistants de justice, juristes et greffiers contractuels afin que les magistrats consacrent l'essentiel de leur temps à juger.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Récusation loyale et déclaration d'intérêts des magistrats",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Tout magistrat présentant un lien d'intérêt avec une partie ou un litige se déporte immédiatement ; la demande de récusation est tranchée sous quinze jours.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Responsabilité personnelle en cas de faute grave caractérisée",
+      "nature": "Constitution",
+      "base": "Art. 15 DDHC ; Procédure disciplinaire indépendante devant le CSM",
+      "texte": "Les manquements graves d'un magistrat à ses devoirs d'impartialité, de diligence ou de probité relèvent de l'action disciplinaire transparente du Conseil supérieur de la magistrature.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "titre": "Open data mensuel des délais réels de jugement par tribunal",
+      "nature": "Souplesse libérale",
+      "base": "Transparence devant les citoyens et pilotage des moyens",
+      "texte": "Chaque tribunal publie mensuellement en open data ses stocks d'affaires, ses délais médians de jugement et son taux de règlement amiable.",
+      "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Tribunal judiciaire : juridiction unique de droit commun de première instance",
+      "nature": "Souplesse libérale",
+      "base": "Fin de l'émiettement des juridictions d'exception redondantes",
+      "texte": "Le tribunal judiciaire connaît en première instance de l'ensemble des litiges civils, immobiliers, familiaux, de propriété intellectuelle et pénaux correctionnels ou de police qui ne sont pas attribués par la loi à une juridiction spécialisée.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de l'émiettement des juridictions d'exception redondantes"
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Justice de proximité rapide pour les litiges inférieurs à 10 000 euros",
+      "nature": "Souplesse libérale",
+      "base": "Procédure orale ou numérique simple, jugement en 60 jours",
+      "texte": "Les litiges civils et de consommation inférieurs à 10 000 euros sont jugés à juge unique par une procédure simplifiée sans avocat obligatoire, dans un délai maximal de soixante jours.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Tribunaux des activités économiques (TAE) spécialisés et compétitifs",
+      "nature": "Souplesse libérale",
+      "base": "Attractivité économique de la place judiciaire française",
+      "texte": "Les litiges commerciaux, financiers, de concurrence et de procédures collectives relèvent de tribunaux des activités économiques réunissant des juges consulaires élus et des magistrats spécialisés, avec chambres internationales pouvant conduire les débats en anglais.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Contentieux du travail simplifié et professionnalisé",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence Code du travail minimal ; fin des délais prud'homaux de 24 mois",
+      "texte": "Les litiges individuels du travail sont jugés par une chambre sociale professionnelle et paritaire dans un délai cible de six mois, conformément au Code du travail minimal.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Cohérence Code du travail minimal ; fin des délais prud'homaux de 24 mois"
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Juge des libertés et de la détention (JLD) indépendant",
+      "nature": "Constitution",
+      "base": "Art. 66 Const.",
+      "texte": "Le juge des libertés et de la détention contrôle toute mesure privative de liberté, détention provisoire, rétention, hospitalisation sans consentement ou visite domiciliaire.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Juridictions pénales criminelles et correctionnelles efficaces",
+      "nature": "Constitution",
+      "base": "Cours d'assises, cours criminelles et tribunaux correctionnels",
+      "texte": "Les crimes sont jugés par la cour d'assises avec jury populaire ou par la cour criminelle départementale ; les délits sont jugés par le tribunal correctionnel et les contraventions par le tribunal de police.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Justice des mineurs spécialisée",
+      "nature": "Constitution",
+      "base": "PFRLR Justice des mineurs (CC 2002-461 DC)",
+      "texte": "Les mineurs délinquants et les mineurs en danger relèvent de juridictions spécialisées (juge des enfants et tribunal pour enfants) statuant avec célérité.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Juge de l'exécution rapide",
+      "nature": "Constitution",
+      "base": "Exécution effective des décisions de justice et saisies",
+      "texte": "Le juge de l'exécution tranche sous trente jours toutes les difficultés relatives à l'exécution forcée des jugements, titres exécutoires et expulsions.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Cours d'appel : réexamen rapide en fait et en droit",
+      "nature": "Constitution",
+      "base": "Double degré de juridiction efficace",
+      "texte": "Les cours d'appel connaissent des appels formés contre les décisions de première instance dans un délai cible de huit mois, avec spécialisation des chambres (commerciale, sociale, familiale, pénale).",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Cour de cassation : unité d'interprétation du droit",
+      "nature": "Constitution",
+      "base": "Filtre rapide des pourvois non sérieux",
+      "texte": "La Cour de cassation assure l'unité d'interprétation de la loi sur tout le territoire de la République et écarte rapidement les pourvois dépourvus de moyen sérieux de cassation.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Saisine pour avis rapide de la Cour de cassation",
+      "nature": "Souplesse libérale",
+      "base": "Sécurité juridique en 60 jours sur questions de série",
+      "texte": "Toute juridiction peut solliciter l'avis de la Cour de cassation sur une question de droit nouvelle ; l'avis est rendu sous soixante jours.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Pôles spécialisés en criminalité organisée, financière et cybercriminalité",
+      "nature": "Ordre public minimal",
+      "base": "Moyens concentrés sur les menaces les plus graves",
+      "texte": "Des pôles judiciaires nationaux spécialisés connaissent du terrorisme, de la grande criminalité organisée, de la délinquance financière complexe et des cyberattaques majeures.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "titre": "Tribunal des conflits paritaire",
+      "nature": "Constitution",
+      "base": "Règlement en 60 jours des conflits de compétence avec l'ordre administratif",
+      "texte": "Les conflits de compétence entre l'ordre judiciaire et l'ordre administratif sont tranchés en soixante jours par le Tribunal des conflits.",
+      "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Juge unique par défaut en matière civile courante",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la collégialité inutile sur les litiges simples",
+      "texte": "En première instance civile, le juge unique statue par défaut, la formation collégiale étant réservée aux affaires complexes ou à la demande motivée d'une partie.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la collégialité inutile sur les litiges simples"
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Encadrement strict des expertises judiciaires (délai max quatre mois)",
+      "nature": "Souplesse libérale",
+      "base": "Fin des expertises de 3 ans bloquant les entreprises et familles",
+      "texte": "Les experts judiciaires inscrits sur liste ouverte déposent leur rapport dans un délai maximal de quatre mois selon un barème transparent ; tout retard injustifié entraîne réduction d'honoraires.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des expertises de 3 ans bloquant les entreprises et familles"
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Exécution provisoire de principe et sanction des appels dilatoires",
+      "nature": "Souplesse libérale",
+      "base": "Ne plus utiliser l'appel pour retarder le paiement d'une dette reconnue",
+      "texte": "Les jugements civils et commerciaux sont exécutoires de plein droit à titre provisoire sauf risque de conséquences manifestement excessives ; tout appel dilatoire est sanctionné par une amende civile et des dommages-intérêts.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Greffes numérisés et open data des registres publics",
+      "nature": "Souplesse libérale",
+      "base": "Fin des rentes opaques sur les extraits Kbis et actes judiciaires",
+      "texte": "Les greffes judiciaires et commerciaux délivrent gratuitement par API ouverte les informations publiques légales (entreprises, sûretés, procédures collectives).",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des rentes opaques sur les extraits Kbis et actes judiciaires"
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Aide juridictionnelle ciblée et numérisée",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Accès effectif au juge pour les justiciables modestes",
+      "texte": "Les justiciables aux ressources modestes bénéficient d'une aide juridictionnelle instruite automatiquement en dix jours sur justificatif fiscal.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Ouverture du recrutement des magistrats aux professionnels expérimentés",
+      "nature": "Souplesse libérale",
+      "base": "Enrichissement par des avocats, juristes d'entreprise et universitaires",
+      "texte": "Les voies d'accès latérales à la magistrature sont élargies aux professionnels du droit expérimentés sur critères objectifs de compétence.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Remboursement réaliste des frais d'avocat de la partie gagnante",
+      "nature": "Constitution",
+      "base": "Principe du perdant-payeur effectif",
+      "texte": "La partie qui succombe rembourse à la partie gagnante ses frais réels et raisonnables d'avocat et de procédure.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Sécurité des audiences et protection des magistrats et auxiliaires",
+      "nature": "Ordre public minimal",
+      "base": "Sérénité des débats judiciaires",
+      "texte": "Le président d'audience assure la police de l'audience et la sécurité des personnes présentes.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Adaptation outre-mer et justice foraine",
+      "nature": "Constitution",
+      "base": "Art. 73 Const. ; Continuité du service public de la justice",
+      "texte": "Les juridictions d'outre-mer organisent librement des audiences foraines et visioconférences pour garantir la proximité du juge.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Coopération judiciaire européenne directe",
+      "nature": "Plancher UE",
+      "base": "Exécution directe des mandats, preuves et décisions UE",
+      "texte": "Les juridictions judiciaires coopèrent directement par voie électronique avec les juridictions des autres États membres.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "titre": "Question prioritaire de constitutionnalité (QPC)",
+      "nature": "Constitution",
+      "base": "Art. 61-1 Const.",
+      "texte": "Toute QPC sérieuse est transmise sans délai à la Cour de cassation conformément à la loi organique.",
+      "titre_section": "Livre III — Efficacité opérationnelle, greffes et auxiliaires de justice",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Budget pluriannuel de la justice voté en loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC",
+      "texte": "Les moyens humains, immobiliers et numériques de l'autorité judiciaire sont votés chaque année en loi de finances.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Continuité des procédures et décisions en cours",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Les instances en cours devant les juridictions judiciaires se poursuivent sans interruption.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE en matière de coopération judiciaire",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Strict alignement Règl. 2023/2844 et Règl. 1215/2012",
+      "texte": "Aucun acte réglementaire ne peut freiner la numérisation judiciaire ni la reconnaissance mutuelle des jugements européens.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [
+        "Strict alignement Règl. 2023/2844 et Règl. 1215/2012"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Carte judiciaire transparente adaptée aux flux réels",
+      "nature": "Souplesse libérale",
+      "base": "Implantation fondée sur les volumes d'affaires et l'accès numérique",
+      "texte": "Le ressort des tribunaux est révisé de manière transparente selon les flux réels d'affaires afin d'assurer l'égalité des délais sur tout le territoire.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Évaluation triennale de la performance judiciaire",
+      "nature": "Souplesse libérale",
+      "base": "Indicateurs : délais médians civils/commerciaux/pénaux, exécution effective",
+      "texte": "Tous les trois ans, un rapport indépendant publié en open data mesure l'évolution des délais de jugement et du taux d'exécution effective des décisions.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Cohérence avec le CJA minimal et les codes de procédure",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les règles de procédure civile et pénale s'articulent directement avec l'organisation simplifiée du présent code.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Respect du statut constitutionnel de la magistrature",
+      "nature": "Constitution",
+      "base": "Art. 64 Const. (Loi organique distincte respectée)",
+      "texte": "Les dispositions statutaires des magistrats relevant de la loi organique en vertu de l'article 64 de la Constitution demeurent régies par celle-ci.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Abrogation intégrale des 986 articles du COJ antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 986 articles (120 932 mots) -> 45 articles",
+      "texte": "Les 986 articles du Code de l'organisation judiciaire antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

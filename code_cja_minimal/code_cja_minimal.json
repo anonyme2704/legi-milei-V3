@@ -1,0 +1,748 @@
+{
+  "title": "Code de justice administrative (CJA) minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:18",
+  "before_after": {
+    "old_articles": 1279,
+    "new_articles": 45,
+    "articles_reduction_pct": 96.48,
+    "old_words": 110350,
+    "new_words": 1161,
+    "words_reduction_pct": 98.95
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 4,
+    "eu_requirements_total": 4,
+    "eu_anchors_verified": 4,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitution": 19,
+      "Constitution + Souplesse": 3,
+      "Souplesse libérale": 19,
+      "Plancher UE + Souplesse": 2,
+      "Plancher UE": 2
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "CJA-01",
+      "act": "32007L0066",
+      "ref": "Dir. 2007/66/CE (Recours), art. 1er",
+      "titre": "Efficacité des procédures de recours en matière de marchés publics",
+      "ancre": "procédures de recours",
+      "articles": [
+        19
+      ],
+      "mots_code": [
+        "2007/66/CE",
+        "référé précontractuel"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CJA-02",
+      "act": "32007L0066",
+      "ref": "Dir. 2007/66/CE, art. 2 bis",
+      "titre": "Respect du délai de suspension (standstill) avant signature",
+      "ancre": "délai de suspension",
+      "articles": [
+        19
+      ],
+      "mots_code": [
+        "délai de suspension",
+        "référé contractuel"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CJA-03",
+      "act": "32023R2844",
+      "ref": "Règl. (UE) 2023/2844, art. 1er",
+      "titre": "Numérisation de la coopération judiciaire et de l'accès à la justice",
+      "ancre": "numérisation de la coopération judiciaire",
+      "articles": [
+        10
+      ],
+      "mots_code": [
+        "2023/2844",
+        "voie électronique"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CJA-04",
+      "act": "32023R2844",
+      "ref": "Règl. (UE) 2023/2844, art. 5",
+      "titre": "Tenue d'audiences par visioconférence sécurisée",
+      "ancre": "visioconférence",
+      "articles": [
+        10
+      ],
+      "mots_code": [
+        "visioconférence",
+        "2023/2844"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-CJA-01",
+      "titre": "Séparation organique stricte conseil / contentieux au Conseil d'État (Art. 6 § 1 CEDH)",
+      "articles": [
+        2
+      ],
+      "impact": "Fin du conflit d'intérêts structurel entre conseiller du Gouvernement et juge de ses décrets."
+    },
+    {
+      "id": "FLEX-CJA-02",
+      "titre": "Délais de jugement impératifs : 6 mois au fond, 60 jours sur projets stratégiques, 48h référé-liberté",
+      "articles": [
+        13,
+        17,
+        18
+      ],
+      "impact": "Divise par 3 les délais de justice administrative et débloque les investissements."
+    },
+    {
+      "id": "FLEX-CJA-03",
+      "titre": "Intérêt à agir strict & sanctions lourdes (50 000 € + dommages-intérêts) des recours abusifs",
+      "articles": [
+        14,
+        15,
+        16
+      ],
+      "impact": "Met fin aux recours militants dilatoires qui paralysent logements et usines."
+    },
+    {
+      "id": "FLEX-CJA-04",
+      "titre": "Injonction & astreinte automatiques contre l'administration + paiement en 30 jours",
+      "articles": [
+        23,
+        27,
+        28,
+        31
+      ],
+      "impact": "Remboursement réel des frais d'avocat du citoyen gagnant et fin de l'impunité administrative."
+    },
+    {
+      "id": "FLEX-CJA-05",
+      "titre": "Juge unique spécialisé, suppression du rapporteur public sur affaires simples & fin RAPO pièges",
+      "articles": [
+        5,
+        7,
+        26
+      ],
+      "impact": "Réallocation des magistrats vers le jugement effectif."
+    },
+    {
+      "id": "FLEX-CJA-06",
+      "titre": "Procédure 100 % numérique (Règl. 2023/2844) & open data intégral en 15 jours",
+      "articles": [
+        10,
+        11,
+        41
+      ],
+      "impact": "Transparence totale de la jurisprudence et des délais par tribunal."
+    },
+    {
+      "id": "FLEX-CJA-07",
+      "titre": "Référé-communication en 15 jours (remplacement du filtre CADA) & référé-provision PME",
+      "articles": [
+        20,
+        21
+      ],
+      "impact": "Protection directe de la trésorerie des PME et de l'accès aux documents publics."
+    },
+    {
+      "id": "FLEX-CJA-08",
+      "titre": "Expertises plafonnées à 4 mois & arbitrage ouvert dans les litiges économiques publics",
+      "articles": [
+        12,
+        36,
+        37
+      ],
+      "impact": "Fin des procédures enlisées pendant 4 à 6 ans."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-CJA-01",
+      "source": "PFRLR (CC 80-119 DC & CC 86-224 DC) — Préservation de l'ordre administratif",
+      "articles": [
+        1,
+        2
+      ],
+      "risque": "La suppression totale de la juridiction administrative nécessiterait une révision constitutionnelle.",
+      "option": "Le CJA minimal conserve l'ordre administratif (100 % loi ordinaire) tout en imposant la séparation stricte conseil/juge et des délais rapides."
+    },
+    {
+      "id": "RISK-CJA-02",
+      "source": "Art. 16 DDHC — Sanction des recours abusifs et intérêt à agir",
+      "articles": [
+        14,
+        15
+      ],
+      "risque": "Une restriction excessive de l'accès au juge pourrait être censurée au titre de l'Art. 16 DDHC.",
+      "option": "Les articles 14 et 15 ciblent exclusivement les tiers sans intérêt matériel direct et les recours manifestement abusifs, sous le contrôle du juge."
+    },
+    {
+      "id": "RISK-CJA-03",
+      "source": "Moyens humains — Tenue du délai cible de 6 mois au fond",
+      "articles": [
+        13,
+        32
+      ],
+      "risque": "Exige un basculement effectif vers le juge unique et l'allègement du contentieux des étrangers (CESEDA minimal).",
+      "option": "La fusion des 12 contentieux étrangers (CESEDA minimal) et la fin des 40 000 recours permis/urbanisme dilatoires libèrent plus de 40 % de la charge actuelle."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 & 2: indépendance PFRLR & séparation conseil/contentieux Conseil d'État",
+      "passed": true,
+      "detail": "PFRLR & CEDH"
+    },
+    {
+      "name": "Art.10 & 11: Règl. 2023/2844 numérique/visio & open data 15j",
+      "passed": true,
+      "detail": "Socle UE Justice"
+    },
+    {
+      "name": "Art.13 à 16: délais 6m/60j, intérêt à agir strict & amende 50 000 € abusif",
+      "passed": true,
+      "detail": "Anti-dilatoire"
+    },
+    {
+      "name": "Art.17 & 19: référé-liberté 48h & Dir. Recours 2007/66",
+      "passed": true,
+      "detail": "Recours efficaces"
+    },
+    {
+      "name": "Art.23, 27 & 28: délai 30j défense, astreinte & paiement 30j",
+      "passed": true,
+      "detail": "Égalité des armes"
+    },
+    {
+      "name": "Art.31 & 44: remboursement avocat & abrogation 1 279 articles",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Indépendance et compétence constitutionnelle de la juridiction administrative",
+      "nature": "Constitution",
+      "base": "PFRLR CC 80-119 DC & CC 86-224 DC ; Art. 16 DDHC",
+      "texte": "Les juridictions administratives (tribunaux administratifs, cours administratives d'appel et Conseil d'État statuant au contentieux) sont indépendantes, impartiales et garantes du respect de la loi par l'administration.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Séparation organique stricte entre fonctions consultatives et contentieuses du Conseil d'État",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 16 DDHC ; Art. 6 § 1 CEDH (Impartialité objective)",
+      "texte": "Un membre du Conseil d'État ayant participé à l'élaboration ou à l'examen consultatif d'un projet de loi, d'ordonnance ou de décret ne peut jamais siéger au contentieux pour juger de la légalité de cet acte ni des litiges qui en découlent.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Publicité des audiences, motivation claire et langage intelligible",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Décisions rédigées en français clair",
+      "texte": "Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Gratuité d'accès à la justice administrative et fin des timbres fiscaux",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Accès effectif au juge pour tous",
+      "texte": "La saisine des juridictions administratives est gratuite ; l'assistance d'un avocat demeure facultative pour les recours pour excès de pouvoir, les référés d'urgence et les litiges inférieurs à 10 000 euros.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Recours au juge unique et spécialisation thématique pour juger vite",
+      "nature": "Souplesse libérale",
+      "base": "Accélération des délais de jugement sur les contentieux de masse",
+      "texte": "Les tribunaux administratifs recourent au juge unique spécialisé pour les contentieux simples, d'urgence, de permis de conduire, de prestations sociales et de séjour, réservant la formation collégiale aux questions nouvelles ou complexes.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Autonomie de gestion des tribunaux administratifs",
+      "nature": "Souplesse libérale",
+      "base": "Pilotage local par la qualité et la rapidité de jugement",
+      "texte": "Chaque président de tribunal administratif gère son budget, son calendrier d'audiences et ses moyens numériques en autonomie, avec publication mensuelle en open data des délais médians de jugement.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Suppression du rapporteur public dans les contentieux simples",
+      "nature": "Souplesse libérale",
+      "base": "Réallocation des magistrats vers le jugement effectif",
+      "texte": "L'intervention du rapporteur public est réservée aux affaires collégiales soulevant une question de droit nouvelle ou importante.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Ouverture du recrutement des magistrats administratifs à des praticiens expérimentés",
+      "nature": "Souplesse libérale",
+      "base": "Mixité de profils (avocats, juristes d'entreprise, universitaires)",
+      "texte": "Le recrutement des magistrats administratifs est largement ouvert aux avocats, juristes d'entreprise et universitaires justifiant d'une expérience professionnelle qualifiée.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Déontologie, impartialité et déclaration publique d'intérêts",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Prévention stricte des conflits d'intérêts",
+      "texte": "Tout magistrat administratif déclare ses intérêts et s'abstient immédiatement en cas de doute légitime sur son impartialité.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Procédure 100 % numérique et visioconférence (Règl. UE 2023/2844)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire et de l'accès à la justice)",
+      "texte": "Conformément au règlement (UE) 2023/2844, le dépôt des requêtes, l'échange des mémoires, la notification des décisions et la tenue d'audiences par visioconférence sécurisée s'effectuent par voie électronique sur un portail unique accessible aux citoyens et avocats.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [
+        "Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire et de l'accès à la justice)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Open data intégral et anonymisé de toutes les décisions administratives",
+      "nature": "Constitution + Souplesse",
+      "base": "Prévisibilité du droit et jurisprudence accessible gratuitement",
+      "texte": "L'ensemble des décisions rendues par les juridictions administratives est publié gratuitement en open data dans un délai de quinze jours après anonymisation des données personnelles.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "titre": "Médiation et règlement amiable encouragés avant le procès",
+      "nature": "Souplesse libérale",
+      "base": "Désengorgement rapide des juridictions",
+      "texte": "Les parties peuvent à tout moment recourir à une médiation confidentielle qui suspend les délais de recours et aboutit à un accord homologué ayant force exécutoire.",
+      "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Délai maximal de jugement de six mois au fond et soixante jours sur projets stratégiques",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 16 DDHC ; Art. 6 § 1 CEDH (Délai raisonnable effectif)",
+      "texte": "Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai impératif de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Intérêt à agir strict, personnel et direct (fin des recours militants dilatoires)",
+      "nature": "Souplesse libérale",
+      "base": "Fin du blocage systématique de logements et usines par des tiers sans préjudice direct",
+      "texte": "Nul ne peut contester une autorisation individuelle (permis de construire, autorisation industrielle ou minière) s'il ne justifie d'un intérêt personnel, direct et matériellement affecté par le projet ; les associations créées après le dépôt du projet sont irrecevables.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin du blocage systématique de logements et usines par des tiers sans préjudice direct"
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Sanction financière dissuasive des recours abusifs et dilatoires",
+      "nature": "Souplesse libérale",
+      "base": "Réparation intégrale du préjudice de retard infligé aux porteurs de projets",
+      "texte": "Tout recours manifestement abusif ou dilatoire tendant à retarder un projet de logement, d'infrastructure ou d'activité économique expose son auteur à une amende civile pouvant atteindre 50 000 euros et à la condamnation automatique à réparer le préjudice financier réel subi par le bénéficiaire.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Cristallisation rapide des moyens et régularisation en cours d'instance",
+      "nature": "Souplesse libérale",
+      "base": "Éviter l'annulation totale d'un projet pour un vice de forme corrigeable",
+      "texte": "Les moyens nouveaux sont cristallisés trente jours après le premier mémoire en défense. Lorsque un vice purement formel ou partiel affecte une autorisation, le juge sursoit à statuer pour permettre sa régularisation rapide au lieu d'annuler intégralement le projet.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Référé-liberté en quarante-huit heures contre toute atteinte grave de l'État",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Protection immédiate des libertés fondamentales",
+      "texte": "Le juge des référés ordonne dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique porte une atteinte grave et manifestement illégale.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Référé-suspension rapide en quinze jours",
+      "nature": "Constitution",
+      "base": "Suspension urgente en cas de doute sérieux sur la légalité",
+      "texte": "En cas d'urgence et de doute sérieux quant à la légalité d'une décision administrative, le juge des référés en suspend l'exécution dans un délai maximal de quinze jours.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Référés précontractuel et contractuel en commande publique (Dir. 2007/66/CE)",
+      "nature": "Plancher UE",
+      "base": "Dir. 2007/66/CE (Directive Recours marchés publics)",
+      "texte": "Conformément à la directive 2007/66/CE, tout candidat lésé dans une procédure de marché public ou de concession dispose d'un référé précontractuel suspensif avant signature et d'un référé contractuel efficace après signature en cas de violation grave des obligations de publicité ou du délai de suspension.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [
+        "Dir. 2007/66/CE (Directive Recours marchés publics)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Référé-communication en quinze jours (remplacement du filtre CADA)",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence CRPA minimal ; Accès immédiat aux documents publics",
+      "texte": "En cas de refus de communication d'un document administratif ou d'une donnée publique, le juge des référés statue par injonction sous astreinte dans un délai de quinze jours.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Référé-provision rapide pour créances incontestables sur l'État",
+      "nature": "Souplesse libérale",
+      "base": "Protection de la trésorerie des PME fournisseurs de l'État",
+      "texte": "Le juge accorde en quinze jours une provision égale à la créance non sérieusement contestable détenue par une entreprise ou un citoyen contre une personne publique.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Délai de recours uniforme de deux mois",
+      "nature": "Constitution",
+      "base": "Sécurité juridique et lisibilité",
+      "texte": "Sauf délai plus court prévu par la loi pour les contentieux urgents, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Instruction contradictoire loyale et délais stricts opposables à l'administration",
+      "nature": "Constitution",
+      "base": "Égalité des armes : si l'administration ne répond pas en 30j, elle est réputée acquiescer aux faits",
+      "texte": "L'administration dispose d'un délai strict de trente jours pour produire son mémoire en défense ; à défaut de réponse après mise en demeure, elle est réputée avoir acquiescé aux faits exposés par le requérant.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Question prioritaire de constitutionnalité (QPC) transmise rapidement",
+      "nature": "Constitution",
+      "base": "Art. 61-1 Constitution",
+      "texte": "Toute question prioritaire de constitutionnalité sérieuse portant atteinte aux droits et libertés garantis par la Constitution est transmise sans délai conformément à la loi organique.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Renvoi préjudiciel à la CJUE limité aux questions d'interprétation réellement nouvelles",
+      "nature": "Plancher UE",
+      "base": "Art. 267 TFUE",
+      "texte": "Les juridictions administratives appliquent directement le droit de l'Union européenne et saisissent la Cour de justice de l'Union européenne conformément à l'article 267 du TFUE.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "titre": "Suppression des recours administratifs préalables obligatoires (RAPO) pièges",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence CRPA minimal ; Accès direct au juge",
+      "texte": "Sauf disposition législative expresse, aucun recours administratif préalable obligatoire ne peut faire obstacle à la saisine directe du juge.",
+      "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Pouvoir d'injonction et d'astreinte automatique contre l'administration",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; L'administration doit obéir immédiatement au juge",
+      "texte": "Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Mandatement automatique des condamnations financières de l'État sous trente jours",
+      "nature": "Constitution",
+      "base": "Fin des retards de paiement des personnes publiques condamnées",
+      "texte": "Toute condamnation pécuniaire définitive d'une personne publique est payée dans un délai maximal de trente jours, assortie automatiquement d'intérêts majorés de cinq points au-delà.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des retards de paiement des personnes publiques condamnées"
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Appel filtré et rapide devant les cours administratives d'appel",
+      "nature": "Constitution",
+      "base": "Double degré de juridiction efficace sans engorgement",
+      "texte": "Les jugements au fond des tribunaux administratifs sont susceptibles d'appel dans un délai de trente jours devant la cour administrative d'appel, qui statue dans un délai cible de six mois.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Cassation recentrée sur l'unité du droit au Conseil d'État",
+      "nature": "Constitution",
+      "base": "Filtre rapide d'admission des pourvois non sérieux",
+      "texte": "Le Conseil d'État statue comme juge de cassation pour assurer l'unité d'interprétation du droit administratif et écarte par décision motivée rapide les pourvois dépourvus de moyen sérieux.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Remboursement réaliste des frais d'avocat de la partie gagnante",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Le citoyen qui gagne contre l'État est réellement remboursé de sa défense",
+      "texte": "Lorsque l'administration succombe, le juge la condamne à rembourser les frais réels et raisonnables d'avocat exposés par le citoyen ou l'entreprise.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Responsabilité financière de l'État pour délai excessif de jugement",
+      "nature": "Constitution",
+      "base": "Art. 6 § 1 CEDH ; Indemnisation rapide en cas de lenteur anormale",
+      "texte": "Tout dépassement manifestement excessif des délais raisonnables de jugement ouvre droit à réparation forfaitaire rapide au profit du justiciable.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Effet non suspensif par défaut des recours contre les autorisations privées",
+      "nature": "Souplesse libérale",
+      "base": "Empêcher qu'un simple recours paralyse une entreprise ou un chantier",
+      "texte": "Sauf décision expresse de suspension du juge des référés, un recours n'a pas d'effet suspensif.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Coordination claire avec l'ordre judiciaire (Tribunal des conflits simplifié)",
+      "nature": "Constitution",
+      "base": "Fin des dénis de justice sur les questions de compétence",
+      "texte": "Tout conflit de compétence entre l'ordre administratif et l'ordre judiciaire est tranché en soixante jours par le Tribunal des conflits paritaire.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des dénis de justice sur les questions de compétence"
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Saisine pour avis rapide du Conseil d'État sur une question de droit nouvelle",
+      "nature": "Souplesse libérale",
+      "base": "Sécurité juridique en 60 jours",
+      "texte": "Un tribunal peut solliciter l'avis du Conseil d'État sur une question de droit nouvelle suscitant un contentieux de série ; l'avis est rendu sous soixante jours.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Expertises judiciaires encadrées en délai et en coût",
+      "nature": "Souplesse libérale",
+      "base": "Fin des expertises de 3 ans bloquant les procès",
+      "texte": "Toute expertise ordonnée par le juge administratif comporte un délai couperet maximal de quatre mois et un plafond d'honoraires transparent.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des expertises de 3 ans bloquant les procès"
+    },
+    {
+      "num": 37,
+      "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "titre": "Arbitrage autorisé dans les litiges économiques publics",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence Code commande publique minimal",
+      "texte": "Les personnes publiques peuvent recourir à l'arbitrage dans les litiges contractuels économiques.",
+      "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Vote annuel des moyens de la justice administrative en loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC",
+      "texte": "Les crédits des juridictions administratives sont votés chaque année en loi de finances.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Continuité des instances en cours",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Les procédures engagées avant l'entrée en vigueur du présent code se poursuivent devant les juridictions saisies avec bénéfice immédiat des délais raccourcis.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE en matière de recours",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Strict alignement Dir. 2007/66/CE et Règl. 2023/2844",
+      "texte": "Aucun acte réglementaire ne peut alourdir les procédures de recours au-delà des exigences européennes et constitutionnelles.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [
+        "Strict alignement Dir. 2007/66/CE et Règl. 2023/2844"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Open data trimestriel des délais réels de jugement par juridiction",
+      "nature": "Souplesse libérale",
+      "base": "Responsabilisation publique",
+      "texte": "Chaque juridiction publie trimestriellement ses délais médians de jugement, son taux de confirmation en appel et son taux d'exécution des injonctions.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Cohérence avec le CRPA minimal et le CESEDA minimal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les garanties procédurales du présent code s'articulent directement avec le CRPA minimal et le CESEDA minimal.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Évaluation triennale de la célérité de la justice administrative",
+      "nature": "Souplesse libérale",
+      "base": "Pilotage par la rapidité et la réduction des recours dilatoires",
+      "texte": "Tous les trois ans, un bilan indépendant évalue la réduction des délais de jugement et l'efficacité de la lutte contre les recours abusifs.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Abrogation intégrale des 1 279 articles du CJA antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 1 279 articles (110 350 mots) -> 45 articles",
+      "texte": "Les 1 279 articles du Code de justice administrative antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

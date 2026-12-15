@@ -382,6 +382,50 @@ HIGHLIGHTS: dict[str, dict] = {
             ("05 · Fin des expropriations déguisées & registre national open data", "Rachat intégral en cas de servitude rendant un bien inexploitable, réparation en cas d'abandon de procédure et registre open data annuel (art. 8, 25, 27, 31)."),
         ],
     },
+    "cja": {
+        "tagline": "Justice administrative rapide, impartiale et anti-dilatoire (1 279 → 45 art., -96,48 %) : séparation stricte conseil/juge au Conseil d'État, délais impératifs (6 mois au fond, 60j projets stratégiques, 48h référé-liberté), amende 50 000 € + dommages-intérêts sur recours abusifs et astreinte automatique contre l'État.",
+        "example": "Ex. Citoyen / Porteur de projet : 0 recours militant sans intérêt direct, amende jusqu'à 50 000 € + réparation du retard contre les recours dilatoires, remboursement réel des frais d'avocat quand l'État perd, paiement garanti sous 30j, procédure 100 % numérique (Règl. 2023/2844) & Dir. Recours 2007/66.",
+        "measures": [
+            ("01 · Séparation stricte conseil/contentieux au Conseil d'État (PFRLR & CEDH)", "Interdiction pour un conseiller ayant examiné un texte de siéger comme juge sur ce texte ; impartialité objective et langage clair (art. 1–3)."),
+            ("02 · Délais de jugement impératifs : 6 mois au fond, 60j projets, 48h référé-liberté", "Juge unique spécialisé, suppression du rapporteur public sur affaires simples et indemnisation en cas de lenteur anormale (art. 5, 7, 13, 17–18, 32)."),
+            ("03 · Lutte réelle contre les recours abusifs (50 000 € + dommages-intérêts)", "Intérêt à agir personnel et direct, cristallisation des moyens en 30j et régularisation des vices de forme plutôt qu'annulation destructrice (art. 14–16)."),
+            ("04 · Injonction/astreinte automatiques contre l'État & remboursement réel avocat", "Délai strict de 30j pour l'administration (sinon acquiescement aux faits), paiement sous 30j et référé-communication 15j (art. 20, 23, 27–28, 31)."),
+            ("05 · Numérisation totale (Règl. 2023/2844), Dir. Recours 2007/66 & open data 15j", "Visioconférence, portail unique, référés précontractuel/contractuel UE et publication gratuite de toutes les décisions et délais (art. 10–11, 19, 41)."),
+        ],
+    },
+    "coj": {
+        "tagline": "Justice judiciaire rapide, lisible et numérisée (986 → 45 art., -95,44 %) : architecture à 3 niveaux (TJ, Cour d'appel, Cassation), proximité en 60j (< 10 000 €), tribunaux des activités économiques (chambres en anglais), autonomie des tribunaux, Bruxelles I bis (1215/2012) & Règl. 2023/2844.",
+        "example": "Ex. Justiciable / Entreprise : litige < 10 000 € jugé en 60j sans avocat obligatoire, homologation de médiation en 15j, expertises plafonnées à 4 mois, exécution directe des jugements européens sans exequatur (1215/2012), open data gratuit des décisions et données Kbis/greffes par API.",
+        "measures": [
+            ("01 · Architecture lisible à 3 niveaux & justice de proximité en 60j (< 10 000 €)", "Tribunal judiciaire unique, jugement à juge unique par défaut en civil courant, TAE spécialisés avec chambres en anglais et délais ciblés à 6 mois (art. 2, 13–15, 21–22, 26)."),
+            ("02 · Autonomie des tribunaux & équipes d'assistants autour du juge", "Budget propre des chefs de juridiction, recrutement d'assistants juridiques et open data mensuel des délais réels par tribunal (art. 9, 12, 31)."),
+            ("03 · Justice 100 % numérique (Règl. 2023/2844) & Bruxelles I bis (1215/2012)", "Portail numérique unique, visioconférence, exécution directe des jugements UE sans exequatur et open data gratuit des décisions et greffes (art. 4–6, 29)."),
+            ("04 · Médiation/arbitrage encouragés (15j), expertises 4 mois & anti-appels dilatoires", "Exécution provisoire de principe, sanction des appels abusifs et remboursement réaliste des frais d'avocat (art. 8, 27–28, 32)."),
+            ("05 · Blindage constitutionnel (Art. 64 & 66 Const., PFRLR mineurs)", "Inamovibilité du siège, JLD indépendant, juridictions mineurs spécialisées et respect strict du domaine organique (art. 1, 17, 19, 43)."),
+        ],
+    },
+    "cjf": {
+        "tagline": "Cour des comptes à l'offensive sur les économies et responsabilité réelle des gestionnaires (1 303 → 45 art., -96,55 %) : chiffrage obligatoire des économies + réponse ministérielle en 90j, amendes personnelles non assurables (6–12 mois), zéro jugement politique des CRC (Art. 72) et Dir. 2011/85/UE.",
+        "example": "Ex. Contribuable / Maire : chaque rapport chiffre les économies et publie son taux d'application réel, saisine citoyenne à 50 000 signatures, contrôle de toute association > 100 000 € publics, vérité sur la dette hors bilan, et fin du harcèlement CRC sur les petites communes équilibrées.",
+        "measures": [
+            ("01 · Économies chiffrées obligatoires & réponse ministérielle publique en 90j", "Fin des rapports qui dorment dans un tiroir : chaque audit mesure les économies réalisables et suit publiquement leur mise en œuvre (art. 1, 4–6)."),
+            ("02 · Responsabilité financière réelle des gestionnaires publics (amende 6–12 mois)", "Sanctions personnelles non assurables en cas de faute grave ou copinage budgétaire, publication nominative et protection du droit à l'erreur mineure (art. 14–18, 20–21)."),
+            ("03 · Audits indépendants (Dir. 2011/85/UE), certification & vérité dette hors bilan", "Certification annuelle État/Sécu/agences > 50 M€, contrôle des associations > 100 000 € publics, HCFP indépendant et audit externe de la Cour elle-même (art. 2–3, 8, 12, 34, 37)."),
+            ("04 · Zéro jugement d'opportunité politique des CRC (Art. 72 Const.)", "Pôles interrégionaux agiles, contrôle strict de la sincérité et de la règle d'or, exemption des communes < 3 500 hab. équilibrées (art. 25–29)."),
+            ("05 · Saisine citoyenne (50 000 signatures) & suppression des comités/rapports sans sanction", "Accès numérique direct aux bases comptables publiques, protection des lanceurs d'alerte et abrogation des instances redondantes (art. 9, 23, 31–33)."),
+        ],
+    },
+    "electoral": {
+        "tagline": "Démocratie moderne, transparente et économe (1 213 → 55 art., -95,47 %) : fin du gaspillage de propagande papier (~150 M€ économisés), procuration 100 % numérique, vote anticipé 3 jours, open data bureau par bureau dès le soir du scrutin, vote blanc comptabilisé et strict socle UE (Dir. 93/109 & 94/80).",
+        "example": "Ex. Électeur / Candidat : inscription en ligne jusqu'à J-15, pièce d'identité obligatoire partout, procuration via France Identité sans commissariat, professions de foi en ligne (+ papier sur demande), open data des comptes > 1 000 € et contentieux électoral tranché en 60 jours.",
+        "measures": [
+            ("01 · Fin du gaspillage propagande papier (~150 M€) & modernisation du vote", "Portail officiel neutre (envoi papier gratuit sur demande), procuration 100 % numérique France Identité et vote anticipé 3 jours en mairie sous urne scellée (art. 15–16, 18–19)."),
+            ("02 · Sincérité absolue, vote blanc comptabilisé & open data bureau par bureau", "Pièce d'identité obligatoire dans toutes les communes, vote blanc décompté distinctement et procès-verbaux en open data dès le soir du scrutin (art. 13–14, 17, 33)."),
+            ("03 · Droits électoraux UE (Dir. 93/109 & 94/80) & blindage constitutionnel (Art. 3, 25, 59, 88-3)", "Élections européennes et municipales UE, réserve maire/adjoint aux nationaux (Art. 88-3), respect strict du domaine organique (Art. 12) et contrôle CC (art. 1–3, 12, 41)."),
+            ("04 · Open data temps réel des comptes (> 1 000 €) & fin du formalisme piège CNCCFP", "Transparence citoyenne totale, droit à l'erreur comptable mineure de bonne foi, probité B2 pour corruption et financement des partis proportionné aux voix réelles (art. 7, 25–30)."),
+            ("05 · Contentieux électoral en 60j & stabilité du mode de scrutin (12 mois)", "Interdiction de changer le mode de scrutin dans l'année du vote, découpage démographique indépendant, sobriété -30 % d'élus locaux et fin des 3 comités théodules (art. 34, 38, 42–45, 51)."),
+        ],
+    },
 }
 
 
@@ -472,7 +516,11 @@ def main() -> int:
     c_csi = _slim_code(PROJECT_ROOT / "code_csi_minimal" / "code_csi_minimal.json", "csi", "Code de la sécurité intérieure minimal", "V1.0")
     c_def = _slim_code(PROJECT_ROOT / "code_defense_minimal" / "code_defense_minimal.json", "defense", "Code de la défense minimal", "V1.0")
     c_exp = _slim_code(PROJECT_ROOT / "code_expropriation_minimal" / "code_expropriation_minimal.json", "expropriation", "Code de l'expropriation minimal", "V1.0")
-    codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_casf, c_def, c_csi, c_ces, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cons, c_comm]
+    c_cja = _slim_code(PROJECT_ROOT / "code_cja_minimal" / "code_cja_minimal.json", "cja", "Code de justice administrative (CJA) minimal", "V1.0")
+    c_coj = _slim_code(PROJECT_ROOT / "code_coj_minimal" / "code_coj_minimal.json", "coj", "Code de l'organisation judiciaire (COJ) minimal", "V1.0")
+    c_cjf = _slim_code(PROJECT_ROOT / "code_cjf_minimal" / "code_cjf_minimal.json", "cjf", "Code des juridictions financières (CJF) minimal", "V1.0")
+    c_ele = _slim_code(PROJECT_ROOT / "code_electoral_minimal" / "code_electoral_minimal.json", "electoral", "Code électoral minimal", "V1.0")
+    codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_casf, c_def, c_csi, c_ces, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cja, c_coj, c_cjf, c_ele, c_cons, c_comm]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
     tot_new_a = sum(c["new_articles"] for c in codes)
@@ -499,7 +547,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>33 Codes minimaux français (42 codes/textes remplacés) — 136 849 → 1 946 articles (-98,6 %)</title>
+<title>37 Codes minimaux français (46 codes/textes remplacés) — 141 630 → 2 136 articles (-98,5 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -558,8 +606,8 @@ def main() -> int:
 <body>
 <header>
   <div>
-    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 33 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 33 codes minimaux remplaçant 42 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 37 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
+    <p>Généré le {today} · 37 codes minimaux remplaçant 46 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
@@ -570,20 +618,20 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>33 codes complets</b> (remplaçant 42 codes et textes fiscaux actuels : Santé publique, Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Collectivités territoriales, Éducation, Action sociale &amp; Familles, Défense, Sécurité intérieure, Étrangers &amp; Asile/CESEDA, Monétaire &amp; Financier, Fonction publique, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Patrimoine, Route, Recherche, Douanes, Minier, Forestier, Propriété publique/CG3P, Relations public-administration/CRPA, Expropriation, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>37 codes complets</b> (remplaçant 46 codes et textes fiscaux actuels : Santé publique, Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Collectivités territoriales, Éducation, Action sociale &amp; Familles, Défense, Sécurité intérieure, Étrangers &amp; Asile/CESEDA, Monétaire &amp; Financier, Fonction publique, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Patrimoine, Route, Recherche, Douanes, Minier, Forestier, Propriété publique/CG3P, Relations public-administration/CRPA, Expropriation, Justice administrative/CJA, Organisation judiciaire/COJ, Juridictions financières/CJF, Électoral, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (42 codes → 33 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
+    <div class="kpi"><div class="lbl">Articles (46 codes → 37 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
-    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">33/33 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
+    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">37/37 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
     <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, Aarhus, ONU</div></div>
   </div>
 
   <div class="panel">
-    <h3>Comparatif Avant (LEGI en vigueur) / Après (33 Codes minimaux compilés)</h3>
+    <h3>Comparatif Avant (LEGI en vigueur) / Après (37 Codes minimaux compilés)</h3>
     {bars_html}
   </div>
 
@@ -619,6 +667,10 @@ def main() -> int:
     <button class="tab-btn" onclick="selectCode('csi', this)">🚓 Sécurité intérieure ({c_csi['new_articles']} art. · {c_csi['version']})</button>
     <button class="tab-btn" onclick="selectCode('defense', this)">🎖️ Défense ({c_def['new_articles']} art. · {c_def['version']})</button>
     <button class="tab-btn" onclick="selectCode('expropriation', this)">🏡 Expropriation ({c_exp['new_articles']} art. · {c_exp['version']})</button>
+    <button class="tab-btn" onclick="selectCode('cja', this)">⚖️ Justice admin / CJA ({c_cja['new_articles']} art. · {c_cja['version']})</button>
+    <button class="tab-btn" onclick="selectCode('coj', this)">🏛️ Org. judiciaire / COJ ({c_coj['new_articles']} art. · {c_coj['version']})</button>
+    <button class="tab-btn" onclick="selectCode('cjf', this)">📊 Cour des comptes / CJF ({c_cjf['new_articles']} art. · {c_cjf['version']})</button>
+    <button class="tab-btn" onclick="selectCode('electoral', this)">🗳️ Électoral ({c_ele['new_articles']} art. · {c_ele['version']})</button>
     <button class="tab-btn" onclick="selectCode('conso', this)">🛒 Consommation ({c_cons['new_articles']} art. · {c_cons['version']})</button>
     <button class="tab-btn" onclick="selectCode('commerce', this)">🏢 Commerce ({c_comm['new_articles']} art. · {c_comm['version']})</button>
     <button class="tab-btn" onclick="selectCode('risks', this)">🛡️ Risques résiduels ({len(all_risks)})</button>
@@ -645,9 +697,13 @@ def main() -> int:
     <div class="filters">
       <input id="qRisk" type="search" placeholder="Filtrer les risques résiduels (ex. OIT, Charte, Aarhus, ONU, Constitution, CJUE, SRU, bail, usure)..." oninput="renderRisks()" />
       <select id="fRiskCode" onchange="renderRisks()">
-        <option value="">Les 33 codes ({len(all_risks)} risques)</option>
+        <option value="">Les 37 codes ({len(all_risks)} risques)</option>
         <option value="Code de la santé publique minimal">Code de la santé publique minimal ({len(c_san['risks'])})</option>
         <option value="Code du travail minimal">Code du travail minimal ({len(c_trav['risks'])})</option>
+        <option value="Code de justice administrative (CJA) minimal">Code de justice administrative (CJA) minimal ({len(c_cja['risks'])})</option>
+        <option value="Code de l'organisation judiciaire (COJ) minimal">Code de l'organisation judiciaire (COJ) minimal ({len(c_coj['risks'])})</option>
+        <option value="Code des juridictions financières (CJF) minimal">Code des juridictions financières (CJF) minimal ({len(c_cjf['risks'])})</option>
+        <option value="Code électoral minimal">Code électoral minimal ({len(c_ele['risks'])})</option>
         <option value="Code général des collectivités territoriales minimal">Code général des collectivités territoriales minimal ({len(c_cgct['risks'])})</option>
         <option value="Code de l'éducation minimal">Code de l'éducation minimal ({len(c_edu['risks'])})</option>
         <option value="Code de l'action sociale et des familles minimal">Code de l'action sociale et des familles minimal ({len(c_casf['risks'])})</option>

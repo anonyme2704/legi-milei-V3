@@ -1,0 +1,738 @@
+{
+  "title": "Code des juridictions financières (CJF) minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:20",
+  "before_after": {
+    "old_articles": 1303,
+    "new_articles": 45,
+    "articles_reduction_pct": 96.55,
+    "old_words": 104121,
+    "new_words": 1233,
+    "words_reduction_pct": 98.82
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 3,
+    "eu_requirements_total": 3,
+    "eu_anchors_verified": 3,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitution": 17,
+      "Plancher UE": 4,
+      "Souplesse libérale": 17,
+      "Constitution + Souplesse": 3,
+      "Plancher UE + Constitution": 1,
+      "Ordre public minimal": 2,
+      "Plancher UE + Souplesse": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "CJF-01",
+      "act": "32011L0085",
+      "ref": "Dir. 2011/85/UE, art. 3 § 1",
+      "titre": "Contrôle interne et audit indépendant des comptes des administrations publiques",
+      "ancre": "audit indépendant",
+      "articles": [
+        2
+      ],
+      "mots_code": [
+        "2011/85/UE",
+        "audit indépendant"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CJF-02",
+      "act": "32011L0085",
+      "ref": "Dir. 2011/85/UE, art. 3",
+      "titre": "Données budgétaires exhaustives et fiables pour tous les sous-secteurs publics",
+      "ancre": "administrations publiques",
+      "articles": [
+        2,
+        12
+      ],
+      "mots_code": [
+        "administrations publiques",
+        "données budgétaires"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CJF-03",
+      "act": "32011L0085",
+      "ref": "Dir. 2011/85/UE, art. 4 & 6",
+      "titre": "Évaluation indépendante des prévisions macroéconomiques (HCFP)",
+      "ancre": "prévisions macroéconomiques",
+      "articles": [
+        34
+      ],
+      "mots_code": [
+        "prévisions macroéconomiques",
+        "indépendant"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-CJF-01",
+      "titre": "Chiffrage obligatoire des économies réalisables + réponse ministérielle publique en 90 jours",
+      "articles": [
+        4,
+        5,
+        6
+      ],
+      "impact": "Met fin aux rapports sans effet : chaque audit produit un plan d'économies suivi en open data."
+    },
+    {
+      "id": "FLEX-CJF-02",
+      "titre": "Responsabilité financière personnelle réelle des gestionnaires publics (amende non assurable jusqu'à 6–12 mois)",
+      "articles": [
+        14,
+        15,
+        20,
+        21
+      ],
+      "impact": "Fin de l'impunité face au gaspillage grave et au copinage budgétaire, tout en protégeant l'erreur mineure de bonne foi."
+    },
+    {
+      "id": "FLEX-CJF-03",
+      "titre": "Zéro jugement d'opportunité politique des CRC sur les communes (respect Art. 72 Const.)",
+      "articles": [
+        25,
+        26,
+        28
+      ],
+      "impact": "Recentrer les chambres sur la sincérité des comptes et libérer les petites communes équilibrées."
+    },
+    {
+      "id": "FLEX-CJF-04",
+      "titre": "Contrôle de toute association ou agence recevant > 100 000 € publics & vérité sur la dette hors bilan",
+      "articles": [
+        3,
+        8,
+        12
+      ],
+      "impact": "Transparence totale sur les subventions, opérateurs et engagements de retraite cachés."
+    },
+    {
+      "id": "FLEX-CJF-05",
+      "titre": "Droit de saisine citoyenne (50 000 signatures) pour déclencher un audit de gaspillage",
+      "articles": [
+        9
+      ],
+      "impact": "Contrôle démocratique direct de l'argent des contribuables (Art. 15 DDHC)."
+    },
+    {
+      "id": "FLEX-CJF-06",
+      "titre": "Accès numérique direct aux bases comptables & audit externe de la Cour elle-même tous les 3 ans",
+      "articles": [
+        33,
+        37
+      ],
+      "impact": "Exemplarité budgétaire et zéro papier."
+    },
+    {
+      "id": "FLEX-CJF-07",
+      "titre": "Certification annuelle des grandes collectivités (> 50 000 hab.) & fin du pantouflage non encadré",
+      "articles": [
+        7,
+        10,
+        29
+      ],
+      "impact": "Standard de fiabilité comptable équivalent au secteur privé."
+    },
+    {
+      "id": "FLEX-CJF-08",
+      "titre": "Suppression des 2 comités théodules et des 2 rapports sans sanction identifiés par IG 2.0",
+      "articles": [
+        31,
+        32
+      ],
+      "impact": "Économie bureaucratique directe."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-CJF-01",
+      "source": "LOLF (Loi organique) — Articulation avec les pouvoirs budgétaires du Parlement",
+      "articles": [
+        1,
+        34,
+        42
+      ],
+      "risque": "Les règles de procédure budgétaire des lois de finances relèvent de la LOLF (loi organique).",
+      "option": "L'article 42 réserve expressément le domaine de la LOLF, garantissant l'adoption par simple loi ordinaire."
+    },
+    {
+      "id": "RISK-CJF-02",
+      "source": "Art. 72 Constitution — Contrôle des collectivités territoriales par les CRC",
+      "articles": [
+        26,
+        27
+      ],
+      "risque": "Un contrôle trop intrusif porterait atteinte à la libre administration des communes.",
+      "option": "L'article 26 interdit explicitement tout jugement d'opportunité politique et recentre les CRC sur la seule sincérité comptable et la règle d'or."
+    },
+    {
+      "id": "RISK-CJF-03",
+      "source": "Immunité des ministres et élus locaux — Responsabilité financière devant la Cour",
+      "articles": [
+        14,
+        15
+      ],
+      "risque": "Les membres du Gouvernement relèvent pénalement de la CJR (Art. 68-1 Const.), ce qui ne fait pas obstacle à la responsabilité des ordonnateurs administratifs et dirigeants d'opérateurs.",
+      "option": "La sanction financière administrative (ordonnance 2022-408) s'applique pleinement aux hauts fonctionnaires, directeurs d'agences et gestionnaires publics sans révision constitutionnelle."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 3: Art. 47-2 Const., Dir. 2011/85 audit indépendant & certification",
+      "passed": true,
+      "detail": "Socle constitutionnel & UE"
+    },
+    {
+      "name": "Art.4 à 6: économies chiffrées, réponse 90j & open data intégral",
+      "passed": true,
+      "detail": "Impact réel"
+    },
+    {
+      "name": "Art.8, 9 & 12: contrôle subventions > 100 000 €, saisine 50 000 citoyens & hors bilan",
+      "passed": true,
+      "detail": "Transparence"
+    },
+    {
+      "name": "Art.14, 15 & 18: responsabilité gestionnaires, amende 6 mois & séparation poursuites",
+      "passed": true,
+      "detail": "Art. 15 & 16 DDHC"
+    },
+    {
+      "name": "Art.26 & 28: zéro opportunité politique CRC & exemption petites communes",
+      "passed": true,
+      "detail": "Art. 72 Const."
+    },
+    {
+      "name": "Art.34, 42 & 44: HCFP indépendant, LOLF & abrogation 1 303 articles",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Mission constitutionnelle de la Cour des comptes (Art. 47-2 Const.)",
+      "nature": "Constitution",
+      "base": "Art. 47-2 Constitution ; Art. 14 & 15 DDHC",
+      "texte": "Conformément à l'article 47-2 de la Constitution et à l'article 15 de la Déclaration de 1789, la Cour des comptes assiste le Parlement et le Gouvernement dans le contrôle de l'exécution des lois de finances et de financement de la sécurité sociale, dans l'évaluation des politiques publiques et dans l'information des citoyens.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Audits indépendants et comptabilité publique fiable (Dir. 2011/85/UE)",
+      "nature": "Plancher UE",
+      "base": "Dir. 2011/85/UE (Cadres budgétaires — audits indépendants & comptabilité fiable)",
+      "texte": "Conformément à la directive 2011/85/UE, les comptes de tous les sous-secteurs des administrations publiques font l'objet d'un contrôle interne et d'un audit indépendant réalisés par la Cour des comptes, garantissant des données budgétaires exhaustives, fiables et régulières.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [
+        "Dir. 2011/85/UE (Cadres budgétaires — audits indépendants & comptabilité fiable)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Certification annuelle indépendante des comptes de l'État, de la Sécurité sociale et des agences",
+      "nature": "Constitution",
+      "base": "Sincérité et régularité des comptes publics (Art. 47-2 Const.)",
+      "texte": "La Cour des comptes certifie chaque année la régularité, la sincérité et la fidélité des comptes de l'État, de la Sécurité sociale et de tout établissement public ou agence dont le budget excède 50 millions d'euros.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Chiffrage obligatoire des économies réalisables dans chaque rapport",
+      "nature": "Souplesse libérale",
+      "base": "Fin des rapports descriptifs sans impact budgétaire concret",
+      "texte": "Chaque rapport d'audit ou d'évaluation de politique publique de la Cour des comptes comporte une estimation chiffrée des économies réalisables, des doublons administratifs à supprimer et des résultats mesurés par euro dépensé.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des rapports descriptifs sans impact budgétaire concret"
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Suivi public obligatoire des recommandations et réponse ministérielle en 90 jours",
+      "nature": "Souplesse libérale",
+      "base": "Fin des rapports de la Cour des comptes qui finissent dans un tiroir",
+      "texte": "Toute administration auditée publie en open data dans un délai de quatre-vingt-dix jours sa réponse motivée à chaque recommandation chiffrée et son calendrier de mise en œuvre ; le taux réel d'application est publié chaque année.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des rapports de la Cour des comptes qui finissent dans un tiroir"
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Open data intégral des rapports, données sources et comptes publics",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 15 DDHC ; Transparence radicale pour les citoyens et journalistes",
+      "texte": "Tous les rapports définitifs, certifications, jeux de données financières sous-jacents et suivis de recommandations sont publiés gratuitement en open data dès leur adoption.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Indépendance absolue des magistrats financiers et recrutement ouvert",
+      "nature": "Constitution",
+      "base": "Inamovibilité et ouverture aux auditeurs privés / experts-comptables",
+      "texte": "Les magistrats de la Cour des comptes sont indépendants et inamovibles ; le recrutement est largement ouvert aux commissaires aux comptes, auditeurs financiers et économistes expérimentés.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Contrôle de tous les organismes financés sur fonds publics (> 100 000 €)",
+      "nature": "Souplesse libérale",
+      "base": "Suivi de l'argent des contribuables jusqu'au bénéficiaire final (associations, opérateurs)",
+      "texte": "La Cour des comptes peut contrôler l'emploi réel des fonds publics auprès de toute association, fondation, opérateur ou entreprise recevant plus de 100 000 euros par an de subventions ou taxes affectées.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Droit de saisine citoyenne et parlementaire prioritaire",
+      "nature": "Souplesse libérale",
+      "base": "Plateforme citoyenne d'audit des gaspillages publics",
+      "texte": "Les commissions des finances du Parlement ainsi que toute pétition citoyenne recueillant 50 000 signatures vérifiées peuvent saisir la Cour des comptes d'une demande d'audit prioritaire.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Prévention stricte des conflits d'intérêts et fin du pantouflage non encadré",
+      "nature": "Constitution",
+      "base": "Impartialité irréprochable des contrôleurs des finances publiques",
+      "texte": "Tout magistrat financier déclare ses intérêts et ne peut participer à l'audit d'un organisme au sein duquel il a exercé des fonctions au cours des cinq dernières années.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Audit obligatoire de toute nouvelle agence ou taxe affectée",
+      "nature": "Souplesse libérale",
+      "base": "Lutter contre la prolifération des opérateurs et taxes hors budget",
+      "texte": "Toute création d'agence publique ou de fonds affecté fait l'objet d'un avis chiffré public de la Cour des comptes avant le vote parlementaire.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Contrôle de la dette publique et des engagements hors bilan (retraites, garanties)",
+      "nature": "Plancher UE + Constitution",
+      "base": "Dir. 2011/85/UE ; Vérité complète sur les dettes cachées de l'État",
+      "texte": "La Cour des comptes publie chaque année en open data le montant intégral de la dette publique au sens de Maastricht ainsi que l'ensemble des engagements hors bilan de l'État et des régimes publics.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [
+        "Dir. 2011/85/UE ; Vérité complète sur les dettes cachées de l'État"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "titre": "Collaboration directe avec la Cour des comptes européenne et l'OLAF",
+      "nature": "Plancher UE",
+      "base": "Protection des intérêts financiers de l'Union",
+      "texte": "La Cour des comptes coopère directement avec la Cour des comptes européenne et le Parquet européen pour la vérification des fonds européens.",
+      "titre_section": "Livre I — Missions constitutionnelles, audits indépendants et open data",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Régime unifié de responsabilité des gestionnaires publics (fin de l'impunité)",
+      "nature": "Constitution",
+      "base": "Art. 15 DDHC ; Sanction réelle des fautes graves causant un préjudice financier significatif",
+      "texte": "Tout dirigeant, haut fonctionnaire, ordonnateur ou gestionnaire public qui, par infraction grave aux règles d'exécution budgétaire ou par négligence manifeste, cause un préjudice financier significatif à une personne publique engage sa responsabilité personnelle devant la chambre du contentieux de la Cour des comptes.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Sanctions financières personnelles proportionnées et publication nominative",
+      "nature": "Constitution + Souplesse",
+      "base": "Amendes personnelles réelles (jusqu'à 6 mois de rémunération) & interdiction de gestion",
+      "texte": "La chambre du contentieux peut prononcer une amende personnelle non assurable sur fonds publics pouvant atteindre six mois de rémunération annuelle, l'interdiction temporaire d'exercer des fonctions de gestion publique et la publication nominative de la condamnation.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Signalement automatique au procureur en cas de soupçon de délit pénal",
+      "nature": "Ordre public minimal",
+      "base": "Tolérance zéro contre la corruption, le favoritisme et le détournement de fonds",
+      "texte": "Tout fait susceptible de recevoir une qualification pénale (détournement de fonds publics, favoritisme, prise illégale d'intérêts) découvert lors d'un contrôle est transmis sans délai au procureur de la République.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Protection du gestionnaire de bonne foi et droit à l'erreur formelle",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 8 DDHC ; Ne pas paralyser l'initiative publique par peur d'une erreur mineure",
+      "texte": "Aucune sanction financière personnelle ne peut être prononcée en cas d'erreur purement formelle commise de bonne foi sans préjudice financier significatif ou lorsque le gestionnaire a agi sur ordre écrit régulier.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Séparation stricte entre poursuites, instruction et jugement",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Art. 6 § 1 CEDH (Procès équitable)",
+      "texte": "Le ministère public près la Cour des comptes exerce les poursuites de manière totalement indépendante des magistrats instructeurs et de la formation de jugement ; les droits de la défense et la publicité des débats sont intégralement garantis.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Appel devant la Cour d'appel financière et cassation au Conseil d'État",
+      "nature": "Constitution",
+      "base": "Double degré de juridiction garanti",
+      "texte": "Les arrêts de la chambre du contentieux sont susceptibles d'appel devant la Cour d'appel financière et de pourvoi en cassation devant le Conseil d'État.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Sanction de l'inexécution d'une décision de justice condamnant une personne publique",
+      "nature": "Constitution",
+      "base": "Cohérence CJA & CRPA minimaux",
+      "texte": "Le refus délibéré d'un ordonnateur d'exécuter dans le délai légal une décision de justice définitive condamnant une personne publique constitue une faute grave sanctionnée par amende personnelle.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Sanction de l'octroi d'un avantage injustifié à autrui (copinage budgétaire)",
+      "nature": "Ordre public minimal",
+      "base": "Protection des deniers des contribuables",
+      "texte": "Le fait pour un gestionnaire public de procurer sciemment à autrui un avantage financier ou matériel injustifié au détriment des finances publiques est sanctionné d'une amende personnelle pouvant atteindre douze mois de rémunération.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Prescription claire de cinq ans",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "L'action devant la chambre du contentieux se prescrit par cinq années révolues à compter du fait générateur ou de sa révélation en cas de dissimulation.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Protection absolue des lanceurs d'alerte financiers",
+      "nature": "Plancher UE",
+      "base": "Cohérence Dir. (UE) 2019/1937 (Lanceurs d'alerte)",
+      "texte": "Tout agent public signalant de bonne foi à la Cour des comptes un gaspillage grave ou une fraude aux finances publiques bénéficie d'une protection absolue contre toute représaille.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [
+        "Cohérence Dir. (UE) 2019/1937 (Lanceurs d'alerte)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "titre": "Jugement rapide en douze mois maximum",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Toute procédure contentieuse financière est jugée en première instance dans un délai maximal de douze mois.",
+      "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Concentration des chambres régionales des comptes en pôles agiles",
+      "nature": "Souplesse libérale",
+      "base": "Réduction des coûts de structure des CRC tout en améliorant les audits",
+      "texte": "Les chambres régionales des comptes (CRC) sont regroupées en pôles interrégionaux agiles chargés du contrôle ciblé de la sincérité budgétaire et de la règle d'or des collectivités locales.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Respect strict de la libre administration locale : zéro jugement d'opportunité politique",
+      "nature": "Constitution",
+      "base": "Art. 72 Const. ; Les chambres contrôlent les comptes, jamais les choix démocratiques des maires",
+      "texte": "Les chambres régionales des comptes contrôlent exclusivement la régularité comptable, la sincérité budgétaire et le respect de la règle d'or ; il leur est interdit de se prononcer sur l'opportunité politique des choix démocratiques des assemblées locales.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Contrôle budgétaire rapide en cas de déficit ou violation de la règle d'or",
+      "nature": "Constitution",
+      "base": "Cohérence CGCT minimal ; Rétablissement rapide de l'équilibre réel",
+      "texte": "Lorsqu'un budget local n'est pas voté en équilibre réel ou viole la règle d'or de fonctionnement, la chambre propose sous trente jours au préfet les mesures strictement nécessaires au rétablissement de l'équilibre.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Audits ciblés par analyse de risques (fin du harcèlement des petites communes)",
+      "nature": "Souplesse libérale",
+      "base": "Priorité aux collectivités les plus endettées ou à fort budget",
+      "texte": "Les contrôles de gestion des chambres régionales sont ciblés par analyse automatisée des risques financiers ; les communes de moins de 3 500 habitants à budget équilibré sont dispensées de contrôle lourd hors alerte avérée.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Certification optionnelle des grandes collectivités par commissaires aux comptes",
+      "nature": "Souplesse libérale",
+      "base": "Fiabilité comptable au standard privé pour les métropoles et régions",
+      "texte": "Les régions, départements et communes de plus de 50 000 habitants font certifier annuellement leurs comptes par un commissaire aux comptes indépendant ou par la chambre régionale.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Procédure contradictoire courte (soixante jours max) avant publication",
+      "nature": "Souplesse libérale",
+      "base": "Fin des rapports qui sortent 3 ans après les faits",
+      "texte": "Tout rapport d'audit fait l'objet d'une phase contradictoire unique de soixante jours maximum avant publication en open data.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des rapports qui sortent 3 ans après les faits"
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Suppression des instances consultatives redondantes du CJF",
+      "nature": "Souplesse libérale",
+      "base": "Abrogation des 2 comités consultatifs théodules identifiés par IG 2.0",
+      "texte": "Les conseils consultatifs redondants rattachés aux juridictions financières par le code antérieur sont supprimés.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation des 2 comités consultatifs théodules identifiés par IG 2.0"
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Abrogation des deux rapports périodiques obligatoires sans sanction",
+      "nature": "Souplesse libérale",
+      "base": "Remplacés par le portail open data des audits (IG 2.0)",
+      "texte": "Les obligations formelles de rapports périodiques au Parlement sans portée contraignante figurant dans le code antérieur sont abrogées et remplacées par le tableau de bord open data.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Accès numérique direct et automatisé aux écritures comptables publiques",
+      "nature": "Souplesse libérale",
+      "base": "Fin des envois de cartons papier pour audit",
+      "texte": "Les juridictions financières disposent d'un accès numérique direct en lecture aux bases comptables publiques (Chorus, comptes locaux) pour conduire leurs audits sans mobiliser les agents locaux.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des envois de cartons papier pour audit"
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Haute autorité des finances publiques (HCFP) indépendante et transparente",
+      "nature": "Plancher UE",
+      "base": "Dir. 2011/85/UE ; Évaluation indépendante des prévisions macroéconomiques de loi de finances",
+      "texte": "Le Haut Conseil des finances publiques, organisme indépendant placé auprès de la Cour des comptes, évalue publiquement le réalisme des prévisions macroéconomiques et la trajectoire de solde public avant chaque loi de finances.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [
+        "Dir. 2011/85/UE ; Évaluation indépendante des prévisions macroéconomiques de loi de finances"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Adaptation outre-mer des chambres territoriales des comptes",
+      "nature": "Constitution",
+      "base": "Art. 73 & 74 Const.",
+      "texte": "Les chambres territoriales des comptes exercent leurs missions outre-mer selon les mêmes principes de célérité, d'open data et de respect de la libre administration locale.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "titre": "Coopération avec les commissaires aux comptes privés",
+      "nature": "Souplesse libérale",
+      "base": "Externalisation ciblée des audits techniques complexes",
+      "texte": "La Cour des comptes peut librement recourir à des cabinets d'audit indépendants pour des missions techniques spécialisées.",
+      "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Budget transparent des juridictions financières voté en loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Exemplarité budgétaire de la Cour des comptes elle-même",
+      "texte": "Les crédits de la Cour des comptes et des chambres régionales sont votés en loi de finances et soumis à un audit externe indépendant tous les trois ans.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Continuité des contrôles et procédures contentieuses en cours",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Les audits et procédures contentieuses engagés avant l'entrée en vigueur du présent code se poursuivent sans interruption.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE en matière comptable publique",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Dir. 2011/85/UE",
+      "texte": "Aucun décret ne peut alourdir les obligations de reporting comptable des communes au-delà de la directive 2011/85/UE.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [
+        "Transposition stricte Dir. 2011/85/UE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Confidentialité des données fiscales et du secret des affaires",
+      "nature": "Constitution",
+      "base": "Protection des données sensibles lors des contrôles",
+      "texte": "Les publications open data respectent le secret fiscal individuel, la défense nationale et le secret des affaires.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Évaluation triennale de l'impact réel des économies générées par la Cour",
+      "nature": "Souplesse libérale",
+      "base": "Mesure des milliards d'économies effectivement mis en œuvre",
+      "texte": "Tous les trois ans, le Parlement évalue le montant cumulé des économies budgétaires effectivement réalisées à la suite des audits de la Cour des comptes.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Cohérence avec le CGCT minimal et la LOLF",
+      "nature": "Constitution",
+      "base": "Respect de la loi organique relative aux lois de finances",
+      "texte": "Le présent code s'applique dans le respect de la loi organique relative aux lois de finances (LOLF) et s'articule directement avec le CGCT minimal.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Dématérialisation complète des échanges avec les collectivités",
+      "nature": "Souplesse libérale",
+      "base": "Zéro papier",
+      "texte": "Tous les échanges de pièces, observations et réponses s'effectuent sur une plateforme numérique sécurisée.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Abrogation intégrale des 1 303 articles du CJF antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 1 303 articles (104 121 mots) -> 45 articles",
+      "texte": "Les 1 303 articles du Code des juridictions financières antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}
