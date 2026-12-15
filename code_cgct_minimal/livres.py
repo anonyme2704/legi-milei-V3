@@ -1,0 +1,645 @@
+# -*- coding: utf-8 -*-
+"""
+Code général des collectivités territoriales (CGCT) minimal (V1.0 — 55 articles, 5 Livres).
+Remplace les 6 547 articles (849 996 mots) du CGCT en vigueur.
+100 % compatible avec le socle UE (2011/85 Cadres budgétaires, 2019/1024 Open Data, 94/80 Vote municipal UE)
+et 100 % adoptable par simple loi ordinaire sans révision constitutionnelle
+(Art. 72, 72-1, 72-2, 73, 88-3 Const. ; Art. 4, 14, 15, 16, 17 DDHC).
+"""
+from __future__ import annotations
+
+ARTICLES: list[dict] = [
+    # =========================================================================
+    # LIVRE I — LIBRE ADMINISTRATION, SUBSIDIARITÉ ET DÉMOCRATIE DIRECTE (1-11)
+    # =========================================================================
+    {
+        "num": 1,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Libre administration et principe constitutionnel de subsidiarité",
+        "nature": "Constitution",
+        "base": "Art. 72 Constitution (communes, départements, régions, outre-mer)",
+        "texte": (
+            "Conformément à l'article 72 de la Constitution, les communes, les départements, les régions et les collectivités à statut particulier ou d'outre-mer "
+            "s'administrent librement par des conseils élus et disposent d'un pouvoir réglementaire pour l'exercice de leurs compétences. "
+            "Les décisions sont prises au niveau le plus proche du citoyen (principe de subsidiarité), aucune collectivité ne pouvant exercer une tutelle sur une autre."
+        ),
+    },
+    {
+        "num": 2,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Référendum local décisionnel et droit de pétition citoyenne",
+        "nature": "Constitution + Souplesse",
+        "base": "Art. 72-1 Constitution ; Contrôle direct des contribuables locaux",
+        "texte": (
+            "Conformément à l'article 72-1 de la Constitution, toute collectivité peut soumettre à référendum local tout projet relevant de ses compétences. "
+            "Une pétition signée par 5 % des électeurs inscrits inscrit de plein droit l'organisation d'un référendum décisionnel sur tout projet d'équipement dépassant 10 % du budget annuel "
+            "ou sur toute hausse de taux d'imposition locale."
+        ),
+    },
+    {
+        "num": 3,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Droit de vote et d'éligibilité des citoyens européens aux municipales (Dir. 94/80/CE)",
+        "nature": "UE + Constitution",
+        "base": "Art. 88-3 Constitution ; Dir. 94/80/CE",
+        "texte": (
+            "Conformément à l'article 88-3 de la Constitution et à la directive 94/80/CE, tout citoyen de l'Union européenne résidant en France "
+            "dispose du droit de vote et d'éligibilité aux élections municipales dans les mêmes conditions que les ressortissants français, "
+            "sans pouvoir exercer les fonctions de maire ou d'adjoint ni participer à l'élection des sénateurs."
+        ),
+    },
+    {
+        "num": 4,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Droit élargi d'expérimentation locale",
+        "nature": "Constitution",
+        "base": "Art. 72 al. 4 Constitution",
+        "texte": (
+            "Dans les conditions prévues au quatrième alinéa de l'article 72 de la Constitution, les collectivités territoriales peuvent librement déroger, "
+            "à titre expérimental et pour une durée maximale de cinq ans, aux dispositions réglementaires régissant l'exercice de leurs compétences afin d'innover et de réduire leurs coûts."
+        ),
+    },
+    {
+        "num": 5,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Contrôle de légalité exclusivement a posteriori",
+        "nature": "Constitution",
+        "base": "Art. 72 al. 6 Constitution ; Suppression de toute tutelle d'opportunité",
+        "texte": (
+            "Les actes des collectivités territoriales sont exécutoires de plein droit dès leur publication électronique. "
+            "Le représentant de l'État exerce un contrôle de légalité exclusivement a posteriori par voie de déféré au tribunal administratif ; "
+            "toute tutelle d'opportunité ou autorisation préalable préfectorale est interdite."
+        ),
+    },
+    {
+        "num": 6,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Transparence absolue et Open Data local (Dir. 2019/1024)",
+        "nature": "UE + Constitution",
+        "base": "Art. 1er, 5 & 6 dir. (UE) 2019/1024 (Open Data) ; Art. 15 DDHC",
+        "texte": (
+            "Conformément à la directive (UE) 2019/1024 relative aux données ouvertes et à la réutilisation des informations du secteur public, "
+            "chaque collectivité publie gratuitement, dans un format ouvert et lisible par machine, sous quinze jours : l'intégralité de ses délibérations, "
+            "ses budgets et comptes détaillés, ses effectifs, ses marchés publics et toutes les subventions et factures supérieures à 5 000 euros."
+        ),
+    },
+    {
+        "num": 7,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Fonctionnement simplifié des assemblées locales",
+        "nature": "Souplesse libérale",
+        "base": "Liberté d'organisation interne des conseils élus",
+        "texte": (
+            "Les conseils municipaux, départementaux et régionaux fixent librement leur règlement intérieur, peuvent se réunir en visioconférence "
+            "et délèguent librement à leur exécutif la gestion courante dans la limite des crédits budgétaires votés."
+        ),
+    },
+    {
+        "num": 8,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Dématérialisation intégrale des actes et registres locaux",
+        "nature": "Souplesse libérale",
+        "base": "Fin du papier obligatoire en mairie",
+        "texte": (
+            "Les convocations, procès-verbaux, registres des délibérations et démarches administratives locales sont tenus sous forme électronique sécurisée, "
+            "avec accueil physique assuré en mairie pour les usagers qui le souhaitent."
+        ),
+    },
+    {
+        "num": 9,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Statut simple et responsable des élus locaux",
+        "nature": "Souplesse libérale",
+        "base": "Transparence des indemnités et cumul encadré",
+        "texte": (
+            "Les indemnités de fonction des élus locaux sont publiées nominativement en données ouvertes et plafonnées par la loi de finances. "
+            "Tout cumul d'indemnités au titre de plusieurs mandats ou syndicats locaux est strictement plafonné à une fois et demie l'indemnité parlementaire de base."
+        ),
+    },
+    {
+        "num": 10,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Protection des élus dans l'exercice de leur mandat",
+        "nature": "Constitution",
+        "base": "Sécurité des maires et élus locaux",
+        "texte": (
+            "La collectivité protège ses élus contre les violences, menaces et outrages subis à raison de leurs fonctions "
+            "et prend en charge leurs frais de défense judiciaire."
+        ),
+    },
+    {
+        "num": 11,
+        "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
+        "titre": "Neutralité et interdiction de la propagande municipale financée par l'impôt",
+        "nature": "Constitution",
+        "base": "Art. 14 DDHC ; Sincérité du scrutin",
+        "texte": (
+            "Les bulletins d'information locaux se limitent à l'information factuelle sur les services publics et garantissent un espace d'expression équitable à l'opposition ; "
+            "toute campagne de communication politique financée par l'impôt local est interdite."
+        ),
+    },
+
+    # =========================================================================
+    # LIVRE II — FIN DU MILLE-FEUILLE : COMPÉTENCES SPÉCIALISÉES ET EPCI LIBRES (12-23)
+    # =========================================================================
+    {
+        "num": 12,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Spécialisation stricte des compétences et fin des doublons",
+        "nature": "Souplesse libérale",
+        "base": "Abrogation de la clause de compétence générale redondante et des cofinancements croisés",
+        "texte": (
+            "Chaque niveau de collectivité exerce des compétences exclusives clairement identifiées afin d'éliminer tout doublon administratif : "
+            "1° la commune exerce les compétences de proximité (état civil, police municipale, voirie communale, écoles primaires, urbanisme local, cimetière) ; "
+            "2° le département exerce les compétences de voirie départementale, collèges, services d'incendie et de secours (SDIS) et solidarité territoriale de proximité ; "
+            "3° la région exerce les compétences de lycées, transports ferroviaires et interurbains régionaux (par appel d'offres) et infrastructures stratégiques régionales."
+        ),
+    },
+    {
+        "num": 13,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Interdiction des financements croisés obligatoires",
+        "nature": "Souplesse libérale",
+        "base": "Responsabilité fiscale : qui décide paie",
+        "texte": (
+            "Nulle collectivité ne peut être contrainte de cofinancer un projet relevant de la compétence d'un autre niveau de collectivité ou de l'État. "
+            "Les participations financières volontaires entre collectivités sont limitées à des conventions d'investissement ponctuelles publiées en données ouvertes."
+        ),
+    },
+    {
+        "num": 14,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Abrogation de l'intercommunalité obligatoire (fin de la loi NOTRe)",
+        "nature": "Constitution + Souplesse",
+        "base": "Art. 72 Constitution ; Liberté d'adhésion et de retrait des EPCI",
+        "texte": (
+            "L'obligation faite aux communes d'appartenir à un établissement public de coopération intercommunale (EPCI) à fiscalité propre "
+            "et les transferts forcés de compétences (notamment eau, assainissement, urbanisme et déchets issus de la loi NOTRe) sont abrogés. "
+            "Toute commune choisit librement, par délibération de son conseil municipal, d'exercer ses compétences en propre, de coopérer à la carte avec des communes voisines "
+            "ou de se retirer d'un EPCI existant moyennant un préavis de douze mois et un partage équitable des actifs et emprunts."
+        ),
+    },
+    {
+        "num": 15,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Fusions volontaires facilitées (communes nouvelles et collectivités uniques)",
+        "nature": "Constitution + Souplesse",
+        "base": "Art. 72 Constitution ; Modèle Collectivité européenne d'Alsace",
+        "texte": (
+            "Des communes limitrophes, des départements entre eux, ou un ou plusieurs départements avec leur région peuvent librement décider de fusionner "
+            "en une collectivité unique par délibérations concordantes de leurs assemblées suivies d'un référendum local, sans que l'État puisse s'y opposer."
+        ),
+    },
+    {
+        "num": 16,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Suppression des schémas territoriaux bureaucratiques obligatoires",
+        "nature": "Souplesse libérale",
+        "base": "Abrogation SRADDET, SRDEII, SCoT prescriptifs, PCAET et schémas imposés",
+        "texte": (
+            "L'ensemble des schémas régionaux et locaux prescriptifs imposés par l'État — notamment les SRADDET, SRDEII, SCoT prescriptifs, PCAET, "
+            "plans locaux de l'habitat (PLH) et schémas départementaux obligatoires — est abrogé."
+        ),
+    },
+    {
+        "num": 17,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Dissolution des syndicats mixtes et organismes satellites redondants",
+        "nature": "Souplesse libérale",
+        "base": "Rationalisation de la carte des ~10 000 syndicats locaux",
+        "texte": (
+            "Tout syndicat intercommunal ou syndicat mixte n'ayant pas justifié d'une activité opérationnelle mesurable au cours des deux derniers exercices est dissous de plein droit. "
+            "Les sociétés d'économie mixte (SEM) et sociétés publiques locales (SPL) ne peuvent exercer d'activité concurrentielle déjà assurée par le secteur privé."
+        ),
+    },
+    {
+        "num": 18,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Réduction du nombre d'élus indemnisés en EPCI et conseils territoriaux",
+        "nature": "Souplesse libérale",
+        "base": "Sobriété institutionnelle ; Fin des vice-présidences pléthoriques",
+        "texte": (
+            "Le nombre de vice-présidents indemnisés d'un EPCI volontaire est plafonné à quatre ; "
+            "les effectifs des conseils départementaux et régionaux sont réduits de 30 % à compter du prochain renouvellement général."
+        ),
+    },
+    {
+        "num": 19,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Coopération transfrontalière libre des collectivités",
+        "nature": "UE",
+        "base": "Règlement (CE) n° 1082/2006 (GECT)",
+        "texte": (
+            "Les collectivités frontalières concluent librement des conventions de coopération et groupements européens de coopération territoriale (GECT) "
+            "avec les collectivités des États membres voisins."
+        ),
+    },
+    {
+        "num": 20,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Aides locales aux entreprises alignées sur le droit européen de la concurrence",
+        "nature": "UE",
+        "base": "Art. 107 & 108 TFUE (Aides d'État)",
+        "texte": (
+            "Les collectivités s'abstiennent d'accorder des subventions de fonctionnement faussant la concurrence locale ; "
+            "toute aide économique locale respecte strictement les plafonds européens de minimis et les règles sur les aides d'État."
+        ),
+    },
+    {
+        "num": 21,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Services d'incendie et de secours (SDIS) autonomes et soutenus",
+        "nature": "Souplesse libérale",
+        "base": "Sécurité civile efficace",
+        "texte": (
+            "Les services départementaux d'incendie et de secours (SDIS) disposent d'une gestion autonome favorisant l'engagement des sapeurs-pompiers volontaires "
+            "dans le respect des règles européennes de sécurité."
+        ),
+    },
+    {
+        "num": 22,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Mutualisation libre de services entre collectivités",
+        "nature": "Souplesse libérale",
+        "base": "Économies d'échelle sans nouvelle strate administrative",
+        "texte": (
+            "Plusieurs collectivités peuvent librement mutualiser leurs fonctions support (paie, informatique, voirie, achats) par simple convention bilatérale "
+            "sans créer de structure juridique nouvelle."
+        ),
+    },
+    {
+        "num": 23,
+        "livre": "Livre II — Fin du mille-feuille : compétences spécialisées et EPCI libres",
+        "titre": "Fin des normes nationales non compensées imposées aux élus locaux",
+        "nature": "Constitution",
+        "base": "Art. 72-2 Constitution ; Moratoire normatif local",
+        "texte": (
+            "Tout décret ou arrêté ministériel imposant une nouvelle dépense obligatoire aux collectivités territoriales sans évaluation chiffrée préalable "
+            "et sans compensation financière intégrale votée en loi de finances est inopposable aux collectivités."
+        ),
+    },
+
+    # =========================================================================
+    # LIVRE III — SERVICES PUBLICS LOCAUX LIBRES ET POLICE DE PROXIMITÉ (24-33)
+    # =========================================================================
+    {
+        "num": 24,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "Libre choix du mode de gestion des services publics locaux",
+        "nature": "Constitution + Souplesse",
+        "base": "Art. 72 Constitution ; Liberté d'externalisation et de privatisation",
+        "texte": (
+            "Chaque collectivité choisit librement de gérer ses services locaux (eau, assainissement, déchets, cantines, transports, équipements sportifs ou culturels, stationnement) "
+            "en régie directe, par marché public ou concession conformément au Code de la commande publique minimal, ou de les céder au secteur privé lorsque le marché assure un service satisfaisant."
+        ),
+    },
+    {
+        "num": 25,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "Principe de non-concurrence déloyale envers le secteur privé",
+        "nature": "Constitution + Souplesse",
+        "base": "Art. 4 DDHC (liberté du commerce et de l'industrie)",
+        "texte": (
+            "Une collectivité ne peut créer de service public à caractère industriel ou commercial qu'en cas de carence avérée de l'initiative privée locale "
+            "et dans des conditions comptables excluant toute subvention croisée."
+        ),
+    },
+    {
+        "num": 26,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "Police municipale renforcée sous l'autorité du maire",
+        "nature": "Constitution + Souplesse",
+        "base": "Art. 72 Const. ; Sécurité de proximité",
+        "texte": (
+            "Le maire assure la tranquillité, la sécurité et la salubrité publiques sur le territoire de sa commune. "
+            "Il décide librement de créer une police municipale, d'en fixer les effectifs, l'armement après formation certifiée et le déploiement de systèmes de vidéoprotection "
+            "dans le respect des libertés publiques, les agents pouvant constater par procès-verbal les contraventions de proximité sous l'autorité du procureur de la République."
+        ),
+    },
+    {
+        "num": 27,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "Fin de la tarification sociale arbitraire imposée par l'État",
+        "nature": "Constitution + Souplesse",
+        "base": "Art. 72 Constitution ; Vérité des prix des services locaux",
+        "texte": (
+            "Les collectivités fixent librement les tarifs de leurs services publics locaux (eau, déchets, stationnement, cantines, équipements), "
+            "les services industriels et commerciaux devant être équilibrés en recettes et en dépenses par la redevance des usagers."
+        ),
+    },
+    {
+        "num": 28,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "État civil simplifié et numérique",
+        "nature": "Souplesse libérale",
+        "base": "Modernisation des démarches en mairie",
+        "texte": (
+            "Les actes d'état civil (naissances, mariages, décès) sont tenus sur un registre national numérique sécurisé accessible gratuitement en ligne aux intéressés."
+        ),
+    },
+    {
+        "num": 29,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "Liberté et concurrence des services funéraires",
+        "nature": "Souplesse libérale",
+        "base": "Fin des monopoles locaux de pompes funèbres et crématoriums",
+        "texte": (
+            "Les prestations funéraires, la gestion de chambres funéraires et la création de crématoriums sont ouverts à la libre concurrence des opérateurs "
+            "dans le respect des normes sanitaires et de la dignité des défunts."
+        ),
+    },
+    {
+        "num": 30,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "Valorisation et cession libres du patrimoine immobilier local",
+        "nature": "Constitution + Souplesse",
+        "base": "Art. 72 Constitution ; Gestion dynamique du patrimoine communal",
+        "texte": (
+            "Les collectivités gèrent, louent et cèdent librement leur domaine privé immobilier aux conditions du marché ; "
+            "la consultation préalable des services de l'État (France Domaine) est facultative pour toute cession inférieure à un million d'euros."
+        ),
+    },
+    {
+        "num": 31,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "Subventions locales conditionnées à un objectif mesurable et publiées",
+        "nature": "Constitution",
+        "base": "Art. 14 & 15 DDHC ; Fin du clientélisme associatif",
+        "texte": (
+            "Toute subvention locale supérieure à 5 000 euros fait l'objet d'une convention publique précisant l'objectif d'intérêt général mesurable "
+            "et donnant lieu à un compte rendu financier publié en données ouvertes. Toute subvention à une organisation politique ou contraire aux principes républicains est interdite."
+        ),
+    },
+    {
+        "num": 32,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "Voirie communale et liberté de circulation locale",
+        "nature": "Constitution",
+        "base": "Art. 2 DDHC ; Proportionnalité des restrictions de circulation",
+        "texte": (
+            "Les mesures locales de police de la circulation et du stationnement respectent la liberté d'aller et venir et la desserte des riverains et commerces, "
+            "sans interdiction générale confiscatoire de type zone à faibles émissions."
+        ),
+    },
+    {
+        "num": 33,
+        "livre": "Livre III — Services publics locaux libres et police de proximité",
+        "titre": "Liberté des marchés forains et halles",
+        "nature": "UE + Souplesse",
+        "base": "Dir. 2006/123/CE (Services)",
+        "texte": (
+            "L'attribution des emplacements sur les marchés communaux s'effectue de manière transparente et non discriminatoire sans rente perpétuelle."
+        ),
+    },
+
+    # =========================================================================
+    # LIVRE IV — AUTONOMIE FINANCIÈRE ET RÈGLE D'OR BUDGÉTAIRE (34-44)
+    # =========================================================================
+    {
+        "num": 34,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Autonomie financière locale et ressources propres (Art. 72-2 Const.)",
+        "nature": "Constitution",
+        "base": "Art. 72-2 Constitution ; Cohérence CGI minimal",
+        "texte": (
+            "Conformément à l'article 72-2 de la Constitution, les recettes fiscales et autres ressources propres des collectivités territoriales représentent une part déterminante de l'ensemble de leurs ressources "
+            "(taxe foncière simplifiée et additionnel local optionnel 0–3 % prévus au Code général des impôts minimal). "
+            "Toute création ou extension de compétence décidée par l'État est accompagnée de ressources équivalentes."
+        ),
+    },
+    {
+        "num": 35,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Règle d'or budgétaire et équilibre réel obligatoire (Dir. 2011/85/UE)",
+        "nature": "UE + Constitution",
+        "base": "Art. 3 & 5 dir. 2011/85/UE (Cadres budgétaires)",
+        "texte": (
+            "Conformément à la directive 2011/85/UE, le budget de chaque collectivité territoriale est voté en équilibre réel. "
+            "Les dépenses de fonctionnement sont intégralement couvertes par les recettes propres et dotations de fonctionnement ; "
+            "le recours à l'emprunt est strictement réservé au financement d'investissements durables et ne peut jamais financer des salaires ou dépenses courantes."
+        ),
+    },
+    {
+        "num": 36,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Comptabilité publique transparente et publication trimestrielle (Dir. 2011/85/UE)",
+        "nature": "UE",
+        "base": "Art. 3 § 2 dir. 2011/85/UE",
+        "texte": (
+            "Conformément à l'article 3 de la directive 2011/85/UE, chaque collectivité tient une comptabilité publique complète, sincère et soumise à audit interne, "
+            "et publie trimestriellement en données ouvertes ses recettes, ses dépenses, sa capacité de désendettement et sa dette par habitant."
+        ),
+    },
+    {
+        "num": 37,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Plafond prudentiel d'endettement local et interdiction des emprunts toxiques",
+        "nature": "Souplesse libérale",
+        "base": "Protection des contribuables locaux contre la faillite municipale",
+        "texte": (
+            "Tout emprunt structuré complexe comportant un risque de taux illimité est interdit. "
+            "Lorsque la capacité de désendettement d'une collectivité dépasse douze années, aucun nouvel emprunt ne peut être souscrit sans plan de retour à l'équilibre "
+            "validé par la chambre régionale des comptes."
+        ),
+    },
+    {
+        "num": 38,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Dotation globale unique simple et péréquation transparente",
+        "nature": "Constitution",
+        "base": "Art. 72-2 al. 5 Constitution ; Fin des dizaines de dotations opaques",
+        "texte": (
+            "L'ensemble des dotations sectorielles et fonds de concours de l'État est fusionné en une dotation globale unique de péréquation "
+            "calculée sur des critères objectifs et publics (population et potentiel fiscal par habitant) afin de compenser les inégalités de ressources sans tutelle ministérielle."
+        ),
+    },
+    {
+        "num": 39,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Redressement rapide en cas de déficit avéré",
+        "nature": "UE",
+        "base": "Art. 6 dir. 2011/85/UE (mécanismes de correction)",
+        "texte": (
+            "En cas de vote d'un budget en déséquilibre ou de déficit constaté dépassant 5 % des recettes de fonctionnement, "
+            "la chambre régionale des comptes adresse dans les trente jours des mesures contraignantes de réduction des dépenses pour rétablir l'équilibre."
+        ),
+    },
+    {
+        "num": 40,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Délai de paiement garanti de trente jours aux entreprises",
+        "nature": "UE",
+        "base": "Dir. 2011/7/UE ; Cohérence Code de la commande publique minimal",
+        "texte": (
+            "Les collectivités territoriales règlent leurs fournisseurs dans le délai maximal de trente jours calendaires prévu au Code de la commande publique minimal, "
+            "avec intérêts moratoires automatiques en cas de retard."
+        ),
+    },
+    {
+        "num": 41,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Interdiction des garanties d'emprunt abusives",
+        "nature": "Souplesse libérale",
+        "base": "Maîtrise des engagements hors bilan",
+        "texte": (
+            "Les garanties d'emprunt accordées par une collectivité à des tiers sont strictement plafonnées à 30 % de ses recettes réelles de fonctionnement "
+            "et intégralement publiées en annexe du budget."
+        ),
+    },
+    {
+        "num": 42,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Libre choix de la trésorerie et fin du dépôt obligatoire non rémunéré",
+        "nature": "Souplesse libérale",
+        "base": "Fin de la centralisation forcée de la trésorerie locale au Trésor",
+        "texte": (
+            "Les collectivités territoriales peuvent librement placer leurs excédents de trésorerie en titres souverains sûrs ou comptes rémunérés "
+            "auprès d'établissements de crédit agréés dans l'Union européenne."
+        ),
+    },
+    {
+        "num": 43,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Responsabilité financière des ordonnateurs locaux",
+        "nature": "Constitution",
+        "base": "Art. 15 DDHC",
+        "texte": (
+            "Tout maire ou président d'exécutif local ayant sciemment dissimulé un déficit ou engagé des dépenses sans crédits ouverts "
+            "est passible de sanctions financières et d'inéligibilité prononcées par la juridiction financière ou judiciaire."
+        ),
+    },
+    {
+        "num": 44,
+        "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
+        "titre": "Suppression des taxes locales affectées redondantes",
+        "nature": "Constitution",
+        "base": "Art. 14 DDHC ; Art. 34 Constitution",
+        "texte": (
+            "Aucune taxe locale ne peut être levée en dehors des impôts prévus par le Code général des impôts minimal et la loi de finances."
+        ),
+    },
+
+    # =========================================================================
+    # LIVRE V — OUTRE-MER, STATUTS PARTICULIERS ET TRANSITION (45-55)
+    # =========================================================================
+    {
+        "num": 45,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Adaptation et libertés des collectivités d'outre-mer (Art. 73 & 74 Const.)",
+        "nature": "Constitution",
+        "base": "Art. 73 & 74 Constitution ; Respect des lois organiques COM",
+        "texte": (
+            "Les départements et régions d'outre-mer (article 73 de la Constitution) bénéficient de plein droit du pouvoir d'adaptation locale des normes réglementaires "
+            "pour tenir compte de leurs contraintes géographiques, économiques et insulaires. "
+            "Les collectivités d'outre-mer et la Nouvelle-Calédonie demeurent régies par leurs lois organiques statutaires."
+        ),
+    },
+    {
+        "num": 46,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Alignement de Paris, Lyon, Marseille et Corse sur le droit commun allégé",
+        "nature": "Souplesse libérale",
+        "base": "Suppression des strates redondantes d'arrondissements coûteux",
+        "texte": (
+            "Les villes de Paris, Lyon et Marseille ainsi que la Collectivité de Corse relèvent du droit commun du présent code. "
+            "Les conseils municipaux de Paris, Lyon et Marseille peuvent librement décider par délibération de supprimer ou fusionner leurs mairies d'arrondissement ou de secteur "
+            "afin de réduire leurs coûts de fonctionnement."
+        ),
+    },
+    {
+        "num": 47,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Droit au recours effectif des citoyens et contribuables locaux",
+        "nature": "Constitution",
+        "base": "Art. 16 DDHC",
+        "texte": (
+            "Tout contribuable inscrit au rôle d'une collectivité territoriale a intérêt à agir devant le juge administratif contre toute délibération "
+            "engageant irrégulièrement les finances locales."
+        ),
+    },
+    {
+        "num": 48,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Suppression des commissions et conseils nationaux territoriaux redondants",
+        "nature": "Souplesse libérale",
+        "base": "Simplification administrative (CNEN, CFL consultatifs pléthoriques)",
+        "texte": (
+            "Les commissions nationales consultatives redondantes créées par le code abrogé à l'article 54 sont dissoutes ; "
+            "le Conseil national d'évaluation des normes (CNEN) est recentré sur le contrôle contraignant de la règle de l'article 23."
+        ),
+    },
+    {
+        "num": 49,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Coopération numérique et identité électronique locale",
+        "nature": "UE",
+        "base": "Règlement eIDAS 2.0",
+        "texte": (
+            "Les téléservices des collectivités territoriales acceptent les moyens d'identification électronique reconnus au niveau européen."
+        ),
+    },
+    {
+        "num": 50,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Clause de fermeture anti-inflation normative locale",
+        "nature": "Souplesse libérale",
+        "base": "Sécurité juridique des élus",
+        "texte": (
+            "Aucune circulaire préfectorale ou ministérielle ne peut imposer aux collectivités territoriales une obligation, un schéma ou une dépense non expressément prévu par la loi."
+        ),
+    },
+    {
+        "num": 51,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Non-rétroactivité et continuité des contrats et emprunts locaux en cours",
+        "nature": "Constitution",
+        "base": "Art. 4, 16 & 17 DDHC",
+        "texte": (
+            "Les marchés publics, délégations de service public, emprunts et conventions pluriannuelles légalement conclus par les collectivités territoriales "
+            "et EPCI avant l'entrée en vigueur du présent code demeurent intégralement régis par leurs stipulations initiales jusqu'à leur échéance."
+        ),
+    },
+    {
+        "num": 52,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Modalités ordonnées de retrait d'un EPCI",
+        "nature": "Codification",
+        "base": "Sécurité financière de la sortie d'intercommunalité",
+        "texte": (
+            "Lorsqu'une commune se retire d'un EPCI en application de l'article 14, la répartition des biens, emprunts et personnels affectés aux compétences reprises "
+            "est arrêtée par accord amiable ou, à défaut, par arbitrage de la chambre régionale des comptes dans un délai de six mois."
+        ),
+    },
+    {
+        "num": 53,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Respect des lois organiques relatives aux collectivités",
+        "nature": "Constitution",
+        "base": "Art. 34, 72-2 & 74 Constitution",
+        "texte": (
+            "Le présent code s'applique dans le strict respect des lois organiques en vigueur relatives à l'autonomie financière des collectivités territoriales, "
+            "au référendum local et aux statuts des collectivités d'outre-mer."
+        ),
+    },
+    {
+        "num": 54,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Abrogation intégrale du Code général des collectivités territoriales antérieur (6 547 articles)",
+        "nature": "Codification",
+        "base": "Abrogation des 6 547 articles du CGCT en vigueur",
+        "texte": (
+            "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 6 547 articles des parties législative et réglementaire "
+            "du Code général des collectivités territoriales en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes."
+        ),
+    },
+    {
+        "num": 55,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Entrée en vigueur et caractère de loi ordinaire",
+        "nature": "Codification",
+        "base": "Art. 34 & 72 Constitution (adoption par loi ordinaire sans révision constitutionnelle)",
+        "texte": (
+            "Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation."
+        ),
+    },
+]
