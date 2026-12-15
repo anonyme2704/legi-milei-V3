@@ -140,6 +140,17 @@ HIGHLIGHTS: dict[str, dict] = {
             ("05 · Ports ouverts (fin monopoles dockers) & fret fluide", "Application pleine du règlement services portuaires 2017/352, pavillon RIF compétitif, fin des interdictions week-end du fret routier et des quotas d'ambulances (art. 31, 36, 42–46, 53)."),
         ],
     },
+    "environnement": {
+        "tagline": "Réindustrialisation, écologie scientifique et fin des surtranspositions (7 232 → 60 art., -99,17 %) : blindé Charte de l'environnement (Art. 1–7), fin des ICPE sous seuils UE, permis unique 6 mois, abrogation des ~15 filières REP AGEC/Triman, déblocage RIIPM/bassines et dissolution CNDP/OFB/ADEME.",
+        "example": "Ex. Usine / PME / Agriculteur : déclaration simple sous les seuils UE IED, permis industriel unique en 6 mois, 0 taxe REP AGEC sur jouets/bricolage/sport ni logo Triman, dérogations UE activées pour stockage d'eau et projets stratégiques, consultation électronique 30j (+ mairie Art. 7 Charte).",
+        "measures": [
+            ("01 · Fin du mille-feuille ICPE sous seuils UE & permis unique en 6 mois", "Seules les installations IED/SEVESO relèvent d'une autorisation (délai max 6 mois, MTD UE sans surcouche préfectorale) ; simple déclaration gratuite en dessous (art. 13–17)."),
+            ("02 · Blindage Charte (Art. 1–7) & fin du principe législatif de non-régression", "Abrogation de la non-régression (non constitutionnelle, CC 2016-737 DC), précaution strictement recadrée sur les dommages graves et irréversibles (Art. 5 Charte) et consultation électronique + accès mairie (Art. 7 Charte, art. 1–6)."),
+            ("03 · Abrogation des ~15 filières REP AGEC, du logo Triman & sortie auto déchet", "REP ramenée au strict socle UE (emballages, DEEE, piles, VHU), sortie automatique du statut de déchet pour l'industrie circulaire et fin des interdictions unilatérales (art. 43–47)."),
+            ("04 · Déblocage RIIPM (Natura 2000) & stockage d'eau agricole (Art. 4 § 7 DCE)", "Présomption d'intérêt public majeur pour l'industrie stratégique/nucléaire/eau, gestion Natura 2000 contractuelle, entretien libre des fossés et régulation des prédateurs (art. 25–29, 36–39)."),
+            ("05 · Dissolution CNDP, police autonome OFB & ADEME (100 % budget transparent)", "Transfert de la police judiciaire environnementale à la gendarmerie sous procureur, suppression des taxes affectées hors loi de finances (Agences eau/ADEME) et contentieux purgé en 2 mois (art. 6, 9–10, 30, 42, 53)."),
+        ],
+    },
 }
 
 
@@ -208,7 +219,8 @@ def main() -> int:
     c_pi = _slim_code(PROJECT_ROOT / "code_pi_minimal" / "code_pi_minimal.json", "pi", "Code de la propriété intellectuelle minimal", "V1.0")
     c_act = _slim_code(PROJECT_ROOT / "code_activites_minimal" / "code_activites_minimal.json", "activites", "Code unique Artisanat, Tourisme, Sport & Cinéma", "V1.0")
     c_trp = _slim_code(PROJECT_ROOT / "code_transports_minimal" / "code_transports_minimal.json", "transports", "Code des transports minimal", "V1.0")
-    codes = [c_trav, c_trp, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_cons, c_comm]
+    c_env = _slim_code(PROJECT_ROOT / "code_environnement_minimal" / "code_environnement_minimal.json", "environnement", "Code de l'environnement minimal", "V1.0")
+    codes = [c_trav, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_cons, c_comm]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
     tot_new_a = sum(c["new_articles"] for c in codes)
@@ -218,7 +230,7 @@ def main() -> int:
     tot_eu_tot = sum(c["eu_tot"] for c in codes)
     tot_flex = sum(c["flex"] for c in codes)
     tot_tests = sum(c["tests"] for c in codes)
-    all_risks = c_trav["risks"] + c_trp["risks"] + c_urba["risks"] + c_act["risks"] + c_ener["risks"] + c_assu["risks"] + c_cmdp["risks"] + c_cpce["risks"] + c_pi["risks"] + c_cons["risks"] + c_comm["risks"]
+    all_risks = c_trav["risks"] + c_trp["risks"] + c_env["risks"] + c_urba["risks"] + c_act["risks"] + c_ener["risks"] + c_assu["risks"] + c_cmdp["risks"] + c_cpce["risks"] + c_pi["risks"] + c_cons["risks"] + c_comm["risks"]
     red_a = round((1 - tot_new_a / max(1, tot_old_a)) * 100, 1)
     red_w = round((1 - tot_new_w / max(1, tot_old_w)) * 100, 1)
     today = datetime.now().strftime("%Y-%m-%d %H:%M")
@@ -235,7 +247,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>11 Codes minimaux français (15 codes remplacés) — 51 342 → 766 articles (-98,5 %)</title>
+<title>12 Codes minimaux français (16 codes remplacés) — 58 574 → 826 articles (-98,6 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -294,8 +306,8 @@ def main() -> int:
 <body>
 <header>
   <div>
-    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 11 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 11 codes minimaux remplaçant 15 codes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 12 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
+    <p>Généré le {today} · 12 codes minimaux remplaçant 16 codes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
@@ -306,26 +318,27 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>11 codes complets</b> (remplaçant 15 codes actuels : Travail, Transports, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>12 codes complets</b> (remplaçant 16 codes actuels : Travail, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (15 codes → 11 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
+    <div class="kpi"><div class="lbl">Articles (16 codes → 12 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
-    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">11/11 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
+    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">12/12 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
     <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, Aarhus, ONU</div></div>
   </div>
 
   <div class="panel">
-    <h3>Comparatif Avant (LEGI en vigueur) / Après (11 Codes minimaux compilés)</h3>
+    <h3>Comparatif Avant (LEGI en vigueur) / Après (12 Codes minimaux compilés)</h3>
     {bars_html}
   </div>
 
   <div class="tabs">
     <button class="tab-btn active" onclick="selectCode('travail', this)">⚖️ Travail ({c_trav['new_articles']} art. · {c_trav['version']})</button>
     <button class="tab-btn" onclick="selectCode('transports', this)">🚄 Transports ({c_trp['new_articles']} art. · {c_trp['version']})</button>
+    <button class="tab-btn" onclick="selectCode('environnement', this)">🌿 Environnement ({c_env['new_articles']} art. · {c_env['version']})</button>
     <button class="tab-btn" onclick="selectCode('urba_construction', this)">🏗️ Construction &amp; Urbanisme ({c_urba['new_articles']} art. · {c_urba['version']})</button>
     <button class="tab-btn" onclick="selectCode('activites', this)">🎭 Artisanat/Tourisme/Sport/Cinéma ({c_act['new_articles']} art. · {c_act['version']})</button>
     <button class="tab-btn" onclick="selectCode('energie', this)">⚡ Énergie ({c_ener['new_articles']} art. · {c_ener['version']})</button>
@@ -359,9 +372,10 @@ def main() -> int:
     <div class="filters">
       <input id="qRisk" type="search" placeholder="Filtrer les risques résiduels (ex. OIT, Charte, Aarhus, ONU, Constitution, CJUE, SRU, bail, usure)..." oninput="renderRisks()" />
       <select id="fRiskCode" onchange="renderRisks()">
-        <option value="">Les 11 codes ({len(all_risks)} risques)</option>
+        <option value="">Les 12 codes ({len(all_risks)} risques)</option>
         <option value="Code du travail minimal">Code du travail minimal ({len(c_trav['risks'])})</option>
         <option value="Code des transports minimal">Code des transports minimal ({len(c_trp['risks'])})</option>
+        <option value="Code de l'environnement minimal">Code de l'environnement minimal ({len(c_env['risks'])})</option>
         <option value="Code Construction & Urbanisme minimal">Code Construction &amp; Urbanisme minimal ({len(c_urba['risks'])})</option>
         <option value="Code unique Artisanat, Tourisme, Sport & Cinéma">Code unique Artisanat, Tourisme, Sport &amp; Cinéma ({len(c_act['risks'])})</option>
         <option value="Code de l'énergie minimal">Code de l'énergie minimal ({len(c_ener['risks'])})</option>

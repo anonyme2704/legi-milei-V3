@@ -1,0 +1,1285 @@
+{
+  "generated_at": "2026-12-15 14:08:04",
+  "title": "Code de l'environnement minimal (V1.0 — 60 articles)",
+  "compiler_checks": {
+    "status": "PASS",
+    "articles_count": 60,
+    "words_count": 2858,
+    "broken_internal_refs": [],
+    "internal_edges_count": 3,
+    "typos": [],
+    "eu_requirements_total": 16,
+    "eu_requirements_ok": 16,
+    "eu_requirements_anchored": 16,
+    "eu_flexibilities_used": 12,
+    "executable_tests_passed": 12,
+    "nature_breakdown": {
+      "Constitution + UE": 5,
+      "Constitution": 5,
+      "Souplesse libérale": 8,
+      "UE": 18,
+      "Constitution + Souplesse": 5,
+      "UE + Souplesse": 14,
+      "UE + Constitution": 2,
+      "Codification": 3
+    }
+  },
+  "before_after": {
+    "old_articles": 7232,
+    "new_articles": 60,
+    "articles_reduction_pct": 99.17,
+    "old_words": 1094189,
+    "new_words": 2858,
+    "words_reduction_pct": 99.74,
+    "reading_time_old_hours": 82.9,
+    "reading_time_new_minutes": 13.0
+  },
+  "eu_conformity_matrix": [
+    {
+      "id": "IED-01",
+      "act": "32010L0075",
+      "ref": "Dir. 2010/75/UE, art. 4 & 10",
+      "titre": "Autorisation environnementale pour les installations atteignant les seuils IED",
+      "ancre": "émissions industrielles",
+      "articles": [
+        13,
+        14
+      ],
+      "mots_code": [
+        "émissions industrielles",
+        "2010/75/UE"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "IED-02",
+      "act": "32010L0075",
+      "ref": "Dir. 2010/75/UE, art. 14 & 15",
+      "titre": "Meilleures techniques disponibles (MTD) et dérogation coût disproportionné",
+      "ancre": "meilleures techniques disponibles",
+      "articles": [
+        15
+      ],
+      "mots_code": [
+        "meilleures techniques disponibles",
+        "disproportionné"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "IED-03",
+      "act": "32010L0075",
+      "ref": "Dir. 2010/75/UE, art. 22 & 23",
+      "titre": "Rapport de base (remise en état) et inspections environnementales (1 à 3 ans)",
+      "ancre": "rapport de base",
+      "articles": [
+        17,
+        24
+      ],
+      "mots_code": [
+        "rapport de base",
+        "inspections environnementales"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "EIE-01",
+      "act": "32014L0052",
+      "ref": "Dir. 2014/52/UE (mod. 2011/92), art. 4",
+      "titre": "Évaluation des incidences (Annexe I obligatoire, Annexe II cas par cas)",
+      "ancre": "évaluation des incidences sur l'environnement",
+      "articles": [
+        5
+      ],
+      "mots_code": [
+        "évaluation des incidences sur l'environnement",
+        "cas par cas"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "EIE-02",
+      "act": "32014L0052",
+      "ref": "Dir. 2014/52/UE (mod. 2011/92), art. 6",
+      "titre": "Consultation du public d'au moins 30 jours sur le rapport EIE",
+      "ancre": "30 jours",
+      "articles": [
+        6
+      ],
+      "mots_code": [
+        "trente jours",
+        "consultation du public"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "HAB-01",
+      "act": "31992L0043",
+      "ref": "Dir. 92/43/CEE, art. 6 § 1 à 3",
+      "titre": "Conservation des sites Natura 2000 et gestion contractuelle",
+      "ancre": "habitats naturels",
+      "articles": [
+        36
+      ],
+      "mots_code": [
+        "habitats naturels",
+        "Natura 2000"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "HAB-02",
+      "act": "31992L0043",
+      "ref": "Dir. 92/43/CEE, art. 6 § 4",
+      "titre": "Dérogation pour raisons impératives d'intérêt public majeur (RIIPM)",
+      "ancre": "raisons impératives d'intérêt public majeur",
+      "articles": [
+        37
+      ],
+      "mots_code": [
+        "raisons impératives d'intérêt public majeur",
+        "compensatoires"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "HAB-03",
+      "act": "31992L0043",
+      "ref": "Dir. 92/43/CEE, art. 16",
+      "titre": "Dérogations espèces protégées et dommages importants à l'élevage",
+      "ancre": "dommages importants",
+      "articles": [
+        38,
+        39
+      ],
+      "mots_code": [
+        "dommages importants",
+        "état de conservation"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "EAU-01",
+      "act": "32000L0060",
+      "ref": "Dir. 2000/60/CE, art. 4 & 13",
+      "titre": "Bon état des masses d'eau et plans de gestion de district hydrographique",
+      "ancre": "district hydrographique",
+      "articles": [
+        25
+      ],
+      "mots_code": [
+        "bon état",
+        "district hydrographique"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "EAU-02",
+      "act": "32000L0060",
+      "ref": "Dir. 2000/60/CE, art. 4 § 7",
+      "titre": "Dérogation d'intérêt général majeur (stockage d'eau, hydroélectricité)",
+      "ancre": "intérêt général majeur",
+      "articles": [
+        26
+      ],
+      "mots_code": [
+        "intérêt général majeur",
+        "2000/60/CE"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "EAU-03",
+      "act": "32000L0060",
+      "ref": "Dir. 2000/60/CE, art. 9",
+      "titre": "Principe de récupération des coûts des services liés à l'utilisation de l'eau",
+      "ancre": "récupération des coûts des services liés à l'utilisation de l'eau",
+      "articles": [
+        30
+      ],
+      "mots_code": [
+        "récupération des coûts des services liés à l'utilisation de l'eau"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "DEC-01",
+      "act": "32008L0098",
+      "ref": "Dir. 2008/98/CE, art. 4 & 13",
+      "titre": "Hiérarchie des déchets et protection de la santé humaine",
+      "ancre": "hiérarchie des déchets",
+      "articles": [
+        43
+      ],
+      "mots_code": [
+        "hiérarchie",
+        "santé humaine"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "DEC-02",
+      "act": "32008L0098",
+      "ref": "Dir. 2008/98/CE, art. 5 & 6",
+      "titre": "Sous-produits et sortie du statut de déchet (économie circulaire)",
+      "ancre": "fin du statut de déchet",
+      "articles": [
+        44
+      ],
+      "mots_code": [
+        "sous-produit",
+        "cesse de plein droit d'être un déchet"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "DEC-03",
+      "act": "32008L0098",
+      "ref": "Dir. 2008/98/CE, art. 8 & 22",
+      "titre": "Responsabilité élargie du producteur (strict socle UE) et biodéchets",
+      "ancre": "responsabilité élargie du producteur",
+      "articles": [
+        45,
+        48
+      ],
+      "mots_code": [
+        "responsabilité élargie du producteur",
+        "biodéchets"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "RESP-01",
+      "act": "32004L0035",
+      "ref": "Dir. 2004/35/CE, art. 1er, 5 & 6",
+      "titre": "Responsabilité environnementale : prévention et réparation (pollueur-payeur)",
+      "ancre": "dommage environnemental",
+      "articles": [
+        50
+      ],
+      "mots_code": [
+        "dommage environnemental",
+        "prévention et de réparation"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "RESP-02",
+      "act": "32004L0035",
+      "ref": "Dir. 2004/35/CE, art. 8 § 4",
+      "titre": "Exonération permis et état des connaissances scientifiques",
+      "ancre": "connaissances scientifiques",
+      "articles": [
+        51
+      ],
+      "mots_code": [
+        "connaissances scientifiques",
+        "permis"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    }
+  ],
+  "eu_flexibilities": [
+    {
+      "id": "SP-ENV-01",
+      "titre": "Fin du mille-feuille ICPE sous les seuils européens IED & permis unique en 6 mois",
+      "articles": [
+        13,
+        14,
+        15
+      ],
+      "impact": "Libère des dizaines de milliers de PME et d'élevages du régime d'autorisation/enregistrement franco-français et réduit à 6 mois l'autorisation des grandes usines."
+    },
+    {
+      "id": "SP-ENV-02",
+      "titre": "Abrogation du principe législatif de non-régression & recadrage strict du principe de précaution",
+      "articles": [
+        1,
+        2,
+        4
+      ],
+      "impact": "100 % conforme à la Charte (CC 2016-737 DC) : met fin au blocage perpétuel des réformes et recadre la précaution sur les seuls dommages graves et irréversibles."
+    },
+    {
+      "id": "SP-ENV-03",
+      "titre": "Abrogation des ~15 filières REP franco-françaises (loi AGEC) et du logo Triman",
+      "articles": [
+        45,
+        47
+      ],
+      "impact": "Supprime des centaines de millions d'euros d'éco-contributions nationales non exigées par l'UE et rétablit la libre circulation des produits/emballages."
+    },
+    {
+      "id": "SP-ENV-04",
+      "titre": "Activation pleine des dérogations UE RIIPM (Natura 2000) & Art. 4 § 7 (Eau / bassines)",
+      "articles": [
+        26,
+        37,
+        38,
+        39
+      ],
+      "impact": "Débloque l'industrie stratégique, le nucléaire, les retenues d'eau agricoles et la protection des troupeaux tout en respectant exactement les directives Habitats et DCE."
+    },
+    {
+      "id": "SP-ENV-05",
+      "titre": "Consultation électronique 30j/15j (+ accès mairie Art. 7 Charte) & dissolution de la CNDP",
+      "articles": [
+        6,
+        9,
+        10
+      ],
+      "impact": "Supprime les enquêtes publiques papier interminables et la CNDP, tout en blindant la participation constitutionnelle (Art. 7 Charte)."
+    },
+    {
+      "id": "SP-ENV-06",
+      "titre": "Dissolution de la police autonome de l'OFB et de l'ADEME (taxes intégrées au budget)",
+      "articles": [
+        30,
+        42,
+        53
+      ],
+      "impact": "Met fin aux contrôles armés intrusifs de l'OFB (retour à la gendarmerie sous procureur) et aux budgets parafiscaux opaques hors loi de finances."
+    },
+    {
+      "id": "SP-ENV-07",
+      "titre": "Sortie automatique du statut de déchet pour l'industrie circulaire",
+      "articles": [
+        44
+      ],
+      "impact": "Supprime l'autorisation préalable freinant le recyclage et la valorisation des sous-produits industriels."
+    },
+    {
+      "id": "SP-ENV-08",
+      "titre": "Simplification de la police de l'eau (IOTA) et réutilisation libre des eaux traitées",
+      "articles": [
+        27,
+        29
+      ],
+      "impact": "Libère l'entretien courant des fossés/drainages et l'irrigation par eaux usées traitées conforme au règlement UE 2020/741."
+    },
+    {
+      "id": "SP-ENV-09",
+      "titre": "Suppression des BEGES nationaux, PCAET obligatoires et ZFE",
+      "articles": [
+        22,
+        31
+      ],
+      "impact": "Allège drastiquement les obligations climat-bureaucratiques des PME et intercommunalités."
+    },
+    {
+      "id": "SP-ENV-10",
+      "titre": "Défense permis & état des connaissances en responsabilité environnementale (Art. 8 § 4 UE)",
+      "articles": [
+        51
+      ],
+      "impact": "Active l'option d'exonération de la directive 2004/35/CE que la France n'avait pas pleinement utilisée pour sécuriser les industriels de bonne foi."
+    },
+    {
+      "id": "SP-ENV-11",
+      "titre": "Alignement strict sur l'EFSA pour les biotechnologies / NGT & REACH direct",
+      "articles": [
+        18,
+        21
+      ],
+      "impact": "Met fin aux surtranspositions franco-françaises pénalisant la chimie et l'agriculture françaises."
+    },
+    {
+      "id": "SP-ENV-12",
+      "titre": "Compression historique du Code de l'environnement (7 232 → 60 articles)",
+      "articles": [
+        56,
+        59
+      ],
+      "impact": "Réduction de -99,17 % du volume normatif (-1 090 000+ mots supprimés)."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "R-ENV-01",
+      "source": "Charte de l'environnement (Art. 1 à 7) — Contrôle du Conseil constitutionnel",
+      "articles": [
+        1,
+        2,
+        6,
+        13
+      ],
+      "risque": "Bien que le principe de non-régression n'ait pas valeur constitutionnelle (CC 2016-737 DC), le Conseil constitutionnel censure toute loi qui priverait de garanties légales les articles 1 à 7 de la Charte.",
+      "option": "Le code blinde chaque article de la Charte : socle UE complet (IED, SEVESO, DCE, Déchets, REACH), précaution exacte Art. 5 (Art. 2), pollueur-payeur Art. 4 (Art. 50) et participation + mairie Art. 7 (Art. 6)."
+    },
+    {
+      "id": "R-ENV-02",
+      "source": "Présomption RIIPM & Directive Habitats (Art. 37 — CJUE)",
+      "articles": [
+        37
+      ],
+      "risque": "La CJUE exige que la dérogation RIIPM soit vérifiée au cas par cas quant à l'absence de solution alternative et aux mesures compensatoires.",
+      "option": "L'art. 37 limite la présomption au seul critère d'intérêt public majeur (comme le règlement UE 2022/2577 pour les EnR et le Net-Zero Industry Act) tout en maintenant l'examen des alternatives et compensations."
+    },
+    {
+      "id": "R-ENV-03",
+      "source": "Abrogation des filières REP nationales AGEC (Art. 45)",
+      "articles": [
+        45
+      ],
+      "risque": "Les éco-organismes privés agréés créés depuis 2020 (bricolage, jouets, sport, bâtiment) devront liquider leurs contrats en cours.",
+      "option": "Prévoir une période de clôture de 12 mois pour les contrats d'éco-organismes (Art. 57) ; zéro risque juridique UE car ces filières sont 100 % franco-françaises."
+    },
+    {
+      "id": "R-ENV-04",
+      "source": "Convention d'Aarhus & intérêt à agir des associations (Art. 10)",
+      "articles": [
+        9,
+        10
+      ],
+      "risque": "Un verrouillage trop strict de l'accès au juge des associations environnementales peut être attaqué sur le fondement de l'art. 9 § 3 de la Convention d'Aarhus.",
+      "option": "L'art. 10 retient un seuil d'ancienneté modéré d'un an (validé par CC 2018-772 DC) et un lien territorial objectif, garantissant un accès large au juge tout en sanctionnant les seuls recours abusifs."
+    },
+    {
+      "id": "R-ENV-05",
+      "source": "Dissolution OFB / ADEME / CNDP & réorganisation administrative (Art. 42, 53, 58)",
+      "articles": [
+        42,
+        53,
+        58
+      ],
+      "risque": "Résistance institutionnelle et administrative lors du transfert des missions et des effectifs.",
+      "option": "Transition encadrée sur 12 mois par décret en Conseil d'État (Art. 58) garantissant les droits acquis des agents."
+    }
+  ],
+  "executable_tests": [
+    {
+      "name": "Art.1 & 2: Charte de l'environnement, fin non-régression & précaution Art. 5",
+      "passed": true,
+      "detail": "Charte Art. 1-5 & CC 2016-737 DC"
+    },
+    {
+      "name": "Art.5 & 6: EIE strict UE, consultation 30j/15j + accès mairie & fin CNDP",
+      "passed": true,
+      "detail": "Art. 7 Charte (CC 2011-183 QPC) + Dir. EIE"
+    },
+    {
+      "name": "Art.9 & 10: contentieux sécurisé 2 mois, seuil asso 1 an & recours abusifs",
+      "passed": true,
+      "detail": "CC 2018-772 DC + Art. 16 DDHC"
+    },
+    {
+      "name": "Art.13 à 15: fin ICPE sous seuils IED, permis 6 mois & MTD UE",
+      "passed": true,
+      "detail": "Dir. IED 2010/75/UE"
+    },
+    {
+      "name": "Art.19 & 20: sûreté nucléaire indépendante & ETS sans double taxe carbone",
+      "passed": true,
+      "detail": "Souveraineté bas-carbone + UE"
+    },
+    {
+      "name": "Art.25 & 26: DCE Eau & dérogation Art. 4 § 7 (stockage agricole / hydro)",
+      "passed": true,
+      "detail": "Art. 4 § 7 dir. 2000/60/CE"
+    },
+    {
+      "name": "Art.30 & 31: fin parafiscalité Agences eau & abrogation PCAET/ZFE",
+      "passed": true,
+      "detail": "Art. 34 & 72 Const."
+    },
+    {
+      "name": "Art.36 & 37: Natura 2000 contractuel & présomption RIIPM projets stratégiques",
+      "passed": true,
+      "detail": "Art. 6 § 4 dir. Habitats"
+    },
+    {
+      "name": "Art.42: dissolution police autonome OFB -> gendarmerie sous procureur",
+      "passed": true,
+      "detail": "Recentrage régalien"
+    },
+    {
+      "name": "Art.44 & 45: sortie auto statut déchet & fin des ~15 filières REP AGEC + Triman",
+      "passed": true,
+      "detail": "Dir. 2008/98/CE"
+    },
+    {
+      "name": "Art.50 & 51: responsabilité 2004/35/CE & exonération permis/état des connaissances",
+      "passed": true,
+      "detail": "Art. 4 Charte + Art. 8 § 4 dir. 2004/35"
+    },
+    {
+      "name": "Art.53 & 59: fin ADEME/taxes hors LFI & abrogation des 7 232 articles",
+      "passed": true,
+      "detail": "Art. 14 DDHC & Art. 34 Const."
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Principes constitutionnels de la Charte de l'environnement et liberté économique",
+      "nature": "Constitution + UE",
+      "base": "Art. 1 à 6 Charte de l'environnement ; Art. 4 & 17 DDHC",
+      "texte": "Conformément à la Charte de l'environnement de 2004, chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé et le devoir de prendre part à sa préservation. Les politiques publiques concilient la protection de l'environnement, le développement économique, la réindustrialisation, la souveraineté énergétique et le progrès social. Le principe législatif de non-régression est abrogé ; toute norme environnementale repose sur des données scientifiques vérifiables et un bilan coûts-avantages proportionné.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Principe de précaution strictement recadré sur l'article 5 de la Charte",
+      "nature": "Constitution",
+      "base": "Art. 5 Charte de l'environnement",
+      "texte": "Conformément à l'article 5 de la Charte de l'environnement, lorsque la réalisation d'un dommage, bien qu'incertaine en l'état des connaissances scientifiques, pourrait affecter de manière grave et irréversible l'environnement, les autorités publiques veillent à la mise en œuvre de procédures d'évaluation des risques et à l'adoption de mesures provisoires et proportionnées afin de parer à la réalisation du dommage. Le principe de précaution ne peut fonder une interdiction définitive ni s'appliquer à un risque hypothétique dépourvu d'indice scientifique sérieux.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Principe de prévention et principe pollueur-payeur",
+      "nature": "Constitution + UE",
+      "base": "Art. 3 & 4 Charte de l'environnement ; Dir. 2004/35/CE",
+      "texte": "Toute personne prévient les atteintes graves qu'elle est susceptible de porter à l'environnement ou, à défaut, en limite les conséquences, et contribue à la réparation des dommages écologiques graves qu'elle cause de manière directe et avérée, conformément aux articles 3 et 4 de la Charte de l'environnement.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [
+        "Art. 3 & 4 Charte de l'environnement ; Dir. 2004/35/CE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Interdiction des surtranspositions environnementales nationales",
+      "nature": "Souplesse libérale",
+      "base": "Principe de transposition stricte du droit de l'UE",
+      "texte": "Aucune disposition réglementaire ne peut fixer de seuil d'émission, d'interdiction de substance, de délai d'instruction ou d'obligation de déclaration plus contraignant que le droit de l'Union européenne en vigueur, sauf disposition législative expresse motivée par une étude d'impact économique et scientifique.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Évaluation des incidences sur l'environnement (strict plancher EIE)",
+      "nature": "UE",
+      "base": "Art. 4 & 5 dir. 2011/92/UE modifiée par dir. 2014/52/UE (EIE)",
+      "texte": "Les projets susceptibles d'avoir des incidences notables sur l'environnement font l'objet d'une évaluation des incidences sur l'environnement exclusivement dans les cas prévus par la directive 2011/92/UE modifiée par la directive 2014/52/UE : de plein droit pour les projets de l'annexe I de ladite directive, et après examen au cas par cas rapide (trente jours maximum) pour les projets de l'annexe II. Le rapport d'évaluation est proportionné et réutilise les données environnementales publiques existantes.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [
+        "Art. 4 & 5 dir. 2011/92/UE modifiée par dir. 2014/52/UE (EIE)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Participation du public dématérialisée et accès en mairie (Art. 7 Charte)",
+      "nature": "Constitution + UE",
+      "base": "Art. 7 Charte de l'environnement (CC 2011-183/184 QPC) ; Art. 6 dir. 2014/52/UE",
+      "texte": "Conformément à l'article 7 de la Charte de l'environnement et à l'article 6 de la directive 2014/52/UE, toute décision publique ayant une incidence directe et significative sur l'environnement fait l'objet d'une consultation du public par voie électronique d'une durée de trente jours pour les projets soumis à évaluation environnementale et de quinze jours dans les autres cas, avec mise à disposition gratuite d'un dossier papier consultable en mairie pour garantir l'accès effectif de tous les citoyens. L'enquête publique papier lourde, le commissaire enquêteur obligatoire et la Commission nationale du débat public (CNDP) sont abrogés.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [
+        "Art. 7 Charte de l'environnement (CC 2011-183/184 QPC) ; Art. 6 dir. 2014/52/UE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Évaluation environnementale des plans et programmes (strict plancher UE)",
+      "nature": "UE",
+      "base": "Dir. 2001/42/CE (Plans et programmes)",
+      "texte": "L'évaluation environnementale des plans et programmes est strictement limitée au champ obligatoire de la directive 2001/42/CE et est menée conjointement avec la procédure d'adoption du plan afin d'éviter toute redondance.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [
+        "Dir. 2001/42/CE (Plans et programmes)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Accès libre à l'information environnementale",
+      "nature": "Constitution + UE",
+      "base": "Art. 7 Charte ; Dir. 2003/4/CE (Convention d'Aarhus)",
+      "texte": "Toute personne a le droit d'accéder gratuitement aux informations relatives à l'environnement détenues par les autorités publiques, publiées proactivement en données ouvertes conformément à la directive 2003/4/CE, sous réserve des secrets protégés par la loi (défense nationale, secret des affaires, vie privée).",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [
+        "Art. 7 Charte ; Dir. 2003/4/CE (Convention d'Aarhus)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Sécurisation et célérité du contentieux environnemental",
+      "nature": "Constitution + UE",
+      "base": "Art. 16 DDHC ; Art. 11 dir. 2011/92/UE (Aarhus)",
+      "texte": "Le délai de recours contentieux contre toute autorisation environnementale est unifié à deux mois à compter de sa publication électronique. Lorsqu'il constate un vice susceptible de régularisation, le juge sursoit à statuer pour permettre la régularisation sans annuler l'ensemble du projet. Le juge statue dans un délai cible de dix mois sur les projets industriels, énergétiques et d'infrastructures.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [
+        "Art. 16 DDHC ; Art. 11 dir. 2011/92/UE (Aarhus)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Intérêt à agir objectif et sanction des recours abusifs",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 16 DDHC ; CC 2018-772 DC (condition d'ancienneté objective)",
+      "texte": "L'intérêt à agir contre une autorisation environnementale appartient aux personnes directement lésées dans leurs conditions de vie ou de propriété et aux associations de protection de l'environnement régulièrement déclarées depuis au moins un an avant l'affichage de la demande et justifiant d'un objet et d'un ressort territorial en lien direct avec le projet. Tout recours exercé de manière dilatoire ou abusive engage la responsabilité civile de son auteur à hauteur du préjudice économique causé au porteur de projet.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Liberté d'affichage et fin de la police bureaucratique de la publicité extérieure",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 11 DDHC ; Art. 72 Const.",
+      "texte": "L'affichage et les enseignes commerciales sont libres hors monuments historiques classés et sites naturels inscrits, dans le respect des règles de sécurité routière et des règlements locaux éventuellement adoptés par les communes.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Charte constitutionnelle, précaution et participation",
+      "titre": "Prévention des risques naturels majeurs par l'information transparente",
+      "nature": "UE + Souplesse",
+      "base": "Dir. 2007/60/CE (Inondations)",
+      "texte": "L'État publie en données ouvertes la cartographie scientifique des zones inondables (directive 2007/60/CE) et des risques sismiques ou littoraux avérés, sans interdiction de construire dépourvue de justification technique mesurable ni confiscation sans indemnité.",
+      "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
+      "sources_ue": [
+        "Dir. 2007/60/CE (Inondations)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Autorisation environnementale unique alignée sur les seuils européens IED",
+      "nature": "UE + Souplesse",
+      "base": "Art. 4 & 10 dir. 2010/75/UE (IED) ; Fin du mille-feuille ICPE sous les seuils UE",
+      "texte": "Seules les installations industrielles et d'élevage atteignant les seuils de l'annexe I de la directive 2010/75/UE relative aux émissions industrielles (IED) ou relevant de la directive 2012/18/UE (SEVESO III) sont soumises à une autorisation environnementale unique. L'ensemble des petites installations industrielles, artisanales ou agricoles situées en dessous des seuils européens relève d'une simple déclaration électronique gratuite emportant droit immédiat d'exploitation dans le respect de prescriptions générales standards.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Art. 4 & 10 dir. 2010/75/UE (IED) ; Fin du mille-feuille ICPE sous les seuils UE"
+      ],
+      "surtranspositions_supprimees": "Art. 4 & 10 dir. 2010/75/UE (IED) ; Fin du mille-feuille ICPE sous les seuils UE"
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Guichet unique et délai maximal d'instruction de six mois",
+      "nature": "Souplesse libérale",
+      "base": "Réindustrialisation rapide ; Instruction parallèle",
+      "texte": "L'autorisation environnementale unique mentionnée à l'article 13 intègre l'ensemble des décisions environnementales requises pour le projet (IED, eau, dérogation espèces protégées, défrichement). Elle est instruite par un guichet unique préfectoral en parallèle du permis de construire et délivrée dans un délai maximal de six mois (neuf mois pour les sites SEVESO seuil haut).",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Meilleures techniques disponibles (MTD) sans surcouche préfectorale",
+      "nature": "UE",
+      "base": "Art. 14 & 15 dir. 2010/75/UE (IED)",
+      "texte": "Les valeurs limites d'émission des installations soumises à autorisation sont fixées par référence directe aux conclusions sur les meilleures techniques disponibles (MTD) adoptées par la Commission européenne en application de la directive 2010/75/UE. Le préfet ne peut imposer de valeurs plus sévères que si une norme de qualité environnementale européenne l'exige localement, et accorde les dérogations techniques prévues à l'article 15 paragraphe 4 de ladite directive lorsque le coût est disproportionné au bénéfice environnemental.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Art. 14 & 15 dir. 2010/75/UE (IED)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Sécurité des sites SEVESO III (application stricte UE)",
+      "nature": "UE",
+      "base": "Dir. 2012/18/UE (SEVESO III)",
+      "texte": "Les établissements présentant des dangers d'accidents majeurs impliquant des substances dangereuses sont régis exclusivement par la directive 2012/18/UE (politique de prévention, rapport de sécurité, plan d'opération interne et information des riverains).",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Dir. 2012/18/UE (SEVESO III)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Remise en état des friches industrielles proportionnée à l'usage futur",
+      "nature": "Souplesse libérale",
+      "base": "Art. 22 dir. 2010/75/UE ; Réindustrialisation des friches",
+      "texte": "Lors de la cessation définitive d'une installation IED, la remise en état du site vise uniquement à le rendre compatible avec son usage futur industriel ou commercial convenu et à supprimer les risques graves pour la santé humaine, conformément au rapport de base prévu à l'article 22 de la directive 2010/75/UE. Un tiers aménageur peut librement se substituer à l'exploitant pour réhabiliter une friche industrielle.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Art. 22 dir. 2010/75/UE ; Réindustrialisation des friches"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Substances chimiques REACH, CLP et biocides (application directe UE)",
+      "nature": "UE",
+      "base": "Règlements (CE) 1907/2006 (REACH), 1272/2008 (CLP) & (UE) 528/2012",
+      "texte": "La fabrication, l'importation, l'utilisation et la mise sur le marché des substances chimiques, mélanges et produits biocides sont directement régies par les règlements européens REACH, CLP et Biocides, sans interdiction nationale unilatérale ni double déclaration.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Règlements (CE) 1907/2006 (REACH), 1272/2008 (CLP) & (UE) 528/2012"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Sûreté nucléaire indépendante et souveraineté bas-carbone",
+      "nature": "UE",
+      "base": "Dir. 2009/71/Euratom modifiée par 2014/87/Euratom ; Dir. 2011/70/Euratom",
+      "texte": "La sûreté des installations nucléaires civiles et la gestion responsable des combustibles usés et déchets radioactifs sont contrôlées par une autorité de sûreté nucléaire indépendante sur des critères exclusivement scientifiques et techniques conformément aux directives Euratom en vigueur, sans plafond politique de puissance ni fermeture administrative d'un réacteur jugé sûr.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Dir. 2009/71/Euratom modifiée par 2014/87/Euratom ; Dir. 2011/70/Euratom"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Système européen d'échange de quotas d'émission (ETS) et MACF",
+      "nature": "UE",
+      "base": "Dir. 2003/87/CE (EU ETS) ; Règlement (UE) 2023/956 (MACF/CBAM)",
+      "texte": "La tarification du carbone pour l'industrie, l'énergie et les transports couverts relève exclusivement du système européen d'échange de quotas d'émission (EU ETS) et du mécanisme d'ajustement carbone aux frontières (MACF), sans taxe carbone nationale redondante sur les secteurs déjà couverts par l'ETS.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Dir. 2003/87/CE (EU ETS) ; Règlement (UE) 2023/956 (MACF/CBAM)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Organismes génétiquement modifiés et nouvelles techniques génomiques (NGT)",
+      "nature": "UE",
+      "base": "Dir. 2001/18/CE ; Règlement (CE) 1829/2003",
+      "texte": "La recherche, la culture et la mise sur le marché d'organismes issus de biotechnologies modernes ou de nouvelles techniques génomiques sont exclusivement régies par les autorisations scientifiques de l'Autorité européenne de sécurité des aliments (EFSA) et le droit de l'Union européenne, toute clause de sauvegarde nationale non fondée sur un danger scientifique nouveau avéré étant abrogée.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Dir. 2001/18/CE ; Règlement (CE) 1829/2003"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Suppression des bilans GES obligatoires et du reporting extra-financier national",
+      "nature": "Souplesse libérale",
+      "base": "Fin des obligations nationales BEGES / plans de transition hors CSRD UE",
+      "texte": "L'obligation nationale d'établir des bilans d'émissions de gaz à effet de serre (BEGES) ou des plans de transition climatique pour les entreprises situées en dessous des seuils européens applicables est abrogée.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des obligations nationales BEGES / plans de transition hors CSRD UE"
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Carrières et matières premières critiques (Critical Raw Materials Act)",
+      "nature": "UE",
+      "base": "Règlement (UE) 2024/1252 (CRMA)",
+      "texte": "L'extraction et le raffinage de matières premières critiques et minéraux stratégiques bénéficient des délais accélérés et du statut de projet stratégique prévus par le règlement (UE) 2024/1252.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Règlement (UE) 2024/1252 (CRMA)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Industrie, installations IED et réindustrialisation",
+      "titre": "Auto-contrôle et inspections proportionnées",
+      "nature": "UE",
+      "base": "Art. 23 dir. 2010/75/UE (IED)",
+      "texte": "Les inspections environnementales des installations autorisées sont proportionnées au niveau de risque réel (tous les un à trois ans selon l'article 23 de la directive 2010/75/UE), privilégiant la mise en conformité rapide avant toute sanction.",
+      "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
+      "sources_ue": [
+        "Art. 23 dir. 2010/75/UE (IED)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Gestion de l'eau au strict socle de la directive-cadre (DCE)",
+      "nature": "UE",
+      "base": "Art. 1er, 4 & 13 dir. 2000/60/CE (DCE)",
+      "texte": "La politique de l'eau vise la prévention de la détérioration et l'atteinte du bon état des masses d'eau de surface et souterraines au moyen des seuls plans de gestion de district hydrographique prévus à l'article 13 de la directive 2000/60/CE. Les schémas locaux redondants opposables aux projets (SAGE prescriptifs) sont supprimés.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [
+        "Art. 1er, 4 & 13 dir. 2000/60/CE (DCE)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Stockage de l'eau, hydroélectricité et dérogation d'intérêt général majeur (Art. 4 § 7 DCE)",
+      "nature": "UE + Souplesse",
+      "base": "Art. 4 § 7 dir. 2000/60/CE (DCE)",
+      "texte": "Conformément à l'article 4 paragraphe 7 de la directive 2000/60/CE, les projets d'infrastructures hydrauliques, de stockage hivernal de l'eau pour l'agriculture ou l'eau potable, de navigation et d'hydroélectricité peuvent être autorisés pour des motifs d'intérêt général majeur ou lorsque leurs bénéfices pour la santé humaine, la sécurité ou le développement durable l'emportent sur les atteintes locales, sous réserve du maintien d'un débit biologique minimal et de mesures d'atténuation pratiques.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [
+        "Art. 4 § 7 dir. 2000/60/CE (DCE)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Simplification de la police de l'eau (IOTA) et libre entretien des cours d'eau",
+      "nature": "Souplesse libérale",
+      "base": "Suppression des dossiers lourds pour l'entretien courant des fossés et rivières",
+      "texte": "L'entretien courant des fossés, drainages agricoles existants, berges et embâcles par les propriétaires riverains ou collectivités est libre sans autorisation préalable. Seuls les prélèvements ou rejets susceptibles d'altérer significativement une masse d'eau au sens de la directive 2000/60/CE relèvent d'une déclaration ou de l'autorisation unique de l'article 14.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Suppression des dossiers lourds pour l'entretien courant des fossés et rivières"
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Assainissement urbain et eaux de baignade (strict socle UE)",
+      "nature": "UE",
+      "base": "Dir. 91/271/CEE (ERU) ; Dir. 2006/7/CE (Eaux de baignade)",
+      "texte": "La collecte et le traitement des eaux résiduaires urbaines ainsi que la surveillance de la qualité des eaux de baignade sont régis exclusivement par les directives européennes en vigueur.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [
+        "Dir. 91/271/CEE (ERU) ; Dir. 2006/7/CE (Eaux de baignade)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Réutilisation libre des eaux usées traitées",
+      "nature": "UE + Souplesse",
+      "base": "Règlement (UE) 2020/741 (REUT)",
+      "texte": "La réutilisation des eaux usées traitées pour l'irrigation agricole, l'industrie, le lavage urbain ou l'arrosage est libre dès lors que les normes sanitaires du règlement (UE) 2020/741 sont respectées, sans autorisation préfectorale complexe.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [
+        "Règlement (UE) 2020/741 (REUT)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Fin de la parafiscalité des Agences de l'eau (consentement à l'impôt)",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 14 DDHC & Art. 34 Const. ; Art. 9 dir. 2000/60/CE (récupération des coûts)",
+      "texte": "Les redevances liées aux services de l'eau respectent le principe de récupération des coûts des services liés à l'utilisation de l'eau prévu à l'article 9 de la directive 2000/60/CE. Tout prélèvement fiscal sur l'eau excédant le coût réel du service rendu est voté exclusivement en loi de finances ; les budgets des agences de l'eau sont intégrés au budget général de l'État.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [
+        "Art. 14 DDHC & Art. 34 Const. ; Art. 9 dir. 2000/60/CE (récupération des coûts)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Qualité de l'air ambiant (strict socle UE sans ZFE ni PCAET imposés)",
+      "nature": "UE + Souplesse",
+      "base": "Dir. 2008/50/CE & (UE) 2024/2881 (Qualité de l'air) ; Art. 72 Const.",
+      "texte": "La surveillance et le respect des valeurs limites de qualité de l'air ambiant s'exercent conformément au droit de l'Union européenne. L'obligation faite aux intercommunalités d'adopter des plans climat-air-énergie territoriaux (PCAET) et d'instaurer des zones à faibles émissions (ZFE) est abrogée.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [
+        "Dir. 2008/50/CE & (UE) 2024/2881 (Qualité de l'air) ; Art. 72 Const."
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Lutte contre les nuisances sonores (strict socle UE)",
+      "nature": "UE",
+      "base": "Dir. 2002/49/CE (Bruit dans l'environnement)",
+      "texte": "La cartographie du bruit des grandes infrastructures de transport et agglomérations est strictement alignée sur les seuils de la directive 2002/49/CE.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [
+        "Dir. 2002/49/CE (Bruit dans l'environnement)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Protection du littoral et liberté d'aménagement équilibrée",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 72 Const. ; Art. 17 DDHC ; Fin du verrouillage absolu loi Littoral",
+      "texte": "La bande littorale des cent mètres hors zones urbanisées demeure protégée contre l'urbanisation diffuse, mais les communes littorales peuvent librement densifier les bourgs et hameaux existants et implanter des infrastructures portuaires, énergétiques ou économiques dans le cadre du Code Construction & Urbanisme minimal.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 72 Const. ; Art. 17 DDHC ; Fin du verrouillage absolu loi Littoral"
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Stratégie pour le milieu marin (strict socle UE)",
+      "nature": "UE",
+      "base": "Dir. 2008/56/CE (DCSMM)",
+      "texte": "La protection du milieu marin s'exerce dans le strict cadre de la directive 2008/56/CE, sans interdiction nationale unilatérale des activités de pêche ou d'énergie en mer autorisées par l'Union.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [
+        "Dir. 2008/56/CE (DCSMM)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Eau, air et infrastructures hydrauliques",
+      "titre": "Gestion des sécheresses transparente et priorisée",
+      "nature": "Souplesse libérale",
+      "base": "Sécurité juridique des usages économiques",
+      "texte": "Les mesures temporaires de restriction des prélèvements en cas de sécheresse avérée reposent sur des seuils hydrologiques scientifiques publiés en temps réel, sont strictement proportionnées et préservent l'eau potable, la sûreté industrielle et les cultures stratégiques.",
+      "titre_section": "Livre III — Eau, air et infrastructures hydrauliques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Réseau Natura 2000 et gestion contractuelle libre",
+      "nature": "UE + Souplesse",
+      "base": "Art. 6 dir. 92/43/CEE (Habitats) ; Dir. 2009/147/CE (Oiseaux)",
+      "texte": "La conservation des habitats naturels et espèces d'intérêt communautaire des sites Natura 2000 désignés en application des directives 92/43/CEE et 2009/147/CE est assurée en priorité par des contrats librement négociés et rémunérés avec les propriétaires, exploitants agricoles et forestiers, dans le respect du droit de propriété garanti par l'article 17 de la Déclaration des droits de l'homme et du citoyen.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Art. 6 dir. 92/43/CEE (Habitats) ; Dir. 2009/147/CE (Oiseaux)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Dérogation RIIPM pour les projets industriels, énergétiques et d'infrastructures",
+      "nature": "UE + Souplesse",
+      "base": "Art. 6 § 4 & Art. 16 dir. 92/43/CEE (Habitats)",
+      "texte": "Conformément aux articles 6 paragraphe 4 et 16 de la directive 92/43/CEE, lorsqu'un projet affecte un site Natura 2000 ou une espèce protégée, il peut être autorisé pour des raisons impératives d'intérêt public majeur (RIIPM), y compris de nature sociale ou économique, en l'absence de solution alternative raisonnable et moyennant des mesures compensatoires proportionnées. Les projets d'industrie stratégique, d'énergie décarbonée, de logement en zone tendue et d'infrastructures essentielles bénéficient d'une présomption légale de raison impérative d'intérêt public majeur.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Art. 6 § 4 & Art. 16 dir. 92/43/CEE (Habitats)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Espèces protégées : liste strictement alignée sur l'Union européenne",
+      "nature": "UE + Souplesse",
+      "base": "Annexe IV dir. 92/43/CEE ; Fin des extensions nationales abusives",
+      "texte": "La liste des espèces animales et végétales strictement protégées est alignée sur les annexes des directives 92/43/CEE et 2009/147/CE. L'atteinte involontaire et mineure dans le cadre d'une activité agricole, forestière ou de construction légalement autorisée ne constitue pas une infraction dès lors que l'état de conservation de la population concernée n'est pas menacé.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Annexe IV dir. 92/43/CEE ; Fin des extensions nationales abusives"
+      ],
+      "surtranspositions_supprimees": "Annexe IV dir. 92/43/CEE ; Fin des extensions nationales abusives"
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Régulation proportionnée des grands prédateurs (loup, ours)",
+      "nature": "UE + Souplesse",
+      "base": "Art. 16 § 1 b) dir. 92/43/CEE (prévention dommages importants à l'élevage)",
+      "texte": "Conformément à l'article 16 de la directive 92/43/CEE, la défense immédiate des troupeaux et les prélèvements de régulation des grands prédateurs (loup, ours) sont autorisés sur simple déclaration lorsque des dommages importants à l'élevage sont constatés, dans le respect de l'état de conservation favorable de l'espèce.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Art. 16 § 1 b) dir. 92/43/CEE (prévention dommages importants à l'élevage)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Parcs nationaux, réserves et respect du droit de propriété",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Art. 72 Const.",
+      "texte": "Aucune création ou extension de réserve naturelle ou de parc national ne peut restreindre l'usage d'une propriété privée sans l'accord du propriétaire ou une indemnisation juste et préalable. Les droits de préemption environnementaux abusifs sont abrogés.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Chasse et pêche de loisir : règles scientifiques stables",
+      "nature": "UE + Souplesse",
+      "base": "Dir. 2009/147/CE (Oiseaux) ; Fin de l'instabilité contentieuse annuelle",
+      "texte": "L'exercice de la chasse et de la pêche de loisir est libre sur les propriétés privées avec l'accord du propriétaire, dans le respect des périodes de reproduction et de migration fixées sur base scientifique conformément à la directive 2009/147/CE.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Dir. 2009/147/CE (Oiseaux) ; Fin de l'instabilité contentieuse annuelle"
+      ],
+      "surtranspositions_supprimees": "Dir. 2009/147/CE (Oiseaux) ; Fin de l'instabilité contentieuse annuelle"
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Dissolution de la police autonome de l'OFB",
+      "nature": "Souplesse libérale",
+      "base": "Recentrage régalien (gendarmerie/police) ; Fin des contrôles armés intrusifs",
+      "texte": "L'Office français de la biodiversité (OFB) est dissous en tant que corps de police environnementale autonome. Ses missions de police judiciaire sont transférées à la gendarmerie nationale et à la police nationale sous l'autorité exclusive du procureur de la République, et ses missions scientifiques aux instituts publics de recherche.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Recentrage régalien (gendarmerie/police) ; Fin des contrôles armés intrusifs"
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Gestion des déchets et hiérarchie européenne",
+      "nature": "UE",
+      "base": "Art. 4 & 13 dir. 2008/98/CE (Déchets)",
+      "texte": "La gestion des déchets respecte la hiérarchie européenne (prévention, réemploi, recyclage, valorisation énergétique, élimination) sans mettre en danger la santé humaine ni nuire à l'environnement, conformément à la directive 2008/98/CE.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Art. 4 & 13 dir. 2008/98/CE (Déchets)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Sortie automatique du statut de déchet (économie circulaire industrielle)",
+      "nature": "UE + Souplesse",
+      "base": "Art. 5 & 6 dir. 2008/98/CE (Sous-produits et sortie du statut de déchet)",
+      "texte": "Conformément aux articles 5 et 6 de la directive 2008/98/CE, tout sous-produit industriel ou toute matière ayant subi une opération de recyclage ou de valorisation cesse de plein droit d'être un déchet dès lors qu'il répond à un marché ou à une demande et satisfait aux normes techniques applicables aux produits, sans autorisation administrative préalable.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Art. 5 & 6 dir. 2008/98/CE (Sous-produits et sortie du statut de déchet)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "REP strictement ramenée au plancher UE et abrogation des surcouches AGEC",
+      "nature": "UE + Souplesse",
+      "base": "Art. 8 & 8 bis dir. 2008/98/CE ; Abrogation des ~15 filières REP purement nationales (loi AGEC)",
+      "texte": "La responsabilité élargie du producteur (REP) est strictement limitée aux seules filières obligatoires en vertu du droit de l'Union européenne (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et produits plastique à usage unique visés par la directive 2019/904). Les filières REP purement nationales issues de la loi AGEC (jouets, articles de sport, bricolage, mobilier, textiles sanitaires, gommes) ainsi que la signalétique nationale obligatoire Triman/info-tri sont abrogées.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Art. 8 & 8 bis dir. 2008/98/CE ; Abrogation des ~15 filières REP purement nationales (loi AGEC)"
+      ],
+      "surtranspositions_supprimees": "Art. 8 & 8 bis dir. 2008/98/CE ; Abrogation des ~15 filières REP purement nationales (loi AGEC)"
+    },
+    {
+      "num": 46,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Transferts transfrontaliers de déchets et recyclage libre",
+      "nature": "UE",
+      "base": "Règlement (UE) 2024/1157 (Transferts de déchets)",
+      "texte": "Les transferts de déchets au sein de l'Union européenne et vers les pays tiers sont directement régis par le règlement (UE) 2024/1157. Les entreprises choisissent librement leur prestataire de collecte et de recyclage sans monopole territorial.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Règlement (UE) 2024/1157 (Transferts de déchets)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 47,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Fin des interdictions nationales unilatérales d'emballages et de produits",
+      "nature": "UE + Souplesse",
+      "base": "Art. 34 TFUE ; Règlement (UE) 2025/40 (PPWR Emballages)",
+      "texte": "Les exigences relatives aux emballages, au réemploi et aux plastiques à usage unique sont exclusivement celles des règlements et directives de l'Union européenne ; les interdictions nationales unilatérales entravant la libre circulation des marchandises (notamment sur les emballages fruits et légumes ou la vaisselle jetable hors socle UE) sont abrogées.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Art. 34 TFUE ; Règlement (UE) 2025/40 (PPWR Emballages)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 48,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Biodéchets : collecte incitative libre sans obligation punitive",
+      "nature": "UE + Souplesse",
+      "base": "Art. 22 dir. 2008/98/CE ; Art. 72 Const.",
+      "texte": "Les collectivités territoriales organisent librement le tri à la source ou le compostage volontaire des biodéchets conformément à l'article 22 de la directive 2008/98/CE, sans sanction administrative contre les particuliers.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Art. 22 dir. 2008/98/CE ; Art. 72 Const."
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 49,
+      "livre": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "titre": "Bien-être animal et élevages (alignement strict UE)",
+      "nature": "UE",
+      "base": "Dir. 98/58/CE (animaux dans les élevages)",
+      "texte": "Les normes de protection des animaux dans les élevages et lors du transport sont strictement alignées sur les directives et règlements de l'Union européenne, sans distorsion de concurrence nationale.",
+      "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
+      "sources_ue": [
+        "Dir. 98/58/CE (animaux dans les élevages)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 50,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Responsabilité environnementale (Directive 2004/35/CE)",
+      "nature": "UE + Constitution",
+      "base": "Art. 1er, 5 & 6 dir. 2004/35/CE ; Art. 4 Charte de l'environnement",
+      "texte": "Conformément à la directive 2004/35/CE et à l'article 4 de la Charte de l'environnement, l'exploitant dont l'activité professionnelle cause un dommage environnemental grave et avéré aux espèces et habitats protégés, aux eaux ou aux sols (risque grave pour la santé humaine), ou une menace imminente d'un tel dommage, prend sans délai les mesures de prévention et de réparation primaires nécessaires et en supporte le coût réel.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [
+        "Art. 1er, 5 & 6 dir. 2004/35/CE ; Art. 4 Charte de l'environnement"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 51,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Exonérations et proportionnalité de la responsabilité environnementale",
+      "nature": "UE",
+      "base": "Art. 8 § 4 dir. 2004/35/CE (défense permis et état des connaissances)",
+      "texte": "Conformément à l'article 8 paragraphe 4 de la directive 2004/35/CE, l'exploitant n'est pas tenu de supporter le coût des actions de réparation lorsqu'il apporte la preuve qu'il n'a commis aucune faute ni négligence et que le dommage résulte d'une émission expressément autorisée par son permis ou d'une activité qui n'était pas considérée comme susceptible de causer un dommage en l'état des connaissances scientifiques au moment des faits.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [
+        "Art. 8 § 4 dir. 2004/35/CE (défense permis et état des connaissances)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 52,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Sanctions pénales recentrées sur les pollutions graves intentionnelles",
+      "nature": "UE + Constitution",
+      "base": "Dir. (UE) 2024/1203 (Criminalité environnementale) ; Art. 8 DDHC",
+      "texte": "Seules les pollutions graves, les trafics illicites de déchets dangereux ou d'espèces protégées et les atteintes majeures commis intentionnellement ou par négligence grave sont passibles de sanctions pénales proportionnées conformément à la directive (UE) 2024/1203. Les délits pénaux sanctionnant des manquements purement formels, déclaratifs ou involontaires mineurs sont abrogés.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [
+        "Dir. (UE) 2024/1203 (Criminalité environnementale) ; Art. 8 DDHC"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 53,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Suppression des taxes affectées et dissolution des agences redondantes (ADEME)",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 14 DDHC & Art. 34 Const.",
+      "texte": "Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, toute taxe environnementale ou redevance affectée (notamment TGAP majorée hors loi de finances ou éco-contributions nationales) relève exclusivement de la loi de finances. L'Agence de la transition écologique (ADEME) et les conseils consultatifs environnementaux redondants sont dissous, les crédits de recherche éventuellement maintenus étant gérés directement en loi de finances.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 54,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Libre administration des collectivités territoriales",
+      "nature": "Constitution",
+      "base": "Art. 72 Constitution",
+      "texte": "Conformément à l'article 72 de la Constitution, les collectivités territoriales gèrent librement leurs espaces verts, déchets et politiques locales de cadre de vie, sans planification climatique ou environnementale nationale obligatoire.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 55,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Droit au recours juridictionnel et médiation",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Toute décision individuelle de refus, de mise en demeure ou de sanction prise en application du présent code est motivée et susceptible d'un recours juridictionnel effectif, les parties pouvant librement recourir à la médiation environnementale.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 56,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Clause de fermeture anti-surtransposition",
+      "nature": "Souplesse libérale",
+      "base": "Sécurité juridique",
+      "texte": "Aucune circulaire, instruction ministérielle, doctrine administrative ou arrêté préfectoral ne peut opposer aux entreprises, agriculteurs ou citoyens une exigence environnementale plus stricte que le texte du présent code ou des actes européens directement applicables.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 57,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Non-rétroactivité et maintien des autorisations en cours",
+      "nature": "Constitution",
+      "base": "Art. 4, 16 & 17 DDHC (sécurité juridique)",
+      "texte": "Les autorisations environnementales, contrats Natura 2000 et agréments valablement délivrés avant l'entrée en vigueur du présent code demeurent valables, les exploitants situés sous les seuils européens de l'article 13 pouvant demander immédiatement leur bascule au régime déclaratif simplifié.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 58,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Liquidation ordonnée des organismes dissous",
+      "nature": "Codification",
+      "base": "Transition budgétaire transparente",
+      "texte": "Un décret en Conseil d'État organise dans un délai de douze mois le transfert des personnels et missions régaliennes ou scientifiques de la CNDP, de l'OFB et de l'ADEME dans le strict respect des droits acquis des agents.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 59,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Abrogation intégrale du Code de l'environnement antérieur (7 232 articles)",
+      "nature": "Codification",
+      "base": "Abrogation des 7 232 articles du Code de l'environnement en vigueur",
+      "texte": "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 7 232 articles des parties législative et réglementaire du Code de l'environnement en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation des 7 232 articles du Code de l'environnement en vigueur"
+    },
+    {
+      "num": 60,
+      "livre": "Livre V — Responsabilité, agences et transition",
+      "titre": "Entrée en vigueur et caractère de loi ordinaire",
+      "nature": "Codification",
+      "base": "Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)",
+      "texte": "Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.",
+      "titre_section": "Livre V — Responsabilité, agences et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}
