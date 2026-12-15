@@ -338,6 +338,50 @@ HIGHLIGHTS: dict[str, dict] = {
             ("05 · Règle « 1 nouvelle norme = 2 abrogées » & clauses crépusculaires 5 ans", "Caducité automatique des arrêtés/circulaires après 5 ans et des comités après 3 ans, dates groupées 1er janv./1er juil. et paiement des condamnations publiques en 30j (art. 26–34)."),
         ],
     },
+    "ceseda": {
+        "tagline": "Immigration choisie fluide, asile rapide à la frontière et exécution effective des OQTF (2 466 → 55 art., -97,77 %) : fusion des ~120 titres en 4 titres simples, Carte bleue UE 15j (2021/1883), Pacte Asile 2024 en 12 semaines (2024/1348), rétention alignée sur le plafond UE 18 mois (Dir. 2008/115) et recours unique.",
+        "example": "Ex. Talent qualifié / Préfecture / Justice : 4 titres clairs au lieu de 120, renouvellement garanti en 30j (fin chaos ANEF), procédure frontière 12 semaines + OQTF simultanée, 12 contentieux fusionnés en 1 recours unique jugé en 30j, conditionnalité visas/laissez-passer et open data trimestriel.",
+        "measures": [
+            ("01 · 4 titres de séjour simples (au lieu de ~120) & Carte bleue UE en 15j", "Travail & Talents (Dir. 2021/1883), Études & Recherche (2016/801), Famille (24 mois + ressources) et Longue durée (2003/109) ; renouvellement garanti 30j pour travailleurs légaux (art. 11–19)."),
+            ("02 · Pacte Asile UE 2024 (12 semaines frontière) & OQTF simultanée", "Application directe du Règl. 2024/1348, décision unique rejet d'asile = OQTF immédiate, juge unique CNDA 30j et irrecevabilité en 8j des réexamens dilatoires (art. 24–32)."),
+            ("03 · Rétention au plafond UE 18 mois (Dir. 2008/115 art. 15) sous juge Art. 66", "6 mois + 12 mois en cas de défaut de coopération/laissez-passer, levée des immunités d'expulsion pour délinquants graves et ITF exécutées dès la levée d'écrou (art. 35–40)."),
+            ("04 · Unification des 12 procédures contentieuses en 1 recours unique (30j)", "Désengorgement des tribunaux, visio-audiences, zéro rétention de mineurs isolés et conditionnalité diplomatique des visas aux laissez-passer consulaires (art. 5, 38, 43–45)."),
+            ("05 · Schengen (2016/399), travail dès 3 mois pour demandeurs & open data total", "Contrôles frontières intérieures activables, accès au travail rapide plutôt qu'assistanat, open data flux/OQTF et subventions associatives > 5 000 € (art. 2, 10, 30, 47–48)."),
+        ],
+    },
+    "csi": {
+        "tagline": "Force publique recentrée sur le terrain et libertés publiques protégées (2 888 → 55 art., -98,10 %) : sécurité privée libérée en 15j (fin lourdeurs CNAPS), police municipale armée librement par le maire, vidéoprotection sur déclaration simple, armes au strict socle UE 2021/555 et protection des pompiers volontaires.",
+        "example": "Ex. Maire / Entreprise / Citoyen : armement libre de la police municipale (Art. 72 Const.), vidéoprotection sur déclaration (fin commissions bloquantes, 30j max, floutage), carte pro sécurité privée en 15j, tolérance zéro armes illégales (10 ans ferme) mais fin de la paperasse sur détenteurs légaux.",
+        "measures": [
+            ("01 · Sécurité privée libérée (carte 15j, fin CNAPS) dans le respect Art. 12 DDHC", "Certification numérique rapide B2 pour soulager police et gendarmerie des gardes statiques, sans jamais déléguer la police judiciaire souveraine (CC 2021-817 DC, art. 1–2, 34–36)."),
+            ("02 · Police municipale renforcée & caméras-piétons généralisées", "Libre décision du maire sur effectifs et armement, accès direct aux fichiers véhicules/recherchés, protection fonctionnelle immédiate et open data mensuel délinquance (art. 3, 6, 9, 11)."),
+            ("03 · Vidéoprotection sur déclaration simple & Dir. Police-Justice (2016/680)", "Suppression des commissions départementales, conservation 30j + floutage privé, renseignement strictement contrôlé par la CNCTR et zéro censure web sans juge (art. 14–22)."),
+            ("04 · Armes à feu au strict socle Dir. 2021/555 & tolérance zéro armes illégales", "Catégories A/B/C sans surcouche, carte européenne 15j, SIA simplifié pour chasseurs/tireurs honnêtes, 5 à 10 ans ferme contre le trafic illégal (art. 25–33)."),
+            ("05 · Pompiers volontaires sanctuarisés & ERP 5e catégorie sur déclaration", "Engagement citoyen protégé hors directive temps de travail, déclaration incendie simple pour petits commerces et suppression des 4 comités théodules (art. 38–40, 44–45)."),
+        ],
+    },
+    "defense": {
+        "tagline": "Économie de guerre, souveraineté militaire et BITD libérée (3 420 → 55 art., -98,39 %) : achats d'armement express (Dir. 2009/81 + Art. 346 TFUE), contrats PME/drones en 60j, fin de la discrimination ESG/bancaire contre la BITD, permis usines munitions 3 mois, spécificité militaire et réserve massive.",
+        "example": "Ex. Startup défense / Chef de corps / Réserviste : contrats d'innovation drones/IA en 60j, paiement garanti 30j, licences UE 2009/43 en 15j, autonomie budgétaire des commandants de base, recrutement cyber/IA au prix du marché et engagement réserve en 30j avec solde exonérée.",
+        "measures": [
+            ("01 · Achats d'armement express (Dir. 2009/81 & Art. 346 TFUE) & PME en 60j", "Procédure négociée rapide, achats directs souverains Art. 346 TFUE, cahiers des charges courts ouverts aux startups drones/IA et paiement garanti à 30 jours (art. 12–13, 17)."),
+            ("02 · Fin de la discrimination bancaire/ESG contre la BITD & licences UE 15j", "Accès normal au crédit pour l'industrie de défense licite, licences générales/globales Dir. 2009/43 en 15j et permis industriel 3 mois pour usines de munitions (art. 14–16, 18)."),
+            ("03 · Dissuasion, cyber, espace & commandement constitutionnel (Art. 15 & 35)", "Sanctuarisation de la dissuasion nucléaire, contrôle parlementaire des OPEX > 4 mois, cyberdéfense active et protection anti-drones des bases (art. 1–6, 10)."),
+            ("04 · Spécificité militaire (CJUE C-742/19), soldes revalorisées & réserve massive", "Activités opérationnelles hors temps de travail classique, recrutement cyber/IA compétitif, pensions sanctuarisées et réserve en 30j avec incitation fiscale employeurs (art. 26–32, 38)."),
+            ("05 · Autonomie des bases, externalisation soutien & open data programmes", "Budget propre des commandants de base, cessions d'emprises réaffectées aux armées, fin des 3 comités théodules et transparence coûts/délais hors secret défense (art. 11, 39–42, 46)."),
+        ],
+    },
+    "expropriation": {
+        "tagline": "Protection absolue de la propriété privée et infrastructures stratégiques débloquées (372 → 35 art., -90,59 %) : interdiction d'exproprier pour un promoteur privé, indemnisation au prix du marché majorée de 15 % + frais d'avocat + exonération fiscale, rétrocession 3 ans et enquête unique 30j (Dir. 2011/92).",
+        "example": "Ex. Propriétaire / Infrastructure vitale : offre amiable obligatoire avant toute contrainte, 0 expropriation pour réserve foncière ou promoteur privé, indemnité = valeur réelle + 15 % + frais d'avocat + 0 impôt plus-value, rétrocession après 3 ans sans travaux ; enquête unique 30j & purge 60j.",
+        "measures": [
+            ("01 · Nécessité publique stricte (Art. 17 DDHC) & fin des expropriations de convenance", "Offre amiable obligatoire au prix du marché, interdiction absolue d'exproprier au profit d'un promoteur privé ou pour réserve foncière non financée (art. 1–4, 10)."),
+            ("02 · Indemnisation juste, préalable, majorée de 15 % & exonérée d'impôt", "Valeur vénale réelle + 15 % de prime de dépossession forcée, remboursement intégral des frais d'avocat/expertise et exonération fiscale totale (art. 13–15, 18, 20)."),
+            ("03 · Égalité des armes devant le juge judiciaire & rétrocession à 3 ans", "Fin du privilège du commissaire du gouvernement, accès gratuit DVF, indemnisation directe commerçants/agriculteurs et rétrocession automatique après 3 ans sans travaux (art. 16–17, 21–22)."),
+            ("04 · Infrastructures vitales accélérées : enquête unique 30j (Dir. 2011/92) & purge 60j", "Enquête unique numérique + mairie (Art. 7 Charte), recours tranché en 60j et extrême urgence avec 100 % d'indemnité provisionnelle préalable (CC 89-256 DC, art. 5, 9, 24)."),
+            ("05 · Fin des expropriations déguisées & registre national open data", "Rachat intégral en cas de servitude rendant un bien inexploitable, réparation en cas d'abandon de procédure et registre open data annuel (art. 8, 25, 27, 31)."),
+        ],
+    },
 }
 
 
@@ -424,7 +468,11 @@ def main() -> int:
     c_for = _slim_code(PROJECT_ROOT / "code_forestier_minimal" / "code_forestier_minimal.json", "forestier", "Code forestier minimal", "V1.0")
     c_cg3p = _slim_code(PROJECT_ROOT / "code_cg3p_minimal" / "code_cg3p_minimal.json", "cg3p", "CG3P (Propriété publique) minimal", "V1.0")
     c_crpa = _slim_code(PROJECT_ROOT / "code_crpa_minimal" / "code_crpa_minimal.json", "crpa", "CRPA (Public-Administration) minimal", "V1.0")
-    codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_casf, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_cons, c_comm]
+    c_ces = _slim_code(PROJECT_ROOT / "code_ceseda_minimal" / "code_ceseda_minimal.json", "ceseda", "CESEDA (Étrangers & Asile) minimal", "V1.0")
+    c_csi = _slim_code(PROJECT_ROOT / "code_csi_minimal" / "code_csi_minimal.json", "csi", "Code de la sécurité intérieure minimal", "V1.0")
+    c_def = _slim_code(PROJECT_ROOT / "code_defense_minimal" / "code_defense_minimal.json", "defense", "Code de la défense minimal", "V1.0")
+    c_exp = _slim_code(PROJECT_ROOT / "code_expropriation_minimal" / "code_expropriation_minimal.json", "expropriation", "Code de l'expropriation minimal", "V1.0")
+    codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_casf, c_def, c_csi, c_ces, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cons, c_comm]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
     tot_new_a = sum(c["new_articles"] for c in codes)
@@ -451,7 +499,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>29 Codes minimaux français (38 codes/textes remplacés) — 127 703 → 1 746 articles (-98,6 %)</title>
+<title>33 Codes minimaux français (42 codes/textes remplacés) — 136 849 → 1 946 articles (-98,6 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -510,8 +558,8 @@ def main() -> int:
 <body>
 <header>
   <div>
-    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 29 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 29 codes minimaux remplaçant 38 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 33 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
+    <p>Généré le {today} · 33 codes minimaux remplaçant 42 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
@@ -522,20 +570,20 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>29 codes complets</b> (remplaçant 38 codes et textes fiscaux actuels : Santé publique, Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Collectivités territoriales, Éducation, Action sociale &amp; Familles, Monétaire &amp; Financier, Fonction publique, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Patrimoine, Route, Recherche, Douanes, Minier, Forestier, Propriété publique/CG3P, Relations public-administration/CRPA, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>33 codes complets</b> (remplaçant 42 codes et textes fiscaux actuels : Santé publique, Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Collectivités territoriales, Éducation, Action sociale &amp; Familles, Défense, Sécurité intérieure, Étrangers &amp; Asile/CESEDA, Monétaire &amp; Financier, Fonction publique, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Patrimoine, Route, Recherche, Douanes, Minier, Forestier, Propriété publique/CG3P, Relations public-administration/CRPA, Expropriation, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (38 codes → 29 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
+    <div class="kpi"><div class="lbl">Articles (42 codes → 33 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
-    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">29/29 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
+    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">33/33 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
     <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, Aarhus, ONU</div></div>
   </div>
 
   <div class="panel">
-    <h3>Comparatif Avant (LEGI en vigueur) / Après (29 Codes minimaux compilés)</h3>
+    <h3>Comparatif Avant (LEGI en vigueur) / Après (33 Codes minimaux compilés)</h3>
     {bars_html}
   </div>
 
@@ -567,6 +615,10 @@ def main() -> int:
     <button class="tab-btn" onclick="selectCode('forestier', this)">🌲 Forestier ({c_for['new_articles']} art. · {c_for['version']})</button>
     <button class="tab-btn" onclick="selectCode('cg3p', this)">🏛️ CG3P / Biens publics ({c_cg3p['new_articles']} art. · {c_cg3p['version']})</button>
     <button class="tab-btn" onclick="selectCode('crpa', this)">📋 CRPA / Administration ({c_crpa['new_articles']} art. · {c_crpa['version']})</button>
+    <button class="tab-btn" onclick="selectCode('ceseda', this)">🛂 CESEDA / Asile ({c_ces['new_articles']} art. · {c_ces['version']})</button>
+    <button class="tab-btn" onclick="selectCode('csi', this)">🚓 Sécurité intérieure ({c_csi['new_articles']} art. · {c_csi['version']})</button>
+    <button class="tab-btn" onclick="selectCode('defense', this)">🎖️ Défense ({c_def['new_articles']} art. · {c_def['version']})</button>
+    <button class="tab-btn" onclick="selectCode('expropriation', this)">🏡 Expropriation ({c_exp['new_articles']} art. · {c_exp['version']})</button>
     <button class="tab-btn" onclick="selectCode('conso', this)">🛒 Consommation ({c_cons['new_articles']} art. · {c_cons['version']})</button>
     <button class="tab-btn" onclick="selectCode('commerce', this)">🏢 Commerce ({c_comm['new_articles']} art. · {c_comm['version']})</button>
     <button class="tab-btn" onclick="selectCode('risks', this)">🛡️ Risques résiduels ({len(all_risks)})</button>
@@ -593,12 +645,16 @@ def main() -> int:
     <div class="filters">
       <input id="qRisk" type="search" placeholder="Filtrer les risques résiduels (ex. OIT, Charte, Aarhus, ONU, Constitution, CJUE, SRU, bail, usure)..." oninput="renderRisks()" />
       <select id="fRiskCode" onchange="renderRisks()">
-        <option value="">Les 29 codes ({len(all_risks)} risques)</option>
+        <option value="">Les 33 codes ({len(all_risks)} risques)</option>
         <option value="Code de la santé publique minimal">Code de la santé publique minimal ({len(c_san['risks'])})</option>
         <option value="Code du travail minimal">Code du travail minimal ({len(c_trav['risks'])})</option>
         <option value="Code général des collectivités territoriales minimal">Code général des collectivités territoriales minimal ({len(c_cgct['risks'])})</option>
         <option value="Code de l'éducation minimal">Code de l'éducation minimal ({len(c_edu['risks'])})</option>
         <option value="Code de l'action sociale et des familles minimal">Code de l'action sociale et des familles minimal ({len(c_casf['risks'])})</option>
+        <option value="CESEDA (Étrangers & Asile) minimal">CESEDA (Étrangers &amp; Asile) minimal ({len(c_ces['risks'])})</option>
+        <option value="Code de la sécurité intérieure minimal">Code de la sécurité intérieure minimal ({len(c_csi['risks'])})</option>
+        <option value="Code de la défense minimal">Code de la défense minimal ({len(c_def['risks'])})</option>
+        <option value="Code de l'expropriation minimal">Code de l'expropriation minimal ({len(c_exp['risks'])})</option>
         <option value="Code du patrimoine minimal">Code du patrimoine minimal ({len(c_pat['risks'])})</option>
         <option value="Code de la route minimal">Code de la route minimal ({len(c_rou['risks'])})</option>
         <option value="Code de la recherche minimal">Code de la recherche minimal ({len(c_rec['risks'])})</option>

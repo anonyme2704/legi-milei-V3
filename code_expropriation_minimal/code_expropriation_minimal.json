@@ -1,0 +1,591 @@
+{
+  "title": "Code de l'expropriation minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:13",
+  "before_after": {
+    "old_articles": 372,
+    "new_articles": 35,
+    "articles_reduction_pct": 90.59,
+    "old_words": 35036,
+    "new_words": 909,
+    "words_reduction_pct": 97.41
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 2,
+    "eu_requirements_total": 2,
+    "eu_anchors_verified": 2,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitution": 17,
+      "Constitution + Souplesse": 4,
+      "Souplesse libérale": 11,
+      "Plancher UE + Constitution": 1,
+      "Ordre public minimal": 1,
+      "Plancher UE + Souplesse": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "EXP-01",
+      "act": "32011L0092",
+      "ref": "Dir. 2011/92/UE, art. 1er & 2",
+      "titre": "Évaluation des incidences des grands projets sur l'environnement",
+      "ancre": "évaluation des incidences sur l'environnement",
+      "articles": [
+        5
+      ],
+      "mots_code": [
+        "2011/92/UE",
+        "évaluation des incidences sur l'environnement"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "EXP-02",
+      "act": "32011L0092",
+      "ref": "Dir. 2011/92/UE, art. 6",
+      "titre": "Consultation publique unique (30 jours électronique + mairie) sans doublons",
+      "ancre": "public concerné",
+      "articles": [
+        5,
+        29
+      ],
+      "mots_code": [
+        "2011/92/UE",
+        "trente jours"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-EXP-01",
+      "titre": "Interdiction d'exproprier pour transfert à un promoteur privé ou réserve foncière",
+      "articles": [
+        1,
+        2,
+        3
+      ],
+      "impact": "Fin des expropriations abusives et restauration de la vraie nécessité publique (Art. 17 DDHC)."
+    },
+    {
+      "id": "FLEX-EXP-02",
+      "titre": "Indemnisation au prix réel du marché majorée de 15 % + exonération fiscale + frais d'avocat remboursés",
+      "articles": [
+        14,
+        18,
+        20
+      ],
+      "impact": "Aucun citoyen exproprié n'est appauvri ; incite fortement l'État à négocier à l'amiable."
+    },
+    {
+      "id": "FLEX-EXP-03",
+      "titre": "Enquête publique unique numérique 30j (Dir. 2011/92) & purge contentieuse 60j",
+      "articles": [
+        5,
+        9,
+        24
+      ],
+      "impact": "Débloque la construction des infrastructures vitales (nucléaire, rail, défense, hôpitaux)."
+    },
+    {
+      "id": "FLEX-EXP-04",
+      "titre": "Caducité de la DUP à 3 ans et droit de rétrocession automatique après 3 ans d'inaction",
+      "articles": [
+        7,
+        21
+      ],
+      "impact": "Fin des terrains gelés pendant 10 ans sans travaux."
+    },
+    {
+      "id": "FLEX-EXP-05",
+      "titre": "Paiement strictement préalable sous 30 jours avec intérêts dissuasifs (+5 points)",
+      "articles": [
+        15,
+        19
+      ],
+      "impact": "Garantie effective du paiement immédiat."
+    },
+    {
+      "id": "FLEX-EXP-06",
+      "titre": "Fin du privilège procédural de l'administration fiscale & accès gratuit DVF",
+      "articles": [
+        16
+      ],
+      "impact": "Égalité des armes devant le juge judiciaire (Art. 16 DDHC)."
+    },
+    {
+      "id": "FLEX-EXP-07",
+      "titre": "Indemnisation directe des commerçants, agriculteurs & expropriations déguisées",
+      "articles": [
+        8,
+        17,
+        25
+      ],
+      "impact": "Protection complète du patrimoine économique des particuliers et PME."
+    },
+    {
+      "id": "FLEX-EXP-08",
+      "titre": "Attestation budgétaire obligatoire avant DUP & registre open data des expropriations",
+      "articles": [
+        10,
+        11,
+        31
+      ],
+      "impact": "Discipline budgétaire et contrôle citoyen total."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-EXP-01",
+      "source": "Budget public — Majoration forfaitaire de 15 % & remboursement des frais d'avocat",
+      "articles": [
+        14,
+        20
+      ],
+      "risque": "Légère hausse du coût unitaire des acquisitions forcées pour les maîtres d'ouvrage publics.",
+      "option": "Effet économique vertueux recherché : l'État privilégie l'accord amiable et évite des années de contentieux coûteux."
+    },
+    {
+      "id": "RISK-EXP-02",
+      "source": "Art. 66 Constitution (CC 89-256 DC) — Procédure d'extrême urgence infrastructures vitales",
+      "articles": [
+        24
+      ],
+      "risque": "Le Conseil constitutionnel n'admet la prise de possession rapide qu'avec versement préalable d'une indemnité provisionnelle sérieuse.",
+      "option": "L'article 24 exige le versement préalable de 100 % de l'estimation du marché avant toute entrée sur le terrain, 100 % conforme à CC 89-256 DC."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 3: Art. 17 DDHC, offre amiable & interdiction transfert promoteur privé",
+      "passed": true,
+      "detail": "Propriété protégée"
+    },
+    {
+      "name": "Art.5 & 9: Dir. 2011/92 enquête unique 30j & purge contentieux 60j",
+      "passed": true,
+      "detail": "Efficacité infrastructures"
+    },
+    {
+      "name": "Art.13 à 15: juge judiciaire exclusif, majoration 15 % & paiement préalable",
+      "passed": true,
+      "detail": "Art. 66 Const. & Art. 17 DDHC"
+    },
+    {
+      "name": "Art.18, 20 & 21: exonération fiscale, frais d'avocat & rétrocession 3 ans",
+      "passed": true,
+      "detail": "Garanties propriétaire"
+    },
+    {
+      "name": "Art.24 & 25: extrême urgence 100 % provision & expropriation déguisée",
+      "passed": true,
+      "detail": "CC 89-256 DC"
+    },
+    {
+      "name": "Art.28 & 34: transition favorable & abrogation 372 articles",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Inviolabilité du droit de propriété et caractère ultime de l'expropriation",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Art. 1er Protocole 1 CEDH",
+      "texte": "Conformément à l'article 17 de la Déclaration des droits de l'homme et du citoyen de 1789, nul ne peut être privé de sa propriété que lorsque la nécessité publique, légalement constatée, l'exige évidemment et sous la condition d'une juste et préalable indemnité.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Obligation préalable de négociation amiable loyale au prix du marché",
+      "nature": "Constitution + Souplesse",
+      "base": "Priorité absolue au contrat libre avant toute contrainte publique",
+      "texte": "Aucune procédure d'expropriation ne peut être engagée sans qu'une offre d'achat amiable loyale au prix réel du marché, fondée sur des ventes comparables récentes, ait été préalablement formulée par écrit au propriétaire.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Interdiction d'exproprier pour transfert à un promoteur privé ou réserve foncière",
+      "nature": "Souplesse libérale",
+      "base": "Fin des détournements de l'expropriation (opérations immobilières privées, ZAC spéculatives)",
+      "texte": "L'expropriation est strictement réservée aux ouvrages et équipements d'intérêt général financés (transports, énergie, défense, eau, santé, sécurité). Il est interdit d'exproprier un propriétaire privé pour céder son bien à un opérateur immobilier privé ou pour constituer une réserve foncière sans projet précis et financé.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des détournements de l'expropriation (opérations immobilières privées, ZAC spéculatives)"
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Bilan coût-avantages strict contrôlé par le juge",
+      "nature": "Constitution",
+      "base": "Contrôle renforcé de proportionnalité sur la nécessité publique",
+      "texte": "La déclaration d'utilité publique (DUP) démontre qu'aucune alternative foncière publique ou amiable n'existe et que l'atteinte à la propriété privée est strictement proportionnée aux avantages mesurables du projet.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Enquête publique unique numérique (Dir. 2011/92/UE & Art. 7 Charte env.)",
+      "nature": "Plancher UE + Constitution",
+      "base": "Dir. 2011/92/UE (Évaluation des incidences des projets) ; Art. 7 Charte env.",
+      "texte": "Conformément à la directive 2011/92/UE et à l'article 7 de la Charte de l'environnement, lorsqu'un projet nécessite une évaluation des incidences sur l'environnement, une enquête publique unique de trente jours par voie électronique et en mairie remplace toutes les enquêtes redondantes.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [
+        "Dir. 2011/92/UE (Évaluation des incidences des projets) ; Art. 7 Charte env."
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Notification individuelle obligatoire à chaque propriétaire concerné",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Fin des enquêtes parcellaires cachées",
+      "texte": "Chaque propriétaire, usufruitier et locataire commercial concerné reçoit une notification individuelle électronique et recommandée dès l'ouverture de l'enquête, précisant exactement l'emprise envisagée.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 16 DDHC ; Fin des enquêtes parcellaires cachées"
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Durée limitée de la déclaration d'utilité publique (trois ans maximum)",
+      "nature": "Souplesse libérale",
+      "base": "Fin du gel foncier pendant 5 à 10 ans bloquant les propriétaires",
+      "texte": "La déclaration d'utilité publique est caduque de plein droit si l'expropriation n'est pas réalisée dans un délai maximal de trois ans (cinq ans pour les grandes infrastructures nationales).",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin du gel foncier pendant 5 à 10 ans bloquant les propriétaires"
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Droit de délaissement immédiat en cas d'emprise partielle dévalorisant le bien",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Ne jamais laisser un propriétaire avec un bien invendable",
+      "texte": "Lorsque l'expropriation partielle rend le reliquat d'un terrain, d'une maison ou d'une exploitation agricole ou commerciale impropre à son usage normal, le propriétaire peut exiger l'acquisition intégrale du bien.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Purge contentieuse accélérée en soixante jours pour les infrastructures stratégiques",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 16 DDHC ; Déblocage des projets nucléaires, ferroviaires et de défense",
+      "texte": "Tout recours contre une déclaration d'utilité publique est introduit dans un délai de deux mois et jugé définitivement dans un délai maximal de soixante jours.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Interdiction d'exproprier tant que le financement public n'est pas voté",
+      "nature": "Souplesse libérale",
+      "base": "Éviter les expropriations sans crédits disponibles",
+      "texte": "Aucune déclaration d'utilité publique ne peut être signée sans attestation de disponibilité budgétaire couvrant l'intégralité des indemnités prévisibles.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Open data des déclarations d'utilité publique et emprises",
+      "nature": "Souplesse libérale",
+      "base": "Transparence foncière totale",
+      "texte": "Toutes les déclarations d'utilité publique, études d'incidences et cartes parcellaires sont publiées gratuitement en open data.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "titre": "Expropriation pour péril imminent ou insalubrité avérée",
+      "nature": "Ordre public minimal",
+      "base": "Sauvegarde des vies humaines face aux immeubles menaçant ruine",
+      "texte": "Les immeubles frappés d'un péril grave irrémédiable non réparé après mise en demeure peuvent faire l'objet d'une procédure accélérée sous contrôle du juge judiciaire.",
+      "titre_section": "Livre I — Nécessité publique stricte et fin des expropriations abusives",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Compétence exclusive du juge judiciaire pour le transfert et l'indemnité",
+      "nature": "Constitution",
+      "base": "Art. 66 Const. ; CC 89-256 DC (Autorité judiciaire gardienne de la propriété immobilière)",
+      "texte": "Le transfert de propriété et la fixation de l'indemnité d'expropriation relèvent de la compétence exclusive du juge judiciaire de l'expropriation, indépendant de l'administration.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Indemnisation intégrale au prix réel du marché majorée de 15 %",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 17 DDHC ; Indemnité de dépossession forcée protégeant le propriétaire",
+      "texte": "L'indemnité couvre l'intégralité du préjudice direct, matériel et certain : la valeur vénale réelle du bien au jour de la décision selon le marché libre, majorée d'une indemnité forfaitaire de remploi et de dépossession forcée de quinze pour cent, ainsi que tous les frais de déménagement, perte de clientèle ou réinstallation.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Paiement strictement préalable avant toute prise de possession",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC (Indemnité préalable)",
+      "texte": "L'autorité expropriante ne peut prendre possession du bien qu'après versement effectif et intégral de l'indemnité sur le compte du propriétaire ; toute prise de possession anticipée illégale constitue une voie de fait lourdement indemnisée.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Fin de la sous-évaluation par l'administration fiscale",
+      "nature": "Constitution",
+      "base": "Égalité des armes devant le juge (Art. 16 DDHC)",
+      "texte": "Le commissaire du gouvernement ne dispose d'aucun privilège procédural devant le juge de l'expropriation ; le propriétaire a un accès gratuit et complet à la base open data des transactions foncières (DVF) pour établir la valeur réelle de son bien.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Indemnisation directe des locataires, commerçants et agriculteurs",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Réparation intégrale des fonds de commerce et exploitations",
+      "texte": "Les locataires d'habitation, commerçants, artisans et exploitants agricoles évincés perçoivent directement une indemnité couvrant intégralement leur droit au bail, perte d'exploitation et frais de relogement ou réinstallation.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Exonération fiscale totale de l'indemnité d'expropriation",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence CGI minimal ; Ne jamais taxer une dépossession forcée",
+      "texte": "L'indemnité d'expropriation est intégralement exonérée d'impôt sur les plus-values immobilières et de droits d'enregistrement lors du remploi.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Intérêts moratoires dissuasifs en cas de retard de paiement",
+      "nature": "Souplesse libérale",
+      "base": "Paiement effectif sous 30 jours après décision",
+      "texte": "À défaut de paiement dans les trente jours suivant la décision définitive, l'indemnité porte automatiquement intérêt au taux légal majoré de cinq points.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Prise en charge intégrale des frais d'avocat et d'expertise du propriétaire",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Le citoyen exproprié n'a pas à payer pour défendre son bien",
+      "texte": "Les frais raisonnables d'avocat, de notaire et d'expertise immobilière exposés par le propriétaire pour faire valoir ses droits sont intégralement remboursés par l'autorité expropriante.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Droit de rétrocession automatique après trois ans d'inaction",
+      "nature": "Constitution + Souplesse",
+      "base": "Sanction efficace des expropriations non suivies de travaux",
+      "texte": "Si les travaux d'utilité publique n'ont pas commencé dans un délai de trois ans à compter de l'ordonnance d'expropriation ou si le bien change d'affectation, l'ancien propriétaire ou ses héritiers disposent d'un droit absolu de rétrocession ou de restitution de la plus-value réalisée.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Médiation rapide et jugement judiciaire en quatre-vingt-dix jours",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Le juge judiciaire statue sur la fixation de l'indemnité dans un délai maximal de quatre-vingt-dix jours après saisine.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Relogement garanti des occupants vulnérables",
+      "nature": "Constitution",
+      "base": "Dignité humaine",
+      "texte": "Les occupants de résidence principale bénéficient d'un délai raisonnable de libération et, en cas de vulnérabilité, d'une proposition de relogement décent équivalent.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Procédure d'extrême urgence réservée à la défense et aux infrastructures vitales",
+      "nature": "Constitution",
+      "base": "CC 89-256 DC ; Versement préalable d'une indemnité provisionnelle de 100 %",
+      "texte": "Pour les ouvrages vitaux de défense nationale, d'énergie ou de transport déclarés d'extrême urgence par décret en Conseil d'État, la prise de possession rapide n'intervient qu'après versement préalable au propriétaire d'une indemnité provisionnelle égale à l'estimation intégrale du marché.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "titre": "Protection contre les servitudes d'utilité publique équivalentes à une dépossession",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Indemnisation des expropriations déguisées",
+      "texte": "Toute servitude publique rendant un bien totalement inconstructible ou inexploitable contre sa destination antérieure ouvre droit à indemnisation ou rachat intégral.",
+      "titre_section": "Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Dématérialisation complète de la procédure d'expropriation",
+      "nature": "Souplesse libérale",
+      "base": "Transparence et traçabilité numérique",
+      "texte": "L'ensemble du dossier d'enquête, des offres amiables et des pièces judiciaires est accessible sur un portail numérique sécurisé.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Responsabilité financière en cas d'abandon de procédure",
+      "nature": "Constitution",
+      "base": "Réparation du préjudice de gel immobilier",
+      "texte": "L'abandon d'une procédure d'expropriation après enquête ouvre droit à indemnisation du préjudice subi par le propriétaire dont le bien a été bloqué.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Continuité des procédures judiciaires en cours",
+      "nature": "Constitution",
+      "base": "Art. 4 & 16 DDHC",
+      "texte": "Les procédures d'expropriation en cours bénéficient immédiatement des garanties d'indemnisation les plus favorables du présent code.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE sur l'évaluation des incidences",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Dir. 2011/92/UE",
+      "texte": "Aucun acte réglementaire ne peut ajouter d'enquête publique supplémentaire excédant la directive 2011/92/UE.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [
+        "Transposition stricte Dir. 2011/92/UE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Cohérence avec le CG3P minimal et le Code de l'urbanisme minimal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les règles relatives aux acquisitions amiables et préemptions publiques relèvent du CG3P minimal.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Open data annuel des expropriations prononcées en France",
+      "nature": "Souplesse libérale",
+      "base": "Art. 15 DDHC ; Contrôle citoyen de l'usage de l'expropriation",
+      "texte": "Un registre public open data recense chaque année le nombre d'expropriations prononcées, leur motif, les délais de paiement et les montants versés.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Compétence exclusive de la loi pour les cas d'expropriation",
+      "nature": "Constitution",
+      "base": "Art. 34 Constitution",
+      "texte": "Seule la loi peut définir les motifs permettant de recourir à l'expropriation pour cause de nécessité publique.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Évaluation triennale de la protection de la propriété privée",
+      "nature": "Souplesse libérale",
+      "base": "Suivi des délais de paiement et du taux de règlement amiable",
+      "texte": "Tous les trois ans, un bilan public évalue la part des acquisitions réalisées à l'amiable et les délais effectifs d'indemnisation.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Abrogation intégrale des 372 articles du Code de l'expropriation antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 372 articles (35 036 mots) -> 35 articles",
+      "texte": "Les 372 articles du Code de l'expropriation pour cause d'utilité publique antérieurement en vigueur sont intégralement abrogés et remplacés par les trente-cinq articles du présent code.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Sécurité juridique, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre III — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}
