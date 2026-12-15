@@ -766,7 +766,8 @@ def main() -> int:
     <p>Généré le {today} · 50 codes minimaux remplaçant 100 % des 68 codes/textes français de LEGI · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-    <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
+    <a class="nav-btn" href="index.html">← Analyse V3</a>
+    <a class="nav-btn" style="background:#059669;border-color:#34d399;color:#ecfdf5;font-weight:700" href="https://github.com/anonyme2704/legi-milei-V3/issues/new" target="_blank" rel="noopener">🤝 Contribuer / Enrichir un code</a>
     <a class="nav-btn" style="background:#064e3b;border-color:#10b981;color:#d1fae5" href="https://anonyme2704.github.io/compilateur-droit-fr/">🇫🇷 Compilateur FR (Apolitique)</a>
     <a class="nav-btn" style="background:#1e3a8a;border-color:#3b82f6;color:#dbeafe" href="https://anonyme2704.github.io/audit-droit-ue/">🇪🇺 Audit UE (Apolitique)</a>
     <a class="nav-btn" href="https://github.com/anonyme2704/legi-milei-V3" target="_blank" rel="noopener">↗ GitHub</a>
@@ -774,7 +775,8 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » intégrale, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>50 codes complets</b> remplacent <b>100 % des 68 codes et textes fiscaux de LEGI</b> (l'intégralité du droit français codifié), repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré verbatim dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs (avec fermeté pénale constitutionnelle maximale sur la salve pénale). Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » intégrale, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>50 codes complets</b> remplacent <b>100 % des 68 codes et textes fiscaux de LEGI</b> (l'intégralité du droit français codifié), repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré verbatim dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs (avec fermeté pénale constitutionnelle maximale sur la salve pénale). Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.<br/>
+    <b>🤝 Projet ouvert aux contributions :</b> cette base est volontairement très minimaliste. Juristes, avocats, magistrats, entrepreneurs et citoyens : <a href="https://github.com/anonyme2704/legi-milei-V3/issues/new" target="_blank" rel="noopener" style="color:#065f46;font-weight:700">signalez un manque ou proposez un article (Issue)</a> ou consultez <a href="https://github.com/anonyme2704/legi-milei-V3/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener" style="color:#1e3a8a;font-weight:700">CONTRIBUTING.md</a> pour soumettre un amendement par Pull Request.
   </div>
 
   <div class="kpis">

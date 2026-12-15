@@ -1,106 +1,132 @@
-# Legi-Milei V3 — Simplification du droit français (Claude Opus 5.5)
+# Codes minimaux français — 100 % du droit codifié réécrit (Legi-Milei V3)
 
-Troisième itération du projet [`anonyme2704/legi-milei`](https://github.com/anonyme2704/legi-milei) (après la v1 Mistral Small 4 et la [V2 DeepSeek V4](https://github.com/anonyme2704/legi-milei-V2)), propulsée par **Claude Opus 5.5** (Batch API + Prompt Caching + sorties JSON structurées) sur le snapshot officiel LEGI DILA.
+> **100 % des 68 codes officiels français (LEGI) réécrits « feuille blanche » en 50 codes minimaux.**
+> **`159 121` articles ➔ `2 831` articles (`-98,2 %`)** · Conforme au **droit de l'UE** (ancré verbatim sur EUR-Lex CELLAR) et au **bloc de constitutionnalité** (adoptable par simple loi ordinaire, **0 révision constitutionnelle**).
 
-> **Question centrale posée à chaque section en vigueur :**
-> *« Cette disposition est-elle indispensable au fonctionnement de la société et au développement économique ? »*
+👉 **[Explorer les 50 codes minimaux en ligne (interface interactive)](https://anonyme2704.github.io/legi-milei-V3/codes-minimaux.html)**
+👉 **[Proposer un amendement ou signaler un article manquant (Issues)](https://github.com/anonyme2704/legi-milei-V3/issues/new)** · **[Guide de contribution (`CONTRIBUTING.md`)](CONTRIBUTING.md)**
 
 ---
 
-## Résultats actuels (mise à jour : 2026-12-09)
+## 🎯 Pourquoi ce projet ?
 
-| Métrique | Valeur |
+Plutôt que de se limiter à cocher des articles à abroger dans un mille-feuille illisible, ce projet repart d'une **feuille blanche** pour l'intégralité du droit français codifié :
+
+1. **Strict plancher impératif du droit de l'UE** : chaque obligation européenne est vérifiée automatiquement par ancrage textuel verbatim sur les fichiers officiels **EUR-Lex CELLAR** (directives et règlements).
+2. **Respect intégral du bloc de constitutionnalité** : DDHC de 1789 (`Art. 2, 4, 8, 9, 13, 16, 17`), Préambule de 1946, Charte de l'environnement, Constitution de 1958 (`Art. 34, 64, 66, 72`, Titre XIII) et jurisprudence du Conseil constitutionnel (`CC 2002-461 DC`, `2007-554 DC`, `2011-159 QPC`, etc.) — **aucune révision constitutionnelle requise**.
+3. **Maximum de liberté aux acteurs** : toutes les surtranspositions franco-françaises, monopoles corporatistes, autorisations préalables superflues et comités redondants sont supprimés.
+4. **Fermeté pénale constitutionnelle** : sur le bloc pénal (4 codes), une approche à la fois lisible et nettement plus ferme (crime autonome anti-gang/narcotrafic, régime carcéral haute sécurité `41-bis` validé par la CEDH, travail pénitentiaire systématique, fin des nullités sans grief prouvé).
+
+| Indicateur global | Résultat |
 |---|---|
-| **Codes analysés (V3)** | **8** (enrichissement progressif code par code) |
-| **Sections actives analysées** | **7,201** |
-| **Articles en vigueur couverts** | **27,814** |
-| **🟢 INDISPENSABLE** | **1,166** (16.2 %) |
-| **🟡 FACULTATIF** *(à simplifier / fusionner / déclasser)* | **4,966** (69.0 %) |
-| **🔴 À SUPPRIMER** *(abrogation sèche)* | **1,069** (14.8 %) |
-| **Loi requise pour abroger/réformer le fond (`LOI_ORDINAIRE` + `LOI_PUIS_DECRET`)** | **3,462** (48.1 %) |
-| **Allègement réglementaire à loi constante (`DECRET_APPLICATION_ALLEGEMENT`)** | **2,430** (33.7 %) |
-| **Abrogeable par décret autonome / texte caduc seul (`DECRET_AUTONOME`)** | **113** (1.6 %) |
-| **Négociation UE requise (`NEGOCIATION_UE`)** | **30** (0.4 %) |
-| **Coût API cumulé (Batch -50 % + Cache)** | **$71.25** |
-
-> **Précision constitutionnelle (audit V3.1 — art. 21 vs art. 34 / 37)** : la quasi-totalité des dispositions réglementaires (`R.`, `D.`, `A.`) d'un code sont des **décrets/arrêtés d'application** d'articles législatifs `L.`. Abroger sèchement un décret d'application sans abroger l'article `L.` parent **ne supprime pas la norme** et crée une insécurité juridique majeure. Le pipeline croise désormais chaque section réglementaire avec les articles `L.` actifs du snapshot LEGI afin de distinguer :
-> - `LOI_PUIS_DECRET` : suppression de fond impossible par décret seul (abroger la loi `L.` d'abord, puis le décret par coordination) ;
-> - `DECRET_APPLICATION_ALLEGEMENT` : simple allègement des modalités pratiques (formulaires, délais, dématérialisation) à loi constante ;
-> - `DECRET_AUTONOME` : seuls textes réellement abrogeables par l'exécutif seul (art. 37 Const. ou dispositions transitoires caduques sans portée normative).
-
-### Détail par code
-
-| Code | Modèle | Sections | Articles | 🟢 INDISP. | 🟡 FACULT. | 🔴 À SUPPR. | Loi requise (L. / Loi→Décret) | Allègement décret | Décret autonome seul | PDF |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| **Code de l'environnement** | `mistral-large-4` | 1 845 | 7 201 | 21.5 % | 64.4 % | 14.1 % | **36.0 %** | 738 | 43 | [PDF](analyses/code_environnement_v2.pdf) |
-| **Code de commerce** | `claude-opus-5-5` | 1 270 | 7 231 | 9.3 % | 82.8 % | 7.9 % | **39.9 %** | 639 | 3 | [PDF](analyses/code_commerce_v2.pdf) |
-| **Code de la construction et de l'habitation** | `mistral-large-4` | 889 | 4 054 | 8.0 % | 69.7 % | 22.3 % | **48.8 %** | 361 | 23 | [PDF](analyses/code_construction_v2.pdf) |
-| **Code de la commande publique** | `mistral-large-4` | 778 | 1 789 | 27.1 % | 63.4 % | 9.5 % | **40.4 %** | 214 | 35 | [PDF](analyses/code_commande_publique_v2.pdf) |
-| **Code général des impôts** | `mistral-large-4` | 727 | 1 966 | 16.1 % | 63.1 % | 20.8 % | **83.1 %** | 0 | 0 | [PDF](analyses/code_impots_v2.pdf) |
-| **Code de l'urbanisme** | `mistral-large-4` | 676 | 2 367 | 11.4 % | 75.7 % | 12.9 % | **49.0 %** | 260 | 6 | [PDF](analyses/code_urbanisme_v2.pdf) |
-| **Code de la consommation** | `mistral-large-4` | 571 | 1 911 | 24.9 % | 62.4 % | 12.8 % | **53.6 %** | 117 | 2 | [PDF](analyses/code_consommation_v2.pdf) |
-| **Code des impositions sur les biens et services** | `claude-sonnet-5-5` | 445 | 1 295 | 7.4 % | 64.3 % | 28.3 % | **67.9 %** | 101 | 1 | [PDF](analyses/code_impositions_biens_services_v2.pdf) |
-
-### Comparaison directe v1 (Mistral Small 4) vs v2 (Claude Opus 5.5)
-
-Sur les **6,402 sections communes** :
-- **Taux d'accord de catégorie** : **38.9 %** (Opus 5.5 restaure les véritables ancres juridiques — directives UE, conventions internationales, socle pénal/sociétaire — et cible chirurgicalement les dispositions obsolètes ou corporatistes).
-- **Confiances cassées (≤ 30 %)** : **2,532 en v1 → 5 en v2**.
-- **Faux drapeaux `ABROGE` sur articles en vigueur** : **903 en v1 → 0 en v2**.
+| **Couverture LEGI** | **100 % des 68 codes** remplacés par **50 codes minimaux** |
+| **Articles** | **`159 121` ➔ `2 831` articles (`-98,2 %`)** |
+| **Compilateurs automatiques** | **`50 / 50` PASS** (`0` lien interne cassé, `0` coquille) |
+| **Socle UE CELLAR** | **100 % des exigences UE ancrées verbatim** sur EUR-Lex |
+| **Transparence juridique** | **Risques résiduels** (OIT, CEDH, Constitution, Aarhus) documentés code par code |
 
 ---
 
-## Explorer les résultats
+## 🤝 Appel à contributions : enrichissez ce qui manque !
 
-- **Explorateur interactif en ligne (GitHub Pages)** : **[anonyme2704.github.io/legi-milei-V3](https://anonyme2704.github.io/legi-milei-V3/)** (source : [`docs/index.html`](docs/index.html)) — filtrage instantané par code, catégorie, véhicule juridique (`LOI_ORDINAIRE`, `LOI_PUIS_DECRET`, `DECRET_APPLICATION_ALLEGEMENT`, `DECRET_AUTONOME`, `NEGOCIATION_UE`), base législative `L.` liée, jurisprudence Open Data & Judilibre, action recommandée, drapeaux et recherche plein texte.
-- **Compilateur LEGI (5 familles façon Lexifina & `lean-canadian-law`)** : **[anonyme2704.github.io/legi-milei-V3/linter.html](https://anonyme2704.github.io/legi-milei-V3/linter.html)** (source : [`docs/linter.html`](docs/linter.html), export ouvert [`data/linter_faults.csv`](data/linter_faults.csv)) — 69 codes officiels scannés (`159 121` articles en vigueur) : `reference` (décrets zombies, pointeurs morts vers articles abrogés **et renvois cassés vers subdivisions `II`/`III`/`1°` abrogées ou inexistantes**), `outdated` (institutions supprimées : DIRECCTE, RSI, TGI, TI, CSA, CEE, DRIRE, ASSEDIC… + montants en francs), `numbering` (doublons/sauts de subdivisions), `wording` (mots doublés « de de », « des des », « au au » & guillemets) et `logic` (27 désynchronisations loi/décret certifiées par contre-expertise Claude Opus 5.5).
-- **Axiomes Racines, Indétermination & Contradictions Verticales (V4)** : **[anonyme2704.github.io/legi-milei-V3/axioms.html](https://anonyme2704.github.io/legi-milei-V3/axioms.html)** (source : [`docs/axioms.html`](docs/axioms.html), export ouvert [`data/axioms_findings.csv`](data/axioms_findings.csv)) — variante légère de l'axiomatisation du Droit français (0 €, 100 % déterministe) : (1) cartographie empirique sur `159 121` articles des **standards ouverts à forte marge d'interprétation** (avec filtre *Règles de fond* vs *Procédure & visas* pour neutraliser le biais de visa type `L. 521-2` CJA), (2) extraction par le graphe LEGI des **axiomes racines** et des **définitions polymorphes inter-codes**, (3) détecteur de **tensions verticales** (incompétence négative art. 34 Const., sanctions automatiques art. 8 DDHC, dérogations réglementaires à la loi, érosion des principes directeurs).
-- **Preuves Formelles de Fond — 11 codes français (SymPy & Lean 4)** : **[anonyme2704.github.io/legi-milei-V3/proofs.html](https://anonyme2704.github.io/legi-milei-V3/proofs.html)** (source : [`formal/DroitFrancaisPreuves.lean`](formal/DroitFrancaisPreuves.lean), script [`scripts/prove_french_law.py`](scripts/prove_french_law.py)) — **16 théorèmes de fond** prouvés par SymPy et Lean 4 core (`omega`/`decide`) sur **11 codes** : Code du travail (6 preuves : `UNSAT` barème Macron `L. 1235-3` al. 5 vs `L. 1235-13`/`L. 1235-15`, essai 4 mois `L. 1221-25`, trou TPE `≥ 11 ans`, force majeure `L. 1234-12`/`13`, `R. 1234-2` à 10 ans, carence CDD `L. 1244-3-1`), Urbanisme (`20 m²` entre `R*421-14 b)` et `R*421-17 f)`), Consommation (`L. 221-20` vs bouton rétractation juin 2026 `L. 221-21`), Route (probatoire `-6 pts` vs stage `L. 223-6`), Commande publique (falaise `30 %` d'avance `R. 2191-11` janv. 2026), CGI (falaise IS PME `425 025 %` dans `219 I b` + débordement `106 %` dans `150 VC`), Code pénal (récidive `132-9` pour délits `≤ 1 an`), Code électoral (blocage 2nd tour municipales `L. 262`/`L. 264`), Santé publique (triple trou `6 mois`/`3 mois` dont `R. 6152-942` déc. 2024), CGCT (6 articles dont 3 de mai 2026 : `100 €`, `10 000 €`, `10 000 hab.`) et Transports (trou de sanction poids lourds `12 tonnes` dans `R. 3211-27`/`R. 3113-26`).
-- **Données brutes** : [`data/classifications_v2.csv`](data/classifications_v2.csv), [`data/summary_v2.csv`](data/summary_v2.csv), [`data/stats_v2.json`](data/stats_v2.json).
-- **Rapports PDF par code** : dossier [`analyses/`](analyses/).
-- **Méthodologie complète v2** : [`methodology/grille_milei_v2.md`](methodology/grille_milei_v2.md).
+**Cette version est volontairement très minimaliste.** C'est une base de départ radicalement épurée destinée à prouver que l'essentiel du droit peut être clair et lisible — mais un droit vivant a besoin de l'expertise du terrain.
 
----
+**Juristes, avocats, magistrats, notaires, entrepreneurs, médecins, élus locaux, économistes, citoyens : votre regard critique est essentiel.**
 
-## Architecture & reproductibilité
+Nous recherchons activement des contributions pour :
+- **Ajouter un garde-fou opérationnel manquant** (ex. une règle technique indispensable en pratique quotidienne, comme lors du passage du Code de la route de 50 à 90 articles) ;
+- **Signaler un angle mort juridique** (conflit avec une convention internationale, une jurisprudence constante CEDH/CJUE/Conseil constitutionnel, ou un effet de bord imprévu) ;
+- **Rédiger ou affiner un article** pour le rendre encore plus précis, exécutable et sûr juridiquement ;
+- **Vérifier les renvois croisés** entre nos 50 codes minimaux.
 
-Le pipeline supporte **Anthropic Claude 5.5** (`claude-opus`, `claude-sonnet`, `claude-haiku`) et **Google Gemini** (`gemini-flash`, `gemini-pro`, `gemini-argon`) en mode **Batch API (-50 %)** + **Prompt Caching (-90 à -95 %)**, avec garde-fous budgétaires (`--max-budget-usd`) et escalade 2 passes.
-
-```bash
-# Estimer le coût par modèle et par vague avant exécution
-python legi_milei.py estimate --budget 30
-
-# Soumettre un code complet en Batch API Opus 5.5
-python legi_milei.py submit-batch code_commerce --model claude-opus --max-budget-usd 12
-
-# Collecter les résultats, requalifier art. 21/37, reconstruire et auditer les livrables
-python legi_milei.py collect
-python legi_milei.py requalify --code code_commerce
-python legi_milei.py publish
-
-# Audit indépendant reproductible sans le snapshot LEGI (7 Go)
-python scripts/audit_coherence.py --input data/classifications_v2.csv --strict
-
-# Audit de centralité LEGI (graphe de citations externes — contribution @Morateur)
-python scripts/audit_centralite_legi.py --tar extracted/Freemium_legi_global_*.tar.gz --save-index db/legi_centrality_index.json --update-db
-
-# Audit jurisprudentiel Open Data (CE/CAA + Cour de cassation + Conseil constitutionnel) + API Judilibre (PISTE)
-python scripts/audit_jurisprudence.py --legi-tar extracted/Freemium_legi_global_*.tar.gz --update-db
-python scripts/audit_jurisprudence.py --judilibre --update-db
-```
+### Comment contribuer en 2 minutes ?
+- **Sans coder (le plus simple)** : ouvrez une **[Issue GitHub](https://github.com/anonyme2704/legi-milei-V3/issues/new)** en précisant le code concerné, l'article manquant ou à amender, et la raison pratique/juridique.
+- **Via Pull Request** : éditez directement `code_<nom>_minimal/livres.py`, lancez son compilateur (`python scripts/compile_code_<nom>_minimal.py`) et soumettez votre PR. Tous les détails sont dans **[`CONTRIBUTING.md`](CONTRIBUTING.md)**.
 
 ---
 
-## Contributions & audits communautaires
+## 📚 Catalogue complet des 50 codes minimaux (100 % de LEGI)
 
-- **Audit constitutionnel V3.1** (distinction art. 21 vs art. 34/37 : décrets d'application vs décrets autonomes) et script de vérification indépendant [`scripts/audit_coherence.py`](scripts/audit_coherence.py).
-- **Audit de centralité juridique LEGI** ([`scripts/audit_centralite_legi.py`](scripts/audit_centralite_legi.py), contribution originale de [@Morateur](https://github.com/Morateur/legi-milei-V3)) : mesure les **citations externes** (`CITATION`, `CODIFICATION`, `APPLICATION`) sur l'ensemble des codes et lois non codifiées en vigueur afin de repérer les risques de renvois cassés en cascade lors d'une abrogation.
-- **Audit jurisprudentiel Open Data & Judilibre** ([`scripts/audit_jurisprudence.py`](scripts/audit_jurisprudence.py)) : croise chaque section active avec les décisions en accès libre de la **Justice administrative** (`opendata.justice-administrative.fr` — CE & CAA), de l'**ordre judiciaire** (**API Judilibre / PISTE** — Cour de cassation, Cours d'appel, TJ et Tribunaux de commerce depuis 2020 + DILA `CASS`) et du **Conseil constitutionnel** (DILA `CONSTIT` — DC/QPC), afin de mesurer la contentiosité réelle, repérer les verrous QPC et distinguer le « droit vivant » du « droit mort ».
+### ⚖️ Vie économique, Travail, Fiscalité & Finance
+- **Code du travail minimal** (`50` art., remplace `11 776`) — [Lire le texte](code_travail_minimal/CODE_TRAVAIL_MINIMAL.md)
+- **CGI & Procédures fiscales minimal** (`60` art., remplace CGI + 4 Annexes + LPF : `5 176` art.) — [Lire le texte](code_cgi_minimal/CODE_CGI_MINIMAL.md)
+- **CIBS — Impositions biens & services** (`45` art., remplace `1 500`) — [Lire le texte](code_cibs_minimal/CODE_CIBS_MINIMAL.md)
+- **Code de commerce minimal** (`55` art., remplace `7 231`) — [Lire le texte](code_commerce_minimal/CODE_COMMERCE_MINIMAL.md)
+- **Code de la consommation minimal** (`50` art., remplace `1 911`) — [Lire le texte](code_conso_minimal/CODE_CONSO_MINIMAL.md)
+- **Code monétaire et financier minimal** (`60` art., remplace `5 171`) — [Lire le texte](code_comofi_minimal/CODE_COMOFI_MINIMAL.md)
+- **Code des assurances minimal** (`50` art., remplace `2 746`) — [Lire le texte](code_assurances_minimal/CODE_ASSURANCES_MINIMAL.md)
+- **Code de la mutualité minimal** (`40` art., remplace `532`) — [Lire le texte](code_mutualite_minimal/CODE_MUTUALITE_MINIMAL.md)
+- **Code de la commande publique minimal** (`50` art., remplace `1 789`) — [Lire le texte](code_commande_publique_minimal/CODE_COMMANDE_PUBLIQUE_MINIMAL.md)
+- **Code de la propriété intellectuelle minimal** (`50` art., remplace `2 104`) — [Lire le texte](code_pi_minimal/CODE_PI_MINIMAL.md)
+- **Code unique Artisanat, Tourisme, Sport & Cinéma** (`55` art., fusionne 4 codes : `4 316` art.) — [Lire le texte](code_activites_minimal/CODE_ACTIVITES_MINIMAL.md)
+- **Code des douanes minimal** (`45` art., remplace `1 354`) — [Lire le texte](code_douanes_minimal/CODE_DOUANES_MINIMAL.md)
+
+### 🏥 Protection sociale, Santé, Éducation & Famille
+- **Code de la santé publique minimal** (`60` art., remplace `13 551`) — [Lire le texte](code_sante_minimal/CODE_SANTE_MINIMAL.md)
+- **Code de la sécurité sociale minimal** (`60` art., remplace `7 338`) — [Lire le texte](code_secu_minimal/CODE_SECU_MINIMAL.md)
+- **Code unique des pensions** (`45` art., fusionne 3 codes : `1 472` art.) — [Lire le texte](code_pensions_minimal/CODE_PENSIONS_MINIMAL.md)
+- **Code de l'action sociale et des familles (CASF)** (`55` art., remplace `3 660`) — [Lire le texte](code_casf_minimal/CODE_CASF_MINIMAL.md)
+- **Code de l'éducation minimal** (`55` art., remplace `5 017`) — [Lire le texte](code_education_minimal/CODE_EDUCATION_MINIMAL.md)
+- **Code de la recherche minimal** (`45` art., remplace `1 027`) — [Lire le texte](code_recherche_minimal/CODE_RECHERCHE_MINIMAL.md)
+
+### 🏗️ Logement, Territoires, Énergie, Transports & Environnement
+- **Code Construction & Urbanisme minimal** (`55` art., fusionne 2 codes : `7 355` art.) — [Lire le texte](code_urba_construction_minimal/CODE_URBA_CONSTRUCTION_MINIMAL.md)
+- **Code de l'environnement minimal** (`60` art., remplace `7 232`) — [Lire le texte](code_environnement_minimal/CODE_ENVIRONNEMENT_MINIMAL.md)
+- **Code rural & pêche maritime minimal** (`55` art., remplace `9 736`) — [Lire le texte](code_rural_minimal/CODE_RURAL_MINIMAL.md)
+- **Code des transports minimal** (`60` art., remplace `6 815`) — [Lire le texte](code_transports_minimal/CODE_TRANSPORTS_MINIMAL.md)
+- **Code de la route minimal (V1.1)** (`90` art., remplace `1 141`) — [Lire le texte](code_route_minimal/CODE_ROUTE_MINIMAL.md)
+- **Code de la voirie routière minimal** (`40` art., remplace `444`) — [Lire le texte](code_voirie_minimal/CODE_VOIRIE_MINIMAL.md)
+- **Code de l'énergie minimal** (`50` art., remplace `2 791`) — [Lire le texte](code_energie_minimal/CODE_ENERGIE_MINIMAL.md)
+- **CPCE — Télécoms & Postes minimal** (`50` art., remplace `1 232`) — [Lire le texte](code_cpce_minimal/CODE_CPCE_MINIMAL.md)
+- **Code du patrimoine minimal** (`50` art., remplace `1 634`) — [Lire le texte](code_patrimoine_minimal/CODE_PATRIMOINE_MINIMAL.md)
+- **Code minier minimal** (`45` art., remplace `569`) — [Lire le texte](code_minier_minimal/CODE_MINIER_MINIMAL.md)
+- **Code forestier minimal** (`45` art., remplace `1 367`) — [Lire le texte](code_forestier_minimal/CODE_FORESTIER_MINIMAL.md)
+- **Code de l'expropriation minimal** (`35` art., remplace `372`) — [Lire le texte](code_expropriation_minimal/CODE_EXPROPRIATION_MINIMAL.md)
+
+### 🏛️ État, Collectivités, Justice & Institutions
+- **Code général des collectivités territoriales (CGCT)** (`55` art., remplace `6 547`) — [Lire le texte](code_cgct_minimal/CODE_CGCT_MINIMAL.md)
+- **Code général de la fonction publique (CGFP)** (`50` art., remplace `4 239`) — [Lire le texte](code_cgfp_minimal/CODE_CGFP_MINIMAL.md)
+- **CG3P — Propriété des personnes publiques** (`45` art., remplace `1 127`) — [Lire le texte](code_cg3p_minimal/CODE_CG3P_MINIMAL.md)
+- **CRPA — Relations public-administration** (`45` art., remplace `475`) — [Lire le texte](code_crpa_minimal/CODE_CRPA_MINIMAL.md)
+- **Code électoral minimal** (`55` art., remplace `1 213`) — [Lire le texte](code_electoral_minimal/CODE_ELECTORAL_MINIMAL.md)
+- **Code de justice administrative (CJA)** (`45` art., remplace `1 279`) — [Lire le texte](code_cja_minimal/CODE_CJA_MINIMAL.md)
+- **Code de l'organisation judiciaire (COJ)** (`45` art., remplace `986`) — [Lire le texte](code_coj_minimal/CODE_COJ_MINIMAL.md)
+- **Code des juridictions financières (CJF)** (`45` art., remplace `1 303`) — [Lire le texte](code_cjf_minimal/CODE_CJF_MINIMAL.md)
+
+### 🔒 Régalien, Sécurité & Salve Pénale ferme
+- **Code pénal minimal (fermeté constitutionnelle)** (`80` art., remplace `1 213`) — [Lire le texte](code_penal_minimal/CODE_PENAL_MINIMAL.md)
+- **Code de procédure pénale minimal** (`80` art., remplace `2 033`) — [Lire le texte](code_proc_pen_minimal/CODE_PROC_PEN_MINIMAL.md)
+- **Code pénitentiaire minimal (`41-bis`)** (`50` art., remplace `1 786`) — [Lire le texte](code_penitentiaire_minimal/CODE_PENITENTIAIRE_MINIMAL.md)
+- **Code de la justice pénale des mineurs (CJPM)** (`45` art., remplace `471`) — [Lire le texte](code_cjpm_minimal/CODE_CJPM_MINIMAL.md)
+- **Code de la sécurité intérieure (CSI)** (`55` art., remplace `2 888`) — [Lire le texte](code_csi_minimal/CODE_CSI_MINIMAL.md)
+- **CESEDA — Étrangers & Asile** (`55` art., remplace `2 466`) — [Lire le texte](code_ceseda_minimal/CODE_CESEDA_MINIMAL.md)
+- **Code de la défense minimal** (`55` art., remplace `3 420`) — [Lire le texte](code_defense_minimal/CODE_DEFENSE_MINIMAL.md)
+- **Code unique Justice militaire & Service national** (`40` art., fusionne 2 codes : `1 254` art.) — [Lire le texte](code_justice_mil_sn_minimal/CODE_JUSTICE_MIL_SN_MINIMAL.md)
+
+### 📜 Droit civil, Procédure civile & Clôture 100 %
+- **Code civil minimal** (`90` art., remplace `2 897`) — [Lire le texte](code_civil_minimal/CODE_CIVIL_MINIMAL.md)
+- **Code de procédure civile minimal** (`60` art., remplace `2 027`) — [Lire le texte](code_proc_civ_minimal/CODE_PROC_CIV_MINIMAL.md)
+- **Code des procédures civiles d'exécution minimal** (`45` art., remplace `754`) — [Lire le texte](code_proc_civ_exec_minimal/CODE_PROC_CIV_EXEC_MINIMAL.md)
+- **Code de clôture Outre-mer, Distinctions & Micro-codes** (`35` art., fusionne les 7 derniers codes : `1 108` art.) — [Lire le texte](code_cloture_minimal/CODE_CLOTURE_MINIMAL.md)
 
 ---
 
-## Licence
+## 🧭 Écosystème complet (séparation stricte politique / apolitique)
 
-- Code : MIT ([`LICENSE`](LICENSE)).
-- Analyses (CSV, JSON, PDF, dashboard) : CC-BY-4.0.
-- Les textes des lois ne sont pas redistribués dans ce dépôt : ils proviennent des snapshots Open Data LEGI publiés par la DILA ([legifrance.gouv.fr](https://www.legifrance.gouv.fr)).
+Pour éviter toute confusion entre **propositions libérales** et **outils techniques objectifs**, le projet est séparé en **3 dépôts indépendants** :
+
+1. **🟠 Ce dépôt — Propositions libérales (`legi-milei-V3`)** :
+   - **[50 Codes minimaux (100 % LEGI)](https://anonyme2704.github.io/legi-milei-V3/codes-minimaux.html)** — cœur du projet.
+   - **[Explorateur Grille Milei V3](https://anonyme2704.github.io/legi-milei-V3/)** — classification section par section (`7 201` sections, véhicules juridiques `Loi` vs `Décret`, jurisprudence Open Data & Judilibre).
+2. **🟢 Compilateur Droit Français — 100 % apolitique ([`compilateur-droit-fr`](https://anonyme2704.github.io/compilateur-droit-fr/))** :
+   - Linter LEGI 5 familles, axiomes racines, preuves formelles Lean 4 / SymPy, Grammaire Institutionnelle `IG 2.0` & `RegData`.
+3. **🔵 Audit Droit Européen — 100 % apolitique ([`audit-droit-ue`](https://anonyme2704.github.io/audit-droit-ue/))** :
+   - Détection déterministe de références circulaires, divergences FR/EN/DE, corrigenda et qualité légistique EUR-Lex.
+
+---
+
+## 📄 Licence
+
+- Code & compilateurs : **MIT** ([`LICENSE`](LICENSE)).
+- Textes des 50 codes minimaux, analyses et visualisations : **CC-BY-4.0** (réutilisation et amendements libres avec citation).
+- Les textes officiels de référence proviennent des données ouvertes DILA ([legifrance.gouv.fr](https://www.legifrance.gouv.fr)) et EUR-Lex CELLAR.
