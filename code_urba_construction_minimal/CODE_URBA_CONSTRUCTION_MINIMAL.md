@@ -1,0 +1,424 @@
+# Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)
+
+> **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `6,513` articles · `1,030,567` mots · `413` autorisations préalables  
+> **Après (Code minimal)** : **`60` articles** (`-99.08 %`) · **`3,457` mots** (`-99.66 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `10` facultés UE · `10/10` tests PASS
+
+## Livre I — Liberté de construire, propriété et planification simplifiée
+
+### Titre I — Principes et planification parcellaire
+
+#### Article 1 — Liberté de construire et droit de propriété *(`ORDRE_PUBLIC_CONSTITUTION`)*
+
+Le droit de construire est un attribut fondamental du droit de propriété. Tout propriétaire est libre de bâtir, rénover, agrandir, diviser ou changer l'usage de son bien dès lors que le projet respecte les règles publiques explicites, objectives et publiées applicables à la parcelle au titre du présent code.
+
+- **Surtranspositions supprimées** : Renversement du principe : la constructibilité devient la règle en zone urbaine, la restriction l'exception motivée.
+
+#### Article 2 — Plan parcellaire numérique unique et interopérable (INSPIRE) *(`ORDRE_PUBLIC_UE`)*
+
+1. Chaque commune ou établissement public de coopération intercommunale publie un document parcellaire numérique unique, opposable et gratuitement accessible en ligne, indiquant pour chaque parcelle les seules règles de gabarit, d'implantation, de risques naturels ou technologiques et de protection environnementale applicables.
+2. Les données géographiques d'urbanisme sont publiées dans un format ouvert et interopérable conforme à la directive 2007/2/CE (INSPIRE).
+3. Les schémas de cohérence territoriale (SCoT), schémas régionaux prescriptifs (SRADDET) et règlements redondants cessent d'être opposables aux autorisations individuelles de construire.
+
+- **Plancher UE** : 32007L0002 (Directive 2007/2/CE INSPIRE, art. 5, 7 et 11)
+- **Surtranspositions supprimées** : Suppression de l'empilement SRADDET / SCoT / PLUi / PLU : un seul plan parcellaire opposable en ligne.
+
+#### Article 3 — Abrogation des quotas obligatoires de logements sociaux (SRU) *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Aucune commune n'est tenue de respecter un quota légal minimal de logements sociaux ni ne peut faire l'objet d'un prélèvement financier, d'un constat de carence ou d'une reprise préfectorale de ses compétences d'urbanisme à ce titre. Les collectivités demeurent libres de soutenir l'offre de logements par des mécanismes incitatifs.
+
+- **Surtranspositions supprimées** : Abrogation intégrale des quotas SRU obligatoires et des amendes préfectorales sur les communes.
+
+#### Article 4 — Abrogation de l'objectif national Zéro Artificialisation Nette (ZAN) *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Les plafonds nationaux et régionaux de consommation d'espace et d'artificialisation nette des sols (ZAN) sont abrogés. La protection des espaces naturels et agricoles relève du plan parcellaire communal dans le seul respect des zones protégées par le droit de l'Union européenne (article 6) et des zones de risques majeurs (article 7).
+
+- **Surtranspositions supprimées** : Suppression du rationnement foncier centralisé ZAN (100 % franco-français).
+
+#### Article 5 — Évaluation environnementale des plans (plancher UE SEA) *(`ORDRE_PUBLIC_UE`)*
+
+Conformément à la directive 2001/42/CE, l'élaboration ou la révision substantielle d'un plan parcellaire susceptible d'avoir des incidences notables sur l'environnement fait l'objet d'une évaluation environnementale proportionnée comprenant un rapport sur les incidences, la consultation des autorités environnementales et une participation électronique du public. Les modifications mineures ou de densification en zone déjà urbanisée en sont dispensées après examen au cas par cas.
+
+- **Plancher UE** : 32001L0042 (Directive 2001/42/CE SEA, art. 3, 5 et 6)
+- **Surtranspositions supprimées** : Dispense d'évaluation lourde pour les modifications de densification en tissu déjà urbanisé.
+
+#### Article 6 — Protection des sites Natura 2000 (plancher UE Habitats et Oiseaux) *(`ORDRE_PUBLIC_UE`)*
+
+1. Tout plan ou projet non directement lié ou nécessaire à la gestion d'un site Natura 2000, mais susceptible d'affecter ce site de manière significative, fait l'objet d'une évaluation appropriée de ses incidences au regard des objectifs de conservation du site, conformément à l'article 6, paragraphe 3, de la directive 92/43/CEE et à la directive 2009/147/CE.
+2. En cas d'incidence négative et d'absence de solution alternative, le projet peut néanmoins être autorisé pour des raisons impératives d'intérêt public majeur moyennant des mesures compensatoires proportionnées, conformément à l'article 6, paragraphe 4, de la directive 92/43/CEE.
+
+- **Plancher UE** : 31992L0043 (Directive 92/43/CEE Habitats, art. 6 § 3 et § 4) ; 32009L0147 (Directive 2009/147/CE Oiseaux, art. 4)
+- **Surtranspositions supprimées** : Strict périmètre des sites Natura 2000 UE sans surcouches nationales de sanctuarisation.
+
+#### Article 7 — Prévention des risques majeurs et maîtrise de l'urbanisation (Seveso) *(`ORDRE_PUBLIC_UE`)*
+
+Le plan parcellaire maintient des distances de sécurité appropriées entre les zones d'habitation et les établissements présentant des dangers liés aux substances dangereuses, conformément à l'article 13 de la directive 2012/18/UE, ainsi que dans les zones exposées à un risque naturel grave et avéré (inondation majeure, avalanche, glissement de terrain ou risque sismique) établi sur des bases scientifiques objectives.
+
+- **Plancher UE** : 32012L0018 (Directive 2012/18/UE Seveso III, art. 13)
+- **Surtranspositions supprimées** : Critères scientifiques objectifs uniquement, sans gel arbitraire de zones à risque faible.
+
+#### Article 8 — Cartes de bruit et exposition acoustique (plancher UE) *(`ORDRE_PUBLIC_UE`)*
+
+Les cartes de bruit stratégiques et plans d'action relatifs aux agglomérations de plus de cent mille habitants et aux grands axes routiers, ferroviaires et aéroportuaires sont établis et publiés conformément à la directive 2002/49/CE. Les constructions neuves situées dans les zones exposées respectent une isolation acoustique adaptée, sans interdiction générale de construire en zone urbaine.
+
+- **Plancher UE** : 32002L0049 (Directive 2002/49/CE Bruit, art. 7 et 8)
+- **Surtranspositions supprimées** : Remplacement des interdictions rigides par une obligation d'isolation acoustique proportionnée.
+
+### Titre II — Densification, transformation et foncier
+
+#### Article 9 — Densification, surélévation et division de plein droit en zone urbaine *(`ORDRE_PUBLIC_MINIMAL`)*
+
+En zone déjà urbanisée desservie par les réseaux, la surélévation d'un bâtiment existant dans la limite d'un niveau supplémentaire ou de la hauteur des constructions voisines, ainsi que la division d'une maison ou d'un immeuble en plusieurs logements, sont autorisées de plein droit, nonobstant toute règle contraire de densité, d'emprise au sol ou de nombre minimal de places de stationnement, sous la seule réserve de la solidité structurelle et des articles 6, 7 et 12.
+
+- **Surtranspositions supprimées** : Libération immédiate de la surélévation et de la division parcellaire là où les logements manquent.
+
+#### Article 10 — Libre transformation des bureaux et locaux vacants en logements *(`ORDRE_PUBLIC_MINIMAL`)*
+
+La transformation de bureaux, locaux commerciaux ou bâtiments d'activité vacants en logements d'habitation est libre de plein droit sur simple déclaration numérique préalable instruite dans le délai de trente jours prévu à l'article 16, sans modification préalable du plan parcellaire, sans autorisation de changement d'usage et sans obligation de compensation commerciale ou de création de places de stationnement.
+
+- **Surtranspositions supprimées** : Transformation directe et sans obstacle des millions de m² de bureaux vacants en logements.
+
+#### Article 11 — Abrogation des droits de préemption urbains généralisés *(`ORDRE_PUBLIC_CONSTITUTION`)*
+
+Les droits de préemption urbains généralisés (DPU, ZAD et périmètres de préemption commerciale) sont abrogés. L'acquisition forcée d'un bien immobilier par une personne publique ne peut intervenir que par voie d'expropriation pour une nécessité publique légalement constatée et sous la condition d'une juste et préalable indemnité fixée à la valeur de marché, conformément à l'article 17 de la Déclaration des droits de l'homme et du citoyen.
+
+- **Surtranspositions supprimées** : Suppression des DIA systématiques qui ralentissent toutes les ventes immobilières de 2 mois.
+
+#### Article 12 — Encadrement strict des avis patrimoniaux (ABF) *(`ORDRE_PUBLIC_MINIMAL`)*
+
+L'avis conforme de l'architecte des Bâtiments de France n'est requis que pour les travaux portant directement sur un monument historique classé ou situé dans son champ de visibilité immédiat dans un rayon maximal de cent mètres. Au-delà de ce périmètre, son avis est purement consultatif et réputé favorable à défaut de réponse dans un délai de quinze jours.
+
+- **Surtranspositions supprimées** : Fin du veto esthétique discrétionnaire sur 500 m autour de chaque monument.
+
+#### Article 13 — Simplification des règles littoral et montagne *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Dans les communes littorales et de montagne, la protection des espaces naturels remarquables et de la bande littorale inconstructible de cent mètres hors zones déjà urbanisées est maintenue. La densification, le comblement des dents creuses et la réhabilitation du bâti existant au sein des bourgs, villages et hameaux existants sont autorisés de plein droit.
+
+- **Surtranspositions supprimées** : Sécurisation de la construction dans les bourgs et hameaux existants tout en protégeant le littoral naturel.
+
+#### Article 14 — Fiscalité unique et plafonnée de l'aménagement *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Les opérations de construction ne peuvent être soumises qu'à une taxe d'aménagement unique, prévisible dès le dépôt du dossier et plafonnée à cinq pour cent de la valeur forfaitaire au mètre carré, destinée au financement des seuls équipements publics directement rendus nécessaires par l'opération. Les participations empilées et taxes annexes d'urbanisme sont abrogées.
+
+- **Surtranspositions supprimées** : Plafonnement unique et suppression des taxes empilées sur la construction neuve.
+
+## Livre II — Permis unique accéléré et contentieux purgé
+
+### Titre I — Permis unique et délais garantis
+
+#### Article 15 — Guichet numérique unique et dossier unique *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Toute demande d'autorisation de construire, d'aménager ou de démolir s'effectue par un dossier numérique unique déposé auprès d'un guichet unique. L'administration coordonne en interne l'ensemble des services consultés et ne peut exiger aucune pièce déjà détenue par une administration publique ni multiplier les demandes de pièces complémentaires au-delà d'une seule demande motivée dans les quinze jours du dépôt.
+
+- **Surtranspositions supprimées** : Fusion des autorisations éparses en un dossier numérique unique (« dites-le-nous une fois »).
+
+#### Article 16 — Permis tacite de droit sous 30 ou 60 jours *(`ORDRE_PUBLIC_MINIMAL`)*
+
+1. Le délai maximal d'instruction d'une autorisation de construire est de trente jours calendaires pour une maison individuelle, une extension ou une transformation de locaux en logements (article 10), et de soixante jours calendaires pour un immeuble collectif ou un bâtiment d'activité.
+2. À l'expiration de ce délai, le silence de l'administration vaut autorisation tacite de plein droit, immédiatement exécutoire, attestée automatiquement par un certificat généré par le guichet numérique.
+3. Aucune prorogation unilatérale de délai n'est admise, hors les projets soumis à une évaluation environnementale européenne (article 18).
+
+- **Surtranspositions supprimées** : Division par deux à trois des délais de permis et fin des prorogations dilatoires.
+
+#### Article 17 — Travaux dispensés de toute autorisation préalable *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Sont dispensés de toute autorisation d'urbanisme et de toute déclaration préalable : les travaux d'aménagement intérieur sans changement de structure portante, les ravalements courants, l'installation de panneaux solaires en toiture, de pompes à chaleur ou de bornes de recharge, ainsi que les extensions ou annexes d'une surface de plancher n'excédant pas quarante mètres carrés respectant les règles du plan parcellaire.
+
+- **Surtranspositions supprimées** : Suppression des déclarations préalables bureaucratiques pour les petits travaux et extensions <= 40 m².
+
+#### Article 18 — Évaluation des incidences sur l'environnement (strict plancher UE EIA) *(`ORDRE_PUBLIC_UE`)*
+
+Conformément à la directive 2011/92/UE modifiée par la directive 2014/52/UE, seuls les grands projets relevant de son annexe I ainsi que ceux de son annexe II dépassant les seuils objectifs fixés par décret sans abaissement national excessif sont soumis à une évaluation des incidences sur l'environnement. L'autorité rend sa décision motivée dans un délai maximal de quatre-vingt-dix jours à compter de la clôture de la consultation.
+
+- **Plancher UE** : 32011L0092 (Directive 2011/92/UE EIA modifiée 2014/52/UE, art. 2, 4, 5 et 8 bis)
+- **Surtranspositions supprimées** : Alignement sur les seuls grands projets requis par la directive EIA sans abaissement franco-français.
+
+#### Article 19 — Participation électronique du public (Charte de l'environnement et Aarhus) *(`ORDRE_PUBLIC_UE`)*
+
+Lorsque la participation du public est requise par le droit de l'Union européenne (articles 5 ou 18) ou par l'article 7 de la Charte de l'environnement, elle s'effectue par voie électronique pendant une durée de quinze à trente jours, avec mise en ligne intégrale du dossier et synthèse motivée des observations. L'enquête publique papier avec commissaire enquêteur n'est pas requise.
+
+- **Plancher UE** : 32011L0092 (art. 6 : participation du public) ; 32001L0042 (art. 6)
+- **Surtranspositions supprimées** : Généralisation de la participation électronique rapide conforme à Aarhus et à la Charte.
+
+#### Article 20 — Permis accélérés pour les énergies renouvelables (plancher UE RED III) *(`ORDRE_PUBLIC_UE`)*
+
+Les autorisations d'implantation d'équipements d'énergie solaire sur des structures artificielles existantes sont délivrées dans un délai maximal de trois mois (un mois en dessous de 100 kW avec silence vaut accord), et les projets situés dans les zones d'accélération des énergies renouvelables dans un délai maximal de douze mois, conformément à la directive (UE) 2023/2413.
+
+- **Plancher UE** : 32023L2413 (Directive (UE) 2023/2413 RED III, art. 16 bis à 16 quinquies)
+- **Surtranspositions supprimées** : Application directe des délais accélérés européens.
+
+### Titre II — Contentieux purgé et sécurisation des projets
+
+#### Article 21 — Intérêt à agir strictement réservé au voisin directement lésé *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Une personne autre que l'État ou la commune n'est recevable à former un recours contre une autorisation de construire que si la construction est de nature à affecter directement, personnellement et matériellement les conditions d'occupation, d'utilisation ou de jouissance du bien qu'elle détient ou occupe dans le voisinage immédiat. Toute association constituée moins de deux ans avant le dépôt du permis est irrecevable.
+
+- **Surtranspositions supprimées** : Fermeture des recours dilatoires d'associations créées ad hoc ou de voisins éloignés.
+
+#### Article 22 — Délai de recours d'un mois et jugement rapide en 6 mois *(`ORDRE_PUBLIC_MINIMAL`)*
+
+1. Le délai de recours contentieux contre une autorisation de construire est fixé à un mois à compter de l'affichage continu sur le terrain et de la publication sur le guichet numérique unique.
+2. Les moyens sont cristallisés dès le dépôt de la requête. La juridiction administrative statue dans un délai cible de six mois, en premier et dernier ressort pour les opérations de construction de logements situées en zone tendue.
+
+- **Surtranspositions supprimées** : Suppression de l'effet prorogatif du recours gracieux et jugement rapide en 6 mois.
+
+#### Article 23 — Sanction des recours abusifs et du chantage au retrait *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Lorsque le recours contre une autorisation de construire excède la défense des intérêts légitimes du requérant et cause un préjudice au bénéficiaire du permis, le juge condamne le requérant à indemniser l'intégralité du surcoût financier, des pénalités et de la perte de chance liés au retard, assorti d'une amende civile proportionnée. Toute transaction monnayant le désistement d'un recours manifestement infondé est nulle et restituable.
+
+- **Surtranspositions supprimées** : Réparation intégrale obligatoire des retards causés par les recours mafieux ou abusifs.
+
+#### Article 24 — Régularisation en cours d'instance *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Lorsqu'un vice susceptible d'entraîner l'illégalité d'une autorisation de construire peut être régularisé, le juge est tenu de surseoir à statuer et de fixer un délai permettant au bénéficiaire d'obtenir une mesure de régularisation, sans pouvoir prononcer l'annulation totale du projet ni ordonner la démolition d'une construction achevée en l'absence de danger grave.
+
+- **Surtranspositions supprimées** : Sanctuarisation de la régularisation et fin des démolitions disproportionnées pour vice de forme.
+
+#### Article 25 — Déclaration simplifiée d'achèvement et de conformité *(`ORDRE_PUBLIC_MINIMAL`)*
+
+À l'achèvement des travaux, le bénéficiaire ou son maître d'œuvre dépose une attestation numérique d'achèvement et de conformité sur le guichet unique. La conformité est définitivement acquise à défaut de contestation motivée de l'administration dans un délai de trente jours.
+
+- **Surtranspositions supprimées** : Réduction du délai de contestation de conformité à 30 jours.
+
+#### Article 26 — Liberté de recours à l'architecte *(`SUPPLETIF`)*
+
+Le recours à un architecte est facultatif pour toute construction ou extension réalisée par une personne physique n'excédant pas deux cent cinquante mètres carrés de surface de plancher, ainsi que pour toute construction modulaire ou industrialisée bénéficiant d'une certification technique européenne (article 29).
+
+- **Surtranspositions supprimées** : Relèvement du seuil de 150 m² à 250 m² et exemption des constructions modulaires certifiées.
+
+## Livre III — Règles techniques de construction : sécurité et plancher UE
+
+### Titre I — Sécurité, produits et performance énergétique (plancher UE)
+
+#### Article 27 — Exigences essentielles de solidité, sécurité et salubrité *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Tout bâtiment est conçu et construit de manière à garantir, dans des conditions normales d'utilisation, sa stabilité mécanique et structurelle, la sécurité en cas d'incendie, la sécurité d'utilisation des installations électriques et de gaz, ainsi que la salubrité de l'air et de l'eau.
+
+- **Surtranspositions supprimées** : Remplacement de centaines de prescriptions détaillées par des exigences essentielles de résultats.
+
+#### Article 28 — Produits de construction : application directe du règlement UE (marquage CE) *(`ORDRE_PUBLIC_UE`)*
+
+La mise sur le marché et l'utilisation des produits de construction sont exclusivement régies par le règlement (UE) 2024/3110 (et, à titre transitoire, le règlement (UE) n° 305/2011). Tout produit régulièrement revêtu du marquage CE peut être librement commercialisé et mis en œuvre en France sans aucune certification, marque NF, avis technique ou agrément national supplémentaire.
+
+- **Plancher UE** : 32024R3110 (Règlement (UE) 2024/3110 Produits de construction, d'application directe)
+- **Surtranspositions supprimées** : Libre circulation totale des matériaux marqués CE et fin des surcoûts de certifications nationales.
+
+#### Article 29 — Eurocodes et liberté d'innovation constructive *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Le respect des normes européennes harmonisées (Eurocodes) vaut présomption de conformité aux exigences de l'article 27. Tout procédé innovant (construction bois, modulaire hors site, biosourcé, impression 3D) démontrant par essai ou calcul un niveau équivalent de sécurité est admis de plein droit.
+
+- **Surtranspositions supprimées** : Liberté d'innovation constructive sans dossier administratif d'expérimentation.
+
+#### Article 30 — Performance énergétique des bâtiments neufs (strict plancher EPBD 2024/1275) *(`ORDRE_PUBLIC_UE`)*
+
+Conformément à l'article 7 de la directive (UE) 2024/1275 sur la performance énergétique des bâtiments, les bâtiments neufs respectent les exigences minimales de performance énergétique et deviennent des bâtiments à émissions nulles à compter du 1er janvier 2028 pour les bâtiments occupés par des organismes publics et du 1er janvier 2030 pour tous les autres bâtiments neufs, avec calcul du potentiel de réchauffement global sur le cycle de vie selon le calendrier de l'article 7, paragraphe 2. Toute exigence nationale anticipée ou plus stricte (seuils carbone RE2020 2025/2028) est abrogée.
+
+- **Plancher UE** : 32024L1275 (Directive (UE) 2024/1275 EPBD, art. 7)
+- **Surtranspositions supprimées** : Abrogation de la surtransposition RE2020 et alignement exact sur le calendrier européen 2028/2030.
+
+#### Article 31 — Rénovation du parc et abrogation des interdictions de louer par DPE *(`ORDRE_PUBLIC_UE`)*
+
+1. Conformément à l'article 9, paragraphe 2, de la directive (UE) 2024/1275, l'objectif national de réduction de la consommation moyenne d'énergie primaire du parc résidentiel est poursuivi par une trajectoire globale incitative et la rénovation des bâtiments publics, sans aucune obligation individuelle de travaux ni interdiction de mise en location fondée sur la classe énergétique.
+2. Les interdictions françaises de location des logements classés G, F et E (loi Climat et Résilience) ainsi que les gels de loyers associés sont abrogés.
+3. Pour les bâtiments non résidentiels, seules s'appliquent les normes minimales prévues à l'article 9, paragraphe 1, de la directive (UE) 2024/1275 (rénovation des 16 % les moins performants d'ici 2030 et 26 % d'ici 2033, avec toutes les exemptions de l'article 9, paragraphe 6).
+
+- **Plancher UE** : 32024L1275 (Directive (UE) 2024/1275 EPBD, art. 9 § 1, § 2 et § 6)
+- **Surtranspositions supprimées** : Remise immédiate sur le marché locatif des centaines de milliers de logements gelés par le DPE (100 % conforme à l'art. 9 § 2 EPBD qui n'impose aucune interdiction de location !).
+
+#### Article 32 — Certificat de performance énergétique (DPE) strictement informatif *(`ORDRE_PUBLIC_UE`)*
+
+Conformément aux articles 19 et 20 de la directive (UE) 2024/1275, un certificat de performance énergétique valable dix ans est remis lors de la construction, de la vente ou de la location d'un bâtiment. Ce certificat a une valeur exclusivement informative ; il n'emporte ni nullité du contrat, ni interdiction de louer, ni blocage du loyer.
+
+- **Plancher UE** : 32024L1275 (Directive (UE) 2024/1275 EPBD, art. 19 et 20)
+- **Surtranspositions supprimées** : Suppression de l'opposabilité juridique du DPE (retour au rôle informatif prévu par la directive).
+
+#### Article 33 — Énergie solaire et mobilité électrique (strict plancher EPBD) *(`ORDRE_PUBLIC_UE`)*
+
+Les exigences d'installation d'énergie solaire sur les bâtiments publics et grands bâtiments non résidentiels neufs ou rénovés, ainsi que de pré-câblage pour points de recharge de véhicules électriques, s'appliquent exclusivement aux seuils, surfaces et échéances prévus aux articles 10 et 14 de la directive (UE) 2024/1275, en exerçant l'ensemble des dérogations de faisabilité économique et technique prévues par ces articles.
+
+- **Plancher UE** : 32024L1275 (Directive (UE) 2024/1275 EPBD, art. 10 et 14)
+- **Surtranspositions supprimées** : Alignement strict sur le calendrier et les dérogations économiques de l'EPBD.
+
+#### Article 34 — Ascenseurs (strict plancher directive 2014/33/UE) *(`ORDRE_PUBLIC_UE`)*
+
+La mise sur le marché, la mise en service et la conformité des ascenseurs et de leurs composants de sécurité sont exclusivement régies par la directive 2014/33/UE (exigences essentielles de sécurité de son annexe I et marquage CE). Les ascenseurs en service font l'objet d'un contrat de maintenance librement conclu et d'un contrôle technique de sécurité tous les cinq ans.
+
+- **Plancher UE** : 32014L0033 (Directive 2014/33/UE Ascenseurs, art. 4 à 6 et annexe I)
+- **Surtranspositions supprimées** : Maintien de la sécurité UE sans surcouche réglementaire française.
+
+### Titre II — Accessibilité, incendie et garanties
+
+#### Article 35 — Accessibilité pragmatique et logements évolutifs *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Les établissements recevant du public neufs et les parties communes des immeubles d'habitation collectifs neufs comportant un ascenseur assurent l'accessibilité aux personnes à mobilité réduite. Dans les bâtiments d'habitation neufs, vingt pour cent des logements sont accessibles dès la construction et les autres sont conçus comme évolutifs par travaux simples. Dans le bâti existant, l'accessibilité n'est requise que dans la mesure où elle est techniquement réalisable et financièrement proportionnée.
+
+- **Surtranspositions supprimées** : Généralisation pragmatique des logements évolutifs et proportionnalité dans l'existant.
+
+#### Article 36 — Sécurité incendie fondée sur les normes européennes *(`ORDRE_PUBLIC_MINIMAL`)*
+
+La réaction et la résistance au feu des matériaux et des structures sont appréciées selon les classes européennes harmonisées (EN 13501). Les établissements recevant du public de faible capacité (cinquième catégorie) sont soumis à un régime déclaratif simple sans passage préalable devant une commission consultative de sécurité.
+
+- **Surtranspositions supprimées** : Allègement majeur pour les petits commerces, restaurants et bureaux (5e catégorie).
+
+#### Article 37 — Garantie décennale et liberté d'assurance *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Tout constructeur d'un ouvrage demeure responsable pendant dix ans des dommages compromettant la solidité de l'ouvrage ou le rendant impropre à sa destination, conformément aux articles 1792 et suivants du code civil. L'obligation d'assurance dommages-ouvrage est supprimée pour les particuliers construisant pour eux-mêmes ou leurs proches.
+
+- **Surtranspositions supprimées** : Économie directe de 3 000 à 8 000 € pour les ménages faisant construire leur maison.
+
+#### Article 38 — Vente en l'état futur d'achèvement (VEFA) simplifiée *(`SUPPLETIF`)*
+
+La vente d'un immeuble à construire comporte une garantie financière d'achèvement ou de remboursement. Les échéances d'appels de fonds, les tolérances de surface et les modalités de livraison sont librement convenues au contrat.
+
+- **Surtranspositions supprimées** : Maintien de la garantie d'achèvement tout en libérant les modalités contractuelles.
+
+#### Article 39 — Dossier de diagnostic numérique réduit au strict nécessaire *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Lors de la vente d'un bien immobilier, le dossier de diagnostic technique remis par voie numérique est limité au certificat de performance énergétique informatif (article 32), au constat amiante pour les immeubles antérieurs au 1er juillet 1997, au constat plomb pour les immeubles antérieurs à 1949 et à l'état des risques majeurs (article 7). Tout autre diagnostic préalable obligatoire (audit énergétique supplémentaire, termites, électricité/gaz de plus de 15 ans, bruit, mérule, carrez formaliste) est rendu facultatif.
+
+- **Plancher UE** : 32024L1275 (art. 19 : DPE informatif)
+- **Surtranspositions supprimées** : Division par trois du coût et du volume des diagnostics immobiliers obligatoires.
+
+## Livre IV — Location, logement et copropriété libres
+
+### Titre I — Liberté locative et protection de la propriété
+
+#### Article 40 — Liberté contractuelle du bail d'habitation *(`SUPPLETIF`)*
+
+Le bail d'habitation est librement négocié entre le bailleur et le locataire quant à sa durée, au montant du dépôt de garantie, aux modalités de révision du loyer, à la répartition des charges et aux conditions de renouvellement ou de congé, sous la seule réserve des dispositions d'ordre public du présent Livre.
+
+- **Surtranspositions supprimées** : Fin de la rigidité de la loi de 1989 qui dissuade les propriétaires de mettre en location.
+
+#### Article 41 — Liberté des loyers (abrogation de l'encadrement) *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Le montant du loyer initial, son évolution lors du renouvellement et sa révision en cours de bail sont librement fixés par les parties. Tout dispositif national ou local d'encadrement des loyers ou de plafonnement à la relocation est abrogé.
+
+- **Surtranspositions supprimées** : Abrogation complète de l'encadrement des loyers et du plafonnement à la relocation.
+
+#### Article 42 — Exigence minimale de décence et de sécurité du logement *(`ORDRE_PUBLIC_CONSTITUTION`)*
+
+Le bailleur remet au locataire un logement ne présentant pas de risque manifeste pour la sécurité physique ou la santé (clos et couvert, alimentation en eau potable, évacuation, sécurité des installations électriques et de gaz, chauffage fonctionnel). La décence est totalement indépendante de la classe énergétique du certificat prévu à l'article 32.
+
+- **Surtranspositions supprimées** : Décorrélation totale entre décence réelle (sécurité/salubrité) et note DPE.
+
+#### Article 43 — Régime supplétif du bail d'habitation *(`SUPPLETIF`)*
+
+À défaut de stipulation contraire dans le contrat de bail : le bail est conclu pour une durée d'un an renouvelable tacitement ; le préavis de résiliation est d'un mois pour le locataire et de trois mois pour le bailleur ; un état des lieux contradictoire numérique est établi à l'entrée et à la sortie ; le loyer peut être révisé annuellement selon l'indice de référence des loyers.
+
+- **Surtranspositions supprimées** : Sécurité d'un régime par défaut clair pour les particuliers sans bloquer la liberté contractuelle.
+
+#### Article 44 — Expulsion rapide en cas d'impayé ou de squat *(`ORDRE_PUBLIC_CONSTITUTION`)*
+
+1. En cas d'occupation sans droit ni titre (squat) d'un logement ou d'un local, le préfet procède à l'évacuation forcée dans un délai maximal de quarante-huit heures sur simple preuve de la propriété.
+2. En cas de défaut de paiement du loyer pendant deux mois consécutifs, la clause résolutoire acquiert plein effet après un commandement demeuré infructueux quinze jours ; le juge constate la résiliation en référé sous trente jours et ordonne l'expulsion.
+3. La trêve hivernale ne s'applique pas aux occupants sans droit ni titre ni aux locataires de mauvaise foi n'ayant entrepris aucune démarche de règlement. Tout refus ou retard de l'État à accorder le concours de la force publique ouvre droit de plein droit au remboursement mensuel intégral du loyer et des charges par l'État au propriétaire.
+
+- **Surtranspositions supprimées** : Fin du risque d'impayé interminable : libère massivement l'offre locative sans exiger de garants excessifs.
+
+#### Article 45 — Liberté de la location meublée et saisonnière (plancher UE 2024/1028) *(`ORDRE_PUBLIC_UE`)*
+
+La location de courte durée d'un logement est libre, sous la seule réserve de la procédure d'enregistrement numérique simple et du partage de données prévus par le règlement (UE) 2024/1028. Les autorisations préalables municipales de changement d'usage, les obligations de compensation commerciale et les plafonds locaux arbitraires de nuitées sont abrogés.
+
+- **Plancher UE** : Règlement (UE) 2024/1028 (collecte et partage de données locations de courte durée, d'application directe)
+- **Surtranspositions supprimées** : Suppression des restrictions municipales de changement d'usage au-delà de l'enregistrement UE.
+
+### Titre II — Copropriété, logement social et intermédiation
+
+#### Article 46 — Copropriété simplifiée et vote électronique *(`SUPPLETIF`)*
+
+Les assemblées générales de copropriété peuvent se tenir par voie électronique et statuer à la majorité simple des voix exprimées sur tout acte d'administration, d'entretien courant ou de travaux d'amélioration et de rénovation énergétique. Le choix du syndic et la durée de son mandat sont entièrement libres.
+
+- **Surtranspositions supprimées** : Déblocage de la gouvernance des copropriétés par le vote électronique et la majorité simple.
+
+#### Article 47 — Recentrage du logement social et vente libre aux occupants *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Les baux de logements sociaux sont réexaminés tous les trois ans au regard des ressources effectives du foyer ; tout dépassement durable des plafonds met fin au droit au maintien dans les lieux moyennant un préavis de douze mois ou entraîne l'application du loyer de marché. Les organismes de logement social peuvent librement vendre leurs logements vacants ou occupés à leurs locataires au prix du marché décoté, sans autorisation préfectorale.
+
+- **Surtranspositions supprimées** : Fluidification du parc social et accès facilité à la propriété pour les locataires.
+
+#### Article 48 — Liberté des formes innovantes d'accession et d'habitat *(`SUPPLETIF`)*
+
+Les contrats de location-accession, de bail réel, de démembrement de propriété, de coliving ou d'habitat modulaire et réversible sont librement conclus entre les parties sans agrément administratif ni cahier des charges imposé.
+
+- **Surtranspositions supprimées** : Ouverture des mécanismes d'accession innovants à tous les acteurs privés.
+
+#### Article 49 — Liberté de l'intermédiation immobilière *(`ORDRE_PUBLIC_MINIMAL`)*
+
+L'activité d'intermédiation et de gestion immobilière s'exerce librement moyennant une assurance de responsabilité civile professionnelle et, en cas de maniement de fonds tiers, une garantie financière. Les plafonds réglementaires d'honoraires d'agence et les conditions corporatistes de délivrance de carte professionnelle sont abrogés.
+
+- **Plancher UE** : 32006L0123 (Directive Services 2006/123/CE : suppression des tarifs imposés et autorisations disproportionnées)
+- **Surtranspositions supprimées** : Concurrence libre sur l'intermédiation immobilière conforme à la directive Services.
+
+#### Article 50 — Police ciblée des immeubles menaçant ruine *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Le maire peut enjoindre au propriétaire d'un immeuble présentant un péril grave et avéré pour la sécurité publique de réaliser les travaux strictement nécessaires à la mise en sécurité, après expertise contradictoire. En cas d'inexécution dans le délai fixé, la commune peut exécuter les travaux d'office aux frais du propriétaire.
+
+- **Surtranspositions supprimées** : Unification en un seul article ciblé sur le danger physique réel.
+
+#### Article 51 — Protection des données immobilières *(`ORDRE_PUBLIC_UE`)*
+
+Le traitement des données personnelles des acquéreurs, locataires et candidats à la location est exclusivement régi par le règlement (UE) 2016/679 (RGPD), sans liste réglementaire française limitative supplémentaire de pièces justificatives.
+
+- **Plancher UE** : 32016R0679 (RGPD, art. 5 et 6)
+- **Surtranspositions supprimées** : Application directe du principe de minimisation du RGPD.
+
+## Livre V — Clauses de fermeture, sanctions et abrogation
+
+### Titre I — Fermeture, sanctions et abrogation
+
+#### Article 52 — Interprétation stricte des restrictions au droit de propriété *(`ORDRE_PUBLIC_MINIMAL`)*
+
+1. Les dispositions du présent code qui transposent un acte de l'Union européenne s'interprètent conformément à cet acte.
+2. Toute restriction nationale à la liberté de construire, de rénover, de vendre ou de louer est d'interprétation stricte. Les facultés de durcissement ouvertes aux États membres par les directives européennes mentionnées au présent code sont réputées non exercées sauf mention expresse.
+
+- **Surtranspositions supprimées** : Clause de fermeture empêchant la recréation prétorienne de contraintes d'urbanisme ou locatives.
+
+#### Article 53 — Interdiction des surcouches techniques locales ou réglementaires *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Aucun document d'urbanisme local, arrêté municipal ou décret ne peut imposer de norme technique de construction, de performance énergétique ou de matériaux plus contraignante que les exigences du Livre III et des actes de l'Union européenne qui y sont mentionnés.
+
+- **Surtranspositions supprimées** : Fin des « chartes promoteurs » municipales et des sur-normes locales renchérissant le logement.
+
+#### Article 54 — Droit à l'erreur et régularisation amiable *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Hors danger grave et imminent pour la sécurité publique ou construction réalisée en fraude délibérée dans une zone protégée (articles 6 et 7), toute constatation d'irrégularité formelle fait l'objet d'une mise en demeure amiable accordant un délai raisonnable de régularisation avant toute sanction.
+
+- **Surtranspositions supprimées** : Principe général du droit à l'erreur et de régularisation préalable.
+
+#### Article 55 — Dépénalisation et sanctions proportionnées *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Les infractions aux dispositions d'ordre public du présent code sont sanctionnées par des amendes civiles ou administratives proportionnées. Les sanctions pénales privatives de liberté sont exclusivement réservées aux atteintes délibérées mettant gravement en danger la vie ou l'intégrité physique des occupants ou du public, ainsi qu'à la fraude grave.
+
+- **Surtranspositions supprimées** : Dépénalisation massive du droit de l'urbanisme et de la construction.
+
+#### Article 56 — Prescription courte des irrégularités formelles *(`ORDRE_PUBLIC_MINIMAL`)*
+
+L'action administrative ou civile fondée sur une irrégularité formelle de construction ou d'urbanisme se prescrit par deux ans à compter de l'achèvement des travaux, sans préjudice de la garantie décennale de solidité (article 37).
+
+- **Surtranspositions supprimées** : Sécurisation rapide du patrimoine bâti après 2 ans.
+
+#### Article 57 — Médiation et arbitrage rapides *(`SUPPLETIF`)*
+
+Les parties à un contrat de construction, de vente immobilière, de bail ou de copropriété peuvent librement convenir d'une clause de médiation ou d'arbitrage rapide pour régler tout différend relatif à son exécution.
+
+- **Plancher UE** : Directive 2008/52/CE (médiation)
+- **Surtranspositions supprimées** : Désengorgement des tribunaux par les modes alternatifs rapides.
+
+#### Article 58 — Transparence publique sur les délais de permis et l'offre de logements *(`ORDRE_PUBLIC_MINIMAL`)*
+
+Chaque commune publie annuellement en open data le nombre de demandes de permis déposées, le délai médian d'instruction, le taux d'autorisations tacites (article 16) et le nombre de logements autorisés et mis en chantier.
+
+- **Surtranspositions supprimées** : Redevabilité publique directe des maires sur la construction de logements.
+
+#### Article 59 — Clause de sauvegarde européenne *(`ORDRE_PUBLIC_UE`)*
+
+Aucune disposition transposant un acte de l'Union européenne non reprise au présent code ne cesse de produire effet avant sa reprise ou sa codification dédiée.
+
+- **Surtranspositions supprimées** : Sécurité juridique absolue contre tout défaut involontaire de transposition UE.
+
+#### Article 60 — Abrogation des anciens codes et entrée en vigueur *(`ORDRE_PUBLIC_MINIMAL`)*
+
+1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'urbanisme (2 450 articles) et de l'ancien code de la construction et de l'habitation (4 063 articles) est abrogé, sous réserve de l'article 59.
+2. Le présent code entre en vigueur douze mois après sa promulgation. Les baux et autorisations antérieurs demeurent régis par la loi en vigueur lors de leur conclusion ou délivrance, sauf accord des parties ou dispositions immédiatement applicables des articles 31 et 44.
+
+- **Surtranspositions supprimées** : Abrogation intégrale de 6 513 articles et 413 autorisations préalables au profit d'un code unifié de 60 articles.
