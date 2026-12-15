@@ -147,13 +147,13 @@ Les outils sont désormais communs (`scripts/code_minimal_lib.py`) : le pilote d
 
 ### Résultat du pilote
 
-| | Code de la consommation minimal V1.3 | Code du travail minimal V3.2 |
-|---|---|---|
-| Articles (actuel → minimal) | 1 928 → 77 | 11 479 → 103 |
-| Exigences UE ancrées et satisfaites | 194 / 194 | 238 / 238 |
-| Facultés d'allègement exploitées | 26 | 35 |
-| Concordance article par article | 9 directives, aucun oubli | 23 directives, aucun oubli |
-| Relectures indépendantes | 2 (16 puis 7 constats intégrés) | 2 (22 puis 6 constats intégrés) |
+| | Code de la consommation minimal V1.3 | Code du travail minimal V3.2 | Code de commerce minimal V1.0 |
+|---|---|---|---|
+| Articles (actuel → minimal) | 1 928 → 77 | 11 479 → 103 | 7 246 → 151 |
+| Exigences UE ancrées et satisfaites | 194 / 194 | 238 / 238 | 655 / 655 |
+| Facultés d'allègement exploitées | 26 | 35 | 231 |
+| Concordance article par article | 9 directives, aucun oubli | 23 directives, aucun oubli | 17 directives, aucun oubli |
+| Relectures indépendantes | 2 (16 puis 7 constats intégrés) | 2 (22 puis 6 constats intégrés) | 1 (89 constats, 88 intégrés) |
 
 ## 8. Limites de cette étude
 

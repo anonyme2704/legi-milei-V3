@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12 20:37:22",
-  "title": "Code de la consommation minimal (V1.3)",
+  "generated_at": "2026-12-15 12:20:37",
+  "title": "Code de la consommation minimal (V1.4)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 77,
-    "words_count": 8206,
+    "words_count": 8835,
     "broken_internal_refs": [],
-    "internal_edges_count": 45,
+    "internal_edges_count": 46,
     "typos": [],
     "eu_requirements_total": 194,
     "eu_requirements_ok": 194,
@@ -60,10 +60,10 @@
     "new_articles": 77,
     "articles_reduction_pct": 96.01,
     "old_words": 210806,
-    "new_words": 8206,
-    "words_reduction_pct": 96.11,
+    "new_words": 8835,
+    "words_reduction_pct": 95.81,
     "reading_time_old_hours": 16.0,
-    "reading_time_new_minutes": 37
+    "reading_time_new_minutes": 40
   },
   "inventory_old": {
     "code_slug": "code_consommation",
@@ -3397,7 +3397,7 @@
       "titre_section": "Titre II — Pratiques commerciales",
       "titre": "Pratiques déloyales en toutes circonstances",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Sont réputées déloyales en toutes circonstances les pratiques énumérées à l'annexe I de la directive 2005/29/CE, dans sa rédaction en vigueur, qui s'applique comme disposition du présent code, notamment : l'affichage d'un label de développement durable qui n'est pas fondé sur un système de certification ou établi par une autorité publique ; toute allégation environnementale générique sans performance environnementale excellente reconnue ; l'allégation, fondée sur la compensation des émissions, d'un impact neutre, réduit ou positif du produit sur l'environnement ; la présentation de faux avis de consommateurs ; le classement payant non signalé dans des résultats de recherche ; la revente de billets acquis par des moyens automatisés.",
+      "texte": "1. Sont réputées déloyales en toutes circonstances les pratiques énumérées à l'annexe I de la directive 2005/29/CE, dans sa rédaction en vigueur, qui s'applique comme disposition du présent code.\n2. Constituent notamment des pratiques commerciales trompeuses en toutes circonstances : la fausse affirmation d'être signataire d'un code de conduite ou d'avoir reçu un agrément public ; l'affichage d'un certificat, label de qualité ou label de développement durable qui n'est pas fondé sur un système de certification ou établi par une autorité publique ; toute allégation environnementale générique sans performance environnementale excellente reconnue ; l'allégation, fondée sur la compensation des émissions, d'un impact neutre, réduit ou positif du produit sur l'environnement ; l'affirmation fausse qu'un produit ne sera disponible que pendant une période très limitée ; la publicité appât sans stocks raisonnables ; la création ou la promotion d'un système pyramidal ; la présentation comme gratuits de biens ou services impliquant des frais autres que les coûts inévitables ; la fausse présentation d'un professionnel comme consommateur ; le classement payant non signalé dans des résultats de recherche ; la présentation de faux avis de consommateurs ou l'achat de faux avis ; la revente de billets acquis par des moyens automatisés ; l'omission d'informer qu'une mise à jour logicielle nuit à la fonctionnalité du bien ou la présentation comme nécessaire d'une mise à jour qui ne vise qu'à améliorer des fonctionnalités.\n3. Constituent notamment des pratiques commerciales agressives en toutes circonstances : donner l'impression au consommateur qu'il ne pourra quitter les lieux avant d'avoir conclu un contrat ; effectuer des visites personnelles à son domicile en ignorant sa demande de quitter les lieux ; se livrer à des sollicitations répétées et non souhaitées par téléphone, télécopieur ou courrier électronique ; inciter directement les enfants, dans une publicité, à acheter ou à persuader leurs parents d'acheter ; exiger le paiement immédiat ou différé de produits non demandés (vente forcée) ; créer la fausse impression que le consommateur a déjà gagné ou gagnera un prix alors qu'aucun prix n'existe ou que son obtention suppose un versement.",
       "sources_ue": [
         "32005L0029 (annexe I)",
         "32019L2161 (points 11 bis et 23 bis à 23 quater)",
@@ -3634,7 +3634,7 @@
       "titre_section": "Titre I — Contrats à distance et hors établissement",
       "titre": "Services financiers conclus à distance",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Les articles 16 bis à 16 sexies de la directive 2011/83/UE, issus de la directive (UE) 2023/2673, s'appliquent comme dispositions du présent code aux contrats à distance portant sur des services financiers.\n2. Le consommateur dispose d'un délai de quatorze jours pour se rétracter, porté à trente jours pour les retraites individuelles ; il ne doit que le prix du service effectivement fourni avant la rétractation, y compris en matière d'assurance.\n3. Le professionnel fournit des explications adéquates sur le contrat proposé ; lorsqu'il utilise des outils en ligne, le consommateur peut obtenir une intervention humaine.",
+      "texte": "1. Les articles 16 bis à 16 sexies de la directive 2011/83/UE, issus de la directive (UE) 2023/2673, s'appliquent comme dispositions du présent code aux contrats à distance portant sur des services financiers.\n2. Le consommateur dispose d'un délai de quatorze jours pour se rétracter, porté à trente jours pour les retraites individuelles ; il ne doit que le prix du service effectivement fourni avant la rétractation, y compris en matière d'assurance. Lorsque le contrat est conclu au moyen d'une interface en ligne, la fonction de rétractation prévue à l'article 27 est mise à disposition pendant tout le délai.\n3. Le professionnel fournit en temps utile les informations précontractuelles essentielles et des explications adéquates sur le contrat proposé ; lorsqu'il utilise des outils en ligne, le consommateur peut obtenir une intervention humaine. Il est interdit de concevoir ou d'exploiter l'interface en ligne de manière à tromper, manipuler ou altérer sensiblement la capacité du consommateur à prendre une décision libre et éclairée.",
       "sources_ue": [
         "32023L2673 (Directive (UE) 2023/2673)"
       ],
@@ -3822,7 +3822,7 @@
       "titre_section": "Titre IV — Contenus et services numériques",
       "titre": "Responsabilité, recours et action récursoire",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Le professionnel répond des défauts de fourniture et de conformité dans les conditions des articles 11 à 18 de la directive (UE) 2019/770, qui s'appliquent comme dispositions du présent code. Il supporte la charge de la preuve de la conformité dans les conditions de l'article 12 de cette directive. Le consommateur a droit à la mise en conformité, à une réduction du prix ou à la résolution du contrat.\n2. Le professionnel qui a répondu d'un défaut imputable à une personne située en amont dans la chaîne de transactions dispose d'un recours contre elle, dans les conditions convenues ou, à défaut, selon le droit commun.",
+      "texte": "1. Le professionnel répond de tout défaut de fourniture ainsi que de tout défaut de conformité existant au moment de la fourniture unique et apparaissant dans un délai de deux ans, ou apparaissant pendant toute la période contractuelle en cas de fourniture continue, dans les conditions des articles 11 à 18 de la directive (UE) 2019/770, qui s'appliquent comme dispositions du présent code.\n2. Il supporte la charge de la preuve de la conformité pendant un an à compter de la fourniture unique et pendant toute la durée de la fourniture continue, dans les conditions de l'article 12 de cette directive.\n3. Le consommateur a droit à la mise en conformité sans frais, dans un délai raisonnable et sans inconvénient majeur ; lorsque la mise en conformité est impossible, disproportionnée, non effectuée ou échoue, il a droit à une réduction proportionnelle du prix ou à la résolution du contrat (sauf défaut mineur lorsque le prix a été payé). En cas de résolution, le professionnel rembourse le consommateur dans les quatorze jours et met à sa disposition tout contenu non personnel fourni ou créé par le consommateur.\n4. Le professionnel qui a répondu d'un défaut imputable à une personne située en amont dans la chaîne de transactions dispose d'un recours contre elle, dans les conditions convenues ou, à défaut, selon le droit commun.",
       "sources_ue": [
         "32019L0770 (art. 11 à 18 et 20)"
       ],
@@ -3892,7 +3892,7 @@
       "titre_section": "Titre VI — Contrats particuliers",
       "titre": "Contrats d'utilisation de biens à temps partagé",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Les contrats d'utilisation de biens à temps partagé, de produits de vacances à long terme, de revente et d'échange sont régis par les articles 3 à 12 de la directive 2008/122/CE, qui s'appliquent comme dispositions du présent code. Le consommateur dispose d'un délai de quatorze jours pour se rétracter ; tout paiement d'avance, garantie ou reconnaissance de dette est interdit pendant ce délai et, pour les contrats de revente, jusqu'à ce que la vente ait effectivement eu lieu ou qu'il ait été mis fin au contrat.",
+      "texte": "1. Les contrats d'utilisation de biens à temps partagé, de produits de vacances à long terme, de revente et d'échange sont régis par les articles 3 à 12 de la directive 2008/122/CE, qui s'appliquent comme dispositions du présent code.\n2. En temps utile avant que le consommateur ne soit lié, le professionnel lui fournit gratuitement, sur papier ou sur un autre support durable, le formulaire d'information standardisé correspondant au type de contrat ainsi que le formulaire de rétractation.\n3. Le consommateur dispose d'un délai de quatorze jours pour se rétracter sans frais ; tout paiement d'avance, garantie ou reconnaissance de dette est interdit pendant ce délai et, pour les contrats de revente, jusqu'à ce que la vente ait effectivement eu lieu ou qu'il ait été mis fin au contrat. Pour un produit de vacances à long terme, le paiement s'effectue exclusivement par annuités égales, et le consommateur peut résilier le contrat sans pénalité dans les quatorze jours suivant chaque demande de paiement à compter de la deuxième annuité.",
       "sources_ue": [
         "32008L0122 (Directive 2008/122/CE)"
       ],
@@ -3920,7 +3920,7 @@
       "titre_section": "Titre VI — Contrats particuliers",
       "titre": "Contrats de fourniture d'électricité et de gaz",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Les droits contractuels des clients finals prévus aux articles 10 à 12 et 18 de la directive (UE) 2019/944 pour l'électricité et aux articles 11 à 13 et 16 de la directive (UE) 2024/1788 pour le gaz naturel s'appliquent comme dispositions du présent code, notamment le droit de changer de fournisseur sans frais et l'information préalable sur toute modification des conditions contractuelles.",
+      "texte": "1. Les droits contractuels des clients finals prévus aux articles 10 à 12 et 18 de la directive (UE) 2019/944 pour l'électricité et aux articles 11 à 13 et 16 de la directive (UE) 2024/1788 pour le gaz naturel s'appliquent comme dispositions du présent code.\n2. Le client résidentiel reçoit un résumé clair des principales conditions contractuelles avant la conclusion, une facturation exacte, gratuite et compréhensible fondée sur la consommation réelle, ainsi que toute notification de modification des conditions contractuelles ou des prix au moins deux semaines à l'avance (un mois pour les ménages) avec faculté de résilier sans frais.\n3. Le droit de changer de fournisseur est exercé dans un délai maximal de trois semaines (le processus technique ne dépassant pas vingt-quatre heures à compter de 2026) et sans frais de résiliation, sous réserve des indemnités proportionnées permises pour la résiliation anticipée d'un contrat à durée déterminée et à prix fixe.",
       "sources_ue": [
         "32019L0944 (Directive (UE) 2019/944, art. 10 à 12 et 18)",
         "32024L1788 (Directive (UE) 2024/1788, art. 11 à 13 et 16)"
@@ -4047,7 +4047,7 @@
       "titre_section": "Titre II — Crédit immobilier",
       "titre": "Crédit immobilier",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Les contrats de crédit relatifs aux biens immobiliers à usage résidentiel sont régis par la directive 2014/17/UE, dont les dispositions s'appliquent comme dispositions du présent code : publicité, fiche d'information standardisée européenne, explications adéquates, évaluation de la solvabilité, interdiction des ventes liées sauf exceptions, prêts en devise, remboursement anticipé, retards de paiement et saisie. L'autorité chargée du contrôle des prêteurs les encourage à faire preuve d'une tolérance raisonnable avant d'engager une saisie.\n3. Lorsque le crédit est libellé dans une monnaie autre que celle dans laquelle l'emprunteur perçoit ses revenus ou détient les actifs servant au remboursement, ou que celle de l'État membre où il résidait lors de la conclusion ou réside actuellement, l'emprunteur peut à tout moment le convertir dans l'une de ces monnaies, au choix du prêteur indiqué au contrat, au taux de change du marché applicable le jour de la demande. Le prêteur l'avertit sur un support durable au moins lorsque le montant restant dû ou les échéances varient de plus de 20 % par rapport à l'application du taux de change en vigueur lors de la conclusion.\n2. Le consommateur dispose d'un délai de réflexion de sept jours, pendant lequel l'offre engage le prêteur ; il peut l'accepter à tout moment pendant ce délai.",
+      "texte": "1. Les contrats de crédit relatifs aux biens immobiliers à usage résidentiel sont régis par la directive 2014/17/UE, dont les dispositions s'appliquent comme dispositions du présent code : publicité comportant un exemple représentatif et le taux annuel effectif global, remise sans délai de la fiche d'information standardisée européenne (FISE), explications adéquates, évaluation rigoureuse de la solvabilité fondée sur les revenus et dépenses vérifiés, interdiction des ventes liées hors exceptions de l'article 12 de cette directive, prêts en devise, droit au remboursement anticipé à tout moment avec indemnité limitée au préjudice objectif du prêteur, retards de paiement et saisie. L'autorité chargée du contrôle des prêteurs les encourage à faire preuve d'une tolérance raisonnable avant d'engager une saisie.\n2. Le consommateur dispose d'un délai de réflexion de sept jours, pendant lequel l'offre engage le prêteur ; il peut l'accepter à tout moment pendant ce délai.\n3. Lorsque le crédit est libellé dans une monnaie autre que celle dans laquelle l'emprunteur perçoit ses revenus ou détient les actifs servant au remboursement, ou que celle de l'État membre où il résidait lors de la conclusion ou réside actuellement, l'emprunteur peut à tout moment le convertir dans l'une de ces monnaies, au choix du prêteur indiqué au contrat, au taux de change du marché applicable le jour de la demande. Le prêteur l'avertit sur un support durable au moins lorsque le montant restant dû ou les échéances varient de plus de 20 % par rapport à l'application du taux de change en vigueur lors de la conclusion.",
       "sources_ue": [
         "32014L0017 (Directive 2014/17/UE, art. 11 à 28)"
       ],

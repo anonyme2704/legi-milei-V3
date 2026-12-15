@@ -1,0 +1,1171 @@
+{
+  "actes": [
+    {
+      "celex": "32026L0799",
+      "intitule": "Directive (UE) 2026/799 du 30 mars 2026 harmonisant certains aspects du droit de l'insolvabilité",
+      "role": "texte de base analysé : actions révocatoires (titre II), localisation des actifs (titre III), cession prénégociée (titre IV), obligation de demander l'ouverture et responsabilité des dirigeants (titre V), comités des créanciers (titre VI), fiche d'informations clés (titre VII)",
+      "etat_retenu": "version originale ; transposition au plus tard le 22 janvier 2029 (art. 15 à 17 pour l'interconnexion des registres de comptes bancaires : 22 janvier 2029 ou 10 juillet 2029, la date la plus tardive) ; le titre II ne vise que les actes devenus parfaits après l'entrée en vigueur des mesures nationales. Anomalie : dans le texte français publié, l'art. 18 est intitulé par erreur « Chapitre 18 » ; il est traité comme l'art. 18 (accès aux informations sur les bénéficiaires effectifs). Le texte compte bien 57 articles."
+    },
+    {
+      "celex": "32025R2073",
+      "intitule": "Règlement (UE) 2025/2073 du 8 octobre 2025 remplaçant les annexes A et B du règlement (UE) 2015/848",
+      "role": "nouvelles listes des procédures (annexe A) et des praticiens (annexe B)",
+      "etat_retenu": "France, annexe A : Sauvegarde, Sauvegarde accélérée, Redressement judiciaire, Liquidation judiciaire (la sauvegarde financière accélérée disparaît ; conciliation, mandat ad hoc et rétablissement professionnel ne figurent pas). Annexe B : Mandataire judiciaire, Liquidateur, Administrateur judiciaire, Commissaire à l'exécution du plan."
+    },
+    {
+      "celex": "32019L1023",
+      "intitule": "Directive (UE) 2019/1023 (restructuration et insolvabilité)",
+      "role": "non analysée ici (voir vigilance_insolvabilite.json) ; citée pour les interactions",
+      "etat_retenu": "inchangée ; la dir. 2026/799 s'applique aux procédures collectives autres que la restructuration préventive et réserve l'art. 7 de la dir. 2019/1023 (art. 13 et 43)"
+    },
+    {
+      "celex": "32015R0848",
+      "intitule": "Règlement (UE) 2015/848 relatif aux procédures d'insolvabilité",
+      "role": "non analysé ici (voir vigilance_insolvabilite.json) ; ses annexes A et B sont remplacées par le règlement 2025/2073",
+      "etat_retenu": "la dir. 2026/799 renvoie à l'annexe A pour la phase de liquidation de la cession prénégociée (art. 22) et pour l'obligation de demander l'ouverture (art. 40)"
+    }
+  ],
+  "obligations": [
+    {
+      "id": "INS2-001",
+      "celex": "32026L0799",
+      "article": "art. 1 §2 et §5",
+      "exigence": "Champ : titres II, III et VI applicables aux procédures collectives d'insolvabilité au sens du règlement 2015/848, hors restructuration préventive ; titre II non applicable aux procédures provisoires ; titres IV (cession prénégociée) et VI (comités) réservés aux débiteurs personnes morales.",
+      "destinataire": "Etat",
+      "ancre": "s’appliquent aux débiteurs qui sont des personnes morales",
+      "a_reprendre": true,
+      "remarque": "La sauvegarde et la sauvegarde accélérée (restructuration préventive) échappent aux titres II, III et VI ; le redressement et la liquidation judiciaires y sont soumis. La cession prénégociée n'est obligatoire que pour les personnes morales."
+    },
+    {
+      "id": "INS2-002",
+      "celex": "32026L0799",
+      "article": "art. 2 §1",
+      "exigence": "Définir : praticien, juridiction, registres des comptes bancaires et des bénéficiaires effectifs, acte juridique, contrat à exécuter (hors compensation et contrats financiers), critère du meilleur intérêt des créanciers, financement intermédiaire, comité des créanciers, cession prénégociée, phases de préparation et de liquidation.",
+      "destinataire": "Etat",
+      "ancre": "une procédure, comprenant une phase de préparation et une phase de liquidation, qui permet",
+      "a_reprendre": true,
+      "remarque": "Le critère du meilleur intérêt des créanciers se mesure par défaut à la liquidation par distribution des actifs (option « meilleure solution alternative » : OPT2-004)."
+    },
+    {
+      "id": "INS2-003",
+      "celex": "32026L0799",
+      "article": "art. 3",
+      "exigence": "Définir les parties ayant un lien étroit avec le débiteur (famille, ménage, initiés, dirigeants, associés de contrôle et leurs proches), appréciées à la date de perfection de l'acte ou dans les trois mois précédents (titre II), ou au début de la phase de liquidation ou dans les six mois au moins précédents (titre IV).",
+      "destinataire": "Etat",
+      "ancre": "les détenteurs de capitaux propres détenant une participation de contrôle au capital du débiteur",
+      "a_reprendre": true,
+      "remarque": "Notion pivot des présomptions de connaissance (art. 7, 9, 12) et des règles d'acquisition (art. 35). Le droit français n'a pas de liste équivalente."
+    },
+    {
+      "id": "INS2-004",
+      "celex": "32026L0799",
+      "article": "art. 4 §4",
+      "exigence": "Garantir l'accès à la remise de dettes (dir. 2019/1023) aux entrepreneurs et associés indéfiniment responsables d'une société même lorsqu'aucune procédure ne peut être ouverte contre la société faute d'actifs suffisants pour couvrir les frais.",
+      "destinataire": "debiteur",
+      "ancre": "ne dispose pas d’actifs ou que ses actifs ne sont pas suffisants pour couvrir",
+      "a_reprendre": true,
+      "remarque": "Interaction avec INS-034/INS-037 et OPT-054 : le délai de remise peut courir de la décision refusant d'ouvrir (cons. 63). En France, l'ouverture d'une liquidation reste possible sans actif (avance des frais par le Trésor, art. L. 663-1) et l'associé en nom, commerçant, peut obtenir sa propre liquidation : vérifier qu'aucune condition de suffisance d'actif n'est introduite."
+    },
+    {
+      "id": "INS2-005",
+      "celex": "32026L0799",
+      "article": "art. 6 al. 1",
+      "exigence": "Rendre nuls, annulables ou inopposables, dans les conditions des art. 7 à 9, les actes juridiques devenus parfaits avant l'ouverture au détriment de la masse des créanciers.",
+      "destinataire": "praticien",
+      "ancre": "soient nuls, annulables ou inopposables dans les conditions prévues au chapitre",
+      "a_reprendre": true,
+      "remarque": "Harmonisation minimale (art. 4 §1) : le droit national peut protéger davantage la masse, sauf la prescription (art. 10 §3). Le code minimal choisit la sanction (inopposabilité à la masse, la plus légère pour la sécurité des contrats)."
+    },
+    {
+      "id": "INS2-006",
+      "celex": "32026L0799",
+      "article": "art. 7 §1",
+      "exigence": "Révoquer les actes préférentiels (paiement ou sûreté au profit d'un créancier) devenus parfaits dans les trois mois précédant la demande d'ouverture si le débiteur était en cessation des paiements, ou entre la demande et l'ouverture.",
+      "destinataire": "praticien",
+      "ancre": "par voie de satisfaction ou de collatéralisation soient nuls, annulables ou inopposables",
+      "a_reprendre": true,
+      "remarque": "Délai compté depuis la demande d'ouverture et non depuis une date de cessation des paiements fixée rétroactivement par le juge. Le droit français (période suspecte jusqu'à 18 mois, art. L. 631-8 ; nullités de droit, art. L. 632-1) va au-delà."
+    },
+    {
+      "id": "INS2-007",
+      "celex": "32026L0799",
+      "article": "art. 7 §2",
+      "exigence": "Pour le paiement ou la garantie régulière d'une créance exigible, exiger en outre que le créancier ait connu la cessation des paiements ou la demande d'ouverture ; présomption réfragable de connaissance pour les parties ayant un lien étroit.",
+      "destinataire": "praticien",
+      "ancre": "cette connaissance est présumée si le créancier était une partie ayant un lien étroit",
+      "a_reprendre": true,
+      "remarque": "Équivalent des nullités facultatives de l'art. L. 632-2, mais limité à trois mois."
+    },
+    {
+      "id": "INS2-008",
+      "celex": "32026L0799",
+      "article": "art. 7 §3",
+      "exigence": "Exclure de la révocation des préférences : actes à contrepartie juste et immédiate, paiements par lettre de change ou chèque (avec restitution par le dernier endosseur de mauvaise foi), opérations protégées par les dir. 98/26 et 2002/47, accords de compensation sur les marchés financiers, de l'énergie et des matières premières.",
+      "destinataire": "praticien",
+      "ancre": "accomplis directement en échange d’une juste contrepartie au profit des actifs du débiteur",
+      "a_reprendre": true,
+      "remarque": "Exceptions obligatoires (sauf le point d), optionnel : OPT2-012)."
+    },
+    {
+      "id": "INS2-009",
+      "celex": "32026L0799",
+      "article": "art. 8",
+      "exigence": "Révoquer les actes sans contrepartie ou à contrepartie manifestement insuffisante devenus parfaits dans les douze mois précédant la demande d'ouverture ou entre la demande et l'ouverture, hors dons de valeur symbolique.",
+      "destinataire": "praticien",
+      "ancre": "sans contrepartie ou en échange d’une contrepartie manifestement insuffisante, lesdits actes soient nuls",
+      "a_reprendre": true,
+      "remarque": "Le droit français remonte jusqu'à six mois avant une date de cessation elle-même fixée jusqu'à 18 mois avant l'ouverture (art. L. 632-1 I 1° et 2°) : au-delà du minimum."
+    },
+    {
+      "id": "INS2-010",
+      "celex": "32026L0799",
+      "article": "art. 9",
+      "exigence": "Révoquer les actes intentionnellement préjudiciables à la masse devenus parfaits dans les deux ans précédant la demande ou entre la demande et l'ouverture, si l'autre partie connaissait cette intention (présomption réfragable pour les parties liées).",
+      "destinataire": "praticien",
+      "ancre": "avait connaissance de l’intention du débiteur de causer un préjudice",
+      "a_reprendre": true,
+      "remarque": "Remplace pour la masse l'action paulienne (art. 1341-2 C. civ., prescription de cinq ans, exercée individuellement), qui va au-delà."
+    },
+    {
+      "id": "INS2-011",
+      "celex": "32026L0799",
+      "article": "art. 10 §1, §2, §4 à §6",
+      "exigence": "Effets : pas de droit sur la masse fondé sur l'acte révoqué ; restitution en nature ou en valeur (exception d'appauvrissement réservée au bénéficiaire de bonne foi) ; action possible contre un créancier ou un tiers ; interdiction de compenser la restitution avec une créance ; actions en dommages-intérêts réservées.",
+      "destinataire": "creancier",
+      "ancre": "soit tenue de restituer les avantages en nature ou de payer leur équivalent monétaire",
+      "a_reprendre": true,
+      "remarque": "Règles de restitution à poser expressément ; l'interdiction de compensation déroge au droit commun."
+    },
+    {
+      "id": "INS2-012",
+      "celex": "32026L0799",
+      "article": "art. 10 §3",
+      "exigence": "Limiter à trois ans au plus, à compter de l'ouverture, la prescription des créances nées d'un acte révoqué contre l'autre partie (suspension et interruption selon le droit national).",
+      "destinataire": "praticien",
+      "ancre": "le délai de prescription concernant toutes les créances résultant d’un acte juridique nul",
+      "a_reprendre": true,
+      "remarque": "Seule règle d'harmonisation maximale du titre II (cons. 34) : un délai plus long ou ouvert est interdit. Le droit français ne fixe pas de délai propre aux nullités de la période suspecte : disposition expresse nécessaire."
+    },
+    {
+      "id": "INS2-013",
+      "celex": "32026L0799",
+      "article": "art. 11",
+      "exigence": "Après restitution, faire renaître la créance satisfaite ; rembourser sur la masse la contre-prestation encore identifiable ou ayant enrichi la masse ; à défaut, admettre une créance d'indemnisation.",
+      "destinataire": "creancier",
+      "ancre": "soit remboursée sur la masse de l’insolvabilité dans la mesure où les avantages fournis",
+      "a_reprendre": true,
+      "remarque": "Protection du cocontractant : à reprendre."
+    },
+    {
+      "id": "INS2-014",
+      "celex": "32026L0799",
+      "article": "art. 12",
+      "exigence": "Étendre les effets de la révocation aux héritiers et successeurs universels, et aux successeurs à titre particulier qui connaissaient les circonstances (présomption pour les parties liées).",
+      "destinataire": "creancier",
+      "ancre": "tout héritier ou autre successeur universel de la partie qui",
+      "a_reprendre": true,
+      "remarque": "L'étendue de la responsabilité des héritiers reste régie par le droit des successions."
+    },
+    {
+      "id": "INS2-015",
+      "celex": "32026L0799",
+      "article": "art. 13 al. 1",
+      "exigence": "Réserver, dans le régime des actions révocatoires, les protections des dir. 98/26 (règlement), 2002/47 (garanties financières) et 2019/1023 (financements nouveaux et transactions de restructuration, art. 17 et 18).",
+      "destinataire": "Etat",
+      "ancre": "Le présent titre est sans préjudice des directives",
+      "a_reprendre": true,
+      "remarque": "Interaction avec INS-031 et INS-032 et avec OPT-051 (protection limitée aux opérations validées ou contrôlées ex ante) : ces choix antérieurs restent valables."
+    },
+    {
+      "id": "INS2-016",
+      "celex": "32026L0799",
+      "article": "art. 14 §2",
+      "exigence": "Notifier à la Commission, au plus tard le 22 avril 2029, les juridictions ou autorités désignées pour accéder aux registres des comptes bancaires.",
+      "destinataire": "Etat",
+      "ancre": "le nom de ses juridictions ou autorités administratives désignées",
+      "a_reprendre": false,
+      "remarque": "Choix de l'autorité : OPT2-015."
+    },
+    {
+      "id": "INS2-017",
+      "celex": "32026L0799",
+      "article": "art. 15 §1 à §4 et §7",
+      "exigence": "Donner aux autorités désignées un accès direct et immédiat aux informations bancaires nationales (FICOBA) et, via l'interconnexion, étrangères, à la demande du praticien, si nécessaire pour localiser les actifs de la masse ou visés par une action révocatoire ; vérification des conditions et transmission au praticien.",
+      "destinataire": "autorite",
+      "ancre": "le praticien de l’insolvabilité désigné dans le cadre d’une procédure d’insolvabilité en cours",
+      "a_reprendre": true,
+      "remarque": "Couvre aussi les procédures provisoires. Les informations bancaires supplémentaires de l'art. 16 §5 de la dir. 2024/1640 restent inaccessibles (§3)."
+    },
+    {
+      "id": "INS2-018",
+      "celex": "32026L0799",
+      "article": "art. 15 §5 et §6",
+      "exigence": "Limiter l'usage des informations bancaires obtenues à leur finalité ; imposer aux praticiens des procédures internes de gestion des informations confidentielles.",
+      "destinataire": "praticien",
+      "ancre": "disposent de procédures internes pertinentes pour la gestion appropriée des informations confidentielles",
+      "a_reprendre": true,
+      "remarque": "Une obligation générale de confidentialité et de procédure interne suffit."
+    },
+    {
+      "id": "INS2-019",
+      "celex": "32026L0799",
+      "article": "art. 16",
+      "exigence": "Accès au cas par cas, réservé à un personnel spécialement désigné, intègre et formé ; mesures techniques de sécurité.",
+      "destinataire": "autorite",
+      "ancre": "uniquement au cas par cas et soient réservés au personnel de chaque juridiction",
+      "a_reprendre": true,
+      "remarque": "Mesure réglementaire et organisationnelle."
+    },
+    {
+      "id": "INS2-020",
+      "celex": "32026L0799",
+      "article": "art. 17",
+      "exigence": "Faire tenir par l'opérateur du registre bancaire des journaux de chaque accès (référence, date, données, autorité, agent, praticien), vérifiés régulièrement, protégés et effacés après cinq ans.",
+      "destinataire": "autorite",
+      "ancre": "sont effacés cinq ans après leur création, sauf s’ils sont nécessaires",
+      "a_reprendre": true,
+      "remarque": "Charge pour la DGFiP (FICOBA) ; disposition réglementaire."
+    },
+    {
+      "id": "INS2-021",
+      "celex": "32026L0799",
+      "article": "art. 18 (intitulé « Chapitre 18 » par erreur dans le texte français)",
+      "exigence": "Donner aux praticiens un accès en temps utile, sans alerter les intéressés, aux informations des registres interconnectés des bénéficiaires effectifs (nom, mois et année de naissance, résidence et nationalité, nature et étendue des intérêts, type de bénéficiaire de trust).",
+      "destinataire": "praticien",
+      "ancre": "cet accès soit fourni sans alerter l’entité, la construction juridique ou le bénéficiaire effectif",
+      "a_reprendre": true,
+      "remarque": "Ajouter les praticiens aux personnes habilitées du registre des bénéficiaires effectifs (code monétaire et financier)."
+    },
+    {
+      "id": "INS2-022",
+      "celex": "32026L0799",
+      "article": "art. 19 §1 et §2 et annexe",
+      "exigence": "Donner à tout praticien, quel que soit l'État de sa désignation, un accès direct et rapide aux registres de l'annexe (cadastre, registres fonciers, registres des véhicules, navires et aéronefs, donations, hypothèques, titres, nantissements et réserves de propriété, saisies, propriété intellectuelle), sans conditions moins favorables pour les praticiens étrangers.",
+      "destinataire": "praticien",
+      "ancre": "aient un accès direct et rapide aux informations nécessaires aux fins de l’identification",
+      "a_reprendre": true,
+      "remarque": "Registres existants uniquement : aucune obligation d'en créer. Accès selon les conditions du droit national."
+    },
+    {
+      "id": "INS2-023",
+      "celex": "32026L0799",
+      "article": "art. 19 §3",
+      "exigence": "Notifier à la Commission, au plus tard le 22 avril 2029, les registres nationaux de l'annexe et leurs modifications.",
+      "destinataire": "Etat",
+      "ancre": "les informations sur les registres et bases de données nationaux existants énumérés dans l’annexe",
+      "a_reprendre": false,
+      "remarque": "Obligation administrative."
+    },
+    {
+      "id": "INS2-024",
+      "celex": "32026L0799",
+      "article": "art. 20",
+      "exigence": "Ne pas soumettre les praticiens désignés dans un autre État membre à des conditions moins favorables pour agir en justice ou comparaître afin de revendiquer des actifs de la masse.",
+      "destinataire": "juge",
+      "ancre": "afin de revendiquer des actifs au nom de la masse de l’insolvabilité",
+      "a_reprendre": true,
+      "remarque": "Règle de non-discrimination ; vérifier les exigences de représentation et de caution."
+    },
+    {
+      "id": "INS2-025",
+      "celex": "32026L0799",
+      "article": "art. 21 §1 al. 1",
+      "exigence": "Rendre la procédure de cession prénégociée disponible au moins pour les débiteurs personnes morales susceptibles de devenir insolvables.",
+      "destinataire": "debiteur",
+      "ancre": "les procédures de cession prénégociée soient disponibles au moins pour les débiteurs",
+      "a_reprendre": true,
+      "remarque": "Interaction avec OPT-020 (refus d'imposer une cession globale dans le cadre préventif) : compatible, puisque la phase de liquidation doit se dérouler dans une procédure non préventive (art. 22). Le « prepack cession » français (conciliation ou mandat ad hoc suivi d'un redressement ou d'une liquidation, art. L. 642-2 et L. 611-7) doit être complété (moniteur, critère du meilleur intérêt, parties liées, contrats)."
+    },
+    {
+      "id": "INS2-026",
+      "celex": "32026L0799",
+      "article": "art. 21 §3",
+      "exigence": "Laisser au débiteur le contrôle total ou au moins partiel de ses actifs et de la gestion courante pendant la phase de préparation.",
+      "destinataire": "debiteur",
+      "ancre": "totalement, ou au moins partiellement, le contrôle de leurs actifs et de la gestion courante",
+      "a_reprendre": true,
+      "remarque": "Même principe que l'art. 5 §1 de la dir. 2019/1023 (INS-005)."
+    },
+    {
+      "id": "INS2-027",
+      "celex": "32026L0799",
+      "article": "art. 22",
+      "exigence": "Faire dérouler la phase de liquidation dans une procédure d'insolvabilité de l'annexe A du règlement 2015/848 autre que préventive ; réserver la dir. 2001/23, la phase de liquidation valant procédure de faillite au sens de son art. 5 §1 lorsqu'elle peut aboutir à la liquidation.",
+      "destinataire": "juge",
+      "ancre": "la phase de liquidation se déroule dans le cadre d’une procédure d’insolvabilité figurant",
+      "a_reprendre": true,
+      "remarque": "En France, selon l'annexe A en vigueur (règl. 2025/2073) : redressement ou liquidation judiciaire seulement. La qualification de l'art. 5 §1 de la dir. 2001/23 permet d'écarter le transfert automatique des contrats de travail en liquidation, sauf choix national contraire (l'art. L. 1224-1 du code du travail va au-delà)."
+    },
+    {
+      "id": "INS2-028",
+      "celex": "32026L0799",
+      "article": "art. 23",
+      "exigence": "Ouvrir la phase de préparation, à l'initiative du débiteur, par la désignation d'un moniteur selon une procédure fixée par le droit national ; moniteur indépendant du débiteur et des parties liées, remplissant les critères d'éligibilité des praticiens.",
+      "destinataire": "juge",
+      "ancre": "la phase de préparation commence lorsqu’un moniteur est désigné",
+      "a_reprendre": true,
+      "remarque": "Le mandataire ad hoc ou le conciliateur peut être désigné comme moniteur s'il satisfait aux critères. Si le code supprime le monopole des administrateurs judiciaires, l'annexe B devra être mise à jour (OPT2-048)."
+    },
+    {
+      "id": "INS2-029",
+      "celex": "32026L0799",
+      "article": "art. 24 §1 et §2",
+      "exigence": "Processus de vente concurrentiel, transparent, équitable et conforme aux normes du marché ; le moniteur justifie ce respect, recommande le meilleur offrant, atteste le respect du critère du meilleur intérêt des créanciers, documente chaque étape par écrit sous forme numérique et est tenu à la confidentialité.",
+      "destinataire": "praticien",
+      "ancre": "soit concurrentiel, transparent et équitable et soit conforme aux normes du marché",
+      "a_reprendre": true,
+      "remarque": "Dispense possible en cas d'approbation par les créanciers (OPT2-020) ou d'enchères (OPT2-019)."
+    },
+    {
+      "id": "INS2-030",
+      "celex": "32026L0799",
+      "article": "art. 24 §5",
+      "exigence": "Rémunération du moniteur à la charge du débiteur sans phase de liquidation, à la charge de la masse si la liquidation a lieu.",
+      "destinataire": "debiteur",
+      "ancre": "si aucune phase de liquidation n’a lieu ultérieurement, le moniteur soit rémunéré par le débiteur",
+      "a_reprendre": true,
+      "remarque": "Le niveau de rémunération reste national (art. 21 §4) : un honoraire libre convenu avec le débiteur est compatible."
+    },
+    {
+      "id": "INS2-031",
+      "celex": "32026L0799",
+      "article": "art. 25",
+      "exigence": "Permettre au débiteur en probabilité d'insolvabilité ou insolvable de bénéficier pendant la préparation d'une suspension des poursuites conforme aux art. 6 et 7 de la dir. 2019/1023, dans la phase de préparation ou dans une autre procédure où il n'est pas dessaisi.",
+      "destinataire": "juge",
+      "ancre": "celui-ci puisse bénéficier d’une suspension des poursuites individuelles",
+      "a_reprendre": true,
+      "remarque": "Interaction avec OPT-029 (suspension ciblée), OPT-031 (quatre mois sans renouvellement) et OPT-034 : la même suspension peut servir, sans nouveau régime."
+    },
+    {
+      "id": "INS2-032",
+      "celex": "32026L0799",
+      "article": "art. 28",
+      "exigence": "Faire commencer la phase de liquidation par le jugement d'ouverture de la procédure d'insolvabilité (redressement ou liquidation judiciaire).",
+      "destinataire": "juge",
+      "ancre": "la phase de liquidation commence lorsqu’une décision est prise sur l’ouverture",
+      "a_reprendre": true,
+      "remarque": "La cession peut être autorisée dans le jugement d'ouverture."
+    },
+    {
+      "id": "INS2-033",
+      "celex": "32026L0799",
+      "article": "art. 29 §1, §3 et §4 al. 1",
+      "exigence": "Autoriser, dès l'ouverture, la vente à l'acquéreur proposé par le moniteur (si le processus est conforme), choisi aux enchères (si prévues) ou approuvé par les créanciers ; enchères de trois mois au plus avec l'offre du moniteur comme offre initiale ; possibilité pour le juge d'ordonner une valorisation en cas de doute sur le meilleur intérêt des créanciers.",
+      "destinataire": "juge",
+      "ancre": "autorise la vente de l’entreprise du débiteur ou d’une partie de celle-ci",
+      "a_reprendre": true,
+      "remarque": "Les règles d'enchères ne jouent que si l'option de l'art. 24 §3 est retenue (non proposée)."
+    },
+    {
+      "id": "INS2-034",
+      "celex": "32026L0799",
+      "article": "art. 30 §1",
+      "exigence": "Céder de plein droit à l'acquéreur, sans consentement des cocontractants, les contrats à exécuter nécessaires à la continuité de l'entreprise dont la suspension l'arrêterait, sauf si l'acquéreur est un concurrent du cocontractant.",
+      "destinataire": "creancier",
+      "ancre": "La cession ne nécessite pas le consentement de la ou des contreparties du débiteur",
+      "a_reprendre": true,
+      "remarque": "Atteinte obligatoire à la liberté contractuelle, déjà connue en droit français (art. L. 642-7) ; ajouter l'exception du concurrent. Tempéraments : OPT2-025."
+    },
+    {
+      "id": "INS2-035",
+      "celex": "32026L0799",
+      "article": "art. 31 §1",
+      "exigence": "Transmettre l'entreprise cédée libre de dettes et d'engagements, sauf accord exprès de l'acquéreur, sous réserve des contrats cédés, des sûretés (art. 38) et des obligations liées aux relations de travail.",
+      "destinataire": "creancier",
+      "ancre": "acquière l’entreprise du débiteur, ou une partie de celle-ci, exempte de dettes et d’engagements",
+      "a_reprendre": true,
+      "remarque": "Le §2 réserve la responsabilité de l'acquéreur pour les dommages imputables au comportement du débiteur selon le droit applicable. La révocation de cet avantage est prévue en cas de dissimulation d'un lien étroit (art. 35 §1 al. 2)."
+    },
+    {
+      "id": "INS2-036",
+      "celex": "32026L0799",
+      "article": "art. 34",
+      "exigence": "Rendre moniteurs et praticiens responsables envers les créanciers du dommage causé par un manquement intentionnel ou par négligence à leurs obligations du titre IV.",
+      "destinataire": "praticien",
+      "ancre": "les moniteurs et les praticiens de l’insolvabilité soient responsables du dommage causé aux créanciers",
+      "a_reprendre": true,
+      "remarque": "Responsabilité pour faute simple : le droit commun (art. 1240-1241 C. civ.) suffit si l'on vise expressément le moniteur."
+    },
+    {
+      "id": "INS2-037",
+      "celex": "32026L0799",
+      "article": "art. 35 §1",
+      "exigence": "Permettre aux parties ayant un lien étroit avec le débiteur d'acquérir l'entreprise si elles déclarent ce lien, si les autres offrants en sont informés, si une valorisation est faite pour l'attestation du moniteur et si les tiers ont un délai suffisant pour offrir ; révocation de la vente libre de dettes en cas de dissimulation.",
+      "destinataire": "juge",
+      "ancre": "soient en droit d’acquérir l’entreprise du débiteur, ou une partie de celle-ci",
+      "a_reprendre": true,
+      "remarque": "Va contre l'art. L. 642-3 C. com., qui interdit en principe aux dirigeants et à leurs proches de se porter acquéreurs : il faut l'écarter au moins pour la cession prénégociée."
+    },
+    {
+      "id": "INS2-038",
+      "celex": "32026L0799",
+      "article": "art. 36 §1",
+      "exigence": "Lorsqu'ils sont nécessaires, protéger les financements intermédiaires contre la nullité, l'annulation et l'inopposabilité, et leurs fournisseurs contre toute responsabilité fondée sur le seul préjudice à la masse.",
+      "destinataire": "creancier",
+      "ancre": "les fournisseurs des financements intermédiaires n’engagent pas leur responsabilité civile, administrative ou pénale",
+      "a_reprendre": true,
+      "remarque": "Même régime que l'art. 17 de la dir. 2019/1023 (INS-031) ; restriction ex ante possible (OPT2-033)."
+    },
+    {
+      "id": "INS2-039",
+      "celex": "32026L0799",
+      "article": "art. 37 §1 al. 1 et §2",
+      "exigence": "N'accorder aucun droit de préemption aux soumissionnaires ; limiter la compensation de leur créance avec le prix par les créanciers garantis (offre par compensation) à la valeur de marché de l'entreprise.",
+      "destinataire": "creancier",
+      "ancre": "aucun droit de préemption ne soit accordé aux soumissionnaires",
+      "a_reprendre": true,
+      "remarque": "Les droits de préemption contractuels deviennent inopposables dans la cession prénégociée ; maintien des préemptions légales : OPT2-034."
+    },
+    {
+      "id": "INS2-040",
+      "celex": "32026L0799",
+      "article": "art. 38 §1",
+      "exigence": "Libérer les sûretés et charges grevant l'entreprise cédée selon les mêmes exigences qu'en procédure d'insolvabilité nationale.",
+      "destinataire": "creancier",
+      "ancre": "les sûretés ou autres charges soient libérés au cours de la procédure de cession prénégociée",
+      "a_reprendre": true,
+      "remarque": "Renvoi à la purge de l'art. L. 642-12 et à la quote-part du prix affectée aux sûretés."
+    },
+    {
+      "id": "INS2-041",
+      "celex": "32026L0799",
+      "article": "art. 39",
+      "exigence": "En cas de risque de retard lié au droit de la concurrence, faire rechercher des offres alternatives ; informer le moniteur (sous confidentialité) des procédures de concurrence ; permettre d'écarter une offre exposée à un retard dommageable si elle n'est pas la seule.",
+      "destinataire": "praticien",
+      "ancre": "prenne les mesures appropriées pour que des offres alternatives soient soumises",
+      "a_reprendre": true,
+      "remarque": "Prévoir une levée ciblée du secret de l'Autorité de la concurrence au profit du moniteur."
+    },
+    {
+      "id": "INS2-042",
+      "celex": "32026L0799",
+      "article": "art. 40",
+      "exigence": "Obliger les dirigeants d'une société insolvable à demander l'ouverture d'une procédure d'insolvabilité non préventive (annexe A) dans les trois mois à compter du moment où ils ont eu connaissance, ou auraient raisonnablement dû avoir connaissance, de l'insolvabilité.",
+      "destinataire": "debiteur",
+      "ancre": "ont eu connaissance de l’insolvabilité de la société conformément au droit national",
+      "a_reprendre": true,
+      "remarque": "Remet en cause la remarque d'INS-011 et le point h) de la synthèse antérieure : à compter du 22 janvier 2029, l'obligation nationale de déclaration ne peut plus être supprimée pour les sociétés. Une demande de sauvegarde ne suffit pas (procédure préventive) ; seuls le redressement ou la liquidation judiciaire comptent. Le droit français (45 jours, art. L. 631-4 et L. 640-4) va au-delà : retenir trois mois."
+    },
+    {
+      "id": "INS2-043",
+      "celex": "32026L0799",
+      "article": "art. 42 §1 et §2",
+      "exigence": "Rendre les dirigeants responsables, selon le droit national, du dommage causé aux créanciers par le défaut de demande d'ouverture ; si la suspension de l'art. 41 §3 est retenue, responsabilité pour le dommage qui n'aurait pas eu lieu si la demande avait été faite.",
+      "destinataire": "juge",
+      "ancre": "des dommages causés aux créanciers du fait de la non-exécution de l’obligation",
+      "a_reprendre": true,
+      "remarque": "Dommage = dégradation de la valeur de recouvrement (cons. 60). Doute : l'exclusion de la « simple négligence » dans l'action pour insuffisance d'actif (art. L. 651-2) pourrait priver l'obligation d'effet ; prévoir une action spécifique en réparation du retard. Les sanctions personnelles françaises (interdiction de gérer, art. L. 653-8) ne sont pas exigées."
+    },
+    {
+      "id": "INS2-044",
+      "celex": "32026L0799",
+      "article": "art. 43",
+      "exigence": "Articuler l'obligation de demander l'ouverture avec l'art. 7 de la dir. 2019/1023 : obligation levée pendant la suspension des poursuites d'un cadre préventif (sauf dérogation de l'art. 7 §3).",
+      "destinataire": "debiteur",
+      "ancre": "Le présent titre est sans préjudice de l’article",
+      "a_reprendre": true,
+      "remarque": "Avec le choix OPT-034 (dérogation pour le débiteur en cessation des paiements), l'obligation renaît si le débiteur devient insolvable pendant la suspension, sauf maintien de celle-ci par le juge."
+    },
+    {
+      "id": "INS2-045",
+      "celex": "32026L0799",
+      "article": "art. 44 §1 et §2 al. 2",
+      "exigence": "Créer un comité des créanciers après l'ouverture si l'assemblée des créanciers le décide ou, à défaut d'assemblée, si les créanciers le demandent ; en fixer la composition.",
+      "destinataire": "juge",
+      "ancre": "un comité des créanciers soit créé après l’ouverture d’une procédure d’insolvabilité",
+      "a_reprendre": true,
+      "remarque": "Le droit français n'a pas d'assemblée générale : comité sur demande de créanciers. Les contrôleurs de l'art. L. 621-10 (désignés par le juge-commissaire sur demande) peuvent être érigés en comité. Restriction aux grandes entreprises et exclusion pour coût : OPT2-003 et OPT2-040."
+    },
+    {
+      "id": "INS2-046",
+      "celex": "32026L0799",
+      "article": "art. 45",
+      "exigence": "Désigner les membres sans retard par l'assemblée ou par le juge ; composition reflétant les différents intérêts ; droit des travailleurs créanciers d'y siéger sauf mécanisme équivalent ; éligibilité des créanciers étrangers ; contestation de la désignation si le droit national prévoit un recours.",
+      "destinataire": "juge",
+      "ancre": "la composition des comités des créanciers reflète fidèlement, autant que possible, les différents intérêts",
+      "a_reprendre": true,
+      "remarque": "Le représentant des salariés (art. L. 621-4) peut constituer le mécanisme équivalent. Non-créanciers : OPT2-041."
+    },
+    {
+      "id": "INS2-047",
+      "celex": "32026L0799",
+      "article": "art. 46",
+      "exigence": "Fixer les motifs et procédures de révocation, de remplacement, de démission et d'empêchement des membres, la révocation couvrant au moins le manquement grave intentionnel ou par négligence grave, y compris le conflit d'intérêts.",
+      "destinataire": "juge",
+      "ancre": "établissent des règles précisant les motifs et les procédures de révocation et de remplacement",
+      "a_reprendre": true,
+      "remarque": "Règle courte de procédure."
+    },
+    {
+      "id": "INS2-048",
+      "celex": "32026L0799",
+      "article": "art. 47 §1, §2, §3 phrase 1 et §4",
+      "exigence": "Fixer les méthodes de travail (vote, quorum, conflits d'intérêts, confidentialité, conservation des décisions) ; protocoles internes ; participation et vote en personne ou par voie électronique ; représentation par mandataire.",
+      "destinataire": "creancier",
+      "ancre": "peuvent participer et voter soit en personne, soit par voie électronique",
+      "a_reprendre": true,
+      "remarque": "Vote par écrit facultatif : OPT2-042."
+    },
+    {
+      "id": "INS2-049",
+      "celex": "32026L0799",
+      "article": "art. 48 §1 al. 1, §2 et §4",
+      "exigence": "Droits du comité : entendre le praticien et être entendu, notamment sur les ventes d'actifs hors gestion courante ; être entendu dans la procédure ; obtenir les informations nécessaires ; représenter l'intérêt collectif indépendamment et de bonne foi ; confidentialité.",
+      "destinataire": "creancier",
+      "ancre": "le droit d’être entendu dans le cadre de la procédure d’insolvabilité",
+      "a_reprendre": true,
+      "remarque": "Droits consultatifs seulement ; pouvoirs d'approbation optionnels (OPT2-044)."
+    },
+    {
+      "id": "INS2-050",
+      "celex": "32026L0799",
+      "article": "art. 51",
+      "exigence": "Rédiger au plus tard le 22 juillet 2029, transmettre via le Réseau judiciaire européen et tenir à jour sous un mois une fiche d'informations clés (ouverture, production des créances, rang et répartition, durée moyenne des procédures).",
+      "destinataire": "Etat",
+      "ancre": "une fiche d’informations clés sur les éléments essentiels du droit national",
+      "a_reprendre": false,
+      "remarque": "À rédiger dès l'adoption du code minimal ; complète l'art. 86 du règlement 2015/848 (INS-058)."
+    },
+    {
+      "id": "INS2-051",
+      "celex": "32026L0799",
+      "article": "art. 55 §1 et §3",
+      "exigence": "Transposer au plus tard le 22 janvier 2029 (art. 15 à 17 pour l'interconnexion des registres bancaires : au plus tard le 22 janvier ou le 10 juillet 2029, la date la plus tardive) et communiquer les dispositions essentielles.",
+      "destinataire": "Etat",
+      "ancre": "dans la mesure où elles concernent le système d’interconnexion des RCB",
+      "a_reprendre": false,
+      "remarque": "Délai non encore échu au 13 décembre 2026."
+    },
+    {
+      "id": "INS2-052",
+      "celex": "32026L0799",
+      "article": "art. 55 §2",
+      "exigence": "N'appliquer le nouveau régime des actions révocatoires qu'aux actes devenus parfaits après l'entrée en vigueur des mesures de transposition.",
+      "destinataire": "juge",
+      "ancre": "ne s’applique qu’aux actes juridiques qui sont devenus parfaits",
+      "a_reprendre": true,
+      "remarque": "Disposition transitoire à inscrire : l'ancien régime des nullités reste applicable aux actes antérieurs."
+    }
+  ],
+  "options": [
+    {
+      "id": "OPT2-001",
+      "celex": "32026L0799",
+      "article": "art. 1 §3",
+      "ancre": "La présente directive ne s’applique pas lorsque les débiteurs sont",
+      "contenu": "Exclusion des assureurs, établissements de crédit, entreprises d'investissement et OPC, contreparties centrales, dépositaires centraux, entités de la dir. 2014/59, organismes publics et personnes physiques non entrepreneurs.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Ne pas étendre le régime à ces débiteurs (même solution qu'OPT-015).",
+      "conditions": "Liberté résultant du champ, non une option expresse.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-002",
+      "celex": "32026L0799",
+      "article": "art. 1 §4",
+      "ancre": "les débiteurs qui sont des entités financières autres que celles visées",
+      "contenu": "Exclusion d'autres entités financières soumises à un régime spécial de surveillance ou de résolution.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exclure les mêmes entités qu'au titre de l'art. 1 §3 de la dir. 2019/1023 (OPT-016) et notifier.",
+      "conditions": "Pouvoirs d'intervention comparables ; notification à la Commission.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-003",
+      "celex": "32026L0799",
+      "article": "art. 1 §6",
+      "ancre": "qu’aux débiteurs qui sont de grandes entreprises au sens de l’article",
+      "contenu": "Application du titre VI (comités des créanciers) aux seules grandes entreprises au sens de l'art. 3 §4 de la dir. 2013/34.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Limiter le comité des créanciers aux grandes entreprises (plus de 250 salariés ou dépassement des seuils de bilan et de chiffre d'affaires).",
+      "conditions": "Aucune ; combinable avec OPT2-040.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-004",
+      "celex": "32026L0799",
+      "article": "art. 2 §1 h)",
+      "ancre": "lorsque les États membres le prévoient, en cas d’application de la meilleure solution alternative",
+      "contenu": "Mesure du critère du meilleur intérêt des créanciers par rapport à la meilleure solution alternative plutôt qu'à la seule liquidation par distribution des actifs.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Comparer seulement à la liquidation par distribution des actifs (critère plus simple à attester).",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-005",
+      "celex": "32026L0799",
+      "article": "art. 2 §2",
+      "ancre": "s’entendent au sens qui en est donné par le droit national",
+      "contenu": "Le droit national définit l'insolvabilité et le dirigeant.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Insolvabilité = cessation des paiements (même définition qu'OPT-022) ; dirigeant = représentants légaux et membres des organes d'administration ou de direction (dirigeants de droit), sans extension aux dirigeants de fait pour l'obligation de l'art. 40.",
+      "conditions": "Cohérence avec les définitions retenues pour la dir. 2019/1023 ; choix politique sur les dirigeants de fait (le droit actuel les inclut).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-006",
+      "celex": "32026L0799",
+      "article": "art. 3 §3 b)",
+      "ancre": "une période d’au moins six mois précédant le début de la phase de liquidation",
+      "contenu": "Période de référence de la qualité de partie liée pour la cession prénégociée : six mois au moins.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Six mois exactement.",
+      "conditions": "Plancher de six mois.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-007",
+      "celex": "32026L0799",
+      "article": "art. 4 §1",
+      "ancre": "prévoient un niveau de protection de la masse des créanciers supérieur",
+      "contenu": "Maintien ou adoption de règles plus protectrices de la masse que les titres II (actions révocatoires) et V (obligation de déclarer), sauf le plafond de prescription.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Remplacer la période suspecte et les nullités des art. L. 632-1 à L. 632-4 par les seuls cas et délais des art. 7 à 9 (trois mois, douze mois, deux ans comptés depuis la demande) ; délai de déclaration de trois mois et pas de sanction personnelle (abroger le délai de 45 jours et l'interdiction de gérer pour défaut de déclaration).",
+      "conditions": "Choix politique : réduit le recouvrement des actifs détournés ; l'action paulienne de droit commun peut subsister hors procédure.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-008",
+      "celex": "32026L0799",
+      "article": "art. 4 §2",
+      "ancre": "qui prévoient une participation plus importante de créanciers aux procédures d’insolvabilité",
+      "contenu": "Règles nationales donnant une plus grande participation aux créanciers que le titre VI.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Comité réduit au minimum du titre VI.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-009",
+      "celex": "32026L0799",
+      "article": "art. 4 §3",
+      "ancre": "facilitent l’accès des praticiens de l’insolvabilité aux informations relatives aux comptes bancaires",
+      "contenu": "Accès des praticiens aux registres bancaires, aux bénéficiaires effectifs et aux registres nationaux plus large que le titre III.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "S'en tenir aux accès des art. 14 à 19.",
+      "conditions": "Respect de la protection des données.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-010",
+      "celex": "32026L0799",
+      "article": "art. 4 §5",
+      "ancre": "établissant des procédures simplifiées de liquidation pour les microentreprises",
+      "contenu": "Maintien ou création d'une liquidation simplifiée pour les microentreprises (le texte final ne l'impose plus).",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Conserver une liquidation simplifiée (actuelle liquidation judiciaire simplifiée, art. L. 641-2 et L. 644-1 et suivants) pour les microentreprises : délais courts, pas de vérification des créances chirographaires, réalisation de gré à gré.",
+      "conditions": "Microentreprise à définir par renvoi à la dir. 2013/34 ; garanties des titres II, III et V applicables.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-011",
+      "celex": "32026L0799",
+      "article": "art. 6 al. 2",
+      "ancre": "soit considéré comme étant devenu parfait dès qu’il",
+      "contenu": "Un acte soumis à inscription est réputé parfait dès que ses autres conditions d'efficacité sont remplies.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Dater la perfection des sûretés et cessions inscrites à la date de l'acte et non de l'inscription (moins d'actes dans la période suspecte).",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-012",
+      "celex": "32026L0799",
+      "article": "art. 7 §3 a) d)",
+      "ancre": "la satisfaction ou la collatéralisation des créances par les autorités de sécurité sociale",
+      "contenu": "Exclusion de la révocation des paiements et sûretés obtenus par les organismes de sécurité sociale.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de régime dérogatoire au profit des créanciers publics.",
+      "conditions": "Choix politique : préserve l'égalité des créanciers.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-013",
+      "celex": "32026L0799",
+      "article": "art. 10 §3 al. 1 phrase 2",
+      "ancre": "Les États membres peuvent prévoir que le délai de prescription est calculé",
+      "contenu": "Point de départ de la prescription fixé à la connaissance des faits par le praticien plutôt qu'à l'ouverture.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Trois ans à compter du jugement d'ouverture, point de départ certain.",
+      "conditions": "Plafond de trois ans impératif.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-014",
+      "celex": "32026L0799",
+      "article": "art. 13 al. 2",
+      "ancre": "que le bénéfice d’une suspension est maintenu conformément",
+      "contenu": "Lorsque la suspension d'un cadre préventif est maintenue malgré la cessation des paiements (art. 7 §3 dir. 2019/1023), la connaissance de cette situation ne fonde pas la révocation des actes accomplis pendant la suspension (art. 7 §2).",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Sécuriser les paiements réguliers pendant une suspension maintenue par le juge (cohérent avec OPT-034).",
+      "conditions": "Seulement pour les actes accomplis pendant la suspension maintenue.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-015",
+      "celex": "32026L0799",
+      "article": "art. 14 §1",
+      "ancre": "Chaque État membre désigne les juridictions ou les autorités administratives qui sont autorisées",
+      "contenu": "Désignation obligatoire des juridictions ou autorités habilitées à interroger les registres bancaires (nationaux et étrangers) pour les praticiens.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Désigner un service unique de la DGFiP, opérateur de FICOBA, qui interroge sur demande motivée du praticien et vérifie les conditions, sans passage par le juge.",
+      "conditions": "Vérification des conditions (art. 15 §4), personnel habilité (art. 16), notification avant le 22 avril 2029.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-016",
+      "celex": "32026L0799",
+      "article": "art. 21 §1 al. 2",
+      "ancre": "ne peut être engagée lorsque le débiteur est incapable de payer ses dettes",
+      "contenu": "Exclusion de la phase de préparation pour le débiteur déjà en cessation des paiements.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Ouvrir la préparation aussi au débiteur en cessation des paiements (cas d'usage principal du « prepack »).",
+      "conditions": "L'obligation de demander l'ouverture dans les trois mois (art. 40) continue de courir.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-017",
+      "celex": "32026L0799",
+      "article": "art. 21 §2",
+      "ancre": "prendre la forme d’une procédure distincte ou faire partie d’une procédure d’insolvabilité existante",
+      "contenu": "La cession prénégociée peut être une procédure distincte ou s'intégrer à une procédure existante.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Pas de nouvelle procédure : préparation confidentielle sous un moniteur (mandat ad hoc ou conciliation), liquidation par jugement d'ouverture de redressement ou de liquidation judiciaire autorisant la cession.",
+      "conditions": "Phase de liquidation dans une procédure de l'annexe A (art. 22).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-018",
+      "celex": "32026L0799",
+      "article": "art. 23 §2 phrase 2",
+      "ancre": "des exigences supplémentaires en ce qui concerne l’indépendance du moniteur",
+      "contenu": "Indépendance supplémentaire du moniteur à l'égard des associés ou des créanciers.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Indépendance requise seulement à l'égard du débiteur et des parties liées.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-019",
+      "celex": "32026L0799",
+      "article": "art. 24 §3, art. 29 §1 b) et §3",
+      "ancre": "Les États membres peuvent prévoir qu’une vente aux enchères publiques est organisée",
+      "contenu": "Vente aux enchères publiques (trois mois au plus) pour garantir le juste prix, notamment sur contestation de créanciers, avec dispense de certaines obligations du moniteur.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas d'enchères publiques ; contrôle par l'attestation du moniteur et la valorisation judiciaire en cas de doute.",
+      "conditions": "Si exercée : protection adéquate du soumissionnaire initial.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-020",
+      "celex": "32026L0799",
+      "article": "art. 24 §4 et art. 29 §1 c)",
+      "ancre": "est approuvée par les créanciers conformément au droit national",
+      "contenu": "Si les créanciers approuvent la recommandation du moniteur, celui-ci est dispensé de justifier le caractère concurrentiel du processus.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Dispense dès que les créanciers représentant la majorité retenue pour les plans (deux tiers en montant, OPT-044) approuvent l'offre recommandée.",
+      "conditions": "Approbation selon le droit national ; l'attestation du meilleur intérêt des créanciers reste due.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-021",
+      "celex": "32026L0799",
+      "article": "art. 26",
+      "ancre": "l’ouverture de la phase de liquidation puisse être suspendue",
+      "contenu": "Suspension de l'ouverture de la phase de liquidation demandée par un créancier pendant la préparation, si elle n'est pas dans l'intérêt général des créanciers.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de blocage des assignations des créanciers au-delà de la suspension des poursuites de l'art. 25.",
+      "conditions": "Cohérent avec OPT-034 (droit des créanciers de demander la liquidation).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-022",
+      "celex": "32026L0799",
+      "article": "art. 27 §1",
+      "ancre": "la phase de préparation est limitée dans le temps",
+      "contenu": "L'État doit limiter la durée de la phase de préparation.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Quatre mois, alignés sur la durée maximale de la suspension (OPT-031), sans prorogation.",
+      "conditions": "Durée fixée par la loi.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-023",
+      "celex": "32026L0799",
+      "article": "art. 27 §2",
+      "ancre": "la phase de préparation n’a pas de perspective raisonnable de succès",
+      "contenu": "Fin anticipée de la préparation : défaut d'aide ou de diligence du débiteur, absence de perspective raisonnable.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Permettre au moniteur ou à tout créancier de faire constater la fin de la préparation dans ces trois cas.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-024",
+      "celex": "32026L0799",
+      "article": "art. 29 §2 et §4 al. 2",
+      "ancre": "est approuvée par les créanciers sans l’autorisation de la juridiction ou de l’autorité compétente",
+      "contenu": "Lorsque le droit national subordonne la vente au consentement des créanciers : approbation sans autorisation judiciaire et décision de valorisation par les créanciers.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Si l'approbation par les créanciers est retenue (OPT2-020), la dispenser d'autorisation judiciaire et laisser aux créanciers la décision de faire évaluer.",
+      "conditions": "Suppose un consentement des créanciers exigé par le droit national pour la vente.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-025",
+      "celex": "32026L0799",
+      "article": "art. 30 §2 et §3",
+      "ancre": "moyennant un délai de préavis d’au moins trois mois",
+      "contenu": "Consentement du cocontractant requis selon le type de contrat, la qualité des parties ou les intérêts de l'entreprise ; résiliation par le cocontractant avec préavis de trois mois au moins si la cession lui porte une atteinte excessive.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exiger le consentement pour les contrats conclus en considération de la personne et ouvrir la résiliation avec préavis de trois mois en cas d'atteinte excessive.",
+      "conditions": "Sans préjudice des autres droits de résiliation.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-026",
+      "celex": "32026L0799",
+      "article": "art. 30 §4",
+      "ancre": "des licences de droits de propriété intellectuelle et industrielle dont le débiteur est le concédant",
+      "contenu": "Interdiction de résilier sans l'accord du licencié les licences de propriété intellectuelle concédées par le débiteur.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de règle spéciale ; le sort des licences suit le contrat.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-027",
+      "celex": "32026L0799",
+      "article": "art. 32",
+      "ancre": "ces recours n’aient pas d’effet suspensif",
+      "contenu": "Recours contre l'autorisation ou l'exécution de la vente sans effet suspensif, sauf garanties couvrant le dommage d'une suspension injustifiée.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Recours non suspensifs ; suspension seulement contre constitution d'une garantie par le requérant.",
+      "conditions": "Mesures adéquates pour couvrir le dommage d'une suspension.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-028",
+      "celex": "32026L0799",
+      "article": "art. 33 al. 1",
+      "ancre": "Les États membres fixent les critères de sélection de la meilleure offre",
+      "contenu": "L'État fixe les critères de la meilleure offre, identiques à ceux des offres concurrentes en procédure d'insolvabilité.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Critère unique du prix net le plus élevé pour les créanciers (montant et certitude du paiement), aussi bien en cession prénégociée qu'en plan de cession.",
+      "conditions": "Mêmes critères dans toutes les cessions : modifier l'art. L. 642-5, dont le critère d'emploi va au-delà.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-029",
+      "celex": "32026L0799",
+      "article": "art. 33 al. 2",
+      "ancre": "peuvent inclure la préservation de l’emploi dans les critères",
+      "contenu": "Inclusion de la préservation de l'emploi parmi les critères de choix.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Ne pas l'inclure.",
+      "conditions": "Choix politique : rompt avec la tradition française (maintien de l'emploi, art. L. 642-5).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-030",
+      "celex": "32026L0799",
+      "article": "art. 35 §2",
+      "ancre": "peuvent introduire des garanties supplémentaires pour l’autorisation et l’exécution de la vente",
+      "contenu": "Garanties supplémentaires lorsque la meilleure offre émane d'une partie liée.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "S'en tenir aux conditions de l'art. 35 §1 ; supprimer l'interdiction de principe de l'art. L. 642-3.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-031",
+      "celex": "32026L0799",
+      "article": "art. 36 §2",
+      "ancre": "sont en droit d’être rémunérés en priorité, dans le cadre de procédures d’insolvabilité ultérieures",
+      "contenu": "Priorité de paiement des financements nouveaux ou intermédiaires.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de privilège légal (même choix qu'OPT-052) ; garanties conventionnelles possibles (OPT2-032).",
+      "conditions": "Choix politique : peut réduire l'offre de financement.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-032",
+      "celex": "32026L0799",
+      "article": "art. 36 §3",
+      "ancre": "des sûretés sur le produit de la vente peuvent être accordées aux fournisseurs",
+      "contenu": "Sûretés sur le produit de la vente au profit des financeurs intermédiaires ; imputation du financement sur le prix lorsqu'il est fourni par un soumissionnaire.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Permettre ces deux mécanismes conventionnels, qui rendent inutile un privilège légal.",
+      "conditions": "Sous réserve du rang des créances nées pendant la procédure.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-033",
+      "celex": "32026L0799",
+      "article": "art. 36 §4",
+      "ancre": "ne s’applique qu’aux financements intermédiaires ayant fait l’objet d’un contrôle ex ante",
+      "contenu": "Protection réservée aux financements intermédiaires contrôlés ex ante.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Protection subordonnée à l'autorisation du juge ou de l'accord du moniteur (cohérent avec OPT-051).",
+      "conditions": "Mécanisme simple de contrôle ex ante.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-034",
+      "celex": "32026L0799",
+      "article": "art. 37 §1 phrase 2",
+      "ancre": "les droits de préemption légaux qui ne sont pas affectés par l’insolvabilité du débiteur",
+      "contenu": "Maintien et opposabilité des droits de préemption légaux non affectés par l'insolvabilité.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Écarter les préemptions légales (SAFER, droit de préemption urbain, etc.) dans la cession prénégociée.",
+      "conditions": "Choix politique sensible (foncier agricole et urbain).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-035",
+      "celex": "32026L0799",
+      "article": "art. 38 §2",
+      "ancre": "ce consentement n’est pas requis au cours de la procédure de cession prénégociée",
+      "contenu": "Dispense du consentement des créanciers garantis à la libération des sûretés lorsque le droit national l'exige en procédure d'insolvabilité.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Sans objet en droit français (purge sans consentement, art. L. 642-12) ; ne pas créer de régime spécial.",
+      "conditions": "Ne joue que si le droit national exige ce consentement.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-036",
+      "celex": "32026L0799",
+      "article": "art. 41 §1",
+      "ancre": "qui sont personnellement responsables de la totalité des dettes de la société",
+      "contenu": "Dispense de l'obligation de demander l'ouverture pour les dirigeants personnes physiques indéfiniment responsables des dettes sociales.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Dispenser les gérants associés de SNC et commandités personnes physiques.",
+      "conditions": "Responsabilité personnelle pour la totalité des dettes.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-037",
+      "celex": "32026L0799",
+      "article": "art. 41 §2",
+      "ancre": "en informant le public de l’insolvabilité de la société au moyen d’une notification",
+      "contenu": "Exécution de l'obligation par une notification publique de l'insolvabilité dans un registre public avant l'expiration du délai.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Permettre de satisfaire l'obligation par une déclaration d'insolvabilité publiée au registre du commerce ou au BODACC, les créanciers pouvant alors assigner.",
+      "conditions": "Notification avant l'expiration des trois mois, de nature à permettre aux créanciers de demander l'ouverture.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-038",
+      "celex": "32026L0799",
+      "article": "art. 41 §3 et art. 42 §2 et §3",
+      "ancre": "est suspendue si les dirigeants prennent des mesures qui sont destinées",
+      "contenu": "Suspension de l'obligation si les dirigeants prennent des mesures assurant une protection équivalente de la masse (par exemple recapitalisation ou accord amiable) ; responsabilité corrélative, avec exonération possible si les mesures étaient raisonnablement susceptibles d'un résultat au moins équivalent.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Suspendre l'obligation pendant une conciliation ou une recapitalisation sérieuse, avec exonération de responsabilité prouvée par des éléments objectifs.",
+      "conditions": "Responsabilité de l'art. 42 §2 obligatoire si l'option est exercée.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-039",
+      "celex": "32026L0799",
+      "article": "art. 44 §2 al. 1",
+      "ancre": "un comité des créanciers peut être créé avant l’ouverture d’une procédure d’insolvabilité",
+      "contenu": "Création d'un comité avant l'ouverture.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Comité seulement après l'ouverture.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-040",
+      "celex": "32026L0799",
+      "article": "art. 44 §3",
+      "ancre": "création seraient plus importantes que les avantages",
+      "contenu": "Pas de comité lorsque son coût excède ses avantages, selon des circonstances énoncées dans la loi (faible actif, peu de créanciers, petite taille, retards préjudiciables).",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exclure le comité en liquidation simplifiée, lorsque l'actif est inférieur à un seuil fixé par décret ou que les créanciers sont moins de cinquante.",
+      "conditions": "Circonstances clairement énoncées dans le droit national.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-041",
+      "celex": "32026L0799",
+      "article": "art. 45 §2 al. 3",
+      "ancre": "des personnes et des entités autres que les créanciers sont également en droit d’être désignées",
+      "contenu": "Nomination au comité de personnes autres que des créanciers.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Comité composé de créanciers (et, à défaut de mécanisme équivalent, de travailleurs) uniquement.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-042",
+      "celex": "32026L0799",
+      "article": "art. 47 §3 phrase 2",
+      "ancre": "ont la possibilité de voter par écrit",
+      "contenu": "Vote par écrit des membres du comité.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Autoriser le vote écrit, y compris par courriel.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-043",
+      "celex": "32026L0799",
+      "article": "art. 48 §1 al. 2",
+      "ancre": "le droit de désigner un secrétaire et de demander un avis extérieur",
+      "contenu": "Droit du comité de désigner un secrétaire et de solliciter un avis extérieur.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de droit à des frais de secrétariat ou de conseil à la charge de la masse.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-044",
+      "celex": "32026L0799",
+      "article": "art. 48 §3 et art. 50 §2",
+      "ancre": "peuvent conférer aux comités des créanciers le pouvoir d’approuver certaines décisions",
+      "contenu": "Pouvoir d'approbation de certaines décisions, avec possible alignement de la responsabilité des membres sur celle d'un praticien.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Rôle consultatif seulement ; les décisions restent au juge et au praticien.",
+      "conditions": "Si exercé : liste claire des décisions soumises à approbation.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-045",
+      "celex": "32026L0799",
+      "article": "art. 49",
+      "ancre": "précisent qui supporte les dépenses engagées par les comités des créanciers",
+      "contenu": "L'État précise qui supporte les dépenses du comité ; si c'est la masse : registre et pouvoir de limitation ; rémunération éventuelle proportionnée.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Dépenses à la charge des membres eux-mêmes, fonction non rémunérée (comme les contrôleurs actuels) : aucune charge pour la masse.",
+      "conditions": "Si la masse supporte des dépenses : registre et plafonnement par le juge ou le praticien.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-046",
+      "celex": "32026L0799",
+      "article": "art. 50 §1",
+      "ancre": "sont exonérés de toute responsabilité personnelle pour leurs actes en qualité de membres du comité",
+      "contenu": "Choix obligatoire d'au moins un régime : exonération des membres sauf faute intentionnelle ou négligence grave, ou assurance à la charge de la masse.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Exonération sauf faute intentionnelle ou négligence grave (proche de la faute lourde des contrôleurs, art. L. 621-10), sans assurance.",
+      "conditions": "Au moins une des deux règles.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-047",
+      "celex": "32026L0799",
+      "article": "art. 52",
+      "ancre": "en cas de situations extraordinaires qui perturbent gravement les activités économiques",
+      "contenu": "Dérogation temporaire aux titres II, V et VI en cas de crise menaçant d'insolvabilités massives (un an, prorogeable par périodes de six mois, notification à la Commission).",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Clause d'habilitation permettant de suspendre par décret l'obligation de déclaration et les actions révocatoires pendant une crise déclarée.",
+      "conditions": "Proportionnalité, durée maximale d'un an, prorogation de six mois sauf opposition de la Commission, notification sous un mois.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT2-048",
+      "celex": "32025R2073",
+      "article": "art. 1 et annexes A et B (France) ; art. 1 §1 règl. 2015/848",
+      "ancre": "reçues de la Bulgarie, de la Tchéquie, de l’Espagne et de la France",
+      "contenu": "Annexe A (France) : Sauvegarde, Sauvegarde accélérée, Redressement judiciaire, Liquidation judiciaire ; annexe B : Mandataire judiciaire, Liquidateur, Administrateur judiciaire, Commissaire à l'exécution du plan. Toute modification exige une notification et un nouveau règlement.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Garder les quatre intitulés : le cadre préventif unique s'appelle « sauvegarde » (avec une variante accélérée), la liquidation simplifiée reste une liquidation judiciaire ; ne pas créer de nouvelle dénomination (remplace la proposition d'OPT-063, qui supposait une nouvelle notification). Si le monopole des praticiens est ouvert, notifier les nouveaux titres pour l'annexe B.",
+      "conditions": "La procédure qui satisfait l'obligation de déclaration (art. 40) et accueille la phase de liquidation de la cession prénégociée (art. 22) doit figurer à l'annexe A : en France, redressement ou liquidation judiciaire.",
+      "transitoire_ou_expiree": false
+    }
+  ],
+  "sans_objet": [
+    {
+      "celex": "32026L0799",
+      "article": "art. 1 §1",
+      "motif": "Objet de la directive."
+    },
+    {
+      "celex": "32026L0799",
+      "article": "art. 5",
+      "motif": "Clause sans préjudice des droits des travailleurs (dir. 98/59, 2001/23, 2008/94, 2002/14, 2009/38) : aucune transposition propre ; voir art. 22 §2 pour la cession prénégociée."
+    },
+    {
+      "celex": "32026L0799",
+      "article": "art. 21 §4 et art. 31 §2",
+      "motif": "Renvois au droit national (rang, répartition, responsabilités, rémunération, participation des créanciers ; responsabilité de l'acquéreur pour le comportement du débiteur) : liberté nationale, aucune obligation."
+    },
+    {
+      "celex": "32026L0799",
+      "article": "art. 51 §8 et §9",
+      "motif": "Publication des fiches et actes d'exécution par la Commission."
+    },
+    {
+      "celex": "32026L0799",
+      "article": "art. 53",
+      "motif": "Procédure de comité (comité institué par l'art. 30 de la dir. 2019/1023)."
+    },
+    {
+      "celex": "32026L0799",
+      "article": "art. 54",
+      "motif": "Réexamen par la Commission (rapport au plus tard le 22 janvier 2034)."
+    },
+    {
+      "celex": "32026L0799",
+      "article": "art. 56 et art. 57",
+      "motif": "Entrée en vigueur et destinataires."
+    },
+    {
+      "celex": "32025R2073",
+      "article": "art. 2",
+      "motif": "Entrée en vigueur ; règlement directement applicable, sans mesure nationale."
+    }
+  ],
+  "synthese": "Convention identique à vigilance_insolvabilite.json : « allègement » = l'option réduit une procédure, une condition ou une atteinte obligatoire aux droits des créanciers ; « durcissement » = elle ajoute une condition, une procédure, une dépense ou une intervention au-delà du minimum de l'UE.\n1. Contenu minimal (avant le 22 janvier 2029) : un régime d'actions révocatoires limité à trois cas comptés depuis la demande d'ouverture (préférences : trois mois, avec connaissance pour les paiements réguliers ; actes gratuits ou déséquilibrés : douze mois ; fraude connue : deux ans), avec présomptions pour les parties liées, restitution, renaissance des créances, prescription plafonnée à trois ans et application aux seuls actes postérieurs ; l'accès des praticiens à FICOBA, aux bénéficiaires effectifs et aux registres de l'annexe ; une cession prénégociée pour les personnes morales (moniteur, vente concurrentielle, meilleur intérêt des créanciers, cession forcée des contrats essentiels, transmission libre de dettes, accès des parties liées, protection du financement intermédiaire) ; une obligation de demander l'ouverture dans les trois mois, sanctionnée par la responsabilité civile ; un comité des créanciers sur demande ; une fiche d'informations clés.\n2. Calendrier : transposition au 22 janvier 2029 (interconnexion bancaire : 10 juillet 2029 au plus tard) ; notifications des autorités et registres avant le 22 avril 2029 ; fiche d'informations clés avant le 22 juillet 2029.\n3. Choix incontournables : définitions d'insolvabilité et de dirigeant, autorité d'accès aux registres bancaires (proposé : DGFiP), durée de la préparation (proposé : quatre mois), critères de la meilleure offre (prix seul, identiques au plan de cession), prise en charge des dépenses et responsabilité des membres du comité, intitulés des annexes A et B.\n4. Interaction, obligation de déclarer dans les trois mois : elle redevient obligatoire pour les sociétés ; la remarque d'INS-011 et le point h) de la synthèse précédente sont caducs à compter de 2029 ; elle est levée pendant la suspension préventive (art. 43), sauf dérogation de l'art. 7 §3 retenue (OPT-034), et une demande de sauvegarde ne suffit pas.\n5. Interaction, cession prénégociée : compatible avec le refus d'imposer une cession dans le cadre préventif (OPT-020), car la liquidation se fait en redressement ou liquidation judiciaire ; la même suspension ciblée de quatre mois sert la préparation ; financement intermédiaire sans privilège mais contrôlé ex ante, comme OPT-051 et OPT-052.\n6. Interaction, liquidation simplifiée des microentreprises : le texte final n'en fait qu'une faculté (art. 4 §5) ; la conserver.\n7. Interaction, comités des créanciers : obligatoires sur demande en procédure collective, limitables aux grandes entreprises (art. 1 §6) et écartés si trop coûteux ; distincts des classes de la dir. 2019/1023 ; les contrôleurs actuels peuvent servir de base.\n8. Interaction, actions révocatoires : les protections des art. 17 et 18 de la dir. 2019/1023 priment (art. 13) ; la remise de dettes doit rester accessible même sans procédure ouverte contre la société faute d'actif (art. 4 §4).\n9. Règles françaises au-delà du minimum : délai de déclaration de 45 jours ; interdiction de gérer pour défaut de déclaration ; période suspecte jusqu'à 18 mois fixée rétroactivement et nullités de droit sans connaissance (art. L. 632-1, L. 632-2) ; critère du maintien de l'emploi (art. L. 642-5) ; privilèges de « new money » et de procédure ; préemptions légales maintenues ; liquidation simplifiée obligatoire (faculté admise).\n10. Règles françaises à corriger, et non seulement à alléger : l'interdiction faite aux dirigeants et proches d'acquérir (art. L. 642-3), contraire au droit d'acquérir de l'art. 35 ; l'absence de plafond de prescription des nullités (trois ans au plus).\n11. Doutes : l'exclusion de la simple négligence dans la responsabilité pour insuffisance d'actif (art. L. 651-2), douteuse au regard de l'art. 42 ; la proposition antérieure de renommer le cadre préventif (OPT-063), qui exigerait une modification de l'annexe A, désormais à jour pour la France (règl. 2025/2073)."
+}

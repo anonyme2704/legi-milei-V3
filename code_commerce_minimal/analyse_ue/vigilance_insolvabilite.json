@@ -1,0 +1,2151 @@
+{
+  "actes": [
+    {
+      "celex": "32024L1760",
+      "intitule": "Directive (UE) 2024/1760 du 13 juin 2024 sur le devoir de vigilance des entreprises en matière de durabilité (CSDDD)",
+      "role": "texte de base (version originale du fichier XHTML)",
+      "etat_retenu": "analyse faite sur l'état modifié par les directives (UE) 2025/794 et 2026/470 ; pour toute disposition modifiée, l'ancre est prise dans l'acte modificatif (champ celex = 32026L0470 ou 32025L0794) et le champ article indique l'article de la CSDDD visé"
+    },
+    {
+      "celex": "32025L0794",
+      "intitule": "Directive (UE) 2025/794 du 14 avril 2025 (« stop-the-clock ») modifiant les directives (UE) 2022/2464 et (UE) 2024/1760 quant aux dates",
+      "role": "acte modificatif : report de la transposition CSDDD au 26 juillet 2027 et application échelonnée 2028/2029",
+      "etat_retenu": "son art. 2 (nouvel art. 37 §1 CSDDD) est lui-même remplacé par l'art. 4 pt 22 de la directive 2026/470 : calendrier échelonné caduc"
+    },
+    {
+      "celex": "32026L0470",
+      "intitule": "Directive (UE) 2026/470 du 24 février 2026 (Omnibus I) modifiant les directives 2006/43/CE, 2013/34/UE, (UE) 2022/2464 et (UE) 2024/1760",
+      "role": "acte modificatif ; seul son art. 4 (CSDDD) et ses art. 5 à 7 sont analysés ici ; art. 1 à 3 (audit, comptabilité, CSRD) hors périmètre",
+      "etat_retenu": "champ CSDDD : plus de 5 000 salariés ET plus de 1,5 Md EUR de chiffre d'affaires net mondial ; harmonisation complète étendue ; plan climat (art. 22) supprimé ; régime UE de responsabilité civile (art. 29 §1) supprimé ; transposition au plus tard le 26 juillet 2028, application à partir du 26 juillet 2029 (art. 16 : exercices ouverts à compter du 1er janvier 2030)"
+    },
+    {
+      "celex": "32019L1023",
+      "intitule": "Directive (UE) 2019/1023 du 20 juin 2019 relative aux cadres de restructuration préventive, à la remise de dettes et aux déchéances, et aux mesures à prendre pour augmenter l'efficacité des procédures (restructuration et insolvabilité)",
+      "role": "texte de base, non modifié depuis ; tous les délais de transposition sont échus (17 juillet 2021/2022 ; art. 28 : 17 juillet 2024 et 17 juillet 2026)",
+      "etat_retenu": "version originale"
+    },
+    {
+      "celex": "32015R0848",
+      "intitule": "Règlement (UE) 2015/848 du 20 mai 2015 relatif aux procédures d'insolvabilité (refonte)",
+      "role": "règlement directement applicable ; seuls sont recensés les points où le droit national doit agir ou choisir",
+      "etat_retenu": "version originale du fichier ; les annexes A et B ont été modifiées depuis par règlements ultérieurs (non fournis) : vérifier la liste française en vigueur"
+    }
+  ],
+  "obligations": [
+    {
+      "id": "VIG-001",
+      "celex": "32026L0470",
+      "article": "art. 2 §1 dir. 2024/1760 (mod. art. 4 pt 2 a) dir. 2026/470)",
+      "exigence": "Définir le champ : sociétés de droit d'un État membre ayant employé plus de 5 000 salariés en moyenne et réalisé plus de 1,5 Md EUR de chiffre d'affaires net mondial lors du dernier exercice ; sociétés mères ultimes de groupes atteignant ces seuils ; franchiseurs/concédants (redevances UE > 75 M EUR et CA mondial > 275 M EUR).",
+      "destinataire": "societe",
+      "ancre": "au niveau mondial au cours du dernier exercice pour lequel des états financiers annuels",
+      "a_reprendre": true,
+      "remarque": "Seuils relevés par Omnibus I (anciennement 1 000 salariés / 450 M EUR ; 22,5 / 80 M EUR). Les deux critères sont cumulatifs. Formes sociales visées : annexes I et II de la directive 2013/34 et entreprises financières réglementées (art. 3 §1 a))."
+    },
+    {
+      "id": "VIG-002",
+      "celex": "32026L0470",
+      "article": "art. 2 §2 dir. 2024/1760 (mod. art. 4 pt 2 b) dir. 2026/470)",
+      "exigence": "Inclure les sociétés de pays tiers ayant réalisé plus de 1,5 Md EUR de chiffre d'affaires net dans l'Union lors de l'avant-dernier exercice (ou mère ultime d'un tel groupe ; franchise : 75 M / 275 M EUR dans l'Union).",
+      "destinataire": "societe",
+      "ancre": "dans l’Union au cours de l’exercice précédant le dernier exercice",
+      "a_reprendre": true,
+      "remarque": "Compétence française si succursale en France ou, à défaut, plus gros chiffre d'affaires UE réalisé en France (art. 2 §7, art. 24 §3)."
+    },
+    {
+      "id": "VIG-003",
+      "celex": "32026L0470",
+      "article": "art. 2 §3 dir. 2024/1760 (1er al. mod. art. 4 pt 2 c) dir. 2026/470)",
+      "exigence": "Prévoir l'exemption, sur demande à l'autorité de supervision, de la société mère ultime purement holding qui désigne une filiale établie dans l'Union pour exécuter les art. 6 à 16 ; responsabilité conjointe de la mère et de la filiale désignée.",
+      "destinataire": "autorite",
+      "ancre": "elle peut être exemptée de l’exécution des obligations prévues par la présente directive",
+      "a_reprendre": true,
+      "remarque": "La référence à l'art. 22 (plan climat) a disparu. L'autorité doit accorder l'exemption si les conditions sont remplies (pas de pouvoir discrétionnaire) et informer l'autorité de l'État de la filiale désignée."
+    },
+    {
+      "id": "VIG-004",
+      "celex": "32024L1760",
+      "article": "art. 2 §4 et §5",
+      "exigence": "Calcul des effectifs en équivalent temps plein (intérimaires et travailleurs atypiques inclus) ; entrée et sortie du champ seulement après deux exercices consécutifs au-dessus ou au-dessous des seuils.",
+      "destinataire": "societe",
+      "ancre": "ne s’applique que si ces conditions sont remplies au cours de deux exercices consécutifs",
+      "a_reprendre": true,
+      "remarque": "Règle de stabilité favorable aux entreprises : à reprendre telle quelle."
+    },
+    {
+      "id": "VIG-005",
+      "celex": "32024L1760",
+      "article": "art. 2 §6 et §7",
+      "exigence": "Rattachement : la France est compétente pour les sociétés ayant leur siège statutaire en France et pour les sociétés de pays tiers rattachées à la France (succursale ou chiffre d'affaires UE le plus important).",
+      "destinataire": "Etat",
+      "ancre": "compétent pour réglementer les questions relevant de la présente directive est l’État membre où l’entreprise",
+      "a_reprendre": true,
+      "remarque": "Critère du siège statutaire et non du siège réel : à préciser dans la règle d'application territoriale du code."
+    },
+    {
+      "id": "VIG-006",
+      "celex": "32024L1760",
+      "article": "art. 2 §8",
+      "exigence": "Exclure du champ les gestionnaires de FIA et les OPCVM.",
+      "destinataire": "societe",
+      "ancre": "La présente directive ne s’applique ni aux gestionnaires de FIA",
+      "a_reprendre": true,
+      "remarque": "Exclusion obligatoire (le champ ne peut les englober au titre du domaine harmonisé)."
+    },
+    {
+      "id": "VIG-007",
+      "celex": "32026L0470",
+      "article": "art. 3 §1 dir. 2024/1760 (points n) et u) mod. art. 4 pt 3 dir. 2026/470)",
+      "exigence": "Reprendre les définitions utiles (entreprise, filiale, partenaire commercial direct/indirect, chaîne d'activités limitée en aval, incidence négative par renvoi à l'annexe, PME, mesures appropriées, réparation, société mère ultime) ; parties prenantes restreintes aux salariés, syndicats et personnes ou communautés directement affectées.",
+      "destinataire": "societe",
+      "ancre": "les individus ou communautés dont les droits ou intérêts sont ou pourraient être directement affectés",
+      "a_reprendre": true,
+      "remarque": "Omnibus I a retiré des parties prenantes les consommateurs, ONG et institutions nationales ; les facteurs de risque intègrent désormais le fait que le partenaire n'est pas lui-même assujetti. Renvoi à l'annexe (parties I et II) suffisant, sans recopier les conventions internationales."
+    },
+    {
+      "id": "VIG-008",
+      "celex": "32026L0470",
+      "article": "art. 4 §1 dir. 2024/1760 (remplacé art. 4 pt 4 dir. 2026/470)",
+      "exigence": "Harmonisation complète : ne pas s'écarter (ni en plus ni en moins) des art. 6, 8, 9, 10 §1 à 5, 11 §1 à 6 et 14 à 16 dans le domaine régi par la directive.",
+      "destinataire": "Etat",
+      "ancre": "de dispositions dans le domaine régi par la présente directive qui fixent des obligations",
+      "a_reprendre": true,
+      "remarque": "Contrainte de rédaction : transposer ces articles quasi littéralement. Le plan de vigilance actuel (art. L. 225-102-4 C. com. : cartographie, procédures d'évaluation, mécanisme d'alerte, dispositif de suivi, publication) s'en écarte et doit être réécrit ou abrogé pour les sociétés du champ."
+    },
+    {
+      "id": "VIG-009",
+      "celex": "32024L1760",
+      "article": "art. 5 §1",
+      "exigence": "Imposer aux sociétés du champ un devoir de vigilance fondé sur les risques comprenant les étapes a) à h) (intégration, recensement, prévention/suppression, réparation, échanges avec les parties prenantes, plaintes, suivi, communication).",
+      "destinataire": "societe",
+      "ancre": "devoir de vigilance en matière de droits de l’homme et d’environnement fondé sur les risques",
+      "a_reprendre": true,
+      "remarque": "Article chapeau ; une disposition générale de renvoi suffit."
+    },
+    {
+      "id": "VIG-010",
+      "celex": "32024L1760",
+      "article": "art. 5 §2 et §3",
+      "exigence": "Autoriser le partage de ressources et d'informations au sein du groupe et avec d'autres entités ; dispenser les partenaires de divulguer leurs secrets d'affaires, sauf identité des partenaires et informations essentielles nécessaires.",
+      "destinataire": "societe",
+      "ancre": "sans préjudice de la divulgation de l’identité des partenaires commerciaux directs et indirects",
+      "a_reprendre": true,
+      "remarque": "Protection des partenaires (souvent PME) : à reprendre ; jamais de divulgation d'informations classifiées."
+    },
+    {
+      "id": "VIG-011",
+      "celex": "32024L1760",
+      "article": "art. 5 §4",
+      "exigence": "Conserver la documentation de vigilance (y compris preuves) au moins cinq ans, prolongés jusqu'à l'issue de toute procédure en cours.",
+      "destinataire": "societe",
+      "ancre": "conservent la documentation relative aux mesures mises en œuvre pour remplir leurs obligations",
+      "a_reprendre": true,
+      "remarque": "Durée minimale : voir OPT-003 (s'en tenir à cinq ans)."
+    },
+    {
+      "id": "VIG-012",
+      "celex": "32026L0470",
+      "article": "art. 6 dir. 2024/1760 (§1 et §2 e) mod., §3 supprimé, art. 4 pt 5 dir. 2026/470)",
+      "exigence": "Permettre à la société mère d'exécuter les art. 7 à 16 pour le compte de ses filiales assujetties, aux conditions a) à e) (échange d'informations, politique commune, engagements contractuels, suspension).",
+      "destinataire": "societe",
+      "ancre": "au nom de sociétés qui sont des filiales de ces sociétés mères",
+      "a_reprendre": true,
+      "remarque": "Article harmonisé au maximum. Les filiales restent soumises aux pouvoirs de l'autorité et à leur responsabilité civile. Le terme « garanties contractuelles » devient « engagements contractuels »."
+    },
+    {
+      "id": "VIG-013",
+      "celex": "32024L1760",
+      "article": "art. 7",
+      "exigence": "Intégrer la vigilance dans les politiques et systèmes de gestion des risques ; politique de vigilance élaborée après concertation des salariés, contenant approche, code de conduite et procédures ; mise à jour après changement important et réexamen au moins tous les vingt-quatre mois.",
+      "destinataire": "societe",
+      "ancre": "mettent en place une politique en matière de devoir de vigilance",
+      "a_reprendre": true,
+      "remarque": "Non modifié par Omnibus I et non harmonisé au maximum (durcissement possible : à ne pas exercer)."
+    },
+    {
+      "id": "VIG-014",
+      "celex": "32026L0470",
+      "article": "art. 8 §1 et §2 dir. 2024/1760 (§2 remplacé, §4 supprimé, art. 4 pt 6 dir. 2026/470)",
+      "exigence": "Recenser et évaluer les incidences négatives : exercice de délimitation des domaines généraux à risque fondé exclusivement sur les informations raisonnablement disponibles, puis évaluation approfondie des seuls domaines les plus probables et les plus graves.",
+      "destinataire": "societe",
+      "ancre": "un exercice de délimitation, exclusivement sur la base des informations raisonnablement disponibles",
+      "a_reprendre": true,
+      "remarque": "Remplace la « cartographie » ; pas de recensement systématique entité par entité (cons. 39-40). Harmonisation complète."
+    },
+    {
+      "id": "VIG-015",
+      "celex": "32026L0470",
+      "article": "art. 8 §2 bis dir. 2024/1760 (inséré art. 4 pt 6 b) dir. 2026/470)",
+      "exigence": "Limiter les demandes d'informations aux partenaires directs : seulement si nécessaires et, pour les partenaires de moins de 5 000 salariés, seulement si elles ne peuvent être raisonnablement obtenues autrement ; priorité au partenaire où l'incidence est la plus probable ; faculté de prioriser les partenaires directs.",
+      "destinataire": "societe",
+      "ancre": "les sociétés ne puissent demander des informations auprès de partenaires commerciaux directs que lorsque",
+      "a_reprendre": true,
+      "remarque": "Bouclier anti-ruissellement pour les PME et ETI : disposition protectrice à reprendre littéralement (harmonisation complète)."
+    },
+    {
+      "id": "VIG-016",
+      "celex": "32026L0470",
+      "article": "art. 8 §3 dir. 2024/1760 (remplacé art. 4 pt 6 c) dir. 2026/470)",
+      "exigence": "Autoriser l'usage de ressources appropriées : rapports indépendants, solutions numériques, initiatives sectorielles et multipartites, informations issues du mécanisme de plaintes.",
+      "destinataire": "societe",
+      "ancre": "y compris les rapports indépendants, les solutions numériques, les initiatives sectorielles et multipartites",
+      "a_reprendre": true,
+      "remarque": "Faculté pour les sociétés ; l'État doit la garantir."
+    },
+    {
+      "id": "VIG-017",
+      "celex": "32024L1760",
+      "article": "art. 9 §1 à §3",
+      "exigence": "Hiérarchiser les incidences recensées selon gravité et probabilité lorsqu'elles ne peuvent être traitées simultanément ; traiter d'abord les plus graves et probables.",
+      "destinataire": "societe",
+      "ancre": "se fonde sur la gravité et la probabilité des incidences négatives",
+      "a_reprendre": true,
+      "remarque": "Harmonisation complète."
+    },
+    {
+      "id": "VIG-018",
+      "celex": "32026L0470",
+      "article": "art. 9 §4 dir. 2024/1760 (ajouté art. 4 pt 7 dir. 2026/470)",
+      "exigence": "Exonérer de sanction la société qui, ayant hiérarchisé conformément à l'art. 9, n'a pas encore traité une incidence de moindre importance.",
+      "destinataire": "autorite",
+      "ancre": "le simple fait de ne pas avoir traité une incidence négative de moindre importance",
+      "a_reprendre": true,
+      "remarque": "Sécurité juridique introduite par Omnibus I."
+    },
+    {
+      "id": "VIG-019",
+      "celex": "32024L1760",
+      "article": "art. 10 §1 à §3",
+      "exigence": "Prévenir ou atténuer les incidences potentielles qui ont été ou auraient dû être recensées, par des mesures appropriées choisies selon le degré d'implication et l'influence (plan d'action, investissements, adaptation des pratiques d'achat, soutien ciblé aux PME, collaboration).",
+      "destinataire": "societe",
+      "ancre": "les incidences négatives potentielles qui ont été ou auraient dû être recensées",
+      "a_reprendre": true,
+      "remarque": "Harmonisation complète pour §1 à §5 : liste de mesures « selon les besoins », pas d'obligation de résultat."
+    },
+    {
+      "id": "VIG-020",
+      "celex": "32024L1760",
+      "article": "art. 10 §2 b), §4 et §5 ; art. 11 §3 c), §5 et §6",
+      "exigence": "Encadrer les garanties contractuelles exigées des partenaires : mesures de vérification appropriées ; conditions équitables, raisonnables et non discriminatoires à l'égard des PME ; coût de la vérification par un tiers indépendant supporté par la société assujettie.",
+      "destinataire": "societe",
+      "ancre": "les conditions utilisées doivent être équitables, raisonnables et non discriminatoires",
+      "a_reprendre": true,
+      "remarque": "Limite légale à la liberté contractuelle dans les contrats avec des PME : à reprendre, sans sanction autonome supplémentaire."
+    },
+    {
+      "id": "VIG-021",
+      "celex": "32026L0470",
+      "article": "art. 10 §6 et art. 11 §7 dir. 2024/1760 (remplacés art. 4 pts 8 et 9 dir. 2026/470)",
+      "exigence": "En dernier ressort : ne pas nouer ni étendre de relations avec le partenaire, suspendre la relation si le droit applicable le permet, adopter un plan d'action renforcé ; évaluer si la suspension serait manifestement plus nuisible ; préavis raisonnable ; suivi si pas de suspension.",
+      "destinataire": "societe",
+      "ancre": "s’abstient de nouer de nouvelles relations ou d’étendre les relations existantes avec un partenaire commercial",
+      "a_reprendre": true,
+      "remarque": "Omnibus I supprime l'obligation de mettre fin à la relation (seule la suspension subsiste) et prévoit qu'aucune sanction ni responsabilité ne découle de la seule poursuite de la relation tant que le plan renforcé peut raisonnablement réussir. Disposition non harmonisée au maximum : ne pas durcir."
+    },
+    {
+      "id": "VIG-022",
+      "celex": "32026L0470",
+      "article": "art. 10 §6 al. 4 et art. 11 §7 al. 4 dir. 2024/1760 (mod. dir. 2026/470)",
+      "exigence": "Prévoir dans le droit des contrats la faculté de suspendre la relation d'affaires dans les contrats régis par le droit français, dans les conditions de dernier ressort, sauf contrats que les parties sont légalement tenues de conclure.",
+      "destinataire": "Etat",
+      "ancre": "prévoient la possibilité de suspendre la relation d’affaires dans les contrats régis par leur législation",
+      "a_reprendre": true,
+      "remarque": "Seule obligation de droit des contrats. Piège : articuler avec l'art. L. 442-1 II C. com. (rupture brutale) et les art. 1219-1220 C. civ. ; prévoir que la suspension régulière ne constitue pas une rupture brutale. Le texte français du §6 contient une coquille (« suspendre la d’affaires »)."
+    },
+    {
+      "id": "VIG-023",
+      "celex": "32024L1760",
+      "article": "art. 11 §1 à §6",
+      "exigence": "Mettre un terme aux incidences réelles ou, à défaut, en réduire l'ampleur au minimum, par des mesures appropriées (neutralisation, plan de mesures correctives, garanties contractuelles, investissements, soutien PME, collaboration, réparation).",
+      "destinataire": "societe",
+      "ancre": "prennent les mesures appropriées pour mettre un terme aux incidences négatives réelles",
+      "a_reprendre": true,
+      "remarque": "Harmonisation complète pour §1 à §6."
+    },
+    {
+      "id": "VIG-024",
+      "celex": "32024L1760",
+      "article": "art. 12",
+      "exigence": "Obliger la société qui a causé, seule ou conjointement, une incidence réelle à la réparer ; réparation seulement volontaire si l'incidence est causée par le seul partenaire.",
+      "destinataire": "societe",
+      "ancre": "seule ou conjointement, une incidence négative réelle, elle y apporte réparation",
+      "a_reprendre": true,
+      "remarque": "Non harmonisé au maximum : ne pas étendre la réparation aux incidences causées par les seuls partenaires."
+    },
+    {
+      "id": "VIG-025",
+      "celex": "32026L0470",
+      "article": "art. 13 dir. 2024/1760 (§3 mod. art. 4 pt 10 dir. 2026/470)",
+      "exigence": "Échanges avec les parties prenantes : informations pertinentes, réponse motivée aux demandes, consultation aux seules étapes du recensement, des plans d'action (y compris renforcés) et de la réparation ; experts à défaut ; absence de représailles ; recours possible aux initiatives multipartites sauf pour les salariés.",
+      "destinataire": "societe",
+      "ancre": "lieu aux étapes suivantes du processus de vigilance",
+      "a_reprendre": true,
+      "remarque": "Omnibus I supprime la consultation lors de la décision de suspension et lors de l'élaboration des indicateurs. Article non harmonisé au maximum : ne pas ajouter d'étapes."
+    },
+    {
+      "id": "VIG-026",
+      "celex": "32024L1760",
+      "article": "art. 14 §1 à §4, §6 et §7",
+      "exigence": "Procédure de plainte équitable, publique, accessible, prévisible et transparente ouverte aux personnes affectées, syndicats et représentants des travailleurs, et ONG environnementales ; droits des plaignants (suivi, rencontre, motivation) ; plainte fondée réputée recensée ; mécanismes collectifs admis.",
+      "destinataire": "societe",
+      "ancre": "accessible, prévisible et transparente pour le traitement des plaintes",
+      "a_reprendre": true,
+      "remarque": "Harmonisation complète. La plainte n'est pas un préalable aux voies de droit (§7)."
+    },
+    {
+      "id": "VIG-027",
+      "celex": "32024L1760",
+      "article": "art. 14 §5",
+      "exigence": "Mécanisme de notification accessible permettant de signaler des préoccupations, de manière anonyme ou confidentielle selon le droit national, avec protection contre les représailles.",
+      "destinataire": "societe",
+      "ancre": "un mécanisme accessible pour que les personnes et les entités puissent soumettre des notifications",
+      "a_reprendre": true,
+      "remarque": "Choix anonymat/confidentialité : voir OPT-004."
+    },
+    {
+      "id": "VIG-028",
+      "celex": "32026L0470",
+      "article": "art. 15 dir. 2024/1760 (remplacé art. 4 pt 11 dir. 2026/470)",
+      "exigence": "Évaluer périodiquement l'adéquation et l'efficacité des mesures : après tout changement important, au moins tous les cinq ans et chaque fois qu'il existe des motifs raisonnables de croire que les mesures ne sont plus adéquates.",
+      "destinataire": "societe",
+      "ancre": "mais au moins tous les cinq ans et chaque fois qu’il existe des motifs raisonnables",
+      "a_reprendre": true,
+      "remarque": "Périodicité portée de 12 mois à 5 ans. Harmonisation complète : ne pas imposer de périodicité plus courte."
+    },
+    {
+      "id": "VIG-029",
+      "celex": "32024L1760",
+      "article": "art. 16 §1 et §2",
+      "exigence": "Publier sur le site web une déclaration annuelle de vigilance (langue officielle de l'État de l'autorité et, le cas échéant, langue usuelle des affaires ; au plus tard 12 mois après la clôture), sauf pour les sociétés soumises au reporting de durabilité CSRD (art. 19 bis, 29 bis, 40 bis dir. 2013/34), y compris exemptées à ce titre.",
+      "destinataire": "societe",
+      "ancre": "en publiant sur leur site web une déclaration annuelle",
+      "a_reprendre": true,
+      "remarque": "Application aux exercices ouverts à compter du 1er janvier 2030. Après Omnibus I, les sociétés de l'Union du champ CSDDD relèvent presque toutes de la CSRD : la déclaration ne concernera en pratique que des cas résiduels (sociétés de pays tiers notamment). Contenu fixé par actes délégués (art. 16 §3)."
+    },
+    {
+      "id": "VIG-030",
+      "celex": "32026L0470",
+      "article": "art. 17 §1 et §2 dir. 2024/1760 (§1 1er al. mod. art. 4 pt 13 dir. 2026/470)",
+      "exigence": "À compter du 1er janvier 2031, transmettre la déclaration de l'art. 16 à l'organisme de collecte ESAP, dans un format permettant l'extraction de données, avec métadonnées ; obtenir un identifiant d'entité juridique (LEI).",
+      "destinataire": "societe",
+      "ancre": "les sociétés communiquent cette déclaration en même temps",
+      "a_reprendre": true,
+      "remarque": "Ne vise que les sociétés qui publient la déclaration de l'art. 16 (non exemptées)."
+    },
+    {
+      "id": "VIG-031",
+      "celex": "32026L0470",
+      "article": "art. 17 §3 dir. 2024/1760 (remplacé art. 4 pt 13 b) dir. 2026/470)",
+      "exigence": "Désigner au plus tard le 31 décembre 2030 au moins un organisme de collecte ESAP et en informer l'AEMF.",
+      "destinataire": "Etat",
+      "ancre": "les États membres désignent au moins un organisme de collecte",
+      "a_reprendre": false,
+      "remarque": "Désignation réglementaire ; réutiliser l'organisme de collecte déjà désigné pour la CSRD."
+    },
+    {
+      "id": "VIG-032",
+      "celex": "32024L1760",
+      "article": "art. 20 §1",
+      "exigence": "Mettre en place, seul ou avec d'autres États, un site, une plateforme ou un portail d'information et de soutien (actes délégués, clauses types, lignes directrices, guichet unique), avec attention aux PME.",
+      "destinataire": "Etat",
+      "ancre": "mettent en place et exploitent, individuellement ou conjointement, des sites web",
+      "a_reprendre": false,
+      "remarque": "Mesure administrative ; un portail conjoint ou un renvoi vers le portail de la Commission minimise le coût."
+    },
+    {
+      "id": "VIG-033",
+      "celex": "32024L1760",
+      "article": "art. 21 §2",
+      "exigence": "Faire collaborer les autorités nationales compétentes avec le guichet unique d'assistance de la Commission.",
+      "destinataire": "Etat",
+      "ancre": "Les autorités nationales compétentes de chaque État membre collaborent avec le guichet unique",
+      "a_reprendre": false,
+      "remarque": "Obligation administrative."
+    },
+    {
+      "id": "VIG-034",
+      "celex": "32024L1760",
+      "article": "art. 23",
+      "exigence": "Imposer aux sociétés de pays tiers du champ de désigner un mandataire établi dans un État membre où elles opèrent, d'en communiquer les coordonnées et l'assujettissement à l'autorité, et de le doter des pouvoirs et ressources nécessaires.",
+      "destinataire": "societe",
+      "ancre": "désigne comme son mandataire une personne physique ou morale établie ou domiciliée",
+      "a_reprendre": true,
+      "remarque": "§5 : compétence de tout État membre d'activité en cas de manquement, avec coordination via le réseau européen."
+    },
+    {
+      "id": "VIG-035",
+      "celex": "32024L1760",
+      "article": "art. 24 §1 à §5, §9 et §10 (§1 mod. art. 4 pt 17 a) dir. 2026/470)",
+      "exigence": "Désigner par la loi une ou plusieurs autorités de supervision des art. 7 à 16, fixer leur compétence (siège statutaire ; règles pour les sociétés de pays tiers et changement d'autorité), garantir leur indépendance juridique et fonctionnelle et leur secret professionnel, prévoir un rapport annuel public.",
+      "destinataire": "Etat",
+      "ancre": "soient juridiquement et fonctionnellement indépendantes, exemptes de toute influence extérieure",
+      "a_reprendre": true,
+      "remarque": "L'exigence d'indépendance exclut une direction d'administration centrale (ex. DGCCRF) : il faut une autorité administrative indépendante. Choix de l'autorité : OPT-007 et OPT-008. Le contrôle du plan climat (art. 25 §1 phrase 2) a disparu avec l'art. 22."
+    },
+    {
+      "id": "VIG-036",
+      "celex": "32026L0470",
+      "article": "art. 24 §7 dir. 2024/1760 (remplacé art. 4 pt 17 b) dir. 2026/470)",
+      "exigence": "Communiquer à la Commission au plus tard le 26 juillet 2028 les noms, coordonnées et compétences des autorités de supervision.",
+      "destinataire": "Etat",
+      "ancre": "les noms et les coordonnées des autorités de supervision désignées en vertu du présent article",
+      "a_reprendre": false,
+      "remarque": "Date initiale (26 juillet 2026) remplacée par Omnibus I."
+    },
+    {
+      "id": "VIG-037",
+      "celex": "32026L0470",
+      "article": "art. 25 §1 dir. 2024/1760 (remplacé art. 4 pt 18 dir. 2026/470)",
+      "exigence": "Doter l'autorité des pouvoirs et ressources nécessaires, notamment exiger des informations et enquêter sur le respect des art. 7 à 16.",
+      "destinataire": "autorite",
+      "ancre": "le pouvoir d’exiger des sociétés qu’elles fournissent des informations et de mener des enquêtes",
+      "a_reprendre": true,
+      "remarque": "La phrase sur la surveillance du plan de transition climatique est supprimée."
+    },
+    {
+      "id": "VIG-038",
+      "celex": "32024L1760",
+      "article": "art. 25 §2 à §9",
+      "exigence": "Enquêtes d'office ou sur rapports étayés ; inspections avec avertissement préalable ; délai pour mesures correctives ; pouvoirs minimaux d'injonction de cesser, de s'abstenir, de réparer, de sanctionner et de prendre des mesures provisoires ; recours juridictionnel effectif ; registre des enquêtes ; décisions sans préjudice de la responsabilité civile.",
+      "destinataire": "autorite",
+      "ancre": "d’adopter des mesures provisoires en cas de risque imminent d’atteinte grave et irréparable",
+      "a_reprendre": true,
+      "remarque": "Mode d'exercice des pouvoirs : OPT-009."
+    },
+    {
+      "id": "VIG-039",
+      "celex": "32024L1760",
+      "article": "art. 26",
+      "exigence": "Permettre à toute personne de présenter des rapports étayés à l'autorité ; protection de l'identité ; transmission à l'autorité compétente ; évaluation dans un délai approprié ; information du déclarant et recours pour les personnes ayant un intérêt légitime.",
+      "destinataire": "autorite",
+      "ancre": "présenter, par l’intermédiaire de canaux facilement accessibles, des rapports étayés faisant état de préoccupations",
+      "a_reprendre": true,
+      "remarque": "Notion d'intérêt légitime renvoyée au droit national : OPT-010."
+    },
+    {
+      "id": "VIG-040",
+      "celex": "32024L1760",
+      "article": "art. 27 §1 à §3 et §5",
+      "exigence": "Régime de sanctions effectives, proportionnées et dissuasives tenant compte des critères a) à h) ; au minimum sanctions pécuniaires et déclaration publique en cas de non-paiement ; publication des décisions de sanction au moins cinq ans, sans données personnelles, et transmission au réseau européen.",
+      "destinataire": "autorite",
+      "ancre": "une déclaration publique indiquant la responsabilité de l’entreprise",
+      "a_reprendre": true,
+      "remarque": "Pas de sanction pénale requise ; voir OPT-011."
+    },
+    {
+      "id": "VIG-041",
+      "celex": "32026L0470",
+      "article": "art. 27 §4 dir. 2024/1760 (remplacé art. 4 pt 19 dir. 2026/470)",
+      "exigence": "Fixer le plafond des sanctions pécuniaires à 3 % du chiffre d'affaires net mondial de l'exercice précédant la décision (consolidé au niveau de la mère ultime pour les groupes).",
+      "destinataire": "Etat",
+      "ancre": "le plafond maximal des sanctions pécuniaires soit fixé",
+      "a_reprendre": true,
+      "remarque": "Omnibus I remplace le plancher de plafond « au moins 5 % » par un plafond uniforme de 3 % et supprime l'obligation de fonder l'amende sur le chiffre d'affaires : ni plus ni moins de 3 %."
+    },
+    {
+      "id": "VIG-042",
+      "celex": "32024L1760",
+      "article": "art. 28 §2 à §9",
+      "exigence": "Habiliter l'autorité à coopérer au sein du réseau européen d'autorités : échange d'informations, assistance mutuelle (réponse sous un mois, prolongeable de deux mois), gratuité, information sur la compétence.",
+      "destinataire": "autorite",
+      "ancre": "se communiquent les informations utiles et se prêtent mutuellement assistance",
+      "a_reprendre": true,
+      "remarque": "Prévoir une dérogation au secret professionnel pour l'échange entre autorités."
+    },
+    {
+      "id": "VIG-043",
+      "celex": "32026L0470",
+      "article": "art. 29 §2 dir. 2024/1760 (remplacé art. 4 pt 20 b) dir. 2026/470)",
+      "exigence": "Lorsqu'une société est tenue responsable en droit national d'un dommage causé par un manquement aux obligations de vigilance, garantir à la victime une réparation intégrale, sans réparation excessive (pas de dommages punitifs ou multiples).",
+      "destinataire": "juge",
+      "ancre": "La réparation intégrale n’entraîne pas de réparation excessive",
+      "a_reprendre": true,
+      "remarque": "Le régime harmonisé de responsabilité (ancien §1 : faute, lien de causalité, exonération si dommage causé par les seuls partenaires) est supprimé : le fait générateur relève du droit national (OPT-012). La réparation intégrale est déjà le principe en droit français."
+    },
+    {
+      "id": "VIG-044",
+      "celex": "32024L1760",
+      "article": "art. 29 §3 a) à c)",
+      "exigence": "Prescription des actions en réparation d'au moins cinq ans, ne courant pas avant la cessation de l'infraction et la connaissance par le demandeur ; coût de procédure non prohibitif ; possibilité d'ordonnances de cessation, y compris en référé.",
+      "destinataire": "juge",
+      "ancre": "le délai de prescription pour l’introduction d’actions en dommages et intérêts",
+      "a_reprendre": true,
+      "remarque": "Point de départ spécifique (cessation de l'infraction) plus favorable que l'art. 2224 C. civ. : disposition expresse nécessaire. Point d) supprimé par Omnibus I (OPT-013)."
+    },
+    {
+      "id": "VIG-045",
+      "celex": "32024L1760",
+      "article": "art. 29 §3 e)",
+      "exigence": "Permettre au juge d'ordonner à la société la divulgation d'éléments de preuve sous son contrôle lorsque le demandeur a rendu sa demande plausible, de manière nécessaire et proportionnée, avec protection des informations confidentielles.",
+      "destinataire": "juge",
+      "ancre": "les juridictions puissent ordonner que ces éléments de preuve soient divulgués par la société",
+      "a_reprendre": true,
+      "remarque": "Les art. 11, 138 et 145 CPC couvrent largement ; prévoir le test de proportionnalité et la protection du secret des affaires."
+    },
+    {
+      "id": "VIG-046",
+      "celex": "32024L1760",
+      "article": "art. 29 §4 à §6 (§4 et §5 al. 1 mod. art. 4 pt 20 dir. 2026/470)",
+      "exigence": "Participation à des initiatives, vérification tierce ou clauses contractuelles non exonératoires ; responsabilité sans préjudice de celle des filiales et partenaires ; responsabilité solidaire en cas de dommage causé conjointement ; pas de limitation des régimes plus stricts.",
+      "destinataire": "juge",
+      "ancre": "ils sont solidairement responsables, sans préjudice des dispositions du droit national",
+      "a_reprendre": true,
+      "remarque": "Le §5 al. 2 (solidarité) n'est pas modifié par Omnibus I et subsiste. §7 (loi de police) supprimé : OPT-014."
+    },
+    {
+      "id": "VIG-047",
+      "celex": "32024L1760",
+      "article": "art. 30 (et art. 32)",
+      "exigence": "Appliquer le régime de protection des lanceurs d'alerte (dir. 2019/1937) aux violations des dispositions transposant la directive.",
+      "destinataire": "Etat",
+      "ancre": "s’applique au signalement des violations des dispositions du droit national transposant la présente directive",
+      "a_reprendre": true,
+      "remarque": "Un renvoi dans la loi Sapin II (champ matériel) suffit ; hors code de commerce."
+    },
+    {
+      "id": "VIG-048",
+      "celex": "32024L1760",
+      "article": "art. 31",
+      "exigence": "Permettre aux pouvoirs adjudicateurs de prendre en compte le respect de la vigilance comme critère d'attribution ou condition d'exécution des marchés et concessions.",
+      "destinataire": "Etat",
+      "ancre": "comme un aspect environnemental ou social que les pouvoirs adjudicateurs peuvent",
+      "a_reprendre": true,
+      "remarque": "Faculté pour les acheteurs, pas obligation ; relève du code de la commande publique (déjà largement couvert)."
+    },
+    {
+      "id": "VIG-049",
+      "celex": "32026L0470",
+      "article": "art. 37 dir. 2024/1760 (remplacé art. 4 pt 22 dir. 2026/470) et art. 5 dir. 2026/470",
+      "exigence": "Adopter et publier les mesures de transposition au plus tard le 26 juillet 2028 ; les appliquer à partir du 26 juillet 2029 à toutes les sociétés du champ (art. 16 : exercices commençant à compter du 1er janvier 2030).",
+      "destinataire": "Etat",
+      "ancre": "que les États membres appliquent pour les exercices commençant le",
+      "a_reprendre": false,
+      "remarque": "Les calendriers échelonnés (version initiale et dir. 2025/794) sont caducs. Prévoir une entrée en vigueur différée et une disposition transitoire pour la loi Vigilance de 2017."
+    },
+    {
+      "id": "INS-001",
+      "celex": "32019L1023",
+      "article": "art. 1 §6",
+      "exigence": "Garantir que les cadres de restructuration préventive n'affectent pas les droits à pension acquis au titre d'un régime de retraite professionnelle.",
+      "destinataire": "Etat",
+      "ancre": "n'aient pas d'incidence sur les droits à pension acquis",
+      "a_reprendre": true,
+      "remarque": "Exclusion à inscrire dans la définition des créances affectables."
+    },
+    {
+      "id": "INS-002",
+      "celex": "32019L1023",
+      "article": "art. 2 §1",
+      "exigence": "Définir les notions structurantes : restructuration, parties affectées, détenteur de capital, suspension des poursuites, contrat à exécuter, critère du meilleur intérêt des créanciers, financement nouveau et intermédiaire, entrepreneur, remise de dettes totale, plan de remboursement, praticien.",
+      "destinataire": "Etat",
+      "ancre": "un critère qui vérifie qu'aucun créancier dissident ne se trouve dans une situation moins favorable",
+      "a_reprendre": true,
+      "remarque": "Les options incluses dans les définitions (cession de l'entreprise, travailleurs et détenteurs de capital comme parties affectées, tiers garants) sont traitées en OPT-019 à OPT-021 et OPT-041."
+    },
+    {
+      "id": "INS-003",
+      "celex": "32019L1023",
+      "article": "art. 3 §1, §3 et §4",
+      "exigence": "Donner aux débiteurs accès à au moins un outil d'alerte précoce clair et transparent ; informer débiteurs et représentants du personnel sur ces outils et sur les procédures ; publier en ligne une information accessible, notamment pour les PME.",
+      "destinataire": "Etat",
+      "ancre": "un ou plusieurs outils d'alerte précoce clairs et transparents",
+      "a_reprendre": false,
+      "remarque": "Peut être satisfait administrativement (outil d'autodiagnostic en ligne, alertes de l'administration fiscale ou sociale). La procédure d'alerte du commissaire aux comptes (L. 234-1 et s. C. com.) n'est pas exigée par l'UE. Choix des outils : OPT-022."
+    },
+    {
+      "id": "INS-004",
+      "celex": "32019L1023",
+      "article": "art. 4 §1, §5 al. 2 et §7",
+      "exigence": "Ouvrir au débiteur, à sa demande, en cas de probabilité d'insolvabilité, un cadre de restructuration préventive offrant de manière cohérente les droits et garanties du titre II.",
+      "destinataire": "debiteur",
+      "ancre": "les débiteurs aient accès à un cadre de restructuration préventive leur permettant de se restructurer",
+      "a_reprendre": true,
+      "remarque": "Un seul cadre suffit (voir OPT-025). Le cadre peut coexister avec des procédures nationales non conformes (conciliation) si un cadre conforme existe."
+    },
+    {
+      "id": "INS-005",
+      "celex": "32019L1023",
+      "article": "art. 5 §1",
+      "exigence": "Laisser au débiteur le contrôle total ou au moins partiel de ses actifs et de la gestion courante pendant la restructuration préventive.",
+      "destinataire": "debiteur",
+      "ancre": "totalement ou au moins partiellement le contrôle de leurs actifs et de la gestion courante",
+      "a_reprendre": true,
+      "remarque": "Débiteur non dessaisi : principe à poser expressément."
+    },
+    {
+      "id": "INS-006",
+      "celex": "32019L1023",
+      "article": "art. 5 §3",
+      "exigence": "Désigner un praticien au moins : en cas de suspension générale lorsque le juge l'estime nécessaire ; en cas d'application forcée interclasse ; à la demande du débiteur ou de la majorité des créanciers (frais alors à la charge des créanciers).",
+      "destinataire": "juge",
+      "ancre": "prévoient la désignation d'un praticien dans le domaine de la restructuration",
+      "a_reprendre": true,
+      "remarque": "Coût incompressible : tout cram-down interclasse impose un praticien. Hors ces cas, la désignation est au cas par cas (§2)."
+    },
+    {
+      "id": "INS-007",
+      "celex": "32019L1023",
+      "article": "art. 6 §1 al. 1 et §2",
+      "exigence": "Permettre au débiteur de bénéficier d'une suspension des poursuites individuelles pour les négociations, pouvant couvrir tous types de créances, y compris garanties et privilégiées.",
+      "destinataire": "juge",
+      "ancre": "puissent bénéficier d'une suspension des poursuites individuelles pour permettre le bon déroulement des négociations",
+      "a_reprendre": true,
+      "remarque": "Forme (générale ou ciblée) : OPT-029 ; exclusions possibles : OPT-028."
+    },
+    {
+      "id": "INS-008",
+      "celex": "32019L1023",
+      "article": "art. 6 §5 al. 1",
+      "exigence": "Exclure les créances des travailleurs de la suspension des poursuites.",
+      "destinataire": "creancier",
+      "ancre": "ne s'applique pas aux créances des travailleurs",
+      "a_reprendre": true,
+      "remarque": "Sauf option de l'al. 2 (OPT-030), non retenue."
+    },
+    {
+      "id": "INS-009",
+      "celex": "32019L1023",
+      "article": "art. 6 §6 et §8",
+      "exigence": "Limiter la durée initiale de la suspension à quatre mois au plus ; durée totale, prolongations comprises, de douze mois au plus ; quatre mois au plus si le centre des intérêts principaux a été transféré dans les trois mois et que la procédure ne figure pas à l'annexe A du règlement 2015/848.",
+      "destinataire": "juge",
+      "ancre": "est limitée à une période maximale ne dépassant pas quatre mois",
+      "a_reprendre": true,
+      "remarque": "Plafonds : l'État peut retenir moins. Sans prolongation (OPT-031), le plafond de douze mois est sans objet. Piège : un cadre confidentiel hors annexe A déclenche la limite anti-forum shopping du §8 al. 2."
+    },
+    {
+      "id": "INS-010",
+      "celex": "32019L1023",
+      "article": "art. 6 §9 al. 1 a) et b)",
+      "exigence": "Permettre au juge de lever la suspension lorsqu'elle ne sert plus les négociations (minorité de blocage hostile) ou à la demande du débiteur ou du praticien.",
+      "destinataire": "juge",
+      "ancre": "les autorités judiciaires ou administratives puissent lever une suspension des poursuites individuelles",
+      "a_reprendre": true,
+      "remarque": "Cas c) et d) optionnels : OPT-032."
+    },
+    {
+      "id": "INS-011",
+      "celex": "32019L1023",
+      "article": "art. 7 §1 et §2",
+      "exigence": "Pendant la suspension : lever l'éventuelle obligation nationale de déclarer l'insolvabilité et suspendre l'ouverture d'une procédure liquidative à la demande des créanciers.",
+      "destinataire": "debiteur",
+      "ancre": "cette obligation est levée pour la durée de cette suspension",
+      "a_reprendre": true,
+      "remarque": "Le §1 ne joue que si le droit national impose une déclaration de cessation des paiements (obligation purement nationale : un code minimal peut la supprimer). Dérogation : OPT-034."
+    },
+    {
+      "id": "INS-012",
+      "celex": "32019L1023",
+      "article": "art. 7 §4 al. 1",
+      "exigence": "Interdire aux créanciers visés par la suspension de suspendre, résilier, accélérer ou modifier les contrats à exécuter essentiels au seul motif d'impayés antérieurs à la suspension.",
+      "destinataire": "creancier",
+      "ancre": "de suspendre l'exécution de contrats à exécuter essentiels ou de le résilier",
+      "a_reprendre": true,
+      "remarque": "Atteinte obligatoire à la liberté contractuelle, limitée aux contrats essentiels (OPT-036 non retenue)."
+    },
+    {
+      "id": "INS-013",
+      "celex": "32019L1023",
+      "article": "art. 7 §5",
+      "exigence": "Priver d'effet les clauses permettant de suspendre, résilier, accélérer ou modifier un contrat à exécuter au seul motif de la demande ou de l'ouverture d'une restructuration préventive ou de la suspension.",
+      "destinataire": "creancier",
+      "ancre": "en vertu d'une clause contractuelle prévoyant de telles mesures, au seul motif",
+      "a_reprendre": true,
+      "remarque": "Neutralisation des clauses ipso facto : incontournable ; réserver l'art. 7 §6 et l'art. 31 (compensation, garanties financières)."
+    },
+    {
+      "id": "INS-014",
+      "celex": "32019L1023",
+      "article": "art. 7 §7",
+      "exigence": "Prévoir que l'expiration de la suspension sans plan adopté n'entraîne pas à elle seule l'ouverture d'une procédure liquidative.",
+      "destinataire": "juge",
+      "ancre": "n'entraîne pas, à elle seule, l'ouverture d'une procédure d'insolvabilité",
+      "a_reprendre": true,
+      "remarque": "Pas de conversion automatique."
+    },
+    {
+      "id": "INS-015",
+      "celex": "32019L1023",
+      "article": "art. 8 §1",
+      "exigence": "Fixer le contenu minimal du plan : identité du débiteur, actif et passif, parties affectées et classes, parties non affectées, praticien, mesures et durée, information des représentants du personnel, effets sur l'emploi, nouveaux financements, exposé des motifs sur la viabilité.",
+      "destinataire": "debiteur",
+      "ancre": "un exposé des motifs expliquant pourquoi le plan de restructuration offre une perspective raisonnable",
+      "a_reprendre": true,
+      "remarque": "Contenu maximal à ne pas dépasser : options g) v) et h) écartées (OPT-038)."
+    },
+    {
+      "id": "INS-016",
+      "celex": "32019L1023",
+      "article": "art. 8 §2",
+      "exigence": "Mettre en ligne une liste de contrôle détaillée pour la rédaction des plans, adaptée aux PME, en français (et envisager une autre langue).",
+      "destinataire": "Etat",
+      "ancre": "mettent en ligne une liste de contrôle détaillée relative aux plans de restructuration",
+      "a_reprendre": false,
+      "remarque": "Mesure administrative."
+    },
+    {
+      "id": "INS-017",
+      "celex": "32019L1023",
+      "article": "art. 9 §1 al. 1",
+      "exigence": "Reconnaître au débiteur le droit de présenter un plan aux parties affectées, quel que soit l'initiateur de la procédure.",
+      "destinataire": "debiteur",
+      "ancre": "aient le droit de présenter des plans de restructuration en vue de leur adoption",
+      "a_reprendre": true,
+      "remarque": "Plans concurrents des créanciers : OPT-039."
+    },
+    {
+      "id": "INS-018",
+      "celex": "32019L1023",
+      "article": "art. 9 §2",
+      "exigence": "Donner le droit de vote aux seules parties affectées par le plan.",
+      "destinataire": "creancier",
+      "ancre": "les parties affectées aient le droit de voter sur l'adoption d'un plan de restructuration",
+      "a_reprendre": true,
+      "remarque": "Exclusions possibles : OPT-040 et OPT-041."
+    },
+    {
+      "id": "INS-019",
+      "celex": "32019L1023",
+      "article": "art. 9 §4 al. 1 et 4",
+      "exigence": "Répartir les parties affectées en classes reflétant une communauté d'intérêt suffisante selon des critères vérifiables (au minimum créanciers garantis et chirographaires séparés) ; mesures de protection des créanciers vulnérables tels que les petits fournisseurs.",
+      "destinataire": "debiteur",
+      "ancre": "Au minimum, les créanciers garantis et non garantis sont répartis en classes distinctes",
+      "a_reprendre": true,
+      "remarque": "La protection des créanciers vulnérables est obligatoire (ex. classe distincte ou critère de constitution des classes). Dispense pour les PME : OPT-042."
+    },
+    {
+      "id": "INS-020",
+      "celex": "32019L1023",
+      "article": "art. 9 §5 al. 1",
+      "exigence": "Faire examiner les droits de vote et la composition des classes par le juge lors de la demande de validation.",
+      "destinataire": "juge",
+      "ancre": "Les droits de vote et la répartition en classes sont examinés par une autorité judiciaire",
+      "a_reprendre": true,
+      "remarque": "Examen anticipé facultatif : OPT-043."
+    },
+    {
+      "id": "INS-021",
+      "celex": "32019L1023",
+      "article": "art. 9 §6 al. 1",
+      "exigence": "Adoption du plan à la majorité en montant des créances ou intérêts dans chaque classe.",
+      "destinataire": "creancier",
+      "ancre": "une majorité calculée sur le montant de leurs créances ou intérêts",
+      "a_reprendre": true,
+      "remarque": "Niveau de majorité à fixer (OPT-044) ; majorité en nombre facultative (OPT-043)."
+    },
+    {
+      "id": "INS-022",
+      "celex": "32019L1023",
+      "article": "art. 10 §1",
+      "exigence": "Soumettre à validation judiciaire au moins les plans affectant des parties dissidentes, prévoyant un financement nouveau ou entraînant la perte de plus de 25 % des effectifs.",
+      "destinataire": "juge",
+      "ancre": "ne s'imposent aux parties que s'ils sont validés par une autorité judiciaire ou administrative",
+      "a_reprendre": true,
+      "remarque": "Un plan consensuel unanime sans nouveau financement peut rester purement contractuel (liberté contractuelle préservée)."
+    },
+    {
+      "id": "INS-023",
+      "celex": "32019L1023",
+      "article": "art. 10 §2",
+      "exigence": "Conditions de validation clairement précisées : adoption régulière, égalité de traitement dans la classe, notification à toutes les parties affectées, critère du meilleur intérêt des créanciers en cas de dissidents (examiné seulement sur contestation), financement nouveau nécessaire et non excessivement préjudiciable.",
+      "destinataire": "juge",
+      "ancre": "le plan de restructuration satisfait au critère du meilleur intérêt des créanciers",
+      "a_reprendre": true,
+      "remarque": "Liste exhaustive à reprendre sans ajout."
+    },
+    {
+      "id": "INS-024",
+      "celex": "32019L1023",
+      "article": "art. 10 §3 et §4",
+      "exigence": "Permettre au juge de refuser la validation d'un plan sans perspective raisonnable d'éviter l'insolvabilité ; statuer de manière efficace et rapide.",
+      "destinataire": "juge",
+      "ancre": "refuser de valider un plan de restructuration si ce dernier n'offrait pas",
+      "a_reprendre": true,
+      "remarque": "Un délai de jugement indicatif dans le code suffit pour le §4."
+    },
+    {
+      "id": "INS-025",
+      "celex": "32019L1023",
+      "article": "art. 11 §1 al. 1",
+      "exigence": "Permettre la validation d'un plan rejeté par certaines classes et son imposition aux classes dissidentes (application forcée interclasse), sur proposition ou avec l'accord du débiteur, si : conditions de l'art. 10, approbation par une majorité de classes (dont une garantie ou de rang supérieur aux chirographaires) ou par une classe « dans la monnaie », règle de priorité relative, aucune classe ne recevant plus que sa créance.",
+      "destinataire": "juge",
+      "ancre": "être imposé aux classes dissidentes autorisées à voter",
+      "a_reprendre": true,
+      "remarque": "Mécanisme obligatoire, y compris pour les PME. Règle par défaut : priorité relative (art. 11 §1 c)) ; priorité absolue optionnelle (OPT-048)."
+    },
+    {
+      "id": "INS-026",
+      "celex": "32019L1023",
+      "article": "art. 12 §1 et §2",
+      "exigence": "Empêcher les détenteurs de capital de bloquer ou d'entraver de façon déraisonnable l'adoption, la validation (s'ils sont exclus du vote) et la mise en œuvre du plan.",
+      "destinataire": "Etat",
+      "ancre": "les détenteurs de capital ne puissent empêcher ou faire entrave, de façon déraisonnable",
+      "a_reprendre": true,
+      "remarque": "Articulé avec les dérogations obligatoires au droit des sociétés (INS-048). Traitement des associés : OPT-041."
+    },
+    {
+      "id": "INS-027",
+      "celex": "32019L1023",
+      "article": "art. 13",
+      "exigence": "Préserver les droits des travailleurs (négociation collective, information-consultation, directives 98/59, 2001/23, 2008/94) ; mesures modifiant l'organisation du travail approuvées par les travailleurs si le droit national ou une convention collective le prévoit.",
+      "destinataire": "Etat",
+      "ancre": "ne soient pas affectés par le cadre de restructuration préventive",
+      "a_reprendre": true,
+      "remarque": "Clause de sauvegarde : un renvoi au code du travail suffit."
+    },
+    {
+      "id": "INS-028",
+      "celex": "32019L1023",
+      "article": "art. 14 §1 à §3 al. 1",
+      "exigence": "Le juge ne statue sur la valeur de l'entreprise qu'en cas de contestation (meilleur intérêt des créanciers ou condition de l'art. 11 §1 b) ii)) ; il peut désigner ou entendre des experts ; toute partie dissidente peut contester devant le juge de la validation.",
+      "destinataire": "juge",
+      "ancre": "sur la détermination de la valeur de l'entreprise du débiteur uniquement",
+      "a_reprendre": true,
+      "remarque": "Pas d'évaluation systématique : économie de coûts."
+    },
+    {
+      "id": "INS-029",
+      "celex": "32019L1023",
+      "article": "art. 15",
+      "exigence": "Rendre le plan validé opposable à toutes les parties affectées nommées ou décrites ; les créanciers non associés à l'adoption ne sont pas affectés.",
+      "destinataire": "creancier",
+      "ancre": "soient contraignants pour toutes les parties affectées nommées ou décrites",
+      "a_reprendre": true,
+      "remarque": "Les créanciers non affectés conservent intégralement leurs droits contractuels."
+    },
+    {
+      "id": "INS-030",
+      "celex": "32019L1023",
+      "article": "art. 16 §1, §2, §3 al. 1 et §4 al. 1",
+      "exigence": "Recours prévu en droit national porté devant une juridiction supérieure (devant un juge si décision administrative) ; jugé rapidement ; non suspensif de l'exécution du plan ; en cas de succès, annulation ou validation (avec ou sans modifications).",
+      "destinataire": "juge",
+      "ancre": "Un recours formé contre une décision validant un plan de restructuration n'a pas d'effet suspensif",
+      "a_reprendre": true,
+      "remarque": "La directive ne vise que « tout recours prévu par le droit national » : un seul degré de recours suffit. Options : OPT-050."
+    },
+    {
+      "id": "INS-031",
+      "celex": "32019L1023",
+      "article": "art. 17 §1",
+      "exigence": "Protéger les financements nouveaux et intermédiaires : en cas d'insolvabilité ultérieure, ni nullité, annulabilité ou inopposabilité, ni responsabilité civile, administrative ou pénale des financeurs au seul motif du préjudice à la masse.",
+      "destinataire": "creancier",
+      "ancre": "les financements nouveaux ou intermédiaires ne sont pas déclarés nuls, annulables ou inopposables",
+      "a_reprendre": true,
+      "remarque": "Exception à prévoir dans les nullités de la période suspecte et dans le soutien abusif (art. L. 650-1 C. com.). Limitation possible : OPT-051."
+    },
+    {
+      "id": "INS-032",
+      "celex": "32019L1023",
+      "article": "art. 18 §1, §4 et §5",
+      "exigence": "Protéger contre les actions en nullité les transactions raisonnables et immédiatement nécessaires à la négociation (au minimum honoraires, conseils, salaires, paiements de gestion courante) et celles exécutant le plan validé.",
+      "destinataire": "creancier",
+      "ancre": "les transactions qui sont raisonnables et immédiatement nécessaires à la négociation d'un plan de restructuration",
+      "a_reprendre": true,
+      "remarque": "Limitation possible : OPT-051."
+    },
+    {
+      "id": "INS-033",
+      "celex": "32019L1023",
+      "article": "art. 19",
+      "exigence": "Obliger les dirigeants, en cas de probabilité d'insolvabilité, à tenir dûment compte des intérêts des créanciers, détenteurs de capital et autres parties prenantes, de la nécessité d'éviter l'insolvabilité et d'éviter toute faute intentionnelle ou négligence grave menaçant la viabilité.",
+      "destinataire": "debiteur",
+      "ancre": "les dirigeants tiennent dûment compte, au minimum, des éléments suivants",
+      "a_reprendre": true,
+      "remarque": "Devoir général à poser dans le droit des sociétés ; aucune sanction spécifique imposée (la responsabilité pour insuffisance d'actif est un choix national)."
+    },
+    {
+      "id": "INS-034",
+      "celex": "32019L1023",
+      "article": "art. 20 §1 al. 1",
+      "exigence": "Ouvrir aux entrepreneurs personnes physiques insolvables au moins une procédure pouvant conduire à une remise de dettes totale.",
+      "destinataire": "debiteur",
+      "ancre": "aient accès à au moins une procédure pouvant conduire à une remise de dettes totale",
+      "a_reprendre": true,
+      "remarque": "Satisfait par la liquidation judiciaire clôturée pour insuffisance d'actif sans reprise des poursuites, sous réserve du délai de l'art. 21."
+    },
+    {
+      "id": "INS-035",
+      "celex": "32019L1023",
+      "article": "art. 20 §2",
+      "exigence": "Si la remise est subordonnée à un remboursement partiel, le proportionner à la situation individuelle, aux revenus et actifs disponibles et à l'intérêt des créanciers.",
+      "destinataire": "juge",
+      "ancre": "soit proportionnée à ses revenus et actifs disponibles ou saisissables pendant le délai de remise",
+      "a_reprendre": false,
+      "remarque": "Conditionnel : sans objet si aucun remboursement n'est exigé (OPT-053)."
+    },
+    {
+      "id": "INS-036",
+      "celex": "32019L1023",
+      "article": "art. 20 §3",
+      "exigence": "Donner aux entrepreneurs libérés de leurs dettes accès aux dispositifs nationaux existants de soutien professionnel et à l'information correspondante.",
+      "destinataire": "Etat",
+      "ancre": "puissent bénéficier des cadres nationaux existants offrant un soutien professionnel aux entrepreneurs",
+      "a_reprendre": false,
+      "remarque": "N'impose pas de créer un dispositif."
+    },
+    {
+      "id": "INS-037",
+      "celex": "32019L1023",
+      "article": "art. 21 §1 et §2 al. 1",
+      "exigence": "Libérer l'entrepreneur de ses dettes au plus tard trois ans après la validation du plan de remboursement ou l'ouverture de la procédure, automatiquement à l'expiration du délai, sans nouvelle saisine du juge.",
+      "destinataire": "juge",
+      "ancre": "à l'expiration du délai de remise de dettes sans qu'il soit nécessaire de saisir",
+      "a_reprendre": true,
+      "remarque": "Piège : une liquidation française qui dure plus de trois ans ne peut différer la remise au-delà de ce délai ; combiner avec OPT-056 (poursuite de la réalisation des actifs). Durée : OPT-054."
+    },
+    {
+      "id": "INS-038",
+      "celex": "32019L1023",
+      "article": "art. 22",
+      "exigence": "Faire cesser de plein droit, au plus tard à l'expiration du délai de remise, toute déchéance d'exercer une activité fondée sur la seule insolvabilité.",
+      "destinataire": "Etat",
+      "ancre": "au seul motif que l'entrepreneur est insolvable prenne fin au plus tard",
+      "a_reprendre": true,
+      "remarque": "Ne vise pas les déchéances-sanctions prononcées par le juge (faillite personnelle, interdiction de gérer : art. 23 §6)."
+    },
+    {
+      "id": "INS-039",
+      "celex": "32019L1023",
+      "article": "art. 23 §1",
+      "exigence": "Maintenir ou adopter des dispositions refusant, restreignant ou révoquant la remise de dettes, ou allongeant les délais, lorsque l'entrepreneur a agi de manière malhonnête ou de mauvaise foi.",
+      "destinataire": "juge",
+      "ancre": "lorsque l'entrepreneur insolvable a agi de manière malhonnête ou de mauvaise foi",
+      "a_reprendre": true,
+      "remarque": "Dérogation obligatoire (« maintiennent ou adoptent ») : seule restriction de la remise imposée par l'UE."
+    },
+    {
+      "id": "INS-040",
+      "celex": "32019L1023",
+      "article": "art. 24 §1",
+      "exigence": "Traiter dans une procédure unique les dettes professionnelles et personnelles d'un entrepreneur qui ne peuvent être raisonnablement séparées.",
+      "destinataire": "juge",
+      "ancre": "qui ne peuvent être raisonnablement séparées, ces dettes, susceptibles de faire l'objet d'une remise",
+      "a_reprendre": true,
+      "remarque": "À articuler avec la séparation des patrimoines de l'entrepreneur individuel (loi du 14 février 2022)."
+    },
+    {
+      "id": "INS-041",
+      "celex": "32019L1023",
+      "article": "art. 25",
+      "exigence": "Former les juges des procédures de restructuration, d'insolvabilité et de remise de dettes et assurer un traitement efficace et rapide des procédures.",
+      "destinataire": "Etat",
+      "ancre": "les procédures de restructuration, d'insolvabilité et de remise de dettes soient traitées de manière efficace",
+      "a_reprendre": false,
+      "remarque": "Organisation judiciaire (tribunaux des activités économiques) hors code de commerce."
+    },
+    {
+      "id": "INS-042",
+      "celex": "32019L1023",
+      "article": "art. 26 §1",
+      "exigence": "Praticiens : formation et expertise adéquates ; conditions d'accès à la profession et processus de désignation, révocation et démission clairs, transparents et équitables ; désignation tenant compte de l'expérience ; possibilité pour débiteur et créanciers de s'opposer à la désignation ou de demander le remplacement.",
+      "destinataire": "praticien",
+      "ancre": "de désignation, de révocation et de démission des praticiens soient clairs, transparents et équitables",
+      "a_reprendre": true,
+      "remarque": "Livre VIII du code de commerce (administrateurs et mandataires judiciaires) : le monopole n'est pas exigé par l'UE, seules ces garanties le sont."
+    },
+    {
+      "id": "INS-043",
+      "celex": "32019L1023",
+      "article": "art. 27 §1 et §2",
+      "exigence": "Mécanismes de surveillance et de réglementation des praticiens assurant efficacité, compétence, impartialité et responsabilité ; information publique sur les organes de surveillance.",
+      "destinataire": "praticien",
+      "ancre": "mettent en place des mécanismes de surveillance et de réglementation appropriés",
+      "a_reprendre": true,
+      "remarque": "Un organe de surveillance unique et léger suffit."
+    },
+    {
+      "id": "INS-044",
+      "celex": "32019L1023",
+      "article": "art. 27 §4",
+      "exigence": "Régir la rémunération des praticiens par des règles cohérentes avec un aboutissement efficace des procédures et prévoir une procédure de règlement des litiges d'honoraires.",
+      "destinataire": "praticien",
+      "ancre": "la rémunération des praticiens soit régie par des règles cohérentes avec l'objectif d'un aboutissement efficace",
+      "a_reprendre": true,
+      "remarque": "N'impose pas un tarif réglementé : des règles-cadres suffisent."
+    },
+    {
+      "id": "INS-045",
+      "celex": "32019L1023",
+      "article": "art. 28",
+      "exigence": "Permettre par voie électronique, y compris en transfrontière : déclaration de créances, dépôt des plans, notifications aux créanciers, contestations et recours.",
+      "destinataire": "Etat",
+      "ancre": "soient en mesure d'effectuer par des moyens de communication électronique",
+      "a_reprendre": true,
+      "remarque": "Délais échus : a) à c) au 17 juillet 2024, d) au 17 juillet 2026."
+    },
+    {
+      "id": "INS-046",
+      "celex": "32019L1023",
+      "article": "art. 29 §1, §2, §4 et §6",
+      "exigence": "Collecter chaque année des données nationales sur les procédures (nombre, durée, issue, irrecevabilités, récidives après plan validé), ventilées, et les transmettre à la Commission.",
+      "destinataire": "Etat",
+      "ancre": "recueillent et agrègent chaque année au niveau national des données sur les procédures",
+      "a_reprendre": false,
+      "remarque": "Statistique administrative ; options §3 et §5 : OPT-060 et OPT-061."
+    },
+    {
+      "id": "INS-047",
+      "celex": "32019L1023",
+      "article": "art. 31",
+      "exigence": "Réserver l'application des directives 98/26 (caractère définitif du règlement), 2002/47 (garanties financières), du règlement EMIR, de la protection des fonds des établissements de paiement et de monnaie électronique et de la convention du Cap.",
+      "destinataire": "Etat",
+      "ancre": "Les actes énumérés ci-après sont applicables nonobstant la présente directive",
+      "a_reprendre": true,
+      "remarque": "Réserve expresse à insérer (suspension, clauses ipso facto) ; existe déjà au code monétaire et financier."
+    },
+    {
+      "id": "INS-048",
+      "celex": "32019L1023",
+      "article": "art. 32 (art. 84 §4 dir. 2017/1132)",
+      "exigence": "Déroger aux règles de droit des sociétés (assemblée en cas de perte grave du capital, droit préférentiel, augmentation et réduction de capital) dans la mesure nécessaire à la mise en place du cadre de restructuration préventive, dans le respect de l'égalité des actionnaires.",
+      "destinataire": "Etat",
+      "ancre": "dans la mesure où et aussi longtemps que ces dérogations sont nécessaires",
+      "a_reprendre": true,
+      "remarque": "Obligation (« dérogent ») souvent oubliée : les dispositions du livre II correspondantes doivent comporter une réserve pour le plan validé."
+    },
+    {
+      "id": "INS-049",
+      "celex": "32019L1023",
+      "article": "art. 34 §1 et §3",
+      "exigence": "Transposer au plus tard le 17 juillet 2021 (art. 28 a) à c) : 17 juillet 2024 ; d) : 17 juillet 2026) et communiquer les dispositions à la Commission.",
+      "destinataire": "Etat",
+      "ancre": "qui sont adoptées et publiées au plus tard le",
+      "a_reprendre": false,
+      "remarque": "Tous les délais sont échus : le code minimal doit être conforme dès son entrée en vigueur (aucune période transitoire possible)."
+    },
+    {
+      "id": "INS-050",
+      "celex": "32015R0848",
+      "article": "art. 7 §2",
+      "exigence": "Le droit français, loi de l'État d'ouverture, doit régler les points a) à m) : débiteurs éligibles, composition de la masse, pouvoirs, compensation, contrats en cours, poursuites individuelles, créances, production et admission, répartition et rang, clôture, droits après clôture, frais, nullités.",
+      "destinataire": "Etat",
+      "ancre": "détermine les conditions liées à l'ouverture, au déroulement et à la clôture",
+      "a_reprendre": true,
+      "remarque": "Règle de conflit : pas d'obligation de contenu, mais tout silence du code laisse un vide pour les procédures ouvertes en France."
+    },
+    {
+      "id": "INS-051",
+      "celex": "32015R0848",
+      "article": "art. 24 §1 et §2",
+      "exigence": "Créer et tenir un ou plusieurs registres d'insolvabilité publiant dès que possible après l'ouverture les informations obligatoires a) à j) (date, juridiction, type de procédure, fondement de compétence, identité du débiteur, praticien, délai de production, clôture, voies de recours).",
+      "destinataire": "Etat",
+      "ancre": "créent et tiennent, sur leur territoire, un ou plusieurs registres",
+      "a_reprendre": true,
+      "remarque": "BODACC et registre du commerce : vérifier que les dix mentions y figurent."
+    },
+    {
+      "id": "INS-052",
+      "celex": "32015R0848",
+      "article": "art. 26 §2 et art. 27 §1",
+      "exigence": "Supporter les coûts d'interopérabilité des registres nationaux et rendre les informations obligatoires gratuitement accessibles via l'interconnexion européenne.",
+      "destinataire": "Etat",
+      "ancre": "soient disponibles gratuitement par l'intermédiaire du système d'interconnexion des registres d'insolvabilité",
+      "a_reprendre": false,
+      "remarque": "Obligation budgétaire et technique."
+    },
+    {
+      "id": "INS-053",
+      "celex": "32015R0848",
+      "article": "art. 28",
+      "exigence": "Prévoir des modalités de publication en France de la décision d'ouverture d'une procédure étrangère lorsque le débiteur a un établissement en France (publication obligatoire à la demande du praticien ou du débiteur non dessaisi).",
+      "destinataire": "Etat",
+      "ancre": "conformément aux modalités de publication prévues dans cet État membre",
+      "a_reprendre": true,
+      "remarque": "Une publication au BODACC sur simple demande suffit."
+    },
+    {
+      "id": "INS-054",
+      "celex": "32015R0848",
+      "article": "art. 54",
+      "exigence": "Organiser l'information individuelle et sans délai des créanciers étrangers connus par la juridiction ou le praticien (formulaire uniformisé).",
+      "destinataire": "praticien",
+      "ancre": "en informe sans délai les créanciers étrangers connus",
+      "a_reprendre": true,
+      "remarque": "Le droit national choisit qui informe : confier la tâche au mandataire ou liquidateur."
+    },
+    {
+      "id": "INS-055",
+      "celex": "32015R0848",
+      "article": "art. 53 et art. 55 §6",
+      "exigence": "Admettre la production des créances étrangères par tout moyen accepté, sans ministère d'avocat obligatoire, et prévoir pour les créanciers étrangers un délai de production d'au moins trente jours après la publication au registre.",
+      "destinataire": "creancier",
+      "ancre": "ce délai n'est pas inférieur à trente jours suivant la publication",
+      "a_reprendre": true,
+      "remarque": "Plancher à respecter si le code raccourcit les délais de déclaration (actuellement deux mois, quatre hors métropole)."
+    },
+    {
+      "id": "INS-056",
+      "celex": "32015R0848",
+      "article": "art. 69 §4 et art. 77 §5",
+      "exigence": "Prévoir une voie de recours contre la décision du coordinateur sur l'inclusion tardive et contre la décision judiciaire sur les coûts, lorsque la procédure de coordination collective est ouverte en France.",
+      "destinataire": "juge",
+      "ancre": "prévue par la loi de l'État membre dans lequel la procédure de coordination collective",
+      "a_reprendre": true,
+      "remarque": "Un renvoi au droit commun de l'appel suffit."
+    },
+    {
+      "id": "INS-057",
+      "celex": "32015R0848",
+      "article": "art. 79 §1 à §4",
+      "exigence": "Désigner par le droit national le responsable du traitement des registres d'insolvabilité, assurer la sécurité et la qualité des données et en informer la Commission.",
+      "destinataire": "Etat",
+      "ancre": "désigné par le droit national pour exercer les fonctions de responsable du traitement",
+      "a_reprendre": true,
+      "remarque": "Désignation réglementaire (greffes, INPI ou DILA)."
+    },
+    {
+      "id": "INS-058",
+      "celex": "32015R0848",
+      "article": "art. 86",
+      "exigence": "Fournir et tenir à jour, dans le Réseau judiciaire européen, une brève description du droit et des procédures d'insolvabilité français.",
+      "destinataire": "Etat",
+      "ancre": "une brève description de leur droit national et de leurs procédures",
+      "a_reprendre": false,
+      "remarque": "À actualiser lors de l'adoption du code minimal."
+    }
+  ],
+  "options": [
+    {
+      "id": "OPT-001",
+      "celex": "32026L0470",
+      "article": "art. 1 §2 dir. 2024/1760 (remplacé art. 4 pt 1 b) dir. 2026/470)",
+      "ancre": "n’empêche pas les États membres d’adapter toute législation nationale sur le devoir de vigilance",
+      "contenu": "Faculté d'adapter, notamment quant au champ d'application, la législation nationale de vigilance préexistante pour l'aligner sur la directive, malgré la clause de non-régression.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Abroger les art. L. 225-102-4 et L. 225-102-5 C. com. (loi Vigilance de 2017) et les remplacer par le régime de la directive, avec le seul champ 5 000 salariés et 1,5 Md EUR.",
+      "conditions": "L'adaptation doit viser l'alignement sur la directive ; la non-régression demeure pour les autres protections (travail, environnement) ; à coordonner avec la date d'application du 26 juillet 2029 (maintien transitoire ou abrogation différée).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-002",
+      "celex": "32026L0470",
+      "article": "art. 4 §2 dir. 2024/1760 (remplacé art. 4 pt 4 dir. 2026/470)",
+      "ancre": "y compris en réglementant des produits, services ou situations spécifiques",
+      "contenu": "Faculté d'adopter des dispositions plus strictes hors articles harmonisés au maximum (art. 7, 10 §6, 11 §7, 12, 13, 17 et suivants) ou plus spécifiques quant à l'objectif ou au domaine.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Transposer à l'identique, sans obligation plus stricte ni régime sectoriel national supplémentaire.",
+      "conditions": "Omnibus I a élargi le noyau d'harmonisation complète (art. 6, 8, 9, 10 §1-5, 11 §1-6, 14-16) : ces articles ne peuvent en aucun cas être durcis.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-003",
+      "celex": "32024L1760",
+      "article": "art. 5 §4",
+      "ancre": "y compris les éléments de preuve, pendant au moins cinq ans",
+      "contenu": "Durée minimale de conservation de la documentation de vigilance (cinq ans) pouvant être allongée.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Fixer la durée à cinq ans exactement, prolongée seulement pendant les procédures en cours.",
+      "conditions": "Plancher impératif de cinq ans.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-004",
+      "celex": "32024L1760",
+      "article": "art. 14 §5 al. 2",
+      "ancre": "les notifications peuvent être effectuées de manière anonyme ou confidentielle",
+      "contenu": "Le mécanisme de notification garantit l'anonymat ou la confidentialité « conformément au droit national ».",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exiger seulement un canal confidentiel, sans obligation de traiter les notifications anonymes.",
+      "conditions": "Protection effective de l'identité et contre les représailles ; vérifier la cohérence avec la loi Sapin II.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-005",
+      "celex": "32024L1760",
+      "article": "art. 17 §1 al. 2 a)",
+      "ancre": "lorsque le droit national ou de l’Union l’exige, dans un format lisible par machine",
+      "contenu": "Possibilité d'exiger un format lisible par machine pour la déclaration transmise à l'ESAP.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "S'en tenir au format permettant l'extraction de données.",
+      "conditions": "Sous réserve d'exigences de l'Union (mesures d'exécution de l'art. 17 §4).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-006",
+      "celex": "32024L1760",
+      "article": "art. 20 §2",
+      "ancre": "les États membres peuvent soutenir financièrement les PME",
+      "contenu": "Soutien financier public aux PME et aux parties prenantes.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Aucun dispositif d'aide spécifique dans le code.",
+      "conditions": "Respect des règles sur les aides d'État si exercé.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-007",
+      "celex": "32026L0470",
+      "article": "art. 24 §1 dir. 2024/1760 (remplacé art. 4 pt 17 a) dir. 2026/470)",
+      "ancre": "une ou plusieurs autorités de supervision chargées de surveiller le respect des obligations",
+      "contenu": "Désignation obligatoire d'une ou plusieurs autorités de supervision des art. 7 à 16.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Désigner une autorité administrative indépendante existante, unique (par exemple l'AMF, déjà compétente pour l'information de durabilité des sociétés cotées), sans créer d'organisme nouveau.",
+      "conditions": "Indépendance juridique et fonctionnelle, ressources suffisantes, compétences clairement réparties si plusieurs autorités (art. 24 §5 et §9) ; communication à la Commission avant le 26 juillet 2028.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-008",
+      "celex": "32024L1760",
+      "article": "art. 24 §6",
+      "ancre": "les autorités chargées de la surveillance des entreprises financières réglementées",
+      "contenu": "Faculté de désigner comme autorités de supervision les superviseurs financiers.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Confier la supervision à des autorités financières existantes (AMF ; ACPR pour les banques et assureurs) afin d'éviter une nouvelle structure.",
+      "conditions": "Respect des exigences d'indépendance et de répartition claire des compétences.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-009",
+      "celex": "32024L1760",
+      "article": "art. 25 §6",
+      "ancre": "par la saisine des autorités judiciaires compétentes, qui veillent",
+      "contenu": "Les pouvoirs de l'autorité s'exercent directement, en coopération avec d'autres autorités ou par saisine du juge, selon le droit national.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Exercice direct par l'autorité (injonctions et amendes administratives) avec recours de pleine juridiction, sur le modèle procédural de l'AMF, sans procédure pénale.",
+      "conditions": "Effet équivalent aux sanctions directes si la voie judiciaire est choisie ; recours juridictionnel effectif (art. 25 §7).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-010",
+      "celex": "32024L1760",
+      "article": "art. 26 §5 et §6",
+      "ancre": "un intérêt légitime en la matière, puissent engager une procédure de recours",
+      "contenu": "La notion d'intérêt légitime ouvrant droit à information et recours contre les décisions de l'autorité est définie par le droit national.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Retenir l'intérêt direct et personnel du droit administratif commun, sans qualité à agir élargie aux associations.",
+      "conditions": "Garantir un recours effectif aux personnes réellement concernées.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-011",
+      "celex": "32024L1760",
+      "article": "art. 27 §3",
+      "ancre": "Les États membres prévoient au moins les sanctions suivantes",
+      "contenu": "Les sanctions minimales (pécuniaires et déclaration publique) peuvent être complétées.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Se limiter à l'amende administrative plafonnée à 3 % et à la déclaration publique en cas de non-paiement ; pas de sanction pénale ni d'exclusion des marchés publics.",
+      "conditions": "Sanctions effectives, proportionnées et dissuasives.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-012",
+      "celex": "32026L0470",
+      "article": "art. 29 §1 (supprimé) et §2 dir. 2024/1760 (art. 4 pt 20 dir. 2026/470)",
+      "ancre": "Lorsqu’une société est tenue pour responsable, en vertu du droit national, des dommages causés",
+      "contenu": "Le régime harmonisé de responsabilité civile est supprimé : l'existence et les conditions de la responsabilité relèvent du droit national, qui doit seulement garantir la réparation intégrale, l'accès effectif à la justice et les garanties procédurales du §3.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Ne créer aucun régime spécial : renvoyer à la responsabilité délictuelle de droit commun (art. 1240-1241 C. civ.) exigeant faute prouvée, dommage et lien de causalité, sans présomption ni responsabilité du fait des partenaires.",
+      "conditions": "Principes d'effectivité et d'équivalence (cons. 49) ; maintien des règles de l'art. 29 §3 a) à c) et e), §4 à §6.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-013",
+      "celex": "32026L0470",
+      "article": "art. 29 §3 d) dir. 2024/1760 (supprimé art. 4 pt 20 c) dir. 2026/470)",
+      "ancre": "règles et traditions existant au niveau national en ce qui concerne l’autorisation des actions représentatives",
+      "contenu": "L'obligation d'habiliter syndicats et ONG à agir pour les victimes est supprimée ; les États restent libres de le prévoir.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas d'action représentative spécifique à la vigilance ; seul le droit commun de l'action de groupe s'applique.",
+      "conditions": "Modifié par Omnibus I.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-014",
+      "celex": "32026L0470",
+      "article": "art. 29 §7 dir. 2024/1760 (supprimé art. 4 pt 20 f) dir. 2026/470 ; cons. 49)",
+      "ancre": "de prévoir que les dispositions de droit national qui transposent la directive",
+      "contenu": "L'obligation de rendre le régime de responsabilité impératif lorsque la loi applicable est celle d'un pays tiers est supprimée ; faculté de le prévoir au titre de l'art. 16 du règlement Rome II.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Ne pas qualifier les règles de vigilance de lois de police ; laisser jouer la loi désignée par Rome II.",
+      "conditions": "Modifié par Omnibus I.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-015",
+      "celex": "32019L1023",
+      "article": "art. 1 §2",
+      "ancre": "lorsque le débiteur concerné appartient à une des catégories suivantes",
+      "contenu": "La directive ne s'applique pas aux assureurs, établissements de crédit, entreprises d'investissement, OPC, contreparties centrales, dépositaires centraux, autres entités de la directive 2014/59, organismes publics et personnes physiques non entrepreneurs.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exclure expressément ces débiteurs du cadre de restructuration et de la remise de dettes du code (régimes sectoriels propres).",
+      "conditions": "Liberté résultant du champ, non une option expresse ; les personnes physiques non entrepreneurs relèvent du code de la consommation.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-016",
+      "celex": "32019L1023",
+      "article": "art. 1 §3",
+      "ancre": "soumises à un régime particulier en vertu duquel les autorités nationales de surveillance",
+      "contenu": "Exclusion d'autres entités financières soumises à un régime de surveillance ou de résolution comparable.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exclure les entités financières dotées d'un régime spécial (établissements de paiement, de monnaie électronique, sociétés de financement) et notifier ces régimes à la Commission.",
+      "conditions": "Pouvoirs d'intervention étendus comparables ; notification à la Commission.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-017",
+      "celex": "32019L1023",
+      "article": "art. 1 §4 al. 1",
+      "ancre": "aux personnes physiques insolvables qui ne sont pas des entrepreneurs",
+      "contenu": "Extension de la remise de dettes aux personnes physiques non entrepreneurs.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Ne pas étendre dans le code de commerce (le surendettement des particuliers relève du code de la consommation).",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-018",
+      "celex": "32019L1023",
+      "article": "art. 1 §4 al. 2",
+      "ancre": "Les États membres peuvent restreindre l'application du paragraphe",
+      "contenu": "Restriction du cadre de restructuration préventive aux personnes morales.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Réserver le cadre préventif (suspension, application forcée) aux personnes morales ; les entrepreneurs individuels disposent de la remise de dettes et des accords amiables.",
+      "conditions": "Choix politique : prive les entrepreneurs individuels de la sauvegarde actuelle.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-019",
+      "celex": "32019L1023",
+      "article": "art. 1 §5 (et art. 2 §1 pt 2 et art. 9 §4 al. 2 pour les travailleurs)",
+      "ancre": "les créances existantes ou à venir d'actuels ou anciens travailleurs",
+      "contenu": "Exclusion du cadre préventif (ou absence d'effet sur elles) des créances des travailleurs, des créances alimentaires et des créances délictuelles ; corrélativement, travailleurs non « parties affectées » et pas de classe propre.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exclure ces trois catégories du plan : moins de classes, moins de contentieux, créanciers non consentants préservés.",
+      "conditions": "Liste limitative a) à c).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-020",
+      "celex": "32019L1023",
+      "article": "art. 2 §1 pt 1",
+      "ancre": "si le droit national le prévoit, la cession de l'entreprise en activité",
+      "contenu": "Inclusion de la cession de l'entreprise en activité parmi les mesures de restructuration.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Ne pas permettre l'imposition d'une cession globale par plan préventif ; les cessions restent possibles par accord ou en procédure collective.",
+      "conditions": "La vente d'actifs ou de parties de l'activité reste incluse de plein droit.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-021",
+      "celex": "32019L1023",
+      "article": "art. 2 §1 pt 4",
+      "ancre": "si le droit national le prévoit, à l'encontre d'un tiers garant",
+      "contenu": "Extension de la suspension des poursuites aux tiers garants.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Les sûretés personnelles restent exigibles selon leurs termes.",
+      "conditions": "Rompt avec la protection actuelle des cautions personnes physiques en sauvegarde : choix politique.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-022",
+      "celex": "32019L1023",
+      "article": "art. 2 §2 et art. 3 §1 al. 2 et §2",
+      "ancre": "les notions suivantes sont à entendre au sens qui en est donné",
+      "contenu": "Le droit national définit insolvabilité, probabilité d'insolvabilité et PME, et choisit les outils d'alerte précoce (alertes d'impayés, conseil, signalement par tiers, outils numériques).",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Insolvabilité = cessation des paiements (actif disponible inférieur au passif exigible) ; probabilité d'insolvabilité = cessation des paiements raisonnablement prévisible dans les douze mois ; PME = seuils de l'art. 3 dir. 2013/34 ; outil d'alerte = autodiagnostic en ligne et alerte de l'administration sur impayés fiscaux et sociaux, sans alerte obligatoire par des tiers privés.",
+      "conditions": "Au moins un outil clair et transparent ; information accessible.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-023",
+      "celex": "32019L1023",
+      "article": "art. 3 §5",
+      "ancre": "peuvent apporter un soutien aux représentants des employés",
+      "contenu": "Soutien public aux représentants du personnel pour évaluer la situation du débiteur.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de dispositif dédié.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-024",
+      "celex": "32019L1023",
+      "article": "art. 4 §2 à §4",
+      "ancre": "maintenir ou introduire un test de viabilité dans le cadre du droit national",
+      "contenu": "Conditions d'accès supplémentaires : régularisation préalable après condamnation comptable, test de viabilité, limitation du nombre d'accès sur une période.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Aucune condition d'accès autre que la probabilité d'insolvabilité ; le filtrage repose sur le refus de validation (art. 10 §3) et le critère du meilleur intérêt des créanciers.",
+      "conditions": "Le test de viabilité ne doit pas porter préjudice aux actifs s'il est retenu.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-025",
+      "celex": "32019L1023",
+      "article": "art. 4 §5 al. 1 et §6",
+      "ancre": "éventuellement dans un cadre extrajudiciaire, sans préjudice de tout autre cadre de restructuration",
+      "contenu": "Le cadre peut consister en une ou plusieurs procédures, éventuellement extrajudiciaires ; l'intervention du juge peut être limitée au nécessaire.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Un cadre unique hybride : négociation extrajudiciaire, juge saisi seulement pour la suspension, la validation d'un plan non unanime ou à nouveau financement et l'application forcée interclasse.",
+      "conditions": "Droits et garanties du titre II offerts de manière cohérente ; sauvegarde des droits des parties affectées.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-026",
+      "celex": "32019L1023",
+      "article": "art. 4 §8",
+      "ancre": "accessibles à la demande des créanciers et des représentants des employés",
+      "contenu": "Accès au cadre à la demande des créanciers ou des représentants du personnel (avec accord du débiteur, sauf pour les non-PME si l'État le prévoit).",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Accès réservé au débiteur.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-027",
+      "celex": "32019L1023",
+      "article": "art. 5 §2",
+      "ancre": "imposer la désignation obligatoire d'un tel praticien dans tous les cas de figure",
+      "contenu": "Désignation obligatoire d'un praticien dans certaines circonstances au-delà des cas de l'art. 5 §3.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Praticien seulement dans les cas imposés par l'art. 5 §3.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-028",
+      "celex": "32019L1023",
+      "article": "art. 6 §1 al. 2 et §4",
+      "ancre": "peuvent refuser d'accorder une suspension des poursuites individuelles lorsque cette suspension n'est pas nécessaire",
+      "contenu": "Refus de la suspension inutile ; exclusion de certaines créances de la suspension dans des circonstances bien définies (poursuites sans risque pour la restructuration ou préjudice excessif).",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Suspension accordée seulement si nécessaire aux négociations ; exclure les créances dont l'exécution ne compromet pas la restructuration.",
+      "conditions": "Exclusions dûment justifiées et définies.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-029",
+      "celex": "32019L1023",
+      "article": "art. 6 §3",
+      "ancre": "ne concerne qu'un ou plusieurs créanciers individuels ou catégories de créanciers",
+      "contenu": "La suspension peut être générale ou limitée à certains créanciers informés des négociations.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Suspension ciblée, limitée aux créanciers affectés et informés ; pas de suspension générale (ce qui évite aussi la désignation de praticien de l'art. 5 §3 a)).",
+      "conditions": "La suspension limitée ne s'applique qu'aux créanciers informés conformément au droit national.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-030",
+      "celex": "32019L1023",
+      "article": "art. 6 §5 al. 2",
+      "ancre": "ils veillent à ce que le paiement de ces créances soit garanti",
+      "contenu": "Inclusion des créances des travailleurs dans la suspension si leur paiement est garanti à un niveau similaire.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Les créances salariales restent hors suspension.",
+      "conditions": "Garantie de paiement équivalente si exercée.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-031",
+      "celex": "32019L1023",
+      "article": "art. 6 §7 et §8 al. 1",
+      "ancre": "de prolonger la durée d'une suspension des poursuites individuelles ou d'accorder une nouvelle suspension",
+      "contenu": "Prolongation ou renouvellement de la suspension dans la limite de douze mois au total.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Suspension unique de quatre mois au plus, non renouvelable.",
+      "conditions": "Si exercée : circonstances bien définies et plafond de douze mois (quatre mois en cas de transfert récent du COMI hors annexe A).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-032",
+      "celex": "32019L1023",
+      "article": "art. 6 §9 al. 1 c) et d)",
+      "ancre": "si la suspension entraîne l'insolvabilité d'un créancier",
+      "contenu": "Levée de la suspension lorsque des créanciers subissent un préjudice excessif ou lorsque la suspension provoque l'insolvabilité d'un créancier.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Ouvrir ces deux cas de levée aux créanciers concernés.",
+      "conditions": "Prévus par le droit national.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-033",
+      "celex": "32019L1023",
+      "article": "art. 6 §9 al. 2 et 3",
+      "ancre": "Les États membres peuvent prévoir une durée minimale qui n'excède pas la période",
+      "contenu": "Limitation du pouvoir de lever la suspension aux créanciers non entendus ; durée minimale pendant laquelle la suspension ne peut être levée.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de période de suspension irrévocable ni de restriction des cas de levée.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-034",
+      "celex": "32019L1023",
+      "article": "art. 7 §3",
+      "ancre": "où un débiteur n'est pas en mesure de payer ses dettes lorsqu'elles deviennent exigibles",
+      "contenu": "Dérogation aux effets de la suspension sur l'ouverture d'une procédure liquidative lorsque le débiteur est en cessation des paiements ; le juge peut alors maintenir la suspension si l'ouverture n'est pas dans l'intérêt général des créanciers.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Permettre aux créanciers de demander la liquidation d'un débiteur en cessation des paiements malgré la suspension, sauf maintien motivé par le juge.",
+      "conditions": "Prévoir le pouvoir du juge de maintenir la suspension.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-035",
+      "celex": "32019L1023",
+      "article": "art. 7 §4 al. 2",
+      "ancre": "d'offrir à ces créanciers des garanties appropriées afin d'éviter qu'ils ne soient injustement lésés",
+      "contenu": "Garanties appropriées aux cocontractants contraints de poursuivre des contrats essentiels.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Paiement comptant des prestations postérieures à la suspension et faculté de suspendre en cas de nouvel impayé.",
+      "conditions": "Ne pas vider de sa substance la protection de l'al. 1.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-036",
+      "celex": "32019L1023",
+      "article": "art. 7 §4 al. 3",
+      "ancre": "s'applique aussi aux contrats à exécuter qui ne sont pas essentiels",
+      "contenu": "Extension aux contrats non essentiels de l'interdiction de suspendre ou résilier pour impayés antérieurs.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Limiter la contrainte aux contrats essentiels.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-037",
+      "celex": "32019L1023",
+      "article": "art. 7 §6",
+      "ancre": "aux accords de compensation, y compris aux accords de compensation avec déchéance du terme",
+      "contenu": "Exclusion de la suspension pour les accords de compensation sur marchés financiers, de l'énergie et de matières premières.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exclure ces accords de la suspension et de la neutralisation des clauses ipso facto.",
+      "conditions": "Sauf contrats de fourniture nécessaires à la gestion courante non négociés sur un marché ; la suspension s'applique au recouvrement de la créance de solde.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-038",
+      "celex": "32019L1023",
+      "article": "art. 8 §1 g) v) et h)",
+      "ancre": "soit établi ou validé soit par un expert externe",
+      "contenu": "Exigence d'une estimation des flux financiers et d'un exposé de viabilité établi ou validé par un expert ou le praticien.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Exposé des motifs établi par le débiteur seul, sans prévisionnel de trésorerie obligatoire.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-039",
+      "celex": "32019L1023",
+      "article": "art. 9 §1 al. 2",
+      "ancre": "ont le droit de présenter des plans de restructuration, et sous quelles conditions",
+      "contenu": "Droit pour les créanciers et praticiens de présenter des plans.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Seul le débiteur présente un plan dans le cadre préventif.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-040",
+      "celex": "32019L1023",
+      "article": "art. 9 §3 b) et c)",
+      "ancre": "toute partie liée au débiteur ou à son entreprise qui, au regard du droit national",
+      "contenu": "Exclusion du vote des créanciers subordonnés aux chirographaires et des parties liées en conflit d'intérêts.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exclure du vote les créanciers subordonnés et les parties liées en conflit d'intérêts.",
+      "conditions": "Conflit d'intérêts apprécié selon le droit national.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-041",
+      "celex": "32019L1023",
+      "article": "art. 2 §1 pt 2, art. 9 §3 a) et art. 12 §1 et §3",
+      "ancre": "Lorsque les États membres excluent les détenteurs de capital de l'application des articles",
+      "contenu": "Les détenteurs de capital peuvent être parties affectées votant en classe ou être exclus du vote ; dans ce cas, l'État doit garantir par d'autres moyens qu'ils ne bloquent pas déraisonnablement le plan ; la notion d'entrave déraisonnable peut être modulée (PME, responsabilité illimitée).",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Traiter les associés comme une classe de parties affectées soumise à l'application forcée interclasse (pas de mécanisme supplémentaire) ; moduler l'entrave déraisonnable pour les PME et sociétés à responsabilité illimitée.",
+      "conditions": "L'art. 12 §2 (pas d'entrave à la mise en œuvre) et l'art. 32 (dérogations au droit des sociétés) s'appliquent dans tous les cas.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-042",
+      "celex": "32019L1023",
+      "article": "art. 9 §4 al. 3",
+      "ancre": "peuvent choisir de ne pas répartir les parties affectées en classes distinctes",
+      "contenu": "Dispense de constitution de classes pour les débiteurs PME.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Permettre aux PME de faire voter l'ensemble des parties affectées en une seule masse.",
+      "conditions": "Choix du débiteur PME.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-043",
+      "celex": "32019L1023",
+      "article": "art. 9 §5 al. 2 et §6 al. 1 phrase 2",
+      "ancre": "exiger qu'une majorité du nombre des parties affectées soit obtenue dans chaque classe",
+      "contenu": "Examen judiciaire anticipé des classes ; double majorité (montant et nombre).",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Majorité en montant seulement ; examen des classes au seul stade de la validation.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-044",
+      "celex": "32019L1023",
+      "article": "art. 9 §6 al. 2",
+      "ancre": "Les États membres fixent les majorités requises pour l'adoption d'un plan de restructuration",
+      "contenu": "L'État fixe la majorité requise dans chaque classe, au plus 75 % du montant.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Deux tiers du montant des créances ou intérêts des votants de chaque classe (niveau actuel, stable et conforme).",
+      "conditions": "Plafond de 75 % ; vaut aussi pour l'approbation de l'engagement de l'art. 36 du règlement 2015/848.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-045",
+      "celex": "32019L1023",
+      "article": "art. 9 §7",
+      "ancre": "un vote formel sur l'adoption d'un plan de restructuration peut être remplacé par un accord",
+      "contenu": "Remplacement du vote formel par un accord recueillant la majorité requise.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Adoption par signatures (y compris électroniques) atteignant la majorité, sans assemblée.",
+      "conditions": "Majorité requise atteinte dans chaque classe.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-046",
+      "celex": "32019L1023",
+      "article": "art. 10 §1",
+      "ancre": "au moins les plans de restructuration énumérés ci-après",
+      "contenu": "Soumission à validation judiciaire d'autres catégories de plans que les trois imposées.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Validation obligatoire uniquement pour les trois cas de l'art. 10 §1.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-047",
+      "celex": "32019L1023",
+      "article": "art. 11 §1 al. 2 et 3",
+      "ancre": "accroître le nombre minimal de classes de parties affectées",
+      "contenu": "Application forcée interclasse sans accord du débiteur non-PME ; relèvement du nombre minimal de classes approbatrices.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Application forcée toujours subordonnée à l'accord du débiteur ; conditions de l'art. 11 §1 b) inchangées.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-048",
+      "celex": "32019L1023",
+      "article": "art. 11 §2",
+      "ancre": "sont intégralement désintéressées par des moyens identiques ou équivalents",
+      "contenu": "Règle de priorité absolue (au lieu de la priorité relative par défaut), avec dérogations possibles si nécessaires et non excessivement préjudiciables.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Conserver la règle de priorité relative de l'art. 11 §1 c), sans règle nationale supplémentaire.",
+      "conditions": "Choix politique : la priorité absolue (droit français actuel, art. L. 626-32 C. com.) respecte mieux le rang contractuel des créanciers ; si elle est retenue, prévoir ses dérogations.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-049",
+      "celex": "32019L1023",
+      "article": "art. 14 §3 al. 2",
+      "ancre": "une telle contestation peut être introduite dans le contexte d'un recours",
+      "contenu": "Contestation de la valeur dans le cadre du recours contre la validation.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Contestation de la valeur uniquement devant le juge de la validation.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-050",
+      "celex": "32019L1023",
+      "article": "art. 16 §3 al. 2 et §4",
+      "ancre": "peuvent suspendre l'exécution de tout ou partie du plan de restructuration",
+      "contenu": "Suspension judiciaire de l'exécution du plan en appel ; validation avec modifications ; indemnisation de l'appelant qui obtient gain de cause alors que le plan est maintenu.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Recours non suspensif sans exception ; en cas de succès, annulation ou validation sans modification.",
+      "conditions": "Choix politique : sans indemnisation, un appelant victorieux face à un plan maintenu n'obtient rien ; l'annulation reste disponible.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-051",
+      "celex": "32019L1023",
+      "article": "art. 17 §2 et §3 ; art. 18 §2 et §3",
+      "ancre": "qui ont fait l'objet d'un contrôle ex ante",
+      "contenu": "Limitation de la protection des financements et transactions aux plans validés ou opérations contrôlées ex ante, et exclusion des opérations postérieures à la cessation des paiements.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Protéger seulement les financements nouveaux inclus dans un plan validé et les financements intermédiaires ou transactions autorisés par le juge, et exclure ceux consentis après la cessation des paiements.",
+      "conditions": "Prévoir une autorisation judiciaire simple pour le contrôle ex ante.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-052",
+      "celex": "32019L1023",
+      "article": "art. 17 §4",
+      "ancre": "sont en droit d'être rémunérés en priorité",
+      "contenu": "Super-privilège des financements nouveaux ou intermédiaires dans l'insolvabilité ultérieure.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de privilège légal (supprimer le privilège de « new money ») ; le rang résulte des sûretés conventionnelles.",
+      "conditions": "Choix politique : peut réduire l'offre de financement de crise.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-053",
+      "celex": "32019L1023",
+      "article": "art. 20 §1 al. 2 et §2",
+      "ancre": "peuvent exiger que l'activité commerciale, industrielle, artisanale ou libérale",
+      "contenu": "Remise de dettes conditionnée à la cessation de l'activité ou à un remboursement partiel.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Remise après réalisation des actifs saisissables, sans plan de remboursement ni condition de cessation d'activité.",
+      "conditions": "Si un remboursement est exigé : proportionnalité (art. 20 §2).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-054",
+      "celex": "32019L1023",
+      "article": "art. 21 §1",
+      "ancre": "n'excède pas une durée de trois ans à compter, au plus tard",
+      "contenu": "L'État fixe le délai de remise de dettes, au plus trois ans à compter de la validation du plan de remboursement ou de l'ouverture.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Remise à la clôture de la procédure et au plus tard trois ans après le jugement d'ouverture.",
+      "conditions": "Plafond de trois ans ; délai plus long possible seulement dans les cas de l'art. 23.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-055",
+      "celex": "32019L1023",
+      "article": "art. 21 §2 al. 2",
+      "ancre": "autorisant l'autorité judiciaire ou administrative à vérifier si les entrepreneurs ont satisfait",
+      "contenu": "Vérification judiciaire du respect des obligations avant la remise.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Remise de plein droit, contestation possible seulement par un créancier invoquant l'art. 23 §1.",
+      "conditions": "Sans préjudice de la remise automatique de l'al. 1.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-056",
+      "celex": "32019L1023",
+      "article": "art. 21 §3",
+      "ancre": "ne fait pas obstacle à la poursuite d'une procédure d'insolvabilité",
+      "contenu": "Poursuite de la réalisation des actifs compris dans la masse à l'expiration du délai, malgré la remise.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Remise à trois ans au plus tard, la liquidation des actifs déjà saisis se poursuivant jusqu'à la clôture.",
+      "conditions": "Limité aux actifs faisant partie de la masse à l'expiration du délai.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-057",
+      "celex": "32019L1023",
+      "article": "art. 23 §2, §3 et §5",
+      "ancre": "dans certaines circonstances bien définies et lorsque de telles dérogations sont dûment justifiées",
+      "contenu": "Refus ou restriction de la remise dans des cas définis (violation du plan, défaut de coopération, abus, demandes répétées, frais non couverts, équilibre) ; délais plus longs pour préserver la résidence principale ; déchéances allongées pour certaines professions.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "S'en tenir à l'exception obligatoire de mauvaise foi (art. 23 §1) ; les déchéances professionnelles relèvent des statuts de ces professions.",
+      "conditions": "Dérogations dûment justifiées si exercées.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-058",
+      "celex": "32019L1023",
+      "article": "art. 23 §4",
+      "ancre": "peuvent exclure de la remise de dettes des classes spécifiques de créances",
+      "contenu": "Exclusion de certaines créances de la remise : garanties, pénales, délictuelles, alimentaires, postérieures à la demande, frais de procédure.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Exclure les amendes pénales, les dettes alimentaires, les dettes nées après l'ouverture et les frais de la procédure ; dettes garanties exclues à hauteur de la valeur de la sûreté.",
+      "conditions": "Exclusions dûment justifiées ; ne pas vider la remise de sa substance.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-059",
+      "celex": "32019L1023",
+      "article": "art. 24 §2",
+      "ancre": "soit de procédures distinctes mais coordonnées, soit de la même procédure",
+      "contenu": "Dettes professionnelles et personnelles séparables : procédures distinctes coordonnées ou procédure unique.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Une procédure unique pour l'ensemble des dettes de l'entrepreneur, avec masses distinctes si les patrimoines sont séparés.",
+      "conditions": "Cohérence avec le statut de l'entrepreneur individuel.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-060",
+      "celex": "32019L1023",
+      "article": "art. 27 §3 et art. 29 §3",
+      "ancre": "peuvent encourager l'élaboration de codes de bonne conduite",
+      "contenu": "Encouragement de codes de conduite des praticiens ; collecte de données supplémentaires (coût moyen, taux de recouvrement, rebonds, emplois perdus).",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Aucune obligation supplémentaire.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-061",
+      "celex": "32019L1023",
+      "article": "art. 29 §5",
+      "ancre": "au moyen d'une méthode d'échantillonnage garantissant que les échantillons sont représentatifs",
+      "contenu": "Collecte des données par échantillonnage représentatif.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Recourir à l'échantillonnage pour réduire la charge statistique des greffes.",
+      "conditions": "Représentativité en taille et diversité.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-062",
+      "celex": "32019L1023",
+      "article": "art. 34 §2",
+      "ancre": "peuvent bénéficier d'une prolongation d'un an au maximum du délai de mise en œuvre",
+      "contenu": "Prolongation d'un an du délai de transposition sur notification avant le 17 janvier 2021.",
+      "type": "allegement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Option expirée (délai prolongé au plus jusqu'au 17 juillet 2022) : sans objet.",
+      "conditions": "Notification avant le 17 janvier 2021.",
+      "transitoire_ou_expiree": true
+    },
+    {
+      "id": "OPT-063",
+      "celex": "32015R0848",
+      "article": "art. 1 §1 et annexes A et B",
+      "ancre": "La liste des procédures visées au présent paragraphe figure",
+      "contenu": "Seules les procédures collectives publiques listées à l'annexe A (et les praticiens de l'annexe B) bénéficient du règlement ; la liste est modifiée par acte de l'Union sur notification de l'État.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Rendre public le cadre préventif unique et le notifier pour inscription à l'annexe A (reconnaissance automatique, pas de plafond de quatre mois de l'art. 6 §8 al. 2 dir. 2019/1023), avec une procédure de liquidation-remise de dettes ; notifier les nouveaux intitulés et praticiens.",
+      "conditions": "Procédure collective publique répondant à l'art. 1 §1 ; toute modification des procédures françaises impose une mise à jour des annexes.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-064",
+      "celex": "32015R0848",
+      "article": "art. 5 §2",
+      "ancre": "peut être attaquée par des parties autres que celles visées",
+      "contenu": "Le droit national peut ouvrir le recours contre la décision d'ouverture à d'autres personnes ou pour d'autres motifs que la compétence internationale.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Recours limité au débiteur et aux créanciers, en plus du motif de compétence, aux seuls cas prévus par le droit commun de l'appel.",
+      "conditions": "Le recours pour compétence internationale (§1) est de droit.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-065",
+      "celex": "32015R0848",
+      "article": "art. 24 §3",
+      "ancre": "de faire figurer des documents ou d'autres informations dans leurs registres d'insolvabilité nationaux",
+      "contenu": "Inscription d'informations supplémentaires dans les registres (par exemple déchéances de dirigeants).",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Registre limité aux informations obligatoires.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-066",
+      "celex": "32015R0848",
+      "article": "art. 24 §4",
+      "ancre": "concernant des personnes physiques n'exerçant pas une profession libérale ou toute autre activité d'indépendant",
+      "contenu": "Dispense d'inscription au registre pour les personnes physiques non entrepreneurs.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Ne pas inscrire les particuliers (hors champ du code de commerce).",
+      "conditions": "Information individuelle des créanciers étrangers connus (art. 54) ; à défaut, la procédure ne leur est pas opposable.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-067",
+      "celex": "32015R0848",
+      "article": "art. 27 §2 à §4",
+      "ancre": "de réclamer des droits raisonnables pour accorder l'accès aux documents",
+      "contenu": "Droits payants pour les documents additionnels ; critères de recherche supplémentaires et intérêt légitime pour l'accès aux données des personnes physiques.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Accès libre et gratuit, sans critère supplémentaire.",
+      "conditions": "Respect de la protection des données (art. 79).",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-068",
+      "celex": "32015R0848",
+      "article": "art. 29 §1",
+      "ancre": "soient publiées au registre foncier, au registre des sociétés ou dans tout autre registre public",
+      "contenu": "Inscription obligatoire, dans les registres publics français, de l'ouverture d'une procédure étrangère visant un débiteur ayant un établissement ou des immeubles en France.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas d'inscription obligatoire ; inscription facultative à la demande du praticien étranger (art. 29 §2).",
+      "conditions": "Choix politique : la sécurité des tiers repose alors sur la publication de l'art. 28 et le registre d'insolvabilité.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-069",
+      "celex": "32015R0848",
+      "article": "art. 36 §4",
+      "ancre": "Il est soumis à toute autre exigence de forme et obligation d'approbation des répartitions",
+      "contenu": "Exigences de forme et d'approbation supplémentaires pour l'engagement évitant une procédure secondaire, lorsque la procédure principale est française.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Aucune exigence au-delà de l'écrit et de la langue.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-070",
+      "celex": "32015R0848",
+      "article": "art. 36 §5",
+      "ancre": "les créanciers peuvent participer au vote en utilisant des moyens de communication à distance",
+      "contenu": "Vote à distance des créanciers locaux sur l'engagement, si le droit national l'autorise ; les majorités nationales des plans s'appliquent.",
+      "type": "allegement",
+      "choix_minimal": "exercer",
+      "proposition": "Autoriser le vote électronique à distance pour les plans et les engagements.",
+      "conditions": "Les règles nationales de majorité des plans (OPT-044) s'appliquent à l'engagement.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-071",
+      "celex": "32015R0848",
+      "article": "art. 36 §11",
+      "ancre": "est réputée être un créancier local, si le droit national le prévoit",
+      "contenu": "L'institution de garantie des salaires est réputée créancier local pour l'approbation de l'engagement.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de statut spécial : l'AGS vote seulement en tant que créancier subrogé.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-072",
+      "celex": "32015R0848",
+      "article": "art. 40",
+      "ancre": "peut exiger du demandeur une avance de frais ou une garantie d'un montant approprié",
+      "contenu": "Avance de frais pour l'ouverture d'une procédure secondaire si le droit national exige des actifs suffisants pour couvrir les frais.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Pas de condition de suffisance d'actif à l'ouverture ; clôture pour insuffisance d'actif le cas échéant.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-073",
+      "celex": "32015R0848",
+      "article": "art. 55 §5",
+      "ancre": "Chaque État membre indique s'il accepte une langue officielle des institutions de l'Union",
+      "contenu": "Chaque État indique s'il accepte une autre langue officielle de l'Union pour la production des créances.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Accepter l'anglais pour les déclarations de créances (réduit les frais de traduction des créanciers étrangers).",
+      "conditions": "Déclaration à la Commission ; traduction pouvant toujours être demandée en cas de doute.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-074",
+      "celex": "32015R0848",
+      "article": "art. 61 §2 et art. 64 §3",
+      "ancre": "le praticien de l'insolvabilité veille à obtenir tout agrément qui pourrait être requis",
+      "contenu": "Conditions ou autorisations nationales préalables à la demande ou à la participation d'un praticien français à une coordination collective de groupe.",
+      "type": "durcissement",
+      "choix_minimal": "ne_pas_exercer",
+      "proposition": "Aucune autorisation préalable du juge-commissaire.",
+      "conditions": "Aucune.",
+      "transitoire_ou_expiree": false
+    },
+    {
+      "id": "OPT-075",
+      "celex": "32015R0848",
+      "article": "art. 79 §5 et art. 83",
+      "ancre": "aussi longtemps qu'elles demeurent accessibles en vertu du droit national",
+      "contenu": "Le droit national fixe la durée d'accessibilité des données personnelles des registres d'insolvabilité et en informe les personnes concernées.",
+      "type": "choix_obligatoire",
+      "choix_minimal": "choisir",
+      "proposition": "Accessibilité jusqu'à la clôture de la procédure augmentée d'un délai court fixe (par exemple un an), puis retrait automatique.",
+      "conditions": "Conformité au RGPD ; information des personnes concernées.",
+      "transitoire_ou_expiree": false
+    }
+  ],
+  "sans_objet": [
+    {
+      "celex": "32024L1760",
+      "article": "art. 1 §1, §3 et §4 (§1 remplacé et §4 ajouté par dir. 2026/470)",
+      "motif": "Objet et articulation avec les autres actes ; le §1 c) (plan climat) est supprimé ; aucune disposition nationale requise. La clause de non-régression du §2 est traitée en OPT-001."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 3 §2",
+      "motif": "Habilitation de la Commission à modifier l'annexe par actes délégués."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 6 §3",
+      "motif": "Supprimé par dir. 2026/470 (exécution du plan climat au niveau du groupe)."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 16 §3",
+      "motif": "Actes délégués de la Commission (date reportée au 31 mars 2029 par dir. 2026/470)."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 17 §4",
+      "motif": "Mesures d'exécution de la Commission."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 18",
+      "motif": "Orientations de la Commission sur les clauses contractuelles types volontaires (date reportée au 26 juillet 2027 par dir. 2026/470) ; aucune obligation nationale."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 19",
+      "motif": "Lignes directrices de la Commission (point b) supprimé et dates modifiées par dir. 2026/470)."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 20 §3 à §5",
+      "motif": "Mesures de la Commission ; simples facultés des sociétés (initiatives sectorielles, vérification par un tiers) n'exigeant aucune disposition nationale, sinon de ne pas les interdire."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 21 §1",
+      "motif": "Guichet unique mis en place par la Commission."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 22",
+      "motif": "Plan de transition climatique supprimé par l'art. 4 pt 16 de la dir. 2026/470 (et sa supervision à l'art. 25 §1) : ne pas le reprendre ; l'information sur le plan de transition relève uniquement de la CSRD."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 24 §8 et art. 28 §1 et §10",
+      "motif": "Liste des autorités publiée par la Commission ; réseau européen d'autorités institué et animé par la Commission."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 32 et art. 33",
+      "motif": "Modifications directes de l'annexe de la dir. 2019/1937 et du règlement ESAP 2023/2859 (la couverture lanceurs d'alerte est traitée en VIG-047)."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 34 et art. 35",
+      "motif": "Exercice de la délégation et procédure de comité."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 36",
+      "motif": "Réexamen par la Commission (§1 supprimé et §2 modifié par dir. 2026/470)."
+    },
+    {
+      "celex": "32024L1760",
+      "article": "art. 38 et art. 39",
+      "motif": "Entrée en vigueur et destinataires."
+    },
+    {
+      "celex": "32025L0794",
+      "article": "art. 1",
+      "motif": "Report des dates CSRD (dir. 2022/2464) : hors périmètre vigilance/insolvabilité."
+    },
+    {
+      "celex": "32025L0794",
+      "article": "art. 2",
+      "motif": "Calendrier échelonné de l'art. 37 §1 CSDDD (2028/2029 ; seuils 3 000 salariés et 900 M EUR) : caduc, remplacé par l'art. 4 pt 22 de la dir. 2026/470 (application unique au 26 juillet 2029)."
+    },
+    {
+      "celex": "32025L0794",
+      "article": "art. 3 à art. 5",
+      "motif": "Transposition au 31 décembre 2025 (échue), entrée en vigueur, destinataires."
+    },
+    {
+      "celex": "32026L0470",
+      "article": "art. 1 à art. 3",
+      "motif": "Modifications des directives 2006/43 (audit), 2013/34 (comptabilité) et 2022/2464 (CSRD) : hors périmètre de la présente analyse (transposition au 19 mars 2027)."
+    },
+    {
+      "celex": "32026L0470",
+      "article": "art. 6 et art. 7",
+      "motif": "Entrée en vigueur et destinataires (l'art. 5 sur la transposition est traité en VIG-049)."
+    },
+    {
+      "celex": "32019L1023",
+      "article": "art. 1 §1",
+      "motif": "Objet de la directive."
+    },
+    {
+      "celex": "32019L1023",
+      "article": "art. 5 §2 (1re partie), art. 9 §2 al. 2 et art. 13 §2",
+      "motif": "Règles descriptives ou de renvoi au droit national déjà couvertes par les fiches INS-005, INS-018 et INS-027."
+    },
+    {
+      "celex": "32019L1023",
+      "article": "art. 23 §6",
+      "motif": "Clause sans préjudice des déchéances judiciaires (faillite personnelle, interdiction de gérer) : aucune obligation ; leur maintien est un choix purement national."
+    },
+    {
+      "celex": "32019L1023",
+      "article": "art. 26 §2 et art. 29 §7 et §8",
+      "motif": "Missions de la Commission (bonnes pratiques de formation, formulaire de données, publication)."
+    },
+    {
+      "celex": "32019L1023",
+      "article": "art. 30",
+      "motif": "Procédure de comité."
+    },
+    {
+      "celex": "32019L1023",
+      "article": "art. 33",
+      "motif": "Clause de réexamen (rapport de la Commission au plus tard le 17 juillet 2026)."
+    },
+    {
+      "celex": "32019L1023",
+      "article": "art. 35 et art. 36",
+      "motif": "Entrée en vigueur et destinataires."
+    },
+    {
+      "celex": "32015R0848",
+      "article": "autres articles (notamment art. 2 à 6, 8 à 23, 25, 30 à 35, 37 à 39, 41 à 52, 56 à 68, 70 à 78, 80 à 85, 87 à 92)",
+      "motif": "Règles directement applicables (compétence, loi applicable, reconnaissance, coopération, groupes) ou visant la Commission : aucune mesure nationale requise ; le code ne doit simplement pas les contredire. Dates d'application (2016-2019) échues."
+    }
+  ],
+  "synthese": "Convention : « allègement » = l'option réduit une procédure, une condition ou la portée d'une atteinte obligatoire aux droits contractuels des créanciers ; « durcissement » = elle ajoute une condition, une procédure, une dépense publique ou une intervention au-delà du minimum de l'UE.\n1. Vigilance (CSDDD modifiée par Omnibus I) : un chapitre unique visant les seules sociétés de plus de 5 000 salariés et 1,5 Md EUR de chiffre d'affaires mondial (et sociétés de pays tiers réalisant plus de 1,5 Md EUR dans l'Union), qui reprend quasi littéralement les art. 6, 8, 9, 10 §1-5, 11 §1-6 et 14-16 (harmonisation complète, ni plus ni moins), plus les art. 5, 7, 10 §6, 11 §7, 12, 13, 23 et le volet public (autorité, pouvoirs, rapports étayés, sanctions plafonnées à exactement 3 %, garanties procédurales de l'art. 29 §3, solidarité de l'art. 29 §5).\n2. Exercer le nouvel art. 1 §2 : abroger ou aligner la loi Vigilance de 2017 (art. L. 225-102-4 et -5) ; la garder créerait une double obligation contraire au noyau harmonisé.\n3. Choix nationaux incontournables (vigilance) : autorité de supervision indépendante (une AAI existante, AMF et ACPR ; pas une direction ministérielle), mode d'exercice des pouvoirs, régime de responsabilité civile (l'art. 29 §1 étant supprimé : droit commun de l'art. 1240 C. civ.), notion d'intérêt légitime, faculté légale de suspendre la relation d'affaires dans les contrats de droit français.\n4. Calendrier vigilance : transposition au 26 juillet 2028, application au 26 juillet 2029, déclaration annuelle pour les exercices 2030, ESAP en 2031 ; les calendriers échelonnés (version initiale et dir. 2025/794) sont caducs ; le plan climat (art. 22) est supprimé.\n5. Restructuration (dir. 2019/1023, tous délais échus) : un cadre préventif unique, ouvert au seul débiteur en probabilité d'insolvabilité, sans dessaisissement ; suspension ciblée de quatre mois au plus ; contenu de plan limitatif ; classes (garantis et chirographaires au minimum, protection des créanciers vulnérables) ; majorité au plus égale à 75 % ; validation judiciaire dans trois cas ; application forcée interclasse avec praticien obligatoire ; évaluation seulement sur contestation ; recours non suspensif ; protection des financements nouveaux et des transactions ; neutralisation des clauses ipso facto ; devoir des dirigeants ; dérogations au droit des sociétés (art. 32) ; e-communication ; garanties sur les praticiens.\n6. Remise de dettes des entrepreneurs : au plus tard trois ans après l'ouverture, de plein droit, fin simultanée des déchéances fondées sur la seule insolvabilité, exception obligatoire de mauvaise foi, procédure unique pour les dettes non séparables.\n7. Choix nationaux incontournables (insolvabilité) : définitions d'insolvabilité, de probabilité d'insolvabilité et de PME ; outil d'alerte ; forme de la suspension ; majorité (proposé : deux tiers) ; traitement des associés ; priorité relative (défaut) ou absolue (droit actuel) ; délai de remise ; cadre public inscrit à l'annexe A ou confidentiel.\n8. Règlement 2015/848 : registre d'insolvabilité avec les dix mentions obligatoires, publication des décisions étrangères, information des créanciers étrangers, délai de production d'au moins trente jours, déclaration de langue acceptée, responsable de traitement et durée d'accessibilité, recours dans la coordination de groupe, notification des annexes A et B à chaque refonte des procédures.\n9. Pièges : (a) l'art. 29 §1 disparaît mais le point de départ de la prescription (cessation de l'infraction), le référé et la divulgation de preuves restent obligatoires ; (b) la suspension contractuelle doit être soustraite à la rupture brutale de l'art. L. 442-1 II ; (c) un cadre confidentiel hors annexe A perd la reconnaissance automatique et plafonne la suspension à quatre mois en cas de transfert récent du COMI ; (d) une liquidation de plus de trois ans ne peut retarder la remise (utiliser l'art. 21 §3) ; (e) l'art. 32 impose des dérogations au droit des sociétés, souvent oubliées ; (f) les art. 7 §4-5 et 17-18 limitent la liberté contractuelle et les nullités de la période suspecte de façon incompressible ; (g) le noyau harmonisé interdit aussi d'alléger la vigilance (pas de sous-transposition) ; (h) supprimer l'obligation nationale de déclarer la cessation des paiements est possible et rend l'art. 7 §1 sans objet."
+}

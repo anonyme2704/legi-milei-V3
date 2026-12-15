@@ -241,7 +241,7 @@ def main() -> int:
         conc_md.append(f"| {v['id']} ({cx}) | {v['total']} | {v['repris']} | {v['sans_objet']} | {', '.join(map(str, v['non_couverts'])) or '—'} |")
     conc_fail = {cx: v["non_couverts"] for cx, v in conc.items() if v["non_couverts"]}
     rep = write_outputs(
-        title="Code de la consommation minimal", version="V1.3",
+        title="Code de la consommation minimal", version="V1.4",
         principle="tout le droit de l'Union, rien que le droit de l'Union, plus les garanties constitutionnelles et quelques choix nationaux signalés (annexe C). Chaque faculté d'allègement laissée aux États est exploitée. Le reste relève de la liberté contractuelle et du droit commun.",
         articles=ARTICLES, matrix=matrix, flex=flex, risks=RISQUES, tests=tests, mutation=mutation, inventory=inv, stats=stats,
         out_json=OUT_DIR / "code_conso_minimal.json", out_md=OUT_DIR / "CODE_DE_LA_CONSOMMATION_MINIMAL.md",
