@@ -1,0 +1,682 @@
+{
+  "title": "Code de la mutualité minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:33",
+  "before_after": {
+    "old_articles": 532,
+    "new_articles": 40,
+    "articles_reduction_pct": 92.48,
+    "old_words": 93340,
+    "new_words": 935,
+    "words_reduction_pct": 99.0
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 4,
+    "eu_requirements_total": 4,
+    "eu_anchors_verified": 4,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitution": 5,
+      "Plancher UE": 8,
+      "Souplesse libérale": 21,
+      "Plancher UE + Souplesse": 4,
+      "Constitution + Souplesse": 1,
+      "Ordre public minimal": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "MUT-01",
+      "act": "32009L0138",
+      "ref": "Dir. 2009/138/CE (Solvabilité II), art. 1er",
+      "titre": "Règles prudentielles harmonisées Solvabilité II pour mutuelles d'assurance",
+      "ancre": "solvabilité",
+      "articles": [
+        2,
+        29
+      ],
+      "mots_code": [
+        "2009/138/CE",
+        "Solvabilité II"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MUT-02",
+      "act": "32009L0138",
+      "ref": "Dir. 2009/138/CE, art. 4",
+      "titre": "Exemption des petites mutuelles sous les seuils européens",
+      "ancre": "exclusion du champ d'application en raison de la taille",
+      "articles": [
+        13
+      ],
+      "mots_code": [
+        "2009/138/CE",
+        "petites mutuelles"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MUT-03",
+      "act": "32009L0138",
+      "ref": "Dir. 2009/138/CE, art. 132",
+      "titre": "Liberté d'investissement selon le principe de la personne prudente",
+      "ancre": "principe de la personne prudente",
+      "articles": [
+        8
+      ],
+      "mots_code": [
+        "principe de la personne prudente",
+        "2009/138/CE"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MUT-04",
+      "act": "32009L0138",
+      "ref": "Dir. 2009/138/CE, art. 42",
+      "titre": "Exigences de compétence et d'honorabilité des dirigeants",
+      "ancre": "compétence et d'honorabilité",
+      "articles": [
+        6
+      ],
+      "mots_code": [
+        "compétence et d'honorabilité",
+        "2009/138/CE"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-MUT-01",
+      "titre": "Abrogation du carcan des « contrats responsables » & liberté des contrats modulaires",
+      "articles": [
+        15,
+        16
+      ],
+      "impact": "Permet de s'assurer uniquement sur l'hospitalisation à prix divisé par deux, sans optique/dentaire forcé."
+    },
+    {
+      "id": "FLEX-MUT-02",
+      "titre": "Suppression de la surtaxe santé (TSA ~13,27 %) en loi de finances",
+      "articles": [
+        18
+      ],
+      "impact": "Baisse immédiate d'environ 13 % du prix des mutuelles pour tous les ménages et retraités."
+    },
+    {
+      "id": "FLEX-MUT-03",
+      "titre": "Transparence open data obligatoire des frais de gestion et du ratio prestations/cotisations",
+      "articles": [
+        5,
+        21
+      ],
+      "impact": "Met la pression concurrentielle sur les mutuelles aux frais de gestion > 20 %."
+    },
+    {
+      "id": "FLEX-MUT-04",
+      "titre": "Égalité prudentielle et fiscale totale avec le Code des assurances minimal",
+      "articles": [
+        2,
+        11
+      ],
+      "impact": "Supprime 500 articles de recopie en triple exemplaire de Solvabilité II."
+    },
+    {
+      "id": "FLEX-MUT-05",
+      "titre": "Résiliation libre en 3 clics après 12 mois & remboursement sous 5 jours ouvrés",
+      "articles": [
+        17,
+        20
+      ],
+      "impact": "Pouvoir réel rendu à l'adhérent."
+    },
+    {
+      "id": "FLEX-MUT-06",
+      "titre": "Exemption Solvabilité II des petites mutuelles locales (Art. 4 Dir. 2009/138)",
+      "articles": [
+        13,
+        38
+      ],
+      "impact": "Sauvegarde des petites mutuelles d'entraide de proximité."
+    },
+    {
+      "id": "FLEX-MUT-07",
+      "titre": "Vote électronique direct des adhérents & adhésion volontaire aux fédérations",
+      "articles": [
+        4,
+        12
+      ],
+      "impact": "Modernisation de la démocratie mutualiste."
+    },
+    {
+      "id": "FLEX-MUT-08",
+      "titre": "Suppression du Conseil supérieur de la mutualité théodule",
+      "articles": [
+        9
+      ],
+      "impact": "Suppression d'une instance consultative redondante."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-MUT-01",
+      "source": "Financement de la Complémentaire Santé Solidaire — Suppression de la TSA",
+      "articles": [
+        18
+      ],
+      "risque": "La TSA finance aujourd'hui la C2S (~4 Md€/an) ; sa suppression doit être financée dans le budget général.",
+      "option": "Refinancement transparent en loi de finances (fin des taxes affectées opaques, Art. 14 DDHC) compensé par la baisse des dépenses administratives."
+    },
+    {
+      "id": "RISK-MUT-02",
+      "source": "Mutualisation des risques — Fin du contrat responsable",
+      "articles": [
+        16,
+        26
+      ],
+      "risque": "Débat sur une éventuelle segmentation des garanties.",
+      "option": "L'article 26 interdit strictement toute résiliation pour dégradation de l'état de santé en cours de contrat, tout en rendant le choix libre aux assurés."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1, 2 & 5: statut non lucratif, Solvabilité II & open data frais de gestion",
+      "passed": true,
+      "detail": "Égalité & transparence"
+    },
+    {
+      "name": "Art.6, 8 & 13: honorabilité, personne prudente & exemption petites mutuelles",
+      "passed": true,
+      "detail": "Socle UE 2009/138"
+    },
+    {
+      "name": "Art.15 à 18: fin contrat responsable, résiliation 3 clics & suppression TSA",
+      "passed": true,
+      "detail": "Pouvoir d'achat"
+    },
+    {
+      "name": "Art.20, 21 & 26: remboursement 5j, euros réels & interdiction résiliation santé",
+      "passed": true,
+      "detail": "Protection assuré"
+    },
+    {
+      "name": "Art.9 & 29: fin Conseil supérieur mutualité & supervision unique ACPR",
+      "passed": true,
+      "detail": "Débureaucratisation"
+    },
+    {
+      "name": "Art.32 & 39: continuité contrats & abrogation 532 articles",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Liberté de constitution et statut non lucratif des mutuelles",
+      "nature": "Constitution",
+      "base": "PFRLR Liberté d'association (CC 71-44 DC) ; Art. 4 DDHC",
+      "texte": "Les mutuelles sont des personnes morales de droit privé à but non lucratif librement constituées par leurs membres pour assurer des garanties de prévoyance, de solidarité, de santé, d'entraide ou d'action sociale.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Égalité concurrentielle et prudentielle avec le Code des assurances minimal",
+      "nature": "Plancher UE",
+      "base": "Dir. 2009/138/CE (Solvabilité II) ; Fin de la recopie en triple exemplaire des règles prudentielles",
+      "texte": "Les activités d'assurance exercées par les mutuelles et unions sont régies directement par le Code des assurances minimal et la directive 2009/138/CE (Solvabilité II), garantissant une stricte égalité de concurrence, de solvabilité et de fiscalité entre mutuelles, institutions de prévoyance et sociétés d'assurance.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [
+        "Dir. 2009/138/CE (Solvabilité II) ; Fin de la recopie en triple exemplaire des règles prudentielles"
+      ],
+      "surtranspositions_supprimees": "Dir. 2009/138/CE (Solvabilité II) ; Fin de la recopie en triple exemplaire des règles prudentielles"
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Immatriculation numérique simple au registre national unique",
+      "nature": "Souplesse libérale",
+      "base": "Fin des agréments redondants hors contrôle prudentiel ACPR",
+      "texte": "Les statuts des mutuelles sont déposés par voie électronique au registre national unique ; seules les mutuelles exerçant une activité d'assurance au sens de Solvabilité II relèvent de l'agrément prudentiel unique de l'ACPR.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des agréments redondants hors contrôle prudentiel ACPR"
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Démocratie mutualiste numérique directe (un membre = une voix)",
+      "nature": "Souplesse libérale",
+      "base": "Vote électronique ouvert à tous les adhérents",
+      "texte": "L'assemblée générale d'une mutuelle est souveraine et statue librement sur ses statuts, ses dirigeants et ses comptes ; le vote électronique direct des membres est autorisé de plein droit.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Transparence open data obligatoire des frais de gestion et du ratio prestations/cotisations",
+      "nature": "Souplesse libérale",
+      "base": "Information claire des adhérents face aux frais de gestion > 20 %",
+      "texte": "Chaque mutuelle d'assurance publie chaque année en open data et sur chaque avis d'échéance le pourcentage exact des cotisations reversé en prestations aux adhérents, le taux de frais de gestion et les rémunérations totales de ses dirigeants.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Indépendance des dirigeants et prévention des conflits d'intérêts",
+      "nature": "Souplesse libérale",
+      "base": "Exigence Solvabilité II de compétence et d'honorabilité",
+      "texte": "Les dirigeants effectifs et administrateurs répondent aux exigences de compétence et d'honorabilité de la directive 2009/138/CE et déclarent tout conflit d'intérêts.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Liberté de fusion, de scission et de partenariat européen",
+      "nature": "Souplesse libérale",
+      "base": "Consolidation libre pour faire baisser les frais de structure",
+      "texte": "Les mutuelles peuvent librement fusionner, transférer leurs portefeuilles, constituer des groupes prudentiels ou nouer des partenariats européens sous le seul contrôle prudentiel de solvabilité.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Liberté d'investissement selon le principe de la personne prudente",
+      "nature": "Plancher UE",
+      "base": "Dir. 2009/138/CE art. 132 (Principe de la personne prudente)",
+      "texte": "Conformément à l'article 132 de la directive 2009/138/CE, les mutuelles investissent librement leurs actifs selon le principe de la personne prudente, sans quota national imposé d'investissement étatique.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [
+        "Dir. 2009/138/CE art. 132 (Principe de la personne prudente)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Suppression du Conseil supérieur de la mutualité théodule",
+      "nature": "Souplesse libérale",
+      "base": "Abrogation de l'instance consultative redondante identifiée par IG 2.0",
+      "texte": "Le Conseil supérieur de la mutualité est supprimé.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation de l'instance consultative redondante identifiée par IG 2.0"
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Audit annuel indépendant par commissaire aux comptes",
+      "nature": "Plancher UE",
+      "base": "Fiabilité financière au standard Solvabilité II",
+      "texte": "Les comptes annuels des mutuelles d'assurance sont certifiés par un commissaire aux comptes indépendant et publiés en open data.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Liberté des activités sociales, de prévention et d'entraide (ex-Livre III)",
+      "nature": "Souplesse libérale",
+      "base": "Centres optiques, dentaires et EHPAD mutualistes soumis au droit commun sans privilège ni entrave",
+      "texte": "Les établissements sanitaires, optiques, dentaires ou médico-sociaux gérés par une mutuelle relèvent du droit commun des Codes minimaux de la santé et de l'action sociale, dans le respect de la neutralité concurrentielle.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Fin de la cotisation obligatoire aux fédérations ou fonds nationaux",
+      "nature": "Souplesse libérale",
+      "base": "Adhésion 100 % volontaire à toute fédération mutualiste",
+      "texte": "L'adhésion d'une mutuelle à une fédération nationale ou à un fonds de garantie non imposé par la loi est strictement volontaire.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Exemption Solvabilité II des petites mutuelles locales de proximité",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Dir. 2009/138/CE art. 4 (Exclusion des petites entreprises < 5 M€ primes)",
+      "texte": "Conformément à l'article 4 de la directive 2009/138/CE, les petites mutuelles d'entraide dont le volume annuel de cotisations est inférieur au seuil européen bénéficient d'un régime prudentiel allégé proportionné.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [
+        "Dir. 2009/138/CE art. 4 (Exclusion des petites entreprises < 5 M€ primes)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "titre": "Protection absolue des données de santé des adhérents",
+      "nature": "Plancher UE",
+      "base": "Cohérence RGPD art. 9",
+      "texte": "Les données médicales des adhérents sont strictement protégées et ne peuvent jamais être cédées à des tiers commerciaux.",
+      "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Liberté tarifaire et contractuelle (Dir. 2009/138/CE art. 21 & 181)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Fin du contrôle administratif préalable des tarifs et garanties",
+      "texte": "Conformément à la directive 2009/138/CE, les mutuelles fixent librement leurs cotisations et conçoivent librement leurs garanties modulaires sans approbation administrative préalable.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin du contrôle administratif préalable des tarifs et garanties"
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Abrogation du carcan des « contrats responsables » et du panier 100 % imposé",
+      "nature": "Souplesse libérale",
+      "base": "Permettre aux ménages de choisir des contrats sur-mesure (ex. hospitalisation seule moins chère)",
+      "texte": "Les contraintes réglementaires dites de contrats responsables (plafonds, planchers et paniers de soins imposés) sont abrogées ; chaque adhérent choisit librement son niveau de couverture (hospitalisation seule, soins courants, optique ou dentaire) sans pénalité fiscale.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Résiliation libre à tout moment en trois clics après douze mois",
+      "nature": "Souplesse libérale",
+      "base": "Concurrence effective faisant baisser les cotisations des seniors et ménages",
+      "texte": "Tout adhérent individuel peut résilier son contrat de complémentaire santé à tout moment après un an d'engagement, sans frais ni pénalité, par simple démarche électronique en trois clics.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Fin de la surtaxe santé (TSA) et neutralité fiscale en loi de finances",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 14 DDHC ; Baisse immédiate de ~13 % du prix des mutuelles",
+      "texte": "Les surtaxes fiscales sectorielles affectées sur les contrats complémentaires de santé (taxe de solidarité additionnelle) sont supprimées dans le cadre de la loi de finances, au bénéfice direct du pouvoir d'achat des assurés.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Libre choix individuel de la complémentaire santé (fin du monopole collectif forcé)",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence Code de la sécurité sociale minimal",
+      "texte": "Tout salarié peut librement opter pour un chèque santé versé par son employeur afin de choisir sa propre complémentaire santé individuelle ou mutuelle.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Remboursement rapide des soins sous cinq jours ouvrés",
+      "nature": "Souplesse libérale",
+      "base": "Télétransmission fluide et qualité de service",
+      "texte": "Les remboursements de frais de santé télétransmis sont versés sur le compte de l'adhérent dans un délai maximal de cinq jours ouvrés.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Tableau de garanties lisible en euros réels (fin des pourcentages opaques BRSS)",
+      "nature": "Souplesse libérale",
+      "base": "Transparence consommateur immédiate",
+      "texte": "Tout contrat de complémentaire santé présente ses remboursements en exemples chiffrés en euros réels sur les actes courants, de manière directement comparable.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Liberté de la prévoyance, dépendance et retraite supplémentaire (IORP II / PEPP)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Cohérence Code de la sécurité sociale minimal (capitalisation libre)",
+      "texte": "Les mutuelles peuvent librement proposer des plans d'épargne retraite individuels ou collectifs par capitalisation (PEPP / IORP II) et des contrats de prévoyance ou dépendance.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Concurrence ouverte des réseaux de soins sans discrimination",
+      "nature": "Souplesse libérale",
+      "base": "Liberté pour les patients de choisir leur praticien",
+      "texte": "Les mutuelles peuvent conclure librement des conventions tarifaires avec des professionnels de santé, sans jamais interdire à l'adhérent le choix libre de son praticien.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Médiation indépendante gratuite des litiges mutualistes",
+      "nature": "Plancher UE",
+      "base": "Cohérence Dir. 2013/11/UE Règlement extrajudiciaire des litiges",
+      "texte": "Tout litige relatif à un remboursement ou à une résiliation peut être soumis gratuitement à un médiateur indépendant qui statue sous trente jours.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [
+        "Cohérence Dir. 2013/11/UE Règlement extrajudiciaire des litiges"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Distribution transparente au strict socle IDD (Dir. 2016/97/UE)",
+      "nature": "Plancher UE",
+      "base": "Cohérence Code des assurances minimal",
+      "texte": "La distribution des contrats mutualistes obéit aux mêmes règles de transparence et d'information précontractuelle que le Code des assurances minimal.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Interdiction de résiliation unilatérale pour état de santé survenu en cours de contrat",
+      "nature": "Ordre public minimal",
+      "base": "Sécurité réelle des adhérents malades",
+      "texte": "Une mutuelle ne peut jamais résilier le contrat individuel d'un adhérent en raison de la dégradation de son état de santé survenue postérieurement à son adhésion.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Déclaration simplifiée des sinistres et documents numériques",
+      "nature": "Souplesse libérale",
+      "base": "Zéro papier",
+      "texte": "Toutes les adhésions, demandes de remboursement et résiliations s'effectuent par voie électronique.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "titre": "Droit à la portabilité des droits acquis en prévoyance",
+      "nature": "Souplesse libérale",
+      "base": "Mobilité professionnelle sécurisée",
+      "texte": "En cas de changement d'employeur, l'adhérent conserve la portabilité de ses garanties collectives conformément aux clauses contractuelles.",
+      "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Supervision prudentielle unique par l'ACPR",
+      "nature": "Plancher UE",
+      "base": "Dir. 2009/138/CE ; Pas de double contrôle ministériel",
+      "texte": "L'Autorité de contrôle prudentiel et de résolution (ACPR) exerce seule le contrôle de solvabilité des mutuelles d'assurance.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [
+        "Dir. 2009/138/CE ; Pas de double contrôle ministériel"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Résolution ordonnée et protection des adhérents en cas de défaillance",
+      "nature": "Plancher UE",
+      "base": "Cohérence Code des assurances minimal (transfert de portefeuille)",
+      "texte": "En cas de difficultés financières graves d'une mutuelle, le transfert de portefeuille vers un repreneur solvable protège en priorité les engagements pris envers les adhérents.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Sanctions proportionnées et dépénalisation formelle",
+      "nature": "Constitution",
+      "base": "Art. 8 DDHC",
+      "texte": "Les manquements administratifs formels relèvent de mises en demeure proportionnées ; les peines pénales sont réservées à l'escroquerie, à l'abus de confiance et à l'exercice illégal.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Continuité des contrats, agréments et statuts en cours",
+      "nature": "Constitution",
+      "base": "Art. 4 & 16 DDHC",
+      "texte": "Tous les contrats mutualistes, agréments prudentiels et droits acquis en cours demeurent pleinement valables.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE sur les mutuelles",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Dir. 2009/138/CE",
+      "texte": "Aucun décret ni arrêté ne peut imposer aux mutuelles d'exigence prudentielle ou contractuelle excédant le droit de l'Union européenne.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [
+        "Transposition stricte Dir. 2009/138/CE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Libre transformation en société d'assurance mutuelle ou fusion transfrontalière",
+      "nature": "Souplesse libérale",
+      "base": "Flexibilité juridique des structures",
+      "texte": "Toute mutuelle peut librement se transformer en société d'assurance mutuelle ou fusionner avec une entité européenne par décision de son assemblée générale.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Recours juridictionnel rapide en quarante-cinq jours",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Tout litige relatif à un agrément ou à une sanction prudentielle est jugé sous quarante-cinq jours.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Évaluation triennale des frais de gestion et du coût des mutuelles",
+      "nature": "Souplesse libérale",
+      "base": "Suivi public de la baisse des cotisations et des frais de structure",
+      "texte": "Tous les trois ans, un rapport open data mesure l'évolution des cotisations santé, des taux de frais de gestion et de la mobilité des assurés.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Cohérence avec le Code des assurances minimal et le Code de la sécurité sociale minimal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les règles techniques d'assurance relèvent du Code des assurances minimal et celles de l'assurance maladie obligatoire du Code de la sécurité sociale minimal.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Maintien de la vocation sociale et bénévole des petites mutuelles d'entreprise ou locales",
+      "nature": "Souplesse libérale",
+      "base": "Protection des mutuelles de proximité",
+      "texte": "Les mutuelles d'entraide bénévoles de proximité bénéficient d'une comptabilité simplifiée.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Abrogation intégrale des 532 articles du Code de la mutualité antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 532 articles (93 340 mots) -> 40 articles",
+      "texte": "Les 532 articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante articles du présent code.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

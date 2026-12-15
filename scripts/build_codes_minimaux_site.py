@@ -426,6 +426,50 @@ HIGHLIGHTS: dict[str, dict] = {
             ("05 · Contentieux électoral en 60j & stabilité du mode de scrutin (12 mois)", "Interdiction de changer le mode de scrutin dans l'année du vote, découpage démographique indépendant, sobriété -30 % d'élus locaux et fin des 3 comités théodules (art. 34, 38, 42–45, 51)."),
         ],
     },
+    "cibs": {
+        "tagline": "Choc de pouvoir d'achat et fin des ~50 petites taxes sectorielles (1 500 → 45 art., -97,00 %) : abrogation du malus auto CO2/poids, des taxes billets d'avion et des taxes comportementales, électricité & carburants ramenés aux stricts minima UE (Dir. 2003/96), fin de la TICPE carbone et régime accises Dir. 2020/262.",
+        "example": "Ex. Ménage / Usine / Vigneron : 0 malus auto jusqu'à 70 000 €, 0 taxe billet d'avion/soda/farine, électricité ramenée au strict plancher UE (exonération maximale industrie & autoconsommation), 0 capsule CRD sur les vins, réduction 50 % petits brasseurs et rescrit accise en 30j.",
+        "measures": [
+            ("01 · Abrogation du malus auto, des taxes avion & de ~50 petites taxes", "Suppression des malus CO2/poids, TSBA, taxes comportementales et toutes taxes affectées hors budget ; vote exprès en loi de finances obligatoire (art. 1–5, 38)."),
+            ("02 · Énergie & électricité au strict plancher UE (Dir. 2003/96) & fin TICPE carbone", "Baisse directe des factures d'électricité et carburants, exonération maximale industrie électro-intensive/agriculture/autoconsommation (art. 15–21)."),
+            ("03 · Régime général d'accise simplifié (Dir. 2020/262) & fin des capsules CRD", "Entrepositaire agréé en 15j, EMCS 100 % numérique, suppression des cautions lourdes PME et des capsules CRD sur les bouteilles de vin (art. 12–14, 22–26)."),
+            ("04 · Unification fiscale DGFiP, droit à l'erreur & rescrit 30 jours", "Interlocuteur fiscal unique, remboursement en 30j, lutte anti-contrebande ciblée et fiscalité des jeux simplifiée (art. 6, 9–10, 32, 35–36)."),
+            ("05 · Lutte contre la vie chère outre-mer (Art. 73 Const.)", "Exonération des biens de première nécessité et matériaux de construction outre-mer avec garantie d'autonomie locale Art. 72-2 (art. 37)."),
+        ],
+    },
+    "mutualite": {
+        "tagline": "Complémentaires santé moins chères et transparentes (532 → 40 art., -92,48 %) : égalité stricte avec le Code des assurances (Solvabilité II 2009/138), abrogation du carcan des « contrats responsables », suppression de la surtaxe TSA (-13 %), open data obligatoire des frais de gestion et résiliation en 3 clics.",
+        "example": "Ex. Adhérent / Senior : liberté de choisir une garantie hospitalisation seule (2× moins chère), -13 % grâce à la fin de la TSA, publication open data du % de cotisations réellement reversé en soins, remboursement sous 5j ouvrés et résiliation en 3 clics après 12 mois.",
+        "measures": [
+            ("01 · Abrogation du carcan « contrats responsables » & liberté modulaire", "Fin des paniers/plafonds imposés : chaque assuré choisit librement ses garanties sans pénalité fiscale, avec interdiction de résiliation pour état de santé (art. 15–16, 26)."),
+            ("02 · Suppression de la surtaxe santé (TSA ~13,27 %) & transparence des frais", "Baisse immédiate du coût des mutuelles et publication open data du ratio prestations/cotisations et des frais de gestion (art. 5, 18, 21)."),
+            ("03 · Égalité prudentielle Solvabilité II (Dir. 2009/138) & exemption petites mutuelles", "Fin de la recopie de 500 articles : renvoi direct au Code des assurances minimal, principe de la personne prudente et régime allégé Art. 4 pour mutuelles locales (art. 2, 6, 8, 13, 29)."),
+            ("04 · Résiliation 3 clics, remboursement 5j & chèque santé individuel", "Pouvoir rendu à l'adhérent, libre choix individuel de complémentaire et accès ouvert à la capitalisation PEPP/IORP II (art. 17, 19–20, 22)."),
+            ("05 · Démocratie mutualiste numérique & fin du Conseil supérieur théodule", "Vote électronique direct, adhésion volontaire aux fédérations et suppression des instances consultatives redondantes (art. 4, 9, 12)."),
+        ],
+    },
+    "voirie": {
+        "tagline": "Routes entretenues, autoroutes transparentes et réseaux déployés vite (444 → 40 art., -90,99 %) : fin des prolongations opaques d'autoroutes (mise en concurrence 2031–2036, Dir. 1999/62), open data des contrats/marges et ponts, permissions fibre/5G/bornes en 30j et libre gestion locale Art. 72.",
+        "example": "Ex. Automobiliste / Maire / Opérateur : open data intégral des marges autoroutières et de l'état des ponts, péage flux libre avec 15j loyaux sans pièges à amendes, concurrence sur les aires d'autoroutes, permissions de voirie fibre/bornes en 30j (silence = accord) et 0 piste cyclable forcée non financée.",
+        "measures": [
+            ("01 · Fin des prolongations opaques d'autoroutes & open data des marges (Dir. 1999/62)", "Mise en concurrence obligatoire ou gratuité à l'échéance (2031–2036), péages fondés sur les coûts réels et publication intégrale des contrats (art. 15–17, 21)."),
+            ("02 · Péage flux libre loyal (15j) & concurrence sur les aires autoroutières", "Délai loyal de 15 jours + alerte avant pénalité, interopérabilité badge européen et appels d'offres ouverts pour carburants/bornes sur aires (art. 18–19, 23)."),
+            ("03 · Sécurité infrastructures (Dir. 2008/96) & audit open data des ponts", "Audits de sécurité RTE-T, surveillance publique de l'état des ponts et responsabilité pour défaut d'entretien normal (art. 2–3, 11)."),
+            ("04 · Permissions de voirie express 30j (fibre/5G/bornes) & coordination tranchées", "Silence = accord en 30 jours, calendrier numérique commun des travaux et solarisation libre des talus et parkings (art. 7–8, 27)."),
+            ("05 · Libre administration locale (Art. 72) & zéro écotaxe poids lourds punitive", "Gestion libre de la voirie communale/départementale, alignement respectant Art. 17 DDHC et fin du rapport sans sanction (art. 1, 5, 13, 20, 28)."),
+        ],
+    },
+    "pensions": {
+        "tagline": "Égalité privé/public, capitalisation et reconnaissance absolue des blessés militaires (3 codes fusionnés : 1 472 → 45 art., -96,94 %) : fin des 6 derniers mois pour les droits futurs civils (droits passés 100 % sanctuarisés), compte capitalisation portable, spécificité militaire & PMI en 30j, Règl. 883/2004.",
+        "example": "Ex. Agent public / Militaire blessé / Retraité : 100 % des droits passés cristallisés sans baisse, droits futurs sur carrière complète + primes + capitalisation portable, cumul emploi-retraite libre sans plafond, PMI définitive exonérée d'impôt instruite en 30j et soins gratuits à vie pour les blessés.",
+        "measures": [
+            ("01 · Fin de la règle des 6 derniers mois (droits futurs) & sanctuarisation 100 % droits passés", "Fusion des 3 codes (civils/militaires, invalidité, marins) : droits antérieurs cristallisés (Art. 4 & 16 DDHC), droits futurs alignés privé/public sur carrière complète (art. 1–2, 11, 40)."),
+            ("02 · Capitalisation portable (PEPP/IORP II) & vérité budgétaire en loi de finances", "Fin du monopole RAFP et de la cotisation employeur fictive de 74 % ; subvention d'équilibre passée inscrite de façon transparente (art. 3–4, 7)."),
+            ("03 · Spécificité militaire & PMI 100 % sanctuarisées (instruction 30j, soins à vie)", "Maintien de la pension militaire à jouissance immédiate, présomption d'imputabilité OPEX, PMI exonérée d'impôt et soins gratuits à vie, pupilles de la Nation & Brugnot (art. 15–26)."),
+            ("04 · Cumul emploi-retraite sans plafond & liquidation automatisée en 30 jours", "Incitation à l'activité des seniors, guichet numérique unique et vérification biométrique simple anti-fraude à l'étranger (art. 6, 8, 12, 31)."),
+            ("05 · Coordination et exportabilité européennes directes (Règl. CE 883/2004)", "Totalisation des périodes et exportabilité sans réduction dans toute l'UE, open data actuariel à 30 ans (art. 5, 32, 41)."),
+        ],
+    },
 }
 
 
@@ -520,7 +564,11 @@ def main() -> int:
     c_coj = _slim_code(PROJECT_ROOT / "code_coj_minimal" / "code_coj_minimal.json", "coj", "Code de l'organisation judiciaire (COJ) minimal", "V1.0")
     c_cjf = _slim_code(PROJECT_ROOT / "code_cjf_minimal" / "code_cjf_minimal.json", "cjf", "Code des juridictions financières (CJF) minimal", "V1.0")
     c_ele = _slim_code(PROJECT_ROOT / "code_electoral_minimal" / "code_electoral_minimal.json", "electoral", "Code électoral minimal", "V1.0")
-    codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_casf, c_def, c_csi, c_ces, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cja, c_coj, c_cjf, c_ele, c_cons, c_comm]
+    c_cibs = _slim_code(PROJECT_ROOT / "code_cibs_minimal" / "code_cibs_minimal.json", "cibs", "CIBS (Impositions biens & services) minimal", "V1.0")
+    c_mut = _slim_code(PROJECT_ROOT / "code_mutualite_minimal" / "code_mutualite_minimal.json", "mutualite", "Code de la mutualité minimal", "V1.0")
+    c_voi = _slim_code(PROJECT_ROOT / "code_voirie_minimal" / "code_voirie_minimal.json", "voirie", "Code de la voirie routière minimal", "V1.0")
+    c_pen = _slim_code(PROJECT_ROOT / "code_pensions_minimal" / "code_pensions_minimal.json", "pensions", "Code unique des pensions (3 codes) minimal", "V1.0")
+    codes = [c_san, c_trav, c_cgi, c_cibs, c_secu, c_pen, c_cgct, c_edu, c_casf, c_def, c_csi, c_ces, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_mut, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_voi, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cja, c_coj, c_cjf, c_ele, c_cons, c_comm]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
     tot_new_a = sum(c["new_articles"] for c in codes)
@@ -547,7 +595,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>37 Codes minimaux français (46 codes/textes remplacés) — 141 630 → 2 136 articles (-98,5 %)</title>
+<title>41 Codes minimaux français (52 codes/textes remplacés · 91,5 % du droit) — 145 578 → 2 306 articles (-98,4 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -606,8 +654,8 @@ def main() -> int:
 <body>
 <header>
   <div>
-    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 37 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 37 codes minimaux remplaçant 46 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 41 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
+    <p>Généré le {today} · 41 codes minimaux remplaçant 52 codes/textes français (91,5 % de LEGI) · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
@@ -618,20 +666,20 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>37 codes complets</b> (remplaçant 46 codes et textes fiscaux actuels : Santé publique, Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Collectivités territoriales, Éducation, Action sociale &amp; Familles, Défense, Sécurité intérieure, Étrangers &amp; Asile/CESEDA, Monétaire &amp; Financier, Fonction publique, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Patrimoine, Route, Recherche, Douanes, Minier, Forestier, Propriété publique/CG3P, Relations public-administration/CRPA, Expropriation, Justice administrative/CJA, Organisation judiciaire/COJ, Juridictions financières/CJF, Électoral, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>41 codes complets</b> (remplaçant 52 des 68 codes et textes fiscaux de LEGI — soit <b>91,5 % de tout le droit français codifié</b>) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (46 codes → 37 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
+    <div class="kpi"><div class="lbl">Articles (52 codes → 41 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b> (91,5 % LEGI)</div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
-    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">37/37 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
+    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">41/41 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
     <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, Aarhus, ONU</div></div>
   </div>
 
   <div class="panel">
-    <h3>Comparatif Avant (LEGI en vigueur) / Après (37 Codes minimaux compilés)</h3>
+    <h3>Comparatif Avant (LEGI en vigueur) / Après (41 Codes minimaux compilés)</h3>
     {bars_html}
   </div>
 
@@ -671,6 +719,10 @@ def main() -> int:
     <button class="tab-btn" onclick="selectCode('coj', this)">🏛️ Org. judiciaire / COJ ({c_coj['new_articles']} art. · {c_coj['version']})</button>
     <button class="tab-btn" onclick="selectCode('cjf', this)">📊 Cour des comptes / CJF ({c_cjf['new_articles']} art. · {c_cjf['version']})</button>
     <button class="tab-btn" onclick="selectCode('electoral', this)">🗳️ Électoral ({c_ele['new_articles']} art. · {c_ele['version']})</button>
+    <button class="tab-btn" onclick="selectCode('cibs', this)">⛽ Accises / CIBS ({c_cibs['new_articles']} art. · {c_cibs['version']})</button>
+    <button class="tab-btn" onclick="selectCode('mutualite', this)">🩺 Mutualité ({c_mut['new_articles']} art. · {c_mut['version']})</button>
+    <button class="tab-btn" onclick="selectCode('voirie', this)">🛣️ Voirie / Autoroutes ({c_voi['new_articles']} art. · {c_voi['version']})</button>
+    <button class="tab-btn" onclick="selectCode('pensions', this)">🎖️ Pensions / 3 codes ({c_pen['new_articles']} art. · {c_pen['version']})</button>
     <button class="tab-btn" onclick="selectCode('conso', this)">🛒 Consommation ({c_cons['new_articles']} art. · {c_cons['version']})</button>
     <button class="tab-btn" onclick="selectCode('commerce', this)">🏢 Commerce ({c_comm['new_articles']} art. · {c_comm['version']})</button>
     <button class="tab-btn" onclick="selectCode('risks', this)">🛡️ Risques résiduels ({len(all_risks)})</button>
@@ -697,9 +749,13 @@ def main() -> int:
     <div class="filters">
       <input id="qRisk" type="search" placeholder="Filtrer les risques résiduels (ex. OIT, Charte, Aarhus, ONU, Constitution, CJUE, SRU, bail, usure)..." oninput="renderRisks()" />
       <select id="fRiskCode" onchange="renderRisks()">
-        <option value="">Les 37 codes ({len(all_risks)} risques)</option>
+        <option value="">Les 41 codes ({len(all_risks)} risques)</option>
         <option value="Code de la santé publique minimal">Code de la santé publique minimal ({len(c_san['risks'])})</option>
         <option value="Code du travail minimal">Code du travail minimal ({len(c_trav['risks'])})</option>
+        <option value="CIBS (Impositions biens & services) minimal">CIBS (Impositions biens &amp; services) minimal ({len(c_cibs['risks'])})</option>
+        <option value="Code de la mutualité minimal">Code de la mutualité minimal ({len(c_mut['risks'])})</option>
+        <option value="Code de la voirie routière minimal">Code de la voirie routière minimal ({len(c_voi['risks'])})</option>
+        <option value="Code unique des pensions (3 codes) minimal">Code unique des pensions (3 codes) minimal ({len(c_pen['risks'])})</option>
         <option value="Code de justice administrative (CJA) minimal">Code de justice administrative (CJA) minimal ({len(c_cja['risks'])})</option>
         <option value="Code de l'organisation judiciaire (COJ) minimal">Code de l'organisation judiciaire (COJ) minimal ({len(c_coj['risks'])})</option>
         <option value="Code des juridictions financières (CJF) minimal">Code des juridictions financières (CJF) minimal ({len(c_cjf['risks'])})</option>

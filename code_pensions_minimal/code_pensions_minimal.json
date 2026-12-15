@@ -1,0 +1,730 @@
+{
+  "title": "Code unique des pensions publiques, militaires & marins minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:35",
+  "before_after": {
+    "old_articles": 1472,
+    "new_articles": 45,
+    "articles_reduction_pct": 96.94,
+    "old_words": 199069,
+    "new_words": 1250,
+    "words_reduction_pct": 99.37
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 3,
+    "eu_requirements_total": 3,
+    "eu_anchors_verified": 3,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitution": 21,
+      "Souplesse libérale": 21,
+      "Plancher UE": 2,
+      "Plancher UE + Souplesse": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "PEN-01",
+      "act": "32004R0883",
+      "ref": "Règl. (CE) 883/2004, art. 6",
+      "titre": "Totalisation des périodes d'assurance accomplies dans plusieurs États membres",
+      "ancre": "totalisation des périodes",
+      "articles": [
+        5
+      ],
+      "mots_code": [
+        "883/2004",
+        "totalisées"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "PEN-02",
+      "act": "32004R0883",
+      "ref": "Règl. (CE) 883/2004, art. 7",
+      "titre": "Levée des clauses de résidence et exportabilité des pensions dans l'UE",
+      "ancre": "levée des clauses de résidence",
+      "articles": [
+        5,
+        41
+      ],
+      "mots_code": [
+        "exportables",
+        "883/2004"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "PEN-03",
+      "act": "32004R0883",
+      "ref": "Règl. (CE) 883/2004, art. 3",
+      "titre": "Coordination des régimes légaux de prestations de vieillesse et d'invalidité",
+      "ancre": "prestations de vieillesse",
+      "articles": [
+        5
+      ],
+      "mots_code": [
+        "883/2004",
+        "pensions"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-PEN-01",
+      "titre": "Fusion de 3 codes LEGI (1 472 -> 45 art.) & fin de la règle des 6 derniers mois pour les droits futurs",
+      "articles": [
+        1,
+        2,
+        11,
+        44
+      ],
+      "impact": "Égalité privé/public sur l'ensemble de la carrière (primes incluses) tout en sanctuarisant 100 % des droits passés."
+    },
+    {
+      "id": "FLEX-PEN-02",
+      "titre": "Compte individuel de capitalisation portable (PEPP/IORP II) ouvert à tous les agents publics",
+      "articles": [
+        3,
+        7
+      ],
+      "impact": "Fin du monopole RAFP et portabilité complète entre public et privé."
+    },
+    {
+      "id": "FLEX-PEN-03",
+      "titre": "Vérité budgétaire : fin de la cotisation employeur fictive de 74 % de l'État",
+      "articles": [
+        4,
+        32
+      ],
+      "impact": "Transparence actuarielle totale en loi de finances."
+    },
+    {
+      "id": "FLEX-PEN-04",
+      "titre": "Cumul emploi-retraite 100 % libre sans plafond & liquidation automatisée en 30 jours",
+      "articles": [
+        6,
+        8
+      ],
+      "impact": "Incitation directe au travail des seniors et zéro rupture de revenu."
+    },
+    {
+      "id": "FLEX-PEN-05",
+      "titre": "Spécificité militaire et pensions militaires d'invalidité (PMI) 100 % sanctuarisées & instruites en 30j",
+      "articles": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "impact": "Présomption d'imputabilité, soins gratuits à vie, fin des délais de 18 mois pour les blessés."
+    },
+    {
+      "id": "FLEX-PEN-06",
+      "titre": "Protection absolue des pupilles de la Nation, victimes de terrorisme & jurisprudence Brugnot",
+      "articles": [
+        20,
+        21,
+        26
+      ],
+      "impact": "Réparation intégrale et rapide des familles endeuillées et blessés."
+    },
+    {
+      "id": "FLEX-PEN-07",
+      "titre": "Vérification biométrique simple des pensions versées à l'étranger & guichet unique",
+      "articles": [
+        12,
+        31,
+        33
+      ],
+      "impact": "Lutte efficace contre les paiements indus et réduction des frais de gestion des caisses spéciales."
+    },
+    {
+      "id": "FLEX-PEN-08",
+      "titre": "Exportabilité & totalisation européennes directes (Règl. 883/2004)",
+      "articles": [
+        5,
+        41
+      ],
+      "impact": "Mobilité européenne sécurisée pour les agents publics et marins."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-PEN-01",
+      "source": "Art. 4 & 16 DDHC — Transition de la règle des 6 derniers mois vers la carrière complète",
+      "articles": [
+        1,
+        2,
+        40
+      ],
+      "risque": "Une modification rétroactive des droits déjà acquis encourrait la censure constitutionnelle.",
+      "option": "Cristallisation intégrale de 100 % des droits passés (art. 2 & 40) : la réforme ne s'applique qu'aux droits futurs, avec compensation par l'intégration des primes et le compte de capitalisation."
+    },
+    {
+      "id": "RISK-PEN-02",
+      "source": "Transition financière — Coût de double transition vers la capitalisation",
+      "articles": [
+        3,
+        4
+      ],
+      "risque": "Pendant la transition, l'État continue de payer les pensions passées tout en alimentant la capitalisation des nouveaux entrants.",
+      "option": "Transition progressive financée de manière transparente en loi de finances (art. 4) et par la baisse des dépenses administratives et la cession d'actifs publics (CG3P minimal)."
+    },
+    {
+      "id": "RISK-PEN-03",
+      "source": "Marins professionnels — Pénibilité embarquée",
+      "articles": [
+        11
+      ],
+      "risque": "Sensibilité sociale forte sur la suppression du régime spécial ENIM.",
+      "option": "Sanctuarisation des droits acquis et prise en compte objective de la pénibilité embarquée dans le régime universel (art. 11)."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 4: égalité, fin 6 derniers mois droits futurs, capitalisation & vérité budgétaire",
+      "passed": true,
+      "detail": "Convergence équitable"
+    },
+    {
+      "name": "Art.5 & 6: Règl. 883/2004 totalisation/exportabilité & cumul emploi-retraite libre",
+      "passed": true,
+      "detail": "Socle UE & activité"
+    },
+    {
+      "name": "Art.11 & 12: unification marins (ENIM) & paiement unique",
+      "passed": true,
+      "detail": "Unification"
+    },
+    {
+      "name": "Art.15 à 19: spécificité militaire, PMI exonérée/définitive, 30j & soins gratuits à vie",
+      "passed": true,
+      "detail": "Reconnaissance militaire"
+    },
+    {
+      "name": "Art.20, 21 & 26: pupilles de la Nation, terrorisme & réparation intégrale Brugnot",
+      "passed": true,
+      "detail": "Victimes"
+    },
+    {
+      "name": "Art.31, 40 & 44: anti-fraude étranger, non-rétroactivité & abrogation 1 472 articles (3 codes)",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Égalité des citoyens devant la retraite et sanctuarisation des droits acquis",
+      "nature": "Constitution",
+      "base": "Art. 6 DDHC ; Alinéa 11 Préambule 1946 ; Art. 4 & 16 DDHC",
+      "texte": "Conformément au principe constitutionnel d'égalité devant les charges publiques et à la sécurité juridique, tous les nouveaux agents publics civils et marins convergent vers le régime universel de retraite du Code de la sécurité sociale minimal, tandis que tous les droits déjà liquidés ou acquis avant l'entrée en vigueur du présent code sont intégralement sanctuarisés.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Fin de la règle dérogatoire des six derniers mois pour les droits futurs civils",
+      "nature": "Souplesse libérale",
+      "base": "Calcul sur l'ensemble de la carrière (alignement privé/public) ; droits passés cristallisés",
+      "texte": "Pour les agents publics civils, les droits à retraite acquis au titre des services antérieurs sont définitivement cristallisés selon les règles anciennes ; pour les services futurs, la pension est calculée sur l'ensemble de la carrière cotisée (primes incluses) selon les mêmes règles que le secteur privé.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Ouverture complète de l'épargne retraite par capitalisation aux agents publics",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence Code de la sécurité sociale minimal (compte individuel PEPP/IORP II)",
+      "texte": "Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP).",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Vérité budgétaire et fin de la cotisation employeur fictive de l'État",
+      "nature": "Constitution",
+      "base": "Art. 14 & 15 DDHC ; Transparence actuarielle en loi de finances",
+      "texte": "Les cotisations employeur de l'État sont strictement alignées sur les taux du secteur privé ; la subvention d'équilibre nécessaire au financement des droits passés est inscrite de manière distincte et transparente en loi de finances.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Coordination européenne et exportabilité des pensions (Règl. CE 883/2004)",
+      "nature": "Plancher UE",
+      "base": "Règl. (CE) 883/2004 (Totalisation des périodes & levée des clauses de résidence)",
+      "texte": "Conformément au règlement (CE) n° 883/2004, les périodes d'assurance accomplies dans les régimes publics français et dans d'autres États membres sont totalisées pour l'ouverture des droits, et les pensions acquises sont librement exportables sans réduction dans toute l'Union européenne.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [
+        "Règl. (CE) 883/2004 (Totalisation des périodes & levée des clauses de résidence)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Liberté totale de cumul emploi-retraite sans plafond",
+      "nature": "Souplesse libérale",
+      "base": "Encourager l'activité des seniors et anciens fonctionnaires ou militaires",
+      "texte": "Tout titulaire d'une pension civile, militaire ou de marin peut librement exercer une activité professionnelle salariée ou indépendante et cumuler intégralement ses revenus d'activité avec sa pension, en acquérant de nouveaux droits.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Portabilité intégrale entre secteur public et secteur privé",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la pénalité de mobilité public-privé",
+      "texte": "Tout changement de carrière entre la fonction publique, les armées, la marine marchande et le secteur privé conserve intégralement la valeur des droits acquis sans décote ni perte de trimestre.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la pénalité de mobilité public-privé"
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Liquidation numérique automatisée en trente jours",
+      "nature": "Souplesse libérale",
+      "base": "Zéro rupture de revenu lors du départ en retraite",
+      "texte": "Le relevé individuel de carrière est mis à jour en temps réel sur le portail unique ; la pension est liquidée automatiquement dans un délai maximal de trente jours à compter de la date de départ choisie.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Pension de réversion simple et transparente au profit du conjoint survivant",
+      "nature": "Constitution",
+      "base": "Protection familiale (Alinéa 10 & 11 Préambule 1946)",
+      "texte": "Le conjoint survivant bénéficie d'une pension de réversion liquidée automatiquement en trente jours selon un barème unique lisible.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Fin des bonifications de pension injustifiées hors sujétions réelles",
+      "nature": "Souplesse libérale",
+      "base": "Suppression des régimes dérogatoires bureaucratiques sans pénibilité avérée",
+      "texte": "Les bonifications de durée de service sont strictement réservées aux sujétions opérationnelles militaires, à la maternité et aux métiers dangereux avérés.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Suppression des régimes dérogatoires bureaucratiques sans pénibilité avérée"
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Unification progressive du régime des marins (ENIM)",
+      "nature": "Souplesse libérale",
+      "base": "Sanctuarisation des droits acquis des marins + convergence nouveaux entrants",
+      "texte": "Les marins du commerce, de la pêche et de la plaisance déjà affiliés conservent intégralement leurs droits acquis ; les nouveaux entrants relèvent du régime universel avec prise en compte objective de la pénibilité embarquée.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Suppression des caisses de retraite spéciales redondantes",
+      "nature": "Souplesse libérale",
+      "base": "Unification de gestion à coûts réduits (fin des frais de gestion empilés)",
+      "texte": "La gestion administrative et le paiement des pensions publiques et des marins sont unifiés au sein d'un opérateur de paiement numérique unique.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Unification de gestion à coûts réduits (fin des frais de gestion empilés)"
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Droit à l'information actuarielle annuelle individuelle",
+      "nature": "Souplesse libérale",
+      "base": "Transparence totale pour chaque cotisant",
+      "texte": "Chaque agent reçoit annuellement en ligne l'estimation précise de ses droits acquis en répartition et du solde de son compte de capitalisation.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "titre": "Droit à l'erreur et révision rapide des pensions",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Toute erreur matérielle de calcul de pension est corrigée sous trente jours avec rappel rétroactif intégral.",
+      "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Reconnaissance solennelle de la Nation envers les militaires et victimes de guerre",
+      "nature": "Constitution",
+      "base": "Alinéa 11 Préambule 1946 ; Droit à réparation intégrale de la Nation",
+      "texte": "La Nation garantit un droit imprescriptible à réparation intégrale aux militaires blessés ou malades en service, aux anciens combattants, aux victimes civiles de guerre, aux victimes d'actes de terrorisme et aux pupilles de la Nation.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Préservation pleine de la spécificité de la pension militaire de retraite",
+      "nature": "Constitution",
+      "base": "Compensation légitime de la disponibilité absolue et des limites d'âge jeunes",
+      "texte": "En raison de la spécificité de l'état militaire, des limites d'âge jeunes et de l'exposition au risque opérationnel, les militaires conservent leur droit à pension à jouissance immédiate après durée de service accomplie et leurs bonifications de campagnes et d'opérations extérieures.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Pension militaire d'invalidité (PMI) définitive, exonérée d'impôt et insaisissable",
+      "nature": "Constitution",
+      "base": "Protection absolue des blessés des armées (blessures physiques et psychiques / ESPT)",
+      "texte": "La pension militaire d'invalidité répare intégralement les blessures physiques et psychiques imputables au service ; elle est exonérée d'impôt sur le revenu, insaisissable, cumulable sans plafond avec tout revenu d'activité et attribuée à titre définitif pour les infirmités stabilisées.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Présomption d'imputabilité au service en opérations et instruction en 30 jours",
+      "nature": "Souplesse libérale",
+      "base": "Fin des délais bureaucratiques de 12 à 24 mois pour les militaires blessés",
+      "texte": "Toute blessure ou pathologie constatée durant une opération extérieure, un entraînement ou un service commandé bénéficie de la présomption d'imputabilité au service ; la demande de PMI est instruite numériquement dans un délai maximal de trente jours.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des délais bureaucratiques de 12 à 24 mois pour les militaires blessés"
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Soins médicaux, appareillages et rééducation gratuits à vie pour les blessés",
+      "nature": "Constitution",
+      "base": "Prise en charge 100 % directe sans avance de frais",
+      "texte": "Les titulaires d'une pension militaire d'invalidité bénéficient gratuitement et à vie, sans avance de frais, de tous les soins médicaux, psychologiques, prothèses et appareillages de pointe liés à leur invalidité.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Protection absolue des conjoints survivants et orphelins de morts pour la France",
+      "nature": "Constitution",
+      "base": "Pupilles de la Nation et familles endeuillées",
+      "texte": "Les conjoints survivants et enfants adoptés comme pupilles de la Nation bénéficient immédiatement d'une pension de réversion majorée, d'une bourse d'études intégrale et d'un accompagnement dédié.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Victimes d'actes de terrorisme et mention Mort pour le service de la République",
+      "nature": "Constitution",
+      "base": "Solidarité nationale directe et rapide",
+      "texte": "Les victimes civiles d'actes de terrorisme et les agents publics blessés ou décédés en service (policiers, gendarmes, pompiers, douaniers) bénéficient des mêmes droits à réparation, soins gratuits et protection des pupilles.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Carte du combattant et retraite du combattant exonérée d'impôt",
+      "nature": "Constitution",
+      "base": "Hommage constant aux anciens combattants OPEX et conflits",
+      "texte": "La carte du combattant et la retraite du combattant exonérée d'impôt sont délivrées automatiquement par voie numérique sur justification des services en opérations.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Emplois réservés et reconversion facilitée des blessés militaires",
+      "nature": "Souplesse libérale",
+      "base": "Insertion professionnelle rapide dans le public comme dans le privé",
+      "texte": "Les militaires blessés et pupilles de la Nation bénéficient d'un accès prioritaire simplifié aux emplois publics et d'un chèque reconversion pour le secteur privé.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Hôtel national des Invalides et mémoire combattante préservés",
+      "nature": "Constitution",
+      "base": "Institution nationale des Invalides et sépultures militaires",
+      "texte": "L'Institution nationale des Invalides assure l'accueil et les soins d'excellence des grands invalides de guerre, et l'État assure l'entretien perpétuel des nécropoles nationales.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Simplification de l'ONaCVG : guichet unique rapide au service des combattants",
+      "nature": "Souplesse libérale",
+      "base": "Réduction des coûts de structure administrative au profit des aides directes",
+      "texte": "L'Office national des combattants et des victimes de guerre (ONaCVG) est recentré sur un guichet numérique unique d'aide rapide aux blessés, veuves et anciens combattants.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Indemnisation complémentaire intégrale des préjudices personnels (jurisprudence Brugnot)",
+      "nature": "Constitution",
+      "base": "Réparation au-delà du forfait PMI pour souffrances, préjudice esthétique et d'agrément",
+      "texte": "En complément de la pension militaire d'invalidité, le militaire blessé ou ses ayants droit obtiennent réparation intégrale de tous leurs préjudices personnels et patrimoniaux selon un barème transparent.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Revalorisation annuelle transparente indexée sur l'inflation",
+      "nature": "Constitution",
+      "base": "Maintien du pouvoir d'achat des invalides de guerre",
+      "texte": "La valeur du point d'indice de pension militaire d'invalidité est revalorisée chaque année au moins au niveau de l'inflation constatée.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Accessibilité immédiate aux aides techniques et logements adaptés",
+      "nature": "Souplesse libérale",
+      "base": "Zéro délai administratif pour l'adaptation du domicile d'un blessé",
+      "texte": "Les travaux d'adaptation du logement ou du véhicule d'un grand invalide sont financés directement sur devis certifié sous quinze jours.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Médaille militaire et décorations de reconnaissance préservées",
+      "nature": "Constitution",
+      "base": "Honneur militaire",
+      "texte": "Les allocations attachées aux décorations militaires attribuées pour faits de guerre ou blessures demeurent intégralement maintenues.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "titre": "Recours juridictionnel rapide en soixante jours pour tout litige de pension",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Tout litige relatif à l'attribution ou au taux d'une pension de retraite ou d'invalidité est tranché par le juge dans un délai maximal de soixante jours, avec expertise médicale indépendante gratuite.",
+      "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "titre": "Vérification biométrique annuelle simple des pensions versées à l'étranger",
+      "nature": "Souplesse libérale",
+      "base": "Lutte efficace contre les pensions versées à des personnes décédées à l'étranger",
+      "texte": "Le versement d'une pension publique hors de France fait l'objet d'une vérification numérique simple d'existence (certificat de vie biométrique en ligne) afin de prévenir tout paiement indu.",
+      "titre_section": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "titre": "Open data démographique et financier des régimes publics de pensions",
+      "nature": "Souplesse libérale",
+      "base": "Art. 15 DDHC ; Transparence complète des projections à 30 ans",
+      "texte": "Les effectifs de cotisants, de pensionnés, les pensions moyennes et les projections financières à trente ans sont publiés annuellement en open data.",
+      "titre_section": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "titre": "Guichet numérique unique des pensions et règle Dites-le nous une fois",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence CRPA minimal",
+      "texte": "Toutes les démarches de retraite, réversion et invalidité s'effectuent sur un portail unique avec maintien d'un accueil téléphonique humain dédié.",
+      "titre_section": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "titre": "Suppression des commissions consultatives redondantes de pensions",
+      "nature": "Souplesse libérale",
+      "base": "Débureaucratisation",
+      "texte": "Les commissions consultatives administratives redondantes instituées par les trois codes antérieurs sont supprimées.",
+      "titre_section": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "titre": "Recouvrement loyal et proportionné des trop-perçus",
+      "nature": "Constitution",
+      "base": "Droit à l'erreur de bonne foi",
+      "texte": "Hors fraude caractérisée, tout trop-perçu résultant d'une erreur administrative est recouvert de manière échelonnée sans mettre en difficulté le retraité.",
+      "titre_section": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "titre": "Déchéance du droit à pension publique limitée aux crimes de trahison ou terrorisme",
+      "nature": "Constitution",
+      "base": "Art. 8 DDHC ; Proportionnalité stricte",
+      "texte": "La suspension du droit à pension publique ne peut être prononcée que par décision judiciaire expresse pour crime de trahison, d'espionnage ou de terrorisme.",
+      "titre_section": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "titre": "Protection des données médicales et financières des pensionnés",
+      "nature": "Plancher UE",
+      "base": "Cohérence RGPD",
+      "texte": "Les dossiers médicaux d'invalidité sont strictement couverts par le secret médical et le RGPD.",
+      "titre_section": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "titre": "Interopérabilité avec le Code de la sécurité sociale minimal",
+      "nature": "Souplesse libérale",
+      "base": "Unification fluide de la retraite en France",
+      "texte": "Le calcul des droits futurs s'interface directement avec le système universel du Code de la sécurité sociale minimal.",
+      "titre_section": "Livre III — Gouvernance, transparence et lutte anti-fraude",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Vote annuel en loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Art. 34 Const.",
+      "texte": "Les crédits consacrés aux pensions civiles, militaires, d'invalidité et des marins sont votés chaque année de manière transparente en loi de finances.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Clause absolue de non-rétroactivité sur les pensions liquidées et droits acquis",
+      "nature": "Constitution",
+      "base": "Art. 4 & 16 DDHC",
+      "texte": "Aucun retraité actuel ni aucun agent pour ses années déjà cotisées ne subit de baisse nominale de ses droits acquis.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE en matière de coordination des pensions",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Application directe Règl. (CE) 883/2004",
+      "texte": "Aucun acte réglementaire ne peut entraver l'exportabilité ou la totalisation européenne des pensions prévue par le règlement (CE) n° 883/2004.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [
+        "Application directe Règl. (CE) 883/2004"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Évaluation triennale de la convergence et des délais de prise en charge des blessés",
+      "nature": "Souplesse libérale",
+      "base": "Pilotage par la rapidité et l'équilibre financier",
+      "texte": "Tous les trois ans, la Cour des comptes publie en open data l'évaluation de la trajectoire d'équilibre des retraites publiques et des délais de liquidation des pensions d'invalidité.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Cohérence avec le Code de la défense minimal et le CGFP minimal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les règles statutaires des militaires relèvent du Code de la défense minimal et celles des agents civils du CGFP minimal.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Abrogation intégrale des 1 472 articles des trois codes de pensions antérieurs",
+      "nature": "Souplesse libérale",
+      "base": "Fusion de 3 codes LEGI : 1 180 + 261 + 31 = 1 472 articles (199 069 mots) -> 45 articles",
+      "texte": "Les 1 180 articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les 261 articles du Code des pensions civiles et militaires de retraite et les 31 articles du Code des pensions de retraite des marins (soit 1 472 articles) sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois (convergence 1er janvier suivant)",
+      "texte": "Les mesures d'accélération en faveur des blessés et le cumul emploi-retraite entrent en vigueur sous six mois ; la convergence des droits futurs s'applique au 1er janvier suivant la promulgation.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}
