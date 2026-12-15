@@ -1,0 +1,757 @@
+{
+  "title": "Code général de la propriété des personnes publiques (CG3P) minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 17:59",
+  "before_after": {
+    "old_articles": 1127,
+    "new_articles": 45,
+    "articles_reduction_pct": 96.01,
+    "old_words": 107423,
+    "new_words": 1293,
+    "words_reduction_pct": 98.8
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 4,
+    "eu_requirements_total": 4,
+    "eu_anchors_verified": 4,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 8,
+    "nature_breakdown": {
+      "Constitution": 15,
+      "Souplesse libérale": 21,
+      "Constitution + Souplesse": 3,
+      "Plancher UE": 2,
+      "Plancher UE + Souplesse": 2,
+      "Ordre public minimal": 2
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "CG3P-01",
+      "act": "32006L0123",
+      "ref": "Dir. 2006/123/CE (Services), art. 12 § 1",
+      "titre": "Sélection impartiale et transparente pour autorisations limitées sur domaine public",
+      "ancre": "procédure de sélection",
+      "articles": [
+        14
+      ],
+      "mots_code": [
+        "2006/123/CE",
+        "impartiale et transparente"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CG3P-02",
+      "act": "32006L0123",
+      "ref": "Dir. 2006/123/CE (Services), art. 12 § 2",
+      "titre": "Absence de renouvellement automatique sur les occupations économiques limitées",
+      "ancre": "renouvellement automatique",
+      "articles": [
+        14
+      ],
+      "mots_code": [
+        "renouvellement automatique",
+        "2006/123/CE"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CG3P-03",
+      "act": "32014L0023",
+      "ref": "Dir. 2014/23/UE (Concessions), art. 1er & 3",
+      "titre": "Attribution transparente des concessions emportant occupation domaniale",
+      "ancre": "attribution de contrats de concession",
+      "articles": [
+        15
+      ],
+      "mots_code": [
+        "2014/23/UE",
+        "concession"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CG3P-04",
+      "act": "32014L0023",
+      "ref": "Dir. 2014/23/UE, art. 3",
+      "titre": "Principes d'égalité de traitement et de transparence",
+      "ancre": "égalité de traitement",
+      "articles": [
+        15
+      ],
+      "mots_code": [
+        "égalité de traitement",
+        "transparence"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-CG3P-01",
+      "titre": "Mise en vente obligatoire aux enchères au prix du marché des biens publics vacants > 18 mois",
+      "articles": [
+        2,
+        4,
+        37
+      ],
+      "impact": "Mobilisation de milliards d'euros de patrimoine vacant pour désendetter l'État et créer des logements."
+    },
+    {
+      "id": "FLEX-CG3P-02",
+      "titre": "Recentrage du domaine public inaliénable aux seuls biens affectés au public ou au régalien",
+      "articles": [
+        3,
+        5
+      ],
+      "impact": "Fin du gel des bureaux, casernes et friches administratives."
+    },
+    {
+      "id": "FLEX-CG3P-03",
+      "titre": "Droit de proposition privée/citoyenne sur tout bien public vacant en open data (réponse 60j)",
+      "articles": [
+        2,
+        7
+      ],
+      "impact": "Transformation rapide des friches publiques en logements, commerces ou usines."
+    },
+    {
+      "id": "FLEX-CG3P-04",
+      "titre": "Fin de l'avis obligatoire des Domaines sous 500 000 € & préemption limitée à 1 mois",
+      "articles": [
+        6,
+        11
+      ],
+      "impact": "Accélération massive des transactions immobilières locales."
+    },
+    {
+      "id": "FLEX-CG3P-05",
+      "titre": "Fin des rentes domaniales (plages, kiosques, ports) via Dir. 2006/123 art. 12 & Dir. 2014/23",
+      "articles": [
+        14,
+        15,
+        16
+      ],
+      "impact": "Égalité d'accès pour les nouveaux entrepreneurs et justes recettes pour les contribuables."
+    },
+    {
+      "id": "FLEX-CG3P-06",
+      "titre": "Droits réels et baux emphytéotiques jusqu'à 70 ans hypothécables + indemnisation résiliation",
+      "articles": [
+        17,
+        18
+      ],
+      "impact": "Attraction des capitaux privés sur le foncier public."
+    },
+    {
+      "id": "FLEX-CG3P-07",
+      "titre": "Terrasses commerciales en 15j (silence = accord) & permissions de voirie réseaux en 30j",
+      "articles": [
+        19,
+        20
+      ],
+      "impact": "Soutien direct aux commerçants et au déploiement fibre/énergie."
+    },
+    {
+      "id": "FLEX-CG3P-08",
+      "titre": "Fin des logements de fonction de complaisance & évacuation rapide des squats publics en 48h",
+      "articles": [
+        24,
+        26,
+        31
+      ],
+      "impact": "Exemplarité de l'État et protection effective du patrimoine des contribuables."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-CG3P-01",
+      "source": "Conseil constitutionnel (CC 86-207 DC) — Interdiction de cession à vil prix",
+      "articles": [
+        1,
+        4,
+        6
+      ],
+      "risque": "Toute vente accélérée de biens publics à un prix inférieur à leur valeur réelle encourt la censure constitutionnelle.",
+      "option": "Les articles 1, 4 et 6 imposent explicitement la vente aux enchères publiques transparentes au prix du marché, 100 % conforme à CC 86-207 DC."
+    },
+    {
+      "id": "RISK-CG3P-02",
+      "source": "CJUE Promoimpresa (C-458/14) — Occupations économiques du domaine public",
+      "articles": [
+        14
+      ],
+      "risque": "Les renouvellements automatiques de concessions de plages ou emplacements commerciaux sont systématiquement condamnés par la CJUE.",
+      "option": "L'article 14 applique directement l'art. 12 de la directive Services (sélection impartiale, zéro renouvellement automatique)."
+    },
+    {
+      "id": "RISK-CG3P-03",
+      "source": "Droits des occupants historiques — Logements de fonction et zone des 50 pas géométriques",
+      "articles": [
+        30,
+        31,
+        39
+      ],
+      "risque": "Transition sociale nécessaire pour les occupants de bonne foi.",
+      "option": "Continuité des titres en cours jusqu'à leur terme (art. 39) et régularisation accélérée en pleine propriété outre-mer (art. 30)."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 4: interdiction vil prix, open data, domaine recentré & vente vacants 18 mois",
+      "passed": true,
+      "detail": "CC 86-207 DC"
+    },
+    {
+      "name": "Art.6 & 7: seuil Domaines 500 000 € & droit de proposition friches",
+      "passed": true,
+      "detail": "Valorisation"
+    },
+    {
+      "name": "Art.14 & 15: Dir. 2006/123 art. 12 & Dir. 2014/23 concessions",
+      "passed": true,
+      "detail": "Socle UE"
+    },
+    {
+      "name": "Art.17 & 18: BEA 70 ans hypothécables & indemnisation résiliation",
+      "passed": true,
+      "detail": "Investissement"
+    },
+    {
+      "name": "Art.19 & 20: terrasses 15j & voirie réseaux 30j silence=accord",
+      "passed": true,
+      "detail": "Commerces & réseaux"
+    },
+    {
+      "name": "Art.24 & 31: expulsion squats 48h & fin logements de complaisance",
+      "passed": true,
+      "detail": "Sobriété État"
+    },
+    {
+      "name": "Art.37 & 38: désendettement loi de finances & libre administration Art. 72",
+      "passed": true,
+      "detail": "Constitution"
+    },
+    {
+      "name": "Art.39 & 44: continuité titres & abrogation 1 127 articles",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Principe de gestion sobre et transparente du patrimoine public",
+      "nature": "Constitution",
+      "base": "Art. 14 & 15 DDHC ; CC 86-207 DC (Protection de la propriété publique)",
+      "texte": "Les personnes publiques gèrent leur patrimoine immobilier et mobilier dans l'intérêt exclusif des contribuables, selon les principes de sobriété, de transparence et d'interdiction de cession à vil prix sans contrepartie d'intérêt général.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Inventaire national intégral en open data de tous les biens publics",
+      "nature": "Souplesse libérale",
+      "base": "Transparence sur les ~100 millions de m² immobiliers de l'État",
+      "texte": "L'État et chaque collectivité territoriale publient en open data, avec mise à jour semestrielle, la liste géolocalisée de tous leurs biens immobiliers, leur surface, leur coût annuel d'entretien et leur taux réel d'occupation.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Recentrage strict de la définition du domaine public",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la domanialité publique par extension bloquant toute cession",
+      "texte": "Relèvent exclusivement du domaine public inaliénable et imprescriptible les biens directement affectés à l'usage direct du public (voirie, littoral, cours d'eau domaniaux) ou à un service public régalien essentiel spécialement aménagé. Tous les autres biens, notamment les bureaux administratifs, logements de fonction et réserves foncières, appartiennent de plein droit au domaine privé aliénable.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la domanialité publique par extension bloquant toute cession"
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Mise en vente obligatoire aux enchères des biens publics vacants depuis dix-huit mois",
+      "nature": "Constitution + Souplesse",
+      "base": "CC 86-207 DC (vente au prix du marché) ; Désendettement & création de logements",
+      "texte": "Tout immeuble du domaine privé de l'État vacant ou sous-occupé à moins de trente pour cent pendant dix-huit mois consécutifs est mis en vente aux enchères publiques transparentes au prix du marché, le produit étant affecté prioritairement au désendettement de l'État.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Déclassement simplifié et anticipé des friches publiques",
+      "nature": "Souplesse libérale",
+      "base": "Reconversion rapide des casernes, hôpitaux et bureaux désaffectés en logements",
+      "texte": "Tout bien cessant d'être affecté à un service public est déclassé par simple acte électronique motivé, y compris de manière anticipée avant libération effective des locaux, afin d'accélérer sa cession ou sa reconversion en logements.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Liberté de cession des biens des collectivités au prix du marché",
+      "nature": "Constitution",
+      "base": "Art. 72 Const. ; Fin de l'avis préalable obligatoire et lent des Domaines sous 500 000 €",
+      "texte": "Les collectivités territoriales cèdent librement leurs biens du domaine privé par enchères publiques ou gré à gré au prix du marché ; la consultation préalable du service des Domaines n'est obligatoire qu'au-delà de 500 000 euros et rendue sous trente jours (silence = accord).",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 72 Const. ; Fin de l'avis préalable obligatoire et lent des Domaines sous 500 000 €"
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Droit de proposition citoyenne ou privée sur les friches publiques vacantes",
+      "nature": "Souplesse libérale",
+      "base": "Activation du marché pour valoriser les immeubles publics abandonnés",
+      "texte": "Toute entreprise, association ou particulier peut soumettre une offre d'acquisition ou de bail sur un bien public figurant comme vacant à l'inventaire open data ; l'administration répond par décision motivée ou mise aux enchères sous soixante jours.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Rationalisation des surfaces de bureaux administratifs",
+      "nature": "Souplesse libérale",
+      "base": "Objectif d'occupation rationnelle et fin des locations privées coûteuses",
+      "texte": "Les administrations publiques ne peuvent louer de bureaux privés tant que des surfaces publiques adaptées demeurent vacantes dans le même bassin d'emploi.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Objectif d'occupation rationnelle et fin des locations privées coûteuses"
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Cession en ligne simplifiée des biens mobiliers et véhicules publics réformés",
+      "nature": "Souplesse libérale",
+      "base": "Enchères électroniques ouvertes à tous les citoyens",
+      "texte": "Les véhicules, matériels informatiques et biens mobiliers publics réformés sont vendus rapidement aux enchères électroniques ouvertes au public ou cédés gratuitement à des œuvres caritatives.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Encadrement strict des acquisitions immobilières publiques",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Priorité à l'acquisition amiable, expropriation ultime recours",
+      "texte": "Toute acquisition immobilière publique privilégie l'accord amiable au prix du marché ; l'expropriation demeure un ultime recours subordonné à une utilité publique avérée et à une juste et préalable indemnité.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Limitation stricte des droits de préemption publics",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 17 DDHC ; Sécurité juridique des transactions immobilières",
+      "texte": "Les droits de préemption des personnes publiques ne peuvent être exercés qu'en vue d'un projet d'équipement public précis et financé, dans un délai couperet d'un mois.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Fin de la confiscation silencieuse des biens sans maître",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Publicité loyale et restitution garantie aux héritiers",
+      "texte": "L'incorporation au domaine public d'un bien présumé sans maître requiert une recherche loyale et numérisée des ayants droit ; tout propriétaire ou héritier qui se fait connaître conserve un droit à restitution ou indemnisation intégrale.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "titre": "Dons et legs aux personnes publiques acceptés librement sans lourdeur",
+      "nature": "Souplesse libérale",
+      "base": "Déclaration simple et respect strict des volontés du donateur",
+      "texte": "Les dons et legs consentis à l'État, aux communes ou aux hôpitaux sont acceptés par simple délibération dans le respect des charges souhaitées par le donateur.",
+      "titre_section": "Livre I — Inventaire open data, domaine public recentré et cession des biens vacants",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Mise en concurrence transparente des occupations économiques (Dir. 2006/123/CE art. 12)",
+      "nature": "Plancher UE",
+      "base": "Dir. 2006/123/CE, art. 12 (Sélection impartiale et transparente ; CJUE Promoimpresa)",
+      "texte": "Conformément à l'article 12 de la directive 2006/123/CE, lorsque le nombre d'autorisations d'occupation économique du domaine public (plages, kiosques, emplacements commerciaux, ports) est limité par la rareté de l'espace, la sélection des titulaires s'effectue selon une procédure impartiale et transparente avec publicité préalable et sans renouvellement automatique.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [
+        "Dir. 2006/123/CE, art. 12 (Sélection impartiale et transparente ; CJUE Promoimpresa)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Concessions domaniales alignées sur la directive 2014/23/UE",
+      "nature": "Plancher UE",
+      "base": "Dir. 2014/23/UE (Attribution de contrats de concession)",
+      "texte": "Conformément à la directive 2014/23/UE, toute concession emportant occupation du domaine public et transfert de risque d'exploitation est attribuée selon les règles de transparence et d'égalité de traitement du Code de la commande publique minimal.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [
+        "Dir. 2014/23/UE (Attribution de contrats de concession)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Redevances domaniales justes, transparentes et au prix du marché",
+      "nature": "Souplesse libérale",
+      "base": "Fin des sous-tarifications de faveur et des tarifs arbitraires",
+      "texte": "Toute occupation privative économique du domaine public donne lieu à une redevance transparente publiée en open data et proportionnée aux avantages retirés, la gratuité étant réservée aux œuvres caritatives et manifestations non lucratives.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des sous-tarifications de faveur et des tarifs arbitraires"
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Sécurité juridique des droits réels et baux emphytéotiques (BEA)",
+      "nature": "Souplesse libérale",
+      "base": "Attirer l'investissement privé sur le foncier public (durée jusqu'à 70 ans)",
+      "texte": "Les personnes publiques peuvent librement consentir des autorisations d'occupation constitutives de droits réels ou des baux emphytéotiques d'une durée pouvant atteindre soixante-dix ans, librement hypothécables pour financer des constructions, énergies ou logements.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Indemnisation intégrale en cas de résiliation anticipée pour motif d'intérêt général",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Confiance des investisseurs sur le domaine public",
+      "texte": "Toute résiliation avant terme d'une autorisation ou concession domaniale sans faute du titulaire ouvre droit à indemnisation intégrale des investissements non amortis et du manque à gagner.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Simplification des terrasses commerciales et marchés de plein air",
+      "nature": "Souplesse libérale",
+      "base": "Soutien aux restaurateurs, cafés et commerçants locaux",
+      "texte": "L'autorisation d'installer une terrasse commerciale ou un étal sur la voirie est délivrée par le maire en quinze jours (silence = accord) selon un règlement local simple et transparent.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Délai maximal de trente jours pour les permissions de voirie (réseaux fibre/énergie)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Cohérence GIA 2024/1309 et CPCE minimal",
+      "texte": "Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'énergie ou de bornes de recharge sont accordées dans un délai maximal de trente jours (silence = accord).",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Liberté d'accès gratuit du public au littoral et aux chemins ruraux",
+      "nature": "Ordre public minimal",
+      "base": "Préservation du passage piéton sur le rivage de la mer",
+      "texte": "Le rivage de la mer demeure librement accessible aux piétons ; les concessions de plages limitées dans le temps préservent l'accès libre du public.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Liberté de la propriété publique sur les fréquences et actifs immatériels",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence CPCE minimal ; open data gratuit des données publiques",
+      "texte": "La valorisation des actifs immatériels publics s'effectue dans le respect de la gratuité de principe des données publiques (open data) et du marché secondaire libre des fréquences.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Fin de la concurrence déloyale des personnes publiques",
+      "nature": "Constitution",
+      "base": "Liberté du commerce et de l'industrie (Art. 4 DDHC)",
+      "texte": "L'exploitation économique d'un bien public est soumise aux mêmes obligations fiscales et concurrentielles que les entreprises privées.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Protection efficace contre les occupations illicites (squats) du domaine public",
+      "nature": "Ordre public minimal",
+      "base": "Expulsion rapide en 48 heures après constatation",
+      "texte": "Toute occupation sans droit ni titre d'un bien du domaine public ou privé d'une personne publique fait l'objet d'une évacuation rapide exécutée dans les quarante-huit heures suivant la mise en demeure, sous contrôle du juge des référés.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "titre": "Simplification des contraventions de grande voirie",
+      "nature": "Constitution",
+      "base": "Art. 8 DDHC ; Réparation du préjudice réel sans amende disproportionnée",
+      "texte": "Les dégradations volontaires ou négligences graves portant atteinte à l'intégrité du domaine public donnent lieu à réparation intégrale du coût des travaux et à une sanction proportionnée.",
+      "titre_section": "Livre II — Occupation du domaine public, concurrence UE et fin des rentes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Suppression des commissions immobilières nationales redondantes",
+      "nature": "Souplesse libérale",
+      "base": "Abrogation du Conseil de l'immobilier de l'État et commissions consultatives redondantes",
+      "texte": "Le Conseil de l'immobilier de l'État et les commissions consultatives domaniales redondantes sont supprimés ; la gestion immobilière relève de la responsabilité directe des ministres et élus locaux sous contrôle de la Cour des comptes.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation du Conseil de l'immobilier de l'État et commissions consultatives redondantes"
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Liberté de transfert gratuit entre personnes publiques",
+      "nature": "Souplesse libérale",
+      "base": "Fluidité des cessions État-communes sans formalisme bloquant",
+      "texte": "Les personnes publiques peuvent librement transférer entre elles la propriété de leurs biens par simple convention amiable.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Baux commerciaux et d'habitation du domaine privé soumis au droit commun",
+      "nature": "Souplesse libérale",
+      "base": "Fin des régimes dérogatoires opaques",
+      "texte": "La location des immeubles du domaine privé des personnes publiques relève intégralement du droit commun du Code civil et du Code de commerce minimal.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des régimes dérogatoires opaques"
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Guichet numérique unique domanial",
+      "nature": "Souplesse libérale",
+      "base": "Toutes les ventes, enchères et demandes d'occupation en ligne",
+      "texte": "L'ensemble des ventes immobilières publiques, appels à concurrence d'occupation et demandes d'autorisation s'effectue sur une plateforme numérique nationale ouverte.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Cessions en outre-mer et régularisation foncière simplifiée (zone des 50 pas géométriques)",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 73 Const. ; Accès rapide à la propriété privée des occupants historiques",
+      "texte": "Dans les départements et régions d'outre-mer, la régularisation et la cession en pleine propriété des parcelles de la zone des cinquante pas géométriques occupées à titre d'habitation s'effectuent par procédure accélérée sous six mois.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Fin des logements de fonction de complaisance",
+      "nature": "Souplesse libérale",
+      "base": "Logements de fonction réservés aux seules nécessités absolues d'astreinte de sécurité",
+      "texte": "La concession gratuite de logement de fonction par une personne publique est strictement limitée aux agents soumis à une astreinte physique immédiate de sécurité ; tous les autres logements sont vendus ou loués au prix du marché.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Recours juridictionnel unifié et rapide en quarante-cinq jours",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Tout litige relatif à une vente publique, une autorisation d'occupation ou une résiliation domaniale est tranché par le juge dans un délai maximal de quarante-cinq jours.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Insaisissabilité maintenue pour les seuls biens affectés aux missions régaliennes",
+      "nature": "Constitution",
+      "base": "Continuité des services publics essentiels et paiement loyal des créanciers",
+      "texte": "Les biens directement affectés à une mission régalienne sont insaisissables ; toute créance reconnue par décision de justice définitive contre une personne publique est mandatée automatiquement sous trente jours.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Publicité foncière et sécurité des actes notariés",
+      "nature": "Constitution",
+      "base": "Sécurité des titres de propriété vendus par les personnes publiques",
+      "texte": "Les cessions immobilières publiques sont publiées au fichier immobilier dans les mêmes conditions de sécurité juridique que les ventes entre personnes privées.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Droit à l'erreur sur les occupations temporaires non frauduleuses",
+      "nature": "Souplesse libérale",
+      "base": "Mise en demeure avant sanction",
+      "texte": "Tout dépassement mineur d'une autorisation d'occupation sans danger pour la circulation fait l'objet d'une mise en demeure de régularisation sous quinze jours.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "titre": "Audit annuel indépendant de la valorisation immobilière publique",
+      "nature": "Souplesse libérale",
+      "base": "Transparence devant les citoyens",
+      "texte": "La Cour des comptes publie chaque année en open data le bilan des cessions réalisées, les économies de loyers et les surfaces vacantes résiduelles de l'État.",
+      "titre_section": "Livre III — Gouvernance, outre-mer et débureaucratisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Affectation transparente des produits de cession au désendettement en loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Art. 34 Const.",
+      "texte": "Les produits de cession immobilière de l'État sont retracés en loi de finances et affectés prioritairement au remboursement de la dette publique.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Libre administration patrimoniale des collectivités territoriales",
+      "nature": "Constitution",
+      "base": "Art. 72 Const.",
+      "texte": "Les communes, départements et régions gèrent, valorisent et cèdent librement leur patrimoine dans le respect du présent code.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Continuité des concessions, baux et titres d'occupation en cours",
+      "nature": "Constitution",
+      "base": "Art. 4 & 16 DDHC",
+      "texte": "Les concessions, baux emphytéotiques et autorisations d'occupation régulièrement délivrés avant l'entrée en vigueur du présent code demeurent pleinement valables jusqu'à leur terme contractuel.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE en matière domaniale",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Dir. 2014/23/UE et Dir. 2006/123/CE",
+      "texte": "Aucun décret ni arrêté ne peut ajouter de formalité de mise en concurrence ou de servitude domaniale excédant le droit de l'Union européenne.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [
+        "Transposition stricte Dir. 2014/23/UE et Dir. 2006/123/CE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Dépénalisation des manquements formels",
+      "nature": "Constitution",
+      "base": "Art. 8 DDHC",
+      "texte": "Les irrégularités purement formelles relèvent de sanctions administratives proportionnées ; les peines pénales sont réservées aux destructions volontaires et occupations frauduleuses organisées.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Cohérence avec le Code de la commande publique minimal et le Code du patrimoine minimal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les concessions de travaux ou services relèvent du Code de la commande publique minimal et les monuments historiques du Code du patrimoine minimal.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Évaluation triennale des cessions et économies immobilières",
+      "nature": "Souplesse libérale",
+      "base": "Mesure des milliards restitués au désendettement et des m² transformés en logements",
+      "texte": "Tous les trois ans, un rapport public open data mesure le montant cumulé des cessions affectées au désendettement et le nombre de logements créés sur d'anciennes friches publiques.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Abrogation intégrale des 1 127 articles du CG3P antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 1 127 articles (107 423 mots) -> 45 articles",
+      "texte": "Les 1 127 articles du Code général de la propriété des personnes publiques antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

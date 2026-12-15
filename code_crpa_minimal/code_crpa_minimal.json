@@ -1,0 +1,768 @@
+{
+  "title": "Code des relations entre le public et l'administration (CRPA) minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:00",
+  "before_after": {
+    "old_articles": 475,
+    "new_articles": 45,
+    "articles_reduction_pct": 90.53,
+    "old_words": 44211,
+    "new_words": 1299,
+    "words_reduction_pct": 97.06
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 1,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 4,
+    "eu_requirements_total": 4,
+    "eu_anchors_verified": 4,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 8,
+    "nature_breakdown": {
+      "Constitution": 14,
+      "Souplesse libérale": 22,
+      "Plancher UE + Souplesse": 3,
+      "Constitution + Souplesse": 3,
+      "Plancher UE": 3
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "CRPA-01",
+      "act": "32019L1024",
+      "ref": "Dir. (UE) 2019/1024 (Open Data), art. 1er & 5",
+      "titre": "Données ouvertes et réutilisation gratuite des informations du secteur public",
+      "ancre": "informations du secteur public",
+      "articles": [
+        15,
+        23
+      ],
+      "mots_code": [
+        "2019/1024",
+        "informations du secteur public"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CRPA-02",
+      "act": "32019L1024",
+      "ref": "Dir. (UE) 2019/1024, art. 14",
+      "titre": "Mise à disposition gratuite par API des ensembles de données de forte valeur",
+      "ancre": "ensembles de données de forte valeur",
+      "articles": [
+        15,
+        24
+      ],
+      "mots_code": [
+        "ensembles de données de forte valeur",
+        "API"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CRPA-03",
+      "act": "32018R1724",
+      "ref": "Règl. (UE) 2018/1724, art. 1er",
+      "titre": "Portail numérique unique (Single Digital Gateway)",
+      "ancre": "portail numérique unique",
+      "articles": [
+        3,
+        6
+      ],
+      "mots_code": [
+        "2018/1724",
+        "portail numérique unique"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CRPA-04",
+      "act": "32018R1724",
+      "ref": "Règl. (UE) 2018/1724, art. 14",
+      "titre": "Principe « une fois pour toutes » (Once-Only)",
+      "ancre": "une fois pour toutes",
+      "articles": [
+        3
+      ],
+      "mots_code": [
+        "une fois pour toutes",
+        "2018/1724"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-CRPA-01",
+      "titre": "Silence vaut accord (SVA) généralisé en 30 jours et abrogation des 1 200 exceptions par décret",
+      "articles": [
+        2,
+        7
+      ],
+      "impact": "Fin des blocages administratifs silencieux ; attestation d'accord tacite générée automatiquement."
+    },
+    {
+      "id": "FLEX-CRPA-02",
+      "titre": "Principe « une fois pour toutes » (Règl. 2018/1724) juridiquement opposable",
+      "articles": [
+        3,
+        8,
+        11
+      ],
+      "impact": "Toute demande de pièce déjà détenue par une administration est nulle et ne suspend pas le délai de 30 jours."
+    },
+    {
+      "id": "FLEX-CRPA-03",
+      "titre": "Droit à l'erreur généralisé & rescrit administratif opposable en 30 jours",
+      "articles": [
+        4,
+        5
+      ],
+      "impact": "Sécurité juridique universelle pour les particuliers et PME."
+    },
+    {
+      "id": "FLEX-CRPA-04",
+      "titre": "Open data intégral (Dir. 2019/1024), codes sources publics libres & suppression du filtre CADA",
+      "articles": [
+        15,
+        16,
+        17,
+        18,
+        21
+      ],
+      "impact": "Accès aux documents en 10 jours, injonction judiciaire en 15 jours et transparence totale des algorithmes et contrats."
+    },
+    {
+      "id": "FLEX-CRPA-05",
+      "titre": "Inopposabilité absolue des circulaires non publiées (fin du droit caché)",
+      "articles": [
+        19,
+        20,
+        36
+      ],
+      "impact": "Protection directe de l'Art. 5 DDHC contre les exigences administratives inventées."
+    },
+    {
+      "id": "FLEX-CRPA-06",
+      "titre": "Règle « 1 nouvelle norme = 2 abrogées » et clauses crépusculaires 5 ans sur décrets/circulaires",
+      "articles": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "impact": "Mécanisme automatique anti-inflation normative et fin de la comitologie."
+    },
+    {
+      "id": "FLEX-CRPA-07",
+      "titre": "Dates groupées d'entrée en vigueur (1er janvier / 1er juillet) & fin des RAPO pièges",
+      "articles": [
+        31,
+        32,
+        33
+      ],
+      "impact": "Visibilité pour les PME et accès direct au juge administratif."
+    },
+    {
+      "id": "FLEX-CRPA-08",
+      "titre": "Paiement automatique des condamnations publiques en 30 jours & droit à l'interlocuteur humain",
+      "articles": [
+        6,
+        14,
+        34
+      ],
+      "impact": "Égalité réelle entre le citoyen et l'État."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-CRPA-01",
+      "source": "Conseil d'État / Sécurité juridique — Silence vaut accord généralisé en 30 jours",
+      "articles": [
+        2
+      ],
+      "risque": "Un délai unique de 30 jours exige que les administrations disposent d'outils numériques réactifs pour éviter des accords tacites involontaires sur des dossiers complexes.",
+      "option": "La loi peut maintenir des délais spécifiques motivés dans les codes sectoriels (ex. permis unique industriel 6 mois) ; pour toutes les demandes courantes, 30 jours est la norme moderne."
+    },
+    {
+      "id": "RISK-CRPA-02",
+      "source": "Juridictions administratives — Suppression du filtre préalable CADA",
+      "articles": [
+        18
+      ],
+      "risque": "Transfert d'une partie du flux de demandes d'accès aux documents vers le référé administratif.",
+      "option": "La publication par défaut en open data (art. 15 et 21) et l'astreinte dissuasive tarissent à la source 90 % des refus abusifs de communication."
+    },
+    {
+      "id": "RISK-CRPA-03",
+      "source": "Art. 37 Constitution — Règle « 1 pour 2 » et clauses crépusculaires sur les décrets",
+      "articles": [
+        26,
+        27
+      ],
+      "risque": "Le pouvoir réglementaire autonome (Art. 37) ne peut être ligoté par une loi ordinaire hors domaine de la loi.",
+      "option": "La règle s'applique pleinement à tous les décrets d'application des lois (Art. 34, 98 % du stock réglementaire) et comme norme de gouvernance budgétaire/administrative."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 3: Art. 15 DDHC, SVA 30j & principe une fois pour toutes (2018/1724)",
+      "passed": true,
+      "detail": "Socle usagers"
+    },
+    {
+      "name": "Art.4 à 6: droit à l'erreur, rescrit 30j & interlocuteur humain garanti",
+      "passed": true,
+      "detail": "Sécurité & proximité"
+    },
+    {
+      "name": "Art.10 & 13: motivation contradictoire & stabilité retrait 2 mois",
+      "passed": true,
+      "detail": "Art. 16 DDHC"
+    },
+    {
+      "name": "Art.15, 17 & 24: Dir. 2019/1024 Open Data, codes sources publics & API HVD",
+      "passed": true,
+      "detail": "Socle UE Open Data"
+    },
+    {
+      "name": "Art.18 & 19: suppression CADA (référé 15j) & inopposabilité circulaires cachées",
+      "passed": true,
+      "detail": "Transparence radicale"
+    },
+    {
+      "name": "Art.26 & 27: règle 1 pour 2 & clause crépusculaire 5 ans",
+      "passed": true,
+      "detail": "Anti-inflation normative"
+    },
+    {
+      "name": "Art.31, 34 & 36: dates groupées, paiement 30j & Art. 5 DDHC",
+      "passed": true,
+      "detail": "État de droit"
+    },
+    {
+      "name": "Art.39 & 44: règles les plus favorables & abrogation 475 articles",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "L'administration au service exclusif des citoyens et des entreprises",
+      "nature": "Constitution",
+      "base": "Art. 15 DDHC (Reddition de comptes de tout agent public)",
+      "texte": "Conformément à l'article 15 de la Déclaration des droits de l'homme et du citoyen de 1789, l'administration est au service exclusif du public. Elle agit avec célérité, loyauté, impartialité et économie de moyens.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Silence vaut accord généralisé en trente jours (fin des 1 200 exceptions)",
+      "nature": "Souplesse libérale",
+      "base": "Règle absolue : silence de 30 jours = acceptation ; exceptions réservées à la loi",
+      "texte": "Le silence gardé pendant trente jours par l'administration sur une demande complète vaut décision d'acceptation définitive. Les décrets listant des centaines d'exceptions au silence vaut accord sont abrogés ; seule la loi peut y déroger pour des motifs impératifs de défense nationale, de sûreté de l'État ou d'engagement européen.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Principe « une fois pour toutes » opposable (Règl. UE 2018/1724)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Règl. (UE) 2018/1724 (Portail numérique unique & principe une fois pour toutes)",
+      "texte": "Conformément au règlement (UE) 2018/1724 établissant un portail numérique unique et le principe une fois pour toutes, une administration ne peut jamais exiger d'un citoyen ou d'une entreprise une pièce ou information déjà détenue par une autre administration publique. Toute demande de pièce redondante est nulle et ne suspend pas le délai de trente jours de l'article 2.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [
+        "Règl. (UE) 2018/1724 (Portail numérique unique & principe une fois pour toutes)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Droit à l'erreur généralisé de bonne foi",
+      "nature": "Souplesse libérale",
+      "base": "Zéro sanction financière lors d'un premier manquement de bonne foi",
+      "texte": "Toute personne physique ou morale ayant méconnu pour la première fois une règle administrative ou commis une erreur matérielle de bonne foi dispose du droit de régulariser sa situation sans amende ni pénalité ; la mauvaise foi doit être prouvée par l'administration.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Rescrit administratif opposable en trente jours",
+      "nature": "Souplesse libérale",
+      "base": "Sécurité juridique universelle pour les citoyens et entreprises",
+      "texte": "Tout citoyen ou entreprise peut interroger l'administration sur l'application d'une règle à sa situation précise ; la réponse écrite engage juridiquement l'administration. À défaut de réponse dans un délai de trente jours, l'interprétation loyale proposée par le demandeur est réputée approuvée.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Dématérialisation complète et droit garanti à un interlocuteur humain",
+      "nature": "Constitution + Souplesse",
+      "base": "Portail numérique unique 2018/1724 + continuité d'accueil humain pour les personnes vulnérables",
+      "texte": "Toutes les démarches administratives sont accessibles en ligne 24 heures sur 24 sans format propriétaire, tout en garantissant un accueil téléphonique ou physique humain pour les personnes éloignées du numérique.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Accusé de réception automatique et attestation de décision tacite",
+      "nature": "Souplesse libérale",
+      "base": "Preuve immédiate opposable aux tiers du silence vaut accord",
+      "texte": "Toute demande génère un accusé de réception horodaté mentionnant la date d'acquisition de l'accord tacite ; à l'issue du délai de trente jours, le portail délivre automatiquement une attestation d'acceptation opposable aux tiers.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Obligation de transmission interne en cas d'erreur de guichet",
+      "nature": "Souplesse libérale",
+      "base": "L'administration transmet elle-même sans renvoyer l'usager",
+      "texte": "Lorsqu'une demande est adressée à une administration incompétente, celle-ci la transmet électroniquement sous quarante-huit heures à l'autorité compétente et en informe le demandeur.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Langage clair et suppression des formulaires Cerfa redondants",
+      "nature": "Souplesse libérale",
+      "base": "Rédaction compréhensible par tout citoyen",
+      "texte": "Toute décision, notification et démarche administrative est rédigée en langage clair et compréhensible ; les formulaires papier redondants sont supprimés.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Motivation obligatoire et contradictoire préalable des décisions défavorables",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Droits de la défense",
+      "texte": "Toute décision individuelle défavorable, sanction, refus ou retrait de droit est précédée d'une procédure contradictoire d'au moins quinze jours et motivée de manière précise en fait et en droit, à peine de nullité.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Interdiction des demandes de justificatifs légalisés ou timbres fiscaux archaïques",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la paperasse inutile",
+      "texte": "L'attestation sur l'honneur numérique remplace les justificatifs de domicile, copies certifiées conformes et formalités papier redondantes.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la paperasse inutile"
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Sécurité juridique et non-rétroactivité des actes administratifs",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Aucun acte réglementaire ni aucune décision administrative ne peut produire d'effet rétroactif défavorable aux droits acquis des citoyens et des entreprises.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Stabilité des décisions créatrices de droits (retrait limité à deux mois)",
+      "nature": "Constitution",
+      "base": "Sécurité juridique renforcée (délai réduit de 4 à 2 mois)",
+      "texte": "Une décision individuelle créatrice de droits ne peut être retirée par l'administration que si elle est manifestement illégale et dans un délai maximal de deux mois, sauf fraude prouvée du bénéficiaire.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "titre": "Responsabilité financière de l'administration en cas de retard fautif",
+      "nature": "Constitution",
+      "base": "Art. 15 DDHC",
+      "texte": "Tout retard fautif ou refus manifestement illégal causant un préjudice économique avéré ouvre droit à indemnisation intégrale par la personne publique responsable.",
+      "titre_section": "Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Open data par défaut et réutilisation gratuite (Dir. UE 2019/1024)",
+      "nature": "Plancher UE",
+      "base": "Dir. (UE) 2019/1024 (Données ouvertes et réutilisation des informations du secteur public)",
+      "texte": "Conformément à la directive (UE) 2019/1024, toutes les données, bases de données, statistiques, ensembles de données de forte valeur et documents administratifs détenus par les organismes publics sont publiés par défaut en open data, dans des formats ouverts et lisibles par machine, gratuitement et librement réutilisables.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [
+        "Dir. (UE) 2019/1024 (Données ouvertes et réutilisation des informations du secteur public)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Droit d'accès immédiat aux documents administratifs (délai dix jours)",
+      "nature": "Constitution",
+      "base": "Art. 15 DDHC ; Transparence radicale de la dépense et de l'action publique",
+      "texte": "Tout document administratif non encore publié en ligne est communiqué gratuitement par voie électronique dans un délai maximal de dix jours ouvrés, sous la seule réserve des secrets strictement protégés par la loi (défense nationale, sûreté de l'État, vie privée et secret des affaires).",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Transparence intégrale des algorithmes et codes sources publics",
+      "nature": "Constitution + Souplesse",
+      "base": "Fin des boîtes noires administratives ; code source libre par défaut",
+      "texte": "Les codes sources des logiciels développés ou financés sur fonds publics et les règles exactes de tout algorithme utilisé pour prendre une décision individuelle sont publiés en open data, et chaque administré reçoit une explication intelligible de la décision le concernant.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des boîtes noires administratives ; code source libre par défaut"
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Suppression du filtre lent de la CADA et injonction judiciaire en quinze jours",
+      "nature": "Souplesse libérale",
+      "base": "Fin des 6 à 18 mois d'attente pour obtenir un document public",
+      "texte": "Le recours préalable obligatoire devant la Commission d'accès aux documents administratifs (CADA) est abrogé. En cas de refus ou de silence au bout de dix jours, le juge des référés administratif statue par injonction sous astreinte dans un délai maximal de quinze jours.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des 6 à 18 mois d'attente pour obtenir un document public"
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Inopposabilité absolue des circulaires et instructions non publiées",
+      "nature": "Constitution + Souplesse",
+      "base": "Fin du droit caché et des doctrines internes secrètes",
+      "texte": "Toute circulaire, instruction ministérielle, doctrine fiscale ou note de service non publiée gratuitement en texte intégral sur le portail officiel unique est absolument inopposable aux citoyens et aux entreprises.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin du droit caché et des doctrines internes secrètes"
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Opposabilité de la doctrine publiée au profit du citoyen",
+      "nature": "Souplesse libérale",
+      "base": "Protection contre les revirements d'interprétation de l'administration",
+      "texte": "Tout citoyen ou entreprise peut opposer à l'administration l'interprétation publiée en vigueur au jour de sa démarche.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Open data intégral des contrats publics, subventions et études financées",
+      "nature": "Souplesse libérale",
+      "base": "Art. 15 DDHC ; Transparence des cabinets de conseil et subventions",
+      "texte": "Tous les contrats de conseil, études commandées et subventions supérieures à 5 000 euros financés sur fonds publics sont publiés en texte intégral en open data sous quinze jours.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Protection stricte des données personnelles et secret des affaires",
+      "nature": "Plancher UE",
+      "base": "Cohérence RGPD (Règl. 2016/679) et Dir. 2016/943",
+      "texte": "La publication en open data respecte intégralement l'anonymisation des données à caractère personnel (RGPD) et le secret des affaires.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [
+        "Cohérence RGPD (Règl. 2016/679) et Dir. 2016/943"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Suppression des redevances de réutilisation des données publiques",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Dir. 2019/1024 art. 6 (gratuité de principe)",
+      "texte": "La réutilisation commerciale ou non commerciale des informations du secteur public est gratuite, aucune redevance marginale ne pouvant être facturée aux startups, chercheurs ou citoyens.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [
+        "Dir. 2019/1024 art. 6 (gratuité de principe)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "API publiques ouvertes pour les ensembles de données de forte valeur",
+      "nature": "Plancher UE",
+      "base": "Dir. 2019/1024 art. 14 (High-Value Datasets)",
+      "texte": "Les ensembles de données de forte valeur (géospatial, entreprises, mobilité, météo, statistiques) sont mis à disposition gratuitement via des interfaces de programmation (API) ouvertes et documentées.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [
+        "Dir. 2019/1024 art. 14 (High-Value Datasets)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "titre": "Publication en open data de l'intégralité du droit en vigueur (LEGI consolidé)",
+      "nature": "Constitution",
+      "base": "Objectif constitutionnel d'accessibilité et d'intelligibilité de la loi",
+      "texte": "L'intégralité des lois, règlements, conventions collectives et décisions de justice anonymisées est publiée gratuitement en open data dans un format structuré et mis à jour quotidiennement.",
+      "titre_section": "Livre II — Open data intégral, transparence des algorithmes et accès aux documents",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Règle « une nouvelle norme réglementaire = deux normes abrogées »",
+      "nature": "Souplesse libérale",
+      "base": "Endiguer définitivement l'inflation normative réglementaire",
+      "texte": "Tout nouveau décret ou arrêté créant une obligation ou contrainte nouvelle pour les citoyens, entreprises ou collectivités abroge simultanément au moins deux dispositions réglementaires existantes de charge équivalente ou supérieure.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Clause crépusculaire automatique de cinq ans sur les décrets et circulaires",
+      "nature": "Souplesse libérale",
+      "base": "Caducité automatique des normes devenues inutiles (sunset clause)",
+      "texte": "Sauf disposition législative expresse ou transposition européenne impérative, tout arrêté réglementaire et toute circulaire deviennent automatiquement caducs au terme d'un délai de cinq ans s'ils ne sont pas expressément reconduits après évaluation publique.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Étude d'impact chiffrée obligatoire pour tout projet réglementaire",
+      "nature": "Souplesse libérale",
+      "base": "Chiffrage du coût réel pour les PME et particuliers avant signature",
+      "texte": "Tout projet de décret imposant une charge nouvelle est accompagné d'une étude d'impact chiffrée publique évaluant son coût annuel pour les PME et ménages ; son absence entraîne l'annulation du texte.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Suppression des commissions consultatives administratives redondantes",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la comitologie paralysante (clause crépusculaire 3 ans sur tout comité)",
+      "texte": "Toute commission administrative consultative non prévue par la Constitution est dissoute de plein droit après trois ans si son utilité mesurable n'est pas reconduite par la loi.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la comitologie paralysante (clause crépusculaire 3 ans sur tout comité)"
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Consultation électronique ouverte et simple avant tout décret d'impact",
+      "nature": "Souplesse libérale",
+      "base": "Participation citoyenne directe sans lourdeur",
+      "texte": "Les projets de décrets à fort impact économique font l'objet d'une consultation numérique publique de quinze jours avec synthèse ouverte des observations.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Dates d'entrée en vigueur groupées (1er janvier et 1er juillet)",
+      "nature": "Souplesse libérale",
+      "base": "Visibilité pour les PME : fin des changements réglementaires chaque semaine",
+      "texte": "Hors urgence avérée, les nouvelles règles applicables aux entreprises n'entrent en vigueur qu'au 1er janvier ou au 1er juillet suivant un préavis minimal de trois mois.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Visibilité pour les PME : fin des changements réglementaires chaque semaine"
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Recours administratif préalable facultatif et médiation rapide",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Fin des RAPO pièges bloquant l'accès au juge",
+      "texte": "Sauf disposition législative expresse, tout recours administratif préalable est facultatif et n'empêche jamais la saisine directe du juge administratif.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 16 DDHC ; Fin des RAPO pièges bloquant l'accès au juge"
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Arbitrage et transaction librement ouverts aux personnes publiques",
+      "nature": "Souplesse libérale",
+      "base": "Règlement rapide des litiges économiques sans 4 ans de procès",
+      "texte": "Les personnes publiques peuvent librement transiger ou recourir à la médiation pour régler rapidement tout litige indemnitaire ou contractuel.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Paiement automatique des condamnations pécuniaires sous trente jours",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Exécution effective des décisions de justice par l'État",
+      "texte": "Toute somme à laquelle une personne publique est condamnée par décision de justice exécutoire est versée dans un délai maximal de trente jours, majorée de plein droit d'intérêts moratoires dissuasifs au-delà.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Abrogation obligatoire des règlements illégaux ou obsolètes",
+      "nature": "Constitution",
+      "base": "Droit de tout citoyen à obtenir l'abrogation d'un texte illégal",
+      "texte": "L'administration est tenue d'abroger sous trente jours tout règlement illégal ou devenu sans objet sur simple demande motivée de tout citoyen.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Droit de tout citoyen à obtenir l'abrogation d'un texte illégal"
+    },
+    {
+      "num": 36,
+      "livre": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "titre": "Interdiction des injonctions administratives non fondées sur un texte précis",
+      "nature": "Constitution",
+      "base": "Art. 5 DDHC (Tout ce qui n'est pas défendu par la loi ne peut être empêché)",
+      "texte": "Conformément à l'article 5 de la Déclaration de 1789, nul agent public ne peut imposer une formalité, un délai ou une interdiction qui ne repose sur aucune disposition législative ou réglementaire publiée.",
+      "titre_section": "Livre III — Discipline normative, clauses crépusculaires et recours efficaces",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "titre": "Application uniforme à l'État, aux agences et aux organismes chargés de service public",
+      "nature": "Constitution",
+      "base": "Égalité des citoyens devant toutes les administrations",
+      "texte": "Le présent code s'applique à l'État, aux collectivités territoriales, aux établissements publics, aux autorités administratives indépendantes et à tout organisme privé chargé d'une mission de service public administratif.",
+      "titre_section": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "titre": "Libre administration des collectivités territoriales",
+      "nature": "Constitution",
+      "base": "Art. 72 Const.",
+      "texte": "Les collectivités territoriales organisent librement leurs services d'accueil et leurs outils numériques dans le respect des garanties minimales du présent code.",
+      "titre_section": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "titre": "Continuité des procédures en cours",
+      "nature": "Constitution",
+      "base": "Art. 4 & 16 DDHC",
+      "texte": "Les demandes déposées avant l'entrée en vigueur du présent code bénéficient immédiatement des règles les plus favorables au demandeur.",
+      "titre_section": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "titre": "Interdiction de toute surtransposition UE en matière numérique et open data",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Dir. 2019/1024 et Règl. 2018/1724",
+      "texte": "Aucun décret ni arrêté ne peut restreindre la gratuité de l'open data ni ajouter d'obstacle administratif au portail numérique unique européen.",
+      "titre_section": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "sources_ue": [
+        "Transposition stricte Dir. 2019/1024 et Règl. 2018/1724"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "titre": "Indicateurs mensuels open data des délais réels de chaque administration",
+      "nature": "Souplesse libérale",
+      "base": "Transparence sur la qualité de service de chaque ministère et agence",
+      "texte": "Chaque administration publie mensuellement en open data ses délais médians de réponse, son taux d'accords tacites et son taux de satisfaction usagers.",
+      "titre_section": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "titre": "Évaluation triennale de la réduction de la charge administrative",
+      "nature": "Souplesse libérale",
+      "base": "Mesure objective du nombre de normes abrogées et du temps économisé",
+      "texte": "Tous les trois ans, la Cour des comptes publie un bilan mesurable de la réduction nette du stock de normes réglementaires et du temps administratif économisé par les citoyens et entreprises.",
+      "titre_section": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "titre": "Primauté des garanties du présent code sur toute règle sectorielle moins favorable",
+      "nature": "Souplesse libérale",
+      "base": "Socle universel de protection des administrés",
+      "texte": "Les garanties de délai, de silence vaut accord, de droit à l'erreur et d'open data du présent code s'appliquent de plein droit dans tous les codes sectoriels sauf dérogation législative expresse.",
+      "titre_section": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "titre": "Abrogation intégrale des 475 articles du CRPA antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 475 articles (44 211 mots) -> 45 articles",
+      "texte": "Les 475 articles du Code des relations entre le public et l'administration antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "titre_section": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Gouvernance, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

@@ -294,6 +294,50 @@ HIGHLIGHTS: dict[str, dict] = {
             ("05 · Recentrage régalien (narcotrafic/armes) & unification fiscale DGFiP", "Scanners & analyse de risques sur les trafics graves, suppression des petites taxes douanières annexes et open data des temps de dédouanement portuaires (art. 12, 14, 19, 38, 41)."),
         ],
     },
+    "minier": {
+        "tagline": "Souveraineté minérale, lithium, géothermie et hydrogène naturel (569 → 45 art., -92,09 %) : application directe du CRMA (2024/1252, délais max 27m/15m), permis unique accéléré (6m/18m), géothermie < 200 m sur déclaration simple, 50 % de la redevance aux communes et fin de la responsabilité perpétuelle.",
+        "example": "Ex. Projet lithium/géothermie/commune : permis unique 6 mois exploration / 18 mois extraction, 50 % de la redevance minière reversée directement à la commune d'accueil, géothermie < 200 m sur déclaration simple, garantie financière Dir. 2006/21 sans responsabilité perpétuelle après arrêt constaté.",
+        "measures": [
+            ("01 · Souveraineté matières critiques (CRMA 2024/1252) & permis unique 6m/18m", "Point de contact unique, intérêt public majeur pour les projets stratégiques, délais plafonnés (27m extraction / 15m recyclage) et open data géologique gratuit (art. 1–3, 9)."),
+            ("02 · Géothermie < 200 m sur déclaration simple & hydrogène naturel libéralisé", "Déblocage massif de la géothermie domestique/profonde, co-extraction de lithium géothermal, hydrogène blanc et retraitement des anciens terrils en 6 mois (art. 13–17)."),
+            ("03 · 50 % de la redevance aux communes & stabilité fiscale 10 ans", "Acceptabilité locale par retour fiscal direct aux communes d'accueil, indemnisation préalable du propriétaire de surface et clause de stabilité fiscale (art. 7–8, 36–37)."),
+            ("04 · Déchets extractifs (Dir. 2006/21/CE) & fin de la responsabilité perpétuelle", "Plan de gestion des déchets et garantie financière objective, cessation de responsabilité 6 mois après constat d'arrêt définitif hors fraude (art. 24, 27–28)."),
+            ("05 · Consultation Art. 7 Charte (30j) & purge contentieuse en 60 jours", "Fin des recours dilatoires de 5 ans tout en garantissant la participation électronique + mairie (Art. 7 Charte env., art. 25, 31)."),
+        ],
+    },
+    "forestier": {
+        "tagline": "Liberté sylvicole, fin du monopole ONF et protection incendie efficace (1 367 → 45 art., -96,71 %) : seuil PSG relevé de 20 à 100 ha (95 % des propriétaires libérés), communes forestières libres de leur gestionnaire, pare-feux DFCI de plein droit et strict socle UE EUDR (2023/1115) & RBUE (995/2010).",
+        "example": "Ex. Propriétaire privé / Commune forestière : 0 PSG obligatoire sous 100 ha, coupes sanitaires (scolytes) libres, liberté pour les 11 000 communes forestières de quitter le monopole ONF (Art. 72 Const.), adhésion CNPF volontaire, 0 responsabilité civile pour chute naturelle d'arbre.",
+        "measures": [
+            ("01 · Seuil PSG relevé de 20 à 100 ha & coupes sanitaires libres", "Libération administrative de 95 % des propriétaires privés, silence = accord 60j au-delà de 100 ha, libre choix des essences climatiques et fin de la préemption forestière (art. 1–7)."),
+            ("02 · Fin du monopole ONF sur les 11 000 communes forestières (Art. 72 Const.)", "Chaque commune choisit librement ONF, expert privé ou coopérative ; ONF recentré à l'équilibre sur les forêts domaniales de l'État (art. 14–16, 43)."),
+            ("03 · Priorité DFCI pare-feux & débroussaillement 50 m sans blocage", "Pistes incendie et coupures de combustible autorisées de plein droit, OLD 50 m dispensées de formalités environnementales et fermeté maximale contre les incendiaires (art. 23–25)."),
+            ("04 · Strict socle UE EUDR (2023/1115) & RBUE (995/2010) sans surcouche", "Simplifications européennes activées pour les petits propriétaires, marché libre des crédits carbone forestiers et valorisation biomasse (art. 10, 26–28, 38)."),
+            ("05 · Fin des cotisations CNPF obligatoires & des 59,6 % d'articles sanctionnateurs", "Adhésion volontaire au CNPF, suppression des 2 conseils théodules et dépénalisation des manquements mineurs (art. 9, 17–18, 32)."),
+        ],
+    },
+    "cg3p": {
+        "tagline": "Cession accélérée du patrimoine public vacant et fin des rentes domaniales (1 127 → 45 art., -96,01 %) : inventaire open data des 100 M m² publics, vente aux enchères au prix du marché des biens vacants > 18 mois (CC 86-207 DC), mise en concurrence UE (Dir. 2006/123 art. 12 & 2014/23) et BEA 70 ans.",
+        "example": "Ex. Contribuable / Collectivité / Entrepreneur : inventaire géolocalisé de chaque m² vacant de l'État, vente obligatoire aux enchères après 18 mois pour désendetter, droit de proposition citoyenne sur friches publiques (réponse 60j), 0 avis Domaines < 500 000 €, terrasses 15j & expulsion squats publics 48h.",
+        "measures": [
+            ("01 · Inventaire open data & vente obligatoire des biens vacants > 18 mois", "Mise aux enchères au prix réel du marché (blindé CC 86-207 DC) de tout bien vacant > 18 mois, produit affecté au désendettement et droit de proposition privée (art. 1–4, 7, 37)."),
+            ("02 · Recentrage du domaine public & déclassement anticipé des friches", "Bureaux, casernes et logements passent en domaine privé aliénable ; fin de l'avis obligatoire des Domaines sous 500 000 € et préemption limitée à 1 mois (art. 3, 5–6, 11)."),
+            ("03 · Fin des rentes domaniales (Dir. 2006/123 art. 12 & Dir. 2014/23/UE)", "Sélection impartiale et transparente sans renouvellement automatique sur plages, kiosques et ports (CJUE Promoimpresa) et redevances au prix du marché (art. 14–16)."),
+            ("04 · Droits réels & BEA 70 ans hypothécables + terrasses 15j / réseaux 30j", "Attraction des investissements privés avec indemnisation en cas de résiliation anticipée, terrasses commerciales en 15j et voirie fibre/énergie en 30j (art. 17–20)."),
+            ("05 · Fin des logements de fonction de complaisance & expulsion squats en 48h", "Sobriété exemplaire de l'État, régularisation accélérée des 50 pas géométriques outre-mer et suppression du Conseil de l'immobilier redondant (art. 24, 26, 30–31)."),
+        ],
+    },
+    "crpa": {
+        "tagline": "L'administration enfin au service des citoyens (475 → 45 art., -90,53 %) : silence vaut accord généralisé en 30 jours (fin des 1 200 exceptions), principe « une fois pour toutes » opposable (Règl. 2018/1724), open data intégral (Dir. 2019/1024), fin CADA (référé 15j) et règle « 1 norme = 2 abrogées ».",
+        "example": "Ex. Citoyen / PME : silence de 30j = accord avec attestation automatique, toute demande de pièce déjà détenue par l'État est nulle, rescrit opposable en 30j, circulaires non publiées absolument inopposables, codes sources/contrats de conseil en open data et clauses crépusculaires 5 ans.",
+        "measures": [
+            ("01 · Silence vaut accord généralisé en 30 jours (fin des 1 200 exceptions)", "Accord tacite universel à 30j avec attestation automatique opposable aux tiers ; seules la défense, la sûreté ou l'UE peuvent déroger par la loi (art. 1–2, 7)."),
+            ("02 · Principe « une fois pour toutes » opposable (Règl. UE 2018/1724)", "Interdiction de réclamer une pièce déjà détenue par une administration publique ; demande redondante nulle, droit à l'erreur et rescrit 30j (art. 3–6, 8, 11)."),
+            ("03 · Open data intégral (Dir. 2019/1024), codes sources publics & fin CADA", "Publication par défaut gratuite (API HVD, algorithmes, contrats de conseil > 5 000 €), accès en 10j et injonction judiciaire en 15j sans filtre CADA (art. 15–18, 21, 23–25)."),
+            ("04 · Inopposabilité des circulaires cachées & Art. 5 DDHC", "Toute circulaire non publiée en ligne est inopposable ; interdiction des exigences administratives sans base textuelle publiée (art. 19–20, 36)."),
+            ("05 · Règle « 1 nouvelle norme = 2 abrogées » & clauses crépusculaires 5 ans", "Caducité automatique des arrêtés/circulaires après 5 ans et des comités après 3 ans, dates groupées 1er janv./1er juil. et paiement des condamnations publiques en 30j (art. 26–34)."),
+        ],
+    },
 }
 
 
@@ -376,7 +420,11 @@ def main() -> int:
     c_rou = _slim_code(PROJECT_ROOT / "code_route_minimal" / "code_route_minimal.json", "route", "Code de la route minimal", "V1.1")
     c_rec = _slim_code(PROJECT_ROOT / "code_recherche_minimal" / "code_recherche_minimal.json", "recherche", "Code de la recherche minimal", "V1.0")
     c_dou = _slim_code(PROJECT_ROOT / "code_douanes_minimal" / "code_douanes_minimal.json", "douanes", "Code des douanes minimal", "V1.0")
-    codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_casf, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_rec, c_dou, c_cons, c_comm]
+    c_min = _slim_code(PROJECT_ROOT / "code_minier_minimal" / "code_minier_minimal.json", "minier", "Code minier minimal", "V1.0")
+    c_for = _slim_code(PROJECT_ROOT / "code_forestier_minimal" / "code_forestier_minimal.json", "forestier", "Code forestier minimal", "V1.0")
+    c_cg3p = _slim_code(PROJECT_ROOT / "code_cg3p_minimal" / "code_cg3p_minimal.json", "cg3p", "CG3P (Propriété publique) minimal", "V1.0")
+    c_crpa = _slim_code(PROJECT_ROOT / "code_crpa_minimal" / "code_crpa_minimal.json", "crpa", "CRPA (Public-Administration) minimal", "V1.0")
+    codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_casf, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_cons, c_comm]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
     tot_new_a = sum(c["new_articles"] for c in codes)
@@ -403,7 +451,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>25 Codes minimaux français (34 codes/textes remplacés) — 124 165 → 1 566 articles (-98,7 %)</title>
+<title>29 Codes minimaux français (38 codes/textes remplacés) — 127 703 → 1 746 articles (-98,6 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -462,8 +510,8 @@ def main() -> int:
 <body>
 <header>
   <div>
-    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 25 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 25 codes minimaux remplaçant 34 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 29 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
+    <p>Généré le {today} · 29 codes minimaux remplaçant 38 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
@@ -474,20 +522,20 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>25 codes complets</b> (remplaçant 34 codes et textes fiscaux actuels : Santé publique, Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Collectivités territoriales, Éducation, Action sociale &amp; Familles, Monétaire &amp; Financier, Fonction publique, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Patrimoine, Route, Recherche, Douanes, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>29 codes complets</b> (remplaçant 38 codes et textes fiscaux actuels : Santé publique, Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Collectivités territoriales, Éducation, Action sociale &amp; Familles, Monétaire &amp; Financier, Fonction publique, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Patrimoine, Route, Recherche, Douanes, Minier, Forestier, Propriété publique/CG3P, Relations public-administration/CRPA, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (34 codes → 25 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
+    <div class="kpi"><div class="lbl">Articles (38 codes → 29 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
-    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">25/25 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
+    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">29/29 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
     <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, Aarhus, ONU</div></div>
   </div>
 
   <div class="panel">
-    <h3>Comparatif Avant (LEGI en vigueur) / Après (25 Codes minimaux compilés)</h3>
+    <h3>Comparatif Avant (LEGI en vigueur) / Après (29 Codes minimaux compilés)</h3>
     {bars_html}
   </div>
 
@@ -515,6 +563,10 @@ def main() -> int:
     <button class="tab-btn" onclick="selectCode('route', this)">🚗 Route ({c_rou['new_articles']} art. · {c_rou['version']})</button>
     <button class="tab-btn" onclick="selectCode('recherche', this)">🔬 Recherche ({c_rec['new_articles']} art. · {c_rec['version']})</button>
     <button class="tab-btn" onclick="selectCode('douanes', this)">🛃 Douanes ({c_dou['new_articles']} art. · {c_dou['version']})</button>
+    <button class="tab-btn" onclick="selectCode('minier', this)">⛏️ Minier ({c_min['new_articles']} art. · {c_min['version']})</button>
+    <button class="tab-btn" onclick="selectCode('forestier', this)">🌲 Forestier ({c_for['new_articles']} art. · {c_for['version']})</button>
+    <button class="tab-btn" onclick="selectCode('cg3p', this)">🏛️ CG3P / Biens publics ({c_cg3p['new_articles']} art. · {c_cg3p['version']})</button>
+    <button class="tab-btn" onclick="selectCode('crpa', this)">📋 CRPA / Administration ({c_crpa['new_articles']} art. · {c_crpa['version']})</button>
     <button class="tab-btn" onclick="selectCode('conso', this)">🛒 Consommation ({c_cons['new_articles']} art. · {c_cons['version']})</button>
     <button class="tab-btn" onclick="selectCode('commerce', this)">🏢 Commerce ({c_comm['new_articles']} art. · {c_comm['version']})</button>
     <button class="tab-btn" onclick="selectCode('risks', this)">🛡️ Risques résiduels ({len(all_risks)})</button>
@@ -541,7 +593,7 @@ def main() -> int:
     <div class="filters">
       <input id="qRisk" type="search" placeholder="Filtrer les risques résiduels (ex. OIT, Charte, Aarhus, ONU, Constitution, CJUE, SRU, bail, usure)..." oninput="renderRisks()" />
       <select id="fRiskCode" onchange="renderRisks()">
-        <option value="">Les 25 codes ({len(all_risks)} risques)</option>
+        <option value="">Les 29 codes ({len(all_risks)} risques)</option>
         <option value="Code de la santé publique minimal">Code de la santé publique minimal ({len(c_san['risks'])})</option>
         <option value="Code du travail minimal">Code du travail minimal ({len(c_trav['risks'])})</option>
         <option value="Code général des collectivités territoriales minimal">Code général des collectivités territoriales minimal ({len(c_cgct['risks'])})</option>
@@ -551,6 +603,10 @@ def main() -> int:
         <option value="Code de la route minimal">Code de la route minimal ({len(c_rou['risks'])})</option>
         <option value="Code de la recherche minimal">Code de la recherche minimal ({len(c_rec['risks'])})</option>
         <option value="Code des douanes minimal">Code des douanes minimal ({len(c_dou['risks'])})</option>
+        <option value="Code minier minimal">Code minier minimal ({len(c_min['risks'])})</option>
+        <option value="Code forestier minimal">Code forestier minimal ({len(c_for['risks'])})</option>
+        <option value="CG3P (Propriété publique) minimal">CG3P (Propriété publique) minimal ({len(c_cg3p['risks'])})</option>
+        <option value="CRPA (Public-Administration) minimal">CRPA (Public-Administration) minimal ({len(c_crpa['risks'])})</option>
         <option value="Code général de la fonction publique minimal">Code général de la fonction publique minimal ({len(c_cgfp['risks'])})</option>
         <option value="CGI & Procédures fiscales minimal">CGI &amp; Procédures fiscales minimal ({len(c_cgi['risks'])})</option>
         <option value="Code de la sécurité sociale minimal">Code de la sécurité sociale minimal ({len(c_secu['risks'])})</option>

@@ -1,0 +1,757 @@
+{
+  "title": "Code forestier minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 17:57",
+  "before_after": {
+    "old_articles": 1367,
+    "new_articles": 45,
+    "articles_reduction_pct": 96.71,
+    "old_words": 129117,
+    "new_words": 1107,
+    "words_reduction_pct": 99.14
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 4,
+    "eu_requirements_total": 4,
+    "eu_anchors_verified": 4,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 8,
+    "nature_breakdown": {
+      "Constitution": 11,
+      "Souplesse libérale": 24,
+      "Constitution + Souplesse": 2,
+      "Ordre public minimal": 5,
+      "Plancher UE": 2,
+      "Plancher UE + Souplesse": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "FOR-01",
+      "act": "32023R1115",
+      "ref": "Règl. (UE) 2023/1115 (EUDR), art. 1er & 3",
+      "titre": "Diligence raisonnée zéro déforestation sur le bois",
+      "ancre": "diligence raisonnée",
+      "articles": [
+        26
+      ],
+      "mots_code": [
+        "2023/1115",
+        "diligence raisonnée"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "FOR-02",
+      "act": "32023R1115",
+      "ref": "Règl. (UE) 2023/1115 (EUDR), art. 9",
+      "titre": "Exigences de géolocalisation strictement au plancher UE",
+      "ancre": "géolocalisation",
+      "articles": [
+        26
+      ],
+      "mots_code": [
+        "géolocalisation",
+        "2023/1115"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "FOR-03",
+      "act": "32010R0995",
+      "ref": "Règl. (UE) 995/2010 (RBUE), art. 4",
+      "titre": "Interdiction de mise sur le marché de bois issu d'une récolte illégale",
+      "ancre": "récolte illégale",
+      "articles": [
+        27
+      ],
+      "mots_code": [
+        "995/2010",
+        "récolte illégale"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "FOR-04",
+      "act": "32010R0995",
+      "ref": "Règl. (UE) 995/2010 (RBUE), art. 1er",
+      "titre": "Obligations des opérateurs sans surtransposition nationale",
+      "ancre": "mise sur le marché",
+      "articles": [
+        27,
+        38
+      ],
+      "mots_code": [
+        "mise sur le marché",
+        "995/2010"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-FOR-01",
+      "titre": "Relèvement du seuil de PSG obligatoire de 20 ha à 100 ha (libération de 95 % des propriétaires)",
+      "articles": [
+        2,
+        3
+      ],
+      "impact": "Fin de la lourdeur administrative pour la quasi-totalité de la forêt privée française."
+    },
+    {
+      "id": "FLEX-FOR-02",
+      "titre": "Fin du monopole légal de l'ONF sur les 11 000 communes forestières",
+      "articles": [
+        14,
+        15,
+        16
+      ],
+      "impact": "Restauration de la libre administration locale (Art. 72 Const.) et mise en concurrence saine."
+    },
+    {
+      "id": "FLEX-FOR-03",
+      "titre": "Coupes sanitaires (scolytes), éclaircies et pare-feux DFCI autorisés de plein droit",
+      "articles": [
+        4,
+        23,
+        24,
+        29
+      ],
+      "impact": "Réactivité immédiate contre les incendies et dépérissements climatiques."
+    },
+    {
+      "id": "FLEX-FOR-04",
+      "titre": "Fin des droits de préemption/préférence forestiers & responsabilité limitée sur accidents naturels",
+      "articles": [
+        7,
+        9
+      ],
+      "impact": "Fluidité foncière et sécurité juridique des propriétaires privés."
+    },
+    {
+      "id": "FLEX-FOR-05",
+      "titre": "Adhésion volontaire au CNPF et abrogation des cotisations parafiscales obligatoires",
+      "articles": [
+        17,
+        18
+      ],
+      "impact": "Fin des taxes affectées et des comités consultatifs redondants."
+    },
+    {
+      "id": "FLEX-FOR-06",
+      "titre": "Strict plancher UE EUDR (2023/1115) & RBUE (995/2010) sans surcouche nationale",
+      "articles": [
+        26,
+        27,
+        38
+      ],
+      "impact": "Protection des petits propriétaires contre la sur-bureaucratie."
+    },
+    {
+      "id": "FLEX-FOR-07",
+      "titre": "Marché libre des crédits carbone forestiers & valorisation biomasse",
+      "articles": [
+        10,
+        28
+      ],
+      "impact": "Nouveaux revenus privés pour financer le reboisement et l'adaptation climatique."
+    },
+    {
+      "id": "FLEX-FOR-08",
+      "titre": "Dépénalisation des infractions mineures (fin des 59,6 % d'articles sanctionnateurs)",
+      "articles": [
+        25,
+        32
+      ],
+      "impact": "Recentrage pénal sur les incendiaires et vols de bois."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-FOR-01",
+      "source": "EUDR (Règl. UE 2023/1115) — Charge de traçabilité sur la filière bois",
+      "articles": [
+        26
+      ],
+      "risque": "Le règlement EUDR impose une déclaration de diligence raisonnée même aux exploitants européens (application reportée/ajustée au niveau UE).",
+      "option": "L'article 26 renvoie dynamiquement au règlement UE en activant toutes ses simplifications et en interdisant toute surcouche nationale."
+    },
+    {
+      "id": "RISK-FOR-02",
+      "source": "Syndicats ONF — Fin du monopole sur les forêts communales",
+      "articles": [
+        14,
+        15
+      ],
+      "risque": "Résistance corporatiste de l'ONF à la perte du régime forestier obligatoire communal.",
+      "option": "L'ONF reste pleinement libre de proposer ses services en concurrence aux communes et conserve la gestion des forêts domaniales de l'État."
+    },
+    {
+      "id": "RISK-FOR-03",
+      "source": "Charte de l'environnement — Relèvement du seuil PSG à 100 ha",
+      "articles": [
+        2,
+        6
+      ],
+      "risque": "Critique associative sur un risque de coupes rases non encadrées entre 20 et 100 ha.",
+      "option": "La propriété privée forestière a fait croître la forêt française de +50 % en un siècle ; le défrichement > 2 ha reste soumis à autorisation (art. 6)."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 4: propriété forestière, PSG > 100 ha & coupes sanitaires libres",
+      "passed": true,
+      "detail": "Liberté sylvicole"
+    },
+    {
+      "name": "Art.7 & 9: fin préemption forestière & responsabilité accident naturel",
+      "passed": true,
+      "detail": "Art. 17 DDHC"
+    },
+    {
+      "name": "Art.14 & 17: fin monopole ONF communes & adhésion volontaire CNPF",
+      "passed": true,
+      "detail": "Art. 72 Const."
+    },
+    {
+      "name": "Art.23 à 25: DFCI pare-feux, OLD 50 m & répression incendiaires",
+      "passed": true,
+      "detail": "Sécurité incendie"
+    },
+    {
+      "name": "Art.26 & 27: EUDR 2023/1115 & RBUE 995/2010",
+      "passed": true,
+      "detail": "Socle UE Bois"
+    },
+    {
+      "name": "Art.32 & 36: dépénalisation mineure & budget loi de finances",
+      "passed": true,
+      "detail": "Art. 8 & 14 DDHC"
+    },
+    {
+      "name": "Art.37 & 44: continuité PSG & abrogation 1 367 articles",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    },
+    {
+      "name": "Art.18 & 38: fin comités théodules & zéro surtransposition UE",
+      "passed": true,
+      "detail": "Débureaucratisation"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Primauté du droit de propriété forestière et gestion durable libre",
+      "nature": "Constitution",
+      "base": "Art. 2 & 17 DDHC ; 75 % de la forêt française est privée",
+      "texte": "Le propriétaire forestier exerce librement son droit de propriété, de gestion, de plantation, de récolte et de valorisation économique de ses bois et forêts, dans le respect de la sécurité incendie et de la pérennité du patrimoine forestier.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Relèvement du seuil de Plan simple de gestion (PSG) à cent hectares",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la bureaucratie PSG entre 20 et 100 ha (libération de 95 % des propriétaires)",
+      "texte": "L'obligation d'établir un plan simple de gestion (PSG) est réservée aux propriétés forestières d'un seul tenant supérieures à cent hectares. En dessous de ce seuil, le propriétaire gère et récolte librement ses parcelles sans autorisation administrative préalable.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la bureaucratie PSG entre 20 et 100 ha (libération de 95 % des propriétaires)"
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Silence vaut accord en soixante jours pour les PSG > 100 ha",
+      "nature": "Souplesse libérale",
+      "base": "Fin des délais d'agrément CRPF de 12 mois",
+      "texte": "Les plans simples de gestion des propriétés supérieures à cent hectares sont déposés par voie numérique ; l'absence d'opposition motivée dans un délai de soixante jours vaut approbation définitive.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des délais d'agrément CRPF de 12 mois"
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Liberté des coupes sanitaires, d'éclaircie et d'entretien",
+      "nature": "Souplesse libérale",
+      "base": "Réactivité indispensable face aux scolytes, sécheresses et tempêtes",
+      "texte": "Les coupes sanitaires de bois dépérissants, chablis, éclaircies et coupes de sécurisation sont libres sans délai ni autorisation préalable.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Liberté de choix des essences adaptées au changement climatique",
+      "nature": "Souplesse libérale",
+      "base": "Adaptation libre aux sécheresses et incendies",
+      "texte": "Le propriétaire choisit librement les essences forestières de renouvellement adaptées au sol et au climat local, sans liste restrictive bureaucratique hors espèces invasives avérées.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Défrichement simplifié et abrogation des seuils arbitraires",
+      "nature": "Souplesse libérale",
+      "base": "Compensations proportionnées limitées aux massifs > 10 ha",
+      "texte": "Seuls les défrichements portant sur plus de deux hectares dans un massif boisé de plus de dix hectares requièrent une autorisation délivrée en soixante jours (silence = accord) ; les petits boisements, friches agricoles récentes et projets de logement ou d'énergie en zone autorisée en sont exemptés.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Abrogation du droit de préférence et de préemption forestier de l'État et des communes",
+      "nature": "Souplesse libérale",
+      "base": "Fluidité du marché foncier forestier et regroupement volontaire des parcelles",
+      "texte": "Les droits de préemption et de préférence administratifs sur les ventes de parcelles boisées sont abrogés ; le regroupement parcellaire s'effectue librement par échange ou acquisition amiable avec fiscalité allégée.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Liberté contractuelle des ventes de bois et baux sylvicoles",
+      "nature": "Souplesse libérale",
+      "base": "Fin des cahiers des charges administratifs rigides",
+      "texte": "Les propriétaires privés et publics vendent leurs coupes de bois de gré à gré, par contrat pluriannuel d'approvisionnement ou par enchères électroniques libres.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des cahiers des charges administratifs rigides"
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Respect de la propriété privée face à la fréquentation du public",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Fin de la responsabilité abusive du propriétaire en cas d'accident",
+      "texte": "L'accès du public en forêt privée s'effectue aux risques et périls du promeneur ; la responsabilité civile ou pénale du propriétaire forestier ne peut être engagée pour la chute naturelle d'un arbre ou d'une branche hors faute intentionnelle.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 17 DDHC ; Fin de la responsabilité abusive du propriétaire en cas d'accident"
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Valorisation libre des crédits carbone forestiers volontaires",
+      "nature": "Souplesse libérale",
+      "base": "Rémunération privée de la séquestration carbone par le marché",
+      "texte": "Les propriétaires forestiers peuvent librement certifier et céder des crédits carbone volontaires issus de boisements ou de gestion durable selon des standards indépendants.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Équilibre sylvo-cynégétique et indemnisation des dégâts de gibier",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Protection des jeunes plantations",
+      "texte": "Tout propriétaire forestier a le droit de protéger efficacement ses régénérations contre le surpâturage du grand gibier et d'obtenir réparation intégrale des dégâts forestiers avérés.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Libre création de pistes forestières et desserte bois",
+      "nature": "Souplesse libérale",
+      "base": "Mobilisation économique de la ressource bois",
+      "texte": "La création et l'entretien des chemins de débardage et pistes forestières sur terrain privé s'effectuent librement sur déclaration simple.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "titre": "Fiscalité forestière stable et transmission favorisée (cohérence CGI minimal)",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Horizon long de 50 à 100 ans de la forêt",
+      "texte": "La fiscalité applicable aux revenus sylvicoles et à la transmission des massifs forestiers est fixée en loi de finances avec exonération favorisant la gestion de long terme.",
+      "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "titre": "Abrogation du monopole de l'ONF sur les forêts communales",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 72 Const. ; Libre administration des 11 000 communes forestières",
+      "texte": "Le monopole légal de l'Office national des forêts (ONF) sur la gestion et la vente des bois des communes et collectivités territoriales est abrogé. Chaque commune choisit librement de confier sa forêt à l'ONF, à un expert forestier privé, à une coopérative ou en régie.",
+      "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "titre": "Gestion transparente et équilibrée des forêts domaniales de l'État",
+      "nature": "Souplesse libérale",
+      "base": "Fin des déficits chroniques de l'ONF ; gestion par contrats de performance",
+      "texte": "L'ONF est recentré sur la gestion à l'équilibre financier des forêts domaniales de l'État, avec publication annuelle en open data de ses comptes et volumes récoltés par massif.",
+      "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des déficits chroniques de l'ONF ; gestion par contrats de performance"
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "titre": "Possibilité de délégation de gestion ou bail emphytéotique sur forêts publiques",
+      "nature": "Souplesse libérale",
+      "base": "Partenariats de long terme pour reboiser et valoriser",
+      "texte": "L'État et les collectivités peuvent librement conclure des baux emphytéotiques ou concessions de gestion sylvicole durable avec des opérateurs privés sélectionnés de manière transparente.",
+      "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "titre": "Adhésion volontaire au CNPF et fin des cotisations forestières obligatoires",
+      "nature": "Souplesse libérale",
+      "base": "Suppression de la taxe obligatoire financant les CRPF",
+      "texte": "Le recours aux services du Centre national de la propriété forestière (CNPF) est facultatif ; toute cotisation ou taxe parafiscale forestière obligatoire est abrogée.",
+      "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Suppression de la taxe obligatoire financant les CRPF"
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "titre": "Suppression des comités consultatifs forestiers redondants",
+      "nature": "Souplesse libérale",
+      "base": "Abrogation des 2 instances théodules (Conseil supérieur de la forêt et commissions régionales)",
+      "texte": "Le Conseil supérieur de la forêt et du bois et les commissions régionales de la forêt et du bois sont supprimés.",
+      "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation des 2 instances théodules (Conseil supérieur de la forêt et commissions régionales)"
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "titre": "Ouverture concurrentielle des scieries et contrats d'approvisionnement locaux",
+      "nature": "Souplesse libérale",
+      "base": "Soutien à la filière bois-construction française",
+      "texte": "Les ventes de bois public sont ouvertes sans quota discriminatoire aux scieries et transformateurs européens selon des contrats pluriannuels lisibles.",
+      "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "titre": "Liberté d'accueil touristique, équestre et sportif en forêt publique",
+      "nature": "Souplesse libérale",
+      "base": "Fin des redevances abusives de l'ONF sur les courses et randonnées",
+      "texte": "Les activités de randonnée, cyclisme, équitation et manifestations sportives non motorisées en forêt publique s'exercent librement sans redevance disproportionnée.",
+      "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des redevances abusives de l'ONF sur les courses et randonnées"
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "titre": "Cession facilitée des petites parcelles domaniales isolées",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence CG3P minimal",
+      "texte": "L'État peut céder librement aux enchères publiques les parcelles boisées domaniales isolées de moins de cinquante hectares coûteuses à gérer.",
+      "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "titre": "Adaptation outre-mer (forêt guyanaise et ultramarine)",
+      "nature": "Constitution",
+      "base": "Art. 73 Const.",
+      "texte": "Les collectivités d'outre-mer adaptent les modalités de valorisation durable de la filière bois locale dans le respect de l'article 73 de la Constitution.",
+      "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Priorité absolue à la prévention des incendies et pare-feux efficaces",
+      "nature": "Ordre public minimal",
+      "base": "Sécurité des personnes, des habitations et des massifs forestiers",
+      "texte": "La création et l'entretien des pistes de défense des forêts contre l'incendie (DFCI), coupures de combustible et points d'eau incendie bénéficient d'une autorisation de plein droit prévalant sur toute servitude esthétique ou réglementaire locale.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Obligations légales de débroussaillement (OLD) ciblées et claires",
+      "nature": "Ordre public minimal",
+      "base": "Protection des habitations en zones à risque feu avéré (50 m)",
+      "texte": "Dans les communes classées à risque d'incendie avéré, tout propriétaire d'une construction débroussaille autour de son bâtiment sur un rayon de cinquante mètres ; les travaux de débroussaillement sont dispensés de toute formalité environnementale préalable.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Répression pénale exemplaire des incendiaires",
+      "nature": "Ordre public minimal",
+      "base": "Tolérance zéro contre les incendies volontaires ou par imprudence grave",
+      "texte": "L'incendie volontaire de forêt et l'allumage de feu en période de risque extrême sont sévèrement réprimés par le juge pénal avec réparation intégrale du préjudice écologique et économique.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Application stricte du règlement UE déforestation (EUDR 2023/1115) sans surcouche",
+      "nature": "Plancher UE",
+      "base": "Règl. (UE) 2023/1115 (EUDR — zéro déforestation)",
+      "texte": "Conformément au règlement (UE) 2023/1115, les opérateurs mettant du bois sur le marché de l'Union respectent les obligations européennes de diligence raisonnée et de géolocalisation sans aucune formalité nationale supplémentaire ; les petits propriétaires forestiers français bénéficient des simplifications prévues par le règlement.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [
+        "Règl. (UE) 2023/1115 (EUDR — zéro déforestation)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Traçabilité du bois légal (Règl. UE 995/2010 — RBUE)",
+      "nature": "Plancher UE",
+      "base": "Règl. (UE) 995/2010 (Bois récolté illégalement)",
+      "texte": "Conformément au règlement (UE) n° 995/2010, la mise sur le marché de bois issu d'une récolte illégale est interdite et les contrôles portent strictement sur les obligations prévues par le droit européen.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [
+        "Règl. (UE) 995/2010 (Bois récolté illégalement)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Liberté de valorisation de la biomasse bois et des résidus sylvicoles",
+      "nature": "Souplesse libérale",
+      "base": "Chauffage bois et énergies renouvelables locales",
+      "texte": "La récolte et la valorisation énergétique des rémanents, bois de débroussaillement et bois dépérissants sont librement autorisées.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Lutte contre les ravageurs et maladies forestières (scolytes)",
+      "nature": "Ordre public minimal",
+      "base": "Intervention rapide sans blocage bureaucratique",
+      "texte": "En cas d'attaque sanitaire grave (scolytes, nématode du pin), les coupes d'évacuation et traitements autorisés au niveau européen s'exécutent sans délai.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Assurance tempête et incendie forestière libre",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence Code des assurances minimal",
+      "texte": "Les propriétaires forestiers s'assurent librement contre les risques tempête et incendie sur le marché concurrentiel de l'assurance.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Open data de l'inventaire forestier national (IGN)",
+      "nature": "Souplesse libérale",
+      "base": "Transparence de la ressource bois et des risques incendie",
+      "texte": "Les cartes d'inventaire forestier, d'aléa incendie et de desserte sont publiées gratuitement en open data.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Dépénalisation des infractions forestières mineures",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 8 DDHC ; Fin des 59,6 % d'articles sanctionnateurs",
+      "texte": "Les manquements administratifs mineurs relèvent d'une mise en demeure ; les peines pénales sont réservées aux vols de bois, défrichements illégaux graves et incendies.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 8 DDHC ; Fin des 59,6 % d'articles sanctionnateurs"
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Police forestière recentrée sur les délits graves",
+      "nature": "Ordre public minimal",
+      "base": "Gendarmerie et agents assermentés sous autorité du procureur",
+      "texte": "Les infractions pénales forestières sont constatées sous l'autorité du procureur de la République.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Guichet numérique unique forestier",
+      "nature": "Souplesse libérale",
+      "base": "Règle Dites-le nous une fois",
+      "texte": "Toutes les démarches forestières et déclarations européennes s'effectuent sur un portail numérique unique.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "titre": "Protection des espaces boisés remarquables par voie contractuelle",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC ; Indemnisation en cas de servitude",
+      "texte": "La mise en réserve biologique intégrale d'une forêt privée repose sur un contrat librement consenti ou ouvre droit à indemnisation intégrale du propriétaire.",
+      "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Vote annuel des crédits forestiers en loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Art. 34 Const.",
+      "texte": "Les crédits publics de défense contre les incendies et de recherche sylvicole sont votés chaque année en loi de finances sans taxe parafiscale hors budget.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Continuité des PSG et contrats de vente de bois en cours",
+      "nature": "Constitution",
+      "base": "Art. 4 & 16 DDHC",
+      "texte": "Les plans simples de gestion, baux et contrats de vente de bois en cours demeurent pleinement valables.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Règl. 2023/1115 et Règl. 995/2010",
+      "texte": "Aucun décret ni arrêté ne peut ajouter de contrainte de traçabilité ou de certification bois excédant le droit de l'Union européenne.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [
+        "Transposition stricte Règl. 2023/1115 et Règl. 995/2010"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Recours rapide devant le juge en quarante-cinq jours",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Tout refus de défrichement ou d'approbation de PSG est jugé dans un délai maximal de quarante-cinq jours.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Indépendance des experts forestiers et coopératives",
+      "nature": "Souplesse libérale",
+      "base": "Concurrence ouverte de conseil sylvicole",
+      "texte": "Les experts forestiers, gestionnaires indépendants et coopératives exercent librement leur activité de conseil et de gestion sur l'ensemble du territoire.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Évaluation triennale de la santé des forêts et de la filière bois",
+      "nature": "Souplesse libérale",
+      "base": "Indicateurs : surfaces brûlées, récolte durable, balance commerciale bois",
+      "texte": "Tous les trois ans, un bilan public open data mesure la réduction des surfaces brûlées, l'évolution du couvert forestier et la compétitivité de la filière bois française.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Cohérence avec le Code rural minimal et le Code de l'environnement minimal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les règles agricoles, cynégétiques et environnementales s'articulent directement avec les Codes minimaux rural et de l'environnement.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Libre administration des communes forestières",
+      "nature": "Constitution",
+      "base": "Art. 72 Const.",
+      "texte": "Les communes disposent librement des recettes tirées de la gestion de leurs forêts.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Abrogation intégrale des 1 367 articles du Code forestier antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 1 367 articles (129 117 mots) -> 45 articles",
+      "texte": "Les 1 367 articles du Code forestier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

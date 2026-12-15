@@ -1,0 +1,794 @@
+{
+  "title": "Code minier minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 17:56",
+  "before_after": {
+    "old_articles": 569,
+    "new_articles": 45,
+    "articles_reduction_pct": 92.09,
+    "old_words": 42641,
+    "new_words": 1132,
+    "words_reduction_pct": 97.35
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 1,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 6,
+    "eu_requirements_total": 6,
+    "eu_anchors_verified": 6,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 8,
+    "nature_breakdown": {
+      "Constitution": 9,
+      "Plancher UE": 4,
+      "Souplesse libérale": 23,
+      "Constitution + Souplesse": 4,
+      "Plancher UE + Souplesse": 3,
+      "Ordre public minimal": 2
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "MIN-01",
+      "act": "32024R1252",
+      "ref": "Règl. (UE) 2024/1252 (CRMA), art. 1er & 6",
+      "titre": "Matières premières critiques et projets stratégiques d'intérêt public majeur",
+      "ancre": "matières premières critiques",
+      "articles": [
+        2
+      ],
+      "mots_code": [
+        "2024/1252",
+        "matières premières critiques"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MIN-02",
+      "act": "32024R1252",
+      "ref": "Règl. (UE) 2024/1252 (CRMA), art. 9",
+      "titre": "Point de contact unique pour les procédures d'octroi de permis",
+      "ancre": "seul point de contact",
+      "articles": [
+        2
+      ],
+      "mots_code": [
+        "point de contact unique",
+        "2024/1252"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MIN-03",
+      "act": "32024R1252",
+      "ref": "Règl. (UE) 2024/1252 (CRMA), art. 11",
+      "titre": "Plafonds de délais : 27 mois extraction / 15 mois transformation-recyclage",
+      "ancre": "27 mois",
+      "articles": [
+        2
+      ],
+      "mots_code": [
+        "vingt-sept mois",
+        "quinze mois"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MIN-04",
+      "act": "32006L0021",
+      "ref": "Dir. 2006/21/CE, art. 1er & 5",
+      "titre": "Plan de gestion des déchets d'extraction",
+      "ancre": "plan de gestion des déchets",
+      "articles": [
+        24
+      ],
+      "mots_code": [
+        "2006/21/CE",
+        "plan de gestion des déchets"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MIN-05",
+      "act": "32006L0021",
+      "ref": "Dir. 2006/21/CE, art. 14",
+      "titre": "Garantie financière proportionnée de remise en état",
+      "ancre": "garantie financière",
+      "articles": [
+        24,
+        27
+      ],
+      "mots_code": [
+        "garantie financière",
+        "remise en état"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MIN-06",
+      "act": "32006L0021",
+      "ref": "Dir. 2006/21/CE, art. 1er",
+      "titre": "Industrie extractive sans surtransposition nationale",
+      "ancre": "industrie extractive",
+      "articles": [
+        24,
+        39
+      ],
+      "mots_code": [
+        "2006/21/CE",
+        "déchets d'extraction"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-MIN-01",
+      "titre": "Permis unique minier accéléré (6 mois exploration, 18 mois extraction, plafond CRMA 27 mois)",
+      "articles": [
+        2,
+        3
+      ],
+      "impact": "Divise par 3 à 5 les délais d'ouverture de mines de lithium et métaux critiques en France."
+    },
+    {
+      "id": "FLEX-MIN-02",
+      "titre": "Géothermie < 200 m sur déclaration simple & hydrogène naturel libéralisé",
+      "articles": [
+        14,
+        15,
+        16
+      ],
+      "impact": "Déploiement massif de chaleur renouvelable et d'hydrogène blanc décarboné."
+    },
+    {
+      "id": "FLEX-MIN-03",
+      "titre": "Partage >= 50 % de la redevance minière directement avec les communes d'accueil",
+      "articles": [
+        8,
+        37
+      ],
+      "impact": "Transforme l'acceptabilité locale des projets miniers et géothermiques."
+    },
+    {
+      "id": "FLEX-MIN-04",
+      "titre": "Fin de la responsabilité perpétuelle après arrêt définitif constaté (garantie financière objective)",
+      "articles": [
+        24,
+        27
+      ],
+      "impact": "Rend les projets miniers français à nouveau finançables par les investisseurs privés."
+    },
+    {
+      "id": "FLEX-MIN-05",
+      "titre": "Retraitement simplifié (6 mois) des anciens terrils et haldes miniers",
+      "articles": [
+        13
+      ],
+      "impact": "Extraction de métaux stratégiques + dépollution financée par le privé."
+    },
+    {
+      "id": "FLEX-MIN-06",
+      "titre": "Open data géologique national gratuit & libre cession/garantie bancaire des titres",
+      "articles": [
+        5,
+        9,
+        11
+      ],
+      "impact": "Stimule l'exploration privée et l'accès au crédit bancaire."
+    },
+    {
+      "id": "FLEX-MIN-07",
+      "titre": "Purge contentieuse en 60 jours & consultation électronique 30j (Art. 7 Charte)",
+      "articles": [
+        25,
+        31
+      ],
+      "impact": "Fin des recours dilatoires bloquant les projets stratégiques pendant 5 ans."
+    },
+    {
+      "id": "FLEX-MIN-08",
+      "titre": "Stabilité fiscale 10 ans en loi de finances & maintien des concessions en cours",
+      "articles": [
+        22,
+        36,
+        38
+      ],
+      "impact": "Visibilité longue indispensable aux investissements industriels lourds."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-MIN-01",
+      "source": "Charte de l'environnement (Art. 1–7) — Accélération des permis et fin responsabilité perpétuelle",
+      "articles": [
+        3,
+        25,
+        27
+      ],
+      "risque": "Sensibilité environnementale et contentieux associatifs sur les projets miniers.",
+      "option": "Respect intégral de l'Art. 7 Charte (consultation électronique + mairie), garantie financière obligatoire Dir. 2006/21/CE et responsabilité maintenue en cas de fraude ou vice caché."
+    },
+    {
+      "id": "RISK-MIN-02",
+      "source": "Loi Hulot 2017 (hydrocarbures) — Maintien des concessions existantes",
+      "articles": [
+        22
+      ],
+      "risque": "Débat politique sur le maintien des exploitations existantes jusqu'à épuisement rentable.",
+      "option": "Mesure purement législative protégeant le droit de propriété (Art. 17 DDHC) et évitant des indemnités contentieuses d'État."
+    },
+    {
+      "id": "RISK-MIN-03",
+      "source": "Convention d'Aarhus — Purge contentieuse en 60 jours",
+      "articles": [
+        31
+      ],
+      "risque": "Critique possible d'ONG sur la brièveté du délai de recours de 2 mois.",
+      "option": "Le délai de 2 mois est le délai de droit commun du recours pour excès de pouvoir en France, parfaitement conforme à Aarhus."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 3: souveraineté, CRMA 2024/1252 (27m/15m) & permis unique",
+      "passed": true,
+      "detail": "CRMA UE"
+    },
+    {
+      "name": "Art.5 & 6: cession libre & concessions 50 ans",
+      "passed": true,
+      "detail": "Financement"
+    },
+    {
+      "name": "Art.7 & 8: indemnisation Art. 17 & 50 % redevance communes",
+      "passed": true,
+      "detail": "Acceptabilité"
+    },
+    {
+      "name": "Art.13 à 16: haldes, géothermie < 200 m & hydrogène naturel",
+      "passed": true,
+      "detail": "Transition énergétique"
+    },
+    {
+      "name": "Art.24: Dir. 2006/21 déchets extractifs & garantie financière",
+      "passed": true,
+      "detail": "Socle UE 2006/21"
+    },
+    {
+      "name": "Art.25 & 27: Art. 7 Charte env. & fin responsabilité perpétuelle",
+      "passed": true,
+      "detail": "Charte env."
+    },
+    {
+      "name": "Art.31 & 36: purge contentieux 60j & stabilité fiscale 10 ans",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    },
+    {
+      "name": "Art.37 & 44: outre-mer Art. 73 & abrogation 569 articles",
+      "passed": true,
+      "detail": "Constitution"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Valorisation souveraine du sous-sol et sécurité d'approvisionnement",
+      "nature": "Constitution",
+      "base": "Souveraineté industrielle ; Charte de l'environnement Art. 1–6",
+      "texte": "L'exploration et l'exploitation responsables des ressources du sous-sol national (métaux critiques, lithium, hydrogène naturel, géothermie et substances stratégiques) concourent à la souveraineté industrielle et énergétique de la Nation.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Application directe du règlement européen sur les matières premières critiques (CRMA 2024/1252)",
+      "nature": "Plancher UE",
+      "base": "Règl. (UE) 2024/1252 (CRMA — matières premières critiques)",
+      "texte": "Conformément au règlement (UE) 2024/1252, les projets stratégiques d'extraction, de transformation et de recyclage de matières premières critiques sont reconnus d'intérêt public majeur et bénéficient d'un point de contact unique et de délais d'octroi de permis plafonnés à vingt-sept mois pour l'extraction et quinze mois pour la transformation ou le recyclage.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [
+        "Règl. (UE) 2024/1252 (CRMA — matières premières critiques)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Permis unique minier accéléré (exploration 6 mois, exploitation 18 mois)",
+      "nature": "Souplesse libérale",
+      "base": "Guichet unique fusionnant titre minier et autorisation environnementale",
+      "texte": "Un permis unique fusionnant titre minier et autorisation environnementale est instruit par un guichet numérique unique dans un délai maximal de six mois pour un permis exclusif de recherches (PER) et de dix-huit mois pour une concession d'exploitation.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Fin des interdictions idéologiques d'exploration scientifique du sous-sol",
+      "nature": "Souplesse libérale",
+      "base": "Connaissance objective des ressources françaises (lithium, terres rares, hydrogène)",
+      "texte": "Les travaux d'exploration géologique et d'inventaire du sous-sol par méthodes non invasives ou forages contrôlés sont autorisés sur critères techniques et environnementaux objectifs, sans moratoire idéologique préalable.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Liberté de cession et d'amodiation des titres miniers",
+      "nature": "Souplesse libérale",
+      "base": "Attraction des capitaux privés et financement de projets miniers",
+      "texte": "Tout titre minier peut être librement cédé, apporté en garantie bancaire ou amodié à un opérateur présentant les capacités techniques et financières requises, sur simple déclaration électronique avec opposition limitée à trente jours.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Durée sécurisée des concessions (jusqu'à cinquante ans) et renouvellement prévisible",
+      "nature": "Souplesse libérale",
+      "base": "Visibilité indispensable pour amortir les investissements miniers",
+      "texte": "Les concessions minières sont accordées pour une durée initiale pouvant atteindre cinquante ans, renouvelable de plein droit dès lors que le gisement demeure exploitable et les obligations de sécurité respectées.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Propriété du sol et indemnisation juste et préalable du propriétaire de surface",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC",
+      "texte": "Le titulaire d'un titre minier indemnise intégralement et préalablement le propriétaire de surface pour toute occupation temporaire ou servitude, et lui verse une redevance contractuelle librement négociée.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Partage direct de la redevance minière avec les communes d'accueil",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 72-2 Const. ; Acceptabilité locale par retour fiscal direct",
+      "texte": "Au moins cinquante pour cent du produit de la redevance minière votée en loi de finances est reversé directement aux communes et départements accueillant le site d'extraction.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Open data géologique national gratuit (BRGM)",
+      "nature": "Souplesse libérale",
+      "base": "Accès libre aux données du sous-sol pour stimuler l'exploration",
+      "texte": "L'ensemble des données géologiques, géophysiques et forages détenus par les organismes publics est publié gratuitement en open data, sous réserve d'une période de confidentialité de trois ans pour les données privées d'exploration.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Compétitivité et non-discrimination des opérateurs",
+      "nature": "Plancher UE",
+      "base": "Transparence de mise en concurrence des titres",
+      "texte": "L'attribution des titres miniers s'effectue sur critères objectifs, transparents et non discriminatoires de capacité technique, financière et de calendrier de mise en valeur.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Droit de suite de l'inventeur vers la concession d'exploitation",
+      "nature": "Souplesse libérale",
+      "base": "Sécurisation des investissements d'exploration",
+      "texte": "Le titulaire d'un permis exclusif de recherches ayant démontré un gisement exploitable bénéficie d'un droit prioritaire à l'obtention de la concession d'exploitation.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Déclaration simple pour les recherches géologiques de surface",
+      "nature": "Souplesse libérale",
+      "base": "Allègement des prélèvements non destructifs",
+      "texte": "Les campagnes de prospection géologique non destructives de surface s'effectuent librement avec l'accord du propriétaire du terrain sur simple déclaration électronique.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "titre": "Recyclage des résidus miniers anciens (retraitement des haldes)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Règl. CRMA 2024/1252 ; Valorisation des métaux critiques dans les anciens terrils",
+      "texte": "Le retraitement d'anciens résidus et haldes miniers pour extraire des métaux critiques et dépolluer le site bénéficie d'une autorisation simplifiée en six mois.",
+      "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
+      "sources_ue": [
+        "Règl. CRMA 2024/1252 ; Valorisation des métaux critiques dans les anciens terrils"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Géothermie de minime importance sur simple déclaration électronique",
+      "nature": "Souplesse libérale",
+      "base": "Déblocage de la géothermie domestique et tertiaire (< 200 m)",
+      "texte": "Les installations de géothermie de minime importance (profondeur inférieure à deux cents mètres et puissance inférieure à 500 kW) sont libres sur simple déclaration électronique réalisée par un foreur certifié.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Accélération de la géothermie profonde (chaleur et lithium géothermal)",
+      "nature": "Souplesse libérale",
+      "base": "Permis unique 9 mois pour la géothermie profonde et l'extraction directe de lithium",
+      "texte": "Les projets de géothermie profonde et de co-extraction de lithium géothermal bénéficient du permis unique instruit en neuf mois maximum et d'une présomption d'intérêt public majeur.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Exploration et exploitation libres de l'hydrogène naturel (hydrogène blanc)",
+      "nature": "Souplesse libérale",
+      "base": "Pionnier européen sur l'hydrogène naturel décarboné",
+      "texte": "L'hydrogène naturel relève du régime simplifié des permis uniques de l'article 3 afin de permettre son exploration et son exploitation industrielle rapide.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Stockage géologique de CO2 et d'hydrogène au strict cadre UE",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Décarbonation industrielle sans surtransposition",
+      "texte": "Les stockages souterrains d'énergie, d'hydrogène et de dioxyde de carbone sont autorisés selon le strict cadre technique européen dans un délai maximal de douze mois.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Carrières et matériaux de construction rattachés au permis unique",
+      "nature": "Souplesse libérale",
+      "base": "Approvisionnement local en granulats et matériaux",
+      "texte": "L'exploitation des carrières de matériaux de construction relève d'une procédure unique harmonisée avec le Code de l'environnement minimal, sans double instruction.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Exploration maritime et plateau continental souverain",
+      "nature": "Ordre public minimal",
+      "base": "Conformité Convention de Montego Bay (CNUDM)",
+      "texte": "L'exploration des ressources minérales du plateau continental et de la zone économique exclusive s'exerce dans le respect des engagements internationaux de la France et des garanties environnementales proportionnées.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Liberté de la recherche scientifique sur les ressources profondes",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence Code de la recherche minimal",
+      "texte": "Les forages scientifiques profonds conduits par des laboratoires ou industriels bénéficient d'une déclaration simplifiée en trente jours.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Mutualisation des infrastructures de transport et d'énergie minières",
+      "nature": "Souplesse libérale",
+      "base": "Réduction des coûts et de l'emprise au sol",
+      "texte": "Les opérateurs miniers et géothermiques peuvent librement mutualiser leurs réseaux, canalisations et raccordements électriques.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Maintien des exploitations existantes d'hydrocarbures jusqu'à épuisement rentable",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 17 DDHC ; Sécurité juridique des concessions en cours",
+      "texte": "Les concessions d'hydrocarbures existantes demeurent valables et librement exploitables jusqu'au terme de leur rentabilité économique et technique sans retrait anticipé sans indemnisation.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "titre": "Orpaillage artisanal légal et lutte ferme contre l'orpaillage illégal",
+      "nature": "Ordre public minimal",
+      "base": "Protection de la Guyane : filière légale propre, tolérance zéro sur l'illégal au mercure",
+      "texte": "L'exploitation aurifère légale sans mercure bénéficie de permis rapides ; l'orpaillage clandestin et l'usage illicite du mercure sont sévèrement réprimés avec destruction immédiate du matériel illégal.",
+      "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Gestion des déchets de l'industrie extractive (Dir. 2006/21/CE)",
+      "nature": "Plancher UE",
+      "base": "Dir. 2006/21/CE (Déchets de l'industrie extractive)",
+      "texte": "Conformément à la directive 2006/21/CE, tout exploitant établit un plan de gestion des déchets d'extraction visant à prévenir toute pollution des eaux et des sols et constitue une garantie financière proportionnée pour la remise en état du site, sans surcouche nationale.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [
+        "Dir. 2006/21/CE (Déchets de l'industrie extractive)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Participation du public électronique et en mairie (Art. 7 Charte env.)",
+      "nature": "Constitution",
+      "base": "Art. 7 Charte de l'environnement",
+      "texte": "Conformément à l'article 7 de la Charte de l'environnement, les projets d'exploitation minière font l'objet d'une consultation du public de trente jours par voie électronique et en mairie, sans débat public dilatoire de plusieurs années.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Sécurité des travailleurs miniers au droit commun du travail",
+      "nature": "Plancher UE",
+      "base": "Cohérence Code du travail minimal (Dir. 92/104/CEE)",
+      "texte": "La santé et la sécurité des travailleurs des industries extractives relèvent du Code du travail minimal et des prescriptions minimales européennes, sans réglementation minière archaïque redondante.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [
+        "Cohérence Code du travail minimal (Dir. 92/104/CEE)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Garantie financière objective de remise en état et fin de la responsabilité perpétuelle",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 4 Charte env. ; Sécurité juridique après constatation d'arrêt définitif",
+      "texte": "La remise en état du site est sécurisée par une garantie financière proportionnée (caution bancaire ou assurance). Une fois l'arrêt définitif des travaux constaté par l'administration dans un délai maximal de six mois, la responsabilité de l'exploitant cesse hors vice caché ou fraude.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Réparation rapide des dommages miniers avérés",
+      "nature": "Constitution",
+      "base": "Art. 4 Charte env. ; Indemnisation réelle et directe",
+      "texte": "Tout dommage immobilier avéré causé par une exploitation minière est intégralement réparé par l'exploitant ou son assureur, ou par la solidarité nationale pour les mines anciennes fermées dont l'exploitant a disparu.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Plans de prévention des risques miniers (PPRM) fondés sur le risque réel",
+      "nature": "Souplesse libérale",
+      "base": "Fin du gel foncier excessif sur les anciens bassins miniers",
+      "texte": "Les servitudes d'après-mine sont strictement limitées aux zones présentant un aléa géotechnique mesuré et actualisé tous les cinq ans.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin du gel foncier excessif sur les anciens bassins miniers"
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Contrôle technique unifié par un inspecteur unique",
+      "nature": "Souplesse libérale",
+      "base": "Fin des contrôles contradictoires entre administrations",
+      "texte": "La police des mines et la surveillance environnementale des sites extractifs sont exercées par une autorité de contrôle unique.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des contrôles contradictoires entre administrations"
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Purge rapide des recours contentieux en soixante jours",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 16 DDHC ; Fin des recours dilatoires bloquant 5 ans les projets CRMA",
+      "texte": "Tout recours contre un permis unique minier ou géothermique est introduit dans un délai de deux mois et jugé en premier et dernier ressort dans un délai maximal de soixante jours.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 16 DDHC ; Fin des recours dilatoires bloquant 5 ans les projets CRMA"
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Sanctions administratives proportionnées et dépénalisation formelle",
+      "nature": "Constitution",
+      "base": "Art. 8 DDHC",
+      "texte": "Les manquements déclaratifs relèvent de mises en demeure ; les peines pénales sont réservées à l'exploitation illégale, à la pollution grave volontaire et aux atteintes à la sécurité.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Suppression des comités consultatifs miniers redondants",
+      "nature": "Souplesse libérale",
+      "base": "Fin des instances bureaucratiques sans pouvoir décisionnel",
+      "texte": "Le Conseil général de l'économie et les commissions consultatives minières redondantes cessent d'intervenir obligatoirement dans l'instruction des permis.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des instances bureaucratiques sans pouvoir décisionnel"
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Transparence open data des permis et bilans environnementaux",
+      "nature": "Souplesse libérale",
+      "base": "Confiance publique par la donnée mesurée",
+      "texte": "Les permis délivrés, analyses d'eau et garanties financières sont publiés en open data.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "titre": "Droit à l'erreur technique en phase d'exploration",
+      "nature": "Souplesse libérale",
+      "base": "Accompagnement des PME géologiques",
+      "texte": "Toute irrégularité formelle sans impact environnemental ouvre droit à régularisation sous trente jours sans suspension du chantier.",
+      "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Fiscalité minière simple, stable et votée en loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Art. 34 Const.",
+      "texte": "Les redevances minières sont exclusivement fixées en loi de finances, plafonnées pour préserver la compétitivité internationale et garanties par une clause de stabilité fiscale pendant dix ans.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Adaptation outre-mer dans le respect de l'article 73 de la Constitution",
+      "nature": "Constitution",
+      "base": "Art. 73 Const.",
+      "texte": "Les départements et régions d'outre-mer bénéficient de l'intégralité du produit local de la redevance minière et peuvent adapter les modalités d'instruction locale dans le respect du présent code.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Continuité des titres miniers et concessions en cours",
+      "nature": "Constitution",
+      "base": "Art. 4 & 16 DDHC",
+      "texte": "Tous les permis de recherches, concessions minières et autorisations géothermiques délivrés avant l'entrée en vigueur du présent code demeurent pleinement valables.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Règl. 2024/1252 CRMA et Dir. 2006/21/CE",
+      "texte": "Aucun acte réglementaire ne peut ajouter de délai, d'étude ou de formalité minière excédant le droit de l'Union européenne.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [
+        "Transposition stricte Règl. 2024/1252 CRMA et Dir. 2006/21/CE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Arbitrage international et sécurité des investissements",
+      "nature": "Souplesse libérale",
+      "base": "Attractivité financière pour les projets stratégiques",
+      "texte": "Les litiges contractuels relatifs aux grands projets miniers peuvent librement être soumis à l'arbitrage.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Évaluation triennale de la souveraineté minérale",
+      "nature": "Souplesse libérale",
+      "base": "Mesure des délais de permis et volumes de matières critiques produits",
+      "texte": "Tous les trois ans, un bilan public mesure les délais d'instruction des permis miniers et la part de matières premières critiques produites ou recyclées en France.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Cohérence avec le Code de l'environnement minimal et le Code de l'énergie minimal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les projets miniers et géothermiques s'articulent directement avec les Codes minimaux de l'environnement et de l'énergie.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Guichet numérique unique du sous-sol",
+      "nature": "Souplesse libérale",
+      "base": "Règle Dites-le nous une fois",
+      "texte": "Toutes les demandes de titres, déclarations géothermiques et suivis s'effectuent sur un portail numérique unique.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Abrogation intégrale des 569 articles du Code minier antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 569 articles (42 641 mots) -> 45 articles",
+      "texte": "Les 569 articles du Code minier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}
