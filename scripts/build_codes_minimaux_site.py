@@ -262,14 +262,14 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "route": {
-        "tagline": "Liberté de circuler, permis divisé par deux et fermeté sur les délits graves (1 141 → 50 art., -95,62 %) : abrogation du contrôle technique moto (Art. 2 § 2 Dir. 2014/45), fin des ZFE Crit'Air, retour au 90 km/h, fin du monopole auto-écoles/20h, zéro point sous 10 km/h et tolérance zéro alcool/stupéfiants/rodéos.",
-        "example": "Ex. Conducteur / Motard / Jeune : 0 CT moto (dérogation UE 2014/45 activée), 0 ZFE Crit'Air, permis candidat libre sans plancher 20h (-50 % coût, examen 30j), 0 retrait de point < 10 km/h, contestation amende gratuite sans consignation, mais confiscation auto pour rodéos/refus d'obtempérer.",
+        "tagline": "Code de la route opérationnel et blindé Art. 8 DDHC + Convention de Vienne (1 141 → 90 art., -92,11 %) : 26 articles de règles de circulation précises + barème complet 1re–5e classe & délits, abrogation CT moto (Art. 2 § 2 Dir. 2014/45), fin ZFE Crit'Air, 90 km/h, fin monopole auto-écoles/20h et 5 actes UE (2018/858, 96/53, 2006/126, 2014/45, 2015/413).",
+        "example": "Ex. Conducteur / Motard / Jeune : règles de priorité, giratoires, dépassements (1,50 m cyclistes), autoroutes, tunnels & barème exact 1re–5e classe opposables devant le juge (Art. 8 DDHC) ; 0 CT moto, 0 ZFE Crit'Air, permis candidat libre sans 20h (-50 % coût), 0 point < 10 km/h, mais confiscation auto pour rodéos/refus d'obtempérer.",
         "measures": [
-            ("01 · Abrogation du contrôle technique moto (Art. 2 § 2 Dir. 2014/45/UE)", "Activation directe de l'exemption UE catégorie L avec mesures alternatives d'infrastructures ; voitures au strict plancher 4 ans / 2 ans (art. 23–24)."),
-            ("02 · Fin du monopole auto-écoles & du plancher 20h (Dir. 2006/126/CE)", "Candidat libre plateforme unique, moniteurs indépendants sans local, examinateurs agréés sous 30j, conduite accompagnée 16 ans et pas de visite médicale liée à l'âge (art. 13–21)."),
-            ("03 · Fin des ZFE Crit'Air, retour au 90 km/h & fin voitures-radars privées", "Liberté de circuler restaurée, modulation locale libre (Art. 72 Const.), signalisation obligatoire des radars et inter-files moto légalisé (art. 1–5, 8)."),
-            ("04 · Zéro retrait de point sous 10 km/h & contestation sans consignation", "Reconstitution des 12 points en 1 an, vérification numérique par plaque (0 amende papier) et recours gratuit sans consignation préalable (art. 17, 20, 36–38)."),
-            ("05 · Tolérance zéro alcool, stupéfiants, refus d'obtempérer & Dir. 2015/413", "Fermeté pénale maximale et confiscation sur les comportements mortels, échange transfrontalier UE et transparence budgétaire des amendes (art. 33–35, 39–41)."),
+            ("01 · 26 articles de circulation & barème légal complet (Art. 8 DDHC + Vienne 1968)", "Priorités, STOP, giratoires, corridor secours, feux, ligne continue, dépassement 1,50 m, autoroutes/tunnels/passages à niveau et barème précis 1re à 5e classe + délits (art. 11–36, 63–76)."),
+            ("02 · Abrogation du contrôle technique moto (Art. 2 § 2 Dir. 2014/45/UE)", "Activation directe de l'exemption UE catégorie L avec mesures alternatives d'infrastructures ; voitures au strict plancher 4 ans / 2 ans, homologation directe 2018/858 & poids 96/53 (art. 49–55)."),
+            ("03 · Fin du monopole auto-écoles & du plancher 20h (Dir. 2006/126/CE)", "Candidat libre plateforme unique, moniteurs indépendants sans local, examinateurs agréés sous 30j, conduite accompagnée 16 ans et pas de visite médicale liée à l'âge (art. 37–47)."),
+            ("04 · Fin des ZFE Crit'Air, retour au 90 km/h & zéro point sous 10 km/h", "Liberté de circuler restaurée, modulation locale libre (Art. 72 Const.), signalisation obligatoire des radars, inter-files moto et contestation gratuite sans consignation (art. 4, 7, 13, 32, 42, 79–82)."),
+            ("05 · Tolérance zéro alcool, stupéfiants, refus d'obtempérer & Dir. 2015/413", "Fermeté pénale maximale et confiscation sur les comportements mortels (ivresse >= 0,8 g/l, stupéfiants, fuite, rodéos, homicide routier) et échange transfrontalier UE (art. 70–77)."),
         ],
     },
     "recherche": {
@@ -373,7 +373,7 @@ def main() -> int:
     c_edu = _slim_code(PROJECT_ROOT / "code_education_minimal" / "code_education_minimal.json", "education", "Code de l'éducation minimal", "V1.0")
     c_casf = _slim_code(PROJECT_ROOT / "code_casf_minimal" / "code_casf_minimal.json", "casf", "Code de l'action sociale et des familles minimal", "V1.0")
     c_pat = _slim_code(PROJECT_ROOT / "code_patrimoine_minimal" / "code_patrimoine_minimal.json", "patrimoine", "Code du patrimoine minimal", "V1.0")
-    c_rou = _slim_code(PROJECT_ROOT / "code_route_minimal" / "code_route_minimal.json", "route", "Code de la route minimal", "V1.0")
+    c_rou = _slim_code(PROJECT_ROOT / "code_route_minimal" / "code_route_minimal.json", "route", "Code de la route minimal", "V1.1")
     c_rec = _slim_code(PROJECT_ROOT / "code_recherche_minimal" / "code_recherche_minimal.json", "recherche", "Code de la recherche minimal", "V1.0")
     c_dou = _slim_code(PROJECT_ROOT / "code_douanes_minimal" / "code_douanes_minimal.json", "douanes", "Code des douanes minimal", "V1.0")
     codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_casf, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_rec, c_dou, c_cons, c_comm]
@@ -403,7 +403,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>25 Codes minimaux français (34 codes/textes remplacés) — 124 165 → 1 526 articles (-98,8 %)</title>
+<title>25 Codes minimaux français (34 codes/textes remplacés) — 124 165 → 1 566 articles (-98,7 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}

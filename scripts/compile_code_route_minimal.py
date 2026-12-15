@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code de la route minimal (V1.0 — 50 articles)."""
+"""Compilateur du Code de la route minimal (V1.1 — 90 articles, blindé Art. 8 DDHC & Convention de Vienne)."""
 from __future__ import annotations
 
 import html
@@ -52,23 +52,23 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
             raise AssertionError(f"ECHEC [{name}] : {detail}")
         tests.append({"name": name, "passed": True, "detail": detail})
 
-    check("Art.1 à 4: liberté circuler, 90 km/h & abrogation ZFE Crit'Air", "liberté de circuler" in amap[1].lower() and "90 km/h" in amap[3] and "Crit'Air" in amap[4], "Liberté automobile")
-    check("Art.5 & 8: signalisation radars & inter-files moto", "banalisées privées" in amap[5] and "inter-files" in amap[8], "Prévention réelle")
-    check("Art.13 & 14: Dir. 2006/126 & fin monopole auto-écoles / 20h", "2006/126/CE" in amap[13] and "vingt heures" in amap[14], "Permis libéré")
-    check("Art.16 & 17: pas de visite médicale âge & zéro point sous 10 km/h", "quinze ans" in amap[16] and "10 km/h" in amap[17], "Proportionnalité")
-    check("Art.20 & 21: permis numérique sans amende papier & conduite 16 ans", "plaque d'immatriculation" in amap[20] and "seize ans" in amap[21], "Modernisation")
-    check("Art.23 & 24: Dir. 2014/45 M1 4 ans/2 ans & abrogation CT moto Art.2 §2", "2014/45/UE" in amap[23] and "catégorie L" in amap[24], "Socle UE CT")
-    check("Art.27 & 29: rétrofit/collection & assurance RC UE", "rétrofit" in amap[27] and "responsabilité civile" in amap[29], "Liberté technique")
-    check("Art.33 & 34: tolérance zéro alcool/stupéfiants/refus obtempérer/rodéos", "stupéfiants" in amap[33] and "rodéos" in amap[34], "Fermeté délits graves")
-    check("Art.35: Dir. 2015/413 échange transfrontière", "2015/413" in amap[35] and "échange transfrontière" in amap[35], "Socle UE 2015/413")
-    check("Art.36 à 38: contestation sans consignation & présomption innocence", "consignation" in amap[36] and "présumé auteur" in amap[38], "Art. 9 & 16 DDHC")
-    check("Art.40 & 41: recettes amendes loi de finances & fin CNSR", "loi de finances" in amap[40] and "Conseil national de la sécurité routière" in amap[41], "Transparence")
-    check("Art.44 & 49: continuité permis & abrogation 1 141 articles", "pleinement valables" in amap[44] and "1 141 articles" in amap[49], "Sécurité juridique")
+    check("Art.1, 3 & 4: liberté circuler, Convention de Vienne & fin ZFE Crit'Air", "liberté de circuler" in amap[1].lower() and "Convention de Vienne" in amap[3] and "Crit'Air" in amap[4], "Socle libertés")
+    check("Art.12 à 17: distances 2s, 90 km/h, priorité droite, STOP & giratoires", "deux secondes" in amap[12] and "90 km/h" in amap[13] and "STOP" in amap[16] and "giratoire" in amap[17], "Règles circulation précises")
+    check("Art.18 à 24: corridor secours, feu rouge, ligne continue & dépassement 1,50 m", "corridor de sécurité" in amap[18] and "feu rouge" in amap[19] and "ligne longitudinale continue" in amap[20] and "mètre cinquante" in amap[23], "Règles opérationnelles")
+    check("Art.25 à 35: autoroutes, tunnels, passages à niveau, piétons, inter-files & stationnement", "bande d'arrêt d'urgence" in amap[25] and "tunnel" in amap[26] and "passage à niveau" in amap[27] and "inter-files" in amap[32] and "handicapées" in amap[35], "Couverture complète")
+    check("Art.37 à 42: Dir. 2006/126, fin 20h auto-écoles, pas de visite âge & 0 point < 10 km/h", "2006/126/CE" in amap[37] and "vingt heures" in amap[38] and "quinze ans" in amap[40] and "10 km/h" in amap[42], "Permis libéré")
+    check("Art.49 & 50: Règl. 2018/858 homologation & Dir. 96/53 poids/dimensions", "2018/858" in amap[49] and "96/53/CE" in amap[50] and "44 tonnes" in amap[50], "Socle UE véhicules")
+    check("Art.54 & 55: Dir. 2014/45 CT M1/N1 & abrogation CT moto Art.2 §2", "2014/45/UE" in amap[54] and "catégorie L" in amap[55], "Socle UE CT")
+    check("Art.63 à 68: légalité Art. 8 DDHC & barème précis 1re à 5e classe", "incriminations précisément définies" in amap[63] and "38 euros" in amap[64] and "150 euros" in amap[65] and "450 euros" in amap[66] and "750 euros" in amap[67] and "1 500 euros" in amap[68], "Blindage Art. 8 DDHC")
+    check("Art.70 à 75: délits graves ivresse/stupéfiants, refus obtempérer, fuite, rodéos & homicide", "0,8 g/l" in amap[70] and "refus délibéré d'obtempérer" in amap[71].lower() and "rodéo motorisé" in amap[73] and "homicide routier" in amap[75].lower(), "Fermeté délits graves")
+    check("Art.77: Dir. 2015/413 échange transfrontalier", "2015/413" in amap[77] and "échange transfrontalier" in amap[77], "Socle UE 2015/413")
+    check("Art.79 à 82: contestation sans consignation, présomption innocence & notif loyale", "consignation" in amap[79] and "présumé auteur" in amap[80] and "preuve de notification" in amap[82], "Art. 9 & 16 DDHC")
+    check("Art.83 & 89: continuité permis & abrogation 1 141 articles -> 90 articles", "pleinement valables" in amap[83] and "1 141 articles" in amap[89] and "quatre-vingt-dix" in amap[89], "Sécurité juridique")
     return tests
 
 
 def main() -> int:
-    n_expected = 50
+    n_expected = 90
     assert [a["num"] for a in ARTICLES] == list(range(1, n_expected + 1))
     amap = {a["num"]: a["texte"] for a in ARTICLES}
     broken, typos, edges, words = [], [], 0, 0
@@ -107,7 +107,7 @@ def main() -> int:
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 12) else "FAIL"
     payload = {
         "title": "Code de la route minimal",
-        "version": "V1.0",
+        "version": "V1.1",
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "before_after": {
             "old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES),
@@ -123,14 +123,14 @@ def main() -> int:
         "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched,
     }
     (OUT_DIR / "code_route_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code de la route minimal (V1.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code de la route minimal (V1.1 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n", f"- **Compilation** : `{status}` · `0` renvoi cassé · `0` coquille · `{eu_ok}/{len(EXIGENCES)}` exigences UE (5 actes CELLAR) · `{len(tests)}/12` tests PASS.\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur:
             cur = a["livre"]; md.append(f"## {cur}\n")
         md.append(f"### Article {a['num']} — {a['titre']}\n*{a['nature']} · {a['base']}*\n\n{a['texte']}\n")
     (OUT_DIR / "CODE_ROUTE_MINIMAL.md").write_text("\n".join(md), encoding="utf-8")
-    print(f"ROUTE: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/12 | broken={broken}")
+    print(f"ROUTE V1.1: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/12 | broken={broken}")
     for e in eu_details:
         if not e["ok"]:
             print(f"  ECHEC {e['id']} ancre={e['ancre_trouvee']} manquants={e['mots_manquants']}")
