@@ -4,6 +4,7 @@
 > **`159 121` articles ➔ `2 831` articles (`-98,2 %`)** · Conforme au **droit de l'UE** (ancré verbatim sur EUR-Lex CELLAR) et au **bloc de constitutionnalité** (adoptable par simple loi ordinaire, **0 révision constitutionnelle**).
 
 👉 **[Explorer les 50 codes minimaux en ligne (interface interactive)](https://anonyme2704.github.io/legi-milei-V3/codes-minimaux.html)**
+👉 **[📄 Télécharger l'édition PDF intégrale — 109 pages A4 · 1,05 Mo](https://anonyme2704.github.io/legi-milei-V3/50_CODES_MINIMAUX_FRANCE.pdf)** *(contre ~12 032 pages pour les 68 codes actuels au même format)*
 👉 **[Proposer un amendement ou signaler un article manquant (Issues)](https://github.com/anonyme2704/legi-milei-V3/issues/new)** · **[Guide de contribution (`CONTRIBUTING.md`)](CONTRIBUTING.md)**
 
 ---

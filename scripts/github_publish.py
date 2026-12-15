@@ -30,7 +30,7 @@ def _gh_headers(token: str) -> dict[str, str]:
 def ensure_repo_and_pages(
     *,
     repo_name: str = "legi-milei-V3",
-    description: str = "Simplification du droit français au crible d'une grille Milei V3 (Claude Opus 5.5, Loi vs Décret, explorateur interactif)",
+    description: str = "100 % des 68 codes français (LEGI) réécrits en 50 codes minimaux (159 121 -> 2 831 art., -98,2 %) · Conforme UE (CELLAR) & Constitution · Contributions bienvenues",
     private: bool = False,
 ) -> dict:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
