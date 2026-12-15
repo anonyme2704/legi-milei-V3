@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15 12:56:57",
+  "generated_at": "2026-12-15 13:13:41",
   "title": "Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 60,
-    "words_count": 3457,
+    "words_count": 3537,
     "broken_internal_refs": [],
-    "internal_edges_count": 23,
+    "internal_edges_count": 24,
     "typos": [],
     "eu_requirements_total": 15,
     "eu_requirements_ok": 15,
@@ -25,7 +25,7 @@
     "new_articles": 60,
     "articles_reduction_pct": 99.08,
     "old_words": 1030567,
-    "new_words": 3457,
+    "new_words": 3537,
     "words_reduction_pct": 99.66,
     "reading_time_old_hours": 78.1,
     "reading_time_new_minutes": 16.0
@@ -576,11 +576,13 @@
       "titre_section": "Titre II — Densification, transformation et foncier",
       "titre": "Densification, surélévation et division de plein droit en zone urbaine",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "En zone déjà urbanisée desservie par les réseaux, la surélévation d'un bâtiment existant dans la limite d'un niveau supplémentaire ou de la hauteur des constructions voisines, ainsi que la division d'une maison ou d'un immeuble en plusieurs logements, sont autorisées de plein droit, nonobstant toute règle contraire de densité, d'emprise au sol ou de nombre minimal de places de stationnement, sous la seule réserve de la solidité structurelle et des articles 6, 7 et 12.",
+      "texte": "En zone déjà urbanisée desservie par les réseaux, la surélévation d'un bâtiment existant dans la limite d'un niveau supplémentaire ou de la hauteur des constructions voisines, ainsi que la division d'une maison ou d'un immeuble en plusieurs logements, sont autorisées de plein droit, nonobstant toute règle contraire de densité, d'emprise au sol ou de nombre minimal de places de stationnement, sous la seule réserve de la solidité structurelle, des articles 6, 7 et 12, et d'une opposition motivée de la commune fondée exclusivement sur la saturation avérée et objective des réseaux publics d'eau, d'assainissement ou d'électricité.",
       "sources_ue": [],
-      "sources_const_juris": [],
+      "sources_const_juris": [
+        "Art. 72 Constitution (libre administration préservée sur motif objectif de capacité des réseaux)"
+      ],
       "replaces_old": "Règles de COS résiduelles, obligations de places de parking par logement, limitations arbitraires de hauteur",
-      "surtranspositions_supprimees": "Libération immédiate de la surélévation et de la division parcellaire là où les logements manquent."
+      "surtranspositions_supprimees": "Libération immédiate de la surélévation et de la division parcellaire sans risque de censure art. 72."
     },
     {
       "num": 10,
@@ -700,17 +702,17 @@
       "titre_section": "Titre I — Permis unique et délais garantis",
       "titre": "Participation électronique du public (Charte de l'environnement et Aarhus)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Lorsque la participation du public est requise par le droit de l'Union européenne (articles 5 ou 18) ou par l'article 7 de la Charte de l'environnement, elle s'effectue par voie électronique pendant une durée de quinze à trente jours, avec mise en ligne intégrale du dossier et synthèse motivée des observations. L'enquête publique papier avec commissaire enquêteur n'est pas requise.",
+      "texte": "Lorsque la participation du public est requise par le droit de l'Union européenne (articles 5 ou 18) ou par l'article 7 de la Charte de l'environnement, elle s'effectue par voie électronique pendant une durée de quinze à trente jours (au moins trente jours pour les projets soumis à évaluation environnementale de l'article 18), avec mise en ligne intégrale du dossier, accès gratuit garanti en mairie pour les personnes dépourvues d'équipement numérique et synthèse motivée des observations. L'enquête publique papier avec commissaire enquêteur n'est pas requise.",
       "sources_ue": [
         "32011L0092 (art. 6 : participation du public)",
         "32001L0042 (art. 6)"
       ],
       "sources_const_juris": [
-        "Charte de l'environnement art. 7",
+        "Charte de l'environnement art. 7 (Cons. const. 2012-262 QPC)",
         "Convention d'Aarhus art. 6"
       ],
       "replaces_old": "Enquêtes publiques papier longues et coûteuses (art. L123-1 et s. code de l'environnement)",
-      "surtranspositions_supprimees": "Généralisation de la participation électronique rapide conforme à Aarhus et à la Charte."
+      "surtranspositions_supprimees": "Généralisation de la participation électronique rapide conforme à Aarhus et à la Charte de l'environnement."
     },
     {
       "num": 20,
@@ -732,13 +734,13 @@
       "titre_section": "Titre II — Contentieux purgé et sécurisation des projets",
       "titre": "Intérêt à agir strictement réservé au voisin directement lésé",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Une personne autre que l'État ou la commune n'est recevable à former un recours contre une autorisation de construire que si la construction est de nature à affecter directement, personnellement et matériellement les conditions d'occupation, d'utilisation ou de jouissance du bien qu'elle détient ou occupe dans le voisinage immédiat. Toute association constituée moins de deux ans avant le dépôt du permis est irrecevable.",
+      "texte": "Une personne autre que l'État ou la commune n'est recevable à former un recours contre une autorisation de construire que si la construction est de nature à affecter directement, personnellement et matériellement les conditions d'occupation, d'utilisation ou de jouissance du bien qu'elle détient ou occupe dans le voisinage immédiat. Une association n'est recevable que si ses statuts ont été déposés au moins un an avant l'affichage en mairie de la demande.",
       "sources_ue": [],
       "sources_const_juris": [
-        "Cons. const. (conciliation droit au recours effectif art. 16 DDHC et sécurité juridique)"
+        "Cons. const. 2018-772 DC (loi ELAN : validation de l'ancienneté associative d'un an au regard de l'art. 16 DDHC)"
       ],
       "replaces_old": "Art. L600-1-2 du code de l'urbanisme (interprété largement par les juridictions)",
-      "surtranspositions_supprimees": "Fermeture des recours dilatoires d'associations créées ad hoc ou de voisins éloignés."
+      "surtranspositions_supprimees": "Fermeture des recours dilatoires d'associations créées ad hoc, calée sur le seuil déjà validé par le Conseil constitutionnel."
     },
     {
       "num": 22,
@@ -1034,14 +1036,15 @@
       "titre_section": "Titre I — Liberté locative et protection de la propriété",
       "titre": "Expulsion rapide en cas d'impayé ou de squat",
       "nature": "ORDRE_PUBLIC_CONSTITUTION",
-      "texte": "1. En cas d'occupation sans droit ni titre (squat) d'un logement ou d'un local, le préfet procède à l'évacuation forcée dans un délai maximal de quarante-huit heures sur simple preuve de la propriété.\n2. En cas de défaut de paiement du loyer pendant deux mois consécutifs, la clause résolutoire acquiert plein effet après un commandement demeuré infructueux quinze jours ; le juge constate la résiliation en référé sous trente jours et ordonne l'expulsion.\n3. La trêve hivernale ne s'applique pas aux occupants sans droit ni titre ni aux locataires de mauvaise foi n'ayant entrepris aucune démarche de règlement. Tout refus ou retard de l'État à accorder le concours de la force publique ouvre droit de plein droit au remboursement mensuel intégral du loyer et des charges par l'État au propriétaire.",
+      "texte": "1. En cas d'occupation sans droit ni titre (squat) d'un logement ou d'un local, le préfet met en demeure l'occupant de quitter les lieux et procède à l'évacuation forcée dans un délai maximal de quarante-huit heures sur simple preuve de la propriété, sous réserve du droit au recours en référé suspensif devant le juge administratif statuant sous quarante-huit heures.\n2. En cas de défaut de paiement du loyer pendant deux mois consécutifs, la clause résolutoire acquiert plein effet après un commandement demeuré infructueux quinze jours ; le juge constate la résiliation en référé sous trente jours et ordonne l'expulsion.\n3. La trêve hivernale ne s'applique pas aux occupants sans droit ni titre ni aux locataires de mauvaise foi n'ayant entrepris aucune démarche de règlement. Tout refus ou retard de l'État à accorder le concours de la force publique ouvre droit de plein droit au remboursement mensuel intégral du loyer et des charges par l'État au propriétaire.",
       "sources_ue": [],
       "sources_const_juris": [
-        "Art. 17 DDHC",
-        "CEDH (droit au respect des biens, arrêt Matheus c/ France)"
+        "Art. 16 et 17 DDHC",
+        "Cons. const. 2023-853 DC (loi anti-squat : validation de l'évacuation accélérée avec recours rapide)",
+        "CEDH (arrêt Matheus c/ France)"
       ],
       "replaces_old": "Art. L412-1 à L412-8 CPCE (procédures d'expulsion de 18 à 36 mois dissuadant la location aux ménages modestes)",
-      "surtranspositions_supprimees": "Fin du risque d'impayé interminable : libère massivement l'offre locative sans exiger de garants excessifs."
+      "surtranspositions_supprimees": "Fin du risque d'impayé interminable, blindé sur la jurisprudence 2023-853 DC du Conseil constitutionnel."
     },
     {
       "num": 45,

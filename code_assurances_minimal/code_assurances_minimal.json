@@ -1,0 +1,1097 @@
+{
+  "generated_at": "2026-12-15 13:16:51",
+  "title": "Code des assurances minimal (V1.0 — 50 articles)",
+  "compiler_checks": {
+    "status": "PASS",
+    "articles_count": 50,
+    "words_count": 2384,
+    "broken_internal_refs": [],
+    "internal_edges_count": 9,
+    "typos": [],
+    "eu_requirements_total": 14,
+    "eu_requirements_ok": 14,
+    "eu_requirements_anchored": 14,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 10,
+    "nature_breakdown": {
+      "ORDRE_PUBLIC_CONSTITUTION": 4,
+      "ORDRE_PUBLIC_UE": 31,
+      "SUPPLETIF": 6,
+      "ORDRE_PUBLIC_MINIMAL": 9
+    }
+  },
+  "before_after": {
+    "old_articles": 2370,
+    "new_articles": 50,
+    "articles_reduction_pct": 97.89,
+    "old_words": 419431,
+    "new_words": 2384,
+    "words_reduction_pct": 99.43,
+    "reading_time_old_hours": 31.8,
+    "reading_time_new_minutes": 11.0
+  },
+  "eu_conformity_matrix": [
+    {
+      "id": "SOL-01",
+      "act": "32009L0138",
+      "art_ue": "Art. 14, 145–149",
+      "ancre": "agrément",
+      "articles": [
+        25
+      ],
+      "mots_code": [
+        "agrément",
+        "2009/138/CE",
+        "libre prestation de services"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "SOL-02",
+      "act": "32009L0138",
+      "art_ue": "Art. 21, 181",
+      "ancre": "approbation préalable",
+      "articles": [
+        2
+      ],
+      "mots_code": [
+        "approbation préalable",
+        "2009/138/CE"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "SOL-03",
+      "act": "32009L0138",
+      "art_ue": "Art. 76, 100, 128",
+      "ancre": "capital de solvabilité requis",
+      "articles": [
+        27
+      ],
+      "mots_code": [
+        "provisions techniques",
+        "capital de solvabilité requis",
+        "minimum de capital requis"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "SOL-04",
+      "act": "32009L0138",
+      "art_ue": "Art. 41, 45, 132",
+      "ancre": "principe de la personne prudente",
+      "articles": [
+        28
+      ],
+      "mots_code": [
+        "principe de la personne prudente",
+        "ORSA"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "SOL-05",
+      "act": "32009L0138",
+      "art_ue": "Art. 186",
+      "ancre": "délai de renonciation",
+      "articles": [
+        10
+      ],
+      "mots_code": [
+        "renonciation",
+        "trente jours"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "SOL-06",
+      "act": "32009L0138",
+      "art_ue": "Art. 200, 201",
+      "ancre": "protection juridique",
+      "articles": [
+        24
+      ],
+      "mots_code": [
+        "protection juridique",
+        "libre choix de son avocat"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "SOL-07",
+      "act": "32009L0138",
+      "art_ue": "Art. 267–296",
+      "ancre": "créances d’assurance",
+      "articles": [
+        34
+      ],
+      "mots_code": [
+        "privilège absolu",
+        "provisions techniques"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "IDD-01",
+      "act": "32016L0097",
+      "art_ue": "Art. 1 § 3",
+      "ancre": "600 EUR",
+      "articles": [
+        37
+      ],
+      "mots_code": [
+        "six cents euros",
+        "titre accessoire"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "IDD-02",
+      "act": "32016L0097",
+      "art_ue": "Art. 3, 4",
+      "ancre": "immatriculation",
+      "articles": [
+        36
+      ],
+      "mots_code": [
+        "immatriculés",
+        "2016/97"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "IDD-03",
+      "act": "32016L0097",
+      "art_ue": "Art. 10",
+      "ancre": "quinze heures",
+      "articles": [
+        38
+      ],
+      "mots_code": [
+        "quinze heures",
+        "responsabilité civile professionnelle"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "IDD-04",
+      "act": "32016L0097",
+      "art_ue": "Art. 17–20",
+      "ancre": "exigences et les besoins",
+      "articles": [
+        4,
+        39,
+        40
+      ],
+      "mots_code": [
+        "IPID",
+        "exigences et les besoins",
+        "rémunération"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "AUTO-01",
+      "act": "32009L0103",
+      "art_ue": "Art. 3, 9, 18",
+      "ancre": "action directe",
+      "articles": [
+        9,
+        16
+      ],
+      "mots_code": [
+        "action directe",
+        "6 450 000",
+        "1 300 000"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "AUTO-02",
+      "act": "32021L2118",
+      "art_ue": "Art. 10 bis, 16, 25 bis",
+      "ancre": "insolvabilité",
+      "articles": [
+        17,
+        18
+      ],
+      "mots_code": [
+        "relevé des sinistres",
+        "insolvabilité",
+        "2021/2118"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "IRRD-01",
+      "act": "32025L0001",
+      "art_ue": "Art. 5, 9, 26",
+      "ancre": "plans préventifs de redressement",
+      "articles": [
+        33
+      ],
+      "mots_code": [
+        "2025/1",
+        "60 %",
+        "40 %"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    }
+  ],
+  "eu_flexibilities": [
+    {
+      "id": "SA-01",
+      "source": "Directive 2009/138/CE art. 21 & 181",
+      "article": 2,
+      "detail": "Liberté tarifaire complète et abrogation du bonus-malus réglementaire uniforme."
+    },
+    {
+      "id": "SA-02",
+      "source": "Directive 2009/138/CE art. 132",
+      "article": 28,
+      "detail": "Liberté totale d'investissement selon le principe de la personne prudente (fin des quotas étatiques)."
+    },
+    {
+      "id": "SA-03",
+      "source": "Directive 2009/138/CE art. 29 § 3",
+      "article": 29,
+      "detail": "Proportionnalité maximale pour petits assureurs et captives."
+    },
+    {
+      "id": "SA-04",
+      "source": "Directive (UE) 2016/97 art. 1 § 3",
+      "article": 37,
+      "detail": "Exemption complète des intermédiaires accessoires jusqu'à 600 €/an."
+    },
+    {
+      "id": "SA-05",
+      "source": "Directive (UE) 2016/97 art. 22 § 1 & § 3",
+      "article": 12,
+      "detail": "Dispense grands risques et maintien de la liberté totale des commissions."
+    },
+    {
+      "id": "SA-06",
+      "source": "Directive (UE) 2025/1 (IRRD) art. 5 & 9",
+      "article": 33,
+      "detail": "Seuils de couverture 60 % / 40 % exemptant les petits assureurs des plans IRRD."
+    },
+    {
+      "id": "SA-07",
+      "source": "Règlement délégué (UE) 2015/35",
+      "article": 26,
+      "detail": "Application directe remplaçant ~600 articles réglementaires nationaux."
+    },
+    {
+      "id": "SA-08",
+      "source": "Art. 4 DDHC (hors obligations UE)",
+      "article": 15,
+      "detail": "Abrogation d'environ 100 assurances obligatoires nationales et de la surprime CatNat uniforme."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RA-01",
+      "source": "Politique publique des risques climatiques (fin du régime CatNat uniforme)",
+      "articles": [
+        20
+      ],
+      "risque": "Aucune règle européenne ni constitutionnelle n'impose le régime CatNat à surprime uniforme, mais sa suppression exposerait certains propriétaires situés en zones très inondables ou argileuses à des primes actuarielles élevées ou à des refus d'assurance.",
+      "option": "Prévoir une transition progressive sur 5 ans et une aide budgétaire ciblée pour le rachat ou la protection des habitations existantes en zone rouge."
+    },
+    {
+      "id": "RA-02",
+      "source": "Directive 2009/138/CE (art. 132) & révision Solvabilité II 2024",
+      "articles": [
+        26,
+        27,
+        29
+      ],
+      "risque": "Le renvoi au règlement délégué (UE) 2015/35 couvre l'essentiel du pilier 1, mais certains paramètres de transposition de la révision Solvabilité II (2025) nécessiteront un décret technique minimal d'actualisation.",
+      "option": "Publier un décret technique d'exécution strictement calé sur les paramètres UE sans ajout national."
+    },
+    {
+      "id": "RA-03",
+      "source": "Art. 4 et 16 DDHC (non-rétroactivité & économie des contrats)",
+      "articles": [
+        5,
+        10,
+        45
+      ],
+      "risque": "La suppression des facultés légales de résiliation infra-annuelle ne peut s'appliquer rétroactivement aux contrats en cours sans porter atteinte aux situations légalement acquises.",
+      "option": "Garanti par l'article 45 : le nouveau régime s'applique uniquement aux contrats conclus ou renouvelés après l'entrée en vigueur."
+    }
+  ],
+  "executable_tests": [
+    {
+      "name": "Art.2: liberté tarifaire et fin du bonus-malus légal",
+      "passed": true,
+      "detail": "Art. 21 & 181 Solvabilité II"
+    },
+    {
+      "name": "Art.10: renonciation assurance-vie 30 jours UE",
+      "passed": true,
+      "detail": "Art. 186 Solvabilité II"
+    },
+    {
+      "name": "Art.15: abrogation des ~100 assurances obligatoires nationales",
+      "passed": true,
+      "detail": "Retour au socle UE + décennale"
+    },
+    {
+      "name": "Art.16: plafonds minimaux RC auto UE",
+      "passed": true,
+      "detail": "Art. 9 dir. 2009/103 modifiée 2021/2118"
+    },
+    {
+      "name": "Art.17: offre motivée 3 mois & relevé 5 ans harmonisé",
+      "passed": true,
+      "detail": "Art. 16 & 22 dir. 2009/103"
+    },
+    {
+      "name": "Art.20: fin de la surprime CatNat uniforme",
+      "passed": true,
+      "detail": "Tarification actuarielle libre"
+    },
+    {
+      "name": "Art.33: seuils IRRD 60 % / 40 %",
+      "passed": true,
+      "detail": "Exemption petits assureurs dir. 2025/1"
+    },
+    {
+      "name": "Art.36: fin des associations obligatoires de courtiers",
+      "passed": true,
+      "detail": "Fin de la surtransposition 2021"
+    },
+    {
+      "name": "Art.37: exemption intermédiaires accessoires 600 €/an",
+      "passed": true,
+      "detail": "Art. 1 § 3 IDD"
+    },
+    {
+      "name": "Art.45: blindage constitutionnel non-rétroactivité",
+      "passed": true,
+      "detail": "Art. 4 & 16 DDHC"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre I — Formation, tarification et exécution du contrat",
+      "titre": "Principe de liberté contractuelle en assurance",
+      "nature": "ORDRE_PUBLIC_CONSTITUTION",
+      "texte": "Le contrat d'assurance est librement conclu entre l'assureur et le souscripteur. L'objet de la garantie, les plafonds, les franchises, les exclusions, la durée, les modalités de résiliation et le montant de la prime sont librement convenus par les parties, sous la seule réserve des dispositions d'ordre public du présent code.",
+      "sources_ue": [],
+      "sources_const_juris": [
+        "Art. 4 DDHC (liberté contractuelle et liberté d'entreprendre)"
+      ],
+      "replaces_old": "Art. L111-1 à L112-10 (ordre public quasi général de l'art. L111-2 interdisant presque toute dérogation)",
+      "surtranspositions_supprimees": "Renversement de l'art. L111-2 : la liberté contractuelle redevient le principe."
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre I — Formation, tarification et exécution du contrat",
+      "titre": "Liberté tarifaire et vérité actuarielle (Solvabilité II)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "1. Conformément aux articles 21 et 181 de la directive 2009/138/CE (Solvabilité II), les entreprises d'assurance fixent librement leurs tarifs et conditions contractuelles, sans approbation préalable ni communication systématique à l'autorité de contrôle.\n2. Toute différenciation tarifaire fondée sur le sexe est interdite conformément à la directive 2004/113/CE. La clause réglementaire obligatoire de réduction-majoration (bonus-malus) et tout gel administratif des primes sont abrogés.",
+      "sources_ue": [
+        "32009L0138 (Directive 2009/138/CE Solvabilité II, art. 21 et 181)",
+        "Directive 2004/113/CE"
+      ],
+      "sources_const_juris": [
+        "CJUE 1er mars 2011, Test-Achats, C-236/09"
+      ],
+      "replaces_old": "Art. A121-1 annexe (barème légal unique de bonus-malus imposé à tous les assureurs)",
+      "surtranspositions_supprimees": "Fin du barème étatique uniforme de bonus-malus : concurrence tarifaire libre sur l'historique réel."
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre I — Formation, tarification et exécution du contrat",
+      "titre": "Déclaration du risque et bonne foi",
+      "nature": "SUPPLETIF",
+      "texte": "Le souscripteur répond exactement aux questions posées par l'assureur avant la conclusion du contrat. La fausse déclaration intentionnelle qui change l'objet du risque entraîne la nullité du contrat ; l'omission ou l'inexactitude non intentionnelle donne lieu, à défaut de stipulation contraire, à une réduction proportionnelle de l'indemnité.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L113-2, L113-8 et L113-9",
+      "surtranspositions_supprimees": "Règle claire et concise sans formalisme papier piège."
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre I — Formation, tarification et exécution du contrat",
+      "titre": "Information précontractuelle standardisée (IPID et PRIIPs)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Avant la conclusion d'un contrat d'assurance non-vie avec un consommateur, le distributeur fournit gratuitement le document d'information normalisé sur le produit d'assurance (IPID) prévu à l'article 20 de la directive (UE) 2016/97. Pour les produits d'investissement fondés sur l'assurance, le document d'informations clés est exclusivement régi par le règlement (UE) n° 1286/2014 (PRIIPs), d'application directe.",
+      "sources_ue": [
+        "32016L0097 (Directive (UE) 2016/97 IDD, art. 20 § 5 à 8)",
+        "Règlement (UE) n° 1286/2014 (PRIIPs)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L112-2 et fiches d'information nationales redondantes",
+      "surtranspositions_supprimees": "Un seul document européen (IPID / KID), suppression des surcouches documentaires françaises."
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre I — Formation, tarification et exécution du contrat",
+      "titre": "Durée et résiliation libres",
+      "nature": "SUPPLETIF",
+      "texte": "La durée du contrat, sa reconduction et ses modalités de résiliation sont librement fixées par les parties. À défaut de stipulation contraire, tout contrat à reconduction tacite peut être résilié par voie électronique à chaque échéance annuelle moyennant un préavis d'un mois. Les obligations légales imposant une résiliation infra-annuelle à tout moment sont abrogées.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L113-15-2 (loi Hamon résiliation à tout moment), loi Chatel formaliste",
+      "surtranspositions_supprimees": "Retour à la liberté contractuelle sur la durée et les engagements pluriannuels."
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre I — Formation, tarification et exécution du contrat",
+      "titre": "Paiement de la prime et suspension de garantie",
+      "nature": "SUPPLETIF",
+      "texte": "À défaut de paiement d'une prime à son échéance et sauf stipulation contraire du contrat, la garantie est suspendue quinze jours après une mise en demeure adressée par voie électronique ou postale, et le contrat peut être résilié dix jours après l'expiration de ce délai.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L113-3 (délai rigide de 30 + 10 jours par lettre recommandée papier)",
+      "surtranspositions_supprimees": "Modernisation électronique et raccourcissement des délais en cas d'impayé."
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre I — Formation, tarification et exécution du contrat",
+      "titre": "Déclaration et règlement des sinistres",
+      "nature": "SUPPLETIF",
+      "texte": "Les délais et modalités de déclaration et de règlement des sinistres sont librement fixés au contrat. En assurance de dommages, l'indemnité ne peut excéder le montant du préjudice réel prouvé (principe indemnitaire) et l'assureur qui a payé l'indemnité est subrogé dans les droits et actions de l'assuré contre les tiers responsables.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L113-2, L121-1 et L121-12",
+      "surtranspositions_supprimees": "Codification concise du principe indemnitaire et de la subrogation."
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre I — Formation, tarification et exécution du contrat",
+      "titre": "Clauses d'exclusion",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "Toute clause d'exclusion de garantie est valable dès lors qu'elle est formulée en termes clairs, précis et lisibles dans le contrat remis au souscripteur, sans exigence typographique formelle sanctionnée par la nullité automatique.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L112-4 et L113-1 (jurisprudence tatillonne annulant les exclusions pour absence de caractères « très apparents »)",
+      "surtranspositions_supprimees": "Fin du contentieux formaliste sur la police d'écriture des exclusions."
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre I — Formation, tarification et exécution du contrat",
+      "titre": "Assurance de responsabilité et action directe",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "Dans les assurances de responsabilité rendues obligatoires par le Livre II, le tiers lésé dispose d'un droit d'action directe à l'encontre de l'assureur garantissant la responsabilité civile de la personne responsable, conformément à l'article 18 de la directive 2009/103/CE.",
+      "sources_ue": [
+        "32009L0103 (Directive 2009/103/CE, art. 18 : droit d'action directe)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L124-3",
+      "surtranspositions_supprimees": "Action directe garantie au plancher UE."
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre II — Assurance-vie, épargne et grands risques",
+      "titre": "Assurance-vie, capitalisation et épargne retraite libres",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "1. Les contrats d'assurance sur la vie, de capitalisation et d'épargne retraite sont librement structurés (fonds en euros, unités de compte, actifs cotés ou non cotés), sans quota étatique d'allocation ni obligation de fléchage vers des fonds publics ou sectoriels.\n2. Conformément à l'article 186 de la directive 2009/138/CE, le preneur d'un contrat individuel d'assurance sur la vie dispose d'un délai de renonciation de trente jours calendaires à compter du moment où il est informé que le contrat est conclu.",
+      "sources_ue": [
+        "32009L0138 (Directive 2009/138/CE, art. 186 : délai de renonciation)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L132-1 à L132-31, loi Industrie verte (quotas obligatoires de non-coté)",
+      "surtranspositions_supprimees": "Suppression des quotas étatiques d'investissement sur l'épargne des Français."
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre II — Assurance-vie, épargne et grands risques",
+      "titre": "Liberté de choix de l'assurance emprunteur",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Conformément à l'article 12, paragraphe 4, de la directive 2014/17/UE, lorsque le prêteur exige une assurance en garantie d'un crédit immobilier, il accepte tout contrat proposé par un autre assureur présentant un niveau de garantie équivalent, sans pouvoir modifier le taux d'intérêt du prêt ni facturer de frais de délégation.",
+      "sources_ue": [
+        "32014L0017 (Directive 2014/17/UE, art. 12 § 4)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Lois Lagarde, Hamon, Bourquin, Lemoine superposées",
+      "surtranspositions_supprimees": "Principe clair et direct d'équivalence de garanties conforme au droit UE."
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre II — Assurance-vie, épargne et grands risques",
+      "titre": "Grands risques professionnels et coassurance",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Les contrats portant sur des grands risques au sens de l'article 13, point 27, de la directive 2009/138/CE (transports maritimes/aériens, crédit-caution professionnelle et entreprises dépassant deux des seuils : 6,2 millions d'euros de bilan, 12,8 millions de chiffre d'affaires, 250 salariés) relèvent de la liberté contractuelle intégrale et sont dispensés des obligations d'information et de conseil destinées aux particuliers.",
+      "sources_ue": [
+        "32009L0138 (art. 13 § 27)",
+        "32016L0097 (art. 22 § 1 : dispense grands risques)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L111-6",
+      "surtranspositions_supprimees": "Activation pleine de la dispense européenne grands risques."
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre II — Assurance-vie, épargne et grands risques",
+      "titre": "Prescription",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "Toutes actions dérivant d'un contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance, et par cinq ans pour les contrats d'assurance sur la vie à l'égard du bénéficiaire distinct du souscripteur.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L114-1 à L114-3 (nullité jurisprudentielle de la prescription si non recopiée mot pour mot dans la police)",
+      "surtranspositions_supprimees": "Fin du piège contentieux de l'inopposabilité de la prescription."
+    },
+    {
+      "num": 14,
+      "livre": "Livre I — Liberté du contrat d'assurance",
+      "titre_section": "Titre II — Assurance-vie, épargne et grands risques",
+      "titre": "Assurances collectives et de groupe",
+      "nature": "SUPPLETIF",
+      "texte": "Les entreprises, associations et mutuelles peuvent librement souscrire des contrats d'assurance de groupe au profit de leurs membres ou salariés selon les modalités convenues avec l'assureur.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L141-1 à L141-7",
+      "surtranspositions_supprimees": "Simplification du régime des assurances collectives."
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Principe de liberté de s'assurer et abrogation des obligations nationales",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "Nul n'est tenu de souscrire un contrat d'assurance, hormis l'assurance responsabilité civile automobile exigée par le droit de l'Union européenne (article 16), l'assurance responsabilité décennale des constructeurs professionnels (article 21) et les assurances internationales maritimes ou aériennes (article 23). Toutes les autres obligations légales nationales d'assurance (notamment dommages-ouvrage pour les particuliers, assurance habitation locataire, assurance scolaire et obligations corporatistes non exigées par l'Union) sont abrogées.",
+      "sources_ue": [],
+      "sources_const_juris": [
+        "Art. 4 DDHC (liberté contractuelle)"
+      ],
+      "replaces_old": "Plus de 100 obligations légales d'assurance dispersées dans le code des assurances et 20 autres codes",
+      "surtranspositions_supprimees": "Suppression d'environ 100 obligations d'assurance franco-françaises."
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Assurance responsabilité civile automobile obligatoire (plancher UE)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "1. Conformément aux articles 3 et 9 de la directive 2009/103/CE modifiée par la directive (UE) 2021/2118, tout véhicule automoteur mis en circulation en France fait l'objet d'une assurance couvrant la responsabilité civile pour les dommages corporels et matériels causés aux tiers.\n2. Les montants minimaux de couverture sont ceux fixés à l'article 9 de la directive précitée (6 450 000 euros par sinistre ou 1 300 000 euros par victime pour les dommages corporels, et 1 300 000 euros par sinistre pour les dommages matériels, révisés automatiquement selon les indices publiés par la Commission européenne).",
+      "sources_ue": [
+        "32009L0103 (Directive 2009/103/CE, art. 3 et 9)",
+        "32021L2118 (Directive (UE) 2021/2118)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L211-1 à L211-27",
+      "surtranspositions_supprimees": "Alignement strict sur le champ et les montants de la directive automobile."
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Relevé d'informations harmonisé et offre motivée sous 3 mois (Auto UE)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "1. Conformément à l'article 16 de la directive 2009/103/CE modifié par la directive (UE) 2021/2118, l'assureur délivre à tout preneur, dans les quinze jours de sa demande, un relevé des sinistres des cinq dernières années au format harmonisé européen ; aucun assureur ne peut traiter ce relevé de manière discriminatoire selon l'État membre d'origine.\n2. L'assureur présente à la victime une offre d'indemnisation motivée dans un délai maximal de trois mois à compter de la demande lorsque la responsabilité n'est pas contestée et le dommage quantifié, conformément à l'article 22 de la directive précitée.",
+      "sources_ue": [
+        "32009L0103 (art. 16 et 22)",
+        "32021L2118"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L211-9 à L211-13 et A121-1",
+      "surtranspositions_supprimees": "Format unique européen sans surcouche nationale."
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Fonds de garantie automobile et insolvabilité (plancher UE 2021/2118)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Un organisme indépendant garantit l'indemnisation des victimes d'accidents de la circulation causés par un véhicule non identifié ou non assuré (article 10 de la directive 2009/103/CE) ainsi que l'indemnisation des personnes lésées en cas d'insolvabilité de l'assureur automobile (articles 10 bis et 25 bis issus de la directive (UE) 2021/2118).",
+      "sources_ue": [
+        "32009L0103 (art. 10)",
+        "32021L2118 (art. 10 bis et 25 bis)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L421-1 à L421-17 (FGAO)",
+      "surtranspositions_supprimees": "Recentré sur le strict mandat européen d'indemnisation."
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Accès de dernier recours pour l'assurance automobile obligatoire",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "Tout conducteur essuyant deux refus d'assurance pour la seule garantie obligatoire prévue à l'article 16 peut saisir un bureau de tarification indépendant qui fixe une prime reflétant objectivement le niveau actuariel du risque présenté.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L212-1 à L212-3 (BCT étendu à plusieurs assurances nationales)",
+      "surtranspositions_supprimees": "Limité à la seule assurance RC automobile obligatoire, à tarif actuariel."
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Liberté de couverture des catastrophes naturelles (fin de la surprime CatNat forcée)",
+      "nature": "SUPPLETIF",
+      "texte": "La garantie des dommages causés par les catastrophes naturelles et événements climatiques est librement proposée, tarifée et réassurée par les assureurs selon l'exposition réelle des biens au risque. L'extension obligatoire uniforme, la surprime légale forfaitaire de 12 % ou 20 % et le monopole public de réassurance de la Caisse centrale de réassurance sont abrogés.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L125-1 à L125-6 (surprime uniforme 20 % pénalisant les zones peu exposées et subventionnant les constructions en zone inondable)",
+      "surtranspositions_supprimees": "Fin de la taxe CatNat uniforme : vérité des prix et incitation réelle à la prévention."
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Assurance responsabilité décennale des constructeurs professionnels",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "Tout constructeur professionnel soumis à la responsabilité décennale prévue à l'article 1792 du code civil justifie, à l'ouverture du chantier, d'une assurance couvrant cette responsabilité. L'assurance dommages-ouvrage est strictement facultative pour les particuliers.",
+      "sources_ue": [],
+      "sources_const_juris": [
+        "Art. 1792 Code civil"
+      ],
+      "replaces_old": "Art. L241-1 à L243-9 (assurance dommages-ouvrage obligatoire et bureau de tarification lourd)",
+      "surtranspositions_supprimees": "Maintien de la sécurité décennale pro et suppression de la dommages-ouvrage obligatoire particuliers."
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Fin des sur-taxes parafiscales sur les contrats d'assurance",
+      "nature": "ORDRE_PUBLIC_CONSTITUTION",
+      "texte": "Les contributions et taxes parafiscales affectées à des fonds sectoriels prélevées sur les contrats d'assurance en dehors des organismes exigés par le droit de l'Union européenne (article 18) relèvent exclusivement de la loi de finances.",
+      "sources_ue": [],
+      "sources_const_juris": [
+        "Art. 34 Constitution (consentement à l'impôt)"
+      ],
+      "replaces_old": "Empilement de contributions FGTI, FGAO, Fonds Barnier (12 %), taxe attentats",
+      "surtranspositions_supprimees": "Transparence budgétaire et allègement des primes d'assurance."
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Assurances aériennes et maritimes",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Les obligations d'assurance des transporteurs aériens et exploitants d'aéronefs sont exclusivement régies par le règlement (CE) n° 785/2004, d'application directe, et celles des navires par la directive 2009/20/CE et les conventions maritimes internationales ratifiées par la France.",
+      "sources_ue": [
+        "Règlement (CE) n° 785/2004",
+        "Directive 2009/20/CE"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Livre I titre VII (assurances maritimes et aériennes, ~120 articles)",
+      "surtranspositions_supprimees": "Renvoi direct aux textes UE et internationaux sans recopie."
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
+      "titre_section": "Titre I — Réduction au strict socle obligatoire",
+      "titre": "Protection juridique et libre choix de l'avocat (Solvabilité II)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Conformément aux articles 200 et 201 de la directive 2009/138/CE, tout contrat d'assurance de protection juridique reconnaît expressément à l'assuré le libre choix de son avocat dès lors qu'il est fait appel à un avocat pour défendre ses intérêts dans une procédure judiciaire ou administrative ou en cas de conflit d'intérêts.",
+      "sources_ue": [
+        "32009L0138 (art. 200 et 201)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L127-1 à L127-8",
+      "surtranspositions_supprimees": "Transposition concise et exacte des art. 200–201 Solvabilité II."
+    },
+    {
+      "num": 25,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Agrément unique et passeport européen (Solvabilité II)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "L'accès aux activités d'assurance et de réassurance est subordonné à un agrément administratif unique délivré par l'autorité de contrôle dans les conditions des articles 14 à 25 de la directive 2009/138/CE. Toute entreprise agréée dans un autre État membre de l'Espace économique européen exerce librement son activité en France en libre établissement ou en libre prestation de services sans agrément national supplémentaire.",
+      "sources_ue": [
+        "32009L0138 (art. 14 à 25, 145 à 149)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L321-1 à L321-11, L361-1 à L364-1",
+      "surtranspositions_supprimees": "Ouverture totale au marché unique européen de l'assurance."
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Application directe du règlement délégué Solvabilité II (2015/35)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Les règles techniques relatives à l'évaluation des actifs et passifs, aux provisions techniques, aux fonds propres, à la formule standard du capital de solvabilité requis et au reporting prudentiel sont exclusivement régies par le règlement délégué (UE) 2015/35, d'application directe, sans aucune exigence prudentielle nationale supplémentaire.",
+      "sources_ue": [
+        "Règlement délégué (UE) 2015/35 (d'application directe)",
+        "32009L0138"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Plus de 600 articles réglementaires R et A du Livre III recopiant ou sur-interprétant Solvabilité II",
+      "surtranspositions_supprimees": "Remplacement de ~600 articles réglementaires par l'application directe du règlement délégué UE."
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Provisions techniques, SCR et MCR (plancher Solvabilité II)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Toute entreprise d'assurance ou de réassurance constitue des provisions techniques suffisantes (article 76 de la directive 2009/138/CE) et détient en permanence des fonds propres éligibles couvrant le capital de solvabilité requis (SCR, article 100 de ladite directive) ainsi que le minimum de capital requis (MCR, article 128 de ladite directive).",
+      "sources_ue": [
+        "32009L0138 (art. 76, 100 et 128)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L351-1 à L352-9",
+      "surtranspositions_supprimees": "Strict plancher prudentiel européen, zéro coussin national supplémentaire."
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Gouvernance, ORSA et liberté d'investissement (principe de la personne prudente)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "1. Les entreprises d'assurance mettent en place un système de gouvernance proportionné et réalisent une évaluation interne des risques et de la solvabilité (ORSA), conformément aux articles 41 et 45 de la directive 2009/138/CE.\n2. Conformément à l'article 132 de la directive précitée, elles investissent librement l'ensemble de leurs actifs selon le seul principe de la personne prudente, sans liste réglementaire limitative d'actifs admissibles ni obligation nationale de placement.",
+      "sources_ue": [
+        "32009L0138 (art. 41, 45 et 132 : principe de la personne prudente)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L354-1 à L354-3 et plafonds nationaux historiques d'actifs",
+      "surtranspositions_supprimees": "Liberté complète d'allocation d'actifs conforme à l'art. 132 Solvabilité II."
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Proportionnalité pour les petits assureurs et captives",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Conformément à l'article 29, paragraphe 3, de la directive 2009/138/CE, les exigences de gouvernance, d'audit interne et de reporting s'appliquent de manière proportionnée à la nature, à l'ampleur et à la complexité des risques. Les petites entreprises d'assurance et les captives de réassurance bénéficient de l'ensemble des allègements et exemptions prévus par la directive.",
+      "sources_ue": [
+        "32009L0138 (art. 4 et art. 29 § 3)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Sur-application uniforme aux petites mutuelles et captives",
+      "surtranspositions_supprimees": "Activation pleine de la proportionnalité UE pour les acteurs de taille modeste."
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Libre recours à la réassurance internationale",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Les entreprises d'assurance sont libres de céder tout ou partie de leurs risques à tout réassureur agréé dans l'Union européenne ou établi dans un pays tiers reconnu équivalent conformément à l'article 172 de la directive 2009/138/CE, sans exigence nationale de nantissement ou de localisation d'actifs en France.",
+      "sources_ue": [
+        "32009L0138 (art. 172 et 173)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Restrictions historiques sur les cessions en réassurance",
+      "surtranspositions_supprimees": "Accès libre au marché mondial de la réassurance."
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Autorité de contrôle prudentiel indépendante (ACPR)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "L'Autorité de contrôle prudentiel et de résolution (ACPR) exerce de manière indépendante la surveillance prudentielle des entreprises d'assurance et coopère avec l'Autorité européenne des assurances et des pensions professionnelles (AEAPP), conformément aux articles 27 à 36 de la directive 2009/138/CE.",
+      "sources_ue": [
+        "32009L0138 (art. 27 à 36)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L310-12 et s.",
+      "surtranspositions_supprimees": "Recentrage sur la mission prudentielle UE."
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Résilience opérationnelle numérique (DORA)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "La gestion des risques liés aux technologies de l'information et de la communication des entreprises d'assurance est exclusivement régie par le règlement (UE) 2022/2554 (DORA), d'application directe.",
+      "sources_ue": [
+        "Règlement (UE) 2022/2554 (DORA, d'application directe)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Surcouches nationales cybersécurité ACPR",
+      "surtranspositions_supprimees": "Zéro surcouche au-delà du règlement DORA."
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Redressement et résolution des assureurs (strict plancher IRRD 2025/1)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Conformément à la directive (UE) 2025/1 (IRRD), l'autorité de résolution établit des plans préventifs de redressement et de résolution uniquement pour les entreprises présentant une importance systémique ou atteignant les seuils minimaux de couverture de marché fixés par la directive (60 % pour le redressement, 40 % pour la résolution), en exemptant les petites entreprises et en privilégiant la cession d'activités sans renflouement automatique par le contribuable.",
+      "sources_ue": [
+        "32025L0001 (Directive (UE) 2025/1 IRRD, art. 5, 9 et 26)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L311-1 à L311-59 (régime national anticipé)",
+      "surtranspositions_supprimees": "Activation des seuils exacts de couverture (60 % / 40 %) exemptant les petits assureurs."
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Liquidation et privilège absolu des assurés",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "En cas de liquidation d'une entreprise d'assurance, les créances d'assurance bénéficient d'un privilège absolu sur les actifs représentatifs des provisions techniques, conformément aux articles 267 à 296 de la directive 2009/138/CE.",
+      "sources_ue": [
+        "32009L0138 (Titre IV, art. 267 à 296)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L326-2 à L327-6",
+      "surtranspositions_supprimees": "Protection maximale des assurés sans bureaucratie superflue."
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Entreprises d'assurance et surveillance (Solvabilité II & IRRD)",
+      "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
+      "titre": "Comptes annuels et rapport sur la solvabilité (SFCR)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Les entreprises d'assurance établissent leurs comptes annuels conformément à la directive 91/674/CEE et publient annuellement un rapport sur leur solvabilité et leur situation financière conformément à l'article 51 de la directive 2009/138/CE.",
+      "sources_ue": [
+        "32009L0138 (art. 51)",
+        "Directive 91/674/CEE"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L341-1 à L345-2 et états nationaux redondants",
+      "surtranspositions_supprimees": "Suppression des états comptables nationaux redondants avec Solvabilité II."
+    },
+    {
+      "num": 36,
+      "livre": "Livre IV — Distribution d'assurances au strict plancher IDD",
+      "titre_section": "Titre I — Distribution d'assurances (IDD 2016/97/UE)",
+      "titre": "Immatriculation unique des intermédiaires et fin des associations obligatoires",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "1. Conformément aux articles 3 et 4 de la directive (UE) 2016/97 (IDD), les intermédiaires d'assurance et de réassurance sont immatriculés sur un registre électronique unique (ORIAS) donnant accès au passeport européen en libre établissement et libre prestation de services.\n2. L'obligation franco-française d'adhérer et de cotiser à une association professionnelle agréée pour exercer l'activité de courtage en assurance est abrogée.",
+      "sources_ue": [
+        "32016L0097 (Directive (UE) 2016/97 IDD, art. 3 et 4)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Loi du 8 avril 2021 (art. L513-3 : adhésion payante obligatoire des courtiers à une association agréée ACPR)",
+      "surtranspositions_supprimees": "Suppression de la cotisation corporatiste obligatoire aux associations de courtiers (100 % franco-français)."
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Distribution d'assurances au strict plancher IDD",
+      "titre_section": "Titre I — Distribution d'assurances (IDD 2016/97/UE)",
+      "titre": "Exemption des intermédiaires à titre accessoire (seuil UE 600 €)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Conformément à l'article 1er, paragraphe 3, de la directive (UE) 2016/97, le présent Livre ne s'applique pas aux intermédiaires d'assurance à titre accessoire proposant une assurance complémentaire à un bien ou un service dont la prime annuelle proratisée n'excède pas six cents euros (ou deux cents euros pour une durée inférieure ou égale à trois mois).",
+      "sources_ue": [
+        "32016L0097 (art. 1 § 3 : exemption 600 € / 200 €)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L513-1",
+      "surtranspositions_supprimees": "Activation intégrale du seuil européen d'exemption de 600 €/an."
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Distribution d'assurances au strict plancher IDD",
+      "titre_section": "Titre I — Distribution d'assurances (IDD 2016/97/UE)",
+      "titre": "Compétence, formation 15h et assurance RC professionnelle (plancher IDD)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Les distributeurs d'assurances satisfont aux conditions d'honorabilité, de connaissances appropriées, de formation professionnelle continue d'au moins quinze heures par an et d'assurance de responsabilité civile professionnelle aux montants minimaux fixés par l'article 10 de la directive (UE) 2016/97 (révisés par l'AEAPP), sans exigence supplémentaire.",
+      "sources_ue": [
+        "32016L0097 (art. 10 : 15 heures/an et RC professionnelle)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L512-5 à L512-7 et arrêtés détaillés",
+      "surtranspositions_supprimees": "Plancher exact de 15h/an IDD sans formalisme national."
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Distribution d'assurances au strict plancher IDD",
+      "titre_section": "Titre I — Distribution d'assurances (IDD 2016/97/UE)",
+      "titre": "Transparence et liberté des commissions",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Les distributeurs agissent de manière honnête, impartiale et professionnelle et informent le client, avant la conclusion du contrat, de la nature de leur rémunération (honoraire, commission ou combinaison) conformément aux articles 17 à 19 de la directive (UE) 2016/97. La rémunération par commission demeure entièrement libre.",
+      "sources_ue": [
+        "32016L0097 (art. 17, 18 et 19)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L521-1 à L521-3",
+      "surtranspositions_supprimees": "Faculté d'interdiction des commissions (art. 22 § 3 IDD) non exercée : liberté totale de rémunération."
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Distribution d'assurances au strict plancher IDD",
+      "titre_section": "Titre I — Distribution d'assurances (IDD 2016/97/UE)",
+      "titre": "Devoir de conseil proportionné",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Avant la conclusion d'un contrat, le distributeur précise les exigences et les besoins du client sur la base des informations obtenues de celui-ci et lui fournit des informations objectives sur le produit d'une manière proportionnée à sa complexité, conformément à l'article 20 de la directive (UE) 2016/97. Les contrats portant sur des grands risques (article 12) en sont dispensés.",
+      "sources_ue": [
+        "32016L0097 (art. 20 et 22 § 1)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L521-4 (formalisme lourd et contentieux extensif du devoir de conseil)",
+      "surtranspositions_supprimees": "Conseil strictement proportionné et plafonné aux exigences de l'art. 20 IDD."
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Distribution d'assurances au strict plancher IDD",
+      "titre_section": "Titre I — Distribution d'assurances (IDD 2016/97/UE)",
+      "titre": "Ventes croisées libres",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Lorsqu'un produit d'assurance est proposé conjointement avec un bien ou un service accessoire, le distributeur informe le client de la possibilité d'acheter les différents composants séparément et en précise les coûts respectifs, conformément à l'article 24 de la directive (UE) 2016/97, sans interdiction générale des offres groupées.",
+      "sources_ue": [
+        "32016L0097 (art. 24)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L521-5",
+      "surtranspositions_supprimees": "Liberté des offres couplées moyennant simple transparence UE."
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Distribution d'assurances au strict plancher IDD",
+      "titre_section": "Titre I — Distribution d'assurances (IDD 2016/97/UE)",
+      "titre": "Gouvernance produits et produits d'investissement (IBIP)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "La gouvernance des produits d'assurance et la distribution des produits d'investissement fondés sur l'assurance sont exclusivement régies par les articles 25 à 30 de la directive (UE) 2016/97 et ses règlements délégués européens, sans surcouche réglementaire nationale.",
+      "sources_ue": [
+        "32016L0097 (art. 25 à 30)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L522-1 à L522-7",
+      "surtranspositions_supprimees": "Alignement strict sur IDD et ses règlements délégués."
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Distribution d'assurances au strict plancher IDD",
+      "titre_section": "Titre I — Distribution d'assurances (IDD 2016/97/UE)",
+      "titre": "Médiation des litiges d'assurance",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Conformément à l'article 15 de la directive (UE) 2016/97, les consommateurs ont accès à une procédure extrajudiciaire indépendante de règlement des litiges d'assurance.",
+      "sources_ue": [
+        "32016L0097 (art. 15)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L152-1 et s.",
+      "surtranspositions_supprimees": "Maintien du socle UE sans lourdeur procédurale."
+    },
+    {
+      "num": 44,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Interprétation stricte et non-exercice des facultés de durcissement UE",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "Les dispositions du présent code qui transposent un acte de l'Union européenne s'interprètent conformément à cet acte. Toute restriction nationale à la liberté contractuelle ou tarifaire en assurance est d'interprétation stricte, et les facultés de durcissement ouvertes par les directives mentionnées au présent code sont réputées non exercées.",
+      "sources_ue": [],
+      "sources_const_juris": [
+        "Art. 4 DDHC",
+        "CJUE Marleasing C-106/89"
+      ],
+      "replaces_old": "—",
+      "surtranspositions_supprimees": "Clause de fermeture empêchant la recréation prétorienne ou réglementaire de surtranspositions."
+    },
+    {
+      "num": 45,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Sécurité juridique et non-rétroactivité des contrats en cours",
+      "nature": "ORDRE_PUBLIC_CONSTITUTION",
+      "texte": "Les contrats d'assurance régulièrement conclus avant l'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales et par la loi sous l'empire de laquelle ils ont été conclus, sauf accord exprès des parties ou disposition d'ordre public d'origine européenne.",
+      "sources_ue": [],
+      "sources_const_juris": [
+        "Art. 4 et 16 DDHC (Cons. const. : respect des situations légalement acquises et de l'économie des contrats légalement conclus)"
+      ],
+      "replaces_old": "—",
+      "surtranspositions_supprimees": "Blindage constitutionnel contre toute atteinte rétroactive aux contrats en cours."
+    },
+    {
+      "num": 46,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Consentement à l'impôt et fin des taxes cachées sur les primes",
+      "nature": "ORDRE_PUBLIC_CONSTITUTION",
+      "texte": "Aucune taxe, surprime obligatoire ou contribution parafiscale ne peut être ajoutée aux primes d'assurance en dehors d'une loi de finances.",
+      "sources_ue": [],
+      "sources_const_juris": [
+        "Art. 34 Constitution"
+      ],
+      "replaces_old": "Contributions diverses sur primes d'assurance",
+      "surtranspositions_supprimees": "Fin des taxes parafiscales opaques sur les assurés."
+    },
+    {
+      "num": 47,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Droit à l'erreur et mise en demeure préalable",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "Hors insuffisance de couverture du capital de solvabilité requis (article 27) ou fraude intentionnelle, toute sanction de l'autorité de contrôle est précédée d'une mise en demeure accordant un délai raisonnable de régularisation.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Procédures de sanction directes",
+      "surtranspositions_supprimees": "Droit à l'erreur généralisé."
+    },
+    {
+      "num": 48,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Sanctions proportionnées et dépénalisation",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Les manquements aux obligations d'ordre public du présent code donnent lieu aux sanctions administratives effectives, proportionnées et dissuasives prévues par les directives 2009/138/CE et (UE) 2016/97, prononcées par l'autorité mentionnée à l'article 31. Les manquements purement formels sont dépénalisés.",
+      "sources_ue": [
+        "32016L0097 (art. 33)",
+        "32009L0138 (art. 34)"
+      ],
+      "sources_const_juris": [
+        "Art. 8 DDHC (proportionnalité des peines)"
+      ],
+      "replaces_old": "Délits pénaux formels dispersés dans le code des assurances",
+      "surtranspositions_supprimees": "Dépénalisation des manquements administratifs."
+    },
+    {
+      "num": 49,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Clause de sauvegarde européenne",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Aucune disposition transposant un acte de l'Union européenne non reprise au présent code ne cesse de produire effet avant sa reprise ou sa codification dédiée.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "—",
+      "surtranspositions_supprimees": "Garantie anti-infraction UE."
+    },
+    {
+      "num": 50,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Abrogation de l'ancien code des assurances et entrée en vigueur",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "1. À l'entrée en vigueur du présent code, l'ensemble des parties législative, réglementaire et d'arrêtés de l'ancien code des assurances (2 370 articles) est abrogé, sous réserve de l'article 49.\n2. Le présent code entre en vigueur douze mois après sa promulgation.",
+      "sources_ue": [],
+      "sources_const_juris": [],
+      "replaces_old": "Intégralité du Code des assurances actuel (2 370 articles, 419 431 mots, 815 contraintes privées, 72 défauts linter)",
+      "surtranspositions_supprimees": "Abrogation intégrale de 2 370 articles au profit d'un code unifié de 50 articles."
+    }
+  ]
+}

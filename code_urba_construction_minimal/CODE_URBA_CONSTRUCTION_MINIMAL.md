@@ -1,7 +1,7 @@
 # Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)
 
 > **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `6,513` articles · `1,030,567` mots · `413` autorisations préalables  
-> **Après (Code minimal)** : **`60` articles** (`-99.08 %`) · **`3,457` mots** (`-99.66 %`)  
+> **Après (Code minimal)** : **`60` articles** (`-99.08 %`) · **`3,537` mots** (`-99.66 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `10` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté de construire, propriété et planification simplifiée
@@ -68,9 +68,9 @@ Les cartes de bruit stratégiques et plans d'action relatifs aux agglomérations
 
 #### Article 9 — Densification, surélévation et division de plein droit en zone urbaine *(`ORDRE_PUBLIC_MINIMAL`)*
 
-En zone déjà urbanisée desservie par les réseaux, la surélévation d'un bâtiment existant dans la limite d'un niveau supplémentaire ou de la hauteur des constructions voisines, ainsi que la division d'une maison ou d'un immeuble en plusieurs logements, sont autorisées de plein droit, nonobstant toute règle contraire de densité, d'emprise au sol ou de nombre minimal de places de stationnement, sous la seule réserve de la solidité structurelle et des articles 6, 7 et 12.
+En zone déjà urbanisée desservie par les réseaux, la surélévation d'un bâtiment existant dans la limite d'un niveau supplémentaire ou de la hauteur des constructions voisines, ainsi que la division d'une maison ou d'un immeuble en plusieurs logements, sont autorisées de plein droit, nonobstant toute règle contraire de densité, d'emprise au sol ou de nombre minimal de places de stationnement, sous la seule réserve de la solidité structurelle, des articles 6, 7 et 12, et d'une opposition motivée de la commune fondée exclusivement sur la saturation avérée et objective des réseaux publics d'eau, d'assainissement ou d'électricité.
 
-- **Surtranspositions supprimées** : Libération immédiate de la surélévation et de la division parcellaire là où les logements manquent.
+- **Surtranspositions supprimées** : Libération immédiate de la surélévation et de la division parcellaire sans risque de censure art. 72.
 
 #### Article 10 — Libre transformation des bureaux et locaux vacants en logements *(`ORDRE_PUBLIC_MINIMAL`)*
 
@@ -135,10 +135,10 @@ Conformément à la directive 2011/92/UE modifiée par la directive 2014/52/UE, 
 
 #### Article 19 — Participation électronique du public (Charte de l'environnement et Aarhus) *(`ORDRE_PUBLIC_UE`)*
 
-Lorsque la participation du public est requise par le droit de l'Union européenne (articles 5 ou 18) ou par l'article 7 de la Charte de l'environnement, elle s'effectue par voie électronique pendant une durée de quinze à trente jours, avec mise en ligne intégrale du dossier et synthèse motivée des observations. L'enquête publique papier avec commissaire enquêteur n'est pas requise.
+Lorsque la participation du public est requise par le droit de l'Union européenne (articles 5 ou 18) ou par l'article 7 de la Charte de l'environnement, elle s'effectue par voie électronique pendant une durée de quinze à trente jours (au moins trente jours pour les projets soumis à évaluation environnementale de l'article 18), avec mise en ligne intégrale du dossier, accès gratuit garanti en mairie pour les personnes dépourvues d'équipement numérique et synthèse motivée des observations. L'enquête publique papier avec commissaire enquêteur n'est pas requise.
 
 - **Plancher UE** : 32011L0092 (art. 6 : participation du public) ; 32001L0042 (art. 6)
-- **Surtranspositions supprimées** : Généralisation de la participation électronique rapide conforme à Aarhus et à la Charte.
+- **Surtranspositions supprimées** : Généralisation de la participation électronique rapide conforme à Aarhus et à la Charte de l'environnement.
 
 #### Article 20 — Permis accélérés pour les énergies renouvelables (plancher UE RED III) *(`ORDRE_PUBLIC_UE`)*
 
@@ -151,9 +151,9 @@ Les autorisations d'implantation d'équipements d'énergie solaire sur des struc
 
 #### Article 21 — Intérêt à agir strictement réservé au voisin directement lésé *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Une personne autre que l'État ou la commune n'est recevable à former un recours contre une autorisation de construire que si la construction est de nature à affecter directement, personnellement et matériellement les conditions d'occupation, d'utilisation ou de jouissance du bien qu'elle détient ou occupe dans le voisinage immédiat. Toute association constituée moins de deux ans avant le dépôt du permis est irrecevable.
+Une personne autre que l'État ou la commune n'est recevable à former un recours contre une autorisation de construire que si la construction est de nature à affecter directement, personnellement et matériellement les conditions d'occupation, d'utilisation ou de jouissance du bien qu'elle détient ou occupe dans le voisinage immédiat. Une association n'est recevable que si ses statuts ont été déposés au moins un an avant l'affichage en mairie de la demande.
 
-- **Surtranspositions supprimées** : Fermeture des recours dilatoires d'associations créées ad hoc ou de voisins éloignés.
+- **Surtranspositions supprimées** : Fermeture des recours dilatoires d'associations créées ad hoc, calée sur le seuil déjà validé par le Conseil constitutionnel.
 
 #### Article 22 — Délai de recours d'un mois et jugement rapide en 6 mois *(`ORDRE_PUBLIC_MINIMAL`)*
 
@@ -309,11 +309,11 @@ Le bailleur remet au locataire un logement ne présentant pas de risque manifest
 
 #### Article 44 — Expulsion rapide en cas d'impayé ou de squat *(`ORDRE_PUBLIC_CONSTITUTION`)*
 
-1. En cas d'occupation sans droit ni titre (squat) d'un logement ou d'un local, le préfet procède à l'évacuation forcée dans un délai maximal de quarante-huit heures sur simple preuve de la propriété.
+1. En cas d'occupation sans droit ni titre (squat) d'un logement ou d'un local, le préfet met en demeure l'occupant de quitter les lieux et procède à l'évacuation forcée dans un délai maximal de quarante-huit heures sur simple preuve de la propriété, sous réserve du droit au recours en référé suspensif devant le juge administratif statuant sous quarante-huit heures.
 2. En cas de défaut de paiement du loyer pendant deux mois consécutifs, la clause résolutoire acquiert plein effet après un commandement demeuré infructueux quinze jours ; le juge constate la résiliation en référé sous trente jours et ordonne l'expulsion.
 3. La trêve hivernale ne s'applique pas aux occupants sans droit ni titre ni aux locataires de mauvaise foi n'ayant entrepris aucune démarche de règlement. Tout refus ou retard de l'État à accorder le concours de la force publique ouvre droit de plein droit au remboursement mensuel intégral du loyer et des charges par l'État au propriétaire.
 
-- **Surtranspositions supprimées** : Fin du risque d'impayé interminable : libère massivement l'offre locative sans exiger de garants excessifs.
+- **Surtranspositions supprimées** : Fin du risque d'impayé interminable, blindé sur la jurisprudence 2023-853 DC du Conseil constitutionnel.
 
 #### Article 45 — Liberté de la location meublée et saisonnière (plancher UE 2024/1028) *(`ORDRE_PUBLIC_UE`)*
 
