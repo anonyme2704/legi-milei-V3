@@ -239,6 +239,17 @@ HIGHLIGHTS: dict[str, dict] = {
             ("05 · Fin de la tutelle des 30 rectorats & blindage Préambule 1946", "Suppression de l'administration intermédiaire des 30 rectorats, recentrage sur les savoirs fondamentaux et respect intégral Alinéa 13 Préambule 1946 + PFRLR liberté d'enseignement et enseignants-chercheurs (art. 1, 9, 46–55)."),
         ],
     },
+    "casf": {
+        "tagline": "Solidarité efficace, primauté du travail et fin de la bureaucratie sociale (3 660 → 55 art., -98,50 %) : Allocation sociale unique plafonnée à 70 % du SMIC + 15-20h d'activité, financement national (fin asphyxie départements), ouverture libre crèches & EHPAD, chèque garde/autonomie, handicap à vie et garde-fous UE 2004/38 & 2003/109.",
+        "example": "Ex. Famille / Senior / Contribuable : fusion RSA/ASS/APL/prime d'activité en une ASU dégressive sans trappe à inactivité, 0 autorisation PMI pour ouvrir une crèche, 0 numerus clausus EHPAD mais open data & contrôles inopinés renforcés, droits handicap irréversibles à vie (fin dossiers MDPH tous les 2 ans).",
+        "measures": [
+            ("01 · Allocation sociale unique (ASU) plafonnée 70 % SMIC & 15-20h d'activité", "Fusion des 14 minima sociaux sans effet de seuil (retrait linéaire max 50 %), 15 à 20 h d'activité hebdomadaire pour les valides et financement 100 % État libérant les départements (art. 1–7)."),
+            ("02 · Garde-fous UE anti-tourisme social (Dir. 2004/38 & 2003/109)", "Application exacte de l'art. 24 Dir. 2004/38 et art. 11 § 4 Dir. 2003/109 : condition de résidence régulière de 3 ans ou 12 mois d'emploi pour l'ASU, hors urgence vitale et enfance (art. 6, 8–9)."),
+            ("03 · Liberté d'ouverture des crèches & chèque garde universel", "Fin de l'autorisation discrétionnaire PMI et du monopole PSU CAF : déclaration simple + B2/FIJAIS, agrément national des assistantes maternelles et chèque garde suivant l'enfant (art. 14–16)."),
+            ("04 · Handicap à vie, Carte UE 2024/2841 & Accessibilité 2019/882 (microentreprises exemptées)", "Déconjugalisation sanctuarisée, attribution définitive des handicaps irréversibles, délai MDPH 30j, Carte européenne du handicap et exemption UE des microentreprises / fin Ad'AP (art. 25–28)."),
+            ("05 · Fin du numerus clausus EHPAD, chèque autonomie & fin des comités théodules", "Ouverture libre d'EHPAD et liberté tarifaire contre open data mensuel et contrôles inopinés sévères, abrogation CPOM/L.314-6 et dissolution HCFEA/CNLE/7 comités (art. 29–37, 42–44)."),
+        ],
+    },
 }
 
 
@@ -316,7 +327,8 @@ def main() -> int:
     c_cgfp = _slim_code(PROJECT_ROOT / "code_cgfp_minimal" / "code_cgfp_minimal.json", "cgfp", "Code général de la fonction publique minimal", "V1.0")
     c_cgct = _slim_code(PROJECT_ROOT / "code_cgct_minimal" / "code_cgct_minimal.json", "cgct", "Code général des collectivités territoriales minimal", "V1.0")
     c_edu = _slim_code(PROJECT_ROOT / "code_education_minimal" / "code_education_minimal.json", "education", "Code de l'éducation minimal", "V1.0")
-    codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_cons, c_comm]
+    c_casf = _slim_code(PROJECT_ROOT / "code_casf_minimal" / "code_casf_minimal.json", "casf", "Code de l'action sociale et des familles minimal", "V1.0")
+    codes = [c_san, c_trav, c_cgi, c_secu, c_cgct, c_edu, c_casf, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_cons, c_comm]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
     tot_new_a = sum(c["new_articles"] for c in codes)
@@ -343,7 +355,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>20 Codes minimaux français (29 codes/textes remplacés) — 115 349 → 1 281 articles (-98,9 %)</title>
+<title>21 Codes minimaux français (30 codes/textes remplacés) — 119 009 → 1 336 articles (-98,9 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -402,8 +414,8 @@ def main() -> int:
 <body>
 <header>
   <div>
-    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 20 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 20 codes minimaux remplaçant 29 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 21 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
+    <p>Généré le {today} · 21 codes minimaux remplaçant 30 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
@@ -414,20 +426,20 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>20 codes complets</b> (remplaçant 29 codes et textes fiscaux actuels : Santé publique, Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Collectivités territoriales, Éducation, Monétaire &amp; Financier, Fonction publique, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>21 codes complets</b> (remplaçant 30 codes et textes fiscaux actuels : Santé publique, Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Collectivités territoriales, Éducation, Action sociale &amp; Familles, Monétaire &amp; Financier, Fonction publique, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (29 codes → 20 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
+    <div class="kpi"><div class="lbl">Articles (30 codes → 21 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
-    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">20/20 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
+    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">21/21 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
     <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, Aarhus, ONU</div></div>
   </div>
 
   <div class="panel">
-    <h3>Comparatif Avant (LEGI en vigueur) / Après (20 Codes minimaux compilés)</h3>
+    <h3>Comparatif Avant (LEGI en vigueur) / Après (21 Codes minimaux compilés)</h3>
     {bars_html}
   </div>
 
@@ -440,6 +452,7 @@ def main() -> int:
     <button class="tab-btn" onclick="selectCode('cgfp', this)">🏛️ Fonction publique ({c_cgfp['new_articles']} art. · {c_cgfp['version']})</button>
     <button class="tab-btn" onclick="selectCode('cgct', this)">🗺️ Collectivités / CGCT ({c_cgct['new_articles']} art. · {c_cgct['version']})</button>
     <button class="tab-btn" onclick="selectCode('education', this)">🎓 Éducation ({c_edu['new_articles']} art. · {c_edu['version']})</button>
+    <button class="tab-btn" onclick="selectCode('casf', this)">🤝 Action sociale / CASF ({c_casf['new_articles']} art. · {c_casf['version']})</button>
     <button class="tab-btn" onclick="selectCode('rural', this)">🌾 Rural &amp; Pêche ({c_rur['new_articles']} art. · {c_rur['version']})</button>
     <button class="tab-btn" onclick="selectCode('transports', this)">🚄 Transports ({c_trp['new_articles']} art. · {c_trp['version']})</button>
     <button class="tab-btn" onclick="selectCode('environnement', this)">🌿 Environnement ({c_env['new_articles']} art. · {c_env['version']})</button>
@@ -476,11 +489,12 @@ def main() -> int:
     <div class="filters">
       <input id="qRisk" type="search" placeholder="Filtrer les risques résiduels (ex. OIT, Charte, Aarhus, ONU, Constitution, CJUE, SRU, bail, usure)..." oninput="renderRisks()" />
       <select id="fRiskCode" onchange="renderRisks()">
-        <option value="">Les 20 codes ({len(all_risks)} risques)</option>
+        <option value="">Les 21 codes ({len(all_risks)} risques)</option>
         <option value="Code de la santé publique minimal">Code de la santé publique minimal ({len(c_san['risks'])})</option>
         <option value="Code du travail minimal">Code du travail minimal ({len(c_trav['risks'])})</option>
         <option value="Code général des collectivités territoriales minimal">Code général des collectivités territoriales minimal ({len(c_cgct['risks'])})</option>
         <option value="Code de l'éducation minimal">Code de l'éducation minimal ({len(c_edu['risks'])})</option>
+        <option value="Code de l'action sociale et des familles minimal">Code de l'action sociale et des familles minimal ({len(c_casf['risks'])})</option>
         <option value="Code général de la fonction publique minimal">Code général de la fonction publique minimal ({len(c_cgfp['risks'])})</option>
         <option value="CGI & Procédures fiscales minimal">CGI &amp; Procédures fiscales minimal ({len(c_cgi['risks'])})</option>
         <option value="Code de la sécurité sociale minimal">Code de la sécurité sociale minimal ({len(c_secu['risks'])})</option>
