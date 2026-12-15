@@ -470,6 +470,50 @@ HIGHLIGHTS: dict[str, dict] = {
             ("05 · Coordination et exportabilité européennes directes (Règl. CE 883/2004)", "Totalisation des périodes et exportabilité sans réduction dans toute l'UE, open data actuariel à 30 ans (art. 5, 32, 41)."),
         ],
     },
+    "penal": {
+        "tagline": "Fermeté constitutionnelle maximale et clarté pénale (1 213 → 80 art., -93,40 %) : crime autonome d'appartenance à un gang/narcotrafic (10–20 ans + confiscation totale), peines planchers graduées en récidive (CC 2007-554 DC), cumul réel des peines, exécution effective des courtes peines et légitime défense clarifiée.",
+        "example": "Ex. Citoyen / Victime / Justice : appartenance à un gang/point de deal punie jusqu'à 20 ans + confiscation du patrimoine inexpliqué, planchers 1/2 puis 2/3 en récidive (dérogation spécialement motivée), fin de l'excuse d'ivresse volontaire, présomption de légitime défense au domicile/commerce, Dir. 2017/541 & 2011/93.",
+        "measures": [
+            ("01 · Crime autonome anti-gang & narcotrafic (10–20 ans + confiscation totale)", "Inspiration RICO/Salvador compatible Art. 8 DDHC : la simple appartenance active à un réseau criminel/narco est punie de 10 à 20 ans et de la confiscation des avoirs (art. 60–62)."),
+            ("02 · Peines planchers graduées en récidive & cumul réel des peines (CC 2007-554 DC)", "Plancher 1/2 puis 2/3 en récidive (le juge peut déroger par décision spécialement motivée), cumul réel pour crimes/violences graves et sûreté 2/3 obligatoire (art. 14–16)."),
+            ("03 · Exécution réelle des courtes peines & fin des crédits automatiques", "Abrogation de l'aménagement obligatoire ab initio des peines <= 1 an ; la peine prononcée est effectivement exécutée (non-rétroactif, Art. 8 DDHC, art. 15, 78)."),
+            ("04 · Légitime défense clarifiée au domicile/commerce & fin de l'excuse d'intoxication", "Présomption de légitime défense contre toute intrusion violente ; l'intoxication volontaire (alcool/drogue) n'exonère plus la responsabilité pénale (art. 8–9)."),
+            ("05 · Strict socle UE Terrorisme (2017/541) & Protection mineurs (2011/93)", "Sanctions maximales contre terrorisme, pédocriminalité et violences aux dépositaires de l'autorité, dépénalisation des contraventions bureaucratiques (art. 31–32, 57–58)."),
+        ],
+    },
+    "proc_pen": {
+        "tagline": "Procédure pénale rapide, efficace et blindée CEDH/UE (2 033 → 80 art., -96,06 %) : aucune nullité sans grief concret et démontré, comparution immédiate 48–72h + mandat de dépôt par principe, arsenal anti-gang complet sous JLD, cour d'assises pro anti-narco et Dir. 2013/48, 2012/13 & 2012/29.",
+        "example": "Ex. Victime / Enquêteur / Avocat : 0 remise en liberté pour vice de forme mineur sans atteinte réelle à la défense, jugement en 48–72h avec mandat de dépôt par principe en récidive/violences/drogue, saisies crypto/IMSI/repentis sous contrôle JLD (Art. 66 Const.) et droits de la défense UE 100 % sanctuarisés.",
+        "measures": [
+            ("01 · Fin des nullités abusives : aucun vice de forme sans grief concret prouvé", "Hors violation des droits fondamentaux UE/CEDH (avocat, information, torture), aucune procédure n'est annulée sans atteinte substantielle démontrée à la défense (art. 50)."),
+            ("02 · Comparution immédiate généralisée (48–72h) & mandat de dépôt par principe", "Réponse pénale immédiate pour flagrance, violences, armes, drogue et récidive ; mandat de dépôt à l'audience sauf motivation spéciale (art. 56–57)."),
+            ("03 · Arsenal anti-gang complet sous contrôle du JLD (Art. 66 Const.)", "Perquisitions nocturnes, IMSI-catchers, infiltration, saisie directe crypto-actifs, statut protecteur des repentis et témoins anonymes avec corroboration CEDH (art. 23–28)."),
+            ("04 · Cour d'assises professionnelle anti-narco/anti-terrorisme & visio-audiences", "Protection des jurés contre l'intimidation des gangs, délais d'instruction plafonnés et numérisation complète des dossiers (art. 36, 60–61)."),
+            ("05 · Socle UE intact : Avocat (2013/48), Information (2012/13) & Victimes (2012/29)", "Assistance de l'avocat dès la 1re heure de garde à vue, droit au silence, information complète des victimes et indemnisation prioritaire (art. 10–14, 18–20)."),
+        ],
+    },
+    "penitentiaire": {
+        "tagline": "Exécution intégrale des peines, régime haute sécurité 41-bis et travail obligatoire (1 786 → 50 art., -97,20 %) : quartiers anti-narco 41-bis validés CEDH, 30 000 places express (permis 3 mois, PPP, location UE), travail obligatoire Art. 4 § 3 CEDH payant les victimes, brouillage total et transfert 2008/909/JAI.",
+        "example": "Ex. Prison / Victime / Contribuable : chefs de gangs coupés de leurs réseaux (41-bis sous contrôle juge), 0 téléphone ni drone (brouillage intégral), tout détenu apte travaille (indemnisation prioritaire des victimes), fin des crédits auto & sortie 2/3, transfert systématique des détenus étrangers (2008/909/JAI).",
+        "measures": [
+            ("01 · Quartiers haute sécurité anti-narco/gangs (régime 41-bis validé CEDH)", "Cellule individuelle isolée, parloir hygiaphone enregistré, fouilles intégrales encadrées et contrôle périodique du juge (Enea / Provenzano c. Italie, art. 4–6)."),
+            ("02 · 30 000 places express (permis 3 mois, PPP, modulaire) & location UE", "Couplage indispensable pour 100 % d'exécution réelle sans violer Art. 3 CEDH (surpopulation), centres courtes peines dédiés et location transitoire dans l'UE (art. 2–3, 42)."),
+            ("03 · Travail pénitentiaire systématique (Art. 4 § 3 a) CEDH) au profit des victimes", "Obligation de travail ou formation pour tout détenu apte, ouverture des ateliers au privé et prélèvement prioritaire pour indemniser les parties civiles (art. 15–17)."),
+            ("04 · Fin des crédits automatiques de réduction de peine & de la sortie auto aux 2/3", "Réduction exceptionnelle plafonnée à 10 % pour mérite avéré (non-rétroactif), appel suspensif du parquet 24h et rétention de sûreté (CC 2008-562 DC, art. 27–30)."),
+            ("05 · Transfert systématique détenus étrangers (2008/909/JAI) & reconduite directe", "Exécution des peines dans le pays d'origine, reconduite directe à la levée d'écrou, brouillage total téléphones/drones et sécurité armée des surveillants ERIS (art. 6, 9, 13, 34)."),
+        ],
+    },
+    "cjpm": {
+        "tagline": "Justice des mineurs rapide, ferme et blindée PFRLR & Dir. UE 2016/800 (471 → 45 art., -90,45 %) : jugement en 15–30 jours (fin des 20 procédures impunies), excuse de minorité écartée par principe dès 16 ans (rétablissement motivé CC 2002-461 DC), CEF stricts et responsabilité financière réelle des parents.",
+        "example": "Ex. Victime / Tribunal pour enfants / Parents : réponse pénale en 15–30j (comparution rapide 72h dès 16 ans), excuse de minorité écartée par principe pour crimes/violences/narcotrafic/récidive (faculté motivée du juge), séparation stricte des adultes (2016/800), solidarité financière & tutelle allocations pour parents défaillants.",
+        "measures": [
+            ("01 · Réponse pénale immédiate en 15 à 30 jours & comparution rapide 72h", "Fin de la césure obligatoire (audience unique), max 2 alternatives avant jugement et défèrement en 72h dès 16 ans en flagrance/récidive (art. 16–18)."),
+            ("02 · Excuse de minorité écartée par principe dès 16 ans (PFRLR CC 2002-461 DC)", "Peines majeurs par principe pour crimes, violences graves, gangs, narcotrafic, armes ou récidive, avec rétablissement possible par décision spécialement motivée (art. 4, 21–22)."),
+            ("03 · Centres éducatifs fermés (CEF) stricts & révocation immédiate sur fugue", "Éloignement du quartier, uniforme, 0 téléphone, scolarité/métier obligatoire et incarcération immédiate en cas de fugue ou violence (art. 26–28, 33)."),
+            ("04 · Responsabilité financière & civile effective des parents défaillants", "Recouvrement direct des dommages aux victimes sur les parents, amende civile jusqu'à 3 000 € et tutelle/suspension ciblée des allocations sur carence prouvée (art. 29–31)."),
+            ("05 · Sanctuarisation PFRLR & Dir. (UE) 2016/800 (avocat, parents, séparation adultes)", "Juridictions spécialisées intactes, avocat obligatoire dès la 1re audition, information du titulaire de la responsabilité parentale et détention séparée des adultes (art. 1, 7, 11–14, 25)."),
+        ],
+    },
 }
 
 
@@ -568,7 +612,11 @@ def main() -> int:
     c_mut = _slim_code(PROJECT_ROOT / "code_mutualite_minimal" / "code_mutualite_minimal.json", "mutualite", "Code de la mutualité minimal", "V1.0")
     c_voi = _slim_code(PROJECT_ROOT / "code_voirie_minimal" / "code_voirie_minimal.json", "voirie", "Code de la voirie routière minimal", "V1.0")
     c_pen = _slim_code(PROJECT_ROOT / "code_pensions_minimal" / "code_pensions_minimal.json", "pensions", "Code unique des pensions (3 codes) minimal", "V1.0")
-    codes = [c_san, c_trav, c_cgi, c_cibs, c_secu, c_pen, c_cgct, c_edu, c_casf, c_def, c_csi, c_ces, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_mut, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_voi, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cja, c_coj, c_cjf, c_ele, c_cons, c_comm]
+    c_penal = _slim_code(PROJECT_ROOT / "code_penal_minimal" / "code_penal_minimal.json", "penal", "Code pénal minimal (fermeté constitutionnelle)", "V1.0")
+    c_cpp = _slim_code(PROJECT_ROOT / "code_proc_pen_minimal" / "code_proc_pen_minimal.json", "proc_pen", "Code de procédure pénale minimal", "V1.0")
+    c_penit = _slim_code(PROJECT_ROOT / "code_penitentiaire_minimal" / "code_penitentiaire_minimal.json", "penitentiaire", "Code pénitentiaire minimal (41-bis)", "V1.0")
+    c_cjpm = _slim_code(PROJECT_ROOT / "code_cjpm_minimal" / "code_cjpm_minimal.json", "cjpm", "Code justice pénale des mineurs (CJPM) minimal", "V1.0")
+    codes = [c_san, c_trav, c_cgi, c_cibs, c_secu, c_pen, c_cgct, c_edu, c_casf, c_def, c_csi, c_ces, c_penal, c_cpp, c_penit, c_cjpm, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_mut, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_voi, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cja, c_coj, c_cjf, c_ele, c_cons, c_comm]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
     tot_new_a = sum(c["new_articles"] for c in codes)
@@ -595,7 +643,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>41 Codes minimaux français (52 codes/textes remplacés · 91,5 % du droit) — 145 578 → 2 306 articles (-98,4 %)</title>
+<title>45 Codes minimaux français (56 codes/textes remplacés · 95,0 % du droit) — 151 081 → 2 561 articles (-98,3 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -654,8 +702,8 @@ def main() -> int:
 <body>
 <header>
   <div>
-    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 41 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 41 codes minimaux remplaçant 52 codes/textes français (91,5 % de LEGI) · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 45 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
+    <p>Généré le {today} · 45 codes minimaux remplaçant 56 codes/textes français (95,0 % de LEGI) · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
@@ -666,20 +714,20 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>41 codes complets</b> (remplaçant 52 des 68 codes et textes fiscaux de LEGI — soit <b>91,5 % de tout le droit français codifié</b>) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>45 codes complets</b> (remplaçant 56 des 68 codes et textes fiscaux de LEGI — soit <b>95,0 % de tout le droit français codifié</b>) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs (avec fermeté pénale constitutionnelle maximale sur la salve pénale). Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (52 codes → 41 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b> (91,5 % LEGI)</div></div>
+    <div class="kpi"><div class="lbl">Articles (56 codes → 45 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b> (95,0 % LEGI)</div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
-    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">41/41 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
-    <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, Aarhus, ONU</div></div>
+    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">45/45 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
+    <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, CEDH, Aarhus</div></div>
   </div>
 
   <div class="panel">
-    <h3>Comparatif Avant (LEGI en vigueur) / Après (41 Codes minimaux compilés)</h3>
+    <h3>Comparatif Avant (LEGI en vigueur) / Après (45 Codes minimaux compilés)</h3>
     {bars_html}
   </div>
 
@@ -723,6 +771,10 @@ def main() -> int:
     <button class="tab-btn" onclick="selectCode('mutualite', this)">🩺 Mutualité ({c_mut['new_articles']} art. · {c_mut['version']})</button>
     <button class="tab-btn" onclick="selectCode('voirie', this)">🛣️ Voirie / Autoroutes ({c_voi['new_articles']} art. · {c_voi['version']})</button>
     <button class="tab-btn" onclick="selectCode('pensions', this)">🎖️ Pensions / 3 codes ({c_pen['new_articles']} art. · {c_pen['version']})</button>
+    <button class="tab-btn" onclick="selectCode('penal', this)">⚖️ Pénal ferme ({c_penal['new_articles']} art. · {c_penal['version']})</button>
+    <button class="tab-btn" onclick="selectCode('proc_pen', this)">🔨 Procédure pénale ({c_cpp['new_articles']} art. · {c_cpp['version']})</button>
+    <button class="tab-btn" onclick="selectCode('penitentiaire', this)">🔒 Pénitentiaire 41-bis ({c_penit['new_articles']} art. · {c_penit['version']})</button>
+    <button class="tab-btn" onclick="selectCode('cjpm', this)">👦 Justice mineurs / CJPM ({c_cjpm['new_articles']} art. · {c_cjpm['version']})</button>
     <button class="tab-btn" onclick="selectCode('conso', this)">🛒 Consommation ({c_cons['new_articles']} art. · {c_cons['version']})</button>
     <button class="tab-btn" onclick="selectCode('commerce', this)">🏢 Commerce ({c_comm['new_articles']} art. · {c_comm['version']})</button>
     <button class="tab-btn" onclick="selectCode('risks', this)">🛡️ Risques résiduels ({len(all_risks)})</button>
@@ -749,7 +801,11 @@ def main() -> int:
     <div class="filters">
       <input id="qRisk" type="search" placeholder="Filtrer les risques résiduels (ex. OIT, Charte, Aarhus, ONU, Constitution, CJUE, SRU, bail, usure)..." oninput="renderRisks()" />
       <select id="fRiskCode" onchange="renderRisks()">
-        <option value="">Les 41 codes ({len(all_risks)} risques)</option>
+        <option value="">Les 45 codes ({len(all_risks)} risques)</option>
+        <option value="Code pénal minimal (fermeté constitutionnelle)">Code pénal minimal (fermeté constitutionnelle) ({len(c_penal['risks'])})</option>
+        <option value="Code de procédure pénale minimal">Code de procédure pénale minimal ({len(c_cpp['risks'])})</option>
+        <option value="Code pénitentiaire minimal (41-bis)">Code pénitentiaire minimal (41-bis) ({len(c_penit['risks'])})</option>
+        <option value="Code justice pénale des mineurs (CJPM) minimal">Code justice pénale des mineurs (CJPM) minimal ({len(c_cjpm['risks'])})</option>
         <option value="Code de la santé publique minimal">Code de la santé publique minimal ({len(c_san['risks'])})</option>
         <option value="Code du travail minimal">Code du travail minimal ({len(c_trav['risks'])})</option>
         <option value="CIBS (Impositions biens & services) minimal">CIBS (Impositions biens &amp; services) minimal ({len(c_cibs['risks'])})</option>

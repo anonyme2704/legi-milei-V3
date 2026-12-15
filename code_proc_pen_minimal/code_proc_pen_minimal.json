@@ -1,0 +1,1206 @@
+{
+  "title": "Code de procédure pénale minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:44",
+  "before_after": {
+    "old_articles": 2033,
+    "new_articles": 80,
+    "articles_reduction_pct": 96.06,
+    "old_words": 230893,
+    "new_words": 2215,
+    "words_reduction_pct": 99.04
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 6,
+    "eu_requirements_total": 6,
+    "eu_anchors_verified": 6,
+    "eu_flexibilities_used": 10,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitution": 34,
+      "Plancher UE": 7,
+      "Souplesse libérale": 23,
+      "Plancher UE + Constitution": 1,
+      "Ordre public minimal": 14,
+      "Plancher UE + Souplesse": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "CPP-01",
+      "act": "32013L0048",
+      "ref": "Dir. 2013/48/UE, art. 1er & 3",
+      "titre": "Droit d'accès à un avocat dès la garde à vue et lors des auditions",
+      "ancre": "droit d'accès à un avocat",
+      "articles": [
+        21
+      ],
+      "mots_code": [
+        "2013/48/UE",
+        "avocat"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CPP-02",
+      "act": "32013L0048",
+      "ref": "Dir. 2013/48/UE, art. 5",
+      "titre": "Droit d'informer un tiers / proche lors de la privation de liberté",
+      "ancre": "privation de liberté",
+      "articles": [
+        20,
+        21
+      ],
+      "mots_code": [
+        "proche",
+        "2013/48/UE"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CPP-03",
+      "act": "32012L0013",
+      "ref": "Dir. 2012/13/UE, art. 3 & 4",
+      "titre": "Déclaration des droits écrite et droit de garder le silence",
+      "ancre": "déclaration de droits",
+      "articles": [
+        20
+      ],
+      "mots_code": [
+        "2012/13/UE",
+        "garder le silence"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CPP-04",
+      "act": "32012L0013",
+      "ref": "Dir. 2012/13/UE, art. 6 & 7",
+      "titre": "Information sur l'accusation et accès au dossier",
+      "ancre": "droit à l'information",
+      "articles": [
+        20,
+        39
+      ],
+      "mots_code": [
+        "2012/13/UE",
+        "accès numérique complet"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CPP-05",
+      "act": "32012L0029",
+      "ref": "Dir. 2012/29/UE, art. 1er & 4",
+      "titre": "Droits, information et protection des victimes de la criminalité",
+      "ancre": "victimes de la criminalité",
+      "articles": [
+        3
+      ],
+      "mots_code": [
+        "2012/29/UE",
+        "indemnisée"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "CPP-06",
+      "act": "32012L0029",
+      "ref": "Dir. 2012/29/UE, art. 18",
+      "titre": "Protection des victimes contre les représailles et intimidations",
+      "ancre": "représailles",
+      "articles": [
+        3,
+        5
+      ],
+      "mots_code": [
+        "représailles",
+        "adresse personnelle"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-CPP-01",
+      "titre": "Fin des vices de forme absurdes : nulle nullité sans grief substantiel prouvé aux droits de la défense",
+      "articles": [
+        50,
+        51
+      ],
+      "impact": "Met fin aux remises en liberté scandaleuses de criminels sur des erreurs matérielles sans conséquence."
+    },
+    {
+      "id": "FLEX-CPP-02",
+      "titre": "Comparution immédiate généralisée en 48–72h & mandat de dépôt à l'audience par défaut",
+      "articles": [
+        56,
+        57,
+        70
+      ],
+      "impact": "Réponse pénale immédiate pour flagrance, violences, narcotrafic, armes et récidive."
+    },
+    {
+      "id": "FLEX-CPP-03",
+      "titre": "Arsenal anti-gangs & anti-narcos (perquisitions nocturnes JLD, IMSI, infiltration, gel crypto, repentis)",
+      "articles": [
+        11,
+        13,
+        23,
+        24,
+        25,
+        26,
+        27,
+        33
+      ],
+      "impact": "Outils d'investigation d'efficacité maximale inspirés anti-mafia, 100 % sous contrôle du JLD (Art. 66)."
+    },
+    {
+      "id": "FLEX-CPP-04",
+      "titre": "Cour d'assises spéciale professionnelle anti-narcos/anti-gangs & témoins/enquêteurs protégés",
+      "articles": [
+        28,
+        35,
+        60,
+        68
+      ],
+      "impact": "Zéro intimidation des jurés, témoins ou policiers ; visioconférence pour extractions à haut risque."
+    },
+    {
+      "id": "FLEX-CPP-05",
+      "titre": "Garde à vue 96h criminalité organisée / 144h terrorisme avec garanties UE (Dir. 2013/48 & 2012/13)",
+      "articles": [
+        19,
+        20,
+        21
+      ],
+      "impact": "Temps d'enquête suffisant pour démanteler les réseaux structurés."
+    },
+    {
+      "id": "FLEX-CPP-06",
+      "titre": "Dossier pénal 100 % numérique police-justice-prison (fin de la paperasse policière)",
+      "articles": [
+        6,
+        34,
+        71
+      ],
+      "impact": "Libère des millions d'heures de policiers et gendarmes pour le terrain."
+    },
+    {
+      "id": "FLEX-CPP-07",
+      "titre": "Plaider coupable (CRPC) étendu jusqu'à 5 ans & saisie immédiate des avoirs criminels",
+      "articles": [
+        13,
+        58,
+        65
+      ],
+      "impact": "Désengorgement massif des audiences correctionnelles et indemnisation prioritaire des victimes."
+    },
+    {
+      "id": "FLEX-CPP-08",
+      "titre": "Droits pleins des victimes (Dir. 2012/29) : plainte 100 % numérique, adresse protégée, indemnisation 60j",
+      "articles": [
+        3,
+        4,
+        5,
+        67
+      ],
+      "impact": "La victime redevient la priorité centrale du procès pénal."
+    },
+    {
+      "id": "FLEX-CPP-09",
+      "titre": "Instruction recentrée sur les crimes/affaires complexes (18m/30m) & expertises plafonnées 4 mois",
+      "articles": [
+        37,
+        38,
+        44,
+        48
+      ],
+      "impact": "Purge unique des nullités en 60 jours et fin des instructions qui durent 6 ans."
+    },
+    {
+      "id": "FLEX-CPP-10",
+      "titre": "Open data mensuel de la réponse pénale, mandats de dépôt et classements sans suite par parquet",
+      "articles": [
+        2,
+        72,
+        73
+      ],
+      "impact": "Responsabilisation démocratique de chaque juridiction."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-CPP-01",
+      "source": "Art. 66 Constitution & Art. 5 CEDH — Mandat de dépôt par défaut et détention provisoire",
+      "articles": [
+        41,
+        42,
+        57
+      ],
+      "risque": "Toute incarcération automatique sans appréciation du juge serait censurée.",
+      "option": "Les articles 41 et 57 prévoient expressément l'appréciation du juge (avec dérogation spécialement motivée) et le contrôle périodique du JLD, 100 % conforme à l'Art. 66 Const."
+    },
+    {
+      "id": "RISK-CPP-02",
+      "source": "Art. 6 § 3 CEDH — Témoins anonymes et repentis",
+      "articles": [
+        27,
+        28
+      ],
+      "risque": "La CEDH interdit qu'une condamnation repose uniquement ou de manière déterminante sur un témoignage anonyme non corroboré.",
+      "option": "L'article 28 intègre expressément cette réserve CEDH (la condamnation ne peut reposer uniquement sur ce seul témoignage anonyme)."
+    },
+    {
+      "id": "RISK-CPP-03",
+      "source": "Art. 16 DDHC — Restriction des nullités de forme",
+      "articles": [
+        50
+      ],
+      "risque": "Les atteintes aux droits fondamentaux (absence d'avocat, torture, perquisition illégale sans titre) doivent rester sanctionnées par la nullité.",
+      "option": "L'article 50 maintient pleinement la nullité pour toute atteinte substantielle aux droits essentiels de la défense, tout en supprimant les libérations sur pure erreur de plume."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 5: équilibre fermeté/droits, Dir. 2012/29 victimes & plainte numérique",
+      "passed": true,
+      "detail": "Droits victimes"
+    },
+    {
+      "name": "Art.19 à 21: GAV 96h/144h, Dir. 2012/13 information & Dir. 2013/48 avocat",
+      "passed": true,
+      "detail": "Socle UE GAV"
+    },
+    {
+      "name": "Art.23 à 28: perquisitions nocturnes JLD, IMSI, infiltration, repentis & témoins anonymes",
+      "passed": true,
+      "detail": "Arsenal anti-gangs"
+    },
+    {
+      "name": "Art.41, 50 & 51: détention provisoire JLD & fin des vices de forme sans grief",
+      "passed": true,
+      "detail": "Anti-impunité"
+    },
+    {
+      "name": "Art.56 à 60: comparution immédiate 48-72h, mandat de dépôt par défaut & assises spéciales anti-narcos",
+      "passed": true,
+      "detail": "Fermeté jugement"
+    },
+    {
+      "name": "Art.68, 71 & 79: visio haut risque, dossier 100 % numérique & abrogation 2 033 art.",
+      "passed": true,
+      "detail": "Modernisation"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Équilibre entre fermeté de la répression, présomption d'innocence et rapidité",
+      "nature": "Constitution",
+      "base": "Art. 9 & 16 DDHC ; Art. 66 Const. ; Procédure équitable, contradictoire et rapide",
+      "texte": "La procédure pénale garantit à la fois la protection efficace de la société par une répression rapide et ferme des infractions, la présomption d'innocence, les droits de la défense et la réparation effective des victimes.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Action publique et principe de poursuite ferme",
+      "nature": "Constitution",
+      "base": "Fin du classement sans suite massif des délits élucidés",
+      "texte": "L'action publique est exercée par le procureur de la République. Toute infraction élucidée portant atteinte aux personnes, aux biens ou à la paix publique donne lieu à une réponse pénale systématique et rapide.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin du classement sans suite massif des délits élucidés"
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Action civile et droits fondamentaux des victimes (Dir. 2012/29/UE)",
+      "nature": "Plancher UE",
+      "base": "Dir. 2012/29/UE (Droits, soutien et protection des victimes de la criminalité)",
+      "texte": "Conformément à la directive 2012/29/UE, toute victime d'une infraction dispose du droit d'être informée, protégée contre les représailles, entendue, accompagnée et indemnisée intégralement de son préjudice, avec accès gratuit à l'état d'avancement de la procédure.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [
+        "Dir. 2012/29/UE (Droits, soutien et protection des victimes de la criminalité)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Plainte 100 % numérique et accueil prioritaire des victimes",
+      "nature": "Souplesse libérale",
+      "base": "Fin des refus de plainte au commissariat",
+      "texte": "Toute victime peut déposer plainte en ligne ou dans tout service de police ou de gendarmerie sans pouvoir essuyer de refus ; la plainte génère immédiatement un récépissé numérique opposable.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des refus de plainte au commissariat"
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Constitution de partie civile directe et protection contre les représailles",
+      "nature": "Plancher UE + Constitution",
+      "base": "Droit au recours de la victime (Art. 16 DDHC) ; anonymat d'adresse",
+      "texte": "Toute victime peut se constituer partie civile par simple déclaration numérique ; son adresse personnelle est systématiquement protégée et domiciliée au commissariat ou chez son avocat.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Police judiciaire libérée de la paperasse procédurale",
+      "nature": "Souplesse libérale",
+      "base": "Procès-verbaux numériques uniques et fin des actes redondants",
+      "texte": "Les officiers et agents de police judiciaire conduisent les enquêtes sous la direction du procureur au moyen d'un dossier pénal 100 % numérique, sans rédaction redondante de procès-verbaux papier.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Procès-verbaux numériques uniques et fin des actes redondants"
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Liberté de la preuve et loyauté",
+      "nature": "Constitution",
+      "base": "Intime conviction du juge fondée sur preuves débattues contradictoirement",
+      "texte": "Hors les cas où la loi en dispose autrement, les infractions peuvent être établies par tout mode de preuve débattu contradictoirement devant le juge.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Respect strict du secret de l'enquête et sanctions des fuites",
+      "nature": "Constitution",
+      "base": "Art. 9 DDHC",
+      "texte": "L'enquête est secrète ; le procureur peut communiquer des éléments objectifs pour mettre fin à un trouble à l'ordre public ou prévenir la propagation de fausses informations.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Rôle du procureur de la République dans la conduite de l'enquête",
+      "nature": "Constitution",
+      "base": "Unification de la direction d'enquête pour agir vite",
+      "texte": "Le procureur de la République dirige la police judiciaire, décide des poursuites, requiert l'application ferme de la loi et assure l'exécution immédiate des peines.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Juge des libertés et de la détention (JLD) : garant indépendant (Art. 66 Const.)",
+      "nature": "Constitution",
+      "base": "Art. 66 Constitution",
+      "texte": "Toute mesure gravement attentatoire aux libertés (détention provisoire, perquisition sans consentement hors flagrance, écoutes, géolocalisation longue) est autorisée et contrôlée par le juge des libertés et de la détention.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Compétence nationale anti-narcos, anti-gangs et anti-terroriste",
+      "nature": "Ordre public minimal",
+      "base": "Parquets nationaux spécialisés (PNAT, PNACO, PNF)",
+      "texte": "Les parquets nationaux spécialisés en terrorisme, criminalité organisée, narcotrafic et délinquance financière disposent d'une compétence concurrente sur tout le territoire national.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Délai raisonnable d'enquête et de jugement",
+      "nature": "Constitution",
+      "base": "Art. 6 § 1 CEDH",
+      "texte": "Les enquêtes préliminaires sont conduites avec célérité dans un délai maximal de deux ans (quatre ans en criminalité organisée) sauf prolongation motivée par le JLD.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Saisie conservatoire immédiate des avoirs criminels (AGRASC)",
+      "nature": "Ordre public minimal",
+      "base": "Saisie dès l'enquête des véhicules, cash, biens immobiliers et crypto-actifs",
+      "texte": "Dès le stade de l'enquête, le procureur ou le JLD peut ordonner le gel et la saisie immédiate des comptes bancaires, crypto-actifs, véhicules de luxe et biens immobiliers susceptibles de confiscation.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Ordonnance pénale et amende forfaitaire délictuelle pour délits simples",
+      "nature": "Souplesse libérale",
+      "base": "Réponse immédiate et désengorgement des tribunaux",
+      "texte": "Les délits simples et reconnus sans victime physique peuvent faire l'objet d'une amende forfaitaire délictuelle immédiate ou d'une ordonnance pénale numérique.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Coopération judiciaire européenne directe (Mandat d'arrêt européen)",
+      "nature": "Plancher UE",
+      "base": "Exécution rapide des mandats d'arrêt européens et décisions d'enquête UE",
+      "texte": "Les autorités judiciaires exécutent sans délai les mandats d'arrêt européens et décisions d'enquête européennes conformément au droit de l'Union.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "titre": "Droit à l'interprète et à la traduction des pièces essentielles",
+      "nature": "Plancher UE",
+      "base": "Dir. 2010/64/UE",
+      "texte": "Tout suspect ou victime ne comprenant pas le français bénéficie gratuitement d'un interprète et de la traduction des pièces essentielles de la procédure.",
+      "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
+      "sources_ue": [
+        "Dir. 2010/64/UE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Enquête de flagrance et pouvoirs immédiats de la police",
+      "nature": "Ordre public minimal",
+      "base": "Réactivité maximale pendant 16 jours en cas de crime ou délit flagrant",
+      "texte": "En cas de crime ou délit flagrant, les officiers de police judiciaire procèdent immédiatement aux constatations, saisies, auditions et perquisitions nécessaires pendant une durée pouvant atteindre seize jours.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Enquête préliminaire unifiée et efficace",
+      "nature": "Ordre public minimal",
+      "base": "Pouvoirs clairs d'investigation sous contrôle du procureur et du JLD",
+      "texte": "Hors flagrance, la police judiciaire conduit l'enquête préliminaire sous la direction du procureur ; toute perquisition sans assentiment requiert l'autorisation écrite du JLD.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Garde à vue : durées fermes (48h, 96h criminalité organisée, 144h terrorisme)",
+      "nature": "Constitution",
+      "base": "Art. 66 Const. ; Contrôle du procureur puis du JLD au-delà de 48h",
+      "texte": "Toute personne à l'encontre de laquelle existent des raisons plausibles de soupçonner un crime ou un délit puni d'emprisonnement peut être placée en garde à vue pour vingt-quatre heures, prolongeables jusqu'à quarante-huit heures sur décision du procureur, et jusqu'à quatre-vingt-seize heures en criminalité organisée ou cent quarante-quatre heures en terrorisme sur autorisation du JLD.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Droit à l'information du suspect (Dir. 2012/13/UE)",
+      "nature": "Plancher UE",
+      "base": "Dir. 2012/13/UE (Droit à l'information dans le cadre des procédures pénales)",
+      "texte": "Conformément à la directive 2012/13/UE, toute personne placée en garde à vue est immédiatement informée par écrit (déclaration des droits) des faits qui lui sont reprochés, de son droit de garder le silence, de faire prévenir un proche et d'être examinée par un médecin.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [
+        "Dir. 2012/13/UE (Droit à l'information dans le cadre des procédures pénales)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Droit d'accès à un avocat (Dir. 2013/48/UE)",
+      "nature": "Plancher UE",
+      "base": "Dir. 2013/48/UE (Droit d'accès à un avocat dans le cadre des procédures pénales)",
+      "texte": "Conformément à la directive 2013/48/UE, la personne gardée à vue bénéficie de l'assistance d'un avocat dès le début de la mesure et lors de ses auditions, sans que l'absence ou le retard de l'avocat choisi puisse bloquer une audition urgente autorisée par le procureur.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [
+        "Dir. 2013/48/UE (Droit d'accès à un avocat dans le cadre des procédures pénales)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Contrôles et vérifications d'identité efficaces",
+      "nature": "Constitution",
+      "base": "Art. 66 Const. ; Contrôles sur réquisition du procureur et zones sensibles",
+      "texte": "Les forces de l'ordre peuvent contrôler l'identité de toute personne soupçonnée d'infraction, pour prévenir une atteinte à l'ordre public ou sur réquisition écrite du procureur dans une zone et une plage déterminées.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Perquisitions diurnes et perquisitions nocturnes anti-narcos/anti-gangs",
+      "nature": "Constitution",
+      "base": "Art. 66 Const. ; Perquisitions de nuit autorisées par le JLD pour criminalité organisée et terrorisme",
+      "texte": "Les perquisitions ont lieu entre 6 heures et 21 heures ; en matière de terrorisme, de narcotrafic, de trafic d'armes ou d'appartenance à un gang criminel, le JLD peut autoriser par ordonnance motivée des perquisitions à toute heure de la nuit.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Interceptions de communications et captation de données informatiques",
+      "nature": "Constitution",
+      "base": "Art. 66 Const. ; Autorisation JLD pour crimes et délits graves (>= 3 ans)",
+      "texte": "Sur autorisation du JLD, les enquêteurs peuvent procéder aux interceptions téléphoniques, à l'usage d'IMSI-catchers et à la captation à distance de données informatiques chiffrées pour les crimes et délits punis d'au moins trois ans d'emprisonnement.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Géolocalisation, sonorisation et fixation d'images en criminalité organisée",
+      "nature": "Constitution",
+      "base": "Moyens anti-mafia et anti-narcos sous contrôle du JLD",
+      "texte": "Pour les enquêtes de criminalité organisée, narcotrafic, gangs et terrorisme, le JLD peut autoriser la géolocalisation en temps réel, la sonorisation et la captation d'images de véhicules et lieux privés.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Enquêtes sous pseudonyme et opérations d'infiltration",
+      "nature": "Ordre public minimal",
+      "base": "Coup d'achat, infiltration physique et numérique des réseaux criminels",
+      "texte": "Des agents spécialement habilités peuvent procéder à des enquêtes sous pseudonyme numérique et à des opérations d'infiltration au sein de réseaux criminels ou terroristes sous le contrôle du procureur.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Statut renforcé des repentis (collaborateurs de justice) anti-mafia",
+      "nature": "Souplesse libérale",
+      "base": "Inspiration anti-mafia italienne : réduction de peine + nouvelle identité protégée pour faire tomber les chefs de gangs",
+      "texte": "Tout membre d'un gang criminel, réseau de narcotrafic ou organisation terroriste qui permet d'empêcher un crime ou d'identifier les dirigeants du réseau bénéficie d'une réduction substantielle de peine et d'une protection absolue incluant le changement d'identité.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Témoins anonymes protégés face aux gangs",
+      "nature": "Constitution",
+      "base": "Art. 6 § 3 CEDH ; Anonymat garanti en cas de risque grave de représailles",
+      "texte": "Lorsque la révélation de l'identité d'un témoin expose sa vie ou sa famille à un danger grave, le JLD autorise son audition sous identité protégée, la condamnation ne pouvant reposer uniquement sur ce seul témoignage anonyme.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Réquisitions numériques rapides auprès des opérateurs et plateformes",
+      "nature": "Ordre public minimal",
+      "base": "Réponse obligatoire sous 24h en cas d'urgence",
+      "texte": "Les opérateurs de communications, banques et plateformes numériques répondent aux réquisitions judiciaires dans un délai de quarante-huit heures (immédiatement en cas d'urgence vitale).",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Prélèvements ADN et empreintes biométriques (FNAEG / FAED)",
+      "nature": "Ordre public minimal",
+      "base": "Identification scientifique systématique des auteurs de crimes et délits",
+      "texte": "Tout suspect ou condamné pour crime ou délit grave fait l'objet d'un relevé d'empreintes génétiques et digitales inscrit aux fichiers nationaux sécurisés.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Audition libre simplifiée",
+      "nature": "Plancher UE",
+      "base": "Dir. 2012/13 & 2013/48 ; Droit de quitter les locaux et d'être assisté d'un avocat",
+      "texte": "Une personne soupçonnée peut être entendue librement sans placement en garde à vue après notification de son droit de quitter les lieux, de se taire et d'être assistée d'un avocat.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [
+        "Dir. 2012/13 & 2013/48 ; Droit de quitter les locaux et d'être assisté d'un avocat"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Protection absolue du secret professionnel de l'avocat et des sources journalistiques",
+      "nature": "Constitution",
+      "base": "Art. 11 & 16 DDHC",
+      "texte": "Les échanges relevant strictement des droits de la défense entre un avocat et son client ne peuvent jamais être saisis ni interceptés, hors participation de l'avocat à l'infraction.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Gel immédiat des crypto-actifs et coffres-forts",
+      "nature": "Ordre public minimal",
+      "base": "Saisie directe sur plateformes et portefeuilles numériques",
+      "texte": "Les enquêteurs autorisés par le procureur ou le JLD peuvent saisir et transférer immédiatement sur un portefeuille sécurisé de l'État les crypto-actifs issus d'infractions.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Visioconférence pour auditions et prolongations de garde à vue",
+      "nature": "Souplesse libérale",
+      "base": "Gain massif de temps policier",
+      "texte": "Les prolongations de garde à vue et auditions de témoins peuvent s'effectuer par visioconférence sécurisée.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Protection des enquêteurs sous numéro d'identification administratif",
+      "nature": "Ordre public minimal",
+      "base": "Sécurité des policiers et gendarmes face aux réseaux criminels",
+      "texte": "Les policiers, gendarmes et douaniers intervenant en criminalité organisée ou terrorisme signent leurs procès-verbaux sous leur numéro d'identification administratif anonymisé.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "titre": "Mandats de recherche, d'amener et d'arrêt exécutoires immédiatement",
+      "nature": "Ordre public minimal",
+      "base": "Diffusion instantanée au fichier des personnes recherchées",
+      "texte": "Les mandats délivrés par les magistrats sont immédiatement inscrits au fichier national et européen des personnes recherchées.",
+      "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Instruction préparatoire réservée aux crimes et affaires complexes",
+      "nature": "Souplesse libérale",
+      "base": "Fin des instructions inutiles de 4 ans sur des délits clairs",
+      "texte": "L'ouverture d'une information judiciaire par un juge d'instruction est obligatoire en matière criminelle et facultative pour les délits complexes ; les autres affaires sont directement renvoyées en jugement rapide.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des instructions inutiles de 4 ans sur des délits clairs"
+    },
+    {
+      "num": 38,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Instruction à charge et à décharge et délais plafonnés",
+      "nature": "Constitution",
+      "base": "Plafond de 18 mois en délit et 30 mois en crime (hors terrorisme)",
+      "texte": "Le juge d'instruction instruit à charge et à décharge et clôture son dossier dans un délai cible de dix-huit mois en matière délictuelle et trente mois en matière criminelle.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Mise en examen et accès numérique complet au dossier",
+      "nature": "Constitution",
+      "base": "Droits de la défense effectifs",
+      "texte": "Toute personne mise en examen dispose dès son premier interrogatoire d'un accès numérique complet au dossier pénal pour elle et son avocat.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Contrôle judiciaire strict et assignation électronique (ARSE)",
+      "nature": "Constitution",
+      "base": "Interdiction de paraître, pointage, cautionnement, bracelet électronique",
+      "texte": "Le juge peut astreindre tout mis en examen ou prévenu à un contrôle judiciaire strict ou à une assignation à résidence sous surveillance électronique ; toute violation entraîne révocation et incarcération immédiate.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Détention provisoire ferme pour protéger l'ordre public et prévenir la récidive",
+      "nature": "Constitution",
+      "base": "Art. 66 Const. ; Ordonnée par le JLD pour crimes, violences graves, narcotrafic, risque de fuite ou réitération",
+      "texte": "Le juge des libertés et de la détention ordonne le placement en détention provisoire lorsqu'elle constitue l'unique moyen de prévenir le renouvellement de l'infraction, protéger les victimes ou témoins, empêcher la fuite ou mettre fin à un trouble exceptionnel à l'ordre public.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Durées encadrées de la détention provisoire (Art. 5 § 3 CEDH)",
+      "nature": "Constitution",
+      "base": "Contrôle périodique JLD ; 1 à 2 ans en délit, 2 à 4 ans en crime/terrorisme",
+      "texte": "La détention provisoire fait l'objet d'un réexamen motivé périodique par le JLD et ne peut excéder un an en matière délictuelle (deux ans en criminalité organisée) et deux à quatre ans en matière criminelle ou terroriste.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Indemnisation intégrale en cas de détention provisoire injustifiée",
+      "nature": "Constitution",
+      "base": "Réparation rapide en cas de relaxe, acquittement ou non-lieu",
+      "texte": "Toute personne ayant subi une détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement définitif obtient réparation intégrale de son préjudice matériel et moral dans un délai de soixante jours.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Demandes d'actes et expertises rapides (quatre mois max)",
+      "nature": "Souplesse libérale",
+      "base": "Fin des expertises psychiatriques ou techniques retardant un procès de 2 ans",
+      "texte": "Les experts désignés déposent leur rapport dans un délai maximal de quatre mois ; toute demande d'acte dilatoire est rejetée par ordonnance motivée.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des expertises psychiatriques ou techniques retardant un procès de 2 ans"
+    },
+    {
+      "num": 45,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Chambre de l'instruction rapide (jugement sous vingt jours)",
+      "nature": "Constitution",
+      "base": "Appel rapide des ordonnances de détention et nullités",
+      "texte": "La chambre de l'instruction statue dans un délai maximal de vingt jours sur les appels en matière de détention provisoire.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Clôture rapide et renvoi devant la juridiction de jugement",
+      "nature": "Souplesse libérale",
+      "base": "Délai unique de trente jours d'observations avant renvoi",
+      "texte": "À l'issue de l'instruction, les parties disposent d'un délai unique de trente jours pour leurs observations avant l'ordonnance de règlement.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 47,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Protection des témoins assistés",
+      "nature": "Constitution",
+      "base": "Garanties intermédiaires loyales",
+      "texte": "Toute personne visée par des indices simples peut être entendue comme témoin assisté avec droit à l'avocat et au dossier.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 48,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Interdiction des requêtes dilatoires répétitives",
+      "nature": "Souplesse libérale",
+      "base": "Purge unique des nullités à la clôture de l'instruction",
+      "texte": "Les requêtes en nullité de l'instruction sont présentées dans un délai couperet de soixante jours après la mise en examen, toute nullité non soulevée étant définitivement purgée.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 49,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Mandat de dépôt criminel ou délictuel en cas de non-respect du contrôle judiciaire",
+      "nature": "Ordre public minimal",
+      "base": "Zéro tolérance face à la violation d'un contrôle judiciaire",
+      "texte": "La violation volontaire d'une obligation du contrôle judiciaire ou d'une interdiction d'approcher une victime entraîne le placement immédiat en détention provisoire.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 50,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Fin des vices de forme absurdes : nulle nullité sans grief substantiel prouvé",
+      "nature": "Souplesse libérale",
+      "base": "Empêcher la libération de criminels sur une erreur matérielle sans atteinte aux droits de la défense",
+      "texte": "Aucune irrégularité purement formelle ou erreur matérielle de procédure ne peut entraîner l'annulation d'un acte ou la remise en liberté d'un suspect si elle n'a pas porté une atteinte concrète, substantielle et prouvée aux droits essentiels de la défense.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 51,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Rectification immédiate des erreurs matérielles",
+      "nature": "Souplesse libérale",
+      "base": "Correction simple sans annuler toute la procédure",
+      "texte": "Toute erreur de plume, d'heure ou de référence matérielle dans un procès-verbal ou mandat est rectifiée sans délai sans invalider l'acte.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 52,
+      "livre": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "titre": "Saisine directe du tribunal sans instruction pour les délits prêts à être jugés",
+      "nature": "Souplesse libérale",
+      "base": "Rapidité maximale de la justice pénale",
+      "texte": "Dès que les charges sont réunies en matière délictuelle, le procureur cite directement le prévenu à comparaître devant le tribunal correctionnel.",
+      "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 53,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Publicité, oralité et contradiction des débats",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Art. 6 § 1 CEDH",
+      "texte": "Les débats devant toute juridiction pénale sont publics, oraux et contradictoires ; le prévenu ou accusé et son avocat ont toujours la parole en dernier.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 54,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Tribunal de police pour les contraventions",
+      "nature": "Ordre public minimal",
+      "base": "Juge unique rapide",
+      "texte": "Les contraventions contestées sont jugées rapidement à juge unique par le tribunal de police.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 55,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Tribunal correctionnel pour les délits",
+      "nature": "Constitution",
+      "base": "Jugement en 60 jours maximum pour les délits courants",
+      "texte": "Le tribunal correctionnel juge tous les délits dans un délai cible de soixante jours après citation ; il statue en formation collégiale pour les délits punis de cinq ans et plus ou en juge unique pour les délits simples.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 56,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Comparution immédiate généralisée en 48 à 72 heures",
+      "nature": "Souplesse libérale",
+      "base": "Réponse pénale immédiate pour flagrance, violences, narcotrafic, armes et récidive",
+      "texte": "Pour tout délit flagrant ou en état de récidive puni d'emprisonnement jusqu'à dix ans, le procureur défère le prévenu en comparution immédiate devant le tribunal correctionnel qui statue dans les quarante-huit à soixante-douze heures ; si le prévenu demande un délai de préparation, le tribunal statue immédiatement sur son placement en détention provisoire.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 57,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Mandat de dépôt à l'audience par défaut pour violences, armes, narcotrafic et récidive",
+      "nature": "Souplesse libérale",
+      "base": "Fin des condamnés qui ressortent libres du tribunal et ne purgent jamais leur peine",
+      "texte": "Lorsque le tribunal prononce une peine d'emprisonnement ferme d'au moins six mois pour violences volontaires, trafic de stupéfiants, port d'arme illégal, cambriolage ou récidive, il décerne mandat de dépôt à l'audience, sauf décision spécialement motivée.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des condamnés qui ressortent libres du tribunal et ne purgent jamais leur peine"
+    },
+    {
+      "num": 58,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Comparution sur reconnaissance préalable de culpabilité (CRPC — plaider coupable étendu)",
+      "nature": "Souplesse libérale",
+      "base": "Jugement rapide et ferme en présence de l'avocat avec homologation judiciaire",
+      "texte": "Lorsque l'auteur reconnaît les faits en présence de son avocat, le procureur peut proposer une peine ferme ou aménagée immédiatement homologuée par un magistrat du siège, y compris jusqu'à cinq ans d'emprisonnement.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 59,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Cour d'assises et cour criminelle départementale pour les crimes",
+      "nature": "Constitution",
+      "base": "Jugement criminel en moins de douze mois après clôture de l'instruction",
+      "texte": "Les crimes punis de quinze à vingt ans sont jugés par la cour criminelle départementale ; les crimes punis de trente ans ou de la perpétuité sont jugés par la cour d'assises avec jury populaire, sauf cours d'assises spéciales en matière de terrorisme et de narcotrafic en bande organisée.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 60,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Cour d'assises spéciale anti-narcos et anti-gangs",
+      "nature": "Ordre public minimal",
+      "base": "Protection des jurés contre les intimidations des cartels et gangs",
+      "texte": "Les crimes de terrorisme, de narcotrafic en bande organisée et de direction de gang criminel sont jugés par une cour d'assises spécialement composée de magistrats professionnels afin de prévenir toute pression ou représaille sur des jurés populaires.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 61,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Motivation claire de la culpabilité et de la peine",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Toute décision pénale énonce clairement les preuves retenues à l'appui de la culpabilité et les motifs de la peine prononcée.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 62,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Appel pénal dans un délai de dix jours et jugement rapide",
+      "nature": "Constitution",
+      "base": "Double degré de juridiction en 4 mois pour les détenus",
+      "texte": "Tout jugement correctionnel ou arrêt criminel est susceptible d'appel dans un délai de dix jours ; la cour d'appel statue dans un délai maximal de quatre mois lorsque le condamné est détenu.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 63,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Pourvoi en cassation et exécution immédiate après appel",
+      "nature": "Constitution",
+      "base": "Fin des pourvois purement dilatoires suspendant l'incarcération",
+      "texte": "Le pourvoi en cassation est formé dans les cinq jours ; lorsque la cour d'appel a décerné ou maintenu un mandat de dépôt, celui-ci demeure pleinement exécutoire durant l'examen du pourvoi.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des pourvois purement dilatoires suspendant l'incarcération"
+    },
+    {
+      "num": 64,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Révision pénale en cas d'erreur judiciaire",
+      "nature": "Constitution",
+      "base": "Droit imprescriptible à la révision sur fait nouveau démontrant l'innocence",
+      "texte": "Toute personne définitivement condamnée peut obtenir la révision de son procès en présence d'un fait nouveau ou d'un élément inconnu de nature à établir son innocence.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 65,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Exécution immédiate des peines d'amende et confiscations",
+      "nature": "Souplesse libérale",
+      "base": "Prélèvement direct sur comptes bancaires et biens saisis",
+      "texte": "Les amendes pénales et dommages-intérêts dus aux victimes sont recouvrés immédiatement par prélèvement bancaire ou vente rapide des biens saisis.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 66,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Casier judiciaire numérique unique et interopérable en Europe (ECRIS)",
+      "nature": "Plancher UE",
+      "base": "Échange instantané des condamnations dans l'UE",
+      "texte": "Le casier judiciaire national est mis à jour en temps réel dès la condamnation et interconnecté au système européen d'information sur les casiers judiciaires (ECRIS).",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 67,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Fonds de garantie rapide des victimes (FGTI / SARVI)",
+      "nature": "Constitution",
+      "base": "Indemnisation en 60 jours des victimes d'infractions violentes, recouvrée sur l'auteur",
+      "texte": "Les victimes d'infractions violentes ou de terrorisme reçoivent leur indemnisation dans un délai maximal de soixante jours, l'État se subrogeant pour recouvrer les sommes sur le patrimoine du condamné.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 68,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Visioconférence pour les extractions à haut risque",
+      "nature": "Souplesse libérale",
+      "base": "Sécurité des agents pénitentiaires et fin des attaques de fourgons",
+      "texte": "Pour les détenus classés à haut risque (narcotrafic, gangs, terrorisme), les audiences de procédure et de prolongation peuvent se tenir par visioconférence sécurisée depuis l'établissement pénitentiaire afin d'éviter les extractions dangereuses.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Sécurité des agents pénitentiaires et fin des attaques de fourgons"
+    },
+    {
+      "num": 69,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Protection des jurés, magistrats et greffiers",
+      "nature": "Ordre public minimal",
+      "base": "Tolérance zéro contre l'intimidation judiciaire",
+      "texte": "Toute menace ou tentative d'intimidation visant un magistrat, un juré, un greffier ou un avocat entraîne incarcération immédiate et poursuites prioritaires.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 70,
+      "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "titre": "Jugement en l'absence du prévenu régulièrement convoqué",
+      "nature": "Souplesse libérale",
+      "base": "Fin des renvois à répétition par absence calculée",
+      "texte": "Le prévenu régulièrement convoqué qui ne comparaît pas sans excuse légitime grave est jugé contradictoirement avec délivrance immédiate d'un mandat d'arrêt en cas d'emprisonnement ferme.",
+      "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des renvois à répétition par absence calculée"
+    },
+    {
+      "num": 71,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Dossier pénal 100 % numérique et interopérable police-justice",
+      "nature": "Souplesse libérale",
+      "base": "Zéro papier entre commissariats, parquets, tribunaux et prisons",
+      "texte": "L'intégralité de la chaîne pénale fonctionne sur une plateforme numérique unique sécurisée reliant police, gendarmerie, douanes, parquets, juridictions, avocats et administration pénitentiaire.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 72,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Suppression des commissions consultatives redondantes du CPP",
+      "nature": "Souplesse libérale",
+      "base": "Abrogation de l'instance consultative redondante identifiée par IG 2.0",
+      "texte": "Les commissions consultatives administratives redondantes instituées par le code antérieur sont supprimées.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation de l'instance consultative redondante identifiée par IG 2.0"
+    },
+    {
+      "num": 73,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Open data mensuel de la réponse pénale et des délais d'enquête",
+      "nature": "Souplesse libérale",
+      "base": "Art. 15 DDHC ; Transparence par parquet et tribunal",
+      "texte": "Chaque parquet publie mensuellement en open data son taux de réponse pénale, le nombre de comparutions immédiates, de mandats de dépôt et les délais moyens de jugement.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 74,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Budget annuel des moyens d'enquête et de justice pénale",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC",
+      "texte": "Les crédits consacrés à la police judiciaire, aux juridictions pénales et à l'aide aux victimes sont votés chaque année en loi de finances.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 75,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Continuité des procédures pénales en cours",
+      "nature": "Constitution",
+      "base": "Application immédiate des lois de procédure (Art. 8 DDHC)",
+      "texte": "Les dispositions de procédure du présent code s'appliquent immédiatement aux procédures en cours sans invalider les actes régulièrement accomplis antérieurement.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 76,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition procédurale UE",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Dir. 2013/48, Dir. 2012/13 et Dir. 2012/29",
+      "texte": "Aucun acte réglementaire ne peut ajouter de formalité procédurale ou cause de nullité excédant la Constitution et les directives européennes.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [
+        "Transposition stricte Dir. 2013/48, Dir. 2012/13 et Dir. 2012/29"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 77,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Adaptation outre-mer de la procédure pénale",
+      "nature": "Constitution",
+      "base": "Art. 73 Const.",
+      "texte": "Les juridictions d'outre-mer recourent librement à la visioconférence et aux audiences foraines pour garantir la célérité pénale.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 78,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Cohérence avec le Code pénal minimal, le Code pénitentiaire et le CJPM",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les incriminations relèvent du Code pénal minimal, la détention du Code pénitentiaire minimal et les mineurs du CJPM minimal.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 79,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Abrogation intégrale des 2 033 articles du CPP antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification rigoureuse : 2 033 articles (230 893 mots) -> 80 articles (-96,1 %)",
+      "texte": "Les 2 033 articles du Code de procédure pénale antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingts articles du présent code.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 80,
+      "livre": "Livre V — Débureaucratisation, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

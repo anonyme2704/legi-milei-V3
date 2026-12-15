@@ -1,0 +1,793 @@
+{
+  "title": "Code pénitentiaire minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:45",
+  "before_after": {
+    "old_articles": 1786,
+    "new_articles": 50,
+    "articles_reduction_pct": 97.2,
+    "old_words": 148109,
+    "new_words": 1369,
+    "words_reduction_pct": 99.08
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 1,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 2,
+    "eu_requirements_total": 2,
+    "eu_anchors_verified": 2,
+    "eu_flexibilities_used": 10,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitution": 15,
+      "Souplesse libérale": 20,
+      "Ordre public minimal": 10,
+      "Plancher UE + Souplesse": 3,
+      "Constitution + Souplesse": 1,
+      "Plancher UE": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "PENIT-01",
+      "act": "32008F0909",
+      "ref": "Décision-cadre 2008/909/JAI, art. 1er & 4",
+      "titre": "Transfert des personnes condamnées vers leur État membre d'origine",
+      "ancre": "personnes condamnées",
+      "articles": [
+        13
+      ],
+      "mots_code": [
+        "2008/909/JAI",
+        "transfèrement"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "PENIT-02",
+      "act": "32008F0909",
+      "ref": "Décision-cadre 2008/909/JAI, art. 3",
+      "titre": "Exécution des peines privatives de liberté dans l'État d'origine",
+      "ancre": "exécution",
+      "articles": [
+        13,
+        44
+      ],
+      "mots_code": [
+        "2008/909/JAI",
+        "pays d'origine"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-PENIT-01",
+      "titre": "Quartiers haute sécurité anti-narcos/anti-gangs (inspiration 41-bis italien validé par la CEDH)",
+      "articles": [
+        4,
+        5,
+        6
+      ],
+      "impact": "Coupe totalement les chefs de gangs de leurs réseaux extérieurs (cellule isolée, hygiaphone enregistré, brouillage total)."
+    },
+    {
+      "id": "FLEX-PENIT-02",
+      "titre": "Construction accélérée de 30 000 places (permis 3 mois, PPP, modulaire) + centres courtes peines",
+      "articles": [
+        2,
+        3,
+        12,
+        42
+      ],
+      "impact": "Permet 100 % d'exécution réelle des peines tout en mettant fin à la surpopulation (Art. 3 CEDH)."
+    },
+    {
+      "id": "FLEX-PENIT-03",
+      "titre": "Travail pénitentiaire systématique (Art. 4 § 3 a) CEDH) affecté en priorité aux victimes",
+      "articles": [
+        15,
+        16,
+        17,
+        19
+      ],
+      "impact": "Ouverture des ateliers au secteur privé, indemnisation des victimes et réinsertion par le travail réel."
+    },
+    {
+      "id": "FLEX-PENIT-04",
+      "titre": "Suppression des crédits automatiques de réduction de peine & de la sortie auto aux 2/3",
+      "articles": [
+        27,
+        28,
+        33
+      ],
+      "impact": "La peine prononcée est purgée ; appel suspensif du parquet en 24h."
+    },
+    {
+      "id": "FLEX-PENIT-05",
+      "titre": "Tolérance zéro téléphones/drones en prison & sécurité renforcée des surveillants (ERIS)",
+      "articles": [
+        6,
+        7,
+        9,
+        10,
+        40
+      ],
+      "impact": "Brouillage intégral, filets anti-drones, visioconférence pour éviter les attaques de fourgons."
+    },
+    {
+      "id": "FLEX-PENIT-06",
+      "titre": "Transfert systématique des détenus étrangers (2008/909/JAI) & reconduite directe à la levée d'écrou",
+      "articles": [
+        13,
+        34
+      ],
+      "impact": "Libère immédiatement des milliers de places de prison en France."
+    },
+    {
+      "id": "FLEX-PENIT-07",
+      "titre": "Rétention de sûreté et bracelet GPS pour criminels extrêmement dangereux (CC 2008-562 DC)",
+      "articles": [
+        29,
+        30,
+        31
+      ],
+      "impact": "Protection maximale contre la récidive criminelle et information des victimes avant toute sortie."
+    },
+    {
+      "id": "FLEX-PENIT-08",
+      "titre": "Location transitoire de places de prison dans des États membres de l'UE",
+      "articles": [
+        42
+      ],
+      "impact": "Résorption immédiate de la surpopulation le temps de construire les nouvelles prisons."
+    },
+    {
+      "id": "FLEX-PENIT-09",
+      "titre": "TIG exécuté sous 60 jours au profit des communes (prison ferme immédiate en cas de refus)",
+      "articles": [
+        20,
+        39
+      ],
+      "impact": "Crédibilité restaurée des peines alternatives."
+    },
+    {
+      "id": "FLEX-PENIT-10",
+      "titre": "Open data trimestriel du taux d'occupation, téléphones saisis et récidive par prison",
+      "articles": [
+        36,
+        38
+      ],
+      "impact": "Transparence démocratique totale."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-PENIT-01",
+      "source": "Art. 3 CEDH (Enea / Provenzano c. Italie) — Régime carcéral haute sécurité 41-bis",
+      "articles": [
+        5
+      ],
+      "risque": "La CEDH valide le régime 41-bis uniquement s'il est motivé individuellement, proportionné au risque réel de liens mafieux/terroristes et soumis à un contrôle juridictionnel périodique.",
+      "option": "L'article 5 réserve ce régime aux dirigeants/membres de gangs, narcotrafic organisé et terrorisme, sous contrôle périodique du juge, avec confidentialité avocat intacte (art. 23)."
+    },
+    {
+      "id": "RISK-PENIT-02",
+      "source": "Art. 3 CEDH (J.M.B. c. France) — Surpopulation carcérale & exécution des courtes peines",
+      "articles": [
+        2,
+        3,
+        8,
+        35
+      ],
+      "risque": "Augmenter le taux d'incarcération sans créer de places aggraverait les condamnations CEDH pour surpopulation.",
+      "option": "D'où le couplage indissociable avec la construction accélérée (art. 2), le transfert des détenus étrangers (art. 13) et la location transitoire de places UE (art. 42)."
+    },
+    {
+      "id": "RISK-PENIT-03",
+      "source": "Art. 8 DDHC — Non-rétroactivité de la suppression des réductions automatiques",
+      "articles": [
+        27,
+        43
+      ],
+      "risque": "Le durcissement du régime de réduction de peine ne peut s'appliquer rétroactivement aux faits antérieurs (CC 2021-830 DC).",
+      "option": "L'article 43 garantit expressément la non-rétroactivité sur les infractions antérieures."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.2, 3 & 5: construction accélérée 3m, centres courtes peines & haute sécurité 41-bis",
+      "passed": true,
+      "detail": "Capacité & 41-bis"
+    },
+    {
+      "name": "Art.6, 9 & 10: brouilleurs/anti-drones, sécurité surveillants & visioconférence",
+      "passed": true,
+      "detail": "Sécurité carcérale"
+    },
+    {
+      "name": "Art.13 & 34: transfert détenus étrangers 2008/909/JAI & reconduite directe",
+      "passed": true,
+      "detail": "Socle UE transfert"
+    },
+    {
+      "name": "Art.15, 16 & 23: travail systématique Art. 4 CEDH, victimes prioritaires & secret avocat",
+      "passed": true,
+      "detail": "Travail & droits"
+    },
+    {
+      "name": "Art.27, 28 & 30: fin crédits auto, fin sortie 2/3 & rétention de sûreté",
+      "passed": true,
+      "detail": "Exécution réelle"
+    },
+    {
+      "name": "Art.35, 42, 43 & 49: recours dignité, location UE, non-rétroactivité & abrogation 1 786 art.",
+      "passed": true,
+      "detail": "Art. 3 CEDH & Art. 8 DDHC"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Finalité de la peine : protection de la société, exécution réelle et dignité",
+      "nature": "Constitution",
+      "base": "Art. 66 Const. ; Art. 3 CEDH (Dignité sans impunité)",
+      "texte": "Le service public pénitentiaire assure l'exécution effective et intégrale des peines privatives de liberté prononcées par la justice, garantit la sécurité des citoyens et des personnels, et veille à des conditions matérielles dignes permettant le travail et la réinsertion des détenus volontaires.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Construction accélérée de places de prison (intérêt public majeur, permis 3 mois)",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la surpopulation qui sert de prétexte aux libérations anticipées (respect Art. 3 CEDH)",
+      "texte": "La construction et l'extension d'établissements pénitentiaires modulaires et de centres de courtes peines sont reconnues d'intérêt public majeur, bénéficient d'un permis unique en trois mois, d'une purge contentieuse en soixante jours et de l'ouverture libre aux partenariats public-privé de conception-construction-maintenance.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la surpopulation qui sert de prétexte aux libérations anticipées (respect Art. 3 CEDH)"
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Exécution immédiate des courtes peines dans des centres dédiés",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la non-exécution des peines de 1 à 6 mois",
+      "texte": "Des centres de détention pour courtes peines à discipline stricte assurent l'incarcération immédiate et effective des condamnés à de courtes peines d'emprisonnement ferme.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la non-exécution des peines de 1 à 6 mois"
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Classification stricte des détenus et séparation des criminels dangereux",
+      "nature": "Ordre public minimal",
+      "base": "Empêcher le prosélytisme terroriste et le recrutement par les gangs en prison",
+      "texte": "Les établissements pénitentiaires séparent strictement les prévenus des condamnés, les primo-délinquants des multirécidivistes, et isolent totalement les chefs de gangs, narcotrafiquants et détenus radicalisés.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Régime carcéral de haute sécurité anti-narcos et anti-terroriste (inspiration 41-bis)",
+      "nature": "Ordre public minimal",
+      "base": "Validé par la CEDH (Enea / Provenzano c. Italie) : couper totalement les chefs de gangs de l'extérieur",
+      "texte": "Les dirigeants et membres actifs de gangs criminels, de réseaux de narcotrafic en bande organisée et les détenus terroristes sont placés en quartier de haute sécurité étanche : cellule individuelle isolée, limitation stricte des contacts, parloirs sous hygiaphone intégralement enregistrés (hors avocat), filtrage systématique des courriers et fouilles intégrales ciblées, sous contrôle périodique du juge.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Tolérance zéro sur les téléphones, drogues et drones en prison",
+      "nature": "Ordre public minimal",
+      "base": "Brouillage intégral, filets anti-drones et sanctions pénales immédiates",
+      "texte": "Tout établissement pénitentiaire est équipé de brouilleurs de téléphonie mobile, de systèmes de détection et neutralisation anti-drones et de portiques millimétriques. La détention d'un téléphone ou de stupéfiants en cellule entraîne immédiatement sanction disciplinaire, retrait de toute permission et poursuite pénale.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Discipline stricte, fouilles de sécurité et quartier disciplinaire",
+      "nature": "Ordre public minimal",
+      "base": "Autorité réelle restaurée au sein des établissements",
+      "texte": "Les surveillants procèdent librement aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité ; toute agression contre un agent ou un codétenu entraîne placement immédiat en quartier disciplinaire et poursuite pénale prioritaire.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Encellulement individuel garanti par la hausse de capacité",
+      "nature": "Constitution",
+      "base": "Respect Art. 3 CEDH et fin des violences entre codétenus",
+      "texte": "L'encellulement individuel de nuit constitue la règle de construction de tous les nouveaux établissements.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Respect Art. 3 CEDH et fin des violences entre codétenus"
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Sécurité, armement et protection fonctionnelle des surveillants pénitentiaires",
+      "nature": "Ordre public minimal",
+      "base": "Équipes régionales d'intervention et de sécurité (ERIS) renforcées",
+      "texte": "Les agents pénitentiaires bénéficient d'équipements de protection adaptés, d'un armement approprié pour les escortes et périmètres extérieurs, de l'anonymisation de leur identité dans les procédures et de la protection fonctionnelle immédiate.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Réduction drastique des extractions dangereuses par la visioconférence",
+      "nature": "Souplesse libérale",
+      "base": "Sécurité des agents après les attaques de fourgons",
+      "texte": "Les audiences de procédure, prolongations et consultations médicales courantes des détenus à haut risque s'effectuent en priorité par visioconférence sécurisée au sein de l'établissement.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Élimination des permissions de sortir et activités ludiques inappropriées pour criminels violents",
+      "nature": "Souplesse libérale",
+      "base": "Sobriété et sérieux de l'exécution carcérale",
+      "texte": "Les détenus condamnés pour crimes violents, violences graves, narcotrafic ou terrorisme ne bénéficient d'aucune permission de sortir ni d'activité extérieure récréative durant leur période de sûreté.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Recours libre aux entreprises privées pour la construction, maintenance et logistique",
+      "nature": "Souplesse libérale",
+      "base": "Respect Art. 12 DDHC : garde et discipline restent 100 % État ; bâtiment, repas et entretien ouverts au privé",
+      "texte": "Les fonctions de garde, de surveillance et de discipline relèvent exclusivement des agents publics ; la construction, l'entretien immobilier, la restauration, la blanchisserie et la gestion des ateliers peuvent être délégués au secteur privé sur contrats de performance.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Transfert des détenus étrangers vers leur pays d'origine (Décision-cadre 2008/909/JAI)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Décision-cadre 2008/909/JAI (Transfert des personnes condamnées dans l'UE) & conventions bilatérales",
+      "texte": "Conformément à la décision-cadre 2008/909/JAI pour les ressortissants européens et aux accords bilatéraux pour les États tiers, l'État procède systématiquement au transfèrement des détenus étrangers pour l'exécution de leur peine dans leur pays d'origine, ainsi qu'à leur reconduite immédiate dès la levée d'écrou.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [
+        "Décision-cadre 2008/909/JAI (Transfert des personnes condamnées dans l'UE) & conventions bilatérales"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "titre": "Contrôle indépendant de la dignité matérielle (CGLPL & magistrats)",
+      "nature": "Constitution",
+      "base": "Art. 3 CEDH ; Prévention de tout traitement inhumain ou dégradant",
+      "texte": "Les magistrats et le contrôleur général des lieux de privation de liberté visitent librement les établissements pour vérifier le respect de la dignité humaine et de l'intégrité physique.",
+      "titre_section": "Livre I — Exécution effective des peines, capacité carcérale et discipline",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Travail pénitentiaire systématique pour les détenus valides (Art. 4 § 3 a) CEDH)",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 4 § 3 a) CEDH autorise expressément le travail requis d'une personne détenue",
+      "texte": "Conformément à l'article 4, paragraphe 3, de la Convention européenne des droits de l'homme, tout détenu condamné valide est tenu de travailler ou de suivre une formation professionnelle qualifiante au sein de l'établissement, sauf motif médical.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Affectation prioritaire des revenus du travail carcéral aux victimes et aux frais",
+      "nature": "Souplesse libérale",
+      "base": "Responsabilisation financière du détenu",
+      "texte": "La rémunération du travail pénitentiaire est répartie prioritairement vers l'indemnisation des parties civiles (victimes), le pécule de libération et une contribution transparente aux frais d'entretien.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Ouverture totale des ateliers pénitentiaires aux entreprises privées",
+      "nature": "Souplesse libérale",
+      "base": "Créer des emplois réels en prison (logistique, fabrication, numérique) sans bureaucratie",
+      "texte": "Toute entreprise industrielle, artisanale ou de services peut librement implanter un atelier de production au sein d'un établissement pénitentiaire par contrat simplifié.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Formation professionnelle qualifiante et apprentissage des savoirs de base",
+      "nature": "Souplesse libérale",
+      "base": "Réduire la récidive par le travail réel plutôt que par l'oisiveté carcérale",
+      "texte": "Les détenus ne maîtrisant pas la lecture, l'écriture ou un métier suivent un parcours intensif de formation professionnelle orienté vers les métiers en tension.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Saisie sur le compte nominatif des sommes dues aux victimes",
+      "nature": "Ordre public minimal",
+      "base": "Priorité absolue aux victimes sur les virements familiaux",
+      "texte": "Tout versement reçu sur le compte nominatif d'un détenu au-delà du minimum d'hygiène fait l'objet d'un prélèvement automatique au profit des victimes non encore indemnisées.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Travail d'intérêt général (TIG) rapide et réellement exécuté",
+      "nature": "Souplesse libérale",
+      "base": "Exécution sous 60 jours au profit des communes, forêts et associations ; prison ferme en cas de refus",
+      "texte": "Les peines de travail d'intérêt général sont exécutées dans les soixante jours ; tout refus injustifié entraîne immédiatement l'incarcération pour la durée d'emprisonnement fixée par le tribunal.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Santé en détention et soins psychiatriques sécurisés",
+      "nature": "Constitution",
+      "base": "Unité sanitaire indépendante ; unités hospitalières spécialement aménagées (UHSA)",
+      "texte": "Les détenus bénéficient de soins médicaux et psychiatriques assurés par des professionnels de santé indépendants ; les détenus souffrant de troubles psychiatriques dangereux sont pris en charge en unité sécurisée.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Maintien des liens familiaux encadré pour les détenus respectant la discipline",
+      "nature": "Constitution",
+      "base": "Art. 8 CEDH ; Parloirs contrôlés hors haute sécurité",
+      "texte": "Sous réserve des impératifs de sécurité et du régime de l'article 5, les détenus respectant le règlement intérieur bénéficient de visites familiales contrôlées.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Droit absolu à la confidentialité des échanges avec l'avocat",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC & Art. 6 CEDH",
+      "texte": "La correspondance et les entretiens entre un détenu et son avocat demeurent strictement confidentiels en toutes circonstances.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Liberté de culte dans le respect strict de la laïcité et de la sécurité",
+      "nature": "Constitution",
+      "base": "Art. 10 DDHC ; Prévention ferme de la radicalisation en détention",
+      "texte": "Les détenus exercent librement leur culte dans le respect de la sécurité ; tout acte de prosélytisme radical ou d'intimidation religieuse entraîne placement immédiat en quartier d'isolement.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Interdiction absolue de tout avantage ou passe-droit en détention",
+      "nature": "Ordre public minimal",
+      "base": "Égalité et probité en prison",
+      "texte": "Toute corruption d'agent pénitentiaire ou introduction illicite d'objets est punie de cinq ans d'emprisonnement.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "titre": "Préparation encadrée de la sortie et suivi post-carcéral",
+      "nature": "Souplesse libérale",
+      "base": "Emploi, logement et suivi strict pour prévenir la récidive",
+      "texte": "Les détenus arrivant en fin de peine et ayant fait preuve de sérieux bénéficient d'une mise en relation directe avec les employeurs partenaires.",
+      "titre_section": "Livre II — Travail pénitentiaire systématique et indemnisation des victimes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Suppression des crédits automatiques de réduction de peine",
+      "nature": "Souplesse libérale",
+      "base": "La peine prononcée est la peine purgée ; remise exceptionnelle plafonnée à 10 %",
+      "texte": "Tout mécanisme de crédit automatique de réduction de peine est abrogé. Seule une réduction exceptionnelle plafonnée à dix pour cent peut être accordée par le juge de l'application des peines au détenu ayant travaillé assidûment, respecté la discipline et indemnisé ses victimes.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Fin de la libération sous contrainte automatique aux deux tiers",
+      "nature": "Souplesse libérale",
+      "base": "Abrogation de la sortie automatique ; libération conditionnelle strictement méritée",
+      "texte": "Aucune libération anticipée n'est automatique ; la libération conditionnelle ne peut être accordée qu'après exécution de la période de sûreté, évaluation rigoureuse de la dangerosité et projet vérifié d'emploi.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation de la sortie automatique ; libération conditionnelle strictement méritée"
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Surveillance électronique stricte (bracelet GPS) pour fins de peine ou délits non violents",
+      "nature": "Souplesse libérale",
+      "base": "Révocation immédiate en cas de violation d'horaire ou de zone",
+      "texte": "La détention à domicile sous surveillance électronique (bracelet GPS) est réservée aux délits non violents ou aux fins de peine méritées ; tout arrachement ou non-respect entraîne incarcération immédiate.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Suivi socio-judiciaire et rétention de sûreté pour criminels extrêmement dangereux",
+      "nature": "Constitution",
+      "base": "Validé CC 2008-562 DC ; Protection absolue contre la récidive criminelle",
+      "texte": "À l'issue de leur peine, les auteurs de crimes sexuels ou violents présentant une dangerosité avérée et un risque élevé de récidive font l'objet d'un suivi socio-judiciaire strict (bracelet mobile GPS, soins obligatoires) ou, en cas de dangerosité exceptionnelle, d'une rétention de sûreté contrôlée annuellement par la juridiction spécialisée.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Information obligatoire des victimes avant toute libération",
+      "nature": "Plancher UE",
+      "base": "Dir. 2012/29/UE ; Sécurité des victimes",
+      "texte": "Toute victime d'un crime ou d'un délit violent qui le souhaite est informée au moins quinze jours avant la libération ou la permission de son agresseur.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [
+        "Dir. 2012/29/UE ; Sécurité des victimes"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Suspension médicale de peine strictement réservée au pronostic vital engagé",
+      "nature": "Constitution",
+      "base": "Art. 3 CEDH ; Expertise médicale collégiale indépendante",
+      "texte": "La suspension de peine pour motif médical est strictement limitée aux détenus dont le pronostic vital est engagé à court terme ou dont l'état est durablement incompatible avec la détention, sur double expertise indépendante.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Recours rapide du parquet à effet suspensif contre toute libération anticipée",
+      "nature": "Ordre public minimal",
+      "base": "Appel du procureur suspensif sous 24 heures",
+      "texte": "L'appel formé par le procureur dans les vingt-quatre heures contre une décision de libération anticipée ou d'aménagement de peine suspend immédiatement son exécution jusqu'à la décision de la cour d'appel.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Interdiction de libération d'un détenu étranger sous OQTF/ITF sans remise à la frontière",
+      "nature": "Ordre public minimal",
+      "base": "Cohérence CESEDA minimal ; Démarches consulaires engagées 6 mois avant fin de peine",
+      "texte": "Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une OQTF, l'administration pénitentiaire et les services de police engagent l'identification consulaire six mois avant la fin de peine pour assurer une reconduite directe dès la levée d'écrou.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Cohérence CESEDA minimal ; Démarches consulaires engagées 6 mois avant fin de peine"
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Recours juridictionnel rapide en cas de sanction disciplinaire ou conditions indignes",
+      "nature": "Constitution",
+      "base": "Art. 13 CEDH & Art. 16 DDHC (CC 2020-858/859 QPC)",
+      "texte": "Tout détenu dispose d'un recours juridictionnel effectif en quinze jours devant le juge judiciaire ou administratif pour faire cesser des conditions matérielles contraires à la dignité humaine.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Dossier pénitentiaire 100 % numérique",
+      "nature": "Souplesse libérale",
+      "base": "Interopérabilité totale avec le CPP minimal",
+      "texte": "Le registre d'écrou, le suivi disciplinaire, le travail et les échéances de peine sont gérés sur le portail numérique unique police-justice-prison.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Autonomie de gestion des directeurs d'établissement pénitentiaire",
+      "nature": "Souplesse libérale",
+      "base": "Pilotage local rapide des travaux, ateliers et sécurité",
+      "texte": "Chaque directeur d'établissement dispose d'un budget autonome pour l'entretien courant, la sécurité matérielle et les partenariats d'ateliers privés.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Open data trimestriel du taux d'occupation, des incidents et de la récidive",
+      "nature": "Souplesse libérale",
+      "base": "Art. 15 DDHC",
+      "texte": "Le ministère de la justice publie chaque trimestre en open data, par établissement, le taux d'occupation réel, le nombre de téléphones saisis, d'agressions et le taux de récidive mesuré.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Coopération avec les collectivités pour les travaux d'intérêt général",
+      "nature": "Souplesse libérale",
+      "base": "Accès simplifié des maires aux TIG pour l'entretien local",
+      "texte": "Les communes peuvent librement accueillir des condamnés en travail d'intérêt général par convention électronique simple.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "titre": "Interdiction absolue de l'usage des réseaux sociaux depuis la détention",
+      "nature": "Ordre public minimal",
+      "base": "Sanction immédiate de toute vidéo ou publication depuis une cellule",
+      "texte": "Toute publication sur un réseau social réalisée depuis un établissement pénitentiaire entraîne sanction disciplinaire maximale et poursuites pénales.",
+      "titre_section": "Livre III — Application des peines ferme et fin des libérations automatiques",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Programmation pluriannuelle de construction de prisons en loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Financement dédié des nouvelles places",
+      "texte": "Les crédits de construction de nouvelles places de prison, de modernisation sécuritaire et de recrutement de surveillants sont votés sur une trajectoire pluriannuelle en loi de finances.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Location temporaire de places de prison dans des États membres de l'UE",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Levier rapide transitoire (modèle Pays-Bas / Belgique / Estonie) conforme Art. 3 CEDH",
+      "texte": "À titre transitoire le temps de l'achèvement des constructions nationales, l'État peut conclure des accords bilatéraux avec d'autres États membres de l'Union européenne pour l'exécution de peines dans des établissements conformes aux standards européens.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Continuité des mesures d'exécution en cours",
+      "nature": "Constitution",
+      "base": "Art. 8 DDHC (Non-rétroactivité des règles plus sévères sur peines antérieures)",
+      "texte": "Les dispositions durcissant le régime des réductions de peine s'appliquent aux infractions commises après l'entrée en vigueur du présent code ; les mesures de sécurité et d'organisation s'appliquent immédiatement.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Interdiction de toute surtransposition UE en matière pénitentiaire",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Strict alignement Décision-cadre 2008/909/JAI",
+      "texte": "Aucun acte réglementaire ne peut freiner le transfèrement des détenus étrangers prévu par le droit européen.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [
+        "Strict alignement Décision-cadre 2008/909/JAI"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Adaptation outre-mer des capacités carcérales",
+      "nature": "Constitution",
+      "base": "Art. 73 Const. ; Priorité aux constructions outre-mer",
+      "texte": "Les territoires d'outre-mer bénéficient en priorité du programme accéléré de construction de places pénitentiaires.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Évaluation triennale de la récidive et du coût par détenu",
+      "nature": "Souplesse libérale",
+      "base": "Pilotage par la baisse réelle de la récidive et la fin de la surpopulation",
+      "texte": "Tous les trois ans, la Cour des comptes évalue la baisse du taux de récidive, le taux d'occupation carcérale et le taux d'emploi des détenus.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Pilotage par la baisse réelle de la récidive et la fin de la surpopulation"
+    },
+    {
+      "num": 47,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Cohérence avec le Code pénal minimal et le CPP minimal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Le présent code s'articule directement avec le Code pénal minimal et le Code de procédure pénale minimal.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 48,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Dignité et protection des femmes détenues et détenus vulnérables",
+      "nature": "Constitution",
+      "base": "Quartiers strictement séparés",
+      "texte": "Les femmes détenues sont hébergées dans des quartiers ou établissements strictement séparés.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 49,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Abrogation intégrale des 1 786 articles du Code pénitentiaire antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 1 786 articles (148 109 mots) -> 50 articles (-97,2 %)",
+      "texte": "Les 1 786 articles du Code pénitentiaire antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante articles du présent code.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 50,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

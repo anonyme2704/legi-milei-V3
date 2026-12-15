@@ -1,0 +1,1148 @@
+{
+  "title": "Code pénal minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 18:42",
+  "before_after": {
+    "old_articles": 1213,
+    "new_articles": 80,
+    "articles_reduction_pct": 93.4,
+    "old_words": 120180,
+    "new_words": 2882,
+    "words_reduction_pct": 97.6
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 4,
+    "eu_requirements_total": 4,
+    "eu_anchors_verified": 4,
+    "eu_flexibilities_used": 10,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitution": 17,
+      "Ordre public minimal": 52,
+      "Constitution + Souplesse": 3,
+      "Souplesse libérale": 4,
+      "Plancher UE": 3,
+      "Plancher UE + Souplesse": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "PEN-UE-01",
+      "act": "32017L0541",
+      "ref": "Dir. (UE) 2017/541, art. 3 & 4",
+      "titre": "Incrimination complète des infractions terroristes et groupes terroristes",
+      "ancre": "infractions terroristes",
+      "articles": [
+        57
+      ],
+      "mots_code": [
+        "2017/541",
+        "terrorisme"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "PEN-UE-02",
+      "act": "32017L0541",
+      "ref": "Dir. (UE) 2017/541, art. 5 & 11",
+      "titre": "Provocation publique, recrutement et financement du terrorisme",
+      "ancre": "financement du terrorisme",
+      "articles": [
+        57
+      ],
+      "mots_code": [
+        "financement",
+        "recrutement"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "PEN-UE-03",
+      "act": "32011L0093",
+      "ref": "Dir. 2011/93/UE, art. 3 & 5",
+      "titre": "Abus sexuels et exploitation sexuelle des enfants et pédopornographie",
+      "ancre": "exploitation sexuelle",
+      "articles": [
+        32
+      ],
+      "mots_code": [
+        "2011/93/UE",
+        "exploitation sexuelle"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "PEN-UE-04",
+      "act": "32011L0093",
+      "ref": "Dir. 2011/93/UE, art. 6",
+      "titre": "Sollicitation d'enfants à des fins sexuelles en ligne (grooming)",
+      "ancre": "pédopornographie",
+      "articles": [
+        32
+      ],
+      "mots_code": [
+        "pédopornographie",
+        "FIJAIS"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-CP-01",
+      "titre": "Calibre réaliste de 80 articles (tous crimes et délits précisément définis, blindé Art. 8 DDHC)",
+      "articles": [
+        1,
+        21,
+        43,
+        57,
+        79
+      ],
+      "impact": "Code pénal 100 % lisible, enseignable et directement opposable devant chaque tribunal."
+    },
+    {
+      "id": "FLEX-CP-02",
+      "titre": "Légitime défense clarifiée avec présomption renforcée contre l'intrusion au domicile/commerce",
+      "articles": [
+        9
+      ],
+      "impact": "Sécurité juridique réelle pour les citoyens et commerçants agressés."
+    },
+    {
+      "id": "FLEX-CP-03",
+      "titre": "Exclusion de l'irresponsabilité pénale en cas d'intoxication volontaire drogue/alcool",
+      "articles": [
+        8
+      ],
+      "impact": "Fin de l'impunité des crimes commis sous emprise volontaire de stupéfiants."
+    },
+    {
+      "id": "FLEX-CP-04",
+      "titre": "Exécution réelle des peines, peines planchers individualisées en récidive grave (CC 2007-554 DC)",
+      "articles": [
+        14,
+        15,
+        16
+      ],
+      "impact": "Fin des remises de peine automatiques et révocation effective du sursis."
+    },
+    {
+      "id": "FLEX-CP-05",
+      "titre": "Confiscation systématique des avoirs criminels affectée en priorité aux victimes & ITF",
+      "articles": [
+        13,
+        18,
+        33
+      ],
+      "impact": "Frappe financière directe sur le narcotrafic et indemnisation réelle des victimes."
+    },
+    {
+      "id": "FLEX-CP-06",
+      "titre": "Protection absolue du domicile (squat 3 ans + évacuation) & tolérance zéro violences/émeutes",
+      "articles": [
+        27,
+        38,
+        61,
+        62
+      ],
+      "impact": "Réponse pénale ferme sur les atteintes concrètes aux personnes et aux biens."
+    },
+    {
+      "id": "FLEX-CP-07",
+      "titre": "Dépénalisation des délits bureaucratiques sans victime (Art. 8 DDHC)",
+      "articles": [
+        73,
+        74
+      ],
+      "impact": "Suppression des centaines de délits administratifs absurdes dispersés dans le droit français."
+    },
+    {
+      "id": "FLEX-CP-08",
+      "titre": "Liberté d'expression (Art. 11 DDHC) : diffamation renvoyée au civil hors appel à la violence",
+      "articles": [
+        42
+      ],
+      "impact": "Désengorgement pénal et protection du débat démocratique."
+    },
+    {
+      "id": "FLEX-CP-09",
+      "titre": "Fermeté maximale contre la corruption, le détournement de fonds publics et les abus d'autorité",
+      "articles": [
+        63,
+        64,
+        65,
+        66
+      ],
+      "impact": "Exemplarité absolue des élus et agents publics (10 ans, 1 M€, inéligibilité)."
+    },
+    {
+      "id": "FLEX-CP-10",
+      "titre": "Open data annuel des peines prononcées vs réellement exécutées par tribunal",
+      "articles": [
+        75
+      ],
+      "impact": "Transparence démocratique totale sur l'effectivité de la justice pénale."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-CP-01",
+      "source": "Conseil constitutionnel (CC 2007-554 DC) — Peines planchers en récidive",
+      "articles": [
+        14
+      ],
+      "risque": "Une peine minimale automatique sans faculté d'individualisation par le juge serait censurée (Art. 8 DDHC).",
+      "option": "L'article 14 autorise expressément le juge à y déroger par décision spécialement motivée, exactement dans le cadre validé par CC 2007-554 DC."
+    },
+    {
+      "id": "RISK-CP-02",
+      "source": "Art. 66-1 Constitution — Abolition constitutionnelle de la peine de mort",
+      "articles": [
+        11
+      ],
+      "risque": "Toute référence contraire serait inconstitutionnelle.",
+      "option": "L'article 11 respecte intégralement l'Art. 66-1 Const. et prévoit la perpétuité incompressible pour les crimes atroces."
+    },
+    {
+      "id": "RISK-CP-03",
+      "source": "Art. 11 DDHC — Dépénalisation partielle de la diffamation",
+      "articles": [
+        42
+      ],
+      "risque": "Débat sur la protection de l'honneur des personnes face aux fausses accusations en ligne.",
+      "option": "La dénonciation calomnieuse reste un délit lourd (5 ans, art. 68) et la diffamation ouvre droit à des dommages-intérêts civils rapides et dissuasifs."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1, 8 & 9: légalité Art. 8 DDHC, exclusion drogue volontaire & légitime défense domicile",
+      "passed": true,
+      "detail": "Principes pénaux"
+    },
+    {
+      "name": "Art.11, 14 & 15: perpétuité incompressible, peines planchers 1/2-2/3 & exécution immédiate",
+      "passed": true,
+      "detail": "CC 2007-554 DC"
+    },
+    {
+      "name": "Art.22, 23, 30 & 32: meurtre, assassinat, viol sans consentement & Dir. 2011/93 mineurs",
+      "passed": true,
+      "detail": "Protection personnes"
+    },
+    {
+      "name": "Art.33, 38 & 43: narcotrafic, squat 3 ans & vol/cambriolage",
+      "passed": true,
+      "detail": "Atteintes biens/sécurité"
+    },
+    {
+      "name": "Art.51, 57, 63 & 64: rançongiciels, Dir. 2017/541 terrorisme, corruption & détournement fonds",
+      "passed": true,
+      "detail": "Nation & probité"
+    },
+    {
+      "name": "Art.73, 75 & 79: dépénalisation bureaucratique, open data peines & abrogation 1 213 art.",
+      "passed": true,
+      "detail": "Art. 8 DDHC"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Principe constitutionnel de légalité des délits et des peines",
+      "nature": "Constitution",
+      "base": "Art. 8 DDHC ; Nullum crimen, nulla poena sine lege",
+      "texte": "Nul ne peut être puni pour un crime ou pour un délit dont les éléments ne sont pas précisément définis par la loi, ni pour une contravention dont les éléments ne sont pas définis par le règlement. La loi pénale est d'interprétation stricte.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Non-rétroactivité de la loi pénale plus sévère et application de la loi plus douce",
+      "nature": "Constitution",
+      "base": "Art. 8 DDHC",
+      "texte": "Seuls les faits constitutifs d'une infraction à la date où ils ont été commis peuvent être punis ; les dispositions nouvelles plus douces s'appliquent immédiatement aux infractions non définitivement jugées.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Classification tripartite des infractions",
+      "nature": "Constitution",
+      "base": "Crimes, délits, contraventions (Art. 34 Const.)",
+      "texte": "Les infractions pénales sont classées suivant leur gravité en crimes, délits et contraventions.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Application territoriale et compétence extraterritoriale",
+      "nature": "Ordre public minimal",
+      "base": "Territoire de la République, victimes françaises et crimes graves",
+      "texte": "La loi pénale française s'applique à toute infraction commise sur le territoire de la République ainsi qu'aux crimes et délits graves commis à l'étranger par un Français ou contre une victime française.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Élément intentionnel et responsabilité personnelle",
+      "nature": "Constitution",
+      "base": "Art. 8 & 9 DDHC ; Nul n'est responsable pénalement que de son propre fait",
+      "texte": "Nul n'est responsable pénalement que de son propre fait. Il n'y a point de crime ou de délit sans intention de le commettre, sauf cas exprès d'imprudence grave ou de mise en danger délibérée prévu par la loi.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Tentative et complicité",
+      "nature": "Ordre public minimal",
+      "base": "Répression identique de l'auteur, du tentateur et du complice",
+      "texte": "Est puni comme auteur celui qui tente de commettre un crime ou un délit prévu par la loi, ainsi que le complice qui sciemment en facilite la préparation, la consommation ou en provoque la commission.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Responsabilité pénale des personnes morales",
+      "nature": "Ordre public minimal",
+      "base": "Amendes jusqu'au quintuple et confiscation pour infractions commises pour leur compte",
+      "texte": "Les personnes morales, à l'exclusion de l'État, sont pénalement responsables des infractions commises pour leur compte par leurs organes ou représentants, avec amende portée au quintuple.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Trouble mental et exclusion de l'intoxication volontaire",
+      "nature": "Ordre public minimal",
+      "base": "L'ivresse ou la drogue volontaire n'exonère jamais le criminel",
+      "texte": "N'est pas pénalement responsable la personne atteinte au moment des faits d'un trouble psychique ayant aboli son discernement, sauf lorsque cette abolition résulte de la consommation volontaire de substances psychoactives ou d'alcool.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Légitime défense clarifiée et présomption de défense du domicile",
+      "nature": "Constitution + Souplesse",
+      "base": "Droit naturel de se défendre et de défendre sa famille face à une agression",
+      "texte": "N'est pas pénalement responsable la personne qui, devant une atteinte injustifiée envers elle-même, autrui ou un bien, accomplit dans le même temps un acte commandé par la nécessité de la légitime défense, sauf disproportion manifeste. Est présumé agir en état de légitime défense celui qui repousse une intrusion violente ou nocturne dans son domicile ou son commerce.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "État de nécessité et contrainte irrésistible",
+      "nature": "Ordre public minimal",
+      "base": "Causes objectives d'irresponsabilité",
+      "texte": "N'est pas pénalement responsable la personne qui agit sous l'empire d'une force irrésistible ou accomplit un acte nécessaire et proportionné pour sauvegarder une personne ou un bien d'un danger actuel ou imminent.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Échelle des peines criminelles (Art. 66-1 Const. respecté)",
+      "nature": "Constitution",
+      "base": "Abolition constitutionnelle de la peine de mort ; Perpétuité incompressible pour crimes atroces",
+      "texte": "Les peines criminelles sont la réclusion ou détention criminelle à perpétuité, de trente ans, vingt ans ou quinze ans, assorties d'amendes et de peines complémentaires ; une période de sûreté incompressible peut être prononcée pour assassinat de mineur, de dépositaire de l'autorité publique ou crime terroriste.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Échelle des peines délictuelles et contraventionnelles",
+      "nature": "Constitution",
+      "base": "Lisibilité maximale des peines",
+      "texte": "Les peines délictuelles comportent l'emprisonnement jusqu'à dix ans, l'amende, le travail d'intérêt général, les jours-amendes et la confiscation ; les contraventions sont punies d'amendes de 1re à 5e classe jusqu'à 1 500 euros.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Confiscation systématique des avoirs criminels et interdiction du territoire",
+      "nature": "Ordre public minimal",
+      "base": "Frapper les délinquants au portefeuille et éloigner les criminels étrangers",
+      "texte": "Pour tout crime ou délit lucratif, la juridiction prononce la confiscation de l'instrument et du produit direct ou indirect de l'infraction, ainsi que, pour tout étranger condamné pour crime ou délit grave, l'interdiction du territoire français.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Peines planchers graduées en récidive (1/2 puis 2/3) et période de sûreté (CC 2007-554 DC)",
+      "nature": "Constitution + Souplesse",
+      "base": "Inspiration fermeté anti-récidive (3 strikes individualisé) blindée CC 2007-554 DC",
+      "texte": "En cas de récidive légale de crime, de délit violent ou de trafic de stupéfiants, la peine d'emprisonnement ne peut être inférieure à la moitié de la peine encourue (et aux deux tiers dès la deuxième récidive), sauf décision spécialement motivée du juge pour garanties exceptionnelles de réinsertion. Une période de sûreté des deux tiers s'applique de plein droit aux crimes violents, viols, narcotrafic en bande et terrorisme.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Exécution immédiate et intégrale des peines prononcées (fin des aménagements automatiques)",
+      "nature": "Souplesse libérale",
+      "base": "Fin du seuil d'impunité des peines courtes (< 6 mois / 1 an) et des remises automatiques",
+      "texte": "Toute peine d'emprisonnement ferme prononcée, y compris de courte durée, est immédiatement et intégralement exécutée sans aménagement automatique ab initio. Les crédits automatiques de réduction de peine sont supprimés ; toute réduction exceptionnelle (plafonnée à 10 %) exige une décision motivée après indemnisation des victimes.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin du seuil d'impunité des peines courtes (< 6 mois / 1 an) et des remises automatiques"
+    },
+    {
+      "num": 16,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Cumul réel des peines et révocation automatique du sursis",
+      "nature": "Ordre public minimal",
+      "base": "Fin de la confusion systématique des peines encourageant la multi-délinquance",
+      "texte": "Les peines d'emprisonnement prononcées pour des infractions distinctes s'additionnent de plein droit dans la limite du maximum légal encouru majoré de moitié (cumul réel). Toute nouvelle condamnation pendant un délai d'épreuve entraîne de plein droit la révocation du sursis antérieur.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la confusion systématique des peines encourageant la multi-délinquance"
+    },
+    {
+      "num": 17,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Circonstances aggravantes générales claires",
+      "nature": "Ordre public minimal",
+      "base": "Bande organisée, arme, vulnérabilité, dépositaire de l'autorité publique, mobile haineux",
+      "texte": "Les peines sont aggravées lorsque l'infraction est commise en bande organisée, avec usage ou menace d'une arme, sur un mineur ou une personne vulnérable, sur un conjoint, sur un dépositaire de l'autorité publique ou en raison de l'origine, de la religion, du sexe ou de l'orientation sexuelle de la victime.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Indemnisation prioritaire des victimes sur les biens confisqués",
+      "nature": "Constitution",
+      "base": "Les biens saisis aux criminels indemnisent d'abord leurs victimes",
+      "texte": "Le produit des saisies et confiscations pénales est affecté en priorité à l'indemnisation intégrale des victimes de l'infraction.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Prescription de l'action publique et des peines",
+      "nature": "Constitution",
+      "base": "Imprescriptibilité crimes contre l'humanité ; 20 ans crimes ; 6 ans délits ; report à la majorité pour mineurs",
+      "texte": "Les crimes contre l'humanité sont imprescriptibles. L'action publique se prescrit par vingt ans pour les crimes (trente ans pour terrorisme et crimes sexuels sur mineurs, à compter de la majorité de la victime), six ans pour les délits et un an pour les contraventions.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "titre": "Droit à la réhabilitation après exécution complète et probité durable",
+      "nature": "Constitution",
+      "base": "Réinsertion loyale des personnes ayant payé leur dette à la société",
+      "texte": "Toute personne ayant intégralement exécuté sa peine, indemnisé ses victimes et demeuré sans nouvelle condamnation pendant le délai légal recouvre l'effacement de son casier judiciaire hors crimes graves.",
+      "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Crimes contre l'humanité et génocide",
+      "nature": "Ordre public minimal",
+      "base": "Statut de Rome ; Perpétuité imprescriptible",
+      "texte": "Le génocide et les crimes contre l'humanité (meurtres, réduction en esclavage, déportations ou persécutions systématiques) sont punis de la réclusion criminelle à perpétuité.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Meurtre",
+      "nature": "Ordre public minimal",
+      "base": "Homicide volontaire : 30 ans de réclusion",
+      "texte": "Le fait de donner volontairement la mort à autrui constitue un meurtre, puni de trente ans de réclusion criminelle.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Assassinat et meurtre aggravé",
+      "nature": "Ordre public minimal",
+      "base": "Préméditation, mineur, conjoint, agent public, bande organisée : perpétuité",
+      "texte": "Le meurtre commis avec préméditation ou guet-apens (assassinat), ou commis sur un mineur, un conjoint, un témoin, un magistrat, un policier, un gendarme, un pompier ou en bande organisée est puni de la réclusion criminelle à perpétuité.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Empoisonnement",
+      "nature": "Ordre public minimal",
+      "base": "30 ans à perpétuité",
+      "texte": "Le fait d'attenter à la vie d'autrui par l'emploi ou l'administration de substances de nature à entraîner la mort est puni de trente ans de réclusion criminelle, et de la perpétuité en cas de circonstance aggravante.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Homicide involontaire et homicide routier",
+      "nature": "Ordre public minimal",
+      "base": "3 à 10 ans d'emprisonnement selon faute délibérée ou conduite addictive",
+      "texte": "Le fait de causer la mort d'autrui par maladresse, imprudence ou manquement à une obligation de sécurité est puni de trois ans d'emprisonnement et 45 000 euros d'amende, portés à sept ans (dix ans avec circonstances aggravantes) en cas d'homicide routier sous alcool, stupéfiants ou violation délibérée.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Tortures et actes de barbarie",
+      "nature": "Ordre public minimal",
+      "base": "15 ans à perpétuité",
+      "texte": "Le fait de soumettre une personne à des tortures ou à des actes de barbarie est puni de quinze ans de réclusion criminelle, portés à trente ans ou à la perpétuité en cas de mort, de mutilation ou de circonstance aggravante.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Violences volontaires graduées selon la gravité",
+      "nature": "Ordre public minimal",
+      "base": "Graduation claire : mort sans intention (15–20 ans), mutilation (10–15 ans), ITT > 8j (3–7 ans), ITT <= 8j aggravée (3 ans)",
+      "texte": "Les violences volontaires sont punies : de quinze ans de réclusion lorsqu'elles ont entraîné la mort sans intention de la donner ; de dix ans d'emprisonnement en cas de mutilation ou infirmité permanente ; de trois ans d'emprisonnement et 45 000 euros d'amende en cas d'incapacité totale de travail supérieure à huit jours (portés à sept ans en cas de circonstance aggravante, notamment conjugale ou sur dépositaire de l'autorité publique).",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Menaces de mort, chantage physique et harcèlement moral",
+      "nature": "Ordre public minimal",
+      "base": "2 à 5 ans d'emprisonnement",
+      "texte": "Les menaces de mort ou de crime réitérées ou matérialisées ainsi que le harcèlement moral répété (y compris scolaire ou conjugal) dégradant gravement la santé d'autrui sont punis de trois ans d'emprisonnement et 45 000 euros d'amende (cinq ans en cas de suicide ou tentative de la victime).",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Mise en danger délibérée d'autrui",
+      "nature": "Ordre public minimal",
+      "base": "1 an d'emprisonnement, 15 000 €",
+      "texte": "Le fait d'exposer directement autrui à un risque immédiat de mort ou de blessures graves par violation manifestement délibérée d'une obligation de sécurité est puni d'un an d'emprisonnement et 15 000 euros d'amende.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Viol et inceste",
+      "nature": "Ordre public minimal",
+      "base": "15 à 20 ans de réclusion (30 ans si mort) ; définition claire sans consentement",
+      "texte": "Tout acte de pénétration sexuelle ou bucco-génital commis sur autrui sans son consentement libre et éclairé, par violence, contrainte, menace ou surprise, constitue un viol puni de quinze ans de réclusion criminelle, portés à vingt ans lorsqu'il est commis sur un mineur, par un ascendant (inceste), un conjoint, en réunion ou avec arme.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Agressions sexuelles et harcèlement sexuel",
+      "nature": "Ordre public minimal",
+      "base": "5 à 10 ans d'emprisonnement",
+      "texte": "Toute atteinte sexuelle commise sans consentement autre que le viol constitue une agression sexuelle punie de cinq ans d'emprisonnement et 75 000 euros d'amende (dix ans sur mineur ou avec circonstance aggravante). Le harcèlement sexuel est puni de deux ans d'emprisonnement.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Protection pénale absolue des mineurs contre les abus sexuels (Dir. 2011/93/UE)",
+      "nature": "Plancher UE",
+      "base": "Dir. 2011/93/UE (Abus sexuels et exploitation sexuelle des enfants et pédopornographie)",
+      "texte": "Conformément à la directive 2011/93/UE, tout acte sexuel d'un majeur sur un mineur de moins de quinze ans, toute exploitation sexuelle, sollicitation en ligne (grooming), production, diffusion ou détention de pédopornographie est sévèrement réprimé jusqu'à vingt ans de réclusion criminelle, avec inscription obligatoire au fichier FIJAIS.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [
+        "Dir. 2011/93/UE (Abus sexuels et exploitation sexuelle des enfants et pédopornographie)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Trafic de stupéfiants et narco-criminalité",
+      "nature": "Ordre public minimal",
+      "base": "10 ans à perpétuité pour direction de réseau + confiscation totale",
+      "texte": "La production, l'importation, le transport, la détention en vue de la cession et le trafic illicite de stupéfiants sont punis de dix ans d'emprisonnement et 7 500 000 euros d'amende, portés à trente ans de réclusion en bande organisée et à la perpétuité pour la direction d'un groupement de trafic, avec confiscation intégrale du patrimoine non justifié.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Enlèvement et séquestration",
+      "nature": "Ordre public minimal",
+      "base": "20 ans à perpétuité",
+      "texte": "Le fait d'arrêter, d'enlever, de détenir ou de séquestrer une personne sans ordre légal est puni de vingt ans de réclusion criminelle (trente ans en bande organisée ou sur mineur, perpétuité en cas de mort).",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Traite des êtres humains et réduction en esclavage",
+      "nature": "Ordre public minimal",
+      "base": "7 à 20 ans",
+      "texte": "La traite des êtres humains, le travail forcé, la servitude et la réduction en esclavage sont punis de sept à vingt ans de réclusion criminelle.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Proxénétisme et exploitation de la prostitution d'autrui",
+      "nature": "Ordre public minimal",
+      "base": "7 à 20 ans (sur mineurs ou en bande organisée)",
+      "texte": "Le proxénétisme et l'exploitation de la prostitution d'autrui sont punis de sept ans d'emprisonnement et 150 000 euros d'amende, portés à vingt ans de réclusion en bande organisée ou sur mineur.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Non-assistance à personne en péril et délaissement de vulnérable",
+      "nature": "Ordre public minimal",
+      "base": "5 ans d'emprisonnement",
+      "texte": "Le fait de s'abstenir volontairement de porter à une personne en péril l'assistance que, sans risque pour soi ou les tiers, on pouvait lui prêter est puni de cinq ans d'emprisonnement et 75 000 euros d'amende.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Violation de domicile et occupation illicite (squat)",
+      "nature": "Constitution",
+      "base": "Protection absolue du domicile et de la propriété (3 ans prison, 45 000 €)",
+      "texte": "L'introduction ou le maintien dans le domicile ou le local d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte (squat) est puni de trois ans d'emprisonnement et 45 000 euros d'amende, avec évacuation policière immédiate.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Atteintes graves à la vie privée et au secret professionnel",
+      "nature": "Constitution",
+      "base": "1 an d'emprisonnement, 45 000 €",
+      "texte": "L'enregistrement clandestin de paroles ou d'images privées, l'usurpation d'identité numérique et la violation intentionnelle du secret professionnel légal sont punis d'un an d'emprisonnement et 45 000 euros d'amende.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Abandon de famille et soustraction d'enfant",
+      "nature": "Ordre public minimal",
+      "base": "2 à 3 ans d'emprisonnement",
+      "texte": "Le non-paiement délibéré d'une pension alimentaire pendant plus de deux mois et la non-représentation ou soustraction d'enfant à l'autorité parentale sont punis de deux ans d'emprisonnement.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Discriminations illicites avérées",
+      "nature": "Constitution",
+      "base": "3 ans d'emprisonnement, 45 000 €",
+      "texte": "Le refus délibéré d'un bien, d'un service ou d'un emploi fondé sur un motif discriminatoire prohibé par la loi est puni de trois ans d'emprisonnement et 45 000 euros d'amende.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre II — Crimes et délits contre les personnes",
+      "titre": "Liberté d'expression (Art. 11 DDHC) et provocation directe à la violence",
+      "nature": "Constitution",
+      "base": "Seule l'incitation directe à la violence, au meurtre ou à la haine caractérisée relève du pénal ; diffamation renvoyée au civil",
+      "texte": "Dans le respect de la liberté d'expression de l'article 11 de la Déclaration de 1789, la provocation publique directe à la commission d'un crime, d'un acte de terrorisme ou de violences contre des personnes est punie de cinq ans d'emprisonnement ; la diffamation et l'injure non accompagnées d'appel à la violence relèvent prioritairement de la réparation civile.",
+      "titre_section": "Livre II — Crimes et délits contre les personnes",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Vol simple et vol aggravé (cambriolage, vol avec violence)",
+      "nature": "Ordre public minimal",
+      "base": "3 ans simple ; 7 ans effraction/réunion ; 15–30 ans avec arme ou bande organisée",
+      "texte": "La soustraction frauduleuse de la chose d'autrui constitue un vol puni de trois ans d'emprisonnement et 45 000 euros d'amende, portés à sept ans en cas d'effraction (cambriolage), de réunion ou sur victime vulnérable, et à quinze à trente ans de réclusion en cas d'usage d'arme ou de bande organisée.",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Extorsion, racket et chantage",
+      "nature": "Ordre public minimal",
+      "base": "7 ans à 20 ans",
+      "texte": "Le fait d'obtenir par violence, menace ou contrainte (extorsion) ou par menace de révélation (chantage) une signature, un engagement ou des fonds est puni de sept ans d'emprisonnement (jusqu'à vingt ans avec arme ou en bande organisée).",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Escroquerie",
+      "nature": "Ordre public minimal",
+      "base": "5 ans prison, 375 000 € (10 ans en bande organisée ou fraude aux aides publiques)",
+      "texte": "Le fait, par manœuvres frauduleuses, faux nom ou abus de qualité, de tromper une personne pour la déterminer à remettre des fonds ou un bien est puni de cinq ans d'emprisonnement et 375 000 euros d'amende (dix ans en bande organisée ou au préjudice des finances publiques).",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Abus de confiance et abus de biens sociaux",
+      "nature": "Ordre public minimal",
+      "base": "5 ans prison, 375 000 €",
+      "texte": "Le détournement au préjudice d'autrui de fonds, valeurs ou biens remis à titre précaire ou gérés pour le compte d'une société est puni de cinq ans d'emprisonnement et 375 000 euros d'amende.",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 47,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Abus frauduleux de l'état d'ignorance ou de faiblesse",
+      "nature": "Ordre public minimal",
+      "base": "3 ans prison, 375 000 €",
+      "texte": "L'abus frauduleux de la vulnérabilité d'un mineur ou d'une personne âgée ou malade pour lui faire souscrire un acte gravement préjudiciable est puni de trois ans d'emprisonnement et 375 000 euros d'amende.",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 48,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Recel",
+      "nature": "Ordre public minimal",
+      "base": "5 ans prison, 375 000 € (10 ans en bande organisée)",
+      "texte": "Le fait de dissimuler, détenir ou transmettre sciemment un bien provenant d'un crime ou d'un délit est puni de cinq ans d'emprisonnement et 375 000 euros d'amende (dix ans en bande organisée).",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 49,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Blanchiment de capitaux criminels",
+      "nature": "Ordre public minimal",
+      "base": "5 ans simple, 10 ans bande organisée + confiscation totale",
+      "texte": "Le fait de faciliter la justification mensongère de l'origine de biens ou revenus issus d'un crime ou délit ou de concourir à leur placement ou conversion est puni de cinq ans d'emprisonnement (dix ans en bande organisée) et confiscation intégrale.",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 50,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Destructions, dégradations et incendies volontaires",
+      "nature": "Ordre public minimal",
+      "base": "2 ans dégradation ; 10–20 ans incendie ou explosif mettant en danger autrui",
+      "texte": "La destruction ou dégradation volontaire du bien d'autrui ou d'un bien public est punie de deux ans d'emprisonnement et 30 000 euros d'amende (cinq ans en réunion), portés à dix à vingt ans de réclusion en cas d'incendie, d'explosif ou de mise en danger des personnes.",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 51,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Cybercriminalité, intrusion et rançongiciels",
+      "nature": "Ordre public minimal",
+      "base": "3 à 10 ans (infrastructures critiques / bande organisée)",
+      "texte": "L'accès ou le maintien frauduleux dans un système de traitement automatisé de données, l'altération de données, l'entrave au fonctionnement ou le déploiement d'un rançongiciel est puni de trois à sept ans d'emprisonnement (dix ans sur infrastructure critique ou en bande organisée).",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 52,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Faux et usage de faux",
+      "nature": "Ordre public minimal",
+      "base": "3 ans privé ; 7 ans document administratif ou public",
+      "texte": "Toute altération frauduleuse de la vérité dans un écrit ou support électronique causant préjudice et son usage sont punis de trois ans d'emprisonnement et 45 000 euros d'amende (sept ans pour un document public ou d'identité).",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 53,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Fausse monnaie et fraude aux moyens de paiement",
+      "nature": "Ordre public minimal",
+      "base": "30 ans contrefaçon monétaire ; 7 ans fraude carte/virement",
+      "texte": "La contrefaçon de monnaie est punie de trente ans de réclusion criminelle ; la falsification ou l'usage frauduleux de cartes ou instruments de paiement est puni de sept ans d'emprisonnement.",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 54,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Contrefaçon organisée portant atteinte à la sécurité ou en bande",
+      "nature": "Ordre public minimal",
+      "base": "7 ans prison, 750 000 €",
+      "texte": "La contrefaçon en bande organisée ou portant sur des marchandises dangereuses pour la santé ou la sécurité est punie de sept ans d'emprisonnement et 750 000 euros d'amende.",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 55,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Organisation frauduleuse d'insolvabilité",
+      "nature": "Ordre public minimal",
+      "base": "3 ans prison, 45 000 €",
+      "texte": "Le fait pour un débiteur d'organiser frauduleusement son insolvabilité pour se soustraire à une condamnation pécuniaire prononcée par le juge est puni de trois ans d'emprisonnement.",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 56,
+      "livre": "Livre III — Crimes et délits contre les biens",
+      "titre": "Sévices graves et actes de cruauté envers les animaux",
+      "nature": "Ordre public minimal",
+      "base": "3 ans prison, 45 000 €",
+      "texte": "Les sévices graves ou actes de cruauté volontaires envers un animal domestique ou tenu en captivité sont punis de trois ans d'emprisonnement et 45 000 euros d'amende.",
+      "titre_section": "Livre III — Crimes et délits contre les biens",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 57,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Infractions terroristes et financement du terrorisme (Dir. UE 2017/541)",
+      "nature": "Plancher UE",
+      "base": "Dir. (UE) 2017/541 (Lutte contre le terrorisme) ; Perpétuité incompressible",
+      "texte": "Conformément à la directive (UE) 2017/541, constituent des actes de terrorisme les infractions graves commises intentionnellement en relation avec une entreprise visant à troubler gravement l'ordre public par l'intimidation ou la terreur, ainsi que le financement, le recrutement, l'entraînement, la provocation publique et l'association de malfaiteurs terroriste, punis jusqu'à la réclusion criminelle à perpétuité.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [
+        "Dir. (UE) 2017/541 (Lutte contre le terrorisme) ; Perpétuité incompressible"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 58,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Trahison, espionnage et atteintes aux intérêts fondamentaux de la Nation",
+      "nature": "Ordre public minimal",
+      "base": "15 ans à perpétuité",
+      "texte": "La livraison à une puissance étrangère de troupes, territoires, matériels ou secrets de la défense nationale, le sabotage d'infrastructures vitales et l'intelligence avec une puissance étrangère hostile sont punis de quinze ans à la réclusion criminelle à perpétuité.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 59,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Attentat et complot contre les institutions de la République",
+      "nature": "Ordre public minimal",
+      "base": "30 ans de réclusion",
+      "texte": "L'attentat commis par violence contre les institutions de la République ou l'intégrité du territoire national est puni de trente ans de réclusion criminelle.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 60,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Appartenance à un gang criminel ou réseau organisé (infraction autonome anti-gangs)",
+      "nature": "Ordre public minimal",
+      "base": "Inspiration anti-gangs / RICO : 10 à 20 ans + confiscation totale du patrimoine inexpliqué",
+      "texte": "Le fait d'appartenir sciemment à un gang criminel, une organisation mafieuse, un réseau de narcotrafic ou une association de malfaiteurs structurée en vue de commettre des crimes ou délits graves constitue une infraction autonome punie de dix ans d'emprisonnement (vingt ans de réclusion pour les dirigeants et commanditaires), assortie de la confiscation intégrale des biens dont l'origine licite n'est pas justifiée et du régime carcéral de haute sécurité.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 61,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Participation à un groupement violent, émeutes et pillages",
+      "nature": "Ordre public minimal",
+      "base": "3 à 7 ans prison + réparation solidaire des dégâts",
+      "texte": "La participation armée ou masquée à un attroupement violent, à une émeute ou à des pillages de commerces ou bâtiments publics est punie de trois à sept ans d'emprisonnement, assortie de l'obligation de réparer solidairement les destructions commises.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 62,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Rébellion, violences et menaces contre les dépositaires de l'autorité publique",
+      "nature": "Ordre public minimal",
+      "base": "Protection ferme des policiers, gendarmes, pompiers, magistrats, élus et enseignants",
+      "texte": "La résistance violente (rébellion), les menaces ou violences exercées contre un policier, gendarme, militaire, pompier, magistrat, élu ou enseignant dans l'exercice de ses fonctions sont punies de deux à sept ans d'emprisonnement ferme.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 63,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Corruption active et passive et trafic d'influence",
+      "nature": "Ordre public minimal",
+      "base": "10 ans prison, 1 000 000 € + inéligibilité",
+      "texte": "Le fait de solliciter, agréer ou proposer indûment des offres, promesses ou avantages pour accomplir ou s'abstenir d'accomplir un acte d'une fonction publique ou judiciaire (corruption) ou user de son influence est puni de dix ans d'emprisonnement, 1 000 000 euros d'amende et inéligibilité.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 64,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Détournement de fonds publics et concussion",
+      "nature": "Ordre public minimal",
+      "base": "10 ans prison, 1 000 000 € + inéligibilité",
+      "texte": "Le détournement de fonds publics ou de biens publics par une personne dépositaire de l'autorité publique ou chargée de mission de service public est puni de dix ans d'emprisonnement, 1 000 000 euros d'amende et inéligibilité.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 65,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Prise illégale d'intérêts et favoritisme caractérisés",
+      "nature": "Ordre public minimal",
+      "base": "5 ans prison, 500 000 € (exige une intention frauduleuse réelle)",
+      "texte": "Le fait pour un agent public ou élu d'octroyer sciemment un avantage injustifié dans un marché public ou de prendre un intérêt personnel contraire à l'intérêt public dans une opération qu'il surveille est puni de cinq ans d'emprisonnement et 500 000 euros d'amende.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 66,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Abus d'autorité et atteintes arbitraires aux libertés par un agent public",
+      "nature": "Constitution",
+      "base": "Art. 7 & 15 DDHC ; Sanction des abus de pouvoir de l'État",
+      "texte": "Toute atteinte arbitraire à la liberté individuelle, violation illégale de domicile ou violence illégitime commise par un dépositaire de l'autorité publique est punie de sept ans d'emprisonnement et 100 000 euros d'amende.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 67,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Entrave à la justice, menaces sur témoins et destruction de preuves",
+      "nature": "Ordre public minimal",
+      "base": "5 ans prison, 75 000 €",
+      "texte": "La subornation ou l'intimidation d'un témoin ou d'une victime, la destruction volontaire de preuves et le recel de criminel sont punis de cinq ans d'emprisonnement et 75 000 euros d'amende.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 68,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Faux témoignage et dénonciation calomnieuse",
+      "nature": "Ordre public minimal",
+      "base": "5 ans prison, 75 000 €",
+      "texte": "Le témoignage mensonger sous serment devant une juridiction et la dénonciation calomnieuse de faits que l'on sait totalement ou partiellement inexacts sont punis de cinq ans d'emprisonnement et 75 000 euros d'amende.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 69,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Évasion et violation des obligations de contrôle judiciaire",
+      "nature": "Ordre public minimal",
+      "base": "3 à 7 ans prison",
+      "texte": "L'évasion d'un détenu et la complicité d'évasion sont punies de trois ans d'emprisonnement (sept ans avec violence, effraction ou arme).",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 70,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Port et trafic d'armes illégales de guerre",
+      "nature": "Ordre public minimal",
+      "base": "Cohérence CSI minimal (5 à 10 ans ferme)",
+      "texte": "Le trafic, la détention et le port illégal d'armes de guerre ou d'explosifs sont punis de cinq à dix ans d'emprisonnement et 150 000 euros d'amende.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 71,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Crimes et délits de guerre",
+      "nature": "Ordre public minimal",
+      "base": "Conventions de Genève ; 15 ans à perpétuité",
+      "texte": "Les atteintes graves aux personnes et aux biens commises en violation des lois et coutumes de la guerre sont punies de quinze ans à la réclusion criminelle à perpétuité.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 72,
+      "livre": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "titre": "Atteintes graves à l'environnement causant un préjudice sanitaire ou écologique majeur",
+      "nature": "Plancher UE",
+      "base": "Pollutions graves intentionnelles (cohérence Code de l'environnement minimal)",
+      "texte": "Le rejet volontaire illégal de substances toxiques entraînant une atteinte grave et durable à la santé humaine ou aux écosystèmes est puni de cinq ans d'emprisonnement et 1 000 000 euros d'amende.",
+      "titre_section": "Livre IV — Crimes et délits contre la Nation, l'État et la paix publique",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 73,
+      "livre": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "titre": "Principe de nécessité pénale (fin de la pénalisation des formalités administratives)",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 8 DDHC (La loi ne doit établir que des peines strictement et évidemment nécessaires)",
+      "texte": "Conformément à l'article 8 de la Déclaration de 1789, la sanction pénale est réservée aux atteintes réelles aux personnes, aux biens, aux libertés ou aux intérêts fondamentaux de la Nation ; les manquements purement formels ou déclaratifs relèvent exclusivement de sanctions administratives ou civiles.",
+      "titre_section": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 74,
+      "livre": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "titre": "Interdiction de créer des peines d'emprisonnement hors de la loi",
+      "nature": "Constitution",
+      "base": "Art. 34 Const.",
+      "texte": "Seule la loi votée par le Parlement peut instituer un crime ou un délit ou assortir une infraction d'une peine privative de liberté.",
+      "titre_section": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 75,
+      "livre": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "titre": "Open data annuel des condamnations prononcées et des peines effectivement exécutées",
+      "nature": "Souplesse libérale",
+      "base": "Art. 15 DDHC ; Transparence sur l'écart entre peine prononcée et peine exécutée",
+      "texte": "Le ministère de la justice publie chaque année en open data, par type d'infraction et par tribunal, le nombre de poursuites, de classements sans suite, de condamnations et le taux réel d'exécution des peines.",
+      "titre_section": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 76,
+      "livre": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "titre": "Cohérence avec le CPP minimal, le Code pénitentiaire et le CJPM minimal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "La poursuite des infractions relève du Code de procédure pénale minimal, l'exécution des peines du Code pénitentiaire minimal et la justice des mineurs du Code de la justice pénale des mineurs minimal.",
+      "titre_section": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 77,
+      "livre": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "titre": "Continuité des poursuites et peines prononcées avant l'entrée en vigueur",
+      "nature": "Constitution",
+      "base": "Art. 8 DDHC",
+      "texte": "Les condamnations définitives antérieures demeurent exécutoires ; les infractions commises antérieurement demeurent poursuivies selon la loi la plus douce.",
+      "titre_section": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 78,
+      "livre": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "titre": "Interdiction de toute surtransposition pénale UE",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Dir. 2017/541 et Dir. 2011/93",
+      "texte": "Les incriminations d'origine européenne sont transposées avec précision et proportionnalité sans prolifération redondante.",
+      "titre_section": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "sources_ue": [
+        "Transposition stricte Dir. 2017/541 et Dir. 2011/93"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 79,
+      "livre": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "titre": "Abrogation intégrale des 1 213 articles du Code pénal antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification rigoureuse : 1 213 articles (120 180 mots) -> 80 articles opposables (-93,4 %)",
+      "texte": "Les 1 213 articles du Code pénal antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingts articles du présent code.",
+      "titre_section": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 80,
+      "livre": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre V — Dépénalisation des délits bureaucratiques et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}
