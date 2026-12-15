@@ -1,0 +1,838 @@
+{
+  "title": "Code de la recherche minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 17:36",
+  "before_after": {
+    "old_articles": 1027,
+    "new_articles": 45,
+    "articles_reduction_pct": 95.62,
+    "old_words": 123680,
+    "new_words": 1219,
+    "words_reduction_pct": 99.01
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 6,
+    "eu_requirements_total": 6,
+    "eu_anchors_verified": 6,
+    "eu_flexibilities_used": 10,
+    "executable_tests_passed": 12,
+    "nature_breakdown": {
+      "Constitution": 7,
+      "Souplesse libérale": 28,
+      "Plancher UE + Souplesse": 4,
+      "Plancher UE": 4,
+      "Ordre public minimal": 1,
+      "Constitution + Souplesse": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "REC-01",
+      "act": "32021R0695",
+      "ref": "Règl. (UE) 2021/695 (Horizon Europe), art. 1er",
+      "titre": "Programme-cadre Horizon Europe pour la recherche et l'innovation",
+      "ancre": "horizon europe",
+      "articles": [
+        6
+      ],
+      "mots_code": [
+        "2021/695",
+        "Horizon Europe"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "REC-02",
+      "act": "32021R0695",
+      "ref": "Règl. (UE) 2021/695, art. 14",
+      "titre": "Science ouverte et accès ouvert aux publications financées",
+      "ancre": "accès ouvert",
+      "articles": [
+        25
+      ],
+      "mots_code": [
+        "accès ouvert",
+        "2021/695"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "REC-03",
+      "act": "32010L0063",
+      "ref": "Dir. 2010/63/UE, art. 4",
+      "titre": "Principe de remplacement, de réduction et de raffinement (3R)",
+      "ancre": "remplacement, de réduction et de raffinement",
+      "articles": [
+        27
+      ],
+      "mots_code": [
+        "2010/63/UE",
+        "remplacement"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "REC-04",
+      "act": "32010L0063",
+      "ref": "Dir. 2010/63/UE, art. 41",
+      "titre": "Délai maximal de 40 jours ouvrables pour l'autorisation de projet",
+      "ancre": "quarante jours ouvrables",
+      "articles": [
+        27
+      ],
+      "mots_code": [
+        "quarante jours ouvrables",
+        "2010/63/UE"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "REC-05",
+      "act": "32022R0868",
+      "ref": "Règl. (UE) 2022/868 (DGA), art. 1er",
+      "titre": "Gouvernance européenne des données et réutilisation sécurisée",
+      "ancre": "gouvernance européenne des données",
+      "articles": [
+        26
+      ],
+      "mots_code": [
+        "2022/868",
+        "gouvernance européenne des données"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "REC-06",
+      "act": "32022R0868",
+      "ref": "Règl. (UE) 2022/868 (DGA), art. 16",
+      "titre": "Altruisme des données à des fins de recherche scientifique",
+      "ancre": "altruisme",
+      "articles": [
+        26
+      ],
+      "mots_code": [
+        "altruisme des données",
+        "recherche scientifique"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-REC-01",
+      "titre": "Fin de la bureaucratie ANR : dotations directes pluriannuelles + appels 2 pages / 45 jours",
+      "articles": [
+        2
+      ],
+      "impact": "Restitue jusqu'à 30 % de leur temps de recherche aux scientifiques français."
+    },
+    {
+      "id": "FLEX-REC-02",
+      "titre": "Autonomie comptable des labos et fin des doubles/triples tutelles UMR",
+      "articles": [
+        3,
+        7
+      ],
+      "impact": "Fin des blocages administratifs sur les achats scientifiques et contrats."
+    },
+    {
+      "id": "FLEX-REC-03",
+      "titre": "Recrutement international libre et rémunérations sans plafond indiciaire",
+      "articles": [
+        4,
+        5
+      ],
+      "impact": "Stoppe la fuite des cerveaux et attire les meilleurs chercheurs mondiaux."
+    },
+    {
+      "id": "FLEX-REC-04",
+      "titre": "Fin du monopole des SATT et part ≥ 50 % des revenus de brevets au chercheur-inventeur",
+      "articles": [
+        14,
+        15,
+        18
+      ],
+      "impact": "Débloque le transfert technologique et met fin aux brevets dormant dans les tiroirs."
+    },
+    {
+      "id": "FLEX-REC-05",
+      "titre": "Création libre de startups deep-tech par les chercheurs sur déclaration simple",
+      "articles": [
+        16,
+        17
+      ],
+      "impact": "Explosion de la création d'entreprises issues des laboratoires français."
+    },
+    {
+      "id": "FLEX-REC-06",
+      "titre": "Rescrit scientifique CIR opposable en 30 jours (silence = accord)",
+      "articles": [
+        19
+      ],
+      "impact": "Sécurisation fiscale totale de la R&D des PME et startups innovantes."
+    },
+    {
+      "id": "FLEX-REC-07",
+      "titre": "Zéro moratoire national isolé sur IA, quantique, nucléaire et biotechnologies",
+      "articles": [
+        10,
+        20,
+        32
+      ],
+      "impact": "Compétitivité technologique restaurée au strict plancher UE."
+    },
+    {
+      "id": "FLEX-REC-08",
+      "titre": "Expérimentation animale au strict plancher Dir. 2010/63/UE (3R + 40j) sans surcouche",
+      "articles": [
+        27,
+        30
+      ],
+      "impact": "Reconnaissance mutuelle des avis éthiques UE et fin des retards de recherche biomédicale."
+    },
+    {
+      "id": "FLEX-REC-09",
+      "titre": "Science ouverte gratuite (Horizon Europe) & Data Governance Act sans surcouche",
+      "articles": [
+        23,
+        25,
+        26,
+        31
+      ],
+      "impact": "Accélération de la reproductibilité et de l'innovation ouverte."
+    },
+    {
+      "id": "FLEX-REC-10",
+      "titre": "Suppression du HCERES, du Conseil stratégique et des rapports sans sanction",
+      "articles": [
+        8,
+        33,
+        34
+      ],
+      "impact": "Économie de structure réallouée directement aux équipes de recherche."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-REC-01",
+      "source": "Prévention des conflits d'intérêts — Création libre de startups par chercheurs publics",
+      "articles": [
+        13,
+        16
+      ],
+      "risque": "Critique potentielle sur l'utilisation de moyens publics au profit d'une entreprise privée dirigée par un chercheur.",
+      "option": "Déclaration obligatoire de transparence, facturation au coût marginal des plateformes (art. 11) et partage clair des revenus de licence (art. 15)."
+    },
+    {
+      "id": "RISK-REC-02",
+      "source": "Règles UE des aides d'État (Encadrement RDI) — Licences et CIR",
+      "articles": [
+        17,
+        19
+      ],
+      "risque": "Toute cession de PI publique à une entreprise privée doit éviter une aide d'État illégale au sens de l'art. 107 TFUE.",
+      "option": "L'encadrement UE RDI autorise la répartition libre dès lors que l'entreprise finance le projet ou paie un prix de marché / redevance équitable."
+    },
+    {
+      "id": "RISK-REC-03",
+      "source": "Droit statutaire — Transition des chercheurs titulaires",
+      "articles": [
+        4,
+        37
+      ],
+      "risque": "Inquiétude des chercheurs titulaires actuels face à la libéralisation des contrats.",
+      "option": "Sanctuarisation intégrale des droits acquis (art. 37) avec option purement volontaire vers les chaires revalorisées."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 3: liberté scientifique, dotations directes & autonomie labos",
+      "passed": true,
+      "detail": "PFRLR CC 83-165 DC"
+    },
+    {
+      "name": "Art.4 à 6: salaires libres, visa 30j 2016/801 & Horizon Europe 2021/695",
+      "passed": true,
+      "detail": "Attractivité"
+    },
+    {
+      "name": "Art.7 & 8: tutelle unique UMR & fin HCERES",
+      "passed": true,
+      "detail": "Débureaucratisation"
+    },
+    {
+      "name": "Art.10 & 11: liberté IA/nucléaire/biotech & accès infrastructures",
+      "passed": true,
+      "detail": "Innovation"
+    },
+    {
+      "name": "Art.14 à 16: fin SATT, >= 50 % redevances & création libre startups",
+      "passed": true,
+      "detail": "Valorisation"
+    },
+    {
+      "name": "Art.18 & 19: reprise brevet 12 mois & rescrit CIR 30j silence=accord",
+      "passed": true,
+      "detail": "Transfert & CIR"
+    },
+    {
+      "name": "Art.25: accès ouvert Horizon Europe 2021/695",
+      "passed": true,
+      "detail": "Science ouverte UE"
+    },
+    {
+      "name": "Art.26: Data Governance Act 2022/868 & altruisme données",
+      "passed": true,
+      "detail": "Socle UE DGA"
+    },
+    {
+      "name": "Art.27: Dir. 2010/63 animaux/3R & délai 40 jours ouvrables",
+      "passed": true,
+      "detail": "Socle UE 3R"
+    },
+    {
+      "name": "Art.33 & 34: suppression Conseil stratégique & rapport sans sanction",
+      "passed": true,
+      "detail": "IG 2.0"
+    },
+    {
+      "name": "Art.36 & 37: loi de finances & droits acquis titulaires",
+      "passed": true,
+      "detail": "Art. 14 DDHC"
+    },
+    {
+      "name": "Art.38 & 44: continuité contrats & abrogation 1 027 articles",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Liberté de la recherche et indépendance scientifique",
+      "nature": "Constitution",
+      "base": "PFRLR Indépendance des enseignants-chercheurs (CC 83-165 DC) ; Art. 11 DDHC",
+      "texte": "La recherche scientifique est libre et indépendante. Les chercheurs choisissent librement leurs sujets, méthodes et collaborations internationales, à l'abri de toute ingérence idéologique ou administrative.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Fin de la bureaucratie des appels à projets et dotations directes pluriannuelles",
+      "nature": "Souplesse libérale",
+      "base": "Refonte de l'ANR : fin des dossiers de 50 pages consommant 30 % du temps chercheur",
+      "texte": "Les financements publics de la recherche sont alloués prioritairement sous forme de dotations pluriannuelles directes aux laboratoires et équipes sur critères d'excellence scientifique mesurée. Les appels à projets compétitifs résiduels sont limités à un dossier de deux pages instruit en quarante-cinq jours maximum.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Refonte de l'ANR : fin des dossiers de 50 pages consommant 30 % du temps chercheur"
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Autonomie financière et comptable des laboratoires",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la lourdeur des marchés publics sur les achats de réactifs et matériels de labo",
+      "texte": "Chaque laboratoire public ou mixte gère librement son budget, ses achats scientifiques jusqu'aux seuils européens et ses contrats de recherche privés, sans visa préalable d'une tutelle centrale.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la lourdeur des marchés publics sur les achats de réactifs et matériels de labo"
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Recrutement international libre et rémunérations compétitives des chercheurs",
+      "nature": "Souplesse libérale",
+      "base": "Stopper la fuite des cerveaux : fin des grilles salariales bloquées",
+      "texte": "Les organismes de recherche et universités recrutent librement leurs chercheurs, ingénieurs et post-doctorants français ou étrangers et fixent leurs rémunérations et primes d'excellence sans plafond indiciaire national.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Stopper la fuite des cerveaux : fin des grilles salariales bloquées"
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Chaires d'excellence et accueil express des chercheurs internationaux",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Cohérence Dir. (UE) 2016/801 (Chercheurs pays tiers)",
+      "texte": "Les chercheurs ressortissants de pays tiers titulaires d'une convention d'accueil d'un laboratoire public ou privé bénéficient d'une procédure de visa et titre de séjour express en trente jours conformément à la directive (UE) 2016/801.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [
+        "Cohérence Dir. (UE) 2016/801 (Chercheurs pays tiers)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Programme Horizon Europe et coopération européenne (Règl. 2021/695)",
+      "nature": "Plancher UE",
+      "base": "Règl. (UE) 2021/695 (Horizon Europe)",
+      "texte": "Conformément au règlement (UE) 2021/695 établissant Horizon Europe, les organismes publics, universités et entreprises françaises participent librement aux programmes-cadres européens de recherche et d'innovation sans autorisation ministérielle préalable.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [
+        "Règl. (UE) 2021/695 (Horizon Europe)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Fusion et simplification des organismes publics de recherche",
+      "nature": "Souplesse libérale",
+      "base": "Fin des doubles tutelles UMR CNRS/Inserm/Université paralysantes",
+      "texte": "Un laboratoire rattaché à une université autonome relève d'une tutelle administrative et comptable unique, mettant fin au mille-feuille des doubles ou triples tutelles entre organismes nationaux et universités.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des doubles tutelles UMR CNRS/Inserm/Université paralysantes"
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Évaluation par les pairs internationaux et suppression du HCERES",
+      "nature": "Souplesse libérale",
+      "base": "Fin de la paperasse d'auto-évaluation bureaucratique",
+      "texte": "L'évaluation scientifique des laboratoires repose sur des revues par les pairs internationaux et des indicateurs publics d'impact et de valorisation, l'évaluation bureaucratique du HCERES étant abrogée.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de la paperasse d'auto-évaluation bureaucratique"
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Liberté des fondations privées de recherche et du mécénat scientifique",
+      "nature": "Souplesse libérale",
+      "base": "Essor des instituts privés type Pasteur/Curie sans tutelle",
+      "texte": "Les fondations, instituts privés et chaires financés par le mécénat ou les entreprises exercent librement leurs activités de recherche fondamentale ou appliquée et bénéficient des incitations fiscales votées en loi de finances.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Liberté de la recherche sur l'intelligence artificielle et les biotechnologies",
+      "nature": "Souplesse libérale",
+      "base": "Zéro moratoire national isolé hors socle UE",
+      "texte": "La recherche fondamentale et appliquée en intelligence artificielle, calcul quantique, énergie nucléaire et biotechnologies s'exerce librement dans le strict respect du droit de l'Union européenne, sans interdiction nationale isolée.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Liberté d'accès aux grandes infrastructures de recherche",
+      "nature": "Souplesse libérale",
+      "base": "Ouverture aux startups et industriels",
+      "texte": "Les grandes infrastructures publiques de recherche (calculateurs, synchrotrons, plateformes d'essais) sont ouvertes aux startups et entreprises privées selon une tarification transparente au coût marginal.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Intégrité scientifique et transparence des résultats négatifs",
+      "nature": "Constitution",
+      "base": "Confiance dans la science et lutte contre la fraude scientifique",
+      "texte": "Les chercheurs respectent les principes d'intégrité scientifique ; la falsification volontaire de données expérimentales constitue une faute grave sanctionnée de manière transparente.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "titre": "Mobilité libre entre recherche publique et industrie",
+      "nature": "Souplesse libérale",
+      "base": "Allers-retours fluides sans perte de droits",
+      "texte": "Tout chercheur public peut librement effectuer des missions de conseil, diriger une équipe de recherche en entreprise ou suspendre temporairement ses fonctions publiques sur simple déclaration de transparence.",
+      "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Fin du monopole des SATT et liberté de valorisation des brevets",
+      "nature": "Souplesse libérale",
+      "base": "Suppression du passage obligatoire par les SATT bloquant le transfert technologique",
+      "texte": "Le monopole des sociétés d'accélération du transfert de technologies (SATT) est abrogé. Chaque université, laboratoire ou chercheur choisit librement son mode de dépôt de brevet, de licence ou de cession industrielle.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Suppression du passage obligatoire par les SATT bloquant le transfert technologique"
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Part majoritaire des chercheurs-inventeurs sur les redevances",
+      "nature": "Souplesse libérale",
+      "base": "Inciter les chercheurs à breveter et innover (≥ 50 % des revenus nets)",
+      "texte": "Tout chercheur public auteur d'une invention brevetée et exploitée perçoit au moins cinquante pour cent des revenus nets de licence ou de cession, sans plafonnement arbitraire.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Création libre de startups deep-tech par les chercheurs",
+      "nature": "Souplesse libérale",
+      "base": "Fin des autorisations hiérarchiques et commissions de déontologie bloquantes",
+      "texte": "Tout chercheur ou enseignant-chercheur peut librement fonder une entreprise valorisant ses travaux, y détenir une participation majoritaire au capital et en assurer la direction, sur simple déclaration de prévention des conflits d'intérêts.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des autorisations hiérarchiques et commissions de déontologie bloquantes"
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Contrats de recherche partenariale libres et rapides",
+      "nature": "Souplesse libérale",
+      "base": "Liberté contractuelle de répartition de la propriété intellectuelle",
+      "texte": "Lorsqu'une entreprise finance un projet de recherche en laboratoire public, la répartition de la propriété intellectuelle et des licences d'exploitation est librement négociée par contrat, sans clause type imposée par l'administration.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Droit de reprise du brevet par le chercheur en cas d'inaction (douze mois)",
+      "nature": "Souplesse libérale",
+      "base": "Fin des brevets publics dormant dans des tiroirs",
+      "texte": "Si un établissement public ne valorise ni ne licencie une invention dans un délai de douze mois après sa déclaration, le chercheur-inventeur en acquiert gratuitement les droits d'exploitation de plein droit.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des brevets publics dormant dans des tiroirs"
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Sécurité juridique du Crédit d'impôt recherche (CIR) et rescrit 30 jours",
+      "nature": "Souplesse libérale",
+      "base": "Cohérence CGI minimal ; fin des redressements fiscaux arbitraires sur la R&D",
+      "texte": "Les incitations fiscales à la recherche et développement prévues en loi de finances bénéficient d'un rescrit scientifique opposable délivré en trente jours ; le silence de l'administration vaut accord définitif.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Cohérence CGI minimal ; fin des redressements fiscaux arbitraires sur la R&D"
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Liberté de la recherche privée et des essais en bac à sable réglementaire",
+      "nature": "Souplesse libérale",
+      "base": "Droit à l'expérimentation technologique rapide",
+      "texte": "Les entreprises et laboratoires peuvent conduire des expérimentations technologiques encadrées en bac à sable réglementaire sur simple déclaration électronique avec garanties de sécurité.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Bourses doctorales en entreprise (CIFRE) simplifiées",
+      "nature": "Souplesse libérale",
+      "base": "Déclaration simple et financement instantané",
+      "texte": "Les conventions industrielles de formation par la recherche (CIFRE) sont conclues librement entre l'entreprise, le doctorant et le laboratoire sur simple enregistrement électronique.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Protection du secret des affaires et de la souveraineté technologique",
+      "nature": "Ordre public minimal",
+      "base": "Protection ciblée des technologies duales sensibles",
+      "texte": "Les travaux de recherche portant sur la défense nationale ou les technologies duales critiques font l'objet de mesures proportionnées de protection du secret et de la sécurité nationale.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Liberté des logiciels open source issus de la recherche",
+      "nature": "Souplesse libérale",
+      "base": "Diffusion libre des codes sources financés sur fonds publics",
+      "texte": "Les chercheurs peuvent librement diffuser sous licence libre (open source) les logiciels et algorithmes issus de leurs recherches publiques.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "titre": "Transparence open data des aides publiques à l'innovation",
+      "nature": "Souplesse libérale",
+      "base": "Évaluation réelle des aides publiques R&D",
+      "texte": "Toute subvention publique de recherche supérieure à 5 000 euros est publiée en open data sous quinze jours.",
+      "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Accès ouvert gratuit aux publications scientifiques financées sur fonds publics",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Règl. (UE) 2021/695 Horizon Europe (science ouverte)",
+      "texte": "Les articles scientifiques issus de recherches financées majoritairement sur fonds publics sont librement accessibles en accès ouvert dès leur publication, conformément aux principes de science ouverte du règlement (UE) 2021/695.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [
+        "Règl. (UE) 2021/695 Horizon Europe (science ouverte)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Réutilisation sécurisée et altruisme des données de recherche (Règl. 2022/868)",
+      "nature": "Plancher UE",
+      "base": "Règl. (UE) 2022/868 (Data Governance Act)",
+      "texte": "Conformément au règlement (UE) 2022/868 sur la gouvernance européenne des données, la réutilisation sécurisée des données protégées détenues par les organismes publics et l'altruisme des données à des fins de recherche scientifique s'exercent librement sans surcouche administrative nationale.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [
+        "Règl. (UE) 2022/868 (Data Governance Act)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Protection des animaux utilisés à des fins scientifiques au strict socle Dir. 2010/63/UE",
+      "nature": "Plancher UE",
+      "base": "Dir. 2010/63/UE (Principe des 3R : remplacement, réduction, raffinement ; délai 40 jours)",
+      "texte": "Conformément à la directive 2010/63/UE, l'utilisation d'animaux à des fins scientifiques respecte strictement le principe de remplacement, de réduction et de raffinement. L'autorisation de projet est délivrée dans un délai maximal de quarante jours ouvrables sans aucune formalité nationale excédant la directive.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [
+        "Dir. 2010/63/UE (Principe des 3R : remplacement, réduction, raffinement ; délai 40 jours)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Liberté de la fouille de textes et de données (TDM) pour la recherche",
+      "nature": "Plancher UE",
+      "base": "Cohérence Code PI minimal (Art. 3 Dir. 2019/790)",
+      "texte": "Les organismes de recherche bénéficient d'une exception impérative de fouille de textes et de données sur toutes les œuvres et bases de données auxquelles ils ont un accès licite.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [
+        "Cohérence Code PI minimal (Art. 3 Dir. 2019/790)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Simplification des recherches impliquant la personne humaine",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Cohérence Règl. (UE) 536/2014 (Essais cliniques) et Code santé minimal",
+      "texte": "Les essais cliniques et recherches biomédicales sur la personne humaine sont régis directement par le règlement (UE) 536/2014 et le Code de la santé publique minimal, sans double guichet administratif.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [
+        "Cohérence Règl. (UE) 536/2014 (Essais cliniques) et Code santé minimal"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Reconnaissance mutuelle des avis éthiques européens",
+      "nature": "Souplesse libérale",
+      "base": "Fin des redondances entre comités d'éthique nationaux",
+      "texte": "Une autorisation éthique délivrée dans un autre État membre de l'Union européenne selon les mêmes standards européens est reconnue de plein droit en France.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des redondances entre comités d'éthique nationaux"
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Interopérabilité des données de recherche (principes FAIR)",
+      "nature": "Souplesse libérale",
+      "base": "Partage rapide et reproductibilité scientifique",
+      "texte": "Les jeux de données issus de recherches publiques sont publiés en format ouvert et réutilisable, sous réserve du secret des affaires, de la propriété intellectuelle et de la vie privée.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Liberté de la recherche sur les semences, nouvelles techniques génomiques et climat",
+      "nature": "Souplesse libérale",
+      "base": "Science fondée sur les preuves sans blocage idéologique",
+      "texte": "Les travaux expérimentaux sur les nouvelles techniques génomiques, l'adaptation agricole et la décarbonation industrielle s'exercent librement dans le strict cadre des autorisations européennes.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Suppression des comités consultatifs redondants de la recherche",
+      "nature": "Souplesse libérale",
+      "base": "Abrogation des 3 instances théodules (Conseil stratégique, alliances, comités redondants)",
+      "texte": "Le Conseil stratégique de la recherche, les alliances nationales thématiques redondantes et les commissions administratives consultatives institués par le code antérieur sont supprimés.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation des 3 instances théodules (Conseil stratégique, alliances, comités redondants)"
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Abrogation du rapport triennal obligatoire au Parlement sans sanction",
+      "nature": "Souplesse libérale",
+      "base": "Remplacé par un tableau de bord open data (IG 2.0)",
+      "texte": "Les obligations légales de remise de rapports périodiques au Parlement figurant dans le code antérieur sont abrogées et remplacées par un tableau de bord public open data.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "titre": "Guichet numérique unique de la recherche",
+      "nature": "Souplesse libérale",
+      "base": "Règle Dites-le nous une fois pour les chercheurs",
+      "texte": "Toutes les démarches administratives de recherche s'effectuent sur un portail numérique unique appliquant la règle Dites-le nous une fois.",
+      "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Vote annuel des crédits de recherche en loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Art. 34 Const.",
+      "texte": "Les dotations publiques de recherche sont votées chaque année en loi de finances sur une trajectoire pluriannuelle lisible, sans taxes parafiscales affectées hors budget.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Sanctuarisation des droits acquis des chercheurs statutaires",
+      "nature": "Constitution",
+      "base": "Art. 4 & 16 DDHC ; Continuité des carrières existantes",
+      "texte": "Les chercheurs et ingénieurs déjà titularisés conservent intégralement leur statut et leurs droits acquis, avec faculté volontaire d'opter pour les nouveaux contrats de chaire revalorisés.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Continuité des contrats de recherche et bourses en cours",
+      "nature": "Constitution",
+      "base": "Non-rétroactivité contractuelle",
+      "texte": "Les contrats de recherche, bourses doctorales, brevets et licences conclus avant l'entrée en vigueur du présent code demeurent pleinement exécutoires.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Interdiction de toute surtransposition UE en matière de recherche",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Règl. 2021/695, Dir. 2010/63 et Règl. 2022/868",
+      "texte": "Aucun acte réglementaire ne peut instaurer de procédure d'autorisation ou de restriction scientifique excédant le strict plancher impératif du droit de l'Union européenne.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [
+        "Transposition stricte Règl. 2021/695, Dir. 2010/63 et Règl. 2022/868"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Recours juridictionnel rapide en quarante-cinq jours",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Tout litige relatif à un refus d'autorisation scientifique ou à un brevet public est jugé dans un délai maximal de quarante-cinq jours.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Dépénalisation des manquements purement formels",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 8 DDHC",
+      "texte": "Les manquements déclaratifs sans risque pour la sécurité sanitaire ou le bien-être animal relèvent de mises en demeure proportionnées, les peines pénales demeurant réservées aux violations graves.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Évaluation triennale mesurable de la compétitivité scientifique",
+      "nature": "Souplesse libérale",
+      "base": "Indicateurs : brevets, startups deep-tech, attraction talents, temps administratif",
+      "texte": "Tous les trois ans, un bilan public open data mesure le nombre de brevets exploités, les créations de startups deep-tech, le solde migratoire des chercheurs et la part du temps chercheur consacrée à l'administration.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Cohérence avec les Codes de l'éducation, de la PI et de la santé minimaux",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les règles relatives aux diplômes universitaires, aux brevets et aux essais cliniques s'articulent directement avec les Codes minimaux de l'éducation, de la propriété intellectuelle et de la santé publique.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Abrogation intégrale des 1 027 articles du Code de la recherche antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 1 027 articles (123 680 mots) -> 45 articles",
+      "texte": "Les 1 027 articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

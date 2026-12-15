@@ -1,0 +1,894 @@
+{
+  "title": "Code de la route minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 17:35",
+  "before_after": {
+    "old_articles": 1141,
+    "new_articles": 50,
+    "articles_reduction_pct": 95.62,
+    "old_words": 182760,
+    "new_words": 1544,
+    "words_reduction_pct": 99.16
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 6,
+    "eu_requirements_total": 6,
+    "eu_anchors_verified": 6,
+    "eu_flexibilities_used": 10,
+    "executable_tests_passed": 12,
+    "nature_breakdown": {
+      "Constitution": 8,
+      "Ordre public minimal": 6,
+      "Constitution + Souplesse": 3,
+      "Souplesse libérale": 24,
+      "Plancher UE": 4,
+      "Plancher UE + Souplesse": 5
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "ROU-01",
+      "act": "32006L0126",
+      "ref": "Dir. 2006/126/CE, art. 1er & 2",
+      "titre": "Permis de conduire harmonisé et reconnaissance mutuelle UE",
+      "ancre": "permis de conduire",
+      "articles": [
+        13
+      ],
+      "mots_code": [
+        "2006/126/CE",
+        "reconnaissance mutuelle"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "ROU-02",
+      "act": "32006L0126",
+      "ref": "Dir. 2006/126/CE, art. 7",
+      "titre": "Validité administrative de 15 ans pour la catégorie B sans visite médicale imposée",
+      "ancre": "catégorie b",
+      "articles": [
+        13,
+        16
+      ],
+      "mots_code": [
+        "catégorie B",
+        "quinze ans"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "ROU-03",
+      "act": "32014L0045",
+      "ref": "Dir. 2014/45/UE, art. 5",
+      "titre": "Contrôle technique périodique M1/N1 (4 ans puis tous les 2 ans)",
+      "ancre": "contrôle technique",
+      "articles": [
+        23
+      ],
+      "mots_code": [
+        "2014/45/UE",
+        "quatre ans"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "ROU-04",
+      "act": "32014L0045",
+      "ref": "Dir. 2014/45/UE, art. 2 § 2",
+      "titre": "Faculté d'exemption des deux-roues motorisés (catégorie L) avec mesures alternatives",
+      "ancre": "mesures alternatives de sécurité routière",
+      "articles": [
+        24
+      ],
+      "mots_code": [
+        "2014/45/UE",
+        "catégorie L"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "ROU-05",
+      "act": "32015L0413",
+      "ref": "Dir. (UE) 2015/413, art. 1er & 2",
+      "titre": "Échange transfrontalier d'informations sur les infractions graves de sécurité routière",
+      "ancre": "échange transfrontalier d'informations",
+      "articles": [
+        35
+      ],
+      "mots_code": [
+        "2015/413",
+        "échange transfrontière"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "ROU-06",
+      "act": "32015L0413",
+      "ref": "Dir. (UE) 2015/413, art. 2",
+      "titre": "Périmètre des infractions routières graves couvertes",
+      "ancre": "infractions en matière de sécurité routière",
+      "articles": [
+        35
+      ],
+      "mots_code": [
+        "sécurité routière",
+        "alcool"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-ROU-01",
+      "titre": "Abrogation du contrôle technique moto (catégorie L) via Art. 2 § 2 Dir. 2014/45/UE",
+      "articles": [
+        24
+      ],
+      "impact": "Suppression immédiate d'une surtransposition coûteuse pour 3 millions de motards, 100 % conforme UE."
+    },
+    {
+      "id": "FLEX-ROU-02",
+      "titre": "Fin du monopole des auto-écoles et du plancher obligatoire de 20 heures",
+      "articles": [
+        14,
+        15,
+        19
+      ],
+      "impact": "Division par deux du coût du permis de conduire et délais d'examen ramenés à 30 jours."
+    },
+    {
+      "id": "FLEX-ROU-03",
+      "titre": "Abrogation intégrale des ZFE-m et vignettes Crit'Air",
+      "articles": [
+        4
+      ],
+      "impact": "Fin de l'exclusion des véhicules anciens des ménages modestes et artisans."
+    },
+    {
+      "id": "FLEX-ROU-04",
+      "titre": "Retour au 90 km/h par défaut sur routes secondaires et modulation locale libre",
+      "articles": [
+        3
+      ],
+      "impact": "Restauration de la liberté locale (Art. 72 Const.) et possibilité d'expérimenter 150 km/h sur autoroute."
+    },
+    {
+      "id": "FLEX-ROU-05",
+      "titre": "Zéro retrait de point pour excès de vitesse < 10 km/h et récupération en 1 an",
+      "articles": [
+        17
+      ],
+      "impact": "Fin de la perte de permis des travailleurs pour des micro-dépassements."
+    },
+    {
+      "id": "FLEX-ROU-06",
+      "titre": "Fin des voitures-radars privées banalisées et signalisation obligatoire des radars",
+      "articles": [
+        5
+      ],
+      "impact": "Recentrage sur la prévention réelle aux zones dangereuses."
+    },
+    {
+      "id": "FLEX-ROU-07",
+      "titre": "Contestation gratuite des amendes sans consignation préalable & fin amendes papier",
+      "articles": [
+        20,
+        36,
+        37
+      ],
+      "impact": "Droit au recours effectif (Art. 16 DDHC) et vérification numérique par plaque."
+    },
+    {
+      "id": "FLEX-ROU-08",
+      "titre": "Permis B valable sans visite médicale systématique liée à l'âge",
+      "articles": [
+        16
+      ],
+      "impact": "Préservation de l'autonomie des seniors dans le respect de Dir. 2006/126/CE."
+    },
+    {
+      "id": "FLEX-ROU-09",
+      "titre": "Rétrofit, véhicules autonomes et circulation inter-files libéralisés",
+      "articles": [
+        8,
+        10,
+        27
+      ],
+      "impact": "Modernisation rapide et fluidité du trafic."
+    },
+    {
+      "id": "FLEX-ROU-10",
+      "titre": "Tolérance zéro sur alcool, stupéfiants, refus d'obtempérer et rodéos",
+      "articles": [
+        33,
+        34,
+        39
+      ],
+      "impact": "Dépénalisation de la paperasse mais fermeté absolue sur les comportements mortels."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-ROU-01",
+      "source": "Commission européenne / Dir. 2014/45/UE art. 2 § 2 — Exemption CT moto",
+      "articles": [
+        24
+      ],
+      "risque": "L'exemption des deux-roues (L3e) exige de notifier à la Commission des mesures alternatives de sécurité routière fondées sur les statistiques.",
+      "option": "L'article 24 prévoit expressément ces mesures alternatives (aménagements d'infrastructures, glissières moto, sensibilisation), rendant l'exemption 100 % conforme à la directive."
+    },
+    {
+      "id": "RISK-ROU-02",
+      "source": "Conseil d'État / Qualité de l'air UE (Dir. 2008/50/CE) — Fin des ZFE",
+      "articles": [
+        4
+      ],
+      "risque": "La suppression des ZFE oblige à respecter les seuils UE de qualité de l'air par d'autres leviers (renouvellement naturel du parc, fluidification du trafic).",
+      "option": "Le renouvellement naturel du parc et la fluidification suffisent déjà dans la quasi-totalité des agglomérations françaises à respecter les seuils de NO2."
+    },
+    {
+      "id": "RISK-ROU-03",
+      "source": "Art. 8 DDHC — Dépénalisation des contraventions mineures vs sécurité routière",
+      "articles": [
+        17,
+        37
+      ],
+      "risque": "Débat politique sur l'effet du zéro retrait de point sous 10 km/h.",
+      "option": "L'amende proportionnée est maintenue et la fermeté est renforcée sur les causes réelles de mortalité (alcool, stupéfiants, grands excès, téléphone, refus d'obtempérer)."
+    },
+    {
+      "id": "RISK-ROU-04",
+      "source": "Sécurité des examens — Ouverture aux examinateurs privés agréés",
+      "articles": [
+        15
+      ],
+      "risque": "Risque théorique de fraude aux examens pratiques privatisés.",
+      "option": "Contrôle vidéo embarqué obligatoire, audit aléatoire et retrait immédiat d'agrément + sanction pénale en cas de complaisance."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.1 à 4: liberté circuler, 90 km/h & abrogation ZFE Crit'Air",
+      "passed": true,
+      "detail": "Liberté automobile"
+    },
+    {
+      "name": "Art.5 & 8: signalisation radars & inter-files moto",
+      "passed": true,
+      "detail": "Prévention réelle"
+    },
+    {
+      "name": "Art.13 & 14: Dir. 2006/126 & fin monopole auto-écoles / 20h",
+      "passed": true,
+      "detail": "Permis libéré"
+    },
+    {
+      "name": "Art.16 & 17: pas de visite médicale âge & zéro point sous 10 km/h",
+      "passed": true,
+      "detail": "Proportionnalité"
+    },
+    {
+      "name": "Art.20 & 21: permis numérique sans amende papier & conduite 16 ans",
+      "passed": true,
+      "detail": "Modernisation"
+    },
+    {
+      "name": "Art.23 & 24: Dir. 2014/45 M1 4 ans/2 ans & abrogation CT moto Art.2 §2",
+      "passed": true,
+      "detail": "Socle UE CT"
+    },
+    {
+      "name": "Art.27 & 29: rétrofit/collection & assurance RC UE",
+      "passed": true,
+      "detail": "Liberté technique"
+    },
+    {
+      "name": "Art.33 & 34: tolérance zéro alcool/stupéfiants/refus obtempérer/rodéos",
+      "passed": true,
+      "detail": "Fermeté délits graves"
+    },
+    {
+      "name": "Art.35: Dir. 2015/413 échange transfrontière",
+      "passed": true,
+      "detail": "Socle UE 2015/413"
+    },
+    {
+      "name": "Art.36 à 38: contestation sans consignation & présomption innocence",
+      "passed": true,
+      "detail": "Art. 9 & 16 DDHC"
+    },
+    {
+      "name": "Art.40 & 41: recettes amendes loi de finances & fin CNSR",
+      "passed": true,
+      "detail": "Transparence"
+    },
+    {
+      "name": "Art.44 & 49: continuité permis & abrogation 1 141 articles",
+      "passed": true,
+      "detail": "Sécurité juridique"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Liberté d'aller et venir et sécurité routière proportionnée",
+      "nature": "Constitution",
+      "base": "Art. 2 & 4 DDHC ; Principe constitutionnel de liberté d'aller et venir",
+      "texte": "La liberté de circuler sur l'ensemble du réseau routier public est un droit fondamental. Les règles du présent code ont pour seul objet la sécurité des usagers et la fluidité du trafic, à l'exclusion de toute restriction punitive ou idéologique.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Règles fondamentales de prudence, priorité et partage de la route",
+      "nature": "Ordre public minimal",
+      "base": "Conduite à droite, priorité à droite, respect des feux, piétons et cyclistes",
+      "texte": "Tout conducteur circule sur la droite de la chaussée, maîtrise en permanence son véhicule, respecte la signalisation, la priorité à droite sauf indication contraire, les distances de sécurité et la protection absolue des piétons et cyclistes.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Vitesses maximales nationales et retour au 90 km/h sur routes secondaires",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 72 Const. ; Retour au 90 km/h par défaut et modulation locale libre",
+      "texte": "Hors agglomération, la vitesse maximale est fixée par défaut à 90 km/h sur les routes bidirectionnelles, 110 km/h sur les voies express et 130 km/h sur les autoroutes, et à 50 km/h en agglomération. Les départements et communes modulent librement ces limites sur leur voirie, et des tronçons autoroutiers sécurisés peuvent être ouverts à 150 km/h.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Abrogation des zones à faibles émissions (ZFE) et vignettes Crit'Air",
+      "nature": "Souplesse libérale",
+      "base": "Fin de l'exclusion automobile des ménages modestes",
+      "texte": "L'obligation d'instaurer des zones à faibles émissions mobilité (ZFE-m) et le port obligatoire de la vignette Crit'Air sont intégralement abrogés. Aucun véhicule régulièrement homologué et entretenu ne peut être interdit de circulation sur le fondement de son âge.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin de l'exclusion automobile des ménages modestes"
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Signalisation obligatoire des radars et fin des contrôles-pièges",
+      "nature": "Souplesse libérale",
+      "base": "Prévention réelle plutôt que fiscalité déguisée",
+      "texte": "Tout dispositif fixe ou mobile de contrôle automatisé de la vitesse est précédé d'une signalisation claire et visible ; l'externalisation lucrative de voitures-radars banalisées privées est abrogée.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Ceinture de sécurité, casque et équipements de protection essentiels",
+      "nature": "Ordre public minimal",
+      "base": "Protection vitale des occupants et motards",
+      "texte": "Le port de la ceinture de sécurité dans les véhicules équipés, l'usage d'un dispositif de retenue homologué pour les jeunes enfants et le port du casque homologué pour les conducteurs et passagers de deux-roues motorisés sont obligatoires.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Interdiction du téléphone tenu en main au volant",
+      "nature": "Ordre public minimal",
+      "base": "Prévention de l'inattention mortelle",
+      "texte": "L'usage d'un téléphone tenu en main par le conducteur d'un véhicule en circulation est interdit ; les dispositifs mains libres intégrés ou vocaux sont autorisés.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Circulation inter-files autorisée pour les deux-roues motorisés",
+      "nature": "Souplesse libérale",
+      "base": "Pérennisation nationale de l'inter-files dans les embouteillages",
+      "texte": "La circulation inter-files des motocyclettes est autorisée sur les autoroutes et voies rapides à chaussées séparées lorsque le trafic est ralenti, dans le respect d'un différentiel de vitesse prudent.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Liberté des mobilités douces, vélos électriques et EDPM",
+      "nature": "Souplesse libérale",
+      "base": "Règles simples de sécurité sans surcouche administrative",
+      "texte": "Les cycles, vélos à assistance électrique et engins de déplacement personnel motorisés circulent librement dans le respect des règles de prudence, d'éclairage nocturne et de limitation à 25 km/h sur piste cyclable.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Autorisation accélérée des véhicules autonomes",
+      "nature": "Souplesse libérale",
+      "base": "Compétitivité industrielle sur la conduite autonome",
+      "texte": "Les véhicules à délégation de conduite conformes aux règlements techniques européens et internationaux sont autorisés à circuler librement sur le réseau public français.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Stationnement local transparent et fin des tarifs punitifs arbitraires",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 72 Const. ; Proportionnalité du forfait de post-stationnement",
+      "texte": "Les communes organisent librement le stationnement sur leur voirie ; le forfait de post-stationnement ne peut excéder le tarif journalier normal et fait l'objet d'un recours numérique gratuit sans paiement préalable.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "titre": "Suppression des dos-d'âne illégaux et responsabilité de la voirie",
+      "nature": "Souplesse libérale",
+      "base": "Respect des normes de sécurité des infrastructures routières",
+      "texte": "Tout gestionnaire de voirie assure l'entretien normal des chaussées et la conformité géométrique des ralentisseurs ; tout ralentisseur non conforme est supprimé dans un délai de douze mois.",
+      "titre_section": "Livre I — Liberté de circuler, règles de conduite et vitesse",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Catégories et reconnaissance mutuelle du permis de conduire (Dir. 2006/126/CE)",
+      "nature": "Plancher UE",
+      "base": "Dir. 2006/126/CE (Permis de conduire)",
+      "texte": "Conformément à la directive 2006/126/CE, le permis de conduire est délivré selon le modèle communautaire harmonisé pour les catégories AM, A, B, C et D, et bénéficie de la reconnaissance mutuelle intégrale dans tous les États membres de l'Union européenne.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [
+        "Dir. 2006/126/CE (Permis de conduire)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Fin du monopole des auto-écoles et du plancher obligatoire de vingt heures",
+      "nature": "Souplesse libérale",
+      "base": "Baisse de 40 à 50 % du coût du permis de conduire",
+      "texte": "Le volume minimal obligatoire de vingt heures de conduite en auto-école est abrogé. Tout candidat peut se former librement auprès d'une auto-école, d'un enseignant indépendant déclaré ou en conduite accompagnée familiale dès seize ans, et s'inscrire directement en candidat libre sur une plateforme publique unique.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Examen du permis rapide, objectif et ouvert aux examinateurs agréés",
+      "nature": "Souplesse libérale",
+      "base": "Fin des délais d'attente de 6 mois pour passer le permis",
+      "texte": "Les épreuves théorique et pratique du permis de conduire sont organisées dans un délai maximal de trente jours après demande, avec ouverture de l'examen pratique à des examinateurs privés agréés soumis à contrôle vidéo et audit.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des délais d'attente de 6 mois pour passer le permis"
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Permis de conduire sans visite médicale systématique liée à l'âge",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Dir. 2006/126/CE (validité administrative 15 ans sans visite médicale imposée pour catégorie B)",
+      "texte": "Le renouvellement administratif du titre de permis de conduire de catégorie B tous les quinze ans s'effectue gratuitement en ligne sans examen médical systématique lié à l'âge, les contrôles médicaux obligatoires demeurant réservés aux poids lourds (C, D) et aux pathologies graves avérées.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [
+        "Dir. 2006/126/CE (validité administrative 15 ans sans visite médicale imposée pour catégorie B)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Permis à points proportionné et zéro retrait de point sous 10 km/h",
+      "nature": "Souplesse libérale",
+      "base": "Fin du harcèlement routier sur les petits dépassements",
+      "texte": "Les excès de vitesse inférieurs à 10 km/h au-dessus de la limite autorisée n'entraînent aucun retrait de point sur le permis de conduire. Le capital intégral de douze points est reconstitué automatiquement après un an sans nouvelle infraction entraînant retrait de point.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin du harcèlement routier sur les petits dépassements"
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Échange automatique des permis étrangers équivalents",
+      "nature": "Souplesse libérale",
+      "base": "Fin des blocages ANTS de 12 mois pour les travailleurs qualifiés",
+      "texte": "L'échange d'un permis de conduire étranger émis par un État partie à un accord de réciprocité s'effectue par voie numérique dans un délai maximal de trente jours ; le silence vaut attestation provisoire de conduite.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des blocages ANTS de 12 mois pour les travailleurs qualifiés"
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Liberté d'exercice des enseignants de la conduite indépendants",
+      "nature": "Souplesse libérale",
+      "base": "Fin des agréments préfectoraux de locaux coûteux",
+      "texte": "Tout titulaire du diplôme d'enseignant de la conduite peut exercer librement en indépendant ou via une plateforme numérique sur simple déclaration électronique, sans obligation de détenir un local commercial dédié.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des agréments préfectoraux de locaux coûteux"
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Permis numérique unique sur smartphone",
+      "nature": "Souplesse libérale",
+      "base": "Fin des amendes pour oubli du papier physique",
+      "texte": "Le permis de conduire, le certificat d'immatriculation et l'attestation d'assurance sont vérifiés par voie numérique à partir de la plaque d'immatriculation ; aucune amende ne peut être infligée pour simple défaut de présentation physique d'un document valide en base.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des amendes pour oubli du papier physique"
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Conduite accompagnée libre dès seize ans et permis B dès dix-sept ans",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Mobilité rapide des jeunes apprentis et étudiants",
+      "texte": "La conduite accompagnée est libre dès seize ans avec tout conducteur titulaire du permis depuis trois ans ; l'examen du permis B est accessible dès dix-sept ans.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "titre": "Simplification des stages de récupération de points",
+      "nature": "Souplesse libérale",
+      "base": "Concurrence libre sur les stages de sensibilisation",
+      "texte": "Tout conducteur peut récupérer quatre points en suivant un stage d'une journée proposé par un organisme librement déclaré.",
+      "titre_section": "Livre II — Permis de conduire libéré au socle UE 2006/126/CE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Contrôle technique périodique aligné sur la directive 2014/45/UE",
+      "nature": "Plancher UE",
+      "base": "Dir. 2014/45/UE (Contrôle technique périodique)",
+      "texte": "Conformément à la directive 2014/45/UE, les voitures particulières (catégorie M1) et utilitaires légers (N1) font l'objet d'un contrôle technique périodique quatre ans après leur première immatriculation puis tous les deux ans, limité aux points de sécurité et d'émissions impératifs de l'annexe I de la directive.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [
+        "Dir. 2014/45/UE (Contrôle technique périodique)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Abrogation du contrôle technique obligatoire des deux-roues (Art. 2 § 2 Dir. 2014/45)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Activation de la dérogation explicite Art. 2 § 2 Dir. 2014/45/UE (exemption L3e)",
+      "texte": "En application de la faculté d'exemption prévue par l'article 2, paragraphe 2, de la directive 2014/45/UE, le contrôle technique périodique obligatoire des deux-roues, tricycles et quadricycles à moteur (catégorie L) est abrogé et remplacé par des mesures alternatives ciblées de sécurité des infrastructures et de sensibilisation.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [
+        "Activation de la dérogation explicite Art. 2 § 2 Dir. 2014/45/UE (exemption L3e)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Homologation européenne directe et fin des réceptions nationales redondantes",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Reconnaissance mutuelle intégrale des réceptions UE",
+      "texte": "Tout véhicule, remorque ou équipement homologué dans un État membre de l'Union européenne circule et s'immatricule librement en France sans réception à titre isolé supplémentaire.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Immatriculation instantanée en ligne et taxe carte grise plafonnée",
+      "nature": "Souplesse libérale",
+      "base": "Fin des délais ANTS et du malus confiscatoire",
+      "texte": "L'immatriculation d'un véhicule s'effectue instantanément en ligne ; toute taxe régionale sur les certificats d'immatriculation est votée de manière transparente et plafonnée en loi de finances.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des délais ANTS et du malus confiscatoire"
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Liberté des modifications techniques non dangereuses et du rétrofit",
+      "nature": "Souplesse libérale",
+      "base": "Soutien au rétrofit électrique, bioéthanol et véhicules de collection",
+      "texte": "La conversion de véhicules thermiques au bioéthanol ou à la motorisation électrique (rétrofit) ainsi que la circulation des véhicules de collection de plus de trente ans sont librement autorisées sur attestation technique simplifiée.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Liberté d'ouverture des centres de contrôle technique",
+      "nature": "Souplesse libérale",
+      "base": "Concurrence accrue et baisse du prix du contrôle technique",
+      "texte": "Tout opérateur qualifié peut ouvrir un centre de contrôle technique sur simple déclaration électronique certifiée, sans quota territorial.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Assurance responsabilité civile obligatoire au socle UE",
+      "nature": "Plancher UE",
+      "base": "Cohérence Code des assurances minimal (Dir. 2009/103/CE)",
+      "texte": "Tout véhicule terrestre à moteur en circulation est couvert par une assurance responsabilité civile conformément au Code des assurances minimal, vérifiée automatiquement via le fichier des véhicules assurés.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [
+        "Cohérence Code des assurances minimal (Dir. 2009/103/CE)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Transparence de l'historique kilométrique et lutte contre la fraude au compteur",
+      "nature": "Souplesse libérale",
+      "base": "Accès gratuit open data à l'historique des contrôles techniques",
+      "texte": "L'historique des relevés kilométriques et sinistres graves d'un véhicule d'occasion est accessible gratuitement en ligne pour tout acheteur ; la falsification de compteur est pénalement réprimée.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Simplification des dépannages et fourrières",
+      "nature": "Souplesse libérale",
+      "base": "Fin des enlèvements abusifs et tarifs plafonnés",
+      "texte": "La mise en fourrière est strictement limitée aux véhicules présentant un danger réel pour la circulation ou un blocage avéré ; le propriétaire averti par voie numérique peut récupérer son véhicule sans frais abusifs.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des enlèvements abusifs et tarifs plafonnés"
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "titre": "Suppression des équipements obligatoires gadgets",
+      "nature": "Souplesse libérale",
+      "base": "Abrogation éthylotest obligatoire et accessoires redondants",
+      "texte": "Les obligations de détention d'équipements sans efficacité avérée, tels que l'éthylotest embarqué, sont abrogées ; seuls le gilet de haute visibilité et le triangle de présignalisation demeurent requis.",
+      "titre_section": "Livre III — Véhicules, homologation et contrôle technique au socle UE",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation éthylotest obligatoire et accessoires redondants"
+    },
+    {
+      "num": 33,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Répression sévère de l'alcoolémie et des stupéfiants au volant",
+      "nature": "Ordre public minimal",
+      "base": "Protection des vies humaines : tolérance zéro sur les conduites addictives",
+      "texte": "La conduite avec un taux d'alcoolémie supérieur à 0,5 g/l de sang ou après usage de stupéfiants constitue une infraction grave entraînant immobilisation immédiate du véhicule, suspension du permis et peine pénale effective en cas de récidive ou d'accident.",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Sanctions fermes contre le refus d'obtempérer, le délit de fuite et les rodéos",
+      "nature": "Ordre public minimal",
+      "base": "Exécution effective des peines et confiscation automatique du véhicule",
+      "texte": "Le refus d'obtempérer exposant autrui à un risque, le délit de fuite après accident, les rodéos motorisés sur la voie publique et la conduite sans permis ni assurance en récidive entraînent la confiscation de plein droit du véhicule et des peines pénales effectives.",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Échange transfrontière d'informations sur les infractions graves (Dir. 2015/413)",
+      "nature": "Plancher UE",
+      "base": "Dir. (UE) 2015/413 (Échange transfrontière sécurité routière)",
+      "texte": "Conformément à la directive (UE) 2015/413, l'autorité nationale coopère avec les autres États membres pour l'échange transfrontière d'informations relatives aux infractions graves en matière de sécurité routière (excès de vitesse grave, alcool, stupéfiants, feu rouge, ceinture, casque, téléphone).",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [
+        "Dir. (UE) 2015/413 (Échange transfrontière sécurité routière)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Contestation gratuite des amendes sans consignation confiscatoire",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Droit au recours effectif",
+      "texte": "Tout conducteur peut contester gratuitement une amende forfaitaire par voie numérique sans obligation préalable de consignation financière ; la preuve de l'infraction incombe à l'administration.",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Dépénalisation des infractions purement administratives",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 8 DDHC ; Fin de la pénalisation excessive (94 % d'articles sanctionnateurs)",
+      "texte": "Les manquements purement administratifs ou techniques sans danger immédiat pour la sécurité routière font l'objet d'un avertissement ou d'une mise en demeure de régularisation sous quinze jours avant toute amende.",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 8 DDHC ; Fin de la pénalisation excessive (94 % d'articles sanctionnateurs)"
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Présomption d'innocence et respect des droits de la défense",
+      "nature": "Constitution",
+      "base": "Art. 9 DDHC",
+      "texte": "En matière de contrôle automatisé sans interception, le titulaire du certificat d'immatriculation ne peut être pénalement présumé auteur de l'infraction en l'absence d'identification ou de preuve.",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Responsabilité pénale aggravée en cas d'homicide ou blessures routières",
+      "nature": "Ordre public minimal",
+      "base": "Protection des victimes de la route",
+      "texte": "L'homicide routier et les blessures graves commis sous l'emprise d'alcool, de stupéfiants ou par violation manifestement délibérée d'une règle de sécurité sont qualifiés de délits autonomes sévèrement réprimés.",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Transparence budgétaire totale des recettes d'amendes",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Affectation transparente en loi de finances",
+      "texte": "L'intégralité des recettes d'amendes routières est retracée en loi de finances et publiée chaque année en open data par type d'infraction.",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Suppression des comités bureaucratiques redondants de sécurité routière",
+      "nature": "Souplesse libérale",
+      "base": "Abrogation du Conseil national de la sécurité routière (CNSR)",
+      "texte": "Le Conseil national de la sécurité routière et les observatoires administratifs redondants sont supprimés ; les statistiques d'accidentalité sont publiées mensuellement en open data.",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation du Conseil national de la sécurité routière (CNSR)"
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "titre": "Recours rapide devant le juge de proximité",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC",
+      "texte": "Tout litige relatif au retrait de points ou à une suspension administrative de permis est jugé dans un délai maximal de trente jours.",
+      "titre_section": "Livre IV — Tolérance zéro sur les délits graves et justice routière",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre V — Transition, sécurité juridique et abrogation",
+      "titre": "Pouvoir de police de la circulation des maires et présidents de département",
+      "nature": "Constitution",
+      "base": "Art. 72 Const.",
+      "texte": "Les maires et présidents de conseil départemental exercent librement leur pouvoir de police de la circulation sur leurs réseaux dans le respect de la liberté d'aller et venir.",
+      "titre_section": "Livre V — Transition, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre V — Transition, sécurité juridique et abrogation",
+      "titre": "Continuité des permis et titres existants",
+      "nature": "Constitution",
+      "base": "Art. 4 & 16 DDHC",
+      "texte": "Tous les permis de conduire et certificats d'immatriculation régulièrement délivrés avant l'entrée en vigueur du présent code demeurent pleinement valables.",
+      "titre_section": "Livre V — Transition, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre V — Transition, sécurité juridique et abrogation",
+      "titre": "Interdiction de toute surtransposition des directives routières UE",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Transposition stricte Dir. 2006/126, 2014/45 et 2015/413",
+      "texte": "Aucun décret ni arrêté ne peut instaurer de contrôle technique, de restriction de circulation ou de formalité de permis excédant le strict plancher impératif du droit de l'Union européenne.",
+      "titre_section": "Livre V — Transition, sécurité juridique et abrogation",
+      "sources_ue": [
+        "Transposition stricte Dir. 2006/126, 2014/45 et 2015/413"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre V — Transition, sécurité juridique et abrogation",
+      "titre": "Open data intégral de l'accidentalité et des points noirs routiers",
+      "nature": "Souplesse libérale",
+      "base": "Priorité à l'aménagement des infrastructures dangereuses",
+      "texte": "La cartographie des zones accidentogènes est publiée en open data afin d'orienter les investissements publics vers la suppression réelle des points noirs routiers.",
+      "titre_section": "Livre V — Transition, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 47,
+      "livre": "Livre V — Transition, sécurité juridique et abrogation",
+      "titre": "Évaluation triennale de la sécurité routière",
+      "nature": "Souplesse libérale",
+      "base": "Pilotage factuel de la mortalité routière et du coût du permis",
+      "texte": "Tous les trois ans, une évaluation indépendante publiée en open data mesure l'évolution de la mortalité routière, le coût moyen du permis de conduire et les délais d'obtention.",
+      "titre_section": "Livre V — Transition, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 48,
+      "livre": "Livre V — Transition, sécurité juridique et abrogation",
+      "titre": "Cohérence avec le Code des transports minimal et le Code pénal",
+      "nature": "Constitution",
+      "base": "Sécurité juridique",
+      "texte": "Les règles spécifiques au transport routier professionnel de marchandises et de voyageurs relèvent du Code des transports minimal.",
+      "titre_section": "Livre V — Transition, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 49,
+      "livre": "Livre V — Transition, sécurité juridique et abrogation",
+      "titre": "Abrogation intégrale des 1 141 articles du Code de la route antérieur",
+      "nature": "Souplesse libérale",
+      "base": "Simplification radicale : 1 141 articles (182 760 mots) -> 50 articles",
+      "texte": "Les 1 141 articles du Code de la route antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante articles du présent code.",
+      "titre_section": "Livre V — Transition, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 50,
+      "livre": "Livre V — Transition, sécurité juridique et abrogation",
+      "titre": "Entrée en vigueur",
+      "nature": "Souplesse libérale",
+      "base": "Application rapide sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre V — Transition, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}

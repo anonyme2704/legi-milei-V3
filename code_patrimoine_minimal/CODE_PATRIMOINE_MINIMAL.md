@@ -1,0 +1,263 @@
+# Code du patrimoine minimal (V1.0 — 50 articles)
+
+- **Remplace** : 1,634 articles (178,752 mots) → **50 articles (1,404 mots)** (`-96.94 %`).
+
+## Livre I — Liberté de propriété, fin du veto ABF et périmètres recentrés
+
+### Article 1 — Primauté du droit de propriété et protection ciblée du patrimoine majeur
+*Constitution · Art. 2 & 17 DDHC*
+
+Conformément aux articles 2 et 17 de la Déclaration des droits de l'homme et du citoyen de 1789, la propriété est un droit inviolable et sacré. Les servitudes patrimoniales sont strictement limitées aux monuments historiques classés d'intérêt exceptionnel et proportionnées à leur sauvegarde.
+
+### Article 2 — Transformation de l'avis conforme de l'ABF en avis simple consultatif
+*Constitution + Souplesse · Art. 72 Const. ; Fin du droit de veto de l'Architecte des Bâtiments de France*
+
+Pour tout projet situé aux abords d'un monument historique ou dans un secteur patrimonial, l'avis de l'Architecte des Bâtiments de France (ABF) est un avis simple purement consultatif. Le maire ou l'autorité compétente en matière d'urbanisme décide librement sous sa responsabilité démocratique.
+
+### Article 3 — Abrogation du rayon arbitraire de cinq cents mètres
+*Souplesse libérale · Périmètre réduit à la covisibilité directe et immédiate (< 100 m)*
+
+Le périmètre automatique de cinq cents mètres autour des monuments historiques est abrogé. Les recommandations d'abords ne s'appliquent qu'aux immeubles en covisibilité directe et immédiate situés à moins de cent mètres d'un monument classé.
+
+### Article 4 — Autorisation de plein droit pour rénovation énergétique et panneaux solaires
+*Souplesse libérale · Fin des blocages ABF sur l'isolation, les menuiseries et le photovoltaïque*
+
+Les travaux de rénovation thermique, de pose de panneaux solaires en toiture, de pompes à chaleur ou de remplacement de menuiseries sur les immeubles situés aux abords d'un monument historique ne peuvent faire l'objet d'aucun refus esthétique administratif.
+
+### Article 5 — Délai maximal de trente jours et silence vaut accord
+*Souplesse libérale · Fin des retards de 4 à 6 mois sur les permis de construire*
+
+Tout avis ou autorisation requis au titre du présent code est rendu dans un délai maximal de trente jours. À défaut de réponse expresse dans ce délai, le silence de l'administration vaut accord définitif.
+
+### Article 6 — Classement objectif et indemnisation intégrale des servitudes lourdes
+*Constitution · Art. 17 DDHC ; Juste indemnisation des propriétaires*
+
+Le classement d'un immeuble au titre des monuments historiques repose sur des critères objectifs publiés et requiert l'accord du propriétaire ; en cas de classement d'office pour péril imminent, toute privation d'usage normal ou surcoût imposé ouvre droit à indemnisation intégrale par l'État.
+
+### Article 7 — Déclassement simplifié des édifices sans intérêt majeur
+*Souplesse libérale · Fin du gel perpétuel de façades ordinaires*
+
+L'inscription automatique de bâtiments ordinaires est supprimée ; tout propriétaire peut demander le déclassement d'un édifice ayant perdu son intérêt historique majeur, avec décision motivée sous soixante jours.
+
+### Article 8 — Fin du monopole des architectes en chef sur les monuments privés
+*Souplesse libérale · Libre choix de l'architecte et des artisans par le propriétaire*
+
+Les propriétaires privés de monuments historiques choisissent librement leur architecte et leurs entreprises de restauration qualifiées, le monopole des architectes en chef des monuments historiques étant abrogé.
+
+### Article 9 — Encouragement au mécénat patrimonial et aux fondations privées
+*Souplesse libérale · Sauvegarde privée libre et fiscale transparente*
+
+Les fondations, associations et propriétaires privés restaurant un monument ouvert au public bénéficient d'une totale liberté d'exploitation culturelle et touristique ainsi que des incitations fiscales votées en loi de finances.
+
+### Article 10 — Abrogation des sites patrimoniaux remarquables (SPR) et PSMV bloquants
+*Souplesse libérale · Remplacement par un guide communal non opposable*
+
+Les plans de sauvegarde et de mise en valeur (PSMV) et servitudes impératives de sites patrimoniaux remarquables sont abrogés et remplacés, si la commune le souhaite, par un guide architectural indicatif non opposable aux permis de construire.
+
+### Article 11 — Liberté des vitrines et enseignes commerciales en centre-ville
+*Souplesse libérale · Fin des prescriptions tatillonnes asphyxiant les commerces*
+
+L'aménagement des vitrines, devantures et enseignes des commerces de proximité en centre ancien s'exerce librement sur simple déclaration en mairie, dans le respect de la sécurité et de la décence.
+
+### Article 12 — Recours rapide devant le juge administratif en quarante-cinq jours
+*Constitution · Art. 16 DDHC*
+
+Tout refus d'autorisation portant sur un monument classé est jugé par le tribunal administratif dans un délai maximal de quarante-cinq jours.
+
+## Livre II — Archéologie préventive accélérée et fin du monopole INRAP
+
+### Article 13 — Fin du monopole public de l'INRAP et concurrence libre
+*Souplesse libérale · Ouverture des diagnostics et fouilles aux opérateurs privés certifiés*
+
+Le monopole de l'Institut national de recherches archéologiques préventives (INRAP) sur les diagnostics archéologiques est abrogé. Tout maître d'ouvrage choisit librement son opérateur public ou privé certifié sur la base du prix et des délais.
+
+### Article 14 — Délais couperets de quarante-cinq et quatre-vingt-dix jours
+*Souplesse libérale · Fin des blocages de chantiers pendant des années*
+
+Tout diagnostic archéologique prescrit est achevé dans un délai maximal de quarante-cinq jours et toute fouille préventive dans un délai maximal de quatre-vingt-dix jours. À l'expiration de ces délais, le chantier démarre de plein droit.
+
+### Article 15 — Exemption des logements, PME et abrogation de la redevance (RAP)
+*Souplesse libérale · Suppression de la taxe archéologique sur la construction courante*
+
+Les constructions de maisons individuelles, de logements collectifs en zone déjà urbanisée et de locaux de PME sont dispensées de prescription archéologique préalable ; la redevance d'archéologie préventive (RAP) est abrogée.
+
+### Article 16 — Financement par l'État des fouilles d'intérêt national majeur
+*Constitution · Art. 17 DDHC ; Fin de la confiscation déguisée des constructeurs*
+
+Lorsqu'une découverte exceptionnelle impose une fouille prolongée retardant un projet privé, l'État assume intégralement le coût de la fouille et indemnise le préjudice financier subi par le maître d'ouvrage.
+
+### Article 17 — Propriété claire et indemnisation des découvertes fortuites
+*Constitution · Art. 17 DDHC ; Partage équitable inventeur-propriétaire*
+
+La propriété des objets archéologiques découverts fortuitement se partage par moitié entre le propriétaire du terrain et l'inventeur ; si l'État revendique un bien d'intérêt majeur, il verse une juste et préalable indemnité au prix du marché.
+
+### Article 18 — Liberté de la recherche archéologique associative encadrée
+*Souplesse libérale · Déclaration simple avec accord du propriétaire*
+
+Les associations et chercheurs indépendants peuvent conduire des prospections non destructives avec l'accord écrit du propriétaire du terrain, sous réserve de déclaration électronique des découvertes majeures.
+
+### Article 19 — Open data intégral de la carte archéologique nationale
+*Souplesse libérale · Transparence foncière avant achat*
+
+La carte des zones de sensibilité archéologique avérée est publiée gratuitement en open data, afin que tout acquéreur connaisse les risques réels avant de signer un acte foncier.
+
+### Article 20 — Suppression des commissions territoriales archéologiques redondantes
+*Souplesse libérale · Abrogation des CTRA*
+
+Les commissions territoriales de la recherche archéologique (CTRA) sont supprimées.
+
+### Article 21 — Sanction ciblée du pillage de sites classés
+*Constitution · Protection pénale proportionnée*
+
+La fouille clandestine et le pillage volontaire sur un site archéologique classé sont pénalement réprimés.
+
+## Livre III — Circulation des biens culturels au strict socle UE
+
+### Article 22 — Restitution des biens culturels illicitement déplacés (Dir. 2014/60/UE)
+*Plancher UE · Dir. 2014/60/UE (Restitution de biens culturels)*
+
+Conformément à la directive 2014/60/UE, tout État membre peut demander la restitution d'un bien culturel ayant quitté illicitement son territoire dans un délai de trois ans à compter de sa localisation, moyennant une indemnité équitable au possesseur ayant exercé la diligence requise lors de l'acquisition.
+
+### Article 23 — Exportation hors UE alignée strictement sur le règlement (CE) n° 116/2009
+*Plancher UE + Souplesse · Règl. (CE) 116/2009 ; Abrogation des seuils nationaux plus bas*
+
+Conformément au règlement (CE) n° 116/2009, seule l'exportation hors du territoire douanier de l'Union des biens culturels dépassant les seuils d'âge et de valeur de son annexe I requiert une autorisation d'exportation. Tous les seuils nationaux plus bas et certificats pour les œuvres courantes sont abrogés.
+
+### Article 24 — Importation de biens culturels au strict plancher du règlement (UE) 2019/880
+*Plancher UE · Règl. (UE) 2019/880 (Introduction et importation de biens culturels)*
+
+L'introduction et l'importation de biens culturels en provenance de pays tiers sont régies directement et exclusivement par le règlement (UE) 2019/880 sans aucune formalité nationale supplémentaire.
+
+### Article 25 — Encadrement strict du refus de sortie pour trésor national (douze mois max)
+*Constitution + Souplesse · Art. 17 DDHC ; Délai réduit de 30 à 12 mois avec achat obligatoire au prix du marché*
+
+Le refus de sortie d'un trésor national majeur ne peut excéder douze mois. Si l'État ne formule pas d'offre d'achat ferme au prix réel du marché international dans ce délai, le bien circule librement de plein droit.
+
+### Article 26 — Liberté du marché de l'art et certificats délivrés en quinze jours
+*Souplesse libérale · Compétitivité de Paris sur le marché mondial de l'art*
+
+Les autorisations d'exportation requises par le règlement (CE) n° 116/2009 sont délivrées par voie électronique dans un délai maximal de quinze jours ; le silence vaut accord.
+
+### Article 27 — Encadrement strict du droit de préemption en vente publique
+*Souplesse libérale · Fin de la préemption imprévisible faussant les enchères*
+
+L'État ne peut exercer son droit de préemption en vente publique que sur des biens déclarés d'intérêt majeur au moins sept jours avant la vente, au prix d'adjudication final.
+
+### Article 28 — Liberté des prêts et dépôts entre musées et collections privées
+*Souplesse libérale · Circulation vivante du patrimoine*
+
+Les musées publics peuvent librement prêter ou déposer leurs œuvres auprès d'institutions culturelles, fondations et expositions privées présentant les garanties d'assurance et de conservation appropriées.
+
+### Article 29 — Gestion dynamique des réserves muséales inutilisées
+*Souplesse libérale · Possibilité de céder des œuvres mineures non exposées depuis 30 ans pour restaurer le patrimoine*
+
+Par dérogation au principe d'inaliénabilité, un musée public peut, après avis motivé et publicité transparente, céder ou échanger une œuvre mineure non exposée depuis plus de trente ans afin de financer la restauration d'œuvres majeures ou de monuments en péril.
+
+### Article 30 — Open data gratuit des reproductions d'œuvres du domaine public
+*Plancher UE + Souplesse · Art. 14 Dir. (UE) 2019/790 ; Fin des redevances abusives des musées sur le domaine public*
+
+Les reproductions fidèles d'œuvres visuelles tombées dans le domaine public détenues par les musées, bibliothèques et archives publics sont librement et gratuitement réutilisables sans aucune redevance.
+
+### Article 31 — Autonomie de gestion et de billetterie des musées publics
+*Souplesse libérale · Pilotage responsable des établissements culturels*
+
+Les musées publics fixent librement leurs tarifs, leurs horaires d'ouverture et leurs partenariats de mécénat.
+
+## Livre IV — Archives, bibliothèques et fin de la bureaucratie culturelle
+
+### Article 32 — Communicabilité libre et open data des archives publiques
+*Constitution · Art. 15 DDHC ; Transparence démocratique*
+
+Les archives publiques sont librement communicables de plein droit et numérisées en open data, sous la seule réserve des secrets protégés par la loi (défense nationale, sûreté de l'État et vie privée) limités au strict nécessaire.
+
+### Article 33 — Dépôt légal numérique automatisé et gratuit
+*Souplesse libérale · Fin du dépôt papier obligatoire coûteux pour petits éditeurs*
+
+Le dépôt légal s'effectue par transmission électronique gratuite ; l'obligation de dépôt d'exemplaires papier ne s'applique plus aux ouvrages tirés à moins de cinq cents exemplaires.
+
+### Article 34 — Liberté des bibliothèques municipales
+*Constitution + Souplesse · Art. 72 Const.*
+
+Les collectivités territoriales organisent librement leurs bibliothèques et médiathèques sans norme nationale obligatoire de surface, d'horaires ou de personnel.
+
+### Article 35 — Numérisation ouverte et partenariats privés
+*Souplesse libérale · Accélération de la numérisation du patrimoine écrit*
+
+Les bibliothèques et archives publiques peuvent conclure librement des partenariats de numérisation avec des acteurs privés, sans exclusivité perpétuelle sur le domaine public.
+
+### Article 36 — Suppression des commissions nationales et régionales du patrimoine
+*Souplesse libérale · Abrogation CNPA et CRPA*
+
+La Commission nationale du patrimoine et de l'architecture (CNPA) et les commissions régionales du patrimoine et de l'architecture (CRPA) sont supprimées.
+
+### Article 37 — Fin de la tutelle normative des DRAC
+*Souplesse libérale · Réallocation des crédits vers la restauration concrète*
+
+Les directions régionales des affaires culturelles (DRAC) cessent d'exercer toute tutelle d'autorisation sur l'urbanisme local ; leurs crédits sont réalloués en priorité à la sauvegarde matérielle des monuments en péril.
+
+### Article 38 — Priorité absolue à la sauvegarde des monuments en péril
+*Souplesse libérale · Sauvegarde des églises rurales, châteaux et remparts*
+
+Les crédits publics du patrimoine sont affectés en priorité aux travaux de mise hors d'eau et de sauvegarde structurelle des édifices historiques menacés de ruine.
+
+### Article 39 — Liberté de reconversion des édifices patrimoniaux désaffectés
+*Souplesse libérale · Permettre au patrimoine ancien de vivre (logement, artisanat, tourisme)*
+
+La reconversion d'édifices patrimoniaux désaffectés en logements, commerces, ateliers ou lieux d'hébergement est encouragée et bénéficie d'une procédure simplifiée d'aménagement intérieur.
+
+### Article 40 — Guichet numérique unique patrimonial
+*Souplesse libérale · Dématérialisation intégrale*
+
+Toutes les démarches patrimoniales et demandes de certificats d'exportation UE s'effectuent sur un portail numérique unique appliquant le principe Dites-le nous une fois.
+
+### Article 41 — Droit à l'erreur et dépénalisation des travaux mineurs
+*Constitution + Souplesse · Art. 8 DDHC*
+
+Les manquements déclaratifs ou travaux mineurs n'altérant pas la structure d'un monument classé ne relèvent pas du droit pénal mais d'une simple mise en demeure de régularisation.
+
+### Article 42 — Open data intégral des subventions patrimoniales
+*Souplesse libérale · Transparence budgétaire*
+
+Toute subvention publique de restauration ou d'acquisition culturelle supérieure à 5 000 euros est publiée en open data sous quinze jours.
+
+## Livre V — Budget, sécurité juridique et abrogation
+
+### Article 43 — Vote annuel en loi de finances et fin des taxes affectées
+*Constitution · Art. 14 DDHC ; Art. 34 Const.*
+
+Les crédits de sauvegarde du patrimoine sont votés chaque année en loi de finances, sans redevance parafiscale affectée hors budget.
+
+### Article 44 — Libre administration des collectivités propriétaires
+*Constitution · Art. 72 Const.*
+
+Les communes et collectivités territoriales gèrent et valorisent librement leur patrimoine immobilier historique.
+
+### Article 45 — Sécurité juridique des autorisations et chantiers en cours
+*Constitution · Art. 4 & 16 DDHC*
+
+Les autorisations de travaux, fouilles et certificats délivrés avant l'entrée en vigueur du présent code demeurent pleinement valables.
+
+### Article 46 — Interdiction de toute surtransposition UE
+*Plancher UE + Souplesse · Transposition stricte Dir. 2014/60, Règl. 116/2009 et Règl. 2019/880*
+
+Aucun acte réglementaire ne peut instaurer de seuil ou de formalité d'exportation ou d'importation de biens culturels plus restrictif que le droit de l'Union européenne.
+
+### Article 47 — Sanctions pénales ciblées contre le vandalisme et le trafic illicite
+*Constitution · Protection effective du patrimoine majeur*
+
+La destruction volontaire d'un monument historique classé et le trafic international organisé de biens culturels volés sont sévèrement réprimés par le juge pénal.
+
+### Article 48 — Évaluation triennale publique
+*Souplesse libérale · Mesure des délais et des monuments sauvés*
+
+Tous les trois ans, un rapport public open data mesure la réduction des délais de permis de construire, le coût de l'archéologie préventive et le nombre de monuments historiques restaurés.
+
+### Article 49 — Abrogation intégrale des 1 634 articles du Code du patrimoine antérieur
+*Souplesse libérale · Simplification radicale : 1 634 articles (178 752 mots) -> 50 articles*
+
+Les 1 634 articles du Code du patrimoine antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante articles du présent code.
+
+### Article 50 — Entrée en vigueur
+*Souplesse libérale · Application rapide sous 6 mois*
+
+Le présent code entre en vigueur six mois après sa promulgation.
