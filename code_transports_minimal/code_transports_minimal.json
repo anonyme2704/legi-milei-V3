@@ -1,0 +1,1239 @@
+{
+  "generated_at": "2026-12-15 13:58:56",
+  "title": "Code des transports minimal (V1.0 — 60 articles)",
+  "compiler_checks": {
+    "status": "PASS",
+    "articles_count": 60,
+    "words_count": 2565,
+    "broken_internal_refs": [],
+    "internal_edges_count": 2,
+    "typos": [],
+    "eu_requirements_total": 14,
+    "eu_requirements_ok": 14,
+    "eu_requirements_anchored": 14,
+    "eu_flexibilities_used": 12,
+    "executable_tests_passed": 12,
+    "nature_breakdown": {
+      "Constitution + UE": 3,
+      "Souplesse libérale": 16,
+      "UE + Souplesse": 10,
+      "Constitution": 4,
+      "UE": 20,
+      "Constitution + Souplesse": 3,
+      "UE + Constitution": 1,
+      "International": 1,
+      "Codification": 2
+    }
+  },
+  "before_after": {
+    "old_articles": 9178,
+    "new_articles": 60,
+    "articles_reduction_pct": 99.35,
+    "old_words": 1050370,
+    "new_words": 2565,
+    "words_reduction_pct": 99.76,
+    "reading_time_old_hours": 79.6,
+    "reading_time_new_minutes": 12.0
+  },
+  "eu_conformity_matrix": [
+    {
+      "id": "FER-01",
+      "act": "32012L0034",
+      "ref": "Dir. 2012/34/UE, art. 10 & 13",
+      "titre": "Espace ferroviaire unique : accès équitable à l'infrastructure et aux installations de service",
+      "ancre": "installations de service",
+      "articles": [
+        13,
+        15
+      ],
+      "mots_code": [
+        "installations de service",
+        "non discriminatoire"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "FER-02",
+      "act": "32012L0034",
+      "ref": "Dir. 2012/34/UE, art. 7",
+      "titre": "Indépendance des fonctions essentielles du gestionnaire d'infrastructure",
+      "ancre": "fonctions essentielles",
+      "articles": [
+        14
+      ],
+      "mots_code": [
+        "fonctions essentielles",
+        "indépendant"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "FER-03",
+      "act": "32012L0034",
+      "ref": "Dir. 2012/34/UE, art. 17 à 25",
+      "titre": "Licence d'entreprise ferroviaire (honorabilité, capacité financière, RC)",
+      "ancre": "capacité financière",
+      "articles": [
+        17
+      ],
+      "mots_code": [
+        "licence d'entreprise ferroviaire",
+        "capacité financière"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "FER-04",
+      "act": "32012L0034",
+      "ref": "Dir. 2012/34/UE, art. 31",
+      "titre": "Redevances d'infrastructure fixées au coût directement imputable",
+      "ancre": "coût directement imputable",
+      "articles": [
+        16
+      ],
+      "mots_code": [
+        "coût directement imputable",
+        "redevances"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "FER-05",
+      "act": "32012L0034",
+      "ref": "Dir. 2012/34/UE, art. 55 & 56",
+      "titre": "Organisme de contrôle ferroviaire indépendant (ART) et délai de 6 semaines",
+      "ancre": "six semaines",
+      "articles": [
+        50,
+        51
+      ],
+      "mots_code": [
+        "six semaines",
+        "indépendante"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "PAQ4-01",
+      "act": "32016L2370",
+      "ref": "Dir. (UE) 2016/2370, art. 1er (mod. art. 10 dir. 2012/34)",
+      "titre": "Ouverture du marché des services intérieurs de transport ferroviaire de voyageurs",
+      "ancre": "services de transport ferroviaire de voyageurs",
+      "articles": [
+        13
+      ],
+      "mots_code": [
+        "transport ferroviaire de voyageurs",
+        "2016/2370"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "PAQ4-02",
+      "act": "32016L2370",
+      "ref": "Dir. (UE) 2016/2370, art. 1er (indépendance gestionnaire)",
+      "titre": "Indépendance financière et décisionnelle du gestionnaire d'infrastructure",
+      "ancre": "gestionnaire de l'infrastructure",
+      "articles": [
+        14
+      ],
+      "mots_code": [
+        "gestionnaire de l'infrastructure",
+        "subvention croisée"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "SEC-01",
+      "act": "32016L0798",
+      "ref": "Dir. (UE) 2016/798, art. 10",
+      "titre": "Certificat de sécurité unique ferroviaire (ERA / autorité nationale)",
+      "ancre": "certificat de sécurité unique",
+      "articles": [
+        18
+      ],
+      "mots_code": [
+        "certificat de sécurité unique",
+        "2016/798"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "SEC-02",
+      "act": "32016L0798",
+      "ref": "Dir. (UE) 2016/798, art. 20 & 22",
+      "titre": "Enquêtes techniques indépendantes sur les accidents ferroviaires",
+      "ancre": "enquêtes",
+      "articles": [
+        9
+      ],
+      "mots_code": [
+        "enquêtes techniques indépendantes",
+        "améliorer la sécurité"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "AIR-01",
+      "act": "32009L0012",
+      "ref": "Dir. 2009/12/CE, art. 3 & 6",
+      "titre": "Redevances aéroportuaires : non-discrimination et consultation annuelle",
+      "ancre": "redevances aéroportuaires",
+      "articles": [
+        39
+      ],
+      "mots_code": [
+        "redevances aéroportuaires",
+        "discrimination",
+        "consultation"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "AIR-02",
+      "act": "32009L0012",
+      "ref": "Dir. 2009/12/CE, art. 1er & 11",
+      "titre": "Seuil 5 millions de passagers et autorité de supervision indépendante",
+      "ancre": "cinq millions",
+      "articles": [
+        39,
+        50
+      ],
+      "mots_code": [
+        "cinq millions",
+        "2009/12/CE"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MAR-01",
+      "act": "32009L0016",
+      "ref": "Dir. 2009/16/CE, art. 1er & 3",
+      "titre": "Contrôle par l'État du port sur les navires faisant escale",
+      "ancre": "contrôle par l'État du port",
+      "articles": [
+        43
+      ],
+      "mots_code": [
+        "contrôle par l'État du port",
+        "2009/16/CE"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MAR-02",
+      "act": "32009L0016",
+      "ref": "Dir. 2009/16/CE, art. 19",
+      "titre": "Inspection et immobilisation des navires non conformes",
+      "ancre": "immobilisation",
+      "articles": [
+        43
+      ],
+      "mots_code": [
+        "inspection",
+        "immobilisation"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    },
+    {
+      "id": "MAR-03",
+      "act": "32009L0016",
+      "ref": "Dir. 2009/16/CE, art. 20",
+      "titre": "Droit de recours effectif contre les décisions d'immobilisation/régulation",
+      "ancre": "droit de recours",
+      "articles": [
+        51
+      ],
+      "mots_code": [
+        "recours juridictionnel effectif"
+      ],
+      "ancre_ok": true,
+      "manquants": [],
+      "ok": true
+    }
+  ],
+  "eu_flexibilities": [
+    {
+      "id": "SP-TR-01",
+      "titre": "Libéralisation intégrale des taxis et VTC (fin du numerus clausus ADS & maraude monopolistique)",
+      "articles": [
+        25,
+        26,
+        27
+      ],
+      "impact": "Statut unique sur simple enregistrement (permis, assurance, casier B2), liberté tarifaire affichée et dispositif fiscal transitoire pour les licences achetées."
+    },
+    {
+      "id": "SP-TR-02",
+      "titre": "Abrogation des ZFE obligatoires (Crit'Air) et de l'interdiction des vols intérieurs courts",
+      "articles": [
+        2,
+        37
+      ],
+      "impact": "Met fin aux interdictions punitives de véhicules Crit'Air et rétablit la pleine liberté des liaisons aériennes (règlement 1008/2008)."
+    },
+    {
+      "id": "SP-TR-03",
+      "titre": "Service minimum garanti en heures de pointe (50 % trafic + contrôle aérien)",
+      "articles": [
+        5,
+        41
+      ],
+      "impact": "Concilie droit de grève et continuité du service public (CC 2007-556 DC) par déclaration 48h et réquisitions proportionnées sous contrôle du juge."
+    },
+    {
+      "id": "SP-TR-04",
+      "titre": "Concurrence totale ferroviaire : open access, péages plafonnés et fin des monopoles SNCF/RATP",
+      "articles": [
+        4,
+        13,
+        14,
+        16,
+        19,
+        21,
+        23
+      ],
+      "impact": "Baisse du prix des billets de train, ouverture de la billetterie tierce, concession libre des petites lignes et retour au droit commun du travail."
+    },
+    {
+      "id": "SP-TR-05",
+      "titre": "Liberté totale des autocars longue et courte distance (fin du seuil de 100 km)",
+      "articles": [
+        28
+      ],
+      "impact": "Supprime le droit de veto des régions et de l'ART sur les liaisons par autocar de moins de 100 km."
+    },
+    {
+      "id": "SP-TR-06",
+      "titre": "Ouverture des services portuaires (Règl. 2017/352) et fin des monopoles dockers",
+      "articles": [
+        42,
+        44,
+        46
+      ],
+      "impact": "Restaure la compétitivité des ports français (Le Havre, Marseille) face à Anvers et Rotterdam et simplifie le pavillon RIF."
+    },
+    {
+      "id": "SP-TR-07",
+      "titre": "Fin des interdictions week-end du fret routier et des contrats types par décret",
+      "articles": [
+        31,
+        32,
+        33
+      ],
+      "impact": "Fluidifie la logistique nationale et supprime la réglementation des commissionnaires de transport."
+    },
+    {
+      "id": "SP-TR-08",
+      "titre": "Suppression des quotas départementaux d'ambulances / VSL",
+      "articles": [
+        36
+      ],
+      "impact": "Met fin à la pénurie artificielle de transports sanitaires tout en maintenant les normes de sécurité."
+    },
+    {
+      "id": "SP-TR-09",
+      "titre": "Ouverture des données multimodales (MaaS) et fin de l'affichage GES obligatoire",
+      "articles": [
+        7,
+        11
+      ],
+      "impact": "Favorise les applications privées de mobilité multimodale et supprime la paperasse réglementaire."
+    },
+    {
+      "id": "SP-TR-10",
+      "titre": "Déploiement facilité des véhicules autonomes et drones (strict socle UE)",
+      "articles": [
+        35,
+        38
+      ],
+      "impact": "Application directe des règlements AESA/CEE-ONU sans surcouche française."
+    },
+    {
+      "id": "SP-TR-11",
+      "titre": "Fin des taxes affectées hors loi de finances (billets d'avion, écotaxes)",
+      "articles": [
+        53
+      ],
+      "impact": "Restaure le consentement à l'impôt (Art. 14 DDHC & Art. 34 Const.)."
+    },
+    {
+      "id": "SP-TR-12",
+      "titre": "Compression massive du Code des transports (9 178 articles → 60 articles)",
+      "articles": [
+        58,
+        59
+      ],
+      "impact": "Réduction de -99,35 % du volume normatif (-1 046 000+ mots supprimés)."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "R-TR-01",
+      "source": "Artisans taxis & licences ADS achetées (Art. 25 & 27)",
+      "articles": [
+        25,
+        27
+      ],
+      "risque": "L'abrogation du numerus clausus annule la valeur marchande des licences de taxi acquises à titre onéreux (jusqu'à 100 000–200 000 € dans certaines métropoles).",
+      "option": "L'art. 27 prévoit expressément un dispositif transitoire d'amortissement fiscal ou de compensation plafonnée en loi de finances pour sécuriser le droit de propriété (Art. 17 DDHC)."
+    },
+    {
+      "id": "R-TR-02",
+      "source": "Service minimum & droit de grève (Art. 5 & 41 — CC 2007-556 DC)",
+      "articles": [
+        5,
+        41
+      ],
+      "risque": "Le Conseil constitutionnel contrôle strictement que les réquisitions en cas de grève ne vident pas le droit de grève de sa substance.",
+      "option": "L'art. 5 limite les réquisitions aux seuls postes indispensables à la sécurité et au plan de 50 % aux heures de pointe, sous contrôle immédiat du juge des référés."
+    },
+    {
+      "id": "R-TR-03",
+      "source": "Qualité de l'air & contentieux UE (Art. 2 — Abrogation des ZFE)",
+      "articles": [
+        2
+      ],
+      "risque": "La France a déjà été condamnée par la CJUE pour dépassement des seuils NO2/PM10 (dir. 2008/50/CE) dans quelques agglomérations.",
+      "option": "La directive UE impose un résultat de qualité de l'air, pas l'outil ZFE : le renouvellement naturel du parc et la fluidification du trafic permettent d'atteindre les seuils sans interdiction confiscatoire."
+    },
+    {
+      "id": "R-TR-04",
+      "source": "Dette ferroviaire & niveau des péages (Art. 16)",
+      "articles": [
+        16
+      ],
+      "risque": "La baisse des péages ferroviaires au coût directement imputable réduit les recettes propres de SNCF Réseau.",
+      "option": "Compensée par la hausse du nombre de trains circulants (effet volume observé en Italie et en Espagne) et par la transparence budgétaire de l'entretien du réseau."
+    },
+    {
+      "id": "R-TR-05",
+      "source": "Fin du monopole dockers dans les grands ports (Art. 42)",
+      "articles": [
+        42
+      ],
+      "risque": "Forte conflictualité sociale attendue dans les ports maritimes lors de l'application pleine du règlement (UE) 2017/352.",
+      "option": "La liberté d'embauche est 100 % conforme au droit UE ; l'art. 57 garantit le maintien intégral des droits acquis des salariés en poste."
+    }
+  ],
+  "executable_tests": [
+    {
+      "name": "Art.2: abrogation des ZFE obligatoires et Crit'Air",
+      "passed": true,
+      "detail": "Art. 2 & 4 DDHC"
+    },
+    {
+      "name": "Art.3 & 4: libre administration AOM & fin monopoles RATP/SNCF",
+      "passed": true,
+      "detail": "Art. 72 Const. + Règl. 1370/2007"
+    },
+    {
+      "name": "Art.5 & 41: service minimum 50 % heures de pointe & contrôle aérien",
+      "passed": true,
+      "detail": "CC 79-105 DC & 2007-556 DC"
+    },
+    {
+      "name": "Art.13 & 14: 4e paquet ferroviaire open access & indépendance gestionnaire",
+      "passed": true,
+      "detail": "Dir. 2012/34 & 2016/2370"
+    },
+    {
+      "name": "Art.16 & 18: péages coût direct & certificat sécurité unique ERA",
+      "passed": true,
+      "detail": "Art. 31 dir. 2012/34 & dir. 2016/798"
+    },
+    {
+      "name": "Art.25 à 27: libéralisation taxis/VTC & accompagnement patrimonial ADS",
+      "passed": true,
+      "detail": "Art. 4 & 17 DDHC"
+    },
+    {
+      "name": "Art.28: liberté autocars sans seuil 100 km ni veto",
+      "passed": true,
+      "detail": "Fin du seuil 100 km"
+    },
+    {
+      "name": "Art.37 & 39: fin interdiction vols courts & redevances aéroportuaires UE",
+      "passed": true,
+      "detail": "Règl. 1008/2008 & Dir. 2009/12"
+    },
+    {
+      "name": "Art.42 & 43: ouverture services portuaires (fin dockers) & contrôle État du port",
+      "passed": true,
+      "detail": "Règl. 2017/352 & Dir. 2009/16"
+    },
+    {
+      "name": "Art.50 & 51: ART indépendante, délai 6 semaines & recours effectif",
+      "passed": true,
+      "detail": "Art. 55-56 dir. 2012/34 & Art. 16 DDHC"
+    },
+    {
+      "name": "Art.53: consentement à l'impôt et fin taxes affectées hors LFI",
+      "passed": true,
+      "detail": "Art. 14 DDHC & Art. 34 Const."
+    },
+    {
+      "name": "Art.57 & 59: non-rétroactivité & abrogation des 9 178 articles",
+      "passed": true,
+      "detail": "Art. 4, 16, 17 DDHC"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Liberté d'aller et venir et liberté d'entreprise dans les transports",
+      "nature": "Constitution + UE",
+      "base": "Art. 2 & 4 DDHC ; Art. 90 à 100 TFUE",
+      "texte": "La liberté d'aller et venir et la liberté d'entreprendre garantissent à chacun le libre choix de son mode de déplacement et de transport de marchandises, conformément aux articles 2 et 4 de la Déclaration des droits de l'homme et du citoyen et au marché intérieur de l'Union européenne. L'exercice d'une activité de transport est libre sous les seules conditions de sécurité, d'assurance et de concurrence loyale prévues par le présent code et les règlements européens.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [
+        "Art. 2 & 4 DDHC ; Art. 90 à 100 TFUE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Abrogation des zones à faibles émissions (ZFE) obligatoires",
+      "nature": "Souplesse libérale",
+      "base": "Art. 2 & 4 DDHC ; Fin de l'interdiction nationale automatique des véhicules Crit'Air",
+      "texte": "L'obligation légale imposant aux collectivités territoriales d'instaurer des zones à faibles émissions mobilité (ZFE-m) et les interdictions nationales automatiques de circulation fondées sur les vignettes Crit'Air sont abrogées. Le respect des valeurs limites européennes de qualité de l'air est assuré par des mesures proportionnées et non confiscatoires qui ne privent pas les ménages de l'usage de leur véhicule légalement immatriculé.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 2 & 4 DDHC ; Fin de l'interdiction nationale automatique des véhicules Crit'Air"
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Libre administration des autorités organisatrices de la mobilité (AOM)",
+      "nature": "Constitution + UE",
+      "base": "Art. 72 Constitution ; Règlement (CE) n° 1370/2007 (OSP)",
+      "texte": "Conformément à l'article 72 de la Constitution, les régions et collectivités territoriales organisent librement leurs services publics de transport de voyageurs dans le cadre du règlement (CE) n° 1370/2007. Elles attribuent leurs contrats de service public par appel d'offres ouvert et concurrentiel, sans aucune obligation de recourir à un opérateur historique ni de planification bureaucratique nationale (plans de mobilité obligatoires abrogés).",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [
+        "Art. 72 Constitution ; Règlement (CE) n° 1370/2007 (OSP)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Fin des monopoles historiques RATP et SNCF sur les transports publics",
+      "nature": "UE + Souplesse",
+      "base": "Règlement (CE) n° 1370/2007 modifié par (UE) 2016/2338",
+      "texte": "Tout monopole légal d'exploitation des réseaux de transport urbain, suburbain ou régional (notamment en Île-de-France et sur les trains régionaux) est abrogé. Les contrats de service public sont attribués par mise en concurrence transparente ouverte à tout opérateur établi dans l'Union européenne.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [
+        "Règlement (CE) n° 1370/2007 modifié par (UE) 2016/2338"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Service minimum garanti en heures de pointe (conciliation constitutionnelle)",
+      "nature": "Constitution",
+      "base": "Principe constitutionnel de continuité du service public (CC 79-105 DC & 2007-556 DC) ; Préambule 1946",
+      "texte": "Dans les services publics de transport terrestre et aérien de voyageurs, l'exercice du droit de grève est concilié avec la continuité du service public et la liberté d'aller et venir par une déclaration individuelle obligatoire de participation au moins quarante-huit heures à l'avance. L'opérateur organise un plan de transport adapté garantissant au minimum 50 % du trafic aux heures de pointe ; en cas d'insuffisance, des réquisitions strictement proportionnées aux postes indispensables à la sécurité et au service minimum peuvent être prononcées sous contrôle du juge des référés.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Droits des passagers (application directe des règlements européens)",
+      "nature": "UE",
+      "base": "Règlements (CE) 261/2004 (air), (UE) 2021/782 (rail), (UE) 181/2011 (bus), (UE) 1177/2010 (mer)",
+      "texte": "Les droits des passagers en matière d'information, d'assistance, de remboursement, de réacheminement et d'indemnisation en cas de retard, d'annulation ou de refus d'embarquement, ainsi que les droits des personnes à mobilité réduite, sont directement régis par les règlements européens en vigueur pour chaque mode de transport, sans surcouche nationale.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [
+        "Règlements (CE) 261/2004 (air), (UE) 2021/782 (rail), (UE) 181/2011 (bus), (UE) 1177/2010 (mer)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Ouverture des données de mobilité et billettique multimodale (MaaS)",
+      "nature": "UE + Souplesse",
+      "base": "Règlement délégué (UE) 2017/1926 ; Open data mobilités",
+      "texte": "Tous les opérateurs de transport public et gestionnaires d'infrastructures publient gratuitement et en temps réel leurs horaires, tarifs, disponibilités et perturbations sur le point d'accès national en données ouvertes conformément au règlement délégué (UE) 2017/1926, et ouvrent leurs interfaces de vente de titres aux plateformes numériques tierces à des conditions non discriminatoires.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [
+        "Règlement délégué (UE) 2017/1926 ; Open data mobilités"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Liberté des mobilités partagées et du covoiturage",
+      "nature": "Souplesse libérale",
+      "base": "Liberté contractuelle ; Suppression des autorisations locales redondantes",
+      "texte": "Le covoiturage avec partage de frais, l'autopartage et les services privés de mobilités douces sont libres. L'occupation du domaine public pour le stationnement de flottes en libre-service fait l'objet d'une procédure transparente et non discriminatoire sans monopole.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Liberté contractuelle ; Suppression des autorisations locales redondantes"
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Enquêtes techniques indépendantes sur les accidents",
+      "nature": "UE",
+      "base": "Règl. (UE) 996/2010 (air) ; Dir. (UE) 2016/798 (rail) ; Dir. 2009/18/CE (mer)",
+      "texte": "Les enquêtes techniques indépendantes à la suite d'accidents graves de transport aérien, ferroviaire ou maritime sont conduites à seule fin d'améliorer la sécurité, indépendamment de toute enquête judiciaire, conformément aux textes européens applicables.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [
+        "Règl. (UE) 996/2010 (air) ; Dir. (UE) 2016/798 (rail) ; Dir. 2009/18/CE (mer)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Transport de marchandises dangereuses (alignement strict UE)",
+      "nature": "UE",
+      "base": "Dir. 2008/68/CE (ADR/RID/ADN)",
+      "texte": "Le transport intérieur de marchandises dangereuses par route, rail et voie navigable est exclusivement régi par la directive 2008/68/CE et les accords internationaux ADR, RID et ADN, sans prescription nationale supplémentaire.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [
+        "Dir. 2008/68/CE (ADR/RID/ADN)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Liberté tarifaire et suppression des obligations de bilans carbone transport",
+      "nature": "Souplesse libérale",
+      "base": "Fin des obligations nationales d'affichage GES sur chaque titre/facture transport",
+      "texte": "Hors contrats de service public, les prix des prestations de transport de voyageurs et de marchandises sont entièrement libres. L'obligation nationale d'afficher un calcul réglementaire d'émissions de gaz à effet de serre sur chaque billet ou facture de transport est abrogée.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des obligations nationales d'affichage GES sur chaque titre/facture transport"
+    },
+    {
+      "num": 12,
+      "livre": "Livre I — Liberté de circulation, mobilités et continuité",
+      "titre": "Application directe du droit européen des aides d'État et infrastructures RTE-T",
+      "nature": "UE",
+      "base": "Règlement (UE) 2024/1679 (RTE-T) ; Art. 93 & 107 TFUE",
+      "texte": "Les normes techniques du réseau transeuropéen de transport (RTE-T) et la compatibilité des aides publiques aux infrastructures s'appliquent directement selon le droit de l'Union européenne.",
+      "titre_section": "Livre I — Liberté de circulation, mobilités et continuité",
+      "sources_ue": [
+        "Règlement (UE) 2024/1679 (RTE-T) ; Art. 93 & 107 TFUE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Espace ferroviaire unique et libre accès (open access)",
+      "nature": "UE",
+      "base": "Art. 10 dir. 2012/34/UE modifiée par dir. (UE) 2016/2370 (4e paquet)",
+      "texte": "Conformément à la directive 2012/34/UE modifiée par la directive (UE) 2016/2370, toute entreprise ferroviaire titulaire d'une licence européenne bénéficie d'un droit d'accès équitable, non discriminatoire et transparent à l'infrastructure ferroviaire française pour exploiter tous types de services de fret et de services intérieurs ou internationaux de transport ferroviaire de voyageurs, y compris à grande vitesse.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [
+        "Art. 10 dir. 2012/34/UE modifiée par dir. (UE) 2016/2370 (4e paquet)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Indépendance stricte du gestionnaire d'infrastructure",
+      "nature": "UE",
+      "base": "Art. 7 & 7 bis dir. 2012/34/UE modifiée par dir. (UE) 2016/2370",
+      "texte": "Le gestionnaire de l'infrastructure ferroviaire est juridiquement et financièrement indépendant de toute entreprise ferroviaire exploitante. Ses fonctions essentielles — notamment la répartition des capacités (sillons) et la tarification de l'infrastructure — sont exercées en totale indépendance décisionnelle, toute subvention croisée ou partage d'informations confidentielles avec un opérateur historique étant strictement interdit.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [
+        "Art. 7 & 7 bis dir. 2012/34/UE modifiée par dir. (UE) 2016/2370"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Accès non discriminatoire aux gares et installations de service",
+      "nature": "UE",
+      "base": "Art. 13 dir. 2012/34/UE",
+      "texte": "Les exploitants de gares de voyageurs, terminaux de marchandises, voies de garage, installations d'entretien et de ravitaillement fournissent à toutes les entreprises ferroviaires un accès non discriminatoire aux installations de service et aux prestations associées, à des tarifs transparents orientés sur les coûts majorés d'un bénéfice raisonnable.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [
+        "Art. 13 dir. 2012/34/UE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Redevances ferroviaires transparentes et pro-concurrence",
+      "nature": "UE + Souplesse",
+      "base": "Art. 29 à 32 dir. 2012/34/UE",
+      "texte": "Les redevances d'utilisation de l'infrastructure ferroviaire pour l'ensemble des prestations minimales sont fixées au coût directement imputable à l'exploitation du service ferroviaire, conformément à l'article 31 de la directive 2012/34/UE. Toute majoration de marché est soumise à l'approbation préalable de l'Autorité de régulation des transports et ne peut exclure des segments de marché ni dissuader l'entrée de nouveaux concurrents.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [
+        "Art. 29 à 32 dir. 2012/34/UE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Licence d'entreprise ferroviaire européenne",
+      "nature": "UE",
+      "base": "Art. 17 à 25 dir. 2012/34/UE",
+      "texte": "Une licence d'entreprise ferroviaire délivrée par tout État membre de l'Union européenne est valable de plein droit sur l'ensemble du réseau français dès lors que l'entreprise remplit les conditions harmonisées d'honorabilité, de capacité financière, de capacité professionnelle et de couverture de responsabilité civile.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [
+        "Art. 17 à 25 dir. 2012/34/UE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Sécurité ferroviaire et certificat de sécurité unique européen",
+      "nature": "UE",
+      "base": "Art. 10 & 16 dir. (UE) 2016/798",
+      "texte": "L'accès au réseau est subordonné à la détention d'un certificat de sécurité unique délivré par l'Agence de l'Union européenne pour les chemins de fer (ERA) ou, pour les opérations strictement nationales, par l'autorité nationale de sécurité conformément à l'article 10 de la directive (UE) 2016/798. L'autorisation de mise sur le marché du matériel roulant relève directement des spécifications techniques d'interopérabilité européennes (dir. 2016/797), les règles techniques nationales redondantes étant abrogées.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [
+        "Art. 10 & 16 dir. (UE) 2016/798"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Mise en concurrence des TER et transfert du matériel roulant",
+      "nature": "UE + Souplesse",
+      "base": "Règlement (CE) n° 1370/2007 ; Art. 72 Const.",
+      "texte": "Lors de l'attribution concurrentielle d'un service régional ou national de transport ferroviaire, les matériels roulants financés par l'autorité organisatrice sont mis à disposition du nouvel exploitant dans des conditions transparentes et neutres, sans surcoût ni blocage de l'opérateur sortant.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [
+        "Règlement (CE) n° 1370/2007 ; Art. 72 Const."
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Concession libre des petites lignes ferroviaires locales",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 72 Constitution ; Ouverture à la gestion privée ou locale",
+      "texte": "Les régions peuvent librement reprendre la gestion, concéder à un opérateur privé ou convertir en voie dédiée tout tronçon ferroviaire d'intérêt local afin de réduire les coûts d'entretien et d'adapter l'offre aux besoins réels des usagers.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Droit commun du travail dans le secteur ferroviaire",
+      "nature": "Souplesse libérale",
+      "base": "Fin des décrets statutaires ferroviaires dérogatoires ; Renvoi Code du travail minimal",
+      "texte": "Les personnels des entreprises ferroviaires et du gestionnaire d'infrastructure relèvent exclusivement du Code du travail minimal et des contrats librement négociés, sans régime statutaire réglementaire dérogatoire pour les recrutements intervenant après l'entrée en vigueur du présent code.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des décrets statutaires ferroviaires dérogatoires ; Renvoi Code du travail minimal"
+    },
+    {
+      "num": 22,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Conducteurs de trains : licence européenne harmonisée",
+      "nature": "UE",
+      "base": "Dir. 2007/59/CE",
+      "texte": "La certification des conducteurs de trains est exclusivement régie par la directive 2007/59/CE (licence européenne reconnue dans toute l'Union et attestation complémentaire d'infrastructure).",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [
+        "Dir. 2007/59/CE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Ouverture de la distribution de billets ferroviaires",
+      "nature": "Souplesse libérale",
+      "base": "Concurrence sur la billetterie ferroviaire",
+      "texte": "Toute entreprise ferroviaire commercialisant des billets au public donne un accès technique et commercial non discriminatoire à son inventaire et à ses tarifs aux agences de voyages et plateformes numériques tierces, sans exclusivité au profit de sa propre plateforme.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "titre": "Liberté du fret ferroviaire et des embranchements particuliers",
+      "nature": "UE + Souplesse",
+      "base": "Règlement (UE) n° 913/2010 (corridors de fret)",
+      "texte": "L'exploitation des services de fret ferroviaire et le raccordement des embranchements industriels particuliers bénéficient d'une allocation transparente des sillons et des corridors européens de fret, sans obligation de recourir à un opérateur public.",
+      "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
+      "sources_ue": [
+        "Règlement (UE) n° 913/2010 (corridors de fret)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 25,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Libéralisation intégrale des taxis et VTC (statut unique)",
+      "nature": "Souplesse libérale",
+      "base": "Art. 4 DDHC ; Abrogation du numerus clausus ADS, de la maraude réservée et des quotas",
+      "texte": "La distinction réglementaire entre taxi et voiture de transport avec chauffeur (VTC), le contingentement des autorisations de stationnement (licences ADS), le monopole de la maraude, les quotas locaux et les délais d'attente imposés sont abrogés. L'activité de transport particulier de personnes est libre sur simple enregistrement électronique justifiant du permis de conduire B, d'une assurance responsabilité civile professionnelle, d'un contrôle technique à jour et d'un bulletin n° 2 du casier judiciaire vierge d'infractions incompatibles.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Art. 4 DDHC ; Abrogation du numerus clausus ADS, de la maraude réservée et des quotas"
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Liberté tarifaire et transparence du transport particulier",
+      "nature": "Souplesse libérale",
+      "base": "Fin des tarifs préfectoraux imposés",
+      "texte": "Les tarifs des courses de transport particulier de personnes sont librement fixés par le conducteur ou la plateforme, sous la seule obligation d'afficher le prix forfaitaire ou le barème kilométrique de manière claire avant la prise en charge.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des tarifs préfectoraux imposés"
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Accompagnement patrimonial transitoire des licences de taxi acquises à titre onéreux",
+      "nature": "Constitution",
+      "base": "Art. 17 DDHC (sécurité patrimoniale)",
+      "texte": "Une loi de finances organise un mécanisme transitoire d'amortissement fiscal exceptionnel ou de compensation plafonnée au bénéfice des artisans taxis ayant acquis à titre onéreux une autorisation de stationnement avant la promulgation du présent code et ne l'ayant pas encore amortie.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Liberté totale des autocars librement organisés (fin du seuil de 100 km)",
+      "nature": "Souplesse libérale",
+      "base": "Suppression du seuil de 100 km et du droit de veto régional/ART",
+      "texte": "Tout transporteur routier titulaire d'une licence communautaire peut librement créer et exploiter toute ligne régulière d'autocar sur le territoire national, quelle que soit la distance parcourue, sans déclaration préalable à l'Autorité de régulation des transports ni possibilité de limitation ou d'interdiction par une région. L'accès aux gares routières est garanti de manière transparente et non discriminatoire.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Suppression du seuil de 100 km et du droit de veto régional/ART"
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Transport routier de marchandises : application directe des règlements UE",
+      "nature": "UE",
+      "base": "Règlements (CE) n° 1071/2009 & n° 1072/2009 (Paquet Mobilité)",
+      "texte": "L'accès à la profession de transporteur routier, la licence communautaire, le cabotage et les transports internationaux de marchandises par route sont directement régis par les règlements (CE) n° 1071/2009 et n° 1072/2009, sans registre ou formalité nationale redondante.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [
+        "Règlements (CE) n° 1071/2009 & n° 1072/2009 (Paquet Mobilité)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Temps de conduite, repos et tachygraphe (strict socle UE)",
+      "nature": "UE",
+      "base": "Règlements (CE) n° 561/2006 & (UE) n° 165/2014",
+      "texte": "Les durées maximales de conduite, pauses, temps de repos et règles d'utilisation du tachygraphe dans les transports routiers sont exclusivement régis par les règlements européens en vigueur.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [
+        "Règlements (CE) n° 561/2006 & (UE) n° 165/2014"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Liberté de circulation du fret routier et fin des interdictions arbitraires",
+      "nature": "Souplesse libérale",
+      "base": "Art. 34 TFUE (libre circulation des marchandises)",
+      "texte": "Les interdictions générales de circulation des véhicules de transport de marchandises le samedi soir, le dimanche et les jours fériés sont abrogées, sauf restrictions ponctuelles strictement justifiées par la sécurité routière lors de pics exceptionnels de trafic.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [
+        "Art. 34 TFUE (libre circulation des marchandises)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Contrats de transport routier libres (fin des contrats types réglementaires)",
+      "nature": "Souplesse libérale",
+      "base": "Liberté contractuelle ; Suppression des contrats types par décret",
+      "texte": "Les conditions commerciales, délais d'attente, indexation carburant et plafonds d'indemnisation des contrats de transport routier de marchandises sont librement négociés par les parties dans le respect de la convention CMR pour les transports internationaux. Les contrats types réglementaires supplétifs sont abrogés.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Liberté contractuelle ; Suppression des contrats types par décret"
+    },
+    {
+      "num": 33,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Commissionnaires de transport : liberté d'exercice",
+      "nature": "Souplesse libérale",
+      "base": "Dir. 2006/123/CE ; Fin du registre spécifique des commissionnaires",
+      "texte": "L'activité de commissionnaire de transport et d'organisateur logistique s'exerce librement sans condition de diplôme ni inscription sur un registre professionnel spécifique.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [
+        "Dir. 2006/123/CE ; Fin du registre spécifique des commissionnaires"
+      ],
+      "surtranspositions_supprimees": "Dir. 2006/123/CE ; Fin du registre spécifique des commissionnaires"
+    },
+    {
+      "num": 34,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Concessions autoroutières et péages (Eurovignette UE)",
+      "nature": "UE",
+      "base": "Dir. 1999/62/CE modifiée par (UE) 2022/362 ; Code de la commande publique minimal",
+      "texte": "La construction, l'exploitation et la tarification des infrastructures autoroutières concédées relèvent du Code de la commande publique minimal et des plafonds de transparence de la directive 1999/62/CE. Les concessions en cours sont respectées jusqu'à leur terme.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [
+        "Dir. 1999/62/CE modifiée par (UE) 2022/362 ; Code de la commande publique minimal"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Circulation et déploiement des véhicules autonomes",
+      "nature": "UE + Souplesse",
+      "base": "Règlement (UE) 2019/2144 ; Innovation mobilités",
+      "texte": "Tout véhicule à délégation de conduite homologué selon les normes techniques de l'Union européenne ou de la CEE-ONU peut circuler librement sur les voies ouvertes à la circulation publique, la responsabilité civile du fabricant ou de l'exploitant du système automatisé s'appliquant pendant l'activation du mode autonome.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [
+        "Règlement (UE) 2019/2144 ; Innovation mobilités"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "titre": "Véhicules de transport sanitaire : ouverture concurrentielle",
+      "nature": "Souplesse libérale",
+      "base": "Fin des quotas départementaux d'ambulances/VSL",
+      "texte": "Les quotas administratifs départementaux limitant le nombre d'ambulances et de véhicules sanitaires légers (VSL) sont abrogés ; tout opérateur satisfaisant aux normes sanitaires et de sécurité d'équipement peut exercer librement.",
+      "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des quotas départementaux d'ambulances/VSL"
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Liberté des liaisons aériennes et abrogation de l'interdiction des vols courts",
+      "nature": "UE + Souplesse",
+      "base": "Règlement (CE) n° 1008/2008 ; Abrogation art. L. 6412-3 (Loi Climat 2021)",
+      "texte": "Conformément au règlement (CE) n° 1008/2008, tout transporteur aérien titulaire d'une licence d'exploitation européenne exploite librement toute liaison aérienne intérieure ou intra-européenne et fixe librement ses tarifs. L'interdiction nationale des vols intérieurs en cas d'alternative ferroviaire inférieure à deux heures trente est abrogée.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Règlement (CE) n° 1008/2008 ; Abrogation art. L. 6412-3 (Loi Climat 2021)"
+      ],
+      "surtranspositions_supprimees": "Règlement (CE) n° 1008/2008 ; Abrogation art. L. 6412-3 (Loi Climat 2021)"
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Sécurité aérienne et drones : application directe du règlement AESA",
+      "nature": "UE",
+      "base": "Règlement (UE) 2018/1139 (AESA) & Règlement d'exécution (UE) 2019/947 (drones)",
+      "texte": "La navigabilité des aéronefs, les licences de pilotes, l'exploitation aérienne, la gestion du trafic aérien et l'utilisation des aéronefs sans équipage à bord (drones) sont directement régis par les règlements européens de l'Agence de l'Union européenne pour la sécurité aérienne (AESA), sans surcouche réglementaire nationale.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Règlement (UE) 2018/1139 (AESA) & Règlement d'exécution (UE) 2019/947 (drones)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Redevances aéroportuaires transparentes et non discriminatoires",
+      "nature": "UE",
+      "base": "Art. 3, 6 & 7 dir. 2009/12/CE",
+      "texte": "Conformément à la directive 2009/12/CE, les redevances aéroportuaires des aéroports dépassant cinq millions de passagers par an ou du principal aéroport national ne créent aucune discrimination entre usagers, font l'objet d'une consultation annuelle transparente avec les compagnies aériennes et sont contrôlées par l'Autorité de régulation des transports.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Art. 3, 6 & 7 dir. 2009/12/CE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Ouverture de l'assistance en escale et des créneaux horaires",
+      "nature": "UE",
+      "base": "Dir. 96/67/CE (assistance en escale) ; Règl. (CEE) n° 95/93 (créneaux)",
+      "texte": "Les services d'assistance en escale dans les aéroports sont ouverts à la concurrence conformément à la directive 96/67/CE, et l'attribution des créneaux horaires dans les aéroports coordonnés est assurée par un coordonnateur indépendant conformément au règlement (CEE) n° 95/93.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Dir. 96/67/CE (assistance en escale) ; Règl. (CEE) n° 95/93 (créneaux)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Continuité du contrôle aérien et des survols européens",
+      "nature": "Constitution + UE",
+      "base": "Ciel unique européen ; CC 2007-556 DC",
+      "texte": "La déclaration individuelle de participation à une grève quarante-huit heures à l'avance prévue à l'article 5 s'applique aux personnels du contrôle de la navigation aérienne. Le service minimum garantit en toutes circonstances la sécurité des vols et la continuité des survols de l'espace aérien français.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Ouverture à la concurrence des services portuaires (fin des monopoles dockers)",
+      "nature": "UE + Souplesse",
+      "base": "Règlement (UE) 2017/352 (Services portuaires)",
+      "texte": "Conformément au règlement (UE) 2017/352, l'accès au marché des services portuaires — manutention de cargaisons, remorquage, lamanage, soutage et pilotage — est ouvert à la concurrence dans tous les ports maritimes français. Toute priorité d'embauche corporatiste ou monopole de manutention portuaire est abrogé, les opérateurs recrutant librement leurs personnels selon le Code du travail minimal.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Règlement (UE) 2017/352 (Services portuaires)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 43,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Contrôle maritime par l'État du port et sécurité maritime",
+      "nature": "UE",
+      "base": "Dir. 2009/16/CE (contrôle par l'État du port) ; Conventions OMI (SOLAS, MARPOL)",
+      "texte": "Les navires faisant escale dans un port français sont soumis au régime harmonisé d'inspection, d'immobilisation et de transparence du contrôle par l'État du port prévu par la directive 2009/16/CE et les conventions internationales de l'Organisation maritime internationale.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Dir. 2009/16/CE (contrôle par l'État du port) ; Conventions OMI (SOLAS, MARPOL)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 44,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Pavillon français et Registre international français (RIF) compétitif",
+      "nature": "UE + Souplesse",
+      "base": "Convention du travail maritime (MLC 2006) ; Compétitivité maritime",
+      "texte": "L'immatriculation sous pavillon français et au Registre international français (RIF) est simplifiée par voie électronique en quarante-huit heures et alignée sur les seules normes sociales et techniques de la Convention du travail maritime (MLC 2006) et du droit de l'Union européenne, sans quota national d'équipage au-delà des exigences de sûreté du commandement.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 45,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Libre prestation des services maritimes et cabotage UE",
+      "nature": "UE",
+      "base": "Règlements (CEE) n° 4055/86 & n° 3577/92 (cabotage maritime)",
+      "texte": "Les transports maritimes internationaux et le cabotage maritime sont libres pour tout armateur communautaire conformément aux règlements européens en vigueur.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Règlements (CEE) n° 4055/86 & n° 3577/92 (cabotage maritime)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Gestion autonome et ouverture du capital des ports et aéroports",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 72 Const. ; Gestion concurrentielle des infrastructures",
+      "texte": "L'État et les collectivités territoriales peuvent librement concéder l'exploitation des terminaux portuaires et aéroports ou ouvrir le capital des sociétés gestionnaires selon le Code de la commande publique minimal, sans obligation de statut d'établissement public.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 47,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Liberté de la navigation fluviale et recentrage de VNF",
+      "nature": "UE + Souplesse",
+      "base": "Dir. (UE) 2016/1629 (bateaux de navigation intérieure)",
+      "texte": "Le transport fluvial de marchandises et de passagers est libre dans le respect des prescriptions techniques européennes (dir. 2016/1629). Voies navigables de France (VNF) est recentré sur l'entretien et l'exploitation technique du réseau, les péages étant strictement orientés sur les coûts d'entretien.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Dir. (UE) 2016/1629 (bateaux de navigation intérieure)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 48,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Navigation de plaisance simplifiée",
+      "nature": "Souplesse libérale",
+      "base": "Dir. 2013/53/UE (bateaux de plaisance)",
+      "texte": "La mise sur le marché des bateaux de plaisance relève exclusivement de la directive 2013/53/UE. L'enregistrement des navires de plaisance s'effectue gratuitement en ligne, sans acte de francisation redondant.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Dir. 2013/53/UE (bateaux de plaisance)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 49,
+      "livre": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "titre": "Sûreté des transports (alignement strict UE)",
+      "nature": "UE",
+      "base": "Règlements (CE) n° 300/2008 (sûreté aviation) & n° 725/2004 (sûreté maritime)",
+      "texte": "Les mesures de sûreté aéroportuaire et portuaire contre les actes illicites sont directement régies par les règlements européens en vigueur.",
+      "titre_section": "Livre IV — Aviation civile, navigation maritime et fluviale",
+      "sources_ue": [
+        "Règlements (CE) n° 300/2008 (sûreté aviation) & n° 725/2004 (sûreté maritime)"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 50,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Autorité de régulation des transports (ART) indépendante et recentrée",
+      "nature": "UE",
+      "base": "Art. 55 & 56 dir. 2012/34/UE ; Art. 11 dir. 2009/12/CE",
+      "texte": "L'Autorité de régulation des transports (ART) est une autorité administrative indépendante exerçant les seules missions de contrôle de la concurrence et d'accès équitable prévues par le droit de l'Union européenne en matière ferroviaire (art. 55 et 56 de la directive 2012/34/UE), aéroportuaire (art. 11 de la directive 2009/12/CE), portuaire et de concessions autoroutières. Les comités et observatoires sectoriels redondants sont supprimés.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [
+        "Art. 55 & 56 dir. 2012/34/UE ; Art. 11 dir. 2009/12/CE"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 51,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Règlement rapide des différends et contrôle juridictionnel",
+      "nature": "UE + Constitution",
+      "base": "Art. 56 § 9 dir. 2012/34/UE ; Art. 16 DDHC",
+      "texte": "Saisie d'un recours d'un opérateur sur l'accès à une infrastructure, la répartition des sillons ou le niveau des redevances, l'Autorité de régulation des transports statue dans un délai maximal de six semaines après réception de toutes les informations utiles. Ses décisions sont susceptibles d'un recours juridictionnel effectif garanti par l'article 16 de la Déclaration des droits de l'homme et du citoyen.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [
+        "Art. 56 § 9 dir. 2012/34/UE ; Art. 16 DDHC"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 52,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Sanctions proportionnées et dépénalisation des manquements formels",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 8 DDHC (nécessité et proportionnalité des peines)",
+      "texte": "Les manquements aux obligations d'accès non discriminatoire ou de transparence sont passibles d'une sanction administrative proportionnée plafonnée à 3 % du chiffre d'affaires national hors taxes après procédure contradictoire. Les délits pénaux sanctionnant des manquements purement administratifs ou déclaratifs (hors mise en danger de la vie d'autrui et sécurité des transports) sont abrogés.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 53,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Consentement à l'impôt et fin des taxes affectées hors loi de finances",
+      "nature": "Constitution",
+      "base": "Art. 14 DDHC ; Art. 34 Constitution",
+      "texte": "Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, aucune taxe affectée sur les billets d'avion, le fret, les carburants ou la mobilité ne peut être instituée ou majorée hors d'une loi de finances. Les redevances d'infrastructures couvrent exclusivement les coûts réels du service rendu.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 54,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Responsabilité des transporteurs alignée sur les conventions internationales",
+      "nature": "International",
+      "base": "Conventions de Montréal (air), COTIF/CIV-CIM (rail), CMR (route), Athènes/Bruxelles (mer)",
+      "texte": "La responsabilité civile des transporteurs de voyageurs et de marchandises est exclusivement régie par les conventions internationales ratifiées par la France et, à titre supplétif, par le droit commun des contrats du Code civil.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 55,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Règlement amiable et arbitrage libre",
+      "nature": "Souplesse libérale",
+      "base": "Liberté contractuelle",
+      "texte": "Tout différend commercial ou d'exécution contractuelle relatif aux transports ou concessions d'infrastructures peut être librement soumis à la médiation ou à l'arbitrage.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 56,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Clause de fermeture anti-inflation réglementaire",
+      "nature": "Souplesse libérale",
+      "base": "Sécurité juridique",
+      "texte": "Aucune disposition réglementaire ne peut rétablir un numerus clausus, une interdiction de ligne, une ZFE obligatoire, un tarif imposé ou une formalité non prévue par le présent code ou le droit de l'Union européenne.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 57,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Non-rétroactivité et maintien des concessions et contrats en cours",
+      "nature": "Constitution",
+      "base": "Art. 4, 16 & 17 DDHC (sécurité juridique)",
+      "texte": "Les concessions autoroutières, aéroportuaires et portuaires, les contrats de service public de transport et les droits acquis des personnels en poste avant l'entrée en vigueur du présent code demeurent intégralement régis par leurs stipulations initiales jusqu'à leur terme.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 58,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Suppression des instances consultatives et observatoires redondants",
+      "nature": "Souplesse libérale",
+      "base": "Simplification administrative",
+      "texte": "Les commissions nationales et locales consultatives des transports, comités de suivi sectoriels et observatoires créés par le code abrogé à l'article 59 sont dissous.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 59,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Abrogation intégrale du Code des transports antérieur (9 178 articles)",
+      "nature": "Codification",
+      "base": "Abrogation des 9 178 articles du Code des transports en vigueur",
+      "texte": "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 9 178 articles des parties législative et réglementaire du Code des transports en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation des 9 178 articles du Code des transports en vigueur"
+    },
+    {
+      "num": 60,
+      "livre": "Livre V — Régulateur, fiscalité transparente et transition",
+      "titre": "Entrée en vigueur et caractère de loi ordinaire",
+      "nature": "Codification",
+      "base": "Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)",
+      "texte": "Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.",
+      "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}
