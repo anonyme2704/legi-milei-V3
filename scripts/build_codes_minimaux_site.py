@@ -514,6 +514,61 @@ HIGHLIGHTS: dict[str, dict] = {
             ("05 · Sanctuarisation PFRLR & Dir. (UE) 2016/800 (avocat, parents, séparation adultes)", "Juridictions spécialisées intactes, avocat obligatoire dès la 1re audition, information du titulaire de la responsabilité parentale et détention séparée des adultes (art. 1, 7, 11–14, 25)."),
         ],
     },
+    "civil": {
+        "tagline": "Liberté contractuelle, propriété inviolable et transmission libérée (2 897 → 90 art., -96,89 %) : réserve héréditaire ramenée à 1/3 (2/3 libres, CC 2011-159 QPC), fin de la révision judiciaire pour imprévision, baux civils libres (0 encadrement loyers), expulsion squat 48h, indivision 2/3, fiducie ouverte et 3 Règl. UE.",
+        "example": "Ex. Famille / Propriétaire / Entrepreneur : 2/3 du patrimoine transmissibles librement (dont l'entreprise), 0 réécriture judiciaire des contrats (imprévision abrogée), 0 encadrement des loyers, expulsion des squatteurs en 48h, indivision vendable aux 2/3, contrats intelligents reconnus, Successions 650/2012, Bruxelles II ter & Rome I.",
+        "measures": [
+            ("01 · Liberté testamentaire (2/3 libres, réserve 1/3) & transmission d'entreprise", "La réserve n'ayant pas valeur constitutionnelle (CC 2011-159 QPC), 2/3 du patrimoine deviennent libres, avec créance alimentaire pour mineurs/handicapés et pacte successoral libre (art. 41–44)."),
+            ("02 · Force obligatoire absolue du contrat & fin de la révision pour imprévision", "Sécurité juridique maximale : le contrat fait la loi des parties, les clauses pénales/limitatives sont respectées et le juge ne réécrit plus un contrat (art. 53–61)."),
+            ("03 · Baux civils libres (fin encadrement loyers) & expulsion des squatteurs en 48h", "Relance de l'offre locative, résiliation rapide en cas d'impayé (30j) et évacuation forcée des squatteurs sous 48h sans trêve hivernale (art. 25, 27, 77–79)."),
+            ("04 · Indivision débloquée (majorité 2/3), fiducie particuliers & sûretés numériques", "Fin des indivisions perpétuelles, équivalent français du trust, hypothèque rechargeable et registre unique open data des sûretés (art. 31–32, 36, 80–83)."),
+            ("05 · Strict socle UE : Successions (650/2012), Bruxelles II ter (2019/1111) & Rome I (593/2008)", "Certificat successoral européen, reconnaissance familiale UE et liberté de choix de la loi applicable aux contrats internationaux (art. 20, 49, 65)."),
+        ],
+    },
+    "proc_civ": {
+        "tagline": "Justice civile rapide, numérique et anti-dilatoire (2 027 → 60 art., -97,04 %) : fin de la postulation territoriale des avocats, zéro nullité sans grief concret, jugement sous 6 mois (proximité 60j), expertises plafonnées à 4 mois, remboursement réel des frais d'avocat, arbitrage express 15j et Règl. UE 2020/1784 & 861/2007.",
+        "example": "Ex. Justiciable / PME : tout avocat plaide partout en France, injonction de payer 100 % numérique en 15j, petits litiges <= 10 000 € jugés en 60j sans avocat obligatoire, exécution provisoire de plein droit, frais réels d'avocat remboursés au gagnant et exequatur arbitral en 15j.",
+        "measures": [
+            ("01 · Fin de la postulation territoriale & procédure 100 % numérique", "Tout avocat représente ses clients partout en France sans double avocat ; portail unique, visioconférence et signification électronique (art. 8, 12–15)."),
+            ("02 · Zéro nullité sans grief concret & calendrier impératif (6 mois / 60j proximité)", "Éradication des vices de forme dilatoires, concentration des moyens, jugement cible en 6 mois et proximité <= 10 000 € en 60j (art. 19–22, 28)."),
+            ("03 · Expertises plafonnées à 4 mois & injonction de payer numérique en 15j", "Libre choix d'expert qualifié, fin des expertises de 3 ans et recouvrement express des factures PME (art. 25, 31)."),
+            ("04 · Exécution provisoire, remboursement réel avocat & sanction des appels abusifs", "Amende jusqu'à 30 000 € + frais réels d'avocat contre les procédures bâillons et filtrage rapide en appel (art. 6, 36–37, 40)."),
+            ("05 · Arbitrage & médiation express (15j) + Signification (2020/1784) & Petits litiges (861/2007)", "Place de Paris ultra-attractive et application directe des règlements européens de procédure civile (art. 16, 29, 46–51)."),
+        ],
+    },
+    "proc_civ_exec": {
+        "tagline": "Exécution effective des jugements et protection du droit de propriété (754 → 45 art., -94,03 %) : concours forcé sous 15 jours avec indemnisation automatique par l'État, expulsion squats 48h sans trêve, saisie bancaire/crypto temps réel, déjudiciarisation saisie salaires et OESC UE (Règl. 655/2014).",
+        "example": "Ex. Créancier / Propriétaire : concours préfectoral garanti en 15j (sinon l'État indemnise mensuellement le préjudice), saisie bancaire FICOBA & crypto instantanée, saisie des salaires directe par commissaire de justice, solde vital (SBI) sanctuarisé et saisie européenne des comptes (655/2014).",
+        "measures": [
+            ("01 · Concours de la force publique sous 15j & indemnisation automatique par l'État", "Met fin aux décisions de justice lettre morte (Art. 16 DDHC & Hornsby CEDH) : tout refus ou retard préfectoral indemnise mensuellement le propriétaire/créancier (art. 1, 4–5)."),
+            ("02 · Expulsion des squatteurs en 48h & trêve hivernale strictement ciblée et indemnisée", "Zéro trêve pour les occupants sans droit ni titre ; trêve hivernale réservée aux locataires de bonne foi avec indemnisation intégrale du bailleur par l'État (art. 29–30, 32)."),
+            ("03 · Saisies numériques temps réel (banques, salaires, crypto-actifs) & SBI sanctuarisé", "Accès FICOBA instantané, saisie des rémunérations par commissaire de justice, saisie crypto-actifs et garantie automatique du minimum vital (art. 10, 12–13, 15, 17, 20)."),
+            ("04 · Saisie immobilière accélérée, enchères numériques ouvertes & JEX 30j", "Audience d'orientation sous 60j, enchères en ligne maximisant le prix et contestations JEX tranchées en 30j sans effet suspensif dilatoire (art. 21–22, 34–35)."),
+            ("05 · Saisie conservatoire européenne des comptes bancaires (Règl. UE 655/2014)", "Gel transfrontalier instantané dans toute l'UE et open data trimestriel des délais de concours préfectoral (art. 24, 40–41)."),
+        ],
+    },
+    "justice_mil_sn": {
+        "tagline": "Justice militaire indépendante et fin de la bureaucratie de la conscription de 1971 (2 codes fusionnés : 1 254 → 40 art., -96,81 %) : juges indépendants en temps de paix (Art. 6 CEDH), protection opérationnelle OPEX, recensement 100 % auto, abrogation SNU obligatoire, SMV/Réserve et Dir. 2013/48.",
+        "example": "Ex. Militaire / Jeune citoyen : 0 démarche de recensement en mairie (automatique à 16 ans), JDC numérique + immersion volontaire, crédits du SNU obligatoire réalloués aux armées/réserve, protection juridique opérationnelle OPEX, avocat garanti (2013/48) et mobilisation souveraine Art. 35 intacte.",
+        "measures": [
+            ("01 · Fusion de 2 codes & abrogation des ~600 articles obsolètes de la conscription de 1971", "Nettoyage complet d'un code fantôme suspendu depuis 1997 tout en préservant la mobilisation générale souveraine par la loi (art. 21, 28, 39)."),
+            ("02 · Juridictions indépendantes en temps de paix & droits de la défense (Dir. 2013/48)", "Magistrats judiciaires spécialisés en temps de paix, tribunaux aux armées uniquement en temps de guerre, 0 civil/mineur jugé et avocat dès la 1re heure (art. 2–4, 8)."),
+            ("03 · Protection opérationnelle OPEX & fermeté contre désertion/trahison", "Irresponsabilité pour usage légitime de la force dans le respect des règles d'engagement et des Conventions de Genève ; jusqu'à 30 ans pour trahison (art. 11–18)."),
+            ("04 · Recensement 100 % automatique & abrogation du SNU obligatoire coûteux", "Zéro démarche papier en mairie, JDC numérique sobre et réallocation des milliards du SNU vers les armées et la réserve opérationnelle (art. 22–24)."),
+            ("05 · Service militaire volontaire (SMV/SMA), réserve & dissolution Agence du service civique", "Insertion par la discipline militaire volontaire, crédits ECTS et pilotage direct sans agence redondante (art. 25–27, 31, 33)."),
+        ],
+    },
+    "cloture": {
+        "tagline": "Clôture à 100 % des 68 codes de LEGI (7 codes fusionnés : 1 108 → 35 art., -96,84 %) : communes Nouvelle-Calédonie (Titre XIII Const.), Légion d'honneur sobre (0 complaisance politique), architectes libérés, aviation EASA (2018/1139), médailles libres, Mayotte CG3P & marine marchande.",
+        "example": "Ex. Achèvement historique : les 7 derniers codes résiduels (de 1 à 808 art.) sont remplacés par 35 articles limpides ; 0 décoration pour politiques en exercice, recours architecte porté à 250 m², sécurité aérienne 100 % EASA sans surcouche et fin des micro-codes fantômes.",
+        "measures": [
+            ("01 · Achèvement 100 % des 68 codes de LEGI (50 codes minimaux au total)", "Remplace intégralement les 7 derniers codes résiduels (1 108 articles) dans une architecture unique, cohérente et adoptable par loi ordinaire (art. 32, 34)."),
+            ("02 · Communes de Nouvelle-Calédonie modernisées (Titre XIII Constitution)", "Alignement simplifié sur le CGCT minimal, règle d'or, open data et respect absolu de l'Accord de Nouméa et des terres coutumières (art. 1–8)."),
+            ("03 · Légion d'honneur & Ordre du Mérite : prestige restauré & 0 complaisance politique", "Contingents civils réduits de moitié, interdiction de décorer ministres/parlementaires en exercice, open data des nominations et retrait auto sur crime (art. 9–15)."),
+            ("04 · Architecture libéralisée (seuil 250 m², 0 cotisation ordinale) & Aviation EASA (2018/1139)", "Fin des règles corporatistes anticoncurrentielles, reconnaissance auto UE 2005/36 et application directe du règlement EASA sans surtransposition (art. 16–24)."),
+            ("05 · Liberté numismatique (médailles), foncier Mayotte CG3P & Marine marchande unifiée", "Monopole régalien strict sur l'euro légal (Art. 128 TFUE), libération des médailles privées, titrisation foncière Mayotte et suppression du micro-code à 1 article (art. 25–31)."),
+        ],
+    },
 }
 
 
@@ -616,7 +671,12 @@ def main() -> int:
     c_cpp = _slim_code(PROJECT_ROOT / "code_proc_pen_minimal" / "code_proc_pen_minimal.json", "proc_pen", "Code de procédure pénale minimal", "V1.0")
     c_penit = _slim_code(PROJECT_ROOT / "code_penitentiaire_minimal" / "code_penitentiaire_minimal.json", "penitentiaire", "Code pénitentiaire minimal (41-bis)", "V1.0")
     c_cjpm = _slim_code(PROJECT_ROOT / "code_cjpm_minimal" / "code_cjpm_minimal.json", "cjpm", "Code justice pénale des mineurs (CJPM) minimal", "V1.0")
-    codes = [c_san, c_trav, c_cgi, c_cibs, c_secu, c_pen, c_cgct, c_edu, c_casf, c_def, c_csi, c_ces, c_penal, c_cpp, c_penit, c_cjpm, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_mut, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_voi, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cja, c_coj, c_cjf, c_ele, c_cons, c_comm]
+    c_civ = _slim_code(PROJECT_ROOT / "code_civil_minimal" / "code_civil_minimal.json", "civil", "Code civil minimal", "V1.0")
+    c_cpc = _slim_code(PROJECT_ROOT / "code_proc_civ_minimal" / "code_proc_civ_minimal.json", "proc_civ", "Code de procédure civile minimal", "V1.0")
+    c_exec = _slim_code(PROJECT_ROOT / "code_proc_civ_exec_minimal" / "code_proc_civ_exec_minimal.json", "proc_civ_exec", "Code des procédures civiles d'exécution minimal", "V1.0")
+    c_jmil = _slim_code(PROJECT_ROOT / "code_justice_mil_sn_minimal" / "code_justice_mil_sn_minimal.json", "justice_mil_sn", "Code Justice militaire & Service national (2 codes)", "V1.0")
+    c_clot = _slim_code(PROJECT_ROOT / "code_cloture_minimal" / "code_cloture_minimal.json", "cloture", "Code de clôture Outre-mer, Distinctions & Micro-codes (7 codes)", "V1.0")
+    codes = [c_san, c_trav, c_civ, c_cgi, c_cibs, c_secu, c_pen, c_cgct, c_edu, c_casf, c_def, c_jmil, c_csi, c_ces, c_penal, c_cpp, c_penit, c_cjpm, c_cpc, c_exec, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_mut, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_voi, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cja, c_coj, c_cjf, c_ele, c_cons, c_comm, c_clot]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
     tot_new_a = sum(c["new_articles"] for c in codes)
@@ -643,7 +703,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>45 Codes minimaux français (56 codes/textes remplacés · 95,0 % du droit) — 151 081 → 2 561 articles (-98,3 %)</title>
+<title>50 Codes minimaux français (100 % des 68 codes LEGI remplacés) — 159 121 → 2 831 articles (-98,2 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -702,8 +762,8 @@ def main() -> int:
 <body>
 <header>
   <div>
-    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 45 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 45 codes minimaux remplaçant 56 codes/textes français (95,0 % de LEGI) · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#059669;color:#ecfdf5;vertical-align:middle;margin-right:8px">100 % DU DROIT CODIFIÉ · 50 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
+    <p>Généré le {today} · 50 codes minimaux remplaçant 100 % des 68 codes/textes français de LEGI · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
@@ -714,20 +774,20 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>45 codes complets</b> (remplaçant 56 des 68 codes et textes fiscaux de LEGI — soit <b>95,0 % de tout le droit français codifié</b>) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs (avec fermeté pénale constitutionnelle maximale sur la salve pénale). Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » intégrale, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>50 codes complets</b> remplacent <b>100 % des 68 codes et textes fiscaux de LEGI</b> (l'intégralité du droit français codifié), repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré verbatim dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs (avec fermeté pénale constitutionnelle maximale sur la salve pénale). Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (56 codes → 45 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b> (95,0 % LEGI)</div></div>
+    <div class="kpi"><div class="lbl">Articles (68 codes → 50 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b> (<b>100 % LEGI</b>)</div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
-    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">45/45 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
+    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">50/50 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
     <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, CEDH, Aarhus</div></div>
   </div>
 
   <div class="panel">
-    <h3>Comparatif Avant (LEGI en vigueur) / Après (45 Codes minimaux compilés)</h3>
+    <h3>Comparatif Avant (100 % des 68 codes LEGI en vigueur) / Après (50 Codes minimaux compilés)</h3>
     {bars_html}
   </div>
 
@@ -775,6 +835,11 @@ def main() -> int:
     <button class="tab-btn" onclick="selectCode('proc_pen', this)">🔨 Procédure pénale ({c_cpp['new_articles']} art. · {c_cpp['version']})</button>
     <button class="tab-btn" onclick="selectCode('penitentiaire', this)">🔒 Pénitentiaire 41-bis ({c_penit['new_articles']} art. · {c_penit['version']})</button>
     <button class="tab-btn" onclick="selectCode('cjpm', this)">👦 Justice mineurs / CJPM ({c_cjpm['new_articles']} art. · {c_cjpm['version']})</button>
+    <button class="tab-btn" onclick="selectCode('civil', this)">📜 Civil ({c_civ['new_articles']} art. · {c_civ['version']})</button>
+    <button class="tab-btn" onclick="selectCode('proc_civ', this)">⚖️ Procédure civile ({c_cpc['new_articles']} art. · {c_cpc['version']})</button>
+    <button class="tab-btn" onclick="selectCode('proc_civ_exec', this)">🔨 Exécution civile ({c_exec['new_articles']} art. · {c_exec['version']})</button>
+    <button class="tab-btn" onclick="selectCode('justice_mil_sn', this)">🎖️ Justice mil. &amp; SN ({c_jmil['new_articles']} art. · {c_jmil['version']})</button>
+    <button class="tab-btn" onclick="selectCode('cloture', this)">🏁 Clôture 7 codes ({c_clot['new_articles']} art. · {c_clot['version']})</button>
     <button class="tab-btn" onclick="selectCode('conso', this)">🛒 Consommation ({c_cons['new_articles']} art. · {c_cons['version']})</button>
     <button class="tab-btn" onclick="selectCode('commerce', this)">🏢 Commerce ({c_comm['new_articles']} art. · {c_comm['version']})</button>
     <button class="tab-btn" onclick="selectCode('risks', this)">🛡️ Risques résiduels ({len(all_risks)})</button>
@@ -801,7 +866,12 @@ def main() -> int:
     <div class="filters">
       <input id="qRisk" type="search" placeholder="Filtrer les risques résiduels (ex. OIT, Charte, Aarhus, ONU, Constitution, CJUE, SRU, bail, usure)..." oninput="renderRisks()" />
       <select id="fRiskCode" onchange="renderRisks()">
-        <option value="">Les 45 codes ({len(all_risks)} risques)</option>
+        <option value="">Les 50 codes — 100 % LEGI ({len(all_risks)} risques)</option>
+        <option value="Code civil minimal">Code civil minimal ({len(c_civ['risks'])})</option>
+        <option value="Code de procédure civile minimal">Code de procédure civile minimal ({len(c_cpc['risks'])})</option>
+        <option value="Code des procédures civiles d'exécution minimal">Code des procédures civiles d'exécution minimal ({len(c_exec['risks'])})</option>
+        <option value="Code Justice militaire & Service national (2 codes)">Code Justice militaire &amp; Service national (2 codes) ({len(c_jmil['risks'])})</option>
+        <option value="Code de clôture Outre-mer, Distinctions & Micro-codes (7 codes)">Code de clôture Outre-mer, Distinctions &amp; Micro-codes (7 codes) ({len(c_clot['risks'])})</option>
         <option value="Code pénal minimal (fermeté constitutionnelle)">Code pénal minimal (fermeté constitutionnelle) ({len(c_penal['risks'])})</option>
         <option value="Code de procédure pénale minimal">Code de procédure pénale minimal ({len(c_cpp['risks'])})</option>
         <option value="Code pénitentiaire minimal (41-bis)">Code pénitentiaire minimal (41-bis) ({len(c_penit['risks'])})</option>

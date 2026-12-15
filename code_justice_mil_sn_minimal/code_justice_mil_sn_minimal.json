@@ -1,0 +1,651 @@
+{
+  "title": "Code unique Justice militaire & Service national minimal",
+  "version": "V1.0",
+  "generated_at": "2026-12-15 19:09",
+  "before_after": {
+    "old_articles": 1254,
+    "new_articles": 40,
+    "articles_reduction_pct": 96.81,
+    "old_words": 115000,
+    "new_words": 1287,
+    "words_reduction_pct": 98.88
+  },
+  "compiler_checks": {
+    "status": "PASS",
+    "internal_edges": 0,
+    "broken_refs": [],
+    "typos": [],
+    "eu_requirements_ok": 2,
+    "eu_requirements_total": 2,
+    "eu_anchors_verified": 2,
+    "eu_flexibilities_used": 8,
+    "executable_tests_passed": 6,
+    "nature_breakdown": {
+      "Constitutionnel": 9,
+      "Souverain": 30,
+      "UE": 1
+    }
+  },
+  "eu_matrix": [
+    {
+      "id": "JMIL-01",
+      "act": "32013L0048",
+      "ref": "Dir. 2013/48/UE, art. 3",
+      "titre": "Droit d'accès à un avocat pour tout militaire poursuivi",
+      "ancre": "accès à un avocat",
+      "articles": [
+        8
+      ],
+      "mots_code": [
+        "2013/48",
+        "avocat"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    },
+    {
+      "id": "JMIL-02",
+      "act": "32013L0048",
+      "ref": "Dir. 2013/48/UE, art. 4",
+      "titre": "Confidentialité des entretiens entre le militaire poursuivi et son avocat",
+      "ancre": "confidentialité",
+      "articles": [
+        8
+      ],
+      "mots_code": [
+        "2013/48",
+        "confidentialité"
+      ],
+      "ancre_trouvee": true,
+      "mots_manquants": [],
+      "ok": true
+    }
+  ],
+  "flexibilities": [
+    {
+      "id": "FLEX-JMIL-01",
+      "titre": "Fusion de 2 codes (1 254 → 40 art., -96,8 %) & abrogation des 600 articles obsolètes de la conscription de 1971",
+      "articles": [
+        21,
+        39
+      ],
+      "impact": "Nettoyage intégral d'un code fantôme suspendu depuis 1997 tout en préservant la capacité souveraine de mobilisation."
+    },
+    {
+      "id": "FLEX-JMIL-02",
+      "titre": "Juridictions spécialisées indépendantes en temps de paix & tribunaux aux armées uniquement en temps de guerre",
+      "articles": [
+        2,
+        3,
+        4
+      ],
+      "impact": "Garantie pleine d'impartialité (Art. 6 CEDH) sans justice d'exception en temps de paix."
+    },
+    {
+      "id": "FLEX-JMIL-03",
+      "titre": "Protection juridique opérationnelle des militaires en OPEX et missions intérieures",
+      "articles": [
+        17,
+        18
+      ],
+      "impact": "Sécurise l'usage légitime de la force dans le respect strict des règles d'engagement et du droit international humanitaire."
+    },
+    {
+      "id": "FLEX-JMIL-04",
+      "titre": "Recensement citoyen 100 % automatique (zéro démarche en mairie) & JDC numérique",
+      "articles": [
+        22,
+        23
+      ],
+      "impact": "Supprime une formalité administrative archaïque pour 800 000 jeunes par an."
+    },
+    {
+      "id": "FLEX-JMIL-05",
+      "titre": "Abrogation du SNU obligatoire coûteux au profit du service militaire volontaire & de la réserve",
+      "articles": [
+        24,
+        25,
+        26
+      ],
+      "impact": "Économise des milliards d'euros au profit d'engagements volontaires utiles à la défense et aux territoires."
+    },
+    {
+      "id": "FLEX-JMIL-06",
+      "titre": "Service civique recentré, sobre et évalué sur résultats",
+      "articles": [
+        27
+      ],
+      "impact": "Met fin aux dérives bureaucratiques et aux subventions opaques."
+    },
+    {
+      "id": "FLEX-JMIL-07",
+      "titre": "Discipline militaire claire, rapide et fermeté absolue contre la trahison et la désertion",
+      "articles": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "impact": "Cohésion des armées préservée avec voies de recours rapides."
+    },
+    {
+      "id": "FLEX-JMIL-08",
+      "titre": "Mobilisation générale souveraine activable par la loi en cas d'agression (Art. 35 Const.)",
+      "articles": [
+        28,
+        29
+      ],
+      "impact": "Capacité de défense de la Nation intacte sans bureaucratie permanente."
+    }
+  ],
+  "residual_risks": [
+    {
+      "id": "RISK-JMIL-01",
+      "source": "Art. 6 CEDH (Ergin / Cooper) — Indépendance des juridictions militaires",
+      "articles": [
+        2,
+        3,
+        4
+      ],
+      "risque": "La CEDH interdit le jugement de civils par des tribunaux militaires et exige l'indépendance statutaire des juges.",
+      "option": "En temps de paix, seules des formations spécialisées de magistrats judiciaires indépendants jugent les militaires (art. 2), et les civils ne sont jamais justiciables des tribunaux aux armées (art. 4)."
+    },
+    {
+      "id": "RISK-JMIL-02",
+      "source": "Conventions de Genève & Statut de Rome — Crimes de guerre en OPEX",
+      "articles": [
+        17,
+        18
+      ],
+      "risque": "La protection opérationnelle des soldats ne peut jamais couvrir les crimes de guerre ni les violations graves du droit international humanitaire.",
+      "option": "L'article 17 exclut expressément tout acte manifestement illégal ou contraire aux Conventions de Genève."
+    },
+    {
+      "id": "RISK-JMIL-03",
+      "source": "Art. 15 & 35 Constitution — Prérogatives du Président et du Parlement",
+      "articles": [
+        1,
+        28
+      ],
+      "risque": "Le chef des armées et l'autorisation parlementaire de déclaration de guerre relèvent de la Constitution.",
+      "option": "Les articles 1 et 28 s'inscrivent strictement dans le cadre constitutionnel sans aucune modification."
+    }
+  ],
+  "tests": [
+    {
+      "name": "Art.2, 3 & 4: juges indépendants paix, tribunaux guerre & 0 civil/mineur",
+      "passed": true,
+      "detail": "Art. 6 CEDH"
+    },
+    {
+      "name": "Art.8: Dir. 2013/48 avocat et confidentialité",
+      "passed": true,
+      "detail": "Socle UE 2013/48"
+    },
+    {
+      "name": "Art.11, 14 & 17: désertion, trahison & protection opérationnelle OPEX",
+      "passed": true,
+      "detail": "Discipline & OPEX"
+    },
+    {
+      "name": "Art.22, 24 & 25: recensement auto, fin SNU obligatoire & SMV/SMA",
+      "passed": true,
+      "detail": "Service national moderne"
+    },
+    {
+      "name": "Art.28 & 30: mobilisation souveraine Art. 35 & objection de conscience",
+      "passed": true,
+      "detail": "Défense & libertés"
+    },
+    {
+      "name": "Art.33 & 39: dissolution Agence SC & abrogation 1 254 articles",
+      "passed": true,
+      "detail": "Sobriété & abrogation"
+    }
+  ],
+  "articles": [
+    {
+      "num": 1,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Objet et primauté de l'État de droit dans les armées",
+      "nature": "Constitutionnel",
+      "base": "Art. 15 & 66 Constitution",
+      "texte": "La justice militaire assure la discipline, la cohésion des forces armées et la répression des infractions commises dans le service ou en opération, dans le strict respect des droits de la défense et de l'indépendance judiciaire.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 2,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Juridictions spécialisées indépendantes en temps de paix",
+      "nature": "Constitutionnel",
+      "base": "Art. 64 Const. & Art. 6 CEDH",
+      "texte": "En temps de paix, les infractions militaires et les infractions commises par des militaires dans l'exécution du service, en France comme à l'étranger, relèvent exclusivement de formations spécialisées des juridictions judiciaires de droit commun composées de magistrats professionnels indépendants.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 3,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Tribunaux aux armées en temps de guerre",
+      "nature": "Souverain",
+      "base": "Continuité judiciaire en conflit armé",
+      "texte": "Uniquement en cas d'état de guerre déclaré conformément à l'article 35 de la Constitution, des tribunaux territoriaux des forces armées présidés par un magistrat judiciaire assisté de juges militaires peuvent être activés par décret en conseil des ministres.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 4,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Incompétence à l'égard des civils et des mineurs",
+      "nature": "Constitutionnel",
+      "base": "Art. 6 CEDH & PFRLR mineurs",
+      "texte": "Les personnes civiles et les mineurs de dix-huit ans ne relèvent jamais des juridictions militaires d'exception ; ils demeurent jugés par les juridictions judiciaires compétentes.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 5,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Compétence extraterritoriale sur les forces déployées",
+      "nature": "Souverain",
+      "base": "Souveraineté en OPEX",
+      "texte": "Les juridictions spécialisées françaises sont compétentes pour toute infraction commise hors du territoire national par un militaire ou un personnel civil déployé au sein d'une force française, sous réserve des accords de statut des forces.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 6,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Enquête judiciaire militaire et prévôté",
+      "nature": "Souverain",
+      "base": "Gendarmerie prévôtale sous procureur",
+      "texte": "Les enquêtes relatives aux infractions militaires sont conduites sous la direction exclusive du procureur de la République spécialisé par les officiers de police judiciaire de la gendarmerie nationale et de la gendarmerie prévôtale.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 7,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Application du Code de procédure pénale minimal",
+      "nature": "Souverain",
+      "base": "Unité procédurale",
+      "texte": "Sous réserve des adaptations strictement nécessaires aux opérations extérieures, les règles d'enquête, de garde à vue, de détention provisoire et de jugement du Code de procédure pénale minimal s'appliquent intégralement.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 8,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Droit à l'avocat et confidentialité (Dir. 2013/48/UE)",
+      "nature": "UE",
+      "base": "Dir. 2013/48/UE, art. 3 & 4 — Art. 16 DDHC",
+      "texte": "Conformément à la directive 2013/48/UE, tout militaire suspecté ou poursuivi bénéficie dès le début de sa privation de liberté ou de son audition du droit d'accès à un avocat de son choix ou commis d'office, y compris par visioconférence sécurisée en opération extérieure, avec garantie absolue de confidentialité des entretiens.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [
+        "Dir. 2013/48/UE, art. 3 & 4 — Art. 16 DDHC"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 9,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Droit des victimes et constitution de partie civile",
+      "nature": "Souverain",
+      "base": "Égalité des victimes",
+      "texte": "Toute victime d'une infraction commise par un militaire peut se constituer partie civile devant la juridiction spécialisée et obtenir la réparation intégrale de son préjudice.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 10,
+      "livre": "Livre I — Justice militaire : juridictions & garanties",
+      "titre": "Voies de recours de droit commun",
+      "nature": "Constitutionnel",
+      "base": "Double degré garanti",
+      "texte": "Les jugements rendus en matière militaire sont susceptibles d'appel et de pourvoi en cassation dans les mêmes conditions et délais que les décisions pénales de droit commun.",
+      "titre_section": "Livre I — Justice militaire : juridictions & garanties",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 11,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Insoumission et désertion",
+      "nature": "Souverain",
+      "base": "Cohésion opérationnelle",
+      "texte": "Est puni de trois ans d'emprisonnement — portés à dix ans en opération armée et à vingt ans en temps de guerre — le militaire qui abandonne son poste ou son unité sans autorisation au-delà de six jours, ou qui ne rejoint pas son affectation en cas de mobilisation.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 12,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Refus d'obéissance et révolte",
+      "nature": "Souverain",
+      "base": "Discipline stricte",
+      "texte": "Le refus d'obéir à un ordre légal relatif au service est puni de deux ans d'emprisonnement, portés à dix ans en présence de l'ennemi ou en cas de révolte collective armée. Aucun militaire n'est tenu d'exécuter un ordre manifestement illégal.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 13,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Voies de fait, outrages et abus d'autorité",
+      "nature": "Souverain",
+      "base": "Respect mutuel de la hiérarchie",
+      "texte": "Les violences exercées par un militaire envers un supérieur ou envers un subordonné, ainsi que tout abus d'autorité ou bizutage humiliant, sont punis de trois à dix ans d'emprisonnement selon la gravité des blessures.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 14,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Trahison, capitulation et violation du secret de la défense",
+      "nature": "Souverain",
+      "base": "Intérêts fondamentaux de la Nation",
+      "texte": "La livraison à une puissance étrangère d'informations classifiées, d'armements ou de positions opérationnelles, ainsi que l'abandon de poste devant l'ennemi, sont punis de vingt à trente ans de réclusion criminelle.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 15,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Détournement d'armes et mise en danger de la force",
+      "nature": "Souverain",
+      "base": "Sécurité des arsenaux",
+      "texte": "Le vol, le détournement, la destruction volontaire ou la cession illicite d'armes, de munitions, d'explosifs ou de matériels militaires est puni de dix ans d'emprisonnement et de la radiation définitive des cadres.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 16,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Peines militaires complémentaires et discipline",
+      "nature": "Souverain",
+      "base": "Proportionnalité Art. 8 DDHC",
+      "texte": "Outre les peines du Code pénal minimal, la juridiction peut prononcer la destitution ou la perte de grade. Les manquements mineurs au service relèvent exclusivement des sanctions disciplinaires hiérarchiques sous contrôle du juge administratif.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 17,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Irresponsabilité pénale pour usage légitime de la force en opération",
+      "nature": "Souverain",
+      "base": "Protection des soldats en OPEX",
+      "texte": "N'est pas pénalement responsable le militaire qui, dans le respect des règles du droit international humanitaire et des règles d'engagement fixées par le commandement, déploie des mesures de coercition ou fait usage de la force armée nécessaires à l'accomplissement de sa mission, hors tout acte manifestement illégal.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 18,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Protection fonctionnelle immédiate du militaire",
+      "nature": "Souverain",
+      "base": "Soutien de la Nation aux armées",
+      "texte": "L'État assure immédiatement la protection juridique, la prise en charge des frais d'avocat et la réparation des préjudices subis par tout militaire poursuivi ou menacé à raison de l'exercice régulier de ses fonctions.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 19,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Exécution des peines privatives de liberté",
+      "nature": "Souverain",
+      "base": "Unité pénitentiaire",
+      "texte": "Les peines d'emprisonnement prononcées contre des militaires s'exécutent dans les établissements du Code pénitentiaire minimal, avec séparation de sécurité adaptée lorsque la protection du militaire l'exige.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 20,
+      "livre": "Livre II — Infractions militaires & protection opérationnelle",
+      "titre": "Imprescriptibilité des crimes de guerre",
+      "nature": "Constitutionnel",
+      "base": "Droit international humanitaire",
+      "texte": "Les crimes contre l'humanité et les crimes de guerre commis en violation des Conventions de Genève sont imprescriptibles et exclus de toute amnistie.",
+      "titre_section": "Livre II — Infractions militaires & protection opérationnelle",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 21,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Fin de la bureaucratie de la conscription de 1971",
+      "nature": "Souverain",
+      "base": "Abrogation de ~600 articles obsolètes",
+      "texte": "L'appel sous les drapeaux obligatoire en temps de paix demeure suspendu. Le service national repose sur le recensement automatique, l'éducation à la défense, le volontariat militaire et civil, et la réserve opérationnelle.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation de ~600 articles obsolètes"
+    },
+    {
+      "num": 22,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Recensement citoyen 100 % automatique",
+      "nature": "Souverain",
+      "base": "Zéro démarche papier en mairie",
+      "texte": "Tout Français est recensé automatiquement à l'âge de seize ans à partir du registre national d'état civil numérique, sans aucune démarche en mairie. L'attestation de recensement est générée automatiquement dans son espace numérique.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 23,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Journée Défense et Citoyenneté (JDC) numérique et sobre",
+      "nature": "Souverain",
+      "base": "Économie budgétaire et efficacité",
+      "texte": "L'information sur la défense nationale, les métiers des armées et la réserve est dispensée sous la forme d'un module numérique interactif complété, sur volontariat, par une journée d'immersion en unité militaire ou de sécurité civile.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 24,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Abrogation du service national universel (SNU) obligatoire",
+      "nature": "Souverain",
+      "base": "Fin d'un dispositif coûteux et bureaucratique",
+      "texte": "Tout dispositif de service national universel obligatoire ou généralisé est abrogé. Les crédits publics correspondants sont intégralement réalloués aux équipements des armées et à la réserve opérationnelle.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin d'un dispositif coûteux et bureaucratique"
+    },
+    {
+      "num": 25,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Service militaire volontaire et adapté (SMV / SMA)",
+      "nature": "Souverain",
+      "base": "Insertion par la discipline militaire",
+      "texte": "Tout jeune majeur âgé de dix-huit à vingt-cinq ans peut souscrire un engagement volontaire de six à douze mois au sein du service militaire volontaire ou adapté, combinant formation militaire de base, permis de conduire et qualification professionnelle reconnue.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 26,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Passerelle directe vers la réserve opérationnelle",
+      "nature": "Souverain",
+      "base": "Montée en puissance de la réserve",
+      "texte": "Tout volontaire issu du service militaire volontaire, d'une préparation militaire ou d'une formation qualifiante peut intégrer la réserve opérationnelle sous trente jours dans les conditions du Code de la défense minimal.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 27,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Service civique volontaire recentré et évalué",
+      "nature": "Souverain",
+      "base": "Fin des dérives administratives",
+      "texte": "Le service civique volontaire permet aux jeunes de seize à vingt-cinq ans d'accomplir une mission d'intérêt général de six à douze mois auprès des pompiers, de la protection civile, des écoles, des hôpitaux ou d'associations agréées, sous contrôle budgétaire annuel.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Fin des dérives administratives"
+    },
+    {
+      "num": 28,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Rétablissement souverain de l'appel en cas de crise grave",
+      "nature": "Constitutionnel",
+      "base": "Art. 34 & 35 Constitution",
+      "texte": "Si la défense de la Nation l'exige en cas d'agression armée ou de menace grave sur le territoire, la loi peut rétablir à tout moment l'appel sous les drapeaux et la mobilisation générale ou partielle des citoyens recensés.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 29,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Réquisition civile de défense en temps de guerre",
+      "nature": "Souverain",
+      "base": "Continuité vitale de la Nation",
+      "texte": "En cas de mobilisation ou de menace grave déclarée, les compétences techniques critiques (santé, énergie, cybersécurité, logistique) peuvent faire l'objet d'une réquisition proportionnée et justement indemnisée.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 30,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Objection de conscience encadrée en cas de mobilisation",
+      "nature": "Constitutionnel",
+      "base": "Liberté de conscience (Art. 10 DDHC)",
+      "texte": "En cas de rétablissement de l'appel sous les drapeaux, le statut d'objecteur de conscience demeure garanti par une affectation obligatoire au service de la protection civile, de la logistique sanitaire ou de la défense civile non armée.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 31,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Valorisation universitaire et professionnelle du volontariat",
+      "nature": "Souverain",
+      "base": "Incitation à l'engagement",
+      "texte": "Tout engagement accompli dans la réserve opérationnelle, le service militaire volontaire ou chez les sapeurs-pompiers volontaires ouvre droit à des crédits ECTS universitaires et à un abondement de formation professionnelle.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 32,
+      "livre": "Livre III — Service national moderne, volontariat & mobilisation",
+      "titre": "Protection des salariés volontaires",
+      "nature": "Souverain",
+      "base": "Sécurité de l'emploi",
+      "texte": "Aucun salarié ou étudiant ne peut être sanctionné ni licencié en raison de son engagement dans la réserve opérationnelle ou d'une convocation légale au titre de la défense nationale.",
+      "titre_section": "Livre III — Service national moderne, volontariat & mobilisation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 33,
+      "livre": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "titre": "Suppression des agences et conseils redondants",
+      "nature": "Souverain",
+      "base": "Sobriété administrative",
+      "texte": "L'Agence du service civique et les commissions consultatives redondantes du service national sont dissoutes ; leurs missions essentielles sont exercées directement par une direction unique du ministère des armées.",
+      "titre_section": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 34,
+      "livre": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "titre": "Contrôle parlementaire annuel",
+      "nature": "Constitutionnel",
+      "base": "Art. 24 Constitution",
+      "texte": "Le Parlement reçoit chaque année un rapport concis sur l'activité des juridictions militaires spécialisées, les effectifs de la réserve opérationnelle et le taux d'insertion professionnelle des volontaires.",
+      "titre_section": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 35,
+      "livre": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "titre": "Open data anonymisé de la justice militaire et des volontariats",
+      "nature": "Souverain",
+      "base": "Transparence démocratique",
+      "texte": "Les statistiques annuelles anonymisées des poursuites militaires (hors secret défense), les coûts et les taux d'insertion du SMV et du service civique sont publiés en données ouvertes.",
+      "titre_section": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 36,
+      "livre": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "titre": "Articulation avec le Code de la défense minimal",
+      "nature": "Souverain",
+      "base": "Cohérence régalienne",
+      "texte": "Le présent code complète le Code de la défense minimal sans créer de double compétence ni de formalité administrative redondante.",
+      "titre_section": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 37,
+      "livre": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "titre": "Non-rétroactivité des dispositions pénales plus sévères",
+      "nature": "Constitutionnel",
+      "base": "Art. 8 DDHC",
+      "texte": "Les dispositions pénales plus sévères du présent code ne s'appliquent qu'aux infractions commises postérieurement à son entrée en vigueur.",
+      "titre_section": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 38,
+      "livre": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "titre": "Continuité des procédures et engagements en cours",
+      "nature": "Souverain",
+      "base": "Sécurité juridique",
+      "texte": "Les procédures judiciaires militaires et les contrats de volontariat ou de service civique en cours se poursuivent jusqu'à leur terme sans interruption.",
+      "titre_section": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 39,
+      "livre": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "titre": "Abrogation des anciens Codes de justice militaire et du service national",
+      "nature": "Souverain",
+      "base": "Abrogation intégrale (634 + 620 = 1 254 articles)",
+      "texte": "L'ancien Code de justice militaire (634 articles) et l'ancien Code du service national (620 articles), soit 1 254 articles au total, sont abrogés à la date d'entrée en vigueur du présent code.",
+      "titre_section": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": "Abrogation intégrale (634 + 620 = 1 254 articles)"
+    },
+    {
+      "num": 40,
+      "livre": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "titre": "Entrée en vigueur et décret unique d'application",
+      "nature": "Souverain",
+      "base": "Sobriété réglementaire",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Ses modalités matérielles sont fixées par un décret en Conseil d'État unique ne pouvant excéder vingt-cinq articles.",
+      "titre_section": "Livre IV — Gouvernance, transparence & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    }
+  ]
+}
