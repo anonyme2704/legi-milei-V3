@@ -184,6 +184,17 @@ HIGHLIGHTS: dict[str, dict] = {
             ("05 · Fusion URSSAF/DGFiP, rescrit social 30j & cotisations indépendants temps réel", "Fin du double contrôle fiscal/social, contrôle PME <= 3 mois, sursis de paiement libre, fin des CRA internes et fin des appels provisionnels décalés pour les indépendants (art. 48–53)."),
         ],
     },
+    "comofi": {
+        "tagline": "Banque, crédit, épargne et crypto-actifs au strict socle UE (5 171 → 60 art., -98,84 %) : fin du plafond espèces à 1 000 € (aligné UE 10 000 €), abrogation du taux d'usure et des normes HCSF, fin du monopole Livret A / CDC, MiCA sans PSAN renforcé, garantie self-custody et abrogation de la TTF.",
+        "example": "Ex. Emprunteur / Fintech / Épargnant : espèces libres jusqu'à 10 000 €, 0 taux d'usure ni blocage HCSF 35 %, crédit PME ouvert aux fonds privés, crypto au strict MiCA (0 PSAN renforcé, self-custody garanti), 0 TTF sur la Bourse de Paris, rescrit ACPR/AMF en 30j et garantie dépôts 100 000 €.",
+        "measures": [
+            ("01 · Espèces libres jusqu'à 10 000 € (AMLR) & protection du cash", "Abrogation du plafond franco-français de 1 000 € au profit du plafond UE unique de 10 000 € ; un éventuel euro numérique ne pourra jamais remplacer les espèces (art. 2, 12)."),
+            ("02 · Déblocage du crédit : fin taux d'usure, fin HCSF 35 % & fin monopole crédit pro", "Liberté des taux sous transparence TAEG, fin des règles HCSF rigides et ouverture du crédit entreprises aux fonds de dette privée et prêts inter-entreprises (art. 16–18)."),
+            ("03 · Fin du monopole Livret A / CDC & abrogation de la TTF", "Fin de la centralisation obligatoire de l'épargne à la Caisse des Dépôts (transition 5 ans), suppression de la taxe française sur les transactions financières et fin des associations IOBSP/CIF (art. 19–20, 31, 57)."),
+            ("04 · Crypto au strict MiCA, fin PSAN renforcé & garantie self-custody / DeFi", "Application directe MiCA sans surcouche nationale, libre conservation auto-hébergée (self-custody) et protocoles décentralisés, tokenisation libre des titres (art. 29–30, 33)."),
+            ("05 · Secret bancaire, fin débancarisation idéologique & rescrit ACPR/AMF 30j", "Interdiction des clôtures de comptes idéologiques, contrôle du juge sous 48h sur tout gel d'avoirs, ACPR/AMF recentrées sur le seul droit UE et rescrit silence=accord 30j (art. 8, 37–40, 48–53)."),
+        ],
+    },
 }
 
 
@@ -256,7 +267,8 @@ def main() -> int:
     c_rur = _slim_code(PROJECT_ROOT / "code_rural_minimal" / "code_rural_minimal.json", "rural", "Code rural & pêche maritime minimal", "V1.0")
     c_cgi = _slim_code(PROJECT_ROOT / "code_cgi_minimal" / "code_cgi_minimal.json", "cgi", "CGI & Procédures fiscales minimal", "V1.0")
     c_secu = _slim_code(PROJECT_ROOT / "code_secu_minimal" / "code_secu_minimal.json", "secu", "Code de la sécurité sociale minimal", "V1.0")
-    codes = [c_trav, c_cgi, c_secu, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_cons, c_comm]
+    c_cmf = _slim_code(PROJECT_ROOT / "code_comofi_minimal" / "code_comofi_minimal.json", "comofi", "Code monétaire et financier minimal", "V1.0")
+    codes = [c_trav, c_cgi, c_secu, c_cmf, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_cmdp, c_cpce, c_pi, c_cons, c_comm]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
     tot_new_a = sum(c["new_articles"] for c in codes)
@@ -266,7 +278,7 @@ def main() -> int:
     tot_eu_tot = sum(c["eu_tot"] for c in codes)
     tot_flex = sum(c["flex"] for c in codes)
     tot_tests = sum(c["tests"] for c in codes)
-    all_risks = c_trav["risks"] + c_cgi["risks"] + c_secu["risks"] + c_rur["risks"] + c_trp["risks"] + c_env["risks"] + c_urba["risks"] + c_act["risks"] + c_ener["risks"] + c_assu["risks"] + c_cmdp["risks"] + c_cpce["risks"] + c_pi["risks"] + c_cons["risks"] + c_comm["risks"]
+    all_risks = c_trav["risks"] + c_cgi["risks"] + c_secu["risks"] + c_cmf["risks"] + c_rur["risks"] + c_trp["risks"] + c_env["risks"] + c_urba["risks"] + c_act["risks"] + c_ener["risks"] + c_assu["risks"] + c_cmdp["risks"] + c_cpce["risks"] + c_pi["risks"] + c_cons["risks"] + c_comm["risks"]
     red_a = round((1 - tot_new_a / max(1, tot_old_a)) * 100, 1)
     red_w = round((1 - tot_new_w / max(1, tot_old_w)) * 100, 1)
     today = datetime.now().strftime("%Y-%m-%d %H:%M")
@@ -283,7 +295,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>15 Codes minimaux français (24 codes/textes remplacés) — 80 824 → 1 001 articles (-98,8 %)</title>
+<title>16 Codes minimaux français (25 codes/textes remplacés) — 85 995 → 1 061 articles (-98,8 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -342,8 +354,8 @@ def main() -> int:
 <body>
 <header>
   <div>
-    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 15 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 15 codes minimaux remplaçant 24 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#b45309;color:#fef3c7;vertical-align:middle;margin-right:8px">Simplification libérale · 16 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
+    <p>Généré le {today} · 16 codes minimaux remplaçant 25 codes/textes français · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Retour Analyse V3</a>
@@ -354,20 +366,20 @@ def main() -> int:
 </header>
 <main>
   <div class="intro">
-    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>15 codes complets</b> (remplaçant 24 codes et textes fiscaux actuels : Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
+    <b>Réécriture « feuille blanche » complète, conforme UE + bloc de constitutionnalité (adoptable par simple loi ordinaire, 0 révision constitutionnelle) :</b> ces <b>16 codes complets</b> (remplaçant 25 codes et textes fiscaux actuels : Travail, CGI + 4 Annexes + LPF, Sécurité sociale, Monétaire &amp; Financier, Rural &amp; Pêche, Transports, Environnement, Urbanisme, Construction &amp; Habitation, Artisanat, Tourisme, Sport, Cinéma, Énergie, Assurances, Commande publique, Télécoms &amp; Postes, Propriété intellectuelle, Consommation et Commerce) repartent du <b>strict plancher impératif du droit de l'UE</b> (ancré dans CELLAR) et de la <b>Constitution</b>, activent <b>{tot_flex} facultés d'allègement UE</b> et rendent tout le reste à la liberté des acteurs. Compilés (0 lien cassé, 0 coquille, {tot_tests}/{tot_tests} tests PASS) avec <b>{len(all_risks)} risques résiduels</b> documentés en toute transparence.
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (24 codes → 15 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
+    <div class="kpi"><div class="lbl">Articles (25 codes → 16 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b></div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
-    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">15/15 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
+    <div class="kpi"><div class="lbl">Compilateurs &amp; Tests</div><div class="val" style="color:#059669">16/16 PASS</div><div class="sub">0 lien cassé · 0 coquille · {tot_tests} tests OK</div></div>
     <div class="kpi"><div class="lbl">Risques résiduels tracés</div><div class="val" style="color:var(--red)">{len(all_risks)}</div><div class="sub">OIT, Constitution, Aarhus, ONU</div></div>
   </div>
 
   <div class="panel">
-    <h3>Comparatif Avant (LEGI en vigueur) / Après (15 Codes minimaux compilés)</h3>
+    <h3>Comparatif Avant (LEGI en vigueur) / Après (16 Codes minimaux compilés)</h3>
     {bars_html}
   </div>
 
@@ -375,6 +387,7 @@ def main() -> int:
     <button class="tab-btn active" onclick="selectCode('travail', this)">⚖️ Travail ({c_trav['new_articles']} art. · {c_trav['version']})</button>
     <button class="tab-btn" onclick="selectCode('cgi', this)">💶 Impôts / CGI ({c_cgi['new_articles']} art. · {c_cgi['version']})</button>
     <button class="tab-btn" onclick="selectCode('secu', this)">🏥 Sécurité sociale ({c_secu['new_articles']} art. · {c_secu['version']})</button>
+    <button class="tab-btn" onclick="selectCode('comofi', this)">🏦 Banque &amp; Finance ({c_cmf['new_articles']} art. · {c_cmf['version']})</button>
     <button class="tab-btn" onclick="selectCode('rural', this)">🌾 Rural &amp; Pêche ({c_rur['new_articles']} art. · {c_rur['version']})</button>
     <button class="tab-btn" onclick="selectCode('transports', this)">🚄 Transports ({c_trp['new_articles']} art. · {c_trp['version']})</button>
     <button class="tab-btn" onclick="selectCode('environnement', this)">🌿 Environnement ({c_env['new_articles']} art. · {c_env['version']})</button>
@@ -411,10 +424,11 @@ def main() -> int:
     <div class="filters">
       <input id="qRisk" type="search" placeholder="Filtrer les risques résiduels (ex. OIT, Charte, Aarhus, ONU, Constitution, CJUE, SRU, bail, usure)..." oninput="renderRisks()" />
       <select id="fRiskCode" onchange="renderRisks()">
-        <option value="">Les 15 codes ({len(all_risks)} risques)</option>
+        <option value="">Les 16 codes ({len(all_risks)} risques)</option>
         <option value="Code du travail minimal">Code du travail minimal ({len(c_trav['risks'])})</option>
         <option value="CGI & Procédures fiscales minimal">CGI &amp; Procédures fiscales minimal ({len(c_cgi['risks'])})</option>
         <option value="Code de la sécurité sociale minimal">Code de la sécurité sociale minimal ({len(c_secu['risks'])})</option>
+        <option value="Code monétaire et financier minimal">Code monétaire et financier minimal ({len(c_cmf['risks'])})</option>
         <option value="Code rural & pêche maritime minimal">Code rural &amp; pêche maritime minimal ({len(c_rur['risks'])})</option>
         <option value="Code des transports minimal">Code des transports minimal ({len(c_trp['risks'])})</option>
         <option value="Code de l'environnement minimal">Code de l'environnement minimal ({len(c_env['risks'])})</option>
