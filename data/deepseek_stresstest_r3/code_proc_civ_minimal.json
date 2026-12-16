@@ -1,0 +1,1573 @@
+{
+  "slug": "code_proc_civ_minimal",
+  "title": "Code de procédure civile minimal",
+  "cases_submitted": 220,
+  "cases_evaluated": 220,
+  "cost_usd": 0.02547,
+  "cache_hit_tokens": 120960,
+  "status_counts": {
+    "LACUNE_REELLE": 15,
+    "HORS_CHAMP": 156,
+    "JUGEABLE": 47,
+    "CHOIX_POLITIQUE": 2
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "R3-code_pro-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52",
+      "lacune": "L'article 52 ne précise pas les conditions du contrôle de la compétence internationale indirecte du juge étranger, ni l'étendue du réexamen des faits déjà examinés par ce juge pour vérifier l'absence de fraude."
+    },
+    {
+      "id": "R3-code_pro-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code ne fixe aucun délai de constitution d'avocat pour l'intimé en appel ni la sanction de caducité de la déclaration d'appel."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R3-code_pro-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44",
+      "lacune": "Le code ne règle pas la recevabilité du pourvoi formé contre une personne décédée, ni la possibilité de mise en cause de ses héritiers."
+    },
+    {
+      "id": "R3-code_pro-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 4, 10, 11, 12, 14, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-036",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-037",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-039",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-043",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-045",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17",
+      "lacune": "L'article 17 ne prévoit que des délais exprimés en jours calendaires, mois ou années et omet le régime de computation des délais exprimés en semaines, pourtant usuel en procédure civile."
+    },
+    {
+      "id": "R3-code_pro-047",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-048",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-057",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-070",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 21, 39, 41",
+      "lacune": "Le code minimal ne règle pas le régime du déféré des ordonnances du conseiller de la mise en état statuant sur une fin de non-recevoir, ni les délais et modalités de ce recours."
+    },
+    {
+      "id": "R3-code_pro-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-083",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code minimal ne prévoit pas la procédure de déclaration de saisine après renvoi de cassation, ni le délai de signification de cette déclaration, ni la sanction de sa caducité."
+    },
+    {
+      "id": "R3-code_pro-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52",
+      "lacune": "L'article 52 ne précise pas les conditions du contrôle de la compétence internationale indirecte du juge étranger, ni l'étendue du réexamen des faits déjà examinés par ce juge pour vérifier l'absence de fraude."
+    },
+    {
+      "id": "R3-code_pro-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 39",
+      "lacune": "Le code minimal ne règle pas la voie de recours contre les jugements statuant sur la compétence sans trancher le fond, ni les conséquences de l'irrecevabilité de l'appel."
+    },
+    {
+      "id": "R3-code_pro-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne précise pas les vérifications de domicile requises pour la signification électronique à une personne physique non représentée, laissant incertain le contrôle du juge sur l'adresse utilisée."
+    },
+    {
+      "id": "R3-code_pro-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 21",
+      "lacune": "Le code ne règle pas la recevabilité des prétentions nouvelles soulevées pour la première fois devant la cour statuant sur déféré d'une ordonnance du juge de la mise en état."
+    },
+    {
+      "id": "R3-code_pro-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-094",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-096",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 42",
+      "lacune": "Le code ne prévoit pas la mise en cause des héritiers ou de la curatrice en cas de décès d'une partie en cours d'instance devant la Cour de cassation."
+    },
+    {
+      "id": "R3-code_pro-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-100",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-102",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-104",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-105",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-112",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 21",
+      "lacune": "Le code ne prévoit aucune dispense ou prorogation de délai pour cause de force majeure, ni de pouvoir du juge de la mise en état d'écarter les sanctions de clôture."
+    },
+    {
+      "id": "R3-code_pro-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 44",
+      "lacune": "Le code ne règle pas la recevabilité immédiate du pourvoi contre les ordonnances du juge de la mise en état ni la sanction de l'excès de pouvoir."
+    },
+    {
+      "id": "R3-code_pro-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code ne fixe aucun délai de constitution d'avocat pour l'intimé en appel ni la sanction de caducité de la déclaration d'appel."
+    },
+    {
+      "id": "R3-code_pro-118",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-119",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-120",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-121",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-122",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-123",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-124",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-125",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-126",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-127",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-128",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-129",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-130",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-131",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-132",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-133",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-134",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-135",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-136",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-137",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-138",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-139",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-140",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-141",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-142",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-143",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-144",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-145",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-147",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-148",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-149",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-150",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-151",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-152",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-154",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-155",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-157",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-158",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-159",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-160",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-161",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-162",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-163",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-164",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-165",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-166",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-167",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-168",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-169",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-170",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-172",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-173",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-174",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-175",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-176",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-178",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 37, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-181",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-182",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 24, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-183",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-184",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-185",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-186",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 8",
+      "lacune": "Le code ne fixe aucune règle de compétence internationale des juridictions civiles françaises (ni critère général ni régime des successions internationales), laissant le juge sans base textuelle pour trancher un conflit de compétence."
+    },
+    {
+      "id": "R3-code_pro-187",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-188",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-189",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-191",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-192",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-193",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-194",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-195",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 19, 39",
+      "lacune": "Absence de régime de la déclaration de saisine de la cour d'appel de renvoi après cassation partielle, notamment quant à la nécessité de viser le chef critiqué et aux nullités applicables."
+    },
+    {
+      "id": "R3-code_pro-196",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-197",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-198",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Absence de procédure d'interprétation des jugements, l'article 34 ne prévoyant que la rectification des erreurs matérielles et omissions de statuer."
+    },
+    {
+      "id": "R3-code_pro-199",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-200",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-201",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-202",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-203",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-204",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-205",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-207",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-208",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-209",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-211",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-212",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-213",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-214",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-215",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-216",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-217",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-218",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-219",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-220",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

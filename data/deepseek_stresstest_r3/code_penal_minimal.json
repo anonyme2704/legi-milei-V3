@@ -1,0 +1,117 @@
+{
+  "slug": "code_penal_minimal",
+  "title": "Code pénal minimal",
+  "cases_submitted": 12,
+  "cases_evaluated": 12,
+  "cost_usd": 0.00146,
+  "cache_hit_tokens": 18944,
+  "status_counts": {
+    "HORS_CHAMP": 4,
+    "LACUNE_REELLE": 4,
+    "CHOIX_POLITIQUE": 1,
+    "JUGEABLE": 3
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "R3-code_pen-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 42, 58",
+      "lacune": "Le code minimal ne comporte aucune incrimination de participation à une entreprise de démoralisation de l'armée, de sorte que l'infraction poursuivie n'a plus de base légale précise au sens de l'article 1."
+    },
+    {
+      "id": "R3-code_pen-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 3, 12, 81",
+      "lacune": "Le code minimal ne définit ni ne réprime le refus d'obtempérer aggravé par la mise en danger d'autrui ni la conduite sans permis, de sorte que ces poursuites pénales sont sans base légale précise."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R3-code_pen-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pen-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pen-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pen-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 42, 58",
+      "lacune": "Le code minimal ne comporte aucune incrimination de participation à une entreprise de démoralisation de l'armée, de sorte que l'infraction poursuivie n'a plus de base légale précise au sens de l'article 1."
+    },
+    {
+      "id": "R3-code_pen-005",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pen-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pen-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27",
+      "lacune": "Le code minimal ne prévoit aucune incrimination d'administration de substance nuisible ayant causé une incapacité temporaire de travail, l'article 24 n'étant applicable qu'en cas d'atteinte à la vie."
+    },
+    {
+      "id": "R3-code_pen-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 73",
+      "lacune": "Le code minimal ne comporte aucune incrimination d'exercice illégal d'une profession réglementée, laissant sans base légale les poursuites pour exercice illégal de la masso-kinésithérapie."
+    },
+    {
+      "id": "R3-code_pen-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 17, 27, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pen-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 33, 60, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pen-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 3, 12, 81",
+      "lacune": "Le code minimal ne définit ni ne réprime le refus d'obtempérer aggravé par la mise en danger d'autrui ni la conduite sans permis, de sorte que ces poursuites pénales sont sans base légale précise."
+    },
+    {
+      "id": "R3-code_pen-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

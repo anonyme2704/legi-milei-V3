@@ -1,0 +1,214 @@
+{
+  "slug": "code_civil_minimal",
+  "title": "Code civil minimal",
+  "cases_submitted": 25,
+  "cases_evaluated": 25,
+  "cost_usd": 0.00291,
+  "cache_hit_tokens": 26112,
+  "status_counts": {
+    "HORS_CHAMP": 13,
+    "JUGEABLE": 6,
+    "LACUNE_REELLE": 6
+  },
+  "critical_or_high_gaps_count": 3,
+  "critical_or_high_gaps": [
+    {
+      "id": "R3-code_civ-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23",
+      "lacune": "L'article 23 ne règle pas l'incidence d'une mesure de curatelle prononcée en cours de délibéré sur la validité de la procédure sans assistance du curateur."
+    },
+    {
+      "id": "R3-code_civ-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "L'article 16 ne prévoit pas le retrait total de l'autorité parentale en cas de défaut de soins mettant en danger l'enfant, ni son incidence sur l'adoption par le conjoint."
+    },
+    {
+      "id": "R3-code_civ-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne règle pas la contestation d'une filiation établie par possession d'état constatée par acte de notoriété après le décès prétendu père."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R3-code_civ-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 85, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 47, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23",
+      "lacune": "L'article 23 ne règle pas l'incidence d'une mesure de curatelle prononcée en cours de délibéré sur la validité de la procédure sans assistance du curateur."
+    },
+    {
+      "id": "R3-code_civ-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "L'article 16 ne prévoit pas le retrait total de l'autorité parentale en cas de défaut de soins mettant en danger l'enfant, ni son incidence sur l'adoption par le conjoint."
+    },
+    {
+      "id": "R3-code_civ-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 41",
+      "lacune": "Les articles 40 et 41 ne précisent pas les droits du conjoint survivant en présence d'enfants non communs ni l'articulation entre usufruit et réserve réduite au tiers."
+    },
+    {
+      "id": "R3-code_civ-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 50",
+      "lacune": "L'article 45 ne fixe aucun délai pour l'option successorale ni les conséquences du silence de l'héritier, et l'article 50 ne règle pas le sort des créances entre cohéritiers."
+    },
+    {
+      "id": "R3-code_civ-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 31, 75",
+      "lacune": "L'article 31 ne prévoit pas de régime spécifique de prescription des créances entre indivisaires, et l'article 75 ne fixe pas le point de départ de la prescription en matière d'indivision."
+    },
+    {
+      "id": "R3-code_civ-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne règle pas la contestation d'une filiation établie par possession d'état constatée par acte de notoriété après le décès prétendu père."
+    },
+    {
+      "id": "R3-code_civ-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_civ-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

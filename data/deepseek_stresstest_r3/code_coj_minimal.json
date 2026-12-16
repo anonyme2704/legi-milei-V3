@@ -1,0 +1,52 @@
+{
+  "slug": "code_coj_minimal",
+  "title": "Code de l'organisation judiciaire (COJ) minimal",
+  "cases_submitted": 4,
+  "cases_evaluated": 4,
+  "cost_usd": 0.00123,
+  "cache_hit_tokens": 0,
+  "status_counts": {
+    "JUGEABLE": 3,
+    "LACUNE_REELLE": 1
+  },
+  "critical_or_high_gaps_count": 1,
+  "critical_or_high_gaps": [
+    {
+      "id": "R3-code_coj-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 35",
+      "lacune": "Le code ne prévoit aucune procédure ni délai pour le renvoi préjudiciel devant la Cour de justice de l'Union européenne, alors que l'article 35 ne régit que la coopération directe entre juridictions."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R3-code_coj-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_coj-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 35",
+      "lacune": "Le code ne prévoit aucune procédure ni délai pour le renvoi préjudiciel devant la Cour de justice de l'Union européenne, alors que l'article 35 ne régit que la coopération directe entre juridictions."
+    },
+    {
+      "id": "R3-code_coj-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_coj-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    }
+  ]
+}

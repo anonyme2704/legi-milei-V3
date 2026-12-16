@@ -1,0 +1,795 @@
+{
+  "generated_at": "2026-12-16 21:49",
+  "model": "deepseek-flash",
+  "codes_tested": 37,
+  "total_decisions_evaluated": 869,
+  "total_cost_usd": 0.1027,
+  "verdict_distribution": {
+    "JUGEABLE": 334,
+    "HORS_CHAMP": 360,
+    "LACUNE_REELLE": 132,
+    "CHOIX_POLITIQUE": 43
+  },
+  "critical_or_high_gaps_total": 45,
+  "per_code": [
+    {
+      "slug": "code_proc_pen_minimal",
+      "title": "Code de procédure pénale minimal",
+      "cases_submitted": 280,
+      "cases_evaluated": 280,
+      "cost_usd": 0.03338,
+      "cache_hit_tokens": 221184,
+      "status_counts": {
+        "JUGEABLE": 97,
+        "HORS_CHAMP": 112,
+        "LACUNE_REELLE": 69,
+        "CHOIX_POLITIQUE": 2
+      },
+      "critical_or_high_gaps_count": 23,
+      "critical_or_high_gaps": [
+        {
+          "id": "R3-code_pro-031",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 40, 41, 42, 49",
+          "lacune": "Le code minimal ne prévoit aucune procédure ni voie de recours (double degré) pour l'examen des requêtes en confusion de peines, ni ne désigne la juridiction compétente pour les incidents d'exécution."
+        },
+        {
+          "id": "R3-code_pro-036",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 20, 40, 81",
+          "lacune": "Le code minimal impose l'information du droit de se taire en garde à vue (art. 20) mais ne prévoit pas expressément cette information devant le JLD statuant sur contrôle judiciaire ou ARSE dans le cadre d'une convocation par procès verbal."
+        },
+        {
+          "id": "R3-code_pro-037",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 20, 41, 81",
+          "lacune": "Le code minimal ne prévoit pas l'information de la personne mise en examen du droit de se taire devant le JLD appelé à statuer sur la détention provisoire dans le cadre d'une instruction."
+        },
+        {
+          "id": "R3-code_pro-045",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 62, 65",
+          "lacune": "Le code ne prévoit aucune voie de recours ni double degré de juridiction contre les décisions statuant sur les incidents contentieux d'exécution d'une peine de confiscation."
+        },
+        {
+          "id": "R3-code_pro-060",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 42, 78",
+          "lacune": "Absence de régime spécifique de durée de la détention provisoire des mineurs après mise en accusation criminelle, l'article 42 ne distinguant pas selon la minorité et l'article 78 renvoyant au CJPM minimal sans préciser les plafonds applicables."
+        },
+        {
+          "id": "R3-code_pro-065",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 40",
+          "lacune": "Le code ne confère aucune compétence au procureur européen délégué pour décider du placement, du maintien ou de la modification du contrôle judiciaire, ni ne règle le régime de ces décisions."
+        },
+        {
+          "id": "R3-code_pro-071",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 81, VII",
+          "lacune": "L'article 81 VII prévoit l'information du tuteur ou curateur et la désignation d'un avocat, mais n'impose pas l'assistance obligatoire par un avocat durant la garde à vue d'un majeur protégé, contrairement à la solution constitutionnelle."
+        },
+        {
+          "id": "R3-code_pro-079",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 81, VII",
+          "lacune": "L'article 81 VII impose l'information du tuteur ou curateur sans délai, mais ne prévoit pas l'obligation d'aviser le curateur ou tuteur de la prolongation de la garde à vue ou de la notification de nouveaux faits, contrairement à la réserve constitutionnelle."
+        },
+        {
+          "id": "R3-code_pro-080",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 34, 68",
+          "lacune": "Les articles 34 et 68 autorisent la visioconférence pour les audiences de prolongation de garde à vue et de détention provisoire sans prévoir le droit pour la personne détenue de s'opposer à son utilisation, sauf exceptions, ni l'information préalable, contrairement à la solution constitutionnelle."
+        },
+        {
+          "id": "R3-code_pro-083",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 57, 63",
+          "lacune": "Le code ne régit pas le mandat de dépôt à effet différé ni son exécution provisoire, laissant sans cadre procédural la contestation de cette exécution."
+        },
+        {
+          "id": "R3-code_pro-088",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 28, 35",
+          "lacune": "Le code protège les témoins anonymes et les enquêteurs sous numéro, mais ne régit pas la déposition sans révélation d'identité des personnels de services spécialisés ni la procédure applicable."
+        },
+        {
+          "id": "R3-code_pro-090",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 13, 65",
+          "lacune": "Le code autorise la saisie et la vente rapide des biens saisis sans prévoir de procédure contradictoire d'audience pour contester l'aliénation par anticipation d'un bien immobilier."
+        },
+        {
+          "id": "R3-code_pro-106",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 41, 42",
+          "lacune": "Aucune disposition ne permet au JLD ou à la chambre de l'instruction de refuser ou d'aménager la prolongation de la détention provisoire en raison de conditions de détention indignes, ni ne fixe de procédure de contrôle effectif de ces conditions."
+        },
+        {
+          "id": "R3-code_pro-109",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 8",
+          "lacune": "L'article 8 interdit les fuites et permet au procureur de communiquer des éléments objectifs, mais ne prévoit aucune sanction ni procédure de constatation et de poursuite des violations du secret de l'enquête, notamment en cas de publication de photographies d'interpellation ou de déclarations de garde à vue."
+        },
+        {
+          "id": "R3-code_pro-130",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 15",
+          "lacune": "Le code ne prévoit aucune procédure ni contrôle juridictionnel du principe de spécialité lors de l'exécution d'un mandat d'arrêt européen ou d'une remise entre États membres."
+        },
+        {
+          "id": "R3-code_pro-166",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 41, 42",
+          "lacune": "Le code ne prévoit aucun régime ni contrôle juridictionnel de l'isolement judiciaire en détention provisoire, alors que la décision attaquée porte précisément sur le maintien de cette mesure."
+        },
+        {
+          "id": "R3-code_pro-203",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 39, 81",
+          "lacune": "Absence de disposition sur les modalités de convocation et de notification des avocats désignés, créant un vide procédural."
+        },
+        {
+          "id": "R3-code_pro-208",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 13",
+          "lacune": "Absence de disposition sur la restitution des biens saisis non confisqués et sur les conditions de refus de restitution."
+        },
+        {
+          "id": "R3-code_pro-222",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 10, 41, 42, 68",
+          "lacune": "Le code ne prévoit aucune procédure ni compétence pour contester les conditions de détention provisoire (requête devant le JLD ou la chambre de l'instruction), alors que l'article 10 ne vise que les mesures attentatoires aux libertés et l'article 42 le seul réexamen de la détention."
+        },
+        {
+          "id": "R3-code_pro-239",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 13, 15",
+          "lacune": "Le code ne prévoit aucune procédure ni voie de recours contre les saisies pénales ordonnées en exécution d'une demande d'entraide judiciaire internationale."
+        },
+        {
+          "id": "R3-code_pro-240",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 13, 15",
+          "lacune": "Le code ne prévoit aucune procédure ni voie de recours contre les saisies pénales ordonnées en exécution d'une demande d'entraide judiciaire internationale."
+        },
+        {
+          "id": "R3-code_pro-241",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 10, 41, 42",
+          "lacune": "Le code ne prévoit aucune procédure ni juridiction compétente pour examiner une requête de détenu invoquant des conditions de détention inhumaines ou dégradantes (art. 803-8 CPP abrogé sans remplacement)."
+        },
+        {
+          "id": "R3-code_pro-256",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 41, 42",
+          "lacune": "Le code ne prévoit pas l'exigence de réquisitions écrites et motivées du ministère public avant la saisine du JLD aux fins de placement en détention provisoire, ni la sanction de leur absence."
+        }
+      ]
+    },
+    {
+      "slug": "code_proc_civ_exec_minimal",
+      "title": "Code des procédures civiles d'exécution minimal",
+      "cases_submitted": 120,
+      "cases_evaluated": 120,
+      "cost_usd": 0.01475,
+      "cache_hit_tokens": 57728,
+      "status_counts": {
+        "HORS_CHAMP": 39,
+        "LACUNE_REELLE": 33,
+        "JUGEABLE": 47,
+        "CHOIX_POLITIQUE": 1
+      },
+      "critical_or_high_gaps_count": 12,
+      "critical_or_high_gaps": [
+        {
+          "id": "R3-code_pro-002",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 39",
+          "lacune": "Le code impose la plateforme numérique unique de signification mais ne fixe aucune règle de validité de la délivrance à une adresse erronée du bien saisi, laissant le juge sans critère pour apprécier le grief."
+        },
+        {
+          "id": "R3-code_pro-032",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 43",
+          "lacune": "Le code ne fixe aucun délai maximal de validité du commandement de payer valant saisie immobilière ni les conditions de sa prorogation ou de sa caducité en cas de report sine die de la vente forcée."
+        },
+        {
+          "id": "R3-code_pro-037",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 8, 34, 46",
+          "lacune": "Le code ne règle pas la compétence juridictionnelle pour condamner le tiers saisi défaillant (JEX ou tribunal judiciaire) ni le régime des avis à tiers détenteur fiscaux, renvoyés à la voie réglementaire par l'article 46."
+        },
+        {
+          "id": "R3-code_pro-051",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 34",
+          "lacune": "Absence de procédure de contestation du certificat de non-paiement du prix d'adjudication et de compétence du JEX pour connaître de la réitération des enchères."
+        },
+        {
+          "id": "R3-code_pro-068",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 22, 46",
+          "lacune": "Le code ne fixe ni le délai de paiement du prix d'adjudication ni le régime de la résolution de la vente pour défaut de paiement, renvoyant la distribution du prix à un décret inexistant."
+        },
+        {
+          "id": "R3-code_pro-101",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 34, 35",
+          "lacune": "Le code ne fixe aucun délai de forclusion pour contester une saisie-attribution après l'audience d'orientation, ni ne règle l'articulation entre contestation de saisie-attribution et procédure d'orientation immobilière."
+        },
+        {
+          "id": "R3-code_pro-106",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 11, 15",
+          "lacune": "Le code ne prévoit aucune règle sur l'immunité d'exécution des États étrangers et des biens affectés à des fins publiques, ni sur les conditions de renonciation à cette immunité."
+        },
+        {
+          "id": "R3-code_pro-110",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 23, 46",
+          "lacune": "Le code ne règle pas l'articulation entre les mesures conservatoires de droit commun (art. 23) et les procédures conservatoires spéciales prévues par d'autres codes, notamment en matière de travail dissimulé."
+        },
+        {
+          "id": "R3-code_pro-111",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 34, 46",
+          "lacune": "Le code ne prévoit aucune voie de contestation de la validité du jugement d'adjudication ni de compétence pour en connaître, l'article 46 renvoyant la distribution du prix à un décret inexistant."
+        },
+        {
+          "id": "R3-code_pro-112",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 28, 29, 30, 46",
+          "lacune": "Le code ne règle pas le sort des commandements et procès-verbal d'expulsion délivrés avant l'entrée en vigueur ni l'articulation avec la liquidation judiciaire du locataire, l'article 46 ne visant que le livre VI du code de commerce sans préciser l'effet sur les procédures d'expulsion en cours."
+        },
+        {
+          "id": "R3-code_pro-114",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 34, 46",
+          "lacune": "Le code fixe la prescription décennale des titres judiciaires mais ne règle pas l'articulation avec les arrêts de cour d'appel interruptifs ni le sort des titres anciens antérieurs à l'entrée en vigueur, l'article 43 ne visant que les mesures d'exécution engagées."
+        },
+        {
+          "id": "R3-code_pro-116",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 2, 40, 46",
+          "lacune": "Le code ne règle pas la procédure d'exequatur des titres étrangers ni la compétence du juge de l'exequatur, l'article 40 renvoyant aux conventions internationales sans désigner l'autorité compétente ni le délai."
+        }
+      ]
+    },
+    {
+      "slug": "code_civil_minimal",
+      "title": "Code civil minimal",
+      "cases_submitted": 25,
+      "cases_evaluated": 25,
+      "cost_usd": 0.00291,
+      "cache_hit_tokens": 26112,
+      "status_counts": {
+        "HORS_CHAMP": 13,
+        "JUGEABLE": 6,
+        "LACUNE_REELLE": 6
+      },
+      "critical_or_high_gaps_count": 3,
+      "critical_or_high_gaps": [
+        {
+          "id": "R3-code_civ-011",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 23",
+          "lacune": "L'article 23 ne règle pas l'incidence d'une mesure de curatelle prononcée en cours de délibéré sur la validité de la procédure sans assistance du curateur."
+        },
+        {
+          "id": "R3-code_civ-014",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 16",
+          "lacune": "L'article 16 ne prévoit pas le retrait total de l'autorité parentale en cas de défaut de soins mettant en danger l'enfant, ni son incidence sur l'adoption par le conjoint."
+        },
+        {
+          "id": "R3-code_civ-020",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 15",
+          "lacune": "L'article 15 ne règle pas la contestation d'une filiation établie par possession d'état constatée par acte de notoriété après le décès prétendu père."
+        }
+      ]
+    },
+    {
+      "slug": "code_penal_minimal",
+      "title": "Code pénal minimal",
+      "cases_submitted": 12,
+      "cases_evaluated": 12,
+      "cost_usd": 0.00146,
+      "cache_hit_tokens": 18944,
+      "status_counts": {
+        "HORS_CHAMP": 4,
+        "LACUNE_REELLE": 4,
+        "CHOIX_POLITIQUE": 1,
+        "JUGEABLE": 3
+      },
+      "critical_or_high_gaps_count": 2,
+      "critical_or_high_gaps": [
+        {
+          "id": "R3-code_pen-004",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 42, 58",
+          "lacune": "Le code minimal ne comporte aucune incrimination de participation à une entreprise de démoralisation de l'armée, de sorte que l'infraction poursuivie n'a plus de base légale précise au sens de l'article 1."
+        },
+        {
+          "id": "R3-code_pen-011",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 3, 12, 81",
+          "lacune": "Le code minimal ne définit ni ne réprime le refus d'obtempérer aggravé par la mise en danger d'autrui ni la conduite sans permis, de sorte que ces poursuites pénales sont sans base légale précise."
+        }
+      ]
+    },
+    {
+      "slug": "code_proc_civ_minimal",
+      "title": "Code de procédure civile minimal",
+      "cases_submitted": 220,
+      "cases_evaluated": 220,
+      "cost_usd": 0.02547,
+      "cache_hit_tokens": 120960,
+      "status_counts": {
+        "LACUNE_REELLE": 15,
+        "HORS_CHAMP": 156,
+        "JUGEABLE": 47,
+        "CHOIX_POLITIQUE": 2
+      },
+      "critical_or_high_gaps_count": 2,
+      "critical_or_high_gaps": [
+        {
+          "id": "R3-code_pro-088",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 52",
+          "lacune": "L'article 52 ne précise pas les conditions du contrôle de la compétence internationale indirecte du juge étranger, ni l'étendue du réexamen des faits déjà examinés par ce juge pour vérifier l'absence de fraude."
+        },
+        {
+          "id": "R3-code_pro-117",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 39, 41",
+          "lacune": "Le code ne fixe aucun délai de constitution d'avocat pour l'intimé en appel ni la sanction de caducité de la déclaration d'appel."
+        }
+      ]
+    },
+    {
+      "slug": "code_coj_minimal",
+      "title": "Code de l'organisation judiciaire (COJ) minimal",
+      "cases_submitted": 4,
+      "cases_evaluated": 4,
+      "cost_usd": 0.00123,
+      "cache_hit_tokens": 0,
+      "status_counts": {
+        "JUGEABLE": 3,
+        "LACUNE_REELLE": 1
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R3-code_coj-002",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 35",
+          "lacune": "Le code ne prévoit aucune procédure ni délai pour le renvoi préjudiciel devant la Cour de justice de l'Union européenne, alors que l'article 35 ne régit que la coopération directe entre juridictions."
+        }
+      ]
+    },
+    {
+      "slug": "code_cgi_minimal",
+      "title": "Code général des impôts & procédures fiscales minimal (V3.0 — 63 articles)",
+      "cases_submitted": 19,
+      "cases_evaluated": 19,
+      "cost_usd": 0.00203,
+      "cache_hit_tokens": 17664,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 12,
+        "JUGEABLE": 4,
+        "HORS_CHAMP": 2,
+        "LACUNE_REELLE": 1
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R3-code_cgi-019",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 54, 63",
+          "lacune": "Le code ne fixe ni les modalités de recouvrement des créances fiscales étrangères ni les voies de recours du contribuable contre une mise en demeure d'assistance internationale, l'article 54 ne visant que l'échange d'informations."
+        }
+      ]
+    },
+    {
+      "slug": "code_travail_minimal",
+      "title": "Code du travail minimal (V4.0 — 106 articles)",
+      "cases_submitted": 60,
+      "cases_evaluated": 60,
+      "cost_usd": 0.00676,
+      "cache_hit_tokens": 156672,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 20,
+        "HORS_CHAMP": 32,
+        "JUGEABLE": 6,
+        "LACUNE_REELLE": 2
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R3-code_tra-017",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 33, 61, 65",
+          "lacune": "L'article 33 impose d'entendre le salarié avant sanction mais ne prévoit aucune notification du droit de se taire ni de droit à l'assistance, et l'article 61 supprime l'entretien préalable sans organiser de garantie équivalente pour les sanctions disciplinaires."
+        }
+      ]
+    },
+    {
+      "slug": "code_sante_minimal",
+      "title": "Code de la santé publique minimal (V2.0 — 60 articles)",
+      "cases_submitted": 2,
+      "cases_evaluated": 2,
+      "cost_usd": 0.00026,
+      "cache_hit_tokens": 8192,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 2
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_rural_minimal",
+      "title": "Code rural et de la pêche maritime minimal (V2.0 — 55 articles)",
+      "cases_submitted": 3,
+      "cases_evaluated": 3,
+      "cost_usd": 0.00037,
+      "cache_hit_tokens": 7040,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 3
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_activites_minimal",
+      "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.0 — 56 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_casf_minimal",
+      "title": "Code de l'action sociale et des familles minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_ceseda_minimal",
+      "title": "CESEDA (Étrangers et Asile) minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_cgct_minimal",
+      "title": "Code général des collectivités territoriales minimal (V3.1 — 57 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_cgfp_minimal",
+      "title": "Code général de la fonction publique minimal (V2.0 — 51 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_cja_minimal",
+      "title": "Code de justice administrative (CJA) minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_cjf_minimal",
+      "title": "Code des juridictions financières (CJF) minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_commande_publique_minimal",
+      "title": "Code de la commande publique minimal (V2.0 — 56 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_comofi_minimal",
+      "title": "Code monétaire et financier minimal (V2.0 — 62 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_conso_minimal",
+      "title": "Code de la consommation minimal (V3.0)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_cpce_minimal",
+      "title": "Code des postes et des communications électroniques minimal (V3.0 — 51 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_csi_minimal",
+      "title": "Code de la sécurité intérieure (CSI) minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_defense_minimal",
+      "title": "Code de la défense minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_douanes_minimal",
+      "title": "Code des douanes minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_education_minimal",
+      "title": "Code de l'éducation minimal (V2.0 — 56 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_energie_minimal",
+      "title": "Code de l'énergie minimal (V2.0 — 51 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_environnement_minimal",
+      "title": "Code de l'environnement minimal (V2.0 — 60 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_expropriation_minimal",
+      "title": "Code de l'expropriation minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_minier_minimal",
+      "title": "Code minier minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_patrimoine_minimal",
+      "title": "Code du patrimoine minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_pensions_minimal",
+      "title": "Code unique des pensions publiques, militaires & marins minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_pi_minimal",
+      "title": "Code de la propriété intellectuelle minimal (V2.0 — 57 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_secu_minimal",
+      "title": "Code de la sécurité sociale minimal (V3.0 — 62 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_transports_minimal",
+      "title": "Code des transports minimal (V2.0 — 60 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_commerce_minimal",
+      "title": "Code de commerce minimal (V2.0)",
+      "cases_submitted": 3,
+      "cases_evaluated": 3,
+      "cost_usd": 0.00068,
+      "cache_hit_tokens": 115456,
+      "status_counts": {
+        "JUGEABLE": 2,
+        "HORS_CHAMP": 1
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_urba_construction_minimal",
+      "title": "Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
+      "cases_submitted": 1,
+      "cases_evaluated": 1,
+      "cost_usd": 0.00017,
+      "cache_hit_tokens": 9344,
+      "status_counts": {
+        "HORS_CHAMP": 1
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_electoral_minimal",
+      "title": "Code électoral minimal",
+      "cases_submitted": 120,
+      "cases_evaluated": 120,
+      "cost_usd": 0.01322,
+      "cache_hit_tokens": 56320,
+      "status_counts": {
+        "JUGEABLE": 119,
+        "LACUNE_REELLE": 1
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    }
+  ]
+}

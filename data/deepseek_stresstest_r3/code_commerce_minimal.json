@@ -1,0 +1,37 @@
+{
+  "slug": "code_commerce_minimal",
+  "title": "Code de commerce minimal (V2.0)",
+  "cases_submitted": 3,
+  "cases_evaluated": 3,
+  "cost_usd": 0.00068,
+  "cache_hit_tokens": 115456,
+  "status_counts": {
+    "JUGEABLE": 2,
+    "HORS_CHAMP": 1
+  },
+  "critical_or_high_gaps_count": 0,
+  "critical_or_high_gaps": [],
+  "verdicts": [
+    {
+      "id": "R3-code_com-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_com-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_com-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 119",
+      "lacune": ""
+    }
+  ]
+}

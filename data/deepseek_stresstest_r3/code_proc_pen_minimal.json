@@ -1,0 +1,2140 @@
+{
+  "slug": "code_proc_pen_minimal",
+  "title": "Code de procédure pénale minimal",
+  "cases_submitted": 280,
+  "cases_evaluated": 280,
+  "cost_usd": 0.03338,
+  "cache_hit_tokens": 221184,
+  "status_counts": {
+    "JUGEABLE": 97,
+    "HORS_CHAMP": 112,
+    "LACUNE_REELLE": 69,
+    "CHOIX_POLITIQUE": 2
+  },
+  "critical_or_high_gaps_count": 23,
+  "critical_or_high_gaps": [
+    {
+      "id": "R3-code_pro-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 40, 41, 42, 49",
+      "lacune": "Le code minimal ne prévoit aucune procédure ni voie de recours (double degré) pour l'examen des requêtes en confusion de peines, ni ne désigne la juridiction compétente pour les incidents d'exécution."
+    },
+    {
+      "id": "R3-code_pro-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 40, 81",
+      "lacune": "Le code minimal impose l'information du droit de se taire en garde à vue (art. 20) mais ne prévoit pas expressément cette information devant le JLD statuant sur contrôle judiciaire ou ARSE dans le cadre d'une convocation par procès verbal."
+    },
+    {
+      "id": "R3-code_pro-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 41, 81",
+      "lacune": "Le code minimal ne prévoit pas l'information de la personne mise en examen du droit de se taire devant le JLD appelé à statuer sur la détention provisoire dans le cadre d'une instruction."
+    },
+    {
+      "id": "R3-code_pro-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62, 65",
+      "lacune": "Le code ne prévoit aucune voie de recours ni double degré de juridiction contre les décisions statuant sur les incidents contentieux d'exécution d'une peine de confiscation."
+    },
+    {
+      "id": "R3-code_pro-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 78",
+      "lacune": "Absence de régime spécifique de durée de la détention provisoire des mineurs après mise en accusation criminelle, l'article 42 ne distinguant pas selon la minorité et l'article 78 renvoyant au CJPM minimal sans préciser les plafonds applicables."
+    },
+    {
+      "id": "R3-code_pro-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 40",
+      "lacune": "Le code ne confère aucune compétence au procureur européen délégué pour décider du placement, du maintien ou de la modification du contrôle judiciaire, ni ne règle le régime de ces décisions."
+    },
+    {
+      "id": "R3-code_pro-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 81, VII",
+      "lacune": "L'article 81 VII prévoit l'information du tuteur ou curateur et la désignation d'un avocat, mais n'impose pas l'assistance obligatoire par un avocat durant la garde à vue d'un majeur protégé, contrairement à la solution constitutionnelle."
+    },
+    {
+      "id": "R3-code_pro-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 81, VII",
+      "lacune": "L'article 81 VII impose l'information du tuteur ou curateur sans délai, mais ne prévoit pas l'obligation d'aviser le curateur ou tuteur de la prolongation de la garde à vue ou de la notification de nouveaux faits, contrairement à la réserve constitutionnelle."
+    },
+    {
+      "id": "R3-code_pro-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 68",
+      "lacune": "Les articles 34 et 68 autorisent la visioconférence pour les audiences de prolongation de garde à vue et de détention provisoire sans prévoir le droit pour la personne détenue de s'opposer à son utilisation, sauf exceptions, ni l'information préalable, contrairement à la solution constitutionnelle."
+    },
+    {
+      "id": "R3-code_pro-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 63",
+      "lacune": "Le code ne régit pas le mandat de dépôt à effet différé ni son exécution provisoire, laissant sans cadre procédural la contestation de cette exécution."
+    },
+    {
+      "id": "R3-code_pro-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 35",
+      "lacune": "Le code protège les témoins anonymes et les enquêteurs sous numéro, mais ne régit pas la déposition sans révélation d'identité des personnels de services spécialisés ni la procédure applicable."
+    },
+    {
+      "id": "R3-code_pro-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code autorise la saisie et la vente rapide des biens saisis sans prévoir de procédure contradictoire d'audience pour contester l'aliénation par anticipation d'un bien immobilier."
+    },
+    {
+      "id": "R3-code_pro-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Aucune disposition ne permet au JLD ou à la chambre de l'instruction de refuser ou d'aménager la prolongation de la détention provisoire en raison de conditions de détention indignes, ni ne fixe de procédure de contrôle effectif de ces conditions."
+    },
+    {
+      "id": "R3-code_pro-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 interdit les fuites et permet au procureur de communiquer des éléments objectifs, mais ne prévoit aucune sanction ni procédure de constatation et de poursuite des violations du secret de l'enquête, notamment en cas de publication de photographies d'interpellation ou de déclarations de garde à vue."
+    },
+    {
+      "id": "R3-code_pro-130",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code ne prévoit aucune procédure ni contrôle juridictionnel du principe de spécialité lors de l'exécution d'un mandat d'arrêt européen ou d'une remise entre États membres."
+    },
+    {
+      "id": "R3-code_pro-166",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code ne prévoit aucun régime ni contrôle juridictionnel de l'isolement judiciaire en détention provisoire, alors que la décision attaquée porte précisément sur le maintien de cette mesure."
+    },
+    {
+      "id": "R3-code_pro-203",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 81",
+      "lacune": "Absence de disposition sur les modalités de convocation et de notification des avocats désignés, créant un vide procédural."
+    },
+    {
+      "id": "R3-code_pro-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13",
+      "lacune": "Absence de disposition sur la restitution des biens saisis non confisqués et sur les conditions de refus de restitution."
+    },
+    {
+      "id": "R3-code_pro-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 41, 42, 68",
+      "lacune": "Le code ne prévoit aucune procédure ni compétence pour contester les conditions de détention provisoire (requête devant le JLD ou la chambre de l'instruction), alors que l'article 10 ne vise que les mesures attentatoires aux libertés et l'article 42 le seul réexamen de la détention."
+    },
+    {
+      "id": "R3-code_pro-239",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 15",
+      "lacune": "Le code ne prévoit aucune procédure ni voie de recours contre les saisies pénales ordonnées en exécution d'une demande d'entraide judiciaire internationale."
+    },
+    {
+      "id": "R3-code_pro-240",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 15",
+      "lacune": "Le code ne prévoit aucune procédure ni voie de recours contre les saisies pénales ordonnées en exécution d'une demande d'entraide judiciaire internationale."
+    },
+    {
+      "id": "R3-code_pro-241",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 41, 42",
+      "lacune": "Le code ne prévoit aucune procédure ni juridiction compétente pour examiner une requête de détenu invoquant des conditions de détention inhumaines ou dégradantes (art. 803-8 CPP abrogé sans remplacement)."
+    },
+    {
+      "id": "R3-code_pro-256",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code ne prévoit pas l'exigence de réquisitions écrites et motivées du ministère public avant la saisine du JLD aux fins de placement en détention provisoire, ni la sanction de leur absence."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R3-code_pro-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 81, VII",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 59, 61",
+      "lacune": "Le code ne prévoit aucune règle sur la prestation de serment des témoins ni sur la dispense de serment du conjoint de l'accusé devant la cour d'assises."
+    },
+    {
+      "id": "R3-code_pro-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 68, 77",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 81 VII, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 56, 81 IV",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 81 IV",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 5",
+      "lacune": "Le code ne prévoit aucune sanction ni procédure permettant de condamner une partie civile pour constitution abusive ou action abusive devant le tribunal de police."
+    },
+    {
+      "id": "R3-code_pro-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 53",
+      "lacune": "Le code ne prévoit pas de régime des frais irrépétibles devant les juridictions pénales, ni les conditions de leur remboursement."
+    },
+    {
+      "id": "R3-code_pro-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 68, 77",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 40, 41, 42, 49",
+      "lacune": "Le code minimal ne prévoit aucune procédure ni voie de recours (double degré) pour l'examen des requêtes en confusion de peines, ni ne désigne la juridiction compétente pour les incidents d'exécution."
+    },
+    {
+      "id": "R3-code_pro-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46, 48",
+      "lacune": "Le code minimal fixe un délai unique de trente jours pour les observations avant règlement sans prévoir de régime spécifique ni de limitation des droits des parties en fin d'information pour les infractions de presse (injure/diffamation publiques)."
+    },
+    {
+      "id": "R3-code_pro-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 40, 81",
+      "lacune": "Le code minimal impose l'information du droit de se taire en garde à vue (art. 20) mais ne prévoit pas expressément cette information devant le JLD statuant sur contrôle judiciaire ou ARSE dans le cadre d'une convocation par procès verbal."
+    },
+    {
+      "id": "R3-code_pro-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 41, 81",
+      "lacune": "Le code minimal ne prévoit pas l'information de la personne mise en examen du droit de se taire devant le JLD appelé à statuer sur la détention provisoire dans le cadre d'une instruction."
+    },
+    {
+      "id": "R3-code_pro-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32, 81",
+      "lacune": "Le code minimal protège la confidentialité des échanges avocat-client (art. 32, 81) mais ne régit pas les modalités de communication entre la personne détenue et son avocat (courrier, parloir, téléphone) relevant du code pénitentiaire minimal."
+    },
+    {
+      "id": "R3-code_pro-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code ne prévoit aucune procédure ni délai pour statuer sur la restitution des objets placés sous main de justice lorsque la juridiction saisie a épuisé sa compétence sans statuer."
+    },
+    {
+      "id": "R3-code_pro-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 81 VII",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62, 65",
+      "lacune": "Le code ne prévoit aucune voie de recours ni double degré de juridiction contre les décisions statuant sur les incidents contentieux d'exécution d'une peine de confiscation."
+    },
+    {
+      "id": "R3-code_pro-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 56, 58",
+      "lacune": "Le code ne prévoit aucune procédure dérogatoire ni délai de prescription spécifique pour les délits de presse, laissant un vide pour l'application des règles de comparution immédiate et de CRPC à ces infractions."
+    },
+    {
+      "id": "R3-code_pro-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 81 IV",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 81, VII",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-057",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 81, VII",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 78",
+      "lacune": "Absence de régime spécifique de durée de la détention provisoire des mineurs après mise en accusation criminelle, l'article 42 ne distinguant pas selon la minorité et l'article 78 renvoyant au CJPM minimal sans préciser les plafonds applicables."
+    },
+    {
+      "id": "R3-code_pro-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 40",
+      "lacune": "Le code ne confère aucune compétence au procureur européen délégué pour décider du placement, du maintien ou de la modification du contrôle judiciaire, ni ne règle le régime de ces décisions."
+    },
+    {
+      "id": "R3-code_pro-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 33, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 65",
+      "lacune": "Le code ne prévoit pas l'imputation de la durée d'une interdiction ordonnée dans le cadre d'un contrôle judiciaire sur une peine d'interdiction devenue définitive."
+    },
+    {
+      "id": "R3-code_pro-070",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 81, VII",
+      "lacune": "L'article 81 VII prévoit l'information du tuteur ou curateur et la désignation d'un avocat, mais n'impose pas l'assistance obligatoire par un avocat durant la garde à vue d'un majeur protégé, contrairement à la solution constitutionnelle."
+    },
+    {
+      "id": "R3-code_pro-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 81, VII",
+      "lacune": "L'article 81 VII impose l'information du tuteur ou curateur sans délai, mais ne prévoit pas l'obligation d'aviser le curateur ou tuteur de la prolongation de la garde à vue ou de la notification de nouveaux faits, contrairement à la réserve constitutionnelle."
+    },
+    {
+      "id": "R3-code_pro-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 68",
+      "lacune": "Les articles 34 et 68 autorisent la visioconférence pour les audiences de prolongation de garde à vue et de détention provisoire sans prévoir le droit pour la personne détenue de s'opposer à son utilisation, sauf exceptions, ni l'information préalable, contrairement à la solution constitutionnelle."
+    },
+    {
+      "id": "R3-code_pro-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 63",
+      "lacune": "Le code ne régit pas le mandat de dépôt à effet différé ni son exécution provisoire, laissant sans cadre procédural la contestation de cette exécution."
+    },
+    {
+      "id": "R3-code_pro-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "Le code renvoie la prescription de l'action civile au Code civil minimal sans fixer de règle propre pour la diffamation portant sur des faits susceptibles de qualification pénale."
+    },
+    {
+      "id": "R3-code_pro-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 ouvre un appel général sans préciser si l'accusé peut limiter son appel à la décision sur la peine, ni encadrer l'appel incident du ministère public."
+    },
+    {
+      "id": "R3-code_pro-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 59",
+      "lacune": "Le code ne prévoit pas la prestation de serment des personnes entendues en vertu du pouvoir discrétionnaire du président de la cour d'assises, ni les conséquences de son absence."
+    },
+    {
+      "id": "R3-code_pro-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 35",
+      "lacune": "Le code protège les témoins anonymes et les enquêteurs sous numéro, mais ne régit pas la déposition sans révélation d'identité des personnels de services spécialisés ni la procédure applicable."
+    },
+    {
+      "id": "R3-code_pro-089",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code autorise la saisie et la vente rapide des biens saisis sans prévoir de procédure contradictoire d'audience pour contester l'aliénation par anticipation d'un bien immobilier."
+    },
+    {
+      "id": "R3-code_pro-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-094",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 44, 46, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-098",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-100",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-102",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 53, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Aucune disposition ne permet au JLD ou à la chambre de l'instruction de refuser ou d'aménager la prolongation de la détention provisoire en raison de conditions de détention indignes, ni ne fixe de procédure de contrôle effectif de ces conditions."
+    },
+    {
+      "id": "R3-code_pro-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 32, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 interdit les fuites et permet au procureur de communiquer des éléments objectifs, mais ne prévoit aucune sanction ni procédure de constatation et de poursuite des violations du secret de l'enquête, notamment en cas de publication de photographies d'interpellation ou de déclarations de garde à vue."
+    },
+    {
+      "id": "R3-code_pro-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-111",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-117",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-118",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-121",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-122",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-124",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-125",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-126",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-127",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-128",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-130",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code ne prévoit aucune procédure ni contrôle juridictionnel du principe de spécialité lors de l'exécution d'un mandat d'arrêt européen ou d'une remise entre États membres."
+    },
+    {
+      "id": "R3-code_pro-131",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-132",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-133",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 81",
+      "lacune": "Le code ne prévoit pas l'information du prévenu, à l'ouverture des débats, de son droit de faire des déclarations, de répondre aux questions ou de se taire."
+    },
+    {
+      "id": "R3-code_pro-134",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-135",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-136",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-137",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 impose le relevé ADN sans prévoir les conditions d'effacement ou de contestation de l'inscription au FNAEG."
+    },
+    {
+      "id": "R3-code_pro-138",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 23, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 57, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-142",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 40, 41, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-143",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-144",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 45, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-146",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-148",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 18, 19, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-150",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 23",
+      "lacune": "Le code ne définit pas la notion de perquisition ni les conditions d'introduction des enquêteurs dans un lieu privé sans assentiment, laissant incertaine la qualification de l'accès aux locaux professionnels."
+    },
+    {
+      "id": "R3-code_pro-152",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-153",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "Le code ne prévoit pas de procédure de contestation ni de délai pour l'ordonnance de destruction d'un bien saisi, ni les modalités de recours contre cette mesure."
+    },
+    {
+      "id": "R3-code_pro-154",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-155",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-156",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "Le code ne précise pas les droits des tiers sur les biens saisis ni les conditions de recevabilité de leur recours contre les mesures conservatoires."
+    },
+    {
+      "id": "R3-code_pro-157",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-158",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50",
+      "lacune": "L'article 50 ne précise pas si l'absence de signature d'un procès-verbal de perquisition constitue une irrégularité formelle sans grief ou une nullité substantielle."
+    },
+    {
+      "id": "R3-code_pro-159",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-160",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-161",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-162",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-163",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-164",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-165",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 53, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-166",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code ne prévoit aucun régime ni contrôle juridictionnel de l'isolement judiciaire en détention provisoire, alors que la décision attaquée porte précisément sur le maintien de cette mesure."
+    },
+    {
+      "id": "R3-code_pro-167",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-168",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-170",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-172",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 81",
+      "lacune": "Le code ne règle pas la délivrance de permis de communiquer aux collaborateurs d'avocat ni les modalités d'accès de ces derniers au détenu."
+    },
+    {
+      "id": "R3-code_pro-173",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-175",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 23, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-178",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "Le code ne fixe pas l'étendue de l'effet dévolutif de l'appel incident du ministère public et de la partie civile sur les dispositions civiles."
+    },
+    {
+      "id": "R3-code_pro-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 23",
+      "lacune": "Le code ne prévoit pas l'autorisation préalable du JLD ou du procureur pour la fouille d'un sac poubelle sur la voie publique en enquête préliminaire, alors que la Cour de cassation exige un contrôle judiciaire."
+    },
+    {
+      "id": "R3-code_pro-182",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-183",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-184",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-185",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-186",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-187",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-188",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-189",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-190",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-191",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 3, 37, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-192",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-193",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-194",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-196",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 56, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-197",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 59, 61, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-198",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-200",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-201",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 61",
+      "lacune": "Absence de disposition sur les voies de recours contre les arrêts de la chambre criminelle statuant sur pourvoi (art. 567-1-1 CPP abrogé non remplacé)."
+    },
+    {
+      "id": "R3-code_pro-202",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-203",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 81",
+      "lacune": "Absence de disposition sur les modalités de convocation et de notification des avocats désignés, créant un vide procédural."
+    },
+    {
+      "id": "R3-code_pro-204",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "Absence de disposition sur la recevabilité des mémoires personnels en défense devant la Cour de cassation (art. 585 CPP abrogé non remplacé)."
+    },
+    {
+      "id": "R3-code_pro-205",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-206",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "Absence de disposition sur les modalités de contestation des décisions de remise à l'AGRASC aux fins d'affectation."
+    },
+    {
+      "id": "R3-code_pro-207",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13",
+      "lacune": "Absence de disposition sur la restitution des biens saisis non confisqués et sur les conditions de refus de restitution."
+    },
+    {
+      "id": "R3-code_pro-209",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "Absence de disposition sur les délais et voies de recours contre les décisions du juge de l'application des peines."
+    },
+    {
+      "id": "R3-code_pro-210",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "Absence de disposition sur l'obligation de motivation des décisions de mainlevée de saisie pénale."
+    },
+    {
+      "id": "R3-code_pro-211",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38, 45",
+      "lacune": "Le code ne fixe aucun délai maximal pour que la chambre de l'instruction statue sur les appels autres que ceux relatifs à la détention provisoire (ex. appel d'une ordonnance de mise en examen ou de contrôle judiciaire), l'article 45 ne visant que la détention provisoire."
+    },
+    {
+      "id": "R3-code_pro-212",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-213",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-214",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-215",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-216",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-217",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-218",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-219",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-220",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 61, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-221",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 50, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 41, 42, 68",
+      "lacune": "Le code ne prévoit aucune procédure ni compétence pour contester les conditions de détention provisoire (requête devant le JLD ou la chambre de l'instruction), alors que l'article 10 ne vise que les mesures attentatoires aux libertés et l'article 42 le seul réexamen de la détention."
+    },
+    {
+      "id": "R3-code_pro-223",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 50, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-224",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 50, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-225",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 33, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-226",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 50, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-227",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 7, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-228",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 33, 44",
+      "lacune": "Le code ne fixe aucun délai ni procédure de contestation des décisions de saisie pénale (appel devant la chambre de l'instruction), l'article 13 ne régissant que le gel et la saisie immédiate sans voie de recours dédiée."
+    },
+    {
+      "id": "R3-code_pro-229",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-230",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 3, 7, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-231",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 48, 71",
+      "lacune": "Le code ne fixe aucun délai ni formalisme pour le dépôt des mémoires devant la chambre de l'instruction, laissant sans réponse la recevabilité d'un mémoire transmis par messagerie électronique la veille de l'audience."
+    },
+    {
+      "id": "R3-code_pro-232",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 17, 18, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-234",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 33, 50",
+      "lacune": "Le code ne prévoit aucune procédure ni délai de restitution des biens saisis lorsque la saisie est annulée par une décision définitive."
+    },
+    {
+      "id": "R3-code_pro-235",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-236",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 36, 48",
+      "lacune": "Le code ne règle ni le point de départ ni les modalités de computation du délai de requête en nullité lorsqu'un mandat d'arrêt est exécuté à l'étranger avant l'extradition et la mise en examen."
+    },
+    {
+      "id": "R3-code_pro-237",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-238",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-239",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 15",
+      "lacune": "Le code ne prévoit aucune procédure ni voie de recours contre les saisies pénales ordonnées en exécution d'une demande d'entraide judiciaire internationale."
+    },
+    {
+      "id": "R3-code_pro-240",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 15",
+      "lacune": "Le code ne prévoit aucune procédure ni voie de recours contre les saisies pénales ordonnées en exécution d'une demande d'entraide judiciaire internationale."
+    },
+    {
+      "id": "R3-code_pro-241",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 41, 42",
+      "lacune": "Le code ne prévoit aucune procédure ni juridiction compétente pour examiner une requête de détenu invoquant des conditions de détention inhumaines ou dégradantes (art. 803-8 CPP abrogé sans remplacement)."
+    },
+    {
+      "id": "R3-code_pro-242",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 62",
+      "lacune": "Le code ne fixe aucun délai ni formalisme pour l'appel d'une ordonnance de rejet de demande de mise en liberté, ni ne précise la forme de la déclaration d'appel d'un détenu."
+    },
+    {
+      "id": "R3-code_pro-243",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 42, 53",
+      "lacune": "Le code ne prévoit pas expressément que le mis en examen doit avoir la parole en dernier devant le JLD lors du débat contradictoire sur la prolongation de la détention provisoire."
+    },
+    {
+      "id": "R3-code_pro-244",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-245",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 19, 57",
+      "lacune": "Le code ne règle pas le sort de l'arme personnelle d'un fonctionnaire de police interpellé en flagrance, ni les conditions de sa restitution ou de sa saisie."
+    },
+    {
+      "id": "R3-code_pro-246",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-247",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-248",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code ne prévoit aucun délai minimal entre la convocation et le débat contradictoire devant le JLD sur la prolongation de la détention provisoire, permettant une convocation le jour même."
+    },
+    {
+      "id": "R3-code_pro-249",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 5",
+      "lacune": "Le code ne prévoit pas les modalités de constitution de partie civile d'une association dans une procédure pénale, ni les conditions de recevabilité de son action."
+    },
+    {
+      "id": "R3-code_pro-250",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 37",
+      "lacune": "Le code ne précise pas les règles de compétence et de procédure applicables aux accidents maritimes et à l'éventuelle responsabilité pénale de l'armateur ou du capitaine."
+    },
+    {
+      "id": "R3-code_pro-251",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 81",
+      "lacune": "Le code ne fixe aucun délai ni formalisme de convocation de l'avocat aux audiences de prolongation de détention provisoire devant le JLD, laissant sans cadre la régularité de cette convocation."
+    },
+    {
+      "id": "R3-code_pro-252",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-253",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-254",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-255",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "Le code prévoit la constitution de partie civile par déclaration numérique sans fixer de régime de consignation ni de sanction d'irrecevabilité en cas de défaut de paiement."
+    },
+    {
+      "id": "R3-code_pro-256",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code ne prévoit pas l'exigence de réquisitions écrites et motivées du ministère public avant la saisine du JLD aux fins de placement en détention provisoire, ni la sanction de leur absence."
+    },
+    {
+      "id": "R3-code_pro-257",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "Le code organise la saisie conservatoire des avoirs criminels mais ne fixe aucune procédure ni délai de restitution des biens saisis ni de recours contre la décision de saisie ou de refus de restitution."
+    },
+    {
+      "id": "R3-code_pro-258",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50",
+      "lacune": "Le code ne règle pas le sort des procès-verbaux de constat douaniers annulés pour irrégularité, ni la possibilité de régularisation ou de saisine du JLD a posteriori."
+    },
+    {
+      "id": "R3-code_pro-259",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "Le code ne prévoit aucune procédure ni délai de restitution des biens saisis ni de recours contre une ordonnance de refus de restitution."
+    },
+    {
+      "id": "R3-code_pro-260",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-261",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne prévoit pas la procédure de consultation préalable de l'État d'exécution pour obtenir l'assurance du retour de la personne condamnée, ni les modalités de contrôle de cette garantie."
+    },
+    {
+      "id": "R3-code_pro-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-263",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-264",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-265",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-266",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-267",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-269",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 67",
+      "lacune": "L'article 3 ne prévoit pas de délai pour statuer sur les demandes d'indemnisation des parties civiles après un arrêt de la cour d'assises, ni les modalités de renvoi à une audience ultérieure."
+    },
+    {
+      "id": "R3-code_pro-270",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-271",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 53",
+      "lacune": "Le code ne règle pas la recevabilité de la constitution de partie civile en appel ni la possibilité d'un arrêt civil distinct de l'arrêt pénal."
+    },
+    {
+      "id": "R3-code_pro-272",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-273",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-274",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-275",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-276",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-277",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 53",
+      "lacune": "Le code ne prévoit pas la recevabilité des constitutions de partie civile des associations et organismes sociaux en matière de délit d'emploi d'étranger."
+    },
+    {
+      "id": "R3-code_pro-278",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-279",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R3-code_pro-280",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code ne fixe pas le régime de recevabilité des moyens nouveaux invoqués pour la première fois devant la Cour de cassation ni le caractère d'ordre public du principe ne bis in idem."
+    }
+  ]
+}
