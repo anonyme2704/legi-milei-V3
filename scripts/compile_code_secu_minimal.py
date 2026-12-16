@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de la sécurité sociale minimal (V2.0 — 60 articles) ».
+Compilateur du « Code de la sécurité sociale minimal (V3.0 — 62 articles) ».
 Remplace les 7 338 articles (1 167 435 mots) du Code de la sécurité sociale en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 14 exigences UE dans les
 5 actes CELLAR téléchargés, blindage Préambule 1946 (loi ordinaire/LFSS) et 12 tests exécutables.
@@ -76,6 +76,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.37 & 39: concurrence AT-MP & allocation unique de solidarité", "AT-MP" in amap[37] and "RSA" in amap[39] and "inactivité" in amap[39], "Travailler paie toujours plus")
     check("Art.47 & 48: CSG salariale 6,6 % & fusion URSSAF/DGFiP", "6,6 %" in amap[47] and "DGFiP" in amap[48], "Allègement fiche de paie")
     check("Art.49 à 51: rescrit social 30j, contrôle PME 3 mois & sursis paiement", "trente jours" in amap[49] and "trois mois" in amap[50] and "suspend de plein droit" in amap[51], "Art. 16 DDHC")
+    check("Art.51: compétence pôle social TJ et juge administratif", "pôle social du tribunal judiciaire" in amap[51] and "juge administratif" in amap[51] and "tarification" in amap[51], "Répartition contentieuse")
     check("Art.59: abrogation des 7 338 articles du Code de la sécurité sociale", "7 338 articles" in amap[59], "Compression -99,18 %")
     return tests
 
@@ -132,7 +133,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code de la sécurité sociale minimal (V2.0 — 60 articles)",
+        "title": "Code de la sécurité sociale minimal (V3.0 — 62 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -168,7 +169,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code de la sécurité sociale minimal (V2.0 — 60 articles)",
+        "# Code de la sécurité sociale minimal (V3.0 — 62 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -184,7 +185,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CODE DE LA SÉCURITÉ SOCIALE MINIMAL (V1.0) ========")
+    print("\n======== COMPILATION CODE DE LA SÉCURITÉ SOCIALE MINIMAL (V3.0) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

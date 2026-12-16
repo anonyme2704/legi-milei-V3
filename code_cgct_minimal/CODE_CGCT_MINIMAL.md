@@ -1,8 +1,8 @@
-# Code général des collectivités territoriales (CGCT) minimal (V3.0 — 57 articles)
+# Code général des collectivités territoriales (CGCT) minimal (V3.1 — 57 articles)
 
 > **Avant (LEGI)** : `6,547` articles · `849,996` mots  
-> **Après (Code minimal)** : **`57` articles** (`-99.13 %`) · **`3,183` mots** (`-99.63 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`9/9` exigences UE ancrées** · `11` facultés libérales · `12/12` tests PASS  
+> **Après (Code minimal)** : **`57` articles** (`-99.13 %`) · **`3,227` mots** (`-99.62 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`9/9` exigences UE ancrées** · `11` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 72, 72-1, 72-2, 73, 74, 88-3 Const. ; Art. 4, 14, 15, 16, 17 DDHC)
 
 ## Livre I — Libre administration, subsidiarité et démocratie directe
@@ -167,11 +167,11 @@ Le maire assure la tranquillité, la sécurité et la salubrité publiques sur l
 
 - **Base** : Art. 72 Const. ; Sécurité de proximité
 
-### Article 27 — Fin de la tarification sociale arbitraire imposée par l'État *(`Constitution + Souplesse`)*
+### Article 27 — Fin de la tarification sociale arbitraire et compétence juridictionnelle des SPIC *(`Constitution + Souplesse`)*
 
-Les collectivités fixent librement les tarifs de leurs services publics locaux (eau, déchets, stationnement, cantines, équipements), les services industriels et commerciaux devant être équilibrés en recettes et en dépenses par la redevance des usagers.
+Les collectivités fixent librement les tarifs de leurs services publics locaux (eau, déchets, stationnement, cantines, équipements), les services publics industriels et commerciaux devant être équilibrés en recettes et en dépenses par la redevance des usagers. Les litiges individuels entre un service public industriel et commercial (eau, assainissement, redevance d'enlèvement des ordures ménagères) et ses usagers relèvent du juge judiciaire ; les litiges relatifs à l'organisation du service, aux actes réglementaires et aux taxes fiscales relèvent du juge administratif.
 
-- **Base** : Art. 72 Constitution ; Vérité des prix des services locaux
+- **Base** : Art. 72 Constitution ; Vérité des prix des services locaux ; Répartition juge judiciaire / juge administratif
 
 ### Article 28 — État civil simplifié et numérique *(`Souplesse libérale`)*
 

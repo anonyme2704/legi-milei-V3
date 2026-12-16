@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16 12:55:55",
-  "title": "Code de la sécurité sociale minimal (V2.0 — 60 articles)",
+  "generated_at": "2026-12-16 21:31:13",
+  "title": "Code de la sécurité sociale minimal (V3.0 — 62 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 62,
-    "words_count": 3547,
+    "words_count": 3606,
     "broken_internal_refs": [],
     "internal_edges_count": 10,
     "typos": [],
@@ -12,7 +12,7 @@
     "eu_requirements_ok": 14,
     "eu_requirements_anchored": 14,
     "eu_flexibilities_used": 12,
-    "executable_tests_passed": 12,
+    "executable_tests_passed": 13,
     "nature_breakdown": {
       "Constitution": 15,
       "Constitution + Souplesse": 11,
@@ -29,8 +29,8 @@
     "new_articles": 62,
     "articles_reduction_pct": 99.16,
     "old_words": 1167435,
-    "new_words": 3547,
-    "words_reduction_pct": 99.7,
+    "new_words": 3606,
+    "words_reduction_pct": 99.69,
     "reading_time_old_hours": 88.4,
     "reading_time_new_minutes": 16.0
   },
@@ -505,6 +505,11 @@
       "name": "Art.49 à 51: rescrit social 30j, contrôle PME 3 mois & sursis paiement",
       "passed": true,
       "detail": "Art. 16 DDHC"
+    },
+    {
+      "name": "Art.51: compétence pôle social TJ et juge administratif",
+      "passed": true,
+      "detail": "Répartition contentieuse"
     },
     {
       "name": "Art.59: abrogation des 7 338 articles du Code de la sécurité sociale",
@@ -1084,13 +1089,13 @@
     {
       "num": 51,
       "livre": "Livre V — Financement allégé, droits face à l'URSSAF et transition",
-      "titre": "Sursis de paiement de plein droit et recours effectif",
+      "titre": "Compétence juridictionnelle, sursis de paiement de plein droit et recours effectif",
       "nature": "Constitution",
-      "base": "Art. 16 DDHC ; Fin de l'obligation de payer avant de contester",
-      "texte": "Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'au jugement de première instance, sauf en cas de travail dissimulé, d'abus de droit ou de risque de non-recouvrement constaté par le juge des référés. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.",
+      "base": "Art. 16 DDHC ; Fin de l'obligation de payer avant de contester ; Pôle social TJ / juge administratif",
+      "texte": "Les litiges individuels relatifs aux prestations, aux cotisations et à leur recouvrement, à l'incapacité, à la tarification des accidents du travail et maladies professionnelles ainsi qu'à la responsabilité des organismes de sécurité sociale et assureurs agréés relèvent du pôle social du tribunal judiciaire. Les litiges relatifs aux actes réglementaires et aux autorisations ou agréments publics relèvent du juge administratif. Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'au jugement de première instance, sauf en cas de travail dissimulé, d'abus de droit ou de risque de non-recouvrement constaté par le juge des référés. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.",
       "titre_section": "Livre V — Financement allégé, droits face à l'URSSAF et transition",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Art. 16 DDHC ; Fin de l'obligation de payer avant de contester"
+      "surtranspositions_supprimees": "Art. 16 DDHC ; Fin de l'obligation de payer avant de contester ; Pôle social TJ / juge administratif"
     },
     {
       "num": 52,

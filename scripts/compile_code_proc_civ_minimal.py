@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code de procédure civile minimal (V2.0 — 60 articles)."""
+"""Compilateur du Code de procédure civile minimal (V3.0 — 60 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -40,6 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.22, 25 & 28: délai 6 mois, expertise 4 mois & proximité 60j", "six mois" in amap[22] and "quatre mois" in amap[25] and "soixante jours" in amap[28], "Célérité civile")
     check("Art.31, 36 & 37: injonction 15j, exécution provisoire & frais réels avocat", "quinze jours" in amap[31] and "exécutoires à titre provisoire" in amap[36] and "honoraires" in amap[37], "Efficacité jugement")
     check("Art.47, 48 & 50: médiation 15j & arbitrage/exequatur 15j", "quinze jours" in amap[47] and "autonome" in amap[48] and "exequatur" in amap[50], "Amiable & arbitrage")
+    check("Art.44: retrait du rôle, réinscription et péremption en cassation", "retrait du rôle" in amap[44] and "conséquences manifestement excessives" in amap[44] and "réinscription" in amap[44] and "péremption" in amap[44], "Cour de cassation")
     check("Art.56 & 59: open data décisions & abrogation 2 027 articles", "données ouvertes" in amap[56] and "2 027 articles" in amap[59], "Transparence & abrogation")
     return tests
 
@@ -66,16 +67,16 @@ def main() -> int:
         ok = anc_ok and not missing; eu_anchored += int(anc_ok); eu_ok += int(ok)
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
-    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 6) else "FAIL"
-    payload = {"title": "Code de procédure civile minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 7) else "FAIL"
+    payload = {"title": "Code de procédure civile minimal", "version": "V3.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_proc_civ_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code de procédure civile minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code de procédure civile minimal (V3.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")
         md.append(f"### Article {a['num']} — {a['titre']}\n*{a['nature']} · {a['base']}*\n\n{a['texte']}\n")
     (OUT_DIR / "CODE_PROC_CIV_MINIMAL.md").write_text("\n".join(md), encoding="utf-8")
-    print(f"CPC: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/6 | broken={broken}")
+    print(f"CPC: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/7 | broken={broken}")
     for e in eu_details:
         if not e["ok"]: print(f"  ECHEC {e['id']} ancre={e['ancre_trouvee']} manquants={e['mots_manquants']}")
     return 0 if status == "PASS" else 1

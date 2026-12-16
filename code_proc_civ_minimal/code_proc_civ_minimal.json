@@ -1,14 +1,14 @@
 {
   "title": "Code de procédure civile minimal",
-  "version": "V2.0",
-  "generated_at": "2026-12-16 13:16",
+  "version": "V3.0",
+  "generated_at": "2026-12-16 21:31",
   "before_after": {
     "old_articles": 2027,
     "new_articles": 60,
     "articles_reduction_pct": 97.04,
     "old_words": 195000,
-    "new_words": 2617,
-    "words_reduction_pct": 98.66
+    "new_words": 2700,
+    "words_reduction_pct": 98.62
   },
   "compiler_checks": {
     "status": "PASS",
@@ -19,7 +19,7 @@
     "eu_requirements_total": 4,
     "eu_anchors_verified": 4,
     "eu_flexibilities_used": 10,
-    "executable_tests_passed": 6,
+    "executable_tests_passed": 7,
     "nature_breakdown": {
       "Constitutionnel": 10,
       "Souverain": 47,
@@ -244,6 +244,11 @@
       "name": "Art.47, 48 & 50: médiation 15j & arbitrage/exequatur 15j",
       "passed": true,
       "detail": "Amiable & arbitrage"
+    },
+    {
+      "name": "Art.44: retrait du rôle, réinscription et péremption en cassation",
+      "passed": true,
+      "detail": "Cour de cassation"
     },
     {
       "name": "Art.56 & 59: open data décisions & abrogation 2 027 articles",
@@ -736,10 +741,10 @@
     {
       "num": 44,
       "livre": "Livre III — Voies de recours, médiation & arbitrage",
-      "titre": "Pourvoi en cassation et filtrage des pourvois sérieux",
+      "titre": "Pourvoi en cassation, filtrage et retrait du rôle",
       "nature": "Constitutionnel",
-      "base": "Unité de la jurisprudence",
-      "texte": "Le pourvoi en cassation est formé dans un délai de deux mois pour violation de la loi ou excès de pouvoir. La Cour de cassation écarte par décision brève les pourvois ne soulevant aucune question juridique sérieuse et peut statuer directement au fond pour mettre fin au litige.",
+      "base": "Unité de la jurisprudence ; Retrait du rôle et péremption en cassation",
+      "texte": "Le pourvoi en cassation est formé dans un délai de deux mois pour violation de la loi ou excès de pouvoir. La Cour de cassation écarte par décision brève les pourvois ne soulevant aucune question juridique sérieuse et peut statuer directement au fond pour mettre fin au litige. Lorsque le demandeur au pourvoi ne justifie pas avoir exécuté la décision attaquée, le premier président de la Cour de cassation ou son délégué peut ordonner le retrait du rôle de l'affaire, à moins que l'exécution ne soit de nature à entraîner des conséquences manifestement excessives ou que le demandeur ne soit dans l'impossibilité d'exécuter ; la réinscription au rôle est autorisée sur justification de l'exécution. Le premier président ou son délégué est également compétent pour constater la péremption de l'instance en cassation.",
       "titre_section": "Livre III — Voies de recours, médiation & arbitrage",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

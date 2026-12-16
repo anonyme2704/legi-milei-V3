@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code général des collectivités territoriales (CGCT) minimal (V3.0 — 57 articles, 5 Livres).
+Code général des collectivités territoriales (CGCT) minimal (V3.1 — 57 articles, 5 Livres).
 Remplace les 6 547 articles (849 996 mots) du CGCT en vigueur.
 100 % compatible avec le socle UE (2011/85 Cadres budgétaires, 2019/1024 Open Data, 94/80 Vote municipal UE)
 et 100 % adoptable par simple loi ordinaire sans révision constitutionnelle
@@ -332,12 +332,14 @@ ARTICLES: list[dict] = [
     {
         "num": 27,
         "livre": "Livre III — Services publics locaux libres et police de proximité",
-        "titre": "Fin de la tarification sociale arbitraire imposée par l'État",
+        "titre": "Fin de la tarification sociale arbitraire et compétence juridictionnelle des SPIC",
         "nature": "Constitution + Souplesse",
-        "base": "Art. 72 Constitution ; Vérité des prix des services locaux",
+        "base": "Art. 72 Constitution ; Vérité des prix des services locaux ; Répartition juge judiciaire / juge administratif",
         "texte": (
             "Les collectivités fixent librement les tarifs de leurs services publics locaux (eau, déchets, stationnement, cantines, équipements), "
-            "les services industriels et commerciaux devant être équilibrés en recettes et en dépenses par la redevance des usagers."
+            "les services publics industriels et commerciaux devant être équilibrés en recettes et en dépenses par la redevance des usagers. "
+            "Les litiges individuels entre un service public industriel et commercial (eau, assainissement, redevance d'enlèvement des ordures ménagères) et ses usagers relèvent du juge judiciaire ; "
+            "les litiges relatifs à l'organisation du service, aux actes réglementaires et aux taxes fiscales relèvent du juge administratif."
         ),
     },
     {

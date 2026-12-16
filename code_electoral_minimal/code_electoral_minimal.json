@@ -1,14 +1,14 @@
 {
   "title": "Code électoral minimal",
-  "version": "V3.0",
-  "generated_at": "2026-12-16 21:22",
+  "version": "V3.1",
+  "generated_at": "2026-12-16 21:31",
   "before_after": {
     "old_articles": 1213,
     "new_articles": 55,
     "articles_reduction_pct": 95.47,
     "old_words": 135185,
-    "new_words": 2172,
-    "words_reduction_pct": 98.39
+    "new_words": 2299,
+    "words_reduction_pct": 98.3
   },
   "compiler_checks": {
     "status": "PASS",
@@ -19,7 +19,7 @@
     "eu_requirements_total": 4,
     "eu_anchors_verified": 4,
     "eu_flexibilities_used": 10,
-    "executable_tests_passed": 6,
+    "executable_tests_passed": 7,
     "nature_breakdown": {
       "Constitution": 24,
       "Plancher UE": 3,
@@ -257,6 +257,11 @@
       "name": "Art.41, 51 & 54: Art. 59 CC, stabilité 12 mois & abrogation hors LO",
       "passed": true,
       "detail": "Loyauté démocratique"
+    },
+    {
+      "name": "Art.1, 4 & 6: domicile 6 mois, militaires mutés, qualité à agir & dénonciation 3j cassation",
+      "passed": true,
+      "detail": "Contentieux listes électorales"
     }
   ],
   "articles": [
@@ -266,7 +271,7 @@
       "titre": "Suffrage universel, égal et secret (Art. 3 Constitution)",
       "nature": "Constitution",
       "base": "Art. 3 Constitution",
-      "texte": "Conformément à l'article 3 de la Constitution, le suffrage est toujours universel, égal et secret. Sont électeurs tous les nationaux français majeurs jouissant de leurs droits civils et politiques.",
+      "texte": "Conformément à l'article 3 de la Constitution, le suffrage est toujours universel, égal et secret. Sont électeurs tous les nationaux français majeurs jouissant de leurs droits civils et politiques et inscrits sur la liste électorale de la commune où ils ont leur domicile réel ou résident depuis six mois au moins.",
       "titre_section": "Livre I — Suffrage universel, listes électorales et droits européens",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -300,10 +305,10 @@
     {
       "num": 4,
       "livre": "Livre I — Suffrage universel, listes électorales et droits européens",
-      "titre": "Répertoire électoral unique (REU) automatisé et fiable",
+      "titre": "Répertoire électoral unique (REU), rattachement communal et personnels mutés",
       "nature": "Souplesse libérale",
-      "base": "Inscription automatique à 18 ans et radiation instantanée des décès/doublons",
-      "texte": "Un répertoire électoral unique national tenu par l'INSEE inscrit automatiquement tout citoyen à sa majorité et actualise en temps réel les changements de domicile et radiations, sans commission municipale papier lourde.",
+      "base": "Inscription automatique à 18 ans, domicile réel ou résidence 6 mois, militaires et agents mutés",
+      "texte": "Un répertoire électoral unique national tenu par l'INSEE inscrit automatiquement tout citoyen à sa majorité et actualise en temps réel les changements de domicile et radiations, sans commission municipale papier lourde. L'inscription sur la liste électorale d'une commune repose sur le domicile réel ou une résidence effective d'au moins six mois ; les militaires et agents publics faisant l'objet d'une mutation ou d'un changement d'affectation, ainsi que les membres de leur famille demeurant avec eux, peuvent s'inscrire sans condition de durée de résidence, y compris hors délai jusqu'au dixième jour précédant le scrutin.",
       "titre_section": "Livre I — Suffrage universel, listes électorales et droits européens",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -322,10 +327,10 @@
     {
       "num": 6,
       "livre": "Livre I — Suffrage universel, listes électorales et droits européens",
-      "titre": "Transparence et contrôle civique des listes électorales",
+      "titre": "Transparence, contrôle civique et recours sur les listes électorales",
       "nature": "Constitution",
-      "base": "Sincérité du corps électoral",
-      "texte": "Tout électeur peut consulter la liste électorale de sa commune et saisir le tribunal judiciaire, jusqu'au jour du scrutin, de toute omission ou inscription indue. Le tribunal statue en dernier ressort dans les huit jours. Sa décision peut faire l'objet d'un pourvoi en cassation dans les dix jours de sa notification.",
+      "base": "Sincérité du corps électoral ; Qualité à agir et pourvoi en cassation",
+      "texte": "Tout électeur peut consulter la liste électorale de sa commune. L'électeur concerné, tout tiers électeur inscrit sur la liste électorale de la commune et le préfet ont qualité pour saisir le tribunal judiciaire de toute contestation relative à une inscription, une radiation ou une omission, jusqu'au jour du scrutin. Le tribunal statue en dernier ressort dans les huit jours. Sa décision peut faire l'objet d'un pourvoi en cassation dans les dix jours à compter de la notification du jugement ; le pourvoi est dénoncé aux défendeurs dans les trois jours suivants, à peine d'irrecevabilité.",
       "titre_section": "Livre I — Suffrage universel, listes électorales et droits européens",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

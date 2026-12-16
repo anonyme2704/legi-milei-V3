@@ -1,6 +1,6 @@
-# COJ minimal (V2.0 — 45 articles)
+# COJ minimal (V3.0 — 45 articles)
 
-- **Remplace** : 986 articles (120,932 mots) → **45 articles (2,247 mots)** (`-95.44 %`).
+- **Remplace** : 986 articles (120,932 mots) → **45 articles (2,338 mots)** (`-95.44 %`).
 
 ## Livre I — Principes constitutionnels, indépendance et accessibilité
 
@@ -52,7 +52,7 @@ Dans la limite des crédits votés et selon les règles de la loi organique rela
 ### Article 10 — Abstention et récusation des magistrats
 *Constitution · Art. 16 DDHC*
 
-Le magistrat qui suppose en sa personne une cause de récusation, ou estime en conscience devoir s'abstenir, se fait remplacer sans délai. La récusation peut être demandée pour les causes prévues par la loi, notamment un intérêt personnel à la contestation, un lien de parenté, d'alliance, de subordination ou de conseil avec une partie, une amitié ou une inimitié notoire, ou une connaissance antérieure de l'affaire en une autre qualité. La demande est jugée dans un délai de quinze jours. Elle ne suspend pas l'instance, sauf décision contraire de la juridiction saisie. La décision est susceptible de recours dans les conditions prévues par le code de procédure civile ou le code de procédure pénale. La demande abusive ou dilatoire est passible d'une amende civile.
+Le magistrat qui suppose en sa personne une cause de récusation, ou estime en conscience devoir s'abstenir, se fait remplacer sans délai. La récusation peut être demandée pour les causes prévues par la loi, notamment un intérêt personnel à la contestation, un lien de parenté, d'alliance, de subordination ou de conseil avec une partie, une amitié ou une inimitié notoire, ou une connaissance antérieure de l'affaire en une autre qualité. Au titre de l'impartialité objective, aucun magistrat ayant participé à une décision cassée ne peut, à peine de nullité, siéger à nouveau dans la formation statuant sur renvoi après cassation. La demande est jugée dans un délai de quinze jours. Elle ne suspend pas l'instance, sauf décision contraire de la juridiction saisie. La décision est susceptible de recours dans les conditions prévues par le code de procédure civile ou le code de procédure pénale. La demande abusive ou dilatoire est passible d'une amende civile.
 
 ### Article 11 — Responsabilité et discipline des magistrats
 *Constitution · Art. 15 DDHC ; Procédure disciplinaire indépendante devant le CSM*
@@ -104,12 +104,12 @@ Les mineurs délinquants et les mineurs en danger relèvent de juridictions spé
 ### Article 20 — Juge de l'exécution rapide
 *Constitution · Exécution effective des décisions de justice et saisies*
 
-Le juge de l'exécution tranche sous trente jours toutes les difficultés relatives à l'exécution forcée des jugements, titres exécutoires et expulsions.
+Le juge de l'exécution tranche sous trente jours toutes les difficultés relatives à l'exécution forcée des jugements, titres exécutoires et expulsions. Il est compétent pour statuer sur la nullité d'un commandement de saisie ou de tout acte d'exécution et pour ordonner la mainlevée de la mesure en cas d'annulation ou d'extinction du titre exécutoire.
 
 ### Article 21 — Cours d'appel : réexamen rapide en fait et en droit
 *Constitution · Double degré de juridiction efficace*
 
-Les cours d'appel connaissent des appels formés contre les décisions de première instance dans un délai cible de huit mois, avec spécialisation des chambres (commerciale, sociale, familiale, pénale).
+Les cours d'appel connaissent des appels formés contre les décisions de première instance dans un délai cible de huit mois, avec spécialisation des chambres (commerciale, sociale, familiale, pénale). À peine de nullité, leurs arrêts sont rendus en formation collégiale composée en nombre impair de trois magistrats au moins, sauf disposition légale particulière prévoyant le juge unique.
 
 ### Article 22 — Cour de cassation : unité d'interprétation du droit
 *Constitution · Filtre rapide des pourvois non sérieux*

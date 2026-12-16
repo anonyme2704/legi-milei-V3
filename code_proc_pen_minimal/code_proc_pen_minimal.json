@@ -1,14 +1,14 @@
 {
   "title": "Code de procédure pénale minimal",
-  "version": "V3.0",
-  "generated_at": "2026-12-16 21:22",
+  "version": "V3.1",
+  "generated_at": "2026-12-16 21:31",
   "before_after": {
     "old_articles": 2033,
     "new_articles": 81,
     "articles_reduction_pct": 96.02,
     "old_words": 230893,
-    "new_words": 3558,
-    "words_reduction_pct": 98.46
+    "new_words": 3715,
+    "words_reduction_pct": 98.39
   },
   "compiler_checks": {
     "status": "PASS",
@@ -19,7 +19,7 @@
     "eu_requirements_total": 6,
     "eu_anchors_verified": 6,
     "eu_flexibilities_used": 10,
-    "executable_tests_passed": 6,
+    "executable_tests_passed": 7,
     "nature_breakdown": {
       "Constitution": 34,
       "Plancher UE": 7,
@@ -308,6 +308,11 @@
       "name": "Art.68, 71 & 79: visio haut risque, dossier 100 % numérique & abrogation 2 033 art.",
       "passed": true,
       "detail": "Modernisation"
+    },
+    {
+      "name": "Art.3, 43 & 64 (V3.1): prescription action civile, appel CNID 10j & réexamen post-CEDH 1 an",
+      "passed": true,
+      "detail": "Correctifs jurisprudence R2"
     }
   ],
   "articles": [
@@ -339,7 +344,7 @@
       "titre": "Action civile et droits fondamentaux des victimes (Dir. 2012/29/UE)",
       "nature": "Plancher UE",
       "base": "Dir. 2012/29/UE (Droits, soutien et protection des victimes de la criminalité)",
-      "texte": "Conformément à la directive 2012/29/UE, toute victime d'une infraction dispose du droit d'être informée, protégée contre les représailles, entendue, accompagnée et indemnisée intégralement de son préjudice, avec accès gratuit à l'état d'avancement de la procédure.",
+      "texte": "Conformément à la directive 2012/29/UE, toute victime d'une infraction dispose du droit d'être informée, protégée contre les représailles, entendue, accompagnée et indemnisée intégralement de son préjudice, avec accès gratuit à l'état d'avancement de la procédure. L'action civile se prescrit selon les règles prévues par le Code civil minimal ; toutefois, elle ne peut plus être engagée devant la juridiction répressive après l'expiration du délai de prescription de l'action publique.",
       "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
       "sources_ue": [
         "Dir. 2012/29/UE (Droits, soutien et protection des victimes de la criminalité)"
@@ -789,7 +794,7 @@
       "titre": "Indemnisation intégrale en cas de détention provisoire injustifiée",
       "nature": "Constitution",
       "base": "Réparation rapide en cas de relaxe, acquittement ou non-lieu",
-      "texte": "Toute personne ayant subi une détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement définitif obtient réparation intégrale de son préjudice matériel et moral dans un délai de soixante jours.",
+      "texte": "Toute personne ayant subi une détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement définitif obtient réparation intégrale de son préjudice matériel et moral dans un délai de soixante jours par décision du premier président de la cour d'appel. Cette décision est susceptible d'appel, dans un délai de dix jours à compter de sa notification, devant la commission nationale d'indemnisation des détentions.",
       "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1017,10 +1022,10 @@
     {
       "num": 64,
       "livre": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
-      "titre": "Révision pénale en cas d'erreur judiciaire",
+      "titre": "Révision pénale et réexamen après arrêt de la Cour européenne des droits de l'homme",
       "nature": "Constitution",
-      "base": "Droit imprescriptible à la révision sur fait nouveau démontrant l'innocence",
-      "texte": "Toute personne définitivement condamnée peut obtenir la révision de son procès en présence d'un fait nouveau ou d'un élément inconnu de nature à établir son innocence.",
+      "base": "Droit imprescriptible à la révision sur fait nouveau ; réexamen post-CEDH (Art. 46 CEDH)",
+      "texte": "Toute personne définitivement condamnée peut obtenir la révision de son procès en présence d'un fait nouveau ou d'un élément inconnu de nature à établir son innocence. Le réexamen d'une décision pénale définitive peut également être demandé devant la Cour de révision et de réexamen, dans un délai d'un an à compter du prononcé d'un arrêt de la Cour européenne des droits de l'homme constatant que cette condamnation a été prononcée en violation de la Convention européenne de sauvegarde des droits de l'homme et des libertés fondamentales ou de ses protocoles additionnels, lorsque, par sa nature et sa gravité, la violation constatée entraîne pour le condamné des conséquences dommageables auxquelles la satisfaction équitable ne pourrait mettre un terme.",
       "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

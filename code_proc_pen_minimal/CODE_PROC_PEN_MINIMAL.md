@@ -1,6 +1,6 @@
-# Code de procédure pénale minimal (V3.0 — 81 articles)
+# Code de procédure pénale minimal (V3.1 — 81 articles)
 
-- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (3,558 mots)** (`-96.02 %`).
+- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (3,715 mots)** (`-96.02 %`).
 
 ## Livre I — Principes directeurs, action publique et droits des victimes
 
@@ -17,7 +17,7 @@ L'action publique est exercée par le procureur de la République. Toute infract
 ### Article 3 — Action civile et droits fondamentaux des victimes (Dir. 2012/29/UE)
 *Plancher UE · Dir. 2012/29/UE (Droits, soutien et protection des victimes de la criminalité)*
 
-Conformément à la directive 2012/29/UE, toute victime d'une infraction dispose du droit d'être informée, protégée contre les représailles, entendue, accompagnée et indemnisée intégralement de son préjudice, avec accès gratuit à l'état d'avancement de la procédure.
+Conformément à la directive 2012/29/UE, toute victime d'une infraction dispose du droit d'être informée, protégée contre les représailles, entendue, accompagnée et indemnisée intégralement de son préjudice, avec accès gratuit à l'état d'avancement de la procédure. L'action civile se prescrit selon les règles prévues par le Code civil minimal ; toutefois, elle ne peut plus être engagée devant la juridiction répressive après l'expiration du délai de prescription de l'action publique.
 
 ### Article 4 — Plainte 100 % numérique et accueil prioritaire des victimes
 *Souplesse libérale · Fin des refus de plainte au commissariat*
@@ -221,7 +221,7 @@ La détention provisoire fait l'objet d'un réexamen motivé périodique par le 
 ### Article 43 — Indemnisation intégrale en cas de détention provisoire injustifiée
 *Constitution · Réparation rapide en cas de relaxe, acquittement ou non-lieu*
 
-Toute personne ayant subi une détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement définitif obtient réparation intégrale de son préjudice matériel et moral dans un délai de soixante jours.
+Toute personne ayant subi une détention provisoire suivie d'un non-lieu, d'une relaxe ou d'un acquittement définitif obtient réparation intégrale de son préjudice matériel et moral dans un délai de soixante jours par décision du premier président de la cour d'appel. Cette décision est susceptible d'appel, dans un délai de dix jours à compter de sa notification, devant la commission nationale d'indemnisation des détentions.
 
 ### Article 44 — Demandes d'actes et expertises rapides (quatre mois max)
 *Souplesse libérale · Fin des expertises psychiatriques ou techniques retardant un procès de 2 ans*
@@ -325,10 +325,10 @@ Tout jugement correctionnel ou arrêt criminel est susceptible d'appel dans un d
 
 Le pourvoi en cassation est formé dans les cinq jours ; lorsque la cour d'appel a décerné ou maintenu un mandat de dépôt, celui-ci demeure pleinement exécutoire durant l'examen du pourvoi.
 
-### Article 64 — Révision pénale en cas d'erreur judiciaire
-*Constitution · Droit imprescriptible à la révision sur fait nouveau démontrant l'innocence*
+### Article 64 — Révision pénale et réexamen après arrêt de la Cour européenne des droits de l'homme
+*Constitution · Droit imprescriptible à la révision sur fait nouveau ; réexamen post-CEDH (Art. 46 CEDH)*
 
-Toute personne définitivement condamnée peut obtenir la révision de son procès en présence d'un fait nouveau ou d'un élément inconnu de nature à établir son innocence.
+Toute personne définitivement condamnée peut obtenir la révision de son procès en présence d'un fait nouveau ou d'un élément inconnu de nature à établir son innocence. Le réexamen d'une décision pénale définitive peut également être demandé devant la Cour de révision et de réexamen, dans un délai d'un an à compter du prononcé d'un arrêt de la Cour européenne des droits de l'homme constatant que cette condamnation a été prononcée en violation de la Convention européenne de sauvegarde des droits de l'homme et des libertés fondamentales ou de ses protocoles additionnels, lorsque, par sa nature et sa gravité, la violation constatée entraîne pour le condamné des conséquences dommageables auxquelles la satisfaction équitable ne pourrait mettre un terme.
 
 ### Article 65 — Exécution immédiate des peines d'amende et confiscations
 *Souplesse libérale · Prélèvement direct sur comptes bancaires et biens saisis*

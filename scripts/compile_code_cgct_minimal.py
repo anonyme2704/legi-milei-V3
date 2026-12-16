@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code général des collectivités territoriales (CGCT) minimal (V3.0 — 57 articles) ».
+Compilateur du « Code général des collectivités territoriales (CGCT) minimal (V3.1 — 57 articles) ».
 Remplace les 6 547 articles (849 996 mots) du CGCT en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 9 exigences UE dans les
 3 directives CELLAR téléchargées, blindage Art. 72 Constitution (loi ordinaire) et 12 tests exécutables.
@@ -74,6 +74,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.16 & 18: abrogation SRADDET/PCAET & -30 % élus régionaux/départementaux", "SRADDET" in amap[16] and "30 %" in amap[18] and "quatre" in amap[18], "Sobriété institutionnelle")
     check("Art.23 & 34: autonomie financière Art. 72-2 & évaluation CNEN des normes", "72-2" in amap[34] and "72-2" in amap[23], "Art. 72-2 Const.")
     check("Art.24 & 26: libre gestion services locaux & police municipale renforcée", "privat" in amap[24] or "secteur privé" in amap[24] and "armement" in amap[26], "Liberté locale & sécurité")
+    check("Art.27: compétence juge judiciaire SPIC / juge administratif organisation et taxes", "juge judiciaire" in amap[27] and "juge administratif" in amap[27] and "ordures ménagères" in amap[27], "Répartition juridictionnelle SPIC")
     check("Art.35 & 36: règle d'or budgétaire & publication trimestrielle (2011/85/UE)", "2011/85/UE" in amap[36] and "équilibre réel" in amap[35] and "trimestriellement" in amap[36], "Dir. 2011/85/UE")
     check("Art.45 & 53: respect outre-mer Art. 73-74 & lois organiques", "article 73" in amap[45] and "lois organiques" in amap[53], "Compatibilité 100 % loi ordinaire")
     check("Art.54: abrogation des 6 547 articles du CGCT", "6 547 articles" in amap[54], "Compression -99,16 %")
@@ -132,7 +133,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code général des collectivités territoriales minimal (V3.0 — 57 articles)",
+        "title": "Code général des collectivités territoriales minimal (V3.1 — 57 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -168,7 +169,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code général des collectivités territoriales (CGCT) minimal (V3.0 — 57 articles)",
+        "# Code général des collectivités territoriales (CGCT) minimal (V3.1 — 57 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -184,7 +185,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CGCT MINIMAL (V3.0) ========")
+    print("\n======== COMPILATION CGCT MINIMAL (V3.1) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

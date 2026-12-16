@@ -1,6 +1,6 @@
-# Code des procédures civiles d'exécution minimal (V2.0 — 46 articles)
+# Code des procédures civiles d'exécution minimal (V3.0 — 46 articles)
 
-- **Remplace** : 754 articles (72,000 mots) → **46 articles (2,272 mots)** (`-93.9 %`).
+- **Remplace** : 754 articles (72,000 mots) → **46 articles (2,377 mots)** (`-93.9 %`).
 
 ## Livre I — Principes, titres exécutoires & acteurs
 
@@ -107,9 +107,9 @@ Les parts sociales, actions, obligations et instruments financiers sont saisis p
 Les actifs numériques détenus auprès d'un prestataire de services sur crypto-actifs agréé ou identifiés sur registre distribué sont saisis par notification électronique emportant gel immédiat, puis convertis au cours du marché sur ordre du commissaire de justice, conformément au règlement (UE) 2023/1114 sur les marchés de crypto-actifs.
 
 ### Article 21 — Saisie immobilière simplifiée et délais maîtrisés
-*Souverain · Fin des saisies immobilières de 3 ans*
+*Souverain · Fin des saisies immobilières de 3 ans ; Règl. (UE) 2020/1784*
 
-La saisie immobilière débute par un commandement publié au registre foncier numérique. À l'audience d'orientation tenue sous soixante jours, le juge autorise la vente amiable (délai de quatre mois) ou ordonne la vente forcée.
+La saisie immobilière débute par un commandement publié au registre foncier numérique. Dans un délai de deux mois suivant cette publication, le créancier poursuivant assigne le débiteur à comparaître à l'audience d'orientation, à peine de caducité du commandement qui perd alors rétroactivement tout effet interruptif de prescription. Lorsque le débiteur réside dans un autre État membre de l'Union européenne, la signification ou notification transfrontalière des actes s'effectue conformément au règlement (UE) 2020/1784. À l'audience d'orientation tenue sous soixante jours, le juge autorise la vente amiable (délai de quatre mois) ou ordonne la vente forcée.
 
 ### Article 22 — Enchères immobilières numériques ouvertes
 *Souverain · Maximisation du prix de vente*
@@ -134,7 +134,7 @@ Le propriétaire ou créancier d'une obligation de délivrance d'un bien meuble 
 ### Article 26 — Distribution rapide des deniers en trente jours
 *Souverain · Paiement rapide des créanciers*
 
-Les sommes recouvrées sont reversées au créancier dans un délai maximal de quinze jours après expiration du délai de contestation, ou distribuées entre créanciers selon leur rang publié au registre unique des sûretés dans un délai de trente jours.
+Les sommes recouvrées sont reversées au créancier dans un délai maximal de quinze jours après expiration du délai de contestation, ou distribuées entre créanciers selon leur rang publié au registre unique des sûretés dans un délai de trente jours. Tout créancier ou débiteur dispose d'un délai de quinze jours à compter de sa notification pour contester le projet de distribution amiable devant le juge de l'exécution.
 
 ### Article 27 — Procédure de paiement direct des pensions alimentaires
 *Souverain · Protection des familles*
@@ -181,7 +181,7 @@ Le juge de l'exécution connaît de manière exclusive des difficultés relative
 ### Article 35 — Procédure rapide devant le JEX (30 jours) sans effet suspensif dilatoire
 *Souverain · Anti-blocage ; Art. 16 DDHC*
 
-Le juge de l'exécution statue dans un délai maximal de trente jours. La saisine du juge de l'exécution et l'appel de ses décisions n'ont pas d'effet suspensif ; le premier président peut ordonner le sursis à exécution en présence de moyens sérieux d'annulation ou de réformation, ou lorsque l'exécution risque d'entraîner des conséquences manifestement excessives.
+Le juge de l'exécution statue dans le respect impératif du principe du contradictoire, après convocation et audition des parties ou de leurs représentants, dans un délai maximal de trente jours. La saisine du juge de l'exécution et l'appel de ses décisions n'ont pas d'effet suspensif ; le premier président peut ordonner le sursis à exécution en présence de moyens sérieux d'annulation ou de réformation, ou lorsque l'exécution risque d'entraîner des conséquences manifestement excessives.
 
 ### Article 36 — Sanction de l'organisation frauduleuse d'insolvabilité
 *Souverain · Protection des créanciers*

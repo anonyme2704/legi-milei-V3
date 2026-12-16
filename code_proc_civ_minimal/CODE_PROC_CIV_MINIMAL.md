@@ -1,6 +1,6 @@
-# Code de procédure civile minimal (V2.0 — 60 articles)
+# Code de procédure civile minimal (V3.0 — 60 articles)
 
-- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (2,617 mots)** (`-97.04 %`).
+- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (2,700 mots)** (`-97.04 %`).
 
 ## Livre I — Principes directeurs, action & compétence
 
@@ -223,10 +223,10 @@ La partie condamnée par défaut sans avoir eu connaissance de la procédure peu
 
 Le recours en révision permet de rétracter un jugement passé en force de chose jugée lorsqu'il a été surpris par fraude, faux document ou témoignage mensonger judiciairement établi.
 
-### Article 44 — Pourvoi en cassation et filtrage des pourvois sérieux
-*Constitutionnel · Unité de la jurisprudence*
+### Article 44 — Pourvoi en cassation, filtrage et retrait du rôle
+*Constitutionnel · Unité de la jurisprudence ; Retrait du rôle et péremption en cassation*
 
-Le pourvoi en cassation est formé dans un délai de deux mois pour violation de la loi ou excès de pouvoir. La Cour de cassation écarte par décision brève les pourvois ne soulevant aucune question juridique sérieuse et peut statuer directement au fond pour mettre fin au litige.
+Le pourvoi en cassation est formé dans un délai de deux mois pour violation de la loi ou excès de pouvoir. La Cour de cassation écarte par décision brève les pourvois ne soulevant aucune question juridique sérieuse et peut statuer directement au fond pour mettre fin au litige. Lorsque le demandeur au pourvoi ne justifie pas avoir exécuté la décision attaquée, le premier président de la Cour de cassation ou son délégué peut ordonner le retrait du rôle de l'affaire, à moins que l'exécution ne soit de nature à entraîner des conséquences manifestement excessives ou que le demandeur ne soit dans l'impossibilité d'exécuter ; la réinscription au rôle est autorisée sur justification de l'exécution. Le premier président ou son délégué est également compétent pour constater la péremption de l'instance en cassation.
 
 ### Article 45 — Question prioritaire de constitutionnalité (QPC)
 *Constitutionnel · Art. 61-1 Constitution*

@@ -1,8 +1,8 @@
-# Code de la sécurité sociale minimal (V2.0 — 60 articles)
+# Code de la sécurité sociale minimal (V3.0 — 62 articles)
 
 > **Avant (LEGI)** : `7,338` articles · `1,167,435` mots  
-> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`3,547` mots** (`-99.7 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
+> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`3,606` mots** (`-99.69 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire / LFSS** (Alinéa 11 Préambule 1946 ; Art. 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
 ## Livre I — Socle constitutionnel, universalité et coordination UE
@@ -321,11 +321,11 @@ Le contrôle social sur place des entreprises de moins de cinquante salariés ne
 
 - **Base** : Art. 16 DDHC (droits de la défense)
 
-### Article 51 — Sursis de paiement de plein droit et recours effectif *(`Constitution`)*
+### Article 51 — Compétence juridictionnelle, sursis de paiement de plein droit et recours effectif *(`Constitution`)*
 
-Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'au jugement de première instance, sauf en cas de travail dissimulé, d'abus de droit ou de risque de non-recouvrement constaté par le juge des référés. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.
+Les litiges individuels relatifs aux prestations, aux cotisations et à leur recouvrement, à l'incapacité, à la tarification des accidents du travail et maladies professionnelles ainsi qu'à la responsabilité des organismes de sécurité sociale et assureurs agréés relèvent du pôle social du tribunal judiciaire. Les litiges relatifs aux actes réglementaires et aux autorisations ou agréments publics relèvent du juge administratif. Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'au jugement de première instance, sauf en cas de travail dissimulé, d'abus de droit ou de risque de non-recouvrement constaté par le juge des référés. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.
 
-- **Base** : Art. 16 DDHC ; Fin de l'obligation de payer avant de contester
+- **Base** : Art. 16 DDHC ; Fin de l'obligation de payer avant de contester ; Pôle social TJ / juge administratif
 
 ### Article 52 — Simplification radicale du bulletin de paie (cinq lignes lisibles) *(`Souplesse libérale`)*
 

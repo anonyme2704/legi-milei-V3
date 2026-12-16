@@ -1,13 +1,13 @@
-# Code électoral minimal (V3.0 — 55 articles)
+# Code électoral minimal (V3.1 — 55 articles)
 
-- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (2,172 mots)** (`-95.47 %`).
+- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (2,299 mots)** (`-95.47 %`).
 
 ## Livre I — Suffrage universel, listes électorales et droits européens
 
 ### Article 1 — Suffrage universel, égal et secret (Art. 3 Constitution)
 *Constitution · Art. 3 Constitution*
 
-Conformément à l'article 3 de la Constitution, le suffrage est toujours universel, égal et secret. Sont électeurs tous les nationaux français majeurs jouissant de leurs droits civils et politiques.
+Conformément à l'article 3 de la Constitution, le suffrage est toujours universel, égal et secret. Sont électeurs tous les nationaux français majeurs jouissant de leurs droits civils et politiques et inscrits sur la liste électorale de la commune où ils ont leur domicile réel ou résident depuis six mois au moins.
 
 ### Article 2 — Droit de vote et d'éligibilité des citoyens UE aux élections européennes (Dir. 93/109/CE)
 *Plancher UE · Dir. 93/109/CE (Élections au Parlement européen)*
@@ -19,20 +19,20 @@ Conformément à la directive 93/109/CE, tout citoyen de l'Union européenne ré
 
 Conformément à la directive 94/80/CE et à l'article 88-3 de la Constitution, tout citoyen de l'Union européenne résidant en France peut voter et être élu conseiller municipal, sans pouvoir exercer les fonctions de maire ou d'adjoint ni participer à l'élection des sénateurs. L'inscription et la candidature sont subordonnées à la déclaration formelle prévue aux articles 8 et 9 de la directive 94/80/CE. La déchéance du droit d'éligibilité prononcée dans l'État d'origine est opposable dans les conditions de l'article 5 de la directive 94/80/CE.
 
-### Article 4 — Répertoire électoral unique (REU) automatisé et fiable
-*Souplesse libérale · Inscription automatique à 18 ans et radiation instantanée des décès/doublons*
+### Article 4 — Répertoire électoral unique (REU), rattachement communal et personnels mutés
+*Souplesse libérale · Inscription automatique à 18 ans, domicile réel ou résidence 6 mois, militaires et agents mutés*
 
-Un répertoire électoral unique national tenu par l'INSEE inscrit automatiquement tout citoyen à sa majorité et actualise en temps réel les changements de domicile et radiations, sans commission municipale papier lourde.
+Un répertoire électoral unique national tenu par l'INSEE inscrit automatiquement tout citoyen à sa majorité et actualise en temps réel les changements de domicile et radiations, sans commission municipale papier lourde. L'inscription sur la liste électorale d'une commune repose sur le domicile réel ou une résidence effective d'au moins six mois ; les militaires et agents publics faisant l'objet d'une mutation ou d'un changement d'affectation, ainsi que les membres de leur famille demeurant avec eux, peuvent s'inscrire sans condition de durée de résidence, y compris hors délai jusqu'au dixième jour précédant le scrutin.
 
 ### Article 5 — Inscription en ligne jusqu'au sixième vendredi précédant le scrutin
 *Souplesse libérale · Inscription dématérialisée encadrée sous contrôle de la commission*
 
 Tout électeur peut s'inscrire ou modifier son bureau de vote en ligne jusqu'au sixième vendredi précédant le scrutin. Le maire statue dans les cinq jours, sous le contrôle de la commission de contrôle des listes électorales.
 
-### Article 6 — Transparence et contrôle civique des listes électorales
-*Constitution · Sincérité du corps électoral*
+### Article 6 — Transparence, contrôle civique et recours sur les listes électorales
+*Constitution · Sincérité du corps électoral ; Qualité à agir et pourvoi en cassation*
 
-Tout électeur peut consulter la liste électorale de sa commune et saisir le tribunal judiciaire, jusqu'au jour du scrutin, de toute omission ou inscription indue. Le tribunal statue en dernier ressort dans les huit jours. Sa décision peut faire l'objet d'un pourvoi en cassation dans les dix jours de sa notification.
+Tout électeur peut consulter la liste électorale de sa commune. L'électeur concerné, tout tiers électeur inscrit sur la liste électorale de la commune et le préfet ont qualité pour saisir le tribunal judiciaire de toute contestation relative à une inscription, une radiation ou une omission, jusqu'au jour du scrutin. Le tribunal statue en dernier ressort dans les huit jours. Sa décision peut faire l'objet d'un pourvoi en cassation dans les dix jours à compter de la notification du jugement ; le pourvoi est dénoncé aux défendeurs dans les trois jours suivants, à peine d'irrecevabilité.
 
 ### Article 7 — Probité des candidats et peine d'inéligibilité
 *Constitution + Souplesse · Art. 6 DDHC ; Art. 131-26 et 131-26-2 Code pénal*

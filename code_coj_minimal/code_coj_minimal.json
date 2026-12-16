@@ -1,14 +1,14 @@
 {
   "title": "Code de l'organisation judiciaire (COJ) minimal",
-  "version": "V2.0",
-  "generated_at": "2026-12-16 13:14",
+  "version": "V3.0",
+  "generated_at": "2026-12-16 21:31",
   "before_after": {
     "old_articles": 986,
     "new_articles": 45,
     "articles_reduction_pct": 95.44,
     "old_words": 120932,
-    "new_words": 2247,
-    "words_reduction_pct": 98.14
+    "new_words": 2338,
+    "words_reduction_pct": 98.07
   },
   "compiler_checks": {
     "status": "PASS",
@@ -19,7 +19,7 @@
     "eu_requirements_total": 4,
     "eu_anchors_verified": 4,
     "eu_flexibilities_used": 8,
-    "executable_tests_passed": 6,
+    "executable_tests_passed": 7,
     "nature_breakdown": {
       "Constitution": 21,
       "Plancher UE + Souplesse": 1,
@@ -242,6 +242,11 @@
       "name": "Art.27, 29, 43 & 44: expertises 4m, API greffes, Art. 64 & abrogation 986 art.",
       "passed": true,
       "detail": "Sécurité juridique"
+    },
+    {
+      "name": "Art.10, 20 & 21 (V3.0): impartialité après cassation, pouvoirs JEX & collégialité impaire CA",
+      "passed": true,
+      "detail": "Correctifs jurisprudence R2"
     }
   ],
   "articles": [
@@ -354,7 +359,7 @@
       "titre": "Abstention et récusation des magistrats",
       "nature": "Constitution",
       "base": "Art. 16 DDHC",
-      "texte": "Le magistrat qui suppose en sa personne une cause de récusation, ou estime en conscience devoir s'abstenir, se fait remplacer sans délai. La récusation peut être demandée pour les causes prévues par la loi, notamment un intérêt personnel à la contestation, un lien de parenté, d'alliance, de subordination ou de conseil avec une partie, une amitié ou une inimitié notoire, ou une connaissance antérieure de l'affaire en une autre qualité. La demande est jugée dans un délai de quinze jours. Elle ne suspend pas l'instance, sauf décision contraire de la juridiction saisie. La décision est susceptible de recours dans les conditions prévues par le code de procédure civile ou le code de procédure pénale. La demande abusive ou dilatoire est passible d'une amende civile.",
+      "texte": "Le magistrat qui suppose en sa personne une cause de récusation, ou estime en conscience devoir s'abstenir, se fait remplacer sans délai. La récusation peut être demandée pour les causes prévues par la loi, notamment un intérêt personnel à la contestation, un lien de parenté, d'alliance, de subordination ou de conseil avec une partie, une amitié ou une inimitié notoire, ou une connaissance antérieure de l'affaire en une autre qualité. Au titre de l'impartialité objective, aucun magistrat ayant participé à une décision cassée ne peut, à peine de nullité, siéger à nouveau dans la formation statuant sur renvoi après cassation. La demande est jugée dans un délai de quinze jours. Elle ne suspend pas l'instance, sauf décision contraire de la juridiction saisie. La décision est susceptible de recours dans les conditions prévues par le code de procédure civile ou le code de procédure pénale. La demande abusive ou dilatoire est passible d'une amende civile.",
       "titre_section": "Livre I — Principes constitutionnels, indépendance et accessibilité",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -464,7 +469,7 @@
       "titre": "Juge de l'exécution rapide",
       "nature": "Constitution",
       "base": "Exécution effective des décisions de justice et saisies",
-      "texte": "Le juge de l'exécution tranche sous trente jours toutes les difficultés relatives à l'exécution forcée des jugements, titres exécutoires et expulsions.",
+      "texte": "Le juge de l'exécution tranche sous trente jours toutes les difficultés relatives à l'exécution forcée des jugements, titres exécutoires et expulsions. Il est compétent pour statuer sur la nullité d'un commandement de saisie ou de tout acte d'exécution et pour ordonner la mainlevée de la mesure en cas d'annulation ou d'extinction du titre exécutoire.",
       "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -475,7 +480,7 @@
       "titre": "Cours d'appel : réexamen rapide en fait et en droit",
       "nature": "Constitution",
       "base": "Double degré de juridiction efficace",
-      "texte": "Les cours d'appel connaissent des appels formés contre les décisions de première instance dans un délai cible de huit mois, avec spécialisation des chambres (commerciale, sociale, familiale, pénale).",
+      "texte": "Les cours d'appel connaissent des appels formés contre les décisions de première instance dans un délai cible de huit mois, avec spécialisation des chambres (commerciale, sociale, familiale, pénale). À peine de nullité, leurs arrêts sont rendus en formation collégiale composée en nombre impair de trois magistrats au moins, sauf disposition légale particulière prévoyant le juge unique.",
       "titre_section": "Livre II — Architecture judiciaire lisible à trois niveaux",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

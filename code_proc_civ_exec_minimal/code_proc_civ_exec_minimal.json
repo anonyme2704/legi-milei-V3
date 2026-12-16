@@ -1,14 +1,14 @@
 {
   "title": "Code des procédures civiles d'exécution minimal",
-  "version": "V2.0",
-  "generated_at": "2026-12-16 13:16",
+  "version": "V3.0",
+  "generated_at": "2026-12-16 21:31",
   "before_after": {
     "old_articles": 754,
     "new_articles": 46,
     "articles_reduction_pct": 93.9,
     "old_words": 72000,
-    "new_words": 2272,
-    "words_reduction_pct": 96.84
+    "new_words": 2377,
+    "words_reduction_pct": 96.7
   },
   "compiler_checks": {
     "status": "PASS",
@@ -19,7 +19,7 @@
     "eu_requirements_total": 2,
     "eu_anchors_verified": 2,
     "eu_flexibilities_used": 8,
-    "executable_tests_passed": 6,
+    "executable_tests_passed": 7,
     "nature_breakdown": {
       "Constitutionnel": 8,
       "Souverain": 35,
@@ -201,6 +201,11 @@
       "name": "Art.41 & 44: open data concours préfectoral & abrogation 754 articles",
       "passed": true,
       "detail": "Transparence & abrogation"
+    },
+    {
+      "name": "Art.21, 26 & 35 (V3.0): assignation 2 mois/caducité/2020/1784, distribution 15j & contradictoire JEX",
+      "passed": true,
+      "detail": "Correctifs jurisprudence R2"
     }
   ],
   "articles": [
@@ -433,11 +438,13 @@
       "livre": "Livre II — Saisies mobilières, immobilières & conservatoires",
       "titre": "Saisie immobilière simplifiée et délais maîtrisés",
       "nature": "Souverain",
-      "base": "Fin des saisies immobilières de 3 ans",
-      "texte": "La saisie immobilière débute par un commandement publié au registre foncier numérique. À l'audience d'orientation tenue sous soixante jours, le juge autorise la vente amiable (délai de quatre mois) ou ordonne la vente forcée.",
+      "base": "Fin des saisies immobilières de 3 ans ; Règl. (UE) 2020/1784",
+      "texte": "La saisie immobilière débute par un commandement publié au registre foncier numérique. Dans un délai de deux mois suivant cette publication, le créancier poursuivant assigne le débiteur à comparaître à l'audience d'orientation, à peine de caducité du commandement qui perd alors rétroactivement tout effet interruptif de prescription. Lorsque le débiteur réside dans un autre État membre de l'Union européenne, la signification ou notification transfrontalière des actes s'effectue conformément au règlement (UE) 2020/1784. À l'audience d'orientation tenue sous soixante jours, le juge autorise la vente amiable (délai de quatre mois) ou ordonne la vente forcée.",
       "titre_section": "Livre II — Saisies mobilières, immobilières & conservatoires",
-      "sources_ue": [],
-      "surtranspositions_supprimees": "Fin des saisies immobilières de 3 ans"
+      "sources_ue": [
+        "Fin des saisies immobilières de 3 ans ; Règl. (UE) 2020/1784"
+      ],
+      "surtranspositions_supprimees": "Fin des saisies immobilières de 3 ans ; Règl. (UE) 2020/1784"
     },
     {
       "num": 22,
@@ -491,7 +498,7 @@
       "titre": "Distribution rapide des deniers en trente jours",
       "nature": "Souverain",
       "base": "Paiement rapide des créanciers",
-      "texte": "Les sommes recouvrées sont reversées au créancier dans un délai maximal de quinze jours après expiration du délai de contestation, ou distribuées entre créanciers selon leur rang publié au registre unique des sûretés dans un délai de trente jours.",
+      "texte": "Les sommes recouvrées sont reversées au créancier dans un délai maximal de quinze jours après expiration du délai de contestation, ou distribuées entre créanciers selon leur rang publié au registre unique des sûretés dans un délai de trente jours. Tout créancier ou débiteur dispose d'un délai de quinze jours à compter de sa notification pour contester le projet de distribution amiable devant le juge de l'exécution.",
       "titre_section": "Livre II — Saisies mobilières, immobilières & conservatoires",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -590,7 +597,7 @@
       "titre": "Procédure rapide devant le JEX (30 jours) sans effet suspensif dilatoire",
       "nature": "Souverain",
       "base": "Anti-blocage ; Art. 16 DDHC",
-      "texte": "Le juge de l'exécution statue dans un délai maximal de trente jours. La saisine du juge de l'exécution et l'appel de ses décisions n'ont pas d'effet suspensif ; le premier président peut ordonner le sursis à exécution en présence de moyens sérieux d'annulation ou de réformation, ou lorsque l'exécution risque d'entraîner des conséquences manifestement excessives.",
+      "texte": "Le juge de l'exécution statue dans le respect impératif du principe du contradictoire, après convocation et audition des parties ou de leurs représentants, dans un délai maximal de trente jours. La saisine du juge de l'exécution et l'appel de ses décisions n'ont pas d'effet suspensif ; le premier président peut ordonner le sursis à exécution en présence de moyens sérieux d'annulation ou de réformation, ou lorsque l'exécution risque d'entraîner des conséquences manifestement excessives.",
       "titre_section": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
