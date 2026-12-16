@@ -626,7 +626,7 @@ def _slim_code(path: Path, slug: str, label: str, version: str) -> dict:
 
 
 def main() -> int:
-    c_trav = _slim_code(PROJECT_ROOT / "code_travail_minimal" / "code_travail_minimal.json", "travail", "Code du travail minimal", "V4.0")
+    c_trav = _slim_code(PROJECT_ROOT / "code_travail_minimal" / "code_travail_minimal.json", "travail", "Code du travail minimal", "V4.1")
     c_cons = _slim_code(PROJECT_ROOT / "code_conso_minimal" / "code_conso_minimal.json", "conso", "Code de la consommation minimal", "V3.0")
     c_comm = _slim_code(PROJECT_ROOT / "code_commerce_minimal" / "code_commerce_minimal.json", "commerce", "Code de commerce minimal", "V2.0")
     c_urba = _slim_code(PROJECT_ROOT / "code_urba_construction_minimal" / "code_urba_construction_minimal.json", "urba_construction", "Code Construction & Urbanisme minimal", "V2.0")
@@ -637,10 +637,10 @@ def main() -> int:
     c_pi = _slim_code(PROJECT_ROOT / "code_pi_minimal" / "code_pi_minimal.json", "pi", "Code de la propriété intellectuelle minimal", "V2.1")
     c_act = _slim_code(PROJECT_ROOT / "code_activites_minimal" / "code_activites_minimal.json", "activites", "Code unique Artisanat, Tourisme, Sport & Cinéma", "V2.0")
     c_trp = _slim_code(PROJECT_ROOT / "code_transports_minimal" / "code_transports_minimal.json", "transports", "Code des transports minimal", "V2.0")
-    c_env = _slim_code(PROJECT_ROOT / "code_environnement_minimal" / "code_environnement_minimal.json", "environnement", "Code de l'environnement minimal", "V2.0")
+    c_env = _slim_code(PROJECT_ROOT / "code_environnement_minimal" / "code_environnement_minimal.json", "environnement", "Code de l'environnement minimal", "V3.0")
     c_rur = _slim_code(PROJECT_ROOT / "code_rural_minimal" / "code_rural_minimal.json", "rural", "Code rural & pêche maritime minimal", "V2.0")
-    c_cgi = _slim_code(PROJECT_ROOT / "code_cgi_minimal" / "code_cgi_minimal.json", "cgi", "CGI & Procédures fiscales minimal", "V3.0")
-    c_secu = _slim_code(PROJECT_ROOT / "code_secu_minimal" / "code_secu_minimal.json", "secu", "Code de la sécurité sociale minimal", "V3.0")
+    c_cgi = _slim_code(PROJECT_ROOT / "code_cgi_minimal" / "code_cgi_minimal.json", "cgi", "CGI & Procédures fiscales minimal", "V3.1")
+    c_secu = _slim_code(PROJECT_ROOT / "code_secu_minimal" / "code_secu_minimal.json", "secu", "Code de la sécurité sociale minimal", "V3.1")
     c_cmf = _slim_code(PROJECT_ROOT / "code_comofi_minimal" / "code_comofi_minimal.json", "comofi", "Code monétaire et financier minimal", "V2.0")
     c_san = _slim_code(PROJECT_ROOT / "code_sante_minimal" / "code_sante_minimal.json", "sante", "Code de la santé publique minimal", "V2.0")
     c_cgfp = _slim_code(PROJECT_ROOT / "code_cgfp_minimal" / "code_cgfp_minimal.json", "cgfp", "Code général de la fonction publique minimal", "V2.0")
@@ -667,8 +667,8 @@ def main() -> int:
     c_mut = _slim_code(PROJECT_ROOT / "code_mutualite_minimal" / "code_mutualite_minimal.json", "mutualite", "Code de la mutualité minimal", "V2.0")
     c_voi = _slim_code(PROJECT_ROOT / "code_voirie_minimal" / "code_voirie_minimal.json", "voirie", "Code de la voirie routière minimal", "V2.0")
     c_pen = _slim_code(PROJECT_ROOT / "code_pensions_minimal" / "code_pensions_minimal.json", "pensions", "Code unique des pensions (3 codes) minimal", "V2.0")
-    c_penal = _slim_code(PROJECT_ROOT / "code_penal_minimal" / "code_penal_minimal.json", "penal", "Code pénal minimal (fermeté constitutionnelle)", "V2.0")
-    c_cpp = _slim_code(PROJECT_ROOT / "code_proc_pen_minimal" / "code_proc_pen_minimal.json", "proc_pen", "Code de procédure pénale minimal", "V3.1")
+    c_penal = _slim_code(PROJECT_ROOT / "code_penal_minimal" / "code_penal_minimal.json", "penal", "Code pénal minimal (fermeté constitutionnelle)", "V3.0")
+    c_cpp = _slim_code(PROJECT_ROOT / "code_proc_pen_minimal" / "code_proc_pen_minimal.json", "proc_pen", "Code de procédure pénale minimal", "V3.2")
     c_penit = _slim_code(PROJECT_ROOT / "code_penitentiaire_minimal" / "code_penitentiaire_minimal.json", "penitentiaire", "Code pénitentiaire minimal (41-bis)", "V2.0")
     c_cjpm = _slim_code(PROJECT_ROOT / "code_cjpm_minimal" / "code_cjpm_minimal.json", "cjpm", "Code justice pénale des mineurs (CJPM) minimal", "V2.0")
     c_civ = _slim_code(PROJECT_ROOT / "code_civil_minimal" / "code_civil_minimal.json", "civil", "Code civil minimal", "V3.0")

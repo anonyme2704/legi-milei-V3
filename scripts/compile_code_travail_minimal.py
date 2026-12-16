@@ -33,10 +33,11 @@ from code_travail_minimal.amendements_v3_1 import AMENDEMENTS_V31
 from code_travail_minimal.amendements_v3_2 import AMENDEMENTS_V32
 from code_travail_minimal.amendements_v3_3 import AMENDEMENTS_V33
 from code_travail_minimal.amendements_v4 import AMENDEMENTS_V4
+from code_travail_minimal.amendements_v4_1 import AMENDEMENTS_V41
 from code_travail_minimal.exigences_ue import EXIGENCES, SOUPLESSES
 from code_travail_minimal.risques_residuels import RISQUES
 
-VERSION = "V4.0"
+VERSION = "V4.1"
 OUT_DIR = PROJECT_ROOT / "code_travail_minimal"
 OUT_JSON = OUT_DIR / "code_travail_minimal.json"
 OUT_MD = OUT_DIR / "CODE_DU_TRAVAIL_MINIMAL.md"
@@ -103,7 +104,7 @@ def merge_v1_v2() -> tuple[list[dict], list[dict]]:
         })
         v1[num] = after
     # V3 : opérations (remplacement de champs, remplacements dans le texte, ajouts, nouveaux articles)
-    for version, num, amd in [("V3", n, x) for n, x in sorted(AMENDEMENTS_V3.items())] + [("V3.1", n, x) for n, x in sorted(AMENDEMENTS_V31.items())] + [("V3.2", n, x) for n, x in sorted(AMENDEMENTS_V32.items())] + [("V3.3", n, x) for n, x in sorted(AMENDEMENTS_V33.items())] + [("V4.0", n, x) for n, x in sorted(AMENDEMENTS_V4.items())]:
+    for version, num, amd in [("V3", n, x) for n, x in sorted(AMENDEMENTS_V3.items())] + [("V3.1", n, x) for n, x in sorted(AMENDEMENTS_V31.items())] + [("V3.2", n, x) for n, x in sorted(AMENDEMENTS_V32.items())] + [("V3.3", n, x) for n, x in sorted(AMENDEMENTS_V33.items())] + [("V4.0", n, x) for n, x in sorted(AMENDEMENTS_V4.items())] + [("V4.1", n, x) for n, x in sorted(AMENDEMENTS_V41.items())]:
         before = v1.get(num)
         after = dict(before) if before else {"sources_ue": [], "sources_const_juris": [], "replaces_old": "", "surtranspositions_supprimees": ""}
         for k, v in amd.items():
@@ -290,6 +291,7 @@ def run_executable_rule_tests(art: dict[int, str]) -> list[dict]:
         return control_facts and not platform_proves_independence
 
     check("Art.2 : présomption de salariat renversable par la plateforme", platform_worker_is_employee(True, False) and not platform_worker_is_employee(True, True) and not platform_worker_is_employee(False, False) and in_art(2, r"Il incombe à la plateforme"), "Art. 5 dir. 2024/2831")
+    check("Art.2 § 3 (V4.1) : présomption plateformes étendue à la sécurité sociale (hors pénal et fiscal)", in_art(2, r"civile, administrative ou de sécurité sociale") and in_art(2, r"à l'exclusion des procédures fiscales et pénales"), "Art. 5 § 1 dir. 2024/2831")
 
     # Congés familiaux (art. 36)
     def parental_leave_open(seniority_months: int) -> bool:

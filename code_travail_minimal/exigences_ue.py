@@ -188,7 +188,7 @@ EXIGENCES: list[tuple] = [
     # --- Plateformes — directive (UE) 2024/2831 ------------------------------------------------------
     ("PF-01", "32024L2831", r"l[ée]galement pr[ée]sum[ée]e [êe]tre une relation de travail", "Présomption de relation de travail en cas de faits de direction et de contrôle (art. 5 § 1)", [2], [r"présumée être une relation de travail", r"direction et d'un contrôle"]),
     ("PF-02", "32024L2831", r"il lui incombe de prouver", "Charge de la preuve sur la plateforme (art. 5 § 1)", [2], [r"Il incombe à la plateforme"]),
-    ("PF-03", "32024L2831", r"fiscales, p[ée]nales ou de s[ée]curit[ée] sociale", "Champ procédural de la présomption (art. 5 § 3)", [2], [r"fiscales, pénales et de sécurité sociale"]),
+    ("PF-03", "32024L2831", r"fiscales, p[ée]nales ou de s[ée]curit[ée] sociale", "Champ procédural de la présomption (art. 5 § 1 et § 3)", [2], [r"civile, administrative ou de sécurité sociale", r"fiscales et pénales"]),
     ("PF-04", "32024L2831", r"2 d[ée]cembre 2026", "Application aux relations en cours à compter du 2 décembre 2026 (art. 5 § 6)", [2], [r"2 décembre 2026"]),
     ("PF-05", "32024L2831", r"syst[èe]mes de surveillance automatis[ée]s", "Gestion algorithmique, déclaration et accès à l'information (art. 7 à 17)", [2], [r"gestion algorithmique"]),
     ("PF-06", "32024L2831", r"protection contre le licenciement", "Protection contre le licenciement (art. 23)", [66], [r"articles 2, 20 à 24"]),

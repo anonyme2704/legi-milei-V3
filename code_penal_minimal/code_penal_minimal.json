@@ -1,25 +1,25 @@
 {
   "title": "Code pénal minimal",
-  "version": "V2.0",
-  "generated_at": "2026-12-16 12:54",
+  "version": "V3.0",
+  "generated_at": "2026-12-16 21:48",
   "before_after": {
     "old_articles": 1213,
     "new_articles": 84,
     "articles_reduction_pct": 93.08,
     "old_words": 120180,
-    "new_words": 4382,
-    "words_reduction_pct": 96.35
+    "new_words": 4426,
+    "words_reduction_pct": 96.32
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 21,
+    "internal_edges": 22,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 4,
     "eu_requirements_total": 4,
     "eu_anchors_verified": 4,
     "eu_flexibilities_used": 10,
-    "executable_tests_passed": 6,
+    "executable_tests_passed": 7,
     "nature_breakdown": {
       "Constitution": 17,
       "Ordre public minimal": 52,
@@ -257,6 +257,11 @@
       "name": "Art.73, 75 & 79: dépénalisation bureaucratique, open data peines & abrogation 1 213 art.",
       "passed": true,
       "detail": "Art. 8 DDHC"
+    },
+    {
+      "name": "Art.14 & 82 (V3.0): période de sûreté simple distincte art. 11 & non-réouverture prescription acquise",
+      "passed": true,
+      "detail": "Art. 8 DDHC & cohérence interne"
     }
   ],
   "articles": [
@@ -409,7 +414,7 @@
       "titre": "Peines planchers graduées en récidive (1/2 puis 2/3) et période de sûreté (CC 2007-554 DC)",
       "nature": "Constitution + Souplesse",
       "base": "Inspiration fermeté anti-récidive (3 strikes individualisé) blindée CC 2007-554 DC",
-      "texte": "En cas de récidive légale de crime, de délit violent ou de trafic de stupéfiants, la peine d'emprisonnement prononcée ne peut être inférieure à la moitié du maximum encouru, puis aux deux tiers à compter de la deuxième récidive, sauf décision spécialement motivée au regard des circonstances de l'infraction, de la personnalité de l'auteur ou de ses garanties de réinsertion. Pour les crimes de violences volontaires ayant entraîné la mort, de viol, de trafic de stupéfiants en bande organisée et de terrorisme, une période de sûreté des deux tiers s'applique de plein droit ; la juridiction peut, par décision spéciale, la réduire ou la porter aux neuf dixièmes.",
+      "texte": "En cas de récidive légale de crime, de délit violent ou de trafic de stupéfiants, la peine d'emprisonnement prononcée ne peut être inférieure à la moitié du maximum encouru, puis aux deux tiers à compter de la deuxième récidive, sauf décision spécialement motivée au regard des circonstances de l'infraction, de la personnalité de l'auteur ou de ses garanties de réinsertion. Pour les crimes de violences volontaires ayant entraîné la mort, de viol, de trafic de stupéfiants en bande organisée et de terrorisme, une période de sûreté simple des deux tiers, distincte de la période de sûreté incompressible prévue à l'article 11, s'applique de plein droit ; la juridiction peut, par décision spéciale, la réduire ou la porter aux neuf dixièmes.",
       "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1163,7 +1168,7 @@
       "titre": "Régime de la prescription",
       "nature": "Souverain",
       "base": "V2.0 Red/Blue Team",
-      "texte": "Le délai de prescription de l'action publique court du jour de la commission de l'infraction. Pour les infractions occultes ou dissimulées, il court du jour où l'infraction est apparue et a pu être constatée dans des conditions permettant l'exercice de l'action publique, sans pouvoir excéder douze ans pour les délits et trente ans pour les crimes à compter de la commission. Le délai est interrompu par tout acte d'enquête, d'instruction ou de poursuite, et suspendu par tout obstacle insurmontable. Les peines se prescrivent par vingt ans pour les crimes, six ans pour les délits et trois ans pour les contraventions, à compter de la décision définitive.",
+      "texte": "Le délai de prescription de l'action publique court du jour de la commission de l'infraction. Pour les infractions occultes ou dissimulées, il court du jour où l'infraction est apparue et a pu être constatée dans des conditions permettant l'exercice de l'action publique, sans pouvoir excéder douze ans pour les délits et trente ans pour les crimes à compter de la commission ; l'application du présent article ne peut jamais avoir pour effet de faire revivre une action publique déjà prescrite sous l'empire de la loi antérieure, conformément à l'article 8 de la DDHC. Le délai est interrompu par tout acte d'enquête, d'instruction ou de poursuite, et suspendu par tout obstacle insurmontable. Les peines se prescrivent par vingt ans pour les crimes, six ans pour les délits et trois ans pour les contraventions, à compter de la décision définitive.",
       "titre_section": "Livre I — Principes, responsabilité pénale et échelle des peines",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

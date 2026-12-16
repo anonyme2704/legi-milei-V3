@@ -1,14 +1,14 @@
 {
   "title": "Code de procédure pénale minimal",
-  "version": "V3.1",
-  "generated_at": "2026-12-16 21:31",
+  "version": "V3.2",
+  "generated_at": "2026-12-16 21:48",
   "before_after": {
     "old_articles": 2033,
     "new_articles": 81,
     "articles_reduction_pct": 96.02,
     "old_words": 230893,
-    "new_words": 3715,
-    "words_reduction_pct": 98.39
+    "new_words": 3742,
+    "words_reduction_pct": 98.38
   },
   "compiler_checks": {
     "status": "PASS",
@@ -19,7 +19,7 @@
     "eu_requirements_total": 6,
     "eu_anchors_verified": 6,
     "eu_flexibilities_used": 10,
-    "executable_tests_passed": 7,
+    "executable_tests_passed": 8,
     "nature_breakdown": {
       "Constitution": 34,
       "Plancher UE": 7,
@@ -313,6 +313,11 @@
       "name": "Art.3, 43 & 64 (V3.1): prescription action civile, appel CNID 10j & réexamen post-CEDH 1 an",
       "passed": true,
       "detail": "Correctifs jurisprudence R2"
+    },
+    {
+      "name": "Art.21 (V3.2): report initial avocat 12h confié au JLD indépendant sur circonstances impérieuses in concreto",
+      "passed": true,
+      "detail": "Dir. 2013/48/UE & CEDH Salduz"
     }
   ],
   "articles": [
@@ -548,7 +553,7 @@
       "titre": "Droit d'accès à un avocat (Dir. 2013/48/UE)",
       "nature": "Plancher UE",
       "base": "Dir. 2013/48/UE (Droit d'accès à un avocat dans le cadre des procédures pénales)",
-      "texte": "Conformément à la directive 2013/48/UE, la personne gardée à vue bénéficie de l'assistance d'un avocat dès le début de la mesure et lors de chaque audition et confrontation. Si l'avocat ne s'est pas présenté dans les deux heures suivant l'avis qui lui a été adressé, l'audition peut débuter. À titre exceptionnel, le procureur de la République peut, par décision écrite et motivée, différer l'intervention de l'avocat pour une durée de douze heures au plus. Il ne peut le faire que pour éviter une atteinte grave et imminente à la vie, à la liberté ou à l'intégrité physique d'une personne, ou lorsqu'une action immédiate est impérative pour prévenir une atteinte grave à la procédure. En criminalité organisée et en terrorisme, le juge des libertés et de la détention peut porter ce report à quarante-huit heures, ou soixante-douze heures en terrorisme. Aucune déclaration faite hors la présence de l'avocat durant ce report ne peut fonder à elle seule une condamnation. Les droits procéduraux complémentaires sont précisés à l'article 81.",
+      "texte": "Conformément à la directive 2013/48/UE, la personne gardée à vue bénéficie de l'assistance d'un avocat dès le début de la mesure et lors de chaque audition et confrontation. Si l'avocat ne s'est pas présenté dans les deux heures suivant l'avis qui lui a été adressé, l'audition peut débuter. À titre exceptionnel, le juge des libertés et de la détention, autorité judiciaire indépendante, peut seul, par décision écrite et spécialement motivée démontrant in concreto des circonstances exceptionnelles impérieuses, différer l'intervention de l'avocat pour une durée initiale de douze heures au plus. Il ne peut le faire que pour éviter une atteinte grave et imminente à la vie, à la liberté ou à l'intégrité physique d'une personne, ou lorsqu'une action immédiate est impérative pour prévenir une atteinte grave à la procédure. En criminalité organisée et en terrorisme, le juge des libertés et de la détention peut, dans les mêmes conditions de circonstances exceptionnelles impérieuses appréciées in concreto, porter ce report à quarante-huit heures, ou soixante-douze heures en terrorisme. Aucune déclaration faite hors la présence de l'avocat durant ce report ne peut fonder à elle seule une condamnation. Les droits procéduraux complémentaires sont précisés à l'article 81.",
       "titre_section": "Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs",
       "sources_ue": [
         "Dir. 2013/48/UE (Droit d'accès à un avocat dans le cadre des procédures pénales)"

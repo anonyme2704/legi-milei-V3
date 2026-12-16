@@ -1,10 +1,10 @@
-# Code du travail minimal (V4.0 — 106 articles)
+# Code du travail minimal (V4.1 — 106 articles)
 
 > **Avant (LEGI en vigueur)** : `11,479` articles · `1,048,342` mots (~`79.4` heures de lecture)  
 > **Après (Code minimal)** : **`100` articles** (`-99.08 %`) · **`14,401` mots** (`-98.63 %`, ~`65` minutes de lecture)  
 > **Conformité UE** : **`238/238` exigences satisfaites** (dont `228` ancrées mot pour mot dans le texte officiel de `30` actes de l'Union) · `35` facultés de souplesse UE exploitées  
-> **Compilateur** : `0` renvoi interne cassé · `0` coquille · `33/33` tests exécutables · statut **PASS**  
-> **Version V4.0** : `143` amendements depuis la V1.0 (120 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 12 corrections, 9 rattachements de concordance) — voir l'annexe A.
+> **Compilateur** : `0` renvoi interne cassé · `0` coquille · `34/34` tests exécutables · statut **PASS**  
+> **Version V4.1** : `144` amendements depuis la V1.0 (121 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 12 corrections, 9 rattachements de concordance) — voir l'annexe A.
 
 **Principe** : le code reprend toutes les obligations du droit de l'Union et les garanties constitutionnelles. Au-delà, il fait le choix national de laisser au contrat et à l'accord d'entreprise tout ce que ni l'Union ni la Constitution n'imposent, en utilisant les facultés d'allègement que les directives laissent aux États membres. Les allègements de la protection antérieure sont des **choix nationaux de politique de l'emploi et de liberté contractuelle** : ils ne sont ni imposés ni justifiés par la transposition des directives, dont plusieurs interdisent d'invoquer leur mise en œuvre pour réduire la protection (article 100, paragraphe 5). Les mentions « Allègement » qui suivent chaque article décrivent ces choix.
 
@@ -21,11 +21,11 @@ Les relations individuelles et collectives de travail reposent sur la liberté c
 - **Constitution / Jurisprudence / OIT** : Art. 4 DDHC (liberté contractuelle et liberté d'entreprendre, Cons. const. DC 81-132)
 - **Allègement (choix national)** : Fin de la présomption de contrainte légale exhaustive : renversement de la charge normative en faveur de la liberté des acteurs.
 
-#### Article 2 — Définition du contrat de travail, travailleurs indépendants et plateformes *(`ORDRE_PUBLIC_UE`)* — *modifié en V3.3*
+#### Article 2 — Définition du contrat de travail, travailleurs indépendants et plateformes *(`ORDRE_PUBLIC_UE`)* — *modifié en V4.1*
 
 1. Le contrat de travail est la convention par laquelle une personne physique s'engage à exécuter une prestation de travail pour le compte et sous la subordination juridique d'un employeur, moyennant une rémunération.  
 2. Les personnes immatriculées en qualité de travailleur indépendant sont présumées ne pas être liées par un contrat de travail. Cette présomption simple cède devant la preuve d'une subordination juridique.  
-3. Par exception au paragraphe 2, la relation entre une plateforme de travail numérique et une personne exécutant un travail via cette plateforme est présumée être une relation de travail lorsque sont constatés des faits témoignant d'une direction et d'un contrôle. Il incombe à la plateforme qui conteste cette qualification de prouver que la relation n'est pas une relation de travail. Cette présomption s'applique dans toute procédure civile ou administrative portant sur le statut professionnel, à l'exclusion des procédures fiscales, pénales et de sécurité sociale ; pour les relations en cours au 2 décembre 2026, elle ne vaut que pour la période postérieure à cette date.  
+3. Par exception au paragraphe 2, la relation entre une plateforme de travail numérique et une personne exécutant un travail via cette plateforme est présumée être une relation de travail lorsque sont constatés des faits témoignant d'une direction et d'un contrôle. Il incombe à la plateforme qui conteste cette qualification de prouver que la relation n'est pas une relation de travail. Cette présomption s'applique dans toute procédure civile, administrative ou de sécurité sociale portant sur le statut professionnel, à l'exclusion des procédures fiscales et pénales ; pour les relations en cours au 2 décembre 2026, elle ne vaut que pour la période postérieure à cette date.  
 4. Les articles 3 et 7 à 23 de la directive (UE) 2024/2831, relatifs notamment aux intermédiaires, à la gestion algorithmique, à la déclaration du travail via une plateforme, à l'accès aux informations, aux voies de recours et à la protection contre les représailles, s'appliquent comme dispositions du présent code dans le champ personnel que cette directive détermine. Lorsque la plateforme recourt à un intermédiaire, les personnes concernées bénéficient du même niveau de protection, et la plateforme et l'intermédiaire en répondent solidairement.  
 5. En application des articles 7 à 14 de la directive (UE) 2024/2831, les plateformes de travail numériques respectent les règles impératives suivantes à l'égard de toute personne exécutant un travail par leur intermédiaire, quel que soit son statut :  
 a) interdiction de traiter, au moyen de systèmes automatisés de surveillance ou de prise de décision, des données relatives à l'état émotionnel ou psychologique, aux conversations privées, aux activités exercées hors connexion, à la prédiction de l'exercice des droits fondamentaux ou syndicaux, aux données biométriques d'identification ou aux catégories particulières de données ;  
@@ -1167,6 +1167,7 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 | V4.0 | 104 | Amendes administratives et civiles | CONSTITUTIONNEL, CONFORMITE_UE | V4.0 (T-02) — Création de l'article 104 fixant autorité compétente, plafonds, contradictoire, prescription, recours et non-cumul des amendes administratives et civiles (Art. 8 DDHC, Art. 34 Const., 8 directives UE). |
 | V4.0 | 105 | Infractions pénales strictes | CONSTITUTIONNEL, CONFORMITE_UE | V4.0 (T-02) — Incriminations pénales strictes (travail forcé, travail dissimulé, emploi illégal d'étrangers Dir. 2009/52, exposition délibérée à un danger mortel) évitant toute abrogation pénale accidentelle. |
 | V4.0 | 106 | Valeurs de référence pour les autres législations | SECURITE_JURIDIQUE | V4.0 (T-03) — Valeurs techniques de référence pour les législations externes (Sécu, cotisations, trimestres retraite, apprentissage) afin d'éviter tout effet de bord sans rétablir ni SMIC ni 35h dans la relation de travail. |
+| V4.1 | 2 | Définition du contrat de travail, travailleurs indépendants et plateformes | CONFORMITE_UE | V4.1 (Contre-audit DeepSeek V4 Pro) — Extension de la présomption de salariat des travailleurs de plateformes aux procédures de sécurité sociale (seules les procédures fiscales et pénales restant exclues), conformément à l'article 5 § 1 de la directive (UE) 2024/2831. |
 
 ## Annexe B — Matrice de conformité au droit de l'Union (238/238)
 
@@ -1331,7 +1332,7 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 | SM-01 | 32022L2041 | Cadre et plan d'action si la couverture conventionnelle est inférieure à 80 % (art. 4 § 2) | 51 | ✔ | OK |
 | PF-01 | 32024L2831 | Présomption de relation de travail en cas de faits de direction et de contrôle (art. 5 § 1) | 2 | ✔ | OK |
 | PF-02 | 32024L2831 | Charge de la preuve sur la plateforme (art. 5 § 1) | 2 | ✔ | OK |
-| PF-03 | 32024L2831 | Champ procédural de la présomption (art. 5 § 3) | 2 | ✔ | OK |
+| PF-03 | 32024L2831 | Champ procédural de la présomption (art. 5 § 1 et § 3) | 2 | ✔ | OK |
 | PF-04 | 32024L2831 | Application aux relations en cours à compter du 2 décembre 2026 (art. 5 § 6) | 2 | ✔ | OK |
 | PF-05 | 32024L2831 | Gestion algorithmique, déclaration et accès à l'information (art. 7 à 17) | 2 | ✔ | OK |
 | PF-06 | 32024L2831 | Protection contre le licenciement (art. 23) | 66 | ✔ | OK |
@@ -1469,7 +1470,7 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 | R-10 | Clauses de fermeture (art. 100 à 102) : primauté du droit de l'UE et Constitution | 100, 101, 102 | Les clauses de fermeture empêchent le juge de créer des obligations (sécurité de résultat, reclassement, préjudice présumé, requalifications sans texte) ou des sanctions d'origine nationale. Elles ne peuvent pas l'empêcher d'appliquer le droit de l'Union tel qu'interprété par la CJUE, réservé expressément. Elles réservent aussi la responsabilité pour faute (Cons. const. 82-144 DC). La faute inexcusable en matière d'accidents du travail relève du code de la sécurité sociale et n'est pas touchée. | Garder la fermeture complète (texte) ou réintroduire, comme choix nationaux explicites, certaines obligations jurisprudentielles (reclassement interne avant licenciement économique, par exemple). |
 | R-11 | Clauses de non-régression (dir. 1999/70 clause 8 § 3, 97/81 clause 6 § 2, 2003/88 art. 23, 94/33 art. 16, 2019/1152 art. 20…) ; CJUE Mangold C-144/04, Angelidaki C-378/07 | 100 | Ces clauses n'interdisent pas de réduire la protection, mais d'invoquer la transposition pour le faire. Le code affirme donc (art. 100 § 5) que ses allègements sont des choix nationaux autonomes de politique de l'emploi et de liberté contractuelle. Les travaux préparatoires d'une éventuelle loi devront tenir le même discours et motiver ces choix par leurs objectifs propres (emploi, simplification), faute de quoi la CJUE pourrait juger qu'ils sont liés à la transposition. | Motiver chaque allègement par un objectif national dans l'exposé des motifs ; ne pas présenter la réforme comme une « transposition minimale ». |
 
-## Annexe E — Tests exécutables (33/33)
+## Annexe E — Tests exécutables (34/34)
 
 - ✔ **Art.37-38 : 45 h sans 35 h autorisé** — 45 h ≤ 48 h UE, pas de durée légale de 35 h
 - ✔ **Art.38 : 52 h sans opt-out refusé** — 52 h > 48 h sans accord écrit (art. 39)
@@ -1497,6 +1498,7 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 - ✔ **Art.67 : hors nullité → ½ mois/an plafonné à 6 mois** — Barème supplétif
 - ✔ **Art.60 : égalité salariale 3 ans, autres créances 2 ans** — Art. 21 dir. 2023/970
 - ✔ **Art.2 : présomption de salariat renversable par la plateforme** — Art. 5 dir. 2024/2831
+- ✔ **Art.2 § 3 (V4.1) : présomption plateformes étendue à la sécurité sociale (hors pénal et fiscal)** — Art. 5 § 1 dir. 2024/2831
 - ✔ **Art.40 : la dérogation des cadres autonomes ne touche ni la définition ni la santé du travailleur de nuit** — Art. 9 et 17 § 1 dir. 2003/88
 - ✔ **Art.48 : enfants en alternance limités à 8 h / 40 h** — Art. 8 § 1 a dir. 94/33
 - ✔ **Art.100-102 : fermeture du code** — Pas d'obligations ni de sanctions d'origine prétorienne

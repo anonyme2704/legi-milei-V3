@@ -1,8 +1,8 @@
-# Code de l'environnement minimal (V2.0 — 60 articles)
+# Code de l'environnement minimal (V3.0 — 63 articles)
 
 > **Avant (LEGI)** : `7,232` articles · `1,094,189` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.13 %`) · **`3,867` mots** (`-99.65 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
+> **Après (Code minimal)** : **`63` articles** (`-99.13 %`) · **`3,908` mots** (`-99.64 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Charte de l'environnement Art. 1–7 ; CC 2016-737 DC & 2011-183 QPC ; Art. 4, 8, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
 ## Livre I — Charte constitutionnelle, précaution et participation
@@ -231,7 +231,7 @@ La conservation des habitats naturels et espèces d'intérêt communautaire des 
 
 ### Article 37 — Dérogation RIIPM pour les projets industriels, énergétiques et d'infrastructures *(`UE + Souplesse`)*
 
-Conformément aux articles 6 paragraphe 4 et 16 de la directive 92/43/CEE, lorsqu'un projet affecte un site Natura 2000 ou une espèce protégée, il peut être autorisé pour des raisons impératives d'intérêt public majeur (RIIPM), y compris de nature sociale ou économique, en l'absence de solution alternative raisonnable et moyennant des mesures compensatoires proportionnées. Les projets d'industrie stratégique, d'énergie décarbonée, de logement en zone tendue et d'infrastructures essentielles bénéficient d'une présomption légale de raison impérative d'intérêt public majeur. La présomption ne dispense ni de l'examen des solutions alternatives ni des mesures compensatoires. Pour les habitats et espèces prioritaires, seules les considérations de santé humaine, de sécurité publique ou d'effets bénéfiques primordiaux pour l'environnement peuvent être invoquées, sauf avis de la Commission européenne. Pour les espèces protégées, la dérogation ne peut nuire au maintien de leur état de conservation favorable.
+Conformément aux articles 6 paragraphe 4 et 16 de la directive 92/43/CEE, lorsqu'un projet affecte un site Natura 2000 ou une espèce protégée, il peut être autorisé pour des raisons impératives d'intérêt public majeur (RIIPM), y compris de nature sociale ou économique, en l'absence de solution alternative raisonnable et moyennant des mesures compensatoires proportionnées. Les projets d'industrie stratégique, d'énergie décarbonée, de logement en zone tendue et d'infrastructures essentielles bénéficient d'une priorité d'instruction et d'une présomption simple de raison impérative d'intérêt public majeur, soumise dans chaque cas à l'examen concret au cas par cas exigé par l'article 6 paragraphe 4 de la directive 92/43/CEE. Cette priorité et cette présomption simple ne dispensent ni de la démonstration concrète de la raison impérative d'intérêt public majeur, ni de l'examen des solutions alternatives, ni des mesures compensatoires. Pour les habitats et espèces prioritaires, seules les considérations de santé humaine, de sécurité publique ou d'effets bénéfiques primordiaux pour l'environnement peuvent être invoquées, sauf avis de la Commission européenne. Pour les espèces protégées, la dérogation ne peut nuire au maintien de leur état de conservation favorable.
 
 - **Base** : Art. 6 § 4 & Art. 16 dir. 92/43/CEE (Habitats)
 

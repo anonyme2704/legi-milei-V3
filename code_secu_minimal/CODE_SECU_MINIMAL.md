@@ -1,8 +1,8 @@
-# Code de la sécurité sociale minimal (V3.0 — 62 articles)
+# Code de la sécurité sociale minimal (V3.1 — 62 articles)
 
 > **Avant (LEGI)** : `7,338` articles · `1,167,435` mots  
-> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`3,606` mots** (`-99.69 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
+> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`3,656` mots** (`-99.69 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire / LFSS** (Alinéa 11 Préambule 1946 ; Art. 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
 ## Livre I — Socle constitutionnel, universalité et coordination UE
@@ -371,7 +371,7 @@ Un décret en Conseil d'État organise sur vingt-quatre mois la bascule informat
 
 ### Article 59 — Abrogation intégrale du Code de la sécurité sociale antérieur (7 338 articles) *(`Codification`)*
 
-Les dispositions législatives et réglementaires du code de la sécurité sociale antérieur, soit l'ensemble de ses 7 338 articles, sont abrogées à l'expiration du délai de vingt-quatre mois prévu à l'article 58. Jusqu'à cette date, elles demeurent applicables à toute situation et à tout organisme non encore régis par le présent code. Les prestations en cours sont servies sans interruption jusqu'à leur reprise effective par l'organisme compétent.
+Les dispositions législatives et réglementaires du code de la sécurité sociale antérieur, soit l'ensemble de ses 7 338 articles, sont abrogées à l'expiration du délai de vingt-quatre mois prévu à l'article 58. Jusqu'à cette date, elles demeurent applicables à toute situation et à tout organisme non encore régis par le présent code. Les prestations en cours sont servies sans interruption jusqu'à leur reprise effective par l'organisme compétent. Par dérogation à l'abrogation prévue au présent article, les règles de calcul et de revalorisation issues du code antérieur demeurent en vigueur à titre de survie législative pour les seules pensions et droits définitivement liquidés ou acquis avant l'entrée en vigueur du présent code, conformément aux articles 24 et 57.
 
 - **Base** : Abrogation des 7 338 articles du Code de la sécurité sociale en vigueur
 

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16 21:31:13",
-  "title": "Code de la sécurité sociale minimal (V3.0 — 62 articles)",
+  "generated_at": "2026-12-16 21:48:17",
+  "title": "Code de la sécurité sociale minimal (V3.1 — 62 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 62,
-    "words_count": 3606,
+    "words_count": 3656,
     "broken_internal_refs": [],
-    "internal_edges_count": 10,
+    "internal_edges_count": 12,
     "typos": [],
     "eu_requirements_total": 14,
     "eu_requirements_ok": 14,
     "eu_requirements_anchored": 14,
     "eu_flexibilities_used": 12,
-    "executable_tests_passed": 13,
+    "executable_tests_passed": 14,
     "nature_breakdown": {
       "Constitution": 15,
       "Constitution + Souplesse": 11,
@@ -29,10 +29,10 @@
     "new_articles": 62,
     "articles_reduction_pct": 99.16,
     "old_words": 1167435,
-    "new_words": 3606,
+    "new_words": 3656,
     "words_reduction_pct": 99.69,
     "reading_time_old_hours": 88.4,
-    "reading_time_new_minutes": 16.0
+    "reading_time_new_minutes": 17.0
   },
   "eu_conformity_matrix": [
     {
@@ -515,6 +515,11 @@
       "name": "Art.59: abrogation des 7 338 articles du Code de la sécurité sociale",
       "passed": true,
       "detail": "Compression -99,18 %"
+    },
+    {
+      "name": "Art.59 (V3.1): clause expresse de survie législative pour droits et pensions acquis avant entrée en vigueur",
+      "passed": true,
+      "detail": "Cohérence Art. 24, 57 & 59"
     }
   ],
   "articles": [
@@ -1180,7 +1185,7 @@
       "titre": "Abrogation intégrale du Code de la sécurité sociale antérieur (7 338 articles)",
       "nature": "Codification",
       "base": "Abrogation des 7 338 articles du Code de la sécurité sociale en vigueur",
-      "texte": "Les dispositions législatives et réglementaires du code de la sécurité sociale antérieur, soit l'ensemble de ses 7 338 articles, sont abrogées à l'expiration du délai de vingt-quatre mois prévu à l'article 58. Jusqu'à cette date, elles demeurent applicables à toute situation et à tout organisme non encore régis par le présent code. Les prestations en cours sont servies sans interruption jusqu'à leur reprise effective par l'organisme compétent.",
+      "texte": "Les dispositions législatives et réglementaires du code de la sécurité sociale antérieur, soit l'ensemble de ses 7 338 articles, sont abrogées à l'expiration du délai de vingt-quatre mois prévu à l'article 58. Jusqu'à cette date, elles demeurent applicables à toute situation et à tout organisme non encore régis par le présent code. Les prestations en cours sont servies sans interruption jusqu'à leur reprise effective par l'organisme compétent. Par dérogation à l'abrogation prévue au présent article, les règles de calcul et de revalorisation issues du code antérieur demeurent en vigueur à titre de survie législative pour les seules pensions et droits définitivement liquidés ou acquis avant l'entrée en vigueur du présent code, conformément aux articles 24 et 57.",
       "titre_section": "Livre V — Financement allégé, droits face à l'URSSAF et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": "Abrogation des 7 338 articles du Code de la sécurité sociale en vigueur"

@@ -1,6 +1,6 @@
-# Code de procédure pénale minimal (V3.1 — 81 articles)
+# Code de procédure pénale minimal (V3.2 — 81 articles)
 
-- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (3,715 mots)** (`-96.02 %`).
+- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (3,742 mots)** (`-96.02 %`).
 
 ## Livre I — Principes directeurs, action publique et droits des victimes
 
@@ -109,7 +109,7 @@ Conformément à la directive 2012/13/UE, toute personne placée en garde à vue
 ### Article 21 — Droit d'accès à un avocat (Dir. 2013/48/UE)
 *Plancher UE · Dir. 2013/48/UE (Droit d'accès à un avocat dans le cadre des procédures pénales)*
 
-Conformément à la directive 2013/48/UE, la personne gardée à vue bénéficie de l'assistance d'un avocat dès le début de la mesure et lors de chaque audition et confrontation. Si l'avocat ne s'est pas présenté dans les deux heures suivant l'avis qui lui a été adressé, l'audition peut débuter. À titre exceptionnel, le procureur de la République peut, par décision écrite et motivée, différer l'intervention de l'avocat pour une durée de douze heures au plus. Il ne peut le faire que pour éviter une atteinte grave et imminente à la vie, à la liberté ou à l'intégrité physique d'une personne, ou lorsqu'une action immédiate est impérative pour prévenir une atteinte grave à la procédure. En criminalité organisée et en terrorisme, le juge des libertés et de la détention peut porter ce report à quarante-huit heures, ou soixante-douze heures en terrorisme. Aucune déclaration faite hors la présence de l'avocat durant ce report ne peut fonder à elle seule une condamnation. Les droits procéduraux complémentaires sont précisés à l'article 81.
+Conformément à la directive 2013/48/UE, la personne gardée à vue bénéficie de l'assistance d'un avocat dès le début de la mesure et lors de chaque audition et confrontation. Si l'avocat ne s'est pas présenté dans les deux heures suivant l'avis qui lui a été adressé, l'audition peut débuter. À titre exceptionnel, le juge des libertés et de la détention, autorité judiciaire indépendante, peut seul, par décision écrite et spécialement motivée démontrant in concreto des circonstances exceptionnelles impérieuses, différer l'intervention de l'avocat pour une durée initiale de douze heures au plus. Il ne peut le faire que pour éviter une atteinte grave et imminente à la vie, à la liberté ou à l'intégrité physique d'une personne, ou lorsqu'une action immédiate est impérative pour prévenir une atteinte grave à la procédure. En criminalité organisée et en terrorisme, le juge des libertés et de la détention peut, dans les mêmes conditions de circonstances exceptionnelles impérieuses appréciées in concreto, porter ce report à quarante-huit heures, ou soixante-douze heures en terrorisme. Aucune déclaration faite hors la présence de l'avocat durant ce report ne peut fonder à elle seule une condamnation. Les droits procéduraux complémentaires sont précisés à l'article 81.
 
 ### Article 22 — Contrôles et vérifications d'identité efficaces
 *Constitution · Art. 66 Const. ; Contrôles sur réquisition du procureur et zones sensibles*

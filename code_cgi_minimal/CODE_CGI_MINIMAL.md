@@ -1,8 +1,8 @@
-# Code général des impôts et des procédures fiscales minimal (V3.0 — 63 articles)
+# Code général des impôts et des procédures fiscales minimal (V3.1 — 63 articles)
 
 > **Avant (LEGI — 6 codes/textes fiscaux)** : `5,176` articles (`CGI 2 030 + Annexes I–IV 2 331 + LPF 815`) · `1,135,691` mots  
-> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,287` mots** (`-99.62 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
+> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,350` mots** (`-99.62 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **loi de finances / loi ordinaire** (Art. 2, 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72-2 Const.)
 
 ## Livre I — Principes constitutionnels et impôt sur le revenu
@@ -440,6 +440,8 @@ Le refus de communication de documents en cours de contrôle est sanctionné d'u
 L'omission d'une déclaration exigée par la directive 2011/16/UE est sanctionnée d'une amende de 5 000 euros par manquement, plafonnée à 100 000 euros par an.
 
 Le défaut de déclaration d'un compte bancaire ou d'actifs numériques ouvert, détenu, utilisé ou clos à l'étranger est sanctionné d'une amende proportionnée de 1 500 euros par compte non déclaré et par année, portée à 10 000 euros lorsque le compte est situé dans un État ou territoire n'ayant pas conclu avec la France une convention d'assistance administrative permettant l'accès aux renseignements bancaires. Le montant cumulé de cette amende ne peut excéder ni 50 000 euros par année, ni 5 % du solde créditeur le plus élevé des comptes non déclarés, et ne se cumule pas avec une autre amende déclarative pour le même manquement.
+
+L'amende de 5 000 euros pour refus de communication de documents et l'amende pour défaut de déclaration de comptes à l'étranger sont expressément soumises au plafonnement et à la règle de non-cumul disproportionné prévus à l'article 55 ; elles ne peuvent se cumuler ni avec les majorations de 40 % ou de 80 % ni avec des poursuites pénales pour les mêmes faits.
 
 - **Base** : V3.0 — Proportionnalité et plafonnement des amendes déclaratives (comptes étrangers)
 

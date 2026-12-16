@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16 21:22:04",
-  "title": "Code général des impôts & procédures fiscales minimal (V3.0 — 63 articles)",
+  "generated_at": "2026-12-16 21:48:18",
+  "title": "Code général des impôts & procédures fiscales minimal (V3.1 — 63 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 63,
-    "words_count": 4287,
+    "words_count": 4350,
     "broken_internal_refs": [],
-    "internal_edges_count": 13,
+    "internal_edges_count": 14,
     "typos": [],
     "eu_requirements_total": 15,
     "eu_requirements_ok": 15,
     "eu_requirements_anchored": 15,
     "eu_flexibilities_used": 12,
-    "executable_tests_passed": 12,
+    "executable_tests_passed": 13,
     "nature_breakdown": {
       "Constitution": 11,
       "Constitution + Souplesse": 5,
@@ -30,10 +30,10 @@
     "new_articles": 63,
     "articles_reduction_pct": 98.78,
     "old_words": 1135691,
-    "new_words": 4287,
+    "new_words": 4350,
     "words_reduction_pct": 99.62,
     "reading_time_old_hours": 86.0,
-    "reading_time_new_minutes": 19.0
+    "reading_time_new_minutes": 20.0
   },
   "eu_conformity_matrix": [
     {
@@ -531,6 +531,11 @@
       "name": "Art.59: abrogation des 5 176 articles CGI + Annexes I-IV + LPF",
       "passed": true,
       "detail": "6 codes/textes remplacés"
+    },
+    {
+      "name": "Art.62 (V3.1): plafonnement et non-cumul Art. 55 pour amendes refus de communication et comptes étrangers",
+      "passed": true,
+      "detail": "Art. 8 DDHC & non bis in idem"
     }
   ],
   "articles": [
@@ -1257,7 +1262,7 @@
       "titre": "Sanctions des obligations déclaratives et comptes détenus à l'étranger",
       "nature": "Souverain",
       "base": "V3.0 — Proportionnalité et plafonnement des amendes déclaratives (comptes étrangers)",
-      "texte": "Le défaut ou retard de déclaration entraîne une majoration de 10 %, portée à 40 % après une mise en demeure restée sans effet pendant trente jours.\n\nLe refus de communication de documents en cours de contrôle est sanctionné d'une amende de 5 000 euros par exercice contrôlé.\n\nL'omission d'une déclaration exigée par la directive 2011/16/UE est sanctionnée d'une amende de 5 000 euros par manquement, plafonnée à 100 000 euros par an.\n\nLe défaut de déclaration d'un compte bancaire ou d'actifs numériques ouvert, détenu, utilisé ou clos à l'étranger est sanctionné d'une amende proportionnée de 1 500 euros par compte non déclaré et par année, portée à 10 000 euros lorsque le compte est situé dans un État ou territoire n'ayant pas conclu avec la France une convention d'assistance administrative permettant l'accès aux renseignements bancaires. Le montant cumulé de cette amende ne peut excéder ni 50 000 euros par année, ni 5 % du solde créditeur le plus élevé des comptes non déclarés, et ne se cumule pas avec une autre amende déclarative pour le même manquement.",
+      "texte": "Le défaut ou retard de déclaration entraîne une majoration de 10 %, portée à 40 % après une mise en demeure restée sans effet pendant trente jours.\n\nLe refus de communication de documents en cours de contrôle est sanctionné d'une amende de 5 000 euros par exercice contrôlé.\n\nL'omission d'une déclaration exigée par la directive 2011/16/UE est sanctionnée d'une amende de 5 000 euros par manquement, plafonnée à 100 000 euros par an.\n\nLe défaut de déclaration d'un compte bancaire ou d'actifs numériques ouvert, détenu, utilisé ou clos à l'étranger est sanctionné d'une amende proportionnée de 1 500 euros par compte non déclaré et par année, portée à 10 000 euros lorsque le compte est situé dans un État ou territoire n'ayant pas conclu avec la France une convention d'assistance administrative permettant l'accès aux renseignements bancaires. Le montant cumulé de cette amende ne peut excéder ni 50 000 euros par année, ni 5 % du solde créditeur le plus élevé des comptes non déclarés, et ne se cumule pas avec une autre amende déclarative pour le même manquement.\n\nL'amende de 5 000 euros pour refus de communication de documents et l'amende pour défaut de déclaration de comptes à l'étranger sont expressément soumises au plafonnement et à la règle de non-cumul disproportionné prévus à l'article 55 ; elles ne peuvent se cumuler ni avec les majorations de 40 % ou de 80 % ni avec des poursuites pénales pour les mêmes faits.",
       "titre_section": "Livre V — Procédures fiscales, garanties du contribuable et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

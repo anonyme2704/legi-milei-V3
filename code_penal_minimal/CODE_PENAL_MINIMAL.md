@@ -1,6 +1,6 @@
-# Code pénal minimal (V2.0 — 84 articles)
+# Code pénal minimal (V3.0 — 84 articles)
 
-- **Remplace** : 1,213 articles (120,180 mots) → **84 articles (4,382 mots)** (`-93.08 %`).
+- **Remplace** : 1,213 articles (120,180 mots) → **84 articles (4,426 mots)** (`-93.08 %`).
 
 ## Livre I — Principes, responsabilité pénale et échelle des peines
 
@@ -72,7 +72,7 @@ Pour tout crime ou délit ayant procuré un profit direct ou indirect, la juridi
 ### Article 14 — Peines planchers graduées en récidive (1/2 puis 2/3) et période de sûreté (CC 2007-554 DC)
 *Constitution + Souplesse · Inspiration fermeté anti-récidive (3 strikes individualisé) blindée CC 2007-554 DC*
 
-En cas de récidive légale de crime, de délit violent ou de trafic de stupéfiants, la peine d'emprisonnement prononcée ne peut être inférieure à la moitié du maximum encouru, puis aux deux tiers à compter de la deuxième récidive, sauf décision spécialement motivée au regard des circonstances de l'infraction, de la personnalité de l'auteur ou de ses garanties de réinsertion. Pour les crimes de violences volontaires ayant entraîné la mort, de viol, de trafic de stupéfiants en bande organisée et de terrorisme, une période de sûreté des deux tiers s'applique de plein droit ; la juridiction peut, par décision spéciale, la réduire ou la porter aux neuf dixièmes.
+En cas de récidive légale de crime, de délit violent ou de trafic de stupéfiants, la peine d'emprisonnement prononcée ne peut être inférieure à la moitié du maximum encouru, puis aux deux tiers à compter de la deuxième récidive, sauf décision spécialement motivée au regard des circonstances de l'infraction, de la personnalité de l'auteur ou de ses garanties de réinsertion. Pour les crimes de violences volontaires ayant entraîné la mort, de viol, de trafic de stupéfiants en bande organisée et de terrorisme, une période de sûreté simple des deux tiers, distincte de la période de sûreté incompressible prévue à l'article 11, s'applique de plein droit ; la juridiction peut, par décision spéciale, la réduire ou la porter aux neuf dixièmes.
 
 ### Article 15 — Exécution immédiate et intégrale des peines prononcées (fin des aménagements automatiques)
 *Souplesse libérale · Fin du seuil d'impunité des peines courtes (< 6 mois / 1 an) et des remises automatiques*
@@ -422,7 +422,7 @@ Pour l'application du présent code : 1° Le délit grave est le délit puni d'a
 ### Article 82 — Régime de la prescription
 *Souverain · V2.0 Red/Blue Team*
 
-Le délai de prescription de l'action publique court du jour de la commission de l'infraction. Pour les infractions occultes ou dissimulées, il court du jour où l'infraction est apparue et a pu être constatée dans des conditions permettant l'exercice de l'action publique, sans pouvoir excéder douze ans pour les délits et trente ans pour les crimes à compter de la commission. Le délai est interrompu par tout acte d'enquête, d'instruction ou de poursuite, et suspendu par tout obstacle insurmontable. Les peines se prescrivent par vingt ans pour les crimes, six ans pour les délits et trois ans pour les contraventions, à compter de la décision définitive.
+Le délai de prescription de l'action publique court du jour de la commission de l'infraction. Pour les infractions occultes ou dissimulées, il court du jour où l'infraction est apparue et a pu être constatée dans des conditions permettant l'exercice de l'action publique, sans pouvoir excéder douze ans pour les délits et trente ans pour les crimes à compter de la commission ; l'application du présent article ne peut jamais avoir pour effet de faire revivre une action publique déjà prescrite sous l'empire de la loi antérieure, conformément à l'article 8 de la DDHC. Le délai est interrompu par tout acte d'enquête, d'instruction ou de poursuite, et suspendu par tout obstacle insurmontable. Les peines se prescrivent par vingt ans pour les crimes, six ans pour les délits et trois ans pour les contraventions, à compter de la décision définitive.
 
 ## Livre IV — Crimes et délits contre la Nation, l'État et la paix publique
 

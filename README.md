@@ -22,7 +22,8 @@ Plutôt que de se limiter à cocher des articles à abroger dans un mille-feuill
 |---|---|
 | **Couverture LEGI** | **100 % des 68 codes** remplacés par **50 codes minimaux** |
 | **Articles** | **`159 121` ➔ `2 902` articles (`-98,2 %`)** |
-| **Audit adversarial** | **50 / 50 codes audités Red Team (`Sonnet 5.5`) + Blue Team (`Opus 5.5`)** et passés en **`V2.0` / `V4.0`** |
+| **Audit adversarial** | **50 / 50 codes audités *cross-model*** (Red/Blue Team **Claude Opus 5.5** + contre-audit **DeepSeek V4 Pro**) |
+| **Stress-Test jurisprudence** | **6 970 vraies décisions** (Cour de cassation, Conseil d'État, QPC 2020–2026) testées via **DeepSeek V4.1-Flash** |
 | **Compilateurs automatiques** | **`50 / 50` PASS** (`0` lien interne cassé, `0` coquille) |
 | **Socle UE CELLAR** | **100 % des exigences UE ancrées verbatim** sur EUR-Lex |
 | **Transparence juridique** | **Risques résiduels** (OIT, CEDH, Constitution, Aarhus) documentés code par code |
