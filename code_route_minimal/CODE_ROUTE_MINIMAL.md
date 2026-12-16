@@ -1,6 +1,6 @@
-# Code de la route minimal (V1.1 — 90 articles)
+# Code de la route minimal (V2.0 — 92 articles)
 
-- **Remplace** : 1,141 articles (182,760 mots) → **90 articles (3,368 mots)** (`-92.11 %`).
+- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (4,408 mots)** (`-91.94 %`).
 
 - **Compilation** : `PASS` · `0` renvoi cassé · `0` coquille · `10/10` exigences UE (5 actes CELLAR) · `12/12` tests PASS.
 
@@ -19,12 +19,12 @@ Le présent code s'applique à tous les conducteurs, véhicules, cycles, engins 
 ### Article 3 — Signalisation routière harmonisée (Convention de Vienne 1968)
 *Ordre public minimal · Renvoi à l'instruction technique de signalisation sans encombrer la loi*
 
-La signalisation routière verticale, lumineuse et horizontale est conforme à la Convention de Vienne sur la signalisation routière et précisée par instruction technique publique. Nulle sanction ne peut être prononcée sur le fondement d'une signalisation illisible, masquée ou non conforme.
+La signalisation routière verticale, lumineuse et horizontale est conforme à la Convention de Vienne sur la signalisation routière et précisée par instruction technique publique. Nulle sanction ne peut être prononcée lorsque la signalisation est absente, masquée ou illisible au point d'induire en erreur un conducteur normalement attentif.
 
 ### Article 4 — Abrogation des zones à faibles émissions (ZFE) et vignettes Crit'Air
-*Souplesse libérale · Fin de l'exclusion automobile des ménages modestes*
+*Souplesse libérale · Fin de l'exclusion automobile ; Clause de sauvegarde Dir. (UE) 2024/2881*
 
-L'obligation d'instaurer des zones à faibles émissions mobilité (ZFE-m) et le port obligatoire de la vignette Crit'Air sont intégralement abrogés. Aucun véhicule régulièrement homologué et entretenu ne peut être interdit de circulation sur le fondement de son âge.
+L'obligation d'instaurer des zones à faibles émissions mobilité (ZFE-m) et le port obligatoire de la vignette Crit'Air sont intégralement abrogés. Aucun véhicule régulièrement homologué et entretenu ne peut être interdit de circulation sur le fondement de son âge. Lorsque les valeurs limites de qualité de l'air fixées par le droit de l'Union sont dépassées dans une agglomération, le préfet peut, dans le cadre du plan de qualité de l'air prévu par la directive (UE) 2024/2881, prendre des mesures temporaires de restriction de circulation, proportionnées et limitées à la durée du dépassement.
 
 ### Article 5 — Pouvoir de police de la circulation des maires et présidents de département
 *Constitution · Art. 72 Const.*
@@ -39,7 +39,7 @@ Tout gestionnaire de voirie assure l'entretien normal des chaussées et la confo
 ### Article 7 — Signalisation obligatoire des radars et fin des voitures-radars banalisées privées
 *Souplesse libérale · Prévention réelle aux zones dangereuses plutôt que fiscalité déguisée*
 
-Tout dispositif fixe ou mobile de contrôle automatisé de la vitesse est précédé d'une signalisation claire et visible ; l'externalisation lucrative de voitures-radars banalisées privées est abrogée.
+Tout dispositif fixe ou mobile de contrôle automatisé de la vitesse est précédé d'une signalisation claire et visible ; l'externalisation lucrative de voitures-radars banalisées privées est abrogée. L'obligation de signalisation est réputée satisfaite par l'implantation du panneau consignée dans le registre public des dispositifs de contrôle ; les contrats d'externalisation en cours s'éteignent à leur terme.
 
 ### Article 8 — Open data intégral de l'accidentalité et des points noirs routiers
 *Souplesse libérale · Priorité aux aménagements des zones réellement accidentogènes*
@@ -69,9 +69,9 @@ Tout conducteur circule sur le bord droit de la chaussée, demeure constamment e
 Tout conducteur maintient derrière le véhicule qui le précède une distance de sécurité suffisante pour éviter une collision en cas de ralentissement brusque, correspondant au moins à deux secondes de parcours (et au minimum cinquante mètres hors agglomération pour les véhicules de plus de 3,5 tonnes).
 
 ### Article 13 — Vitesses maximales nationales et retour au 90 km/h sur routes secondaires
-*Constitution + Souplesse · Art. 72 Const. ; Retour au 90 km/h par défaut ; expérimentation 150 km/h*
+*Constitution + Souplesse · Art. 72 Const. ; Retour au 90 km/h par défaut ; sections autoroutières à 150 km/h encadrées*
 
-En l'absence de signalisation locale différente, la vitesse maximale autorisée est fixée à 50 km/h en agglomération, 90 km/h sur les routes hors agglomération (80 km/h par pluie), 110 km/h sur les voies à chaussées séparées (100 km/h par pluie) et 130 km/h sur autoroute (110 km/h par pluie). Les départements et communes modulent librement ces limites sur leur voirie, et des tronçons autoroutiers sécurisés peuvent être ouverts à 150 km/h.
+I. En l'absence de signalisation contraire, la vitesse maximale autorisée est fixée à 50 km/h en agglomération, 90 km/h sur les routes hors agglomération (80 km/h par temps de pluie), 110 km/h sur les routes à chaussées séparées par un terre-plein central (100 km/h par temps de pluie) et 130 km/h sur autoroute (110 km/h par temps de pluie). II. L'autorité investie du pouvoir de police de la circulation peut, par arrêté motivé et signalé, abaisser ces vitesses sur tout ou partie de la voirie relevant de sa compétence ; elle ne peut les relever au-delà des plafonds fixés au I. III. Un décret en Conseil d'État fixe les critères d'infrastructure, de trafic et d'accidentalité permettant au ministre chargé des transports d'autoriser, par arrêté, une vitesse maximale de 150 km/h sur des sections d'autoroute déterminées, par temps sec et de jour.
 
 ### Article 14 — Adaptation obligatoire de la vitesse aux circonstances dangereuses
 *Ordre public minimal · Brouillard < 50 m = 50 km/h max, verglas, abords d'écoles et chantiers*
@@ -191,9 +191,9 @@ Les communes organisent librement le stationnement payant sur leur voirie ; le f
 ## Livre III — Permis de conduire libéré au socle UE 2006/126/CE
 
 ### Article 37 — Catégories et reconnaissance mutuelle du permis de conduire (Dir. 2006/126/CE)
-*Plancher UE · Dir. 2006/126/CE (Permis de conduire)*
+*Plancher UE · Dir. 2006/126/CE (Permis de conduire ; âge minimal 18 ans / dérogation 17 ans)*
 
-Conformément à la directive 2006/126/CE, le permis de conduire est délivré selon le modèle communautaire harmonisé pour les catégories AM, A1, A2, A, B, BE, C et D, et bénéficie de la reconnaissance mutuelle intégrale dans tous les États membres de l'Union européenne.
+Conformément à la directive 2006/126/CE, le permis de conduire est délivré selon le modèle communautaire harmonisé pour les catégories AM, A1, A2, A, B, BE, C et D, et bénéficie de la reconnaissance mutuelle intégrale dans tous les États membres de l'Union européenne. L'âge minimal de délivrance du permis de la catégorie B est de dix-huit ans ; par dérogation, il peut être délivré dès dix-sept ans, son titulaire ne conduisant jusqu'à dix-huit ans qu'accompagné ou sur le seul territoire national, dans les limites prévues par le droit de l'Union.
 
 ### Article 38 — Fin du monopole des auto-écoles et du plancher obligatoire de vingt heures
 *Souplesse libérale · Baisse de 40 à 50 % du coût du permis de conduire*
@@ -206,9 +206,9 @@ Le volume minimal obligatoire de vingt heures de conduite en auto-école est abr
 Les épreuves théorique et pratique du permis de conduire sont organisées dans un délai maximal de trente jours après demande, avec ouverture de l'examen pratique à des examinateurs privés agréés soumis à enregistrement vidéo et audit aléatoire.
 
 ### Article 40 — Validité de quinze ans sans visite médicale systématique liée à l'âge
-*Plancher UE + Souplesse · Dir. 2006/126/CE (catégorie B sans visite médicale imposée)*
+*Plancher UE + Souplesse · Dir. 2006/126/CE annexe III (catégorie B sans visite médicale imposée)*
 
-Le renouvellement administratif du titre de permis de conduire de catégorie B tous les quinze ans s'effectue gratuitement en ligne sans examen médical systématique lié à l'âge.
+Le renouvellement administratif du titre de permis de conduire de catégorie B tous les quinze ans s'effectue gratuitement en ligne sans examen médical systématique lié à l'âge. La délivrance et le renouvellement de tout permis sont subordonnés au respect des normes minimales d'aptitude physique et mentale de l'annexe III de la directive 2006/126/CE, attestées par déclaration du demandeur ; tout médecin peut signaler au préfet une incompatibilité, qui donne lieu à examen.
 
 ### Article 41 — Aptitude médicale ciblée pour les poids lourds et pathologies graves
 *Plancher UE · Dir. 2006/126/CE annexe III (catégories C et D)*
@@ -225,10 +225,10 @@ Le permis de conduire est affecté d'un capital de douze points (six points dura
 
 Tout conducteur peut récupérer quatre points, dans la limite du plafond de douze points, en suivant un stage d'une journée proposé par un organisme librement déclaré.
 
-### Article 44 — Conduite accompagnée libre dès seize ans et permis B dès dix-sept ans
+### Article 44 — Apprentissage anticipé dès quinze ans et permis B dès dix-sept ans
 *Plancher UE + Souplesse · Mobilité des jeunes apprentis et étudiants*
 
-La conduite accompagnée est libre dès seize ans avec tout conducteur titulaire du permis B depuis trois ans sans suspension ; l'examen du permis B est accessible dès dix-sept ans.
+L'apprentissage anticipé de la conduite est ouvert dès quinze ans avec un accompagnateur titulaire du permis B depuis cinq ans au moins, sans suspension sur cette période. L'examen du permis B est accessible dès dix-sept ans dans les conditions de l'article 37.
 
 ### Article 45 — Échange rapide en trente jours des permis étrangers équivalents
 *Souplesse libérale · Fin des blocages ANTS de 12 mois*
@@ -243,12 +243,12 @@ Tout titulaire du diplôme d'enseignant de la conduite peut exercer librement en
 ### Article 47 — Permis numérique et vérification par plaque d'immatriculation
 *Souplesse libérale · Fin des amendes pour oubli physique du papier*
 
-Le permis de conduire, le certificat d'immatriculation et l'assurance sont vérifiés numériquement par les forces de l'ordre ; aucune amende ne peut être infligée pour simple défaut de présentation physique d'un titre valide en base.
+Le permis de conduire, le certificat d'immatriculation et l'assurance sont vérifiés numériquement par les forces de l'ordre ; aucune amende ne peut être infligée pour simple défaut de présentation physique d'un titre valide en base. Lorsque la consultation des fichiers est impossible, le conducteur présente ses titres dans un délai de cinq jours ; à défaut, il encourt l'amende prévue pour les contraventions de 1re classe.
 
 ### Article 48 — Autorisation accélérée des véhicules à délégation de conduite (autonomes)
-*Plancher UE + Souplesse · Compétitivité industrielle sur la conduite autonome*
+*Plancher UE + Souplesse · Compétitivité industrielle sur la conduite autonome ; Art. 121-2 C. pén.*
 
-Les véhicules à délégation de conduite homologués selon les règlements européens et internationaux circulent librement sur le réseau public français ; la responsabilité pénale incombe au constructeur lorsque le système autonome est activé conformément à son domaine d'emploi.
+Les véhicules à délégation de conduite homologués selon les règlements européens et internationaux circulent librement sur le réseau public français ; la responsabilité pénale incombe au constructeur lorsque le système autonome est activé conformément à son domaine d'emploi. La responsabilité pénale de la personne morale constructeur ou responsable du système est engagée dans les conditions de l'article 121-2 du code pénal ; le conducteur demeure responsable dès la demande de reprise en main émise par le système ou en cas d'usage hors du domaine d'emploi.
 
 ## Livre IV — Véhicules, homologation, poids/dimensions et contrôle technique
 
@@ -273,14 +273,14 @@ Tout véhicule en circulation est maintenu en bon état de fonctionnement pour s
 Tout chargement transporté sur un véhicule ou une remorque est solidement arrimé afin de ne pouvoir ni traîner, ni tomber sur la chaussée, ni compromettre la stabilité du véhicule ou la visibilité du conducteur.
 
 ### Article 53 — Suppression des équipements gadgets obligatoires
-*Souplesse libérale · Abrogation éthylotest obligatoire ; seuls gilet et triangle maintenus*
+*Souplesse libérale · Abrogation éthylotest obligatoire ; Règl. (UE) 2019/2144*
 
-L'obligation de détenir un éthylotest ou tout équipement gadget non exigé par le droit européen est abrogée ; seuls le gilet de haute visibilité et le triangle de présignalisation demeurent requis dans les véhicules à quatre roues.
+L'obligation de détenir un éthylotest ou tout équipement gadget non exigé par le droit européen est abrogée ; seuls le gilet de haute visibilité et le triangle de présignalisation demeurent requis dans les véhicules à quatre roues. Le présent article s'applique sans préjudice des équipements exigés par le règlement (UE) 2019/2144.
 
 ### Article 54 — Contrôle technique périodique aligné sur la directive 2014/45/UE
-*Plancher UE · Dir. 2014/45/UE (Contrôle technique périodique M1/N1 : 4 ans puis 2 ans)*
+*Plancher UE · Dir. 2014/45/UE (Contrôle technique périodique M1/N1 et catégories lourdes)*
 
-Conformément à la directive 2014/45/UE, les voitures particulières (catégorie M1) et utilitaires légers (N1) subissent un contrôle technique périodique quatre ans après leur première immatriculation puis tous les deux ans, limité aux points de sécurité et d'émissions impératifs de l'annexe I de la directive.
+Conformément à la directive 2014/45/UE, les voitures particulières (catégorie M1) et utilitaires légers (N1) subissent un contrôle technique périodique quatre ans après leur première immatriculation puis tous les deux ans, limité aux points de sécurité et d'émissions impératifs de l'annexe I de la directive. Les véhicules des catégories M2, M3, N2, N3, O3, O4, les tracteurs à roues de catégorie T5 et les véhicules affectés au transport public de personnes sont soumis au contrôle annuel prévu par l'article 5 de la directive 2014/45/UE.
 
 ### Article 55 — Abrogation du contrôle technique moto (exemption Art. 2 § 2 Dir. 2014/45/UE)
 *Plancher UE + Souplesse · Activation de la dérogation explicite Art. 2 § 2 Dir. 2014/45/UE (catégorie L)*
@@ -288,9 +288,9 @@ Conformément à la directive 2014/45/UE, les voitures particulières (catégori
 En application de la faculté d'exemption prévue par l'article 2, paragraphe 2, de la directive 2014/45/UE, le contrôle technique périodique obligatoire des deux-roues, tricycles et quadricycles à moteur (catégorie L) est abrogé et remplacé par des mesures alternatives ciblées de sécurité des infrastructures (glissières moto, marquages antidérapants) et de sensibilisation.
 
 ### Article 56 — Ouverture libre des centres de contrôle technique
-*Souplesse libérale · Concurrence accrue et baisse du tarif du contrôle technique*
+*Souplesse libérale · Dir. 2014/45/UE ; Concurrence accrue sans quota territorial*
 
-Tout opérateur qualifié peut ouvrir un centre de contrôle technique sur simple déclaration électronique certifiée, sans quota territorial.
+Tout opérateur satisfaisant aux exigences d'agrément, d'indépendance, de qualification des contrôleurs et de supervision prévues par la directive 2014/45/UE peut ouvrir un centre de contrôle technique, sans quota territorial. L'agrément est délivré par le préfet dans un délai de deux mois, le silence valant acceptation.
 
 ### Article 57 — Immatriculation instantanée en ligne et plafonnement fiscal
 *Souplesse libérale · Fin des délais ANTS et du malus confiscatoire*
@@ -325,9 +325,9 @@ La mise en fourrière est strictement limitée aux véhicules présentant un dan
 ## Livre V — Barème légal des infractions, délits graves et garanties
 
 ### Article 63 — Principe constitutionnel de légalité des infractions routières (Art. 8 DDHC)
-*Constitution · Art. 8 DDHC ; Nullum crimen, nulla poena sine lege*
+*Constitution · Art. 8 DDHC ; Nullum crimen, nulla poena sine lege ; Récidive et peines complémentaires*
 
-Nulle amende, nul retrait de point et nulle peine pénale ne peuvent être prononcés en dehors des incriminations précisément définies par le présent livre et proportionnées à la gravité du danger créé.
+Nulle amende, nul retrait de point et nulle peine pénale ne peuvent être prononcés en dehors des incriminations précisément définies par le présent livre et proportionnées à la gravité du danger créé. La récidive des délits prévus au présent livre est régie par les articles 132-8 à 132-16-7 du code pénal ; les peines complémentaires de suspension, d'annulation avec interdiction de solliciter un nouveau permis pendant trois ans au plus et de confiscation sont prononcées par la juridiction dans les conditions des articles 131-6 et 131-21 du code pénal.
 
 ### Article 64 — Contraventions de 1re classe (jusqu'à 38 euros, 0 point)
 *Ordre public minimal · Barème légal précis Art. 8 DDHC*
@@ -339,25 +339,25 @@ Sont punis d'une amende de 1re classe (plafonnée à 38 euros, sans retrait de p
 
 Sont punis d'une amende de 2e classe (plafonnée à 150 euros) : les excès de vitesse inférieurs à 10 km/h (0 point), le stationnement gênant simple (0 point), le défaut d'avertissement de changement de direction (0 point) et l'usage abusif de l'avertisseur sonore (0 point).
 
-### Article 66 — Contraventions de 3e classe (jusqu'à 450 euros, 1 à 2 points)
-*Ordre public minimal · Excès 10 à 20 km/h ; défaut d'éclairage de nuit ; défaut d'équipement essentiel*
+### Article 66 — Contraventions de 3e classe (jusqu'à 450 euros, 1 point)
+*Ordre public minimal · Excès >= 10 et < 20 km/h ; défaut d'éclairage de nuit ; défaut d'équipement essentiel*
 
-Sont punis d'une amende de 3e classe (plafonnée à 450 euros) : les excès de vitesse compris entre 10 et 20 km/h (1 point), le défaut d'éclairage de nuit ou par mauvaise visibilité (1 point) et la circulation avec pneumatiques ou équipements essentiels non conformes (1 point).
+Sont punis d'une amende de 3e classe (plafonnée à 450 euros) : les excès de vitesse égaux ou supérieurs à 10 km/h et inférieurs à 20 km/h (1 point), le défaut d'éclairage de nuit ou par mauvaise visibilité (1 point) et la circulation avec pneumatiques ou équipements essentiels non conformes (1 point).
 
-### Article 67 — Contraventions de 4e classe (jusqu'à 750 euros, 3 à 4 points)
-*Ordre public minimal · Feu rouge, STOP, priorité, ligne continue, téléphone, ceinture, casque, excès 20–50 km/h, alcool 0,5–0,8 g/l*
+### Article 67 — Contraventions de 4e classe (jusqu'à 750 euros, 2 à 6 points)
+*Ordre public minimal · Feu rouge, STOP, priorité, ligne continue, téléphone, ceinture, casque, excès gradués 20–50 km/h, alcool 0,5–0,8 g/l*
 
-Sont punis d'une amende de 4e classe (plafonnée à 750 euros) : le franchissement d'un feu rouge, d'un STOP ou un refus de priorité (4 points) ; le franchissement d'une ligne continue, un dépassement dangereux ou le non-respect du couloir de sécurité (3 points) ; l'usage du téléphone tenu en main ou le non-port de la ceinture ou du casque (3 points) ; le stationnement dangereux ou sur passage piéton/emplacement PMR (3 points) ; les excès de vitesse de 20 à 50 km/h (2 à 4 points) ; la conduite avec une alcoolémie comprise entre 0,5 et 0,8 g/l de sang (6 points).
+Sont punis d'une amende de 4e classe (plafonnée à 750 euros) : le franchissement d'un feu rouge, d'un STOP ou un refus de priorité (4 points) ; le franchissement d'une ligne continue, un dépassement dangereux ou le non-respect du couloir de sécurité (3 points) ; l'usage du téléphone tenu en main ou le non-port de la ceinture ou du casque (3 points) ; le stationnement dangereux ou sur passage piéton/emplacement PMR (3 points) ; l'excès de vitesse égal ou supérieur à 20 km/h et inférieur à 30 km/h (2 points), égal ou supérieur à 30 km/h et inférieur à 40 km/h (3 points), égal ou supérieur à 40 km/h et inférieur à 50 km/h (4 points) ; la conduite avec une alcoolémie comprise entre 0,5 et 0,8 g/l de sang (6 points).
 
-### Article 68 — Contraventions de 5e classe (jusqu'à 1 500 euros, 6 points)
-*Ordre public minimal · Grand excès de vitesse >= 50 km/h ; brouilleur de radar*
+### Article 68 — Contraventions de 5e classe (jusqu'à 1 500 euros, 6 points) et récidive de grand excès
+*Ordre public minimal · Grand excès de vitesse >= 50 km/h (délit en récidive) ; brouilleur de radar*
 
-Sont punis d'une amende de 5e classe (plafonnée à 1 500 euros, 6 points et suspension possible du permis) le dépassement de la vitesse maximale autorisée égal ou supérieur à 50 km/h ainsi que l'usage d'un dispositif brouilleur de contrôle routier.
+Sont punis d'une amende de 5e classe (plafonnée à 1 500 euros, 6 points et suspension possible du permis) le dépassement de la vitesse maximale autorisée égal ou supérieur à 50 km/h ainsi que l'usage d'un dispositif brouilleur de contrôle routier. Le fait de commettre à nouveau un excès de vitesse égal ou supérieur à 50 km/h dans le délai de trois ans à compter de la condamnation définitive pour la même contravention constitue un délit puni de trois mois d'emprisonnement, de 3 750 euros d'amende, du retrait de six points, de la suspension du permis pour trois ans au plus et de la confiscation du véhicule dont le condamné est propriétaire.
 
 ### Article 69 — Plafonnement du cumul des retraits de points simultanés
 *Constitution · Art. 8 DDHC ; Proportionnalité des sanctions cumulées*
 
-Lorsque plusieurs contraventions sont constatées simultanément, le retrait cumulé de points ne peut excéder huit points.
+Lorsque plusieurs contraventions entraînant retrait de points sont commises simultanément, le retrait cumulé ne peut excéder huit points. Ce plafond ne s'applique pas lorsque l'une des infractions est un délit.
 
 ### Article 70 — Délit de conduite en état d'ivresse (>= 0,8 g/l) ou après usage de stupéfiants
 *Ordre public minimal · Tolérance zéro sur les conduites addictives mortelles*
@@ -379,10 +379,10 @@ Le fait pour tout conducteur sachant qu'il vient de causer un accident de ne pas
 
 Le fait d'adopter au moyen d'un véhicule terrestre à moteur une conduite répétitive compromettant délibérément la sécurité des usagers ou troublant gravement la tranquillité publique (rodéo motorisé) est puni d'un an d'emprisonnement, 15 000 euros d'amende et confiscation obligatoire du véhicule.
 
-### Article 74 — Délit de conduite sans permis ou sans assurance en récidive
+### Article 74 — Délit de conduite sans permis ou sans assurance et défaut de contrôle technique
 *Ordre public minimal · Exécution effective des peines*
 
-La conduite sans permis valide ou sans assurance obligatoire en récidive est punie d'un an d'emprisonnement, 15 000 euros d'amende et confiscation de plein droit du véhicule.
+La conduite d'un véhicule sans permis valide pour la catégorie concernée, ou sans l'assurance obligatoire, est punie de 3 750 euros d'amende ; la récidive est punie d'un an d'emprisonnement, de 15 000 euros d'amende et de la confiscation de plein droit du véhicule. La circulation d'un véhicule sans contrôle technique valide ou sans immatriculation est punie de l'amende prévue pour les contraventions de 4e classe.
 
 ### Article 75 — Homicide routier et blessures routières aggravées
 *Ordre public minimal · Qualification pénale autonome protégeant les victimes*
@@ -405,19 +405,19 @@ Conformément à la directive (UE) 2015/413, l'autorité nationale coopère avec
 Les manquements purement administratifs sans danger immédiat pour la sécurité routière font l'objet d'un avertissement et d'un délai de régularisation de quinze jours avant toute amende.
 
 ### Article 79 — Contestation numérique gratuite sans consignation confiscatoire
-*Constitution · Art. 16 DDHC ; Droit au recours effectif*
+*Constitution · Art. 16 DDHC ; Art. 537 CPP ; Droit au recours effectif*
 
-Tout conducteur peut contester gratuitement une amende forfaitaire par voie numérique sans obligation préalable de consignation financière ; la charge de la preuve de l'infraction incombe à l'administration.
+Tout conducteur peut contester gratuitement une amende forfaitaire par voie numérique, sans consignation, par requête motivée accompagnée de l'avis de contravention. Les procès-verbaux font foi jusqu'à preuve contraire, conformément à l'article 537 du code de procédure pénale. La requête manifestement dilatoire peut donner lieu à une amende civile de 450 euros au plus.
 
-### Article 80 — Présomption d'innocence en contrôle automatisé
-*Constitution · Art. 9 DDHC*
+### Article 80 — Présomption d'innocence et responsabilité pécuniaire en contrôle automatisé
+*Constitution · Art. 9 DDHC ; CC 99-411 DC ; Dir. 2015/413*
 
-En matière de contrôle automatisé sans interception, le titulaire du certificat d'immatriculation ne peut être pénalement présumé auteur de l'infraction en l'absence d'identification ou de preuve.
+En matière de contrôle automatisé sans interception, le titulaire du certificat d'immatriculation ne peut être pénalement présumé auteur de l'infraction s'il n'est pas identifié ; il est redevable pécuniairement de l'amende encourue, sans retrait de points, sauf vol, usurpation de plaque ou désignation du conducteur dans un délai de quarante-cinq jours. Pour une personne morale, l'absence de désignation par son représentant légal est punie de l'amende prévue pour les contraventions de 4e classe.
 
 ### Article 81 — Jugement rapide en trente jours des litiges de permis ou suspension
 *Constitution · Art. 16 DDHC*
 
-Tout recours contre un retrait de points ou une suspension administrative de permis de conduire est jugé dans un délai maximal de trente jours.
+Tout recours contre un retrait de points ou une suspension administrative de permis de conduire est jugé dans un délai maximal de trente jours. À défaut de décision dans ce délai, l'exécution de la suspension administrative est suspendue jusqu'au jugement.
 
 ### Article 82 — Notification loyale et fin des majorations sans preuve de réception
 *Constitution · Art. 16 DDHC ; Sécurité juridique des justiciables*
@@ -434,7 +434,7 @@ Tous les permis de conduire, certificats d'immatriculation et contrôles techniq
 ### Article 84 — Interdiction de toute surtransposition des directives routières UE
 *Plancher UE + Souplesse · Transposition stricte Dir. 2006/126, 2014/45, 2015/413, 96/53 et Règl. 2018/858*
 
-Aucun décret ni arrêté ne peut instaurer de contrôle technique, de restriction de circulation, de norme d'homologation ou de formalité de permis excédant le strict plancher impératif du droit de l'Union européenne.
+Aucun décret ni arrêté ne peut instaurer de contrôle technique, de restriction de circulation, de norme d'homologation ou de formalité de permis excédant ce qu'exigent le droit de l'Union européenne, les engagements internationaux de la France ou le présent code. Les mesures nécessaires à leur transposition ou à leur application sont prises par décret en Conseil d'État.
 
 ### Article 85 — Cohérence avec le Code des transports minimal et le Code des assurances minimal
 *Constitution · Sécurité juridique*
@@ -442,9 +442,9 @@ Aucun décret ni arrêté ne peut instaurer de contrôle technique, de restricti
 Les règles spécifiques au transport professionnel de marchandises et de voyageurs relèvent du Code des transports minimal et celles relatives à l'assurance automobile du Code des assurances minimal.
 
 ### Article 86 — Compétence exclusive de la loi pour toute nouvelle infraction pénale routière
-*Constitution · Art. 34 Const. & Art. 8 DDHC*
+*Constitution · Art. 34 & 37 Const. ; Art. 8 DDHC*
 
-Toute création d'une nouvelle incrimination routière entraînant retrait de point ou peine d'emprisonnement relève exclusivement de la loi votée par le Parlement.
+Toute création d'une nouvelle incrimination routière entraînant retrait de point ou peine d'emprisonnement relève exclusivement de la loi votée par le Parlement. Les contraventions sont définies par décret en Conseil d'État dans le respect des classes et barèmes fixés au livre V.
 
 ### Article 87 — Évaluation triennale open data de la sécurité routière et du coût du permis
 *Souplesse libérale · Pilotage factuel des résultats réels*
@@ -457,11 +457,21 @@ Tous les trois ans, une évaluation indépendante publiée en open data mesure l
 Les spécifications graphiques et dimensionnelles des panneaux et marquages routiers figurent dans une instruction technique unique publiée gratuitement en open data.
 
 ### Article 89 — Abrogation intégrale des 1 141 articles du Code de la route antérieur
-*Souplesse libérale · Simplification rigoureuse : 1 141 articles (182 760 mots) -> 90 articles opérationnels (-92,1 %)*
+*Souplesse libérale · Simplification rigoureuse : 1 141 articles (182 760 mots) -> 92 articles opérationnels (-91,9 %)*
 
-Les 1 141 articles du Code de la route antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingt-dix articles du présent code.
+Les 1 141 articles du Code de la route antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingt-douze articles du présent code.
 
 ### Article 90 — Entrée en vigueur
-*Souplesse libérale · Application rapide sous 6 mois*
+*Souplesse libérale · Application rapide sous 6 mois ; SI sous 18 mois*
 
-Le présent code entre en vigueur six mois après sa promulgation.
+Le présent code entre en vigueur six mois après sa promulgation. Les articles 39, 42, 47, 57, 60 et 91 entrent en vigueur à une date fixée par décret, au plus tard dix-huit mois après la promulgation.
+
+### Article 91 — Fichier national des permis, mesures administratives et constatation
+*Ordre public minimal · SNPC ; Rétention 72h ; Suspension préfectorale ; AFD ; Police municipale*
+
+I. Le système national des permis de conduire enregistre les titres, les points, les suspensions, annulations et restrictions ; il est accessible au titulaire, aux autorités judiciaires et aux agents de contrôle. II. En cas de délit prévu aux articles 68, 70, 72 ou 74, ou d'excès de vitesse égal ou supérieur à 40 km/h, les officiers et agents de police judiciaire retiennent le permis à titre conservatoire pour soixante-douze heures au plus ; le préfet peut prononcer une suspension administrative de six mois au plus, imputée sur la durée de la suspension judiciaire. III. Les délits des articles 70 et 74 peuvent donner lieu à amende forfaitaire délictuelle selon les articles 495-17 à 495-25 du code de procédure pénale. IV. Les agents de police municipale constatent les contraventions du présent code dans les conditions de l'article 21 du code de procédure pénale.
+
+### Article 92 — Dispositions transitoires et coordination inter-codes
+*Constitution · Art. 112-1 C. pén. ; Sécurité juridique*
+
+I. Les procédures engagées et les infractions commises avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures, sous réserve de l'article 112-1 du code pénal ; les retraits et reconstitutions de points acquis restent valables. II. Les dispositions réglementaires prises en application du code abrogé demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles ne sont pas contraires au présent code. III. Les renvois au Code des transports minimal et au Code des assurances minimal s'entendent, jusqu'à l'entrée en vigueur de ces codes, des dispositions en vigueur du code des transports et du code des assurances.

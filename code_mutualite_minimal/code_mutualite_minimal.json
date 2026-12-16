@@ -1,18 +1,18 @@
 {
   "title": "Code de la mutualité minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 18:33",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 13:19",
   "before_after": {
     "old_articles": 532,
-    "new_articles": 40,
-    "articles_reduction_pct": 92.48,
+    "new_articles": 42,
+    "articles_reduction_pct": 92.11,
     "old_words": 93340,
-    "new_words": 935,
-    "words_reduction_pct": 99.0
+    "new_words": 1623,
+    "words_reduction_pct": 98.26
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 0,
+    "internal_edges": 15,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 4,
@@ -21,7 +21,7 @@
     "eu_flexibilities_used": 8,
     "executable_tests_passed": 6,
     "nature_breakdown": {
-      "Constitution": 5,
+      "Constitution": 7,
       "Plancher UE": 8,
       "Souplesse libérale": 21,
       "Plancher UE + Souplesse": 4,
@@ -253,13 +253,15 @@
     {
       "num": 3,
       "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
-      "titre": "Immatriculation numérique simple au registre national unique",
+      "titre": "Immatriculation numérique simple et agrément prudentiel ACPR",
       "nature": "Souplesse libérale",
-      "base": "Fin des agréments redondants hors contrôle prudentiel ACPR",
-      "texte": "Les statuts des mutuelles sont déposés par voie électronique au registre national unique ; seules les mutuelles exerçant une activité d'assurance au sens de Solvabilité II relèvent de l'agrément prudentiel unique de l'ACPR.",
+      "base": "Dir. 2009/138/CE, art. 14 & 15 ; Agrément unique ACPR",
+      "texte": "Les statuts des mutuelles sont déposés par voie électronique au registre national unique. Toute mutuelle qui pratique des opérations d'assurance, de réassurance ou de capitalisation est soumise à l'agrément préalable de l'Autorité de contrôle prudentiel et de résolution, conformément aux articles 14 et 15 de la directive 2009/138/CE ou, pour les mutuelles relevant de l'article 13 du présent code, selon le régime national défini à cet article.",
       "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
-      "sources_ue": [],
-      "surtranspositions_supprimees": "Fin des agréments redondants hors contrôle prudentiel ACPR"
+      "sources_ue": [
+        "Dir. 2009/138/CE, art. 14 & 15 ; Agrément unique ACPR"
+      ],
+      "surtranspositions_supprimees": ""
     },
     {
       "num": 4,
@@ -334,10 +336,12 @@
       "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
       "titre": "Audit annuel indépendant par commissaire aux comptes",
       "nature": "Plancher UE",
-      "base": "Fiabilité financière au standard Solvabilité II",
-      "texte": "Les comptes annuels des mutuelles d'assurance sont certifiés par un commissaire aux comptes indépendant et publiés en open data.",
+      "base": "Dir. 2013/34/UE & Dir. 2006/43/CE ; Fiabilité financière",
+      "texte": "Les comptes annuels des mutuelles agréées, ainsi que ceux des autres mutuelles dépassant deux des seuils prévus à l'article L612-1 du code de commerce, sont certifiés par un commissaire aux comptes et publiés en open data.",
       "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
-      "sources_ue": [],
+      "sources_ue": [
+        "Dir. 2013/34/UE & Dir. 2006/43/CE ; Fiabilité financière"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -368,7 +372,7 @@
       "titre": "Exemption Solvabilité II des petites mutuelles locales de proximité",
       "nature": "Plancher UE + Souplesse",
       "base": "Dir. 2009/138/CE art. 4 (Exclusion des petites entreprises < 5 M€ primes)",
-      "texte": "Conformément à l'article 4 de la directive 2009/138/CE, les petites mutuelles d'entraide dont le volume annuel de cotisations est inférieur au seuil européen bénéficient d'un régime prudentiel allégé proportionné.",
+      "texte": "Les petites mutuelles exclues du champ de la directive 2009/138/CE en application de l'article 4 de la directive 2009/138/CE sont soumises à un régime national d'agrément, de marge de solvabilité simplifiée et de garantie, fixé par décret en Conseil d'État. Ce régime n'est pas plus exigeant que celui résultant de la directive. Lorsque les seuils de l'article 4 de la directive 2009/138/CE sont dépassés durant trois exercices consécutifs, ou lorsque la mutuelle sollicite le passeport européen, elle relève de plein droit de la directive.",
       "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
       "sources_ue": [
         "Dir. 2009/138/CE art. 4 (Exclusion des petites entreprises < 5 M€ primes)"
@@ -380,8 +384,8 @@
       "livre": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
       "titre": "Protection absolue des données de santé des adhérents",
       "nature": "Plancher UE",
-      "base": "Cohérence RGPD art. 9",
-      "texte": "Les données médicales des adhérents sont strictement protégées et ne peuvent jamais être cédées à des tiers commerciaux.",
+      "base": "Cohérence RGPD art. 9, 28 & 83",
+      "texte": "Les données de santé des adhérents ne peuvent être cédées, louées ni mises à disposition à des fins commerciales ou de prospection. Les transmissions nécessaires à l'exécution du contrat (tiers payant, professionnels conventionnés, réassureurs, sous-traitants au sens de l'article 28 du règlement (UE) 2016/679) et celles prévues par la loi demeurent autorisées. Tout manquement est passible des sanctions prévues à l'article 83 du règlement (UE) 2016/679, prononcées par la Commission nationale de l'informatique et des libertés.",
       "titre_section": "Livre I — Liberté mutualiste, gouvernance et transparence des frais",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -403,7 +407,7 @@
       "titre": "Abrogation du carcan des « contrats responsables » et du panier 100 % imposé",
       "nature": "Souplesse libérale",
       "base": "Permettre aux ménages de choisir des contrats sur-mesure (ex. hospitalisation seule moins chère)",
-      "texte": "Les contraintes réglementaires dites de contrats responsables (plafonds, planchers et paniers de soins imposés) sont abrogées ; chaque adhérent choisit librement son niveau de couverture (hospitalisation seule, soins courants, optique ou dentaire) sans pénalité fiscale.",
+      "texte": "Les plafonds, planchers et paniers de soins réglementaires imposés aux contrats de complémentaire santé sont abrogés. Chaque adhérent choisit librement son niveau de couverture. Les exonérations et taux réduits attachés jusqu'alors aux contrats responsables bénéficient à tout contrat respectant l'article 41.",
       "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -414,7 +418,7 @@
       "titre": "Résiliation libre à tout moment en trois clics après douze mois",
       "nature": "Souplesse libérale",
       "base": "Concurrence effective faisant baisser les cotisations des seniors et ménages",
-      "texte": "Tout adhérent individuel peut résilier son contrat de complémentaire santé à tout moment après un an d'engagement, sans frais ni pénalité, par simple démarche électronique en trois clics.",
+      "texte": "Pour les contrats conclus ou renouvelés à compter de l'entrée en vigueur du présent code, tout adhérent individuel peut, après un an d'engagement, résilier son contrat de complémentaire santé à tout moment, sans frais ni pénalité, par voie électronique en trois clics. La résiliation prend effet un mois après sa notification.",
       "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -435,8 +439,8 @@
       "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
       "titre": "Libre choix individuel de la complémentaire santé (fin du monopole collectif forcé)",
       "nature": "Souplesse libérale",
-      "base": "Cohérence Code de la sécurité sociale minimal",
-      "texte": "Tout salarié peut librement opter pour un chèque santé versé par son employeur afin de choisir sa propre complémentaire santé individuelle ou mutuelle.",
+      "base": "Dérogation à l'art. L911-7 CSS ; Régime fiscal et social aligné",
+      "texte": "Par dérogation au premier alinéa de l'article L911-7 du code de la sécurité sociale, le salarié qui justifie d'une couverture individuelle respectant l'article 41 peut demander à être dispensé de la couverture collective. Dans ce cas, l'employeur lui verse une somme égale à sa contribution à la couverture collective. Cette somme suit le régime fiscal et social applicable à la contribution de l'employeur au financement de la couverture collective.",
       "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -468,10 +472,12 @@
       "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
       "titre": "Liberté de la prévoyance, dépendance et retraite supplémentaire (IORP II / PEPP)",
       "nature": "Plancher UE + Souplesse",
-      "base": "Cohérence Code de la sécurité sociale minimal (capitalisation libre)",
-      "texte": "Les mutuelles peuvent librement proposer des plans d'épargne retraite individuels ou collectifs par capitalisation (PEPP / IORP II) et des contrats de prévoyance ou dépendance.",
+      "base": "Règl. (UE) 2019/1238 (PEPP) & Dir. (UE) 2016/2341 (IORP II)",
+      "texte": "Les mutuelles agréées peuvent proposer des contrats de prévoyance et de dépendance ainsi que des produits paneuropéens d'épargne-retraite individuelle, dans les conditions du règlement (UE) 2019/1238. L'activité de retraite professionnelle supplémentaire est exercée par une mutuelle ou une union de retraite professionnelle supplémentaire. Celle-ci est spécialement agréée par l'Autorité de contrôle prudentiel et de résolution selon le régime transposant la directive (UE) 2016/2341.",
       "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
-      "sources_ue": [],
+      "sources_ue": [
+        "Règl. (UE) 2019/1238 (PEPP) & Dir. (UE) 2016/2341 (IORP II)"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -536,8 +542,8 @@
       "livre": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
       "titre": "Droit à la portabilité des droits acquis en prévoyance",
       "nature": "Souplesse libérale",
-      "base": "Mobilité professionnelle sécurisée",
-      "texte": "En cas de changement d'employeur, l'adhérent conserve la portabilité de ses garanties collectives conformément aux clauses contractuelles.",
+      "base": "Art. L911-8 CSS ; Mobilité professionnelle sécurisée",
+      "texte": "La portabilité des garanties collectives des anciens salariés est régie par l'article L911-8 du code de la sécurité sociale. Les clauses contractuelles ne peuvent qu'améliorer ce régime.",
       "titre_section": "Livre II — Liberté contractuelle, fin du carcan responsable et résiliation libre",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -558,21 +564,23 @@
     {
       "num": 30,
       "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
-      "titre": "Résolution ordonnée et protection des adhérents en cas de défaillance",
+      "titre": "Résolution ordonnée (IRRD) et protection des adhérents en cas de défaillance",
       "nature": "Plancher UE",
-      "base": "Cohérence Code des assurances minimal (transfert de portefeuille)",
-      "texte": "En cas de difficultés financières graves d'une mutuelle, le transfert de portefeuille vers un repreneur solvable protège en priorité les engagements pris envers les adhérents.",
+      "base": "Dir. (UE) 2025/1 (IRRD) & Dir. 2009/138/CE art. 275",
+      "texte": "En cas de défaillance d'une mutuelle agréée, l'Autorité de contrôle prudentiel et de résolution met en œuvre les mesures de redressement, de résolution et de transfert de portefeuille prévues par le code monétaire et financier en application de la directive (UE) 2025/1. Les créances des adhérents et bénéficiaires y bénéficient du rang prévu à l'article 275 de la directive 2009/138/CE. Les mutuelles adhèrent au fonds de garantie des assurances de personnes désigné par la loi.",
       "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
-      "sources_ue": [],
+      "sources_ue": [
+        "Dir. (UE) 2025/1 (IRRD) & Dir. 2009/138/CE art. 275"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
       "num": 31,
       "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
-      "titre": "Sanctions proportionnées et dépénalisation formelle",
+      "titre": "Sanctions proportionnées et pouvoirs pécuniaires de l'ACPR",
       "nature": "Constitution",
-      "base": "Art. 8 DDHC",
-      "texte": "Les manquements administratifs formels relèvent de mises en demeure proportionnées ; les peines pénales sont réservées à l'escroquerie, à l'abus de confiance et à l'exercice illégal.",
+      "base": "Art. 8 DDHC ; Effectivité des obligations de transparence et délais",
+      "texte": "Les manquements administratifs formels relèvent de mises en demeure proportionnées ; les peines pénales sont réservées à l'escroquerie, à l'abus de confiance et à l'exercice illégal. Après mise en demeure restée sans effet, l'Autorité de contrôle prudentiel et de résolution peut prononcer contre la mutuelle qui méconnaît les articles 5, 20, 21 ou 24 une sanction pécuniaire. Celle-ci ne peut excéder 1 % des cotisations annuelles et est rendue publique. Les délais des articles 20 et 24 courent à compter de la réception de la demande complète.",
       "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -583,7 +591,7 @@
       "titre": "Continuité des contrats, agréments et statuts en cours",
       "nature": "Constitution",
       "base": "Art. 4 & 16 DDHC",
-      "texte": "Tous les contrats mutualistes, agréments prudentiels et droits acquis en cours demeurent pleinement valables.",
+      "texte": "Les contrats, agréments, statuts et droits acquis en cours à la date d'entrée en vigueur du présent code demeurent pleinement valables. Ils restent régis par les dispositions sous l'empire desquelles ils ont été conclus jusqu'à leur prochain renouvellement, sous réserve des articles 41, 14 et 26, qui sont d'application immédiate.",
       "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -604,21 +612,23 @@
     {
       "num": 34,
       "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
-      "titre": "Libre transformation en société d'assurance mutuelle ou fusion transfrontalière",
+      "titre": "Libre transformation en société d'assurance mutuelle ou transfert européen",
       "nature": "Souplesse libérale",
-      "base": "Flexibilité juridique des structures",
-      "texte": "Toute mutuelle peut librement se transformer en société d'assurance mutuelle ou fusionner avec une entité européenne par décision de son assemblée générale.",
+      "base": "Dir. 2009/138/CE, art. 39 ; Flexibilité juridique des structures",
+      "texte": "Toute mutuelle peut, par décision de son assemblée générale et après autorisation de l'Autorité de contrôle prudentiel et de résolution, se transformer en société d'assurance mutuelle ou transférer tout ou partie de son portefeuille à une entreprise agréée d'un autre État membre, conformément à l'article 39 de la directive 2009/138/CE.",
       "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
-      "sources_ue": [],
+      "sources_ue": [
+        "Dir. 2009/138/CE, art. 39 ; Flexibilité juridique des structures"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
       "num": 35,
       "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
-      "titre": "Recours juridictionnel rapide en quarante-cinq jours",
+      "titre": "Recours de pleine juridiction devant le Conseil d'État",
       "nature": "Constitution",
       "base": "Art. 16 DDHC",
-      "texte": "Tout litige relatif à un agrément ou à une sanction prudentielle est jugé sous quarante-cinq jours.",
+      "texte": "Les décisions de l'Autorité de contrôle prudentiel et de résolution relatives à l'agrément ou aux sanctions sont susceptibles d'un recours de pleine juridiction devant le Conseil d'État, qui statue dans un délai de quatre mois.",
       "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -629,7 +639,7 @@
       "titre": "Évaluation triennale des frais de gestion et du coût des mutuelles",
       "nature": "Souplesse libérale",
       "base": "Suivi public de la baisse des cotisations et des frais de structure",
-      "texte": "Tous les trois ans, un rapport open data mesure l'évolution des cotisations santé, des taux de frais de gestion et de la mobilité des assurés.",
+      "texte": "Tous les trois ans, un rapport open data mesure l'évolution des cotisations santé, des taux de frais de gestion et de la mobilité des assurés. Ce rapport est établi par le Gouvernement, sur la base des données transmises par l'Autorité de contrôle prudentiel et de résolution, et remis au Parlement.",
       "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -661,8 +671,8 @@
       "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
       "titre": "Abrogation intégrale des 532 articles du Code de la mutualité antérieur",
       "nature": "Souplesse libérale",
-      "base": "Simplification radicale : 532 articles (93 340 mots) -> 40 articles",
-      "texte": "Les 532 articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante articles du présent code.",
+      "base": "Simplification radicale : 532 articles (93 340 mots) -> 42 articles",
+      "texte": "Sous réserve de l'article 42, les 532 articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-deux articles du présent code.",
       "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -674,6 +684,28 @@
       "nature": "Souplesse libérale",
       "base": "Application rapide sous 6 mois",
       "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 41,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Principes mutualistes d'ordre public (non-sélection médicale et dévolution)",
+      "nature": "Constitution",
+      "base": "Alinéa 11 Préambule 1946 ; Art. 34 Const.",
+      "texte": "I. En matière de frais de santé, les mutuelles ne peuvent recueillir aucune information médicale lors de l'adhésion. Elles ne peuvent fixer les cotisations en fonction de l'état de santé de l'adhérent, et ce dans les contrats individuels comme collectifs. II. Les cotisations ne peuvent être modulées qu'en fonction du revenu, de la durée d'appartenance, du régime de sécurité sociale, du lieu de résidence, du nombre d'ayants droit et de l'âge, dans des conditions définies par les statuts. III. Les excédents ne peuvent être distribués aux membres. En cas de dissolution, l'actif net est dévolu à une autre mutuelle, à une union ou au fonds de garantie mentionné à l'article 30.",
+      "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 42,
+      "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+      "titre": "Coordination inter-codes et relais normatif",
+      "nature": "Constitution",
+      "base": "Sécurité juridique et continuité des autorisations",
+      "texte": "I. Dans tous les textes législatifs et réglementaires, les références au code de la mutualité antérieur s'entendent des dispositions correspondantes du présent code ou, à défaut, du code des assurances. II. Jusqu'à l'entrée en vigueur du code minimal auquel renvoient les articles 2, 11 et 37, les dispositions antérieures correspondantes demeurent applicables. III. Les établissements et services mutualistes conservent leurs autorisations en cours jusqu'à leur terme.",
       "titre_section": "Livre III — Contrôle prudentiel, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

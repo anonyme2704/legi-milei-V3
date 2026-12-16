@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code des assurances minimal (V1.0 — 50 articles) ».
+Compilateur du « Code des assurances minimal (V2.0 — 52 articles) ».
 Vérifie numérotation, renvois internes, coquilles, ancrage des 14 exigences UE dans les
 5 directives CELLAR téléchargées, et 10 tests exécutables. 100 % local, 0 €.
 """
@@ -77,7 +77,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
 
 def main() -> int:
     nums = [a["num"] for a in ARTICLES]
-    assert nums == list(range(1, 51)), f"Attendu 1..50, obtenu {len(nums)}"
+    assert nums == list(range(1, 53)), f"Attendu 1..52, obtenu {len(nums)}"
     amap = {a["num"]: a["texte"] for a in ARTICLES}
 
     broken, typos, edges, words = [], [], 0, 0
@@ -88,7 +88,7 @@ def main() -> int:
         for r in extract_refs(a["texte"]):
             if r != a["num"]:
                 edges += 1
-            if r < 1 or r > 50:
+            if r < 1 or r > 52:
                 broken.append({"from": a["num"], "to": r})
         for dm in _DUP_RE.finditer(a["texte"]):
             if dm.group(1).lower() not in ("nous", "vous"):
@@ -119,7 +119,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code des assurances minimal (V1.0 — 50 articles)",
+        "title": "Code des assurances minimal (V2.0 — 52 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -155,10 +155,10 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code des assurances minimal (V1.0 — 50 articles)",
+        "# Code des assurances minimal (V2.0 — 52 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots · `815` contraintes privées (`77,9 %`)  ",
-        f"> **Après (Code minimal)** : **`50` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
+        f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
         f"> **Compilateur** : `{status}` · `0` lien cassé · `0` coquille · **`{eu_ok}/{len(EXIGENCES)}` exigences UE ancrées** · `{len(SOUPLESSES)}` facultés UE · `{len(tests)}/{len(tests)}` tests PASS",
         "",
     ]
@@ -178,7 +178,7 @@ def main() -> int:
         md.append("")
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CODE DES ASSURANCES MINIMAL (V1.0) ========")
+    print("\n======== COMPILATION CODE DES ASSURANCES MINIMAL (V2.0) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

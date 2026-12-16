@@ -72,10 +72,10 @@ ARTICLES: list[dict] = [
       "7. Une entité d'intérêt public est traitée comme une grande entreprise quels que soient son bilan, son chiffre "
       "d'affaires et son effectif ; elle ne bénéficie d'aucune simplification ni exemption, sauf lorsque la directive "
       "(UE) 2013/34 le permet expressément.\n"
-      "8. Lorsque la Commission modifie par acte délégué les seuils de l'article 3 de la directive (UE) 2013/34, les "
-      "montants du présent article et des articles 80, 90 et 92 sont remplacés de plein droit par les nouveaux "
-      "montants, ceux de la petite entreprise et du petit groupe étant portés au maximum autorisé, pour les exercices "
-      "visés par cet acte.",
+      "8. Lorsque la Commission modifie par acte délégué les seuils de l'article 3 de la directive (UE) 2013/34, un "
+      "décret constate et rend applicables les nouveaux montants aux fins du présent article et des articles 80, 90 et "
+      "92, ceux de la petite entreprise et du petit groupe étant portés au maximum autorisé, et précise le premier "
+      "exercice auquel ils s'appliquent conformément à cet acte.",
       ue=["32013L0034 (art. 3 et 40, rédaction 2023/2775 et 2026/470)", "32023L2775 (art. 1 et 2)"],
       old="L. 123-16, L. 123-16-1, L. 123-16-2, L. 230-1 et L. 230-2 ; D. 123-200 et D. 230-1",
       surt="Choix national : seuils de la petite entreprise et du petit groupe portés au maximum permis (sept millions cinq cent "
@@ -473,7 +473,9 @@ ARTICLES: list[dict] = [
       "plus élevé, un pour cent du chiffre d'affaires net. La même amende peut être prononcée, à la demande du "
       "ministère public ou de tout intéressé, lorsque ces comptes, rapports, déclarations ou informations sont établis "
       "ou publiés en méconnaissance significative des titres I et II, notamment lorsqu'ils sont inexacts ou "
-      "incomplets.\n"
+      "incomplets. Lorsque l'amende administrative prévue à l'article 73 et l'amende civile prévue au présent paragraphe "
+      "sont prononcées pour un même manquement, leur montant cumulé ne peut excéder le plafond le plus élevé "
+      "applicable.\n"
       "4. Aucune sanction pénale n'est attachée aux obligations des titres I et II, sans préjudice des infractions de "
       "droit commun.",
       ue=["32013L0034 (art. 33 et 51, rédaction 2022/2464 et 2026/470)"],
@@ -1064,8 +1066,12 @@ ARTICLES: list[dict] = [
       "manquement, elle accorde un délai approprié pour y remédier lorsque c'est possible, sans préjudice des sanctions "
       "et de la responsabilité civile. Elle peut ordonner de cesser le manquement, de ne pas le réitérer et d'apporter "
       "une réparation proportionnée, prononcer des sanctions et adopter des mesures provisoires en cas de risque "
-      "imminent d'atteinte grave et irréparable. Elle exerce ces pouvoirs directement et tient la liste de ses enquêtes "
-      "et mesures. Ses décisions peuvent faire l'objet d'un recours de pleine juridiction devant le Conseil d'État.\n"
+      "imminent d'atteinte grave et irréparable. Les saisies de documents contre le gré de l'occupant et les visites "
+      "dans des locaux à usage d'habitation requièrent l'autorisation préalable motivée du juge des libertés et de la "
+      "détention, dans le respect du secret professionnel de l'avocat. Toute sanction est prononcée par une formation "
+      "distincte des services d'enquête, après une procédure contradictoire garantissant les droits de la défense. Elle "
+      "exerce ces pouvoirs directement et tient la liste de ses enquêtes et mesures. Ses décisions peuvent faire l'objet "
+      "d'un recours de pleine juridiction devant le Conseil d'État.\n"
       "3. Toute personne peut adresser à l'autorité, par des canaux facilement accessibles, un rapport étayé fondé sur "
       "des circonstances objectives. L'autorité protège à sa demande l'identité de l'auteur, transmet le rapport à "
       "l'autorité compétente s'il y a lieu, l'évalue dans un délai approprié et informe l'auteur de son appréciation "

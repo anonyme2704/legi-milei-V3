@@ -1,18 +1,18 @@
 {
   "title": "Code minier minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 17:56",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 13:18",
   "before_after": {
     "old_articles": 569,
-    "new_articles": 45,
-    "articles_reduction_pct": 92.09,
+    "new_articles": 46,
+    "articles_reduction_pct": 91.92,
     "old_words": 42641,
-    "new_words": 1132,
-    "words_reduction_pct": 97.35
+    "new_words": 1795,
+    "words_reduction_pct": 95.79
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 1,
+    "internal_edges": 11,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 6,
@@ -21,7 +21,7 @@
     "eu_flexibilities_used": 8,
     "executable_tests_passed": 8,
     "nature_breakdown": {
-      "Constitution": 9,
+      "Constitution": 10,
       "Plancher UE": 4,
       "Souplesse libérale": 23,
       "Constitution + Souplesse": 4,
@@ -274,7 +274,7 @@
       "detail": "Charte env."
     },
     {
-      "name": "Art.31 & 36: purge contentieux 60j & stabilité fiscale 10 ans",
+      "name": "Art.31 & 36: contentieux CAA 10 mois & stabilité fiscale 10 ans",
       "passed": true,
       "detail": "Sécurité juridique"
     },
@@ -315,7 +315,7 @@
       "titre": "Permis unique minier accéléré (exploration 6 mois, exploitation 18 mois)",
       "nature": "Souplesse libérale",
       "base": "Guichet unique fusionnant titre minier et autorisation environnementale",
-      "texte": "Un permis unique fusionnant titre minier et autorisation environnementale est instruit par un guichet numérique unique dans un délai maximal de six mois pour un permis exclusif de recherches (PER) et de dix-huit mois pour une concession d'exploitation.",
+      "texte": "Un permis unique fusionnant titre minier et autorisation environnementale est instruit par un guichet numérique unique dans un délai maximal de six mois pour un permis exclusif de recherches (PER) et de dix-huit mois pour une concession d'exploitation, courant à compter de la complétude du dossier. Ces délais, comme ceux des articles 13, 15, 16, 17 et 18, s'entendent sans préjudice de l'évaluation environnementale prévue par la directive 2011/92/UE, de l'évaluation appropriée des incidences Natura 2000 prévue par l'article 6 de la directive 92/43/CEE et du respect des objectifs de la directive 2000/60/CE. Aucune autorisation n'est réputée acquise du seul fait de leur expiration.",
       "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -348,7 +348,7 @@
       "titre": "Durée sécurisée des concessions (jusqu'à cinquante ans) et renouvellement prévisible",
       "nature": "Souplesse libérale",
       "base": "Visibilité indispensable pour amortir les investissements miniers",
-      "texte": "Les concessions minières sont accordées pour une durée initiale pouvant atteindre cinquante ans, renouvelable de plein droit dès lors que le gisement demeure exploitable et les obligations de sécurité respectées.",
+      "texte": "Les concessions minières sont accordées pour une durée initiale pouvant atteindre cinquante ans, renouvelable pour une durée n'excédant pas celle nécessaire à l'épuisement du gisement, dès lors que le gisement demeure exploitable et les obligations de sécurité respectées, sauf motif d'intérêt général dûment justifié.",
       "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -370,7 +370,7 @@
       "titre": "Partage direct de la redevance minière avec les communes d'accueil",
       "nature": "Constitution + Souplesse",
       "base": "Art. 72-2 Const. ; Acceptabilité locale par retour fiscal direct",
-      "texte": "Au moins cinquante pour cent du produit de la redevance minière votée en loi de finances est reversé directement aux communes et départements accueillant le site d'extraction.",
+      "texte": "La loi de finances affecte au moins cinquante pour cent du produit de la redevance minière aux communes et départements accueillant le site d'extraction.",
       "titre_section": "Livre I — Souveraineté minière, matières critiques et permis unique",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -470,10 +470,12 @@
       "livre": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
       "titre": "Stockage géologique de CO2 et d'hydrogène au strict cadre UE",
       "nature": "Plancher UE + Souplesse",
-      "base": "Décarbonation industrielle sans surtransposition",
-      "texte": "Les stockages souterrains d'énergie, d'hydrogène et de dioxyde de carbone sont autorisés selon le strict cadre technique européen dans un délai maximal de douze mois.",
+      "base": "Dir. 2009/31/CE & Dir. 2012/18/UE ; Décarbonation industrielle",
+      "texte": "Les stockages souterrains de gaz, d'hydrogène et de dioxyde de carbone sont autorisés par l'autorité administrative dans un délai de douze mois à compter de la complétude du dossier, dans les conditions de la directive 2009/31/CE pour le dioxyde de carbone et, le cas échéant, de la directive 2012/18/UE. L'autorisation fixe les conditions de surveillance, de fermeture et de transfert de responsabilité à l'État.",
       "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
-      "sources_ue": [],
+      "sources_ue": [
+        "Dir. 2009/31/CE & Dir. 2012/18/UE ; Décarbonation industrielle"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -504,7 +506,7 @@
       "titre": "Liberté de la recherche scientifique sur les ressources profondes",
       "nature": "Souplesse libérale",
       "base": "Cohérence Code de la recherche minimal",
-      "texte": "Les forages scientifiques profonds conduits par des laboratoires ou industriels bénéficient d'une déclaration simplifiée en trente jours.",
+      "texte": "Les forages scientifiques profonds conduits par des laboratoires ou industriels bénéficient d'une déclaration simplifiée en trente jours. L'autorité administrative peut s'y opposer ou fixer des prescriptions dans ce délai, pour des motifs tenant à la protection des eaux souterraines et à la sécurité.",
       "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -537,7 +539,7 @@
       "titre": "Orpaillage artisanal légal et lutte ferme contre l'orpaillage illégal",
       "nature": "Ordre public minimal",
       "base": "Protection de la Guyane : filière légale propre, tolérance zéro sur l'illégal au mercure",
-      "texte": "L'exploitation aurifère légale sans mercure bénéficie de permis rapides ; l'orpaillage clandestin et l'usage illicite du mercure sont sévèrement réprimés avec destruction immédiate du matériel illégal.",
+      "texte": "L'exploitation aurifère légale sans mercure bénéficie de permis rapides ; l'orpaillage clandestin et l'usage illicite du mercure sont réprimés conformément à l'article 32. Le matériel ayant servi à l'infraction et insusceptible d'un usage licite peut être détruit sur autorisation du procureur de la République, après constat contradictoire, lorsque sa conservation ou son évacuation est matériellement impossible.",
       "titre_section": "Livre II — Géothermie, hydrogène naturel et stockage souterrain",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -561,7 +563,7 @@
       "titre": "Participation du public électronique et en mairie (Art. 7 Charte env.)",
       "nature": "Constitution",
       "base": "Art. 7 Charte de l'environnement",
-      "texte": "Conformément à l'article 7 de la Charte de l'environnement, les projets d'exploitation minière font l'objet d'une consultation du public de trente jours par voie électronique et en mairie, sans débat public dilatoire de plusieurs années.",
+      "texte": "Conformément à l'article 7 de la Charte de l'environnement, les projets d'exploitation minière font l'objet, après mise à disposition de l'étude d'impact et de l'avis de l'autorité environnementale, d'une consultation du public d'au moins trente jours par voie électronique et en mairie, étendue aux États membres concernés lorsque le projet est susceptible d'effets transfrontières.",
       "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -571,23 +573,25 @@
       "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
       "titre": "Sécurité des travailleurs miniers au droit commun du travail",
       "nature": "Plancher UE",
-      "base": "Cohérence Code du travail minimal (Dir. 92/104/CEE)",
-      "texte": "La santé et la sécurité des travailleurs des industries extractives relèvent du Code du travail minimal et des prescriptions minimales européennes, sans réglementation minière archaïque redondante.",
+      "base": "Code du travail ; Dir. 92/91/CEE & Dir. 92/104/CEE",
+      "texte": "La santé et la sécurité des travailleurs des industries extractives relèvent du code du travail et des prescriptions minimales européennes, notamment des directives 92/91/CEE et 92/104/CEE.",
       "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
       "sources_ue": [
-        "Cohérence Code du travail minimal (Dir. 92/104/CEE)"
+        "Code du travail ; Dir. 92/91/CEE & Dir. 92/104/CEE"
       ],
       "surtranspositions_supprimees": ""
     },
     {
       "num": 27,
       "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
-      "titre": "Garantie financière objective de remise en état et fin de la responsabilité perpétuelle",
+      "titre": "Garantie financière objective de remise en état et fin de la police des mines",
       "nature": "Constitution + Souplesse",
-      "base": "Art. 4 Charte env. ; Sécurité juridique après constatation d'arrêt définitif",
-      "texte": "La remise en état du site est sécurisée par une garantie financière proportionnée (caution bancaire ou assurance). Une fois l'arrêt définitif des travaux constaté par l'administration dans un délai maximal de six mois, la responsabilité de l'exploitant cesse hors vice caché ou fraude.",
+      "base": "Art. 4 Charte env. ; Dir. 2004/35/CE",
+      "texte": "La remise en état du site est sécurisée par une garantie financière proportionnée (caution bancaire ou assurance). Une fois l'arrêt définitif des travaux constaté par l'administration dans un délai maximal de six mois, la police des mines cesse de s'appliquer et la garantie financière est libérée. Ce constat est sans effet sur la responsabilité de l'exploitant pour les dommages causés par son activité, y compris le préjudice écologique, ni sur l'application de la directive 2004/35/CE, dans les délais prévus par celle-ci et par le code civil.",
       "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
-      "sources_ue": [],
+      "sources_ue": [
+        "Art. 4 Charte env. ; Dir. 2004/35/CE"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -596,7 +600,7 @@
       "titre": "Réparation rapide des dommages miniers avérés",
       "nature": "Constitution",
       "base": "Art. 4 Charte env. ; Indemnisation réelle et directe",
-      "texte": "Tout dommage immobilier avéré causé par une exploitation minière est intégralement réparé par l'exploitant ou son assureur, ou par la solidarité nationale pour les mines anciennes fermées dont l'exploitant a disparu.",
+      "texte": "Tout dommage immobilier avéré causé par une exploitation minière est intégralement réparé par l'exploitant ou son assureur, ou par la solidarité nationale pour les mines anciennes fermées dont l'exploitant a disparu. L'État, substitué au responsable, dispose d'une action récursoire contre celui-ci.",
       "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -615,10 +619,10 @@
     {
       "num": 30,
       "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
-      "titre": "Contrôle technique unifié par un inspecteur unique",
+      "titre": "Autorité de contrôle unifiée (préfet et services déconcentrés)",
       "nature": "Souplesse libérale",
       "base": "Fin des contrôles contradictoires entre administrations",
-      "texte": "La police des mines et la surveillance environnementale des sites extractifs sont exercées par une autorité de contrôle unique.",
+      "texte": "La police des mines et la surveillance environnementale des sites extractifs sont exercées par le préfet, assisté des services déconcentrés chargés de l'environnement et de l'industrie. Les compétences de l'Autorité de sûreté nucléaire en matière de radioprotection sont réservées.",
       "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des contrôles contradictoires entre administrations"
@@ -626,21 +630,21 @@
     {
       "num": 31,
       "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
-      "titre": "Purge rapide des recours contentieux en soixante jours",
+      "titre": "Contentieux devant la cour administrative d'appel",
       "nature": "Constitution + Souplesse",
-      "base": "Art. 16 DDHC ; Fin des recours dilatoires bloquant 5 ans les projets CRMA",
-      "texte": "Tout recours contre un permis unique minier ou géothermique est introduit dans un délai de deux mois et jugé en premier et dernier ressort dans un délai maximal de soixante jours.",
+      "base": "Art. 16 DDHC ; Délai indicatif de 10 mois et régularisation",
+      "texte": "Les recours contre un permis unique minier, géothermique ou de stockage sont formés dans un délai de deux mois à compter de sa publication. La cour administrative d'appel territorialement compétente statue en premier et dernier ressort, dans un délai de dix mois. Ce délai n'emporte pas dessaisissement. Le juge peut surseoir à statuer en vue d'une régularisation. Les procédures de référé du code de justice administrative demeurent applicables.",
       "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Art. 16 DDHC ; Fin des recours dilatoires bloquant 5 ans les projets CRMA"
+      "surtranspositions_supprimees": ""
     },
     {
       "num": 32,
       "livre": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
-      "titre": "Sanctions administratives proportionnées et dépénalisation formelle",
+      "titre": "Sanctions administratives et pénales graduées",
       "nature": "Constitution",
-      "base": "Art. 8 DDHC",
-      "texte": "Les manquements déclaratifs relèvent de mises en demeure ; les peines pénales sont réservées à l'exploitation illégale, à la pollution grave volontaire et aux atteintes à la sécurité.",
+      "base": "Art. 8 DDHC ; Légalité des délits et des peines",
+      "texte": "I. Les manquements déclaratifs font l'objet d'une mise en demeure. À défaut d'exécution, l'autorité administrative peut prononcer une amende administrative d'au plus 15 000 € et une astreinte journalière d'au plus 1 500 €, après procédure contradictoire. II. Est puni de trois ans d'emprisonnement et de 150 000 € d'amende : 1° le fait d'exploiter ou de rechercher sans titre ; 2° le fait de poursuivre des travaux en violation d'une mesure de suspension ; 3° le fait, en violation d'une prescription du titre, de provoquer une pollution des eaux ou des sols ou de mettre en danger la sécurité des personnes. Les peines sont portées à sept ans et à 1 000 000 € lorsque l'infraction est commise en bande organisée ou avec usage de mercure.",
       "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -651,7 +655,7 @@
       "titre": "Suppression des comités consultatifs miniers redondants",
       "nature": "Souplesse libérale",
       "base": "Fin des instances bureaucratiques sans pouvoir décisionnel",
-      "texte": "Le Conseil général de l'économie et les commissions consultatives minières redondantes cessent d'intervenir obligatoirement dans l'instruction des permis.",
+      "texte": "Le Conseil général de l'économie et les commissions consultatives minières redondantes cessent d'intervenir obligatoirement dans l'instruction des permis, sans préjudice des consultations prévues par le code de l'environnement et le code de l'urbanisme.",
       "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des instances bureaucratiques sans pouvoir décisionnel"
@@ -673,7 +677,7 @@
       "titre": "Droit à l'erreur technique en phase d'exploration",
       "nature": "Souplesse libérale",
       "base": "Accompagnement des PME géologiques",
-      "texte": "Toute irrégularité formelle sans impact environnemental ouvre droit à régularisation sous trente jours sans suspension du chantier.",
+      "texte": "Toute irrégularité formelle dont l'autorité administrative constate qu'elle est sans impact environnemental ou sanitaire ouvre droit à régularisation sous trente jours, sans suspension du chantier. L'autorité peut toutefois suspendre les travaux en cas de risque pour l'environnement ou la sécurité.",
       "titre_section": "Livre III — Environnement proportionné, déchets extractifs et après-mine",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -684,7 +688,7 @@
       "titre": "Fiscalité minière simple, stable et votée en loi de finances",
       "nature": "Constitution",
       "base": "Art. 14 DDHC ; Art. 34 Const.",
-      "texte": "Les redevances minières sont exclusivement fixées en loi de finances, plafonnées pour préserver la compétitivité internationale et garanties par une clause de stabilité fiscale pendant dix ans.",
+      "texte": "Les redevances minières sont exclusivement fixées en loi de finances, plafonnées pour préserver la compétitivité internationale. Le législateur s'attache à assurer la stabilité de ce régime pendant dix ans à compter de l'octroi du titre.",
       "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -692,10 +696,10 @@
     {
       "num": 37,
       "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
-      "titre": "Adaptation outre-mer dans le respect de l'article 73 de la Constitution",
+      "titre": "Adaptation outre-mer dans le respect des articles 73, 74 et 77 de la Constitution",
       "nature": "Constitution",
-      "base": "Art. 73 Const.",
-      "texte": "Les départements et régions d'outre-mer bénéficient de l'intégralité du produit local de la redevance minière et peuvent adapter les modalités d'instruction locale dans le respect du présent code.",
+      "base": "Art. 73, 74 & 77 Const.",
+      "texte": "Les départements et régions d'outre-mer bénéficient de l'intégralité du produit local de la redevance minière et peuvent adapter les modalités d'instruction locale dans le respect du présent code. Le présent code s'applique sans préjudice des dispositions particulières à la Guyane et des compétences de la Nouvelle-Calédonie et de la Polynésie française régies par leurs lois organiques statutaires.",
       "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -706,7 +710,7 @@
       "titre": "Continuité des titres miniers et concessions en cours",
       "nature": "Constitution",
       "base": "Art. 4 & 16 DDHC",
-      "texte": "Tous les permis de recherches, concessions minières et autorisations géothermiques délivrés avant l'entrée en vigueur du présent code demeurent pleinement valables.",
+      "texte": "Tous les permis de recherches, concessions minières et autorisations géothermiques délivrés avant l'entrée en vigueur du présent code demeurent pleinement valables. Leurs titulaires constituent la garantie financière prévue aux articles 24 et 27 au plus tard trois ans après l'entrée en vigueur du présent code ou, si elle est antérieure, à la date du renouvellement du titre.",
       "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -717,7 +721,7 @@
       "titre": "Interdiction de toute surtransposition UE",
       "nature": "Plancher UE + Souplesse",
       "base": "Transposition stricte Règl. 2024/1252 CRMA et Dir. 2006/21/CE",
-      "texte": "Aucun acte réglementaire ne peut ajouter de délai, d'étude ou de formalité minière excédant le droit de l'Union européenne.",
+      "texte": "Sous réserve de la transposition complète du droit de l'Union européenne, aucun acte réglementaire ne peut ajouter de délai, d'étude ou de formalité minière excédant les exigences de ce droit et du présent code.",
       "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
       "sources_ue": [
         "Transposition stricte Règl. 2024/1252 CRMA et Dir. 2006/21/CE"
@@ -749,10 +753,10 @@
     {
       "num": 42,
       "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
-      "titre": "Cohérence avec le Code de l'environnement minimal et le Code de l'énergie minimal",
+      "titre": "Cohérence avec le Code de l'environnement et le Code de l'énergie",
       "nature": "Constitution",
       "base": "Sécurité juridique",
-      "texte": "Les projets miniers et géothermiques s'articulent directement avec les Codes minimaux de l'environnement et de l'énergie.",
+      "texte": "Les projets miniers et géothermiques sont soumis au code de l'environnement et au code de l'énergie dans leur rédaction en vigueur, sous réserve des dérogations expresses du présent code.",
       "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -773,8 +777,8 @@
       "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
       "titre": "Abrogation intégrale des 569 articles du Code minier antérieur",
       "nature": "Souplesse libérale",
-      "base": "Simplification radicale : 569 articles (42 641 mots) -> 45 articles",
-      "texte": "Les 569 articles du Code minier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "base": "Simplification radicale : 569 articles (42 641 mots) -> 46 articles",
+      "texte": "Les 569 articles du Code minier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code, sous réserve de l'article 46.",
       "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -782,10 +786,21 @@
     {
       "num": 45,
       "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
-      "titre": "Entrée en vigueur",
+      "titre": "Entrée en vigueur et décret d'application",
       "nature": "Souplesse libérale",
       "base": "Application rapide sous 6 mois",
-      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Un décret en Conseil d'État précise les conditions d'application du présent code, notamment le contenu des dossiers et les modalités des garanties financières.",
+      "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
+      "titre": "Maintien transitoire des régimes d'après-mine et des droits acquis",
+      "nature": "Constitution",
+      "base": "Sécurité juridique ; Prévention des risques miniers et stockages souterrains",
+      "texte": "Demeurent en vigueur jusqu'à leur remplacement par un décret en Conseil d'État, et au plus tard pendant trois ans : 1° les servitudes et plans de prévention des risques miniers approuvés ; 2° la substitution de l'État aux exploitants disparus ou défaillants, ainsi que les missions de surveillance et de prévention de l'après-mine ; 3° les autorisations et prescriptions relatives aux stockages souterrains ; 4° les droits et obligations des titulaires de titres en cours. Le premier contrôle quinquennal prévu à l'article 29 intervient au plus tard cinq ans après l'entrée en vigueur du présent code.",
       "titre_section": "Livre IV — Fiscalité, outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

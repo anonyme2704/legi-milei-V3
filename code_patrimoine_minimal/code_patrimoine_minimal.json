@@ -1,18 +1,18 @@
 {
   "title": "Code du patrimoine minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 17:33",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 13:13",
   "before_after": {
     "old_articles": 1634,
-    "new_articles": 50,
-    "articles_reduction_pct": 96.94,
+    "new_articles": 52,
+    "articles_reduction_pct": 96.82,
     "old_words": 178752,
-    "new_words": 1404,
-    "words_reduction_pct": 99.21
+    "new_words": 2212,
+    "words_reduction_pct": 98.76
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 0,
+    "internal_edges": 16,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 6,
@@ -21,7 +21,7 @@
     "eu_flexibilities_used": 10,
     "executable_tests_passed": 12,
     "nature_breakdown": {
-      "Constitution": 11,
+      "Constitution": 13,
       "Constitution + Souplesse": 4,
       "Souplesse libérale": 30,
       "Plancher UE": 2,
@@ -374,7 +374,7 @@
       "titre": "Autorisation de plein droit pour rénovation énergétique et panneaux solaires",
       "nature": "Souplesse libérale",
       "base": "Fin des blocages ABF sur l'isolation, les menuiseries et le photovoltaïque",
-      "texte": "Les travaux de rénovation thermique, de pose de panneaux solaires en toiture, de pompes à chaleur ou de remplacement de menuiseries sur les immeubles situés aux abords d'un monument historique ne peuvent faire l'objet d'aucun refus esthétique administratif.",
+      "texte": "Les travaux de rénovation thermique, de pose de panneaux solaires en toiture, de pompes à chaleur ou de remplacement de menuiseries sur les immeubles situés aux abords d'un monument historique ne peuvent être refusés au titre de la protection des abords. Ils restent soumis aux règles de droit commun relatives à la sécurité, à la solidité et à l'urbanisme. Le présent article ne s'applique pas aux immeubles classés eux-mêmes.",
       "titre_section": "Livre I — Liberté de propriété, fin du veto ABF et périmètres recentrés",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des blocages ABF sur l'isolation, les menuiseries et le photovoltaïque"
@@ -385,7 +385,7 @@
       "titre": "Délai maximal de trente jours et silence vaut accord",
       "nature": "Souplesse libérale",
       "base": "Fin des retards de 4 à 6 mois sur les permis de construire",
-      "texte": "Tout avis ou autorisation requis au titre du présent code est rendu dans un délai maximal de trente jours. À défaut de réponse expresse dans ce délai, le silence de l'administration vaut accord définitif.",
+      "texte": "Tout avis ou autorisation requis au titre du présent code est rendu dans un délai maximal de trente jours. À défaut de réponse expresse dans ce délai, le silence de l'administration vaut accord définitif. Par exception, le silence ne vaut pas accord pour les autorisations régies par le règlement (CE) n° 116/2009 et pour les décisions prises en application des articles 22, 24, 25 et 29.",
       "titre_section": "Livre I — Liberté de propriété, fin du veto ABF et périmètres recentrés",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des retards de 4 à 6 mois sur les permis de construire"
@@ -472,8 +472,8 @@
       "livre": "Livre II — Archéologie préventive accélérée et fin du monopole INRAP",
       "titre": "Fin du monopole public de l'INRAP et concurrence libre",
       "nature": "Souplesse libérale",
-      "base": "Ouverture des diagnostics et fouilles aux opérateurs privés certifiés",
-      "texte": "Le monopole de l'Institut national de recherches archéologiques préventives (INRAP) sur les diagnostics archéologiques est abrogé. Tout maître d'ouvrage choisit librement son opérateur public ou privé certifié sur la base du prix et des délais.",
+      "base": "Ouverture des diagnostics et fouilles aux opérateurs privés agréés",
+      "texte": "Le monopole de l'Institut national de recherches archéologiques préventives (INRAP) sur les diagnostics archéologiques est abrogé. Tout maître d'ouvrage choisit librement son opérateur, public ou privé, parmi les opérateurs agréés par l'État pour cinq ans au vu de leur qualification scientifique. Les rapports d'opération et le mobilier archéologique sont remis à l'État.",
       "titre_section": "Livre II — Archéologie préventive accélérée et fin du monopole INRAP",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -484,7 +484,7 @@
       "titre": "Délais couperets de quarante-cinq et quatre-vingt-dix jours",
       "nature": "Souplesse libérale",
       "base": "Fin des blocages de chantiers pendant des années",
-      "texte": "Tout diagnostic archéologique prescrit est achevé dans un délai maximal de quarante-cinq jours et toute fouille préventive dans un délai maximal de quatre-vingt-dix jours. À l'expiration de ces délais, le chantier démarre de plein droit.",
+      "texte": "Sauf décision motivée prise en application de l'article 16, tout diagnostic archéologique prescrit est achevé dans un délai maximal de quarante-cinq jours et toute fouille préventive dans un délai maximal de quatre-vingt-dix jours. À l'expiration de ces délais, le chantier démarre de plein droit.",
       "titre_section": "Livre II — Archéologie préventive accélérée et fin du monopole INRAP",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des blocages de chantiers pendant des années"
@@ -495,7 +495,7 @@
       "titre": "Exemption des logements, PME et abrogation de la redevance (RAP)",
       "nature": "Souplesse libérale",
       "base": "Suppression de la taxe archéologique sur la construction courante",
-      "texte": "Les constructions de maisons individuelles, de logements collectifs en zone déjà urbanisée et de locaux de PME sont dispensées de prescription archéologique préalable ; la redevance d'archéologie préventive (RAP) est abrogée.",
+      "texte": "Les constructions de maisons individuelles, de logements collectifs en zone déjà urbanisée et de locaux de PME sont dispensées de prescription archéologique préalable ; la redevance d'archéologie préventive (RAP) est abrogée. Ces dispenses ne s'appliquent pas dans les zones de sensibilité archéologique avérée publiées en application de l'article 19.",
       "titre_section": "Livre II — Archéologie préventive accélérée et fin du monopole INRAP",
       "sources_ue": [],
       "surtranspositions_supprimees": "Suppression de la taxe archéologique sur la construction courante"
@@ -539,7 +539,7 @@
       "titre": "Open data intégral de la carte archéologique nationale",
       "nature": "Souplesse libérale",
       "base": "Transparence foncière avant achat",
-      "texte": "La carte des zones de sensibilité archéologique avérée est publiée gratuitement en open data, afin que tout acquéreur connaisse les risques réels avant de signer un acte foncier.",
+      "texte": "La carte des zones de sensibilité archéologique avérée est publiée gratuitement en open data, afin que tout acquéreur connaisse les risques réels avant de signer un acte foncier. La publication s'effectue à l'échelle de la zone. La localisation précise des sites et gisements n'est communiquée qu'aux propriétaires, aux maîtres d'ouvrage concernés et aux opérateurs agréés.",
       "titre_section": "Livre II — Archéologie préventive accélérée et fin du monopole INRAP",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -560,8 +560,8 @@
       "livre": "Livre II — Archéologie préventive accélérée et fin du monopole INRAP",
       "titre": "Sanction ciblée du pillage de sites classés",
       "nature": "Constitution",
-      "base": "Protection pénale proportionnée",
-      "texte": "La fouille clandestine et le pillage volontaire sur un site archéologique classé sont pénalement réprimés.",
+      "base": "Protection pénale proportionnée (Art. 8 DDHC)",
+      "texte": "Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait de réaliser sans autorisation de l'État une fouille ou un sondage destructif sur un immeuble classé, sur un terrain faisant l'objet d'une prescription archéologique ou dans une zone mentionnée à l'article 19, ou de s'approprier les vestiges qui en sont extraits. Ces peines sont portées à cinq ans d'emprisonnement et 75 000 euros d'amende lorsque l'infraction est commise en bande organisée.",
       "titre_section": "Livre II — Archéologie préventive accélérée et fin du monopole INRAP",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -572,7 +572,7 @@
       "titre": "Restitution des biens culturels illicitement déplacés (Dir. 2014/60/UE)",
       "nature": "Plancher UE",
       "base": "Dir. 2014/60/UE (Restitution de biens culturels)",
-      "texte": "Conformément à la directive 2014/60/UE, tout État membre peut demander la restitution d'un bien culturel ayant quitté illicitement son territoire dans un délai de trois ans à compter de sa localisation, moyennant une indemnité équitable au possesseur ayant exercé la diligence requise lors de l'acquisition.",
+      "texte": "Conformément à la directive 2014/60/UE, le ministre chargé de la culture est l'autorité centrale. L'action en restitution d'un bien culturel classé trésor national par un État membre et ayant quitté illicitement son territoire est portée devant le tribunal judiciaire. Elle se prescrit par trois ans à compter du jour où l'autorité centrale requérante a eu connaissance du lieu où se trouve le bien et de l'identité de son possesseur ou détenteur. Elle se prescrit en tout état de cause par trente ans à compter de la sortie illicite ; ce délai est porté à soixante-quinze ans pour les biens des collections publiques et des inventaires ecclésiastiques. Le possesseur ayant exercé la diligence requise lors de l'acquisition perçoit une indemnité équitable.",
       "titre_section": "Livre III — Circulation des biens culturels au strict socle UE",
       "sources_ue": [
         "Dir. 2014/60/UE (Restitution de biens culturels)"
@@ -598,7 +598,7 @@
       "titre": "Importation de biens culturels au strict plancher du règlement (UE) 2019/880",
       "nature": "Plancher UE",
       "base": "Règl. (UE) 2019/880 (Introduction et importation de biens culturels)",
-      "texte": "L'introduction et l'importation de biens culturels en provenance de pays tiers sont régies directement et exclusivement par le règlement (UE) 2019/880 sans aucune formalité nationale supplémentaire.",
+      "texte": "L'introduction et l'importation de biens culturels en provenance de pays tiers sont régies directement et exclusivement par le règlement (UE) 2019/880 sans aucune formalité nationale supplémentaire. Le ministre chargé de la culture délivre les licences d'importation et reçoit les déclarations prévues par le règlement (UE) 2019/880. L'administration des douanes en assure le contrôle. Les biens introduits en méconnaissance de ce règlement sont des marchandises prohibées au sens de l'article 38 du code des douanes, et les infractions sont punies par l'article 414 du code des douanes.",
       "titre_section": "Livre III — Circulation des biens culturels au strict socle UE",
       "sources_ue": [
         "Règl. (UE) 2019/880 (Introduction et importation de biens culturels)"
@@ -610,8 +610,8 @@
       "livre": "Livre III — Circulation des biens culturels au strict socle UE",
       "titre": "Encadrement strict du refus de sortie pour trésor national (douze mois max)",
       "nature": "Constitution + Souplesse",
-      "base": "Art. 17 DDHC ; Délai réduit de 30 à 12 mois avec achat obligatoire au prix du marché",
-      "texte": "Le refus de sortie d'un trésor national majeur ne peut excéder douze mois. Si l'État ne formule pas d'offre d'achat ferme au prix réel du marché international dans ce délai, le bien circule librement de plein droit.",
+      "base": "Art. 17 DDHC ; Art. 36 TFUE ; Délai réduit de 30 à 12 mois avec achat obligatoire au prix du marché",
+      "texte": "Sont des trésors nationaux, au sens de l'article 36 du TFUE : les biens des collections publiques, les biens classés monuments historiques et les biens d'intérêt majeur pour le patrimoine national déclarés tels par arrêté motivé et publié du ministre chargé de la culture. Leur sortie du territoire national, y compris vers un État membre, est subordonnée à une autorisation expresse. Le refus de sortie d'un trésor national majeur ne peut excéder douze mois. Si l'État ne formule pas d'offre d'achat ferme au prix réel du marché international dans ce délai, le bien circule librement de plein droit.",
       "titre_section": "Livre III — Circulation des biens culturels au strict socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -621,10 +621,12 @@
       "livre": "Livre III — Circulation des biens culturels au strict socle UE",
       "titre": "Liberté du marché de l'art et certificats délivrés en quinze jours",
       "nature": "Souplesse libérale",
-      "base": "Compétitivité de Paris sur le marché mondial de l'art",
-      "texte": "Les autorisations d'exportation requises par le règlement (CE) n° 116/2009 sont délivrées par voie électronique dans un délai maximal de quinze jours ; le silence vaut accord.",
+      "base": "Compétitivité de Paris sur le marché mondial de l'art (Règl. 116/2009)",
+      "texte": "Les autorisations d'exportation requises par le règlement (CE) n° 116/2009 font l'objet d'une décision expresse, délivrée par voie électronique dans un délai maximal de quinze jours. Le dépassement de ce délai ouvre droit à réparation.",
       "titre_section": "Livre III — Circulation des biens culturels au strict socle UE",
-      "sources_ue": [],
+      "sources_ue": [
+        "Compétitivité de Paris sur le marché mondial de l'art (Règl. 116/2009)"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -654,8 +656,8 @@
       "livre": "Livre III — Circulation des biens culturels au strict socle UE",
       "titre": "Gestion dynamique des réserves muséales inutilisées",
       "nature": "Souplesse libérale",
-      "base": "Possibilité de céder des œuvres mineures non exposées depuis 30 ans pour restaurer le patrimoine",
-      "texte": "Par dérogation au principe d'inaliénabilité, un musée public peut, après avis motivé et publicité transparente, céder ou échanger une œuvre mineure non exposée depuis plus de trente ans afin de financer la restauration d'œuvres majeures ou de monuments en péril.",
+      "base": "Possibilité de céder des œuvres non exposées depuis 30 ans pour restaurer le patrimoine",
+      "texte": "Par dérogation au principe d'inaliénabilité, un musée public peut céder ou échanger une œuvre si elle n'est pas un trésor national, n'a pas été acquise par don, legs ou avec le concours financier de l'État, et n'a été ni exposée ni prêtée depuis plus de trente ans. La cession ou l'échange est subordonné à l'avis conforme de trois conservateurs extérieurs à l'établissement, à la publication de cet avis trois mois avant la cession, à une offre de priorité aux autres personnes publiques et à un prix au moins égal à la valeur vénale. Le produit est affecté exclusivement à la restauration d'œuvres majeures ou de monuments en péril.",
       "titre_section": "Livre III — Circulation des biens culturels au strict socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -789,7 +791,7 @@
       "titre": "Droit à l'erreur et dépénalisation des travaux mineurs",
       "nature": "Constitution + Souplesse",
       "base": "Art. 8 DDHC",
-      "texte": "Les manquements déclaratifs ou travaux mineurs n'altérant pas la structure d'un monument classé ne relèvent pas du droit pénal mais d'une simple mise en demeure de régularisation.",
+      "texte": "Les manquements déclaratifs ou travaux mineurs n'altérant pas la structure d'un monument classé ne relèvent pas du droit pénal mais d'une simple mise en demeure de régularisation. Sont mineurs les travaux d'entretien et de réparation qui n'affectent ni le gros œuvre, ni la structure, ni la couverture, ni les éléments de décor protégés, ni l'aspect extérieur. Le préfet peut prononcer une amende administrative d'un montant maximal de 30 000 euros en cas d'inexécution de la mise en demeure dans le délai imparti, qui ne peut être inférieur à trois mois.",
       "titre_section": "Livre IV — Archives, bibliothèques et fin de la bureaucratie culturelle",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -844,7 +846,7 @@
       "titre": "Interdiction de toute surtransposition UE",
       "nature": "Plancher UE + Souplesse",
       "base": "Transposition stricte Dir. 2014/60, Règl. 116/2009 et Règl. 2019/880",
-      "texte": "Aucun acte réglementaire ne peut instaurer de seuil ou de formalité d'exportation ou d'importation de biens culturels plus restrictif que le droit de l'Union européenne.",
+      "texte": "Aucun acte réglementaire ne peut instaurer de seuil ou de formalité d'exportation ou d'importation de biens culturels plus restrictif que le droit de l'Union européenne. Le présent article s'applique sans préjudice de la protection des trésors nationaux prévue à l'article 25.",
       "titre_section": "Livre V — Budget, sécurité juridique et abrogation",
       "sources_ue": [
         "Transposition stricte Dir. 2014/60, Règl. 116/2009 et Règl. 2019/880"
@@ -856,8 +858,8 @@
       "livre": "Livre V — Budget, sécurité juridique et abrogation",
       "titre": "Sanctions pénales ciblées contre le vandalisme et le trafic illicite",
       "nature": "Constitution",
-      "base": "Protection effective du patrimoine majeur",
-      "texte": "La destruction volontaire d'un monument historique classé et le trafic international organisé de biens culturels volés sont sévèrement réprimés par le juge pénal.",
+      "base": "Protection effective du patrimoine majeur (Art. 8 DDHC)",
+      "texte": "La destruction, la dégradation ou la détérioration volontaire d'un monument historique classé ou d'un bien culturel est réprimée par l'article 322-3-1 du code pénal ; le vol de biens culturels par l'article 311-4-2 du code pénal ; le recel et le blanchiment de biens culturels par les articles 321-1 et 324-1 du code pénal ; l'exportation ou l'importation en méconnaissance des articles 23 à 25 par l'article 414 du code des douanes.",
       "titre_section": "Livre V — Budget, sécurité juridique et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -878,8 +880,8 @@
       "livre": "Livre V — Budget, sécurité juridique et abrogation",
       "titre": "Abrogation intégrale des 1 634 articles du Code du patrimoine antérieur",
       "nature": "Souplesse libérale",
-      "base": "Simplification radicale : 1 634 articles (178 752 mots) -> 50 articles",
-      "texte": "Les 1 634 articles du Code du patrimoine antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante articles du présent code.",
+      "base": "Simplification radicale : 1 634 articles (178 752 mots) -> 52 articles",
+      "texte": "Les 1 634 articles du Code du patrimoine antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-deux articles du présent code.",
       "titre_section": "Livre V — Budget, sécurité juridique et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -891,6 +893,28 @@
       "nature": "Souplesse libérale",
       "base": "Application rapide sous 6 mois",
       "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre V — Budget, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 51,
+      "livre": "Livre V — Budget, sécurité juridique et abrogation",
+      "titre": "Coordination inter-codes",
+      "nature": "Constitution",
+      "base": "Sécurité juridique ; Cohérence C. urb., C. env., CCH, CGI, C. pén., CG3P",
+      "texte": "Les renvois que font le code de l'urbanisme, le code de l'environnement, le code de la construction et de l'habitation, le code général des impôts, le code pénal et le code général de la propriété des personnes publiques à des dispositions abrogées par l'article 49 s'entendent comme faits aux dispositions correspondantes du présent code. Tout accord de l'Architecte des Bâtiments de France requis par ces codes vaut avis simple au sens de l'article 2. Les sites patrimoniaux remarquables, les plans de sauvegarde et de mise en valeur et les périmètres d'abords cessent d'être des servitudes d'utilité publique ; leur mention dans les documents d'urbanisme est réputée non écrite. Les sites classés et inscrits au titre du code de l'environnement ne sont pas affectés. Un décret en Conseil d'État assure la mise en cohérence des dispositions réglementaires dans le délai prévu à l'article 50.",
+      "titre_section": "Livre V — Budget, sécurité juridique et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 52,
+      "livre": "Livre V — Budget, sécurité juridique et abrogation",
+      "titre": "Continuité et transition",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Continuité des organismes, classements et demandes pendantes",
+      "texte": "L'Institut national de recherches archéologiques préventives et les autres organismes créés par des dispositions abrogées sont maintenus ; ils sont régis par le présent code et par leurs statuts. Les classements et inscriptions au titre des monuments historiques en vigueur sont maintenus, sous réserve de l'article 7. Les demandes pendantes à la date d'entrée en vigueur sont instruites selon le présent code, sauf option expresse du demandeur pour le régime antérieur.",
       "titre_section": "Livre V — Budget, sécurité juridique et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

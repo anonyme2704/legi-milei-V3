@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15 13:04:28",
-  "title": "Code de l'énergie minimal (V1.0 — 50 articles)",
+  "generated_at": "2026-12-16 13:15:14",
+  "title": "Code de l'énergie minimal (V2.0 — 51 articles)",
   "compiler_checks": {
     "status": "PASS",
-    "articles_count": 50,
-    "words_count": 2472,
+    "articles_count": 51,
+    "words_count": 3091,
     "broken_internal_refs": [],
-    "internal_edges_count": 9,
+    "internal_edges_count": 6,
     "typos": [],
     "eu_requirements_total": 15,
     "eu_requirements_ok": 15,
@@ -14,21 +14,21 @@
     "eu_flexibilities_used": 8,
     "executable_tests_passed": 10,
     "nature_breakdown": {
-      "ORDRE_PUBLIC_MINIMAL": 14,
-      "ORDRE_PUBLIC_UE": 34,
+      "ORDRE_PUBLIC_MINIMAL": 13,
+      "ORDRE_PUBLIC_UE": 36,
       "SUPPLETIF": 1,
       "ORDRE_PUBLIC_CONSTITUTION": 1
     }
   },
   "before_after": {
     "old_articles": 3219,
-    "new_articles": 50,
-    "articles_reduction_pct": 98.45,
+    "new_articles": 51,
+    "articles_reduction_pct": 98.42,
     "old_words": 467086,
-    "new_words": 2472,
-    "words_reduction_pct": 99.47,
+    "new_words": 3091,
+    "words_reduction_pct": 99.34,
     "reading_time_old_hours": 35.4,
-    "reading_time_new_minutes": 11.0
+    "reading_time_new_minutes": 14.0
   },
   "eu_conformity_matrix": [
     {
@@ -448,9 +448,10 @@
       "titre_section": "Titre I — Principes, mix et liberté des prix",
       "titre": "Souveraineté du mix énergétique et programmation purement indicative",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Conformément à l'article 194, paragraphe 2, du traité sur le fonctionnement de l'Union européenne, l'État détermine souverainement son bouquet énergétique, y compris le développement de la filière nucléaire. Tout document stratégique ou programmation pluriannuelle de l'énergie revêt un caractère purement indicatif et n'est pas opposable aux projets privés d'investissement ou de production.",
+      "texte": "Conformément à l'article 194, paragraphe 2, du traité sur le fonctionnement de l'Union européenne, l'État détermine souverainement son bouquet énergétique, y compris le développement de la filière nucléaire. Tout document stratégique ou programmation pluriannuelle de l'énergie revêt un caractère purement indicatif et n'est pas opposable aux projets privés d'investissement ou de production. La programmation pluriannuelle de l'énergie constitue la déclinaison nationale du plan national intégré en matière d'énergie et de climat prévu par le règlement (UE) 2018/1999. Elle est opposable à l'État et à ses établissements publics pour l'exercice de leurs compétences.",
       "sources_ue": [
-        "Art. 194 § 2 TFUE"
+        "Art. 194 § 2 TFUE",
+        "Règl. (UE) 2018/1999"
       ],
       "sources_const_juris": [],
       "replaces_old": "Art. L141-1 à L141-6 (PPE opposable, schémas régionaux climat air énergie SRCAE)",
@@ -462,7 +463,7 @@
       "titre_section": "Titre I — Principes, mix et liberté des prix",
       "titre": "Liberté des prix et abrogation des tarifs réglementés (TRVE) et de l'ARENH",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Conformément à l'article 5 de la directive (UE) 2019/944, les fournisseurs sont libres de fixer le prix auquel ils fournissent de l'électricité et du gaz aux clients.\n2. Les tarifs réglementés de vente d'électricité (TRVE) et le mécanisme administré d'accès régulé à l'électricité nucléaire historique (ARENH) sont abrogés.\n3. Une intervention publique temporaire sur les prix n'est permise qu'au bénéfice ciblé des clients en situation de précarité énergétique (article 16) ou en cas de crise régionale ou européenne des prix de l'électricité déclarée conformément à l'article 66 bis de la directive (UE) 2019/944 issu de la directive (UE) 2024/1711.",
+      "texte": "1. Conformément à l'article 5 de la directive (UE) 2019/944, les fournisseurs sont libres de fixer le prix auquel ils fournissent de l'électricité et du gaz aux clients.\n2. Les tarifs réglementés de vente d'électricité (TRVE) et le mécanisme administré d'accès régulé à l'électricité nucléaire historique (ARENH) sont abrogés.\n3. Une intervention publique temporaire sur les prix n'est permise qu'au bénéfice ciblé des clients en situation de précarité énergétique (article 16) ou en cas de crise régionale ou européenne des prix de l'électricité déclarée conformément à l'article 66 bis de la directive (UE) 2019/944 issu de la directive (UE) 2024/1711. Un décret en Conseil d'État, pris après avis de l'autorité de régulation, fixe la procédure, la durée et le ciblage de l'intervention, dans le respect de l'article 5 de la directive (UE) 2019/944 modifiée.",
       "sources_ue": [
         "32019L0944 (Directive (UE) 2019/944, art. 5)",
         "32024L1711 (Directive (UE) 2024/1711, art. 66 bis)"
@@ -712,9 +713,9 @@
       "num": 20,
       "livre": "Livre II — Marchés ouverts de l'électricité, du gaz et de l'hydrogène",
       "titre_section": "Titre II — Gaz, hydrogène et production concurrentielle",
-      "titre": "Libre exercice de la fourniture d'énergie",
-      "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "L'activité de fourniture d'électricité ou de gaz s'exerce librement après simple déclaration numérique auprès de l'autorité de régulation attestant de capacités financières et prudentielles objectives de couverture, sans autorisation ministérielle préalable discrétionnaire.",
+      "titre": "Libre exercice de la fourniture d'énergie et fournisseur de dernier recours",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "L'activité de fourniture d'électricité ou de gaz s'exerce après déclaration auprès de l'autorité de régulation. Le fournisseur y justifie de ses capacités financières et de stratégies de couverture appropriées au sens de l'article 18 bis de la directive (UE) 2019/944 modifiée. En cas de défaillance d'un fournisseur, la continuité de fourniture des clients est assurée par un fournisseur de dernier recours désigné par appel d'offres de l'autorité de régulation, conformément à l'article 27 bis de la directive (UE) 2019/944.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Art. L333-1, R333-1 à R333-10 (autorisation ministérielle préalable)",
@@ -770,7 +771,7 @@
       "titre_section": "Titre I — Réseaux et régulateur indépendant",
       "titre": "Séparation des gestionnaires de réseaux (TSO et DSO)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Les gestionnaires de réseaux de transport et de distribution sont indépendants, sur le plan juridique, fonctionnel et comptable, des activités de production et de fourniture d'énergie, conformément aux articles 35 et 43 de la directive (UE) 2019/944 et aux chapitres VI et VII de la directive (UE) 2024/1788.",
+      "texte": "Les gestionnaires de réseaux de transport et de distribution sont indépendants, sur le plan juridique, fonctionnel et comptable, des activités de production et de fourniture d'énergie, conformément aux articles 35 et 43 de la directive (UE) 2019/944 et aux chapitres VI et VII de la directive (UE) 2024/1788. Le gestionnaire du réseau de transport d'électricité peut être certifié selon le modèle de gestionnaire de transport indépendant prévu au chapitre VI de la directive (UE) 2019/944. La certification est délivrée par l'autorité de régulation. Les distributeurs desservant moins de 100 000 clients bénéficient de l'exemption prévue à l'article 35, paragraphe 4, de la directive (UE) 2019/944.",
       "sources_ue": [
         "32019L0944 (art. 35 et 43)",
         "32024L1788 (chap. VI et VII)"
@@ -785,7 +786,7 @@
       "titre_section": "Titre I — Réseaux et régulateur indépendant",
       "titre": "Raccordement accéléré et délais garantis",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Les gestionnaires de réseaux publient en ligne et en temps réel la capacité d'accueil disponible par poste et délivrent toute proposition technique et financière de raccordement dans un délai maximal de trente jours pour la basse tension et de quatre-vingt-dix jours pour la haute tension. Tout retard injustifié ouvre droit à une pénalité forfaitaire automatique au profit du demandeur.",
+      "texte": "Les gestionnaires de réseaux publient en ligne et en temps réel la capacité d'accueil disponible par poste et délivrent toute proposition technique et financière de raccordement dans un délai maximal de trente jours pour la basse tension et de quatre-vingt-dix jours pour la haute tension. Tout retard injustifié ouvre droit à une pénalité forfaitaire automatique au profit du demandeur. La pénalité, due par le gestionnaire de réseau concerné et non répercutable dans les tarifs, est fixée selon un barème publié par l'autorité de régulation.",
       "sources_ue": [
         "32024L1711 (transparence des capacités d'accueil et raccordements flexibles)"
       ],
@@ -799,7 +800,7 @@
       "titre_section": "Titre I — Réseaux et régulateur indépendant",
       "titre": "Tarifs d'utilisation des réseaux fondés sur les coûts efficaces",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Les tarifs d'utilisation des réseaux publics de transport et de distribution sont fixés de manière transparente et non discriminatoire par l'autorité de régulation mentionnée à l'article 27 de façon à refléter les seuls coûts réels d'un opérateur efficace, sans pouvoir inclure de prélèvement fiscal étranger à l'exploitation du réseau.",
+      "texte": "Les tarifs d'utilisation des réseaux publics sont fixés par l'autorité de régulation selon des méthodologies transparentes et non discriminatoires. Ils reflètent les coûts supportés dans la mesure où ils correspondent à ceux d'un opérateur efficace, y compris une rémunération appropriée des investissements, conformément à l'article 18 du règlement (UE) 2019/943. Ils ne peuvent inclure aucun prélèvement fiscal étranger à l'exploitation du réseau.",
       "sources_ue": [
         "32019L0944 (art. 59)",
         "Règlement (UE) 2019/943 art. 18"
@@ -814,7 +815,7 @@
       "titre_section": "Titre I — Réseaux et régulateur indépendant",
       "titre": "Autorité nationale de régulation indépendante (CRE)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Une autorité nationale de régulation unique, juridiquement distincte et fonctionnellement indépendante de toute entité publique ou privée, exerce les missions de régulation des marchés de l'électricité, du gaz et de l'hydrogène, fixe les tarifs de réseau et coopère avec l'Agence de coopération des régulateurs de l'énergie (ACER), conformément aux articles 57 à 60 de la directive (UE) 2019/944 et aux articles 76 à 79 de la directive (UE) 2024/1788.",
+      "texte": "Une autorité nationale de régulation unique, juridiquement distincte et fonctionnellement indépendante de toute entité publique ou privée, exerce les missions de régulation des marchés de l'électricité, du gaz et de l'hydrogène, fixe les tarifs de réseau et coopère avec l'Agence de coopération des régulateurs de l'énergie (ACER), conformément aux articles 57 à 60 de la directive (UE) 2019/944 et aux articles 76 à 79 de la directive (UE) 2024/1788. Les membres du collège sont nommés pour un mandat de six ans non renouvelable, selon la procédure de l'article 13, cinquième alinéa, de la Constitution. Ils ne peuvent être révoqués qu'en cas de manquement grave constaté par le collège. L'autorité dispose de dotations budgétaires annuelles distinctes, qu'elle exécute de manière autonome.",
       "sources_ue": [
         "32019L0944 (art. 57 à 60)",
         "32024L1788 (art. 76 à 79)"
@@ -843,7 +844,7 @@
       "titre_section": "Titre I — Réseaux et régulateur indépendant",
       "titre": "Déploiement accéléré des ouvrages de réseau",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Les travaux de renforcement et de création d'ouvrages de transport d'électricité nécessaires à la sécurité d'approvisionnement et au raccordement des moyens de production décarbonés bénéficient d'une procédure unique d'autorisation instruite dans un délai maximal de douze mois.",
+      "texte": "Les travaux de renforcement et de création d'ouvrages de transport d'électricité nécessaires à la sécurité d'approvisionnement et au raccordement des moyens de production décarbonés bénéficient d'une procédure unique d'autorisation qui intègre la déclaration d'utilité publique, l'autorisation environnementale et, le cas échéant, la dérogation prévue à l'article L. 411-2 du code de l'environnement. Cette procédure est instruite dans un délai maximal de douze mois, évaluation environnementale incluse.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Procédures cumulatives longues sur les lignes THT",
@@ -893,7 +894,7 @@
       "titre_section": "Titre I — Renouvelables au strict plancher UE",
       "titre": "Permis accélérés pour les énergies renouvelables (plancher RED III)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Conformément aux articles 16 bis à 16 quinquies de la directive (UE) 2018/2001 modifiée par la directive (UE) 2023/2413, les procédures d'autorisation sont instruites par un point de contact unique dans un délai maximal d'un mois pour les équipements solaires d'une capacité inférieure ou égale à 100 kW (avec silence vaut accord), de trois mois pour les équipements solaires sur structures artificielles, de douze mois dans les zones d'accélération et de vingt-quatre mois hors de ces zones.",
+      "texte": "Conformément aux articles 16 bis à 16 quinquies de la directive (UE) 2018/2001 modifiée par la directive (UE) 2023/2413, les procédures d'autorisation sont instruites par un point de contact unique dans un délai maximal d'un mois pour les équipements solaires d'une capacité inférieure ou égale à 100 kW (avec silence vaut accord), de trois mois pour les équipements solaires sur structures artificielles, de douze mois dans les zones d'accélération et de vingt-quatre mois hors de ces zones. Le silence vaut accord ne s'applique pas dans les espaces protégés au titre du code du patrimoine, ni aux projets soumis à évaluation environnementale.",
       "sources_ue": [
         "32023L2413 (Directive (UE) 2023/2413 RED III, art. 16 bis à 16 quinquies)"
       ],
@@ -936,7 +937,7 @@
       "titre_section": "Titre I — Renouvelables au strict plancher UE",
       "titre": "Géothermie et chaleur renouvelable simplifiées",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Les installations de géothermie de minime importance et de récupération de chaleur fatale industrielle relèvent d'une simple déclaration numérique préalable sans titre minier ni autorisation préfectorale lourde.",
+      "texte": "Les installations de géothermie de minime importance au sens du code minier et les installations de récupération de chaleur fatale relèvent d'une déclaration numérique préalable unique. Cette déclaration vaut déclaration au titre du code minier et du code de l'environnement, sans préjudice de l'évaluation environnementale requise par la directive 2011/92/UE.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Art. L112-1 et s. du code minier / code de l'énergie",
@@ -1059,7 +1060,7 @@
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
       "titre": "Droit à l'erreur et mise en demeure préalable",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Hors atteinte à la sûreté nucléaire (article 7), danger physique grave ou fraude délibérée de marché (article 9), toute sanction prononcée par l'autorité de régulation ou l'administration est précédée d'une mise en demeure accordant un délai raisonnable de régularisation.",
+      "texte": "Toute sanction prononcée par l'autorité de régulation ou l'administration est précédée d'une mise en demeure accordant un délai raisonnable de régularisation. Cette règle ne s'applique pas aux manquements suivants : les manquements au règlement (UE) n° 1227/2011, les manquements aux obligations de séparation, les manquements relatifs à la sûreté nucléaire, les manquements compromettant la sécurité d'approvisionnement et les manquements déjà sanctionnés dans les cinq années précédentes.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Sanctions administratives directes",
@@ -1069,14 +1070,15 @@
       "num": 46,
       "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
-      "titre": "Sanctions proportionnées et dépénalisation",
+      "titre": "Sanctions proportionnées, comité des sanctions et plafonds",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Les manquements aux obligations d'ordre public du présent code donnent lieu à des amendes administratives effectives, proportionnées et dissuasives prononcées par l'autorité de régulation mentionnée à l'article 27. Les sanctions pénales privatives de liberté sont réservées aux atteintes délibérées à la sûreté nucléaire, aux infrastructures critiques et à la sécurité physique.",
+      "texte": "1. Les sanctions sont prononcées par un comité des sanctions de l'autorité de régulation, distinct des services d'instruction, après une procédure contradictoire.\n2. L'amende ne peut excéder 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou 5 % en cas de récidive. Pour les manquements au règlement (UE) n° 1227/2011, les plafonds applicables sont ceux de l'article 18 du règlement (UE) n° 1227/2011.\n3. Les infractions pénales relatives à la sûreté nucléaire et aux infrastructures critiques demeurent régies par le code de l'environnement, le code de la défense et le code pénal.",
       "sources_ue": [
         "32019L0944 art. 59 § 3 (sanctions effectives, proportionnées et dissuasives)"
       ],
       "sources_const_juris": [
-        "Art. 8 DDHC"
+        "Art. 8 DDHC",
+        "CC 2012-280 QPC"
       ],
       "replaces_old": "Délits pénaux administratifs dispersés dans les 8 livres du code de l'énergie",
       "surtranspositions_supprimees": "Dépénalisation des manquements formels."
@@ -1111,13 +1113,13 @@
       "num": 49,
       "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
-      "titre": "Clause de sauvegarde européenne",
+      "titre": "Maintien transitoire daté et codification par ordonnance",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Aucune disposition transposant un acte de l'Union européenne non reprise au présent code ne cesse de produire effet avant sa reprise ou sa codification dédiée.",
+      "texte": "Les dispositions de l'ancien code de l'énergie énumérées à l'annexe du présent code demeurent en vigueur jusqu'au 31 décembre 2028. Il s'agit notamment des dispositions relatives aux définitions, à la police des installations, aux servitudes, aux expropriations et à la concession de distribution, aux obligations de service public et aux mesures de transposition non reprises. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à les codifier par ordonnance avant cette date. Cette codification se fait à droit constant ou dans le sens du présent code, sans régression de la protection de l'environnement.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "—",
-      "surtranspositions_supprimees": "Garantie anti-infraction UE lors de l'abrogation."
+      "surtranspositions_supprimees": "Garantie anti-infraction UE et sécurité juridique transitoire."
     },
     {
       "num": 50,
@@ -1125,11 +1127,26 @@
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
       "titre": "Abrogation de l'ancien code de l'énergie et entrée en vigueur",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'énergie (3 219 articles) est abrogé, sous réserve de l'article 49.\n2. Le présent code entre en vigueur douze mois après sa promulgation. Les contrats d'achat subventionnés régulièrement conclus avant cette date demeurent exécutés jusqu'à leur terme contractuel, sans reconduction.",
+      "texte": "1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'énergie (3 219 articles) est abrogé, sous réserve de l'article 49.\n2. Le présent code entre en vigueur douze mois après sa promulgation. Les contrats d'achat ou de complément de rémunération régulièrement conclus, ainsi que les lauréats désignés d'appels d'offres, demeurent régis par les dispositions antérieures jusqu'à leur terme, sans reconduction. Les clients aux tarifs réglementés de vente sont basculés de plein droit vers une offre de marché de leur fournisseur, résiliable sans frais. Ils sont informés au moins six mois avant l'échéance.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Intégralité du Code de l'énergie actuel (3 219 articles, 467 086 mots, 31 renvois UE abrogés, 108 défauts linter)",
-      "surtranspositions_supprimees": "Abrogation intégrale de 3 219 articles (dont 31 renvois à des textes UE abrogés) au profit d'un code unifié de 50 articles."
+      "surtranspositions_supprimees": "Abrogation intégrale de 3 219 articles (dont 31 renvois à des textes UE abrogés) au profit d'un code unifié de 51 articles."
+    },
+    {
+      "num": 51,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Obligations de résultat européennes (RED III et EED)",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "1. L'État prend les mesures nécessaires pour atteindre la contribution nationale à l'objectif contraignant de l'Union en matière d'énergie renouvelable, ainsi que les objectifs sectoriels de la directive (UE) 2018/2001 modifiée (art. 15 bis, 22 bis, 23 et 25) et les objectifs d'efficacité énergétique prévus aux articles 4 et 8 de la directive (UE) 2023/1791.\n2. L'obligation d'incorporation pesant sur les fournisseurs de carburants est régie par le code des douanes.\n3. Les mesures alternatives prévues à l'article 10 de la directive (UE) 2023/1791 sont notifiées à la Commission européenne.",
+      "sources_ue": [
+        "32018L2001 (RED III)",
+        "32023L1791 (EED, art. 4, 8 et 10)"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Objectifs dispersés",
+      "surtranspositions_supprimees": "Conformité stricte aux obligations de résultat RED III et EED."
     }
   ]
 }

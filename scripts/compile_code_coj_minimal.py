@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du COJ minimal (V1.0 — 45 articles)."""
+"""Compilateur du COJ minimal (V2.0 — 45 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -37,7 +37,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
         tests.append({"name": name, "passed": True, "detail": detail})
     check("Art.1 & 2: inamovibilité siège & délai raisonnable 6m / indemnisation", "inamovibles" in amap[1] and "six mois" in amap[2], "Art. 64 Const.")
     check("Art.4 & 5: Règl. 2023/2844 numérique & Bruxelles I bis 1215/2012 sans exequatur", "2023/2844" in amap[4] and "1215/2012" in amap[5] and "exequatur" in amap[5], "Socle UE")
-    check("Art.8 & 9: médiation/arbitrage 15j & autonomie budgétaire tribunaux", "quinze jours" in amap[8] and "assistants de justice" in amap[9], "Efficacité")
+    check("Art.8 & 9: médiation/arbitrage 15j & autonomie budgétaire tribunaux", "quinze jours" in amap[8] and "juristes assistants" in amap[9], "Efficacité")
     check("Art.13 à 15: TJ unique, proximité 60j (< 10 000 €) & TAE en anglais", "soixante jours" in amap[14] and "anglais" in amap[15], "Architecture 3 niveaux")
     check("Art.17 & 19: JLD Art. 66 & justice mineurs spécialisée", "libertés et de la détention" in amap[17] and "tribunal pour enfants" in amap[19], "Constitution")
     check("Art.27, 29, 43 & 44: expertises 4m, API greffes, Art. 64 & abrogation 986 art.", "quatre mois" in amap[27] and "API" in amap[29] and "article 64" in amap[43] and "986 articles" in amap[44], "Sécurité juridique")
@@ -67,9 +67,9 @@ def main() -> int:
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 6) else "FAIL"
-    payload = {"title": "Code de l'organisation judiciaire (COJ) minimal", "version": "V1.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    payload = {"title": "Code de l'organisation judiciaire (COJ) minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_coj_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# COJ minimal (V1.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# COJ minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")

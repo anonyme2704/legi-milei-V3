@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de la consommation minimal » (V1.0).
+Compilateur du « Code de la consommation minimal » (V2.0).
 Vérifie : numérotation, renvois internes, coquilles, matrice UE ancrée (exigences_ue.py),
 facultés exploitées, tests chiffrés, contre-épreuve par suppression d'articles.
 100 % local, 0 €.
@@ -107,6 +107,7 @@ def run_tests(art: dict[int, str]) -> list[dict]:
     check("Art.39 : délai de 30 jours présumé raisonnable, à compter de l'information du vendeur", has(39, r"trente jours") and has(39, r"présumé raisonnable") and has(39, r"informé du défaut"), "Sécurité juridique : le juge ne fixe plus seul le délai raisonnable")
     check("Art.75-76 : fermeture du code", has(75, r"Le juge ne peut en créer aucune autre") and has(76, r"n'entraîne que") and has(74, r"interprétation stricte"), "Pas de devoirs ni de sanctions d'origine prétorienne")
     check("Art.51 : crédit jusqu'à 100 000 €", ccd_applies(100_000) and not ccd_applies(100_001) and has(51, r"100 000"), "Art. 2 dir. 2023/2225")
+    check("Art.68-69 & 78 : légalité des sanctions (Art. 8 DDHC) & dispositions transitoires V2.0", has(68, r"75 000 euros") and has(69, r"300 000 euros") and has(78, r"article 73"), "Audit Red Team / Blue Team V2.0")
     return tests
 
 
@@ -118,7 +119,7 @@ V3_RULES: list[tuple[str, list[int] | None]] = [
     (r"pr[eê]t viager", None),
     (r"remises ou r[ée]ductions annulant", None),
     (r"protection judiciaire", None),
-    (r"outre-mer", [77]),
+    (r"outre-mer", [78]),
     (r"surendettement", [58, 61]),
     (r"r[ée]tractation", [26, 27, 28, 30, 55]),
     (r"dispositions d'ordre public", [3]),
@@ -241,7 +242,7 @@ def main() -> int:
         conc_md.append(f"| {v['id']} ({cx}) | {v['total']} | {v['repris']} | {v['sans_objet']} | {', '.join(map(str, v['non_couverts'])) or '—'} |")
     conc_fail = {cx: v["non_couverts"] for cx, v in conc.items() if v["non_couverts"]}
     rep = write_outputs(
-        title="Code de la consommation minimal", version="V1.4",
+        title="Code de la consommation minimal", version="V2.0",
         principle="tout le droit de l'Union, rien que le droit de l'Union, plus les garanties constitutionnelles et quelques choix nationaux signalés (annexe C). Chaque faculté d'allègement laissée aux États est exploitée. Le reste relève de la liberté contractuelle et du droit commun.",
         articles=ARTICLES, matrix=matrix, flex=flex, risks=RISQUES, tests=tests, mutation=mutation, inventory=inv, stats=stats,
         out_json=OUT_DIR / "code_conso_minimal.json", out_md=OUT_DIR / "CODE_DE_LA_CONSOMMATION_MINIMAL.md",
@@ -254,7 +255,7 @@ def main() -> int:
         c["status"] = "FAIL"
     print(f"  Concordance           : {sum(v['repris'] for v in conc.values())} articles repris, "
           f"{sum(v['sans_objet'] for v in conc.values())} sans objet, non couverts : {conc_fail or 'aucun'}")
-    print(f"\n========== COMPILATION CODE DE LA CONSOMMATION MINIMAL (V1.3) ==========")
+    print(f"\n========== COMPILATION CODE DE LA CONSOMMATION MINIMAL (V2.0) ==========")
     print(f"  Statut                : {c['status']}")
     print(f"  Articles              : {ba['old_articles']:,} -> {c['articles_count']} (-{ba['articles_reduction_pct']} %)")
     print(f"  Mots                  : {ba['old_words']:,} -> {c['words_count']:,} (-{ba['words_reduction_pct']} %)")

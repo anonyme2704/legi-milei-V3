@@ -1,6 +1,6 @@
-# Code de procédure civile minimal (V1.0 — 60 articles)
+# Code de procédure civile minimal (V2.0 — 60 articles)
 
-- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (2,004 mots)** (`-97.04 %`).
+- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (2,617 mots)** (`-97.04 %`).
 
 ## Livre I — Principes directeurs, action & compétence
 
@@ -25,14 +25,14 @@ Toute cause est jugée par un tribunal indépendant et impartial. Tout juge pré
 Nulle partie ne peut être jugée sans avoir été entendue ou appelée. Les parties se communiquent en temps utile leurs moyens de fait, leurs preuves et leurs moyens de droit ; le juge ne peut fonder sa décision sur un moyen relevé d'office sans avoir préalablement recueilli leurs observations.
 
 ### Article 5 — Intérêt et qualité à agir
-*Souverain · Filtre anti-recours abusifs*
+*Souverain · Accès au juge et intérêts collectifs (Conv. Aarhus)*
 
-L'action est ouverte à tous ceux qui ont un intérêt légitime, personnel et direct au succès ou au rejet d'une prétention. Les actions militantes sans préjudice personnel direct sont irrecevables hors habilitation légale expresse.
+L'action est ouverte à tous ceux qui ont un intérêt légitime au succès ou au rejet d'une prétention, sous réserve des cas dans lesquels la loi attribue le droit d'agir aux seules personnes qu'elle qualifie pour élever ou combattre une prétention, ou pour défendre un intérêt déterminé. Une association peut agir en défense des intérêts collectifs entrant dans son objet statutaire.
 
 ### Article 6 — Sanction réelle de l'abus d'ester en justice
-*Souverain · Dissuasion des procédures bâillons*
+*Souverain · Dissuasion des procédures bâillons ; Art. 8 & 16 DDHC*
 
-Celui qui agit en justice de manière dilatoire ou abusive est condamné à une amende civile pouvant atteindre trente mille euros ainsi qu'à la réparation intégrale du préjudice et des frais de défense de son adversaire.
+Celui qui agit en justice de manière dilatoire ou abusive est condamné à une amende civile pouvant atteindre trente mille euros ainsi qu'à la réparation intégrale du préjudice et des frais de défense de son adversaire. L'amende civile est prononcée après que l'intéressé a été mis en mesure de présenter ses observations, par décision motivée tenant compte de la gravité du comportement et de ses ressources.
 
 ### Article 7 — Compétence matérielle lisible
 *Souverain · Unification judiciaire*
@@ -42,12 +42,12 @@ Le tribunal judiciaire connaît de toutes les affaires civiles qui ne sont pas e
 ### Article 8 — Compétence territoriale et liberté de représentation
 *Souverain · Suppression de la postulation territoriale*
 
-La juridiction territorialement compétente est celle du domicile du défendeur, du lieu d'exécution du contrat ou du lieu du dommage, sauf clause attributive licite. La postulation territoriale des avocats est supprimée : tout avocat inscrit à un barreau français représente librement ses clients devant toute juridiction civile du territoire.
+La juridiction territorialement compétente est celle du domicile du défendeur, du lieu d'exécution du contrat ou du lieu du dommage, sauf clause attributive licite. La postulation territoriale des avocats est supprimée : tout avocat inscrit à un barreau français représente librement ses clients devant toute juridiction civile du territoire. Les articles 5 et 8 de la loi n° 71-1130 du 31 décembre 1971 sont modifiés en conséquence.
 
 ### Article 9 — Dispense d'avocat obligatoire sous dix mille euros
 *Souverain · Accès direct à la justice*
 
-Les parties peuvent se défendre elles-mêmes ou se faire assister par un proche ou un représentant de leur choix dans tous les litiges d'un montant inférieur ou égal à dix mille euros, en référé d'urgence et devant la juridiction de proximité.
+Devant le tribunal judiciaire statuant en première instance et le juge des référés, les parties peuvent se défendre elles-mêmes ou se faire assister ou représenter par un proche ou par toute personne habilitée par la loi, dans les litiges d'un montant inférieur ou égal à dix mille euros ou relevant de la compétence du juge des contentieux de la protection. Les règles de représentation obligatoire prévues par une loi spéciale demeurent applicables.
 
 ### Article 10 — Loyauté de la preuve et production de pièces
 *Souverain · Équilibre probatoire*
@@ -62,7 +62,7 @@ Les débats sont publics, sauf atteinte à la vie privée, au secret des affaire
 ### Article 12 — Procédure 100 % numérique par défaut
 *Souverain · Fin du papier judiciaire*
 
-Les assignations, conclusions, pièces et décisions sont déposées et notifiées via le portail numérique unique de la justice civile. L'accès papier demeure garanti aux personnes physiques non représentées qui en font la demande.
+Les assignations, conclusions, pièces et décisions sont déposées et notifiées via le portail numérique unique de la justice civile. L'accès papier demeure garanti aux personnes physiques non représentées qui en font la demande. En cas d'indisponibilité du portail constatée par son gestionnaire, le délai qui expire pendant l'indisponibilité est prorogé au premier jour ouvrable suivant son rétablissement ; l'acte peut alors être accompli par tout moyen permettant d'en établir la date.
 
 ### Article 13 — Visioconférence de plein droit
 *Souverain · Économie de temps et de frais*
@@ -75,29 +75,29 @@ Les audiences de mise en état, les plaidoiries civiles et les auditions de tém
 L'instance est introduite par assignation délivrée par commissaire de justice ou par requête numérique conjointe ou unilatérale, contenant l'exposé clair des faits, des prétentions chiffrées et des pièces justificatives.
 
 ### Article 15 — Signification et notification électroniques
-*Souverain · Rapidité des notifications*
+*Souverain · Rapidité des notifications ; Règl. (UE) 910/2014 (eIDAS)*
 
-Tout acte de procédure peut être notifié par lettre recommandée électronique qualifiée ou signification électronique certifiée produisant les mêmes effets que la signification par commissaire de justice.
+Tout acte de procédure peut être notifié par lettre recommandée électronique qualifiée ou signification électronique certifiée produisant les mêmes effets que la signification par commissaire de justice. La lettre recommandée électronique qualifiée et la signification électronique répondent aux exigences du règlement (UE) n° 910/2014 modifié. La notification électronique à une personne physique non représentée est subordonnée à son consentement exprès ; elle est réputée faite à la date de la première consultation ou, à défaut, quinze jours après sa mise à disposition.
 
-### Article 16 — Signification européenne des actes (Règl. UE 2020/1784)
-*UE · Règl. (UE) 2020/1784, art. 1er, 5 & 19*
+### Article 16 — Signification européenne des actes et primauté du droit de l'Union (Règl. UE 2020/1784)
+*UE · Règl. (UE) 2020/1784, art. 1er, 5 & 19 ; Art. 88-1 Const.*
 
-Conformément au règlement (UE) 2020/1784 relatif à la signification et à la notification dans les États membres des actes judiciaires et extrajudiciaires, la transmission transfrontalière des actes s'effectue directement par voie électronique sécurisée ou par voie postale recommandée dans toute l'Union européenne.
+Conformément au règlement (UE) 2020/1784 relatif à la signification et à la notification dans les États membres des actes judiciaires et extrajudiciaires, la transmission transfrontalière des actes s'effectue directement par voie électronique sécurisée ou par voie postale recommandée dans toute l'Union européenne. Les dispositions du présent code s'appliquent sous réserve des règlements de l'Union européenne et des conventions internationales applicables en matière civile et commerciale ; ces textes prévalent en cas de conflit.
 
 ### Article 17 — Délais de procédure clairs et calcul uniforme
-*Souverain · Fin des pièges de délais*
+*Souverain · Fin des pièges de délais et délais de distance*
 
-Tous les délais de procédure s'expriment en jours calendaires, mois ou années et expirent le dernier jour à vingt-quatre heures, prorogés au premier jour ouvrable suivant s'il s'agit d'un samedi, d'un dimanche ou d'un jour férié.
+Tous les délais de procédure s'expriment en jours calendaires, mois ou années et expirent le dernier jour à vingt-quatre heures, prorogés au premier jour ouvrable suivant s'il s'agit d'un samedi, d'un dimanche ou d'un jour férié. Le délai court à compter de l'acte, de l'événement ou de la notification qui le fait courir ; le jour de ce point de départ n'est pas compté. Les délais de comparution, d'appel, d'opposition et de pourvoi sont augmentés d'un mois pour les personnes demeurant outre-mer et de deux mois pour celles demeurant à l'étranger.
 
 ### Article 18 — Intervention volontaire ou forcée et jonction
 *Souverain · Économie d'instance*
 
 Tout tiers justifiant d'un intérêt peut intervenir à l'instance ou y être appelé en garantie. Le juge peut joindre des instances connexes afin qu'il soit statué par un seul jugement.
 
-### Article 19 — Aucune nullité de forme sans grief concret prouvé
-*Souverain · Éradication des vices de forme dilatoires*
+### Article 19 — Nullités de forme subordonnées au grief et nullités de fond
+*Souverain · Éradication des vices de forme dilatoires ; Art. 6 CEDH*
 
-Aucun acte de procédure civile ne peut être déclaré nul pour vice de forme ou irrégularité mineure si celui qui l'invoque ne prouve pas un grief concret et substantiel causé à ses droits de la défense. Toute irrégularité régularisable est corrigée sans annulation.
+La nullité d'un acte pour vice de forme ne peut être prononcée que si elle est prévue par la loi ou résulte de l'inobservation d'une formalité substantielle ou d'ordre public, et à charge pour celui qui l'invoque de prouver le grief concret que lui cause l'irrégularité ; l'irrégularité est couverte si elle est régularisée sans qu'aucun grief ne subsiste. Les irrégularités de fond (défaut de capacité d'ester en justice, défaut de pouvoir de représentation) entraînent la nullité sans preuve d'un grief, sauf régularisation avant que le juge statue.
 
 ## Livre II — Instruction, procédures rapides & jugement
 
@@ -107,9 +107,9 @@ Aucun acte de procédure civile ne peut être déclaré nul pour vice de forme o
 Dans les trente jours de l'enrôlement, le juge fixe un calendrier impératif comprenant deux échanges écrits au maximum et la date d'audience de plaidoirie. Sauf accord conjoint ou motif grave, aucun renvoi n'est accordé.
 
 ### Article 21 — Concentration des moyens et fin des conclusions fleuves
-*Souverain · Efficacité judiciaire*
+*Souverain · Efficacité judiciaire ; Art. 6 CEDH*
 
-Les parties présentent l'ensemble de leurs moyens dès leurs premières écritures, dans un format structuré et synthétique. Les conclusions tardives déposées après clôture sont écartées d'office.
+Les parties présentent l'ensemble de leurs moyens dès leurs premières écritures, dans un format structuré et synthétique. Les conclusions tardives déposées après clôture sont écartées d'office ; sont toutefois recevables après clôture, sur décision motivée, les écritures justifiées par une cause grave révélée postérieurement, par une intervention, ou qui répondent à des écritures adverses tardives. Le juge relève d'office les moyens d'ordre public dans le respect de l'article 4.
 
 ### Article 22 — Délai cible de six mois en première instance
 *Souverain · Fin de la lenteur chronique*
@@ -146,10 +146,10 @@ En cas d'urgence, de trouble manifestement illicite ou de dommage imminent, le j
 
 Les litiges civils d'un montant inférieur ou égal à dix mille euros sont instruits par requête numérique simple et jugés en soixante jours par un juge unique, sans formalisme excessif.
 
-### Article 29 — Petits litiges européens (Règl. CE 861/2007)
-*UE · Règl. (CE) n° 861/2007, art. 1er, 2 & 5*
+### Article 29 — Petits litiges européens (Règl. CE 861/2007 modifié)
+*UE · Règl. (CE) n° 861/2007 modifié par Règl. (UE) 2015/2421, art. 1er, 2 & 5*
 
-Conformément au règlement (CE) n° 861/2007 instituant une procédure européenne de règlement des petits litiges pour les créances transfrontalières n'excédant pas cinq mille euros, la demande est traitée par procédure écrite accélérée sans obligation d'avocat et la décision est exécutoire dans toute l'Union européenne.
+Conformément au règlement (CE) n° 861/2007 modifié par le règlement (UE) 2015/2421 instituant une procédure européenne de règlement des petits litiges pour les créances transfrontalières n'excédant pas cinq mille euros, la demande est traitée par procédure écrite accélérée sans obligation d'avocat et la décision est exécutoire dans toute l'Union européenne.
 
 ### Article 30 — Ordonnance sur requête non contradictoire
 *Souverain · Effet de surprise encadré*
@@ -162,9 +162,9 @@ Lorsque les circonstances exigent qu'une mesure urgente ne soit pas prise contra
 Toute créance contractuelle liquide et exigible justifiée par facture ou contrat peut faire l'objet d'une requête numérique d'injonction de payer traitée en quinze jours. En l'absence d'opposition dans le mois de la signification, l'ordonnance produit tous les effets d'un jugement exécutoire.
 
 ### Article 32 — Actions collectives ciblées sans dérive spéculative
-*Souverain · Équilibre action de groupe*
+*Souverain · Équilibre action de groupe ; Dir. (UE) 2020/1828*
 
-Plusieurs personnes placées dans une situation similaire peuvent agir collectivement sur mandat exprès (opt-in) pour obtenir la réparation de préjudices individuels prouvés résultant d'un même manquement, sans dommages-intérêts punitifs.
+Plusieurs personnes placées dans une situation similaire peuvent agir collectivement sur mandat exprès (opt-in) pour obtenir la réparation de préjudices individuels prouvés résultant d'un même manquement, sans dommages-intérêts punitifs. Le présent article s'applique sans préjudice des actions de groupe et actions représentatives régies par la loi, notamment en application de la directive (UE) 2020/1828.
 
 ### Article 33 — Délibéré, prononcé et motivation claire
 *Constitutionnel · Art. 6 CEDH — Clarté des jugements*
@@ -182,14 +182,14 @@ Le jugement a, dès son prononcé, l'autorité de la chose jugée relativement �
 Tout juge peut assortir sa décision d'une astreinte financière journalière destinée à en assurer l'exécution, liquidée intégralement sauf preuve d'une cause étrangère.
 
 ### Article 36 — Exécution provisoire de plein droit
-*Souverain · Fin des appels purement suspensifs*
+*Souverain · Fin des appels purement suspensifs ; Sauvegarde décisions irréversibles*
 
-Les décisions de première instance sont de droit exécutoires à titre provisoire, sauf si le juge en décide autrement par décision motivée. Le premier président de la cour d'appel ne peut arrêter l'exécution provisoire qu'en présence d'un moyen sérieux d'annulation et d'un risque de conséquences manifestement excessives.
+Les décisions de première instance sont de droit exécutoires à titre provisoire, sauf si le juge en décide autrement par décision motivée. L'exécution provisoire est exclue de plein droit pour les décisions relatives à l'état des personnes, ainsi que pour celles ordonnant une démolition ou une mesure dont l'exécution aurait des conséquences irréversibles, sauf décision spécialement motivée. Le premier président de la cour d'appel ne peut arrêter l'exécution provisoire qu'en présence d'un moyen sérieux d'annulation et d'un risque de conséquences manifestement excessives.
 
 ### Article 37 — Remboursement réel des dépens et frais d'avocat
-*Souverain · Fin de l'art. 700 symbolique*
+*Souverain · Fin de l'art. 700 symbolique ; Coordination aide juridictionnelle*
 
-La partie perdante est condamnée aux dépens ainsi qu'au remboursement des frais réels et raisonnables d'avocat exposés par la partie gagnante sur justificatif d'honoraires, sauf considération d'équité spécialement motivée.
+La partie perdante est condamnée aux dépens ainsi qu'au remboursement des frais réels et raisonnables d'avocat exposés par la partie gagnante sur justificatif d'honoraires, sauf considération d'équité spécialement motivée. Le juge tient compte de la situation économique de la partie condamnée ; le bénéficiaire de l'aide juridictionnelle ne peut être condamné qu'aux frais d'avocat fixés par le juge en équité.
 
 ### Article 38 — Péremption d'instance réduite à un an
 *Souverain · Purge des dossiers dormants*
@@ -204,9 +204,9 @@ L'instance est périmée de plein droit lorsqu'aucune des parties n'accomplit de
 L'appel est ouvert dans un délai de trente jours à compter de la notification du jugement pour les litiges dépassant dix mille euros ou d'un montant indéterminé. L'appel tend à la réformation ou à l'annulation des chefs expressément critiqués.
 
 ### Article 40 — Sanction des appels dilatoires et filtrage rapide
-*Souverain · Désengorgement des cours d'appel*
+*Souverain · Désengorgement des cours d'appel ; Art. 8 DDHC*
 
-Les appels manifestement irrecevables ou dépourvus de moyen sérieux sont rejetés par ordonnance motivée sous soixante jours, assortie d'une amende civile et de dommages-intérêts pour appel abusif.
+Les appels manifestement irrecevables ou dépourvus de moyen sérieux sont rejetés par ordonnance motivée sous soixante jours, assortie d'une amende civile d'un montant maximal de dix mille euros, prononcée dans les conditions de l'article 6, et de dommages-intérêts pour appel abusif.
 
 ### Article 41 — Délai cible de six mois en appel
 *Souverain · Célérité de la cour d'appel*
@@ -256,12 +256,12 @@ Les parties et les arbitres déterminent librement les règles, la langue et le 
 ### Article 50 — Exequatur rapide des sentences arbitrales (15 jours) et recours limité
 *Souverain · Efficacité des sentences*
 
-La sentence arbitrale a immédiatement autorité de la chose jugée et reçoit l'exequatur par ordonnance non contradictoire sous quinze jours. Le recours en annulation devant la cour d'appel n'est ouvert que pour défaut de convention, irrégularité du tribunal, violation du contradictoire ou contrariété manifeste à l'ordre public international.
+La sentence arbitrale a immédiatement autorité de la chose jugée et reçoit l'exequatur par ordonnance non contradictoire sous quinze jours. Le recours en annulation n'est ouvert que si le tribunal arbitral s'est déclaré à tort compétent ou incompétent, a été irrégulièrement constitué, a statué sans se conformer à sa mission, a méconnu le contradictoire, si la sentence n'est pas motivée, ou si sa reconnaissance ou son exécution est contraire à l'ordre public, interne pour l'arbitrage interne et international pour l'arbitrage international.
 
 ### Article 51 — Reconnaissance directe des jugements européens (Bruxelles I bis)
 *UE · Règl. (UE) 1215/2012 — Articulation COJ*
 
-Les décisions rendues en matière civile et commerciale dans un autre État membre de l'Union européenne sont reconnues et exécutées directement en France sans déclaration constatant la force exécutoire, conformément au droit de l'Union.
+Les décisions rendues en matière civile et commerciale dans un autre État membre de l'Union européenne sont reconnues et exécutées directement en France sans déclaration constatant la force exécutoire, conformément au droit de l'Union. La reconnaissance ou l'exécution peut être refusée, à la demande de toute partie intéressée, pour les motifs et selon la procédure prévus par le règlement (UE) n° 1215/2012.
 
 ### Article 52 — Exequatur des jugements extra-européens
 *Souverain · Ouverture internationale maîtrisée*
@@ -290,22 +290,22 @@ Tout dépassement manifestement déraisonnable des délais de jugement civils im
 
 Les décisions civiles définitives anonymisées ainsi que les délais réels de jugement, taux d'appel et taux d'infirmation par juridiction sont publiés mensuellement en données ouvertes gratuites.
 
-### Article 57 — Simplification des procédures familiales et commerciales
-*Souverain · Unité procédurale*
+### Article 57 — Simplification des procédures familiales, commerciales et prud'homales
+*Souverain · Unité procédurale ; Réserve C. civ., C. com., C. trav.*
 
-Les procédures devant le juge aux affaires familiales, le tribunal des activités économiques et le conseil de prud'hommes suivent le tronc commun du présent code, sans règles dérogatoires superflues.
+Les procédures devant le juge aux affaires familiales, le tribunal des activités économiques et le conseil de prud'hommes suivent le tronc commun du présent code, sous réserve des règles particulières prévues par le code civil, le code de commerce et le code du travail.
 
-### Article 58 — Application immédiate aux instances nouvelles
-*Souverain · Transition fluide*
+### Article 58 — Application aux instances nouvelles et transition des instances en cours
+*Souverain · Art. 16 DDHC ; Continuité des instances et recours*
 
-Les dispositions du présent code s'appliquent immédiatement aux instances introduites après son entrée en vigueur. Les actes régulièrement accomplis dans les instances en cours conservent leur pleine validité.
+Le présent code s'applique aux instances introduites après son entrée en vigueur. Les instances en cours, ainsi que les recours formés contre les décisions rendues dans ces instances, demeurent régis par les dispositions antérieures jusqu'à leur terme ; les actes régulièrement accomplis conservent leur validité.
 
-### Article 59 — Abrogation de l'ancien Code de procédure civile
-*Souverain · Abrogation intégrale (2 027 articles)*
+### Article 59 — Abrogation ciblée de l'ancien Code de procédure civile
+*Souverain · Abrogation des dispositions contraires (2 027 articles)*
 
-L'ancien Code de procédure civile, comprenant 2 027 articles, est abrogé à la date d'entrée en vigueur du présent code.
+Les dispositions législatives contraires au présent code, issues des 2 027 articles de l'ancien code de procédure civile, sont abrogées à sa date d'entrée en vigueur. Les dispositions réglementaires du code de procédure civile demeurent applicables en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement par les décrets prévus à l'article 60.
 
-### Article 60 — Entrée en vigueur et décret unique d'application
-*Souverain · Sobriété réglementaire (Art. 37 Const.)*
+### Article 60 — Entrée en vigueur et décrets d'application
+*Souverain · Art. 37 Const.*
 
-Le présent code entre en vigueur six mois après sa promulgation. Ses modalités techniques de téléprocédure et de formulaires sont fixées par un décret unique ne pouvant excéder cinquante articles.
+Le présent code entre en vigueur six mois après sa promulgation. Des décrets en Conseil d'État fixent ses modalités d'application, notamment la procédure d'appel et de cassation et les téléprocédures.

@@ -1,6 +1,6 @@
-# Code de la voirie routière minimal (V1.0 — 40 articles)
+# Code de la voirie routière minimal (V2.0 — 41 articles)
 
-- **Remplace** : 444 articles (44,200 mots) → **40 articles (910 mots)** (`-90.99 %`).
+- **Remplace** : 444 articles (44,200 mots) → **41 articles (1,418 mots)** (`-90.77 %`).
 
 ## Livre I — Domaines routiers, sécurité UE et libre administration locale
 
@@ -15,9 +15,9 @@ Le domaine public routier comprend les autoroutes et routes nationales relevant 
 Conformément à la directive 2008/96/CE, le réseau routier transeuropéen et les autoroutes font l'objet d'évaluations d'impact, d'audits de sécurité routière et d'inspections périodiques publiés en open data afin de traiter en priorité les sections accidentogènes.
 
 ### Article 3 — Sécurité des ponts et ouvrages d'art (audit open data)
-*Ordre public minimal · Prévention des effondrements et transparence sur l'état des ponts*
+*Ordre public minimal · Inspection triennale / annuelle et transparence sur l'état des ponts*
 
-Chaque gestionnaire de voirie assure la surveillance régulière de ses ponts et ouvrages d'art et publie en open data leur état structurel et leur programme d'entretien.
+Chaque gestionnaire de voirie inspecte ses ponts et ouvrages d'art au moins tous les trois ans, et chaque année pour ceux classés en état dégradé. Il publie en open data leur état structurel et leur programme d'entretien ; les ouvrages présentant un risque pour la sécurité des usagers font l'objet sans délai d'une restriction de circulation.
 
 ### Article 4 — Classement, déclassement et transfert de voirie simplifiés
 *Constitution · Art. 72 Const. ; Délibération motivée sans enquête lourde lorsque l'accès riverain est préservé*
@@ -25,9 +25,9 @@ Chaque gestionnaire de voirie assure la surveillance régulière de ses ponts et
 Le classement ou le déclassement d'une voie publique s'effectue par décision motivée de la collectivité propriétaire après consultation électronique de quinze jours lorsque l'accès des riverains est maintenu.
 
 ### Article 5 — Alignement foncier transparent et respect du droit de propriété (Art. 17 DDHC)
-*Constitution · Art. 17 DDHC ; Fin du gel foncier gratuit par plans d'alignement centenaires*
+*Constitution · Art. 17 DDHC ; Enquête publique et indemnisation juste et préalable*
 
-Aucun plan d'alignement ne peut priver un propriétaire riverain d'une emprise bâtie ou non bâtie sans acquisition amiable ou indemnisation juste et préalable.
+Le plan d'alignement est approuvé par l'autorité gestionnaire après enquête publique. Il attribue à la collectivité le sol des propriétés non bâties qu'il inclut, moyennant une indemnité juste et préalable fixée, à défaut d'accord amiable, comme en matière d'expropriation. Les terrains bâtis ne sont frappés que d'une servitude de reculement ; aucune emprise bâtie ne peut être acquise sans accord amiable ou expropriation.
 
 ### Article 6 — Droit d'accès garanti des riverains à la voie publique
 *Constitution · Liberté d'aller et venir et propriété privée*
@@ -35,9 +35,9 @@ Aucun plan d'alignement ne peut priver un propriétaire riverain d'une emprise b
 Tout propriétaire riverain dispose d'un droit d'accès, de vue et d'écoulement des eaux sur la voie publique bordant sa parcelle.
 
 ### Article 7 — Permissions de voirie express en trente jours (fibre, 5G, énergie, bornes)
-*Plancher UE + Souplesse · Cohérence GIA 2024/1309, CPCE & CG3P minimaux (silence = accord 30j)*
+*Plancher UE + Souplesse · Dir. (UE) 2018/1972 ; GIA 2024/1309 (silence = accord 30j sauf matières dangereuses / évaluation env.)*
 
-Les permissions de voirie nécessaires au déploiement des réseaux de télécommunications, d'électricité, d'eau, de chaleur ou de bornes de recharge sont accordées dans un délai maximal de trente jours ; le silence vaut accord.
+Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'électricité, de chaleur ou de bornes de recharge sont délivrées dans un délai de trente jours, dans le respect des principes de transparence et de non-discrimination de la directive (UE) 2018/1972. Le silence vaut accord ; il vaut toutefois rejet pour les canalisations de transport de matières dangereuses et pour les projets soumis à évaluation environnementale. Tout refus est motivé.
 
 ### Article 8 — Coordination numérique des chantiers de voirie
 *Souplesse libérale · Fin des tranchées ouvertes 3 fois par an sur la même rue*
@@ -50,9 +50,9 @@ Les collectivités publient un calendrier numérique unique des travaux de voiri
 Les communes et départements autorisent librement la présignalisation des commerces, fermes, hôtels et entreprises locales dans le respect de la sécurité routière.
 
 ### Article 10 — Chemins ruraux et voies privées ouverts à la circulation
-*Souplesse libérale · Simplicité foncière en milieu rural*
+*Souplesse libérale · Simplicité foncière en milieu rural ; Désaffectation et enquête publique*
 
-Les chemins ruraux appartiennent au domaine privé des communes, qui peuvent librement les entretenir, les échanger ou les céder aux riverains s'ils ne sont plus utilisés par le public.
+Les chemins ruraux appartiennent au domaine privé des communes. Lorsqu'un chemin rural cesse d'être affecté à l'usage du public, la commune peut, après constatation de sa désaffectation et enquête publique, le céder ou l'échanger, prioritairement au profit des riverains.
 
 ### Article 11 — Responsabilité pour défaut d'entretien normal de la chaussée
 *Constitution · Indemnisation rapide des dommages causés aux usagers par une voirie défectueuse*
@@ -72,34 +72,34 @@ L'aménagement de pistes cyclables ou voies vertes relève de la libre décision
 ### Article 14 — Protection contre les dégradations volontaires de la voirie
 *Constitution · Réparation au coût réel des dégâts causés aux chaussées et ouvrages*
 
-Toute dégradation volontaire ou surcharge illégale endommageant une route publique entraîne réparation intégrale du coût des travaux par son auteur.
+Toute dégradation volontaire ou surcharge illégale endommageant une route publique entraîne réparation intégrale du coût des travaux par son auteur. Constitue une surcharge illégale toute circulation excédant les poids et dimensions fixés par le Code de la route minimal ou par arrêté de restriction publié.
 
 ## Livre II — Autoroutes, péages transparents et fin des rentes de concession
 
 ### Article 15 — Transparence et proportionnalité des péages autoroutiers (Dir. 1999/62/CE)
-*Plancher UE · Dir. 1999/62/CE (Eurovignette — taxation des véhicules pour l'utilisation des infrastructures)*
+*Plancher UE · Dir. 1999/62/CE modifiée par Dir. (UE) 2022/362 (Eurovignette & modulation CO2)*
 
-Conformément à la directive 1999/62/CE, les péages autoroutiers sont fondés sur les coûts réels de construction, d'exploitation, d'entretien et de développement du réseau, sans discrimination entre usagers européens.
+Conformément à la directive 1999/62/CE telle que modifiée, notamment par la directive (UE) 2022/362, les péages autoroutiers sont fondés sur les coûts réels d'infrastructure (construction, exploitation, entretien et développement du réseau). Ils sont modulés pour les véhicules lourds selon leur classe d'émissions de CO2 et s'appliquent sans discrimination entre usagers européens.
 
 ### Article 16 — Fin des prolongations opaques et mise en concurrence obligatoire à l'échéance des concessions
-*Plancher UE + Souplesse · Échéances 2031–2036 ; Remise en concurrence réelle (Dir. 2014/23) ou retour gratuit au domaine public*
+*Plancher UE + Souplesse · Échéances 2031–2036 ; Dir. 2014/23/UE ; Gratuité, régie ou nouvelle concession*
 
-Toute prolongation de concession autoroutière sans mise en concurrence transparente est interdite. À l'échéance de chaque concession en cours, le Parlement décide entre la gratuité d'usage ou une nouvelle concession courte attribuée par appel d'offres ouvert avec plafonnement de rentabilité.
+Toute prolongation de concession autoroutière sans mise en concurrence est interdite, sauf dans les cas limitativement admis par la directive 2014/23/UE. À l'échéance de chaque concession, le Parlement choisit entre trois options : la gratuité d'usage, l'exploitation en régie ou par un organisme public, ou une nouvelle concession attribuée par appel d'offres ouvert, d'une durée limitée à l'amortissement des investissements et assortie d'un plafonnement de rentabilité.
 
 ### Article 17 — Open data intégral des contrats de concession, trafics et marges autoroutières
-*Constitution + Souplesse · Art. 15 DDHC ; Fin du secret des affaires abusif sur les contrats d'autoroutes*
+*Constitution + Souplesse · Art. 15 DDHC ; Art. L. 311-6 CRPA ; Dir. (UE) 2016/943*
 
-L'intégralité des contrats de concession autoroutière, leurs avenants, les recettes de péage, les coûts d'entretien et la rentabilité réelle sont publiés gratuitement en open data.
+Sont publiés gratuitement en open data, sous la seule réserve du secret des affaires apprécié dans les conditions de l'article L. 311-6 du code des relations entre le public et l'administration : les contrats de concession autoroutière et leurs avenants, les recettes de péage, les coûts d'entretien et les taux de rentabilité. Les clauses tarifaires et les engagements de travaux ne peuvent être occultés.
 
 ### Article 18 — Généralisation du péage en flux libre transparent sans pièges à amendes
-*Souplesse libérale · Fluidité autoroutière avec délai loyal de paiement (15 jours) et alerte SMS/mail avant pénalité*
+*Souplesse libérale · Fluidité autoroutière (15 jours) ; RGPD (UE) 2016/679*
 
-Le péage sans barrière en flux libre est autorisé sous réserve d'une signalisation claire, d'un délai minimal de quinze jours pour régler sans frais et d'une notification loyale avant toute pénalité.
+Le péage sans barrière en flux libre est autorisé sous réserve d'une signalisation claire, d'un délai minimal de quinze jours pour régler sans frais et d'une notification loyale avant toute pénalité. Les données collectées pour le péage en flux libre sont traitées conformément au règlement (UE) 2016/679 et ne sont conservées que le temps nécessaire au recouvrement.
 
 ### Article 19 — Concurrence ouverte sur les aires de services, carburants et bornes de recharge
-*Souplesse libérale · Baisse des prix sur les aires d'autoroutes par mise en concurrence réelle*
+*Souplesse libérale · Dir. 2014/23/UE ; Baisse des prix sur les aires d'autoroutes*
 
-Les emplacements de carburants, bornes électriques rapides et restauration sur les aires autoroutières sont attribués par appels d'offres ouverts permettant une concurrence tarifaire effective.
+Les emplacements de carburants, bornes électriques rapides et restauration sur les aires autoroutières sont attribués par appels d'offres ouverts permettant une concurrence tarifaire effective, conformément à la directive 2014/23/UE.
 
 ### Article 20 — Interdiction de toute nouvelle écotaxe poids lourds punitive non compensée
 *Souplesse libérale · Compétitivité logistique et pouvoir d'achat*
@@ -117,14 +117,14 @@ L'Autorité de régulation des transports (ART) vérifie l'exécution effective 
 Les véhicules des services d'incendie, de secours, du SAMU, de la police et de la gendarmerie en intervention circulent gratuitement sur l'ensemble des autoroutes et ouvrages à péage.
 
 ### Article 23 — Interopérabilité européenne du télépéage (SET)
-*Plancher UE · Un seul badge valable sur toutes les autoroutes européennes*
+*Plancher UE · Dir. (UE) 2019/520 (Service européen de télépéage)*
 
-Les systèmes de péage électronique assurent l'interopérabilité européenne complète permettant aux usagers d'utiliser un badge unique sans surcoût.
+Conformément à la directive (UE) 2019/520, les systèmes de télépéage assurent l'interopérabilité du service européen de télépéage et permettent l'usage d'un badge unique sans surcoût.
 
 ### Article 24 — Accélération des projets routiers de contournement et désenclavement
-*Souplesse libérale · Permis unique 6 mois et purge contentieuse 60j*
+*Souplesse libérale · Dir. 2011/92/UE ; Instruction prioritaire et contentieux CAA*
 
-Les projets de déviation, sécurisation de routes nationales et désenclavement rural bénéficient de la procédure unique et de la purge contentieuse en soixante jours.
+Les projets de déviation, de sécurisation de routes nationales et de désenclavement rural sont instruits par priorité. Leur instruction respecte l'évaluation environnementale et la participation du public prévues par la directive 2011/92/UE ; leur contentieux relève de l'article 32.
 
 ### Article 25 — Dépannage autoroutier concurrentiel et transparent
 *Souplesse libérale · Tarifs transparents publiés et qualité d'intervention rapide*
@@ -159,19 +159,19 @@ Les crédits consacrés à l'entretien du réseau routier national et des ponts 
 Les contrats de concession autoroutière et permissions de voirie en cours demeurent exécutoires jusqu'à leur terme contractuel.
 
 ### Article 31 — Interdiction de toute surtransposition UE en matière d'infrastructure routière
-*Plancher UE + Souplesse · Transposition stricte Dir. 2008/96 et Dir. 1999/62*
+*Plancher UE + Souplesse · Transposition stricte Dir. 2008/96, Dir. 1999/62 et règlements UE*
 
-Aucun décret ni arrêté ne peut ajouter de contrainte technique routière excédant les directives européennes.
+Aucun décret ni arrêté ne peut ajouter aux directives européennes de contrainte technique routière sans motif impérieux de sécurité expressément justifié. Le présent article ne fait pas obstacle à l'application des règlements de l'Union.
 
-### Article 32 — Recours rapide en soixante jours
-*Constitution · Art. 16 DDHC*
+### Article 32 — Contentieux accéléré en premier et dernier ressort
+*Constitution · Art. 16 DDHC ; Compétence CAA en 10 mois*
 
-Tout litige relatif à une permission de voirie ou à un projet routier est tranché en soixante jours.
+Les recours contre les décisions relatives aux projets routiers mentionnés à l'article 24 sont jugés en premier et dernier ressort par la cour administrative d'appel territorialement compétente, qui statue dans un délai de dix mois. Le dépassement de ce délai est sans incidence sur sa compétence ; les droits des tiers et les procédures d'urgence demeurent garantis.
 
 ### Article 33 — Dépénalisation des contraventions de voirie mineures
 *Constitution · Art. 8 DDHC*
 
-Les manquements formels sans danger pour la circulation relèvent d'une mise en demeure avant sanction administrative.
+Les manquements formels sans danger pour la circulation relèvent d'une mise en demeure avant sanction administrative. Est un manquement formel le défaut de déclaration, d'affichage ou de pièce administrative sans atteinte à l'intégrité du domaine ni à la sécurité de la circulation.
 
 ### Article 34 — Adaptation outre-mer des réseaux routiers
 *Constitution · Art. 73 Const.*
@@ -194,16 +194,21 @@ Tous les trois ans, un bilan open data évalue l'état du réseau routier nation
 Les règles de circulation relèvent du Code de la route minimal et celles de domanialité publique générale du CG3P minimal.
 
 ### Article 38 — Libre financement privé de nouveaux tronçons routiers par concession transparente
-*Souplesse libérale · Permettre de financer de nouveaux axes sans alourdir la dette publique*
+*Souplesse libérale · Dir. 2014/23/UE ; Financer de nouveaux axes sans alourdir la dette publique*
 
-L'État et les collectivités peuvent recourir à des concessions transparentes pour financer des ouvrages neufs (ponts, tunnels, contournements).
+L'État et les collectivités peuvent recourir à des concessions transparentes, attribuées conformément à la directive 2014/23/UE, pour financer des ouvrages neufs (ponts, tunnels, contournements).
 
-### Article 39 — Abrogation intégrale des 444 articles du Code de la voirie routière antérieur
-*Souplesse libérale · Simplification radicale : 444 articles (44 200 mots) -> 40 articles*
+### Article 39 — Abrogation des 444 articles législatifs du Code de la voirie routière antérieur
+*Souplesse libérale · Simplification radicale : 444 articles (44 200 mots) -> 41 articles*
 
-Les 444 articles du Code de la voirie routière antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante articles du présent code.
+Les 444 articles législatifs du Code de la voirie routière antérieur sont abrogés et remplacés par les quarante-et-un articles du présent code. Les actes réglementaires pris pour leur application, les plans d'alignement et les servitudes régulièrement établies demeurent en vigueur, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur remplacement ; une table de concordance est publiée au plus tard à la date d'entrée en vigueur.
 
 ### Article 40 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*
 
 Le présent code entre en vigueur six mois après sa promulgation.
+
+### Article 41 — Police de la conservation et occupation du domaine public routier
+*Ordre public minimal · Art. 34 Const. ; Contravention de grande voirie et redevance d'occupation*
+
+Toute atteinte à l'intégrité ou à l'usage du domaine public routier, notamment l'occupation sans titre, la dégradation et le dépôt, constitue une contravention de grande voirie, constatée par les agents assermentés du gestionnaire et les officiers de police judiciaire et poursuivie devant le juge administratif. Elle est punie de l'amende prévue pour les contraventions de cinquième classe, sans préjudice de la remise en état aux frais du contrevenant. L'occupation privative du domaine public routier donne lieu à une redevance tenant compte des avantages procurés à l'occupant, sauf exonération légale.

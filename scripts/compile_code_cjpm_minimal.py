@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code de la justice pénale des mineurs minimal (V1.0 — 45 articles)."""
+"""Compilateur du Code de la justice pénale des mineurs minimal (V2.0 — 45 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.16, 17 & 18: réponse 15-30j, audience unique & comparution rapide 72h", "trente jours" in amap[16] and "audience unique" in amap[17] and "soixante-douze heures" in amap[18], "Jugement rapide")
     check("Art.21 & 22: excuse de minorité écartée dès 16 ans (rétablissement motivé) & planchers", "seize ans" in amap[21] and "spécialement motivée" in amap[21] and "tiers" in amap[22], "Fermeté constitutionnelle")
     check("Art.25, 26 & 27: séparation adultes (2016/800), CEF strict & révocation fugue", "séparément des adultes" in amap[25] and "centres éducatifs fermés" in amap[26].lower() and "fugue" in amap[27], "Détention & CEF")
-    check("Art.29, 30, 31 & 44: responsabilité parents, tutelle allocations & abrogation 471 art.", "solidairement responsables" in amap[29] and "amende civile" in amap[30] and "prestations familiales" in amap[31] and "471 articles" in amap[44], "Parents & abrogation")
+    check("Art.29, 30, 31 & 44: responsabilité parents, tutelle allocations & abrogation 471 art.", "in solidum" in amap[29] and "amende civile" in amap[30] and "prestations familiales" in amap[31] and "471 articles" in amap[44], "Parents & abrogation")
     return tests
 
 def main() -> int:
@@ -67,9 +67,9 @@ def main() -> int:
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 6) else "FAIL"
-    payload = {"title": "Code de la justice pénale des mineurs minimal", "version": "V1.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    payload = {"title": "Code de la justice pénale des mineurs minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_cjpm_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code de la justice pénale des mineurs minimal (V1.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code de la justice pénale des mineurs minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")

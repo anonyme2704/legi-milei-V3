@@ -1,18 +1,18 @@
 {
   "title": "Code forestier minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 17:57",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 13:17",
   "before_after": {
     "old_articles": 1367,
-    "new_articles": 45,
-    "articles_reduction_pct": 96.71,
+    "new_articles": 46,
+    "articles_reduction_pct": 96.63,
     "old_words": 129117,
-    "new_words": 1107,
-    "words_reduction_pct": 99.14
+    "new_words": 1771,
+    "words_reduction_pct": 98.63
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 0,
+    "internal_edges": 7,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 4,
@@ -25,7 +25,7 @@
       "Souplesse libérale": 24,
       "Constitution + Souplesse": 2,
       "Ordre public minimal": 5,
-      "Plancher UE": 2,
+      "Plancher UE": 3,
       "Plancher UE + Souplesse": 1
     }
   },
@@ -241,7 +241,7 @@
       "detail": "Art. 8 & 14 DDHC"
     },
     {
-      "name": "Art.37 & 44: continuité PSG & abrogation 1 367 articles",
+      "name": "Art.37 & 44: continuité PSG & abrogation avec table de concordance",
       "passed": true,
       "detail": "Sécurité juridique"
     },
@@ -280,7 +280,7 @@
       "titre": "Silence vaut accord en soixante jours pour les PSG > 100 ha",
       "nature": "Souplesse libérale",
       "base": "Fin des délais d'agrément CRPF de 12 mois",
-      "texte": "Les plans simples de gestion des propriétés supérieures à cent hectares sont déposés par voie numérique ; l'absence d'opposition motivée dans un délai de soixante jours vaut approbation définitive.",
+      "texte": "Les plans simples de gestion des propriétés supérieures à cent hectares sont déposés par voie numérique. L'absence d'opposition motivée dans un délai de soixante jours vaut approbation. Cette approbation implicite ne peut être retirée que pour illégalité, dans le délai prévu à l'article L. 242-1 du code des relations entre le public et l'administration.",
       "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des délais d'agrément CRPF de 12 mois"
@@ -310,12 +310,14 @@
     {
       "num": 6,
       "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
-      "titre": "Défrichement simplifié et abrogation des seuils arbitraires",
+      "titre": "Défrichement simplifié, examen au cas par cas et Natura 2000",
       "nature": "Souplesse libérale",
-      "base": "Compensations proportionnées limitées aux massifs > 10 ha",
-      "texte": "Seuls les défrichements portant sur plus de deux hectares dans un massif boisé de plus de dix hectares requièrent une autorisation délivrée en soixante jours (silence = accord) ; les petits boisements, friches agricoles récentes et projets de logement ou d'énergie en zone autorisée en sont exemptés.",
+      "base": "Compensations proportionnées limitées aux massifs > 10 ha ; Dir. 2011/92/UE",
+      "texte": "I. Constitue un défrichement toute opération volontaire ayant pour effet de détruire l'état boisé d'un terrain et de mettre fin à sa destination forestière. II. Est soumis à autorisation le défrichement portant sur plus de deux hectares dans un massif boisé de plus de dix hectares, ainsi que tout défrichement situé dans un site Natura 2000. Sont exemptés, hors site Natura 2000, les boisements de moins de dix hectares, les accrus naturels de moins de trente ans sur terres agricoles, et les projets de logement ou d'énergie situés en zone constructible ou autorisée. III. Le défrichement soumis à autorisation fait l'objet d'un examen au cas par cas au titre de l'article L. 122-1 du code de l'environnement. L'autorisation est délivrée dans un délai de soixante jours et le silence vaut accord, sauf lorsqu'une évaluation environnementale ou une évaluation des incidences Natura 2000 est requise. Dans ce cas, le silence vaut rejet.",
       "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
-      "sources_ue": [],
+      "sources_ue": [
+        "Compensations proportionnées limitées aux massifs > 10 ha ; Dir. 2011/92/UE"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -345,11 +347,11 @@
       "livre": "Livre I — Propriété forestière libérée et gestion sylvicole",
       "titre": "Respect de la propriété privée face à la fréquentation du public",
       "nature": "Constitution",
-      "base": "Art. 17 DDHC ; Fin de la responsabilité abusive du propriétaire en cas d'accident",
-      "texte": "L'accès du public en forêt privée s'effectue aux risques et périls du promeneur ; la responsabilité civile ou pénale du propriétaire forestier ne peut être engagée pour la chute naturelle d'un arbre ou d'une branche hors faute intentionnelle.",
+      "base": "Art. 17 DDHC ; Art. 4 DDHC ; Responsabilité pour faute",
+      "texte": "L'accès du public en forêt privée s'effectue aux risques et périls du promeneur. La responsabilité du propriétaire ne peut être engagée sur le fondement du premier alinéa de l'article 1242 du code civil pour la chute naturelle d'un arbre ou d'une branche. Elle demeure engagée pour faute, dans les conditions des articles 1240 et 1241 du code civil et de l'article 121-3 du code pénal.",
       "titre_section": "Livre I — Propriété forestière libérée et gestion sylvicole",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Art. 17 DDHC ; Fin de la responsabilité abusive du propriétaire en cas d'accident"
+      "surtranspositions_supprimees": ""
     },
     {
       "num": 10,
@@ -478,7 +480,7 @@
       "titre": "Cession facilitée des petites parcelles domaniales isolées",
       "nature": "Souplesse libérale",
       "base": "Cohérence CG3P minimal",
-      "texte": "L'État peut céder librement aux enchères publiques les parcelles boisées domaniales isolées de moins de cinquante hectares coûteuses à gérer.",
+      "texte": "L'État peut céder librement aux enchères publiques les parcelles boisées domaniales isolées de moins de cinquante hectares coûteuses à gérer. La cession intervient après publicité, à un prix qui ne peut être inférieur à la valeur vénale estimée par l'autorité compétente.",
       "titre_section": "Livre II — Fin du monopole ONF et liberté des communes forestières",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -500,7 +502,7 @@
       "titre": "Priorité absolue à la prévention des incendies et pare-feux efficaces",
       "nature": "Ordre public minimal",
       "base": "Sécurité des personnes, des habitations et des massifs forestiers",
-      "texte": "La création et l'entretien des pistes de défense des forêts contre l'incendie (DFCI), coupures de combustible et points d'eau incendie bénéficient d'une autorisation de plein droit prévalant sur toute servitude esthétique ou réglementaire locale.",
+      "texte": "La création et l'entretien des pistes de défense des forêts contre l'incendie (DFCI), des coupures de combustible et des points d'eau prévus par un plan de protection arrêté par le préfet sont dispensés de toute autre autorisation au titre du présent code et du code de l'urbanisme. Ces travaux restent soumis à l'article 46 et aux législations sur les sites classés et les monuments historiques.",
       "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -511,7 +513,7 @@
       "titre": "Obligations légales de débroussaillement (OLD) ciblées et claires",
       "nature": "Ordre public minimal",
       "base": "Protection des habitations en zones à risque feu avéré (50 m)",
-      "texte": "Dans les communes classées à risque d'incendie avéré, tout propriétaire d'une construction débroussaille autour de son bâtiment sur un rayon de cinquante mètres ; les travaux de débroussaillement sont dispensés de toute formalité environnementale préalable.",
+      "texte": "I. Dans les communes classées à risque d'incendie par arrêté préfectoral, tout propriétaire d'une construction débroussaille sur un rayon de cinquante mètres autour de celle-ci, y compris sur les fonds voisins. Le propriétaire voisin ne peut s'opposer à l'accès. Il conserve la propriété des bois coupés. II. En cas d'inexécution, le maire met en demeure l'obligé. Faute d'exécution dans un délai d'un mois, le maire fait procéder d'office aux travaux aux frais de l'obligé et peut prononcer une amende administrative de 30 € par mètre carré non débroussaillé. III. Les travaux sont dispensés de formalité préalable, sous réserve de l'article 46.",
       "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -521,8 +523,8 @@
       "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
       "titre": "Répression pénale exemplaire des incendiaires",
       "nature": "Ordre public minimal",
-      "base": "Tolérance zéro contre les incendies volontaires ou par imprudence grave",
-      "texte": "L'incendie volontaire de forêt et l'allumage de feu en période de risque extrême sont sévèrement réprimés par le juge pénal avec réparation intégrale du préjudice écologique et économique.",
+      "base": "Art. 322-6 Code pénal ; Réparation du préjudice écologique",
+      "texte": "L'incendie volontaire de bois et forêts est puni des peines prévues au deuxième alinéa de l'article 322-6 du code pénal. Le fait de porter ou d'allumer du feu en forêt pendant une période de risque extrême déclarée par le préfet est puni de deux ans d'emprisonnement et de 30 000 € d'amende. Le juge ordonne la réparation du préjudice écologique selon les articles 1246 à 1252 du code civil.",
       "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -558,10 +560,12 @@
       "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
       "titre": "Liberté de valorisation de la biomasse bois et des résidus sylvicoles",
       "nature": "Souplesse libérale",
-      "base": "Chauffage bois et énergies renouvelables locales",
-      "texte": "La récolte et la valorisation énergétique des rémanents, bois de débroussaillement et bois dépérissants sont librement autorisées.",
+      "base": "Chauffage bois et énergies renouvelables locales ; Art. 29 Dir. 2018/2001",
+      "texte": "La récolte et la valorisation énergétique des rémanents, bois de débroussaillement et bois dépérissants sont librement autorisées. Les critères de durabilité prévus par l'article 29 de la directive (UE) 2018/2001 modifiée s'appliquent à la biomasse bénéficiant d'un soutien public ou comptabilisée dans les objectifs d'énergie renouvelable.",
       "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
-      "sources_ue": [],
+      "sources_ue": [
+        "Chauffage bois et énergies renouvelables locales ; Art. 29 Dir. 2018/2001"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -600,21 +604,21 @@
     {
       "num": 32,
       "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
-      "titre": "Dépénalisation des infractions forestières mineures",
+      "titre": "Sanctions graduées et dépénalisation des infractions mineures",
       "nature": "Constitution + Souplesse",
-      "base": "Art. 8 DDHC ; Fin des 59,6 % d'articles sanctionnateurs",
-      "texte": "Les manquements administratifs mineurs relèvent d'une mise en demeure ; les peines pénales sont réservées aux vols de bois, défrichements illégaux graves et incendies.",
+      "base": "Art. 8 DDHC ; Légalité des délits et des peines",
+      "texte": "Les manquements aux obligations déclaratives du présent code font l'objet d'une mise en demeure. En cas de persistance, ils sont punis de l'amende prévue pour les contraventions de la 5e classe. Le défrichement sans autorisation requise est puni d'une amende de 150 € par mètre carré défriché. Le juge peut ordonner le rétablissement des lieux en état boisé, sous astreinte. Le vol de bois est réprimé par les articles 311-1 et suivants du code pénal.",
       "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Art. 8 DDHC ; Fin des 59,6 % d'articles sanctionnateurs"
+      "surtranspositions_supprimees": ""
     },
     {
       "num": 33,
       "livre": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
-      "titre": "Police forestière recentrée sur les délits graves",
+      "titre": "Police forestière et agents habilités",
       "nature": "Ordre public minimal",
-      "base": "Gendarmerie et agents assermentés sous autorité du procureur",
-      "texte": "Les infractions pénales forestières sont constatées sous l'autorité du procureur de la République.",
+      "base": "OPJ, inspecteurs de l'environnement et agents ONF assermentés",
+      "texte": "Les infractions au présent code sont recherchées et constatées par les officiers et agents de police judiciaire, par les inspecteurs de l'environnement mentionnés à l'article L. 172-1 du code de l'environnement et par les agents de l'Office national des forêts commissionnés et assermentés. Ces agents disposent des pouvoirs prévus aux articles L. 172-4 à L. 172-17 du même code, sous l'autorité du procureur de la République.",
       "titre_section": "Livre III — Défense contre les incendies et socle UE bois/déforestation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -669,7 +673,7 @@
       "titre": "Interdiction de toute surtransposition UE",
       "nature": "Plancher UE + Souplesse",
       "base": "Transposition stricte Règl. 2023/1115 et Règl. 995/2010",
-      "texte": "Aucun décret ni arrêté ne peut ajouter de contrainte de traçabilité ou de certification bois excédant le droit de l'Union européenne.",
+      "texte": "Aucun décret ni arrêté ne peut imposer de contrainte de traçabilité ou de certification du bois excédant ce qu'exige le droit de l'Union européenne. Cette interdiction ne fait pas obstacle aux mesures strictement nécessaires à sa mise en œuvre.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [
         "Transposition stricte Règl. 2023/1115 et Règl. 995/2010"
@@ -682,7 +686,7 @@
       "titre": "Recours rapide devant le juge en quarante-cinq jours",
       "nature": "Constitution",
       "base": "Art. 16 DDHC",
-      "texte": "Tout refus de défrichement ou d'approbation de PSG est jugé dans un délai maximal de quarante-cinq jours.",
+      "texte": "Le tribunal administratif statue dans un délai de quarante-cinq jours sur les recours dirigés contre un refus d'autorisation de défrichement ou d'approbation de plan simple de gestion. À défaut, l'affaire est transmise de plein droit à la cour administrative d'appel.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -712,10 +716,10 @@
     {
       "num": 42,
       "livre": "Livre IV — Budget, transition et abrogation",
-      "titre": "Cohérence avec le Code rural minimal et le Code de l'environnement minimal",
+      "titre": "Cohérence avec le Code rural, le Code de l'environnement et le Code de l'urbanisme",
       "nature": "Constitution",
       "base": "Sécurité juridique",
-      "texte": "Les règles agricoles, cynégétiques et environnementales s'articulent directement avec les Codes minimaux rural et de l'environnement.",
+      "texte": "Le présent code s'applique sans préjudice du code rural et de la pêche maritime, du code de l'environnement et du code de l'urbanisme.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -734,10 +738,10 @@
     {
       "num": 44,
       "livre": "Livre IV — Budget, transition et abrogation",
-      "titre": "Abrogation intégrale des 1 367 articles du Code forestier antérieur",
+      "titre": "Abrogation du Code forestier antérieur et dispositions maintenues",
       "nature": "Souplesse libérale",
-      "base": "Simplification radicale : 1 367 articles (129 117 mots) -> 45 articles",
-      "texte": "Les 1 367 articles du Code forestier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "base": "Simplification radicale : 1 367 articles (129 117 mots) -> 46 articles",
+      "texte": "I. Les articles législatifs et réglementaires du code forestier antérieur sont abrogés, à l'exception : des articles L. 221-1 à L. 221-8 (Office national des forêts) ; des articles L. 321-1 à L. 321-12 (Centre national de la propriété forestière), sous réserve de l'article 17 ; des articles L. 341-6 et L. 341-7 (mesures compensatoires et conditions de l'autorisation de défrichement). II. Une table de concordance est publiée au Journal officiel avec le présent code.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -745,12 +749,25 @@
     {
       "num": 45,
       "livre": "Livre IV — Budget, transition et abrogation",
-      "titre": "Entrée en vigueur",
+      "titre": "Entrée en vigueur et dispositions transitoires",
       "nature": "Souplesse libérale",
-      "base": "Application rapide sous 6 mois",
-      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "base": "Application sous 6 mois et continuité des procédures",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Les demandes d'autorisation et les procédures de sanction engagées avant cette date sont instruites et jugées selon les règles applicables à la date de leur engagement. Les contrats de gestion conclus en application du régime forestier communal restent en vigueur jusqu'à leur terme ou jusqu'à leur dénonciation par la commune avec un préavis d'un an.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre IV — Budget, transition et abrogation",
+      "titre": "Sites Natura 2000 et évaluation des incidences",
+      "nature": "Plancher UE",
+      "base": "Dir. 92/43/CEE (Habitats), art. 6 § 3 ; Art. L. 414-4 Code de l'environnement",
+      "texte": "Les défrichements, pistes, travaux DFCI et débroussaillements prévus aux articles 6, 12, 23 et 24, lorsqu'ils sont situés dans un site Natura 2000 ou susceptibles de l'affecter de manière significative, font l'objet de l'évaluation des incidences prévue à l'article L. 414-4 du code de l'environnement. Ils peuvent également être conformes à une charte ou à un document d'objectifs valant évaluation.",
+      "titre_section": "Livre IV — Budget, transition et abrogation",
+      "sources_ue": [
+        "Dir. 92/43/CEE (Habitats), art. 6 § 3 ; Art. L. 414-4 Code de l'environnement"
+      ],
       "surtranspositions_supprimees": ""
     }
   ]

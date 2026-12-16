@@ -1,9 +1,9 @@
 # Audit Global Inter-Codes — 50 Codes Minimaux (100 % LEGI)
 
 - **Statut global** : **PASS** (`50/50` codes PASS · `0` lien inter-codes cassé · `6/6` preuves SymPy OK)
-- **Volume** : `159,121` → **`2,857` articles** (`-98.2 %`) · `20,344,687` → **`196,137` mots** (`-99.04 %`)
-- **Socle UE CELLAR** : `1,463/1,463` exigences vérifiées (`100 %`) · **`502`** tests unitaires PASS · **`264`** risques résiduels tracés
-- **Renvois inter-codes vérifiés** : `55` liens valides, `0` cassés.
+- **Volume** : `159,121` → **`2,902` articles** (`-98.18 %`) · `20,344,687` → **`226,029` mots** (`-98.89 %`)
+- **Socle UE CELLAR** : `1,463/1,463` exigences vérifiées (`100 %`) · **`505`** tests unitaires PASS · **`264`** risques résiduels tracés
+- **Renvois inter-codes vérifiés** : `40` liens valides, `0` cassés.
 
 ## Preuves formelles SymPy (0 €)
 
@@ -16,11 +16,11 @@
 
 ## Cohérence des grands principes transversaux
 
-- `open_data` : présent et harmonisé dans **118 articles** à travers le corpus.
-- `silence_accord_30j` : présent et harmonisé dans **13 articles** à travers le corpus.
-- `non_retroactivite` : présent et harmonisé dans **40 articles** à travers le corpus.
-- `seuil_10000_euros` : présent et harmonisé dans **15 articles** à travers le corpus.
-- `majorite_18_ans` : présent et harmonisé dans **8 articles** à travers le corpus.
+- `open_data` : présent et harmonisé dans **115 articles** à travers le corpus.
+- `silence_accord_30j` : présent et harmonisé dans **15 articles** à travers le corpus.
+- `non_retroactivite` : présent et harmonisé dans **30 articles** à travers le corpus.
+- `seuil_10000_euros` : présent et harmonisé dans **17 articles** à travers le corpus.
+- `majorite_18_ans` : présent et harmonisé dans **9 articles** à travers le corpus.
 
 ## Top 15 des codes prioritaires pour l'enrichissement V2 (compression la plus forte)
 
@@ -32,12 +32,12 @@
 | 4 | Code du travail minimal (V4.0 — 106 articles) | 11,479 → 106 | ×108.3 | 135.9 | 238/238 | 124.3 |
 | 5 | Code de la sécurité sociale minimal (V2.0 — 60 articles) | 7,338 → 62 | ×118.4 | 57.2 | 14/14 | 86.9 |
 | 6 | Code de l'environnement minimal (V2.0 — 60 articles) | 7,232 → 63 | ×114.8 | 61.4 | 16/16 | 83.0 |
-| 7 | Code général des collectivités territoriales minimal (V1.0 — 55 articles) | 6,547 → 55 | ×119.0 | 38.0 | 9/9 | 77.9 |
+| 7 | Code général des collectivités territoriales minimal (V2.0 — 57 articles) | 6,547 → 57 | ×114.9 | 52.1 | 9/9 | 75.2 |
 | 8 | Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles) | 6,513 → 62 | ×105.0 | 75.5 | 15/15 | 68.4 |
-| 9 | Code de l'éducation minimal (V1.0 — 55 articles) | 5,017 → 55 | ×91.2 | 37.9 | 9/9 | 45.8 |
-| 10 | Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V1.0 — 55 articles) | 4,995 → 55 | ×90.8 | 48.8 | 15/15 | 45.4 |
-| 11 | Code monétaire et financier minimal (V1.0 — 60 articles) | 5,171 → 60 | ×86.2 | 38.8 | 15/15 | 44.6 |
+| 9 | Code de l'éducation minimal (V2.0 — 56 articles) | 5,017 → 56 | ×89.6 | 49.6 | 9/9 | 45.0 |
+| 10 | Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.0 — 56 articles) | 4,995 → 56 | ×89.2 | 58.0 | 15/15 | 44.6 |
+| 11 | Code monétaire et financier minimal (V2.0 — 62 articles) | 5,171 → 62 | ×83.4 | 47.5 | 15/15 | 43.1 |
 | 12 | Code général des impôts & procédures fiscales minimal (V2.0 — 60 articles) | 5,176 → 63 | ×82.2 | 64.2 | 15/15 | 42.5 |
-| 13 | Code général de la fonction publique minimal (V1.0 — 50 articles) | 4,239 → 50 | ×84.8 | 40.3 | 12/12 | 35.9 |
-| 14 | Code de commerce minimal (V1.0) | 7,246 → 151 | ×48.0 | 462.4 | 655/655 | 34.8 |
-| 15 | Code de l'action sociale et des familles minimal | 3,660 → 55 | ×66.5 | 42.6 | 8/8 | 24.3 |
+| 13 | Code général de la fonction publique minimal (V2.0 — 51 articles) | 4,239 → 51 | ×83.1 | 53.0 | 12/12 | 35.2 |
+| 14 | Code de commerce minimal (V2.0) | 7,246 → 151 | ×48.0 | 464.1 | 655/655 | 34.8 |
+| 15 | Code de l'action sociale et des familles minimal | 3,660 → 57 | ×64.2 | 61.3 | 8/8 | 23.5 |

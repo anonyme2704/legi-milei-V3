@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code de la commande publique minimal (V1.0 — 55 articles, 5 Livres).
+Code de la commande publique minimal (V2.0 — 56 articles, 5 Livres).
 Remplace les 1 790 articles (148 890 mots) du Code de la commande publique en vigueur.
 100 % compatible avec le socle UE (2014/24, 2014/25, 2014/23, 2009/81, 2007/66, 2014/55)
 et 100 % adoptable par simple loi ordinaire (Art. 6, 14, 16 DDHC ; Art. 34, 72 Const.).
@@ -21,6 +21,7 @@ ARTICLES: list[dict] = [
             "La commande publique respecte, dès le premier euro, les principes constitutionnels de liberté d'accès à la commande publique, "
             "d'égalité de traitement des candidats et de transparence des procédures. "
             "Ces principes garantissent l'efficacité de l'achat public et la bonne utilisation des deniers publics au sens de l'article 14 de la Déclaration des droits de l'homme et du citoyen. "
+            "La transparence est assurée par des mesures de publicité adaptées à l'objet et au montant du contrat, préalables à l'attribution lorsque le droit de l'Union européenne l'exige. "
             "Aucune formalité qui n'est pas expressément exigée par le présent code ou par le droit de l'Union européenne ne peut être imposée aux acheteurs ou aux opérateurs économiques."
         ),
     },
@@ -72,10 +73,10 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 72 Constitution ; Suppression CAO obligatoire",
         "texte": (
-            "Conformément à l'article 72 de la Constitution, chaque collectivité territoriale et chaque acheteur public choisit librement son mode de gestion — "
-            "régie, marché public ou concession — ainsi que son organisation interne d'attribution. "
-            "La constitution d'une commission d'appel d'offres est facultative. L'organe délibérant peut déléguer à l'exécutif la passation et la signature de tout marché ou concession "
-            "dans la limite des crédits budgétaires ouverts, sans contrôle d'opportunité préalable de l'État."
+            "Conformément à l'article 72 de la Constitution, chaque collectivité territoriale choisit librement son mode de gestion — régie, marché public ou concession — ainsi que son organisation interne d'attribution. "
+            "Les autres acheteurs disposent de la même liberté dans le respect de leurs statuts. La constitution d'une commission d'appel d'offres est facultative. "
+            "L'organe délibérant peut déléguer à l'exécutif la passation et la signature de tout marché ou concession dans la limite des crédits budgétaires ouverts. "
+            "Ces actes ne sont soumis à aucun contrôle d'opportunité de l'État, sans préjudice du contrôle de légalité exercé par le représentant de l'État en application du sixième alinéa de l'article 72 de la Constitution."
         ),
     },
     {
@@ -110,8 +111,12 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Art. 67 dir. 2014/24/UE ; Abrogation surtranspositions Climat 2021 & Industrie verte 2023",
         "texte": (
-            "Aucune disposition réglementaire ne peut imposer l'insertion de clauses ou critères environnementaux, sociaux, territoriaux ou de schémas de promotion des achats socialement et écologiquement responsables (SPASER). "
-            "L'acheteur reste libre d'inclure, lorsqu'il le juge pertinent et en lien direct avec l'objet du contrat, des considérations environnementales ou sociales non discriminatoires au sens de l'article 70 de la directive 2014/24/UE."
+            "Sous réserve des obligations résultant du droit de l'Union européenne ou de la loi, aucune disposition réglementaire ne peut imposer l'insertion de clauses ou critères environnementaux, sociaux ou territoriaux, "
+            "ni l'adoption de schémas de promotion des achats socialement et écologiquement responsables (SPASER). "
+            "L'acheteur reste libre d'inclure, lorsqu'il le juge pertinent et en lien avec l'objet du contrat, des considérations environnementales ou sociales non discriminatoires. "
+            "Les opérateurs économiques et leurs sous-traitants respectent, dans l'exécution du contrat, les obligations applicables en matière environnementale, sociale et de droit du travail. "
+            "Ces obligations sont établies par le droit de l'Union, le droit national, les conventions collectives et les conventions internationales énumérées à l'annexe X de la directive 2014/24/UE. "
+            "Lorsque des exigences d'accessibilité obligatoires sont fixées par un acte de l'Union, les spécifications techniques y renvoient."
         ),
     },
     {
@@ -175,7 +180,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 5 dir. 2014/24/UE",
         "texte": (
             "La valeur estimée d'un marché est fondée sur le montant total payable hors taxe estimé par l'acheteur, incluant toute option ou reconduction prévue. "
-            "Un marché ne peut être scindé artificiellement dans le but de le soustraire aux seuils européens ou au plafond fixé à l'article 14."
+            "Un marché ne peut être scindé artificiellement dans le but de le soustraire aux seuils européens ou au plafond fixé à l'article 14. "
+            "Lorsque le marché est alloti, la valeur globale de l'ensemble des lots est prise en compte. L'acheteur peut néanmoins attribuer selon les modalités de l'article 14 des lots d'une valeur inférieure à 80 000 € HT pour les fournitures et services et à 1 000 000 € HT pour les travaux, dans la limite de 20 % de la valeur totale de l'ensemble des lots."
         ),
     },
     {
@@ -189,7 +195,8 @@ ARTICLES: list[dict] = [
             "adaptées à la nature et au montant du besoin, dans le respect des principes de l'article 1er, sans aucune obligation de publication payante sur un support spécifique. "
             "Les marchés de travaux, fournitures ou services dont la valeur estimée est inférieure à 100 000 euros hors taxes peuvent être conclus sans publicité ni mise en concurrence préalables ; "
             "dans ce cas, l'acheteur veille à choisir une offre pertinente, à faire une bonne utilisation des deniers publics et à ne pas contracter systématiquement avec un même opérateur lorsqu'il existe une offre plurielle, "
-            "et assure la transparence ex post prévue à l'article 11."
+            "et assure la transparence ex post prévue à l'article 11. Cette dispense ne s'applique pas lorsque le marché présente un intérêt transfrontalier certain, apprécié notamment au regard de son montant, de son objet, de son lieu d'exécution et des caractéristiques du secteur concerné. "
+            "Dans ce cas, l'acheteur assure une publicité préalable adéquate, accessible aux opérateurs des autres États membres, et une mise en concurrence impartiale."
         ),
     },
     {
@@ -267,7 +274,7 @@ ARTICLES: list[dict] = [
             "fraude portant atteinte aux intérêts financiers de l'Union, infraction terroriste, blanchiment de capitaux ou traite des êtres humains, "
             "ou manquant à ses obligations définitivement constatées de paiement d'impôts ou de cotisations sociales, conformément aux motifs d'exclusion de l'article 57 de la directive 2014/24/UE. "
             "L'acheteur peut en outre exclure un opérateur en état d'insolvabilité non autorisé à poursuivre son activité, coupable de faute professionnelle grave, d'entente anticoncurrentielle, "
-            "de conflit d'intérêts non remédiable ou de défaillance majeure et persistante dans l'exécution d'un marché antérieur."
+            "de conflit d'intérêts non remédiable, de défaillance majeure et persistante dans l'exécution d'un marché antérieur, ou de manquement, démontré par tout moyen approprié, aux obligations mentionnées au second alinéa de l'article 8."
         ),
     },
     {
@@ -315,8 +322,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 69 dir. 2014/24/UE",
         "texte": (
             "Lorsque des offres apparaissent anormalement basses par rapport aux prestations, l'acheteur exige de l'opérateur économique qu'il explique le prix ou les coûts proposés. "
-            "Il ne peut rejeter l'offre que si les éléments fournis n'expliquent pas de manière satisfaisante le bas niveau du prix ou des coûts, "
-            "ou s'il établit qu'elle résulte d'une violation des obligations applicables en matière sociale ou environnementale ou d'une aide d'État illégale."
+            "Il ne peut rejeter l'offre que si les éléments fournis n'expliquent pas de manière satisfaisante le bas niveau du prix ou des coûts, ou s'il établit qu'elle résulte d'une aide d'État illégale. "
+            "Il la rejette lorsqu'il établit que le prix anormalement bas résulte d'un manquement aux obligations mentionnées au second alinéa de l'article 8."
         ),
     },
     {
@@ -375,9 +382,9 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Art. 1102 Code civil ; Suppression des contraintes réglementaires d'exécution",
         "texte": (
-            "Les conditions d'exécution, garanties, pénalités, avances, acomptes et clauses de révision de prix sont librement fixées par le contrat. "
-            "Les cahiers des clauses administratives générales (CCAG) sont purement indicatifs et ne s'appliquent que si les parties y font expressément référence. "
-            "Le droit commun des contrats s'applique à titre supplétif."
+            "Les conditions d'exécution, garanties, pénalités, avances, acomptes et clauses de révision de prix sont librement fixées par le contrat, sous réserve des règles générales applicables aux contrats administratifs. "
+            "Ces règles comprennent le pouvoir de contrôle, de sanction et de résiliation unilatérale de l'acheteur, le pouvoir de modification unilatérale dans les limites de l'article 33, le droit du cocontractant au maintien de l'équilibre financier et le droit du cocontractant à une indemnité d'imprévision en cas de bouleversement temporaire de l'économie du contrat résultant d'un événement imprévisible et extérieur aux parties. "
+            "Les cahiers des clauses administratives générales sont indicatifs et ne s'appliquent que sur référence expresse. Le droit commun des contrats s'applique à titre supplétif, dans la mesure où il est compatible avec ces règles."
         ),
     },
     {
@@ -414,7 +421,8 @@ ARTICLES: list[dict] = [
             "Le délai de paiement des sommes dues en exécution d'un marché public ne peut excéder trente jours calendaires à compter de la réception de la facture, "
             "portés à soixante jours uniquement pour les entreprises publiques et les établissements publics de santé. "
             "Tout dépassement ouvre droit de plein droit et sans formalité au versement d'intérêts moratoires au taux directeur de la Banque centrale européenne majoré de huit points de pourcentage "
-            "et à une indemnité forfaitaire minimale de quarante euros pour frais de recouvrement."
+            "et à une indemnité forfaitaire minimale de quarante euros pour frais de recouvrement. "
+            "Le taux de la Banque centrale européenne retenu est celui en vigueur au premier jour du semestre au cours duquel les intérêts ont commencé à courir."
         ),
     },
     {
@@ -463,8 +471,9 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Suppression des restrictions nationales à l'arbitrage public",
         "texte": (
-            "Les parties à un marché public ou à un contrat de concession peuvent librement recourir à la conciliation, à la médiation, à la transaction ou à l'arbitrage "
-            "pour régler tout différend relatif à l'exécution ou au règlement financier du contrat, sans autorisation ministérielle ou réglementaire préalable."
+            "Par dérogation à l'article 2060 du code civil, les parties à un marché public ou à un contrat de concession, y compris les personnes publiques, peuvent recourir à la conciliation, à la médiation, à la transaction ou à l'arbitrage "
+            "pour régler tout différend relatif à l'exécution ou au règlement financier du contrat, sans autorisation préalable. "
+            "La sentence rendue sur un contrat administratif demeure soumise, pour son exécution en France, au contrôle de la juridiction administrative quant au respect des règles impératives du droit public."
         ),
     },
 
@@ -517,7 +526,7 @@ ARTICLES: list[dict] = [
             "L'autorité concédante est libre d'organiser la procédure conduisant au choix du concessionnaire, dans le respect des principes de l'article 1er et des garanties procédurales "
             "de la directive 2014/23/UE (publication d'un avis de concession au Journal officiel de l'Union européenne au-dessus du seuil, délai minimal de trente jours, négociation libre). "
             "Les critères d'attribution sont objectifs, liés à l'objet de la concession et classés par ordre décroissant d'importance. "
-            "En dessous du seuil européen, la procédure est libre sous réserve de la transparence ex post prévue à l'article 11."
+            "En dessous du seuil européen, la procédure est librement organisée. Elle comporte une publicité préalable adaptée lorsque la concession présente un intérêt transfrontalier certain au sens de l'article 14, et donne lieu à la transparence ex post prévue à l'article 11."
         ),
     },
     {
@@ -553,7 +562,9 @@ ARTICLES: list[dict] = [
         "texte": (
             "Les marchés de fournitures militaires, d'équipements sensibles et de travaux ou services directement liés relèvent de la directive 2009/81/CE dans les domaines de la défense et de la sécurité. "
             "L'acheteur choisit librement la procédure restreinte, la procédure négociée avec publication d'un avis ou le dialogue compétitif, "
-            "et peut fixer des exigences strictes de sécurité de l'information et de sécurité d'approvisionnement."
+            "et peut fixer des exigences strictes de sécurité de l'information et de sécurité d'approvisionnement. "
+            "Au-dessus des seuils de la directive 2009/81/CE, l'avis de marché est publié au Journal officiel de l'Union européenne. "
+            "L'acheteur peut exiger du titulaire qu'il sous-traite une part du marché n'excédant pas 30 % de sa valeur ou qu'il mette en concurrence ses sous-traitants, conformément aux articles 21 et 50 à 54 de la directive 2009/81/CE."
         ),
     },
     {
@@ -564,7 +575,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 346 TFUE ; Art. 12 & 13 dir. 2009/81/CE",
         "texte": (
             "Sont exclus du présent code les marchés nécessitant la protection des intérêts essentiels de la sécurité nationale conformément à l'article 346 du traité sur le fonctionnement de l'Union européenne, "
-            "les marchés régis par des règles de renseignement, les programmes menés en coopération sur la base de la recherche et du développement entre États membres "
+            "les marchés destinés à des activités de renseignement au sens de l'article 13, point b), de la directive 2009/81/CE, les programmes menés en coopération sur la base de la recherche et du développement entre États membres "
             "et les contrats passés de gouvernement à gouvernement relatifs à des équipements militaires ou sensibles."
         ),
     },
@@ -606,7 +617,9 @@ ARTICLES: list[dict] = [
         "texte": (
             "Avant la signature du contrat, tout opérateur ayant intérêt à conclure le contrat et susceptible d'être lésé par un manquement aux obligations de publicité et de mise en concurrence "
             "peut saisir le juge des référés compétent. "
-            "La saisine suspend automatiquement la signature du contrat jusqu'à la décision du juge, qui statue dans un délai de vingt jours et peut ordonner la suspension, la reprise ou l'annulation de la procédure."
+            "La saisine suspend automatiquement la signature du contrat jusqu'à la décision du juge, qui statue dans un délai de vingt jours et peut ordonner la suspension, la reprise ou l'annulation de la procédure. "
+            "Le présent article s'applique aux marchés publics et aux contrats de concession. Les recours prévus aux articles 47 à 49 relèvent de la juridiction administrative pour les contrats administratifs et de la juridiction judiciaire pour les contrats de droit privé. "
+            "La signature intervenue en méconnaissance de la suspension prévue au présent article est sanctionnée dans les conditions de l'article 48."
         ),
     },
     {
@@ -677,8 +690,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 14 DDHC ; Art. 34 Constitution",
         "texte": (
             "Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, "
-            "aucune norme réglementaire prise pour l'application du présent code ne peut instituer de redevance, cotisation, fonds obligatoire ou prélèvement sur les contrats publics "
-            "hors d'une loi de finances, ni imposer aux candidats des charges financières étrangères à l'objet économique du contrat."
+            "aucune norme réglementaire prise pour l'application du présent code ne peut instituer d'imposition de toutes natures, laquelle relève de la loi, ni de redevance ou fonds obligatoire assis sur les contrats publics, ni imposer aux candidats des charges financières étrangères à l'objet économique du contrat."
         ),
     },
     {
@@ -695,12 +707,26 @@ ARTICLES: list[dict] = [
     {
         "num": 55,
         "livre": "Livre V — Recours, gouvernance et dispositions transitoires",
-        "titre": "Entrée en vigueur et caractère de loi ordinaire",
+        "titre": "Entrée en vigueur et décrets d'application",
         "nature": "Codification",
-        "base": "Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)",
+        "base": "Art. 34 & 37 Constitution",
         "texte": (
-            "Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation. "
-            "Un décret simple en Conseil d'État précise uniquement, en tant que de besoin, les formats techniques ouverts de publication mentionnés à l'article 11."
+            "Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation. "
+            "Celles de ses dispositions qui relèvent du domaine réglementaire peuvent être modifiées par décret en Conseil d'État dans les conditions prévues au second alinéa de l'article 37 de la Constitution. "
+            "Un décret en Conseil d'État précise les formats techniques ouverts de publication mentionnés à l'article 11."
+        ),
+    },
+    {
+        "num": 56,
+        "livre": "Livre V — Recours, gouvernance et dispositions transitoires",
+        "titre": "Coordination inter-codes et sous-traitance",
+        "nature": "Codification",
+        "base": "Sécurité juridique — Coordination inter-codes & loi n° 75-1334",
+        "texte": (
+            "I. — Dans toutes les dispositions législatives et réglementaires en vigueur, les références au code de la commande publique issu de l'ordonnance n° 2018-1074 s'entendent comme faites aux dispositions correspondantes du présent code. "
+            "II. — Le titre II de la loi n° 75-1334 du 31 décembre 1975 relative à la sous-traitance est abrogé pour les contrats régis par le présent code. Le titre Ier et le titre III de cette loi demeurent applicables. "
+            "III. — Dans les conditions prévues à l'article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois, les mesures de coordination rendues nécessaires par le présent code, concernant notamment le code général des collectivités territoriales (articles L. 1414-1 et suivants), le code général de la propriété des personnes publiques, le code de la construction et de l'habitation, le code de l'énergie, le code de la défense, le code du travail et le code de commerce. Un projet de loi de ratification est déposé dans les trois mois suivant sa publication. "
+            "IV. — Les marchés de partenariat et contrats mentionnés au III, conclus ou engagés avant l'entrée en vigueur du présent code, demeurent régis par l'article 52."
         ),
     },
 ]

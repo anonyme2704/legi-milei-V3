@@ -1,18 +1,18 @@
 {
   "title": "Code de la recherche minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 17:36",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 13:19",
   "before_after": {
     "old_articles": 1027,
-    "new_articles": 45,
-    "articles_reduction_pct": 95.62,
+    "new_articles": 46,
+    "articles_reduction_pct": 95.52,
     "old_words": 123680,
-    "new_words": 1219,
-    "words_reduction_pct": 99.01
+    "new_words": 2358,
+    "words_reduction_pct": 98.09
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 0,
+    "internal_edges": 7,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 6,
@@ -21,9 +21,9 @@
     "eu_flexibilities_used": 10,
     "executable_tests_passed": 12,
     "nature_breakdown": {
-      "Constitution": 7,
-      "Souplesse libérale": 28,
-      "Plancher UE + Souplesse": 4,
+      "Constitution": 8,
+      "Souplesse libérale": 27,
+      "Plancher UE + Souplesse": 5,
       "Plancher UE": 4,
       "Ordre public minimal": 1,
       "Constitution + Souplesse": 1
@@ -328,8 +328,8 @@
       "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "titre": "Liberté de la recherche et indépendance scientifique",
       "nature": "Constitution",
-      "base": "PFRLR Indépendance des enseignants-chercheurs (CC 83-165 DC) ; Art. 11 DDHC",
-      "texte": "La recherche scientifique est libre et indépendante. Les chercheurs choisissent librement leurs sujets, méthodes et collaborations internationales, à l'abri de toute ingérence idéologique ou administrative.",
+      "base": "PFRLR Indépendance des enseignants-chercheurs (CC 83-165 DC, 84-185 DC) ; Art. 11 DDHC",
+      "texte": "La recherche scientifique est libre et indépendante. Les chercheurs choisissent librement leurs sujets, méthodes et collaborations internationales, à l'abri de toute ingérence idéologique ou administrative. Les enseignants-chercheurs et chercheurs jouissent d'une pleine indépendance et d'une entière liberté d'expression dans l'exercice de leurs fonctions d'enseignement et de recherche, sous les réserves que leur imposent les principes de tolérance et d'objectivité.",
       "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -340,7 +340,7 @@
       "titre": "Fin de la bureaucratie des appels à projets et dotations directes pluriannuelles",
       "nature": "Souplesse libérale",
       "base": "Refonte de l'ANR : fin des dossiers de 50 pages consommant 30 % du temps chercheur",
-      "texte": "Les financements publics de la recherche sont alloués prioritairement sous forme de dotations pluriannuelles directes aux laboratoires et équipes sur critères d'excellence scientifique mesurée. Les appels à projets compétitifs résiduels sont limités à un dossier de deux pages instruit en quarante-cinq jours maximum.",
+      "texte": "Les financements publics de la recherche sont alloués prioritairement sous forme de dotations pluriannuelles directes aux laboratoires et équipes sur critères d'excellence scientifique mesurée, dans la limite des crédits ouverts par les lois de finances. Les appels à projets compétitifs résiduels sont limités à un dossier de deux pages instruit en quarante-cinq jours maximum.",
       "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "sources_ue": [],
       "surtranspositions_supprimees": "Refonte de l'ANR : fin des dossiers de 50 pages consommant 30 % du temps chercheur"
@@ -350,33 +350,33 @@
       "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "titre": "Autonomie financière et comptable des laboratoires",
       "nature": "Souplesse libérale",
-      "base": "Fin de la lourdeur des marchés publics sur les achats de réactifs et matériels de labo",
-      "texte": "Chaque laboratoire public ou mixte gère librement son budget, ses achats scientifiques jusqu'aux seuils européens et ses contrats de recherche privés, sans visa préalable d'une tutelle centrale.",
+      "base": "Fin de la lourdeur des marchés publics ; Coordination GBCP et Cour des comptes",
+      "texte": "Chaque laboratoire public ou mixte gère librement son budget, ses achats scientifiques jusqu'aux seuils européens et ses contrats de recherche privés, sans visa préalable d'une tutelle centrale, sans préjudice des contrôles exercés par l'agent comptable en application du décret n° 2012-1246 du 7 novembre 2012 et du contrôle juridictionnel de la Cour des comptes.",
       "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Fin de la lourdeur des marchés publics sur les achats de réactifs et matériels de labo"
+      "surtranspositions_supprimees": "Fin de la lourdeur des marchés publics ; Coordination GBCP et Cour des comptes"
     },
     {
       "num": 4,
       "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "titre": "Recrutement international libre et rémunérations compétitives des chercheurs",
       "nature": "Souplesse libérale",
-      "base": "Stopper la fuite des cerveaux : fin des grilles salariales bloquées",
-      "texte": "Les organismes de recherche et universités recrutent librement leurs chercheurs, ingénieurs et post-doctorants français ou étrangers et fixent leurs rémunérations et primes d'excellence sans plafond indiciaire national.",
+      "base": "Collégialité par les pairs (PFRLR) ; Fin des grilles salariales bloquées",
+      "texte": "Les établissements et organismes de recherche recrutent librement leurs chercheurs, ingénieurs et post-doctorants, français ou étrangers, après publicité de l'emploi. Le recrutement et la promotion des enseignants-chercheurs et chercheurs sont prononcés sur avis d'un comité composé majoritairement de pairs de rang au moins égal, dont au moins la moitié extérieurs à l'établissement, au vu des seuls mérites scientifiques. Les rémunérations et primes sont fixées sans plafond indiciaire national par le conseil d'administration selon des critères rendus publics, dans la limite des crédits ouverts en loi de finances et de la masse salariale votée.",
       "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Stopper la fuite des cerveaux : fin des grilles salariales bloquées"
+      "surtranspositions_supprimees": "Collégialité par les pairs (PFRLR) ; Fin des grilles salariales bloquées"
     },
     {
       "num": 5,
       "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "titre": "Chaires d'excellence et accueil express des chercheurs internationaux",
       "nature": "Plancher UE + Souplesse",
-      "base": "Cohérence Dir. (UE) 2016/801 (Chercheurs pays tiers)",
-      "texte": "Les chercheurs ressortissants de pays tiers titulaires d'une convention d'accueil d'un laboratoire public ou privé bénéficient d'une procédure de visa et titre de séjour express en trente jours conformément à la directive (UE) 2016/801.",
+      "base": "Dir. (UE) 2016/801, art. 9, 10 & 34 (Chercheurs pays tiers)",
+      "texte": "Les chercheurs ressortissants de pays tiers titulaires d'une convention d'accueil signée avec un organisme de recherche public ou privé agréé bénéficient d'une procédure de délivrance du visa et du titre de séjour dans un délai de trente jours, conformément aux articles 9, 10 et 34 de la directive (UE) 2016/801. L'agrément, d'une durée de cinq ans, est délivré par le ministre chargé de la recherche à tout organisme justifiant d'une activité de recherche réelle ; il peut être retiré en cas de fraude ou de manquement aux obligations de la directive.",
       "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "sources_ue": [
-        "Cohérence Dir. (UE) 2016/801 (Chercheurs pays tiers)"
+        "Dir. (UE) 2016/801, art. 9, 10 & 34 (Chercheurs pays tiers)"
       ],
       "surtranspositions_supprimees": ""
     },
@@ -407,13 +407,13 @@
     {
       "num": 8,
       "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
-      "titre": "Évaluation par les pairs internationaux et suppression du HCERES",
+      "titre": "Évaluation indépendante par les pairs internationaux",
       "nature": "Souplesse libérale",
-      "base": "Fin de la paperasse d'auto-évaluation bureaucratique",
-      "texte": "L'évaluation scientifique des laboratoires repose sur des revues par les pairs internationaux et des indicateurs publics d'impact et de valorisation, l'évaluation bureaucratique du HCERES étant abrogée.",
+      "base": "Autorité indépendante d'évaluation (Loi n° 2017-55) ; Fin de la bureaucratie HCERES",
+      "texte": "L'évaluation des laboratoires et établissements est conduite par une autorité publique indépendante, l'Autorité d'évaluation de la recherche, qui succède au Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) dans ses droits et obligations. Ses membres sont des pairs désignés pour une durée non renouvelable de six ans, dont un tiers au moins exercent à l'étranger ; ils ne peuvent recevoir d'instruction. L'évaluation, réalisée au moins tous les six ans, repose sur des revues par les pairs internationaux et sur des indicateurs d'impact et de valorisation dont la liste est publiée ; ses rapports sont publics. Les règles d'organisation de l'autorité sont fixées par la loi n° 2017-55 du 20 janvier 2017.",
       "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Fin de la paperasse d'auto-évaluation bureaucratique"
+      "surtranspositions_supprimees": "Autorité indépendante d'évaluation (Loi n° 2017-55) ; Fin de la bureaucratie HCERES"
     },
     {
       "num": 9,
@@ -451,10 +451,10 @@
     {
       "num": 12,
       "livre": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
-      "titre": "Intégrité scientifique et transparence des résultats négatifs",
+      "titre": "Intégrité scientifique et discipline contradictoire",
       "nature": "Constitution",
-      "base": "Confiance dans la science et lutte contre la fraude scientifique",
-      "texte": "Les chercheurs respectent les principes d'intégrité scientifique ; la falsification volontaire de données expérimentales constitue une faute grave sanctionnée de manière transparente.",
+      "base": "Art. 8 DDHC ; Référent intégrité et régime disciplinaire",
+      "texte": "Les chercheurs respectent les principes d'intégrité scientifique. La fabrication, la falsification ou le plagiat de données ou de résultats constituent une faute disciplinaire. Les signalements sont instruits par un référent intégrité désigné dans chaque établissement, dans le respect du contradictoire ; les sanctions sont prononcées par l'autorité investie du pouvoir disciplinaire, selon l'échelle et les garanties du statut ou du contrat de l'agent, sous le contrôle du juge compétent. La décision de sanction est publiée sous forme anonymisée, sans préjudice des articles 441-1 et 313-1 du code pénal.",
       "titre_section": "Livre I — Liberté scientifique, autonomie des laboratoires et financement direct",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -486,8 +486,8 @@
       "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
       "titre": "Part majoritaire des chercheurs-inventeurs sur les redevances",
       "nature": "Souplesse libérale",
-      "base": "Inciter les chercheurs à breveter et innover (≥ 50 % des revenus nets)",
-      "texte": "Tout chercheur public auteur d'une invention brevetée et exploitée perçoit au moins cinquante pour cent des revenus nets de licence ou de cession, sans plafonnement arbitraire.",
+      "base": "Art. L. 611-7 CPI ; >= 50 % des revenus nets après déductions",
+      "texte": "Sous réserve de l'article L. 611-7 du code de la propriété intellectuelle, l'agent public auteur d'une invention de service brevetée et exploitée perçoit au moins cinquante pour cent des revenus nets de licence ou de cession revenant à son établissement, après déduction des frais de protection et de valorisation et de la part due aux copropriétaires et cofinanceurs. Le présent article s'applique aux revenus perçus après l'entrée en vigueur du présent code.",
       "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -519,22 +519,22 @@
       "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
       "titre": "Droit de reprise du brevet par le chercheur en cas d'inaction (douze mois)",
       "nature": "Souplesse libérale",
-      "base": "Fin des brevets publics dormant dans des tiroirs",
-      "texte": "Si un établissement public ne valorise ni ne licencie une invention dans un délai de douze mois après sa déclaration, le chercheur-inventeur en acquiert gratuitement les droits d'exploitation de plein droit.",
+      "base": "Art. 17 DDHC ; Art. 107 TFUE ; Licence exclusive au prix du marché",
+      "texte": "Si l'établissement propriétaire n'a ni déposé de demande de brevet, ni engagé de démarche de valorisation, ni conclu de licence dans les douze mois suivant la déclaration de l'invention, l'inventeur peut obtenir de droit une licence exclusive d'exploitation. Cette licence est consentie en contrepartie d'une redevance sur le chiffre d'affaires réalisé, fixée par référence aux conditions du marché ou, à défaut d'accord, par la commission prévue à l'article L. 615-21 du code de la propriété intellectuelle ; elle est résiliée de plein droit en cas d'absence d'exploitation pendant trois ans et ne peut porter atteinte aux droits des copropriétaires et cofinanceurs ni aux obligations résultant de l'article 22.",
       "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Fin des brevets publics dormant dans des tiroirs"
+      "surtranspositions_supprimees": ""
     },
     {
       "num": 19,
       "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
       "titre": "Sécurité juridique du Crédit d'impôt recherche (CIR) et rescrit 30 jours",
       "nature": "Souplesse libérale",
-      "base": "Cohérence CGI minimal ; fin des redressements fiscaux arbitraires sur la R&D",
-      "texte": "Les incitations fiscales à la recherche et développement prévues en loi de finances bénéficient d'un rescrit scientifique opposable délivré en trente jours ; le silence de l'administration vaut accord définitif.",
+      "base": "Art. L. 80 B LPF ; Fin des redressements fiscaux arbitraires sur la R&D",
+      "texte": "L'éligibilité d'un projet aux dispositifs fiscaux de soutien à la recherche fait l'objet, sur demande, d'une prise de position formelle dans un délai de trente jours. Le silence gardé vaut accord sur l'éligibilité du projet décrit, dans les conditions de l'article L. 80 B du livre des procédures fiscales. L'accord ne vaut pas sur le montant des dépenses, et il est inopposable en cas de présentation inexacte ou incomplète de la situation par le contribuable.",
       "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Cohérence CGI minimal ; fin des redressements fiscaux arbitraires sur la R&D"
+      "surtranspositions_supprimees": "Art. L. 80 B LPF ; Fin des redressements fiscaux arbitraires sur la R&D"
     },
     {
       "num": 20,
@@ -563,10 +563,12 @@
       "livre": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
       "titre": "Protection du secret des affaires et de la souveraineté technologique",
       "nature": "Ordre public minimal",
-      "base": "Protection ciblée des technologies duales sensibles",
-      "texte": "Les travaux de recherche portant sur la défense nationale ou les technologies duales critiques font l'objet de mesures proportionnées de protection du secret et de la sécurité nationale.",
+      "base": "Art. 413-7 à 413-12 C. pén. ; Règl. (UE) 2021/821",
+      "texte": "Les travaux de recherche portant sur la défense nationale ou les technologies duales critiques font l'objet de mesures proportionnées de protection du secret et de la sécurité nationale. Les unités détenant des savoirs ou technologies sensibles peuvent être qualifiées de zones à régime restrictif dans les conditions de l'article 413-7 du code pénal ; les travaux couverts par le secret de la défense nationale relèvent des articles 413-9 à 413-12 du code pénal, et les exportations de biens et technologies à double usage sont régies par le règlement (UE) 2021/821.",
       "titre_section": "Livre II — Valorisation, brevets, startups deep-tech et transfert libre",
-      "sources_ue": [],
+      "sources_ue": [
+        "Art. 413-7 à 413-12 C. pén. ; Règl. (UE) 2021/821"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -622,11 +624,11 @@
       "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
       "titre": "Protection des animaux utilisés à des fins scientifiques au strict socle Dir. 2010/63/UE",
       "nature": "Plancher UE",
-      "base": "Dir. 2010/63/UE (Principe des 3R : remplacement, réduction, raffinement ; délai 40 jours)",
-      "texte": "Conformément à la directive 2010/63/UE, l'utilisation d'animaux à des fins scientifiques respecte strictement le principe de remplacement, de réduction et de raffinement. L'autorisation de projet est délivrée dans un délai maximal de quarante jours ouvrables sans aucune formalité nationale excédant la directive.",
+      "base": "Dir. 2010/63/UE (3R, comités d'éthique, inspections, délai 40 jours ouvrables)",
+      "texte": "L'utilisation d'animaux à des fins scientifiques respecte les principes de remplacement, de réduction et de raffinement de la directive 2010/63/UE. Le ministre chargé de la recherche est l'autorité compétente au sens de l'article 59 de la directive ; les projets sont évalués par des comités d'éthique en expérimentation animale, et chaque éleveur, fournisseur ou utilisateur dispose d'une structure chargée du bien-être des animaux. L'autorisation de projet est délivrée dans un délai de quarante jours ouvrables à compter de la réception du dossier complet, prolongeable une fois de quinze jours ouvrables par décision motivée, conformément à l'article 41 de la directive. Les établissements font l'objet d'inspections régulières selon l'article 34 de la directive, et les manquements sont punis des sanctions prévues aux articles L. 215-10 et suivants du code rural et de la pêche maritime. Aucune exigence nationale n'excède celles de la directive, sous réserve du maintien des mesures plus protectrices en vigueur au 9 novembre 2010 permis par l'article 2 de la directive.",
       "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
       "sources_ue": [
-        "Dir. 2010/63/UE (Principe des 3R : remplacement, réduction, raffinement ; délai 40 jours)"
+        "Dir. 2010/63/UE (3R, comités d'éthique, inspections, délai 40 jours ouvrables)"
       ],
       "surtranspositions_supprimees": ""
     },
@@ -635,11 +637,11 @@
       "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
       "titre": "Liberté de la fouille de textes et de données (TDM) pour la recherche",
       "nature": "Plancher UE",
-      "base": "Cohérence Code PI minimal (Art. 3 Dir. 2019/790)",
-      "texte": "Les organismes de recherche bénéficient d'une exception impérative de fouille de textes et de données sur toutes les œuvres et bases de données auxquelles ils ont un accès licite.",
+      "base": "Art. 3 & 4 Dir. (UE) 2019/790",
+      "texte": "Les organismes de recherche et institutions du patrimoine culturel peuvent réaliser, à des fins de recherche scientifique, des fouilles de textes et de données sur les œuvres et bases de données auxquelles ils ont un accès licite ; toute stipulation contraire est réputée non écrite. Les copies sont stockées avec un niveau de sécurité approprié, conformément à l'article 3 de la directive (UE) 2019/790. Les fouilles réalisées à d'autres fins sont autorisées sauf opposition exprimée par le titulaire de droits de manière appropriée, conformément à l'article 4 de la directive (UE) 2019/790.",
       "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
       "sources_ue": [
-        "Cohérence Code PI minimal (Art. 3 Dir. 2019/790)"
+        "Art. 3 & 4 Dir. (UE) 2019/790"
       ],
       "surtranspositions_supprimees": ""
     },
@@ -659,21 +661,23 @@
     {
       "num": 30,
       "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
-      "titre": "Reconnaissance mutuelle des avis éthiques européens",
-      "nature": "Souplesse libérale",
-      "base": "Fin des redondances entre comités d'éthique nationaux",
-      "texte": "Une autorisation éthique délivrée dans un autre État membre de l'Union européenne selon les mêmes standards européens est reconnue de plein droit en France.",
+      "titre": "Coopération éthique européenne et essais cliniques",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Règl. (UE) 536/2014 (CTIS) ; Procédure simplifiée 20 jours hors UE",
+      "texte": "Les essais cliniques sont évalués selon la procédure coordonnée et le système d'information prévus par le règlement (UE) n° 536/2014. Pour les recherches non couvertes par un acte de l'Union, l'avis favorable d'un comité d'éthique d'un autre État membre est pris en compte par le comité français, qui statue en procédure simplifiée dans un délai de vingt jours.",
       "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
-      "sources_ue": [],
-      "surtranspositions_supprimees": "Fin des redondances entre comités d'éthique nationaux"
+      "sources_ue": [
+        "Règl. (UE) 536/2014 (CTIS) ; Procédure simplifiée 20 jours hors UE"
+      ],
+      "surtranspositions_supprimees": ""
     },
     {
       "num": 31,
       "livre": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
       "titre": "Interopérabilité des données de recherche (principes FAIR)",
       "nature": "Souplesse libérale",
-      "base": "Partage rapide et reproductibilité scientifique",
-      "texte": "Les jeux de données issus de recherches publiques sont publiés en format ouvert et réutilisable, sous réserve du secret des affaires, de la propriété intellectuelle et de la vie privée.",
+      "base": "Partage rapide, RGPD et loi n° 78-17",
+      "texte": "Les jeux de données issus de recherches publiques sont publiés en format ouvert et réutilisable, sous réserve du secret des affaires, de la propriété intellectuelle et de la vie privée, et dans le respect du règlement (UE) 2016/679 et de la loi n° 78-17 du 6 janvier 1978.",
       "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -695,7 +699,7 @@
       "titre": "Suppression des comités consultatifs redondants de la recherche",
       "nature": "Souplesse libérale",
       "base": "Abrogation des 3 instances théodules (Conseil stratégique, alliances, comités redondants)",
-      "texte": "Le Conseil stratégique de la recherche, les alliances nationales thématiques redondantes et les commissions administratives consultatives institués par le code antérieur sont supprimés.",
+      "texte": "Le Conseil stratégique de la recherche, les alliances nationales thématiques redondantes et les commissions administratives consultatives institués par le code antérieur sont supprimés. Lorsqu'un avis d'un organisme supprimé est requis par un autre texte, il est réputé ne plus être exigé, sauf s'il est imposé par le droit de l'Union, auquel cas le ministre chargé de la recherche est compétent.",
       "titre_section": "Livre III — Science ouverte, données de recherche et éthique au socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": "Abrogation des 3 instances théodules (Conseil stratégique, alliances, comités redondants)"
@@ -727,8 +731,8 @@
       "livre": "Livre IV — Budget, droits acquis et abrogation",
       "titre": "Vote annuel des crédits de recherche en loi de finances",
       "nature": "Constitution",
-      "base": "Art. 14 DDHC ; Art. 34 Const.",
-      "texte": "Les dotations publiques de recherche sont votées chaque année en loi de finances sur une trajectoire pluriannuelle lisible, sans taxes parafiscales affectées hors budget.",
+      "base": "Art. 14 DDHC ; Art. 34 Const. ; LOLF",
+      "texte": "Les dotations publiques de recherche sont votées chaque année en loi de finances sur une trajectoire pluriannuelle lisible, sans taxes parafiscales affectées hors budget, dans la limite des crédits ouverts par les lois de finances.",
       "titre_section": "Livre IV — Budget, droits acquis et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -761,7 +765,7 @@
       "titre": "Interdiction de toute surtransposition UE en matière de recherche",
       "nature": "Plancher UE + Souplesse",
       "base": "Transposition stricte Règl. 2021/695, Dir. 2010/63 et Règl. 2022/868",
-      "texte": "Aucun acte réglementaire ne peut instaurer de procédure d'autorisation ou de restriction scientifique excédant le strict plancher impératif du droit de l'Union européenne.",
+      "texte": "Aucun acte réglementaire ne peut instaurer de procédure d'autorisation ou de restriction de la recherche excédant les exigences du droit de l'Union européenne, à l'exception des mesures nécessaires à sa transposition ou à sa mise en œuvre effective, notamment la désignation des autorités compétentes, les contrôles et les sanctions, et des mesures justifiées par la protection de la santé, de l'ordre public ou de la sécurité nationale.",
       "titre_section": "Livre IV — Budget, droits acquis et abrogation",
       "sources_ue": [
         "Transposition stricte Règl. 2021/695, Dir. 2010/63 et Règl. 2022/868"
@@ -771,10 +775,10 @@
     {
       "num": 40,
       "livre": "Livre IV — Budget, droits acquis et abrogation",
-      "titre": "Recours juridictionnel rapide en quarante-cinq jours",
+      "titre": "Contentieux accéléré en matière scientifique",
       "nature": "Constitution",
-      "base": "Art. 16 DDHC",
-      "texte": "Tout litige relatif à un refus d'autorisation scientifique ou à un brevet public est jugé dans un délai maximal de quarante-cinq jours.",
+      "base": "Art. 16 DDHC ; Délai de 3 mois et saisine d'appel de plein droit",
+      "texte": "Les recours contre les refus d'autorisation de recherche et les décisions relatives à la valorisation des inventions des personnes publiques sont jugés en premier ressort dans un délai de trois mois ; à défaut, la juridiction d'appel est saisie de plein droit. Le référé-suspension leur est applicable sans condition d'urgence lorsque le refus fait obstacle à l'exécution d'un financement déjà attribué.",
       "titre_section": "Livre IV — Budget, droits acquis et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -784,8 +788,8 @@
       "livre": "Livre IV — Budget, droits acquis et abrogation",
       "titre": "Dépénalisation des manquements purement formels",
       "nature": "Constitution + Souplesse",
-      "base": "Art. 8 DDHC",
-      "texte": "Les manquements déclaratifs sans risque pour la sécurité sanitaire ou le bien-être animal relèvent de mises en demeure proportionnées, les peines pénales demeurant réservées aux violations graves.",
+      "base": "Art. 8 DDHC ; Amende administrative plafonnée",
+      "texte": "Le défaut, le retard ou l'inexactitude non intentionnelle d'une déclaration prévue aux articles 13, 16, 20, 21 et 24 donne lieu à une mise en demeure de régulariser dans un délai d'un mois. Le défaut de régularisation peut être sanctionné par une amende administrative d'un montant maximal de 15 000 euros, prononcée après procédure contradictoire et susceptible de recours de plein contentieux. Demeurent applicables les sanctions pénales prévues par le code pénal, le code de la santé publique et le code rural et de la pêche maritime pour les atteintes à la sécurité des personnes, la santé publique ou le bien-être animal.",
       "titre_section": "Livre IV — Budget, droits acquis et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -804,10 +808,10 @@
     {
       "num": 43,
       "livre": "Livre IV — Budget, droits acquis et abrogation",
-      "titre": "Cohérence avec les Codes de l'éducation, de la PI et de la santé minimaux",
+      "titre": "Cohérence inter-codes",
       "nature": "Constitution",
       "base": "Sécurité juridique",
-      "texte": "Les règles relatives aux diplômes universitaires, aux brevets et aux essais cliniques s'articulent directement avec les Codes minimaux de l'éducation, de la propriété intellectuelle et de la santé publique.",
+      "texte": "Les règles relatives aux diplômes, aux inventions et aux recherches impliquant la personne humaine demeurent régies respectivement par le code de l'éducation, le code de la propriété intellectuelle et le code de la santé publique, dans leur rédaction en vigueur.",
       "titre_section": "Livre IV — Budget, droits acquis et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -817,8 +821,8 @@
       "livre": "Livre IV — Budget, droits acquis et abrogation",
       "titre": "Abrogation intégrale des 1 027 articles du Code de la recherche antérieur",
       "nature": "Souplesse libérale",
-      "base": "Simplification radicale : 1 027 articles (123 680 mots) -> 45 articles",
-      "texte": "Les 1 027 articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "base": "Simplification radicale : 1 027 articles (123 680 mots) -> 46 articles",
+      "texte": "Les 1 027 articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.",
       "titre_section": "Livre IV — Budget, droits acquis et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -830,6 +834,17 @@
       "nature": "Souplesse libérale",
       "base": "Application rapide sous 6 mois",
       "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Budget, droits acquis et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre IV — Budget, droits acquis et abrogation",
+      "titre": "Coordination et dispositions transitoires",
+      "nature": "Constitution",
+      "base": "Art. 16 DDHC ; Table de concordance et continuité des EPST",
+      "texte": "I. Les références au code de la recherche figurant dans d'autres textes sont réputées faites aux dispositions correspondantes du présent code ; une table de concordance est publiée au Journal officiel avant l'entrée en vigueur. II. Les dispositions réglementaires prises pour l'application du code antérieur demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur. III. Les établissements publics à caractère scientifique et technologique conservent leur statut jusqu'à l'intervention du décret prévu à l'article 7 ; les procédures disciplinaires, d'évaluation et d'autorisation en cours sont poursuivies selon les règles antérieures.",
       "titre_section": "Livre IV — Budget, droits acquis et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

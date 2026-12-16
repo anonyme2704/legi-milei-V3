@@ -1,18 +1,18 @@
-# Code des douanes minimal (V1.0 — 45 articles)
+# Code des douanes minimal (V2.0 — 47 articles)
 
-- **Remplace** : 1,354 articles (111,742 mots) → **45 articles (1,293 mots)** (`-96.68 %`).
+- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,061 mots)** (`-96.53 %`).
 
 ## Livre I — Application directe du Code des douanes de l'Union et fluidité des échanges
 
 ### Article 1 — Application directe et exclusive du Code des douanes de l'Union (Règl. 952/2013)
 *Plancher UE · Règl. (UE) 952/2013 (Code des douanes de l'Union) ; Abrogation des ~1 200 articles nationaux redondants*
 
-Le régime douanier applicable sur le territoire national est régi directement et exclusivement par le règlement (UE) n° 952/2013 établissant le code des douanes de l'Union (CDU) et ses actes délégués et d'exécution, sans aucune formalité nationale supplémentaire.
+Le régime douanier est régi par le règlement (UE) n° 952/2013 établissant le code des douanes de l'Union et ses actes délégués et d'exécution. Le présent code fixe les seules mesures nationales que ce règlement requiert ou autorise. Il désigne à cette fin la direction générale des douanes et droits indirects comme autorité douanière compétente au sens de l'article 5 du règlement. Un décret en Conseil d'État désigne les bureaux de douane et précise les modalités d'application du présent code.
 
 ### Article 2 — Libre circulation intégrale au sein du marché intérieur européen
 *Plancher UE · Art. 28–36 TFUE ; Suppression des entraves douanières résiduelles intra-UE*
 
-Les marchandises circulent librement sans formalité douanière ni taxe d'effet équivalent entre la France et les autres États membres de l'Union européenne.
+Les marchandises circulent librement sans formalité douanière ni taxe d'effet équivalent entre la France et les autres États membres de l'Union européenne. Cette disposition s'applique sans préjudice du régime des accises prévu par la directive (UE) 2020/262, des contrôles des marchandises soumises à restrictions de circulation par le droit de l'Union et des régimes fiscaux particuliers des collectivités situées hors du territoire fiscal de l'Union, notamment l'octroi de mer (art. 349 TFUE).
 
 ### Article 3 — Dédouanement numérique continu et guichet unique portuaire et aéroportuaire
 *Plancher UE + Souplesse · Compétitivité des ports français (Le Havre/Marseille) face à Rotterdam et Anvers*
@@ -37,7 +37,7 @@ Toute entreprise peut effectuer elle-même ses déclarations en douane ou désig
 ### Article 7 — Autoliquidation généralisée de la TVA à l'importation
 *Souplesse libérale · Neutralité de trésorerie pour les PME importatrices (cohérence CGI minimal)*
 
-La TVA due à l'importation est autoliquidée directement sur la déclaration périodique de TVA sans décaissement immédiat en douane.
+La taxe sur la valeur ajoutée due à l'importation par les assujettis identifiés à la TVA en France est autoliquidée sur leur déclaration de TVA, conformément à l'article 211 de la directive 2006/112/CE. L'administration peut retirer ce bénéfice en cas de manquement grave ou de fraude.
 
 ### Article 8 — Zones franches, entrepôts douaniers et perfectionnement actif simplifiés
 *Plancher UE + Souplesse · Compétitivité industrielle exportatrice*
@@ -47,7 +47,7 @@ L'ouverture d'entrepôts douaniers et le recours aux régimes particuliers du CD
 ### Article 9 — Droit d'être entendu avant toute décision défavorable
 *Plancher UE + Constitution · Règl. (UE) 952/2013, art. 22 § 6 ; Art. 16 DDHC*
 
-Conformément à l'article 22 du règlement (UE) n° 952/2013, aucune décision douanière faisant grief ou redressement ne peut être notifié sans que l'opérateur ait disposé d'un délai de trente jours pour présenter ses observations.
+Conformément à l'article 22 du règlement (UE) n° 952/2013, aucune décision douanière faisant grief ou redressement ne peut être notifié sans que l'opérateur ait disposé d'un délai de trente jours pour présenter ses observations. Ce délai peut être réduit ou écarté dans les cas prévus à l'article 22, paragraphe 6, du règlement (UE) n° 952/2013.
 
 ### Article 10 — Remboursement rapide des droits indûment perçus avec intérêts
 *Plancher UE · Règl. (UE) 952/2013, art. 116*
@@ -62,7 +62,7 @@ Les certificats d'origine et justificatifs douaniers sont établis exclusivement
 ### Article 12 — Suppression des petites taxes douanières sectorielles et droits annexes
 *Constitution + Souplesse · Art. 14 DDHC ; Renvoi exclusif de la fiscalité au CGI minimal*
 
-Toutes les redevances douanières annexes, taxes de francisation disproportionnées et contributions parafiscales figurant dans le code antérieur sont abrogées ; toute imposition relève exclusivement du Code général des impôts minimal voté en loi de finances.
+Les impositions et redevances instituées par le code des douanes antérieur sont abrogées au 1er janvier de l'année suivant l'entrée en vigueur du présent code. Cette abrogation ne joue pas pour celles que la loi de finances de l'année transfère au Code général des impôts.
 
 ### Article 13 — Aide au dédouanement pour les TPE et e-commerçants
 *Souplesse libérale · Interface publique gratuite et transparente*
@@ -109,7 +109,7 @@ Les autorités douanières échangent en temps réel les renseignements utiles �
 ### Article 21 — Surveillance maritime et garde-côtes
 *Ordre public minimal · Protection des eaux territoriales et lutte contre la contrebande maritime*
 
-Les moyens aéromaritimes des douanes concourent à la surveillance des frontières maritimes, à la lutte contre les trafics illicites en mer et au sauvetage maritime.
+Les moyens aéromaritimes des douanes concourent à la surveillance des frontières maritimes, à la lutte contre les trafics illicites en mer et au sauvetage maritime. Les pouvoirs de visite, de poursuite et de saisie en mer s'exercent conformément à la Convention des Nations unies sur le droit de la mer et à l'ordonnance n° 2016-1687 du 8 décembre 2016.
 
 ### Article 22 — Franchises voyageurs claires et alignées sur le droit européen
 *Plancher UE · Transparence pour les voyageurs internationaux*
@@ -119,7 +119,7 @@ Les franchises en valeur et en quantités applicables aux bagages personnels des
 ### Article 23 — Vente ou destruction transparente des marchandises saisies définitivement
 *Souplesse libérale · Affectation budgétaire transparente au budget de l'État*
 
-Les marchandises confisquées par décision judiciaire définitive sont détruites lorsqu'elles sont illicites ou vendues aux enchères publiques au profit du budget général de l'État.
+Les marchandises confisquées par décision judiciaire définitive sont détruites lorsqu'elles sont illicites ou vendues aux enchères publiques au profit du budget général de l'État. La destruction de marchandises saisies avant jugement intervient conformément à l'article 23 du règlement (UE) n° 608/2013 ou à l'article 41-5 du code de procédure pénale, après constat contradictoire et conservation d'échantillons probatoires.
 
 ### Article 24 — Protection des agents des douanes dans l'exercice de leurs missions
 *Ordre public minimal · Protection fonctionnelle et sécurité des agents*
@@ -131,27 +131,27 @@ Les agents des douanes bénéficient de la protection fonctionnelle de l'État e
 ### Article 25 — Encadrement constitutionnel des visites de véhicules et marchandises (CC 2022-1010 QPC)
 *Constitution · Art. 66 Const. ; CC 2022-1010 QPC (Encadrement strict de l'ex-art. 60)*
 
-En dehors des points de passage frontaliers externes, ports et aéroports internationaux, la visite des véhicules, bagages et marchandises par les agents des douanes ne peut intervenir que sur la base d'indices objectifs de fraude ou sur réquisition écrite et limitée dans le temps et l'espace du procureur de la République.
+En dehors des points de passage frontaliers externes, ports et aéroports internationaux, la visite des véhicules, bagages et marchandises par les agents des douanes ne peut intervenir que sur la base d'indices objectifs de fraude ou sur réquisition écrite et limitée dans le temps et l'espace du procureur de la République. La fouille de personnes, le contrôle d'identité et l'inspection des moyens de transport s'exercent dans les conditions et sous les garanties prévues par le code de procédure pénale.
 
 ### Article 26 — Visites domiciliaires uniquement sur ordonnance du juge judiciaire (Art. 66 Const.)
 *Constitution · Art. 66 Const. ; Inviolabilité du domicile et contrôle du JLD*
 
-Toute visite de locaux d'habitation ou professionnels privés par les douanes requiert une ordonnance préalable motivée du juge des libertés et de la détention, exécutée sous son contrôle effectif avec droit à l'assistance d'un avocat.
+Toute visite de locaux d'habitation ou professionnels privés par les douanes requiert une ordonnance préalable motivée du juge des libertés et de la détention, exécutée sous son contrôle effectif avec droit à l'assistance d'un avocat. En cas de flagrant délit douanier, les agents habilités peuvent procéder à la visite immédiate, dans les conditions des articles 56 à 59 du code de procédure pénale, sous le contrôle du procureur de la République.
 
 ### Article 27 — Retenue douanière alignée sur les garanties de la garde à vue
 *Constitution · Art. 66 Const. ; Art. 9 & 16 DDHC*
 
-Toute personne placée en retenue douanière bénéficie dès la première heure des droits de la défense : information immédiate du procureur, assistance d'un avocat, droit au silence et examen médical.
+En cas de flagrant délit douanier puni d'une peine d'emprisonnement, les agents peuvent placer la personne en retenue douanière, après en avoir informé immédiatement le procureur de la République. La durée de la retenue est de vingt-quatre heures au plus. Elle peut être prolongée une fois, pour la même durée, sur autorisation écrite et motivée de ce magistrat. La personne bénéficie dès la première heure des droits prévus aux articles 63-1 à 63-4-3 du code de procédure pénale. La durée de la retenue s'impute sur celle de la garde à vue.
 
 ### Article 28 — Droit à l'erreur douanier et fin de la présomption de culpabilité napoléonienne
 *Constitution + Souplesse · Art. 9 DDHC ; Fin de la pénalisation automatique (99,1 % d'articles sanctionnateurs)*
 
-Toute erreur matérielle de classement tarifaire, de valeur ou d'origine commise de bonne foi par un opérateur sans intention frauduleuse fait l'objet d'une régularisation simple sans amende pénale ni confiscation.
+Lorsqu'un opérateur de bonne foi rectifie spontanément, ou à la première demande de l'administration, une erreur de classement, de valeur ou d'origine, aucune amende ni confiscation n'est encourue. Il acquitte alors les droits dus et l'intérêt de retard. Cette règle ne s'applique pas lorsque l'administration établit une intention frauduleuse ou une récidive dans un délai de trois ans.
 
 ### Article 29 — Proportionnalité stricte des sanctions douanières (Art. 42 CDU & Art. 8 DDHC)
 *Plancher UE + Constitution · Règl. (UE) 952/2013, art. 42 ; Art. 8 DDHC (Fin des amendes à 200-300 % de la valeur)*
 
-Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes confiscatoires multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées.
+Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes confiscatoires multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées. Les manquements non intentionnels aux obligations déclaratives sont punis d'une amende au plus égale au double des droits éludés. Lorsqu'aucun droit n'est éludé, l'amende est comprise entre 150 € et 1 500 € par déclaration.
 
 ### Article 30 — Répression pénale ferme réservée à la contrebande et aux trafics graves
 *Constitution · Ciblage pénal sur les trafiquants organisés*
@@ -161,12 +161,12 @@ Les peines d'emprisonnement et la confiscation des avoirs criminels sont réserv
 ### Article 31 — Transaction douanière transparente et librement consentie
 *Constitution · Art. 16 DDHC ; Fin de la pression transactionnelle opaque*
 
-Toute transaction proposée par l'administration est librement consentie par écrit après délai de réflexion de quinze jours et conseil d'un avocat, sans jamais priver le justiciable de son droit de saisir le juge.
+Toute transaction proposée par l'administration est librement consentie par écrit après délai de réflexion de quinze jours et conseil d'un avocat, sans jamais priver le justiciable de son droit de saisir le juge. La transaction, une fois signée, éteint l'action pour application des sanctions fiscales et, si le procureur de la République y a consenti, l'action publique.
 
-### Article 32 — Droit de recours effectif et délai de jugement de soixante jours
-*Plancher UE + Constitution · Règl. (UE) 952/2013, art. 44 ; Art. 16 DDHC*
+### Article 32 — Droit de recours effectif devant le tribunal judiciaire
+*Plancher UE + Constitution · Règl. (UE) 952/2013, art. 44 & 45 ; Art. 16 DDHC*
 
-Conformément à l'article 44 du règlement (UE) n° 952/2013, toute décision douanière est susceptible d'un recours administratif gratuit puis d'un recours juridictionnel indépendant tranché dans un délai maximal de soixante jours.
+Conformément à l'article 44 du règlement (UE) n° 952/2013, les décisions douanières peuvent faire l'objet d'un recours administratif gratuit puis d'un recours devant le tribunal judiciaire, qui statue dans un délai raisonnable. Le recours n'est suspensif que dans les conditions de l'article 45 du règlement (UE) n° 952/2013.
 
 ### Article 33 — Prescription uniforme de trois ans
 *Plancher UE · Règl. (UE) 952/2013, art. 103*
@@ -176,17 +176,17 @@ L'action en recouvrement de la dette douanière se prescrit par trois ans confor
 ### Article 34 — Droit de communication ciblé et respect du RGPD
 *Constitution · Protection des données des entreprises et particuliers*
 
-Le droit de communication des agents des douanes porte exclusivement sur des données précises liées à un contrôle identifié, dans le strict respect du secret professionnel de l'avocat et du RGPD.
+Le droit de communication des agents des douanes porte exclusivement sur des données précises liées à un contrôle identifié, dans le strict respect du secret professionnel de l'avocat et du RGPD. Le droit de communication peut s'exercer auprès des tiers détenant ces données, notamment les transporteurs, commissionnaires et établissements de crédit, sur demande écrite et motivée. Les données sont conservées pendant la durée strictement nécessaire au contrôle et aux procédures qui en résultent.
 
 ### Article 35 — Mainlevée immédiate contre garantie en cas de litige commercial
 *Plancher UE + Souplesse · Éviter la paralysie de la chaîne logistique d'une entreprise*
 
 En cas de contestation non pénale portant sur l'espèce, l'origine ou la valeur d'une marchandise licite, mainlevée est accordée sans délai contre constitution d'une garantie limitée aux droits contestés.
 
-### Article 36 — Responsabilité financière de l'État en cas de blocage abusif
-*Constitution · Art. 17 DDHC ; Réparation intégrale des marchandises périssables bloquées à tort*
+### Article 36 — Responsabilité financière de l'État en cas de blocage fautif
+*Constitution · Art. 17 DDHC ; Réparation du préjudice direct et certain*
 
-Tout blocage ou saisie reconnu injustifié par le juge ouvre droit à indemnisation intégrale du préjudice commercial et logistique subi par l'opérateur.
+Toute saisie ou tout blocage fautif reconnu par le juge ouvre droit à réparation du préjudice direct et certain. La réparation est réduite ou exclue à proportion de la faute de l'opérateur.
 
 ## Livre IV — Budget, gouvernance et abrogation
 
@@ -208,7 +208,7 @@ Les agréments OEA, décisions RTC/RCO et autorisations d'entrepôts douaniers e
 ### Article 40 — Interdiction de toute surtransposition douanière nationale
 *Plancher UE + Souplesse · Transposition stricte CDU 952/2013, Règl. 2018/1672 et Règl. 608/2013*
 
-Aucun décret ni arrêté ne peut ajouter de formalité, de taxe ou de délai douanier excédant les règlements européens directement applicables.
+Les mesures réglementaires d'application du droit douanier de l'Union et du présent code ne peuvent instituer aucune formalité, taxe ou délai excédant ce qu'exigent ou autorisent ce droit et le présent code.
 
 ### Article 41 — Open data trimestriel des temps de dédouanement et saisies
 *Souplesse libérale · Pilotage de la compétitivité portuaire et de l'efficacité régalienne*
@@ -220,17 +220,27 @@ L'administration publie chaque trimestre en open data les délais moyens de déd
 
 Tous les trois ans, une évaluation indépendante compare la fluidité douanière des ports et aéroports français à celle de leurs principaux concurrents européens.
 
-### Article 43 — Cohérence avec le CGI minimal et le Code de la propriété intellectuelle minimal
+### Article 43 — Cohérence avec le Code général des impôts
 *Constitution · Sécurité juridique*
 
-Les règles fiscales relatives à la TVA et aux accises relèvent exclusivement du Code général des impôts minimal.
+Les règles relatives à la TVA et aux accises relèvent du code général des impôts.
 
 ### Article 44 — Abrogation intégrale des 1 354 articles du Code des douanes antérieur
-*Souplesse libérale · Simplification radicale : 1 354 articles (111 742 mots) -> 45 articles*
+*Souplesse libérale · Simplification radicale : 1 354 articles (111 742 mots) -> 47 articles*
 
-Les 1 354 articles du Code des douanes antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.
+Sous réserve de l'article 47, les dispositions législatives du code des douanes antérieurement en vigueur sont abrogées.
 
 ### Article 45 — Entrée en vigueur
-*Souplesse libérale · Application rapide sous 6 mois*
+*Souplesse libérale · Application sous 18 mois*
 
-Le présent code entre en vigueur six mois après sa promulgation.
+Le présent code entre en vigueur le premier jour du dix-huitième mois suivant sa promulgation.
+
+### Article 46 — Délits douaniers, peines et confiscation
+*Constitution · Art. 8 DDHC ; Art. 34 Const. ; Légalité des délits et des peines*
+
+I. Constitue un délit douanier, puni de trois ans d'emprisonnement et d'une amende comprise entre une et deux fois la valeur de l'objet de la fraude : l'importation, l'exportation ou la détention, sans déclaration ou en violation d'une prohibition, de marchandises prohibées ; toute manœuvre intentionnelle ayant pour objet d'éluder des droits ou taxes, ou d'obtenir indûment un avantage attaché à l'importation ou à l'exportation. II. Les peines sont portées à dix ans d'emprisonnement et à une amende pouvant atteindre cinq fois la valeur de l'objet de la fraude lorsque les faits sont commis en bande organisée ou portent sur des stupéfiants, armes, explosifs, espèces protégées ou marchandises contrefaisantes dangereuses pour la santé ou la sécurité. III. Est puni des peines du II le fait d'apporter son concours à une opération de placement, de dissimulation ou de conversion du produit d'un délit prévu au présent article. IV. Le juge peut prononcer la confiscation de l'objet de la fraude, des moyens de transport et des produits de l'infraction, dans les conditions de l'article 131-21 du code pénal.
+
+### Article 47 — Dispositions transitoires et continuité des missions
+*Constitution · Art. 8 DDHC ; Continuité des poursuites et procédures en cours*
+
+I. Les infractions commises avant l'entrée en vigueur du présent code demeurent poursuivies, jugées et exécutées selon les dispositions antérieures, lorsque les faits restent incriminés par le présent code. La sanction appliquée ne peut toutefois excéder celle prévue par le présent code. II. Les procédures de contrôle, de recouvrement et de contentieux en cours, les actes régulièrement accomplis et les transactions conclues conservent leurs effets. III. Les missions exercées par l'administration des douanes en vertu d'autres codes ou lois sont maintenues jusqu'à leur réattribution expresse par la loi.

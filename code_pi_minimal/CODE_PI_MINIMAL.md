@@ -1,7 +1,7 @@
-# Code de la propriété intellectuelle (CPI) minimal (V1.0 — 55 articles)
+# Code de la propriété intellectuelle (CPI) minimal (V2.0 — 57 articles)
 
 > **Avant (LEGI)** : `1,891` articles · `229,820` mots  
-> **Après (Code minimal)** : **`55` articles** (`-97.09 %`) · **`3,238` mots** (`-98.59 %`)  
+> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,415` mots** (`-98.08 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -9,7 +9,7 @@
 
 ### Article 1 — Principes constitutionnels : propriété, liberté de création et d'innovation *(`Constitution + UE`)*
 
-Les droits de propriété intellectuelle constituent des droits de propriété protégés au titre des articles 2 et 17 de la Déclaration des droits de l'homme et du citoyen. Ils s'exercent dans le respect de la liberté d'expression, de la liberté d'entreprendre, de la concurrence et de la libre circulation des connaissances garanties par les articles 4 et 11 de ladite Déclaration. Tout ce qui n'est pas expressément réservé par un titre ou un droit exclusif appartient au domaine public.
+Les droits de propriété intellectuelle constituent des droits de propriété protégés au titre des articles 2 et 17 de la Déclaration des droits de l'homme et du citoyen. Ils s'exercent dans le respect de la liberté d'expression, de la liberté d'entreprendre, de la concurrence et de la libre circulation des connaissances garanties par les articles 4 et 11 de ladite Déclaration. Ce qui n'est pas protégé par un droit de propriété intellectuelle prévu par le présent code ou par le droit de l'Union européenne est de libre utilisation, sans préjudice de l'application du droit commun de la responsabilité civile, du droit à l'image, des règles relatives aux secrets d'affaires et du droit de la concurrence.
 
 - **Base** : Art. 2, 11 & 17 DDHC (CC 2006-540 DC) ; Dir. 2001/29/CE
 
@@ -21,19 +21,19 @@ L'auteur d'une œuvre de l'esprit originale — constituant la création intelle
 
 ### Article 3 — Droits patrimoniaux exclusifs et épuisement européen *(`UE`)*
 
-L'auteur jouit du droit exclusif d'autoriser ou d'interdire, conformément aux articles 2 à 4 de la directive 2001/29/CE : 1° la reproduction directe ou indirecte, provisoire ou permanente, par quelque moyen et sous quelque forme que ce soit ; 2° la communication au public, y compris la mise à disposition interactive ; 3° la distribution au public de l'original ou de copies. Le droit de distribution est épuisé dans l'Union européenne dès la première vente de l'exemplaire réalisée par le titulaire ou avec son consentement.
+L'auteur jouit du droit exclusif d'autoriser ou d'interdire, conformément aux articles 2 à 4 de la directive 2001/29/CE : 1° la reproduction directe ou indirecte, provisoire ou permanente, par quelque moyen et sous quelque forme que ce soit ; 2° la communication au public, y compris la mise à disposition interactive ; 3° la distribution au public de l'original ou de copies. Le droit de distribution est épuisé dans l'Union européenne dès la première vente de l'exemplaire réalisée par le titulaire ou avec son consentement. L'auteur jouit en outre du droit exclusif d'autoriser ou d'interdire la location et le prêt public de l'original ou de copies, dans les conditions de la directive 2006/115/CE — le prêt public par les bibliothèques étant libre moyennant une rémunération équitable fixée par décret en Conseil d'État — ainsi que des droits de communication par satellite, de retransmission par câble et de retransmission directe, dans les conditions des directives 93/83/CEE et (UE) 2019/789.
 
 - **Base** : Art. 2, 3 & 4 dir. 2001/29/CE
 
 ### Article 4 — Durée de protection harmonisée *(`UE`)*
 
-Les droits patrimoniaux durent toute la vie de l'auteur et soixante-dix ans après le 1er janvier suivant son décès, ou soixante-dix ans après la publication licite pour les œuvres anonymes, pseudonymes ou collectives. À l'expiration de ce délai, l'œuvre entre intégralement et irrévocablement dans le domaine public.
+Les droits patrimoniaux durent toute la vie de l'auteur et soixante-dix ans après sa mort. Pour les œuvres de collaboration, la durée court à compter de la mort du dernier survivant des coauteurs ; pour les œuvres audiovisuelles, à compter de la mort du dernier survivant parmi le réalisateur principal, l'auteur du scénario, l'auteur du dialogue et le compositeur de la musique spécialement créée ; pour les compositions musicales comportant des paroles, à compter de la mort du dernier survivant entre l'auteur des paroles et le compositeur ; pour les œuvres anonymes, pseudonymes ou collectives, elle est de soixante-dix ans après que l'œuvre a été licitement rendue accessible au public. Les délais sont calculés à compter du 1er janvier de l'année civile suivant le fait générateur ; à leur expiration, l'œuvre entre dans le domaine public.
 
 - **Base** : Dir. 2006/116/CE (durée 70 ans post mortem)
 
 ### Article 5 — Droit moral proportionné *(`Souplesse libérale`)*
 
-L'auteur jouit du droit au respect de son nom et de sa qualité, ainsi que du droit de s'opposer à toute déformation ou mutilation de son œuvre préjudiciable à son honneur ou à sa réputation. L'exercice du droit moral ne peut être invoqué de mauvaise foi pour empêcher l'adaptation, la maintenance ou l'exploitation normalement convenue d'une œuvre utilitaire, logicielle ou collective. Le droit de repentir ou de retrait unilatéral après cession est abrogé.
+L'auteur jouit du droit au respect de son nom et de sa qualité, ainsi que du droit de s'opposer à toute déformation ou mutilation de son œuvre préjudiciable à son honneur ou à sa réputation. L'exercice du droit moral ne peut être invoqué de mauvaise foi pour empêcher l'adaptation, la maintenance ou l'exploitation normalement convenue d'une œuvre utilitaire, logicielle ou collective. Le droit de repentir ou de retrait unilatéral après cession est abrogé. Le droit moral est perpétuel, inaliénable et imprescriptible ; il est transmissible à cause de mort aux héritiers ou au légataire désigné par l'auteur.
 
 - **Base** : Art. 6 bis Convention de Berne ; Suppression des blocages abusifs
 
@@ -45,7 +45,7 @@ Conformément à la directive 2009/24/CE, lorsqu'un programme d'ordinateur est c
 
 ### Article 7 — Liberté contractuelle des cessions, licences et créations salariées *(`Souplesse libérale`)*
 
-Tout contrat de cession ou de licence de droits d'auteur est librement négocié par les parties quant à son étendue, sa durée, son territoire et sa rémunération — forfaitaire, proportionnelle ou mixte — sous réserve d'une rémunération appropriée et proportionnée au sens de l'article 18 de la directive (UE) 2019/790. Sauf stipulation contraire, les droits patrimoniaux sur une œuvre créée par un salarié dans le cadre de son contrat de travail sont dévolus à l'employeur dans la mesure nécessaire à son activité. Le formalisme national imposant des mentions détaillées à peine de nullité absolue et l'interdiction générale de cession d'œuvres futures sont abrogés.
+Tout contrat de cession ou de licence de droits d'auteur est librement négocié par les parties quant à son étendue, sa durée, son territoire et sa rémunération — forfaitaire, proportionnelle ou mixte — sous réserve d'une rémunération appropriée et proportionnée au sens de l'article 18 de la directive (UE) 2019/790. Sauf stipulation contraire, les droits patrimoniaux sur une œuvre créée par un salarié dans le cadre de son contrat de travail sont dévolus à l'employeur dans la mesure nécessaire à son activité. Le formalisme national imposant des mentions détaillées à peine de nullité absolue et l'interdiction générale de cession d'œuvres futures sont abrogés. Conformément aux articles 19 à 22 de la directive (UE) 2019/790, l'auteur et l'artiste-interprète bénéficient : 1° d'une information au moins annuelle, actualisée, pertinente et complète sur l'exploitation de leur œuvre ou de leur interprétation et sur les revenus générés ; 2° du droit d'obtenir une rémunération supplémentaire appropriée et juste lorsque la rémunération convenue se révèle exagérément faible par rapport aux revenus ultérieurs tirés de l'exploitation ; 3° du droit de résilier, après mise en demeure restée sans effet dans un délai raisonnable, la cession ou la licence exclusive en cas d'absence d'exploitation. Toute stipulation contraire aux 1° et 2° est inopposable à l'auteur et à l'artiste-interprète ; les 1° à 3° ne s'appliquent pas aux auteurs de programmes d'ordinateur, et les litiges relatifs aux 1° et 2° peuvent être soumis à une procédure volontaire de règlement extrajudiciaire.
 
 - **Base** : Art. 4 DDHC ; Fin du formalisme rigide et du monopole proportionnel
 
@@ -57,7 +57,7 @@ Ne peuvent être interdits par le titulaire du droit d'auteur, conformément à 
 
 ### Article 9 — Fouille de textes et de données (TDM) et liberté d'entraînement IA *(`UE + Souplesse`)*
 
-Conformément aux articles 3 et 4 de la directive (UE) 2019/790, sont libres les reproductions et extractions effectuées aux fins de la fouille de textes et de données (y compris l'entraînement de modèles d'intelligence artificielle) : 1° sans possibilité d'opposition contractuelle pour les organismes de recherche et les institutions du patrimoine culturel sur les œuvres auxquelles ils ont accès de manière licite ; 2° pour tout opérateur économique ou particulier sur les œuvres accessibles de manière licite, sauf lorsque le titulaire a expressément réservé ses droits de manière appropriée et lisible par machine. Aucune redevance ou taxe nationale supplémentaire ne peut être prélevée sur la fouille de textes et de données.
+Conformément aux articles 3 et 4 de la directive (UE) 2019/790, sont libres les reproductions et extractions effectuées aux fins de la fouille de textes et de données (y compris l'entraînement de modèles d'intelligence artificielle) : 1° sans possibilité d'opposition contractuelle pour les organismes de recherche et les institutions du patrimoine culturel sur les œuvres auxquelles ils ont accès de manière licite ; 2° pour tout opérateur économique ou particulier sur les œuvres accessibles de manière licite, sauf lorsque le titulaire a expressément réservé ses droits de manière appropriée et lisible par machine. La fouille de textes et de données ne donne lieu à aucune rémunération au titre du présent code.
 
 - **Base** : Art. 3 & 4 dir. (UE) 2019/790 (DSM)
 
@@ -69,19 +69,19 @@ La reproduction effectuée par une personne physique pour un usage privé et à 
 
 ### Article 11 — Droits voisins des artistes-interprètes, producteurs et radiodiffuseurs *(`UE`)*
 
-Les artistes-interprètes, les producteurs de phonogrammes et de vidéogrammes ainsi que les organismes de radiodiffusion bénéficient des droits exclusifs de fixation, de reproduction, de mise à disposition et de distribution prévus par le droit de l'Union européenne, pour une durée de cinquante ans (soixante-dix ans pour les phonogrammes publiés). Les exceptions prévues aux articles 8 à 10 s'appliquent à l'identique aux droits voisins.
+Les artistes-interprètes, les producteurs de phonogrammes et de vidéogrammes ainsi que les organismes de radiodiffusion bénéficient des droits exclusifs prévus par le droit de l'Union européenne, pour les durées fixées à l'article 3 de la directive 2006/116/CE : cinquante ans, portés à soixante-dix ans à compter de la première publication ou communication au public pour les interprétations fixées sur phonogramme et pour les phonogrammes. Lorsque, au-delà de cinquante ans après sa publication, le producteur ne met pas le phonogramme à disposition du public en quantité suffisante, l'artiste-interprète peut, après mise en demeure restée sans effet pendant un an, résilier le contrat de cession. Pendant la prolongation de la durée de protection, l'artiste-interprète rémunéré forfaitairement a droit à une rémunération annuelle supplémentaire égale à 20 % des recettes du producteur, gérée collectivement. Les exceptions prévues aux articles 8 à 10 et 56 s'appliquent aux droits voisins.
 
 - **Base** : Art. 2 & 3 dir. 2001/29/CE ; Dir. 2006/115/CE
 
 ### Article 12 — Droit voisin des éditeurs de presse au strict plancher UE *(`UE`)*
 
-Les éditeurs de publications de presse bénéficient, pendant deux ans à compter du 1er janvier suivant la publication, des droits de reproduction et de mise à disposition pour l'utilisation en ligne de leurs publications par des prestataires de services de la société de l'information, conformément à l'article 15 de la directive (UE) 2019/790. Ce droit ne s'applique ni aux utilisations privées ou non commerciales, ni aux actes d'hyperliens, ni à l'utilisation de mots isolés ou de très courts extraits.
+Les éditeurs de publications de presse bénéficient, pendant deux ans à compter du 1er janvier suivant la publication, des droits de reproduction et de mise à disposition pour l'utilisation en ligne de leurs publications par des prestataires de services de la société de l'information, conformément à l'article 15 de la directive (UE) 2019/790. Ce droit ne s'applique ni aux utilisations privées ou non commerciales, ni aux actes d'hyperliens, ni à l'utilisation de mots isolés ou de très courts extraits. Les auteurs des œuvres intégrées dans une publication de presse reçoivent une part appropriée des revenus perçus par l'éditeur au titre du présent article.
 
 - **Base** : Art. 15 dir. (UE) 2019/790 (DSM)
 
 ### Article 13 — Plateformes de partage de contenus et exemption des jeunes PME *(`UE + Souplesse`)*
 
-Les fournisseurs de services de partage de contenus en ligne obtiennent une autorisation des titulaires de droits ou démontrent avoir fourni leurs meilleurs efforts pour obtenir une autorisation et empêcher la mise à disposition d'œuvres signalées, conformément à l'article 17 de la directive (UE) 2019/790. Aucune obligation générale de surveillance ne peut leur être imposée. Les nouveaux fournisseurs exerçant depuis moins de trois ans et réalisant un chiffre d'affaires annuel inférieur à dix millions d'euros bénéficient du régime allégé prévu au paragraphe 6 dudit article.
+Les fournisseurs de services de partage de contenus en ligne obtiennent une autorisation des titulaires de droits ; à défaut, ils ne sont exonérés de responsabilité que s'ils démontrent cumulativement, conformément à l'article 17 § 4 de la directive (UE) 2019/790, avoir fourni leurs meilleurs efforts pour obtenir une autorisation, avoir fourni leurs meilleurs efforts pour empêcher la disponibilité des œuvres signalées et avoir agi promptement, dès réception d'une notification suffisamment motivée, pour bloquer l'accès ou retirer les œuvres concernées. Aucune obligation générale de surveillance ne peut leur être imposée. Les nouveaux fournisseurs exerçant depuis moins de trois ans et réalisant un chiffre d'affaires annuel inférieur à dix millions d'euros bénéficient du régime allégé prévu au paragraphe 6 dudit article. La coopération entre fournisseurs et titulaires de droits n'empêche pas la mise à disposition d'œuvres licites, notamment couvertes par les exceptions de citation, critique, revue, caricature, parodie ou pastiche ; les fournisseurs mettent en place un dispositif rapide et efficace de traitement des plaintes et de recours, soumis à un contrôle humain, sans préjudice de la saisine du juge.
 
 - **Base** : Art. 17 dir. (UE) 2019/790 (DSM)
 
@@ -99,7 +99,7 @@ Tout titulaire de droits est libre de confier la gestion de tout ou partie de se
 
 ### Article 16 — Suppression des quotas et régimes spéciaux nationaux redondants *(`Souplesse libérale`)*
 
-Le droit de suite sur les reventes d'œuvres graphiques et plastiques s'applique au strict plancher de la directive 2001/84/CE (plafonné à 12 500 euros par revente). Les commissions administratives paritaires nationales chargées de fixer par voie réglementaire les barèmes de cession ou d'exploitation sont supprimées.
+Le droit de suite sur les reventes d'œuvres graphiques et plastiques s'applique au strict plancher de la directive 2001/84/CE, selon le barème dégressif par tranches et le seuil minimal de prix de vente fixés par décret en Conseil d'État, avec un plafond de 12 500 euros par revente. Les commissions administratives paritaires nationales chargées de fixer par voie réglementaire les barèmes de cession ou d'exploitation sont supprimées.
 
 - **Base** : Simplification normative (droit de suite plafonné UE, fin des commissions administratives)
 
@@ -155,7 +155,7 @@ Tout tiers peut former opposition à un brevet français devant l'INPI dans un d
 
 ### Article 25 — Brevet européen à effet unitaire et Juridiction unifiée du brevet *(`UE`)*
 
-Le brevet européen à effet unitaire régi par le règlement (UE) n° 1257/2012 produit ses effets de plein droit sur le territoire français et relève de la compétence de la Juridiction unifiée du brevet conformément à l'accord international en vigueur.
+Le brevet européen à effet unitaire régi par le règlement (UE) n° 1257/2012 produit ses effets de plein droit sur le territoire français et relève de la compétence de la Juridiction unifiée du brevet conformément à l'accord international en vigueur. Le brevet européen délivré par l'Office européen des brevets désignant la France y produit les mêmes effets qu'un brevet national dans les conditions de la Convention sur le brevet européen, sous réserve de l'interdiction du cumul de protection (art. 139 CBE) et du régime transitoire de dérogation de compétence prévu par l'accord relatif à la Juridiction unifiée du brevet (art. 83).
 
 - **Base** : Règlement (UE) n° 1257/2012 ; Accord JUB
 
@@ -261,27 +261,27 @@ Les topographies originales de produits semi-conducteurs bénéficient d'une pro
 
 ### Article 42 — Protection des secrets d'affaires *(`UE`)*
 
-La protection des savoir-faire et informations commerciales non divulgués (secrets d'affaires) contre l'obtention, l'utilisation et la divulgation illicites s'exerce conformément à la directive (UE) 2016/943 telle que transposée au Code de commerce minimal.
+La protection des savoir-faire et informations commerciales non divulgués (secrets d'affaires) contre l'obtention, l'utilisation et la divulgation illicites s'exerce conformément à la directive (UE) 2016/943 telle que transposée au livre Ier du code de commerce.
 
-- **Base** : Dir. (UE) 2016/943 (renvoi au Code de commerce minimal)
+- **Base** : Dir. (UE) 2016/943 (renvoi au code de commerce)
 
 ## Livre V — Respect des droits, gouvernance et dispositions transitoires
 
 ### Article 43 — Action en contrefaçon et compétence judiciaire *(`UE + Constitution`)*
 
-Toute atteinte portée aux droits exclusifs définis par le présent code constitue une contrefaçon engageant la responsabilité civile de son auteur. Les procédures et mesures de respect des droits sont loyales, équitables, proportionnées et évitent de créer des obstacles au commerce légitime, conformément à l'article 3 de la directive 2004/48/CE. L'action civile se prescrit par cinq ans.
+Toute atteinte portée aux droits exclusifs définis par le présent code constitue une contrefaçon engageant la responsabilité civile de son auteur. Les procédures et mesures de respect des droits sont loyales, équitables, proportionnées et évitent de créer des obstacles au commerce légitime, conformément à l'article 3 de la directive 2004/48/CE. Les actions civiles en contrefaçon relèvent de la compétence exclusive des tribunaux judiciaires spécialisés désignés par voie réglementaire ; elles peuvent être exercées par le titulaire du droit, par le licencié exclusif après mise en demeure restée sans effet ou par un organisme de gestion collective habilité. L'action civile se prescrit par cinq ans.
 
 - **Base** : Art. 3 dir. 2004/48/CE ; Art. 16 DDHC
 
 ### Article 44 — Preuves, saisie-contrefaçon et droit d'information *(`UE`)*
 
-Sur requête motivée appuyée d'éléments de preuve raisonnablement accessibles, le juge judiciaire peut ordonner des mesures rapides et proportionnées de conservation des preuves (saisie-contrefaçon descriptive ou réelle) sous réserve de la protection des informations confidentielles et, le cas échéant, d'une garantie financière. Il peut également ordonner la communication d'informations sur l'origine et les réseaux de distribution des marchandises ou services contrefaisants, conformément à l'article 8 de la directive 2004/48/CE.
+Sur requête motivée appuyée d'éléments de preuve raisonnablement accessibles, le juge judiciaire peut ordonner des mesures rapides et proportionnées de conservation des preuves (saisie-contrefaçon descriptive ou réelle) sous réserve de la protection des informations confidentielles et, le cas échéant, d'une garantie financière. Il peut également ordonner la communication d'informations sur l'origine et les réseaux de distribution des marchandises ou services contrefaisants, conformément à l'article 8 de la directive 2004/48/CE. À défaut pour le requérant de s'être pourvu au fond dans le délai fixé par décret en Conseil d'État, au plus vingt jours ouvrables ou trente-et-un jours calendaires, la saisie-contrefaçon est nulle de plein droit.
 
 - **Base** : Art. 6, 7 & 8 dir. 2004/48/CE
 
 ### Article 45 — Mesures provisoires, injonctions et rappel des circuits commerciaux *(`UE`)*
 
-Le juge peut prononcer en référé toute injonction provisoire destinée à prévenir une atteinte imminente ou à faire cesser une contrefaçon avérée, et au fond ordonner la cessation de l'atteinte sous astreinte, le rappel ou la destruction des produits contrefaisants aux frais du contrevenant, dans le strict respect du principe de proportionnalité et de la liberté d'expression.
+Le juge peut prononcer en référé toute injonction provisoire destinée à prévenir une atteinte imminente ou à faire cesser une contrefaçon avérée, et au fond ordonner la cessation de l'atteinte sous astreinte, le rappel ou la destruction des produits contrefaisants aux frais du contrevenant, ainsi que toute injonction proportionnée à l'encontre des intermédiaires dont les services sont utilisés par un tiers pour porter atteinte à un droit de propriété intellectuelle, conformément à l'article 8 § 3 de la directive 2001/29/CE et à l'article 11 de la directive 2004/48/CE, dans le strict respect de la liberté d'expression. Les mesures provisoires cessent de produire effet si le demandeur ne saisit pas la juridiction au fond dans le délai fixé par décret en Conseil d'État.
 
 - **Base** : Art. 9, 10 & 11 dir. 2004/48/CE
 
@@ -299,7 +299,7 @@ Conformément aux articles 11 et 16 de la Déclaration des droits de l'homme et 
 
 ### Article 48 — Sanctions pénales recentrées sur la contrefaçon commerciale délibérée *(`Souplesse libérale`)*
 
-Seule la contrefaçon délibérée commise à une échelle commerciale ou en bande organisée est passible de sanctions pénales (jusqu'à trois ans d'emprisonnement et 300 000 euros d'amende). Les infractions pénales attachées aux manquements purement formels, contractuels ou non commerciaux sont abrogées.
+Est puni de trois ans d'emprisonnement et de 300 000 euros d'amende le fait de reproduire, représenter, fabriquer, importer, détenir en vue de la vente ou mettre en vente, de manière volontaire et à une échelle commerciale, tout bien, œuvre ou service portant atteinte à un droit exclusif protégé par le présent code. Ces peines sont portées à cinq ans d'emprisonnement et 500 000 euros d'amende lorsque l'infraction est commise en bande organisée au sens du code pénal (art. 132-71), sans préjudice de la responsabilité pénale des personnes morales. Les infractions pénales attachées aux manquements purement formels, contractuels ou non commerciaux sont abrogées.
 
 - **Base** : Art. 8 DDHC (proportionnalité des peines) ; Art. 61 ADPIC
 
@@ -317,13 +317,13 @@ Tout litige patrimonial relatif aux droits de propriété intellectuelle peut ê
 
 ### Article 51 — INPI recentré : guichet numérique unique et open data gratuit *(`Souplesse libérale`)*
 
-L'Institut national de la propriété industrielle (INPI) assure la réception électronique, l'examen, la délivrance et la tenue des registres publics des brevets, marques et dessins ou modèles. L'intégralité des registres, titres, textes de brevets et décisions de l'INPI est publiée gratuitement en données ouvertes librement réutilisables.
+L'Institut national de la propriété industrielle (INPI), établissement public administratif de l'État, assure la réception électronique, l'examen, la délivrance et la tenue des registres publics des brevets, marques et dessins ou modèles. Les procédures administratives d'opposition, de nullité et de déchéance devant l'INPI respectent le principe du contradictoire ; les décisions du directeur général de l'INPI sont susceptibles de recours devant la cour d'appel désignée par voie réglementaire. L'intégralité des registres, titres, textes de brevets et décisions de l'INPI est publiée gratuitement en données ouvertes librement réutilisables.
 
 - **Base** : Modernisation INPI ; Données ouvertes
 
 ### Article 52 — Redevances plafonnées aux coûts et consentement à l'impôt *(`Constitution`)*
 
-Les redevances perçues par l'INPI couvrent exclusivement le coût effectif du service rendu d'enregistrement et de tenue des registres. Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, aucune taxe parafiscale, redevance culturelle obligatoire ou prélèvement sur les œuvres, supports ou modèles d'intelligence artificielle ne peut être institué hors d'une loi de finances.
+Les redevances perçues par l'INPI couvrent le coût effectif du service rendu d'enregistrement, d'examen et de tenue des registres, ainsi que les reversements dus à l'Office européen des brevets en application de la Convention sur le brevet européen (art. 39). Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, toute taxe parafiscale, redevance obligatoire ou prélèvement sur les œuvres, supports ou modèles d'intelligence artificielle ne peut être institué que par la loi, notamment en loi de finances.
 
 - **Base** : Art. 14 DDHC ; Art. 34 Constitution
 
@@ -339,8 +339,20 @@ Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 
 
 - **Base** : Abrogation des 1 891 articles du CPI en vigueur
 
-### Article 55 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
+### Article 55 — Entrée en vigueur et décrets d'application *(`Codification`)*
 
-Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.
+Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation. Des décrets en Conseil d'État précisent ses modalités d'application, notamment les procédures devant l'INPI et les juridictions spécialisées.
 
-- **Base** : Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)
+- **Base** : Art. 34 & 37 Constitution
+
+### Article 56 — Exceptions obligatoires du marché unique numérique *(`UE`)*
+
+Ne peuvent être interdits, dans les conditions prévues par le droit de l'Union européenne : 1° l'utilisation numérique, y compris transfrontière, d'œuvres à des fins exclusives d'illustration de l'enseignement, sous la responsabilité d'un établissement d'enseignement (art. 5 dir. (UE) 2019/790) ; 2° les copies réalisées par les institutions du patrimoine culturel à des fins de conservation (art. 6 de ladite directive) ; 3° l'utilisation des œuvres indisponibles dans le commerce et des œuvres orphelines (art. 8 à 11 de ladite directive et directive 2012/28/UE) ; 4° la réalisation et la diffusion d'exemplaires en format accessible au profit des personnes aveugles, déficientes visuelles ou ayant d'autres difficultés de lecture des textes imprimés (directive (UE) 2017/1564). La reproduction d'une œuvre d'art visuel tombée dans le domaine public n'est pas protégée, sauf si elle constitue elle-même une œuvre originale (art. 14 dir. (UE) 2019/790). Toute stipulation contraire aux 1°, 2° et 4° est inopposable.
+
+- **Base** : Dir. (UE) 2019/790 (art. 5, 6, 8-11, 14) ; Dir. 2012/28/UE ; Dir. (UE) 2017/1564
+
+### Article 57 — Dispositions transitoires et coordination inter-codes *(`Constitution`)*
+
+Les instances judiciaires, procédures d'opposition, de nullité et de déchéance ainsi que les délais de prescription en cours à la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur terme. Les dispositions réglementaires antérieures non contraires au présent code demeurent applicables jusqu'à l'entrée en vigueur des décrets prévus à l'article 55. Les renvois faits par le code de commerce, le code des douanes, le code de la santé publique et le code de procédure civile à des dispositions abrogées par l'article 54 s'entendent comme faits aux dispositions correspondantes du présent code.
+
+- **Base** : Art. 16 DDHC ; Sécurité juridique et continuité des instances

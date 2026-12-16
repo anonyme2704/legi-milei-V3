@@ -1,6 +1,6 @@
-# Code du patrimoine minimal (V1.0 — 50 articles)
+# Code du patrimoine minimal (V2.0 — 52 articles)
 
-- **Remplace** : 1,634 articles (178,752 mots) → **50 articles (1,404 mots)** (`-96.94 %`).
+- **Remplace** : 1,634 articles (178,752 mots) → **52 articles (2,212 mots)** (`-96.82 %`).
 
 ## Livre I — Liberté de propriété, fin du veto ABF et périmètres recentrés
 
@@ -22,12 +22,12 @@ Le périmètre automatique de cinq cents mètres autour des monuments historique
 ### Article 4 — Autorisation de plein droit pour rénovation énergétique et panneaux solaires
 *Souplesse libérale · Fin des blocages ABF sur l'isolation, les menuiseries et le photovoltaïque*
 
-Les travaux de rénovation thermique, de pose de panneaux solaires en toiture, de pompes à chaleur ou de remplacement de menuiseries sur les immeubles situés aux abords d'un monument historique ne peuvent faire l'objet d'aucun refus esthétique administratif.
+Les travaux de rénovation thermique, de pose de panneaux solaires en toiture, de pompes à chaleur ou de remplacement de menuiseries sur les immeubles situés aux abords d'un monument historique ne peuvent être refusés au titre de la protection des abords. Ils restent soumis aux règles de droit commun relatives à la sécurité, à la solidité et à l'urbanisme. Le présent article ne s'applique pas aux immeubles classés eux-mêmes.
 
 ### Article 5 — Délai maximal de trente jours et silence vaut accord
 *Souplesse libérale · Fin des retards de 4 à 6 mois sur les permis de construire*
 
-Tout avis ou autorisation requis au titre du présent code est rendu dans un délai maximal de trente jours. À défaut de réponse expresse dans ce délai, le silence de l'administration vaut accord définitif.
+Tout avis ou autorisation requis au titre du présent code est rendu dans un délai maximal de trente jours. À défaut de réponse expresse dans ce délai, le silence de l'administration vaut accord définitif. Par exception, le silence ne vaut pas accord pour les autorisations régies par le règlement (CE) n° 116/2009 et pour les décisions prises en application des articles 22, 24, 25 et 29.
 
 ### Article 6 — Classement objectif et indemnisation intégrale des servitudes lourdes
 *Constitution · Art. 17 DDHC ; Juste indemnisation des propriétaires*
@@ -67,19 +67,19 @@ Tout refus d'autorisation portant sur un monument classé est jugé par le tribu
 ## Livre II — Archéologie préventive accélérée et fin du monopole INRAP
 
 ### Article 13 — Fin du monopole public de l'INRAP et concurrence libre
-*Souplesse libérale · Ouverture des diagnostics et fouilles aux opérateurs privés certifiés*
+*Souplesse libérale · Ouverture des diagnostics et fouilles aux opérateurs privés agréés*
 
-Le monopole de l'Institut national de recherches archéologiques préventives (INRAP) sur les diagnostics archéologiques est abrogé. Tout maître d'ouvrage choisit librement son opérateur public ou privé certifié sur la base du prix et des délais.
+Le monopole de l'Institut national de recherches archéologiques préventives (INRAP) sur les diagnostics archéologiques est abrogé. Tout maître d'ouvrage choisit librement son opérateur, public ou privé, parmi les opérateurs agréés par l'État pour cinq ans au vu de leur qualification scientifique. Les rapports d'opération et le mobilier archéologique sont remis à l'État.
 
 ### Article 14 — Délais couperets de quarante-cinq et quatre-vingt-dix jours
 *Souplesse libérale · Fin des blocages de chantiers pendant des années*
 
-Tout diagnostic archéologique prescrit est achevé dans un délai maximal de quarante-cinq jours et toute fouille préventive dans un délai maximal de quatre-vingt-dix jours. À l'expiration de ces délais, le chantier démarre de plein droit.
+Sauf décision motivée prise en application de l'article 16, tout diagnostic archéologique prescrit est achevé dans un délai maximal de quarante-cinq jours et toute fouille préventive dans un délai maximal de quatre-vingt-dix jours. À l'expiration de ces délais, le chantier démarre de plein droit.
 
 ### Article 15 — Exemption des logements, PME et abrogation de la redevance (RAP)
 *Souplesse libérale · Suppression de la taxe archéologique sur la construction courante*
 
-Les constructions de maisons individuelles, de logements collectifs en zone déjà urbanisée et de locaux de PME sont dispensées de prescription archéologique préalable ; la redevance d'archéologie préventive (RAP) est abrogée.
+Les constructions de maisons individuelles, de logements collectifs en zone déjà urbanisée et de locaux de PME sont dispensées de prescription archéologique préalable ; la redevance d'archéologie préventive (RAP) est abrogée. Ces dispenses ne s'appliquent pas dans les zones de sensibilité archéologique avérée publiées en application de l'article 19.
 
 ### Article 16 — Financement par l'État des fouilles d'intérêt national majeur
 *Constitution · Art. 17 DDHC ; Fin de la confiscation déguisée des constructeurs*
@@ -99,7 +99,7 @@ Les associations et chercheurs indépendants peuvent conduire des prospections n
 ### Article 19 — Open data intégral de la carte archéologique nationale
 *Souplesse libérale · Transparence foncière avant achat*
 
-La carte des zones de sensibilité archéologique avérée est publiée gratuitement en open data, afin que tout acquéreur connaisse les risques réels avant de signer un acte foncier.
+La carte des zones de sensibilité archéologique avérée est publiée gratuitement en open data, afin que tout acquéreur connaisse les risques réels avant de signer un acte foncier. La publication s'effectue à l'échelle de la zone. La localisation précise des sites et gisements n'est communiquée qu'aux propriétaires, aux maîtres d'ouvrage concernés et aux opérateurs agréés.
 
 ### Article 20 — Suppression des commissions territoriales archéologiques redondantes
 *Souplesse libérale · Abrogation des CTRA*
@@ -107,16 +107,16 @@ La carte des zones de sensibilité archéologique avérée est publiée gratuite
 Les commissions territoriales de la recherche archéologique (CTRA) sont supprimées.
 
 ### Article 21 — Sanction ciblée du pillage de sites classés
-*Constitution · Protection pénale proportionnée*
+*Constitution · Protection pénale proportionnée (Art. 8 DDHC)*
 
-La fouille clandestine et le pillage volontaire sur un site archéologique classé sont pénalement réprimés.
+Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait de réaliser sans autorisation de l'État une fouille ou un sondage destructif sur un immeuble classé, sur un terrain faisant l'objet d'une prescription archéologique ou dans une zone mentionnée à l'article 19, ou de s'approprier les vestiges qui en sont extraits. Ces peines sont portées à cinq ans d'emprisonnement et 75 000 euros d'amende lorsque l'infraction est commise en bande organisée.
 
 ## Livre III — Circulation des biens culturels au strict socle UE
 
 ### Article 22 — Restitution des biens culturels illicitement déplacés (Dir. 2014/60/UE)
 *Plancher UE · Dir. 2014/60/UE (Restitution de biens culturels)*
 
-Conformément à la directive 2014/60/UE, tout État membre peut demander la restitution d'un bien culturel ayant quitté illicitement son territoire dans un délai de trois ans à compter de sa localisation, moyennant une indemnité équitable au possesseur ayant exercé la diligence requise lors de l'acquisition.
+Conformément à la directive 2014/60/UE, le ministre chargé de la culture est l'autorité centrale. L'action en restitution d'un bien culturel classé trésor national par un État membre et ayant quitté illicitement son territoire est portée devant le tribunal judiciaire. Elle se prescrit par trois ans à compter du jour où l'autorité centrale requérante a eu connaissance du lieu où se trouve le bien et de l'identité de son possesseur ou détenteur. Elle se prescrit en tout état de cause par trente ans à compter de la sortie illicite ; ce délai est porté à soixante-quinze ans pour les biens des collections publiques et des inventaires ecclésiastiques. Le possesseur ayant exercé la diligence requise lors de l'acquisition perçoit une indemnité équitable.
 
 ### Article 23 — Exportation hors UE alignée strictement sur le règlement (CE) n° 116/2009
 *Plancher UE + Souplesse · Règl. (CE) 116/2009 ; Abrogation des seuils nationaux plus bas*
@@ -126,17 +126,17 @@ Conformément au règlement (CE) n° 116/2009, seule l'exportation hors du terri
 ### Article 24 — Importation de biens culturels au strict plancher du règlement (UE) 2019/880
 *Plancher UE · Règl. (UE) 2019/880 (Introduction et importation de biens culturels)*
 
-L'introduction et l'importation de biens culturels en provenance de pays tiers sont régies directement et exclusivement par le règlement (UE) 2019/880 sans aucune formalité nationale supplémentaire.
+L'introduction et l'importation de biens culturels en provenance de pays tiers sont régies directement et exclusivement par le règlement (UE) 2019/880 sans aucune formalité nationale supplémentaire. Le ministre chargé de la culture délivre les licences d'importation et reçoit les déclarations prévues par le règlement (UE) 2019/880. L'administration des douanes en assure le contrôle. Les biens introduits en méconnaissance de ce règlement sont des marchandises prohibées au sens de l'article 38 du code des douanes, et les infractions sont punies par l'article 414 du code des douanes.
 
 ### Article 25 — Encadrement strict du refus de sortie pour trésor national (douze mois max)
-*Constitution + Souplesse · Art. 17 DDHC ; Délai réduit de 30 à 12 mois avec achat obligatoire au prix du marché*
+*Constitution + Souplesse · Art. 17 DDHC ; Art. 36 TFUE ; Délai réduit de 30 à 12 mois avec achat obligatoire au prix du marché*
 
-Le refus de sortie d'un trésor national majeur ne peut excéder douze mois. Si l'État ne formule pas d'offre d'achat ferme au prix réel du marché international dans ce délai, le bien circule librement de plein droit.
+Sont des trésors nationaux, au sens de l'article 36 du TFUE : les biens des collections publiques, les biens classés monuments historiques et les biens d'intérêt majeur pour le patrimoine national déclarés tels par arrêté motivé et publié du ministre chargé de la culture. Leur sortie du territoire national, y compris vers un État membre, est subordonnée à une autorisation expresse. Le refus de sortie d'un trésor national majeur ne peut excéder douze mois. Si l'État ne formule pas d'offre d'achat ferme au prix réel du marché international dans ce délai, le bien circule librement de plein droit.
 
 ### Article 26 — Liberté du marché de l'art et certificats délivrés en quinze jours
-*Souplesse libérale · Compétitivité de Paris sur le marché mondial de l'art*
+*Souplesse libérale · Compétitivité de Paris sur le marché mondial de l'art (Règl. 116/2009)*
 
-Les autorisations d'exportation requises par le règlement (CE) n° 116/2009 sont délivrées par voie électronique dans un délai maximal de quinze jours ; le silence vaut accord.
+Les autorisations d'exportation requises par le règlement (CE) n° 116/2009 font l'objet d'une décision expresse, délivrée par voie électronique dans un délai maximal de quinze jours. Le dépassement de ce délai ouvre droit à réparation.
 
 ### Article 27 — Encadrement strict du droit de préemption en vente publique
 *Souplesse libérale · Fin de la préemption imprévisible faussant les enchères*
@@ -149,9 +149,9 @@ L'État ne peut exercer son droit de préemption en vente publique que sur des b
 Les musées publics peuvent librement prêter ou déposer leurs œuvres auprès d'institutions culturelles, fondations et expositions privées présentant les garanties d'assurance et de conservation appropriées.
 
 ### Article 29 — Gestion dynamique des réserves muséales inutilisées
-*Souplesse libérale · Possibilité de céder des œuvres mineures non exposées depuis 30 ans pour restaurer le patrimoine*
+*Souplesse libérale · Possibilité de céder des œuvres non exposées depuis 30 ans pour restaurer le patrimoine*
 
-Par dérogation au principe d'inaliénabilité, un musée public peut, après avis motivé et publicité transparente, céder ou échanger une œuvre mineure non exposée depuis plus de trente ans afin de financer la restauration d'œuvres majeures ou de monuments en péril.
+Par dérogation au principe d'inaliénabilité, un musée public peut céder ou échanger une œuvre si elle n'est pas un trésor national, n'a pas été acquise par don, legs ou avec le concours financier de l'État, et n'a été ni exposée ni prêtée depuis plus de trente ans. La cession ou l'échange est subordonné à l'avis conforme de trois conservateurs extérieurs à l'établissement, à la publication de cet avis trois mois avant la cession, à une offre de priorité aux autres personnes publiques et à un prix au moins égal à la valeur vénale. Le produit est affecté exclusivement à la restauration d'œuvres majeures ou de monuments en péril.
 
 ### Article 30 — Open data gratuit des reproductions d'œuvres du domaine public
 *Plancher UE + Souplesse · Art. 14 Dir. (UE) 2019/790 ; Fin des redevances abusives des musées sur le domaine public*
@@ -213,7 +213,7 @@ Toutes les démarches patrimoniales et demandes de certificats d'exportation UE 
 ### Article 41 — Droit à l'erreur et dépénalisation des travaux mineurs
 *Constitution + Souplesse · Art. 8 DDHC*
 
-Les manquements déclaratifs ou travaux mineurs n'altérant pas la structure d'un monument classé ne relèvent pas du droit pénal mais d'une simple mise en demeure de régularisation.
+Les manquements déclaratifs ou travaux mineurs n'altérant pas la structure d'un monument classé ne relèvent pas du droit pénal mais d'une simple mise en demeure de régularisation. Sont mineurs les travaux d'entretien et de réparation qui n'affectent ni le gros œuvre, ni la structure, ni la couverture, ni les éléments de décor protégés, ni l'aspect extérieur. Le préfet peut prononcer une amende administrative d'un montant maximal de 30 000 euros en cas d'inexécution de la mise en demeure dans le délai imparti, qui ne peut être inférieur à trois mois.
 
 ### Article 42 — Open data intégral des subventions patrimoniales
 *Souplesse libérale · Transparence budgétaire*
@@ -240,12 +240,12 @@ Les autorisations de travaux, fouilles et certificats délivrés avant l'entrée
 ### Article 46 — Interdiction de toute surtransposition UE
 *Plancher UE + Souplesse · Transposition stricte Dir. 2014/60, Règl. 116/2009 et Règl. 2019/880*
 
-Aucun acte réglementaire ne peut instaurer de seuil ou de formalité d'exportation ou d'importation de biens culturels plus restrictif que le droit de l'Union européenne.
+Aucun acte réglementaire ne peut instaurer de seuil ou de formalité d'exportation ou d'importation de biens culturels plus restrictif que le droit de l'Union européenne. Le présent article s'applique sans préjudice de la protection des trésors nationaux prévue à l'article 25.
 
 ### Article 47 — Sanctions pénales ciblées contre le vandalisme et le trafic illicite
-*Constitution · Protection effective du patrimoine majeur*
+*Constitution · Protection effective du patrimoine majeur (Art. 8 DDHC)*
 
-La destruction volontaire d'un monument historique classé et le trafic international organisé de biens culturels volés sont sévèrement réprimés par le juge pénal.
+La destruction, la dégradation ou la détérioration volontaire d'un monument historique classé ou d'un bien culturel est réprimée par l'article 322-3-1 du code pénal ; le vol de biens culturels par l'article 311-4-2 du code pénal ; le recel et le blanchiment de biens culturels par les articles 321-1 et 324-1 du code pénal ; l'exportation ou l'importation en méconnaissance des articles 23 à 25 par l'article 414 du code des douanes.
 
 ### Article 48 — Évaluation triennale publique
 *Souplesse libérale · Mesure des délais et des monuments sauvés*
@@ -253,11 +253,21 @@ La destruction volontaire d'un monument historique classé et le trafic internat
 Tous les trois ans, un rapport public open data mesure la réduction des délais de permis de construire, le coût de l'archéologie préventive et le nombre de monuments historiques restaurés.
 
 ### Article 49 — Abrogation intégrale des 1 634 articles du Code du patrimoine antérieur
-*Souplesse libérale · Simplification radicale : 1 634 articles (178 752 mots) -> 50 articles*
+*Souplesse libérale · Simplification radicale : 1 634 articles (178 752 mots) -> 52 articles*
 
-Les 1 634 articles du Code du patrimoine antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante articles du présent code.
+Les 1 634 articles du Code du patrimoine antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-deux articles du présent code.
 
 ### Article 50 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*
 
 Le présent code entre en vigueur six mois après sa promulgation.
+
+### Article 51 — Coordination inter-codes
+*Constitution · Sécurité juridique ; Cohérence C. urb., C. env., CCH, CGI, C. pén., CG3P*
+
+Les renvois que font le code de l'urbanisme, le code de l'environnement, le code de la construction et de l'habitation, le code général des impôts, le code pénal et le code général de la propriété des personnes publiques à des dispositions abrogées par l'article 49 s'entendent comme faits aux dispositions correspondantes du présent code. Tout accord de l'Architecte des Bâtiments de France requis par ces codes vaut avis simple au sens de l'article 2. Les sites patrimoniaux remarquables, les plans de sauvegarde et de mise en valeur et les périmètres d'abords cessent d'être des servitudes d'utilité publique ; leur mention dans les documents d'urbanisme est réputée non écrite. Les sites classés et inscrits au titre du code de l'environnement ne sont pas affectés. Un décret en Conseil d'État assure la mise en cohérence des dispositions réglementaires dans le délai prévu à l'article 50.
+
+### Article 52 — Continuité et transition
+*Constitution · Art. 16 DDHC ; Continuité des organismes, classements et demandes pendantes*
+
+L'Institut national de recherches archéologiques préventives et les autres organismes créés par des dispositions abrogées sont maintenus ; ils sont régis par le présent code et par leurs statuts. Les classements et inscriptions au titre des monuments historiques en vigueur sont maintenus, sous réserve de l'article 7. Les demandes pendantes à la date d'entrée en vigueur sont instruites selon le présent code, sauf option expresse du demandeur pour le régime antérieur.

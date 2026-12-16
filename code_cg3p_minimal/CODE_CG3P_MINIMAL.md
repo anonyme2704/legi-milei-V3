@@ -1,6 +1,6 @@
-# CG3P minimal (V1.0 — 45 articles)
+# CG3P minimal (V2.0 — 46 articles)
 
-- **Remplace** : 1,127 articles (107,423 mots) → **45 articles (1,293 mots)** (`-96.01 %`).
+- **Remplace** : 1,127 articles (107,423 mots) → **46 articles (2,096 mots)** (`-95.92 %`).
 
 ## Livre I — Inventaire open data, domaine public recentré et cession des biens vacants
 
@@ -14,10 +14,10 @@ Les personnes publiques gèrent leur patrimoine immobilier et mobilier dans l'in
 
 L'État et chaque collectivité territoriale publient en open data, avec mise à jour semestrielle, la liste géolocalisée de tous leurs biens immobiliers, leur surface, leur coût annuel d'entretien et leur taux réel d'occupation.
 
-### Article 3 — Recentrage strict de la définition du domaine public
-*Souplesse libérale · Fin de la domanialité publique par extension bloquant toute cession*
+### Article 3 — Définition du domaine public
+*Constitution + Souplesse · CC 2003-473 DC ; Critères d'affectation au public ou au service public avec aménagement indispensable*
 
-Relèvent exclusivement du domaine public inaliénable et imprescriptible les biens directement affectés à l'usage direct du public (voirie, littoral, cours d'eau domaniaux) ou à un service public régalien essentiel spécialement aménagé. Tous les autres biens, notamment les bureaux administratifs, logements de fonction et réserves foncières, appartiennent de plein droit au domaine privé aliénable.
+Relèvent du domaine public, inaliénable et imprescriptible, les biens d'une personne publique qui sont soit affectés à l'usage direct du public, soit affectés à un service public, pourvu qu'ils fassent dans ce cas l'objet d'un aménagement indispensable à l'exécution des missions de ce service. Les biens qui ne remplissent pas ces conditions, notamment les bureaux administratifs non ouverts au public, les logements de fonction et les réserves foncières, relèvent du domaine privé.
 
 ### Article 4 — Mise en vente obligatoire aux enchères des biens publics vacants depuis dix-huit mois
 *Constitution + Souplesse · CC 86-207 DC (vente au prix du marché) ; Désendettement & création de logements*
@@ -25,14 +25,14 @@ Relèvent exclusivement du domaine public inaliénable et imprescriptible les bi
 Tout immeuble du domaine privé de l'État vacant ou sous-occupé à moins de trente pour cent pendant dix-huit mois consécutifs est mis en vente aux enchères publiques transparentes au prix du marché, le produit étant affecté prioritairement au désendettement de l'État.
 
 ### Article 5 — Déclassement simplifié et anticipé des friches publiques
-*Souplesse libérale · Reconversion rapide des casernes, hôpitaux et bureaux désaffectés en logements*
+*Constitution + Souplesse · Reconversion rapide des casernes, hôpitaux et bureaux désaffectés en logements*
 
-Tout bien cessant d'être affecté à un service public est déclassé par simple acte électronique motivé, y compris de manière anticipée avant libération effective des locaux, afin d'accélérer sa cession ou sa reconversion en logements.
+Tout bien du domaine public qui n'est plus affecté à un service public ou à l'usage direct du public est déclassé par acte administratif motivé, publié sur la plateforme prévue à l'article 29 et susceptible de recours dans les conditions de droit commun. Le déclassement d'un immeuble affecté à un service public peut être prononcé avant sa désaffectation effective lorsque les nécessités du service le justifient. L'acte fixe alors le délai de désaffectation, qui ne peut excéder trois ans, ou six ans en cas d'opération de construction, restauration ou réaménagement. Il est assorti d'une étude d'impact sur la continuité du service. L'acte de cession comporte une clause résolutoire, applicable si la désaffectation n'intervient pas dans ce délai.
 
 ### Article 6 — Liberté de cession des biens des collectivités au prix du marché
-*Constitution · Art. 72 Const. ; Fin de l'avis préalable obligatoire et lent des Domaines sous 500 000 €*
+*Constitution · Art. 72 Const. ; Art. 107-108 TFUE ; Fin de l'avis préalable obligatoire et lent des Domaines sous 500 000 €*
 
-Les collectivités territoriales cèdent librement leurs biens du domaine privé par enchères publiques ou gré à gré au prix du marché ; la consultation préalable du service des Domaines n'est obligatoire qu'au-delà de 500 000 euros et rendue sous trente jours (silence = accord).
+Les collectivités territoriales cèdent librement leurs biens du domaine privé par enchères publiques ou gré à gré au prix du marché ; la consultation préalable du service des Domaines n'est obligatoire qu'au-delà de 500 000 euros et rendue sous trente jours (silence = accord). Toute cession de gré à gré est précédée d'une publicité permettant la manifestation d'offres concurrentes, sauf cession à une autre personne publique ou motif d'intérêt général dûment justifié. En deçà du seuil mentionné au premier alinéa, la valeur vénale est établie par tout expert indépendant ou par référence aux transactions comparables. Une cession à un prix inférieur à la valeur vénale n'est légale que si la délibération ou la décision motive l'intérêt général poursuivi et l'existence de contreparties suffisantes. Elle doit en outre respecter les articles 107 et 108 du TFUE et les règlements d'exemption ou de minimis applicables.
 
 ### Article 7 — Droit de proposition citoyenne ou privée sur les friches publiques vacantes
 *Souplesse libérale · Activation du marché pour valoriser les immeubles publics abandonnés*
@@ -59,10 +59,10 @@ Toute acquisition immobilière publique privilégie l'accord amiable au prix du 
 
 Les droits de préemption des personnes publiques ne peuvent être exercés qu'en vue d'un projet d'équipement public précis et financé, dans un délai couperet d'un mois.
 
-### Article 12 — Fin de la confiscation silencieuse des biens sans maître
-*Constitution · Art. 17 DDHC ; Publicité loyale et restitution garantie aux héritiers*
+### Article 12 — Biens sans maître
+*Constitution · Art. 17 DDHC ; Art. 34 Const. ; Publicité loyale et restitution garantie aux héritiers*
 
-L'incorporation au domaine public d'un bien présumé sans maître requiert une recherche loyale et numérisée des ayants droit ; tout propriétaire ou héritier qui se fait connaître conserve un droit à restitution ou indemnisation intégrale.
+Sont présumés sans maître les biens relevant d'une succession ouverte depuis plus de trente ans sans héritier connu, ainsi que les immeubles sans propriétaire connu pour lesquels la taxe foncière n'a pas été acquittée depuis plus de trois ans. L'incorporation est précédée : 1° d'une recherche des ayants droit, consignée et numérisée ; 2° d'un affichage en mairie et d'une publication sur la plateforme prévue à l'article 29, pendant six mois. Le propriétaire ou ses ayants droit qui se font connaître avant l'expiration du délai de prescription acquisitive obtiennent la restitution du bien. Si le bien a été aliéné ou affecté à un service public, ils obtiennent une indemnité égale à sa valeur vénale au jour de la demande.
 
 ### Article 13 — Dons et legs aux personnes publiques acceptés librement sans lourdeur
 *Souplesse libérale · Déclaration simple et respect strict des volontés du donateur*
@@ -74,7 +74,7 @@ Les dons et legs consentis à l'État, aux communes ou aux hôpitaux sont accept
 ### Article 14 — Mise en concurrence transparente des occupations économiques (Dir. 2006/123/CE art. 12)
 *Plancher UE · Dir. 2006/123/CE, art. 12 (Sélection impartiale et transparente ; CJUE Promoimpresa)*
 
-Conformément à l'article 12 de la directive 2006/123/CE, lorsque le nombre d'autorisations d'occupation économique du domaine public (plages, kiosques, emplacements commerciaux, ports) est limité par la rareté de l'espace, la sélection des titulaires s'effectue selon une procédure impartiale et transparente avec publicité préalable et sans renouvellement automatique.
+Conformément à l'article 12 de la directive 2006/123/CE, lorsque le nombre d'autorisations d'occupation économique du domaine public (plages, kiosques, emplacements commerciaux, ports) est limité par la rareté de l'espace, la sélection des titulaires s'effectue selon une procédure impartiale et transparente avec publicité préalable et sans renouvellement automatique. Le présent article s'applique également aux autorisations limitées en raison de la rareté des ressources naturelles. L'autorisation est délivrée pour une durée limitée et proportionnée à l'amortissement des investissements. Elle ne peut faire l'objet d'un renouvellement automatique ni accorder d'avantage au titulaire sortant ou à des personnes qui lui sont liées.
 
 ### Article 15 — Concessions domaniales alignées sur la directive 2014/23/UE
 *Plancher UE · Dir. 2014/23/UE (Attribution de contrats de concession)*
@@ -91,20 +91,20 @@ Toute occupation privative économique du domaine public donne lieu à une redev
 
 Les personnes publiques peuvent librement consentir des autorisations d'occupation constitutives de droits réels ou des baux emphytéotiques d'une durée pouvant atteindre soixante-dix ans, librement hypothécables pour financer des constructions, énergies ou logements.
 
-### Article 18 — Indemnisation intégrale en cas de résiliation anticipée pour motif d'intérêt général
+### Article 18 — Indemnisation en cas de résiliation anticipée pour motif d'intérêt général
 *Constitution · Art. 17 DDHC ; Confiance des investisseurs sur le domaine public*
 
-Toute résiliation avant terme d'une autorisation ou concession domaniale sans faute du titulaire ouvre droit à indemnisation intégrale des investissements non amortis et du manque à gagner.
+La résiliation avant terme pour motif d'intérêt général d'une concession, d'un bail emphytéotique ou d'une autorisation constitutive de droits réels ouvre droit à l'indemnisation intégrale des investissements non amortis, régulièrement autorisés. L'indemnisation du manque à gagner n'est due que si le titre le stipule ; elle est alors plafonnée par celui-ci. Le retrait des autres autorisations d'occupation, précaires et révocables, n'ouvre droit à indemnité qu'au titre des investissements non amortis expressément autorisés.
 
 ### Article 19 — Simplification des terrasses commerciales et marchés de plein air
 *Souplesse libérale · Soutien aux restaurateurs, cafés et commerçants locaux*
 
-L'autorisation d'installer une terrasse commerciale ou un étal sur la voirie est délivrée par le maire en quinze jours (silence = accord) selon un règlement local simple et transparent.
+L'autorisation d'installer une terrasse commerciale ou un étal sur la voirie est délivrée par le maire en quinze jours (silence = accord) selon un règlement local simple et transparent. Le silence ne vaut pas accord dans les sites patrimoniaux remarquables, les abords des monuments historiques et les espaces protégés, ni lorsque l'occupation compromet la sécurité de la circulation. Tout refus est motivé. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance.
 
 ### Article 20 — Délai maximal de trente jours pour les permissions de voirie (réseaux fibre/énergie)
 *Plancher UE + Souplesse · Cohérence GIA 2024/1309 et CPCE minimal*
 
-Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'énergie ou de bornes de recharge sont accordées dans un délai maximal de trente jours (silence = accord).
+Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'énergie ou de bornes de recharge sont accordées dans un délai maximal de trente jours (silence = accord), dans le respect du règlement (UE) 2024/1309 ; tout refus est motivé et notifié dans ce délai. Le silence ne vaut pas accord dans les sites patrimoniaux remarquables, les abords des monuments historiques et les espaces protégés, ni lorsque l'occupation compromet la sécurité de la circulation. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance.
 
 ### Article 21 — Liberté d'accès gratuit du public au littoral et aux chemins ruraux
 *Ordre public minimal · Préservation du passage piéton sur le rivage de la mer*
@@ -112,9 +112,9 @@ Les permissions de voirie nécessaires au déploiement des réseaux de communica
 Le rivage de la mer demeure librement accessible aux piétons ; les concessions de plages limitées dans le temps préservent l'accès libre du public.
 
 ### Article 22 — Liberté de la propriété publique sur les fréquences et actifs immatériels
-*Souplesse libérale · Cohérence CPCE minimal ; open data gratuit des données publiques*
+*Plancher UE + Souplesse · Dir. (UE) 2018/1972 ; Cohérence CPCE minimal ; open data gratuit des données publiques*
 
-La valorisation des actifs immatériels publics s'effectue dans le respect de la gratuité de principe des données publiques (open data) et du marché secondaire libre des fréquences.
+La valorisation des actifs immatériels publics s'effectue dans le respect de la gratuité de principe des données publiques (open data) et du marché secondaire libre des fréquences, dans le respect de la directive (UE) 2018/1972.
 
 ### Article 23 — Fin de la concurrence déloyale des personnes publiques
 *Constitution · Liberté du commerce et de l'industrie (Art. 4 DDHC)*
@@ -141,7 +141,7 @@ Le Conseil de l'immobilier de l'État et les commissions consultatives domaniale
 ### Article 27 — Liberté de transfert gratuit entre personnes publiques
 *Souplesse libérale · Fluidité des cessions État-communes sans formalisme bloquant*
 
-Les personnes publiques peuvent librement transférer entre elles la propriété de leurs biens par simple convention amiable.
+Les personnes publiques peuvent librement transférer entre elles la propriété de leurs biens par simple convention amiable. Le transfert gratuit n'est permis que si le bien demeure affecté à un service public ou à l'usage direct du public. À défaut, il est consenti à la valeur vénale.
 
 ### Article 28 — Baux commerciaux et d'habitation du domaine privé soumis au droit commun
 *Souplesse libérale · Fin des régimes dérogatoires opaques*
@@ -161,22 +161,22 @@ Dans les départements et régions d'outre-mer, la régularisation et la cession
 ### Article 31 — Fin des logements de fonction de complaisance
 *Souplesse libérale · Logements de fonction réservés aux seules nécessités absolues d'astreinte de sécurité*
 
-La concession gratuite de logement de fonction par une personne publique est strictement limitée aux agents soumis à une astreinte physique immédiate de sécurité ; tous les autres logements sont vendus ou loués au prix du marché.
+La concession gratuite de logement de fonction par une personne publique est strictement limitée aux agents soumis à une astreinte physique immédiate de sécurité ; tous les autres logements sont vendus ou loués au prix du marché. La valeur du marché est établie selon les modalités de l'article 6.
 
 ### Article 32 — Recours juridictionnel unifié et rapide en quarante-cinq jours
 *Constitution · Art. 16 DDHC*
 
-Tout litige relatif à une vente publique, une autorisation d'occupation ou une résiliation domaniale est tranché par le juge dans un délai maximal de quarante-cinq jours.
+Le juge s'efforce de statuer dans un délai de quarante-cinq jours sur tout litige relatif à une vente publique, une autorisation d'occupation ou une résiliation domaniale. Les intéressés peuvent saisir le juge des référés dans les conditions de droit commun.
 
-### Article 33 — Insaisissabilité maintenue pour les seuls biens affectés aux missions régaliennes
-*Constitution · Continuité des services publics essentiels et paiement loyal des créanciers*
+### Article 33 — Insaisissabilité des biens publics et exécution des décisions de justice
+*Constitution · Continuité des services publics et exécution des jugements (loi n° 80-539)*
 
-Les biens directement affectés à une mission régalienne sont insaisissables ; toute créance reconnue par décision de justice définitive contre une personne publique est mandatée automatiquement sous trente jours.
+Les biens des personnes publiques sont insaisissables. Lorsqu'une décision juridictionnelle passée en force de chose jugée condamne une personne publique au paiement d'une somme d'argent, celle-ci est ordonnancée dans un délai de deux mois. À défaut, et si les crédits sont insuffisants, l'autorité de tutelle ou le représentant de l'État procède au mandatement d'office ou à l'inscription d'office des crédits nécessaires.
 
-### Article 34 — Publicité foncière et sécurité des actes notariés
+### Article 34 — Publicité foncière et sécurité des actes notariés et administratifs
 *Constitution · Sécurité des titres de propriété vendus par les personnes publiques*
 
-Les cessions immobilières publiques sont publiées au fichier immobilier dans les mêmes conditions de sécurité juridique que les ventes entre personnes privées.
+Les cessions immobilières publiques sont publiées au fichier immobilier dans les mêmes conditions de sécurité juridique que les ventes entre personnes privées. Les personnes publiques peuvent recevoir et authentifier en la forme administrative les actes concernant leurs droits immobiliers, en vue de leur publication au fichier immobilier.
 
 ### Article 35 — Droit à l'erreur sur les occupations temporaires non frauduleuses
 *Souplesse libérale · Mise en demeure avant sanction*
@@ -208,12 +208,12 @@ Les concessions, baux emphytéotiques et autorisations d'occupation régulièrem
 ### Article 40 — Interdiction de toute surtransposition UE en matière domaniale
 *Plancher UE + Souplesse · Transposition stricte Dir. 2014/23/UE et Dir. 2006/123/CE*
 
-Aucun décret ni arrêté ne peut ajouter de formalité de mise en concurrence ou de servitude domaniale excédant le droit de l'Union européenne.
+Aucun décret ni arrêté ne peut ajouter de formalité de mise en concurrence ou de servitude domaniale excédant les exigences du droit de l'Union européenne, tel qu'interprété par la Cour de justice, sauf motif impérieux d'ordre public, de sécurité ou de protection de l'intégrité du domaine.
 
-### Article 41 — Dépénalisation des manquements formels
-*Constitution · Art. 8 DDHC*
+### Article 41 — Dépénalisation des manquements formels et sanctions pénales définies
+*Constitution · Art. 8 DDHC ; Légalité des délits et des peines*
 
-Les irrégularités purement formelles relèvent de sanctions administratives proportionnées ; les peines pénales sont réservées aux destructions volontaires et occupations frauduleuses organisées.
+Les manquements aux obligations déclaratives, de publicité ou de forme prévues par le présent code, sans atteinte matérielle au domaine, sont punis d'une amende administrative d'un montant maximal de 1 500 euros. Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait de détruire volontairement un bien du domaine public. Encourt les mêmes peines le fait, commis en bande organisée au sens de l'article 132-71 du code pénal, de l'occuper sans titre ou de percevoir une contrepartie pour cette occupation.
 
 ### Article 42 — Cohérence avec le Code de la commande publique minimal et le Code du patrimoine minimal
 *Constitution · Sécurité juridique*
@@ -226,11 +226,16 @@ Les concessions de travaux ou services relèvent du Code de la commande publique
 Tous les trois ans, un rapport public open data mesure le montant cumulé des cessions affectées au désendettement et le nombre de logements créés sur d'anciennes friches publiques.
 
 ### Article 44 — Abrogation intégrale des 1 127 articles du CG3P antérieur
-*Souplesse libérale · Simplification radicale : 1 127 articles (107 423 mots) -> 45 articles*
+*Souplesse libérale · Simplification radicale : 1 127 articles (107 423 mots) -> 46 articles*
 
-Les 1 127 articles du Code général de la propriété des personnes publiques antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.
+Les 1 127 articles du Code général de la propriété des personnes publiques antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*
 
 Le présent code entre en vigueur six mois après sa promulgation.
+
+### Article 46 — Dispositions transitoires
+*Constitution · Sécurité juridique ; Continuité réglementaire et régimes spéciaux*
+
+I. Les dispositions réglementaires prises pour l'application des articles abrogés par l'article 44 demeurent en vigueur jusqu'à leur abrogation expresse, en tant qu'elles ne sont pas contraires au présent code. II. Jusqu'à l'entrée en vigueur des codes auxquels renvoient les articles 15, 28 et 42, les dispositions législatives auxquelles ils se substituent demeurent applicables. III. Les régimes particuliers du domaine public maritime, fluvial, aéroportuaire, culturel et des collectivités d'outre-mer demeurent régis par les textes spéciaux en vigueur, en tant qu'ils ne sont pas contraires au présent code. IV. Jusqu'à la mise en service de la plateforme prévue à l'article 29, fixée par décret au plus tard dix-huit mois après la promulgation, les procédures existantes demeurent applicables.

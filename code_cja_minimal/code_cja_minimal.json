@@ -1,18 +1,18 @@
 {
   "title": "Code de justice administrative (CJA) minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 18:18",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 13:19",
   "before_after": {
     "old_articles": 1279,
-    "new_articles": 45,
-    "articles_reduction_pct": 96.48,
+    "new_articles": 47,
+    "articles_reduction_pct": 96.33,
     "old_words": 110350,
-    "new_words": 1161,
-    "words_reduction_pct": 98.95
+    "new_words": 1752,
+    "words_reduction_pct": 98.41
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 0,
+    "internal_edges": 3,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 4,
@@ -21,10 +21,10 @@
     "eu_flexibilities_used": 8,
     "executable_tests_passed": 6,
     "nature_breakdown": {
-      "Constitution": 19,
+      "Constitution": 21,
       "Constitution + Souplesse": 3,
-      "Souplesse libérale": 19,
-      "Plancher UE + Souplesse": 2,
+      "Souplesse libérale": 18,
+      "Plancher UE + Souplesse": 3,
       "Plancher UE": 2
     }
   },
@@ -222,7 +222,7 @@
       "detail": "Socle UE Justice"
     },
     {
-      "name": "Art.13 à 16: délais 6m/60j, intérêt à agir strict & amende 50 000 € abusif",
+      "name": "Art.13 à 16: délais 6m/60j, intérêt à agir strict & amende 10 000 € abusif",
       "passed": true,
       "detail": "Anti-dilatoire"
     },
@@ -348,7 +348,7 @@
       "titre": "Procédure 100 % numérique et visioconférence (Règl. UE 2023/2844)",
       "nature": "Plancher UE + Souplesse",
       "base": "Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire et de l'accès à la justice)",
-      "texte": "Conformément au règlement (UE) 2023/2844, le dépôt des requêtes, l'échange des mémoires, la notification des décisions et la tenue d'audiences par visioconférence sécurisée s'effectuent par voie électronique sur un portail unique accessible aux citoyens et avocats.",
+      "texte": "Conformément au règlement (UE) 2023/2844, le dépôt des requêtes, l'échange des mémoires, la notification des décisions et la tenue d'audiences par visioconférence sécurisée s'effectuent par voie électronique sur un portail unique accessible aux citoyens et avocats. Le recours à la voie électronique ne peut être imposé aux personnes physiques non représentées par un avocat. Celles-ci peuvent déposer leurs actes sur support papier au greffe. L'audience par visioconférence requiert l'accord de la partie concernée, sauf urgence motivée.",
       "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
       "sources_ue": [
         "Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire et de l'accès à la justice)"
@@ -383,7 +383,7 @@
       "titre": "Délai maximal de jugement de six mois au fond et soixante jours sur projets stratégiques",
       "nature": "Constitution + Souplesse",
       "base": "Art. 16 DDHC ; Art. 6 § 1 CEDH (Délai raisonnable effectif)",
-      "texte": "Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai impératif de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement.",
+      "texte": "Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -391,21 +391,23 @@
     {
       "num": 14,
       "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
-      "titre": "Intérêt à agir strict, personnel et direct (fin des recours militants dilatoires)",
-      "nature": "Souplesse libérale",
-      "base": "Fin du blocage systématique de logements et usines par des tiers sans préjudice direct",
-      "texte": "Nul ne peut contester une autorisation individuelle (permis de construire, autorisation industrielle ou minière) s'il ne justifie d'un intérêt personnel, direct et matériellement affecté par le projet ; les associations créées après le dépôt du projet sont irrecevables.",
+      "titre": "Intérêt à agir strict, personnel et direct (conforme Aarhus)",
+      "nature": "Plancher UE + Souplesse",
+      "base": "Conv. Aarhus art. 9 ; Dir. 2011/92/UE art. 11 ; Fin du blocage systématique par des tiers sans préjudice direct",
+      "texte": "Nul ne peut contester une autorisation individuelle d'urbanisme, industrielle ou minière s'il ne justifie d'un intérêt suffisamment direct et certain, apprécié au regard de l'atteinte portée à ses conditions d'occupation, d'utilisation ou de jouissance. Une association n'est recevable que si ses statuts ont été déposés avant l'affichage ou la publication de la demande. Toutefois, pour les projets soumis à évaluation environnementale ou à autorisation environnementale, les associations agréées de protection de l'environnement et celles qui remplissent les conditions de l'article L. 142-1 du code de l'environnement sont réputées justifier d'un intérêt à agir, conformément à l'article 9 de la convention d'Aarhus et à l'article 11 de la directive 2011/92/UE.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
-      "sources_ue": [],
-      "surtranspositions_supprimees": "Fin du blocage systématique de logements et usines par des tiers sans préjudice direct"
+      "sources_ue": [
+        "Conv. Aarhus art. 9 ; Dir. 2011/92/UE art. 11 ; Fin du blocage systématique par des tiers sans préjudice direct"
+      ],
+      "surtranspositions_supprimees": "Conv. Aarhus art. 9 ; Dir. 2011/92/UE art. 11 ; Fin du blocage systématique par des tiers sans préjudice direct"
     },
     {
       "num": 15,
       "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
-      "titre": "Sanction financière dissuasive des recours abusifs et dilatoires",
+      "titre": "Sanction financière proportionnée des recours abusifs et dilatoires",
       "nature": "Souplesse libérale",
-      "base": "Réparation intégrale du préjudice de retard infligé aux porteurs de projets",
-      "texte": "Tout recours manifestement abusif ou dilatoire tendant à retarder un projet de logement, d'infrastructure ou d'activité économique expose son auteur à une amende civile pouvant atteindre 50 000 euros et à la condamnation automatique à réparer le préjudice financier réel subi par le bénéficiaire.",
+      "base": "Art. 16 DDHC ; Conv. Aarhus art. 9 § 4 ; Réparation du préjudice excessif",
+      "texte": "Le juge peut infliger à l'auteur d'un recours qu'il estime abusif une amende civile d'un montant maximal de 10 000 euros. Lorsque le recours est mis en œuvre dans des conditions excédant la défense de ses intérêts légitimes et causant un préjudice excessif au bénéficiaire d'une autorisation, le juge peut, sur conclusions de ce dernier, condamner son auteur à réparer ce préjudice. Ces sanctions ne peuvent rendre le coût d'un recours en matière environnementale prohibitif.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -484,7 +486,7 @@
       "titre": "Délai de recours uniforme de deux mois",
       "nature": "Constitution",
       "base": "Sécurité juridique et lisibilité",
-      "texte": "Sauf délai plus court prévu par la loi pour les contentieux urgents, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication.",
+      "texte": "Sauf délai plus court prévu par la loi pour les contentieux urgents, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable n'excédant pas un an, sauf circonstances particulières. Un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Les délais se computent conformément aux règles du code de procédure civile.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -494,8 +496,8 @@
       "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "titre": "Instruction contradictoire loyale et délais stricts opposables à l'administration",
       "nature": "Constitution",
-      "base": "Égalité des armes : si l'administration ne répond pas en 30j, elle est réputée acquiescer aux faits",
-      "texte": "L'administration dispose d'un délai strict de trente jours pour produire son mémoire en défense ; à défaut de réponse après mise en demeure, elle est réputée avoir acquiescé aux faits exposés par le requérant.",
+      "base": "Égalité des armes et office du juge",
+      "texte": "L'administration dispose de trente jours pour produire son mémoire en défense. Si elle ne produit pas malgré une mise en demeure, elle est réputée avoir acquiescé aux faits exposés par le requérant, sauf si ces faits sont contredits par les pièces du dossier. Le juge conserve le pouvoir de diriger l'instruction et d'apprécier la légalité de l'acte.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -514,7 +516,7 @@
     {
       "num": 25,
       "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
-      "titre": "Renvoi préjudiciel à la CJUE limité aux questions d'interprétation réellement nouvelles",
+      "titre": "Application du droit de l'Union et renvoi préjudiciel à la CJUE",
       "nature": "Plancher UE",
       "base": "Art. 267 TFUE",
       "texte": "Les juridictions administratives appliquent directement le droit de l'Union européenne et saisissent la Cour de justice de l'Union européenne conformément à l'article 267 du TFUE.",
@@ -536,10 +538,10 @@
     {
       "num": 27,
       "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
-      "titre": "Pouvoir d'injonction et d'astreinte automatique contre l'administration",
+      "titre": "Pouvoir d'injonction et d'astreinte contre l'administration",
       "nature": "Constitution",
       "base": "Art. 16 DDHC ; L'administration doit obéir immédiatement au juge",
-      "texte": "Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours.",
+      "texte": "Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation.",
       "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -594,7 +596,7 @@
       "titre": "Responsabilité financière de l'État pour délai excessif de jugement",
       "nature": "Constitution",
       "base": "Art. 6 § 1 CEDH ; Indemnisation rapide en cas de lenteur anormale",
-      "texte": "Tout dépassement manifestement excessif des délais raisonnables de jugement ouvre droit à réparation forfaitaire rapide au profit du justiciable.",
+      "texte": "Tout dépassement manifestement excessif des délais raisonnables de jugement ouvre droit à réparation forfaitaire rapide au profit du justiciable. La réparation est due par l'État. Elle est demandée au Conseil d'État lorsque le délai excessif est imputable à une juridiction administrative. Un décret en Conseil d'État en fixe le barème.",
       "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -602,10 +604,10 @@
     {
       "num": 33,
       "livre": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
-      "titre": "Effet non suspensif par défaut des recours contre les autorisations privées",
+      "titre": "Caractère non suspensif par défaut des recours",
       "nature": "Souplesse libérale",
-      "base": "Empêcher qu'un simple recours paralyse une entreprise ou un chantier",
-      "texte": "Sauf décision expresse de suspension du juge des référés, un recours n'a pas d'effet suspensif.",
+      "base": "Principe du caractère non suspensif des recours administratifs",
+      "texte": "Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension ordonnée par le juge des référés, le recours dirigé contre une décision administrative n'a pas d'effet suspensif.",
       "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -671,7 +673,7 @@
       "titre": "Continuité des instances en cours",
       "nature": "Constitution",
       "base": "Art. 16 DDHC",
-      "texte": "Les procédures engagées avant l'entrée en vigueur du présent code se poursuivent devant les juridictions saisies avec bénéfice immédiat des délais raccourcis.",
+      "texte": "Les procédures engagées avant l'entrée en vigueur du présent code se poursuivent devant les juridictions saisies avec bénéfice immédiat des délais raccourcis. Les délais nouveaux plus courts courent à compter de l'entrée en vigueur du présent code. Les délais en cours, s'ils expirent plus tôt, restent régis par la loi ancienne.",
       "titre_section": "Livre IV — Gouvernance, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -703,10 +705,10 @@
     {
       "num": 42,
       "livre": "Livre IV — Gouvernance, transition et abrogation",
-      "titre": "Cohérence avec le CRPA minimal et le CESEDA minimal",
+      "titre": "Cohérence avec le CRPA et le CESEDA",
       "nature": "Constitution",
       "base": "Sécurité juridique",
-      "texte": "Les garanties procédurales du présent code s'articulent directement avec le CRPA minimal et le CESEDA minimal.",
+      "texte": "Jusqu'à l'entrée en vigueur des codes simplifiés des relations entre le public et l'administration et de l'entrée et du séjour des étrangers, les dispositions procédurales de ces codes, dans leur rédaction en vigueur, demeurent applicables.",
       "titre_section": "Livre IV — Gouvernance, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -725,10 +727,10 @@
     {
       "num": 44,
       "livre": "Livre IV — Gouvernance, transition et abrogation",
-      "titre": "Abrogation intégrale des 1 279 articles du CJA antérieur",
+      "titre": "Abrogation de la partie législative du CJA antérieur",
       "nature": "Souplesse libérale",
-      "base": "Simplification radicale : 1 279 articles (110 350 mots) -> 45 articles",
-      "texte": "Les 1 279 articles du Code de justice administrative antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.",
+      "base": "Simplification radicale : 1 279 articles (110 350 mots) -> 47 articles",
+      "texte": "Sous réserve de l'article 46, la partie législative des 1 279 articles du code de justice administrative est abrogée et remplacée par le présent code. La partie réglementaire demeure en vigueur jusqu'à l'intervention du décret prévu à l'article 47, en tant qu'elle n'est pas contraire au présent code.",
       "titre_section": "Livre IV — Gouvernance, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -740,6 +742,28 @@
       "nature": "Souplesse libérale",
       "base": "Application rapide sous 6 mois",
       "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Réserve organique et statutaire",
+      "nature": "Constitution",
+      "base": "Ord. 58-1067 (QPC) ; Tribunal des conflits ; Statut des magistrats administratifs",
+      "texte": "Le présent code ne déroge pas aux dispositions de l'ordonnance n° 58-1067 du 7 novembre 1958 relatives à la question prioritaire de constitutionnalité, aux règles relatives au Tribunal des conflits ni aux garanties statutaires des membres du Conseil d'État et des magistrats des tribunaux administratifs et des cours administratives d'appel, qui demeurent régies par les textes qui leur sont propres.",
+      "titre_section": "Livre IV — Gouvernance, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 47,
+      "livre": "Livre IV — Gouvernance, transition et abrogation",
+      "titre": "Mesures d'application, concordance et outre-mer",
+      "nature": "Constitution",
+      "base": "Sécurité juridique ; Continuité réglementaire et statuts organiques outre-mer",
+      "texte": "Un décret en Conseil d'État, publié avant l'entrée en vigueur du présent code et accompagné d'une table de concordance, fixe les règles de compétence, la composition des formations de jugement, l'instruction, la notification et l'exécution, les contentieux fiscal et électoral, les référés spéciaux et l'expertise. Les dispositions législatives particulières à ces contentieux qui figurent dans d'autres codes sont maintenues. Le présent code s'applique outre-mer, sous réserve des statuts organiques de la Nouvelle-Calédonie, de la Polynésie française et des collectivités régies par l'article 74 de la Constitution.",
       "titre_section": "Livre IV — Gouvernance, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

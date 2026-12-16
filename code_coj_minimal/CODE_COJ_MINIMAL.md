@@ -1,6 +1,6 @@
-# COJ minimal (V1.0 — 45 articles)
+# COJ minimal (V2.0 — 45 articles)
 
-- **Remplace** : 986 articles (120,932 mots) → **45 articles (1,076 mots)** (`-95.44 %`).
+- **Remplace** : 986 articles (120,932 mots) → **45 articles (2,247 mots)** (`-95.44 %`).
 
 ## Livre I — Principes constitutionnels, indépendance et accessibilité
 
@@ -9,30 +9,30 @@
 
 La justice judiciaire est rendue au nom du peuple français par des juridictions indépendantes et impartiales, gardiennes de la liberté individuelle et de la propriété privée ; les magistrats du siège sont inamovibles.
 
-### Article 2 — Délai raisonnable effectif et indemnisation en cas de lenteur anormale
+### Article 2 — Délai raisonnable et responsabilité de l'État
 *Constitution · Art. 16 DDHC ; Art. 6 § 1 CEDH ; Responsabilité de l'État pour fonctionnement défectueux*
 
-Les décisions de justice sont rendues dans un délai raisonnable (objectif six mois en matière civile et commerciale courante, trois mois en urgence). Tout dépassement manifestement excessif engage la responsabilité de l'État et ouvre droit à une indemnisation forfaitaire rapide.
+L'État est tenu de réparer le dommage causé par le fonctionnement défectueux du service public de la justice. Sauf dispositions particulières, cette responsabilité est engagée par une faute lourde ou un déni de justice. Constitue un déni de justice le dépassement du délai raisonnable, apprécié au regard de la complexité de l'affaire, du comportement des parties et de l'enjeu du litige. L'action est portée devant le tribunal judiciaire. Une indemnité forfaitaire minimale par mois de dépassement, fixée par décret en Conseil d'État, est allouée sans préjudice de la réparation intégrale du préjudice. Les juridictions s'efforcent de statuer dans un délai de six mois en matière civile et commerciale courante, et de trois mois en référé. Ces délais sont indicatifs.
 
 ### Article 3 — Gratuité du service public de la justice et publicité des audiences
 *Constitution · Art. 16 DDHC*
 
-L'accès aux juridictions judiciaires est gratuit ; les audiences sont publiques sauf protection de la vie privée, des mineurs ou du secret des affaires.
+Le service public de la justice est rendu gratuitement, sous réserve des dépens, des sommes mises à la charge d'une partie en application de l'article 32 et des droits prévus par la loi. Les audiences sont publiques, sauf dans les cas où la loi prévoit qu'elles ont lieu en chambre du conseil ou à huis clos, notamment pour la protection de la vie privée, des mineurs ou du secret des affaires.
 
-### Article 4 — Justice 100 % numérique et visioconférence (Règl. UE 2023/2844)
+### Article 4 — Justice numérique et visioconférence (Règl. UE 2023/2844)
 *Plancher UE + Souplesse · Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire)*
 
-Conformément au règlement (UE) 2023/2844, la saisine, l'échange des pièces, les notifications et la tenue d'audiences par visioconférence sécurisée s'effectuent sur un portail numérique judiciaire unique, interopérable et accessible aux justiciables et avocats.
+Les saisines, échanges de pièces, notifications et convocations s'effectuent sur un portail numérique judiciaire unique, sécurisé et interopérable, obligatoire pour les avocats et les professionnels représentant une partie. La personne physique non représentée conserve la faculté de saisir la juridiction, de recevoir et de transmettre tout acte sur support papier ou auprès d'un service d'accueil. Le juge peut décider de tenir l'audience par visioconférence après avoir recueilli les observations des parties, sous réserve des garanties du contradictoire et de la confidentialité des échanges avec l'avocat. En matière pénale, la visioconférence ne peut être imposée que dans les cas prévus par le code de procédure pénale. Dans les procédures transfrontières, le présent article s'applique conformément au règlement (UE) 2023/2844.
 
 ### Article 5 — Reconnaissance et exécution directes des jugements en Europe (Bruxelles I bis 1215/2012)
 *Plancher UE · Règl. (UE) 1215/2012 (Bruxelles I bis — compétence judiciaire et exécution des décisions)*
 
-Conformément au règlement (UE) n° 1215/2012, les décisions rendues en matière civile et commerciale dans un État membre sont reconnues et exécutoires de plein droit en France sans procédure d'exequatur.
+Conformément au règlement (UE) n° 1215/2012, les décisions rendues dans un autre État membre en matière civile et commerciale sont reconnues sans procédure particulière. Elles sont exécutoires en France sans procédure d'exequatur ni déclaration constatant leur force exécutoire, sur production d'une copie authentique et du certificat prévu à l'article 53 du règlement (UE) n° 1215/2012. Toute partie intéressée peut demander le refus de reconnaissance ou d'exécution pour les motifs énumérés à l'article 45 du règlement (UE) n° 1215/2012, devant la juridiction désignée en application de l'article 75 du règlement (UE) n° 1215/2012.
 
 ### Article 6 — Open data intégral et gratuit des décisions judiciaires
 *Constitution + Souplesse · Prévisibilité du droit et égalité d'accès à la jurisprudence*
 
-L'ensemble des jugements et arrêts rendus par les juridictions judiciaires est publié gratuitement en open data dans les quinze jours suivant leur prononcé, après anonymisation des données personnelles.
+Les décisions rendues publiquement par les juridictions judiciaires sont mises à la disposition du public, à titre gratuit et sous forme électronique, dans un délai de quinze jours suivant leur prononcé. Les nom et prénoms des personnes physiques parties ou tiers sont occultés. Est également occulté tout élément permettant d'identifier ces personnes ou les magistrats et membres du greffe, lorsque sa divulgation porte atteinte à leur sécurité ou au respect de leur vie privée. Les données relatives aux condamnations pénales et aux infractions ne sont traitées que dans les limites de l'article 10 du règlement (UE) 2016/679. Les données d'identité des magistrats et des membres du greffe ne peuvent faire l'objet d'aucune réutilisation ayant pour objet ou pour effet d'évaluer, d'analyser, de comparer ou de prédire leurs pratiques professionnelles réelles ou supposées. Toute violation est punie des peines prévues aux articles 226-18, 226-24 et 226-31 du code pénal. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés, précise les modalités d'occultation.
 
 ### Article 7 — Langage clair et motivation structurée
 *Souplesse libérale · Décisions compréhensibles par les citoyens et chefs d'entreprise*
@@ -44,20 +44,20 @@ Chaque décision judiciaire est rédigée en langage clair, structuré et dépou
 
 Les parties peuvent librement recourir à la médiation, à la conciliation ou à l'arbitrage dans tous les litiges civils, commerciaux et professionnels dont elles ont la libre disposition ; l'accord issu d'une médiation reçoit force exécutoire par simple homologation numérique en quinze jours.
 
-### Article 9 — Autonomie budgétaire et recrutement d'équipes autour du juge
+### Article 9 — Équipes autour du juge et budget opérationnel
 *Souplesse libérale · Libérer les magistrats des tâches administratives par des assistants juridiques*
 
-Chaque président de juridiction gère librement son budget opérationnel et recrute des assistants de justice, juristes et greffiers contractuels afin que les magistrats consacrent l'essentiel de leur temps à juger.
+Dans la limite des crédits votés et selon les règles de la loi organique relative aux lois de finances, les chefs de juridiction disposent d'un budget opérationnel déconcentré. Ils recrutent des juristes assistants et des attachés de justice contractuels. Ces agents prêtent serment, sont tenus au secret professionnel et au secret du délibéré, et sont soumis aux obligations déontologiques des magistrats qu'ils assistent. Les fonctions de greffe sont exercées par des fonctionnaires des greffes, sans préjudice du recours à des agents contractuels dans les conditions du code général de la fonction publique.
 
-### Article 10 — Récusation loyale et déclaration d'intérêts des magistrats
+### Article 10 — Abstention et récusation des magistrats
 *Constitution · Art. 16 DDHC*
 
-Tout magistrat présentant un lien d'intérêt avec une partie ou un litige se déporte immédiatement ; la demande de récusation est tranchée sous quinze jours.
+Le magistrat qui suppose en sa personne une cause de récusation, ou estime en conscience devoir s'abstenir, se fait remplacer sans délai. La récusation peut être demandée pour les causes prévues par la loi, notamment un intérêt personnel à la contestation, un lien de parenté, d'alliance, de subordination ou de conseil avec une partie, une amitié ou une inimitié notoire, ou une connaissance antérieure de l'affaire en une autre qualité. La demande est jugée dans un délai de quinze jours. Elle ne suspend pas l'instance, sauf décision contraire de la juridiction saisie. La décision est susceptible de recours dans les conditions prévues par le code de procédure civile ou le code de procédure pénale. La demande abusive ou dilatoire est passible d'une amende civile.
 
-### Article 11 — Responsabilité personnelle en cas de faute grave caractérisée
+### Article 11 — Responsabilité et discipline des magistrats
 *Constitution · Art. 15 DDHC ; Procédure disciplinaire indépendante devant le CSM*
 
-Les manquements graves d'un magistrat à ses devoirs d'impartialité, de diligence ou de probité relèvent de l'action disciplinaire transparente du Conseil supérieur de la magistrature.
+Les magistrats ne sont responsables de leurs fautes personnelles se rattachant au service public de la justice que sur l'action récursoire de l'État. La discipline des magistrats, y compris la saisine du Conseil supérieur de la magistrature par les justiciables, est régie par l'ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature.
 
 ### Article 12 — Open data mensuel des délais réels de jugement par tribunal
 *Souplesse libérale · Transparence devant les citoyens et pilotage des moyens*
@@ -79,22 +79,22 @@ Les litiges civils et de consommation inférieurs à 10 000 euros sont jugés à
 ### Article 15 — Tribunaux des activités économiques (TAE) spécialisés et compétitifs
 *Souplesse libérale · Attractivité économique de la place judiciaire française*
 
-Les litiges commerciaux, financiers, de concurrence et de procédures collectives relèvent de tribunaux des activités économiques réunissant des juges consulaires élus et des magistrats spécialisés, avec chambres internationales pouvant conduire les débats en anglais.
+Les litiges commerciaux, financiers, de concurrence et de procédures collectives relèvent de tribunaux des activités économiques réunissant des juges consulaires élus et des magistrats spécialisés, avec chambres internationales pouvant conduire les débats en anglais. La composition, l'élection des juges consulaires et la compétence des tribunaux des activités économiques sont régies par le code de commerce. Devant les chambres internationales, les parties peuvent, avec l'accord du juge, produire des pièces non traduites et s'exprimer en anglais. Les actes de procédure et les décisions sont établis en langue française et accompagnés, à la demande d'une partie, d'une traduction.
 
-### Article 16 — Contentieux du travail simplifié et professionnalisé
-*Souplesse libérale · Cohérence Code du travail minimal ; fin des délais prud'homaux de 24 mois*
+### Article 16 — Contentieux du travail
+*Souplesse libérale · Articulation avec le code du travail*
 
-Les litiges individuels du travail sont jugés par une chambre sociale professionnelle et paritaire dans un délai cible de six mois, conformément au Code du travail minimal.
+Les litiges individuels nés du contrat de travail relèvent des conseils de prud'hommes, juridictions paritaires régies par le code du travail, qui s'efforcent de statuer dans un délai de six mois.
 
 ### Article 17 — Juge des libertés et de la détention (JLD) indépendant
 *Constitution · Art. 66 Const.*
 
-Le juge des libertés et de la détention contrôle toute mesure privative de liberté, détention provisoire, rétention, hospitalisation sans consentement ou visite domiciliaire.
+Le juge des libertés et de la détention, magistrat du siège du tribunal judiciaire, statue sur la détention provisoire, la rétention administrative, les soins psychiatriques sans consentement, les visites domiciliaires et toute autre mesure privative ou restrictive de liberté, dans les cas, conditions et délais prévus par le code de procédure pénale, le code de l'entrée et du séjour des étrangers et du droit d'asile, le code de la santé publique et les lois particulières. Ses décisions sont motivées et susceptibles de recours devant le premier président de la cour d'appel ou la chambre de l'instruction.
 
 ### Article 18 — Juridictions pénales criminelles et correctionnelles efficaces
 *Constitution · Cours d'assises, cours criminelles et tribunaux correctionnels*
 
-Les crimes sont jugés par la cour d'assises avec jury populaire ou par la cour criminelle départementale ; les délits sont jugés par le tribunal correctionnel et les contraventions par le tribunal de police.
+Les crimes sont jugés par la cour d'assises avec jury populaire ou par la cour criminelle départementale ; les délits sont jugés par le tribunal correctionnel et les contraventions par le tribunal de police. La composition, la compétence et le fonctionnement de la cour d'assises et de la cour criminelle départementale sont fixés par le code de procédure pénale.
 
 ### Article 19 — Justice des mineurs spécialisée
 *Constitution · PFRLR Justice des mineurs (CC 2002-461 DC)*
@@ -138,15 +138,15 @@ Les conflits de compétence entre l'ordre judiciaire et l'ordre administratif so
 
 En première instance civile, le juge unique statue par défaut, la formation collégiale étant réservée aux affaires complexes ou à la demande motivée d'une partie.
 
-### Article 27 — Encadrement strict des expertises judiciaires (délai max quatre mois)
+### Article 27 — Encadrement des expertises judiciaires (délai max quatre mois)
 *Souplesse libérale · Fin des expertises de 3 ans bloquant les entreprises et familles*
 
-Les experts judiciaires inscrits sur liste ouverte déposent leur rapport dans un délai maximal de quatre mois selon un barème transparent ; tout retard injustifié entraîne réduction d'honoraires.
+Le juge désigne l'expert parmi les personnes inscrites sur les listes dressées par les cours d'appel et par la Cour de cassation, selon des critères de compétence, d'indépendance et de probité fixés par la loi n° 71-498 du 29 juin 1971. Il peut, par décision motivée, désigner toute autre personne. Le rapport est déposé dans le délai fixé par le juge, qui ne peut excéder quatre mois sauf prorogation motivée. Tout retard injustifié entraîne une réduction de la rémunération par le juge qui la fixe, et peut justifier le remplacement de l'expert.
 
-### Article 28 — Exécution provisoire de principe et sanction des appels dilatoires
+### Article 28 — Exécution provisoire et sanction des appels dilatoires
 *Souplesse libérale · Ne plus utiliser l'appel pour retarder le paiement d'une dette reconnue*
 
-Les jugements civils et commerciaux sont exécutoires de plein droit à titre provisoire sauf risque de conséquences manifestement excessives ; tout appel dilatoire est sanctionné par une amende civile et des dommages-intérêts.
+Les décisions de première instance en matière civile et commerciale sont exécutoires de droit à titre provisoire, sauf disposition légale ou réglementaire contraire, notamment en matière d'état des personnes, ou décision motivée du juge l'écartant, en tout ou partie, lorsqu'elle est incompatible avec la nature de l'affaire. Le premier président peut en arrêter l'exécution en cas de moyen sérieux d'annulation ou de réformation, si l'exécution risque d'entraîner des conséquences manifestement excessives. L'expulsion d'un local d'habitation demeure soumise aux délais et garanties du code des procédures civiles d'exécution. L'appel abusif ou dilatoire peut être sanctionné d'une amende civile, dont le plafond est fixé par décret en Conseil d'État, sans préjudice de dommages-intérêts.
 
 ### Article 29 — Greffes numérisés et open data des registres publics
 *Souplesse libérale · Fin des rentes opaques sur les extraits Kbis et actes judiciaires*
@@ -163,10 +163,10 @@ Les justiciables aux ressources modestes bénéficient d'une aide juridictionnel
 
 Les voies d'accès latérales à la magistrature sont élargies aux professionnels du droit expérimentés sur critères objectifs de compétence.
 
-### Article 32 — Remboursement réaliste des frais d'avocat de la partie gagnante
-*Constitution · Principe du perdant-payeur effectif*
+### Article 32 — Remboursement encadré des frais exposés
+*Constitution · Principe du perdant-payeur modulé par l'équité*
 
-La partie qui succombe rembourse à la partie gagnante ses frais réels et raisonnables d'avocat et de procédure.
+En matière civile et commerciale, le juge condamne la partie tenue aux dépens à payer à l'autre partie les frais d'avocat et de procédure réellement exposés, dans la limite de ce qui est justifié et raisonnable. Il tient compte de l'équité et de la situation économique de la partie condamnée. Pour les mêmes considérations, il peut réduire cette somme ou dire n'y avoir lieu à condamnation. Les droits du bénéficiaire de l'aide juridictionnelle sont régis par l'article 37 de la loi n° 91-647 du 10 juillet 1991.
 
 ### Article 33 — Sécurité des audiences et protection des magistrats et auxiliaires
 *Ordre public minimal · Sérénité des débats judiciaires*
@@ -181,12 +181,12 @@ Les juridictions d'outre-mer organisent librement des audiences foraines et visi
 ### Article 35 — Coopération judiciaire européenne directe
 *Plancher UE · Exécution directe des mandats, preuves et décisions UE*
 
-Les juridictions judiciaires coopèrent directement par voie électronique avec les juridictions des autres États membres.
+Les juridictions judiciaires coopèrent directement par voie électronique avec les juridictions des autres États membres. Cette coopération s'effectue conformément aux règlements (UE) 2020/1783, 2020/1784 et 2023/2844.
 
 ### Article 36 — Question prioritaire de constitutionnalité (QPC)
 *Constitution · Art. 61-1 Const.*
 
-Toute QPC sérieuse est transmise sans délai à la Cour de cassation conformément à la loi organique.
+La juridiction saisie d'une question prioritaire de constitutionnalité statue sans délai sur sa transmission à la Cour de cassation, dans les conditions prévues aux articles 23-1 à 23-3 de la loi organique issue de l'ordonnance n° 58-1067 du 7 novembre 1958 sur le Conseil constitutionnel.
 
 ## Livre IV — Budget, transition et abrogation
 
@@ -198,12 +198,12 @@ Les moyens humains, immobiliers et numériques de l'autorité judiciaire sont vo
 ### Article 38 — Continuité des procédures et décisions en cours
 *Constitution · Art. 16 DDHC*
 
-Les instances en cours devant les juridictions judiciaires se poursuivent sans interruption.
+Les instances introduites avant l'entrée en vigueur du présent code se poursuivent devant la juridiction saisie, qui demeure compétente, selon les règles de procédure applicables à la date de sa saisine. En cas de suppression ou de fusion d'une juridiction, les procédures pendantes sont transférées de plein droit, dans l'état où elles se trouvent, à la juridiction qui lui succède. Ce transfert s'opère sans frais ni renouvellement des actes régulièrement accomplis.
 
-### Article 39 — Interdiction de toute surtransposition UE en matière de coopération judiciaire
-*Plancher UE + Souplesse · Strict alignement Règl. 2023/2844 et Règl. 1215/2012*
+### Article 39 — Renvois inter-codes et table de concordance
+*Constitution · Sécurité juridique — Coordination inter-codes*
 
-Aucun acte réglementaire ne peut freiner la numérisation judiciaire ni la reconnaissance mutuelle des jugements européens.
+Dans tous les codes et lois en vigueur, les références aux dispositions abrogées du code de l'organisation judiciaire sont remplacées par les références aux dispositions correspondantes du présent code, selon la table de concordance annexée à la présente loi. Une ordonnance prise dans les conditions de l'article 38 de la Constitution assure dans un délai de douze mois l'actualisation des renvois législatifs.
 
 ### Article 40 — Carte judiciaire transparente adaptée aux flux réels
 *Souplesse libérale · Implantation fondée sur les volumes d'affaires et l'accès numérique*
@@ -225,12 +225,12 @@ Les règles de procédure civile et pénale s'articulent directement avec l'orga
 
 Les dispositions statutaires des magistrats relevant de la loi organique en vertu de l'article 64 de la Constitution demeurent régies par celle-ci.
 
-### Article 44 — Abrogation intégrale des 986 articles du COJ antérieur
+### Article 44 — Abrogation ciblée du COJ antérieur et maintien des règles législatives de compétence
 *Souplesse libérale · Simplification radicale : 986 articles (120 932 mots) -> 45 articles*
 
-Les 986 articles du Code de l'organisation judiciaire antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.
+Sous réserve du maintien en vigueur des dispositions législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception non reprises au présent code, les 986 articles du Code de l'organisation judiciaire antérieurement en vigueur sont abrogés et remplacés par les quarante-cinq articles du présent code.
 
 ### Article 45 — Entrée en vigueur
-*Souplesse libérale · Application rapide sous 6 mois*
+*Souplesse libérale · Transition sécurisée sous 18 mois*
 
-Le présent code entre en vigueur six mois après sa promulgation.
+Le présent code entre en vigueur dix-huit mois après sa promulgation. Ses modalités d'application et de déploiement numérique sont fixées par décret en Conseil d'État.

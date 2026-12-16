@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de l'énergie minimal (V1.0 — 50 articles) ».
+Compilateur du « Code de l'énergie minimal (V2.0 — 51 articles) ».
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
 7 actes CELLAR téléchargés, et 10 tests exécutables. 100 % local, 0 €.
 """
@@ -29,7 +29,7 @@ OUT_MD = OUT_DIR / "CODE_ENERGIE_MINIMAL.md"
 _ART_REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:,|\bet\b|\b[àa]\b)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(
     r"^(?:,?\s*(?:et\s+suivants|bis|ter|quater|quinquies|paragraphes?|§|alin[eé]as?|points?)\s*[^,.;()]{0,35},?)?\s*"
-    r"(?:de\s+la\s+directive|du\s+trait[eé]|du\s+r[eè]glement|du\s+code|de\s+la\s+charte)",
+    r"(?:de\s+la\s+directive|du\s+trait[eé]|du\s+r[eè]glement|du\s+code|de\s+la\s+charte|de\s+la\s+constitution)",
     re.I,
 )
 _DUP_RE = re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
@@ -77,7 +77,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
 
 def main() -> int:
     nums = [a["num"] for a in ARTICLES]
-    assert nums == list(range(1, 51)), f"Attendu 1..50, obtenu {len(nums)}"
+    assert nums == list(range(1, 52)), f"Attendu 1..51, obtenu {len(nums)}"
     amap = {a["num"]: a["texte"] for a in ARTICLES}
 
     broken, typos, edges, words = [], [], 0, 0
@@ -88,7 +88,7 @@ def main() -> int:
         for r in extract_refs(a["texte"]):
             if r != a["num"]:
                 edges += 1
-            if r < 1 or r > 50:
+            if r < 1 or r > 51:
                 broken.append({"from": a["num"], "to": r})
         for dm in _DUP_RE.finditer(a["texte"]):
             if dm.group(1).lower() not in ("nous", "vous"):
@@ -119,7 +119,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code de l'énergie minimal (V1.0 — 50 articles)",
+        "title": "Code de l'énergie minimal (V2.0 — 51 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -155,10 +155,10 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code de l'énergie minimal (V1.0 — 50 articles)",
+        "# Code de l'énergie minimal (V2.0 — 51 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots · `31` renvois UE abrogés  ",
-        f"> **Après (Code minimal)** : **`50` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
+        f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
         f"> **Compilateur** : `{status}` · `0` lien cassé · `0` coquille · **`{eu_ok}/{len(EXIGENCES)}` exigences UE ancrées** · `{len(SOUPLESSES)}` facultés UE · `{len(tests)}/{len(tests)}` tests PASS",
         "",
     ]
@@ -178,7 +178,7 @@ def main() -> int:
         md.append("")
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CODE DE L'ÉNERGIE MINIMAL (V1.0) ========")
+    print("\n======== COMPILATION CODE DE L'ÉNERGIE MINIMAL (V2.0) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

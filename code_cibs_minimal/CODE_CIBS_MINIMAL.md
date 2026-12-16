@@ -1,13 +1,13 @@
-# CIBS minimal (V1.0 — 45 articles)
+# CIBS minimal (V2.0 — 47 articles)
 
-- **Remplace** : 1,500 articles (97,897 mots) → **45 articles (1,130 mots)** (`-97.0 %`).
+- **Remplace** : 1,500 articles (97,897 mots) → **47 articles (2,113 mots)** (`-96.87 %`).
 
 ## Livre I — Fin des petites taxes sectorielles et principes constitutionnels
 
-### Article 1 — Consentement à l'impôt et fin de la prolifération des taxes indirectes
+### Article 1 — Champ et consentement à l'impôt
 *Constitution · Art. 13 & 14 DDHC ; Art. 34 Constitution*
 
-Conformément aux articles 13 et 14 de la Déclaration de 1789, seules les accises harmonisées imposées par le droit de l'Union européenne (énergie, alcools et tabacs) peuvent être perçues sur les biens et services en dehors de la TVA.
+Le présent code régit les accises harmonisées par le droit de l'Union européenne sur les produits énergétiques, l'électricité, l'alcool, les boissons alcooliques et les tabacs manufacturés. Les impositions sur les biens et services qui ne sont pas des accises harmonisées sont abrogées dans les conditions des articles 2 à 4 et 44, à l'exception de la TVA, de l'octroi de mer (article 37), du prélèvement sur les jeux (article 35) et des impositions des collectivités territoriales régies par leur code propre.
 
 ### Article 2 — Abrogation du malus automobile CO2/poids et des surtaxes véhicules
 *Souplesse libérale · Fin des malus confiscatoires jusqu'à 70 000 € sur les véhicules familiaux et utilitaires*
@@ -24,10 +24,10 @@ Les taxes nationales sur les billets d'avion (taxe de solidarité et surtaxes d'
 
 L'ensemble des petites taxes comportementales et sectorielles sur l'alimentation, les boissons non alcoolisées, les spectacles, la publicité, les produits de la mer, les engrais et les services numériques nationaux non harmonisés est intégralement abrogé.
 
-### Article 5 — Fin de toute taxe affectée hors budget de l'État
+### Article 5 — Affectation budgétaire des accises
 *Constitution · Art. 14 DDHC ; Universalité budgétaire en loi de finances*
 
-L'intégralité du produit des accises européennes est versée au budget général de l'État voté chaque année en loi de finances, sans affectation opaque à des agences ou fonds sectoriels.
+Le produit des accises est affecté au budget général de l'État, sous réserve des affectations décidées par une loi de finances ou une loi de financement de la sécurité sociale dans les conditions prévues par la loi organique relative aux lois de finances.
 
 ### Article 6 — Unification complète du recouvrement au sein de la DGFiP
 *Souplesse libérale · Un seul interlocuteur fiscal pour toutes les entreprises (cohérence CGI & Douanes minimaux)*
@@ -42,17 +42,17 @@ Chaque facture d'électricité, de gaz ou de carburant affiche distinctement le 
 ### Article 8 — Neutralité concurrentielle et absence de distorsion
 *Constitution · Égalité devant l'impôt (Art. 13 DDHC)*
 
-Aucune accise ne peut créer de discrimination entre opérateurs privés et publics.
+Les tarifs et exonérations du présent code s'appliquent dans les mêmes conditions aux opérateurs publics et privés placés dans une situation identique au regard de l'objet de l'accise.
 
-### Article 9 — Rescrit accise opposable en trente jours (silence = accord)
+### Article 9 — Rescrit accise opposable en trente jours
 *Souplesse libérale · Sécurité juridique pour les producteurs, viticulteurs et énergéticiens*
 
-Tout opérateur peut solliciter un rescrit sur le tarif ou l'exonération applicable ; le silence de l'administration au-delà de trente jours vaut accord définitif.
+Tout opérateur peut solliciter un rescrit sur le tarif ou l'exonération applicable à une situation de fait exactement décrite. À défaut de réponse dans un délai de trente jours, la position de l'opérateur est opposable à l'administration jusqu'à sa révocation expresse, qui ne vaut que pour l'avenir. Le rescrit tacite ne peut faire naître une exonération non prévue par le droit de l'Union européenne.
 
 ### Article 10 — Droit à l'erreur accise de bonne foi
 *Constitution · Art. 8 DDHC ; Fin des pénalités à 80 % pour erreur de classement*
 
-Toute erreur matérielle de déclaration d'accise commise de bonne foi ouvre droit à régularisation simple sans amende pénale ni majoration punitive.
+Est de bonne foi l'opérateur qui commet pour la première fois une erreur matérielle ou une méconnaissance d'une règle applicable à sa situation et la régularise spontanément ou à la première demande. La preuve de la mauvaise foi incombe à l'administration. La régularisation donne lieu au paiement des droits et de l'intérêt de retard, à l'exclusion de toute amende ou majoration. Le présent article ne s'applique pas en cas de manœuvres frauduleuses, d'abus de droit, d'opposition à contrôle ou des infractions mentionnées à l'article 32.
 
 ### Article 11 — Open data trimestriel des recettes d'accises
 *Souplesse libérale · Art. 15 DDHC*
@@ -69,7 +69,7 @@ Conformément à la directive (UE) 2020/262, la production, la détention, la ci
 ### Article 13 — Entrepôt fiscal simplifié et circulation informatisée (EMCS)
 *Plancher UE · Dir. (UE) 2020/262 art. 15 & 20 (Entrepositaire agréé & EMCS)*
 
-L'agrément d'entrepositaire agréé est délivré par voie numérique en quinze jours (silence = accord) ; la circulation en suspension de droits s'effectue par document administratif électronique (EMCS) sans formalité papier.
+L'agrément d'entrepositaire agréé est délivré par décision expresse de l'administration dans un délai de quinze jours à compter du dépôt d'une demande complète par voie numérique. À défaut, le demandeur peut saisir le supérieur hiérarchique, qui statue sous huit jours. La circulation en suspension de droits et la circulation des produits mis à la consommation dans un autre État membre s'effectuent exclusivement par le système informatisé (EMCS) prévu par la directive (UE) 2020/262.
 
 ### Article 14 — Exigibilité claire lors de la mise à la consommation
 *Plancher UE · Dir. 2020/262 art. 6*
@@ -79,42 +79,42 @@ Les droits d'accise deviennent exigibles au moment de la mise à la consommation
 ### Article 15 — Taxation de l'énergie et de l'électricité au strict plancher UE (Dir. 2003/96/CE)
 *Plancher UE + Souplesse · Dir. 2003/96/CE (Taxation des produits énergétiques et de l'électricité)*
 
-Conformément à la directive 2003/96/CE, les taux nationaux d'accise sur l'électricité, le gaz naturel et les carburants sont ramenés aux niveaux minima de taxation prévus par la directive, en supprimant toute surtaxe nationale additionnelle.
+Les tarifs d'accise sur les produits énergétiques et l'électricité sont égaux aux niveaux minima de taxation fixés à l'annexe I de la directive 2003/96/CE, dans sa rédaction en vigueur au 1er janvier de l'année d'imposition, distinctement pour les usages professionnels et non professionnels. Un tableau récapitulatif en euros figure en annexe de chaque loi de finances initiale. Toute modification de ces minima est applicable au 1er janvier suivant son entrée en vigueur.
 
-### Article 16 — Exonération maximale de l'électricité industrielle, agricole et des data centers
-*Plancher UE + Souplesse · Dir. 2003/96/CE art. 14 & 17 (Exonération procédés métallurgiques, électrolyse, industrie électro-intensive)*
+### Article 16 — Exonérations industrielles et entreprises grandes consommatrices d'énergie
+*Plancher UE + Souplesse · Dir. 2003/96/CE art. 2 § 4 & 17 (Exonération procédés métallurgiques, électrolyse, industrie électro-intensive)*
 
-Les exonérations et réductions maximales autorisées par la directive 2003/96/CE (procédés métallurgiques, chimiques, électrolyse, entreprises grandes consommatrices d'énergie et agriculture) s'appliquent de plein droit sans dossier bureaucratique annuel.
+I. Sont exclus du champ de l'accise, conformément à l'article 2, paragraphe 4, de la directive 2003/96/CE, les produits énergétiques à double usage, ceux utilisés dans les procédés métallurgiques, d'électrolyse et minéralogiques, ainsi que l'électricité utilisée principalement pour la réduction chimique, l'électrolyse et les procédés métallurgiques. II. Les entreprises grandes consommatrices d'énergie au sens de l'article 17, paragraphe 1, point a), de la même directive bénéficient du tarif réduit qui y est prévu. Ce tarif est accordé sur déclaration unique valable jusqu'à modification de la situation, dans le respect des conditions prévues par cet article et du règlement (UE) n° 651/2014.
 
 ### Article 17 — Abrogation de la composante carbone nationale (TICPE carbone)
 *Souplesse libérale · Pouvoir d'achat des automobilistes et fin de la double pénalisation hors ETS*
 
 La composante carbone nationale additionnelle intégrée aux taxes sur les carburants et combustibles de chauffage est abrogée.
 
-### Article 18 — Exonération de l'autoconsommation électrique et des énergies décarbonées
-*Plancher UE + Souplesse · Dir. 2003/96/CE art. 15 ; Soutien à l'autoconsommation des particuliers et PME*
+### Article 18 — Exonération de l'autoconsommation électrique et des énergies renouvelables
+*Plancher UE + Souplesse · Dir. 2003/96/CE art. 15 & 21 ; Soutien à l'autoconsommation des particuliers et PME*
 
-L'électricité produite et autoconsommée par les particuliers, agriculteurs et entreprises ainsi que l'électricité d'origine nucléaire ou renouvelable bénéficient du taux minimal européen ou de l'exonération prévue par l'article 15 de la directive 2003/96/CE.
+Sont exonérées : 1° l'électricité produite à partir de sources renouvelables, au sens de l'article 15, paragraphe 1, point b), de la directive 2003/96/CE ; 2° l'électricité autoconsommée par les petits producteurs, au sens de l'article 21, paragraphe 5, de la même directive. Les exonérations prévues aux 1° et 2° sont prouvées par garantie d'origine ou par comptage. L'électricité d'origine nucléaire est soumise au tarif prévu à l'article 15.
 
 ### Article 19 — Exonération complète du gazole agricole, pêche et maritime
-*Plancher UE + Souplesse · Compétitivité de l'agriculture et de la pêche françaises*
+*Plancher UE + Souplesse · Dir. 2003/96/CE art. 14 § 1 c) & 15 § 3 ; Compétitivité de l'agriculture et de la pêche françaises*
 
-Les carburants utilisés pour les travaux agricoles, forestiers, la pêche professionnelle et la navigation maritime bénéficient des exonérations ou taux réduits maximaux autorisés par la directive 2003/96/CE, appliqués directement à la pompe sans avance de trésorerie.
+Sont exonérés les produits énergétiques fournis pour la navigation maritime dans les eaux de l'Union, y compris la pêche, à l'exclusion de la navigation de plaisance privée (article 14, paragraphe 1, point c), de la directive 2003/96/CE). Les produits utilisés pour les travaux agricoles, horticoles, piscicoles et forestiers bénéficient d'un tarif nul (article 15, paragraphe 3, de la directive 2003/96/CE). Ces régimes s'appliquent à la livraison, au moyen de produits marqués.
 
 ### Article 20 — Exonération de l'aviation commerciale internationale et des biocarburants
-*Plancher UE · Dir. 2003/96/CE art. 14 § 1 b) & art. 16*
+*Plancher UE · Dir. 2003/96/CE art. 14 § 1 b) & art. 16 ; Dir. (UE) 2018/2001*
 
-Le carburant utilisé pour la navigation aérienne commerciale et les biocarburants durables bénéficient des exonérations et allègements prévus par la directive 2003/96/CE.
+Est exonéré le carburéacteur fourni pour la navigation aérienne autre que l'aviation de tourisme privée, dans les conditions de l'article 14, paragraphe 1, point b), et paragraphe 2, de la directive 2003/96/CE. Les biocarburants satisfaisant aux critères de durabilité de la directive (UE) 2018/2001 bénéficient d'un tarif réduit fixé en loi de finances, dans les conditions de l'article 16 de la directive 2003/96/CE, sans surcompensation des surcoûts de production.
 
 ### Article 21 — Suppression des taxes locales additionnelles opaques sur l'électricité
 *Souplesse libérale · Unification et baisse de la facture électrique des ménages et artisans*
 
-Les surtaxes locales additionnelles empilées sur les factures d'électricité sont supprimées et compensées aux collectivités par la dotation globale unique du CGCT minimal.
+Les surtaxes locales additionnelles empilées sur les factures d'électricité sont supprimées et compensées aux collectivités par la dotation globale unique du CGCT minimal. La compensation est égale au produit perçu l'année précédant l'abrogation, indexée sur la dotation globale de fonctionnement, et inscrite en loi de finances jusqu'à l'entrée en vigueur du dispositif de dotation qui s'y substitue.
 
 ### Article 22 — Achat transfrontalier libre des particuliers dans l'Union européenne
 *Plancher UE · Dir. 2020/262 art. 32 (Acquisitions par les particuliers pour besoins propres)*
 
-Conformément à la directive (UE) 2020/262, les produits soumis à accise acquis par un particulier dans un autre État membre pour ses besoins propres et transportés par lui-même circulent librement sans nouvelle taxe en France.
+Les produits soumis à accise acquis et transportés par un particulier pour ses besoins propres, droits acquittés dans l'État membre d'acquisition, ne sont pas taxés en France. Les quantités indicatives retenues sont celles de l'article 32 de la directive (UE) 2020/262 : 800 cigarettes, 400 cigarillos, 200 cigares et 1 kg de tabac ; 10 litres de boissons spiritueuses et 20 litres de produits intermédiaires ; 90 litres de vin, dont 60 litres au plus de vin mousseux ; 110 litres de bière. Au-delà, la destination commerciale peut être établie par l'administration au vu de l'ensemble des circonstances.
 
 ### Article 23 — Remboursement rapide des accises trop perçues en trente jours
 *Souplesse libérale · Trésorerie des entreprises exportatrices*
@@ -124,7 +124,7 @@ Tout remboursement d'accise sur produits exportés ou exonérés est versé sous
 ### Article 24 — Suppression des cautions bancaires disproportionnées pour PME entrepositaires
 *Souplesse libérale · Allègement de trésorerie pour vignerons, brasseurs et distributeurs*
 
-Les petites exploitations viticoles, brasseries artisanales et PME entrepositaires sont dispensées de caution bancaire lourde en l'absence d'incident fiscal.
+Les petites exploitations viticoles, brasseries artisanales et PME entrepositaires sont dispensées de caution bancaire lourde en l'absence d'incident fiscal. La dispense porte sur la garantie d'entrepôt. Elle est sans effet sur la garantie de circulation en suspension de droits exigée par la directive (UE) 2020/262.
 
 ### Article 25 — Déclaration récapitulative unique trimestrielle pour petits producteurs
 *Souplesse libérale · Fin des déclarations mensuelles papier complexes*
@@ -134,49 +134,49 @@ Les petits producteurs d'alcool ou d'énergie déposent une déclaration numéri
 ### Article 26 — Suppression des formalités archaïques de capsules représentatives de droits (CRD)
 *Souplesse libérale · Modernisation de la filière viticole française*
 
-L'obligation nationale archaïque d'apposer des capsules représentatives de droits (CRD) sur les bouteilles de vin et spiritueux est supprimée au profit de la traçabilité électronique.
+L'obligation nationale archaïque d'apposer des capsules représentatives de droits (CRD) sur les bouteilles de vin et spiritueux est supprimée au profit de la traçabilité électronique. La preuve de l'acquittement des droits en circulation est apportée par le document électronique de suivi ou par l'enregistrement dans le registre de l'entrepositaire.
 
 ## Livre III — Alcools, tabacs et lutte contre la contrebande
 
 ### Article 27 — Accises sur les vins, bières et spiritueux au taux compétitif européen
-*Plancher UE + Souplesse · Taux zéro maintenu sur les vins tranquilles (autorisé UE) et taux réduits petits brasseurs/distillateurs*
+*Plancher UE + Souplesse · Dir. 92/84/CEE & Dir. 92/83/CEE ; Taux zéro vins tranquilles et réduction 50 % petits producteurs*
 
-Les vins tranquilles bénéficient du taux minimal européen nul ou symbolique, et les petites brasseries et distilleries indépendantes bénéficient de la réduction maximale de 50 % autorisée par le droit de l'Union européenne.
+Le tarif d'accise sur les vins tranquilles et mousseux est nul (directive 92/84/CEE). Les produits intermédiaires, bières et alcool éthylique sont soumis aux tarifs fixés en loi de finances, qui ne peuvent être inférieurs aux minima de la directive 92/84/CEE. Les petites brasseries et petites distilleries indépendantes, au sens et dans les limites de production des articles 4 et 22 de la directive 92/83/CEE, bénéficient d'un tarif réduit de 50 %.
 
 ### Article 28 — Accises sur les tabacs calibrées pour assécher le marché noir
-*Plancher UE · Respect des minima UE tout en évitant la contrebande frontalière de masse*
+*Plancher UE · Dir. 2011/64/UE ; Respect des minima UE tout en évitant la contrebande frontalière de masse*
 
-Les droits d'accise sur les tabacs manufacturés respectent les minima européens et sont fixés en loi de finances de manière à limiter l'écart de prix alimentant la contrebande et les réseaux criminels.
+Les droits d'accise sur les tabacs manufacturés respectent les minima européens et sont fixés en loi de finances de manière à limiter l'écart de prix alimentant la contrebande et les réseaux criminels. Ces tarifs respectent les minima de la directive 2011/64/UE, notamment, pour les cigarettes, 60 % du prix moyen pondéré de vente au détail et au moins 90 euros par 1 000 unités.
 
-### Article 29 — Exemption fiscale des produits de sevrage et vapotage sans tabac
-*Souplesse libérale · Santé publique rationnelle : ne pas surtaxer les alternatives moins nocives*
+### Article 29 — Exemption fiscale du vapotage sans tabac
+*Souplesse libérale · Dir. 2014/40/UE ; Ne pas surtaxer les alternatives sans tabac*
 
-Les dispositifs de vapotage sans tabac destinés au sevrage tabagique ne font l'objet d'aucune accise nationale punitive hors obligation européenne.
+Les produits du vapotage ne contenant pas de tabac, au sens de la directive 2014/40/UE, ne sont soumis à aucune accise.
 
 ### Article 30 — Fin des taxes affectées à la Sécurité sociale hors budget transparent
-*Constitution · Art. 14 DDHC ; Clarté fiscale totale*
+*Constitution · Art. 14 DDHC ; Clarté fiscale totale et compensation Sécurité sociale*
 
-Les cotisations comportementales additionnelles empilées sur les alcools et tabacs sont fusionnées dans le tarif unique voté en loi de finances.
+Les cotisations comportementales additionnelles empilées sur les alcools et tabacs sont fusionnées dans le tarif unique voté en loi de finances. La perte de recettes en résultant pour les régimes obligatoires de sécurité sociale est compensée intégralement par l'État, dans les conditions de l'article L. 131-7 du code de la sécurité sociale.
 
 ### Article 31 — Traçabilité électronique anti-contrefaçon du tabac (Dir. 2014/40/UE)
 *Plancher UE · Lutte contre les usines clandestines de cigarettes*
 
 Les produits du tabac respectent les dispositifs européens de traçabilité afin de lutter efficacement contre les trafics illicites.
 
-### Article 32 — Tolérance zéro pénale contre la contrebande organisée d'alcools et tabacs
-*Ordre public minimal · Répression criminelle des trafics organisés (cohérence Code des douanes minimal)*
+### Article 32 — Répression proportionnée de la contrebande organisée d'alcools et tabacs
+*Ordre public minimal · Répression pénale proportionnée des trafics organisés (Charte UE art. 49)*
 
-La fabrication clandestine et le trafic organisé en bande de tabacs ou alcools de contrebande sont sévèrement réprimés avec confiscation des avoirs criminels.
+La fabrication clandestine, la détention et le transport en bande organisée de tabacs ou d'alcools de contrebande sont punis des peines prévues par le code des douanes pour la contrebande de marchandises fortement taxées. Le juge peut prononcer la confiscation des avoirs, dans les conditions de l'article 131-21 du code pénal, de façon proportionnée à la gravité des faits.
 
 ### Article 33 — Liberté de vente à distance intra-UE conforme à la directive 2020/262
-*Plancher UE · Dir. 2020/262 art. 44 ; Guichet numérique simple pour e-commerce viticole*
+*Plancher UE · Dir. 2020/262 art. 36 & 44 ; Guichet numérique simple pour e-commerce viticole*
 
-Les vignerons et producteurs français peuvent expédier leurs produits aux particuliers dans toute l'Union européenne via un guichet fiscal simplifié sans représentant fiscal coûteux.
+Les ventes à distance de produits soumis à accise vers un autre État membre sont taxées dans l'État membre de destination, conformément à la directive (UE) 2020/262. Pour les ventes à destination de la France, le vendeur établi dans un autre État membre peut acquitter les droits directement par voie électronique, sans représentant fiscal.
 
 ### Article 34 — Franchise des alcools industriels, médicaux et cosmétiques dénaturés
-*Plancher UE · Exonération intégrale de l'alcool utilisé dans l'industrie, la pharmacie et la parfumerie*
+*Plancher UE · Dir. 92/83/CEE art. 27 ; Règl. (CE) n° 3199/93*
 
-L'alcool utilisé dans la fabrication de médicaments, cosmétiques, parfums, arômes ou procédés industriels est intégralement exonéré de droits d'accise.
+Est exonéré l'alcool totalement dénaturé selon les prescriptions de l'Union, ainsi que l'alcool dénaturé ou utilisé, sous contrôle, pour la fabrication de médicaments, cosmétiques, parfums, arômes ou à des fins industrielles. Ces exonérations s'appliquent dans les conditions de l'article 27 de la directive 92/83/CEE et du règlement (CE) n° 3199/93.
 
 ### Article 35 — Suppression des redevances sur les jeux et paris redondantes avec l'IS
 *Souplesse libérale · Fiscalité simple et lisible votée en loi de finances*
@@ -208,7 +208,7 @@ Tous les agréments d'entrepositaire et exonérations acquis demeurent pleinemen
 ### Article 40 — Interdiction de toute surtransposition UE en matière d'accises
 *Plancher UE + Souplesse · Transposition stricte Dir. 2020/262 et Dir. 2003/96/CE*
 
-Aucun décret ni arrêté ne peut créer de formalité d'accise excédant les directives européennes.
+Aucun décret ni arrêté ne peut créer de formalité d'accise excédant les directives européennes, sous réserve des mesures nécessaires à l'exécution des obligations de contrôle et de traçabilité résultant du droit de l'Union.
 
 ### Article 41 — Recours juridictionnel unifié en soixante jours
 *Constitution · Art. 16 DDHC*
@@ -226,11 +226,21 @@ Tous les trois ans, un bilan public open data mesure le gain de pouvoir d'achat 
 Les règles relatives à la TVA, à l'IR et à l'IS relèvent du CGI minimal et les droits de douane du Code des douanes minimal.
 
 ### Article 44 — Abrogation intégrale des 1 500 articles du CIBS antérieur
-*Souplesse libérale · Simplification radicale : 1 500 articles (97 897 mots) -> 45 articles*
+*Souplesse libérale · Simplification radicale : 1 500 articles (97 897 mots) -> 47 articles*
 
-Les 1 500 articles du Code des impositions sur les biens et services antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.
+Les 1 500 articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. Une table de concordance est publiée au Journal officiel en même temps que le présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application dès la prochaine loi de finances*
 
 Le présent code entre en vigueur au 1er janvier suivant sa promulgation.
+
+### Article 46 — Dispositions transitoires
+*Constitution · Sécurité juridique ; Continuité tarifaire et transfert DGDDI vers DGFiP*
+
+I. Jusqu'au premier tableau tarifaire annexé à une loi de finances en application de l'article 15, les tarifs applicables sont les minima de l'Union en vigueur à la date d'entrée en vigueur du présent code. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.
+
+### Article 47 — Procédure, contrôle et sanctions
+*Constitution · Continuité procédurale LPF et code des douanes*
+
+Jusqu'à l'entrée en vigueur des codes auxquels renvoient les articles 21, 36, 41 et 43, le contrôle, le recouvrement, le contentieux et les sanctions administratives des accises sont régis par le livre des procédures fiscales et par le code des douanes en vigueur. Les garanties prévues à l'article 36 s'y appliquent.

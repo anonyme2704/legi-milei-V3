@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code de l'expropriation minimal (V1.0 — 35 articles)."""
+"""Compilateur du Code de l'expropriation minimal (V2.0 — 35 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -35,12 +35,12 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     def check(name: str, cond: bool, detail: str) -> None:
         if not cond: raise AssertionError(f"ECHEC [{name}] : {detail}")
         tests.append({"name": name, "passed": True, "detail": detail})
-    check("Art.1 à 3: Art. 17 DDHC, offre amiable & interdiction transfert promoteur privé", "1789" in amap[1] and "offre d'achat amiable" in amap[2] and "opérateur immobilier privé" in amap[3], "Propriété protégée")
-    check("Art.5 & 9: Dir. 2011/92 enquête unique 30j & purge contentieux 60j", "2011/92/UE" in amap[5] and "soixante jours" in amap[9], "Efficacité infrastructures")
-    check("Art.13 à 15: juge judiciaire exclusif, majoration 15 % & paiement préalable", "juge judiciaire" in amap[13] and "quinze pour cent" in amap[14] and "préalable" in amap[1] and "compte du propriétaire" in amap[15], "Art. 66 Const. & Art. 17 DDHC")
-    check("Art.18, 20 & 21: exonération fiscale, frais d'avocat & rétrocession 3 ans", "exonérée d'impôt" in amap[18] and "avocat" in amap[20] and "trois ans" in amap[21], "Garanties propriétaire")
+    check("Art.1 à 3: Art. 17 DDHC, offre amiable & encadrement cession personne privée", "1789" in amap[1] and "offre écrite d'acquisition amiable" in amap[2] and "personne privée" in amap[3], "Propriété protégée")
+    check("Art.5 & 9: Dir. 2011/92 enquête unique 30j & délais juge administratif", "2011/92/UE" in amap[5] and "six mois" in amap[9], "Efficacité infrastructures")
+    check("Art.13 à 15: juge judiciaire exclusif, remploi 15 % & paiement préalable", "juge judiciaire" in amap[13] and "quinze pour cent" in amap[14] and "préalable" in amap[1] and "compte du propriétaire" in amap[15], "Art. 66 Const. & Art. 17 DDHC")
+    check("Art.18, 20 & 21: exonération fiscale remploi, frais d'avocat & rétrocession 5 ans", "exonérée d'impôt" in amap[18] and "avocat" in amap[20] and "cinq ans" in amap[21], "Garanties propriétaire")
     check("Art.24 & 25: extrême urgence 100 % provision & expropriation déguisée", "extrême urgence" in amap[24] and "rachat intégral" in amap[25], "CC 89-256 DC")
-    check("Art.28 & 34: transition favorable & abrogation 372 articles", "plus favorables" in amap[28] and "372 articles" in amap[34], "Sécurité juridique")
+    check("Art.28 & 34: transition encadrée & abrogation avec maintiens ciblés", "force de chose jugée" in amap[28] and "abrogées" in amap[34], "Sécurité juridique")
     return tests
 
 def main() -> int:
@@ -67,9 +67,9 @@ def main() -> int:
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 6) else "FAIL"
-    payload = {"title": "Code de l'expropriation minimal", "version": "V1.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    payload = {"title": "Code de l'expropriation minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_expropriation_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code de l'expropriation minimal (V1.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code de l'expropriation minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")

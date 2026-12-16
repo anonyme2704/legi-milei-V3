@@ -1,18 +1,18 @@
 {
   "title": "Code des procédures civiles d'exécution minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 19:07",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 13:16",
   "before_after": {
     "old_articles": 754,
-    "new_articles": 45,
-    "articles_reduction_pct": 94.03,
+    "new_articles": 46,
+    "articles_reduction_pct": 93.9,
     "old_words": 72000,
-    "new_words": 1662,
-    "words_reduction_pct": 97.69
+    "new_words": 2272,
+    "words_reduction_pct": 96.84
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 3,
+    "internal_edges": 7,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 2,
@@ -21,7 +21,7 @@
     "eu_flexibilities_used": 8,
     "executable_tests_passed": 6,
     "nature_breakdown": {
-      "Constitutionnel": 7,
+      "Constitutionnel": 8,
       "Souverain": 35,
       "UE": 3
     }
@@ -221,7 +221,7 @@
       "titre": "Liste claire des titres exécutoires",
       "nature": "Souverain",
       "base": "Sécurité des titres",
-      "texte": "Constituent des titres exécutoires : les décisions judiciaires et administratives exécutoires, les sentences arbitrales revêtues de l'exequatur, les actes notariés revêtus de la formule exécutoire, les accords de médiation homologués ou contresignés revêtus de la formule exécutoire, les titres européens exécutoires et les chèques impayés certifiés.",
+      "texte": "Constituent des titres exécutoires : 1° les décisions des juridictions judiciaires et administratives lorsqu'elles ont force exécutoire, ainsi que les accords et transactions homologués ; 2° les actes et jugements étrangers et les sentences arbitrales déclarés exécutoires, ou exécutoires de plein droit en vertu du droit de l'Union ou d'un engagement international ; 3° les actes notariés revêtus de la formule exécutoire ; 4° les accords de médiation, de conciliation ou de procédure participative contresignés par avocats et revêtus de la formule exécutoire ; 5° le titre délivré par le commissaire de justice en cas de non-paiement d'un chèque ; 6° les titres délivrés par les personnes morales de droit public qualifiés comme tels par la loi ; 7° tout autre titre auquel la loi attribue ce caractère.",
       "titre_section": "Livre I — Principes, titres exécutoires & acteurs",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -298,7 +298,7 @@
       "titre": "Prescription décennale des titres exécutoires",
       "nature": "Souverain",
       "base": "Sécurité juridique",
-      "texte": "L'exécution des titres exécutoires judiciaires et arbitraux peut être poursuivie pendant dix ans, délai interrompu par tout acte d'exécution forcée ou reconnaissance de dette.",
+      "texte": "L'exécution des titres exécutoires judiciaires et arbitraux peut être poursuivie pendant dix ans, délai interrompu par tout acte d'exécution forcée ou reconnaissance de dette. Le recouvrement des créances périodiques échues postérieurement au titre se prescrit selon le délai applicable à la créance concernée.",
       "titre_section": "Livre I — Principes, titres exécutoires & acteurs",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -308,11 +308,11 @@
       "livre": "Livre I — Principes, titres exécutoires & acteurs",
       "titre": "Accès numérique instantané aux informations patrimoniales",
       "nature": "UE",
-      "base": "Règl. (UE) 655/2014, art. 14 — Lutte contre l'insolvabilité organisée",
-      "texte": "Muni d'un titre exécutoire ou d'une autorisation judiciaire au titre du règlement (UE) n° 655/2014, le commissaire de justice obtient par interrogation numérique instantanée auprès de l'administration fiscale, du fichier des comptes bancaires et du registre des véhicules les informations strictement nécessaires à la localisation des actifs du débiteur pour le compte du créancier.",
+      "base": "Règl. (UE) 655/2014, art. 14 — RGPD art. 6 § 3 & avis CNIL",
+      "texte": "Muni d'un titre exécutoire ou d'une autorisation délivrée au titre du règlement (UE) n° 655/2014, le commissaire de justice obtient par voie électronique, auprès de l'administration fiscale, du fichier des comptes bancaires et du système d'immatriculation des véhicules, les seules informations nécessaires à la localisation des actifs du débiteur. Ces données ne peuvent être utilisées à d'autres fins que l'exécution du titre concerné ; elles sont conservées au plus jusqu'à l'extinction de la procédure. Chaque consultation est journalisée et le débiteur en est informé au plus tard lors du premier acte d'exécution. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés, précise les modalités d'application du présent article.",
       "titre_section": "Livre I — Principes, titres exécutoires & acteurs",
       "sources_ue": [
-        "Règl. (UE) 655/2014, art. 14 — Lutte contre l'insolvabilité organisée"
+        "Règl. (UE) 655/2014, art. 14 — RGPD art. 6 § 3 & avis CNIL"
       ],
       "surtranspositions_supprimees": ""
     },
@@ -344,7 +344,7 @@
       "titre": "Solde bancaire insaisissable (SBI) garanti automatiquement",
       "nature": "Constitutionnel",
       "base": "Minimum vital garanti",
-      "texte": "Lors de toute saisie sur compte bancaire d'une personne physique, l'établissement teneur de compte laisse automatiquement à disposition du débiteur, sans formalité, une somme à caractère alimentaire égale au montant forfaitaire du minimum vital légal.",
+      "texte": "Lors de toute saisie sur compte bancaire d'une personne physique, l'établissement teneur de compte laisse automatiquement à disposition du débiteur, sans formalité, une somme à caractère alimentaire égale au montant forfaitaire du minimum vital légal. Le solde bancaire insaisissable est laissé une seule fois par débiteur et par mois, quel que soit le nombre de comptes ou de saisies, sur le compte désigné selon les modalités fixées par voie réglementaire ; l'établissement qui manque à cette obligation est tenu de restituer la somme et de réparer le préjudice causé.",
       "titre_section": "Livre I — Principes, titres exécutoires & acteurs",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -420,10 +420,12 @@
       "livre": "Livre II — Saisies mobilières, immobilières & conservatoires",
       "titre": "Saisie des crypto-actifs et actifs numériques",
       "nature": "Souverain",
-      "base": "Modernité patrimoniale",
-      "texte": "Les actifs numériques détenus auprès d'un prestataire de services sur crypto-actifs agréé ou identifiés sur registre distribué sont saisis par notification électronique emportant gel immédiat, puis convertis au cours du marché sur ordre du commissaire de justice.",
+      "base": "Modernité patrimoniale ; Règl. (UE) 2023/1114 (MiCA)",
+      "texte": "Les actifs numériques détenus auprès d'un prestataire de services sur crypto-actifs agréé ou identifiés sur registre distribué sont saisis par notification électronique emportant gel immédiat, puis convertis au cours du marché sur ordre du commissaire de justice, conformément au règlement (UE) 2023/1114 sur les marchés de crypto-actifs.",
       "titre_section": "Livre II — Saisies mobilières, immobilières & conservatoires",
-      "sources_ue": [],
+      "sources_ue": [
+        "Modernité patrimoniale ; Règl. (UE) 2023/1114 (MiCA)"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -454,7 +456,7 @@
       "titre": "Saisies conservatoires et sûretés judiciaires",
       "nature": "Souverain",
       "base": "Gel préventif rapide",
-      "texte": "Toute personne dont la créance paraît fondée en son principe peut, s'il existe des circonstances susceptibles d'en menacer le recouvrement, obtenir du juge sous quarante-huit heures l'autorisation de pratiquer une saisie conservatoire ou d'inscrire une sûreté judiciaire provisoire, dispensée d'autorisation préalable en cas de titre ou loyer impayé.",
+      "texte": "Toute personne dont la créance paraît fondée en son principe peut, s'il existe des circonstances susceptibles d'en menacer le recouvrement, obtenir du juge sous quarante-huit heures l'autorisation de pratiquer une saisie conservatoire ou d'inscrire une sûreté judiciaire provisoire, dispensée d'autorisation préalable lorsque le créancier se prévaut d'un titre exécutoire ou d'une créance de loyer impayé résultant d'un bail écrit. La mesure est caduque à défaut d'engagement d'une procédure permettant l'obtention d'un titre exécutoire dans le mois de son exécution ; le juge de l'exécution peut en ordonner la mainlevée à tout moment si les conditions ne sont pas réunies.",
       "titre_section": "Livre II — Saisies mobilières, immobilières & conservatoires",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -465,7 +467,7 @@
       "titre": "Saisie conservatoire européenne des comptes (Règl. UE 655/2014)",
       "nature": "UE",
       "base": "Règl. (UE) n° 655/2014 (OESC), art. 1er, 4 & 14",
-      "texte": "Conformément au règlement (UE) n° 655/2014 portant création d'une procédure d'ordonnance européenne de saisie conservatoire des comptes bancaires, tout créancier peut obtenir le gel rapide et transfrontalier des comptes bancaires de son débiteur situés dans un autre État membre de l'Union européenne.",
+      "texte": "Conformément au règlement (UE) n° 655/2014 portant création d'une procédure d'ordonnance européenne de saisie conservatoire des comptes bancaires, tout créancier peut obtenir le gel rapide et transfrontalier des comptes bancaires de son débiteur situés dans un autre État membre de l'Union européenne. Le juge de l'exécution est la juridiction compétente pour délivrer l'ordonnance et connaître des recours prévus par ce règlement.",
       "titre_section": "Livre II — Saisies mobilières, immobilières & conservatoires",
       "sources_ue": [
         "Règl. (UE) n° 655/2014 (OESC), art. 1er, 4 & 14"
@@ -500,7 +502,7 @@
       "titre": "Procédure de paiement direct des pensions alimentaires",
       "nature": "Souverain",
       "base": "Protection des familles",
-      "texte": "Dès le premier mois d'impayé d'une pension alimentaire fixée par titre exécutoire, le créancier obtient le prélèvement direct sur le salaire ou les comptes bancaires du débiteur sans frais avancés.",
+      "texte": "Dès le premier mois d'impayé d'une pension alimentaire fixée par titre exécutoire, le créancier obtient le prélèvement direct sur le salaire ou les comptes bancaires du débiteur sans frais avancés, ceux-ci étant à la charge du débiteur.",
       "titre_section": "Livre II — Saisies mobilières, immobilières & conservatoires",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -521,8 +523,8 @@
       "livre": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "titre": "Expulsion en quarante-huit heures des occupants sans droit ni titre (squat)",
       "nature": "Constitutionnel",
-      "base": "Art. 17 DDHC — Zéro trêve pour les squatteurs",
-      "texte": "Les occupants entrés par manœuvre, menace, voie de fait ou contrainte, ou se maintenant sans droit ni titre après résiliation constatée pour fraude, sont évacués par la force publique dans un délai de quarante-huit heures sur décision du préfet ou du juge, en toute saison et sans aucune trêve hivernale.",
+      "base": "Art. 17 DDHC ; CC 2023-853 DC — Zéro trêve pour les squatteurs",
+      "texte": "I. Lorsque le domicile d'autrui a été occupé par manœuvre, menace, voie de fait ou contrainte, le préfet, saisi par la personne dont le domicile est occupé, met en demeure les occupants de quitter les lieux dans un délai de vingt-quatre heures, après constat de l'occupation illicite par un officier de police judiciaire ; à défaut d'exécution, il procède à l'évacuation forcée dans les quarante-huit heures. Les occupants peuvent saisir le juge des référés pendant le délai de la mise en demeure ; ce recours est suspensif. II. Dans les autres cas d'occupation sans droit ni titre, l'expulsion est ordonnée par le juge selon l'article 28. III. Les occupants entrés par voie de fait ne bénéficient ni de la trêve hivernale ni des délais prévus à l'article 32.",
       "titre_section": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -555,7 +557,7 @@
       "titre": "Suppression des délais de grâce abusifs",
       "nature": "Souverain",
       "base": "Crédibilité des contrats",
-      "texte": "Le juge de l'exécution ne peut accorder de délai supplémentaire à une personne expulsée que pour une durée maximale de trois mois et à la double condition qu'elle règle l'indemnité d'occupation courante et justifie de démarches actives de relogement.",
+      "texte": "Le juge de l'exécution ne peut accorder de délai supplémentaire à une personne expulsée que pour une durée maximale de trois mois et à la double condition qu'elle règle l'indemnité d'occupation courante et justifie de démarches actives de relogement. Le présent article ne fait pas obstacle à l'octroi des délais de paiement prévus par l'article 1343-5 du code civil.",
       "titre_section": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -565,8 +567,8 @@
       "livre": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "titre": "Astreinte et liquidation rapide",
       "nature": "Souverain",
-      "base": "Exécution des obligations de faire",
-      "texte": "Le juge de l'exécution connaît de la liquidation des astreintes et statue sous trente jours. L'astreinte définitive ne peut être modérée sauf preuve d'une cause étrangère.",
+      "base": "Exécution des obligations de faire ; Contrôle de proportionnalité",
+      "texte": "Le juge de l'exécution connaît de la liquidation des astreintes et statue sous trente jours. L'astreinte définitive ne peut être modérée, sauf cause étrangère ou disproportion manifeste entre son montant liquidé et l'enjeu du litige.",
       "titre_section": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -587,8 +589,8 @@
       "livre": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "titre": "Procédure rapide devant le JEX (30 jours) sans effet suspensif dilatoire",
       "nature": "Souverain",
-      "base": "Anti-blocage",
-      "texte": "Le juge de l'exécution statue dans un délai maximal de trente jours. La saisine du JEX et l'appel de ses décisions n'ont pas d'effet suspensif, sauf sursis exceptionnel ordonné en présence de moyens sérieux d'annulation.",
+      "base": "Anti-blocage ; Art. 16 DDHC",
+      "texte": "Le juge de l'exécution statue dans un délai maximal de trente jours. La saisine du juge de l'exécution et l'appel de ses décisions n'ont pas d'effet suspensif ; le premier président peut ordonner le sursis à exécution en présence de moyens sérieux d'annulation ou de réformation, ou lorsque l'exécution risque d'entraîner des conséquences manifestement excessives.",
       "titre_section": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -599,7 +601,7 @@
       "titre": "Sanction de l'organisation frauduleuse d'insolvabilité",
       "nature": "Souverain",
       "base": "Protection des créanciers",
-      "texte": "Tout acte par lequel un débiteur dissimule ses actifs ou transfère ses biens à des proches en fraude des droits de ses créanciers est déclaré inopposable par le juge (action paulienne) et transmis au parquet pour poursuites pénales.",
+      "texte": "Tout acte par lequel un débiteur dissimule ses actifs ou transfère ses biens à des proches en fraude des droits de ses créanciers est déclaré inopposable au créancier par le juge. Le juge peut aviser le ministère public des faits susceptibles de recevoir une qualification pénale.",
       "titre_section": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -621,7 +623,7 @@
       "titre": "Interdiction des violences et respect des heures légales",
       "nature": "Constitutionnel",
       "base": "Inviolabilité du domicile",
-      "texte": "Aucune mesure d'exécution ne peut être pratiquée entre vingt et une heures et six heures ni les dimanches et jours fériés, sauf autorisation spéciale du juge en cas de nécessité impérieuse.",
+      "texte": "Aucune mesure d'exécution ne peut être pratiquée entre vingt et une heures et six heures ni les dimanches et jours fériés, sauf autorisation spéciale du juge en cas de nécessité impérieuse. Cette restriction ne s'applique pas à l'évacuation prévue au I de l'article 29.",
       "titre_section": "Livre III — Expulsions, astreintes & juge de l'exécution",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -642,10 +644,12 @@
       "livre": "Livre IV — Numérisation, open data & dispositions finales",
       "titre": "Exécution des titres européens et étrangers",
       "nature": "UE",
-      "base": "Libre circulation des titres UE",
-      "texte": "Les titres exécutoires européens, injonctions de payer européennes et décisions rendues dans un État membre de l'Union européenne sont exécutés en France dans les mêmes conditions exactes que les titres nationaux.",
+      "base": "Règl. (UE) 1215/2012, 805/2004, 1896/2006, 861/2007, 4/2009",
+      "texte": "Les décisions et actes exécutoires dans un autre État membre de l'Union européenne sont exécutés en France dans les mêmes conditions que les titres nationaux, sous réserve des motifs de refus, de suspension ou de limitation de l'exécution prévus par les règlements de l'Union applicables, notamment les règlements (UE) n° 1215/2012, (CE) n° 805/2004, (CE) n° 1896/2006, (CE) n° 861/2007 et (CE) n° 4/2009. Les titres d'États tiers sont exécutés après exequatur ou dans les conditions prévues par les conventions internationales.",
       "titre_section": "Livre IV — Numérisation, open data & dispositions finales",
-      "sources_ue": [],
+      "sources_ue": [
+        "Règl. (UE) 1215/2012, 805/2004, 1896/2006, 861/2007, 4/2009"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -676,7 +680,7 @@
       "titre": "Transition des procédures d'exécution en cours",
       "nature": "Souverain",
       "base": "Continuité juridique",
-      "texte": "Les mesures d'exécution forcée et saisies engagées antérieurement à l'entrée en vigueur du présent code se poursuivent conformément aux actes déjà accomplis, les nouveaux délais et règles d'indemnisation de l'article 5 s'appliquant immédiatement.",
+      "texte": "Les mesures d'exécution forcée et saisies engagées antérieurement à l'entrée en vigueur du présent code se poursuivent conformément aux actes déjà accomplis. Les articles 4 et 5 s'appliquent aux seules réquisitions de la force publique formées après l'entrée en vigueur du présent code.",
       "titre_section": "Livre IV — Numérisation, open data & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -695,10 +699,21 @@
     {
       "num": 45,
       "livre": "Livre IV — Numérisation, open data & dispositions finales",
-      "titre": "Entrée en vigueur et décret unique d'application",
+      "titre": "Entrée en vigueur et décrets d'application",
       "nature": "Souverain",
-      "base": "Sobriété réglementaire",
-      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Ses modalités techniques relatives aux barèmes insaisissables et à la plateforme numérique sont fixées par un décret unique ne pouvant excéder trente articles.",
+      "base": "Art. 37 Const.",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Ses modalités d'application, notamment les barèmes de saisissabilité des rémunérations et le fonctionnement de la plateforme numérique, sont fixées par décret en Conseil d'État.",
+      "titre_section": "Livre IV — Numérisation, open data & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 46,
+      "livre": "Livre IV — Numérisation, open data & dispositions finales",
+      "titre": "Articulation avec les autres codes",
+      "nature": "Constitutionnel",
+      "base": "Sécurité juridique ; Cohérence C. com., C. conso., CCH",
+      "texte": "Le présent code s'applique sous réserve : 1° de l'arrêt ou de la suspension des poursuites individuelles prévus par le livre VI du code de commerce et par le livre VII du code de la consommation ; 2° des insaisissabilités prévues par d'autres textes, notamment l'article L. 526-1 du code de commerce ; 3° des dispositions du code de la construction et de l'habitation relatives à la prévention des expulsions. Les mesures d'exécution non régies par le présent code, notamment la saisie-revendication, la saisie des comptes joints et la distribution du prix, sont régies par voie réglementaire.",
       "titre_section": "Livre IV — Numérisation, open data & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

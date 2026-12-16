@@ -1,7 +1,7 @@
-# Code général de la fonction publique (CGFP) minimal (V1.0 — 50 articles)
+# Code général de la fonction publique (CGFP) minimal (V2.0 — 51 articles)
 
 > **Avant (LEGI)** : `4,239` articles · `298,423` mots  
-> **Après (Code minimal)** : **`50` articles** (`-98.82 %`) · **`2,016` mots** (`-99.32 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-98.8 %`) · **`2,704` mots** (`-99.09 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`12/12` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 4, 6, 10, 11, 13, 14, 15, 16 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
@@ -9,7 +9,7 @@
 
 ### Article 1 — Recentrage du statut de fonctionnaire sur les seules missions régaliennes *(`Constitution + Souplesse`)*
 
-Le statut de fonctionnaire titulaire est réservé exclusivement aux emplois participant directement à l'exercice des prérogatives régaliennes de souveraineté : police nationale, administration pénitentiaire, magistrature et greffes judiciaires, diplomatie, douanes, contrôle fiscal régalien et administration préfectorale (les militaires demeurant régis par le Code de la défense). Tous les autres emplois de l'État, des collectivités territoriales, des hôpitaux publics et des établissements publics sont pourvus, pour tout nouveau recrutement, par contrat de travail régi par le Code du travail minimal.
+Le statut de fonctionnaire titulaire est réservé exclusivement aux emplois participant directement à l'exercice des prérogatives régaliennes de souveraineté : police nationale, administration pénitentiaire, magistrature et greffes judiciaires, diplomatie, douanes, contrôle fiscal régalien et administration préfectorale (les militaires demeurant régis par le Code de la défense). Tous les autres emplois de l'État, des collectivités territoriales, des hôpitaux publics et des établissements publics sont pourvus, pour tout nouveau recrutement, par contrat de travail régi par le Code du travail minimal. Les enseignants-chercheurs, quel que soit leur mode de recrutement, bénéficient de la garantie d'indépendance dans l'exercice de leurs fonctions d'enseignement et de recherche ; leur évaluation et leur recrutement relèvent d'instances composées majoritairement de pairs. Le statut des magistrats de l'ordre judiciaire demeure régi par l'ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique.
 
 - **Base** : Art. 34 Constitution ; Art. 6 DDHC
 
@@ -39,7 +39,7 @@ Les emplois publics autres que ceux comportant une participation directe à l'ex
 
 ### Article 6 — Recrutement direct en CDI sur emploi permanent (Dir. 1999/70/CE) *(`UE + Souplesse`)*
 
-Afin de prévenir les abus résultant de l'utilisation de contrats à durée déterminée successifs conformément à la directive 1999/70/CE, les employeurs publics recrutent directement en contrat à durée indéterminée (CDI) sur les emplois permanents non régaliens. Les contrats à durée déterminée (CDD) répondent à un besoin temporaire ou de projet et sont requalifiés en CDI au-delà de trois ans cumulés sur le même emploi.
+Afin de prévenir les abus résultant de l'utilisation de contrats à durée déterminée successifs conformément à la directive 1999/70/CE, les employeurs publics recrutent directement en contrat à durée indéterminée (CDI) sur les emplois permanents non régaliens. Les contrats à durée déterminée ne peuvent répondre qu'à un besoin temporaire ou à un projet identifié. Ils sont requalifiés de plein droit en contrat à durée indéterminée lorsque leur durée cumulée excède trois ans sur le même emploi ou sur des fonctions de même nature auprès du même employeur, les interruptions de moins de quatre mois n'interrompant pas le décompte.
 
 - **Base** : Clause 5 accord-cadre dir. 1999/70/CE (prévention des abus de CDD)
 
@@ -51,7 +51,7 @@ Tout agent public reçoit par écrit, dès sa prise de fonctions, les éléments
 
 ### Article 8 — Emplois supérieurs de direction à la décision de l'exécutif *(`Souplesse libérale`)*
 
-Les emplois de direction générale et d'encadrement supérieur des administrations sont pourvus par contrat à objectifs mesurables librement ouvert aux candidats issus du secteur privé comme du secteur public, révocables en cas de non-atteinte des objectifs.
+Les emplois de direction générale et d'encadrement supérieur des administrations sont pourvus par contrat à objectifs mesurables librement ouvert aux candidats issus du secteur privé comme du secteur public, révocables pour non-atteinte des objectifs fixés par écrit lors de la nomination, après communication des motifs et mise à même de l'intéressé de présenter ses observations. Le présent article s'applique sans préjudice de l'article 13 de la Constitution et des emplois à la décision du Gouvernement.
 
 - **Base** : Responsabilité managériale des directeurs d'administration
 
@@ -83,19 +83,19 @@ L'agent public veille à prévenir et faire cesser immédiatement toute situatio
 
 ### Article 13 — Liberté de cumul d'emplois et d'activités accessoires (Dir. 2019/1152) *(`UE + Souplesse`)*
 
-Conformément à l'article 9 de la directive (UE) 2019/1152, tout agent public est libre d'exercer une activité professionnelle privée accessoire ou d'entreprendre en dehors de son temps de service sans autorisation administrative préalable, sous la seule réserve d'absence de conflit d'intérêts avéré et de respect de son temps de travail principal.
+Conformément à l'article 9 de la directive (UE) 2019/1152, tout agent public est libre d'exercer une activité professionnelle privée accessoire ou d'entreprendre en dehors de son temps de service sans autorisation administrative préalable, sous réserve d'une déclaration écrite préalable à son employeur, qui ne peut s'y opposer que pour un motif objectif tiré d'un conflit d'intérêts au sens de l'article 2 de la loi n° 2013-907 du 11 octobre 2013, de la confidentialité, de la santé et la sécurité, ou de l'intégrité du service public, conformément à l'article 9, paragraphe 2, de la directive (UE) 2019/1152, et de respect de son temps de travail principal.
 
 - **Base** : Art. 9 dir. (UE) 2019/1152 (Emploi parallèle)
 
 ### Article 14 — Protection des lanceurs d'alerte dans les administrations (Dir. 2019/1937) *(`UE`)*
 
-Les administrations et collectivités employant cinquante agents ou plus (et les communes de 10 000 habitants ou plus) mettent en place un canal de signalement interne sécurisé conformément à la directive (UE) 2019/1937. Aucun agent signalant de bonne foi une violation du droit de l'Union, une fraude ou un gaspillage grave de deniers publics ne peut faire l'objet de représailles, sanction ou mise à l'écart.
+Les administrations et collectivités employant cinquante agents ou plus (et les communes de 10 000 habitants ou plus) mettent en place un canal de signalement interne sécurisé conformément à la directive (UE) 2019/1937. Aucun agent signalant de bonne foi une violation du droit de l'Union, une fraude ou un gaspillage grave de deniers publics ne peut faire l'objet de représailles, sanction ou mise à l'écart. Les chapitres II et III de la loi n° 2016-1691 du 9 décembre 2016 s'appliquent aux agents publics, notamment l'aménagement de la charge de la preuve, la nullité des mesures de représailles et les sanctions prévues à son article 13.
 
 - **Base** : Art. 8 & 19 dir. (UE) 2019/1937 (Lanceurs d'alerte)
 
 ### Article 15 — Droit de grève, retenue stricte et service minimum *(`Constitution`)*
 
-Le droit de grève s'exerce dans le respect de la continuité des services publics essentiels. Toute journée ou fraction de journée de grève entraîne une retenue stricte sur rémunération sans possibilité de récupération ni de paiement déguisé. Dans les services publics essentiels (sécurité, santé, accueil scolaire, transports), un préavis individuel de quarante-huit heures permet d'organiser le service minimum garanti.
+Le droit de grève s'exerce dans le respect de la continuité des services publics. L'absence de service fait pour fait de grève entraîne une retenue sur rémunération à due proportion de sa durée, sans compensation. Dans les seuls services d'accueil des élèves des écoles maternelles et élémentaires, de transport public régulier de voyageurs et de surveillance pénitentiaire non statutaire, les agents dont la présence conditionne le service déclarent leur participation au moins quarante-huit heures à l'avance. Dans les établissements de santé, la continuité est assurée par voie d'assignation motivée des agents strictement nécessaires à la sécurité des patients.
 
 - **Base** : Préambule 1946 ; CC 79-105 DC (continuité du service public)
 
@@ -125,7 +125,7 @@ Tout gestionnaire public qui commet une faute grave causant un préjudice financ
 
 ### Article 20 — Contrôle déontologique allégé du pantouflage *(`Souplesse libérale`)*
 
-Seuls les anciens dirigeants et agents ayant exercé un pouvoir de contrôle, de régulation ou de passation de marchés sur une entreprise privée sont soumis à un délai de carence de deux ans avant d'y prendre un intérêt, contrôlé par la Haute Autorité pour la transparence de la vie publique.
+Seuls les anciens dirigeants et agents ayant exercé un pouvoir de contrôle, de régulation ou de passation de marchés sur une entreprise privée sont soumis à un délai de carence de trois ans, aligné sur l'article 432-13 du code pénal, avant d'y prendre un intérêt, contrôlé par la Haute Autorité pour la transparence de la vie publique. L'avis d'incompatibilité de la Haute Autorité lie l'administration ; sa méconnaissance entraîne la résiliation du contrat irrégulièrement conclu.
 
 - **Base** : Fin de la tutelle bureaucratique hors conflits réels
 
@@ -133,7 +133,7 @@ Seuls les anciens dirigeants et agents ayant exercé un pouvoir de contrôle, de
 
 ### Article 21 — Temps de travail au socle UE (Dir. 2003/88/CE) et abrogation des régimes infra-35h *(`UE + Souplesse`)*
 
-La durée du travail effectif des agents publics est fixée librement par chaque employeur public entre trente-cinq heures et quarante heures hebdomadaires dans le respect du plafond européen moyen de quarante-huit heures par semaine et du droit minimal à quatre semaines de congés annuels payés prévus par la directive 2003/88/CE. L'ensemble des régimes dérogatoires antérieurs à 2001 accordant une durée inférieure à 1 607 heures annuelles ou des jours de congés extralégaux non justifiés par une sujétion réelle est abrogé.
+La durée du travail effectif des agents publics est fixée librement par chaque employeur public entre trente-cinq heures et quarante heures hebdomadaires dans le respect du plafond européen moyen de quarante-huit heures par semaine et du droit minimal à quatre semaines de congés annuels payés prévus par la directive 2003/88/CE. L'ensemble des régimes dérogatoires antérieurs à 2001 accordant une durée inférieure à 1 607 heures annuelles ou des jours de congés extralégaux non justifiés par une sujétion réelle est abrogé. Tout agent bénéficie d'un repos quotidien de onze heures consécutives, d'un repos hebdomadaire de vingt-quatre heures consécutives s'ajoutant au repos quotidien, et d'une pause dès que le temps de travail quotidien excède six heures. Le plafond de quarante-huit heures s'apprécie sur une période de référence n'excédant pas quatre mois. Constitue du temps de travail toute période durant laquelle l'agent est à la disposition de l'employeur et tenu de répondre dans un délai qui restreint significativement la libre gestion de son temps, au sens de la directive 2003/88/CE.
 
 - **Base** : Art. 6 & 7 dir. 2003/88/CE ; Abrogation de tous les régimes dérogatoires pré-2001
 
@@ -151,7 +151,7 @@ En cas de congé de maladie ordinaire, les agents publics sont soumis au délai 
 
 ### Article 24 — Heures supplémentaires libres et rémunérées *(`Souplesse libérale`)*
 
-Les agents publics volontaires peuvent effectuer des heures supplémentaires rémunérées dans la limite du plafond européen de quarante-huit heures hebdomadaires et monétiser librement leurs jours de congés au-delà des quatre semaines minimales européennes.
+Les agents publics volontaires peuvent effectuer des heures supplémentaires rémunérées dans la limite du plafond européen de quarante-huit heures hebdomadaires et monétiser librement leurs jours de congés au-delà des quatre semaines minimales européennes. Les quatre semaines de congés annuels minimales ne peuvent être remplacées par une indemnité financière, sauf en cas de fin de la relation de travail ; les congés non pris pour cause de maladie sont reportés.
 
 - **Base** : Pouvoir d'achat des agents qui souhaitent travailler plus
 
@@ -213,7 +213,7 @@ L'employeur public et tout agent (titulaire ou contractuel) peuvent convenir lib
 
 ### Article 34 — Libre administration des collectivités territoriales (Art. 72 Const.) *(`Constitution + Souplesse`)*
 
-Conformément à l'article 72 de la Constitution, chaque collectivité territoriale recrute librement ses personnels sous contrat de droit commun, fixe leurs rémunérations et leur temps de travail dans les limites du présent code, et choisit librement d'externaliser au secteur privé toute mission non régalienne.
+Conformément à l'article 72 de la Constitution, chaque collectivité territoriale recrute librement ses personnels sous contrat de droit commun, fixe leurs rémunérations et leur temps de travail dans les limites du présent code, et choisit librement d'externaliser au secteur privé toute mission non régalienne. En cas d'externalisation d'une activité à un opérateur privé, les contrats des agents affectés à cette activité sont transférés au repreneur avec maintien de leurs droits, dans les conditions de l'article L. 1224-1 du code du travail transposant la directive 2001/23/CE.
 
 - **Base** : Art. 72 Constitution ; Liberté RH locale
 
@@ -263,7 +263,7 @@ Les membres du gouvernement, parlementaires et exécutifs locaux ne peuvent empl
 
 ### Article 42 — Procédure disciplinaire rapide et contradictoire *(`Constitution`)*
 
-Tout manquement aux obligations professionnelles expose l'agent à une sanction proportionnée (avertissement, exclusion temporaire sans traitement, rétrogradation ou révocation/licenciement) prononcée par l'autorité employeur après communication du dossier et entretien contradictoire avec assistance d'un conseil, sans avis préalable obligatoire d'un conseil de discipline paritaire.
+Tout manquement aux obligations professionnelles expose l'agent à une sanction proportionnée (avertissement, exclusion temporaire sans traitement, rétrogradation ou révocation/licenciement) prononcée par l'autorité employeur après communication du dossier et entretien contradictoire avec assistance d'un conseil, sans avis préalable obligatoire d'un conseil de discipline paritaire. Aucune procédure disciplinaire ne peut être engagée au-delà d'un délai de trois ans à compter de la connaissance par l'employeur de la réalité, de la nature et de l'ampleur des faits ; ce délai est interrompu par l'engagement de poursuites pénales.
 
 - **Base** : Art. 16 DDHC (droits de la défense)
 
@@ -275,7 +275,7 @@ Les litiges individuels des agents contractuels relèvent du conseil de prud'hom
 
 ### Article 44 — Plafond parlementaire d'emplois et maîtrise de la dépense publique *(`Constitution`)*
 
-Le plafond global des emplois rémunérés par l'État et ses opérateurs est fixé chaque année par la loi de finances, aucune création nette d'emploi public ne pouvant intervenir en dehors de ce plafond.
+Le plafond des autorisations d'emplois de l'État et de ses opérateurs est fixé par la loi de finances dans les conditions prévues par la loi organique n° 2001-692 du 1er août 2001.
 
 - **Base** : Art. 34 Constitution ; LOLF
 
@@ -305,12 +305,18 @@ Un décret en Conseil d'État organise dans un délai de douze mois la transform
 
 ### Article 49 — Abrogation intégrale du Code général de la fonction publique antérieur (4 239 articles) *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 239 articles des parties législative et réglementaire du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 239 articles des parties législative et réglementaire du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires, sous réserve de l'article 51 et sans préjudice des dispositions de nature organique.
 
 - **Base** : Abrogation des 4 239 articles du CGFP en vigueur
 
-### Article 50 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
+### Article 50 — Entrée en vigueur et renvois inter-codes *(`Codification`)*
 
-Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.
+Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation. Les renvois au « Code du travail minimal » et au « Code de la sécurité sociale minimal » s'entendent du code du travail et du code de la sécurité sociale en vigueur. Les références au code général de la fonction publique figurant dans d'autres textes s'entendent des dispositions correspondantes du présent code ou, pour les titulaires, de l'article 51.
 
-- **Base** : Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)
+- **Base** : Art. 34 Constitution ; Sécurité juridique des renvois
+
+### Article 51 — Régime transitoire des fonctionnaires titulaires *(`Constitution`)*
+
+I. Les fonctionnaires titulaires à la date d'entrée en vigueur du présent code demeurent régis, pour les positions statutaires, les congés, la mobilité, le reclassement et la discipline, par les dispositions du code général de la fonction publique et de leurs statuts particuliers dans leur rédaction antérieure, en tant qu'elles ne sont pas contraires aux articles 21 à 23, 32 et 42. II. Les droits à pension acquis avant cette date restent liquidés selon le code des pensions civiles et militaires de retraite et les règles de la CNRACL, dont les régimes sont maintenus en extinction. L'article 31 ne s'applique qu'aux périodes postérieures. III. Un décret en Conseil d'État fixe, dans un délai de six mois, la classification par métiers et niveaux prévue à l'article 3 et les équivalences avec les corps et grades antérieurs.
+
+- **Base** : Sécurité juridique ; Survie du régime de gestion et des pensions des titulaires

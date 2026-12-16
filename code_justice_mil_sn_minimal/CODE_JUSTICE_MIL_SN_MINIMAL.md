@@ -1,6 +1,6 @@
-# Code unique Justice militaire & Service national minimal (V1.0 — 40 articles)
+# Code unique Justice militaire & Service national minimal (V2.0 — 40 articles)
 
-- **Remplace** : 1,254 articles (115,000 mots) → **40 articles (1,287 mots)** (`-96.81 %`).
+- **Remplace** : 1,254 articles (115,000 mots) → **40 articles (1,897 mots)** (`-96.81 %`).
 
 ## Livre I — Justice militaire : juridictions & garanties
 
@@ -12,12 +12,12 @@ La justice militaire assure la discipline, la cohésion des forces armées et la
 ### Article 2 — Juridictions spécialisées indépendantes en temps de paix
 *Constitutionnel · Art. 64 Const. & Art. 6 CEDH*
 
-En temps de paix, les infractions militaires et les infractions commises par des militaires dans l'exécution du service, en France comme à l'étranger, relèvent exclusivement de formations spécialisées des juridictions judiciaires de droit commun composées de magistrats professionnels indépendants.
+En temps de paix, les infractions militaires et les infractions commises par des militaires dans l'exécution du service, en France comme à l'étranger, relèvent exclusivement des juridictions spécialisées en matière militaire. Celles-ci sont désignées aux articles 697 à 698-9 du code de procédure pénale et composées de magistrats professionnels indépendants. Ces infractions sont poursuivies par le procureur de la République près ces juridictions.
 
 ### Article 3 — Tribunaux aux armées en temps de guerre
 *Souverain · Continuité judiciaire en conflit armé*
 
-Uniquement en cas d'état de guerre déclaré conformément à l'article 35 de la Constitution, des tribunaux territoriaux des forces armées présidés par un magistrat judiciaire assisté de juges militaires peuvent être activés par décret en conseil des ministres.
+Uniquement en cas d'état de guerre déclaré conformément à l'article 35 de la Constitution, des tribunaux territoriaux des forces armées présidés par un magistrat judiciaire assisté de juges militaires peuvent être activés par décret en conseil des ministres. Leur organisation et leur procédure sont fixées par les dispositions du livre Ier, titre II, de l'ancien code de justice militaire, maintenues en vigueur à cette seule fin par l'article 39.
 
 ### Article 4 — Incompétence à l'égard des civils et des mineurs
 *Constitutionnel · Art. 6 CEDH & PFRLR mineurs*
@@ -32,17 +32,17 @@ Les juridictions spécialisées françaises sont compétentes pour toute infract
 ### Article 6 — Enquête judiciaire militaire et prévôté
 *Souverain · Gendarmerie prévôtale sous procureur*
 
-Les enquêtes relatives aux infractions militaires sont conduites sous la direction exclusive du procureur de la République spécialisé par les officiers de police judiciaire de la gendarmerie nationale et de la gendarmerie prévôtale.
+Les enquêtes relatives aux infractions militaires sont conduites sous la direction exclusive du procureur de la République spécialisé par les officiers de police judiciaire de la gendarmerie nationale et de la gendarmerie prévôtale. Lorsque l'infraction est imputée à un militaire de la gendarmerie, le procureur de la République peut confier l'enquête à tout autre service de police judiciaire. La communication d'éléments couverts par le secret de la défense nationale obéit aux articles L. 2312-1 et suivants du code de la défense.
 
-### Article 7 — Application du Code de procédure pénale minimal
+### Article 7 — Application du Code de procédure pénale
 *Souverain · Unité procédurale*
 
-Sous réserve des adaptations strictement nécessaires aux opérations extérieures, les règles d'enquête, de garde à vue, de détention provisoire et de jugement du Code de procédure pénale minimal s'appliquent intégralement.
+Sous réserve des adaptations aux opérations extérieures prévues aux articles 698 à 698-9 du code de procédure pénale, le code de procédure pénale s'applique intégralement à l'enquête, à la garde à vue, à la détention provisoire et au jugement.
 
 ### Article 8 — Droit à l'avocat et confidentialité (Dir. 2013/48/UE)
 *UE · Dir. 2013/48/UE, art. 3 & 4 — Art. 16 DDHC*
 
-Conformément à la directive 2013/48/UE, tout militaire suspecté ou poursuivi bénéficie dès le début de sa privation de liberté ou de son audition du droit d'accès à un avocat de son choix ou commis d'office, y compris par visioconférence sécurisée en opération extérieure, avec garantie absolue de confidentialité des entretiens.
+Conformément à la directive 2013/48/UE, tout militaire suspecté ou poursuivi bénéficie dès le début de sa privation de liberté ou de son audition du droit d'accès à un avocat de son choix ou commis d'office, y compris par visioconférence sécurisée en opération extérieure, avec garantie absolue de confidentialité des entretiens. Les dérogations, l'information des tiers et des autorités consulaires, ainsi que les sanctions de la méconnaissance de ces droits, obéissent aux articles 63-1 à 63-4-5 du code de procédure pénale.
 
 ### Article 9 — Droit des victimes et constitution de partie civile
 *Souverain · Égalité des victimes*
@@ -64,22 +64,22 @@ Est puni de trois ans d'emprisonnement — portés à dix ans en opération arm�
 ### Article 12 — Refus d'obéissance et révolte
 *Souverain · Discipline stricte*
 
-Le refus d'obéir à un ordre légal relatif au service est puni de deux ans d'emprisonnement, portés à dix ans en présence de l'ennemi ou en cas de révolte collective armée. Aucun militaire n'est tenu d'exécuter un ordre manifestement illégal.
+Le refus d'exécuter un ordre relatif au service émanant d'un supérieur agissant dans ses attributions légales est puni de deux ans d'emprisonnement. La peine est portée à dix ans lorsque le refus est commis en présence de l'ennemi ou par plusieurs militaires armés agissant de concert. Aucun militaire n'est tenu d'exécuter un ordre prescrivant un acte manifestement illégal ou contraire aux règles du droit international applicables aux conflits armés.
 
 ### Article 13 — Voies de fait, outrages et abus d'autorité
 *Souverain · Respect mutuel de la hiérarchie*
 
-Les violences exercées par un militaire envers un supérieur ou envers un subordonné, ainsi que tout abus d'autorité ou bizutage humiliant, sont punis de trois à dix ans d'emprisonnement selon la gravité des blessures.
+Les violences volontaires commises par un militaire, pendant le service ou à l'occasion du service, sur un supérieur ou un subordonné sont punies selon l'échelle suivante : trois ans d'emprisonnement lorsqu'elles ont entraîné une incapacité totale de travail inférieure ou égale à huit jours ou n'en ont entraîné aucune ; cinq ans au-delà de huit jours ; dix ans lorsqu'elles ont entraîné une mutilation ou une infirmité permanente. Le fait, pour un militaire, d'user de son autorité pour imposer à un subordonné un acte attentatoire à sa dignité est puni de trois ans d'emprisonnement. L'article 225-16-1 du code pénal est applicable.
 
 ### Article 14 — Trahison, capitulation et violation du secret de la défense
 *Souverain · Intérêts fondamentaux de la Nation*
 
-La livraison à une puissance étrangère d'informations classifiées, d'armements ou de positions opérationnelles, ainsi que l'abandon de poste devant l'ennemi, sont punis de vingt à trente ans de réclusion criminelle.
+Le fait, pour un militaire, de livrer sciemment à une puissance étrangère ou à ses agents les éléments suivants est puni de trente ans de réclusion criminelle : des informations ou supports protégés au titre du secret de la défense nationale au sens de l'article 413-9 du code pénal ; des armements ou matériels militaires ; la localisation d'unités engagées. Le fait, pour un commandant, de capituler sans avoir épuisé les moyens de défense dont il disposait, ou pour un militaire d'abandonner volontairement son poste en présence de l'ennemi, est puni de vingt ans de réclusion criminelle. Les articles 411-1 à 411-11 du code pénal demeurent applicables.
 
 ### Article 15 — Détournement d'armes et mise en danger de la force
 *Souverain · Sécurité des arsenaux*
 
-Le vol, le détournement, la destruction volontaire ou la cession illicite d'armes, de munitions, d'explosifs ou de matériels militaires est puni de dix ans d'emprisonnement et de la radiation définitive des cadres.
+Le vol, le détournement ou la destruction volontaire d'armes, de munitions, d'explosifs ou de matériels militaires est puni de dix ans d'emprisonnement. Il en va de même de leur cession, à titre gratuit ou onéreux, sans autorisation de l'autorité compétente. La radiation des cadres peut être prononcée à titre de peine complémentaire.
 
 ### Article 16 — Peines militaires complémentaires et discipline
 *Souverain · Proportionnalité Art. 8 DDHC*
@@ -87,14 +87,14 @@ Le vol, le détournement, la destruction volontaire ou la cession illicite d'arm
 Outre les peines du Code pénal minimal, la juridiction peut prononcer la destitution ou la perte de grade. Les manquements mineurs au service relèvent exclusivement des sanctions disciplinaires hiérarchiques sous contrôle du juge administratif.
 
 ### Article 17 — Irresponsabilité pénale pour usage légitime de la force en opération
-*Souverain · Protection des soldats en OPEX*
+*Souverain · Protection des soldats en OPEX ; Art. L. 4123-12 Code défense*
 
-N'est pas pénalement responsable le militaire qui, dans le respect des règles du droit international humanitaire et des règles d'engagement fixées par le commandement, déploie des mesures de coercition ou fait usage de la force armée nécessaires à l'accomplissement de sa mission, hors tout acte manifestement illégal.
+N'est pas pénalement responsable le militaire qui, dans le cadre d'une opération mobilisant des capacités militaires et dans le respect des règles du droit international humanitaire, exerce des mesures de coercition ou fait usage de la force armée, ou en donne l'ordre, lorsque cela est nécessaire à l'accomplissement de sa mission. Cette cause d'irresponsabilité ne s'applique jamais aux crimes mentionnés aux articles 461-1 à 461-31 et 212-1 à 212-3 du code pénal, ni aux actes manifestement illégaux. L'article 462-7 du code pénal est applicable.
 
 ### Article 18 — Protection fonctionnelle immédiate du militaire
 *Souverain · Soutien de la Nation aux armées*
 
-L'État assure immédiatement la protection juridique, la prise en charge des frais d'avocat et la réparation des préjudices subis par tout militaire poursuivi ou menacé à raison de l'exercice régulier de ses fonctions.
+L'État assure immédiatement la protection juridique, la prise en charge des frais d'avocat et la réparation des préjudices subis par tout militaire poursuivi ou menacé à raison de l'exercice régulier de ses fonctions. La protection n'est pas due, ou est retirée, en cas de faute personnelle détachable de l'exercice des fonctions. L'État est subrogé dans les droits de la victime.
 
 ### Article 19 — Exécution des peines privatives de liberté
 *Souverain · Unité pénitentiaire*
@@ -114,9 +114,9 @@ Les crimes contre l'humanité et les crimes de guerre commis en violation des Co
 L'appel sous les drapeaux obligatoire en temps de paix demeure suspendu. Le service national repose sur le recensement automatique, l'éducation à la défense, le volontariat militaire et civil, et la réserve opérationnelle.
 
 ### Article 22 — Recensement citoyen 100 % automatique
-*Souverain · Zéro démarche papier en mairie*
+*Souverain · Zéro démarche papier en mairie ; RGPD art. 6 § 1 e)*
 
-Tout Français est recensé automatiquement à l'âge de seize ans à partir du registre national d'état civil numérique, sans aucune démarche en mairie. L'attestation de recensement est générée automatiquement dans son espace numérique.
+Tout Français est recensé automatiquement à l'âge de seize ans à partir du répertoire national d'identification des personnes physiques. Le traitement, mis en œuvre pour l'exécution d'une mission d'intérêt public au sens de l'article 6, paragraphe 1, point e), du règlement (UE) 2016/679, est autorisé par décret en Conseil d'État pris après avis de la CNIL. Ce décret fixe les données traitées, leur durée de conservation et les modalités de rectification. L'attestation de recensement est mise à disposition dans l'espace numérique de l'intéressé.
 
 ### Article 23 — Journée Défense et Citoyenneté (JDC) numérique et sobre
 *Souverain · Économie budgétaire et efficacité*
@@ -126,7 +126,7 @@ L'information sur la défense nationale, les métiers des armées et la réserve
 ### Article 24 — Abrogation du service national universel (SNU) obligatoire
 *Souverain · Fin d'un dispositif coûteux et bureaucratique*
 
-Tout dispositif de service national universel obligatoire ou généralisé est abrogé. Les crédits publics correspondants sont intégralement réalloués aux équipements des armées et à la réserve opérationnelle.
+Tout dispositif de service national universel obligatoire ou généralisé est abrogé.
 
 ### Article 25 — Service militaire volontaire et adapté (SMV / SMA)
 *Souverain · Insertion par la discipline militaire*
@@ -151,12 +151,12 @@ Si la défense de la Nation l'exige en cas d'agression armée ou de menace grave
 ### Article 29 — Réquisition civile de défense en temps de guerre
 *Souverain · Continuité vitale de la Nation*
 
-En cas de mobilisation ou de menace grave déclarée, les compétences techniques critiques (santé, énergie, cybersécurité, logistique) peuvent faire l'objet d'une réquisition proportionnée et justement indemnisée.
+En cas de mobilisation ou de menace grave déclarée, les compétences techniques critiques (santé, énergie, cybersécurité, logistique) peuvent faire l'objet d'une réquisition proportionnée et justement indemnisée. La réquisition est ordonnée par l'autorité administrative dans les conditions des articles L. 2211-1 et suivants du code de la défense. Elle est susceptible de recours devant le juge administratif, y compris en référé.
 
 ### Article 30 — Objection de conscience encadrée en cas de mobilisation
 *Constitutionnel · Liberté de conscience (Art. 10 DDHC)*
 
-En cas de rétablissement de l'appel sous les drapeaux, le statut d'objecteur de conscience demeure garanti par une affectation obligatoire au service de la protection civile, de la logistique sanitaire ou de la défense civile non armée.
+En cas de rétablissement de l'appel sous les drapeaux, le statut d'objecteur de conscience demeure garanti par une affectation obligatoire au service de la protection civile, de la logistique sanitaire ou de la défense civile non armée. La durée de cette affectation ne peut excéder celle du service armé auquel l'objecteur était appelé.
 
 ### Article 31 — Valorisation universitaire et professionnelle du volontariat
 *Souverain · Incitation à l'engagement*
@@ -166,14 +166,14 @@ Tout engagement accompli dans la réserve opérationnelle, le service militaire 
 ### Article 32 — Protection des salariés volontaires
 *Souverain · Sécurité de l'emploi*
 
-Aucun salarié ou étudiant ne peut être sanctionné ni licencié en raison de son engagement dans la réserve opérationnelle ou d'une convocation légale au titre de la défense nationale.
+Aucun salarié ou étudiant ne peut être sanctionné ni licencié en raison de son engagement dans la réserve opérationnelle ou d'une convocation légale au titre de la défense nationale. Toute mesure prise en méconnaissance du présent article est nulle. Le salarié a droit à sa réintégration, et l'article L. 1132-4 du code du travail est applicable.
 
 ## Livre IV — Gouvernance, transparence & dispositions finales
 
 ### Article 33 — Suppression des agences et conseils redondants
 *Souverain · Sobriété administrative*
 
-L'Agence du service civique et les commissions consultatives redondantes du service national sont dissoutes ; leurs missions essentielles sont exercées directement par une direction unique du ministère des armées.
+L'Agence du service civique et les commissions consultatives redondantes du service national sont dissoutes ; leurs missions essentielles sont exercées directement par une direction unique du ministère des armées. Les biens, droits, obligations, contrats et personnels de l'Agence du service civique sont transférés de plein droit à l'État à la date de sa dissolution. Les agents conservent le bénéfice de leurs stipulations contractuelles.
 
 ### Article 34 — Contrôle parlementaire annuel
 *Constitutionnel · Art. 24 Constitution*
@@ -198,12 +198,12 @@ Les dispositions pénales plus sévères du présent code ne s'appliquent qu'aux
 ### Article 38 — Continuité des procédures et engagements en cours
 *Souverain · Sécurité juridique*
 
-Les procédures judiciaires militaires et les contrats de volontariat ou de service civique en cours se poursuivent jusqu'à leur terme sans interruption.
+Les procédures judiciaires militaires et les contrats de volontariat ou de service civique en cours se poursuivent jusqu'à leur terme sans interruption. Les procédures en cours demeurent régies par les règles de compétence et de procédure applicables à la date de leur engagement, sous réserve de l'article 37 et de l'application immédiate des lois de procédure plus favorables.
 
 ### Article 39 — Abrogation des anciens Codes de justice militaire et du service national
 *Souverain · Abrogation intégrale (634 + 620 = 1 254 articles)*
 
-L'ancien Code de justice militaire (634 articles) et l'ancien Code du service national (620 articles), soit 1 254 articles au total, sont abrogés à la date d'entrée en vigueur du présent code.
+L'ancien Code de justice militaire (634 articles) et l'ancien Code du service national (620 articles), soit 1 254 articles au total, sont abrogés à la date d'entrée en vigueur du présent code. Par dérogation, les dispositions de l'ancien code de justice militaire relatives aux juridictions et à la procédure du temps de guerre demeurent en vigueur jusqu'à l'intervention d'une loi les remplaçant.
 
 ### Article 40 — Entrée en vigueur et décret unique d'application
 *Souverain · Sobriété réglementaire*

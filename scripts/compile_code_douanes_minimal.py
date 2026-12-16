@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code des douanes minimal (V1.0 — 45 articles)."""
+"""Compilateur du Code des douanes minimal (V2.0 — 47 articles)."""
 from __future__ import annotations
 
 import html
@@ -61,14 +61,14 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.16: Règl. 608/2013 retenue anti-contrefaçon", "608/2013" in amap[16] and "contrefaçon" in amap[16], "Socle UE 608/2013")
     check("Art.25 à 27: encadrement visites CC 2022-1010 QPC, JLD & avocat 1re heure", "procureur de la République" in amap[25] and "juge des libertés" in amap[26] and "première heure" in amap[27], "Art. 66 Const.")
     check("Art.28 & 29: droit à l'erreur bonne foi & sanctions proportionnées Art.42 CDU", "bonne foi" in amap[28] and "proportionnées" in amap[29], "Art. 8 & 9 DDHC")
-    check("Art.31 & 32: transaction libre avocat & recours 60 jours Art.44 CDU", "avocat" in amap[31] and "soixante jours" in amap[32], "Art. 16 DDHC")
-    check("Art.35 & 36: mainlevée contre garantie & indemnisation blocage abusif", "mainlevée" in amap[35] and "indemnisation intégrale" in amap[36], "Art. 17 DDHC")
-    check("Art.39 & 44: continuité OEA & abrogation 1 354 articles", "pleinement valables" in amap[39] and "1 354 articles" in amap[44], "Sécurité juridique")
+    check("Art.31 & 32: transaction libre avocat & recours tribunal judiciaire Art.44 CDU", "avocat" in amap[31] and "délai raisonnable" in amap[32], "Art. 16 DDHC")
+    check("Art.35 & 36: mainlevée contre garantie & réparation blocage fautif", "mainlevée" in amap[35] and "préjudice direct et certain" in amap[36], "Art. 17 DDHC")
+    check("Art.39, 44 & 47: continuité OEA, abrogation & dispositions transitoires", "pleinement valables" in amap[39] and "abrogées" in amap[44] and "article 47" in amap[44], "Sécurité juridique")
     return tests
 
 
 def main() -> int:
-    n_expected = 45
+    n_expected = 47
     assert [a["num"] for a in ARTICLES] == list(range(1, n_expected + 1))
     amap = {a["num"]: a["texte"] for a in ARTICLES}
     broken, typos, edges, words = [], [], 0, 0
@@ -107,7 +107,7 @@ def main() -> int:
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 12) else "FAIL"
     payload = {
         "title": "Code des douanes minimal",
-        "version": "V1.0",
+        "version": "V2.0",
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "before_after": {
             "old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES),
@@ -123,7 +123,7 @@ def main() -> int:
         "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched,
     }
     (OUT_DIR / "code_douanes_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code des douanes minimal (V1.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code des douanes minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur:

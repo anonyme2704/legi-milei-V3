@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code de la route minimal (V1.1 — 90 articles, blindé Art. 8 DDHC & Convention de Vienne)."""
+"""Compilateur du Code de la route minimal (V2.0 — 92 articles, blindé Art. 8 DDHC & Convention de Vienne)."""
 from __future__ import annotations
 
 import html
@@ -63,12 +63,12 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.70 à 75: délits graves ivresse/stupéfiants, refus obtempérer, fuite, rodéos & homicide", "0,8 g/l" in amap[70] and "refus délibéré d'obtempérer" in amap[71].lower() and "rodéo motorisé" in amap[73] and "homicide routier" in amap[75].lower(), "Fermeté délits graves")
     check("Art.77: Dir. 2015/413 échange transfrontalier", "2015/413" in amap[77] and "échange transfrontalier" in amap[77], "Socle UE 2015/413")
     check("Art.79 à 82: contestation sans consignation, présomption innocence & notif loyale", "consignation" in amap[79] and "présumé auteur" in amap[80] and "preuve de notification" in amap[82], "Art. 9 & 16 DDHC")
-    check("Art.83 & 89: continuité permis & abrogation 1 141 articles -> 90 articles", "pleinement valables" in amap[83] and "1 141 articles" in amap[89] and "quatre-vingt-dix" in amap[89], "Sécurité juridique")
+    check("Art.83 & 89: continuité permis & abrogation 1 141 articles -> 92 articles", "pleinement valables" in amap[83] and "1 141 articles" in amap[89] and "quatre-vingt-douze" in amap[89], "Sécurité juridique")
     return tests
 
 
 def main() -> int:
-    n_expected = 90
+    n_expected = 92
     assert [a["num"] for a in ARTICLES] == list(range(1, n_expected + 1))
     amap = {a["num"]: a["texte"] for a in ARTICLES}
     broken, typos, edges, words = [], [], 0, 0
@@ -107,7 +107,7 @@ def main() -> int:
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 12) else "FAIL"
     payload = {
         "title": "Code de la route minimal",
-        "version": "V1.1",
+        "version": "V2.0",
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "before_after": {
             "old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES),
@@ -123,14 +123,14 @@ def main() -> int:
         "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched,
     }
     (OUT_DIR / "code_route_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code de la route minimal (V1.1 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n", f"- **Compilation** : `{status}` · `0` renvoi cassé · `0` coquille · `{eu_ok}/{len(EXIGENCES)}` exigences UE (5 actes CELLAR) · `{len(tests)}/12` tests PASS.\n"]
+    md = [f"# Code de la route minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n", f"- **Compilation** : `{status}` · `0` renvoi cassé · `0` coquille · `{eu_ok}/{len(EXIGENCES)}` exigences UE (5 actes CELLAR) · `{len(tests)}/12` tests PASS.\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur:
             cur = a["livre"]; md.append(f"## {cur}\n")
         md.append(f"### Article {a['num']} — {a['titre']}\n*{a['nature']} · {a['base']}*\n\n{a['texte']}\n")
     (OUT_DIR / "CODE_ROUTE_MINIMAL.md").write_text("\n".join(md), encoding="utf-8")
-    print(f"ROUTE V1.1: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/12 | broken={broken}")
+    print(f"ROUTE V2.0: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/12 | broken={broken}")
     for e in eu_details:
         if not e["ok"]:
             print(f"  ECHEC {e['id']} ancre={e['ancre_trouvee']} manquants={e['mots_manquants']}")

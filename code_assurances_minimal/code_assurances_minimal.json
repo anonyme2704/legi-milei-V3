@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15 13:16:51",
-  "title": "Code des assurances minimal (V1.0 — 50 articles)",
+  "generated_at": "2026-12-16 13:12:42",
+  "title": "Code des assurances minimal (V2.0 — 52 articles)",
   "compiler_checks": {
     "status": "PASS",
-    "articles_count": 50,
-    "words_count": 2384,
+    "articles_count": 52,
+    "words_count": 2994,
     "broken_internal_refs": [],
-    "internal_edges_count": 9,
+    "internal_edges_count": 17,
     "typos": [],
     "eu_requirements_total": 14,
     "eu_requirements_ok": 14,
@@ -15,20 +15,20 @@
     "executable_tests_passed": 10,
     "nature_breakdown": {
       "ORDRE_PUBLIC_CONSTITUTION": 4,
-      "ORDRE_PUBLIC_UE": 31,
+      "ORDRE_PUBLIC_UE": 32,
       "SUPPLETIF": 6,
-      "ORDRE_PUBLIC_MINIMAL": 9
+      "ORDRE_PUBLIC_MINIMAL": 10
     }
   },
   "before_after": {
     "old_articles": 2370,
-    "new_articles": 50,
-    "articles_reduction_pct": 97.89,
+    "new_articles": 52,
+    "articles_reduction_pct": 97.81,
     "old_words": 419431,
-    "new_words": 2384,
-    "words_reduction_pct": 99.43,
+    "new_words": 2994,
+    "words_reduction_pct": 99.29,
     "reading_time_old_hours": 31.8,
-    "reading_time_new_minutes": 11.0
+    "reading_time_new_minutes": 14.0
   },
   "eu_conformity_matrix": [
     {
@@ -502,7 +502,7 @@
       "titre_section": "Titre I — Formation, tarification et exécution du contrat",
       "titre": "Clauses d'exclusion",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Toute clause d'exclusion de garantie est valable dès lors qu'elle est formulée en termes clairs, précis et lisibles dans le contrat remis au souscripteur, sans exigence typographique formelle sanctionnée par la nullité automatique.",
+      "texte": "Toute clause d'exclusion de garantie est valable dès lors qu'elle est formulée en termes clairs, précis et lisibles dans le contrat remis au souscripteur. Elle est inopposable à l'assuré si elle est ambiguë ou si elle n'a pas été portée à sa connaissance avant la conclusion du contrat. Elle demeure soumise, dans les contrats conclus avec un consommateur, aux articles L. 212-1 et suivants du code de la consommation.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Art. L112-4 et L113-1 (jurisprudence tatillonne annulant les exclusions pour absence de caractères « très apparents »)",
@@ -542,7 +542,7 @@
       "titre_section": "Titre II — Assurance-vie, épargne et grands risques",
       "titre": "Liberté de choix de l'assurance emprunteur",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Conformément à l'article 12, paragraphe 4, de la directive 2014/17/UE, lorsque le prêteur exige une assurance en garantie d'un crédit immobilier, il accepte tout contrat proposé par un autre assureur présentant un niveau de garantie équivalent, sans pouvoir modifier le taux d'intérêt du prêt ni facturer de frais de délégation.",
+      "texte": "Lorsque le prêteur exige une assurance en garantie d'un crédit immobilier, il accepte, en application de l'article 12, paragraphe 4, de la directive 2014/17/UE, tout contrat d'un autre assureur présentant un niveau de garantie équivalent. Il ne peut, à ce titre, ni modifier le taux d'intérêt du prêt ni percevoir de frais.",
       "sources_ue": [
         "32014L0017 (Directive 2014/17/UE, art. 12 § 4)"
       ],
@@ -595,7 +595,7 @@
       "titre_section": "Titre I — Réduction au strict socle obligatoire",
       "titre": "Principe de liberté de s'assurer et abrogation des obligations nationales",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Nul n'est tenu de souscrire un contrat d'assurance, hormis l'assurance responsabilité civile automobile exigée par le droit de l'Union européenne (article 16), l'assurance responsabilité décennale des constructeurs professionnels (article 21) et les assurances internationales maritimes ou aériennes (article 23). Toutes les autres obligations légales nationales d'assurance (notamment dommages-ouvrage pour les particuliers, assurance habitation locataire, assurance scolaire et obligations corporatistes non exigées par l'Union) sont abrogées.",
+      "texte": "Nul n'est tenu de souscrire un contrat d'assurance, hormis l'assurance responsabilité civile automobile exigée par le droit de l'Union européenne (article 16), l'assurance responsabilité décennale des constructeurs professionnels (article 21) et les assurances internationales maritimes ou aériennes (article 23). Toutes les autres obligations légales nationales d'assurance (notamment dommages-ouvrage pour les particuliers, assurance habitation locataire, assurance scolaire et obligations corporatistes non exigées par l'Union) sont abrogées. Le présent article ne s'applique pas aux obligations d'assurance prévues par d'autres codes ou lois, notamment celles imposées aux professionnels de santé, ni à celles qui résultent du droit de l'Union européenne, y compris l'article 38.",
       "sources_ue": [],
       "sources_const_juris": [
         "Art. 4 DDHC (liberté contractuelle)"
@@ -609,9 +609,9 @@
       "titre_section": "Titre I — Réduction au strict socle obligatoire",
       "titre": "Assurance responsabilité civile automobile obligatoire (plancher UE)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Conformément aux articles 3 et 9 de la directive 2009/103/CE modifiée par la directive (UE) 2021/2118, tout véhicule automoteur mis en circulation en France fait l'objet d'une assurance couvrant la responsabilité civile pour les dommages corporels et matériels causés aux tiers.\n2. Les montants minimaux de couverture sont ceux fixés à l'article 9 de la directive précitée (6 450 000 euros par sinistre ou 1 300 000 euros par victime pour les dommages corporels, et 1 300 000 euros par sinistre pour les dommages matériels, révisés automatiquement selon les indices publiés par la Commission européenne).",
+      "texte": "1. Conformément aux articles 3 et 9 de la directive 2009/103/CE modifiée par la directive (UE) 2021/2118, tout véhicule automoteur mis en circulation en France fait l'objet d'une assurance couvrant la responsabilité civile pour les dommages corporels et matériels causés aux tiers.\n2. Les montants minimaux de couverture sont ceux fixés à l'article 9 de la directive précitée (6 450 000 euros par sinistre ou 1 300 000 euros par victime pour les dommages corporels, et 1 300 000 euros par sinistre pour les dommages matériels, révisés automatiquement selon les indices publiés par la Commission européenne).\n3. L'assurance couvre toute utilisation d'un véhicule conforme à sa fonction de moyen de transport au moment de l'accident, quels que soient le terrain et l'état de mouvement, au sens de l'article 1er, point 1 bis, de la directive 2009/103/CE. Elle couvre les dommages corporels des passagers, y compris le conducteur pour ses seuls ayants droit, ainsi que ceux des piétons, cyclistes et autres usagers non motorisés de la route, conformément à l'article 12 de ladite directive.",
       "sources_ue": [
-        "32009L0103 (Directive 2009/103/CE, art. 3 et 9)",
+        "32009L0103 (Directive 2009/103/CE, art. 1er, 3, 9 et 12)",
         "32021L2118 (Directive (UE) 2021/2118)"
       ],
       "sources_const_juris": [],
@@ -624,7 +624,7 @@
       "titre_section": "Titre I — Réduction au strict socle obligatoire",
       "titre": "Relevé d'informations harmonisé et offre motivée sous 3 mois (Auto UE)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Conformément à l'article 16 de la directive 2009/103/CE modifié par la directive (UE) 2021/2118, l'assureur délivre à tout preneur, dans les quinze jours de sa demande, un relevé des sinistres des cinq dernières années au format harmonisé européen ; aucun assureur ne peut traiter ce relevé de manière discriminatoire selon l'État membre d'origine.\n2. L'assureur présente à la victime une offre d'indemnisation motivée dans un délai maximal de trois mois à compter de la demande lorsque la responsabilité n'est pas contestée et le dommage quantifié, conformément à l'article 22 de la directive précitée.",
+      "texte": "1. Conformément à l'article 16 de la directive 2009/103/CE modifié par la directive (UE) 2021/2118, l'assureur délivre à tout preneur, dans les quinze jours de sa demande, un relevé des sinistres des cinq dernières années au format harmonisé européen ; aucun assureur ne peut traiter ce relevé de manière discriminatoire selon l'État membre d'origine.\n2. L'assureur présente à la victime une offre d'indemnisation motivée dans un délai maximal de trois mois à compter de la demande lorsque la responsabilité n'est pas contestée et le dommage quantifié, conformément à l'article 22 de la directive précitée.\n3. Le paragraphe 2 s'applique à toute victime d'un accident de la circulation survenu en France. À défaut d'offre dans le délai, ou en cas d'offre manifestement insuffisante, le montant de l'indemnité allouée produit de plein droit intérêt au double du taux de l'intérêt légal. Ces intérêts courent de l'expiration du délai jusqu'au jour de l'offre ou du jugement devenu définitif.",
       "sources_ue": [
         "32009L0103 (art. 16 et 22)",
         "32021L2118"
@@ -690,15 +690,15 @@
       "num": 22,
       "livre": "Livre II — Assurances obligatoires réduites au strict minimum",
       "titre_section": "Titre I — Réduction au strict socle obligatoire",
-      "titre": "Fin des sur-taxes parafiscales sur les contrats d'assurance",
+      "titre": "Financement du fonds de garantie automobile",
       "nature": "ORDRE_PUBLIC_CONSTITUTION",
-      "texte": "Les contributions et taxes parafiscales affectées à des fonds sectoriels prélevées sur les contrats d'assurance en dehors des organismes exigés par le droit de l'Union européenne (article 18) relèvent exclusivement de la loi de finances.",
+      "texte": "L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. La loi en fixe l'assiette, le taux maximal et les modalités de recouvrement.",
       "sources_ue": [],
       "sources_const_juris": [
         "Art. 34 Constitution (consentement à l'impôt)"
       ],
       "replaces_old": "Empilement de contributions FGTI, FGAO, Fonds Barnier (12 %), taxe attentats",
-      "surtranspositions_supprimees": "Transparence budgétaire et allègement des primes d'assurance."
+      "surtranspositions_supprimees": "Financement dédié au seul fonds de garantie exigé par l'Union."
     },
     {
       "num": 23,
@@ -919,9 +919,9 @@
       "titre_section": "Titre I — Distribution d'assurances (IDD 2016/97/UE)",
       "titre": "Compétence, formation 15h et assurance RC professionnelle (plancher IDD)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Les distributeurs d'assurances satisfont aux conditions d'honorabilité, de connaissances appropriées, de formation professionnelle continue d'au moins quinze heures par an et d'assurance de responsabilité civile professionnelle aux montants minimaux fixés par l'article 10 de la directive (UE) 2016/97 (révisés par l'AEAPP), sans exigence supplémentaire.",
+      "texte": "Les distributeurs d'assurances satisfont aux conditions d'honorabilité, de connaissances appropriées, de formation professionnelle continue d'au moins quinze heures par an et d'assurance de responsabilité civile professionnelle aux montants minimaux fixés par l'article 10 de la directive (UE) 2016/97 (révisés par l'AEAPP), sans exigence supplémentaire. Les intermédiaires qui encaissent des primes ou des sommes destinées aux clients justifient d'une garantie financière spéciale ou d'un cantonnement de ces fonds, conformément à l'article 10, paragraphe 6, de la directive (UE) 2016/97.",
       "sources_ue": [
-        "32016L0097 (art. 10 : 15 heures/an et RC professionnelle)"
+        "32016L0097 (art. 10 : 15 heures/an, RC professionnelle et garantie financière)"
       ],
       "sources_const_juris": [],
       "replaces_old": "Art. L512-5 à L512-7 et arrêtés détaillés",
@@ -1001,9 +1001,9 @@
       "num": 44,
       "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
-      "titre": "Interprétation stricte et non-exercice des facultés de durcissement UE",
+      "titre": "Interprétation stricte et conformité européenne",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Les dispositions du présent code qui transposent un acte de l'Union européenne s'interprètent conformément à cet acte. Toute restriction nationale à la liberté contractuelle ou tarifaire en assurance est d'interprétation stricte, et les facultés de durcissement ouvertes par les directives mentionnées au présent code sont réputées non exercées.",
+      "texte": "Les dispositions du présent code qui transposent un acte de l'Union européenne s'interprètent conformément à cet acte. Toute restriction nationale à la liberté contractuelle ou tarifaire en assurance est d'interprétation stricte.",
       "sources_ue": [],
       "sources_const_juris": [
         "Art. 4 DDHC",
@@ -1018,7 +1018,7 @@
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
       "titre": "Sécurité juridique et non-rétroactivité des contrats en cours",
       "nature": "ORDRE_PUBLIC_CONSTITUTION",
-      "texte": "Les contrats d'assurance régulièrement conclus avant l'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales et par la loi sous l'empire de laquelle ils ont été conclus, sauf accord exprès des parties ou disposition d'ordre public d'origine européenne.",
+      "texte": "Les contrats en cours à la date d'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales et par les dispositions législatives et réglementaires antérieures, qui leur restent applicables jusqu'à leur première échéance annuelle suivant cette date. Au-delà de cette échéance, la loi nouvelle s'applique. Les sinistres survenus avant l'échéance restent régis par la loi antérieure jusqu'à leur règlement définitif. Les prescriptions en cours sont régies par l'article 2222 du code civil.",
       "sources_ue": [],
       "sources_const_juris": [
         "Art. 4 et 16 DDHC (Cons. const. : respect des situations légalement acquises et de l'économie des contrats légalement conclus)"
@@ -1032,7 +1032,7 @@
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
       "titre": "Consentement à l'impôt et fin des taxes cachées sur les primes",
       "nature": "ORDRE_PUBLIC_CONSTITUTION",
-      "texte": "Aucune taxe, surprime obligatoire ou contribution parafiscale ne peut être ajoutée aux primes d'assurance en dehors d'une loi de finances.",
+      "texte": "Aucune imposition, surprime obligatoire ou contribution ne peut être perçue sur les primes d'assurance si elle n'a pas été établie par la loi, dans le respect de l'article 34 de la Constitution et des lois organiques relatives aux lois de finances et aux lois de financement de la sécurité sociale.",
       "sources_ue": [],
       "sources_const_juris": [
         "Art. 34 Constitution"
@@ -1058,7 +1058,7 @@
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
       "titre": "Sanctions proportionnées et dépénalisation",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Les manquements aux obligations d'ordre public du présent code donnent lieu aux sanctions administratives effectives, proportionnées et dissuasives prévues par les directives 2009/138/CE et (UE) 2016/97, prononcées par l'autorité mentionnée à l'article 31. Les manquements purement formels sont dépénalisés.",
+      "texte": "1. Les manquements aux obligations du présent code et des actes de l'Union qu'il mentionne sont sanctionnés par l'ACPR, après procédure contradictoire et sous réserve de l'article 47. Les sanctions possibles sont l'avertissement, le blâme, l'interdiction temporaire ou définitive d'exercer, le retrait d'agrément ou de l'immatriculation et une sanction pécuniaire.\n2. La sanction pécuniaire ne peut excéder : pour une personne morale, 5 000 000 euros ou 5 % du chiffre d'affaires annuel ; pour une personne physique, 700 000 euros ; ou, dans tous les cas, le double de l'avantage retiré du manquement, conformément à l'article 33 de la directive (UE) 2016/97.\n3. La sanction est proportionnée à la gravité du manquement. Elle est susceptible d'un recours de pleine juridiction devant le Conseil d'État.\n4. Les manquements purement formels ne sont pas pénalement sanctionnés.",
       "sources_ue": [
         "32016L0097 (art. 33)",
         "32009L0138 (art. 34)"
@@ -1087,11 +1087,41 @@
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
       "titre": "Abrogation de l'ancien code des assurances et entrée en vigueur",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "1. À l'entrée en vigueur du présent code, l'ensemble des parties législative, réglementaire et d'arrêtés de l'ancien code des assurances (2 370 articles) est abrogé, sous réserve de l'article 49.\n2. Le présent code entre en vigueur douze mois après sa promulgation.",
+      "texte": "1. À l'entrée en vigueur du présent code, l'ancien code des assurances est abrogé, sous réserve des articles 45, 49 et 51.\n2. Le présent code entre en vigueur douze mois après sa promulgation.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Intégralité du Code des assurances actuel (2 370 articles, 419 431 mots, 815 contraintes privées, 72 défauts linter)",
-      "surtranspositions_supprimees": "Abrogation intégrale de 2 370 articles au profit d'un code unifié de 50 articles."
+      "surtranspositions_supprimees": "Abrogation intégrale de 2 370 articles au profit d'un code unifié de 52 articles."
+    },
+    {
+      "num": 51,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Continuité inter-codes et organismes",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Un décret en Conseil d'État publie la table de concordance avant l'entrée en vigueur du présent code.\n2. Le bureau central de tarification exerce la mission prévue à l'article 19. Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel.\n3. Les sommes dues au titre des contrats d'assurance sur la vie non réclamées sont, à l'issue d'un délai de dix ans à compter de la connaissance du décès, déposées à la Caisse des dépôts et consignations. Elles y sont tenues à la disposition des bénéficiaires pendant vingt ans.",
+      "sources_ue": [],
+      "sources_const_juris": [
+        "Principe de continuité des services publics",
+        "Loi Eckert 2014-617"
+      ],
+      "replaces_old": "Renvois inter-codes, BCT, ORIAS, FGAO, contrats en déshérence",
+      "surtranspositions_supprimees": "Continuité opérationnelle sans rupture inter-codes."
+    },
+    {
+      "num": 52,
+      "livre": "Livre V — Clauses de fermeture, sanctions et abrogation",
+      "titre_section": "Titre I — Fermeture, sanctions et abrogation",
+      "titre": "Contrats conclus à distance",
+      "nature": "ORDRE_PUBLIC_UE",
+      "texte": "Le consommateur qui conclut un contrat d'assurance à distance dispose d'un délai de renonciation de quatorze jours calendaires révolus, sans motif ni pénalité. Ce délai est de trente jours pour l'assurance sur la vie (article 10). Les informations précontractuelles lui sont fournies sur support durable, conformément à la directive 2002/65/CE, puis aux dispositions de la directive (UE) 2023/2673 à compter de leur date d'application.",
+      "sources_ue": [
+        "Directive 2002/65/CE",
+        "Directive (UE) 2023/2673"
+      ],
+      "sources_const_juris": [],
+      "replaces_old": "Art. L112-2-1",
+      "surtranspositions_supprimees": "Transposition stricte de la vente à distance de services financiers."
     }
   ]
 }

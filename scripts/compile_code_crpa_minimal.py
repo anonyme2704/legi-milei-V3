@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du CRPA minimal (V1.0 — 45 articles)."""
+"""Compilateur du CRPA minimal (V2.0 — 45 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -37,12 +37,12 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
         tests.append({"name": name, "passed": True, "detail": detail})
     check("Art.1 à 3: Art. 15 DDHC, SVA 30j & principe une fois pour toutes (2018/1724)", "1789" in amap[1] and "trente jours" in amap[2] and "2018/1724" in amap[3], "Socle usagers")
     check("Art.4 à 6: droit à l'erreur, rescrit 30j & interlocuteur humain garanti", "bonne foi" in amap[4] and "trente jours" in amap[5] and "humain" in amap[6], "Sécurité & proximité")
-    check("Art.10 & 13: motivation contradictoire & stabilité retrait 2 mois", "contradictoire" in amap[10] and "deux mois" in amap[13], "Art. 16 DDHC")
+    check("Art.10 & 13: motivation contradictoire & stabilité retrait 4 mois (Ternon)", "contradictoire" in amap[10] and "quatre mois" in amap[13], "Art. 16 DDHC")
     check("Art.15, 17 & 24: Dir. 2019/1024 Open Data, codes sources publics & API HVD", "2019/1024" in amap[15] and "codes sources" in amap[17] and "API" in amap[24], "Socle UE Open Data")
     check("Art.18 & 19: suppression CADA (référé 15j) & inopposabilité circulaires cachées", "CADA" in amap[18] and "inopposable" in amap[19], "Transparence radicale")
     check("Art.26 & 27: règle 1 pour 2 & clause crépusculaire 5 ans", "deux dispositions" in amap[26] and "cinq ans" in amap[27], "Anti-inflation normative")
     check("Art.31, 34 & 36: dates groupées, paiement 30j & Art. 5 DDHC", "1er janvier" in amap[31] and "trente jours" in amap[34] and "1789" in amap[36], "État de droit")
-    check("Art.39 & 44: règles les plus favorables & abrogation 475 articles", "plus favorables" in amap[39] and "475 articles" in amap[44], "Sécurité juridique")
+    check("Art.39 & 44: continuité des procédures & abrogation coordonnée", "dispositions antérieures" in amap[39] and "tableau de concordance" in amap[44], "Sécurité juridique")
     return tests
 
 def main() -> int:
@@ -69,9 +69,9 @@ def main() -> int:
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 8) else "FAIL"
-    payload = {"title": "Code des relations entre le public et l'administration (CRPA) minimal", "version": "V1.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    payload = {"title": "Code des relations entre le public et l'administration (CRPA) minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_crpa_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# CRPA minimal (V1.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# CRPA minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")

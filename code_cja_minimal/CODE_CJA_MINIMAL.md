@@ -1,6 +1,6 @@
-# CJA minimal (V1.0 — 45 articles)
+# CJA minimal (V2.0 — 47 articles)
 
-- **Remplace** : 1,279 articles (110,350 mots) → **45 articles (1,161 mots)** (`-96.48 %`).
+- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (1,752 mots)** (`-96.33 %`).
 
 ## Livre I — Indépendance, organisation et séparation conseil/juge
 
@@ -52,7 +52,7 @@ Tout magistrat administratif déclare ses intérêts et s'abstient immédiatemen
 ### Article 10 — Procédure 100 % numérique et visioconférence (Règl. UE 2023/2844)
 *Plancher UE + Souplesse · Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire et de l'accès à la justice)*
 
-Conformément au règlement (UE) 2023/2844, le dépôt des requêtes, l'échange des mémoires, la notification des décisions et la tenue d'audiences par visioconférence sécurisée s'effectuent par voie électronique sur un portail unique accessible aux citoyens et avocats.
+Conformément au règlement (UE) 2023/2844, le dépôt des requêtes, l'échange des mémoires, la notification des décisions et la tenue d'audiences par visioconférence sécurisée s'effectuent par voie électronique sur un portail unique accessible aux citoyens et avocats. Le recours à la voie électronique ne peut être imposé aux personnes physiques non représentées par un avocat. Celles-ci peuvent déposer leurs actes sur support papier au greffe. L'audience par visioconférence requiert l'accord de la partie concernée, sauf urgence motivée.
 
 ### Article 11 — Open data intégral et anonymisé de toutes les décisions administratives
 *Constitution + Souplesse · Prévisibilité du droit et jurisprudence accessible gratuitement*
@@ -69,17 +69,17 @@ Les parties peuvent à tout moment recourir à une médiation confidentielle qui
 ### Article 13 — Délai maximal de jugement de six mois au fond et soixante jours sur projets stratégiques
 *Constitution + Souplesse · Art. 16 DDHC ; Art. 6 § 1 CEDH (Délai raisonnable effectif)*
 
-Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai impératif de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement.
+Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile.
 
-### Article 14 — Intérêt à agir strict, personnel et direct (fin des recours militants dilatoires)
-*Souplesse libérale · Fin du blocage systématique de logements et usines par des tiers sans préjudice direct*
+### Article 14 — Intérêt à agir strict, personnel et direct (conforme Aarhus)
+*Plancher UE + Souplesse · Conv. Aarhus art. 9 ; Dir. 2011/92/UE art. 11 ; Fin du blocage systématique par des tiers sans préjudice direct*
 
-Nul ne peut contester une autorisation individuelle (permis de construire, autorisation industrielle ou minière) s'il ne justifie d'un intérêt personnel, direct et matériellement affecté par le projet ; les associations créées après le dépôt du projet sont irrecevables.
+Nul ne peut contester une autorisation individuelle d'urbanisme, industrielle ou minière s'il ne justifie d'un intérêt suffisamment direct et certain, apprécié au regard de l'atteinte portée à ses conditions d'occupation, d'utilisation ou de jouissance. Une association n'est recevable que si ses statuts ont été déposés avant l'affichage ou la publication de la demande. Toutefois, pour les projets soumis à évaluation environnementale ou à autorisation environnementale, les associations agréées de protection de l'environnement et celles qui remplissent les conditions de l'article L. 142-1 du code de l'environnement sont réputées justifier d'un intérêt à agir, conformément à l'article 9 de la convention d'Aarhus et à l'article 11 de la directive 2011/92/UE.
 
-### Article 15 — Sanction financière dissuasive des recours abusifs et dilatoires
-*Souplesse libérale · Réparation intégrale du préjudice de retard infligé aux porteurs de projets*
+### Article 15 — Sanction financière proportionnée des recours abusifs et dilatoires
+*Souplesse libérale · Art. 16 DDHC ; Conv. Aarhus art. 9 § 4 ; Réparation du préjudice excessif*
 
-Tout recours manifestement abusif ou dilatoire tendant à retarder un projet de logement, d'infrastructure ou d'activité économique expose son auteur à une amende civile pouvant atteindre 50 000 euros et à la condamnation automatique à réparer le préjudice financier réel subi par le bénéficiaire.
+Le juge peut infliger à l'auteur d'un recours qu'il estime abusif une amende civile d'un montant maximal de 10 000 euros. Lorsque le recours est mis en œuvre dans des conditions excédant la défense de ses intérêts légitimes et causant un préjudice excessif au bénéficiaire d'une autorisation, le juge peut, sur conclusions de ce dernier, condamner son auteur à réparer ce préjudice. Ces sanctions ne peuvent rendre le coût d'un recours en matière environnementale prohibitif.
 
 ### Article 16 — Cristallisation rapide des moyens et régularisation en cours d'instance
 *Souplesse libérale · Éviter l'annulation totale d'un projet pour un vice de forme corrigeable*
@@ -114,19 +114,19 @@ Le juge accorde en quinze jours une provision égale à la créance non sérieus
 ### Article 22 — Délai de recours uniforme de deux mois
 *Constitution · Sécurité juridique et lisibilité*
 
-Sauf délai plus court prévu par la loi pour les contentieux urgents, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication.
+Sauf délai plus court prévu par la loi pour les contentieux urgents, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable n'excédant pas un an, sauf circonstances particulières. Un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Les délais se computent conformément aux règles du code de procédure civile.
 
 ### Article 23 — Instruction contradictoire loyale et délais stricts opposables à l'administration
-*Constitution · Égalité des armes : si l'administration ne répond pas en 30j, elle est réputée acquiescer aux faits*
+*Constitution · Égalité des armes et office du juge*
 
-L'administration dispose d'un délai strict de trente jours pour produire son mémoire en défense ; à défaut de réponse après mise en demeure, elle est réputée avoir acquiescé aux faits exposés par le requérant.
+L'administration dispose de trente jours pour produire son mémoire en défense. Si elle ne produit pas malgré une mise en demeure, elle est réputée avoir acquiescé aux faits exposés par le requérant, sauf si ces faits sont contredits par les pièces du dossier. Le juge conserve le pouvoir de diriger l'instruction et d'apprécier la légalité de l'acte.
 
 ### Article 24 — Question prioritaire de constitutionnalité (QPC) transmise rapidement
 *Constitution · Art. 61-1 Constitution*
 
 Toute question prioritaire de constitutionnalité sérieuse portant atteinte aux droits et libertés garantis par la Constitution est transmise sans délai conformément à la loi organique.
 
-### Article 25 — Renvoi préjudiciel à la CJUE limité aux questions d'interprétation réellement nouvelles
+### Article 25 — Application du droit de l'Union et renvoi préjudiciel à la CJUE
 *Plancher UE · Art. 267 TFUE*
 
 Les juridictions administratives appliquent directement le droit de l'Union européenne et saisissent la Cour de justice de l'Union européenne conformément à l'article 267 du TFUE.
@@ -138,10 +138,10 @@ Sauf disposition législative expresse, aucun recours administratif préalable o
 
 ## Livre III — Exécution effective des jugements contre l'État, appel et cassation
 
-### Article 27 — Pouvoir d'injonction et d'astreinte automatique contre l'administration
+### Article 27 — Pouvoir d'injonction et d'astreinte contre l'administration
 *Constitution · Art. 16 DDHC ; L'administration doit obéir immédiatement au juge*
 
-Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours.
+Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation.
 
 ### Article 28 — Mandatement automatique des condamnations financières de l'État sous trente jours
 *Constitution · Fin des retards de paiement des personnes publiques condamnées*
@@ -166,12 +166,12 @@ Lorsque l'administration succombe, le juge la condamne à rembourser les frais r
 ### Article 32 — Responsabilité financière de l'État pour délai excessif de jugement
 *Constitution · Art. 6 § 1 CEDH ; Indemnisation rapide en cas de lenteur anormale*
 
-Tout dépassement manifestement excessif des délais raisonnables de jugement ouvre droit à réparation forfaitaire rapide au profit du justiciable.
+Tout dépassement manifestement excessif des délais raisonnables de jugement ouvre droit à réparation forfaitaire rapide au profit du justiciable. La réparation est due par l'État. Elle est demandée au Conseil d'État lorsque le délai excessif est imputable à une juridiction administrative. Un décret en Conseil d'État en fixe le barème.
 
-### Article 33 — Effet non suspensif par défaut des recours contre les autorisations privées
-*Souplesse libérale · Empêcher qu'un simple recours paralyse une entreprise ou un chantier*
+### Article 33 — Caractère non suspensif par défaut des recours
+*Souplesse libérale · Principe du caractère non suspensif des recours administratifs*
 
-Sauf décision expresse de suspension du juge des référés, un recours n'a pas d'effet suspensif.
+Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension ordonnée par le juge des référés, le recours dirigé contre une décision administrative n'a pas d'effet suspensif.
 
 ### Article 34 — Coordination claire avec l'ordre judiciaire (Tribunal des conflits simplifié)
 *Constitution · Fin des dénis de justice sur les questions de compétence*
@@ -203,7 +203,7 @@ Les crédits des juridictions administratives sont votés chaque année en loi d
 ### Article 39 — Continuité des instances en cours
 *Constitution · Art. 16 DDHC*
 
-Les procédures engagées avant l'entrée en vigueur du présent code se poursuivent devant les juridictions saisies avec bénéfice immédiat des délais raccourcis.
+Les procédures engagées avant l'entrée en vigueur du présent code se poursuivent devant les juridictions saisies avec bénéfice immédiat des délais raccourcis. Les délais nouveaux plus courts courent à compter de l'entrée en vigueur du présent code. Les délais en cours, s'ils expirent plus tôt, restent régis par la loi ancienne.
 
 ### Article 40 — Interdiction de toute surtransposition UE en matière de recours
 *Plancher UE + Souplesse · Strict alignement Dir. 2007/66/CE et Règl. 2023/2844*
@@ -215,22 +215,32 @@ Aucun acte réglementaire ne peut alourdir les procédures de recours au-delà d
 
 Chaque juridiction publie trimestriellement ses délais médians de jugement, son taux de confirmation en appel et son taux d'exécution des injonctions.
 
-### Article 42 — Cohérence avec le CRPA minimal et le CESEDA minimal
+### Article 42 — Cohérence avec le CRPA et le CESEDA
 *Constitution · Sécurité juridique*
 
-Les garanties procédurales du présent code s'articulent directement avec le CRPA minimal et le CESEDA minimal.
+Jusqu'à l'entrée en vigueur des codes simplifiés des relations entre le public et l'administration et de l'entrée et du séjour des étrangers, les dispositions procédurales de ces codes, dans leur rédaction en vigueur, demeurent applicables.
 
 ### Article 43 — Évaluation triennale de la célérité de la justice administrative
 *Souplesse libérale · Pilotage par la rapidité et la réduction des recours dilatoires*
 
 Tous les trois ans, un bilan indépendant évalue la réduction des délais de jugement et l'efficacité de la lutte contre les recours abusifs.
 
-### Article 44 — Abrogation intégrale des 1 279 articles du CJA antérieur
-*Souplesse libérale · Simplification radicale : 1 279 articles (110 350 mots) -> 45 articles*
+### Article 44 — Abrogation de la partie législative du CJA antérieur
+*Souplesse libérale · Simplification radicale : 1 279 articles (110 350 mots) -> 47 articles*
 
-Les 1 279 articles du Code de justice administrative antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.
+Sous réserve de l'article 46, la partie législative des 1 279 articles du code de justice administrative est abrogée et remplacée par le présent code. La partie réglementaire demeure en vigueur jusqu'à l'intervention du décret prévu à l'article 47, en tant qu'elle n'est pas contraire au présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*
 
 Le présent code entre en vigueur six mois après sa promulgation.
+
+### Article 46 — Réserve organique et statutaire
+*Constitution · Ord. 58-1067 (QPC) ; Tribunal des conflits ; Statut des magistrats administratifs*
+
+Le présent code ne déroge pas aux dispositions de l'ordonnance n° 58-1067 du 7 novembre 1958 relatives à la question prioritaire de constitutionnalité, aux règles relatives au Tribunal des conflits ni aux garanties statutaires des membres du Conseil d'État et des magistrats des tribunaux administratifs et des cours administratives d'appel, qui demeurent régies par les textes qui leur sont propres.
+
+### Article 47 — Mesures d'application, concordance et outre-mer
+*Constitution · Sécurité juridique ; Continuité réglementaire et statuts organiques outre-mer*
+
+Un décret en Conseil d'État, publié avant l'entrée en vigueur du présent code et accompagné d'une table de concordance, fixe les règles de compétence, la composition des formations de jugement, l'instruction, la notification et l'exécution, les contentieux fiscal et électoral, les référés spéciaux et l'expertise. Les dispositions législatives particulières à ces contentieux qui figurent dans d'autres codes sont maintenues. Le présent code s'applique outre-mer, sous réserve des statuts organiques de la Nouvelle-Calédonie, de la Polynésie française et des collectivités régies par l'article 74 de la Constitution.

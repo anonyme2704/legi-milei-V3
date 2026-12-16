@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du CSI minimal (V1.0 — 55 articles)."""
+"""Compilateur du CSI minimal (V2.0 — 57 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -42,11 +42,11 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.29: tolérance zéro armes illégales", "dix ans" in amap[29] and "150 000 euros" in amap[29], "Fermeté")
     check("Art.34 & 35: sécurité privée 15j (fin CNAPS) sans délégation police judiciaire", "CNAPS" in amap[34] and "police judiciaire" in amap[35], "CC 2021-817 DC")
     check("Art.38 & 40: pompiers volontaires protégés & ERP 5e cat. déclaration simple", "sapeur-pompier volontaire" in amap[38] and "5e catégorie" in amap[40], "Sécurité civile")
-    check("Art.44, 47 & 54: fin comités, loi de finances & abrogation 2 888 articles", "loi de finances" in amap[47] and "2 888 articles" in amap[54], "Débureaucratisation")
+    check("Art.44, 47 & 54: fin comités, loi de finances & abrogation coordonnée", "loi de finances" in amap[47] and "article 57" in amap[54], "Débureaucratisation")
     return tests
 
 def main() -> int:
-    n_expected = 55
+    n_expected = 57
     assert [a["num"] for a in ARTICLES] == list(range(1, n_expected + 1))
     amap = {a["num"]: a["texte"] for a in ARTICLES}
     broken, typos, edges, words, natures, enriched = [], [], 0, 0, Counter(), []
@@ -69,9 +69,9 @@ def main() -> int:
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 8) else "FAIL"
-    payload = {"title": "Code de la sécurité intérieure (CSI) minimal", "version": "V1.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    payload = {"title": "Code de la sécurité intérieure (CSI) minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_csi_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# CSI minimal (V1.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# CSI minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V1.0 — 55 articles, 5 Livres).
+Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V2.0 — 56 articles, 5 Livres).
 Remplace les 4 995 articles (634 973 mots) des Codes de l'artisanat (392), du tourisme (641),
 du sport (1 905) et du cinéma et de l'image animée (2 057).
 100 % compatible avec le socle UE (2006/123 Services, 2005/36 Qualifications, 2018/958 Proportionnalité,
@@ -70,7 +70,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 10 à 14 dir. 2005/36/CE",
         "texte": (
             "Lorsqu'une qualification professionnelle demeure légalement exigée pour une activité présentant un risque grave pour la sécurité physique ou la santé, "
-            "toute attestation de compétence ou titre de formation délivré par un autre État membre est reconnu selon le régime général de la directive 2005/36/CE. "
+            "toute attestation de compétence, carte professionnelle européenne ou titre de formation délivré par un autre État membre est reconnu selon le régime général de la directive 2005/36/CE. "
+            "L'autorité compétente accuse réception dans le mois et statue dans un délai maximal de trois mois, porté à quatre mois dans les cas complexes. "
             "En cas de différence substantielle prouvée, le demandeur choisit librement entre un stage d'adaptation et une épreuve d'aptitude."
         ),
     },
@@ -81,8 +82,8 @@ ARTICLES: list[dict] = [
         "nature": "UE",
         "base": "Art. 4 & 7 dir. (UE) 2018/958",
         "texte": (
-            "Conformément à la directive (UE) 2018/958, aucune nouvelle disposition législative ou réglementaire restreignant l'accès à une profession ou son exercice "
-            "ne peut être adoptée sans une évaluation préalable et publique de proportionnalité démontrant objectivement que l'objectif de sécurité ou de santé publique "
+            "Conformément à la directive (UE) 2018/958, tout projet de texte législatif ou réglementaire restreignant l'accès à une profession ou son exercice "
+            "fait l'objet d'une évaluation préalable et publique de proportionnalité démontrant objectivement que l'objectif de sécurité ou de santé publique "
             "ne peut être atteint par des moyens moins restrictifs."
         ),
     },
@@ -94,7 +95,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 24 dir. 2006/123/CE",
         "texte": (
             "Toutes les interdictions totales de communication commerciale ou de publicité pour les professions artisanales, touristiques, sportives ou culturelles sont supprimées, "
-            "sous réserve de la loyauté et de la véracité des informations diffusées conformément au Code de la consommation minimal."
+            "sous réserve de la loyauté et de la véracité des informations diffusées conformément au Code de la consommation."
         ),
     },
     {
@@ -190,9 +191,11 @@ ARTICLES: list[dict] = [
         "nature": "UE",
         "base": "Art. 11, 12 & 13 dir. (UE) 2015/2302",
         "texte": (
-            "L'organisateur est responsable de la bonne exécution de tous les services de voyage compris dans le forfait. "
-            "Le voyageur peut résilier le contrat avant le début du forfait sans frais de résiliation si des circonstances exceptionnelles et inévitables survenant au lieu de destination "
-            "ont des conséquences importantes sur l'exécution du forfait, et obtenir le remboursement intégral dans les quatorze jours."
+            "L'organisateur est responsable de la bonne exécution de tous les services de voyage compris dans le forfait ; toute non-conformité ouvre droit à remédiation, réduction de prix appropriée et réparation du préjudice conformément à l'article 14 de la directive (UE) 2015/2302. "
+            "Le voyageur peut céder son contrat à un autre voyageur remplissant les conditions applicables et résilier sans frais si le prix est majoré de plus de 8 %. "
+            "Il peut également résilier le contrat avant le début du forfait sans frais de résiliation si des circonstances exceptionnelles et inévitables survenant au lieu de destination "
+            "ont des conséquences importantes sur l'exécution du forfait, et obtenir le remboursement intégral dans les quatorze jours. "
+            "En cours de voyage, l'organisateur prête assistance au voyageur en difficulté et supporte les coûts d'hébergement pour trois nuitées au plus lorsque le retour est rendu impossible par des circonstances exceptionnelles et inévitables."
         ),
     },
     {
@@ -204,7 +207,8 @@ ARTICLES: list[dict] = [
         "texte": (
             "Tout organisateur de voyages à forfait et tout professionnel facilitant des prestations de voyage liées souscrit une garantie financière effective contre l'insolvabilité "
             "couvrant le remboursement des paiements effectués et, si le transport est inclus, le rapatriement des voyageurs, conformément à l'article 17 de la directive (UE) 2015/2302. "
-            "Cette garantie est librement souscrite auprès de tout assureur, établissement de crédit ou fonds de garantie agréé dans l'Union européenne."
+            "Cette garantie est librement souscrite auprès de tout assureur, établissement de crédit ou fonds de garantie agréé dans l'Union européenne. "
+            "Toute protection contre l'insolvabilité constituée par un organisateur conformément au droit de son État membre d'établissement est reconnue de plein droit en France."
         ),
     },
     {
@@ -283,7 +287,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 72 Constitution ; Fin du régime dérogatoire loi Montagne",
         "texte": (
             "Les collectivités territoriales gèrent librement les remontées mécaniques et domaines skiables en régie, par concession ou en propriété privée, "
-            "selon le seul droit commun du Code de la commande publique minimal et des règles de sécurité des équipements."
+            "selon le seul droit commun du Code de la commande publique et des règles de sécurité des équipements."
         ),
     },
 
@@ -320,7 +324,7 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Droit commun des sociétés ; Suppression des statuts sportifs dérogatoires",
         "texte": (
-            "Les clubs sportifs professionnels adoptent librement toute forme sociale du Code de commerce minimal (SAS, SA, SARL) ou associative, "
+            "Les clubs sportifs professionnels adoptent librement toute forme sociale du Code de commerce (SAS, SA, SARL) ou associative, "
             "sans obligation de maintenir une association support séparée ni plafonnement réglementaire des investissements ou rémunérations."
         ),
     },
@@ -367,7 +371,9 @@ ARTICLES: list[dict] = [
         "base": "Convention UNESCO contre le dopage ; Art. 16 DDHC (droits de la défense)",
         "texte": (
             "L'Agence française de lutte contre le dopage (AFLD) exerce ses missions de contrôle et de sanction dans le strict périmètre de la Convention internationale contre le dopage dans le sport "
-            "et du Code mondial antidopage, dans le respect du principe du contradictoire, de la proportionnalité des peines et du droit au recours juridictionnel effectif garanti par l'article 16 de la Déclaration des droits de l'homme et du citoyen."
+            "et du Code mondial antidopage. Elle peut prononcer, selon la gravité et la récidive des manquements, l'avertissement, l'annulation des résultats, "
+            "la suspension de participation aux compétitions et manifestations sportives dans les plafonds du Code mondial antidopage et, le cas échéant, la publication de la décision, "
+            "dans le respect du principe du contradictoire, de la proportionnalité des peines et du droit au recours juridictionnel effectif garanti par l'article 16 de la Déclaration des droits de l'homme et du citoyen."
         ),
     },
     {
@@ -389,7 +395,9 @@ ARTICLES: list[dict] = [
         "base": "Art. 12 & 16 DDHC ; Ordre public",
         "texte": (
             "Les organisateurs de manifestations sportives assurent le service d'ordre privé à l'intérieur des enceintes. "
-            "Seule l'autorité judiciaire peut prononcer une interdiction de stade ; toute mesure administrative provisoire d'urgence est soumise au contrôle immédiat du juge des référés."
+            "Seule l'autorité judiciaire peut prononcer, à titre de peine complémentaire pour une infraction commise dans une enceinte sportive ou à ses abords, "
+            "une interdiction de stade d'une durée maximale de cinq ans ; toute mesure administrative conservatoire d'urgence prise pour prévenir un trouble grave à l'ordre public "
+            "ne peut excéder la durée de la manifestation ou un mois et est soumise au contrôle immédiat du juge des référés."
         ),
     },
     {
@@ -465,6 +473,7 @@ ARTICLES: list[dict] = [
             "L'obligation d'obtenir un visa d'exploitation administratif préalable pour la projection publique d'une œuvre cinématographique destinée aux adultes est abrogée. "
             "Conformément à la directive (UE) 2018/1808, les exploitants de salles, éditeurs et plateformes de partage de vidéos mettent en œuvre des mesures proportionnées "
             "de protection des mineurs (signalétique d'âge claire, contrôle parental et vérification d'âge pour les contenus gravement préjudiciables), "
+            "s'abstiennent de diffuser tout contenu incitant à la violence, à la haine ou à la commission d'une infraction terroriste et assurent l'accessibilité progressive de leurs services aux personnes handicapées, "
             "sans préjudice de l'intervention du juge judiciaire en cas d'infraction pénale avérée."
         ),
     },
@@ -478,7 +487,9 @@ ARTICLES: list[dict] = [
             "Conformément à l'article 13 de la directive (UE) 2018/1808, les fournisseurs de services de médias audiovisuels à la demande relevant de la compétence de la France "
             "proposent une part d'au moins 30 % d'œuvres européennes dans leurs catalogues et assurent la mise en valeur de ces œuvres, "
             "à l'exclusion des entreprises ayant un faible chiffre d'affaires ou une faible audience. "
-            "Les surtranspositions nationales imposant des quotas d'œuvres d'expression originale française ou des sous-quotas d'œuvres indépendantes sont abrogées."
+            "Pour les services de télévision linéaire, les radiodiffuseurs réservent, chaque fois que cela est réalisable, une proportion majoritaire de leur temps de diffusion à des œuvres européennes "
+            "et au moins 10 % à des œuvres de producteurs indépendants conformément aux articles 16 et 17 de la directive 2010/13/UE. "
+            "Les surtranspositions nationales imposant des quotas d'œuvres d'expression originale française ou des sous-quotas dépassant ce plancher européen sont abrogées."
         ),
     },
     {
@@ -489,7 +500,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 14 dir. 2006/123/CE ; Suppression de l'autorisation d'aménagement cinématographique",
         "texte": (
             "L'autorisation préalable d'aménagement cinématographique (CDACi / CNACi) est abrogée. "
-            "L'ouverture, l'extension ou la réorganisation d'une salle ou d'un complexe cinématographique relève exclusivement du permis de construire unique du Code Construction & Urbanisme minimal."
+            "L'ouverture, l'extension ou la réorganisation d'une salle ou d'un complexe cinématographique relève exclusivement du permis de construire unique du Code de l'urbanisme."
         ),
     },
     {
@@ -534,7 +545,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 30 dir. 2010/13/UE modifiée par dir. (UE) 2018/1808",
         "texte": (
             "Conformément à l'article 30 de la directive (UE) 2018/1808, l'autorité nationale de régulation audiovisuelle exerce de manière indépendante "
-            "les seules missions requises par ladite directive (protection des mineurs, lutte contre l'incitation à la haine, suivi du quota européen de 30 % en VOD et coopération au sein de l'ERGA)."
+            "les seules missions requises par ladite directive (protection des mineurs, lutte contre l'incitation à la haine, suivi du quota européen de 30 % en VOD et coopération au sein de l'ERGA et du Comité européen pour les services de médias)."
         ),
     },
 
@@ -548,9 +559,9 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 14 DDHC ; Art. 34 Constitution",
         "texte": (
-            "Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, "
-            "aucune taxe affectée, cotisation consulaire obligatoire ou prélèvement parafiscal ne peut être levé sur les activités artisanales, touristiques, sportives ou cinématographiques "
-            "hors d'une loi de finances et sans justification budgétaire annuelle."
+            "Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen, à l'article 34 de la Constitution et à la loi organique relative aux lois de finances, "
+            "aucune cotisation consulaire obligatoire ni aucun prélèvement parafiscal ne peut être levé sur les activités artisanales, touristiques, sportives ou cinématographiques sans base législative expresse, "
+            "et l'affectation d'une imposition de toute nature à un tiers autre que l'État ne peut résulter que d'une disposition de loi de finances."
         ),
     },
     {
@@ -584,7 +595,10 @@ ARTICLES: list[dict] = [
         "texte": (
             "Les délits pénaux sanctionnant l'exercice sans diplôme hors activités à haut risque, le défaut d'immatriculation administrative, "
             "le non-respect de la chronologie des médias ou l'absence de visa d'exploitation sont abrogés. "
-            "Seuls demeurent pénalement sanctionnés la mise en danger délibérée d'autrui, la vente d'alcool aux mineurs, la fraude financière et le trafic de substances dopantes."
+            "Sans préjudice des infractions de mise en danger d'autrui et d'escroquerie réprimées par le Code pénal et de l'interdiction de vente d'alcool aux mineurs réprimée par le Code de la santé publique : "
+            "1° la fabrication, la détention en vue de la cession, l'offre, la cession ou l'administration à un sportif, sans raison médicale dûment justifiée, "
+            "de substances ou méthodes dopantes interdites au sens de la Convention internationale contre le dopage dans le sport sont punies de cinq ans d'emprisonnement et de 75 000 euros d'amende ; "
+            "2° l'exercice rémunéré, sans la qualification de sécurité requise par les articles 8 et 27, d'une activité à haut risque est puni d'un an d'emprisonnement et de 15 000 euros d'amende."
         ),
     },
     {
@@ -616,7 +630,7 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Sécurité juridique",
         "texte": (
-            "Aucune disposition réglementaire ne peut rétablir une autorisation préalable, un diplôme obligatoire, un quota, un tarif imposé ou une taxe affectée "
+            "Sans habilitation législative expresse, aucune disposition réglementaire ne peut rétablir une autorisation préalable, un diplôme obligatoire, un quota, un tarif imposé ou une taxe affectée "
             "dans les secteurs régis par le présent code."
         ),
     },
@@ -628,7 +642,9 @@ ARTICLES: list[dict] = [
         "base": "Art. 4, 16 & 17 DDHC (sécurité juridique)",
         "texte": (
             "Les contrats de voyage, contrats sportifs, accords de diffusion, baux, concessions de remontées mécaniques et aides publiques pluriannuelles légalement engagés "
-            "avant l'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales jusqu'à leur échéance."
+            "avant l'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales jusqu'à leur échéance. "
+            "Les titulaires d'une licence de débit de boissons acquise à titre onéreux avant l'entrée en vigueur du présent code bénéficient d'une déduction fiscale exceptionnelle "
+            "ou d'une indemnisation de la perte patrimoniale résiduelle selon les modalités déterminées par la loi de finances."
         ),
     },
     {
@@ -657,11 +673,23 @@ ARTICLES: list[dict] = [
     {
         "num": 55,
         "livre": "Livre V — Fiscalité transparente, recours et transition",
-        "titre": "Entrée en vigueur et caractère de loi ordinaire",
+        "titre": "Entrée en vigueur",
         "nature": "Codification",
-        "base": "Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)",
+        "base": "Art. 34 Constitution ; sécurité juridique",
         "texte": (
-            "Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation."
+            "Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation."
+        ),
+    },
+    {
+        "num": 56,
+        "livre": "Livre V — Fiscalité transparente, recours et transition",
+        "titre": "Dispositions transitoires pour les organismes dissous, registres et procédures en cours",
+        "nature": "Codification",
+        "base": "Art. 16 DDHC ; continuité juridique et sécurité des tiers",
+        "texte": (
+            "La personnalité morale des organismes dissous en application des articles 9, 13, 20, 33 et 43 subsiste pour les seuls besoins de leur liquidation pendant le délai maximal de douze mois prévu à l'article 53. "
+            "Les inscriptions, cessions et nantissements portés au registre public du cinéma et de l'audiovisuel conservent leur plein effet et leur opposabilité aux tiers jusqu'à leur reprise intégrale par le registre électronique tenu par l'INPI en application de l'article 43. "
+            "Les procédures disciplinaires antidopage, les instructions en cours et les instances juridictionnelles engagées avant la date prévue à l'article 55 se poursuivent devant les autorités et juridictions compétentes selon les règles de procédure antérieures jusqu'à leur terme."
         ),
     },
 ]

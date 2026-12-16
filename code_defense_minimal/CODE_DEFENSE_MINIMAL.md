@@ -1,6 +1,6 @@
-# Code de la défense minimal (V1.0 — 55 articles)
+# Code de la défense minimal (V2.0 — 56 articles)
 
-- **Remplace** : 3,420 articles (361,045 mots) → **55 articles (1,508 mots)** (`-98.39 %`).
+- **Remplace** : 3,420 articles (361,045 mots) → **56 articles (2,401 mots)** (`-98.36 %`).
 
 ## Livre I — Principes de défense, dissuasion et commandement constitutionnel
 
@@ -37,7 +37,7 @@ Les armées assurent la surveillance et la défense des capacités spatiales, de
 ### Article 7 — Secret de la défense nationale strictement ciblé
 *Constitution · Protection de la sécurité nationale sans opacité administrative injustifiée*
 
-La classification au titre du secret de la défense nationale protège exclusivement les procédés, opérations, matériels et renseignements dont la divulgation nuirait gravement à la sécurité nationale ; elle est déclassifiée dès que la sensibilité cesse.
+La classification au titre du secret de la défense nationale protège exclusivement les procédés, objets, documents, informations, réseaux informatiques, données informatisées ou fichiers dont la divulgation nuirait gravement à la défense ou à la sécurité nationale. Elle est décidée, revue et levée selon la procédure et sous le contrôle de la commission du secret de la défense nationale prévus au titre Ier du livre III de la deuxième partie du code antérieur, maintenus par l'article 56. Elle est levée dès que la sensibilité cesse. La compromission est réprimée par les articles 413-9 à 413-12 du code pénal.
 
 ### Article 8 — Renseignement militaire et extérieur sous contrôle démocratique
 *Constitution · Cohérence CSI minimal ; Délégation parlementaire au renseignement*
@@ -47,29 +47,29 @@ Les services de renseignement relevant du ministère de la défense assurent la 
 ### Article 9 — Réquisitions de crise strictement encadrées et intégralement indemnisées
 *Constitution · Art. 17 DDHC ; Réquisition uniquement en cas de menace grave avérée*
 
-En cas de menace grave pour la sécurité nationale, le Gouvernement peut requérir des biens ou services strictement nécessaires à la défense, moyennant une indemnisation intégrale et rapide au prix du marché.
+En cas de menace grave et actuelle pour la sécurité nationale, le Premier ministre, ou par délégation le ministre de la défense ou le préfet, peut requérir par décision motivée, pour une durée déterminée et renouvelable, les biens et services strictement nécessaires à la défense. La réquisition ouvre droit à une indemnisation intégrale et rapide au prix du marché. Les contestations relèvent du juge administratif, y compris en référé. Les modalités, la fixation des indemnités et la répression des refus d'obtempérer sont régies par les dispositions relatives aux réquisitions maintenues par l'article 56.
 
 ### Article 10 — Protection des bases militaires et zones de défense
 *Ordre public minimal · Sécurité physique et anti-drones des enceintes militaires*
 
-Les enceintes militaires, bases aériennes, arsenaux et sites de dissuasion bénéficient d'une protection périmétrique incluant la neutralisation immédiate de tout drone ou intrusion hostile.
+Les enceintes militaires, bases aériennes, arsenaux et sites de dissuasion sont des zones protégées au sens de l'article 413-7 du code pénal. Afin de faire cesser le survol ou l'intrusion menaçant ces sites, les militaires spécialement habilités peuvent, en cas d'absolue nécessité et de manière strictement proportionnée, mettre en œuvre tout moyen de brouillage, de détection, de prise de contrôle ou de neutralisation d'un aéronef sans équipage à bord ou d'un intrus. Ce pouvoir s'exerce sans préjudice du règlement (UE) 2019/947 et des règles d'usage des armes prévues par la loi. Un décret en Conseil d'État fixe les conditions d'habilitation et de traçabilité de ces mesures.
 
 ### Article 11 — Suppression des conseils consultatifs militaires redondants
-*Souplesse libérale · Abrogation des 3 instances théodules identifiées par IG 2.0*
+*Souplesse libérale · Abrogation des instances redondantes en préservant CSFM et HCECM*
 
-Les conseils consultatifs administratifs redondants institués par le code antérieur sont supprimés afin de recentrer les ressources sur la préparation opérationnelle.
+Un décret en Conseil d'État supprime ou fusionne les organismes consultatifs administratifs créés par voie réglementaire dont les missions sont redondantes. Ne peuvent être supprimés par ce décret le Conseil supérieur de la fonction militaire, les conseils de la fonction militaire et le Haut comité d'évaluation de la condition militaire.
 
 ## Livre II — Achats d'armement express, industrie de défense et socle UE
 
 ### Article 12 — Marchés de défense et de sécurité accélérés (Dir. 2009/81/CE & Art. 346 TFUE)
 *Plancher UE + Souplesse · Dir. 2009/81/CE (Marchés défense et sécurité) ; Art. 346 TFUE (intérêts essentiels de sécurité)*
 
-Conformément à la directive 2009/81/CE, les marchés d'armement, de munitions et d'équipements militaires recourent librement à la procédure négociée rapide avec publication d'avis, et sans mise en concurrence préalable en cas d'urgence opérationnelle ou lorsque la protection des intérêts essentiels de sécurité nationale l'exige au titre de l'article 346 du TFUE.
+Conformément à la directive 2009/81/CE, les marchés d'armement, de munitions et d'équipements militaires peuvent être passés selon la procédure négociée avec publication préalable d'un avis. Ils peuvent être passés sans publicité ni mise en concurrence préalables : 1° en cas d'urgence opérationnelle impérieuse résultant d'une crise ou d'un engagement opérationnel, incompatible avec les délais des autres procédures, dans les cas prévus à l'article 28 de la directive 2009/81/CE ; 2° lorsque l'article 346 du TFUE est invoqué pour protéger les intérêts essentiels de sécurité. Le recours à l'une ou l'autre de ces dérogations fait l'objet d'une décision écrite et motivée de l'acheteur.
 
 ### Article 13 — Ouverture directe des achats de défense aux PME et startups (drones, IA, munitions)
 *Souplesse libérale · Fin des spécifications bureaucratiques de 500 pages réservées aux seuls grands groupes*
 
-Les marchés d'innovation de défense (drones, intelligence artificielle tactique, guerre électronique, munitions téléopérées) utilisent un cahier des charges fonctionnel court et des contrats d'expérimentation attribués en moins de soixante jours, ouverts directement aux PME et startups.
+Les marchés d'innovation de défense (drones, intelligence artificielle tactique, guerre électronique, munitions téléopérées) utilisent un cahier des charges fonctionnel court et des contrats d'expérimentation attribués, après publicité et mise en concurrence adaptées à leur montant, dans un délai de soixante jours. Ces contrats sont accessibles aux PME et aux jeunes entreprises innovantes dans le respect des principes de liberté d'accès, d'égalité de traitement et de transparence.
 
 ### Article 14 — Transferts intra-UE de produits de défense simplifiés (Dir. 2009/43/CE)
 *Plancher UE · Dir. 2009/43/CE (Transferts de produits liés à la défense dans l'UE)*
@@ -79,7 +79,7 @@ Conformément à la directive 2009/43/CE, les transferts de produits liés à la
 ### Article 15 — Fin de la discrimination bancaire et ESG contre l'industrie de défense (BITD)
 *Souplesse libérale · Accès normal au crédit, aux assurances et aux marchés financiers pour la BITD légale*
 
-L'industrie française de défense régulièrement autorisée concourt à la souveraineté nationale ; aucune norme réglementaire nationale ni critère ESG public ne peut pénaliser ou exclure le financement bancaire ou assurantiel des entreprises de défense licites.
+Sans préjudice du droit de l'Union européenne, aucune norme réglementaire nationale ni aucun critère extra-financier ou ESG fixé par une personne publique ne peut, du seul fait de son activité, exclure du financement une entreprise de défense exerçant licitement.
 
 ### Article 16 — Autorisation rapide des exportations d'armement hors UE
 *Souplesse libérale · Guichet unique interministériel rapide (délai cible 30 jours)*
@@ -87,14 +87,14 @@ L'industrie française de défense régulièrement autorisée concourt à la sou
 Les licences d'exportation de matériels de guerre hors Union européenne sont instruites par un guichet numérique unique dans un délai cible de trente jours, dans le respect des engagements internationaux de la France.
 
 ### Article 17 — Paiement garanti à trente jours pour les fournisseurs de la défense
-*Plancher UE + Souplesse · Trésorerie sécurisée des 4 000 PME de la BITD*
+*Plancher UE + Souplesse · Dir. 2011/7/UE ; Trésorerie sécurisée des 4 000 PME de la BITD*
 
-Toutes les factures des fournisseurs et sous-traitants de la défense sont payées dans un délai maximal de trente jours avec intérêts moratoires automatiques.
+Conformément à la directive 2011/7/UE, les factures des fournisseurs et sous-traitants payés directement par le ministère de la défense sont réglées dans un délai maximal de trente jours à compter de leur réception. Tout retard fait courir de plein droit les intérêts moratoires et l'indemnité forfaitaire prévus par cette directive.
 
 ### Article 18 — Économie de guerre : permis industriels accélérés pour usines de munitions et armement
 *Souplesse libérale · Présomption d'intérêt public majeur et permis unique 3 mois*
 
-La création ou l'extension d'usines produisant des munitions, poudres, drones ou systèmes d'armes bénéficie d'une présomption d'intérêt public majeur et d'un permis industriel unique délivré en trois mois maximum.
+La création ou l'extension d'usines produisant des munitions, poudres, drones ou systèmes d'armes bénéficie d'une présomption d'intérêt public majeur et d'un permis industriel unique délivré en trois mois maximum. Cette présomption et ce délai, qui court à compter du dépôt d'un dossier complet, s'appliquent sans préjudice des obligations d'évaluation environnementale, de participation du public, de prévention des accidents majeurs et de protection des sites Natura 2000 résultant du droit de l'Union et de la convention d'Aarhus.
 
 ### Article 19 — Délégation libre du maintien en condition opérationnelle (MCO) et soutien
 *Souplesse libérale · Contrats de disponibilité opérationnelle orientés résultats*
@@ -104,7 +104,7 @@ Le maintien en condition opérationnelle des matériels militaires peut être co
 ### Article 20 — Protection des brevets de défense et juste rémunération des inventeurs
 *Constitution · Art. 17 DDHC ; Indemnisation immédiate en cas de mise au secret d'un brevet privé*
 
-Toute mise au secret d'un brevet privé pour motif de défense nationale ouvre droit à une indemnisation intégrale et rapide au profit de l'inventeur ou de l'entreprise.
+Toute mise au secret d'un brevet privé pour motif de défense nationale ouvre droit à une indemnisation intégrale et rapide au profit de l'inventeur ou de l'entreprise, selon la procédure prévue aux articles L. 612-9 et L. 612-10 du code de la propriété intellectuelle.
 
 ### Article 21 — Coopération industrielle européenne et alliée simplifiée
 *Souplesse libérale · Programmes conjoints d'armement sans doublons administratifs*
@@ -119,7 +119,7 @@ Les armées constituent des stocks souverains minimaux de munitions, pièces de 
 ### Article 23 — Contrôle ciblé des investissements étrangers dans la BITD
 *Plancher UE · Filtrage rapide (30j) limité aux entreprises réellement sensibles*
 
-Les prises de contrôle étrangères portant sur des entreprises critiques de la défense sont soumises à un filtrage rapide tranché en trente jours.
+Les prises de contrôle étrangères portant sur des entreprises critiques de la défense sont soumises à un filtrage rapide tranché en trente jours, sans préjudice du mécanisme de coopération prévu par le règlement (UE) 2019/452.
 
 ### Article 24 — Suppression des surcouches normatives sur les essais et tirs d'équipements
 *Souplesse libérale · Accélération des cycles de qualification DGA*
@@ -129,7 +129,7 @@ Les essais en vol, maritimes et terrestres de nouveaux équipements militaires r
 ### Article 25 — Cession transparente des matériels militaires réformés
 *Souplesse libérale · Recettes réaffectées directement à l'équipement des forces*
 
-Les matériels militaires réformés non sensibles sont cédés à des États alliés ou aux enchères publiques au profit de la modernisation des armées.
+Les matériels militaires réformés non sensibles sont cédés à des États alliés ou aux enchères publiques au profit de la modernisation des armées. La cession s'effectue conformément au code général de la propriété des personnes publiques. Lorsqu'elle porte sur des matériels de guerre, elle est subordonnée aux autorisations d'exportation ou de transfert requises.
 
 ## Livre III — Statut militaire attractif, disponibilité et réserve massive
 
@@ -141,12 +141,12 @@ L'état militaire exige en toute circonstance esprit de sacrifice, discipline, d
 ### Article 27 — Revalorisation des soldes, primes opérationnelles et compensation des sujétions
 *Souplesse libérale · Attractivité et fidélisation des soldats, marins, aviateurs et gendarmes*
 
-Les militaires perçoivent une solde et des primes opérationnelles directement liées à leur niveau de responsabilité, de spécialité critique et d'engagement sur le terrain, sans plafonnement bureaucratique.
+Les militaires perçoivent une solde et des primes opérationnelles directement liées à leur niveau de responsabilité, de spécialité critique et d'engagement sur le terrain, dans la limite des crédits ouverts en loi de finances.
 
 ### Article 28 — Recrutement direct de spécialistes civils (cyber, IA, ingénieurs, médecins)
 *Souplesse libérale · Contrats d'officiers commissionnés rapides et compétitifs*
 
-Les armées recrutent librement par contrat des spécialistes de haut niveau en cybersécurité, intelligence artificielle, ingénierie ou médecine à des rémunérations alignées sur le marché.
+Les armées recrutent par contrat, après une procédure de sélection fondée sur les seules capacités des candidats, des spécialistes de haut niveau en cybersécurité, intelligence artificielle, ingénierie ou médecine. Leur rémunération peut tenir compte des niveaux pratiqués sur le marché.
 
 ### Article 29 — Condition militaire, logement familial et soutien aux blessés
 *Constitution · Reconnaissance de la Nation envers les militaires et leurs familles*
@@ -154,9 +154,9 @@ Les armées recrutent librement par contrat des spécialistes de haut niveau en 
 L'État garantit aux militaires mutés un accès effectif au logement familial, la protection juridique immédiate en service et la réparation intégrale ainsi que l'accompagnement à vie des militaires blessés et des familles de morts pour la France.
 
 ### Article 30 — Reconversion libre et rapide vers le secteur privé
-*Souplesse libérale · Fin des blocages de déontologie sur la reconversion des anciens militaires*
+*Souplesse libérale · Reconversion encadrée par la prévention des conflits d'intérêts*
 
-Tout militaire quittant le service bénéficie d'un chèque formation reconversion utilisable librement et peut rejoindre une entreprise privée sans délai de carence abusif, sous la seule réserve du respect du secret de défense.
+Tout militaire quittant le service bénéficie d'un chèque formation reconversion utilisable librement et peut rejoindre une entreprise privée sans délai de carence abusif, sous réserve du respect du secret de la défense nationale et du contrôle déontologique destiné à prévenir les infractions prévues à l'article 432-13 du code pénal.
 
 ### Article 31 — Réserve opérationnelle massive, simple et incitative
 *Souplesse libérale · Engagement numérique en 30j ; crédit d'impôt aux employeurs libérant les réservistes*
@@ -168,10 +168,10 @@ Tout citoyen volontaire remplissant les conditions de probité et d'aptitude peu
 
 Le contrat de travail du réserviste est protégé durant ses périodes d'activité militaire ; la solde de réserve est exonérée d'impôt sur le revenu dans la limite fixée en loi de finances.
 
-### Article 33 — Liberté d'expression citoyenne encadrée par le devoir de réserve
-*Constitution · Conciliation Art. 11 DDHC et neutralité des armées*
+### Article 33 — Liberté d'expression citoyenne et associations professionnelles (APNM)
+*Constitution · Conciliation Art. 11 DDHC, CEDH Matelly & neutralité des armées*
 
-Les militaires jouissent des droits civiques dans le respect du devoir de réserve, de neutralité politique et de l'interdiction du droit de grève.
+Les militaires jouissent des droits civiques dans le respect du devoir de réserve et de neutralité politique. La grève et l'adhésion à un syndicat professionnel leur sont interdites. Ils peuvent librement créer des associations professionnelles nationales de militaires, y adhérer et y exercer des responsabilités, afin de défendre les intérêts de la condition militaire.
 
 ### Article 34 — Recours administratif préalable simplifié et droits disciplinaires loyaux
 *Constitution · Art. 16 DDHC ; Droits de la défense devant les conseils de discipline*
@@ -184,9 +184,9 @@ Tout militaire faisant l'objet d'une sanction disciplinaire grave bénéficie de
 Le recensement citoyen et l'information défense s'effectuent par voie numérique ; les engagements jeunes au profit des armées reposent exclusivement sur le volontariat.
 
 ### Article 36 — Protection pénale des militaires en opérations extérieures
-*Constitution · Prise en compte des circonstances de combat et règles d'engagement*
+*Constitution · Art. 122-4 C. pén. ; Statut de Rome ; Règles d'engagement OPEX*
 
-N'est pas pénalement responsable le militaire qui, dans le respect du droit international humanitaire et de ses ordres, déploie la force strictement nécessaire à l'accomplissement de sa mission opérationnelle.
+Outre les cas prévus à l'article 122-4 du code pénal, n'est pas pénalement responsable le militaire qui, dans le respect des règles du droit international et dans le cadre d'une opération mobilisant des capacités militaires se déroulant à l'extérieur du territoire français, exerce des mesures de coercition ou fait un usage de la force armée, ou en donne l'ordre, lorsque cela est nécessaire à l'exercice de sa mission. Cette cause d'irresponsabilité ne s'applique jamais à l'exécution d'un ordre manifestement illégal, ni aux crimes contre l'humanité ou aux crimes de guerre.
 
 ### Article 37 — Santé militaire autonome et hôpitaux d'instruction des armées
 *Ordre public minimal · Capacité médicale projetable en haute intensité*
@@ -250,39 +250,44 @@ Les forces de souveraineté assurent la protection permanente des départements 
 ### Article 48 — Continuité des marchés d'armement, licences et contrats militaires en cours
 *Constitution · Art. 4 & 16 DDHC*
 
-Les marchés d'armement, licences de transfert, contrats d'engagement et statuts en cours demeurent pleinement valables.
+Les marchés d'armement, licences de transfert, contrats d'engagement et statuts en cours demeurent pleinement valables. Les procédures administratives, disciplinaires et juridictionnelles ainsi que les poursuites pénales en cours se poursuivent selon les règles en vigueur à leur date d'engagement. Les infractions commises avant l'entrée en vigueur restent punissables, sous réserve de l'application immédiate de la loi pénale plus douce.
 
 ### Article 49 — Interdiction de toute surtransposition UE freinant l'industrie de défense
 *Plancher UE + Souplesse · Strict alignement Dir. 2009/81/CE, Dir. 2009/43/CE & Art. 346 TFUE*
 
-Aucun décret ni arrêté ne peut ajouter de contrainte administrative sur les marchés ou transferts de défense excédant les directives européennes.
+Aucun décret ni arrêté ne peut ajouter de contrainte administrative sur les marchés ou transferts de défense excédant les directives européennes, sous réserve des mesures de sécurité de l'information et de sécurité d'approvisionnement autorisées par les articles 22 et 23 de la directive 2009/81/CE, des conditions prévues par la directive 2009/43/CE et des mesures prises au titre de l'article 346 du TFUE.
 
 ### Article 50 — Justice militaire spécialisée dans le respect de l'État de droit
 *Constitution · Art. 16 DDHC & Art. 66 Const.*
 
-Les infractions militaires commises en service ou en opérations relèvent des juridictions spécialisées en matière militaire garantissant l'indépendance judiciaire et les droits de la défense.
+Les infractions commises par des militaires en service ou en opération relèvent des juridictions de droit commun spécialisées en matière militaire, dans les conditions définies par le code de justice militaire, qui n'est pas affecté par le présent code.
 
 ### Article 51 — Évaluation triennale de la disponibilité réelle des forces
 *Souplesse libérale · Indicateurs : taux de disponibilité matériels, délais d'acquisition, effectifs réserve*
 
 Tous les trois ans, un rapport remis au Parlement évalue la disponibilité opérationnelle des matériels, la réduction des délais d'acquisition et la montée en puissance de la réserve.
 
-### Article 52 — Cohérence avec le Code de la commande publique minimal et le CSI minimal
+### Article 52 — Cohérence avec le Code de la commande publique et le CSI
 *Constitution · Sécurité juridique*
 
-Les achats courants non sensibles relèvent du Code de la commande publique minimal et la sécurité intérieure du CSI minimal.
+Les achats courants non sensibles relèvent du code de la commande publique en vigueur et la sécurité intérieure du code de la sécurité intérieure en vigueur.
 
 ### Article 53 — Respect du droit international humanitaire
 *Constitution · Conventions de Genève et engagements internationaux de la France*
 
 Les forces armées françaises agissent en toutes circonstances dans le respect du droit international humanitaire.
 
-### Article 54 — Abrogation intégrale des 3 420 articles du Code de la défense antérieur
-*Souplesse libérale · Simplification radicale : 3 420 articles (361 045 mots) -> 55 articles*
+### Article 54 — Abrogation ciblée du Code de la défense antérieur
+*Souplesse libérale · Simplification sécurisée du Code de la défense antérieur*
 
-Les 3 420 articles du Code de la défense antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-cinq articles du présent code.
+Sont abrogées les dispositions législatives du code de la défense antérieur, à l'exception de celles maintenues par l'article 56.
 
-### Article 55 — Entrée en vigueur
-*Souplesse libérale · Application rapide sous 6 mois*
+### Article 55 — Entrée en vigueur et transition réglementaire
+*Souplesse libérale · Transition sécurisée sous 6 mois*
 
-Le présent code entre en vigueur six mois après sa promulgation.
+Le présent code entre en vigueur six mois après sa promulgation. Jusqu'à l'entrée en vigueur des décrets d'application, les dispositions réglementaires antérieures demeurent applicables en tant qu'elles ne sont pas contraires au présent code.
+
+### Article 56 — Régimes législatifs maintenus
+*Constitution · Art. 34 Const. — Continuité des régimes législatifs de défense*
+
+Demeurent en vigueur, dans la mesure où ils ne sont pas contraires au présent code, les régimes législatifs du code de la défense antérieur relatifs : 1° à l'état de siège, à la mobilisation et à la mise en garde ; 2° aux réquisitions, y compris la fixation des indemnités et les sanctions pénales ; 3° à la protection du secret de la défense nationale et à la commission du secret de la défense nationale ; 4° aux zones protégées, aux points d'importance vitale et à leurs sanctions pénales ; 5° aux matériels de guerre, armes, munitions et explosifs, y compris les autorisations et sanctions ; 6° au statut général des militaires et à ses statuts particuliers, aux associations professionnelles nationales de militaires et aux organismes de concertation ; 7° à la gendarmerie nationale, à l'action de l'État en mer, aux préfets maritimes et à l'emploi des forces sur le territoire, y compris outre-mer ; 8° au recensement et à la journée défense et citoyenneté ; 9° à la réserve militaire. Une ordonnance prise sur le fondement de l'article 38 de la Constitution peut les recodifier à droit constant.

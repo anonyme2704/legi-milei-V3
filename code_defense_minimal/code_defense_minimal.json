@@ -1,18 +1,18 @@
 {
   "title": "Code de la défense minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 18:12",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 13:20",
   "before_after": {
     "old_articles": 3420,
-    "new_articles": 55,
-    "articles_reduction_pct": 98.39,
+    "new_articles": 56,
+    "articles_reduction_pct": 98.36,
     "old_words": 361045,
-    "new_words": 1508,
-    "words_reduction_pct": 99.58
+    "new_words": 2401,
+    "words_reduction_pct": 99.33
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 0,
+    "internal_edges": 3,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 6,
@@ -21,7 +21,7 @@
     "eu_flexibilities_used": 10,
     "executable_tests_passed": 8,
     "nature_breakdown": {
-      "Constitution": 20,
+      "Constitution": 21,
       "Ordre public minimal": 6,
       "Souplesse libérale": 24,
       "Plancher UE + Souplesse": 3,
@@ -293,7 +293,7 @@
       "detail": "Condition militaire"
     },
     {
-      "name": "Art.48 & 54: continuité marchés & abrogation 3 420 articles",
+      "name": "Art.48 & 54: continuité marchés & abrogation ciblée",
       "passed": true,
       "detail": "Sécurité juridique"
     }
@@ -371,7 +371,7 @@
       "titre": "Secret de la défense nationale strictement ciblé",
       "nature": "Constitution",
       "base": "Protection de la sécurité nationale sans opacité administrative injustifiée",
-      "texte": "La classification au titre du secret de la défense nationale protège exclusivement les procédés, opérations, matériels et renseignements dont la divulgation nuirait gravement à la sécurité nationale ; elle est déclassifiée dès que la sensibilité cesse.",
+      "texte": "La classification au titre du secret de la défense nationale protège exclusivement les procédés, objets, documents, informations, réseaux informatiques, données informatisées ou fichiers dont la divulgation nuirait gravement à la défense ou à la sécurité nationale. Elle est décidée, revue et levée selon la procédure et sous le contrôle de la commission du secret de la défense nationale prévus au titre Ier du livre III de la deuxième partie du code antérieur, maintenus par l'article 56. Elle est levée dès que la sensibilité cesse. La compromission est réprimée par les articles 413-9 à 413-12 du code pénal.",
       "titre_section": "Livre I — Principes de défense, dissuasion et commandement constitutionnel",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -393,7 +393,7 @@
       "titre": "Réquisitions de crise strictement encadrées et intégralement indemnisées",
       "nature": "Constitution",
       "base": "Art. 17 DDHC ; Réquisition uniquement en cas de menace grave avérée",
-      "texte": "En cas de menace grave pour la sécurité nationale, le Gouvernement peut requérir des biens ou services strictement nécessaires à la défense, moyennant une indemnisation intégrale et rapide au prix du marché.",
+      "texte": "En cas de menace grave et actuelle pour la sécurité nationale, le Premier ministre, ou par délégation le ministre de la défense ou le préfet, peut requérir par décision motivée, pour une durée déterminée et renouvelable, les biens et services strictement nécessaires à la défense. La réquisition ouvre droit à une indemnisation intégrale et rapide au prix du marché. Les contestations relèvent du juge administratif, y compris en référé. Les modalités, la fixation des indemnités et la répression des refus d'obtempérer sont régies par les dispositions relatives aux réquisitions maintenues par l'article 56.",
       "titre_section": "Livre I — Principes de défense, dissuasion et commandement constitutionnel",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -404,7 +404,7 @@
       "titre": "Protection des bases militaires et zones de défense",
       "nature": "Ordre public minimal",
       "base": "Sécurité physique et anti-drones des enceintes militaires",
-      "texte": "Les enceintes militaires, bases aériennes, arsenaux et sites de dissuasion bénéficient d'une protection périmétrique incluant la neutralisation immédiate de tout drone ou intrusion hostile.",
+      "texte": "Les enceintes militaires, bases aériennes, arsenaux et sites de dissuasion sont des zones protégées au sens de l'article 413-7 du code pénal. Afin de faire cesser le survol ou l'intrusion menaçant ces sites, les militaires spécialement habilités peuvent, en cas d'absolue nécessité et de manière strictement proportionnée, mettre en œuvre tout moyen de brouillage, de détection, de prise de contrôle ou de neutralisation d'un aéronef sans équipage à bord ou d'un intrus. Ce pouvoir s'exerce sans préjudice du règlement (UE) 2019/947 et des règles d'usage des armes prévues par la loi. Un décret en Conseil d'État fixe les conditions d'habilitation et de traçabilité de ces mesures.",
       "titre_section": "Livre I — Principes de défense, dissuasion et commandement constitutionnel",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -414,11 +414,11 @@
       "livre": "Livre I — Principes de défense, dissuasion et commandement constitutionnel",
       "titre": "Suppression des conseils consultatifs militaires redondants",
       "nature": "Souplesse libérale",
-      "base": "Abrogation des 3 instances théodules identifiées par IG 2.0",
-      "texte": "Les conseils consultatifs administratifs redondants institués par le code antérieur sont supprimés afin de recentrer les ressources sur la préparation opérationnelle.",
+      "base": "Abrogation des instances redondantes en préservant CSFM et HCECM",
+      "texte": "Un décret en Conseil d'État supprime ou fusionne les organismes consultatifs administratifs créés par voie réglementaire dont les missions sont redondantes. Ne peuvent être supprimés par ce décret le Conseil supérieur de la fonction militaire, les conseils de la fonction militaire et le Haut comité d'évaluation de la condition militaire.",
       "titre_section": "Livre I — Principes de défense, dissuasion et commandement constitutionnel",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Abrogation des 3 instances théodules identifiées par IG 2.0"
+      "surtranspositions_supprimees": "Abrogation des instances redondantes en préservant CSFM et HCECM"
     },
     {
       "num": 12,
@@ -426,7 +426,7 @@
       "titre": "Marchés de défense et de sécurité accélérés (Dir. 2009/81/CE & Art. 346 TFUE)",
       "nature": "Plancher UE + Souplesse",
       "base": "Dir. 2009/81/CE (Marchés défense et sécurité) ; Art. 346 TFUE (intérêts essentiels de sécurité)",
-      "texte": "Conformément à la directive 2009/81/CE, les marchés d'armement, de munitions et d'équipements militaires recourent librement à la procédure négociée rapide avec publication d'avis, et sans mise en concurrence préalable en cas d'urgence opérationnelle ou lorsque la protection des intérêts essentiels de sécurité nationale l'exige au titre de l'article 346 du TFUE.",
+      "texte": "Conformément à la directive 2009/81/CE, les marchés d'armement, de munitions et d'équipements militaires peuvent être passés selon la procédure négociée avec publication préalable d'un avis. Ils peuvent être passés sans publicité ni mise en concurrence préalables : 1° en cas d'urgence opérationnelle impérieuse résultant d'une crise ou d'un engagement opérationnel, incompatible avec les délais des autres procédures, dans les cas prévus à l'article 28 de la directive 2009/81/CE ; 2° lorsque l'article 346 du TFUE est invoqué pour protéger les intérêts essentiels de sécurité. Le recours à l'une ou l'autre de ces dérogations fait l'objet d'une décision écrite et motivée de l'acheteur.",
       "titre_section": "Livre II — Achats d'armement express, industrie de défense et socle UE",
       "sources_ue": [
         "Dir. 2009/81/CE (Marchés défense et sécurité) ; Art. 346 TFUE (intérêts essentiels de sécurité)"
@@ -439,7 +439,7 @@
       "titre": "Ouverture directe des achats de défense aux PME et startups (drones, IA, munitions)",
       "nature": "Souplesse libérale",
       "base": "Fin des spécifications bureaucratiques de 500 pages réservées aux seuls grands groupes",
-      "texte": "Les marchés d'innovation de défense (drones, intelligence artificielle tactique, guerre électronique, munitions téléopérées) utilisent un cahier des charges fonctionnel court et des contrats d'expérimentation attribués en moins de soixante jours, ouverts directement aux PME et startups.",
+      "texte": "Les marchés d'innovation de défense (drones, intelligence artificielle tactique, guerre électronique, munitions téléopérées) utilisent un cahier des charges fonctionnel court et des contrats d'expérimentation attribués, après publicité et mise en concurrence adaptées à leur montant, dans un délai de soixante jours. Ces contrats sont accessibles aux PME et aux jeunes entreprises innovantes dans le respect des principes de liberté d'accès, d'égalité de traitement et de transparence.",
       "titre_section": "Livre II — Achats d'armement express, industrie de défense et socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des spécifications bureaucratiques de 500 pages réservées aux seuls grands groupes"
@@ -463,7 +463,7 @@
       "titre": "Fin de la discrimination bancaire et ESG contre l'industrie de défense (BITD)",
       "nature": "Souplesse libérale",
       "base": "Accès normal au crédit, aux assurances et aux marchés financiers pour la BITD légale",
-      "texte": "L'industrie française de défense régulièrement autorisée concourt à la souveraineté nationale ; aucune norme réglementaire nationale ni critère ESG public ne peut pénaliser ou exclure le financement bancaire ou assurantiel des entreprises de défense licites.",
+      "texte": "Sans préjudice du droit de l'Union européenne, aucune norme réglementaire nationale ni aucun critère extra-financier ou ESG fixé par une personne publique ne peut, du seul fait de son activité, exclure du financement une entreprise de défense exerçant licitement.",
       "titre_section": "Livre II — Achats d'armement express, industrie de défense et socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -484,10 +484,12 @@
       "livre": "Livre II — Achats d'armement express, industrie de défense et socle UE",
       "titre": "Paiement garanti à trente jours pour les fournisseurs de la défense",
       "nature": "Plancher UE + Souplesse",
-      "base": "Trésorerie sécurisée des 4 000 PME de la BITD",
-      "texte": "Toutes les factures des fournisseurs et sous-traitants de la défense sont payées dans un délai maximal de trente jours avec intérêts moratoires automatiques.",
+      "base": "Dir. 2011/7/UE ; Trésorerie sécurisée des 4 000 PME de la BITD",
+      "texte": "Conformément à la directive 2011/7/UE, les factures des fournisseurs et sous-traitants payés directement par le ministère de la défense sont réglées dans un délai maximal de trente jours à compter de leur réception. Tout retard fait courir de plein droit les intérêts moratoires et l'indemnité forfaitaire prévus par cette directive.",
       "titre_section": "Livre II — Achats d'armement express, industrie de défense et socle UE",
-      "sources_ue": [],
+      "sources_ue": [
+        "Dir. 2011/7/UE ; Trésorerie sécurisée des 4 000 PME de la BITD"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -496,7 +498,7 @@
       "titre": "Économie de guerre : permis industriels accélérés pour usines de munitions et armement",
       "nature": "Souplesse libérale",
       "base": "Présomption d'intérêt public majeur et permis unique 3 mois",
-      "texte": "La création ou l'extension d'usines produisant des munitions, poudres, drones ou systèmes d'armes bénéficie d'une présomption d'intérêt public majeur et d'un permis industriel unique délivré en trois mois maximum.",
+      "texte": "La création ou l'extension d'usines produisant des munitions, poudres, drones ou systèmes d'armes bénéficie d'une présomption d'intérêt public majeur et d'un permis industriel unique délivré en trois mois maximum. Cette présomption et ce délai, qui court à compter du dépôt d'un dossier complet, s'appliquent sans préjudice des obligations d'évaluation environnementale, de participation du public, de prévention des accidents majeurs et de protection des sites Natura 2000 résultant du droit de l'Union et de la convention d'Aarhus.",
       "titre_section": "Livre II — Achats d'armement express, industrie de défense et socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -518,7 +520,7 @@
       "titre": "Protection des brevets de défense et juste rémunération des inventeurs",
       "nature": "Constitution",
       "base": "Art. 17 DDHC ; Indemnisation immédiate en cas de mise au secret d'un brevet privé",
-      "texte": "Toute mise au secret d'un brevet privé pour motif de défense nationale ouvre droit à une indemnisation intégrale et rapide au profit de l'inventeur ou de l'entreprise.",
+      "texte": "Toute mise au secret d'un brevet privé pour motif de défense nationale ouvre droit à une indemnisation intégrale et rapide au profit de l'inventeur ou de l'entreprise, selon la procédure prévue aux articles L. 612-9 et L. 612-10 du code de la propriété intellectuelle.",
       "titre_section": "Livre II — Achats d'armement express, industrie de défense et socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -551,7 +553,7 @@
       "titre": "Contrôle ciblé des investissements étrangers dans la BITD",
       "nature": "Plancher UE",
       "base": "Filtrage rapide (30j) limité aux entreprises réellement sensibles",
-      "texte": "Les prises de contrôle étrangères portant sur des entreprises critiques de la défense sont soumises à un filtrage rapide tranché en trente jours.",
+      "texte": "Les prises de contrôle étrangères portant sur des entreprises critiques de la défense sont soumises à un filtrage rapide tranché en trente jours, sans préjudice du mécanisme de coopération prévu par le règlement (UE) 2019/452.",
       "titre_section": "Livre II — Achats d'armement express, industrie de défense et socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -573,7 +575,7 @@
       "titre": "Cession transparente des matériels militaires réformés",
       "nature": "Souplesse libérale",
       "base": "Recettes réaffectées directement à l'équipement des forces",
-      "texte": "Les matériels militaires réformés non sensibles sont cédés à des États alliés ou aux enchères publiques au profit de la modernisation des armées.",
+      "texte": "Les matériels militaires réformés non sensibles sont cédés à des États alliés ou aux enchères publiques au profit de la modernisation des armées. La cession s'effectue conformément au code général de la propriété des personnes publiques. Lorsqu'elle porte sur des matériels de guerre, elle est subordonnée aux autorisations d'exportation ou de transfert requises.",
       "titre_section": "Livre II — Achats d'armement express, industrie de défense et socle UE",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -597,7 +599,7 @@
       "titre": "Revalorisation des soldes, primes opérationnelles et compensation des sujétions",
       "nature": "Souplesse libérale",
       "base": "Attractivité et fidélisation des soldats, marins, aviateurs et gendarmes",
-      "texte": "Les militaires perçoivent une solde et des primes opérationnelles directement liées à leur niveau de responsabilité, de spécialité critique et d'engagement sur le terrain, sans plafonnement bureaucratique.",
+      "texte": "Les militaires perçoivent une solde et des primes opérationnelles directement liées à leur niveau de responsabilité, de spécialité critique et d'engagement sur le terrain, dans la limite des crédits ouverts en loi de finances.",
       "titre_section": "Livre III — Statut militaire attractif, disponibilité et réserve massive",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -608,7 +610,7 @@
       "titre": "Recrutement direct de spécialistes civils (cyber, IA, ingénieurs, médecins)",
       "nature": "Souplesse libérale",
       "base": "Contrats d'officiers commissionnés rapides et compétitifs",
-      "texte": "Les armées recrutent librement par contrat des spécialistes de haut niveau en cybersécurité, intelligence artificielle, ingénierie ou médecine à des rémunérations alignées sur le marché.",
+      "texte": "Les armées recrutent par contrat, après une procédure de sélection fondée sur les seules capacités des candidats, des spécialistes de haut niveau en cybersécurité, intelligence artificielle, ingénierie ou médecine. Leur rémunération peut tenir compte des niveaux pratiqués sur le marché.",
       "titre_section": "Livre III — Statut militaire attractif, disponibilité et réserve massive",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -629,11 +631,11 @@
       "livre": "Livre III — Statut militaire attractif, disponibilité et réserve massive",
       "titre": "Reconversion libre et rapide vers le secteur privé",
       "nature": "Souplesse libérale",
-      "base": "Fin des blocages de déontologie sur la reconversion des anciens militaires",
-      "texte": "Tout militaire quittant le service bénéficie d'un chèque formation reconversion utilisable librement et peut rejoindre une entreprise privée sans délai de carence abusif, sous la seule réserve du respect du secret de défense.",
+      "base": "Reconversion encadrée par la prévention des conflits d'intérêts",
+      "texte": "Tout militaire quittant le service bénéficie d'un chèque formation reconversion utilisable librement et peut rejoindre une entreprise privée sans délai de carence abusif, sous réserve du respect du secret de la défense nationale et du contrôle déontologique destiné à prévenir les infractions prévues à l'article 432-13 du code pénal.",
       "titre_section": "Livre III — Statut militaire attractif, disponibilité et réserve massive",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Fin des blocages de déontologie sur la reconversion des anciens militaires"
+      "surtranspositions_supprimees": ""
     },
     {
       "num": 31,
@@ -660,10 +662,10 @@
     {
       "num": 33,
       "livre": "Livre III — Statut militaire attractif, disponibilité et réserve massive",
-      "titre": "Liberté d'expression citoyenne encadrée par le devoir de réserve",
+      "titre": "Liberté d'expression citoyenne et associations professionnelles (APNM)",
       "nature": "Constitution",
-      "base": "Conciliation Art. 11 DDHC et neutralité des armées",
-      "texte": "Les militaires jouissent des droits civiques dans le respect du devoir de réserve, de neutralité politique et de l'interdiction du droit de grève.",
+      "base": "Conciliation Art. 11 DDHC, CEDH Matelly & neutralité des armées",
+      "texte": "Les militaires jouissent des droits civiques dans le respect du devoir de réserve et de neutralité politique. La grève et l'adhésion à un syndicat professionnel leur sont interdites. Ils peuvent librement créer des associations professionnelles nationales de militaires, y adhérer et y exercer des responsabilités, afin de défendre les intérêts de la condition militaire.",
       "titre_section": "Livre III — Statut militaire attractif, disponibilité et réserve massive",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -695,8 +697,8 @@
       "livre": "Livre III — Statut militaire attractif, disponibilité et réserve massive",
       "titre": "Protection pénale des militaires en opérations extérieures",
       "nature": "Constitution",
-      "base": "Prise en compte des circonstances de combat et règles d'engagement",
-      "texte": "N'est pas pénalement responsable le militaire qui, dans le respect du droit international humanitaire et de ses ordres, déploie la force strictement nécessaire à l'accomplissement de sa mission opérationnelle.",
+      "base": "Art. 122-4 C. pén. ; Statut de Rome ; Règles d'engagement OPEX",
+      "texte": "Outre les cas prévus à l'article 122-4 du code pénal, n'est pas pénalement responsable le militaire qui, dans le respect des règles du droit international et dans le cadre d'une opération mobilisant des capacités militaires se déroulant à l'extérieur du territoire français, exerce des mesures de coercition ou fait un usage de la force armée, ou en donne l'ordre, lorsque cela est nécessaire à l'exercice de sa mission. Cette cause d'irresponsabilité ne s'applique jamais à l'exécution d'un ordre manifestement illégal, ni aux crimes contre l'humanité ou aux crimes de guerre.",
       "titre_section": "Livre III — Statut militaire attractif, disponibilité et réserve massive",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -828,7 +830,7 @@
       "titre": "Continuité des marchés d'armement, licences et contrats militaires en cours",
       "nature": "Constitution",
       "base": "Art. 4 & 16 DDHC",
-      "texte": "Les marchés d'armement, licences de transfert, contrats d'engagement et statuts en cours demeurent pleinement valables.",
+      "texte": "Les marchés d'armement, licences de transfert, contrats d'engagement et statuts en cours demeurent pleinement valables. Les procédures administratives, disciplinaires et juridictionnelles ainsi que les poursuites pénales en cours se poursuivent selon les règles en vigueur à leur date d'engagement. Les infractions commises avant l'entrée en vigueur restent punissables, sous réserve de l'application immédiate de la loi pénale plus douce.",
       "titre_section": "Livre V — Sécurité juridique, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -839,7 +841,7 @@
       "titre": "Interdiction de toute surtransposition UE freinant l'industrie de défense",
       "nature": "Plancher UE + Souplesse",
       "base": "Strict alignement Dir. 2009/81/CE, Dir. 2009/43/CE & Art. 346 TFUE",
-      "texte": "Aucun décret ni arrêté ne peut ajouter de contrainte administrative sur les marchés ou transferts de défense excédant les directives européennes.",
+      "texte": "Aucun décret ni arrêté ne peut ajouter de contrainte administrative sur les marchés ou transferts de défense excédant les directives européennes, sous réserve des mesures de sécurité de l'information et de sécurité d'approvisionnement autorisées par les articles 22 et 23 de la directive 2009/81/CE, des conditions prévues par la directive 2009/43/CE et des mesures prises au titre de l'article 346 du TFUE.",
       "titre_section": "Livre V — Sécurité juridique, transition et abrogation",
       "sources_ue": [
         "Strict alignement Dir. 2009/81/CE, Dir. 2009/43/CE & Art. 346 TFUE"
@@ -852,7 +854,7 @@
       "titre": "Justice militaire spécialisée dans le respect de l'État de droit",
       "nature": "Constitution",
       "base": "Art. 16 DDHC & Art. 66 Const.",
-      "texte": "Les infractions militaires commises en service ou en opérations relèvent des juridictions spécialisées en matière militaire garantissant l'indépendance judiciaire et les droits de la défense.",
+      "texte": "Les infractions commises par des militaires en service ou en opération relèvent des juridictions de droit commun spécialisées en matière militaire, dans les conditions définies par le code de justice militaire, qui n'est pas affecté par le présent code.",
       "titre_section": "Livre V — Sécurité juridique, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -871,10 +873,10 @@
     {
       "num": 52,
       "livre": "Livre V — Sécurité juridique, transition et abrogation",
-      "titre": "Cohérence avec le Code de la commande publique minimal et le CSI minimal",
+      "titre": "Cohérence avec le Code de la commande publique et le CSI",
       "nature": "Constitution",
       "base": "Sécurité juridique",
-      "texte": "Les achats courants non sensibles relèvent du Code de la commande publique minimal et la sécurité intérieure du CSI minimal.",
+      "texte": "Les achats courants non sensibles relèvent du code de la commande publique en vigueur et la sécurité intérieure du code de la sécurité intérieure en vigueur.",
       "titre_section": "Livre V — Sécurité juridique, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -893,10 +895,10 @@
     {
       "num": 54,
       "livre": "Livre V — Sécurité juridique, transition et abrogation",
-      "titre": "Abrogation intégrale des 3 420 articles du Code de la défense antérieur",
+      "titre": "Abrogation ciblée du Code de la défense antérieur",
       "nature": "Souplesse libérale",
-      "base": "Simplification radicale : 3 420 articles (361 045 mots) -> 55 articles",
-      "texte": "Les 3 420 articles du Code de la défense antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-cinq articles du présent code.",
+      "base": "Simplification sécurisée du Code de la défense antérieur",
+      "texte": "Sont abrogées les dispositions législatives du code de la défense antérieur, à l'exception de celles maintenues par l'article 56.",
       "titre_section": "Livre V — Sécurité juridique, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -904,10 +906,21 @@
     {
       "num": 55,
       "livre": "Livre V — Sécurité juridique, transition et abrogation",
-      "titre": "Entrée en vigueur",
+      "titre": "Entrée en vigueur et transition réglementaire",
       "nature": "Souplesse libérale",
-      "base": "Application rapide sous 6 mois",
-      "texte": "Le présent code entre en vigueur six mois après sa promulgation.",
+      "base": "Transition sécurisée sous 6 mois",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Jusqu'à l'entrée en vigueur des décrets d'application, les dispositions réglementaires antérieures demeurent applicables en tant qu'elles ne sont pas contraires au présent code.",
+      "titre_section": "Livre V — Sécurité juridique, transition et abrogation",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 56,
+      "livre": "Livre V — Sécurité juridique, transition et abrogation",
+      "titre": "Régimes législatifs maintenus",
+      "nature": "Constitution",
+      "base": "Art. 34 Const. — Continuité des régimes législatifs de défense",
+      "texte": "Demeurent en vigueur, dans la mesure où ils ne sont pas contraires au présent code, les régimes législatifs du code de la défense antérieur relatifs : 1° à l'état de siège, à la mobilisation et à la mise en garde ; 2° aux réquisitions, y compris la fixation des indemnités et les sanctions pénales ; 3° à la protection du secret de la défense nationale et à la commission du secret de la défense nationale ; 4° aux zones protégées, aux points d'importance vitale et à leurs sanctions pénales ; 5° aux matériels de guerre, armes, munitions et explosifs, y compris les autorisations et sanctions ; 6° au statut général des militaires et à ses statuts particuliers, aux associations professionnelles nationales de militaires et aux organismes de concertation ; 7° à la gendarmerie nationale, à l'action de l'État en mer, aux préfets maritimes et à l'emploi des forces sur le territoire, y compris outre-mer ; 8° au recensement et à la journée défense et citoyenneté ; 9° à la réserve militaire. Une ordonnance prise sur le fondement de l'article 38 de la Constitution peut les recodifier à droit constant.",
       "titre_section": "Livre V — Sécurité juridique, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

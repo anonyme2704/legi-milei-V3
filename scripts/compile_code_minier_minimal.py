@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code minier minimal (V1.0 — 45 articles)."""
+"""Compilateur du Code minier minimal (V2.0 — 46 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -41,12 +41,12 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.13 à 16: haldes, géothermie < 200 m & hydrogène naturel", "haldes" in amap[13] and "deux cents mètres" in amap[14] and "hydrogène naturel" in amap[16], "Transition énergétique")
     check("Art.24: Dir. 2006/21 déchets extractifs & garantie financière", "2006/21/CE" in amap[24] and "garantie financière" in amap[24], "Socle UE 2006/21")
     check("Art.25 & 27: Art. 7 Charte env. & fin responsabilité perpétuelle", "Charte de l'environnement" in amap[25] and "six mois" in amap[27], "Charte env.")
-    check("Art.31 & 36: purge contentieux 60j & stabilité fiscale 10 ans", "soixante jours" in amap[31] and "dix ans" in amap[36], "Sécurité juridique")
+    check("Art.31 & 36: contentieux CAA 10 mois & stabilité fiscale 10 ans", "dix mois" in amap[31] and "dix ans" in amap[36], "Sécurité juridique")
     check("Art.37 & 44: outre-mer Art. 73 & abrogation 569 articles", "outre-mer" in amap[37] and "569 articles" in amap[44], "Constitution")
     return tests
 
 def main() -> int:
-    n_expected = 45
+    n_expected = 46
     assert [a["num"] for a in ARTICLES] == list(range(1, n_expected + 1))
     amap = {a["num"]: a["texte"] for a in ARTICLES}
     broken, typos, edges, words, natures, enriched = [], [], 0, 0, Counter(), []
@@ -69,9 +69,9 @@ def main() -> int:
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 8) else "FAIL"
-    payload = {"title": "Code minier minimal", "version": "V1.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    payload = {"title": "Code minier minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_minier_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code minier minimal (V1.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code minier minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")

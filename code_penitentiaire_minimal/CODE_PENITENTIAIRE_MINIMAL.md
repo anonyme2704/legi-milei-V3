@@ -1,6 +1,6 @@
-# Code pénitentiaire minimal (V1.0 — 50 articles)
+# Code pénitentiaire minimal (V2.0 — 50 articles)
 
-- **Remplace** : 1,786 articles (148,109 mots) → **50 articles (1,369 mots)** (`-97.2 %`).
+- **Remplace** : 1,786 articles (148,109 mots) → **50 articles (2,165 mots)** (`-97.2 %`).
 
 ## Livre I — Exécution effective des peines, capacité carcérale et discipline
 
@@ -15,9 +15,9 @@ Le service public pénitentiaire assure l'exécution effective et intégrale des
 La construction et l'extension d'établissements pénitentiaires modulaires et de centres de courtes peines sont reconnues d'intérêt public majeur, bénéficient d'un permis unique en trois mois, d'une purge contentieuse en soixante jours et de l'ouverture libre aux partenariats public-privé de conception-construction-maintenance.
 
 ### Article 3 — Exécution immédiate des courtes peines dans des centres dédiés
-*Souplesse libérale · Fin de la non-exécution des peines de 1 à 6 mois*
+*Souplesse libérale · Fin de la non-exécution des peines <= 2 ans*
 
-Des centres de détention pour courtes peines à discipline stricte assurent l'incarcération immédiate et effective des condamnés à de courtes peines d'emprisonnement ferme.
+Des centres de détention pour courtes peines, à discipline stricte, assurent l'incarcération immédiate et effective des condamnés à une ou plusieurs peines d'emprisonnement ferme dont le total n'excède pas deux ans.
 
 ### Article 4 — Classification stricte des détenus et séparation des criminels dangereux
 *Ordre public minimal · Empêcher le prosélytisme terroriste et le recrutement par les gangs en prison*
@@ -25,19 +25,19 @@ Des centres de détention pour courtes peines à discipline stricte assurent l'i
 Les établissements pénitentiaires séparent strictement les prévenus des condamnés, les primo-délinquants des multirécidivistes, et isolent totalement les chefs de gangs, narcotrafiquants et détenus radicalisés.
 
 ### Article 5 — Régime carcéral de haute sécurité anti-narcos et anti-terroriste (inspiration 41-bis)
-*Ordre public minimal · Validé par la CEDH (Enea / Provenzano c. Italie) : couper totalement les chefs de gangs de l'extérieur*
+*Ordre public minimal · Validé par la CEDH (Enea / Provenzano c. Italie) ; Dir. 2016/680*
 
-Les dirigeants et membres actifs de gangs criminels, de réseaux de narcotrafic en bande organisée et les détenus terroristes sont placés en quartier de haute sécurité étanche : cellule individuelle isolée, limitation stricte des contacts, parloirs sous hygiaphone intégralement enregistrés (hors avocat), filtrage systématique des courriers et fouilles intégrales ciblées, sous contrôle périodique du juge.
+Les dirigeants et membres actifs de gangs criminels, de réseaux de narcotrafic en bande organisée et les détenus terroristes sont placés en quartier de haute sécurité étanche : cellule individuelle isolée, limitation stricte des contacts, parloirs sous hygiaphone intégralement enregistrés (hors avocat), filtrage systématique des courriers et fouilles intégrales ciblées, sous contrôle périodique du juge. Le placement, d'une durée maximale d'un an renouvelable, est décidé par décision motivée au regard du risque individuel ; il est susceptible de recours devant le juge. Les enregistrements et données de correspondance sont conservés au plus six mois, sauf procédure judiciaire, dans les conditions du titre III de la loi n° 78-17 du 6 janvier 1978.
 
 ### Article 6 — Tolérance zéro sur les téléphones, drogues et drones en prison
-*Ordre public minimal · Brouillage intégral, filets anti-drones et sanctions pénales immédiates*
+*Ordre public minimal · Brouillage intégral, filets anti-drones et sanctions disciplinaires encadrées*
 
-Tout établissement pénitentiaire est équipé de brouilleurs de téléphonie mobile, de systèmes de détection et neutralisation anti-drones et de portiques millimétriques. La détention d'un téléphone ou de stupéfiants en cellule entraîne immédiatement sanction disciplinaire, retrait de toute permission et poursuite pénale.
+Tout établissement pénitentiaire est équipé de brouilleurs de téléphonie mobile, de systèmes de détection et neutralisation anti-drones et de portiques millimétriques. La détention d'un téléphone ou de stupéfiants en cellule fait l'objet de poursuites disciplinaires dans les conditions de l'article 44, sans préjudice des poursuites pénales, et peut justifier le retrait des permissions accordées.
 
 ### Article 7 — Discipline stricte, fouilles de sécurité et quartier disciplinaire
-*Ordre public minimal · Autorité réelle restaurée au sein des établissements*
+*Ordre public minimal · Autorité réelle restaurée dans le respect de la proportionnalité (CC 2009-593 DC)*
 
-Les surveillants procèdent librement aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité ; toute agression contre un agent ou un codétenu entraîne placement immédiat en quartier disciplinaire et poursuite pénale prioritaire.
+Les surveillants procèdent aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité. Les fouilles intégrales sont justifiées par la présomption d'une infraction ou par les risques que le comportement du détenu fait courir ; elles ne sont réalisées qu'en cas d'insuffisance des moyens de détection électronique. Toute agression contre un agent ou un codétenu peut entraîner un placement préventif en quartier disciplinaire, dans les conditions de l'article 44, et donne lieu à poursuite pénale prioritaire.
 
 ### Article 8 — Encellulement individuel garanti par la hausse de capacité
 *Constitution · Respect Art. 3 CEDH et fin des violences entre codétenus*
@@ -47,12 +47,12 @@ L'encellulement individuel de nuit constitue la règle de construction de tous l
 ### Article 9 — Sécurité, armement et protection fonctionnelle des surveillants pénitentiaires
 *Ordre public minimal · Équipes régionales d'intervention et de sécurité (ERIS) renforcées*
 
-Les agents pénitentiaires bénéficient d'équipements de protection adaptés, d'un armement approprié pour les escortes et périmètres extérieurs, de l'anonymisation de leur identité dans les procédures et de la protection fonctionnelle immédiate.
+Les agents pénitentiaires bénéficient d'équipements de protection adaptés, d'un armement approprié pour les escortes et périmètres extérieurs, de l'anonymisation de leur identité dans les procédures et de la protection fonctionnelle immédiate. L'anonymisation est autorisée par le procureur de la République lorsque la révélation de l'identité met en danger l'agent ou ses proches ; la juridiction saisie peut ordonner la communication de l'identité lorsqu'elle est indispensable à l'exercice des droits de la défense.
 
 ### Article 10 — Réduction drastique des extractions dangereuses par la visioconférence
-*Souplesse libérale · Sécurité des agents après les attaques de fourgons*
+*Souplesse libérale · Sécurité des agents ; CC 2020-872 QPC*
 
-Les audiences de procédure, prolongations et consultations médicales courantes des détenus à haut risque s'effectuent en priorité par visioconférence sécurisée au sein de l'établissement.
+Les consultations médicales courantes et les audiences des détenus à haut risque peuvent se tenir par visioconférence sécurisée garantissant la confidentialité des échanges avec l'avocat. Lorsqu'il s'agit de statuer sur le placement ou le maintien en détention, ou sur le fond, le recours à la visioconférence requiert l'accord de l'intéressé, sauf risque grave de trouble à l'ordre public ou d'évasion constaté par décision motivée.
 
 ### Article 11 — Élimination des permissions de sortir et activités ludiques inappropriées pour criminels violents
 *Souplesse libérale · Sobriété et sérieux de l'exécution carcérale*
@@ -60,14 +60,14 @@ Les audiences de procédure, prolongations et consultations médicales courantes
 Les détenus condamnés pour crimes violents, violences graves, narcotrafic ou terrorisme ne bénéficient d'aucune permission de sortir ni d'activité extérieure récréative durant leur période de sûreté.
 
 ### Article 12 — Recours libre aux entreprises privées pour la construction, maintenance et logistique
-*Souplesse libérale · Respect Art. 12 DDHC : garde et discipline restent 100 % État ; bâtiment, repas et entretien ouverts au privé*
+*Souplesse libérale · Respect Art. 12 DDHC et code de la commande publique*
 
-Les fonctions de garde, de surveillance et de discipline relèvent exclusivement des agents publics ; la construction, l'entretien immobilier, la restauration, la blanchisserie et la gestion des ateliers peuvent être délégués au secteur privé sur contrats de performance.
+Les fonctions de garde, de surveillance et de discipline relèvent exclusivement des agents publics ; la construction, l'entretien immobilier, la restauration, la blanchisserie et la gestion des ateliers peuvent être délégués au secteur privé sur contrats de performance conclus conformément au code de la commande publique.
 
 ### Article 13 — Transfert des détenus étrangers vers leur pays d'origine (Décision-cadre 2008/909/JAI)
-*Plancher UE + Souplesse · Décision-cadre 2008/909/JAI (Transfert des personnes condamnées dans l'UE) & conventions bilatérales*
+*Plancher UE + Souplesse · Décision-cadre 2008/909/JAI ; Dir. 2008/115/CE ; Art. 3 CEDH*
 
-Conformément à la décision-cadre 2008/909/JAI pour les ressortissants européens et aux accords bilatéraux pour les États tiers, l'État procède systématiquement au transfèrement des détenus étrangers pour l'exécution de leur peine dans leur pays d'origine, ainsi qu'à leur reconduite immédiate dès la levée d'écrou.
+L'État engage, pour tout condamné ressortissant d'un État membre de l'Union européenne, la procédure de transfèrement vers son pays d'origine prévue par la décision-cadre 2008/909/JAI du 27 novembre 2008, sous réserve des motifs de refus qu'elle prévoit ; il l'engage pour les ressortissants d'États tiers en application des conventions internationales. Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une décision de retour, l'identification consulaire est engagée six mois avant la fin de peine et l'éloignement est exécuté dès la levée d'écrou dans le respect de la directive 2008/115/CE, des voies de recours prévues par la loi et de l'interdiction d'éloigner vers un État où l'intéressé encourt un risque réel de traitements contraires à l'article 3 de la Convention européenne des droits de l'homme.
 
 ### Article 14 — Contrôle indépendant de la dignité matérielle (CGLPL & magistrats)
 *Constitution · Art. 3 CEDH ; Prévention de tout traitement inhumain ou dégradant*
@@ -77,39 +77,39 @@ Les magistrats et le contrôleur général des lieux de privation de liberté vi
 ## Livre II — Travail pénitentiaire systématique et indemnisation des victimes
 
 ### Article 15 — Travail pénitentiaire systématique pour les détenus valides (Art. 4 § 3 a) CEDH)
-*Constitution + Souplesse · Art. 4 § 3 a) CEDH autorise expressément le travail requis d'une personne détenue*
+*Constitution + Souplesse · Art. 4 § 3 a) CEDH ; Conv. OIT n° 29*
 
-Conformément à l'article 4, paragraphe 3, de la Convention européenne des droits de l'homme, tout détenu condamné valide est tenu de travailler ou de suivre une formation professionnelle qualifiante au sein de l'établissement, sauf motif médical.
+Conformément à l'article 4, paragraphe 3, a), de la Convention européenne des droits de l'homme, tout détenu condamné valide est tenu, sauf motif médical, de travailler au service général de l'établissement ou de suivre une formation professionnelle qualifiante. Le travail pour le compte d'une entreprise privée requiert l'accord du détenu. Le travail est exercé dans le cadre du contrat d'emploi pénitentiaire, selon une rémunération horaire plancher fixée par décret. Le refus injustifié est pris en compte pour l'octroi des réductions de peine et de la libération conditionnelle.
 
 ### Article 16 — Affectation prioritaire des revenus du travail carcéral aux victimes et aux frais
 *Souplesse libérale · Responsabilisation financière du détenu*
 
 La rémunération du travail pénitentiaire est répartie prioritairement vers l'indemnisation des parties civiles (victimes), le pécule de libération et une contribution transparente aux frais d'entretien.
 
-### Article 17 — Ouverture totale des ateliers pénitentiaires aux entreprises privées
-*Souplesse libérale · Créer des emplois réels en prison (logistique, fabrication, numérique) sans bureaucratie*
+### Article 17 — Ouverture des ateliers pénitentiaires aux entreprises privées
+*Souplesse libérale · Dir. 2014/23/UE et 2014/24/UE ; Code de la commande publique*
 
-Toute entreprise industrielle, artisanale ou de services peut librement implanter un atelier de production au sein d'un établissement pénitentiaire par contrat simplifié.
+Toute entreprise peut implanter un atelier de production au sein d'un établissement pénitentiaire par convention conclue dans le respect du code de la commande publique.
 
 ### Article 18 — Formation professionnelle qualifiante et apprentissage des savoirs de base
 *Souplesse libérale · Réduire la récidive par le travail réel plutôt que par l'oisiveté carcérale*
 
 Les détenus ne maîtrisant pas la lecture, l'écriture ou un métier suivent un parcours intensif de formation professionnelle orienté vers les métiers en tension.
 
-### Article 19 — Saisie sur le compte nominatif des sommes dues aux victimes
-*Ordre public minimal · Priorité absolue aux victimes sur les virements familiaux*
+### Article 19 — Saisie encadrée sur le compte nominatif des sommes dues aux victimes
+*Ordre public minimal · Art. 2 & 17 DDHC ; Priorité aux victimes avec part insaisissable*
 
-Tout versement reçu sur le compte nominatif d'un détenu au-delà du minimum d'hygiène fait l'objet d'un prélèvement automatique au profit des victimes non encore indemnisées.
+Les sommes versées sur le compte nominatif d'un détenu sont affectées à l'indemnisation des parties civiles dans la limite d'une fraction fixée par décret en Conseil d'État. Une part insaisissable garantit l'hygiène, la correspondance et les frais de défense. Le détenu est informé de chaque prélèvement et peut le contester devant le juge de l'application des peines.
 
 ### Article 20 — Travail d'intérêt général (TIG) rapide et réellement exécuté
-*Souplesse libérale · Exécution sous 60 jours au profit des communes, forêts et associations ; prison ferme en cas de refus*
+*Souplesse libérale · Exécution sous 60 jours ; Révocation contradictoire par le JAP*
 
-Les peines de travail d'intérêt général sont exécutées dans les soixante jours ; tout refus injustifié entraîne immédiatement l'incarcération pour la durée d'emprisonnement fixée par le tribunal.
+Les peines de travail d'intérêt général sont exécutées dans les soixante jours. En cas d'inexécution injustifiée, le juge de l'application des peines, après débat contradictoire, peut ordonner la mise à exécution de tout ou partie de l'emprisonnement fixé par la juridiction.
 
 ### Article 21 — Santé en détention et soins psychiatriques sécurisés
-*Constitution · Unité sanitaire indépendante ; unités hospitalières spécialement aménagées (UHSA)*
+*Constitution · Unité sanitaire indépendante ; Contrôle du JLD (Art. 66 Const.)*
 
-Les détenus bénéficient de soins médicaux et psychiatriques assurés par des professionnels de santé indépendants ; les détenus souffrant de troubles psychiatriques dangereux sont pris en charge en unité sécurisée.
+Les détenus bénéficient de soins médicaux et psychiatriques assurés par des professionnels de santé indépendants ; les détenus dont les troubles mentaux rendent impossible leur consentement et compromettent la sûreté des personnes sont hospitalisés en unité sécurisée dans les conditions du code de la santé publique, sous le contrôle du juge des libertés et de la détention.
 
 ### Article 22 — Maintien des liens familiaux encadré pour les détenus respectant la discipline
 *Constitution · Art. 8 CEDH ; Parloirs contrôlés hors haute sécurité*
@@ -119,7 +119,7 @@ Sous réserve des impératifs de sécurité et du régime de l'article 5, les d�
 ### Article 23 — Droit absolu à la confidentialité des échanges avec l'avocat
 *Constitution · Art. 16 DDHC & Art. 6 CEDH*
 
-La correspondance et les entretiens entre un détenu et son avocat demeurent strictement confidentiels en toutes circonstances.
+La correspondance et les entretiens entre un détenu et son avocat demeurent strictement confidentiels en toutes circonstances. L'administration met à disposition des locaux et lignes non soumis à l'enregistrement ni au brouillage pour ces échanges.
 
 ### Article 24 — Liberté de culte dans le respect strict de la laïcité et de la sécurité
 *Constitution · Art. 10 DDHC ; Prévention ferme de la radicalisation en détention*
@@ -146,12 +146,12 @@ Tout mécanisme de crédit automatique de réduction de peine est abrogé. Seule
 ### Article 28 — Fin de la libération sous contrainte automatique aux deux tiers
 *Souplesse libérale · Abrogation de la sortie automatique ; libération conditionnelle strictement méritée*
 
-Aucune libération anticipée n'est automatique ; la libération conditionnelle ne peut être accordée qu'après exécution de la période de sûreté, évaluation rigoureuse de la dangerosité et projet vérifié d'emploi.
+Aucune libération anticipée n'est automatique. La libération conditionnelle ne peut être accordée par la juridiction de l'application des peines qu'après exécution de la période de sûreté, après une évaluation de la dangerosité comportant une expertise lorsque la loi la prévoit, et au vu d'un projet sérieux d'insertion (emploi, formation, soins ou hébergement).
 
 ### Article 29 — Surveillance électronique stricte (bracelet GPS) pour fins de peine ou délits non violents
-*Souplesse libérale · Révocation immédiate en cas de violation d'horaire ou de zone*
+*Souplesse libérale · Incarcération provisoire par le JAP et débat contradictoire sous 15 jours*
 
-La détention à domicile sous surveillance électronique (bracelet GPS) est réservée aux délits non violents ou aux fins de peine méritées ; tout arrachement ou non-respect entraîne incarcération immédiate.
+La détention à domicile sous surveillance électronique (bracelet GPS) est réservée aux délits non violents ou aux fins de peine méritées. Tout arrachement ou manquement grave permet au juge de l'application des peines d'ordonner l'incarcération provisoire du condamné ; le débat contradictoire sur la révocation se tient dans un délai de quinze jours, faute de quoi l'intéressé est remis sous surveillance électronique.
 
 ### Article 30 — Suivi socio-judiciaire et rétention de sûreté pour criminels extrêmement dangereux
 *Constitution · Validé CC 2008-562 DC ; Protection absolue contre la récidive criminelle*
@@ -169,14 +169,14 @@ Toute victime d'un crime ou d'un délit violent qui le souhaite est informée au
 La suspension de peine pour motif médical est strictement limitée aux détenus dont le pronostic vital est engagé à court terme ou dont l'état est durablement incompatible avec la détention, sur double expertise indépendante.
 
 ### Article 33 — Recours rapide du parquet à effet suspensif contre toute libération anticipée
-*Ordre public minimal · Appel du procureur suspensif sous 24 heures*
+*Ordre public minimal · Appel du procureur suspensif sous 24 heures ; décision sous 15 jours (Art. 66 Const.)*
 
-L'appel formé par le procureur dans les vingt-quatre heures contre une décision de libération anticipée ou d'aménagement de peine suspend immédiatement son exécution jusqu'à la décision de la cour d'appel.
+L'appel formé par le procureur de la République dans les vingt-quatre heures de la notification d'une décision de libération anticipée ou d'aménagement de peine en suspend l'exécution. La chambre de l'application des peines statue dans un délai de quinze jours ; à défaut, la décision de première instance est exécutée.
 
-### Article 34 — Interdiction de libération d'un détenu étranger sous OQTF/ITF sans remise à la frontière
-*Ordre public minimal · Cohérence CESEDA minimal ; Démarches consulaires engagées 6 mois avant fin de peine*
+### Article 34 — Éloignement encadré des détenus étrangers sous OQTF/ITF dès la levée d'écrou
+*Ordre public minimal · Dir. 2008/115/CE ; Art. 3 CEDH ; Coordination avec l'article 13*
 
-Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une OQTF, l'administration pénitentiaire et les services de police engagent l'identification consulaire six mois avant la fin de peine pour assurer une reconduite directe dès la levée d'écrou.
+Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une décision de retour, l'administration pénitentiaire et les services de police engagent l'identification consulaire six mois avant la fin de peine afin d'exécuter l'éloignement dès la levée d'écrou dans les conditions prévues à l'article 13.
 
 ### Article 35 — Recours juridictionnel rapide en cas de sanction disciplinaire ou conditions indignes
 *Constitution · Art. 13 CEDH & Art. 16 DDHC (CC 2020-858/859 QPC)*
@@ -184,9 +184,9 @@ Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou 
 Tout détenu dispose d'un recours juridictionnel effectif en quinze jours devant le juge judiciaire ou administratif pour faire cesser des conditions matérielles contraires à la dignité humaine.
 
 ### Article 36 — Dossier pénitentiaire 100 % numérique
-*Souplesse libérale · Interopérabilité totale avec le CPP minimal*
+*Souplesse libérale · Dir. (UE) 2016/680 ; Loi n° 78-17 titre III ; Avis CNIL*
 
-Le registre d'écrou, le suivi disciplinaire, le travail et les échéances de peine sont gérés sur le portail numérique unique police-justice-prison.
+Le registre d'écrou, le suivi disciplinaire, le travail et les échéances de peine sont gérés sur le portail numérique unique police-justice-prison. Ce traitement est créé par décret en Conseil d'État pris après avis motivé et publié de la Commission nationale de l'informatique et des libertés ; ce décret fixe les finalités, les catégories de données, les durées de conservation, les personnes habilitées à y accéder et les droits des personnes concernées, conformément au titre III de la loi n° 78-17 du 6 janvier 1978.
 
 ### Article 37 — Autonomie de gestion des directeurs d'établissement pénitentiaire
 *Souplesse libérale · Pilotage local rapide des travaux, ateliers et sécurité*
@@ -204,9 +204,9 @@ Le ministère de la justice publie chaque trimestre en open data, par établisse
 Les communes peuvent librement accueillir des condamnés en travail d'intérêt général par convention électronique simple.
 
 ### Article 40 — Interdiction absolue de l'usage des réseaux sociaux depuis la détention
-*Ordre public minimal · Sanction immédiate de toute vidéo ou publication depuis une cellule*
+*Ordre public minimal · Faute disciplinaire de premier degré encadrée (Art. 44)*
 
-Toute publication sur un réseau social réalisée depuis un établissement pénitentiaire entraîne sanction disciplinaire maximale et poursuites pénales.
+Toute publication sur un réseau social réalisée depuis un établissement pénitentiaire constitue une faute disciplinaire de premier degré, sanctionnée dans les conditions de l'article 44, sans préjudice des poursuites pénales.
 
 ## Livre IV — Budget, transition et abrogation
 
@@ -220,15 +220,15 @@ Les crédits de construction de nouvelles places de prison, de modernisation sé
 
 À titre transitoire le temps de l'achèvement des constructions nationales, l'État peut conclure des accords bilatéraux avec d'autres États membres de l'Union européenne pour l'exécution de peines dans des établissements conformes aux standards européens.
 
-### Article 43 — Continuité des mesures d'exécution en cours
+### Article 43 — Continuité des mesures d'exécution en cours et non-rétroactivité
 *Constitution · Art. 8 DDHC (Non-rétroactivité des règles plus sévères sur peines antérieures)*
 
-Les dispositions durcissant le régime des réductions de peine s'appliquent aux infractions commises après l'entrée en vigueur du présent code ; les mesures de sécurité et d'organisation s'appliquent immédiatement.
+Les dispositions des articles 11, 27 et 28, ainsi que toute disposition aggravant le régime des réductions de peine, des permissions de sortir, de la libération conditionnelle ou des périodes de sûreté, ne s'appliquent qu'aux condamnations pour des infractions commises après l'entrée en vigueur du présent code. Les mesures de sécurité et d'organisation s'appliquent immédiatement.
 
-### Article 44 — Interdiction de toute surtransposition UE en matière pénitentiaire
-*Plancher UE + Souplesse · Strict alignement Décision-cadre 2008/909/JAI*
+### Article 44 — Procédure disciplinaire contradictoire
+*Constitution · Art. 8 & 16 DDHC ; Droits de la défense et recours administratif*
 
-Aucun acte réglementaire ne peut freiner le transfèrement des détenus étrangers prévu par le droit européen.
+Aucune sanction disciplinaire ne peut être prononcée sans que le détenu ait été informé des faits reprochés et mis en mesure de présenter ses observations, assisté s'il le souhaite d'un avocat, devant une commission présidée par le chef d'établissement. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables ; la sanction de cellule disciplinaire ne peut excéder trente jours. Les sanctions sont proportionnées à la gravité des faits et à la personnalité de leur auteur, et susceptibles de recours devant le juge administratif. Un décret en Conseil d'État fixe la liste des fautes et des sanctions.
 
 ### Article 45 — Adaptation outre-mer des capacités carcérales
 *Constitution · Art. 73 Const. ; Priorité aux constructions outre-mer*
@@ -240,22 +240,22 @@ Les territoires d'outre-mer bénéficient en priorité du programme accéléré 
 
 Tous les trois ans, la Cour des comptes évalue la baisse du taux de récidive, le taux d'occupation carcérale et le taux d'emploi des détenus.
 
-### Article 47 — Cohérence avec le Code pénal minimal et le CPP minimal
+### Article 47 — Cohérence avec le code pénal et le code de procédure pénale
 *Constitution · Sécurité juridique*
 
-Le présent code s'articule directement avec le Code pénal minimal et le Code de procédure pénale minimal.
+Le présent code s'applique sans préjudice des dispositions du code pénal et du code de procédure pénale relatives à l'exécution et à l'application des peines.
 
 ### Article 48 — Dignité et protection des femmes détenues et détenus vulnérables
 *Constitution · Quartiers strictement séparés*
 
 Les femmes détenues sont hébergées dans des quartiers ou établissements strictement séparés.
 
-### Article 49 — Abrogation intégrale des 1 786 articles du Code pénitentiaire antérieur
+### Article 49 — Abrogation ciblée et table de concordance du Code pénitentiaire antérieur
 *Souplesse libérale · Simplification radicale : 1 786 articles (148 109 mots) -> 50 articles (-97,2 %)*
 
-Les 1 786 articles du Code pénitentiaire antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante articles du présent code.
+Les dispositions contraires des 1 786 articles de la partie législative du code pénitentiaire antérieurement en vigueur sont abrogées et remplacées par les cinquante articles du présent code ; leur liste figure dans une table de concordance annexée. Les dispositions non abrogées relatives au statut des personnels, à l'écrou, aux droits des personnes détenues, aux voies de recours et à l'outre-mer demeurent en vigueur. Les dispositions réglementaires restent applicables jusqu'à leur modification, en tant qu'elles ne sont pas contraires au présent code.
 
 ### Article 50 — Entrée en vigueur
-*Souplesse libérale · Application rapide sous 6 mois*
+*Souplesse libérale · Application rapide sous 6 mois avec décrets préalables*
 
-Le présent code entre en vigueur six mois après sa promulgation.
+Le présent code entre en vigueur six mois après sa promulgation, sous réserve de l'article 43. Les décrets en Conseil d'État prévus aux articles 15, 19, 36 et 44 sont publiés avant cette date.

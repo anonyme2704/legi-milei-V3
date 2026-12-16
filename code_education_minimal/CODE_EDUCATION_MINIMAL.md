@@ -1,7 +1,7 @@
-# Code de l'éducation minimal (V1.0 — 55 articles)
+# Code de l'éducation minimal (V2.0 — 56 articles)
 
 > **Avant (LEGI)** : `5,017` articles · `643,566` mots  
-> **Après (Code minimal)** : **`55` articles** (`-98.9 %`) · **`2,082` mots** (`-99.68 %`)  
+> **Après (Code minimal)** : **`56` articles** (`-98.88 %`) · **`2,780` mots** (`-99.57 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`9/9` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Alinéa 13 Préambule 1946 ; PFRLR liberté d'enseignement & enseignants-chercheurs ; CC 2019-809 QPC ; Art. 34 & 72 Const.)
 
@@ -21,7 +21,7 @@ Pour tout élève soumis à l'obligation d'instruction, l'État finance un chèq
 
 ### Article 3 — Abrogation intégrale de la carte scolaire *(`Souplesse libérale`)*
 
-La sectorisation géographique obligatoire (carte scolaire) est intégralement abrogée. Les familles inscrivent librement leur enfant dans l'établissement public ou privé de leur choix sur l'ensemble du territoire, dans la limite des capacités d'accueil et selon des critères transparents et non discriminatoires.
+La sectorisation géographique obligatoire (carte scolaire) est intégralement abrogée. Lorsque les demandes excèdent les capacités d'accueil, l'établissement départage les candidats selon les critères suivants, publiés à l'avance et appliqués dans cet ordre : élèves en situation de handicap, fratrie déjà scolarisée, élèves bénéficiant de la majoration sociale dans la limite d'un quart des places, proximité du domicile, puis tirage au sort. Tout établissement public garantit l'inscription des enfants résidant dans la commune qui ne disposeraient d'aucune autre place à distance raisonnable.
 
 - **Base** : Fin de l'assignation géographique des élèves
 
@@ -39,19 +39,19 @@ L'instruction au sein de la famille est libre sur simple déclaration électroni
 
 ### Article 6 — Liberté d'ouverture des établissements d'enseignement privés *(`Constitution + Souplesse`)*
 
-Toute personne, association, fondation ou société peut librement ouvrir un établissement d'enseignement privé sur simple déclaration électronique attestant de la sécurité incendie des locaux, de l'absence de condamnation incompatible des dirigeants et enseignants (casier judiciaire B2) et du respect des lois de la République. L'administration ne peut s'opposer à l'ouverture que pour un motif objectif de sécurité ou d'ordre public, sous contrôle du juge des référés.
+Toute personne, association, fondation ou société peut ouvrir un établissement d'enseignement privé sur déclaration électronique adressée à l'autorité académique, accompagnée de l'avis de la commission de sécurité, de l'extrait de casier judiciaire (bulletin n° 2) des dirigeants et enseignants et de la liste de ceux-ci. L'autorité académique peut s'opposer à l'ouverture dans le délai d'un mois, par décision motivée, pour l'un des motifs suivants : un risque pour la sécurité ou la santé des élèves ; une condamnation d'un dirigeant ou d'un enseignant pour crime ou délit contre les personnes ou contre les mineurs ; une atteinte à l'ordre public, notamment par la provocation à la haine, à la violence ou au séparatisme. Le silence gardé pendant ce délai vaut non-opposition. Les mêmes motifs, s'ils surviennent après l'ouverture, permettent à l'autorité académique, après mise en demeure, de prononcer la fermeture de l'établissement. En cas d'urgence, la fermeture peut être prononcée sans mise en demeure.
 
 - **Base** : PFRLR Liberté d'enseignement ; Abrogation du verrouillage administratif (loi Gatel 2018)
 
 ### Article 7 — Accréditation simple des écoles privées éligibles au chèque éducation *(`Souplesse libérale`)*
 
-Tout établissement privé ouvert depuis au moins un an respectant le socle des savoirs fondamentaux, la transparence financière et les principes républicains est accrédité de plein droit pour recevoir le chèque éducation de l'article 2, sans quota national de classes ni plafond d'effectifs.
+Tout établissement privé ouvert depuis au moins un an respectant le socle des savoirs fondamentaux, la transparence financière et les principes républicains est accrédité de plein droit pour recevoir le chèque éducation de l'article 2, sans quota national de classes ni plafond d'effectifs. Le respect des principes républicains s'entend de l'accueil des élèves sans distinction d'origine, d'opinion ou de croyance, et du respect de leur liberté de conscience, l'établissement conservant son caractère propre. La transparence financière s'entend de la publication des comptes annuels certifiés. L'accréditation est retirée par l'autorité académique, après procédure contradictoire, en cas de manquement à l'une de ces conditions, de non-respect du socle des savoirs fondamentaux constaté lors de deux contrôles successifs, ou de fermeture prononcée en application de l'article 6.
 
 - **Base** : Fin de la lourdeur des contrats d'association / plafonds de postes privés
 
 ### Article 8 — Scolarisation inclusive et accompagnement du handicap *(`Constitution`)*
 
-Tout enfant en situation de handicap bénéficie d'une majoration dédiée de son chèque éducation permettant à l'établissement choisi (ordinaire ou spécialisé) de financer directement son accompagnant individuel et ses adaptations pédagogiques sans délai bureaucratique.
+Le montant de la majoration du chèque éducation de l'enfant en situation de handicap correspond aux mesures d'accompagnement et d'adaptation fixées par la commission des droits et de l'autonomie des personnes handicapées, en application de l'article L. 241-6 du code de l'action sociale et des familles. Il est versé à l'établissement, ordinaire ou spécialisé, choisi par la famille, qui est tenu de mettre en œuvre ces mesures.
 
 - **Base** : Alinéa 13 Préambule 1946 ; Majoration dédiée du chèque éducation
 
@@ -69,7 +69,7 @@ Chaque établissement public ou privé choisit librement ses méthodes pédagogi
 
 ### Article 11 — Transparence complète des résultats en open data *(`Souplesse libérale`)*
 
-Les résultats aux évaluations nationales standardisées (CP, 6e, 3e), aux examens nationaux, la valeur ajoutée pédagogique, le taux d'heures de cours non remplacées et le climat scolaire de chaque établissement public ou privé sont publiés chaque année en données ouvertes.
+Les résultats aux évaluations nationales standardisées (CP, 6e, 3e), aux examens nationaux, la valeur ajoutée pédagogique, le taux d'heures de cours non remplacées et le climat scolaire de chaque établissement public ou privé sont publiés chaque année en données ouvertes. Aucune donnée permettant d'identifier directement ou indirectement un élève ne peut être publiée. Les résultats portant sur moins de dix élèves sont agrégés.
 
 - **Base** : Information objective des familles
 
@@ -83,13 +83,13 @@ Chaque chef d'établissement garantit la sécurité physique et morale des élè
 
 ### Article 13 — Autonomie juridique, budgétaire et managériale des écoles, collèges et lycées *(`Souplesse libérale`)*
 
-Chaque école primaire, collège et lycée public est doté de la personnalité juridique, d'un budget autonome alimenté par les chèques éducation de ses élèves et dirigé par un directeur ou proviseur pleinement responsable de son projet éducatif, de son budget et de son équipe.
+Chaque école primaire, collège et lycée public est doté de la personnalité juridique, d'un budget autonome alimenté par les chèques éducation de ses élèves et dirigé par un directeur ou proviseur pleinement responsable de son projet éducatif, de son budget et de son équipe. L'établissement public autonome est un établissement public administratif. Il est l'employeur de ses personnels contractuels et assure les risques liés à son activité. La collectivité propriétaire répond des dommages imputables à l'ouvrage. La responsabilité de l'État se substitue à celle des membres de l'enseignement public pour les dommages causés aux élèves ou par eux, dans les conditions prévues par la loi du 5 avril 1937, qui est maintenue en vigueur.
 
 - **Base** : Personnalité juridique de l'école ; Fin de la gestion centralisée
 
 ### Article 14 — Recrutement direct des enseignants par le chef d'établissement *(`Souplesse libérale`)*
 
-Les chefs d'établissement publics recrutent directement leurs enseignants et personnels parmi tout candidat justifiant d'un diplôme universitaire ou d'une expérience professionnelle pertinente, sous contrat de droit commun régi par le Code du travail minimal (les titulaires en poste conservant leurs droits acquis conformément au Code général de la fonction publique minimal). L'algorithme national d'affectation et de mutation à points est abrogé.
+Les chefs d'établissement publics recrutent directement leurs enseignants et personnels, sur la base de leurs capacités appréciées au vu d'un diplôme de niveau master ou d'une expérience professionnelle pertinente, à l'issue d'une procédure de sélection publique. Ces personnels sont des agents contractuels de droit public régis par le code général de la fonction publique. L'algorithme national d'affectation et de mutation à points est abrogé.
 
 - **Base** : Abrogation de l'algorithme national de mutations ; Fin des affectations aveugles
 
@@ -113,7 +113,7 @@ Le diplôme national du brevet et le baccalauréat reposent sur des épreuves na
 
 ### Article 18 — Autorité disciplinaire rapide du chef d'établissement *(`Souplesse libérale`)*
 
-Le chef d'établissement dispose d'un pouvoir disciplinaire effectif permettant, après échange contradictoire avec la famille, d'exclure temporairement ou définitivement tout élève perturbant gravement les cours ou portant atteinte aux enseignants, sans conseil de discipline bureaucratique.
+Le chef d'établissement dispose d'un pouvoir disciplinaire effectif permettant, après échange contradictoire avec la famille, d'exclure temporairement ou définitivement tout élève perturbant gravement les cours ou portant atteinte aux enseignants, sans conseil de discipline bureaucratique. L'exclusion définitive ne peut être prononcée qu'après notification écrite des griefs, dans un délai d'au moins cinq jours ouvrés permettant à l'élève et à ses représentants légaux de présenter leurs observations, assistés de la personne de leur choix. Pour un élève soumis à l'obligation d'instruction, l'autorité académique assure son inscription dans un autre établissement dans un délai de huit jours.
 
 - **Base** : Restauration de l'ordre en classe
 
@@ -157,7 +157,7 @@ Les communes (écoles), départements (collèges) et régions (lycées) entretie
 
 ### Article 25 — Autonomie complète des universités et liberté académique *(`Constitution + Souplesse`)*
 
-Les universités et établissements d'enseignement supérieur sont des personnes morales pleinement autonomes en matière de gouvernance, de budget, de patrimoine, de recrutement, de rémunération et d'offre de formation. Conformément au principe constitutionnel d'indépendance des enseignants-chercheurs, la liberté académique d'enseignement et de recherche est garantie de manière absolue.
+Les universités et établissements d'enseignement supérieur sont des personnes morales pleinement autonomes en matière de gouvernance, de budget, de patrimoine, de recrutement, de rémunération et d'offre de formation. Conformément au principe constitutionnel d'indépendance des enseignants-chercheurs, la liberté académique d'enseignement et de recherche est garantie dans le respect des principes de tolérance et d'objectivité.
 
 - **Base** : PFRLR Indépendance des enseignants-chercheurs (CC 83-165 DC)
 
@@ -187,19 +187,19 @@ L'entrée, le séjour, la mobilité intra-européenne et le droit de recherche d
 
 ### Article 30 — Reconnaissance des diplômes et titres professionnels européens (Dir. 2005/36/CE) *(`UE`)*
 
-Les diplômes et titres de formation de l'enseignement supérieur délivrés dans tout État membre de l'Union européenne sont reconnus conformément aux niveaux de qualification de la directive 2005/36/CE.
+La reconnaissance académique des diplômes de l'enseignement supérieur délivrés à l'étranger est régie par la convention de Lisbonne du 11 avril 1997. La reconnaissance des titres de formation et des niveaux de qualification donnant accès à une profession réglementée est régie par la directive 2005/36/CE.
 
 - **Base** : Art. 11 & 13 dir. 2005/36/CE
 
 ### Article 31 — Liberté de création d'universités privées et fin du monopole du grade de diplôme *(`Constitution + Souplesse`)*
 
-Toute fondation, association ou entreprise peut librement créer une université ou une grande école privée et délivrer des diplômes reconnus dès lors qu'elle satisfait à une accréditation indépendante européenne de qualité (standards ESG). Le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) est dissous.
+Toute fondation, association ou entreprise peut librement créer une université ou une grande école privée et délivrer des diplômes reconnus dès lors qu'elle est accréditée, au regard des références et lignes directrices européennes (ESG), par une agence d'assurance qualité inscrite au registre européen EQAR. Le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) est dissous.
 
 - **Base** : PFRLR Liberté d'enseignement supérieur ; Suppression de l'accréditation lourde HCERES
 
 ### Article 32 — Suppression du CNU et recrutement libre des professeurs et chercheurs *(`Souplesse libérale`)*
 
-La qualification nationale préalable par le Conseil national des universités (CNU) est abrogée. Les universités recrutent, promeuvent et rémunèrent librement leurs professeurs et chercheurs internationaux sur la seule base de l'excellence scientifique et pédagogique, avec évaluation par les pairs.
+La qualification nationale préalable par le Conseil national des universités (CNU) est abrogée. Les universités recrutent, promeuvent et rémunèrent librement leurs professeurs et chercheurs internationaux sur la seule base de l'excellence scientifique et pédagogique, avec évaluation par les pairs. Le recrutement et la promotion des enseignants-chercheurs relèvent de comités composés majoritairement de pairs d'un rang au moins égal, dont la moitié au moins sont extérieurs à l'établissement.
 
 - **Base** : Fin du filtre corporatiste du Conseil national des universités
 
@@ -229,7 +229,7 @@ Les établissements d'enseignement supérieur garantissent le pluralisme, la lib
 
 ### Article 37 — Transparence de l'insertion professionnelle des diplômés *(`Souplesse libérale`)*
 
-Chaque filière d'enseignement supérieur publie gratuitement en données ouvertes le taux d'insertion professionnelle et le salaire médian de ses diplômés à six et dix-huit mois, issus du croisement anonymisé des données fiscales.
+Chaque filière d'enseignement supérieur publie gratuitement en données ouvertes le taux d'insertion professionnelle et le salaire médian de ses diplômés à six et dix-huit mois, issus du croisement anonymisé des données fiscales. Les données sont produites par le service statistique public, conformément à l'article 6, paragraphe 1, point e), du règlement (UE) 2016/679, selon des modalités fixées par décret en Conseil d'État pris après avis de la CNIL.
 
 - **Base** : Open data taux d'emploi et salaires à 6 et 18 mois
 
@@ -237,7 +237,7 @@ Chaque filière d'enseignement supérieur publie gratuitement en données ouvert
 
 ### Article 38 — Liberté totale de l'apprentissage et de l'alternance dès quinze ans *(`Souplesse libérale`)*
 
-Tout jeune âgé de quinze ans révolus (ou quatorze ans en pré-apprentissage) peut librement conclure un contrat d'apprentissage ou d'alternance avec toute entreprise, artisan ou association, les modalités d'organisation pédagogique entre entreprise et centre de formation étant librement convenues.
+Tout jeune âgé de quinze ans révolus (ou quatorze ans en pré-apprentissage) peut librement conclure un contrat d'apprentissage ou d'alternance avec toute entreprise, artisan ou association, les modalités d'organisation pédagogique entre entreprise et centre de formation étant librement convenues. Le contrat d'apprentissage d'un mineur reste soumis aux règles du code du travail relatives à la durée du travail, au repos et aux travaux interdits aux jeunes travailleurs.
 
 - **Base** : Modèle dual allemand/suisse ; Insertion immédiate des jeunes
 
@@ -299,19 +299,19 @@ Les conseils consultatifs nationaux redondants créés par le code abrogé à l'
 
 ### Article 48 — Consentement à l'impôt et transparence des budgets éducatifs *(`Constitution`)*
 
-Le montant annuel du chèque éducation, des bourses sociales et des dotations de recherche est voté chaque année en loi de finances ; toute taxe affectée éducative hors loi de finances est interdite.
+Le montant annuel du chèque éducation, des bourses sociales et des dotations de recherche est fixé en loi de finances.
 
 - **Base** : Art. 14 DDHC ; Art. 34 Constitution
 
 ### Article 49 — Droit au recours juridictionnel effectif *(`Constitution`)*
 
-Toute décision individuelle de refus d'accréditation, d'opposition à ouverture d'école ou de sanction disciplinaire est motivée et susceptible d'un recours juridictionnel effectif devant le juge compétent.
+Toute décision individuelle de refus d'accréditation, d'opposition à ouverture d'école, de retrait d'accréditation, de refus d'admission dans l'enseignement supérieur public ou de sanction disciplinaire est motivée et susceptible d'un recours juridictionnel effectif devant le juge compétent.
 
 - **Base** : Art. 16 DDHC
 
-### Article 50 — Dépénalisation des infractions purement administratives *(`Constitution + Souplesse`)*
+### Article 50 — Dépénalisation des infractions purement administratives et sanctions administratives *(`Constitution + Souplesse`)*
 
-Les sanctions pénales attachées à des manquements purement déclaratifs en matière d'enseignement privé ou d'instruction en famille sont abrogées, seuls demeurant pénalement sanctionnés la mise en danger des mineurs, la fraude aux examens et l'escroquerie.
+Les sanctions pénales attachées à des manquements purement déclaratifs en matière d'enseignement privé ou d'instruction en famille sont abrogées, seuls demeurant pénalement sanctionnés la mise en danger des mineurs, la fraude aux examens et l'escroquerie. Le fait d'ouvrir ou de diriger un établissement sans déclaration, ou après opposition ou fermeture, est puni d'une amende administrative de 15 000 euros au plus, prononcée par l'autorité académique après procédure contradictoire et susceptible de recours de plein contentieux. La production d'une fausse attestation demeure réprimée par l'article 441-1 du code pénal. Le défaut de déclaration d'instruction en famille, après mise en demeure restée sans effet, entraîne l'obligation d'inscrire l'enfant dans un établissement.
 
 - **Base** : Art. 8 DDHC (proportionnalité des peines)
 
@@ -323,7 +323,7 @@ Aucune circulaire ministérielle ou instruction administrative ne peut imposer a
 
 ### Article 52 — Non-rétroactivité et droits acquis des enseignants titulaires *(`Constitution`)*
 
-Les enseignants et personnels déjà titularisés avant l'entrée en vigueur du présent code conservent leur statut et leurs droits acquis, et peuvent librement candidater auprès des établissements autonomes ou opter pour le contrat de droit commun revalorisé.
+Les enseignants et personnels déjà titularisés avant l'entrée en vigueur du présent code conservent leur statut et leurs droits acquis, et peuvent librement candidater auprès des établissements autonomes ou opter pour le contrat de droit commun revalorisé. Ils conservent leur grade, leur rémunération et leur déroulement de carrière. À défaut de recrutement par un établissement, l'autorité académique les affecte d'office dans un établissement public autonome, qui ne peut les refuser.
 
 - **Base** : Art. 4 & 16 DDHC
 
@@ -335,12 +335,18 @@ Un décret en Conseil d'État organise sur vingt-quatre mois (deux rentrées sco
 
 ### Article 54 — Abrogation intégrale du Code de l'éducation antérieur (5 017 articles) *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 5 017 articles des parties législative et réglementaire du Code de l'éducation en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+Sous réserve de l'article 56, sont abrogées la partie législative du code de l'éducation et les dispositions réglementaires prises pour son application.
 
 - **Base** : Abrogation des 5 017 articles du Code de l'éducation en vigueur
 
-### Article 55 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
+### Article 55 — Entrée en vigueur *(`Codification`)*
 
-Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur à la rentrée scolaire suivant le douzième mois après sa promulgation.
+Le présent code entre en vigueur à la rentrée scolaire suivant le douzième mois après sa promulgation. Le chèque éducation et l'autonomie des établissements sont mis en œuvre selon le calendrier de l'article 53.
 
-- **Base** : Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)
+- **Base** : Art. 34 Constitution
+
+### Article 56 — Coordination inter-codes et dispositions transitoires *(`Codification`)*
+
+I. Les références au code de l'éducation figurant dans d'autres codes et lois s'entendent des dispositions correspondantes du présent code. Un décret en Conseil d'État en établit la table de concordance dans un délai de douze mois. II. Jusqu'à l'achèvement du déploiement prévu à l'article 53, les dispositions abrogées relatives à l'affectation des élèves, au financement des établissements et à la gestion des personnels demeurent applicables, dans la mesure où elles sont compatibles avec le présent code.
+
+- **Base** : Sécurité juridique et table de concordance

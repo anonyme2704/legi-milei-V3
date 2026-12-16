@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15 12:20:37",
-  "title": "Code de la consommation minimal (V1.4)",
+  "generated_at": "2026-12-16 13:14:19",
+  "title": "Code de la consommation minimal (V2.0)",
   "compiler_checks": {
     "status": "PASS",
-    "articles_count": 77,
-    "words_count": 8835,
+    "articles_count": 78,
+    "words_count": 9264,
     "broken_internal_refs": [],
-    "internal_edges_count": 46,
+    "internal_edges_count": 51,
     "typos": [],
     "eu_requirements_total": 194,
     "eu_requirements_ok": 194,
@@ -40,9 +40,9 @@
       "32024L1788",
       "32024L1799"
     ],
-    "executable_tests_passed": 18,
+    "executable_tests_passed": 19,
     "nature_breakdown": {
-      "ORDRE_PUBLIC_MINIMAL": 10,
+      "ORDRE_PUBLIC_MINIMAL": 11,
       "ORDRE_PUBLIC_UE": 66,
       "SUPPLETIF": 1
     },
@@ -52,18 +52,19 @@
       15,
       61,
       65,
-      77
+      77,
+      78
     ]
   },
   "before_after": {
     "old_articles": 1928,
-    "new_articles": 77,
-    "articles_reduction_pct": 96.01,
+    "new_articles": 78,
+    "articles_reduction_pct": 95.95,
     "old_words": 210806,
-    "new_words": 8835,
-    "words_reduction_pct": 95.81,
+    "new_words": 9264,
+    "words_reduction_pct": 95.61,
     "reading_time_old_hours": 16.0,
-    "reading_time_new_minutes": 40
+    "reading_time_new_minutes": 42
   },
   "inventory_old": {
     "code_slug": "code_consommation",
@@ -3099,7 +3100,8 @@
       "CR-20",
       "DIS-16"
     ],
-    "77": []
+    "77": [],
+    "78": []
   },
   "executable_tests": [
     {
@@ -3191,6 +3193,11 @@
       "name": "Art.51 : crédit jusqu'à 100 000 €",
       "passed": true,
       "detail": "Art. 2 dir. 2023/2225"
+    },
+    {
+      "name": "Art.68-69 & 78 : légalité des sanctions (Art. 8 DDHC) & dispositions transitoires V2.0",
+      "passed": true,
+      "detail": "Audit Red Team / Blue Team V2.0"
     }
   ],
   "articles": [
@@ -3397,7 +3404,7 @@
       "titre_section": "Titre II — Pratiques commerciales",
       "titre": "Pratiques déloyales en toutes circonstances",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Sont réputées déloyales en toutes circonstances les pratiques énumérées à l'annexe I de la directive 2005/29/CE, dans sa rédaction en vigueur, qui s'applique comme disposition du présent code.\n2. Constituent notamment des pratiques commerciales trompeuses en toutes circonstances : la fausse affirmation d'être signataire d'un code de conduite ou d'avoir reçu un agrément public ; l'affichage d'un certificat, label de qualité ou label de développement durable qui n'est pas fondé sur un système de certification ou établi par une autorité publique ; toute allégation environnementale générique sans performance environnementale excellente reconnue ; l'allégation, fondée sur la compensation des émissions, d'un impact neutre, réduit ou positif du produit sur l'environnement ; l'affirmation fausse qu'un produit ne sera disponible que pendant une période très limitée ; la publicité appât sans stocks raisonnables ; la création ou la promotion d'un système pyramidal ; la présentation comme gratuits de biens ou services impliquant des frais autres que les coûts inévitables ; la fausse présentation d'un professionnel comme consommateur ; le classement payant non signalé dans des résultats de recherche ; la présentation de faux avis de consommateurs ou l'achat de faux avis ; la revente de billets acquis par des moyens automatisés ; l'omission d'informer qu'une mise à jour logicielle nuit à la fonctionnalité du bien ou la présentation comme nécessaire d'une mise à jour qui ne vise qu'à améliorer des fonctionnalités.\n3. Constituent notamment des pratiques commerciales agressives en toutes circonstances : donner l'impression au consommateur qu'il ne pourra quitter les lieux avant d'avoir conclu un contrat ; effectuer des visites personnelles à son domicile en ignorant sa demande de quitter les lieux ; se livrer à des sollicitations répétées et non souhaitées par téléphone, télécopieur ou courrier électronique ; inciter directement les enfants, dans une publicité, à acheter ou à persuader leurs parents d'acheter ; exiger le paiement immédiat ou différé de produits non demandés (vente forcée) ; créer la fausse impression que le consommateur a déjà gagné ou gagnera un prix alors qu'aucun prix n'existe ou que son obtention suppose un versement.",
+      "texte": "1. Sont réputées déloyales en toutes circonstances les pratiques énumérées à l'annexe I de la directive 2005/29/CE, dans sa rédaction issue de la directive (UE) 2024/825, qui s'applique comme disposition du présent code.\n2. Constituent notamment des pratiques commerciales trompeuses en toutes circonstances : la fausse affirmation d'être signataire d'un code de conduite ou d'avoir reçu un agrément public ; l'affichage d'un certificat, label de qualité ou label de développement durable qui n'est pas fondé sur un système de certification ou établi par une autorité publique ; toute allégation environnementale générique sans performance environnementale excellente reconnue ; l'allégation, fondée sur la compensation des émissions, d'un impact neutre, réduit ou positif du produit sur l'environnement ; l'affirmation fausse qu'un produit ne sera disponible que pendant une période très limitée ; la publicité appât sans stocks raisonnables ; la création ou la promotion d'un système pyramidal ; la présentation comme gratuits de biens ou services impliquant des frais autres que les coûts inévitables ; la fausse présentation d'un professionnel comme consommateur ; le classement payant non signalé dans des résultats de recherche ; la présentation de faux avis de consommateurs ou l'achat de faux avis ; la revente de billets acquis par des moyens automatisés ; l'omission d'informer qu'une mise à jour logicielle nuit à la fonctionnalité du bien ou la présentation comme nécessaire d'une mise à jour qui ne vise qu'à améliorer des fonctionnalités.\n3. Constituent notamment des pratiques commerciales agressives en toutes circonstances : donner l'impression au consommateur qu'il ne pourra quitter les lieux avant d'avoir conclu un contrat ; effectuer des visites personnelles à son domicile en ignorant sa demande de quitter les lieux ; se livrer à des sollicitations répétées et non souhaitées par téléphone, télécopieur ou courrier électronique ; inciter directement les enfants, dans une publicité, à acheter ou à persuader leurs parents d'acheter ; exiger le paiement immédiat ou différé de produits non demandés (vente forcée) ; créer la fausse impression que le consommateur a déjà gagné ou gagnera un prix alors qu'aucun prix n'existe ou que son obtention suppose un versement.",
       "sources_ue": [
         "32005L0029 (annexe I)",
         "32019L2161 (points 11 bis et 23 bis à 23 quater)",
@@ -3765,7 +3772,7 @@
       "titre_section": "Titre III — Conformité des biens",
       "titre": "Modalités des recours",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. La réparation ou le remplacement est effectué sans frais, dans un délai raisonnable et sans inconvénient majeur pour le consommateur ; un délai de trente jours à compter du moment où le vendeur a été informé du défaut de conformité est présumé raisonnable. Le vendeur reprend le bien remplacé à ses frais. Lorsque le bien avait été installé conformément à sa nature et à son usage avant l'apparition du défaut, le vendeur enlève le bien non conforme et installe le bien réparé ou de remplacement, ou en supporte les frais. Le consommateur ne doit rien pour l'utilisation normale du bien remplacé pendant la période antérieure au remplacement.\n2. La réduction du prix est proportionnelle à la diminution de valeur. La résolution n'est pas ouverte si le défaut est mineur, la charge de la preuve du caractère mineur du défaut incombant au vendeur ; elle entraîne la restitution du bien aux frais du vendeur et le remboursement du prix.",
+      "texte": "1. La réparation ou le remplacement est effectué sans frais, dans un délai raisonnable et sans inconvénient majeur pour le consommateur ; un délai de trente jours à compter du moment où le vendeur a été informé du défaut de conformité est présumé raisonnable, sauf preuve contraire tenant à la nature du bien ou à l'usage recherché par le consommateur. Le vendeur reprend le bien remplacé à ses frais. Lorsque le bien avait été installé conformément à sa nature et à son usage avant l'apparition du défaut, le vendeur enlève le bien non conforme et installe le bien réparé ou de remplacement, ou en supporte les frais. Le consommateur ne doit rien pour l'utilisation normale du bien remplacé pendant la période antérieure au remplacement.\n2. La réduction du prix est proportionnelle à la diminution de valeur. La résolution n'est pas ouverte si le défaut est mineur, la charge de la preuve du caractère mineur du défaut incombant au vendeur ; elle entraîne la restitution du bien aux frais du vendeur et le remboursement du prix.",
       "sources_ue": [
         "32019L0771 (art. 13 § 5, 14, 15 et 16)"
       ],
@@ -4019,7 +4026,7 @@
       "titre_section": "Titre I — Crédit à la consommation",
       "titre": "Prévention des taux excessifs",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Constitue un prêt usuraire tout crédit à la consommation dont le taux annuel effectif global excède de plus d'un tiers le taux effectif moyen pratiqué au cours du trimestre précédent pour des opérations de même nature, publié par la Banque de France. Ce plafond constitue la mesure exigée par l'article 31 de la directive (UE) 2023/2225. Les frais supplémentaires pour défaut de paiement, y compris l'indemnité de défaillance, ne peuvent excéder 8 % du capital restant dû. Le présent code n'impose aucune autre interdiction ou limitation de frais.",
+      "texte": "Constitue un prêt usuraire tout crédit à la consommation dont le taux annuel effectif global excède de plus d'un tiers le taux effectif moyen pratiqué au cours du trimestre précédent pour des opérations de même nature, publié par la Banque de France. Ce plafond constitue la mesure exigée par l'article 31 de la directive (UE) 2023/2225. Les frais supplémentaires pour défaut de paiement, y compris l'indemnité de défaillance, ne peuvent excéder 8 % du capital restant dû. Les perceptions excessives excédant ces plafonds sont imputées de plein droit sur les intérêts normaux échus et, subsidiairement, sur le capital de la créance, le surplus étant restitué à l'emprunteur, sans préjudice de l'amende administrative prévue à l'article 68. Le présent code n'impose aucune autre interdiction ou limitation de frais.",
       "sources_ue": [
         "32023L2225 (art. 31 et 35 § 4)"
       ],
@@ -4146,7 +4153,7 @@
       "titre_section": "Titre I — Contrôle et sanctions",
       "titre": "Autorité de protection des consommateurs et pouvoirs",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. L'autorité administrative chargée de la protection des consommateurs est l'autorité compétente au sens du règlement (UE) 2017/2394.\n2. Elle dispose des pouvoirs d'enquête prévus à l'article 9, paragraphe 3, de ce règlement : accès aux documents, données et informations, demandes d'information à toute personne, inspections sur place, achats tests et achats mystères, y compris sous une identité d'emprunt.\n3. Elle dispose des pouvoirs d'exécution prévus à l'article 9, paragraphes 4 et 6, de ce règlement : mesures provisoires, acceptation d'engagements, y compris de réparation des consommateurs, injonction de cessation, retrait de contenus ou restriction d'accès à une interface en ligne, publication des décisions et amendes administratives.",
+      "texte": "1. L'autorité administrative chargée de la protection des consommateurs est l'autorité compétente au sens du règlement (UE) 2017/2394.\n2. Elle dispose des pouvoirs d'enquête prévus à l'article 9, paragraphe 3, de ce règlement : accès aux documents, données et informations, demandes d'information à toute personne, inspections sur place, achats tests et achats mystères, y compris sous une identité d'emprunt.\n3. Elle dispose des pouvoirs d'exécution prévus à l'article 9, paragraphes 4 et 6, de ce règlement : mesures provisoires, acceptation d'engagements, y compris de réparation des consommateurs, injonction de cessation, retrait de contenus ou restriction d'accès à une interface en ligne, publication des décisions et amendes administratives.\n4. Les visites dans des locaux à usage d'habitation et les saisies de documents contre le gré de l'occupant requièrent l'autorisation préalable motivée du juge des libertés et de la détention ; le secret professionnel de l'avocat est préservé. Toute mesure de retrait de contenu ou de restriction d'accès à une interface en ligne est motivée, proportionnée et susceptible d'un recours de pleine juridiction, y compris en référé.",
       "sources_ue": [
         "32017R2394 (Règlement (UE) 2017/2394, art. 9)"
       ],
@@ -4174,7 +4181,7 @@
       "titre_section": "Titre I — Contrôle et sanctions",
       "titre": "Amendes administratives",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Les manquements aux dispositions du présent code et aux règlements de l'Union dont l'application est confiée à l'autorité mentionnée à l'article 66 sont punis d'amendes administratives effectives, proportionnées et dissuasives.\n2. L'amende est fixée en tenant compte notamment de la nature, la gravité, l'ampleur et la durée de l'infraction, des mesures prises pour atténuer ou réparer le dommage, des infractions antérieures et des avantages financiers obtenus.\n3. Pour une infraction de grande ampleur faisant l'objet d'une action coordonnée au titre du règlement (UE) 2017/2394, le montant maximal de l'amende est de 4 % du chiffre d'affaires annuel réalisé dans les États membres concernés ou, à défaut d'information sur ce chiffre d'affaires, de 2 millions d'euros.",
+      "texte": "1. Les manquements aux dispositions du présent code et aux règlements de l'Union dont l'application est confiée à l'autorité mentionnée à l'article 66 sont punis d'amendes administratives effectives, proportionnées et dissuasives. Hors le cas prévu au paragraphe 3, le montant maximal de l'amende est de 15 000 euros pour une personne physique et de 75 000 euros pour une personne morale ; en cas de manquement grave ou répété, ce plafond peut être porté à 2 % du chiffre d'affaires annuel réalisé en France.\n2. L'amende est fixée après une procédure contradictoire garantissant les droits de la défense, en tenant compte notamment de la nature, la gravité, l'ampleur et la durée de l'infraction, des mesures prises pour atténuer ou réparer le dommage, des infractions antérieures et des avantages financiers obtenus. La décision de sanction est motivée et susceptible d'un recours de pleine juridiction devant le juge administratif.\n3. Pour une infraction de grande ampleur faisant l'objet d'une action coordonnée au titre du règlement (UE) 2017/2394, le montant maximal de l'amende est de 4 % du chiffre d'affaires annuel réalisé dans les États membres concernés ou, à défaut d'information sur ce chiffre d'affaires, de 2 millions d'euros.",
       "sources_ue": [
         "32019L2161 (art. 13 UCPD, 24 CRD, 8 ter UCTD, 8 PID)",
         "32011L0083 (art. 24)",
@@ -4195,7 +4202,7 @@
       "titre_section": "Titre I — Contrôle et sanctions",
       "titre": "Sanctions pénales",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "1. Seule constitue un délit la tromperie intentionnelle sur un produit ou un service ayant rendu son utilisation dangereuse pour la santé de l'homme ou de l'animal ; les autres manquements relèvent de l'article 68.\n2. Pour les pratiques frauduleuses ou trompeuses relevant du règlement (UE) 2017/625, l'amende tient compte au moins de l'avantage économique retiré par l'opérateur ou d'un pourcentage de son chiffre d'affaires.",
+      "texte": "1. Seule constitue un délit la tromperie intentionnelle sur un produit ou un service ayant rendu son utilisation dangereuse pour la santé de l'homme ou de l'animal ; ce délit est puni de cinq ans d'emprisonnement et de 300 000 euros d'amende, ce montant pouvant être porté à 10 % du chiffre d'affaires moyen annuel lorsque l'avantage tiré du manquement est supérieur, sans préjudice de la responsabilité pénale des personnes morales prévue par le code pénal. Les autres manquements relèvent de l'article 68.\n2. Pour les pratiques frauduleuses ou trompeuses relevant du règlement (UE) 2017/625, l'amende tient compte au moins de l'avantage économique retiré par l'opérateur ou d'un pourcentage de son chiffre d'affaires.",
       "sources_ue": [
         "32017R0625 (Règlement (UE) 2017/625, art. 139)"
       ],
@@ -4328,13 +4335,28 @@
       "titre_section": "Titre III — Interprétation, articulation avec le droit commun et dispositions finales",
       "titre": "Abrogation et entrée en vigueur",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "1. Les parties législative et réglementaire de l'ancien code de la consommation sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise.\n2. Le présent code entre en vigueur six mois après sa publication ; les contrats en cours restent soumis à la loi sous l'empire de laquelle ils ont été conclus, sauf pour les dispositions d'ordre public d'origine européenne.",
+      "texte": "1. Les parties législative et réglementaire de l'ancien code de la consommation sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise ; un décret publié avant l'entrée en vigueur du présent code en établit le tableau de recensement et publie en annexe consolidée les dispositions des directives rendues applicables par le présent code.\n2. Le présent code entre en vigueur six mois après sa publication ; les contrats en cours restent soumis à la loi sous l'empire de laquelle ils ont été conclus, sauf pour les dispositions d'ordre public d'origine européenne.",
       "sources_ue": [],
       "sources_const_juris": [
         "Principe de sécurité juridique"
       ],
       "replaces_old": "Ensemble du code (1 928 articles en vigueur)",
       "surtranspositions_supprimees": "Clause de sauvegarde : aucune transposition ne peut disparaître par l'effet de l'abrogation."
+    },
+    {
+      "num": 78,
+      "livre": "Livre VI — Contrôle, sanctions et règlement des litiges",
+      "titre_section": "Titre III — Interprétation, articulation avec le droit commun et dispositions finales",
+      "titre": "Dispositions transitoires et application outre-mer",
+      "nature": "ORDRE_PUBLIC_MINIMAL",
+      "texte": "1. Les plans conventionnels de redressement, les mesures imposées et les procédures de rétablissement personnel engagés avant l'entrée en vigueur du présent code poursuivent leurs effets jusqu'à leur terme selon les règles antérieures ; les dossiers en cours d'instruction devant les commissions de surendettement sont achevés dans un délai maximal de douze mois ou transférés, à la demande du débiteur, au juge des contentieux de la protection au titre de l'article 61.\n2. Les enquêtes, procédures de sanction administrative, médiations et actions de groupe engagées avant l'entrée en vigueur du présent code se poursuivent jusqu'à leur terme devant les autorités et juridictions compétentes.\n3. Le présent code s'applique de plein droit dans les collectivités régies par l'article 73 de la Constitution et, dans le respect de leurs compétences statutaires, dans les collectivités régies par les articles 74 et 77 de la Constitution.",
+      "sources_ue": [],
+      "sources_const_juris": [
+        "Art. 16 DDHC (sécurité juridique)",
+        "Art. 73, 74 et 77 de la Constitution"
+      ],
+      "replaces_old": "Livre VII (dispositions transitoires) et dispositions outre-mer",
+      "surtranspositions_supprimees": "Sécurisation de la transition du surendettement, des procédures pendantes et de l'application outre-mer."
     }
   ]
 }

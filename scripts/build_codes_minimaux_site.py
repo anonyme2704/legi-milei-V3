@@ -3,9 +3,9 @@
 Génère la vitrine web interactive `docs/codes-minimaux.html` pour `legi-milei-V3`
 regroupant les 4 codes minimaux compilés :
   1. Code du travail minimal (V3.3 — 103 art. vs 11 479)
-  2. Code de la consommation minimal (V1.4 — 77 art. vs 1 928)
-  3. Code de commerce minimal (V1.0 — 151 art. vs 7 246)
-  4. Code minimal de la construction & de l'urbanisme (V1.0 — 60 art. vs 6 513)
+  2. Code de la consommation minimal (V2.0 — 77 art. vs 1 928)
+  3. Code de commerce minimal (V2.0 — 151 art. vs 7 246)
+  4. Code minimal de la construction & de l'urbanisme (V2.0 — 60 art. vs 6 513)
 Avec un bloc pédagogique « L'essentiel en 5 mesures concrètes » en tête de chaque code.
 """
 from __future__ import annotations
@@ -627,55 +627,55 @@ def _slim_code(path: Path, slug: str, label: str, version: str) -> dict:
 
 def main() -> int:
     c_trav = _slim_code(PROJECT_ROOT / "code_travail_minimal" / "code_travail_minimal.json", "travail", "Code du travail minimal", "V4.0")
-    c_cons = _slim_code(PROJECT_ROOT / "code_conso_minimal" / "code_conso_minimal.json", "conso", "Code de la consommation minimal", "V1.4")
-    c_comm = _slim_code(PROJECT_ROOT / "code_commerce_minimal" / "code_commerce_minimal.json", "commerce", "Code de commerce minimal", "V1.0")
+    c_cons = _slim_code(PROJECT_ROOT / "code_conso_minimal" / "code_conso_minimal.json", "conso", "Code de la consommation minimal", "V2.0")
+    c_comm = _slim_code(PROJECT_ROOT / "code_commerce_minimal" / "code_commerce_minimal.json", "commerce", "Code de commerce minimal", "V2.0")
     c_urba = _slim_code(PROJECT_ROOT / "code_urba_construction_minimal" / "code_urba_construction_minimal.json", "urba_construction", "Code Construction & Urbanisme minimal", "V2.0")
-    c_ener = _slim_code(PROJECT_ROOT / "code_energie_minimal" / "code_energie_minimal.json", "energie", "Code de l'énergie minimal", "V1.0")
-    c_assu = _slim_code(PROJECT_ROOT / "code_assurances_minimal" / "code_assurances_minimal.json", "assurances", "Code des assurances minimal", "V1.0")
-    c_cmdp = _slim_code(PROJECT_ROOT / "code_commande_publique_minimal" / "code_commande_publique_minimal.json", "commande_publique", "Code de la commande publique minimal", "V1.0")
-    c_cpce = _slim_code(PROJECT_ROOT / "code_cpce_minimal" / "code_cpce_minimal.json", "cpce", "CPCE (Télécoms & Postes) minimal", "V1.0")
-    c_pi = _slim_code(PROJECT_ROOT / "code_pi_minimal" / "code_pi_minimal.json", "pi", "Code de la propriété intellectuelle minimal", "V1.0")
-    c_act = _slim_code(PROJECT_ROOT / "code_activites_minimal" / "code_activites_minimal.json", "activites", "Code unique Artisanat, Tourisme, Sport & Cinéma", "V1.0")
+    c_ener = _slim_code(PROJECT_ROOT / "code_energie_minimal" / "code_energie_minimal.json", "energie", "Code de l'énergie minimal", "V2.0")
+    c_assu = _slim_code(PROJECT_ROOT / "code_assurances_minimal" / "code_assurances_minimal.json", "assurances", "Code des assurances minimal", "V2.0")
+    c_cmdp = _slim_code(PROJECT_ROOT / "code_commande_publique_minimal" / "code_commande_publique_minimal.json", "commande_publique", "Code de la commande publique minimal", "V2.0")
+    c_cpce = _slim_code(PROJECT_ROOT / "code_cpce_minimal" / "code_cpce_minimal.json", "cpce", "CPCE (Télécoms & Postes) minimal", "V2.0")
+    c_pi = _slim_code(PROJECT_ROOT / "code_pi_minimal" / "code_pi_minimal.json", "pi", "Code de la propriété intellectuelle minimal", "V2.0")
+    c_act = _slim_code(PROJECT_ROOT / "code_activites_minimal" / "code_activites_minimal.json", "activites", "Code unique Artisanat, Tourisme, Sport & Cinéma", "V2.0")
     c_trp = _slim_code(PROJECT_ROOT / "code_transports_minimal" / "code_transports_minimal.json", "transports", "Code des transports minimal", "V2.0")
     c_env = _slim_code(PROJECT_ROOT / "code_environnement_minimal" / "code_environnement_minimal.json", "environnement", "Code de l'environnement minimal", "V2.0")
     c_rur = _slim_code(PROJECT_ROOT / "code_rural_minimal" / "code_rural_minimal.json", "rural", "Code rural & pêche maritime minimal", "V2.0")
     c_cgi = _slim_code(PROJECT_ROOT / "code_cgi_minimal" / "code_cgi_minimal.json", "cgi", "CGI & Procédures fiscales minimal", "V2.0")
     c_secu = _slim_code(PROJECT_ROOT / "code_secu_minimal" / "code_secu_minimal.json", "secu", "Code de la sécurité sociale minimal", "V2.0")
-    c_cmf = _slim_code(PROJECT_ROOT / "code_comofi_minimal" / "code_comofi_minimal.json", "comofi", "Code monétaire et financier minimal", "V1.0")
+    c_cmf = _slim_code(PROJECT_ROOT / "code_comofi_minimal" / "code_comofi_minimal.json", "comofi", "Code monétaire et financier minimal", "V2.0")
     c_san = _slim_code(PROJECT_ROOT / "code_sante_minimal" / "code_sante_minimal.json", "sante", "Code de la santé publique minimal", "V2.0")
-    c_cgfp = _slim_code(PROJECT_ROOT / "code_cgfp_minimal" / "code_cgfp_minimal.json", "cgfp", "Code général de la fonction publique minimal", "V1.0")
-    c_cgct = _slim_code(PROJECT_ROOT / "code_cgct_minimal" / "code_cgct_minimal.json", "cgct", "Code général des collectivités territoriales minimal", "V1.0")
-    c_edu = _slim_code(PROJECT_ROOT / "code_education_minimal" / "code_education_minimal.json", "education", "Code de l'éducation minimal", "V1.0")
-    c_casf = _slim_code(PROJECT_ROOT / "code_casf_minimal" / "code_casf_minimal.json", "casf", "Code de l'action sociale et des familles minimal", "V1.0")
-    c_pat = _slim_code(PROJECT_ROOT / "code_patrimoine_minimal" / "code_patrimoine_minimal.json", "patrimoine", "Code du patrimoine minimal", "V1.0")
-    c_rou = _slim_code(PROJECT_ROOT / "code_route_minimal" / "code_route_minimal.json", "route", "Code de la route minimal", "V1.1")
-    c_rec = _slim_code(PROJECT_ROOT / "code_recherche_minimal" / "code_recherche_minimal.json", "recherche", "Code de la recherche minimal", "V1.0")
-    c_dou = _slim_code(PROJECT_ROOT / "code_douanes_minimal" / "code_douanes_minimal.json", "douanes", "Code des douanes minimal", "V1.0")
-    c_min = _slim_code(PROJECT_ROOT / "code_minier_minimal" / "code_minier_minimal.json", "minier", "Code minier minimal", "V1.0")
-    c_for = _slim_code(PROJECT_ROOT / "code_forestier_minimal" / "code_forestier_minimal.json", "forestier", "Code forestier minimal", "V1.0")
-    c_cg3p = _slim_code(PROJECT_ROOT / "code_cg3p_minimal" / "code_cg3p_minimal.json", "cg3p", "CG3P (Propriété publique) minimal", "V1.0")
-    c_crpa = _slim_code(PROJECT_ROOT / "code_crpa_minimal" / "code_crpa_minimal.json", "crpa", "CRPA (Public-Administration) minimal", "V1.0")
-    c_ces = _slim_code(PROJECT_ROOT / "code_ceseda_minimal" / "code_ceseda_minimal.json", "ceseda", "CESEDA (Étrangers & Asile) minimal", "V1.0")
-    c_csi = _slim_code(PROJECT_ROOT / "code_csi_minimal" / "code_csi_minimal.json", "csi", "Code de la sécurité intérieure minimal", "V1.0")
-    c_def = _slim_code(PROJECT_ROOT / "code_defense_minimal" / "code_defense_minimal.json", "defense", "Code de la défense minimal", "V1.0")
-    c_exp = _slim_code(PROJECT_ROOT / "code_expropriation_minimal" / "code_expropriation_minimal.json", "expropriation", "Code de l'expropriation minimal", "V1.0")
-    c_cja = _slim_code(PROJECT_ROOT / "code_cja_minimal" / "code_cja_minimal.json", "cja", "Code de justice administrative (CJA) minimal", "V1.0")
-    c_coj = _slim_code(PROJECT_ROOT / "code_coj_minimal" / "code_coj_minimal.json", "coj", "Code de l'organisation judiciaire (COJ) minimal", "V1.0")
-    c_cjf = _slim_code(PROJECT_ROOT / "code_cjf_minimal" / "code_cjf_minimal.json", "cjf", "Code des juridictions financières (CJF) minimal", "V1.0")
-    c_ele = _slim_code(PROJECT_ROOT / "code_electoral_minimal" / "code_electoral_minimal.json", "electoral", "Code électoral minimal", "V1.0")
-    c_cibs = _slim_code(PROJECT_ROOT / "code_cibs_minimal" / "code_cibs_minimal.json", "cibs", "CIBS (Impositions biens & services) minimal", "V1.0")
-    c_mut = _slim_code(PROJECT_ROOT / "code_mutualite_minimal" / "code_mutualite_minimal.json", "mutualite", "Code de la mutualité minimal", "V1.0")
-    c_voi = _slim_code(PROJECT_ROOT / "code_voirie_minimal" / "code_voirie_minimal.json", "voirie", "Code de la voirie routière minimal", "V1.0")
-    c_pen = _slim_code(PROJECT_ROOT / "code_pensions_minimal" / "code_pensions_minimal.json", "pensions", "Code unique des pensions (3 codes) minimal", "V1.0")
+    c_cgfp = _slim_code(PROJECT_ROOT / "code_cgfp_minimal" / "code_cgfp_minimal.json", "cgfp", "Code général de la fonction publique minimal", "V2.0")
+    c_cgct = _slim_code(PROJECT_ROOT / "code_cgct_minimal" / "code_cgct_minimal.json", "cgct", "Code général des collectivités territoriales minimal", "V2.0")
+    c_edu = _slim_code(PROJECT_ROOT / "code_education_minimal" / "code_education_minimal.json", "education", "Code de l'éducation minimal", "V2.0")
+    c_casf = _slim_code(PROJECT_ROOT / "code_casf_minimal" / "code_casf_minimal.json", "casf", "Code de l'action sociale et des familles minimal", "V2.0")
+    c_pat = _slim_code(PROJECT_ROOT / "code_patrimoine_minimal" / "code_patrimoine_minimal.json", "patrimoine", "Code du patrimoine minimal", "V2.0")
+    c_rou = _slim_code(PROJECT_ROOT / "code_route_minimal" / "code_route_minimal.json", "route", "Code de la route minimal", "V2.0")
+    c_rec = _slim_code(PROJECT_ROOT / "code_recherche_minimal" / "code_recherche_minimal.json", "recherche", "Code de la recherche minimal", "V2.0")
+    c_dou = _slim_code(PROJECT_ROOT / "code_douanes_minimal" / "code_douanes_minimal.json", "douanes", "Code des douanes minimal", "V2.0")
+    c_min = _slim_code(PROJECT_ROOT / "code_minier_minimal" / "code_minier_minimal.json", "minier", "Code minier minimal", "V2.0")
+    c_for = _slim_code(PROJECT_ROOT / "code_forestier_minimal" / "code_forestier_minimal.json", "forestier", "Code forestier minimal", "V2.0")
+    c_cg3p = _slim_code(PROJECT_ROOT / "code_cg3p_minimal" / "code_cg3p_minimal.json", "cg3p", "CG3P (Propriété publique) minimal", "V2.0")
+    c_crpa = _slim_code(PROJECT_ROOT / "code_crpa_minimal" / "code_crpa_minimal.json", "crpa", "CRPA (Public-Administration) minimal", "V2.0")
+    c_ces = _slim_code(PROJECT_ROOT / "code_ceseda_minimal" / "code_ceseda_minimal.json", "ceseda", "CESEDA (Étrangers & Asile) minimal", "V2.0")
+    c_csi = _slim_code(PROJECT_ROOT / "code_csi_minimal" / "code_csi_minimal.json", "csi", "Code de la sécurité intérieure minimal", "V2.0")
+    c_def = _slim_code(PROJECT_ROOT / "code_defense_minimal" / "code_defense_minimal.json", "defense", "Code de la défense minimal", "V2.0")
+    c_exp = _slim_code(PROJECT_ROOT / "code_expropriation_minimal" / "code_expropriation_minimal.json", "expropriation", "Code de l'expropriation minimal", "V2.0")
+    c_cja = _slim_code(PROJECT_ROOT / "code_cja_minimal" / "code_cja_minimal.json", "cja", "Code de justice administrative (CJA) minimal", "V2.0")
+    c_coj = _slim_code(PROJECT_ROOT / "code_coj_minimal" / "code_coj_minimal.json", "coj", "Code de l'organisation judiciaire (COJ) minimal", "V2.0")
+    c_cjf = _slim_code(PROJECT_ROOT / "code_cjf_minimal" / "code_cjf_minimal.json", "cjf", "Code des juridictions financières (CJF) minimal", "V2.0")
+    c_ele = _slim_code(PROJECT_ROOT / "code_electoral_minimal" / "code_electoral_minimal.json", "electoral", "Code électoral minimal", "V2.0")
+    c_cibs = _slim_code(PROJECT_ROOT / "code_cibs_minimal" / "code_cibs_minimal.json", "cibs", "CIBS (Impositions biens & services) minimal", "V2.0")
+    c_mut = _slim_code(PROJECT_ROOT / "code_mutualite_minimal" / "code_mutualite_minimal.json", "mutualite", "Code de la mutualité minimal", "V2.0")
+    c_voi = _slim_code(PROJECT_ROOT / "code_voirie_minimal" / "code_voirie_minimal.json", "voirie", "Code de la voirie routière minimal", "V2.0")
+    c_pen = _slim_code(PROJECT_ROOT / "code_pensions_minimal" / "code_pensions_minimal.json", "pensions", "Code unique des pensions (3 codes) minimal", "V2.0")
     c_penal = _slim_code(PROJECT_ROOT / "code_penal_minimal" / "code_penal_minimal.json", "penal", "Code pénal minimal (fermeté constitutionnelle)", "V2.0")
     c_cpp = _slim_code(PROJECT_ROOT / "code_proc_pen_minimal" / "code_proc_pen_minimal.json", "proc_pen", "Code de procédure pénale minimal", "V2.0")
-    c_penit = _slim_code(PROJECT_ROOT / "code_penitentiaire_minimal" / "code_penitentiaire_minimal.json", "penitentiaire", "Code pénitentiaire minimal (41-bis)", "V1.0")
-    c_cjpm = _slim_code(PROJECT_ROOT / "code_cjpm_minimal" / "code_cjpm_minimal.json", "cjpm", "Code justice pénale des mineurs (CJPM) minimal", "V1.0")
+    c_penit = _slim_code(PROJECT_ROOT / "code_penitentiaire_minimal" / "code_penitentiaire_minimal.json", "penitentiaire", "Code pénitentiaire minimal (41-bis)", "V2.0")
+    c_cjpm = _slim_code(PROJECT_ROOT / "code_cjpm_minimal" / "code_cjpm_minimal.json", "cjpm", "Code justice pénale des mineurs (CJPM) minimal", "V2.0")
     c_civ = _slim_code(PROJECT_ROOT / "code_civil_minimal" / "code_civil_minimal.json", "civil", "Code civil minimal", "V2.0")
-    c_cpc = _slim_code(PROJECT_ROOT / "code_proc_civ_minimal" / "code_proc_civ_minimal.json", "proc_civ", "Code de procédure civile minimal", "V1.0")
-    c_exec = _slim_code(PROJECT_ROOT / "code_proc_civ_exec_minimal" / "code_proc_civ_exec_minimal.json", "proc_civ_exec", "Code des procédures civiles d'exécution minimal", "V1.0")
-    c_jmil = _slim_code(PROJECT_ROOT / "code_justice_mil_sn_minimal" / "code_justice_mil_sn_minimal.json", "justice_mil_sn", "Code Justice militaire & Service national (2 codes)", "V1.0")
-    c_clot = _slim_code(PROJECT_ROOT / "code_cloture_minimal" / "code_cloture_minimal.json", "cloture", "Code de clôture Outre-mer, Distinctions & Micro-codes (7 codes)", "V1.0")
+    c_cpc = _slim_code(PROJECT_ROOT / "code_proc_civ_minimal" / "code_proc_civ_minimal.json", "proc_civ", "Code de procédure civile minimal", "V2.0")
+    c_exec = _slim_code(PROJECT_ROOT / "code_proc_civ_exec_minimal" / "code_proc_civ_exec_minimal.json", "proc_civ_exec", "Code des procédures civiles d'exécution minimal", "V2.0")
+    c_jmil = _slim_code(PROJECT_ROOT / "code_justice_mil_sn_minimal" / "code_justice_mil_sn_minimal.json", "justice_mil_sn", "Code Justice militaire & Service national (2 codes)", "V2.0")
+    c_clot = _slim_code(PROJECT_ROOT / "code_cloture_minimal" / "code_cloture_minimal.json", "cloture", "Code de clôture Outre-mer, Distinctions & Micro-codes (7 codes)", "V2.0")
     codes = [c_san, c_trav, c_civ, c_cgi, c_cibs, c_secu, c_pen, c_cgct, c_edu, c_casf, c_def, c_jmil, c_csi, c_ces, c_penal, c_cpp, c_penit, c_cjpm, c_cpc, c_exec, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_mut, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_voi, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cja, c_coj, c_cjf, c_ele, c_cons, c_comm, c_clot]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
@@ -703,7 +703,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>50 Codes minimaux français (100 % des 68 codes LEGI remplacés) — 159 121 → 2 831 articles (-98,2 %)</title>
+<title>50 Codes minimaux français (100 % des 68 codes LEGI remplacés) — 159 121 → 2 902 articles (-98,2 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -767,7 +767,7 @@ def main() -> int:
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Analyse V3</a>
-    <a class="nav-btn" style="background:#f59e0b;border-color:#fbbf24;color:#451a03;font-weight:800" href="50_CODES_MINIMAUX_FRANCE.pdf" target="_blank" rel="noopener">📄 PDF intégral (109 p. · 1,05 Mo)</a>
+    <a class="nav-btn" style="background:#f59e0b;border-color:#fbbf24;color:#451a03;font-weight:800" href="50_CODES_MINIMAUX_FRANCE.pdf" target="_blank" rel="noopener">📄 PDF intégral (126 p. · 1,22 Mo)</a>
     <a class="nav-btn" style="background:#059669;border-color:#34d399;color:#ecfdf5;font-weight:700" href="https://github.com/anonyme2704/legi-milei-V3/issues/new" target="_blank" rel="noopener">🤝 Contribuer / Enrichir un code</a>
     <a class="nav-btn" style="background:#064e3b;border-color:#10b981;color:#d1fae5" href="https://anonyme2704.github.io/compilateur-droit-fr/">🇫🇷 Compilateur FR (Apolitique)</a>
     <a class="nav-btn" style="background:#1e3a8a;border-color:#3b82f6;color:#dbeafe" href="https://anonyme2704.github.io/audit-droit-ue/">🇪🇺 Audit UE (Apolitique)</a>

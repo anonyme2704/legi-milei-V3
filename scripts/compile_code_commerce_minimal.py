@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de commerce minimal » (V1.0).
+Compilateur du « Code de commerce minimal » (V2.0).
 Vérifie : numérotation, renvois internes, coquilles, matrice UE ancrée, facultés exploitées, tests chiffrés,
 contre-épreuve par suppression d'articles, table de concordance article par article, contrôle croisé V3.
 100 % local, 0 €.
@@ -20,7 +20,7 @@ for p in (PROJECT_ROOT, PROJECT_ROOT / "scripts"):
 from code_minimal_lib import check_matrix, compile_stats, concordance, load_eu_texts, mutation_test, norm, write_outputs
 from code_commerce_minimal.livres import ARTICLES, CONCORDANCE_SPEC, EXIGENCES, RISQUES, SOUPLESSES
 
-VERSION = "V1.0"
+VERSION = "V2.0"
 OUT_DIR = PROJECT_ROOT / "code_commerce_minimal"
 INV = PROJECT_ROOT / "data" / "inventaire_code_commerce.json"
 
@@ -99,6 +99,7 @@ def run_tests(art: dict[int, str]) -> list[dict]:
     check("Art.147 : préjudice jamais présumé", has(147, r"n'est jamais présumé"), "Fermeture")
     check("Art.148 : liste fermée des conséquences civiles", has(148, r"n'entraîne que"), "Fermeture")
     check("Art.150 : clause de sauvegarde (contrats, baux, sûretés, procédures)", all(has(150, rx) for rx in (r"contrats en cours", r"baux commerciaux en cours", r"sûretés", r"procédures collectives ouvertes")), "Sécurité juridique")
+    check("V2.0 : garanties Art. 76, 89, 105, 123, 143 (Constitution & non-cumul)", has(76, r"décret constate") and has(89, r"montant cumulé") and has(105, r"juge des libertés") and has(123, r"projet de loi de ratification") and has(143, r"ne peuvent se cumuler"), "Audit Red Team / Blue Team V2.0")
     return tests
 
 

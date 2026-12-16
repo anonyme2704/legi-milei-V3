@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code des postes et des communications électroniques (CPCE) minimal (V1.0 — 50 articles, 5 Livres).
+Code des postes et des communications électroniques (CPCE) minimal (V2.0 — 51 articles, 5 Livres).
 Remplace les 733 articles (148 759 mots) du CPCE en vigueur.
 100 % compatible avec le socle UE (2018/1972 CCEE, 2002/58 ePrivacy, 97/67 & 2008/6 Postes,
 règlements 2024/1309 GIA, 2015/2120 Internet ouvert, 2022/612 Roaming)
@@ -82,7 +82,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 57 dir. (UE) 2018/1972",
         "texte": (
             "Conformément à l'article 57 de la directive (UE) 2018/1972, le déploiement de points d'accès sans fil à portée limitée (petites cellules) conformes aux caractéristiques physiques et techniques "
-            "fixées par la Commission européenne est dispensé de tout permis d'urbanisme ou autorisation individuelle préalable, hors monuments historiques classés. "
+            "fixées par la Commission européenne est dispensé de tout permis d'urbanisme ou autorisation individuelle préalable, "
+            "sous réserve des autorisations requises, en application de l'article 57, paragraphe 1er, de la directive (UE) 2018/1972, pour les immeubles et espaces protégés au titre du code du patrimoine, les sites classés ou inscrits et les sites Natura 2000 au titre du code de l'environnement, ou pour des motifs de sécurité publique. "
             "Les opérateurs disposent d'un droit d'accès non discriminatoire aux mobiliers urbains publics pour ce déploiement moyennant une redevance strictement limitée aux coûts."
         ),
     },
@@ -117,8 +118,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 17 DDHC ; Art. 43 dir. (UE) 2018/1972",
         "texte": (
             "Les opérateurs bénéficient d'un droit de passage sur le domaine public routier et non routier dans le respect des délais et de la non-discrimination prévus à l'article 43 de la directive (UE) 2018/1972. "
-            "Conformément à l'article 17 de la Déclaration des droits de l'homme et du citoyen, toute servitude établie sur une propriété privée pour le passage ou l'ancrage d'un réseau "
-            "donne lieu à une indemnisation juste et préalable du préjudice direct, matériel et certain subi par le propriétaire."
+            "Conformément à l'article 17 de la Déclaration des droits de l'homme et du citoyen, toute servitude établie sur une propriété privée pour le passage ou l'ancrage d'un réseau est instituée par arrêté du représentant de l'État, après information du propriétaire et enquête publique. "
+            "Elle ouvre droit à une indemnité couvrant le préjudice direct, matériel et certain. À défaut d'accord amiable, l'indemnité est fixée par le juge de l'expropriation."
         ),
     },
     {
@@ -141,8 +142,8 @@ ARTICLES: list[dict] = [
         "base": "Dir. 2014/53/UE (RED) ; Recommandation 1999/519/CE",
         "texte": (
             "Les équipements radioélectriques conformes aux exigences essentielles de l'Union européenne circulent et sont mis en service librement. "
-            "Les valeurs limites d'exposition du public aux champs électromagnétiques sont exclusivement celles de la recommandation européenne en vigueur ; "
-            "aucune collectivité locale ne peut imposer de moratoire ou de seuil d'émission plus restrictif sur son territoire."
+            "Les valeurs limites d'exposition du public aux champs électromagnétiques sont fixées par décret, sur la base de la recommandation 1999/519/CE et de ses mises à jour. "
+            "Leur contrôle relève de la police spéciale de l'État ; aucune autorité locale ne peut imposer de moratoire ou de seuil distinct."
         ),
     },
     {
@@ -152,7 +153,7 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Art. 61 dir. (UE) 2018/1972 ; Règlement (UE) 2024/1309",
         "texte": (
-            "Le propriétaire ou le syndicat de copropriétaires ne peut s'opposer sans motif sérieux et légitime au raccordement d'un occupant à un réseau à très haute capacité aux frais de l'opérateur demandeur. "
+            "Par dérogation à la loi n° 65-557 du 10 juillet 1965, et sans vote préalable de l'assemblée générale, le propriétaire ou le syndicat de copropriétaires ne peut s'opposer sans motif sérieux et légitime au raccordement d'un occupant à un réseau à très haute capacité aux frais de l'opérateur demandeur. "
             "L'infrastructure interne déployée est ouverte de manière transparente et non discriminatoire à tout opérateur commercial."
         ),
     },
@@ -181,7 +182,8 @@ ARTICLES: list[dict] = [
         "texte": (
             "L'autorité de régulation ne peut imposer d'obligations ex ante de transparence, de non-discrimination, de séparation comptable, d'accès ou d'encadrement tarifaire "
             "qu'aux seuls opérateurs désignés comme disposant d'une puissance significative sur un marché pertinent (PSM) à l'issue d'une analyse de marché conforme aux lignes directrices de la Commission européenne. "
-            "Lorsque le marché est effectivement concurrentiel, toute obligation ex ante est immédiatement levée."
+            "Lorsque le marché est effectivement concurrentiel, toute obligation ex ante est immédiatement levée. "
+            "Le présent article ne fait pas obstacle aux obligations symétriques d'accès au câblage interne et aux éléments de réseau jusqu'au premier point de concentration ou de distribution, imposées à toute entreprise en application de l'article 61, paragraphes 3 et 4, de la directive (UE) 2018/1972."
         ),
     },
     {
@@ -297,9 +299,9 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 11 DDHC ; CC 2009-580 DC (Hadopi) & 2020-801 DC (Avia)",
         "texte": (
-            "Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, aucune autorité administrative ne peut ordonner le blocage, "
-            "le déréférencement ou le filtrage d'un site internet ou couper l'accès d'un utilisateur à internet sans décision préalable et motivée de l'autorité judiciaire, "
-            "hors les seuls cas strictement limités par la loi organique ou pénale en matière de terrorisme ou de pédopornographie sous contrôle juridictionnel effectif."
+            "Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, le blocage, le déréférencement ou le filtrage d'un service en ligne, ainsi que la suspension de l'accès d'un utilisateur, ne peuvent être ordonnés que par l'autorité judiciaire. "
+            "Par exception, l'autorité administrative désignée par décret peut adresser les injonctions de retrait ou de blocage prévues par le règlement (UE) 2021/784 et par la loi pour les seuls contenus à caractère terroriste ou pédopornographique. "
+            "Ces injonctions sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. Celle-ci peut en saisir le juge administratif, qui statue en urgence."
         ),
     },
     {
@@ -435,7 +437,8 @@ ARTICLES: list[dict] = [
             "Le service universel postal garantit sur l'ensemble du territoire une levée et une distribution au moins cinq jours ouvrables par semaine — "
             "sauf circonstances ou conditions géographiques exceptionnelles — pour les envois postaux jusqu'à deux kilogrammes, les colis postaux jusqu'à dix kilogrammes "
             "ainsi que les envois recommandés et à valeur déclarée, conformément à l'article 3 de la directive 97/67/CE. "
-            "L'obligation nationale de distribution six jours par semaine est abrogée."
+            "L'obligation nationale de distribution six jours par semaine est abrogée. "
+            "Les points de contact et d'accès sont répartis selon une densité tenant compte des besoins des utilisateurs, conformément à l'article 3, paragraphe 2, de la directive 97/67/CE. Cette densité est appréciée selon des critères de distance et de temps d'accès fixés par décret."
         ),
     },
     {
@@ -483,8 +486,7 @@ ARTICLES: list[dict] = [
         "texte": (
             "Tout prestataire du service universel tient une comptabilité séparée distinguant clairement les services relevant du service universel de ceux qui n'en relèvent pas, "
             "afin d'exclure toute subvention croisée. "
-            "Si le service universel génère une charge financière nette inéquitable vérifiée, sa compensation est assurée exclusivement par crédits budgétaires votés en loi de finances "
-            "conformément aux règles européennes sur les aides d'État."
+            "Si le service universel génère une charge financière nette inéquitable vérifiée, sa compensation est assurée par des ressources prévues en loi de finances, dans le respect des règles de l'Union européenne relatives aux aides d'État."
         ),
     },
     {
@@ -506,7 +508,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 16 à 19 dir. 97/67/CE",
         "texte": (
             "Les prestataires de services postaux mettent à disposition des utilisateurs des procédures transparentes, simples et peu onéreuses de traitement des réclamations "
-            "en cas de perte, vol, détérioration ou non-respect des normes de qualité du service universel, publiées annuellement."
+            "en cas de perte, vol, détérioration ou non-respect des normes de qualité du service universel, publiées annuellement. "
+            "Les normes de qualité du service universel sont fixées par l'autorité de régulation. Leur respect fait l'objet d'un contrôle annuel par un organisme indépendant, dont les résultats sont publiés, conformément aux articles 16 et 17 de la directive 97/67/CE."
         ),
     },
 
@@ -555,9 +558,10 @@ ARTICLES: list[dict] = [
         "nature": "UE + Souplesse",
         "base": "Art. 29 dir. (UE) 2018/1972 ; Art. 8 DDHC",
         "texte": (
-            "Après mise en demeure restée infructueuse et procédure contradictoire respectant la séparation des fonctions de poursuite et de jugement, "
-            "l'autorité de régulation peut prononcer une sanction pécuniaire proportionnée à la gravité du manquement, plafonnée à 3 % du chiffre d'affaires national hors taxes "
-            "(5 % en cas de récidive). Les sanctions pénales applicables aux manquements purement administratifs ou déclaratifs sont abrogées."
+            "Après mise en demeure restée infructueuse, la formation restreinte de l'autorité de régulation peut prononcer une sanction pécuniaire, à l'issue d'une procédure contradictoire. "
+            "Cette formation est composée de membres n'ayant pris part ni à la mise en demeure ni aux poursuites. La sanction tient compte de la gravité et de la durée du manquement, des avantages qui en ont été tirés et de la situation de l'entreprise. "
+            "Elle est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou à 5 % en cas de récidive. Il y a récidive lorsqu'un manquement à la même obligation est commis dans les cinq ans suivant une sanction devenue définitive. "
+            "Les dispositions pénales relatives aux défauts de déclaration ou de notification sont abrogées. Demeurent punis, outre les infractions prévues par le code pénal, le fait de méconnaître les obligations des articles 28, 29 et 30 ou du 3° de l'article 49, dans les conditions prévues par la loi pénale."
         ),
     },
     {
@@ -569,8 +573,7 @@ ARTICLES: list[dict] = [
         "texte": (
             "Conformément aux articles 16 et 42 de la directive (UE) 2018/1972, les taxes administratives imposées aux opérateurs couvrent exclusivement les coûts administratifs globaux "
             "de gestion, de contrôle et d'exécution du régime d'autorisation générale, et les redevances d'utilisation du spectre ou de numérotation visent uniquement à assurer l'utilisation optimale de ces ressources. "
-            "Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, "
-            "aucune taxe sectorielle ou fonds parafiscal ne peut être prélevé sur les opérateurs télécoms ou postaux hors d'une loi de finances."
+            "Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, aucune imposition ne peut être établie sur les opérateurs sans loi. L'affectation d'une ressource à un tiers relève de la loi de finances, conformément à la loi organique relative aux lois de finances."
         ),
     },
     {
@@ -582,7 +585,8 @@ ARTICLES: list[dict] = [
         "texte": (
             "Les autorisations d'utilisation de fréquences radioélectriques, les conventions d'interconnexion, les délégations de service public de réseaux d'initiative publique "
             "et les contrats d'abonnement conclus avant l'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales jusqu'à leur échéance, "
-            "sauf accord exprès des parties pour appliquer les dispositions plus favorables du présent code."
+            "sauf accord exprès des parties pour appliquer les dispositions plus favorables du présent code. "
+            "Par dérogation, les articles 18, 20, 21, 26 (deuxième et troisième phrases) et 27 s'appliquent aux contrats en cours dès l'entrée en vigueur du présent code."
         ),
     },
     {
@@ -593,28 +597,44 @@ ARTICLES: list[dict] = [
         "base": "Simplification normative",
         "texte": (
             "Aucune disposition réglementaire ne peut ajouter de formalité déclarative, de taxe, de norme technique nationale ou de restriction commerciale "
-            "aux exigences directement issues du présent code et des actes européens visés."
+            "aux exigences directement issues du présent code et des actes européens visés, sauf lorsque cette mesure est nécessaire à la transposition ou à la mise en œuvre du droit de l'Union européenne, à la défense nationale ou à la sécurité publique."
         ),
     },
     {
         "num": 49,
         "livre": "Livre V — Régulateur, recours, fiscalité et dispositions transitoires",
-        "titre": "Abrogation du Code des postes et des communications électroniques antérieur",
+        "titre": "Abrogation du Code des postes et des communications électroniques antérieur et clauses de survie",
         "nature": "Codification",
-        "base": "Abrogation des 733 articles du CPCE en vigueur",
+        "base": "Abrogation des 733 articles du CPCE en vigueur sous réserve de survie ANFR/sécurité",
         "texte": (
             "Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 733 articles des parties législative et réglementaire "
-            "du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes."
+            "du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. "
+            "Demeurent en vigueur, jusqu'à leur recodification, les dispositions relatives : "
+            "1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ; "
+            "2° aux servitudes radioélectriques et à la protection des câbles sous-marins ; "
+            "3° à l'autorisation préalable des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale, ainsi qu'aux obligations des opérateurs relatives à la défense, à la sécurité publique et aux interceptions légales ; "
+            "4° aux sanctions pénales mentionnées à l'article 45. Une table de concordance est publiée au Journal officiel."
         ),
     },
     {
         "num": 50,
         "livre": "Livre V — Régulateur, recours, fiscalité et dispositions transitoires",
-        "titre": "Entrée en vigueur et caractère de loi ordinaire",
+        "titre": "Entrée en vigueur",
         "nature": "Codification",
-        "base": "Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)",
+        "base": "Art. 34 Constitution",
         "texte": (
-            "Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation."
+            "Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation."
+        ),
+    },
+    {
+        "num": 51,
+        "livre": "Livre V — Régulateur, recours, fiscalité et dispositions transitoires",
+        "titre": "Coordination inter-codes",
+        "nature": "Codification",
+        "base": "Sécurité juridique — Urbanisme, copropriété & missions de La Poste",
+        "texte": (
+            "Les dispenses et droits prévus aux articles 6, 9 et 12 s'appliquent par dérogation au code de l'urbanisme, au code de la voirie routière et à la loi n° 65-557 du 10 juillet 1965, dans la limite des réserves qu'ils prévoient. "
+            "Les missions de service public de La Poste prévues par la loi n° 90-568 du 2 juillet 1990, ainsi que par l'article L. 518-25 du code monétaire et financier, ne sont pas affectées par l'article 36."
         ),
     },
 ]

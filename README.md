@@ -1,10 +1,10 @@
 # Codes minimaux français — 100 % du droit codifié réécrit (Legi-Milei V3)
 
-> **100 % des 68 codes officiels français (LEGI) réécrits « feuille blanche » en 50 codes minimaux.**
-> **`159 121` articles ➔ `2 831` articles (`-98,2 %`)** · Conforme au **droit de l'UE** (ancré verbatim sur EUR-Lex CELLAR) et au **bloc de constitutionnalité** (adoptable par simple loi ordinaire, **0 révision constitutionnelle**).
+> **100 % des 68 codes officiels français (LEGI) réécrits « feuille blanche » et audités Red Team / Blue Team en 50 codes minimaux (`V2.0` / `V4.0`).**
+> **`159 121` articles ➔ `2 902` articles (`-98,2 %`)** · Conforme au **droit de l'UE** (ancré verbatim sur EUR-Lex CELLAR) et au **bloc de constitutionnalité** (adoptable par simple loi ordinaire, **0 révision constitutionnelle**).
 
 👉 **[Explorer les 50 codes minimaux en ligne (interface interactive)](https://anonyme2704.github.io/legi-milei-V3/codes-minimaux.html)**
-👉 **[📄 Télécharger l'édition PDF intégrale — 109 pages A4 · 1,05 Mo](https://anonyme2704.github.io/legi-milei-V3/50_CODES_MINIMAUX_FRANCE.pdf)** *(contre ~12 032 pages pour les 68 codes actuels au même format)*
+👉 **[📄 Télécharger l'édition PDF intégrale — 126 pages A4 · 1,22 Mo](https://anonyme2704.github.io/legi-milei-V3/50_CODES_MINIMAUX_FRANCE.pdf)** *(contre ~11 341 pages pour les 68 codes actuels au même format)*
 👉 **[Proposer un amendement ou signaler un article manquant (Issues)](https://github.com/anonyme2704/legi-milei-V3/issues/new)** · **[Guide de contribution (`CONTRIBUTING.md`)](CONTRIBUTING.md)**
 
 ---
@@ -21,7 +21,8 @@ Plutôt que de se limiter à cocher des articles à abroger dans un mille-feuill
 | Indicateur global | Résultat |
 |---|---|
 | **Couverture LEGI** | **100 % des 68 codes** remplacés par **50 codes minimaux** |
-| **Articles** | **`159 121` ➔ `2 831` articles (`-98,2 %`)** |
+| **Articles** | **`159 121` ➔ `2 902` articles (`-98,2 %`)** |
+| **Audit adversarial** | **50 / 50 codes audités Red Team (`Sonnet 5.5`) + Blue Team (`Opus 5.5`)** et passés en **`V2.0` / `V4.0`** |
 | **Compilateurs automatiques** | **`50 / 50` PASS** (`0` lien interne cassé, `0` coquille) |
 | **Socle UE CELLAR** | **100 % des exigences UE ancrées verbatim** sur EUR-Lex |
 | **Transparence juridique** | **Risques résiduels** (OIT, CEDH, Constitution, Aarhus) documentés code par code |

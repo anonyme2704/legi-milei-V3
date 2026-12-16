@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code général des collectivités territoriales (CGCT) minimal (V1.0 — 55 articles, 5 Livres).
+Code général des collectivités territoriales (CGCT) minimal (V2.0 — 57 articles, 5 Livres).
 Remplace les 6 547 articles (849 996 mots) du CGCT en vigueur.
 100 % compatible avec le socle UE (2011/85 Cadres budgétaires, 2019/1024 Open Data, 94/80 Vote municipal UE)
 et 100 % adoptable par simple loi ordinaire sans révision constitutionnelle
@@ -21,7 +21,8 @@ ARTICLES: list[dict] = [
         "texte": (
             "Conformément à l'article 72 de la Constitution, les communes, les départements, les régions et les collectivités à statut particulier ou d'outre-mer "
             "s'administrent librement par des conseils élus et disposent d'un pouvoir réglementaire pour l'exercice de leurs compétences. "
-            "Les décisions sont prises au niveau le plus proche du citoyen (principe de subsidiarité), aucune collectivité ne pouvant exercer une tutelle sur une autre."
+            "Les décisions sont prises au niveau le plus proche du citoyen (principe de subsidiarité), aucune collectivité ne peut exercer une tutelle sur une autre, "
+            "sous réserve de la désignation par la loi d'une collectivité chef de file pour l'exercice d'une compétence nécessitant le concours de plusieurs collectivités, conformément au cinquième alinéa de l'article 72 de la Constitution."
         ),
     },
     {
@@ -32,8 +33,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 72-1 Constitution ; Contrôle direct des contribuables locaux",
         "texte": (
             "Conformément à l'article 72-1 de la Constitution, toute collectivité peut soumettre à référendum local tout projet relevant de ses compétences. "
-            "Une pétition signée par 5 % des électeurs inscrits inscrit de plein droit l'organisation d'un référendum décisionnel sur tout projet d'équipement dépassant 10 % du budget annuel "
-            "ou sur toute hausse de taux d'imposition locale."
+            "Une pétition signée par 5 % des électeurs inscrits inscrit de plein droit l'organisation d'un référendum décisionnel sur tout projet d'investissement dont le coût dépasse 10 % des dépenses réelles de la section d'investissement du dernier budget voté, "
+            "ou sur toute hausse de taux d'imposition locale. Le rejet d'une hausse de taux ne dispense pas la collectivité de l'obligation d'équilibre prévue à l'article 35."
         ),
     },
     {
@@ -44,8 +45,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 88-3 Constitution ; Dir. 94/80/CE",
         "texte": (
             "Conformément à l'article 88-3 de la Constitution et à la directive 94/80/CE, tout citoyen de l'Union européenne résidant en France "
-            "dispose du droit de vote et d'éligibilité aux élections municipales dans les mêmes conditions que les ressortissants français, "
-            "sans pouvoir exercer les fonctions de maire ou d'adjoint ni participer à l'élection des sénateurs."
+            "dispose du droit de vote et d'éligibilité aux élections municipales dans les conditions fixées par la loi organique prise en application de l'article 88-3 de la Constitution, "
+            "sans pouvoir exercer les fonctions de maire ou d'adjoint ni participer à la désignation des électeurs sénatoriaux ou à l'élection des sénateurs."
         ),
     },
     {
@@ -66,9 +67,10 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 72 al. 6 Constitution ; Suppression de toute tutelle d'opportunité",
         "texte": (
-            "Les actes des collectivités territoriales sont exécutoires de plein droit dès leur publication électronique. "
-            "Le représentant de l'État exerce un contrôle de légalité exclusivement a posteriori par voie de déféré au tribunal administratif ; "
-            "toute tutelle d'opportunité ou autorisation préalable préfectorale est interdite."
+            "Les actes des collectivités territoriales sont exécutoires dès leur publication électronique. "
+            "Les actes énumérés par décret en Conseil d'État, notamment les budgets, les actes de police, les marchés et concessions ainsi que les actes d'urbanisme, ne le deviennent qu'après transmission électronique au représentant de l'État. "
+            "Celui-ci assure le contrôle administratif a posteriori prévu au sixième alinéa de l'article 72 de la Constitution par voie de déféré au tribunal administratif, assorti le cas échéant d'une demande de suspension. "
+            "Toute tutelle d'opportunité est interdite."
         ),
     },
     {
@@ -80,7 +82,8 @@ ARTICLES: list[dict] = [
         "texte": (
             "Conformément à la directive (UE) 2019/1024 relative aux données ouvertes et à la réutilisation des informations du secteur public, "
             "chaque collectivité publie gratuitement, dans un format ouvert et lisible par machine, sous quinze jours : l'intégralité de ses délibérations, "
-            "ses budgets et comptes détaillés, ses effectifs, ses marchés publics et toutes les subventions et factures supérieures à 5 000 euros."
+            "ses budgets et comptes détaillés, ses effectifs, ses marchés publics et toutes les subventions et factures supérieures à 5 000 euros. "
+            "Les données à caractère personnel en sont occultées, conformément au règlement (UE) 2016/679, sauf les noms des personnes morales bénéficiaires et les indemnités des élus mentionnées à l'article 9."
         ),
     },
     {
@@ -112,8 +115,8 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Transparence des indemnités et cumul encadré",
         "texte": (
-            "Les indemnités de fonction des élus locaux sont publiées nominativement en données ouvertes et plafonnées par la loi de finances. "
-            "Tout cumul d'indemnités au titre de plusieurs mandats ou syndicats locaux est strictement plafonné à une fois et demie l'indemnité parlementaire de base."
+            "Les indemnités de fonction des élus locaux sont fixées par la loi en pourcentage de l'indice brut terminal de la fonction publique et publiées nominativement en données ouvertes. "
+            "Le cumul des indemnités perçues au titre de mandats locaux et de fonctions dans des EPCI, syndicats mixtes, SEM ou SPL est plafonné à une fois et demie le montant de l'indemnité parlementaire de base."
         ),
     },
     {
@@ -151,8 +154,9 @@ ARTICLES: list[dict] = [
         "texte": (
             "Chaque niveau de collectivité exerce des compétences exclusives clairement identifiées afin d'éliminer tout doublon administratif : "
             "1° la commune exerce les compétences de proximité (état civil, police municipale, voirie communale, écoles primaires, urbanisme local, cimetière) ; "
-            "2° le département exerce les compétences de voirie départementale, collèges, services d'incendie et de secours (SDIS) et solidarité territoriale de proximité ; "
-            "3° la région exerce les compétences de lycées, transports ferroviaires et interurbains régionaux (par appel d'offres) et infrastructures stratégiques régionales."
+            "2° le département exerce les compétences de voirie départementale, collèges, services d'incendie et de secours (SDIS), solidarité territoriale, aide sociale et action sociale, notamment le revenu de solidarité active, l'allocation personnalisée d'autonomie, la prestation de compensation du handicap et l'aide sociale à l'enfance ; "
+            "3° la région exerce les compétences de lycées, transports ferroviaires et interurbains régionaux (par appel d'offres) et infrastructures stratégiques régionales. "
+            "La culture, le sport, le tourisme, la promotion des langues régionales et l'éducation populaire demeurent des compétences partagées."
         ),
     },
     {
@@ -186,8 +190,9 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 72 Constitution ; Modèle Collectivité européenne d'Alsace",
         "texte": (
-            "Des communes limitrophes, des départements entre eux, ou un ou plusieurs départements avec leur région peuvent librement décider de fusionner "
-            "en une collectivité unique par délibérations concordantes de leurs assemblées suivies d'un référendum local, sans que l'État puisse s'y opposer."
+            "Des communes limitrophes peuvent fusionner en commune nouvelle par délibérations concordantes de leurs conseils municipaux ; à défaut d'unanimité, la fusion est soumise à la consultation des électeurs. "
+            "La fusion de départements entre eux ou avec leur région en une collectivité à statut particulier, décidée par délibérations concordantes suivies d'une consultation des électeurs concernés, est prononcée par la loi, qui ne peut s'en écarter que par une décision motivée. "
+            "Dans les collectivités régies par l'article 73 de la Constitution, le septième alinéa de l'article 73 de la Constitution est applicable."
         ),
     },
     {
@@ -197,8 +202,8 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Abrogation SRADDET, SRDEII, SCoT prescriptifs, PCAET et schémas imposés",
         "texte": (
-            "L'ensemble des schémas régionaux et locaux prescriptifs imposés par l'État — notamment les SRADDET, SRDEII, SCoT prescriptifs, PCAET, "
-            "plans locaux de l'habitat (PLH) et schémas départementaux obligatoires — est abrogé."
+            "Sont abrogées les obligations d'élaborer des schémas prescriptifs prévues par le présent code, notamment les SRADDET et SRDEII. "
+            "Les documents exigés par le droit de l'Union européenne ou par d'autres codes — code de l'urbanisme, de l'environnement, de l'énergie, de la construction et de l'habitation — n'ont qu'un caractère d'orientation, sauf disposition expresse de ces codes."
         ),
     },
     {
@@ -208,7 +213,8 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Rationalisation de la carte des ~10 000 syndicats locaux",
         "texte": (
-            "Tout syndicat intercommunal ou syndicat mixte n'ayant pas justifié d'une activité opérationnelle mesurable au cours des deux derniers exercices est dissous de plein droit. "
+            "Le représentant de l'État constate, après procédure contradictoire et avis de la chambre régionale des comptes, l'absence de toute dépense d'exploitation ou d'investissement et de toute délibération d'un syndicat intercommunal ou mixte au cours des deux derniers exercices. "
+            "Il en prononce alors la dissolution par arrêté. Cet arrêté règle la dévolution de l'actif, du passif, des contrats et des agents aux membres, au prorata de leurs contributions, sous réserve de l'article 51. "
             "Les sociétés d'économie mixte (SEM) et sociétés publiques locales (SPL) ne peuvent exercer d'activité concurrentielle déjà assurée par le secteur privé."
         ),
     },
@@ -242,7 +248,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 107 & 108 TFUE (Aides d'État)",
         "texte": (
             "Les collectivités s'abstiennent d'accorder des subventions de fonctionnement faussant la concurrence locale ; "
-            "toute aide économique locale respecte strictement les plafonds européens de minimis et les règles sur les aides d'État."
+            "toute aide économique locale respecte strictement les plafonds européens de minimis et les règles sur les aides d'État, "
+            "dans le respect du règlement (UE) 2023/2831 (de minimis), du règlement (UE) n° 651/2014 et de l'obligation de notification prévue à l'article 108, paragraphe 3, du TFUE."
         ),
     },
     {
@@ -274,8 +281,9 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 72-2 Constitution ; Moratoire normatif local",
         "texte": (
-            "Tout décret ou arrêté ministériel imposant une nouvelle dépense obligatoire aux collectivités territoriales sans évaluation chiffrée préalable "
-            "et sans compensation financière intégrale votée en loi de finances est inopposable aux collectivités."
+            "Toute création, extension ou transfert de compétence est accompagné des ressources prévues au quatrième alinéa de l'article 72-2 de la Constitution. "
+            "Tout projet de décret ou d'arrêté créant une charge pour les collectivités territoriales est soumis, à peine d'illégalité, à une évaluation chiffrée et à l'avis préalable du Conseil national d'évaluation des normes ; "
+            "un avis défavorable impose une seconde délibération motivée du Gouvernement."
         ),
     },
 
@@ -300,8 +308,9 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 4 DDHC (liberté du commerce et de l'industrie)",
         "texte": (
-            "Une collectivité ne peut créer de service public à caractère industriel ou commercial qu'en cas de carence avérée de l'initiative privée locale "
-            "et dans des conditions comptables excluant toute subvention croisée."
+            "Une collectivité ne peut créer un service public à caractère industriel ou commercial ouvert à la concurrence que si un intérêt public local le justifie, notamment en cas de carence de l'initiative privée. "
+            "Elle le fait dans des conditions comptables excluant toute subvention croisée et dans le respect de l'article 106 du TFUE. "
+            "Cette condition ne s'applique ni aux prestations intégrées (« in house ») ni aux SPL agissant pour leurs seuls actionnaires."
         ),
     },
     {
@@ -313,7 +322,7 @@ ARTICLES: list[dict] = [
         "texte": (
             "Le maire assure la tranquillité, la sécurité et la salubrité publiques sur le territoire de sa commune. "
             "Il décide librement de créer une police municipale, d'en fixer les effectifs, l'armement après formation certifiée et le déploiement de systèmes de vidéoprotection "
-            "dans le respect des libertés publiques, les agents pouvant constater par procès-verbal les contraventions de proximité sous l'autorité du procureur de la République."
+            "dans le respect des libertés publiques, les agents ayant la qualité d'agents de police judiciaire adjoints au sens de l'article 21 du code de procédure pénale pouvant constater par procès-verbal les contraventions de proximité sous l'autorité du procureur de la République."
         ),
     },
     {
@@ -334,7 +343,8 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Modernisation des démarches en mairie",
         "texte": (
-            "Les actes d'état civil (naissances, mariages, décès) sont tenus sur un registre national numérique sécurisé accessible gratuitement en ligne aux intéressés."
+            "Les actes de l'état civil sont établis par l'officier de l'état civil dans les conditions du code civil. "
+            "Ils sont conservés dans un registre électronique national sécurisé et délivrés gratuitement en ligne aux intéressés."
         ),
     },
     {
@@ -355,8 +365,10 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 72 Constitution ; Gestion dynamique du patrimoine communal",
         "texte": (
-            "Les collectivités gèrent, louent et cèdent librement leur domaine privé immobilier aux conditions du marché ; "
-            "la consultation préalable des services de l'État (France Domaine) est facultative pour toute cession inférieure à un million d'euros."
+            "Les collectivités gèrent, louent et cèdent librement leur domaine privé immobilier. "
+            "Une cession ne peut intervenir à un prix inférieur à la valeur vénale que pour un motif d'intérêt général et moyennant des contreparties suffisantes. "
+            "L'avis du service du domaine est requis au-delà d'un million d'euros. "
+            "Le domaine public demeure inaliénable dans les conditions du code général de la propriété des personnes publiques."
         ),
     },
     {
@@ -367,7 +379,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 14 & 15 DDHC ; Fin du clientélisme associatif",
         "texte": (
             "Toute subvention locale supérieure à 5 000 euros fait l'objet d'une convention publique précisant l'objectif d'intérêt général mesurable "
-            "et donnant lieu à un compte rendu financier publié en données ouvertes. Toute subvention à une organisation politique ou contraire aux principes républicains est interdite."
+            "et donnant lieu à un compte rendu financier publié en données ouvertes. "
+            "Toute subvention à un parti ou groupement politique, ou à une association n'ayant pas souscrit le contrat d'engagement républicain prévu à l'article 10-1 de la loi n° 2000-321 du 12 avril 2000, est interdite."
         ),
     },
     {
@@ -378,7 +391,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 2 DDHC ; Proportionnalité des restrictions de circulation",
         "texte": (
             "Les mesures locales de police de la circulation et du stationnement respectent la liberté d'aller et venir et la desserte des riverains et commerces, "
-            "sans interdiction générale confiscatoire de type zone à faibles émissions."
+            "sans interdiction générale confiscatoire de type zone à faibles émissions, sous réserve des mesures proportionnées nécessaires au respect des valeurs limites de qualité de l'air fixées par le droit de l'Union européenne."
         ),
     },
     {
@@ -414,7 +427,7 @@ ARTICLES: list[dict] = [
         "nature": "UE + Constitution",
         "base": "Art. 3 & 5 dir. 2011/85/UE (Cadres budgétaires)",
         "texte": (
-            "Conformément à la directive 2011/85/UE, le budget de chaque collectivité territoriale est voté en équilibre réel. "
+            "Le budget de chaque collectivité territoriale est voté en équilibre réel. "
             "Les dépenses de fonctionnement sont intégralement couvertes par les recettes propres et dotations de fonctionnement ; "
             "le recours à l'emprunt est strictement réservé au financement d'investissements durables et ne peut jamais financer des salaires ou dépenses courantes."
         ),
@@ -450,7 +463,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 72-2 al. 5 Constitution ; Fin des dizaines de dotations opaques",
         "texte": (
             "L'ensemble des dotations sectorielles et fonds de concours de l'État est fusionné en une dotation globale unique de péréquation "
-            "calculée sur des critères objectifs et publics (population et potentiel fiscal par habitant) afin de compenser les inégalités de ressources sans tutelle ministérielle."
+            "calculée sur des critères objectifs et publics (population et potentiel fiscal par habitant) afin de compenser les inégalités de ressources sans tutelle ministérielle. "
+            "Les critères intègrent également les charges, notamment la population à faibles revenus, la densité et l'insularité, et la dotation a pour objet la réduction mesurable des inégalités de ressources, conformément au cinquième alinéa de l'article 72-2 de la Constitution."
         ),
     },
     {
@@ -461,7 +475,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 6 dir. 2011/85/UE (mécanismes de correction)",
         "texte": (
             "En cas de vote d'un budget en déséquilibre ou de déficit constaté dépassant 5 % des recettes de fonctionnement, "
-            "la chambre régionale des comptes adresse dans les trente jours des mesures contraignantes de réduction des dépenses pour rétablir l'équilibre."
+            "la chambre régionale des comptes, saisie par le représentant de l'État, propose dans un délai de trente jours les mesures nécessaires au rétablissement de l'équilibre. "
+            "À défaut d'adoption par l'assemblée délibérante dans un délai d'un mois, le représentant de l'État règle et rend exécutoire le budget."
         ),
     },
     {
@@ -469,10 +484,10 @@ ARTICLES: list[dict] = [
         "livre": "Livre IV — Autonomie financière et règle d'or budgétaire",
         "titre": "Délai de paiement garanti de trente jours aux entreprises",
         "nature": "UE",
-        "base": "Dir. 2011/7/UE ; Cohérence Code de la commande publique minimal",
+        "base": "Dir. 2011/7/UE ; Cohérence Code de la commande publique",
         "texte": (
-            "Les collectivités territoriales règlent leurs fournisseurs dans le délai maximal de trente jours calendaires prévu au Code de la commande publique minimal, "
-            "avec intérêts moratoires automatiques en cas de retard."
+            "Les collectivités territoriales règlent leurs fournisseurs dans le délai prévu à l'article L. 2192-10 du code de la commande publique. "
+            "Les intérêts moratoires, au taux fixé par décret, et l'indemnité forfaitaire pour frais de recouvrement prévue par la directive 2011/7/UE sont dus de plein droit."
         ),
     },
     {
@@ -504,8 +519,8 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 15 DDHC",
         "texte": (
-            "Tout maire ou président d'exécutif local ayant sciemment dissimulé un déficit ou engagé des dépenses sans crédits ouverts "
-            "est passible de sanctions financières et d'inéligibilité prononcées par la juridiction financière ou judiciaire."
+            "Les ordonnateurs locaux sont justiciables, pour les infractions définies aux articles L. 131-9 à L. 131-15 du code des juridictions financières, de la chambre du contentieux de la Cour des comptes. "
+            "Celle-ci prononce les amendes prévues par ce code. L'inéligibilité ne peut être prononcée qu'à titre de peine complémentaire par le juge pénal."
         ),
     },
     {
@@ -628,18 +643,47 @@ ARTICLES: list[dict] = [
         "nature": "Codification",
         "base": "Abrogation des 6 547 articles du CGCT en vigueur",
         "texte": (
-            "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 6 547 articles des parties législative et réglementaire "
-            "du Code général des collectivités territoriales en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes."
+            "Sous réserve de l'article 57, sont abrogées les dispositions contraires au présent code issues des 6 547 articles du code général des collectivités territoriales antérieur."
         ),
     },
     {
         "num": 55,
         "livre": "Livre V — Outre-mer, statuts particuliers et transition",
-        "titre": "Entrée en vigueur et caractère de loi ordinaire",
+        "titre": "Répartition organique et ordinaire et entrée en vigueur",
         "nature": "Codification",
-        "base": "Art. 34 & 72 Constitution (adoption par loi ordinaire sans révision constitutionnelle)",
+        "base": "Art. 34, 46 & 72 Constitution",
         "texte": (
-            "Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation."
+            "Les articles 2, 4 et 34, deuxième phrase, ainsi que l'article 56 ont le caractère de loi organique et sont adoptés selon l'article 46 de la Constitution. "
+            "Les autres dispositions ont valeur de loi ordinaire. Le présent code entre en vigueur dans les conditions prévues à l'article 57."
+        ),
+    },
+    {
+        "num": 56,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Dispositions organiques",
+        "nature": "Constitution",
+        "base": "Art. 46, 72 & 72-1 Constitution ; LO 2003-704 et 2003-705",
+        "texte": (
+            "I. Le code général des collectivités territoriales, dans sa rédaction issue de la loi organique n° 2003-705 du 1er août 2003, est modifié comme suit. "
+            "L'initiative d'un référendum local décisionnel appartient à l'assemblée délibérante ou à 5 % des électeurs inscrits dans les cas prévus à l'article 2 du présent code. "
+            "Le résultat lie l'assemblée si la participation atteint le quart des électeurs inscrits. "
+            "II. L'expérimentation prévue à l'article 4 est autorisée dans les conditions fixées par la loi organique n° 2003-704 du 1er août 2003. "
+            "Elle fait l'objet d'une déclaration préalable au représentant de l'État et d'une évaluation publiée avant son terme."
+        ),
+    },
+    {
+        "num": 57,
+        "livre": "Livre V — Outre-mer, statuts particuliers et transition",
+        "titre": "Maintien, renvois et transition",
+        "nature": "Codification",
+        "base": "Art. 38 Constitution ; Continuité juridique et entrée en vigueur",
+        "texte": (
+            "I. Demeurent en vigueur, jusqu'à leur recodification par ordonnance prise sur le fondement de l'article 38 de la Constitution dans un délai de dix-huit mois, "
+            "les dispositions du code antérieur relatives aux pouvoirs de police du maire, au domaine et aux biens, aux procédures budgétaires et comptables, "
+            "au contrôle budgétaire, aux opérations funéraires, aux SDIS, au statut de Paris, Lyon et Marseille sous réserve de l'article 46, et au Conseil national d'évaluation des normes. "
+            "II. Les renvois d'autres codes ou textes au code général des collectivités territoriales s'entendent des dispositions maintenues ou de leurs équivalents dans le présent code. "
+            "III. Le présent code entre en vigueur le 1er janvier de l'année suivant l'expiration d'un délai de douze mois après sa promulgation. "
+            "Les mandats, budgets et préavis en cours sont poursuivis selon les règles antérieures jusqu'à leur terme."
         ),
     },
 ]

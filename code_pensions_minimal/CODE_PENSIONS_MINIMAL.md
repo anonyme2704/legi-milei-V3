@@ -1,6 +1,6 @@
-# Code unique des pensions publiques, militaires & marins minimal (V1.0 — 45 articles)
+# Code unique des pensions publiques, militaires & marins minimal (V2.0 — 46 articles)
 
-- **Remplace 3 codes LEGI** : 1,472 articles (199,069 mots) → **45 articles (1,250 mots)** (`-96.94 %`).
+- **Remplace 3 codes LEGI** : 1,472 articles (199,069 mots) → **46 articles (1,902 mots)** (`-96.88 %`).
 
 ## Livre I — Égalité devant la retraite, convergence universelle et droits acquis
 
@@ -15,9 +15,9 @@ Conformément au principe constitutionnel d'égalité devant les charges publiqu
 Pour les agents publics civils, les droits à retraite acquis au titre des services antérieurs sont définitivement cristallisés selon les règles anciennes ; pour les services futurs, la pension est calculée sur l'ensemble de la carrière cotisée (primes incluses) selon les mêmes règles que le secteur privé.
 
 ### Article 3 — Ouverture complète de l'épargne retraite par capitalisation aux agents publics
-*Souplesse libérale · Cohérence Code de la sécurité sociale minimal (compte individuel PEPP/IORP II)*
+*Souplesse libérale · Cohérence Code de la sécurité sociale minimal (compte individuel PEPP/IORP II ; Dir. 2014/50)*
 
-Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP).
+Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP). Les droits inscrits au compte sont acquis dès le premier versement et sont transférables. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire.
 
 ### Article 4 — Vérité budgétaire et fin de la cotisation employeur fictive de l'État
 *Constitution · Art. 14 & 15 DDHC ; Transparence actuarielle en loi de finances*
@@ -25,9 +25,9 @@ Tout agent public civil, militaire ou marin bénéficie de plein droit d'un comp
 Les cotisations employeur de l'État sont strictement alignées sur les taux du secteur privé ; la subvention d'équilibre nécessaire au financement des droits passés est inscrite de manière distincte et transparente en loi de finances.
 
 ### Article 5 — Coordination européenne et exportabilité des pensions (Règl. CE 883/2004)
-*Plancher UE · Règl. (CE) 883/2004 (Totalisation des périodes & levée des clauses de résidence)*
+*Plancher UE · Règl. (CE) 883/2004 et 987/2009 (Totalisation des périodes & levée des clauses de résidence)*
 
-Conformément au règlement (CE) n° 883/2004, les périodes d'assurance accomplies dans les régimes publics français et dans d'autres États membres sont totalisées pour l'ouverture des droits, et les pensions acquises sont librement exportables sans réduction dans toute l'Union européenne.
+Les périodes d'assurance accomplies dans les régimes régis par le présent code et dans les autres États membres de l'Union européenne, de l'Espace économique européen et en Suisse sont totalisées et les pensions et prestations acquises sont librement exportables et servies, y compris les pensions de survivant, dans les conditions prévues par les règlements (CE) n° 883/2004 et n° 987/2009.
 
 ### Article 6 — Liberté totale de cumul emploi-retraite sans plafond
 *Souplesse libérale · Encourager l'activité des seniors et anciens fonctionnaires ou militaires*
@@ -40,9 +40,9 @@ Tout titulaire d'une pension civile, militaire ou de marin peut librement exerce
 Tout changement de carrière entre la fonction publique, les armées, la marine marchande et le secteur privé conserve intégralement la valeur des droits acquis sans décote ni perte de trimestre.
 
 ### Article 8 — Liquidation numérique automatisée en trente jours
-*Souplesse libérale · Zéro rupture de revenu lors du départ en retraite*
+*Souplesse libérale · Zéro rupture de revenu lors du départ en retraite ; intérêts au taux légal*
 
-Le relevé individuel de carrière est mis à jour en temps réel sur le portail unique ; la pension est liquidée automatiquement dans un délai maximal de trente jours à compter de la date de départ choisie.
+La pension est liquidée dans un délai de trente jours à compter de la date de départ, sous réserve d'une demande complète déposée au moins quatre mois avant cette date. À défaut, une avance égale au montant estimé est versée d'office. Toute somme versée tardivement porte intérêts au taux légal.
 
 ### Article 9 — Pension de réversion simple et transparente au profit du conjoint survivant
 *Constitution · Protection familiale (Alinéa 10 & 11 Préambule 1946)*
@@ -50,19 +50,19 @@ Le relevé individuel de carrière est mis à jour en temps réel sur le portail
 Le conjoint survivant bénéficie d'une pension de réversion liquidée automatiquement en trente jours selon un barème unique lisible.
 
 ### Article 10 — Fin des bonifications de pension injustifiées hors sujétions réelles
-*Souplesse libérale · Suppression des régimes dérogatoires bureaucratiques sans pénibilité avérée*
+*Souplesse libérale · Art. 157 TFUE (CJCE Griesmar) ; Catégorie active encadrée*
 
-Les bonifications de durée de service sont strictement réservées aux sujétions opérationnelles militaires, à la maternité et aux métiers dangereux avérés.
+Seules peuvent ouvrir droit à bonification de durée d'assurance : 1° les services accomplis en opération extérieure ou en campagne, dans des conditions fixées par décret en Conseil d'État ; 2° l'interruption ou la réduction d'activité d'au moins deux mois consécutifs au titre de la naissance ou de l'adoption d'un enfant, ouverte indistinctement à chacun des parents ; 3° les services accomplis dans les emplois classés en catégorie active en application de l'article 41.
 
 ### Article 11 — Unification progressive du régime des marins (ENIM)
 *Souplesse libérale · Sanctuarisation des droits acquis des marins + convergence nouveaux entrants*
 
-Les marins du commerce, de la pêche et de la plaisance déjà affiliés conservent intégralement leurs droits acquis ; les nouveaux entrants relèvent du régime universel avec prise en compte objective de la pénibilité embarquée.
+Les marins affiliés à l'Établissement national des invalides de la marine avant la date d'entrée en vigueur de la convergence prévue à l'article 45 demeurent régis, pour l'ensemble de leur carrière, par les règles qui leur étaient applicables. Les marins affiliés après cette date relèvent du régime universel ; chaque période d'embarquement effectif ouvre droit au dispositif prévu au II de l'article 41.
 
 ### Article 12 — Suppression des caisses de retraite spéciales redondantes
-*Souplesse libérale · Unification de gestion à coûts réduits (fin des frais de gestion empilés)*
+*Souplesse libérale · Unification de gestion au sein d'un service à compétence nationale (transfert <= 36 mois)*
 
-La gestion administrative et le paiement des pensions publiques et des marins sont unifiés au sein d'un opérateur de paiement numérique unique.
+Le paiement des pensions régies par le présent code est assuré par un service à compétence nationale, opérateur de paiement numérique unique, désigné par décret en Conseil d'État. Ce décret organise le transfert des missions, des droits et des obligations des gestionnaires antérieurs ; le transfert est réalisé au plus tard trente-six mois après la promulgation.
 
 ### Article 13 — Droit à l'information actuarielle annuelle individuelle
 *Souplesse libérale · Transparence totale pour chaque cotisant*
@@ -72,34 +72,34 @@ Chaque agent reçoit annuellement en ligne l'estimation précise de ses droits a
 ### Article 14 — Droit à l'erreur et révision rapide des pensions
 *Constitution · Art. 16 DDHC*
 
-Toute erreur matérielle de calcul de pension est corrigée sous trente jours avec rappel rétroactif intégral.
+Les erreurs matérielles sont rectifiées dans un délai de trente jours à compter de leur signalement, sous peine d'intérêts au taux légal. La révision pour erreur de droit est ouverte dans le délai de deux ans à compter de la notification de la décision de liquidation.
 
 ## Livre II — Spécificité militaire et réparation des blessés et victimes de guerre
 
 ### Article 15 — Reconnaissance solennelle de la Nation envers les militaires et victimes de guerre
-*Constitution · Alinéa 11 Préambule 1946 ; Droit à réparation intégrale de la Nation*
+*Constitution · Alinéa 11 Préambule 1946 ; Loi n° 68-1250 du 31 décembre 1968*
 
-La Nation garantit un droit imprescriptible à réparation intégrale aux militaires blessés ou malades en service, aux anciens combattants, aux victimes civiles de guerre, aux victimes d'actes de terrorisme et aux pupilles de la Nation.
+La Nation reconnaît aux militaires blessés ou malades en service, aux anciens combattants, aux victimes civiles de guerre, aux victimes d'actes de terrorisme et aux pupilles de la Nation un droit à réparation. Le droit à pension d'invalidité est imprescriptible. Les arrérages et les actions indemnitaires sont soumis à la loi n° 68-1250 du 31 décembre 1968.
 
 ### Article 16 — Préservation pleine de la spécificité de la pension militaire de retraite
 *Constitution · Compensation légitime de la disponibilité absolue et des limites d'âge jeunes*
 
-En raison de la spécificité de l'état militaire, des limites d'âge jeunes et de l'exposition au risque opérationnel, les militaires conservent leur droit à pension à jouissance immédiate après durée de service accomplie et leurs bonifications de campagnes et d'opérations extérieures.
+En raison de la spécificité de l'état militaire, des limites d'âge jeunes et de l'exposition au risque opérationnel, les militaires conservent leur droit à pension à jouissance immédiate après durée de service accomplie et leurs bonifications de campagnes et d'opérations extérieures. Cette dérogation est justifiée par les sujétions propres à l'état militaire définies par le code de la défense, notamment les limites d'âge, la disponibilité en tout temps et en tout lieu et l'exposition au risque opérationnel.
 
 ### Article 17 — Pension militaire d'invalidité (PMI) définitive, exonérée d'impôt et insaisissable
-*Constitution · Protection absolue des blessés des armées (blessures physiques et psychiques / ESPT)*
+*Constitution · Protection absolue des blessés des armées ; Coordination CGI et CPCE*
 
-La pension militaire d'invalidité répare intégralement les blessures physiques et psychiques imputables au service ; elle est exonérée d'impôt sur le revenu, insaisissable, cumulable sans plafond avec tout revenu d'activité et attribuée à titre définitif pour les infirmités stabilisées.
+La pension militaire d'invalidité répare intégralement les blessures physiques et psychiques imputables au service ; elle est exonérée d'impôt sur le revenu, insaisissable, cumulable sans plafond avec tout revenu d'activité et attribuée à titre définitif pour les infirmités stabilisées. L'exonération et l'insaisissabilité s'appliquent dans les conditions prévues respectivement par le code général des impôts et par le code des procédures civiles d'exécution.
 
-### Article 18 — Présomption d'imputabilité au service en opérations et instruction en 30 jours
-*Souplesse libérale · Fin des délais bureaucratiques de 12 à 24 mois pour les militaires blessés*
+### Article 18 — Présomption simple d'imputabilité au service en opérations et instruction rapide
+*Souplesse libérale · Présomption simple ; Instruction 30 jours et décision implicite de rejet à 4 mois*
 
-Toute blessure ou pathologie constatée durant une opération extérieure, un entraînement ou un service commandé bénéficie de la présomption d'imputabilité au service ; la demande de PMI est instruite numériquement dans un délai maximal de trente jours.
+Toute blessure ou pathologie constatée durant une opération extérieure, un entraînement ou un service commandé bénéficie d'une présomption simple d'imputabilité au service ; elle cède devant la preuve d'une faute personnelle détachable du service ou d'une cause étrangère au service. La demande de PMI est instruite numériquement dans un délai maximal de trente jours ; le silence gardé pendant quatre mois sur une demande de pension militaire d'invalidité vaut décision de rejet, susceptible de recours.
 
 ### Article 19 — Soins médicaux, appareillages et rééducation gratuits à vie pour les blessés
 *Constitution · Prise en charge 100 % directe sans avance de frais*
 
-Les titulaires d'une pension militaire d'invalidité bénéficient gratuitement et à vie, sans avance de frais, de tous les soins médicaux, psychologiques, prothèses et appareillages de pointe liés à leur invalidité.
+Les titulaires d'une pension militaire d'invalidité bénéficient gratuitement et à vie, sans avance de frais, de tous les soins médicaux, psychologiques, prothèses et appareillages inscrits sur une liste fixée par arrêté et régulièrement actualisée liés à leur invalidité.
 
 ### Article 20 — Protection absolue des conjoints survivants et orphelins de morts pour la France
 *Constitution · Pupilles de la Nation et familles endeuillées*
@@ -109,7 +109,7 @@ Les conjoints survivants et enfants adoptés comme pupilles de la Nation bénéf
 ### Article 21 — Victimes d'actes de terrorisme et mention Mort pour le service de la République
 *Constitution · Solidarité nationale directe et rapide*
 
-Les victimes civiles d'actes de terrorisme et les agents publics blessés ou décédés en service (policiers, gendarmes, pompiers, douaniers) bénéficient des mêmes droits à réparation, soins gratuits et protection des pupilles.
+Les victimes civiles d'actes de terrorisme et les agents publics blessés ou décédés en service (policiers, gendarmes, pompiers, douaniers) bénéficient des droits prévus aux articles 17, 19 et 20, dans des conditions fixées par décret en Conseil d'État.
 
 ### Article 22 — Carte du combattant et retraite du combattant exonérée d'impôt
 *Constitution · Hommage constant aux anciens combattants OPEX et conflits*
@@ -131,10 +131,10 @@ L'Institution nationale des Invalides assure l'accueil et les soins d'excellence
 
 L'Office national des combattants et des victimes de guerre (ONaCVG) est recentré sur un guichet numérique unique d'aide rapide aux blessés, veuves et anciens combattants.
 
-### Article 26 — Indemnisation complémentaire intégrale des préjudices personnels (jurisprudence Brugnot)
-*Constitution · Réparation au-delà du forfait PMI pour souffrances, préjudice esthétique et d'agrément*
+### Article 26 — Indemnisation complémentaire des préjudices non couverts par la pension
+*Constitution · Réparation complémentaire des préjudices personnels et réparation intégrale en cas de faute*
 
-En complément de la pension militaire d'invalidité, le militaire blessé ou ses ayants droit obtiennent réparation intégrale de tous leurs préjudices personnels et patrimoniaux selon un barème transparent.
+Indépendamment de la pension, le militaire blessé et ses ayants droit peuvent obtenir de l'État la réparation des préjudices personnels et patrimoniaux que la pension ne répare pas. La réparation intégrale de l'ensemble des préjudices est due en cas de faute de l'État.
 
 ### Article 27 — Revalorisation annuelle transparente indexée sur l'inflation
 *Constitution · Maintien du pouvoir d'achat des invalides de guerre*
@@ -151,17 +151,17 @@ Les travaux d'adaptation du logement ou du véhicule d'un grand invalide sont fi
 
 Les allocations attachées aux décorations militaires attribuées pour faits de guerre ou blessures demeurent intégralement maintenues.
 
-### Article 30 — Recours juridictionnel rapide en soixante jours pour tout litige de pension
-*Constitution · Art. 16 DDHC*
+### Article 30 — Recours juridictionnel prioritaire pour tout litige de pension
+*Constitution · Art. 16 DDHC ; Art. 64 Const.*
 
-Tout litige relatif à l'attribution ou au taux d'une pension de retraite ou d'invalidité est tranché par le juge dans un délai maximal de soixante jours, avec expertise médicale indépendante gratuite.
+Les litiges relatifs aux pensions de retraite et d'invalidité sont jugés selon une procédure prioritaire. Le juge peut ordonner une expertise médicale, dont les frais sont avancés par l'État.
 
 ## Livre III — Gouvernance, transparence et lutte anti-fraude
 
-### Article 31 — Vérification biométrique annuelle simple des pensions versées à l'étranger
-*Souplesse libérale · Lutte efficace contre les pensions versées à des personnes décédées à l'étranger*
+### Article 31 — Vérification annuelle d'existence des pensions versées à l'étranger
+*Souplesse libérale · Art. 9 & 35 RGPD ; Avis CNIL ; Dispositif biométrique facultatif*
 
-Le versement d'une pension publique hors de France fait l'objet d'une vérification numérique simple d'existence (certificat de vie biométrique en ligne) afin de prévenir tout paiement indu.
+Le titulaire d'une pension servie à l'étranger justifie annuellement de son existence par tout moyen. Le recours à un dispositif biométrique est facultatif et subordonné à son consentement. Ce dispositif fait l'objet d'une analyse d'impact et d'un avis de la Commission nationale de l'informatique et des libertés.
 
 ### Article 32 — Open data démographique et financier des régimes publics de pensions
 *Souplesse libérale · Art. 15 DDHC ; Transparence complète des projections à 30 ans*
@@ -174,19 +174,19 @@ Les effectifs de cotisants, de pensionnés, les pensions moyennes et les project
 Toutes les démarches de retraite, réversion et invalidité s'effectuent sur un portail unique avec maintien d'un accueil téléphonique humain dédié.
 
 ### Article 34 — Suppression des commissions consultatives redondantes de pensions
-*Souplesse libérale · Débureaucratisation*
+*Souplesse libérale · Débureaucratisation ; Maintien des conseils médicaux et commissions de réforme*
 
-Les commissions consultatives administratives redondantes instituées par les trois codes antérieurs sont supprimées.
+Sont supprimées les commissions consultatives dont la liste est fixée par décret en Conseil d'État. Les conseils médicaux et les commissions de réforme sont maintenus pour l'instruction des pensions d'invalidité.
 
 ### Article 35 — Recouvrement loyal et proportionné des trop-perçus
-*Constitution · Droit à l'erreur de bonne foi*
+*Constitution · Droit à l'erreur de bonne foi ; Prescription biennale*
 
-Hors fraude caractérisée, tout trop-perçu résultant d'une erreur administrative est recouvert de manière échelonnée sans mettre en difficulté le retraité.
+L'action en répétition des sommes indûment versées se prescrit par deux ans à compter du premier versement indu, et par cinq ans en cas de fraude. Hors fraude, les retenues ne peuvent excéder la quotité saisissable prévue par le code du travail.
 
 ### Article 36 — Déchéance du droit à pension publique limitée aux crimes de trahison ou terrorisme
-*Constitution · Art. 8 DDHC ; Proportionnalité stricte*
+*Constitution · Art. 8 DDHC ; Protection des ayants droit*
 
-La suspension du droit à pension publique ne peut être prononcée que par décision judiciaire expresse pour crime de trahison, d'espionnage ou de terrorisme.
+La suspension totale ou partielle du droit à pension ne peut résulter que d'une peine complémentaire expressément prononcée par la juridiction pénale pour crime de trahison, d'espionnage ou de terrorisme. Elle est sans effet sur les droits propres du conjoint survivant et des orphelins.
 
 ### Article 37 — Protection des données médicales et financières des pensionnés
 *Plancher UE · Cohérence RGPD*
@@ -208,12 +208,12 @@ Les crédits consacrés aux pensions civiles, militaires, d'invalidité et des m
 ### Article 40 — Clause absolue de non-rétroactivité sur les pensions liquidées et droits acquis
 *Constitution · Art. 4 & 16 DDHC*
 
-Aucun retraité actuel ni aucun agent pour ses années déjà cotisées ne subit de baisse nominale de ses droits acquis.
+Aucune disposition du présent code ne réduit le montant des pensions liquidées avant son entrée en vigueur ni les droits acquis correspondant aux services accomplis avant cette date. Ces pensions et ces droits sont revalorisés dans les conditions prévues par le code de la sécurité sociale.
 
-### Article 41 — Interdiction de toute surtransposition UE en matière de coordination des pensions
-*Plancher UE + Souplesse · Application directe Règl. (CE) 883/2004*
+### Article 41 — Catégorie active et prévention de l'usure professionnelle
+*Constitution · Art. 6 DDHC ; Maintien des droits de la catégorie active et critères objectifs futurs*
 
-Aucun acte réglementaire ne peut entraver l'exportabilité ou la totalisation européenne des pensions prévue par le règlement (CE) n° 883/2004.
+I. Les agents titulaires d'un emploi classé en catégorie active à la date d'entrée en vigueur de la convergence prévue à l'article 45 conservent, pour l'ensemble de leur carrière, l'âge d'ouverture des droits et les conditions de durée de services qui lui sont attachés. II. Pour les agents recrutés après cette date, les risques particuliers et les fatigues exceptionnelles sont pris en compte par le dispositif de prévention de l'usure professionnelle du régime universel. La liste des emplois concernés est fixée par décret en Conseil d'État au vu de critères d'exposition objectivement mesurables.
 
 ### Article 42 — Évaluation triennale de la convergence et des délais de prise en charge des blessés
 *Souplesse libérale · Pilotage par la rapidité et l'équilibre financier*
@@ -226,11 +226,16 @@ Tous les trois ans, la Cour des comptes publie en open data l'évaluation de la 
 Les règles statutaires des militaires relèvent du Code de la défense minimal et celles des agents civils du CGFP minimal.
 
 ### Article 44 — Abrogation intégrale des 1 472 articles des trois codes de pensions antérieurs
-*Souplesse libérale · Fusion de 3 codes LEGI : 1 180 + 261 + 31 = 1 472 articles (199 069 mots) -> 45 articles*
+*Souplesse libérale · Fusion de 3 codes LEGI : 1 180 + 261 + 31 = 1 472 articles (199 069 mots) -> 46 articles*
 
-Les 1 180 articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les 261 articles du Code des pensions civiles et militaires de retraite et les 31 articles du Code des pensions de retraite des marins (soit 1 472 articles) sont intégralement abrogés et remplacés par les quarante-cinq articles du présent code.
+Les 1 180 articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les 261 articles du Code des pensions civiles et militaires de retraite et les 31 articles du Code des pensions de retraite des marins (soit 1 472 articles) sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
 
 ### Article 45 — Entrée en vigueur
-*Souplesse libérale · Application rapide sous 6 mois (convergence 1er janvier suivant)*
+*Souplesse libérale · Convergence au 1er janvier de la deuxième année suivant la promulgation*
 
-Les mesures d'accélération en faveur des blessés et le cumul emploi-retraite entrent en vigueur sous six mois ; la convergence des droits futurs s'applique au 1er janvier suivant la promulgation.
+Les mesures d'accélération en faveur des blessés et le cumul emploi-retraite entrent en vigueur sous six mois. La convergence des droits futurs s'applique aux services accomplis à compter du 1er janvier de la deuxième année suivant celle de la promulgation.
+
+### Article 46 — Droit transitoire et survie des textes abrogés pour les droits acquis
+*Constitution · Art. 16 DDHC ; Art. 34 Const. ; Sécurité juridique*
+
+I. Constituent des droits acquis : 1° les pensions liquidées ; 2° les droits correspondant aux services et bonifications accomplis avant la date mentionnée à l'article 45. II. Les dispositions abrogées par l'article 44 restent applicables, dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits mentionnés au I ; elles restent également applicables aux situations régies par les articles 11 et 41. III. Une table de concordance est publiée par décret.

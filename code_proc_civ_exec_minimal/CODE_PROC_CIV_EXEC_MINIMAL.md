@@ -1,6 +1,6 @@
-# Code des procédures civiles d'exécution minimal (V1.0 — 45 articles)
+# Code des procédures civiles d'exécution minimal (V2.0 — 46 articles)
 
-- **Remplace** : 754 articles (72,000 mots) → **45 articles (1,662 mots)** (`-94.03 %`).
+- **Remplace** : 754 articles (72,000 mots) → **46 articles (2,272 mots)** (`-93.9 %`).
 
 ## Livre I — Principes, titres exécutoires & acteurs
 
@@ -12,7 +12,7 @@ Tout créancier muni d'un titre exécutoire peut, dans les conditions prévues p
 ### Article 2 — Liste claire des titres exécutoires
 *Souverain · Sécurité des titres*
 
-Constituent des titres exécutoires : les décisions judiciaires et administratives exécutoires, les sentences arbitrales revêtues de l'exequatur, les actes notariés revêtus de la formule exécutoire, les accords de médiation homologués ou contresignés revêtus de la formule exécutoire, les titres européens exécutoires et les chèques impayés certifiés.
+Constituent des titres exécutoires : 1° les décisions des juridictions judiciaires et administratives lorsqu'elles ont force exécutoire, ainsi que les accords et transactions homologués ; 2° les actes et jugements étrangers et les sentences arbitrales déclarés exécutoires, ou exécutoires de plein droit en vertu du droit de l'Union ou d'un engagement international ; 3° les actes notariés revêtus de la formule exécutoire ; 4° les accords de médiation, de conciliation ou de procédure participative contresignés par avocats et revêtus de la formule exécutoire ; 5° le titre délivré par le commissaire de justice en cas de non-paiement d'un chèque ; 6° les titres délivrés par les personnes morales de droit public qualifiés comme tels par la loi ; 7° tout autre titre auquel la loi attribue ce caractère.
 
 ### Article 3 — Proportionnalité et choix libre de la mesure
 *Souverain · Efficacité sans abus*
@@ -47,12 +47,12 @@ Les tiers ne peuvent faire obstacle aux procédures engagées en vue de l'exécu
 ### Article 9 — Prescription décennale des titres exécutoires
 *Souverain · Sécurité juridique*
 
-L'exécution des titres exécutoires judiciaires et arbitraux peut être poursuivie pendant dix ans, délai interrompu par tout acte d'exécution forcée ou reconnaissance de dette.
+L'exécution des titres exécutoires judiciaires et arbitraux peut être poursuivie pendant dix ans, délai interrompu par tout acte d'exécution forcée ou reconnaissance de dette. Le recouvrement des créances périodiques échues postérieurement au titre se prescrit selon le délai applicable à la créance concernée.
 
 ### Article 10 — Accès numérique instantané aux informations patrimoniales
-*UE · Règl. (UE) 655/2014, art. 14 — Lutte contre l'insolvabilité organisée*
+*UE · Règl. (UE) 655/2014, art. 14 — RGPD art. 6 § 3 & avis CNIL*
 
-Muni d'un titre exécutoire ou d'une autorisation judiciaire au titre du règlement (UE) n° 655/2014, le commissaire de justice obtient par interrogation numérique instantanée auprès de l'administration fiscale, du fichier des comptes bancaires et du registre des véhicules les informations strictement nécessaires à la localisation des actifs du débiteur pour le compte du créancier.
+Muni d'un titre exécutoire ou d'une autorisation délivrée au titre du règlement (UE) n° 655/2014, le commissaire de justice obtient par voie électronique, auprès de l'administration fiscale, du fichier des comptes bancaires et du système d'immatriculation des véhicules, les seules informations nécessaires à la localisation des actifs du débiteur. Ces données ne peuvent être utilisées à d'autres fins que l'exécution du titre concerné ; elles sont conservées au plus jusqu'à l'extinction de la procédure. Chaque consultation est journalisée et le débiteur en est informé au plus tard lors du premier acte d'exécution. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés, précise les modalités d'application du présent article.
 
 ### Article 11 — Principe de saisissabilité de tous les biens du débiteur
 *Souverain · Gage général des créanciers*
@@ -67,7 +67,7 @@ Sont insaisissables les vêtements, literie, denrées alimentaires, équipements
 ### Article 13 — Solde bancaire insaisissable (SBI) garanti automatiquement
 *Constitutionnel · Minimum vital garanti*
 
-Lors de toute saisie sur compte bancaire d'une personne physique, l'établissement teneur de compte laisse automatiquement à disposition du débiteur, sans formalité, une somme à caractère alimentaire égale au montant forfaitaire du minimum vital légal.
+Lors de toute saisie sur compte bancaire d'une personne physique, l'établissement teneur de compte laisse automatiquement à disposition du débiteur, sans formalité, une somme à caractère alimentaire égale au montant forfaitaire du minimum vital légal. Le solde bancaire insaisissable est laissé une seule fois par débiteur et par mois, quel que soit le nombre de comptes ou de saisies, sur le compte désigné selon les modalités fixées par voie réglementaire ; l'établissement qui manque à cette obligation est tenu de restituer la somme et de réparer le préjudice causé.
 
 ### Article 14 — Exécution contre les personnes publiques
 *Souverain · Égalité devant la dette*
@@ -102,9 +102,9 @@ Le commissaire de justice peut procéder à la saisie d'un véhicule par déclar
 Les parts sociales, actions, obligations et instruments financiers sont saisis par notification électronique à la société émettrice ou au teneur de compte, puis réalisés sur le marché réglementé ou par cession amiable ou enchères sous trente jours.
 
 ### Article 20 — Saisie des crypto-actifs et actifs numériques
-*Souverain · Modernité patrimoniale*
+*Souverain · Modernité patrimoniale ; Règl. (UE) 2023/1114 (MiCA)*
 
-Les actifs numériques détenus auprès d'un prestataire de services sur crypto-actifs agréé ou identifiés sur registre distribué sont saisis par notification électronique emportant gel immédiat, puis convertis au cours du marché sur ordre du commissaire de justice.
+Les actifs numériques détenus auprès d'un prestataire de services sur crypto-actifs agréé ou identifiés sur registre distribué sont saisis par notification électronique emportant gel immédiat, puis convertis au cours du marché sur ordre du commissaire de justice, conformément au règlement (UE) 2023/1114 sur les marchés de crypto-actifs.
 
 ### Article 21 — Saisie immobilière simplifiée et délais maîtrisés
 *Souverain · Fin des saisies immobilières de 3 ans*
@@ -119,12 +119,12 @@ Les ventes forcées immobilières se déroulent aux enchères publiques simultan
 ### Article 23 — Saisies conservatoires et sûretés judiciaires
 *Souverain · Gel préventif rapide*
 
-Toute personne dont la créance paraît fondée en son principe peut, s'il existe des circonstances susceptibles d'en menacer le recouvrement, obtenir du juge sous quarante-huit heures l'autorisation de pratiquer une saisie conservatoire ou d'inscrire une sûreté judiciaire provisoire, dispensée d'autorisation préalable en cas de titre ou loyer impayé.
+Toute personne dont la créance paraît fondée en son principe peut, s'il existe des circonstances susceptibles d'en menacer le recouvrement, obtenir du juge sous quarante-huit heures l'autorisation de pratiquer une saisie conservatoire ou d'inscrire une sûreté judiciaire provisoire, dispensée d'autorisation préalable lorsque le créancier se prévaut d'un titre exécutoire ou d'une créance de loyer impayé résultant d'un bail écrit. La mesure est caduque à défaut d'engagement d'une procédure permettant l'obtention d'un titre exécutoire dans le mois de son exécution ; le juge de l'exécution peut en ordonner la mainlevée à tout moment si les conditions ne sont pas réunies.
 
 ### Article 24 — Saisie conservatoire européenne des comptes (Règl. UE 655/2014)
 *UE · Règl. (UE) n° 655/2014 (OESC), art. 1er, 4 & 14*
 
-Conformément au règlement (UE) n° 655/2014 portant création d'une procédure d'ordonnance européenne de saisie conservatoire des comptes bancaires, tout créancier peut obtenir le gel rapide et transfrontalier des comptes bancaires de son débiteur situés dans un autre État membre de l'Union européenne.
+Conformément au règlement (UE) n° 655/2014 portant création d'une procédure d'ordonnance européenne de saisie conservatoire des comptes bancaires, tout créancier peut obtenir le gel rapide et transfrontalier des comptes bancaires de son débiteur situés dans un autre État membre de l'Union européenne. Le juge de l'exécution est la juridiction compétente pour délivrer l'ordonnance et connaître des recours prévus par ce règlement.
 
 ### Article 25 — Saisie-appréhension et délivrance forcée
 *Souverain · Restitution en nature*
@@ -139,7 +139,7 @@ Les sommes recouvrées sont reversées au créancier dans un délai maximal de q
 ### Article 27 — Procédure de paiement direct des pensions alimentaires
 *Souverain · Protection des familles*
 
-Dès le premier mois d'impayé d'une pension alimentaire fixée par titre exécutoire, le créancier obtient le prélèvement direct sur le salaire ou les comptes bancaires du débiteur sans frais avancés.
+Dès le premier mois d'impayé d'une pension alimentaire fixée par titre exécutoire, le créancier obtient le prélèvement direct sur le salaire ou les comptes bancaires du débiteur sans frais avancés, ceux-ci étant à la charge du débiteur.
 
 ## Livre III — Expulsions, astreintes & juge de l'exécution
 
@@ -149,9 +149,9 @@ Dès le premier mois d'impayé d'une pension alimentaire fixée par titre exécu
 Hors les cas d'occupation illicite sans droit ni titre de l'article 29, l'expulsion d'un immeuble ou d'un lieu habité ne peut être poursuivie qu'en vertu d'une décision de justice ou d'un procès-verbal de conciliation exécutoire et après signification d'un commandement de quitter les lieux.
 
 ### Article 29 — Expulsion en quarante-huit heures des occupants sans droit ni titre (squat)
-*Constitutionnel · Art. 17 DDHC — Zéro trêve pour les squatteurs*
+*Constitutionnel · Art. 17 DDHC ; CC 2023-853 DC — Zéro trêve pour les squatteurs*
 
-Les occupants entrés par manœuvre, menace, voie de fait ou contrainte, ou se maintenant sans droit ni titre après résiliation constatée pour fraude, sont évacués par la force publique dans un délai de quarante-huit heures sur décision du préfet ou du juge, en toute saison et sans aucune trêve hivernale.
+I. Lorsque le domicile d'autrui a été occupé par manœuvre, menace, voie de fait ou contrainte, le préfet, saisi par la personne dont le domicile est occupé, met en demeure les occupants de quitter les lieux dans un délai de vingt-quatre heures, après constat de l'occupation illicite par un officier de police judiciaire ; à défaut d'exécution, il procède à l'évacuation forcée dans les quarante-huit heures. Les occupants peuvent saisir le juge des référés pendant le délai de la mise en demeure ; ce recours est suspensif. II. Dans les autres cas d'occupation sans droit ni titre, l'expulsion est ordonnée par le juge selon l'article 28. III. Les occupants entrés par voie de fait ne bénéficient ni de la trêve hivernale ni des délais prévus à l'article 32.
 
 ### Article 30 — Expulsion pour impayés locatifs et trêve hivernale strictement ciblée
 *Souverain · Équilibre propriété / urgence sociale*
@@ -166,12 +166,12 @@ Les meubles laissés dans les lieux expulsés sont inventoriés et mis à dispos
 ### Article 32 — Suppression des délais de grâce abusifs
 *Souverain · Crédibilité des contrats*
 
-Le juge de l'exécution ne peut accorder de délai supplémentaire à une personne expulsée que pour une durée maximale de trois mois et à la double condition qu'elle règle l'indemnité d'occupation courante et justifie de démarches actives de relogement.
+Le juge de l'exécution ne peut accorder de délai supplémentaire à une personne expulsée que pour une durée maximale de trois mois et à la double condition qu'elle règle l'indemnité d'occupation courante et justifie de démarches actives de relogement. Le présent article ne fait pas obstacle à l'octroi des délais de paiement prévus par l'article 1343-5 du code civil.
 
 ### Article 33 — Astreinte et liquidation rapide
-*Souverain · Exécution des obligations de faire*
+*Souverain · Exécution des obligations de faire ; Contrôle de proportionnalité*
 
-Le juge de l'exécution connaît de la liquidation des astreintes et statue sous trente jours. L'astreinte définitive ne peut être modérée sauf preuve d'une cause étrangère.
+Le juge de l'exécution connaît de la liquidation des astreintes et statue sous trente jours. L'astreinte définitive ne peut être modérée, sauf cause étrangère ou disproportion manifeste entre son montant liquidé et l'enjeu du litige.
 
 ### Article 34 — Compétence exclusive du juge de l'exécution (JEX)
 *Souverain · Guichet judiciaire unique*
@@ -179,14 +179,14 @@ Le juge de l'exécution connaît de la liquidation des astreintes et statue sous
 Le juge de l'exécution connaît de manière exclusive des difficultés relatives aux titres exécutoires et des contestations qui s'élèvent à l'occasion de l'exécution forcée. Il ne peut ni modifier le dispositif de la décision servant de fondement aux poursuites ni en suspendre l'exécution.
 
 ### Article 35 — Procédure rapide devant le JEX (30 jours) sans effet suspensif dilatoire
-*Souverain · Anti-blocage*
+*Souverain · Anti-blocage ; Art. 16 DDHC*
 
-Le juge de l'exécution statue dans un délai maximal de trente jours. La saisine du JEX et l'appel de ses décisions n'ont pas d'effet suspensif, sauf sursis exceptionnel ordonné en présence de moyens sérieux d'annulation.
+Le juge de l'exécution statue dans un délai maximal de trente jours. La saisine du juge de l'exécution et l'appel de ses décisions n'ont pas d'effet suspensif ; le premier président peut ordonner le sursis à exécution en présence de moyens sérieux d'annulation ou de réformation, ou lorsque l'exécution risque d'entraîner des conséquences manifestement excessives.
 
 ### Article 36 — Sanction de l'organisation frauduleuse d'insolvabilité
 *Souverain · Protection des créanciers*
 
-Tout acte par lequel un débiteur dissimule ses actifs ou transfère ses biens à des proches en fraude des droits de ses créanciers est déclaré inopposable par le juge (action paulienne) et transmis au parquet pour poursuites pénales.
+Tout acte par lequel un débiteur dissimule ses actifs ou transfère ses biens à des proches en fraude des droits de ses créanciers est déclaré inopposable au créancier par le juge. Le juge peut aviser le ministère public des faits susceptibles de recevoir une qualification pénale.
 
 ### Article 37 — Médiation et échéancier amiable d'exécution
 *Souverain · Recouvrement pragmatique*
@@ -196,7 +196,7 @@ Tout acte par lequel un débiteur dissimule ses actifs ou transfère ses biens �
 ### Article 38 — Interdiction des violences et respect des heures légales
 *Constitutionnel · Inviolabilité du domicile*
 
-Aucune mesure d'exécution ne peut être pratiquée entre vingt et une heures et six heures ni les dimanches et jours fériés, sauf autorisation spéciale du juge en cas de nécessité impérieuse.
+Aucune mesure d'exécution ne peut être pratiquée entre vingt et une heures et six heures ni les dimanches et jours fériés, sauf autorisation spéciale du juge en cas de nécessité impérieuse. Cette restriction ne s'applique pas à l'évacuation prévue au I de l'article 29.
 
 ## Livre IV — Numérisation, open data & dispositions finales
 
@@ -206,9 +206,9 @@ Aucune mesure d'exécution ne peut être pratiquée entre vingt et une heures et
 Les actes d'exécution, saisies bancaires, mainlevées et états de répartition transitent par une plateforme numérique interopérable reliant commissaires de justice, banques, greffes et administrations.
 
 ### Article 40 — Exécution des titres européens et étrangers
-*UE · Libre circulation des titres UE*
+*UE · Règl. (UE) 1215/2012, 805/2004, 1896/2006, 861/2007, 4/2009*
 
-Les titres exécutoires européens, injonctions de payer européennes et décisions rendues dans un État membre de l'Union européenne sont exécutés en France dans les mêmes conditions exactes que les titres nationaux.
+Les décisions et actes exécutoires dans un autre État membre de l'Union européenne sont exécutés en France dans les mêmes conditions que les titres nationaux, sous réserve des motifs de refus, de suspension ou de limitation de l'exécution prévus par les règlements de l'Union applicables, notamment les règlements (UE) n° 1215/2012, (CE) n° 805/2004, (CE) n° 1896/2006, (CE) n° 861/2007 et (CE) n° 4/2009. Les titres d'États tiers sont exécutés après exequatur ou dans les conditions prévues par les conventions internationales.
 
 ### Article 41 — Open data des délais de concours de la force publique
 *Souverain · Redevabilité des préfectures*
@@ -223,14 +223,19 @@ Les publicités légales de ventes forcées et d'enchères s'effectuent exclusiv
 ### Article 43 — Transition des procédures d'exécution en cours
 *Souverain · Continuité juridique*
 
-Les mesures d'exécution forcée et saisies engagées antérieurement à l'entrée en vigueur du présent code se poursuivent conformément aux actes déjà accomplis, les nouveaux délais et règles d'indemnisation de l'article 5 s'appliquant immédiatement.
+Les mesures d'exécution forcée et saisies engagées antérieurement à l'entrée en vigueur du présent code se poursuivent conformément aux actes déjà accomplis. Les articles 4 et 5 s'appliquent aux seules réquisitions de la force publique formées après l'entrée en vigueur du présent code.
 
 ### Article 44 — Abrogation de l'ancien Code des procédures civiles d'exécution
 *Souverain · Abrogation intégrale (754 articles)*
 
 L'ancien Code des procédures civiles d'exécution, comprenant 754 articles, est abrogé à la date d'entrée en vigueur du présent code.
 
-### Article 45 — Entrée en vigueur et décret unique d'application
-*Souverain · Sobriété réglementaire*
+### Article 45 — Entrée en vigueur et décrets d'application
+*Souverain · Art. 37 Const.*
 
-Le présent code entre en vigueur six mois après sa promulgation. Ses modalités techniques relatives aux barèmes insaisissables et à la plateforme numérique sont fixées par un décret unique ne pouvant excéder trente articles.
+Le présent code entre en vigueur six mois après sa promulgation. Ses modalités d'application, notamment les barèmes de saisissabilité des rémunérations et le fonctionnement de la plateforme numérique, sont fixées par décret en Conseil d'État.
+
+### Article 46 — Articulation avec les autres codes
+*Constitutionnel · Sécurité juridique ; Cohérence C. com., C. conso., CCH*
+
+Le présent code s'applique sous réserve : 1° de l'arrêt ou de la suspension des poursuites individuelles prévus par le livre VI du code de commerce et par le livre VII du code de la consommation ; 2° des insaisissabilités prévues par d'autres textes, notamment l'article L. 526-1 du code de commerce ; 3° des dispositions du code de la construction et de l'habitation relatives à la prévention des expulsions. Les mesures d'exécution non régies par le présent code, notamment la saisie-revendication, la saisie des comptes joints et la distribution du prix, sont régies par voie réglementaire.

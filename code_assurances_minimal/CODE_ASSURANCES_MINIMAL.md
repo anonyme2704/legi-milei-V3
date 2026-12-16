@@ -1,7 +1,7 @@
-# Code des assurances minimal (V1.0 — 50 articles)
+# Code des assurances minimal (V2.0 — 52 articles)
 
 > **Avant (LEGI)** : `2,370` articles · `419,431` mots · `815` contraintes privées (`77,9 %`)  
-> **Après (Code minimal)** : **`50` articles** (`-97.89 %`) · **`2,384` mots** (`-99.43 %`)  
+> **Après (Code minimal)** : **`52` articles** (`-97.81 %`) · **`2,994` mots** (`-99.29 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `8` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté du contrat d'assurance
@@ -55,7 +55,7 @@ Les délais et modalités de déclaration et de règlement des sinistres sont li
 
 #### Article 8 — Clauses d'exclusion *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Toute clause d'exclusion de garantie est valable dès lors qu'elle est formulée en termes clairs, précis et lisibles dans le contrat remis au souscripteur, sans exigence typographique formelle sanctionnée par la nullité automatique.
+Toute clause d'exclusion de garantie est valable dès lors qu'elle est formulée en termes clairs, précis et lisibles dans le contrat remis au souscripteur. Elle est inopposable à l'assuré si elle est ambiguë ou si elle n'a pas été portée à sa connaissance avant la conclusion du contrat. Elle demeure soumise, dans les contrats conclus avec un consommateur, aux articles L. 212-1 et suivants du code de la consommation.
 
 - **Surtranspositions supprimées** : Fin du contentieux formaliste sur la police d'écriture des exclusions.
 
@@ -78,7 +78,7 @@ Dans les assurances de responsabilité rendues obligatoires par le Livre II, le 
 
 #### Article 11 — Liberté de choix de l'assurance emprunteur *(`ORDRE_PUBLIC_UE`)*
 
-Conformément à l'article 12, paragraphe 4, de la directive 2014/17/UE, lorsque le prêteur exige une assurance en garantie d'un crédit immobilier, il accepte tout contrat proposé par un autre assureur présentant un niveau de garantie équivalent, sans pouvoir modifier le taux d'intérêt du prêt ni facturer de frais de délégation.
+Lorsque le prêteur exige une assurance en garantie d'un crédit immobilier, il accepte, en application de l'article 12, paragraphe 4, de la directive 2014/17/UE, tout contrat d'un autre assureur présentant un niveau de garantie équivalent. Il ne peut, à ce titre, ni modifier le taux d'intérêt du prêt ni percevoir de frais.
 
 - **Plancher UE** : 32014L0017 (Directive 2014/17/UE, art. 12 § 4)
 - **Surtranspositions supprimées** : Principe clair et direct d'équivalence de garanties conforme au droit UE.
@@ -108,7 +108,7 @@ Les entreprises, associations et mutuelles peuvent librement souscrire des contr
 
 #### Article 15 — Principe de liberté de s'assurer et abrogation des obligations nationales *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Nul n'est tenu de souscrire un contrat d'assurance, hormis l'assurance responsabilité civile automobile exigée par le droit de l'Union européenne (article 16), l'assurance responsabilité décennale des constructeurs professionnels (article 21) et les assurances internationales maritimes ou aériennes (article 23). Toutes les autres obligations légales nationales d'assurance (notamment dommages-ouvrage pour les particuliers, assurance habitation locataire, assurance scolaire et obligations corporatistes non exigées par l'Union) sont abrogées.
+Nul n'est tenu de souscrire un contrat d'assurance, hormis l'assurance responsabilité civile automobile exigée par le droit de l'Union européenne (article 16), l'assurance responsabilité décennale des constructeurs professionnels (article 21) et les assurances internationales maritimes ou aériennes (article 23). Toutes les autres obligations légales nationales d'assurance (notamment dommages-ouvrage pour les particuliers, assurance habitation locataire, assurance scolaire et obligations corporatistes non exigées par l'Union) sont abrogées. Le présent article ne s'applique pas aux obligations d'assurance prévues par d'autres codes ou lois, notamment celles imposées aux professionnels de santé, ni à celles qui résultent du droit de l'Union européenne, y compris l'article 38.
 
 - **Surtranspositions supprimées** : Suppression d'environ 100 obligations d'assurance franco-françaises.
 
@@ -116,14 +116,16 @@ Nul n'est tenu de souscrire un contrat d'assurance, hormis l'assurance responsab
 
 1. Conformément aux articles 3 et 9 de la directive 2009/103/CE modifiée par la directive (UE) 2021/2118, tout véhicule automoteur mis en circulation en France fait l'objet d'une assurance couvrant la responsabilité civile pour les dommages corporels et matériels causés aux tiers.
 2. Les montants minimaux de couverture sont ceux fixés à l'article 9 de la directive précitée (6 450 000 euros par sinistre ou 1 300 000 euros par victime pour les dommages corporels, et 1 300 000 euros par sinistre pour les dommages matériels, révisés automatiquement selon les indices publiés par la Commission européenne).
+3. L'assurance couvre toute utilisation d'un véhicule conforme à sa fonction de moyen de transport au moment de l'accident, quels que soient le terrain et l'état de mouvement, au sens de l'article 1er, point 1 bis, de la directive 2009/103/CE. Elle couvre les dommages corporels des passagers, y compris le conducteur pour ses seuls ayants droit, ainsi que ceux des piétons, cyclistes et autres usagers non motorisés de la route, conformément à l'article 12 de ladite directive.
 
-- **Plancher UE** : 32009L0103 (Directive 2009/103/CE, art. 3 et 9) ; 32021L2118 (Directive (UE) 2021/2118)
+- **Plancher UE** : 32009L0103 (Directive 2009/103/CE, art. 1er, 3, 9 et 12) ; 32021L2118 (Directive (UE) 2021/2118)
 - **Surtranspositions supprimées** : Alignement strict sur le champ et les montants de la directive automobile.
 
 #### Article 17 — Relevé d'informations harmonisé et offre motivée sous 3 mois (Auto UE) *(`ORDRE_PUBLIC_UE`)*
 
 1. Conformément à l'article 16 de la directive 2009/103/CE modifié par la directive (UE) 2021/2118, l'assureur délivre à tout preneur, dans les quinze jours de sa demande, un relevé des sinistres des cinq dernières années au format harmonisé européen ; aucun assureur ne peut traiter ce relevé de manière discriminatoire selon l'État membre d'origine.
 2. L'assureur présente à la victime une offre d'indemnisation motivée dans un délai maximal de trois mois à compter de la demande lorsque la responsabilité n'est pas contestée et le dommage quantifié, conformément à l'article 22 de la directive précitée.
+3. Le paragraphe 2 s'applique à toute victime d'un accident de la circulation survenu en France. À défaut d'offre dans le délai, ou en cas d'offre manifestement insuffisante, le montant de l'indemnité allouée produit de plein droit intérêt au double du taux de l'intérêt légal. Ces intérêts courent de l'expiration du délai jusqu'au jour de l'offre ou du jugement devenu définitif.
 
 - **Plancher UE** : 32009L0103 (art. 16 et 22) ; 32021L2118
 - **Surtranspositions supprimées** : Format unique européen sans surcouche nationale.
@@ -153,11 +155,11 @@ Tout constructeur professionnel soumis à la responsabilité décennale prévue 
 
 - **Surtranspositions supprimées** : Maintien de la sécurité décennale pro et suppression de la dommages-ouvrage obligatoire particuliers.
 
-#### Article 22 — Fin des sur-taxes parafiscales sur les contrats d'assurance *(`ORDRE_PUBLIC_CONSTITUTION`)*
+#### Article 22 — Financement du fonds de garantie automobile *(`ORDRE_PUBLIC_CONSTITUTION`)*
 
-Les contributions et taxes parafiscales affectées à des fonds sectoriels prélevées sur les contrats d'assurance en dehors des organismes exigés par le droit de l'Union européenne (article 18) relèvent exclusivement de la loi de finances.
+L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. La loi en fixe l'assiette, le taux maximal et les modalités de recouvrement.
 
-- **Surtranspositions supprimées** : Transparence budgétaire et allègement des primes d'assurance.
+- **Surtranspositions supprimées** : Financement dédié au seul fonds de garantie exigé par l'Union.
 
 #### Article 23 — Assurances aériennes et maritimes *(`ORDRE_PUBLIC_UE`)*
 
@@ -276,9 +278,9 @@ Conformément à l'article 1er, paragraphe 3, de la directive (UE) 2016/97, le p
 
 #### Article 38 — Compétence, formation 15h et assurance RC professionnelle (plancher IDD) *(`ORDRE_PUBLIC_UE`)*
 
-Les distributeurs d'assurances satisfont aux conditions d'honorabilité, de connaissances appropriées, de formation professionnelle continue d'au moins quinze heures par an et d'assurance de responsabilité civile professionnelle aux montants minimaux fixés par l'article 10 de la directive (UE) 2016/97 (révisés par l'AEAPP), sans exigence supplémentaire.
+Les distributeurs d'assurances satisfont aux conditions d'honorabilité, de connaissances appropriées, de formation professionnelle continue d'au moins quinze heures par an et d'assurance de responsabilité civile professionnelle aux montants minimaux fixés par l'article 10 de la directive (UE) 2016/97 (révisés par l'AEAPP), sans exigence supplémentaire. Les intermédiaires qui encaissent des primes ou des sommes destinées aux clients justifient d'une garantie financière spéciale ou d'un cantonnement de ces fonds, conformément à l'article 10, paragraphe 6, de la directive (UE) 2016/97.
 
-- **Plancher UE** : 32016L0097 (art. 10 : 15 heures/an et RC professionnelle)
+- **Plancher UE** : 32016L0097 (art. 10 : 15 heures/an, RC professionnelle et garantie financière)
 - **Surtranspositions supprimées** : Plancher exact de 15h/an IDD sans formalisme national.
 
 #### Article 39 — Transparence et liberté des commissions *(`ORDRE_PUBLIC_UE`)*
@@ -320,21 +322,21 @@ Conformément à l'article 15 de la directive (UE) 2016/97, les consommateurs on
 
 ### Titre I — Fermeture, sanctions et abrogation
 
-#### Article 44 — Interprétation stricte et non-exercice des facultés de durcissement UE *(`ORDRE_PUBLIC_MINIMAL`)*
+#### Article 44 — Interprétation stricte et conformité européenne *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Les dispositions du présent code qui transposent un acte de l'Union européenne s'interprètent conformément à cet acte. Toute restriction nationale à la liberté contractuelle ou tarifaire en assurance est d'interprétation stricte, et les facultés de durcissement ouvertes par les directives mentionnées au présent code sont réputées non exercées.
+Les dispositions du présent code qui transposent un acte de l'Union européenne s'interprètent conformément à cet acte. Toute restriction nationale à la liberté contractuelle ou tarifaire en assurance est d'interprétation stricte.
 
 - **Surtranspositions supprimées** : Clause de fermeture empêchant la recréation prétorienne ou réglementaire de surtranspositions.
 
 #### Article 45 — Sécurité juridique et non-rétroactivité des contrats en cours *(`ORDRE_PUBLIC_CONSTITUTION`)*
 
-Les contrats d'assurance régulièrement conclus avant l'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales et par la loi sous l'empire de laquelle ils ont été conclus, sauf accord exprès des parties ou disposition d'ordre public d'origine européenne.
+Les contrats en cours à la date d'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales et par les dispositions législatives et réglementaires antérieures, qui leur restent applicables jusqu'à leur première échéance annuelle suivant cette date. Au-delà de cette échéance, la loi nouvelle s'applique. Les sinistres survenus avant l'échéance restent régis par la loi antérieure jusqu'à leur règlement définitif. Les prescriptions en cours sont régies par l'article 2222 du code civil.
 
 - **Surtranspositions supprimées** : Blindage constitutionnel contre toute atteinte rétroactive aux contrats en cours.
 
 #### Article 46 — Consentement à l'impôt et fin des taxes cachées sur les primes *(`ORDRE_PUBLIC_CONSTITUTION`)*
 
-Aucune taxe, surprime obligatoire ou contribution parafiscale ne peut être ajoutée aux primes d'assurance en dehors d'une loi de finances.
+Aucune imposition, surprime obligatoire ou contribution ne peut être perçue sur les primes d'assurance si elle n'a pas été établie par la loi, dans le respect de l'article 34 de la Constitution et des lois organiques relatives aux lois de finances et aux lois de financement de la sécurité sociale.
 
 - **Surtranspositions supprimées** : Fin des taxes parafiscales opaques sur les assurés.
 
@@ -346,7 +348,10 @@ Hors insuffisance de couverture du capital de solvabilité requis (article 27) o
 
 #### Article 48 — Sanctions proportionnées et dépénalisation *(`ORDRE_PUBLIC_UE`)*
 
-Les manquements aux obligations d'ordre public du présent code donnent lieu aux sanctions administratives effectives, proportionnées et dissuasives prévues par les directives 2009/138/CE et (UE) 2016/97, prononcées par l'autorité mentionnée à l'article 31. Les manquements purement formels sont dépénalisés.
+1. Les manquements aux obligations du présent code et des actes de l'Union qu'il mentionne sont sanctionnés par l'ACPR, après procédure contradictoire et sous réserve de l'article 47. Les sanctions possibles sont l'avertissement, le blâme, l'interdiction temporaire ou définitive d'exercer, le retrait d'agrément ou de l'immatriculation et une sanction pécuniaire.
+2. La sanction pécuniaire ne peut excéder : pour une personne morale, 5 000 000 euros ou 5 % du chiffre d'affaires annuel ; pour une personne physique, 700 000 euros ; ou, dans tous les cas, le double de l'avantage retiré du manquement, conformément à l'article 33 de la directive (UE) 2016/97.
+3. La sanction est proportionnée à la gravité du manquement. Elle est susceptible d'un recours de pleine juridiction devant le Conseil d'État.
+4. Les manquements purement formels ne sont pas pénalement sanctionnés.
 
 - **Plancher UE** : 32016L0097 (art. 33) ; 32009L0138 (art. 34)
 - **Surtranspositions supprimées** : Dépénalisation des manquements administratifs.
@@ -359,7 +364,22 @@ Aucune disposition transposant un acte de l'Union européenne non reprise au pr�
 
 #### Article 50 — Abrogation de l'ancien code des assurances et entrée en vigueur *(`ORDRE_PUBLIC_MINIMAL`)*
 
-1. À l'entrée en vigueur du présent code, l'ensemble des parties législative, réglementaire et d'arrêtés de l'ancien code des assurances (2 370 articles) est abrogé, sous réserve de l'article 49.
+1. À l'entrée en vigueur du présent code, l'ancien code des assurances est abrogé, sous réserve des articles 45, 49 et 51.
 2. Le présent code entre en vigueur douze mois après sa promulgation.
 
-- **Surtranspositions supprimées** : Abrogation intégrale de 2 370 articles au profit d'un code unifié de 50 articles.
+- **Surtranspositions supprimées** : Abrogation intégrale de 2 370 articles au profit d'un code unifié de 52 articles.
+
+#### Article 51 — Continuité inter-codes et organismes *(`ORDRE_PUBLIC_MINIMAL`)*
+
+1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Un décret en Conseil d'État publie la table de concordance avant l'entrée en vigueur du présent code.
+2. Le bureau central de tarification exerce la mission prévue à l'article 19. Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel.
+3. Les sommes dues au titre des contrats d'assurance sur la vie non réclamées sont, à l'issue d'un délai de dix ans à compter de la connaissance du décès, déposées à la Caisse des dépôts et consignations. Elles y sont tenues à la disposition des bénéficiaires pendant vingt ans.
+
+- **Surtranspositions supprimées** : Continuité opérationnelle sans rupture inter-codes.
+
+#### Article 52 — Contrats conclus à distance *(`ORDRE_PUBLIC_UE`)*
+
+Le consommateur qui conclut un contrat d'assurance à distance dispose d'un délai de renonciation de quatorze jours calendaires révolus, sans motif ni pénalité. Ce délai est de trente jours pour l'assurance sur la vie (article 10). Les informations précontractuelles lui sont fournies sur support durable, conformément à la directive 2002/65/CE, puis aux dispositions de la directive (UE) 2023/2673 à compter de leur date d'application.
+
+- **Plancher UE** : Directive 2002/65/CE ; Directive (UE) 2023/2673
+- **Surtranspositions supprimées** : Transposition stricte de la vente à distance de services financiers.

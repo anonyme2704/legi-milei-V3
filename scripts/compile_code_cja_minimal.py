@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du CJA minimal (V1.0 — 45 articles)."""
+"""Compilateur du CJA minimal (V2.0 — 47 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -37,14 +37,14 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
         tests.append({"name": name, "passed": True, "detail": detail})
     check("Art.1 & 2: indépendance PFRLR & séparation conseil/contentieux Conseil d'État", "indépendantes" in amap[1] and "examen consultatif" in amap[2], "PFRLR & CEDH")
     check("Art.10 & 11: Règl. 2023/2844 numérique/visio & open data 15j", "2023/2844" in amap[10] and "open data" in amap[11], "Socle UE Justice")
-    check("Art.13 à 16: délais 6m/60j, intérêt à agir strict & amende 50 000 € abusif", "soixante jours" in amap[13] and "50 000 euros" in amap[15], "Anti-dilatoire")
+    check("Art.13 à 16: délais 6m/60j, intérêt à agir strict & amende 10 000 € abusif", "soixante jours" in amap[13] and "10 000 euros" in amap[15], "Anti-dilatoire")
     check("Art.17 & 19: référé-liberté 48h & Dir. Recours 2007/66", "quarante-huit heures" in amap[17] and "2007/66/CE" in amap[19], "Recours efficaces")
     check("Art.23, 27 & 28: délai 30j défense, astreinte & paiement 30j", "acquiescé aux faits" in amap[23] and "astreinte" in amap[27] and "trente jours" in amap[28], "Égalité des armes")
     check("Art.31 & 44: remboursement avocat & abrogation 1 279 articles", "frais réels" in amap[31] and "1 279 articles" in amap[44], "Sécurité juridique")
     return tests
 
 def main() -> int:
-    n_expected = 45
+    n_expected = 47
     assert [a["num"] for a in ARTICLES] == list(range(1, n_expected + 1))
     amap = {a["num"]: a["texte"] for a in ARTICLES}
     broken, typos, edges, words, natures, enriched = [], [], 0, 0, Counter(), []
@@ -67,9 +67,9 @@ def main() -> int:
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 6) else "FAIL"
-    payload = {"title": "Code de justice administrative (CJA) minimal", "version": "V1.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    payload = {"title": "Code de justice administrative (CJA) minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_cja_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# CJA minimal (V1.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# CJA minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")

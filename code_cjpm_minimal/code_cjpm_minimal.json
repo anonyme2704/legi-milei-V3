@@ -1,18 +1,18 @@
 {
   "title": "Code de la justice pénale des mineurs minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 18:48",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 13:11",
   "before_after": {
     "old_articles": 471,
     "new_articles": 45,
     "articles_reduction_pct": 90.45,
     "old_words": 38310,
-    "new_words": 2166,
-    "words_reduction_pct": 94.35
+    "new_words": 2820,
+    "words_reduction_pct": 92.64
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 3,
+    "internal_edges": 7,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 4,
@@ -283,7 +283,7 @@
       "titre": "Seuil de discernement pénal à treize ans",
       "nature": "Souverain",
       "base": "Clarification du seuil de responsabilité pénale",
-      "texte": "Les mineurs de moins de treize ans sont présumés dépourvus de discernement pénal, sauf preuve contraire résultant de la compréhension manifeste de leurs actes. À compter de treize ans révolus, tout mineur est présumé capable de discernement et pénalement responsable de ses infractions.",
+      "texte": "Les mineurs de moins de treize ans sont présumés ne pas être capables de discernement. Cette présomption simple ne peut être renversée que par décision motivée du juge des enfants ou de la juridiction de jugement, au vu des éléments de l'enquête et du recueil de personnalité, la charge de la preuve incombant au ministère public. À compter de treize ans révolus, le mineur est présumé capable de discernement.",
       "titre_section": "Livre I — Principes, responsabilité pénale & juridictions spécialisées",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -291,10 +291,10 @@
     {
       "num": 3,
       "livre": "Livre I — Principes, responsabilité pénale & juridictions spécialisées",
-      "titre": "Mesures fermes applicables de dix à treize ans",
+      "titre": "Mesures éducatives applicables de dix à treize ans",
       "nature": "Souverain",
       "base": "Fin de l'angle mort judiciaire 10-13 ans",
-      "texte": "Lorsqu'un mineur âgé de dix à treize ans commet un crime, des violences graves, un trafic de stupéfiants ou des dégradations répétées, le juge des enfants peut prononcer immédiatement une mesure éducative judiciaire stricte comprenant placement en établissement fermé adapté, réparation obligatoire, interdiction de paraître et couvre-feu.",
+      "texte": "Le mineur âgé de dix à treize ans dont le discernement a été établi conformément à l'article 2 et qui a commis un crime, des violences ayant entraîné une incapacité totale de travail supérieure à huit jours, un trafic de stupéfiants ou des dégradations réitérées ne peut faire l'objet que de mesures éducatives. Le juge des enfants peut ordonner, par décision motivée au regard de la nécessité et de la proportionnalité, une mesure éducative judiciaire comportant réparation, interdiction de paraître ou interdiction d'aller et venir entre vingt-deux heures et six heures, pour une durée maximale d'un an, ou un placement en établissement éducatif non fermé pour une durée maximale de six mois renouvelable une fois. Aucune mesure privative de liberté ni placement en centre éducatif fermé ne peut être prononcé avant treize ans.",
       "titre_section": "Livre I — Principes, responsabilité pénale & juridictions spécialisées",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin de l'angle mort judiciaire 10-13 ans"
@@ -305,7 +305,7 @@
       "titre": "Principe d'atténuation de la peine et exceptions dès seize ans",
       "nature": "Constitutionnel",
       "base": "PFRLR CC 2002-461 DC — Fermeté encadrée",
-      "texte": "La responsabilité pénale des mineurs fait l'objet d'une atténuation en fonction de l'âge : la peine privative de liberté encourue est réduite de moitié pour les mineurs de treize à seize ans. Pour les mineurs de plus de seize ans, cette atténuation est écartée par principe dans les cas prévus à l'article 21, sous réserve de la faculté de rétablissement spécialement motivé par la juridiction.",
+      "texte": "La responsabilité pénale des mineurs fait l'objet d'une atténuation en fonction de l'âge : la peine privative de liberté encourue est réduite de moitié pour les mineurs de treize à seize ans. Pour les mineurs de plus de seize ans, cette atténuation est susceptible d'être écartée dans les conditions de l'article 21.",
       "titre_section": "Livre I — Principes, responsabilité pénale & juridictions spécialisées",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -316,7 +316,7 @@
       "titre": "Détermination de l'âge et fraude à la minorité",
       "nature": "Souverain",
       "base": "Lutte contre la fraude à la minorité",
-      "texte": "La minorité s'apprécie au jour des faits. En cas de doute sérieux sur l'âge d'une personne se déclarant mineure, le procureur ou le juge peut ordonner tout examen d'état civil, vérification biométrique européenne et expertise médicale encadrée. Le refus injustifié de coopérer est apprécié souverainement par le juge.",
+      "texte": "La minorité s'apprécie au jour des faits. En cas de doute sérieux sur l'âge d'une personne se déclarant mineure, le procureur ou le juge peut ordonner tout examen d'état civil et vérification biométrique européenne ; les examens radiologiques osseux ne peuvent être ordonnés qu'en l'absence de documents d'identité valables et lorsque l'âge allégué n'est pas vraisemblable, sur décision de l'autorité judiciaire et avec le consentement de l'intéressé, dans les conditions de l'article 388 du code civil. Leurs conclusions précisent la marge d'erreur et ne peuvent à elles seules établir la majorité ; le doute profite à l'intéressé. Le refus de s'y soumettre ne peut à lui seul fonder la majorité.",
       "titre_section": "Livre I — Principes, responsabilité pénale & juridictions spécialisées",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -340,7 +340,7 @@
       "titre": "Juridictions spécialisées pour les mineurs",
       "nature": "Constitutionnel",
       "base": "PFRLR CC 2002-461 DC — Spécialisation",
-      "texte": "Les mineurs sont jugés exclusivement par des juridictions spécialisées : le juge des enfants pour les contraventions de cinquième classe et les délits simples, le tribunal pour enfants pour les délits graves, la récidive et les crimes commis par les moins de seize ans, et la cour d'assises des mineurs pour les crimes commis par les mineurs de seize à dix-huit ans.",
+      "texte": "Les mineurs sont jugés exclusivement par des juridictions spécialisées : le juge des enfants pour les contraventions de cinquième classe et les délits simples, le tribunal pour enfants pour les délits graves, la récidive et les crimes commis par les moins de seize ans, et la cour d'assises des mineurs pour les crimes commis par les mineurs de seize à dix-huit ans. Le juge des enfants qui a renvoyé l'affaire devant le tribunal pour enfants ou instruit celle-ci ne peut présider cette juridiction.",
       "titre_section": "Livre I — Principes, responsabilité pénale & juridictions spécialisées",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -351,7 +351,7 @@
       "titre": "Composition du tribunal pour enfants et de la cour d'assises",
       "nature": "Souverain",
       "base": "Simplification organique",
-      "texte": "Le tribunal pour enfants est présidé par un juge des enfants assisté de deux assesseurs citoyens formés. La cour d'assises des mineurs comprend trois magistrats professionnels dont au moins deux juges des enfants et six jurés, ou statue en formation professionnelle spécialisée en matière de terrorisme et de narcotrafic organisé.",
+      "texte": "Le tribunal pour enfants est présidé par un juge des enfants assisté de deux assesseurs désignés dans les conditions des articles L. 251-3 et L. 251-4 du code de l'organisation judiciaire et récusables dans les conditions de l'article 668 du code de procédure pénale. La cour d'assises des mineurs comprend trois magistrats professionnels dont au moins deux juges des enfants et six jurés, ou statue sans jurés, dans les conditions de l'article 706-25 du code de procédure pénale, pour les crimes mentionnés aux articles 706-16 et 706-27 du code de procédure pénale.",
       "titre_section": "Livre I — Principes, responsabilité pénale & juridictions spécialisées",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -362,7 +362,7 @@
       "titre": "Publicité restreinte et protection de l'identité",
       "nature": "Constitutionnel",
       "base": "Protection du mineur — CEDH",
-      "texte": "Les audiences des juridictions pour mineurs se tiennent en publicité restreinte. La diffusion de l'identité ou de l'image d'un mineur poursuivi est interdite, sous réserve de la publication anonyme des condamnations définitives à des fins statistiques et de transparence judiciaire.",
+      "texte": "Les audiences des juridictions pour mineurs se tiennent en publicité restreinte. La diffusion de l'identité ou de l'image d'un mineur poursuivi est interdite. Seules des données agrégées, ne permettant aucune réidentification directe ou indirecte, peuvent être publiées.",
       "titre_section": "Livre I — Principes, responsabilité pénale & juridictions spécialisées",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -373,7 +373,7 @@
       "titre": "Articulation avec le Code pénal et la procédure pénale",
       "nature": "Souverain",
       "base": "Unité du bloc pénal",
-      "texte": "Sous réserve des règles propres fixées par le présent code, les dispositions du Code pénal minimal, du Code de procédure pénale minimal et du Code pénitentiaire minimal s'appliquent aux mineurs poursuivis ou condamnés.",
+      "texte": "Sous réserve des règles propres au présent code, le code pénal, le code de procédure pénale et le code pénitentiaire, dans leur rédaction en vigueur, s'appliquent aux mineurs. Les mesures d'assistance éducative demeurent régies par les articles 375 à 375-9 du code civil.",
       "titre_section": "Livre I — Principes, responsabilité pénale & juridictions spécialisées",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -384,7 +384,7 @@
       "titre": "Droit à l'information du mineur et des parents",
       "nature": "UE",
       "base": "Dir. (UE) 2016/800, art. 4 & 5",
-      "texte": "Conformément à la directive (UE) 2016/800, tout mineur suspecté ou poursuivi ainsi que le titulaire de la responsabilité parentale sont immédiatement informés, dans un langage simple et accessible, des faits reprochés, du droit au silence, du droit à l'assistance d'un avocat et des garanties procédurales applicables.",
+      "texte": "Conformément à la directive (UE) 2016/800, tout mineur suspecté ou poursuivi ainsi que le titulaire de la responsabilité parentale sont immédiatement informés, dans un langage simple et accessible, des faits reprochés, du droit au silence, du droit à l'assistance d'un avocat et des garanties procédurales applicables. Le mineur a le droit d'être accompagné du titulaire de la responsabilité parentale, ou à défaut d'un adulte approprié désigné par le juge, durant les audiences et, sauf intérêt contraire de l'enfant ou atteinte à la procédure, lors des auditions. Il comparaît en personne à son procès ; en cas d'absence, il bénéficie d'un nouveau procès conformément à l'article 379-4 du code de procédure pénale.",
       "titre_section": "Livre II — Enquête, garanties UE 2016/800 & jugement rapide",
       "sources_ue": [
         "Dir. (UE) 2016/800, art. 4 & 5"
@@ -410,7 +410,7 @@
       "titre": "Retenue et garde à vue du mineur",
       "nature": "UE",
       "base": "Dir. (UE) 2016/800, art. 4 à 9",
-      "texte": "Le mineur de treize ans et plus peut être placé en garde à vue pour vingt-quatre heures, renouvelable une fois sur autorisation du parquet pour les infractions punies d'au moins cinq ans d'emprisonnement. Conformément à la directive (UE) 2016/800, les auditions sont enregistrées par vidéo, un examen médical est assuré et le titulaire de la responsabilité parentale ainsi que l'avocat sont avisés sans délai.",
+      "texte": "Le mineur de treize ans et plus peut être placé en garde à vue pour vingt-quatre heures, renouvelable une fois sur autorisation du parquet pour les infractions punies d'au moins cinq ans d'emprisonnement. Conformément à la directive (UE) 2016/800, les auditions de tout mineur suspect, y compris hors garde à vue lorsque l'infraction est punie d'emprisonnement, font l'objet d'un enregistrement audiovisuel. Un examen médical est de droit et le titulaire de la responsabilité parentale ainsi que l'avocat sont avisés sans délai.",
       "titre_section": "Livre II — Enquête, garanties UE 2016/800 & jugement rapide",
       "sources_ue": [
         "Dir. (UE) 2016/800, art. 4 à 9"
@@ -420,10 +420,10 @@
     {
       "num": 14,
       "livre": "Livre II — Enquête, garanties UE 2016/800 & jugement rapide",
-      "titre": "Recueil de personnalité et contrôle de la privation de liberté",
+      "titre": "Évaluation individuelle et contrôle de la privation de liberté",
       "nature": "UE",
       "base": "Dir. (UE) 2016/800, art. 7, 10 & 11",
-      "texte": "Avant tout jugement, un recueil rapide de renseignements socio-éducatifs évalue la situation familiale, scolaire et personnelle du mineur. Conformément à la directive (UE) 2016/800, toute privation de liberté avant jugement est décidée par un juge pour la durée strictement nécessaire et réexaminée périodiquement.",
+      "texte": "Avant l'engagement des poursuites devant la juridiction de jugement, et au plus tard avant le prononcé de la sanction, le mineur fait l'objet d'une évaluation individuelle de sa situation familiale, scolaire, sanitaire et personnelle, actualisée en cas de changement significatif. Conformément à la directive (UE) 2016/800, toute privation de liberté avant jugement est une mesure de dernier recours, décidée par un juge pour la durée la plus brève possible et réexaminée d'office au moins tous les mois.",
       "titre_section": "Livre II — Enquête, garanties UE 2016/800 & jugement rapide",
       "sources_ue": [
         "Dir. (UE) 2016/800, art. 7, 10 & 11"
@@ -436,7 +436,7 @@
       "titre": "Contrôle judiciaire strict et couvre-feu immédiat",
       "nature": "Souverain",
       "base": "Neutralisation préventive",
-      "texte": "Dès la mise en cause, le juge peut placer le mineur sous contrôle judiciaire strict comportant interdiction de sortie nocturne entre vingt et une heures et six heures, interdiction de paraître sur le lieu des faits ou dans un quartier désigné, obligation de scolarité ou de formation, et placement immédiat en centre éducatif fermé en cas de manquement.",
+      "texte": "Dès la mise en cause, le juge peut placer le mineur sous contrôle judiciaire strict comportant interdiction de sortie nocturne entre vingt et une heures et six heures, interdiction de paraître sur le lieu des faits ou dans un quartier désigné, obligation de scolarité ou de formation. En cas de manquement, le juge des enfants ou le juge des libertés et de la détention, saisi sans délai, peut, après débat contradictoire en présence de l'avocat, ordonner le placement en centre éducatif fermé du mineur d'au moins treize ans pour une durée de six mois au plus, renouvelable une fois par décision motivée.",
       "titre_section": "Livre II — Enquête, garanties UE 2016/800 & jugement rapide",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -447,7 +447,7 @@
       "titre": "Réponse pénale immédiate sous quinze à trente jours",
       "nature": "Souverain",
       "base": "Fin de la lenteur et des dossiers empilés",
-      "texte": "Tout mineur interpellé pour un délit est convoqué devant le juge des enfants ou le tribunal pour enfants dans un délai maximal de trente jours, ramené à quinze jours en cas de flagrance ou de récidive. Aucun mineur ne peut faire l'objet de plus de deux rappels à la loi ou alternatives sans poursuite judiciaire.",
+      "texte": "Tout mineur interpellé pour un délit est convoqué devant le juge des enfants ou le tribunal pour enfants dans un délai maximal de trente jours, ramené à quinze jours en cas de flagrance ou de récidive. Aucun mineur ne peut faire l'objet de plus de deux rappels à la loi ou alternatives sans poursuite judiciaire. Le dépassement de ces délais n'entache pas la régularité de la procédure.",
       "titre_section": "Livre II — Enquête, garanties UE 2016/800 & jugement rapide",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin de la lenteur et des dossiers empilés"
@@ -480,7 +480,7 @@
       "titre": "Nullités procédurales subordonnées à un grief prouvé",
       "nature": "Souverain",
       "base": "Circonscription stricte des vices de forme",
-      "texte": "Hors la violation des garanties essentielles de la directive (UE) 2016/800 relatives à l'assistance de l'avocat, à l'information des droits et à la séparation des adultes, aucune nullité de procédure ne peut être prononcée si l'irrégularité n'a pas porté une atteinte concrète et démontrée aux droits de la défense du mineur.",
+      "texte": "Hors la violation des garanties essentielles de la directive (UE) 2016/800 relatives à l'assistance de l'avocat, à l'information des droits, à l'avis au titulaire de la responsabilité parentale, à l'examen médical, à l'enregistrement audiovisuel, à l'évaluation individuelle et à la séparation des adultes, aucune nullité de procédure ne peut être prononcée si l'irrégularité n'a pas porté une atteinte concrète et démontrée aux droits de la défense du mineur.",
       "titre_section": "Livre II — Enquête, garanties UE 2016/800 & jugement rapide",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -499,10 +499,10 @@
     {
       "num": 21,
       "livre": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
-      "titre": "Écartement par principe de l'excuse de minorité dès seize ans",
+      "titre": "Écartement de l'excuse de minorité dès seize ans",
       "nature": "Constitutionnel",
       "base": "Fermeté constitutionnelle (CC 2002-461 DC)",
-      "texte": "Pour tout mineur âgé de plus de seize ans coupable d'un crime, de violences graves, de participation à un gang ou au narcotrafic, de port d'arme, ou d'un délit commis en état de récidive légale, l'atténuation de peine liée à la minorité est écartée par principe. La juridiction peut toutefois la rétablir par décision spécialement motivée tenant compte de la personnalité du mineur et des circonstances de l'infraction.",
+      "texte": "Pour le mineur âgé de seize ans révolus au moment des faits, la juridiction peut, par décision spécialement motivée au regard des circonstances de l'infraction, de la personnalité du mineur et de sa situation, écarter l'atténuation de peine lorsqu'il est déclaré coupable d'un crime, d'une atteinte volontaire à l'intégrité physique punie d'au moins cinq ans d'emprisonnement, d'un délit commis en bande organisée ou relevant des articles 222-34 à 222-39 du code pénal, d'un port d'arme de catégorie A ou B, ou d'un délit commis en état de récidive légale. Le tribunal pour enfants statue en formation collégiale.",
       "titre_section": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -510,10 +510,10 @@
     {
       "num": 22,
       "livre": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
-      "titre": "Peines planchers graduées en cas de récidive des mineurs de seize ans et plus",
+      "titre": "Peines minimales en cas de récidive des mineurs de seize ans et plus",
       "nature": "Constitutionnel",
       "base": "CC 2007-554 DC — Individualisation préservée",
-      "texte": "Lorsqu'un mineur de plus de seize ans commet en état de récidive un crime ou un délit grave de violence, d'arme ou de stupéfiants, la juridiction prononce une peine ferme au moins égale au tiers du maximum applicable, sauf décision spécialement motivée en considération des garanties exceptionnelles d'insertion ou de rééducation.",
+      "texte": "Lorsqu'un mineur âgé de seize ans révolus commet, en état de récidive légale, un crime ou l'un des délits mentionnés à l'article 21, la peine d'emprisonnement ne peut être inférieure au tiers de la peine encourue après application, le cas échéant, de l'atténuation. La juridiction peut prononcer une peine inférieure ou une peine autre que l'emprisonnement par décision spécialement motivée en considération des circonstances de l'infraction, de la personnalité de l'auteur ou des garanties d'insertion ou de réinsertion qu'il présente.",
       "titre_section": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -535,7 +535,7 @@
       "titre": "Détention provisoire encadrée des mineurs",
       "nature": "UE",
       "base": "Dir. (UE) 2016/800, art. 10 & 11",
-      "texte": "Conformément à la directive (UE) 2016/800, la privation de liberté provisoire d'un mineur est ordonnée par le juge des libertés et de la détention lorsque le contrôle judiciaire ou le placement en centre éducatif fermé est insuffisant ou a été violé, pour les crimes dès treize ans et pour les délits punis d'au moins trois ans d'emprisonnement dès seize ans.",
+      "texte": "Conformément à la directive (UE) 2016/800, la privation de liberté provisoire d'un mineur est ordonnée par le juge des libertés et de la détention lorsque le contrôle judiciaire ou le placement en centre éducatif fermé est insuffisant ou a été violé, pour les crimes dès treize ans et pour les délits punis d'au moins trois ans d'emprisonnement dès seize ans. Elle ne peut excéder six mois en matière délictuelle et un an en matière criminelle, prolongeable une fois pour une même durée par décision motivée.",
       "titre_section": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
       "sources_ue": [
         "Dir. (UE) 2016/800, art. 10 & 11"
@@ -569,10 +569,10 @@
     {
       "num": 27,
       "livre": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
-      "titre": "Révocation immédiate du CEF en cas de fugue ou de violence",
+      "titre": "Manquements en centre éducatif fermé",
       "nature": "Souverain",
       "base": "Crédibilité du placement fermé",
-      "texte": "Toute fugue, violence contre le personnel ou violation grave du règlement d'un centre éducatif fermé entraîne la saisine immédiate du juge et la révocation de plein droit du placement au profit de la détention provisoire ou de l'exécution ferme de la peine d'emprisonnement.",
+      "texte": "Toute fugue, violence contre le personnel ou violation grave du règlement d'un centre éducatif fermé entraîne la saisine immédiate du juge, qui peut, après débat contradictoire en présence de l'avocat et par décision motivée au regard de la gravité du manquement, révoquer le placement et ordonner, dans les conditions de l'article 24, la détention provisoire ou la mise à exécution de l'emprisonnement.",
       "titre_section": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -580,10 +580,10 @@
     {
       "num": 28,
       "livre": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
-      "titre": "Exécution immédiate des peines fermes pour mineurs récidivistes",
+      "titre": "Mandat de dépôt pour les mineurs de seize ans révolus",
       "nature": "Souverain",
       "base": "Mandat de dépôt effectif",
-      "texte": "Lorsque le tribunal pour enfants prononce une peine d'emprisonnement ferme à l'encontre d'un mineur de seize ans ou plus en état de récidive ou pour des faits de violences graves ou de narcotrafic, le mandat de dépôt est décerné à l'audience sauf décision contraire spécialement motivée.",
+      "texte": "Lorsque le tribunal pour enfants prononce une peine d'emprisonnement ferme d'au moins un an à l'encontre d'un mineur âgé de seize ans révolus, en état de récidive légale ou pour violences graves ou trafic de stupéfiants, il peut, par décision spécialement motivée au regard de la nécessité de l'incarcération, décerner mandat de dépôt à l'audience.",
       "titre_section": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -594,7 +594,7 @@
       "titre": "Responsabilité civile solidaire et recouvrement contre les parents",
       "nature": "Souverain",
       "base": "Indemnisation effective des victimes",
-      "texte": "Les père et mère exerçant l'autorité parentale sont civilement et solidairement responsables de la réparation intégrale des dommages matériels et corporels causés par leur enfant mineur. Le recouvrement au profit des victimes et des collectivités publiques s'effectue par voie directe, y compris par retenue sur revenus dans les limites saisissables.",
+      "texte": "Les père et mère exerçant l'autorité parentale sont tenus in solidum, dans les conditions de l'article 1242 du code civil, à la réparation intégrale du dommage causé par leur enfant mineur. Le recouvrement s'effectue sur titre exécutoire, y compris par saisie des rémunérations dans les conditions des articles L. 3252-1 et suivants du code du travail.",
       "titre_section": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -616,7 +616,7 @@
       "titre": "Mise sous tutelle ou suspension ciblée des allocations familiales",
       "nature": "Souverain",
       "base": "Responsabilisation financière encadrée",
-      "texte": "En cas de carence éducative grave constatée conformément à l'article 30, le juge des enfants ordonne la mise sous tutelle des prestations familiales au profit d'un tiers chargé de l'intérêt exclusif de l'enfant ou, en cas d'obstruction persistante des parents, la suspension ciblée de la part correspondant à l'enfant concerné jusqu'au rétablissement effectif du suivi.",
+      "texte": "En cas de carence constatée conformément à l'article 30, le juge des enfants peut ordonner la mesure judiciaire d'aide à la gestion du budget familial prévue à l'article 375-9-1 du code civil et à l'article L. 552-6 du code de la sécurité sociale. La suspension ciblée de la part des prestations familiales afférente à l'enfant ne peut être ordonnée qu'après mise en demeure restée sans effet, pour une durée de six mois au plus, par décision motivée au regard de l'intérêt de l'enfant et des ressources du foyer.",
       "titre_section": "Livre III — Sanctions fermes, CEF, détention & responsabilité parentale",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -684,7 +684,7 @@
       "titre": "Casier judiciaire des mineurs et prise en compte de la récidive",
       "nature": "Souverain",
       "base": "Fin de l'effacement automatique des crimes",
-      "texte": "Les condamnations prononcées contre un mineur sont inscrites au bulletin numéro un du casier judiciaire. Les condamnations pour crime ou délit grave commis après seize ans demeurent prises en compte pour la caractérisation de la récidive à la majorité et ne font l'objet d'aucun effacement automatique.",
+      "texte": "Les condamnations prononcées contre un mineur sont inscrites au bulletin n° 1. Celles prononcées pour un crime ou l'un des délits mentionnés à l'article 21, commis après seize ans révolus, demeurent prises en compte pour la récidive pendant le délai de droit commun. Toute autre condamnation est effacée à l'expiration d'un délai de trois ans sans nouvelle condamnation. La réhabilitation et l'effacement sur décision de la juridiction demeurent régis par le code de procédure pénale.",
       "titre_section": "Livre IV — Suivi, casier, gouvernance & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin de l'effacement automatique des crimes"
@@ -717,7 +717,7 @@
       "titre": "Ouverture de la gestion des centres éducatifs fermés",
       "nature": "Souverain",
       "base": "Capacité d'accueil rapide",
-      "texte": "L'État peut confier la construction et la gestion matérielle et éducative de centres éducatifs fermés à des opérateurs publics, associatifs ou privés agréés et contrôlés annuellement, soumis à des objectifs mesurables de discipline, de scolarisation et de non-récidive.",
+      "texte": "L'État peut confier la construction et la gestion matérielle et éducative de centres éducatifs fermés à des opérateurs publics, associatifs ou privés agréés et contrôlés annuellement, soumis à des objectifs mesurables de discipline, de scolarisation et de non-récidive. Les missions de garde, de contrainte, d'usage de la force et de discipline demeurent exercées sous l'autorité et le contrôle des agents de l'État.",
       "titre_section": "Livre IV — Suivi, casier, gouvernance & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -728,7 +728,7 @@
       "titre": "Open data judiciaire de la délinquance des mineurs",
       "nature": "Souverain",
       "base": "Transparence démocratique",
-      "texte": "Le ministère de la justice publie chaque année en données ouvertes anonymisées, par ressort de tribunal, le délai moyen entre l'interpellation et le jugement des mineurs, le taux d'exécution effective des peines, le taux d'occupation des centres éducatifs fermés et le taux de récidive à deux ans.",
+      "texte": "Le ministère de la justice publie chaque année en données ouvertes anonymisées, par ressort de tribunal, le délai moyen entre l'interpellation et le jugement des mineurs, le taux d'exécution effective des peines, le taux d'occupation des centres éducatifs fermés et le taux de récidive à deux ans. Toute donnée portant sur un effectif inférieur à dix mineurs est occultée.",
       "titre_section": "Livre IV — Suivi, casier, gouvernance & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -772,7 +772,7 @@
       "titre": "Entrée en vigueur et décret unique d'application",
       "nature": "Souverain",
       "base": "Simplicité réglementaire",
-      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Ses modalités d'application matérielles sont fixées par un décret en Conseil d'État unique et concis, ne pouvant excéder quarante articles.",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Ses modalités d'application sont fixées par décret en Conseil d'État. Une ordonnance prise sur le fondement de l'article 38 de la Constitution dans un délai de quatre mois assure la coordination des dispositions législatives et la table de concordance.",
       "titre_section": "Livre IV — Suivi, casier, gouvernance & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

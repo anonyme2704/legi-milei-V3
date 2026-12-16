@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code monétaire et financier (COMOFI) minimal (V1.0 — 60 articles) ».
+Compilateur du « Code monétaire et financier (COMOFI) minimal (V2.0 — 62 articles) ».
 Remplace les 5 171 articles (909 380 mots) du COMOFI en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
 6 actes CELLAR téléchargés, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
@@ -65,23 +65,23 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
             raise AssertionError(f"ECHEC [{name}] : {detail}")
         tests.append({"name": name, "passed": True, "detail": detail})
 
-    check("Art.2 & 12: espèces libres jusqu'à 10 000 € (AMLR) & protection du cash", "10 000 euros" in amap[2] and "1 000 euros" in amap[2] and "euro numérique" in amap[12], "Règl. 2024/1624 + Art. 2 & 17 DDHC")
+    check("Art.2 & 12: espèces libres jusqu'à 10 000 € (AMLR) & protection du cash", "10 000 euros" in amap[2] and "1 000 euros" in amap[2] and "cours légal" in amap[12], "Règl. 2024/1624 + Art. 2 & 17 DDHC")
     check("Art.3 à 5: DSP2 open banking, initiation paiement & authentification forte", "2015/2366" in amap[3] and "initiation de paiement" in amap[4] and "authentification forte" in amap[5], "Dir. DSP2")
     check("Art.7 & 8: droit au compte 24h & interdiction débancarisation idéologique", "2014/92/UE" in amap[7] and "opinions politiques" in amap[8], "Dir. 2014/92 + Art. 4 & 11 DDHC")
     check("Art.13 & 14: CRD/CRR & garantie des dépôts 100 000 € en 7 jours ouvrables", "2013/36/UE" in amap[13] and "100 000 euros" in amap[14] and "sept jours ouvrables" in amap[14], "CRD + DGSD")
-    check("Art.16 à 18: fin monopole crédit pro, fin taux d'usure & fin normes HCSF", "dette privée" in amap[16] and "taux d'usure" in amap[17] and "35 %" in amap[18], "Déblocage crédit PME/immo")
+    check("Art.16 à 18: fin monopole crédit pro, TAEG/CCD2 & fin normes HCSF", "dette privée" in amap[16] and "TAEG" in amap[17] and "Haut Conseil" in amap[18], "Déblocage crédit PME/immo")
     check("Art.19 & 20: fin centralisation Livret A CDC & fin associations IOBSP/CIF", "Livret A" in amap[19] and "ORIAS" in amap[20], "Concurrence épargne & courtiers")
     check("Art.25: MiFID II & MiFIR sans surcouche", "2014/65/UE" in amap[25] and "meilleure exécution" in amap[25], "MiFID II")
     check("Art.29 & 30: MiCA crypto, fin PSAN renforcé & garantie self-custody/DeFi", "2023/1114" in amap[29] and "PSAN" in amap[29] and "self-custody" in amap[30], "Règl. MiCA + Art. 17 DDHC")
     check("Art.31: abrogation taxe française transactions financières (TTF)", "taxe sur les transactions financières" in amap[31], "Compétitivité place de Paris")
-    check("Art.37 à 39: AMLR 2024/1624, secret bancaire & contrôle juge gel 48h", "2024/1624" in amap[37] and "TRACFIN" in amap[37] and "quarante-huit heures" in amap[39], "AMLR + Art. 2, 16, 17 DDHC")
+    check("Art.37 à 39: AMLR 2024/1624, secret bancaire & référé-liberté gel", "2024/1624" in amap[37] and "TRACFIN" in amap[37] and "référé-liberté" in amap[39], "AMLR + Art. 2, 16, 17 DDHC")
     check("Art.48, 49 & 52: ACPR/AMF recentrées, rescrit 30j & contributions aux coûts réels", "ACPR" in amap[48] and "trente jours" in amap[49] and "loi de finances" in amap[52], "Art. 14 DDHC & Art. 34 Const.")
-    check("Art.56 & 59: non-rétroactivité & abrogation des 5 171 articles du COMOFI", "stipulations initiales" in amap[56] and "5 171 articles" in amap[59], "Art. 4, 16, 17 DDHC")
+    check("Art.56 & 59: non-rétroactivité & abrogation coordonnée du COMOFI", "stipulations initiales" in amap[56] and "article 62" in amap[59], "Art. 4, 16, 17 DDHC")
     return tests
 
 
 def main() -> int:
-    n_expected = 60
+    n_expected = 62
     nums = [a["num"] for a in ARTICLES]
     assert nums == list(range(1, n_expected + 1)), f"Attendu 1..{n_expected}, obtenu {len(nums)}"
     amap = {a["num"]: a["texte"] for a in ARTICLES}
@@ -132,7 +132,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code monétaire et financier minimal (V1.0 — 60 articles)",
+        "title": "Code monétaire et financier minimal (V2.0 — 62 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -168,7 +168,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code monétaire et financier (COMOFI) minimal (V1.0 — 60 articles)",
+        "# Code monétaire et financier (COMOFI) minimal (V2.0 — 62 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -184,7 +184,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION COMOFI MINIMAL (V1.0) ========")
+    print("\n======== COMPILATION COMOFI MINIMAL (V2.0) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

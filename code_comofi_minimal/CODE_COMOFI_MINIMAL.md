@@ -1,7 +1,7 @@
-# Code monétaire et financier (COMOFI) minimal (V1.0 — 60 articles)
+# Code monétaire et financier (COMOFI) minimal (V2.0 — 62 articles)
 
 > **Avant (LEGI)** : `5,171` articles · `909,380` mots  
-> **Après (Code minimal)** : **`60` articles** (`-98.84 %`) · **`2,327` mots** (`-99.74 %`)  
+> **Après (Code minimal)** : **`62` articles** (`-98.8 %`) · **`2,943` mots** (`-99.68 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -73,11 +73,11 @@ L'émission et l'acceptation des chèques et effets de commerce relèvent du dro
 
 - **Base** : Dépénalisation des incidents de paiement de bonne foi
 
-### Article 12 — Monnaies numériques de banque centrale : garantie du libre usage des espèces *(`Constitution`)*
+### Article 12 — Cours légal et garantie du libre usage des espèces *(`Constitution`)*
 
-L'éventuelle émission d'un euro numérique par la Banque centrale européenne ne peut jamais être rendue obligatoire, ni remplacer le cours légal des billets et pièces en euros, ni comporter de programmabilité restreignant la liberté d'achat des citoyens.
+Les billets et pièces en euros ont cours légal conformément à l'article 128 du traité sur le fonctionnement de l'Union européenne et au règlement (CE) n° 974/98. Nul ne peut être contraint par la loi ou le règlement national d'utiliser un moyen de paiement numérique. Tout professionnel vendant des biens ou services à des consommateurs accepte le paiement en espèces dans la limite de l'article 2, sauf motif légitime tiré de la sécurité.
 
-- **Base** : Art. 2 & 17 DDHC (vie privée et liberté monétaire)
+- **Base** : Art. 128 TFUE ; Règl. (CE) n° 974/98 ; Art. 2 & 17 DDHC
 
 ## Livre II — Banques, crédit libre et fin des monopoles d'épargne
 
@@ -105,17 +105,17 @@ Le monopole bancaire porte exclusivement sur la réception de dépôts remboursa
 
 - **Base** : Financement de l'économie réelle ; Ouverture au crédit privé et prêts inter-entreprises
 
-### Article 17 — Abrogation du taux d'usure administratif rigide *(`Souplesse libérale`)*
+### Article 17 — Liberté des taux d'intérêt et encadrement du crédit à la consommation (CCD2) *(`UE + Souplesse`)*
 
-Le plafonnement administratif trimestriel des taux d'intérêt (taux d'usure) est abrogé. Les taux d'intérêt sont librement convenus par contrat sous réserve de l'indication claire du taux annuel effectif global (TAEG) et du contrôle judiciaire de l'abus de faiblesse ou du taux manifestement abusif.
+I. — Les taux d'intérêt sont librement convenus, sous réserve de l'indication du TAEG et du contrôle judiciaire de l'abus de faiblesse et du taux manifestement abusif. II. — Pour les contrats relevant de la directive (UE) 2023/2225, le TAEG ne peut excéder de plus d'un tiers le taux effectif moyen pratiqué au trimestre précédent pour la même catégorie de crédit, publié par la Banque de France. Les perceptions excessives s'imputent sur le capital restant dû ou sont restituées avec intérêts au taux légal. III. — Le plafonnement prévu au II ne s'applique ni aux crédits aux personnes morales ou aux professionnels, ni aux crédits immobiliers.
 
-- **Base** : Art. 4 DDHC ; Déblocage du crédit immobilier et PME
+- **Base** : Dir. (UE) 2023/2225 (CCD2) ; Art. 4 DDHC
 
-### Article 18 — Suppression des normes contraignantes HCSF sur le crédit immobilier *(`Souplesse libérale`)*
+### Article 18 — Suppression des normes HCSF sur le crédit immobilier et autorité macroprudentielle UE *(`UE + Souplesse`)*
 
-Les décisions contraignantes du Haut Conseil de stabilité financière plafonnant le taux d'effort à 35 % et la durée des crédits immobiliers à vingt-cinq ans sont abrogées. Chaque établissement apprécie librement la solvabilité de ses emprunteurs sous le contrôle prudentiel du règlement (UE) n° 575/2013.
+Les décisions du Haut Conseil de stabilité financière plafonnant le taux d'effort et la durée des crédits immobiliers sont abrogées. Le Haut Conseil demeure l'autorité macroprudentielle désignée au sens de l'article 136 de la directive 2013/36/UE, de l'article 458 du règlement (UE) n° 575/2013 et de la recommandation CERS/2011/3. Il peut adopter, par décision motivée, temporaire, proportionnée et révisée au moins annuellement, les seules mesures prévues par ces actes.
 
-- **Base** : Responsabilité prudentielle des banques ; Accès au crédit des primo-accédants
+- **Base** : Art. 136 dir. 2013/36/UE ; Art. 458 règl. (UE) n° 575/2013 ; Rec. CERS/2011/3
 
 ### Article 19 — Fin du monopole de centralisation du Livret A à la Caisse des Dépôts *(`Souplesse libérale`)*
 
@@ -241,21 +241,21 @@ Les données bancaires et patrimoniales sont couvertes par le secret professionn
 
 - **Base** : Art. 2 & 16 DDHC ; CJUE registre bénéficiaires effectifs (C-37/20)
 
-### Article 39 — Encadrement judiciaire strict du gel administratif des avoirs *(`Constitution`)*
+### Article 39 — Encadrement du gel des avoirs *(`Constitution + UE`)*
 
-Tout gel d'avoirs prononcé au titre des sanctions internationales ou de la lutte contre le financement du terrorisme est motivé, notifié à l'intéressé et soumis dans les quarante-huit heures au contrôle effectif du juge des référés, avec maintien d'un solde nécessaire aux besoins courants de la vie et aux frais de défense.
+I. — Les gels résultant d'actes de l'Union adoptés sur le fondement de l'article 215 du traité sur le fonctionnement de l'Union européenne s'appliquent directement. Les dérogations humanitaires et pour besoins essentiels sont accordées par l'autorité nationale compétente dans les conditions prévues par ces actes. II. — Toute mesure nationale de gel est motivée et notifiée, sauf si la notification compromet l'objectif de la mesure ; elle l'est alors dans les plus brefs délais. Elle est prise pour six mois au plus, renouvelables, et peut faire l'objet d'un référé-liberté devant le juge administratif. Elle préserve les sommes nécessaires aux besoins courants et aux frais de défense.
 
-- **Base** : Art. 16 & 17 DDHC (propriété et recours effectif)
+- **Base** : Art. 215 TFUE ; Art. 16 & 17 DDHC
 
-### Article 40 — Vigilance proportionnée et fin des blocages bancaires abusifs sur opérations licites *(`Souplesse libérale`)*
+### Article 40 — Vigilance proportionnée et fin des blocages bancaires abusifs *(`Souplesse libérale`)*
 
-Les obligations de vigilance LCB-FT ne peuvent justifier le blocage prolongé de fonds licites au-delà de cinq jours ouvrables sans opposition formelle de TRACFIN ou décision judiciaire.
+Hors suspension décidée par TRACFIN en application du droit de l'Union, mesure de gel ou décision judiciaire, un établissement ne peut retenir des fonds au-delà de cinq jours ouvrables au seul titre de ses obligations de vigilance.
 
 - **Base** : Approche par les risques AMLR ; Protection des PME et particuliers
 
 ### Article 41 — Liberté des investissements étrangers hors défense et sécurité nationale *(`UE + Souplesse`)*
 
-Les relations financières entre la France et l'étranger sont libres. Le filtrage préalable des investissements directs étrangers est strictement limité aux seules activités relevant de la défense nationale, de la sécurité publique, du nucléaire civil et des infrastructures critiques au sens du règlement (UE) 2019/452, avec instruction en trente jours et silence vaut accord.
+Les relations financières entre la France et l'étranger sont libres. Le filtrage préalable porte sur les secteurs et facteurs mentionnés à l'article 4 du règlement (UE) 2019/452. L'instruction s'achève dans un délai de trente jours, suspendu pendant la mise en œuvre du mécanisme de coopération prévu aux articles 6 et 7 dudit règlement. À l'expiration de ce délai, le silence vaut accord.
 
 - **Base** : Règlement (UE) 2019/452 (Filtrage IDE) ; Art. 63 TFUE
 
@@ -279,7 +279,7 @@ La contrefaçon de monnaie, la fraude informatique aux moyens de paiement et le 
 
 ### Article 45 — Responsabilité proportionnée des prestataires en cas de fraude *(`Souplesse libérale`)*
 
-Un établissement financier ayant respecté les diligences objectives du règlement (UE) 2024/1624 ne peut être sanctionné pour ne pas avoir détecté une fraude dissimulée par des tiers.
+Un établissement financier ayant respecté les diligences objectives du règlement (UE) 2024/1624 ne peut être sanctionné pour ne pas avoir détecté une fraude dissimulée par des tiers, sans préjudice des obligations de remboursement et de responsabilité envers l'utilisateur de services de paiement prévues par le droit de l'Union.
 
 - **Base** : Sécurité juridique des opérateurs conformes
 
@@ -305,7 +305,7 @@ L'Autorité de contrôle prudentiel et de résolution (ACPR) et l'Autorité des 
 
 ### Article 49 — Rescrit réglementaire ACPR/AMF en trente jours et bac à sable fintech *(`Souplesse libérale`)*
 
-Tout acteur financier ou fintech peut solliciter un rescrit auprès de l'ACPR ou de l'AMF ; la réponse intervient dans un délai maximal de trente jours, le silence valant accord sur la qualification exposée de bonne foi. Les innovations financières bénéficient d'un régime d'expérimentation accéléré.
+Le rescrit est rendu dans un délai de trente jours. À défaut de réponse, aucune sanction ne peut être prononcée pour les faits antérieurs conformes à la qualification exposée de bonne foi. Le silence ne vaut pas délivrance d'un agrément ou d'une autorisation requis par le droit de l'Union.
 
 - **Base** : Compétitivité fintech & sécurité juridique
 
@@ -317,7 +317,7 @@ Toute procédure de sanction devant l'ACPR ou l'AMF respecte la séparation stri
 
 ### Article 51 — Sanctions proportionnées et dépénalisation des manquements formels *(`Constitution + Souplesse`)*
 
-Les sanctions pécuniaires prononcées par l'ACPR ou l'AMF sont strictement proportionnées au préjudice réel et au profit tiré du manquement, le cumul de poursuites pénales et administratives pour les mêmes faits étant exclu conformément au principe ne bis in idem. Les délits pénaux attachés aux manquements purement formels ou déclaratifs sont abrogés.
+Les sanctions de l'ACPR et de l'AMF sont proportionnées à la gravité du manquement, au profit tiré et au préjudice causé, dans la limite des maxima prévus par le droit de l'Union, qui sont applicables de plein droit, le cumul de poursuites pénales et administratives pour les mêmes faits étant exclu conformément au principe ne bis in idem. Les délits pénaux attachés aux manquements purement formels ou déclaratifs sont abrogés.
 
 - **Base** : Art. 8 DDHC ; Fin du cumul pénal/administratif disproportionné
 
@@ -329,7 +329,7 @@ Les contributions perçues par l'ACPR et l'AMF couvrent exclusivement leurs coû
 
 ### Article 53 — Fin de la surcouche doctrinale (positions/recommandations non contraignantes) *(`Souplesse libérale`)*
 
-Les positions, recommandations et guides de l'ACPR ou de l'AMF sont purement indicatifs et ne peuvent jamais créer d'obligation nouvelle ni fonder une sanction en l'absence de violation directe de la loi ou d'un règlement européen.
+Les positions, recommandations et guides de l'ACPR ou de l'AMF sont purement indicatifs et ne peuvent jamais créer d'obligation nouvelle ni fonder une sanction en l'absence de violation directe de la loi ou d'un règlement européen. Le présent article ne fait pas obstacle à la mise en œuvre des orientations et recommandations des autorités européennes de surveillance selon le mécanisme « se conformer ou s'expliquer ».
 
 - **Base** : Sécurité juridique
 
@@ -347,30 +347,42 @@ Tout établissement bancaire, prestataire de paiement, fonds ou PSCA régulière
 
 ### Article 56 — Non-rétroactivité et sécurité des contrats financiers en cours *(`Constitution`)*
 
-Les contrats de prêt, livrets d'épargne, émissions obligataires et agréments bancaires ou financiers en cours à la date d'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales jusqu'à leur échéance.
+Les contrats de prêt, livrets d'épargne, émissions obligataires et agréments bancaires ou financiers en cours à la date d'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales jusqu'à leur échéance. Il en va de même des agréments, immatriculations, procédures de sanction, d'exécution et de surendettement en cours, ainsi que des droits acquis au titre de la garantie des dépôts et du droit au compte.
 
 - **Base** : Art. 4, 16 & 17 DDHC
 
 ### Article 57 — Décentralisation progressive des encours Livret A / CDC *(`Codification`)*
 
-La restitution aux établissements collecteurs des encours antérieurement centralisés auprès de la Caisse des dépôts et consignations s'échelonne de manière ordonnée sur cinq ans afin de préserver la stabilité du financement des prêts en cours.
+La restitution aux établissements collecteurs des encours antérieurement centralisés auprès de la Caisse des dépôts et consignations s'échelonne de manière ordonnée sur cinq ans afin de préserver la stabilité du financement des prêts en cours. Un décret en Conseil d'État fixe le calendrier annuel de restitution, le sort des actifs et passifs du fonds d'épargne et la garantie de l'État attachée aux prêts en cours.
 
 - **Base** : Stabilité financière de la transition
 
 ### Article 58 — Clause de fermeture anti-surtransposition financière *(`Souplesse libérale`)*
 
-Aucun arrêté ministériel ou règlement général d'autorité administrative ne peut rétablir de plafonnement de taux, de quota d'épargne, de restriction aux espèces sous 10 000 euros ou de formalité excédant le présent code et le droit de l'Union européenne.
+Aucun arrêté ministériel ou règlement général d'autorité administrative ne peut rétablir de plafonnement de taux, de quota d'épargne, de restriction aux espèces sous 10 000 euros ou de formalité excédant le présent code et le droit de l'Union européenne, sous réserve des mesures prises en application du II de l'article 17 et de l'article 18.
 
 - **Base** : Sécurité juridique
 
-### Article 59 — Abrogation intégrale du Code monétaire et financier antérieur (5 171 articles) *(`Codification`)*
+### Article 59 — Abrogation ciblée du Code monétaire et financier antérieur *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 5 171 articles des parties législative et réglementaire du Code monétaire et financier en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+Sous réserve de l'article 62, les dispositions législatives et réglementaires du Code monétaire et financier contraires au présent code sont abrogées à la date de son entrée en vigueur.
 
-- **Base** : Abrogation des 5 171 articles du COMOFI en vigueur
+- **Base** : Abrogation coordonnée du COMOFI antérieur
 
-### Article 60 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
+### Article 60 — Entrée en vigueur *(`Codification`)*
 
-Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.
+Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation.
 
-- **Base** : Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)
+- **Base** : Art. 34 Constitution
+
+### Article 61 — Transposition des directives et autorités compétentes *(`UE`)*
+
+I. — Lorsque le présent code se réfère à une directive, celle-ci s'applique dans les termes des dispositions nationales qui la transposent, ainsi que de tout acte qui la modifie ou la remplace. II. — L'interdiction de toute exigence nationale additionnelle, prévue aux articles 3, 13, 25, 37 et 58, ne fait pas obstacle aux mesures strictement nécessaires à la transposition, à l'exercice des options et pouvoirs prévus par le droit de l'Union et aux exigences prudentielles individuelles décidées par l'autorité compétente. III. — L'ACPR, l'AMF, la Banque de France et le Haut Conseil de stabilité financière sont les autorités compétentes désignées dans leurs domaines respectifs. Elles prononcent des sanctions effectives, proportionnées et dissuasives.
+
+- **Base** : Art. 288 TFUE — Transposition, autorités compétentes & sanctions effectives
+
+### Article 62 — Continuité normative, transition MiCA et codification *(`Constitution + UE`)*
+
+I. — Demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles sont compatibles avec le présent code : 1° les dispositions assurant la transposition des directives de l'Union ; 2° les dispositions désignant les autorités compétentes et fixant leurs pouvoirs, procédures et sanctions ; 3° les incriminations et peines, notamment en matière d'abus de marché et d'exercice illégal ; 4° les dispositions relatives à l'ORIAS, à l'inscription en DEEP et au fichier des incidents de remboursement des crédits aux particuliers. II. — Les prestataires de services sur actifs numériques enregistrés ou agréés avant l'entrée en vigueur du présent code peuvent poursuivre leurs services jusqu'au terme de la période transitoire fixée en application de l'article 143 du règlement (UE) 2023/1114. III. — Dans les conditions de l'article 38 de la Constitution, le Gouvernement est autorisé à procéder par ordonnance, dans un délai de dix-huit mois, à la codification à droit constant des dispositions mentionnées au I. Un projet de loi de ratification est déposé dans les trois mois suivant sa publication.
+
+- **Base** : Sécurité juridique — Continuité transposition, pénal financier & MiCA art. 143

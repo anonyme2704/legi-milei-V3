@@ -1,6 +1,6 @@
-# Code électoral minimal (V1.0 — 55 articles)
+# Code électoral minimal (V2.0 — 55 articles)
 
-- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (1,411 mots)** (`-95.47 %`).
+- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (2,106 mots)** (`-95.47 %`).
 
 ## Livre I — Suffrage universel, listes électorales et droits européens
 
@@ -12,32 +12,32 @@ Conformément à l'article 3 de la Constitution, le suffrage est toujours univer
 ### Article 2 — Droit de vote et d'éligibilité des citoyens UE aux élections européennes (Dir. 93/109/CE)
 *Plancher UE · Dir. 93/109/CE (Élections au Parlement européen)*
 
-Conformément à la directive 93/109/CE, tout citoyen de l'Union européenne résidant en France peut exercer son droit de vote et d'éligibilité aux élections au Parlement européen dans les mêmes conditions que les ressortissants français, à l'exclusion de tout double vote.
+Conformément à la directive 93/109/CE, tout citoyen de l'Union européenne résidant en France peut exercer son droit de vote et d'éligibilité aux élections au Parlement européen dans les mêmes conditions que les ressortissants français, à l'exclusion de tout double vote. L'électeur ou le candidat produit la déclaration formelle prévue aux articles 9 et 10 de la directive 93/109/CE, attestant sa nationalité, son adresse en France, l'absence de vote ou de candidature dans un autre État membre et l'absence de déchéance dans son État d'origine.
 
 ### Article 3 — Droit de vote et d'éligibilité des citoyens UE aux municipales (Dir. 94/80/CE & Art. 88-3 Const.)
 *Plancher UE + Constitution · Dir. 94/80/CE (Élections municipales) ; Art. 88-3 Constitution*
 
-Conformément à la directive 94/80/CE et à l'article 88-3 de la Constitution, tout citoyen de l'Union européenne résidant en France peut voter et être élu conseiller municipal, sans pouvoir exercer les fonctions de maire ou d'adjoint ni participer à l'élection des sénateurs.
+Conformément à la directive 94/80/CE et à l'article 88-3 de la Constitution, tout citoyen de l'Union européenne résidant en France peut voter et être élu conseiller municipal, sans pouvoir exercer les fonctions de maire ou d'adjoint ni participer à l'élection des sénateurs. L'inscription et la candidature sont subordonnées à la déclaration formelle prévue aux articles 8 et 9 de la directive 94/80/CE. La déchéance du droit d'éligibilité prononcée dans l'État d'origine est opposable dans les conditions de l'article 5 de la directive 94/80/CE.
 
 ### Article 4 — Répertoire électoral unique (REU) automatisé et fiable
 *Souplesse libérale · Inscription automatique à 18 ans et radiation instantanée des décès/doublons*
 
 Un répertoire électoral unique national tenu par l'INSEE inscrit automatiquement tout citoyen à sa majorité et actualise en temps réel les changements de domicile et radiations, sans commission municipale papier lourde.
 
-### Article 5 — Inscription libre en ligne jusqu'à quinze jours avant le scrutin
-*Souplesse libérale · Fin des délais couperets bureaucratiques de 6 semaines*
+### Article 5 — Inscription en ligne jusqu'au sixième vendredi précédant le scrutin
+*Souplesse libérale · Inscription dématérialisée encadrée sous contrôle de la commission*
 
-Tout électeur peut s'inscrire ou modifier son bureau de vote en ligne jusqu'à quinze jours avant le scrutin.
+Tout électeur peut s'inscrire ou modifier son bureau de vote en ligne jusqu'au sixième vendredi précédant le scrutin. Le maire statue dans les cinq jours, sous le contrôle de la commission de contrôle des listes électorales.
 
 ### Article 6 — Transparence et contrôle civique des listes électorales
 *Constitution · Sincérité du corps électoral*
 
-Tout électeur peut consulter la liste électorale de sa commune et saisir le juge judiciaire en 48 heures en cas d'omission ou d'inscription indue.
+Tout électeur peut consulter la liste électorale de sa commune et saisir le tribunal judiciaire, jusqu'au jour du scrutin, de toute omission ou inscription indue. Le tribunal statue en dernier ressort dans les huit jours. Sa décision peut faire l'objet d'un pourvoi en cassation dans les dix jours de sa notification.
 
-### Article 7 — Probité des candidats : casier judiciaire B2 vierge pour corruption et crimes
-*Constitution + Souplesse · Art. 6 DDHC ; Exemplarité démocratique*
+### Article 7 — Probité des candidats et peine d'inéligibilité
+*Constitution + Souplesse · Art. 6 DDHC ; Art. 131-26 et 131-26-2 Code pénal*
 
-Nul ne peut être candidat à un mandat électif s'il fait l'objet d'une condamnation pénale définitive pour crime ou pour délit d'atteinte à la probité (corruption, détournement de fonds publics, fraude fiscale grave) assortie d'une peine d'inéligibilité.
+Nul ne peut être candidat à un mandat électif s'il est privé du droit d'éligibilité par une décision juridictionnelle définitive prononcée en application des articles 131-26 et 131-26-2 du code pénal. Le présent article s'applique aux mandats parlementaires dans les conditions fixées par la loi organique.
 
 ### Article 8 — Déclaration numérique simplifiée de candidature
 *Souplesse libérale · Guichet numérique unique préfectoral (zéro file d'attente papier)*
@@ -57,19 +57,19 @@ Un mandat parlementaire est incompatible avec toute fonction exécutive locale (
 ### Article 11 — Français établis hors de France : vote sécurisé garanti
 *Constitution · Égalité de suffrage des 2,5 millions de Français de l'étranger*
 
-Les Français établis hors de France votent à l'urne, par procuration ou par vote internet audité et vérifiable de bout en bout.
+Les Français établis hors de France votent à l'urne, par procuration ou par vote internet audité et vérifiable de bout en bout. Le système de vote par internet est homologué après avis de l'Agence nationale de la sécurité des systèmes d'information et de la Commission nationale de l'informatique et des libertés. Il fait l'objet d'une expertise indépendante publiée avant chaque scrutin.
 
-### Article 12 — Respect du domaine de la loi organique (Art. 25 & 6 Constitution)
+### Article 12 — Respect du domaine de la loi organique (Art. 6, 24 & 25 Constitution)
 *Constitution · Frontière loi ordinaire / loi organique strictement respectée*
 
-Les règles relatives à l'élection présidentielle et au statut organique des parlementaires demeurent régies par les lois organiques prévues par la Constitution.
+L'élection du Président de la République, le nombre des députés et des sénateurs, la durée de leurs pouvoirs, leurs conditions d'éligibilité, leurs inéligibilités et leurs incompatibilités sont régis par la loi organique, conformément aux articles 6, 24 et 25 de la Constitution. Les dispositions organiques du code antérieur demeurent en vigueur jusqu'à leur modification par loi organique.
 
 ## Livre II — Opérations de vote, sincérité et modernisation
 
 ### Article 13 — Vérification obligatoire de l'identité et secret absolu de l'isoloir
 *Constitution · Art. 3 Const. ; Urne transparente et pièce d'identité obligatoire dans toutes les communes*
 
-Dans toutes les communes sans exception, le vote s'effectue dans une urne transparente après passage obligatoire en isoloir et présentation d'un titre d'identité officiel avec photographie.
+Dans toutes les communes, le vote s'effectue dans une urne transparente, après passage obligatoire en isoloir et présentation d'un titre d'identité officiel avec photographie, dont la liste est fixée par décret. À défaut de présentation de ce titre, l'électeur n'est pas admis à voter.
 
 ### Article 14 — Comptabilisation distincte et publique du vote blanc
 *Constitution + Souplesse · Reconnaissance pleine de l'expression civique du vote blanc*
@@ -79,12 +79,12 @@ Les bulletins blancs sont décomptés séparément des bulletins nuls et mention
 ### Article 15 — Procuration 100 % numérique sécurisée (identité numérique)
 *Souplesse libérale · Fin du passage obligatoire en commissariat grâce à l'identité numérique certifiée*
 
-Tout électeur peut établir sa procuration entièrement en ligne via son identité numérique certifiée (France Identité) jusqu'à la veille du scrutin.
+Tout électeur peut établir sa procuration entièrement en ligne via son identité numérique certifiée (France Identité) jusqu'à la veille du scrutin. Un mandataire ne peut détenir plus d'une procuration établie en France. La procuration est inscrite au répertoire électoral unique et vérifiée sur la liste d'émargement le jour du scrutin.
 
 ### Article 16 — Vote anticipé sécurisé en mairie ou par correspondance contrôlée
 *Souplesse libérale · Faciliter la participation électorale sans affaiblir la sincérité*
 
-Pour lutter contre l'abstention, les électeurs empêchés le jour du scrutin peuvent voter de manière anticipée en mairie durant les trois jours ouvrés précédents, sous urne scellée.
+Pour lutter contre l'abstention, les électeurs empêchés le jour du scrutin peuvent voter de manière anticipée en mairie durant les trois jours ouvrés précédents, sous urne scellée. Le vote anticipé donne lieu à émargement sur un registre spécial relié au répertoire électoral unique. L'urne est scellée et conservée sous la garde du maire. Les bulletins sont dépouillés avec ceux du bureau de rattachement, à la clôture du scrutin.
 
 ### Article 17 — Dépouillement public et publication open data bureau par bureau dès le soir du scrutin
 *Constitution · Sincérité vérifiable par chaque citoyen*
@@ -104,27 +104,27 @@ Les bulletins de vote respectent un format standard unique simple, imprimés à 
 ### Article 20 — Liberté d'expression politique en campagne (Art. 11 DDHC)
 *Constitution · Art. 11 DDHC ; Fin du minutage bureaucratique hors campagne officielle*
 
-La liberté d'expression, de débat et de réunion politique est pleinement garantie. L'équité des temps de parole audiovisuelle s'applique durant la période officielle de campagne sans comptage bureaucratique permanent hors campagne.
+La liberté d'expression, de débat et de réunion politique est pleinement garantie. L'équité des temps de parole audiovisuelle s'applique durant la période officielle de campagne sans comptage bureaucratique permanent hors campagne. Le présent article s'applique sans préjudice des missions de l'Autorité de régulation de la communication audiovisuelle et numérique en matière de pluralisme, en application de l'article 13 de la loi n° 86-1067 du 30 septembre 1986.
 
-### Article 21 — Transparence de la publicité politique numérique
-*Plancher UE · Transparence de l'auteur et du financement des publicités politiques en ligne*
+### Article 21 — Transparence de la publicité politique numérique (Règl. 2024/900)
+*Plancher UE · Règl. (UE) 2024/900 (Publicité à caractère politique)*
 
-Toute communication politique sponsorisée sur internet mentionne clairement son commanditaire et son coût dans un registre public ouvert.
+La publicité à caractère politique est soumise au règlement (UE) 2024/900. L'Autorité de régulation de la communication audiovisuelle et numérique est l'autorité compétente au sens de ce règlement, sans préjudice de la compétence de la Commission nationale de l'informatique et des libertés pour les techniques de ciblage. Les manquements sont passibles d'une sanction administrative pouvant atteindre 4 % du chiffre d'affaires annuel mondial du prestataire.
 
 ### Article 22 — Sondages électoraux transparents (méthode et marges d'erreur publiées)
 *Souplesse libérale · Publication obligatoire des données brutes et marges d'erreur en open data*
 
 Tout sondage électoral publié est accompagné en open data de sa taille d'échantillon, de sa méthode de redressement et de sa marge d'erreur ; aucune diffusion n'est autorisée la veille et le jour du scrutin.
 
-### Article 23 — Protection contre les ingérences étrangères numériques
-*Ordre public minimal · Souveraineté démocratique et transparence des financements étrangers interdits*
+### Article 23 — Protection contre les ingérences étrangères et dons de personnes morales
+*Ordre public minimal · Souveraineté démocratique et interdiction des financements étrangers*
 
-Tout financement direct ou indirect d'un candidat ou d'un parti politique par un État étranger ou une personne morale étrangère est strictement interdit et pénalement sanctionné.
+Il est interdit à tout État étranger et à toute personne morale, quelle que soit sa nationalité, de consentir à un candidat ou à un parti politique un don, un prêt ou un avantage, direct ou indirect. Les infractions sont punies dans les conditions prévues à l'article 33.
 
 ### Article 24 — Sécurité des bureaux de vote et neutralité absolue
 *Constitution · Sérénité du vote*
 
-Le président du bureau de vote assure la police et la neutralité absolue du bureau ; toute pression ou fraude dans le bureau est immédiatement constatée et sanctionnée.
+Le président du bureau de vote assure la police et la neutralité absolue du bureau ; toute pression ou fraude dans le bureau est immédiatement constatée et sanctionnée. Les troubles, pressions ou violences commis dans le bureau de vote sont réprimés dans les conditions de l'article 33. Le président en dresse procès-verbal, transmis sans délai au procureur de la République.
 
 ## Livre III — Financement transparent des campagnes et partis
 
@@ -151,44 +151,44 @@ Les candidats ou listes recueillant au moins cinq pour cent des suffrages exprim
 ### Article 29 — Aide publique transparente aux partis strictement proportionnée aux voix réelles
 *Souplesse libérale · Fin des montages de micro-partis artificiels*
 
-Le financement public des partis politiques est strictement proportionnel aux suffrages obtenus aux élections législatives (seuil minimal de 1 % dans au moins cinquante circonscriptions), avec publication annuelle de leurs comptes certifiés en open data.
+Le financement public des partis politiques est strictement proportionnel aux suffrages obtenus aux élections législatives (seuil minimal de 1 % dans au moins cinquante circonscriptions), avec publication annuelle de leurs comptes certifiés en open data. Pour les partis ne présentant des candidats qu'outre-mer, le seuil est de 1 % des suffrages exprimés dans l'ensemble des circonscriptions où ils sont présents.
 
 ### Article 30 — Simplification radicale du contrôle des comptes (fin du formalisme piège CNCCFP)
-*Souplesse libérale · Droit à l'erreur comptable mineure (pas d'inéligibilité pour une erreur de 50 € de bonne foi)*
+*Souplesse libérale · Proportionnalité du contrôle comptable électoral*
 
-Le contrôle des comptes de campagne porte sur la sincérité matérielle et le respect du plafond ; aucune inéligibilité ni rejet intégral de remboursement ne peut être prononcé pour une erreur comptable mineure de bonne foi sans incidence sur la sincérité du scrutin.
+Le contrôle des comptes porte sur la sincérité et le respect du plafond. L'inéligibilité ne peut être prononcée qu'en cas de volonté de fraude ou de manquement d'une particulière gravité aux règles de financement.
 
-### Article 31 — Égalité d'accès au crédit bancaire pour tous les candidats qualifiés
+### Article 31 — Égalité d'accès au compte de dépôt et au crédit électoral
 *Constitution · Pluralisme politique (Art. 4 Const.) ; Médiateur du crédit électoral*
 
-Tout candidat ou liste disposant d'un soutien électoral sérieux bénéficie d'un droit d'accès non discriminatoire à un compte de campagne et à la médiation du crédit électoral.
+Tout candidat ou liste régulièrement déclaré bénéficie du droit à l'ouverture d'un compte de dépôt, sur désignation de la Banque de France, et peut saisir le médiateur du crédit aux candidats et partis.
 
 ### Article 32 — Interdiction d'utiliser les moyens publics des collectivités en campagne
 *Ordre public minimal · Neutralité des budgets municipaux, départementaux et ministériels*
 
 L'utilisation de fonds, locaux, personnels ou publications d'une personne publique pour promouvoir un candidat durant les six mois précédant le scrutin est strictement interdite.
 
-### Article 33 — Sanctions pénales sévères contre la fraude électorale et le bourrage d'urnes
-*Ordre public minimal · Tolérance zéro contre toute atteinte à la sincérité du vote*
+### Article 33 — Sanctions pénales graduées contre la fraude électorale
+*Ordre public minimal · Art. 8 DDHC ; Gradation pénale de la fraude électorale*
 
-Toute fraude électorale, achat de voix, vote multiple ou falsification de procès-verbal est puni de cinq ans d'emprisonnement, 75 000 euros d'amende et dix ans d'inéligibilité.
+I. Sont punis de deux ans d'emprisonnement et de 15 000 euros d'amende : l'achat ou la vente de suffrage, le vote multiple, l'usurpation d'identité électorale et les pressions ou troubles dans un bureau de vote. II. Sont punis de cinq ans d'emprisonnement et de 75 000 euros d'amende : la falsification de procès-verbal, l'introduction frauduleuse de bulletins, et toute infraction du I commise par un membre du bureau ou un agent public. III. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le fait de méconnaître l'article 23. IV. Est punie de 75 000 euros d'amende la diffusion d'un sondage en méconnaissance de l'article 22, ou de résultats en méconnaissance de l'article 47. V. La juridiction peut prononcer la peine complémentaire d'inéligibilité, pour une durée maximale de dix ans, en application de l'article 131-26 du code pénal.
 
-### Article 34 — Suppression des trois commissions électorales consultatives redondantes
-*Souplesse libérale · Abrogation des 3 comités théodules identifiés par IG 2.0*
+### Article 34 — Dispositions transitoires et table de concordance
+*Constitution · Sécurité juridique ; Continuité des contentieux et renvois inter-codes*
 
-Les commissions administratives consultatives redondantes de propagande et de contrôle instituées par le code antérieur sont supprimées.
+Les contentieux en cours demeurent régis par les règles en vigueur à leur introduction. Les renvois opérés par d'autres codes et lois vers des dispositions abrogées s'entendent des dispositions correspondantes du présent code. Un décret en Conseil d'État fixe la table de concordance et les modalités d'application dans un délai de six mois.
 
 ## Livre IV — Modes de scrutin et contentieux électoral rapide
 
 ### Article 35 — Élections législatives (Assemblée nationale)
 *Constitution · Art. 24 Const. ; Scrutin uninominal majoritaire à deux tours (seuil 12,5 % inscrits)*
 
-Les députés sont élus au scrutin uninominal majoritaire à deux tours dans le cadre de circonscriptions révisées de manière transparente sur base démographique objective après chaque recensement.
+Les députés sont élus au scrutin uninominal majoritaire à deux tours dans le cadre de circonscriptions révisées de manière transparente sur base démographique objective après chaque recensement, dans la limite du nombre de sièges fixé par la loi organique.
 
 ### Article 36 — Élections sénatoriales
 *Constitution · Art. 24 Const. ; Représentation des collectivités territoriales*
 
-Les sénateurs sont élus au suffrage universel indirect par le collège des élus territoriaux du département, conformément à la Constitution.
+Les sénateurs sont élus au suffrage universel indirect par le collège des élus territoriaux du département, conformément à la Constitution, dans la limite du nombre de sièges fixé par la loi organique.
 
 ### Article 37 — Élections municipales (communes)
 *Constitution · Art. 72 Const. ; Scrutin de liste majoritaire avec prime 50 % et représentation proportionnelle*
@@ -218,7 +218,7 @@ Conformément à l'article 59 de la Constitution, le Conseil constitutionnel sta
 ### Article 42 — Contentieux électoral local jugé en soixante jours maximum
 *Constitution + Souplesse · Art. 16 DDHC ; Fin des mandats annulés 18 mois après le vote*
 
-Tout recours contre une élection municipale, départementale ou régionale est déposé dans les cinq jours et jugé en première instance dans un délai maximal de soixante jours.
+Tout recours contre une élection municipale, départementale ou régionale est formé dans les cinq jours suivant la proclamation des résultats. Le tribunal administratif statue dans un délai de soixante jours à compter de l'enregistrement. À défaut, il est dessaisi et le recours est transmis au Conseil d'État.
 
 ### Article 43 — Annulation réservée aux irrégularités ayant altéré la sincérité du scrutin
 *Constitution · Stabilité démocratique : pas d'annulation pour un vice purement formel sans effet sur l'écart de voix*
@@ -243,7 +243,7 @@ Tous les bureaux de vote garantissent l'accessibilité physique et autonome aux 
 ### Article 47 — Adaptation outre-mer des horaires de scrutin (décalage horaire)
 *Constitution · Art. 73 & 74 Const. ; Vote le samedi dans les Amériques et le Pacifique*
 
-Dans les territoires d'outre-mer présentant un décalage horaire important, le scrutin peut se tenir le samedi précédant le vote métropolitain afin de préserver la sincérité et la simultanéité de la proclamation.
+Dans les territoires d'outre-mer présentant un décalage horaire important, le scrutin peut se tenir le samedi précédant le vote métropolitain afin de préserver la sincérité et la simultanéité de la proclamation. Aucun résultat, partiel ou estimé, ne peut être diffusé avant la fermeture du dernier bureau de vote en métropole.
 
 ## Livre V — Budget, transition et abrogation
 
@@ -277,12 +277,12 @@ Tous les trois ans, un bilan open data mesure l'évolution de la participation, 
 
 Les règles d'organisation des conseils locaux relèvent du CGCT minimal et le contentieux administratif du CJA minimal.
 
-### Article 54 — Abrogation intégrale des 1 213 articles du Code électoral antérieur
+### Article 54 — Abrogation du Code électoral antérieur (hors dispositions organiques)
 *Souplesse libérale · Simplification radicale : 1 213 articles (135 185 mots) -> 55 articles*
 
-Les 1 213 articles du Code électoral antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-cinq articles du présent code.
+Les dispositions législatives et réglementaires du code électoral antérieur sont abrogées, à l'exception des dispositions de nature organique, qui demeurent en vigueur dans les conditions de l'article 12.
 
 ### Article 55 — Entrée en vigueur
 *Souplesse libérale · Application sous 6 mois hors scrutin prévu dans l'année*
 
-Le présent code entre en vigueur six mois après sa promulgation, dans le respect de la règle de stabilité de l'article 51.
+Le présent code entre en vigueur six mois après sa promulgation. Il ne s'applique pas aux scrutins dont le premier tour a lieu dans les douze mois suivant sa promulgation, qui demeurent régis par le droit antérieur.

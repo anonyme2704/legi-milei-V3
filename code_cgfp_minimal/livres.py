@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code général de la fonction publique (CGFP) minimal (V1.0 — 50 articles, 5 Livres).
+Code général de la fonction publique (CGFP) minimal (V2.0 — 51 articles, 5 Livres).
 Remplace les 4 239 articles (298 423 mots) du CGFP en vigueur.
 100 % compatible avec le socle UE (2003/88 Temps de travail, 1999/70 CDD, 2019/1152 Transparence,
 2000/78 Égalité emploi, 2019/1937 Lanceurs d'alerte)
@@ -23,7 +23,10 @@ ARTICLES: list[dict] = [
             "police nationale, administration pénitentiaire, magistrature et greffes judiciaires, diplomatie, douanes, contrôle fiscal régalien et administration préfectorale "
             "(les militaires demeurant régis par le Code de la défense). "
             "Tous les autres emplois de l'État, des collectivités territoriales, des hôpitaux publics et des établissements publics sont pourvus, pour tout nouveau recrutement, "
-            "par contrat de travail régi par le Code du travail minimal."
+            "par contrat de travail régi par le Code du travail minimal. "
+            "Les enseignants-chercheurs, quel que soit leur mode de recrutement, bénéficient de la garantie d'indépendance dans l'exercice de leurs fonctions d'enseignement et de recherche ; "
+            "leur évaluation et leur recrutement relèvent d'instances composées majoritairement de pairs. "
+            "Le statut des magistrats de l'ordre judiciaire demeure régi par l'ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique."
         ),
     },
     {
@@ -80,7 +83,9 @@ ARTICLES: list[dict] = [
         "texte": (
             "Afin de prévenir les abus résultant de l'utilisation de contrats à durée déterminée successifs conformément à la directive 1999/70/CE, "
             "les employeurs publics recrutent directement en contrat à durée indéterminée (CDI) sur les emplois permanents non régaliens. "
-            "Les contrats à durée déterminée (CDD) répondent à un besoin temporaire ou de projet et sont requalifiés en CDI au-delà de trois ans cumulés sur le même emploi."
+            "Les contrats à durée déterminée ne peuvent répondre qu'à un besoin temporaire ou à un projet identifié. "
+            "Ils sont requalifiés de plein droit en contrat à durée indéterminée lorsque leur durée cumulée excède trois ans sur le même emploi ou sur des fonctions de même nature auprès du même employeur, "
+            "les interruptions de moins de quatre mois n'interrompant pas le décompte."
         ),
     },
     {
@@ -102,7 +107,9 @@ ARTICLES: list[dict] = [
         "base": "Responsabilité managériale des directeurs d'administration",
         "texte": (
             "Les emplois de direction générale et d'encadrement supérieur des administrations sont pourvus par contrat à objectifs mesurables "
-            "librement ouvert aux candidats issus du secteur privé comme du secteur public, révocables en cas de non-atteinte des objectifs."
+            "librement ouvert aux candidats issus du secteur privé comme du secteur public, révocables pour non-atteinte des objectifs fixés par écrit lors de la nomination, "
+            "après communication des motifs et mise à même de l'intéressé de présenter ses observations. "
+            "Le présent article s'applique sans préjudice de l'article 13 de la Constitution et des emplois à la décision du Gouvernement."
         ),
     },
     {
@@ -159,7 +166,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 9 dir. (UE) 2019/1152 (Emploi parallèle)",
         "texte": (
             "Conformément à l'article 9 de la directive (UE) 2019/1152, tout agent public est libre d'exercer une activité professionnelle privée accessoire ou d'entreprendre en dehors de son temps de service "
-            "sans autorisation administrative préalable, sous la seule réserve d'absence de conflit d'intérêts avéré et de respect de son temps de travail principal."
+            "sans autorisation administrative préalable, sous réserve d'une déclaration écrite préalable à son employeur, qui ne peut s'y opposer que pour un motif objectif tiré d'un conflit d'intérêts au sens de l'article 2 de la loi n° 2013-907 du 11 octobre 2013, "
+            "de la confidentialité, de la santé et la sécurité, ou de l'intégrité du service public, conformément à l'article 9, paragraphe 2, de la directive (UE) 2019/1152, et de respect de son temps de travail principal."
         ),
     },
     {
@@ -171,7 +179,8 @@ ARTICLES: list[dict] = [
         "texte": (
             "Les administrations et collectivités employant cinquante agents ou plus (et les communes de 10 000 habitants ou plus) mettent en place un canal de signalement interne sécurisé "
             "conformément à la directive (UE) 2019/1937. Aucun agent signalant de bonne foi une violation du droit de l'Union, une fraude ou un gaspillage grave de deniers publics "
-            "ne peut faire l'objet de représailles, sanction ou mise à l'écart."
+            "ne peut faire l'objet de représailles, sanction ou mise à l'écart. "
+            "Les chapitres II et III de la loi n° 2016-1691 du 9 décembre 2016 s'appliquent aux agents publics, notamment l'aménagement de la charge de la preuve, la nullité des mesures de représailles et les sanctions prévues à son article 13."
         ),
     },
     {
@@ -181,9 +190,11 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Préambule 1946 ; CC 79-105 DC (continuité du service public)",
         "texte": (
-            "Le droit de grève s'exerce dans le respect de la continuité des services publics essentiels. "
-            "Toute journée ou fraction de journée de grève entraîne une retenue stricte sur rémunération sans possibilité de récupération ni de paiement déguisé. "
-            "Dans les services publics essentiels (sécurité, santé, accueil scolaire, transports), un préavis individuel de quarante-huit heures permet d'organiser le service minimum garanti."
+            "Le droit de grève s'exerce dans le respect de la continuité des services publics. "
+            "L'absence de service fait pour fait de grève entraîne une retenue sur rémunération à due proportion de sa durée, sans compensation. "
+            "Dans les seuls services d'accueil des élèves des écoles maternelles et élémentaires, de transport public régulier de voyageurs et de surveillance pénitentiaire non statutaire, "
+            "les agents dont la présence conditionne le service déclarent leur participation au moins quarante-huit heures à l'avance. "
+            "Dans les établissements de santé, la continuité est assurée par voie d'assignation motivée des agents strictement nécessaires à la sécurité des patients."
         ),
     },
     {
@@ -238,7 +249,8 @@ ARTICLES: list[dict] = [
         "base": "Fin de la tutelle bureaucratique hors conflits réels",
         "texte": (
             "Seuls les anciens dirigeants et agents ayant exercé un pouvoir de contrôle, de régulation ou de passation de marchés sur une entreprise privée "
-            "sont soumis à un délai de carence de deux ans avant d'y prendre un intérêt, contrôlé par la Haute Autorité pour la transparence de la vie publique."
+            "sont soumis à un délai de carence de trois ans, aligné sur l'article 432-13 du code pénal, avant d'y prendre un intérêt, contrôlé par la Haute Autorité pour la transparence de la vie publique. "
+            "L'avis d'incompatibilité de la Haute Autorité lie l'administration ; sa méconnaissance entraîne la résiliation du contrat irrégulièrement conclu."
         ),
     },
 
@@ -254,7 +266,10 @@ ARTICLES: list[dict] = [
         "texte": (
             "La durée du travail effectif des agents publics est fixée librement par chaque employeur public entre trente-cinq heures et quarante heures hebdomadaires "
             "dans le respect du plafond européen moyen de quarante-huit heures par semaine et du droit minimal à quatre semaines de congés annuels payés prévus par la directive 2003/88/CE. "
-            "L'ensemble des régimes dérogatoires antérieurs à 2001 accordant une durée inférieure à 1 607 heures annuelles ou des jours de congés extralégaux non justifiés par une sujétion réelle est abrogé."
+            "L'ensemble des régimes dérogatoires antérieurs à 2001 accordant une durée inférieure à 1 607 heures annuelles ou des jours de congés extralégaux non justifiés par une sujétion réelle est abrogé. "
+            "Tout agent bénéficie d'un repos quotidien de onze heures consécutives, d'un repos hebdomadaire de vingt-quatre heures consécutives s'ajoutant au repos quotidien, et d'une pause dès que le temps de travail quotidien excède six heures. "
+            "Le plafond de quarante-huit heures s'apprécie sur une période de référence n'excédant pas quatre mois. "
+            "Constitue du temps de travail toute période durant laquelle l'agent est à la disposition de l'employeur et tenu de répondre dans un délai qui restreint significativement la libre gestion de son temps, au sens de la directive 2003/88/CE."
         ),
     },
     {
@@ -288,7 +303,8 @@ ARTICLES: list[dict] = [
         "base": "Pouvoir d'achat des agents qui souhaitent travailler plus",
         "texte": (
             "Les agents publics volontaires peuvent effectuer des heures supplémentaires rémunérées dans la limite du plafond européen de quarante-huit heures hebdomadaires "
-            "et monétiser librement leurs jours de congés au-delà des quatre semaines minimales européennes."
+            "et monétiser librement leurs jours de congés au-delà des quatre semaines minimales européennes. "
+            "Les quatre semaines de congés annuels minimales ne peuvent être remplacées par une indemnité financière, sauf en cas de fin de la relation de travail ; les congés non pris pour cause de maladie sont reportés."
         ),
     },
     {
@@ -400,7 +416,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 72 Constitution ; Liberté RH locale",
         "texte": (
             "Conformément à l'article 72 de la Constitution, chaque collectivité territoriale recrute librement ses personnels sous contrat de droit commun, "
-            "fixe leurs rémunérations et leur temps de travail dans les limites du présent code, et choisit librement d'externaliser au secteur privé toute mission non régalienne."
+            "fixe leurs rémunérations et leur temps de travail dans les limites du présent code, et choisit librement d'externaliser au secteur privé toute mission non régalienne. "
+            "En cas d'externalisation d'une activité à un opérateur privé, les contrats des agents affectés à cette activité sont transférés au repreneur avec maintien de leurs droits, dans les conditions de l'article L. 1224-1 du code du travail transposant la directive 2001/23/CE."
         ),
     },
     {
@@ -491,7 +508,8 @@ ARTICLES: list[dict] = [
         "base": "Art. 16 DDHC (droits de la défense)",
         "texte": (
             "Tout manquement aux obligations professionnelles expose l'agent à une sanction proportionnée (avertissement, exclusion temporaire sans traitement, rétrogradation ou révocation/licenciement) "
-            "prononcée par l'autorité employeur après communication du dossier et entretien contradictoire avec assistance d'un conseil, sans avis préalable obligatoire d'un conseil de discipline paritaire."
+            "prononcée par l'autorité employeur après communication du dossier et entretien contradictoire avec assistance d'un conseil, sans avis préalable obligatoire d'un conseil de discipline paritaire. "
+            "Aucune procédure disciplinaire ne peut être engagée au-delà d'un délai de trois ans à compter de la connaissance par l'employeur de la réalité, de la nature et de l'ampleur des faits ; ce délai est interrompu par l'engagement de poursuites pénales."
         ),
     },
     {
@@ -512,8 +530,7 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 34 Constitution ; LOLF",
         "texte": (
-            "Le plafond global des emplois rémunérés par l'État et ses opérateurs est fixé chaque année par la loi de finances, "
-            "aucune création nette d'emploi public ne pouvant intervenir en dehors de ce plafond."
+            "Le plafond des autorisations d'emplois de l'État et de ses opérateurs est fixé par la loi de finances dans les conditions prévues par la loi organique n° 2001-692 du 1er août 2001."
         ),
     },
     {
@@ -566,17 +583,33 @@ ARTICLES: list[dict] = [
         "base": "Abrogation des 4 239 articles du CGFP en vigueur",
         "texte": (
             "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 239 articles des parties législative et réglementaire "
-            "du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires."
+            "du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires, sous réserve de l'article 51 et sans préjudice des dispositions de nature organique."
         ),
     },
     {
         "num": 50,
         "livre": "Livre V — Discipline, recours, finances publiques et transition",
-        "titre": "Entrée en vigueur et caractère de loi ordinaire",
+        "titre": "Entrée en vigueur et renvois inter-codes",
         "nature": "Codification",
-        "base": "Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)",
+        "base": "Art. 34 Constitution ; Sécurité juridique des renvois",
         "texte": (
-            "Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation."
+            "Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation. "
+            "Les renvois au « Code du travail minimal » et au « Code de la sécurité sociale minimal » s'entendent du code du travail et du code de la sécurité sociale en vigueur. "
+            "Les références au code général de la fonction publique figurant dans d'autres textes s'entendent des dispositions correspondantes du présent code ou, pour les titulaires, de l'article 51."
+        ),
+    },
+    {
+        "num": 51,
+        "livre": "Livre V — Discipline, recours, finances publiques et transition",
+        "titre": "Régime transitoire des fonctionnaires titulaires",
+        "nature": "Constitution",
+        "base": "Sécurité juridique ; Survie du régime de gestion et des pensions des titulaires",
+        "texte": (
+            "I. Les fonctionnaires titulaires à la date d'entrée en vigueur du présent code demeurent régis, pour les positions statutaires, les congés, la mobilité, le reclassement et la discipline, "
+            "par les dispositions du code général de la fonction publique et de leurs statuts particuliers dans leur rédaction antérieure, en tant qu'elles ne sont pas contraires aux articles 21 à 23, 32 et 42. "
+            "II. Les droits à pension acquis avant cette date restent liquidés selon le code des pensions civiles et militaires de retraite et les règles de la CNRACL, dont les régimes sont maintenus en extinction. "
+            "L'article 31 ne s'applique qu'aux périodes postérieures. "
+            "III. Un décret en Conseil d'État fixe, dans un délai de six mois, la classification par métiers et niveaux prévue à l'article 3 et les équivalences avec les corps et grades antérieurs."
         ),
     },
 ]

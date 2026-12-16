@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15 14:47:00",
-  "title": "Code monétaire et financier minimal (V1.0 — 60 articles)",
+  "generated_at": "2026-12-16 13:16:12",
+  "title": "Code monétaire et financier minimal (V2.0 — 62 articles)",
   "compiler_checks": {
     "status": "PASS",
-    "articles_count": 60,
-    "words_count": 2327,
+    "articles_count": 62,
+    "words_count": 2943,
     "broken_internal_refs": [],
-    "internal_edges_count": 0,
+    "internal_edges_count": 9,
     "typos": [],
     "eu_requirements_total": 15,
     "eu_requirements_ok": 15,
@@ -14,24 +14,24 @@
     "eu_flexibilities_used": 12,
     "executable_tests_passed": 12,
     "nature_breakdown": {
-      "Constitution + UE": 2,
-      "UE + Souplesse": 6,
-      "UE": 23,
+      "Constitution + UE": 4,
+      "UE + Souplesse": 8,
+      "UE": 24,
       "Constitution + Souplesse": 3,
-      "Souplesse libérale": 17,
-      "Constitution": 6,
+      "Souplesse libérale": 15,
+      "Constitution": 5,
       "Codification": 3
     }
   },
   "before_after": {
     "old_articles": 5171,
-    "new_articles": 60,
-    "articles_reduction_pct": 98.84,
+    "new_articles": 62,
+    "articles_reduction_pct": 98.8,
     "old_words": 909380,
-    "new_words": 2327,
-    "words_reduction_pct": 99.74,
+    "new_words": 2943,
+    "words_reduction_pct": 99.68,
     "reading_time_old_hours": 68.9,
-    "reading_time_new_minutes": 11.0
+    "reading_time_new_minutes": 13.0
   },
   "eu_conformity_matrix": [
     {
@@ -470,7 +470,7 @@
       "detail": "CRD + DGSD"
     },
     {
-      "name": "Art.16 à 18: fin monopole crédit pro, fin taux d'usure & fin normes HCSF",
+      "name": "Art.16 à 18: fin monopole crédit pro, TAEG/CCD2 & fin normes HCSF",
       "passed": true,
       "detail": "Déblocage crédit PME/immo"
     },
@@ -495,7 +495,7 @@
       "detail": "Compétitivité place de Paris"
     },
     {
-      "name": "Art.37 à 39: AMLR 2024/1624, secret bancaire & contrôle juge gel 48h",
+      "name": "Art.37 à 39: AMLR 2024/1624, secret bancaire & référé-liberté gel",
       "passed": true,
       "detail": "AMLR + Art. 2, 16, 17 DDHC"
     },
@@ -505,7 +505,7 @@
       "detail": "Art. 14 DDHC & Art. 34 Const."
     },
     {
-      "name": "Art.56 & 59: non-rétroactivité & abrogation des 5 171 articles du COMOFI",
+      "name": "Art.56 & 59: non-rétroactivité & abrogation coordonnée du COMOFI",
       "passed": true,
       "detail": "Art. 4, 16, 17 DDHC"
     }
@@ -651,12 +651,14 @@
     {
       "num": 12,
       "livre": "Livre I — Monnaie, liberté des paiements et droit au compte",
-      "titre": "Monnaies numériques de banque centrale : garantie du libre usage des espèces",
+      "titre": "Cours légal et garantie du libre usage des espèces",
       "nature": "Constitution",
-      "base": "Art. 2 & 17 DDHC (vie privée et liberté monétaire)",
-      "texte": "L'éventuelle émission d'un euro numérique par la Banque centrale européenne ne peut jamais être rendue obligatoire, ni remplacer le cours légal des billets et pièces en euros, ni comporter de programmabilité restreignant la liberté d'achat des citoyens.",
+      "base": "Art. 128 TFUE ; Règl. (CE) n° 974/98 ; Art. 2 & 17 DDHC",
+      "texte": "Les billets et pièces en euros ont cours légal conformément à l'article 128 du traité sur le fonctionnement de l'Union européenne et au règlement (CE) n° 974/98. Nul ne peut être contraint par la loi ou le règlement national d'utiliser un moyen de paiement numérique. Tout professionnel vendant des biens ou services à des consommateurs accepte le paiement en espèces dans la limite de l'article 2, sauf motif légitime tiré de la sécurité.",
       "titre_section": "Livre I — Monnaie, liberté des paiements et droit au compte",
-      "sources_ue": [],
+      "sources_ue": [
+        "Art. 128 TFUE ; Règl. (CE) n° 974/98 ; Art. 2 & 17 DDHC"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -712,23 +714,27 @@
     {
       "num": 17,
       "livre": "Livre II — Banques, crédit libre et fin des monopoles d'épargne",
-      "titre": "Abrogation du taux d'usure administratif rigide",
-      "nature": "Souplesse libérale",
-      "base": "Art. 4 DDHC ; Déblocage du crédit immobilier et PME",
-      "texte": "Le plafonnement administratif trimestriel des taux d'intérêt (taux d'usure) est abrogé. Les taux d'intérêt sont librement convenus par contrat sous réserve de l'indication claire du taux annuel effectif global (TAEG) et du contrôle judiciaire de l'abus de faiblesse ou du taux manifestement abusif.",
+      "titre": "Liberté des taux d'intérêt et encadrement du crédit à la consommation (CCD2)",
+      "nature": "UE + Souplesse",
+      "base": "Dir. (UE) 2023/2225 (CCD2) ; Art. 4 DDHC",
+      "texte": "I. — Les taux d'intérêt sont librement convenus, sous réserve de l'indication du TAEG et du contrôle judiciaire de l'abus de faiblesse et du taux manifestement abusif. II. — Pour les contrats relevant de la directive (UE) 2023/2225, le TAEG ne peut excéder de plus d'un tiers le taux effectif moyen pratiqué au trimestre précédent pour la même catégorie de crédit, publié par la Banque de France. Les perceptions excessives s'imputent sur le capital restant dû ou sont restituées avec intérêts au taux légal. III. — Le plafonnement prévu au II ne s'applique ni aux crédits aux personnes morales ou aux professionnels, ni aux crédits immobiliers.",
       "titre_section": "Livre II — Banques, crédit libre et fin des monopoles d'épargne",
-      "sources_ue": [],
+      "sources_ue": [
+        "Dir. (UE) 2023/2225 (CCD2) ; Art. 4 DDHC"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
       "num": 18,
       "livre": "Livre II — Banques, crédit libre et fin des monopoles d'épargne",
-      "titre": "Suppression des normes contraignantes HCSF sur le crédit immobilier",
-      "nature": "Souplesse libérale",
-      "base": "Responsabilité prudentielle des banques ; Accès au crédit des primo-accédants",
-      "texte": "Les décisions contraignantes du Haut Conseil de stabilité financière plafonnant le taux d'effort à 35 % et la durée des crédits immobiliers à vingt-cinq ans sont abrogées. Chaque établissement apprécie librement la solvabilité de ses emprunteurs sous le contrôle prudentiel du règlement (UE) n° 575/2013.",
+      "titre": "Suppression des normes HCSF sur le crédit immobilier et autorité macroprudentielle UE",
+      "nature": "UE + Souplesse",
+      "base": "Art. 136 dir. 2013/36/UE ; Art. 458 règl. (UE) n° 575/2013 ; Rec. CERS/2011/3",
+      "texte": "Les décisions du Haut Conseil de stabilité financière plafonnant le taux d'effort et la durée des crédits immobiliers sont abrogées. Le Haut Conseil demeure l'autorité macroprudentielle désignée au sens de l'article 136 de la directive 2013/36/UE, de l'article 458 du règlement (UE) n° 575/2013 et de la recommandation CERS/2011/3. Il peut adopter, par décision motivée, temporaire, proportionnée et révisée au moins annuellement, les seules mesures prévues par ces actes.",
       "titre_section": "Livre II — Banques, crédit libre et fin des monopoles d'épargne",
-      "sources_ue": [],
+      "sources_ue": [
+        "Art. 136 dir. 2013/36/UE ; Art. 458 règl. (UE) n° 575/2013 ; Rec. CERS/2011/3"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
@@ -978,21 +984,23 @@
     {
       "num": 39,
       "livre": "Livre IV — LCB-FT (AMLR) proportionnée et protection des libertés",
-      "titre": "Encadrement judiciaire strict du gel administratif des avoirs",
-      "nature": "Constitution",
-      "base": "Art. 16 & 17 DDHC (propriété et recours effectif)",
-      "texte": "Tout gel d'avoirs prononcé au titre des sanctions internationales ou de la lutte contre le financement du terrorisme est motivé, notifié à l'intéressé et soumis dans les quarante-huit heures au contrôle effectif du juge des référés, avec maintien d'un solde nécessaire aux besoins courants de la vie et aux frais de défense.",
+      "titre": "Encadrement du gel des avoirs",
+      "nature": "Constitution + UE",
+      "base": "Art. 215 TFUE ; Art. 16 & 17 DDHC",
+      "texte": "I. — Les gels résultant d'actes de l'Union adoptés sur le fondement de l'article 215 du traité sur le fonctionnement de l'Union européenne s'appliquent directement. Les dérogations humanitaires et pour besoins essentiels sont accordées par l'autorité nationale compétente dans les conditions prévues par ces actes. II. — Toute mesure nationale de gel est motivée et notifiée, sauf si la notification compromet l'objectif de la mesure ; elle l'est alors dans les plus brefs délais. Elle est prise pour six mois au plus, renouvelables, et peut faire l'objet d'un référé-liberté devant le juge administratif. Elle préserve les sommes nécessaires aux besoins courants et aux frais de défense.",
       "titre_section": "Livre IV — LCB-FT (AMLR) proportionnée et protection des libertés",
-      "sources_ue": [],
+      "sources_ue": [
+        "Art. 215 TFUE ; Art. 16 & 17 DDHC"
+      ],
       "surtranspositions_supprimees": ""
     },
     {
       "num": 40,
       "livre": "Livre IV — LCB-FT (AMLR) proportionnée et protection des libertés",
-      "titre": "Vigilance proportionnée et fin des blocages bancaires abusifs sur opérations licites",
+      "titre": "Vigilance proportionnée et fin des blocages bancaires abusifs",
       "nature": "Souplesse libérale",
       "base": "Approche par les risques AMLR ; Protection des PME et particuliers",
-      "texte": "Les obligations de vigilance LCB-FT ne peuvent justifier le blocage prolongé de fonds licites au-delà de cinq jours ouvrables sans opposition formelle de TRACFIN ou décision judiciaire.",
+      "texte": "Hors suspension décidée par TRACFIN en application du droit de l'Union, mesure de gel ou décision judiciaire, un établissement ne peut retenir des fonds au-delà de cinq jours ouvrables au seul titre de ses obligations de vigilance.",
       "titre_section": "Livre IV — LCB-FT (AMLR) proportionnée et protection des libertés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1003,7 +1011,7 @@
       "titre": "Liberté des investissements étrangers hors défense et sécurité nationale",
       "nature": "UE + Souplesse",
       "base": "Règlement (UE) 2019/452 (Filtrage IDE) ; Art. 63 TFUE",
-      "texte": "Les relations financières entre la France et l'étranger sont libres. Le filtrage préalable des investissements directs étrangers est strictement limité aux seules activités relevant de la défense nationale, de la sécurité publique, du nucléaire civil et des infrastructures critiques au sens du règlement (UE) 2019/452, avec instruction en trente jours et silence vaut accord.",
+      "texte": "Les relations financières entre la France et l'étranger sont libres. Le filtrage préalable porte sur les secteurs et facteurs mentionnés à l'article 4 du règlement (UE) 2019/452. L'instruction s'achève dans un délai de trente jours, suspendu pendant la mise en œuvre du mécanisme de coopération prévu aux articles 6 et 7 dudit règlement. À l'expiration de ce délai, le silence vaut accord.",
       "titre_section": "Livre IV — LCB-FT (AMLR) proportionnée et protection des libertés",
       "sources_ue": [
         "Règlement (UE) 2019/452 (Filtrage IDE) ; Art. 63 TFUE"
@@ -1055,7 +1063,7 @@
       "titre": "Responsabilité proportionnée des prestataires en cas de fraude",
       "nature": "Souplesse libérale",
       "base": "Sécurité juridique des opérateurs conformes",
-      "texte": "Un établissement financier ayant respecté les diligences objectives du règlement (UE) 2024/1624 ne peut être sanctionné pour ne pas avoir détecté une fraude dissimulée par des tiers.",
+      "texte": "Un établissement financier ayant respecté les diligences objectives du règlement (UE) 2024/1624 ne peut être sanctionné pour ne pas avoir détecté une fraude dissimulée par des tiers, sans préjudice des obligations de remboursement et de responsabilité envers l'utilisateur de services de paiement prévues par le droit de l'Union.",
       "titre_section": "Livre IV — LCB-FT (AMLR) proportionnée et protection des libertés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1103,7 +1111,7 @@
       "titre": "Rescrit réglementaire ACPR/AMF en trente jours et bac à sable fintech",
       "nature": "Souplesse libérale",
       "base": "Compétitivité fintech & sécurité juridique",
-      "texte": "Tout acteur financier ou fintech peut solliciter un rescrit auprès de l'ACPR ou de l'AMF ; la réponse intervient dans un délai maximal de trente jours, le silence valant accord sur la qualification exposée de bonne foi. Les innovations financières bénéficient d'un régime d'expérimentation accéléré.",
+      "texte": "Le rescrit est rendu dans un délai de trente jours. À défaut de réponse, aucune sanction ne peut être prononcée pour les faits antérieurs conformes à la qualification exposée de bonne foi. Le silence ne vaut pas délivrance d'un agrément ou d'une autorisation requis par le droit de l'Union.",
       "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1125,7 +1133,7 @@
       "titre": "Sanctions proportionnées et dépénalisation des manquements formels",
       "nature": "Constitution + Souplesse",
       "base": "Art. 8 DDHC ; Fin du cumul pénal/administratif disproportionné",
-      "texte": "Les sanctions pécuniaires prononcées par l'ACPR ou l'AMF sont strictement proportionnées au préjudice réel et au profit tiré du manquement, le cumul de poursuites pénales et administratives pour les mêmes faits étant exclu conformément au principe ne bis in idem. Les délits pénaux attachés aux manquements purement formels ou déclaratifs sont abrogés.",
+      "texte": "Les sanctions de l'ACPR et de l'AMF sont proportionnées à la gravité du manquement, au profit tiré et au préjudice causé, dans la limite des maxima prévus par le droit de l'Union, qui sont applicables de plein droit, le cumul de poursuites pénales et administratives pour les mêmes faits étant exclu conformément au principe ne bis in idem. Les délits pénaux attachés aux manquements purement formels ou déclaratifs sont abrogés.",
       "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": "Art. 8 DDHC ; Fin du cumul pénal/administratif disproportionné"
@@ -1147,7 +1155,7 @@
       "titre": "Fin de la surcouche doctrinale (positions/recommandations non contraignantes)",
       "nature": "Souplesse libérale",
       "base": "Sécurité juridique",
-      "texte": "Les positions, recommandations et guides de l'ACPR ou de l'AMF sont purement indicatifs et ne peuvent jamais créer d'obligation nouvelle ni fonder une sanction en l'absence de violation directe de la loi ou d'un règlement européen.",
+      "texte": "Les positions, recommandations et guides de l'ACPR ou de l'AMF sont purement indicatifs et ne peuvent jamais créer d'obligation nouvelle ni fonder une sanction en l'absence de violation directe de la loi ou d'un règlement européen. Le présent article ne fait pas obstacle à la mise en œuvre des orientations et recommandations des autorités européennes de surveillance selon le mécanisme « se conformer ou s'expliquer ».",
       "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1184,7 +1192,7 @@
       "titre": "Non-rétroactivité et sécurité des contrats financiers en cours",
       "nature": "Constitution",
       "base": "Art. 4, 16 & 17 DDHC",
-      "texte": "Les contrats de prêt, livrets d'épargne, émissions obligataires et agréments bancaires ou financiers en cours à la date d'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales jusqu'à leur échéance.",
+      "texte": "Les contrats de prêt, livrets d'épargne, émissions obligataires et agréments bancaires ou financiers en cours à la date d'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales jusqu'à leur échéance. Il en va de même des agréments, immatriculations, procédures de sanction, d'exécution et de surendettement en cours, ainsi que des droits acquis au titre de la garantie des dépôts et du droit au compte.",
       "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1195,7 +1203,7 @@
       "titre": "Décentralisation progressive des encours Livret A / CDC",
       "nature": "Codification",
       "base": "Stabilité financière de la transition",
-      "texte": "La restitution aux établissements collecteurs des encours antérieurement centralisés auprès de la Caisse des dépôts et consignations s'échelonne de manière ordonnée sur cinq ans afin de préserver la stabilité du financement des prêts en cours.",
+      "texte": "La restitution aux établissements collecteurs des encours antérieurement centralisés auprès de la Caisse des dépôts et consignations s'échelonne de manière ordonnée sur cinq ans afin de préserver la stabilité du financement des prêts en cours. Un décret en Conseil d'État fixe le calendrier annuel de restitution, le sort des actifs et passifs du fonds d'épargne et la garantie de l'État attachée aux prêts en cours.",
       "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1206,7 +1214,7 @@
       "titre": "Clause de fermeture anti-surtransposition financière",
       "nature": "Souplesse libérale",
       "base": "Sécurité juridique",
-      "texte": "Aucun arrêté ministériel ou règlement général d'autorité administrative ne peut rétablir de plafonnement de taux, de quota d'épargne, de restriction aux espèces sous 10 000 euros ou de formalité excédant le présent code et le droit de l'Union européenne.",
+      "texte": "Aucun arrêté ministériel ou règlement général d'autorité administrative ne peut rétablir de plafonnement de taux, de quota d'épargne, de restriction aux espèces sous 10 000 euros ou de formalité excédant le présent code et le droit de l'Union européenne, sous réserve des mesures prises en application du II de l'article 17 et de l'article 18.",
       "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1214,21 +1222,45 @@
     {
       "num": 59,
       "livre": "Livre V — Régulateurs recentrés, Banque de France et transition",
-      "titre": "Abrogation intégrale du Code monétaire et financier antérieur (5 171 articles)",
+      "titre": "Abrogation ciblée du Code monétaire et financier antérieur",
       "nature": "Codification",
-      "base": "Abrogation des 5 171 articles du COMOFI en vigueur",
-      "texte": "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 5 171 articles des parties législative et réglementaire du Code monétaire et financier en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.",
+      "base": "Abrogation coordonnée du COMOFI antérieur",
+      "texte": "Sous réserve de l'article 62, les dispositions législatives et réglementaires du Code monétaire et financier contraires au présent code sont abrogées à la date de son entrée en vigueur.",
       "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Abrogation des 5 171 articles du COMOFI en vigueur"
+      "surtranspositions_supprimees": "Abrogation coordonnée du COMOFI antérieur"
     },
     {
       "num": 60,
       "livre": "Livre V — Régulateurs recentrés, Banque de France et transition",
-      "titre": "Entrée en vigueur et caractère de loi ordinaire",
+      "titre": "Entrée en vigueur",
       "nature": "Codification",
-      "base": "Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)",
-      "texte": "Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.",
+      "base": "Art. 34 Constitution",
+      "texte": "Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation.",
+      "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 61,
+      "livre": "Livre V — Régulateurs recentrés, Banque de France et transition",
+      "titre": "Transposition des directives et autorités compétentes",
+      "nature": "UE",
+      "base": "Art. 288 TFUE — Transposition, autorités compétentes & sanctions effectives",
+      "texte": "I. — Lorsque le présent code se réfère à une directive, celle-ci s'applique dans les termes des dispositions nationales qui la transposent, ainsi que de tout acte qui la modifie ou la remplace. II. — L'interdiction de toute exigence nationale additionnelle, prévue aux articles 3, 13, 25, 37 et 58, ne fait pas obstacle aux mesures strictement nécessaires à la transposition, à l'exercice des options et pouvoirs prévus par le droit de l'Union et aux exigences prudentielles individuelles décidées par l'autorité compétente. III. — L'ACPR, l'AMF, la Banque de France et le Haut Conseil de stabilité financière sont les autorités compétentes désignées dans leurs domaines respectifs. Elles prononcent des sanctions effectives, proportionnées et dissuasives.",
+      "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
+      "sources_ue": [
+        "Art. 288 TFUE — Transposition, autorités compétentes & sanctions effectives"
+      ],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 62,
+      "livre": "Livre V — Régulateurs recentrés, Banque de France et transition",
+      "titre": "Continuité normative, transition MiCA et codification",
+      "nature": "Constitution + UE",
+      "base": "Sécurité juridique — Continuité transposition, pénal financier & MiCA art. 143",
+      "texte": "I. — Demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles sont compatibles avec le présent code : 1° les dispositions assurant la transposition des directives de l'Union ; 2° les dispositions désignant les autorités compétentes et fixant leurs pouvoirs, procédures et sanctions ; 3° les incriminations et peines, notamment en matière d'abus de marché et d'exercice illégal ; 4° les dispositions relatives à l'ORIAS, à l'inscription en DEEP et au fichier des incidents de remboursement des crédits aux particuliers. II. — Les prestataires de services sur actifs numériques enregistrés ou agréés avant l'entrée en vigueur du présent code peuvent poursuivre leurs services jusqu'au terme de la période transitoire fixée en application de l'article 143 du règlement (UE) 2023/1114. III. — Dans les conditions de l'article 38 de la Constitution, le Gouvernement est autorisé à procéder par ordonnance, dans un délai de dix-huit mois, à la codification à droit constant des dispositions mentionnées au I. Un projet de loi de ratification est déposé dans les trois mois suivant sa publication.",
       "titre_section": "Livre V — Régulateurs recentrés, Banque de France et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
