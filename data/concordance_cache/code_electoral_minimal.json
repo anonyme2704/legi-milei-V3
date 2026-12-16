@@ -1,0 +1,469 @@
+{
+  "slug": "code_electoral_minimal",
+  "title": "Code électoral minimal",
+  "old_name": "Code électoral",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Suffrage universel, égal et secret",
+      "anciens_articles": "L. 2 à L. 4, L. 11 à L. 14, L. 16 à L. 18",
+      "statut": "REPRIS",
+      "observation": "Reprend les principes constitutionnels et les conditions d'électorat."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Droit de vote et d'éligibilité des citoyens UE aux élections européennes",
+      "anciens_articles": "L. 227-1 à L. 227-4, L. 228-1 à L. 228-3",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 93/109/CE pour les élections européennes."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Droit de vote et d'éligibilité des citoyens UE aux municipales",
+      "anciens_articles": "L. 228-1 à L. 228-3, L. 229-1 à L. 229-3",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 94/80/CE et l'article 88-3 de la Constitution."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Répertoire électoral unique (REU), rattachement communal et personnels mutés",
+      "anciens_articles": "L. 10 à L. 11, L. 14 à L. 15, L. 17 à L. 18",
+      "statut": "SIMPLIFIE",
+      "observation": "Institue le REU et simplifie les conditions d'inscription."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Inscription en ligne jusqu'au sixième vendredi précédant le scrutin",
+      "anciens_articles": "L. 10-1, L. 11-1, L. 17-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Généralise l'inscription en ligne et réduit les délais."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Transparence, contrôle civique et recours sur les listes électorales",
+      "anciens_articles": "L. 19 à L. 20, L. 25 à L. 27, L. 36 à L. 39",
+      "statut": "REPRIS",
+      "observation": "Ouvre la contestation à tout électeur et au préfet."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Probité des candidats et peine d'inéligibilité",
+      "anciens_articles": "L. 5 à L. 5-1, L. 194 à L. 195",
+      "statut": "REPRIS",
+      "observation": "Renvoie aux articles 131-26 et 131-26-2 du code pénal."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Déclaration numérique simplifiée de candidature",
+      "anciens_articles": "L. 154 à L. 157, L. 210-1 à L. 210-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Dématérialise les déclarations de candidature avec récépissé automatique."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Égalité femmes-hommes paritaire sur les scrutins de liste",
+      "anciens_articles": "L. 264 à L. 265, L. 300 à L. 301",
+      "statut": "REPRIS",
+      "observation": "Consacre l'alternance paritaire pour les scrutins de liste."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Non-cumul strict des mandats exécutifs",
+      "anciens_articles": "L. 46-1, L. 194 à L. 195, L. 312-1 à L. 312-2",
+      "statut": "REPRIS",
+      "observation": "Interdit le cumul d'un mandat parlementaire avec une fonction exécutive locale."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Français établis hors de France : vote sécurisé garanti",
+      "anciens_articles": "L. 330-1 à L. 330-5, L. 330-8 à L. 330-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre le vote par internet avec audit et homologation ANSSI/CNIL."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Respect du domaine de la loi organique",
+      "anciens_articles": "L. 1, L. 2 à L. 4, L. 38 à L. 39",
+      "statut": "REPRIS",
+      "observation": "Rappelle le domaine réservé à la loi organique."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Vérification obligatoire de l'identité et secret absolu de l'isoloir",
+      "anciens_articles": "L. 59 à L. 62, L. 64 à L. 65",
+      "statut": "REPRIS",
+      "observation": "Impose la présentation d'un titre d'identité avec photographie."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Comptabilisation distincte et publique du vote blanc",
+      "anciens_articles": "L. 65, L. 66, L. 68 à L. 69",
+      "statut": "REPRIS",
+      "observation": "Décompte séparé des bulletins blancs et publication en open data."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Procuration 100 % numérique sécurisée (identité numérique)",
+      "anciens_articles": "L. 71 à L. 75, L. 77 à L. 78",
+      "statut": "SIMPLIFIE",
+      "observation": "Dématérialise la procuration via France Identité et limite à une procuration."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Vote anticipé sécurisé",
+      "anciens_articles": "L. 62-1 à L. 62-3",
+      "statut": "NOUVEAU",
+      "observation": "Crée un vote anticipé en mairie ou par correspondance contrôlée."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Dépouillement public et open data",
+      "anciens_articles": "L. 65 à L. 68",
+      "statut": "SIMPLIFIE",
+      "observation": "Renforce la publicité du dépouillement et impose la publication open data."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Fin du gaspillage de propagande papier",
+      "anciens_articles": "L. 48 à L. 49-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Remplace l'envoi postal massif par un portail officiel et l'envoi sur demande."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Bulletins de vote simples",
+      "anciens_articles": "L. 52-1 à L. 52-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Standardise le format des bulletins et maîtrise les coûts d'impression."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Liberté d'expression politique en campagne",
+      "anciens_articles": "L. 48-1 à L. 48-3",
+      "statut": "REPRIS",
+      "observation": "Garantit la liberté d'expression et l'équité des temps de parole en campagne."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Transparence de la publicité politique numérique",
+      "anciens_articles": "L. 48-5 à L. 48-7",
+      "statut": "NOUVEAU",
+      "observation": "Applique le règlement (UE) 2024/900 et désigne l'ARCOM autorité compétente."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Sondages électoraux transparents",
+      "anciens_articles": "L. 52-2 à L. 52-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Impose la publication open data des méthodes et marges d'erreur des sondages."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Protection contre les ingérences étrangères",
+      "anciens_articles": "L. 52-8 à L. 52-9",
+      "statut": "REPRIS",
+      "observation": "Interdit les dons et avantages des États étrangers et personnes morales."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Sécurité des bureaux de vote",
+      "anciens_articles": "L. 62 à L. 63",
+      "statut": "REPRIS",
+      "observation": "Confie au président la police du bureau et réprime les troubles."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Plafonnement des dépenses de campagne",
+      "anciens_articles": "L. 52-11 à L. 52-12",
+      "statut": "REPRIS",
+      "observation": "Maintient le plafonnement des dépenses et l'interdiction des dons des personnes morales."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Liberté des dons des citoyens",
+      "anciens_articles": "L. 52-8 à L. 52-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Autorise les dons citoyens dans un plafond annuel transparent."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Open data des comptes de campagne",
+      "anciens_articles": "L. 52-12 à L. 52-13",
+      "statut": "SIMPLIFIE",
+      "observation": "Impose la publication open data des recettes et dépenses supérieures à 1 000 euros."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Remboursement forfaitaire",
+      "anciens_articles": "L. 52-11-1 à L. 52-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe le remboursement forfaitaire à partir de 5 % des suffrages exprimés."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Aide publique transparente aux partis",
+      "anciens_articles": "L. 52-7 à L. 52-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Proportionne l'aide publique aux voix réelles et impose la publication des comptes."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Simplification du contrôle des comptes",
+      "anciens_articles": "L. 52-15 à L. 52-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Allège le contrôle et précise les sanctions en cas de manquement."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Égalité d'accès au compte de dépôt et au crédit électoral",
+      "anciens_articles": "L. 52-5 à L. 52-7",
+      "statut": "REPRIS",
+      "observation": "Reprend le droit au compte et la saisine du médiateur du crédit."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Interdiction d'utiliser les moyens publics en campagne",
+      "anciens_articles": "L. 52-1, L. 52-2",
+      "statut": "REPRIS",
+      "observation": "Interdit l'usage des moyens publics à des fins de promotion électorale."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Sanctions pénales graduées contre la fraude électorale",
+      "anciens_articles": "L. 86 à L. 97, L. 113-1, L. 116-1",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne et gradue les peines pour fraude électorale."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Dispositions transitoires et table de concordance",
+      "anciens_articles": "L. 558-1 à L. 558-3",
+      "statut": "NOUVEAU",
+      "observation": "Organise la transition et la concordance avec les dispositions abrogées."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Élections législatives",
+      "anciens_articles": "L. 123 à L. 125, L. 160 à L. 162",
+      "statut": "REPRIS",
+      "observation": "Maintient le scrutin uninominal majoritaire à deux tours."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Élections sénatoriales",
+      "anciens_articles": "L. 280 à L. 294",
+      "statut": "REPRIS",
+      "observation": "Consacre le suffrage universel indirect par collège d'élus."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Élections municipales",
+      "anciens_articles": "L. 2121-1 à L. 2121-5 (CGCT), L. 1 à L. 7",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles d'élection des conseillers municipaux et du maire."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Élections départementales et régionales simplifiées",
+      "anciens_articles": "L. 191 à L. 193, L. 336 à L. 338",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit les effectifs de trente pour cent conformément au CGCT minimal."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Élections au Parlement européen",
+      "anciens_articles": "L. 430-1 à L. 430-10",
+      "statut": "REPRIS",
+      "observation": "Maintient la proportionnelle à la plus forte moyenne avec seuil de 5 %."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Référendum local décisionnel",
+      "anciens_articles": "L. 1112-1 à L. 1112-6 (CGCT)",
+      "statut": "REPRIS",
+      "observation": "Renvoie à l'article 72-1 de la Constitution et au CGCT minimal."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Contrôle des élections parlementaires par le Conseil constitutionnel",
+      "anciens_articles": "L. 120 à L. 122, L. 295 à L. 297",
+      "statut": "REPRIS",
+      "observation": "Confie au Conseil constitutionnel le contentieux des élections parlementaires."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Contentieux électoral local jugé en soixante jours",
+      "anciens_articles": "L. 248 à L. 250, L. 321 à L. 323",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe des délais stricts de recours et de jugement."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Annulation réservée aux irrégularités ayant altéré la sincérité du scrutin",
+      "anciens_articles": "L. 118-1, L. 118-2",
+      "statut": "REPRIS",
+      "observation": "Limite l'annulation aux fraudes affectant la sincérité du scrutin."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Élections partielles regroupées et rapides",
+      "anciens_articles": "L. 161, L. 162, L. 270",
+      "statut": "REPRIS",
+      "observation": "Impose l'organisation d'élections partielle dans un délai de trois mois."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Découpage transparent des circonscriptions par commission indépendante",
+      "anciens_articles": "L. 125-1, L. 125-2",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un découpage démographique objectif et public."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Accessibilité des bureaux de vote",
+      "anciens_articles": "L. 62-1, L. 65, R. 42",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre l'accessibilité intégrale des bureaux de vote aux personnes handicapées."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Adaptation outre-mer des horaires",
+      "anciens_articles": "L. 52-1, L. 65-1, R. 42-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Permet le vote le samedi en outre-mer et interdit les résultats avant la métropole."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Crédits électoraux en loi de finances",
+      "anciens_articles": "L. 52-11, L. 52-12, R. 39",
+      "statut": "SIMPLIFIE",
+      "observation": "Vote annuel des crédits électoraux et publication en open data."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Continuité des mandats en cours",
+      "anciens_articles": "L. 1 à L. 5, L. 46-1",
+      "statut": "NOUVEAU",
+      "observation": "Assure la continuité des mandats électifs jusqu'à leur terme."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Interdiction de surtransposition UE",
+      "anciens_articles": "L. 227-1, L. 227-2, R. 227-1",
+      "statut": "NOUVEAU",
+      "observation": "Interdit toute restriction des droits électoraux européens par acte réglementaire."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Stabilité du droit électoral",
+      "anciens_articles": "L. 125-1, L. 191-1, L. 210-1",
+      "statut": "NOUVEAU",
+      "observation": "Interdit les modifications du mode de scrutin dans l'année précédant l'élection."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Évaluation triennale",
+      "anciens_articles": "L. 52-13, L. 52-14, R. 39-1",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un bilan triennal open data de la participation et des coûts."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Cohérence CGCT et CJA",
+      "anciens_articles": "L. 2121-1, L. 3111-1, R. 121-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie au CGCT minimal et au CJA minimal pour les conseils locaux et le contentieux."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Abrogation du code antérieur",
+      "anciens_articles": "L. 1 à L. 558-1, R. 1 à R. 558-1",
+      "statut": "ABROGE",
+      "observation": "Abroge le code électoral antérieur sauf dispositions organiques."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 558-1, R. 558-1",
+      "statut": "NOUVEAU",
+      "observation": "Entrée en vigueur différée de six mois et exclusion des scrutins en cours."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 1 à L. 5-1",
+      "theme": "Principes fondamentaux et éligibilité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Dispositions reprises et simplifiées dans les articles 1 et 7."
+    },
+    {
+      "anciens_articles": "L. 10 à L. 39",
+      "theme": "Listes électorales et contentieux",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réorganisées autour du REU et des nouveaux recours."
+    },
+    {
+      "anciens_articles": "L. 46-1 à L. 46-3",
+      "theme": "Cumul des mandats",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacées par l'article 10 sur le non-cumul strict."
+    },
+    {
+      "anciens_articles": "L. 52-1 à L. 52-2",
+      "theme": "Propagande électorale",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi à des décrets pour les modalités pratiques."
+    },
+    {
+      "anciens_articles": "L. 59 à L. 69",
+      "theme": "Opérations de vote",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Reprises aux articles 13 et 14 avec vérification d'identité."
+    },
+    {
+      "anciens_articles": "L. 71 à L. 78",
+      "theme": "Procurations",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacées par la procuration numérique de l'article 15."
+    },
+    {
+      "anciens_articles": "L. 154 à L. 157",
+      "theme": "Déclarations de candidature",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Dématérialisées par l'article 8."
+    },
+    {
+      "anciens_articles": "L. 194 à L. 195",
+      "theme": "Inéligibilités et incompatibilités",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Reprises aux articles 7 et 10."
+    },
+    {
+      "anciens_articles": "L. 227-1 à L. 229-3",
+      "theme": "Citoyens UE",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Reprises aux articles 2 et 3."
+    },
+    {
+      "anciens_articles": "L. 264 à L. 265, L. 300 à L. 301",
+      "theme": "Parité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Reprises à l'article 9."
+    },
+    {
+      "anciens_articles": "L. 330-1 à L. 330-10",
+      "theme": "Français de l'étranger",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Reprises à l'article 11 avec vote internet sécurisé."
+    },
+    {
+      "anciens_articles": "L. 312-1 à L. 312-2",
+      "theme": "Incompatibilités locales",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Reprises à l'article 10."
+    }
+  ],
+  "in_tokens": 6390,
+  "out_tokens": 6204,
+  "est_cost_usd": 0.0047
+}

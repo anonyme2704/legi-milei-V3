@@ -1,0 +1,476 @@
+{
+  "slug": "code_education_minimal",
+  "title": "Code de l'éducation minimal (V2.0 — 56 articles)",
+  "old_name": "Code de l'éducation (V2.0 — 56 articles)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Égal accès à l'instruction et liberté d'enseignement",
+      "anciens_articles": "L. 111-1 à L. 111-3; L. 131-1 à L. 131-2",
+      "statut": "REPRIS",
+      "observation": "Consacre les principes constitutionnels et la liberté de choix éducatif."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Chèque éducation universel",
+      "anciens_articles": "L. 442-1 à L. 442-5; L. 151-1 à L. 151-3",
+      "statut": "NOUVEAU",
+      "observation": "Crée un financement suivant l'élève, remplaçant la dotation globale."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Abrogation de la carte scolaire",
+      "anciens_articles": "L. 212-1 à L. 212-3; L. 213-1 à L. 213-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime la sectorisation et fixe des critères d'affectation transparents."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Instruction obligatoire de 6 à 16 ans et accueil dès 3 ans",
+      "anciens_articles": "L. 131-1 à L. 131-2; L. 113-1",
+      "statut": "REPRIS",
+      "observation": "Maintient l'obligation et généralise l'accueil gratuit dès trois ans."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Liberté de l'instruction en famille",
+      "anciens_articles": "L. 131-5 à L. 131-10; L. 442-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Remplace l'autorisation préalable par une déclaration annuelle."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Liberté d'ouverture des établissements privés",
+      "anciens_articles": "L. 441-1 à L. 441-4; L. 441-7 à L. 441-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure un régime déclaratif avec opposition motivée sous un mois."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Accréditation des écoles privées",
+      "anciens_articles": "L. 442-1 à L. 442-5; L. 441-1 à L. 441-4",
+      "statut": "NOUVEAU",
+      "observation": "Crée une accréditation de plein droit pour le chèque éducation."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Scolarisation inclusive et handicap",
+      "anciens_articles": "L. 112-1 à L. 112-5; L. 351-1 à L. 351-3",
+      "statut": "REPRIS",
+      "observation": "Lie la majoration du chèque aux mesures décidées par la CDAPH."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Laïcité et neutralité dans l'enseignement public",
+      "anciens_articles": "L. 111-1; L. 141-1 à L. 141-6",
+      "statut": "REPRIS",
+      "observation": "Réaffirme la neutralité des personnels et l'interdiction des signes religieux."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Liberté pédagogique et diversité des méthodes",
+      "anciens_articles": "L. 311-1 à L. 311-4; L. 314-1 à L. 314-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la liberté de choix des méthodes et de l'organisation scolaire."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Transparence des résultats en open data",
+      "anciens_articles": "L. 241-1 à L. 241-4; L. 371-1",
+      "statut": "NOUVEAU",
+      "observation": "Impose la publication annuelle de résultats et indicateurs de valeur ajoutée."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Lutte contre le harcèlement et protection de l'enfance",
+      "anciens_articles": "L. 511-1 à L. 511-5; L. 521-1 à L. 521-3",
+      "statut": "REPRIS",
+      "observation": "Renforce le pouvoir du chef d'établissement en matière de harcèlement."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Autonomie juridique, budgétaire et managériale",
+      "anciens_articles": "L. 421-1 à L. 421-8; L. 401-1 à L. 401-3",
+      "statut": "NOUVEAU",
+      "observation": "Dote les établissements de la personnalité juridique et d'un budget propre."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Recrutement direct des enseignants",
+      "anciens_articles": "L. 421-1 à L. 421-8; L. 911-1 à L. 911-5",
+      "statut": "NOUVEAU",
+      "observation": "Confie le recrutement aux chefs d'établissement et abroge l'algorithme national."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Rémunération au mérite et fin des heures perdues",
+      "anciens_articles": "L. 911-1 à L. 911-5; L. 912-1 à L. 912-3",
+      "statut": "NOUVEAU",
+      "observation": "Introduit une part variable liée à l'engagement et aux résultats."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Socle national concis des savoirs fondamentaux",
+      "anciens_articles": "L. 122-1 à L. 122-1-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Socle recentré sur les fondamentaux et 25 % d'autonomie des établissements."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Examens nationaux anonymes et exigeants",
+      "anciens_articles": "L. 334-1 à L. 334-1, L. 371-1 à L. 371-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Brevet et baccalauréat anonymes, sans relèvement artificiel des moyennes."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Autorité disciplinaire rapide du chef d'établissement",
+      "anciens_articles": "L. 421-1 à L. 421-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Pouvoir disciplinaire direct, procédure contradictoire et réinscription sous huit jours."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Conseil d'école et d'établissement recentré",
+      "anciens_articles": "L. 411-1 à L. 411-1, L. 421-1 à L. 421-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Conseil restreint parents-enseignants-collectivité, budget et projet d'établissement."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Liberté d'organisation des rythmes scolaires",
+      "anciens_articles": "L. 521-1 à L. 521-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Chaque établissement fixe librement sa semaine et ses activités périscolaires."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Liberté des manuels scolaires et fin du monopole",
+      "anciens_articles": "L. 311-1 à L. 311-1, L. 314-1 à L. 314-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Dissolution de Réseau Canopé et libre choix des manuels et ressources."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Continuité du service public d'accueil scolaire",
+      "anciens_articles": "L. 133-1 à L. 133-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Déclaration de grève à quarante-huit heures et service minimum d'accueil effectif."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Fin de la tutelle des INSPE sur la formation",
+      "anciens_articles": "L. 721-1 à L. 721-1, L. 721-2 à L. 721-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Monopole des INSPE abrogé, formation pratique en immersion ou accréditée."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Propriété et entretien des bâtiments scolaires",
+      "anciens_articles": "L. 211-1 à L. 211-1, L. 212-1 à L. 212-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Communes, départements et régions entretiennent et mettent à disposition par convention."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Autonomie complète des universités et liberté académique",
+      "anciens_articles": "L. 711-1 à L. 711-1, L. 712-1 à L. 712-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Autonomie de gouvernance, budget, patrimoine, recrutement et liberté académique garantie."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Liberté de sélection à l'entrée et fin de Parcoursup",
+      "anciens_articles": "L. 612-1 à L. 612-1, L. 612-3 à L. 612-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Critères de sélection libres et monopole de Parcoursup abrogé."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Frais d'inscription modulés et prêts contingents",
+      "anciens_articles": "L. 719-1 à L. 719-1, L. 821-1 à L. 821-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Droits modulés, gratuité pour boursiers et prêt à remboursement contingent au revenu."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Système LMD, crédits ECTS et mobilité Erasmus+",
+      "anciens_articles": "L. 611-1 à L. 611-1, L. 613-1 à L. 613-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Architecture LMD, ECTS et reconnaissance automatique des périodes Erasmus+."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Accueil accéléré des étudiants et chercheurs internationaux",
+      "anciens_articles": "L. 811-1 à L. 811-1, L. 811-2 à L. 811-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Directive 2016/801, instruction rapide et convention d'accueil simplifiée."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Reconnaissance des diplômes et titres professionnels européens",
+      "anciens_articles": "L. 822-1 à L. 822-1, L. 822-2 à L. 822-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Convention de Lisbonne et directive 2005/36/CE pour professions réglementées."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Liberté de création d'universités privées et fin du monopole du grade de diplôme",
+      "anciens_articles": "L. 731-1 à L. 731-14; L. 443-1 à L. 443-6",
+      "statut": "NOUVEAU",
+      "observation": "Crée la liberté d'accréditation par agence EQAR et dissout le HCERES."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Suppression du CNU et recrutement libre des professeurs et chercheurs",
+      "anciens_articles": "L. 952-1 à L. 952-23; L. 952-6",
+      "statut": "NOUVEAU",
+      "observation": "Abroge la qualification nationale par le CNU et libéralise le recrutement."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Liberté de la recherche, fondations universitaires et valorisation des brevets",
+      "anciens_articles": "L. 711-1 à L. 711-9; L. 762-1 à L. 762-3",
+      "statut": "NOUVEAU",
+      "observation": "Supprime les autorisations ministérielles et le passage obligatoire par les SATT."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Dévolution de plein droit du patrimoine immobilier aux universités",
+      "anciens_articles": "L. 719-1 à L. 719-14; L. 712-1",
+      "statut": "NOUVEAU",
+      "observation": "Transfère la pleine propriété des biens immobiliers aux universités demandeuses."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Fin de la contribution vie étudiante et de campus (CVEC) et des monopoles CROUS",
+      "anciens_articles": "L. 841-5; L. 822-1 à L. 822-3",
+      "statut": "NOUVEAU",
+      "observation": "Abroge la CVEC et instaure des aides directes aux étudiants boursiers."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Protection de la liberté d'expression sur les campus",
+      "anciens_articles": "L. 811-1; L. 712-1 à L. 712-3",
+      "statut": "NOUVEAU",
+      "observation": "Garantit le pluralisme et sanctionne disciplinairement les blocages illicites."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Transparence de l'insertion professionnelle des diplômés",
+      "anciens_articles": "L. 611-1 à L. 611-5; L. 123-1",
+      "statut": "NOUVEAU",
+      "observation": "Impose la publication en open data des taux d'insertion et salaires médians."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Liberté totale de l'apprentissage et de l'alternance dès quinze ans",
+      "anciens_articles": "L. 6222-1 à L. 6222-5; L. 6222-7",
+      "statut": "NOUVEAU",
+      "observation": "Libéralise le contrat d'apprentissage dès quinze ans avec organisation convenue."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Liberté d'ouverture des centres de formation (CFA) et écoles d'entreprises",
+      "anciens_articles": "L. 6231-1 à L. 6231-5; L. 6232-1 à L. 6232-3",
+      "statut": "NOUVEAU",
+      "observation": "Abroge la certification Qualiopi au profit de la publication des taux d'insertion."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Dissolution de France Compétences et fin des cotisations obligatoires aux OPCO",
+      "anciens_articles": "L. 6123-1 à L. 6123-5; L. 6331-1 à L. 6331-3",
+      "statut": "NOUVEAU",
+      "observation": "Dissout France Compétences et supprime les contributions obligatoires aux OPCO."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Liberté de l'enseignement à distance et des plateformes numériques",
+      "anciens_articles": "L. 121-1; L. 131-1 à L. 131-3",
+      "statut": "NOUVEAU",
+      "observation": "Privatise le CNED et ouvre l'enseignement à distance à la concurrence."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Validation des acquis de l'expérience (VAE) simplifiée",
+      "anciens_articles": "L. 6411-1 à L. 6411-3; L. 335-5",
+      "statut": "NOUVEAU",
+      "observation": "Réduit à un an d'expérience et fixe une procédure simplifiée de trois mois."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Lycées professionnels ouverts sur les entreprises",
+      "anciens_articles": "L. 421-1 à L. 421-8; L. 331-1 à L. 331-3",
+      "statut": "NOUVEAU",
+      "observation": "Donne autonomie aux lycées professionnels pour adapter filières et stages."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Enseignement artistique, musical et sportif libre",
+      "anciens_articles": "L. 216-1 à L. 216-6; L. 361-1 à L. 361-3",
+      "statut": "NOUVEAU",
+      "observation": "Supprime l'exigence de diplôme d'État pour l'enseignement artistique."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Dissolution de l'ONISEP et open data de l'orientation",
+      "anciens_articles": "L. 313-1 à L. 313-6; L. 611-1",
+      "statut": "NOUVEAU",
+      "observation": "Dissout l'ONISEP et publie les données d'orientation en open data."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Recentrage du ministère et suppression de la tutelle des rectorats",
+      "anciens_articles": "L. 211-1 à L. 211-4 ; L. 222-1 à L. 222-3",
+      "statut": "NOUVEAU",
+      "observation": "Réorganise les missions nationales et supprime la gestion quotidienne par les rectorats."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Suppression des conseils consultatifs nationaux redondants",
+      "anciens_articles": "L. 231-1 à L. 231-13 ; L. 232-1 à L. 232-2",
+      "statut": "NOUVEAU",
+      "observation": "Dissout le CSE, le CNESER et le Conseil supérieur des programmes."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Consentement à l'impôt et transparence des budgets éducatifs",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Fixe en loi de finances le chèque éducation, les bourses et dotations."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Droit au recours juridictionnel effectif",
+      "anciens_articles": "L. 441-1 à L. 441-4 ; L. 442-1 à L. 442-2",
+      "statut": "NOUVEAU",
+      "observation": "Garantit motivation et recours effectif contre les décisions individuelles."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Dépénalisation et sanctions administratives",
+      "anciens_articles": "L. 441-1 à L. 441-12 ; L. 442-1 à L. 442-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les peines déclaratives et instaure une amende administrative."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Clause de fermeture anti-inflation réglementaire",
+      "anciens_articles": "L. 111-1 à L. 111-2",
+      "statut": "NOUVEAU",
+      "observation": "Interdit toute contrainte non prévue par la loi."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Non-rétroactivité et droits acquis des enseignants",
+      "anciens_articles": "L. 911-1 à L. 911-8 ; L. 912-1 à L. 912-3",
+      "statut": "NOUVEAU",
+      "observation": "Préserve statut, grade et rémunération des titulaires."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Déploiement ordonné sur vingt-quatre mois",
+      "anciens_articles": "L. 911-1 à L. 911-5",
+      "statut": "NOUVEAU",
+      "observation": "Décret en Conseil d'État organisant la transition sur deux rentrées."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Abrogation intégrale du Code de l'éducation antérieur",
+      "anciens_articles": "L. 111-1 à L. 999-1 ; R. 111-1 à R. 999-1",
+      "statut": "NOUVEAU",
+      "observation": "Abroge la partie législative et les règlements d'application."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 111-1 à L. 111-2",
+      "statut": "NOUVEAU",
+      "observation": "Entrée en vigueur à la rentrée suivant le douzième mois."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Coordination inter-codes et dispositions transitoires",
+      "anciens_articles": "L. 111-1 à L. 111-3 ; L. 911-1 à L. 911-5",
+      "statut": "NOUVEAU",
+      "observation": "Renvoie à une table de concordance et maintient les dispositions transitoires."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 211-1 à L. 211-5",
+      "theme": "Carte scolaire et sectorisation",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "La sectorisation obligatoire est supprimée au profit de critères transparents."
+    },
+    {
+      "anciens_articles": "L. 131-5 à L. 131-10",
+      "theme": "Autorisation préalable de l'instruction en famille",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Le régime d'autorisation est remplacé par une simple déclaration."
+    },
+    {
+      "anciens_articles": "L. 441-1 à L. 441-12",
+      "theme": "Ouverture des établissements privés",
+      "sort": "SIMPLIFIE",
+      "justification": "Le régime d'autorisation devient déclaratif avec opposition motivée."
+    },
+    {
+      "anciens_articles": "L. 442-1 à L. 442-5",
+      "theme": "Financement public des établissements privés",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Le financement par dotation globale est remplacé par le chèque éducation."
+    },
+    {
+      "anciens_articles": "L. 421-1 à L. 421-8",
+      "theme": "Statut des établissements publics locaux d'enseignement",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Les EPLE sont remplacés par des établissements publics autonomes."
+    },
+    {
+      "anciens_articles": "L. 911-1 à L. 911-5",
+      "theme": "Recrutement et affectation des enseignants",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "L'algorithme national d'affectation et de mutation est abrogé."
+    },
+    {
+      "anciens_articles": "L. 912-1 à L. 912-3",
+      "theme": "Rémunération des enseignants",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "La rémunération à l'ancienneté est remplacée par une part variable au mérite."
+    },
+    {
+      "anciens_articles": "L. 212-1 à L. 212-3",
+      "theme": "Compétences des communes en matière scolaire",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Les compétences de sectorisation sont transférées aux établissements."
+    },
+    {
+      "anciens_articles": "L. 213-1 à L. 213-2",
+      "theme": "Compétences des départements et régions",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Les compétences d'organisation scolaire sont redéfinies par décret."
+    },
+    {
+      "anciens_articles": "L. 241-1 à L. 241-4",
+      "theme": "Évaluation et publication des résultats",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Le dispositif d'évaluation est remplacé par l'open data."
+    },
+    {
+      "anciens_articles": "L. 511-1 à L. 511-5",
+      "theme": "Discipline et sanctions scolaires",
+      "sort": "SIMPLIFIE",
+      "justification": "Les procédures disciplinaires sont simplifiées au profit du chef d'établissement."
+    },
+    {
+      "anciens_articles": "L. 351-1 à L. 351-3",
+      "theme": "Scolarisation des élèves handicapés",
+      "sort": "REPRIS",
+      "justification": "Les dispositions sont reprises et adaptées au chèque éducation majoré."
+    }
+  ],
+  "in_tokens": 7568,
+  "out_tokens": 6749,
+  "est_cost_usd": 0.0052
+}

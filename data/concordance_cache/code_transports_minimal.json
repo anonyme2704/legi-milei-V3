@@ -1,0 +1,513 @@
+{
+  "slug": "code_transports_minimal",
+  "title": "Code des transports minimal (V2.0 — 60 articles)",
+  "old_name": "Code des transports (V2.0 — 60 articles)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Liberté d'aller et venir et d'entreprendre",
+      "anciens_articles": "L. 1000-1 à L. 1000-3",
+      "statut": "NOUVEAU",
+      "observation": "Consacre les libertés constitutionnelles et européennes de déplacement et d'entreprise."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Abrogation des ZFE obligatoires",
+      "anciens_articles": "L. 2213-4-1 à L. 2213-4-3",
+      "statut": "ABROGE",
+      "observation": "Supprime l'obligation légale de ZFE et les interdictions Crit'Air automatiques."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Libre administration des AOM",
+      "anciens_articles": "L. 1211-1 à L. 1215-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Réaffirme la libre organisation des services publics de transport par les collectivités."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Fin des monopoles RATP et SNCF",
+      "anciens_articles": "L. 2141-1 à L. 2141-5",
+      "statut": "ABROGE",
+      "observation": "Met fin aux monopoles légaux d'exploitation des réseaux urbains et régionaux."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Service minimum garanti en heures de pointe",
+      "anciens_articles": "L. 1221-1 à L. 1221-3",
+      "statut": "MODIFIE",
+      "observation": "Encadre la grève avec déclaration préalable et service minimum de 50 %."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Droits des passagers (règlements UE)",
+      "anciens_articles": "L. 1111-1 à L. 1111-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie directement aux règlements européens sans surcouche nationale."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Ouverture des données de mobilité (MaaS)",
+      "anciens_articles": "L. 1115-1 à L. 1115-7",
+      "statut": "REPRIS",
+      "observation": "Impose la publication ouverte des données et l'ouverture des interfaces de vente."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Liberté des mobilités partagées et covoiturage",
+      "anciens_articles": "L. 1231-1 à L. 1231-5",
+      "statut": "NOUVEAU",
+      "observation": "Consacre la liberté du covoiturage, de l'autopartage et des mobilités douces."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Enquêtes techniques indépendantes sur accidents",
+      "anciens_articles": "L. 1621-1 à L. 1621-8",
+      "statut": "REPRIS",
+      "observation": "Maintient les enquêtes techniques indépendantes conformément aux textes européens."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Transport de marchandises dangereuses (UE)",
+      "anciens_articles": "L. 1251-1 à L. 1251-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement strict sur la directive 2008/68/CE et les accords ADR, RID, ADN."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Liberté tarifaire et suppression bilans carbone",
+      "anciens_articles": "L. 1431-1 à L. 1431-3",
+      "statut": "ABROGE",
+      "observation": "Supprime l'obligation d'afficher un calcul réglementaire d'émissions de GES."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Aides d'État et infrastructures RTE-T",
+      "anciens_articles": "L. 1511-1 à L. 1511-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe du droit européen des aides d'État et des normes RTE-T."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Espace ferroviaire unique et libre accès",
+      "anciens_articles": "L. 2121-1 à L. 2121-12",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 2012/34/UE modifiée sur l'accès équitable au réseau."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Indépendance stricte du gestionnaire d'infrastructure",
+      "anciens_articles": "L. 2111-1 à L. 2111-9",
+      "statut": "MODIFIE",
+      "observation": "Renforce l'indépendance décisionnelle et financière du gestionnaire d'infrastructure."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Accès non discriminatoire aux gares et installations",
+      "anciens_articles": "L. 2122-1 à L. 2122-8",
+      "statut": "REPRIS",
+      "observation": "Garantit un accès transparent et non discriminatoire aux installations de service."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Redevances ferroviaires transparentes et pro-concurrence",
+      "anciens_articles": "L. 2131-1 à L. 2131-6",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive 2012/34/UE, avec renvoi à l'ART."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Licence d'entreprise ferroviaire européenne",
+      "anciens_articles": "L. 2121-1 à L. 2121-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Reconnaissance de plein droit des licences délivrées dans l'UE."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Sécurité ferroviaire et certificat de sécurité unique européen",
+      "anciens_articles": "L. 2221-1 à L. 2221-10; L. 2231-1 à L. 2231-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement sur les directives 2016/798 et 2016/797."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Mise en concurrence des TER et transfert du matériel roulant",
+      "anciens_articles": "L. 2121-1 à L. 2121-12",
+      "statut": "NOUVEAU",
+      "observation": "Organise la mise à disposition et le transfert des matériels roulants."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Concession libre des petites lignes ferroviaires locales",
+      "anciens_articles": "L. 2111-1 à L. 2111-15",
+      "statut": "NOUVEAU",
+      "observation": "Permet aux régions de concéder ou convertir les lignes locales."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Droit commun du travail dans le secteur ferroviaire",
+      "anciens_articles": "L. 2101-1 à L. 2101-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime le statut réglementaire dérogatoire pour les nouveaux recrutements."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Conducteurs de trains : licence européenne harmonisée",
+      "anciens_articles": "L. 2221-1 à L. 2221-10",
+      "statut": "REPRIS",
+      "observation": "Renvoi direct à la directive 2007/59/CE."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Ouverture de la distribution de billets ferroviaires",
+      "anciens_articles": "L. 2121-1 à L. 2121-12",
+      "statut": "NOUVEAU",
+      "observation": "Obligation d'accès non discriminatoire aux inventaires et tarifs."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Liberté du fret ferroviaire et des embranchements particuliers",
+      "anciens_articles": "L. 2131-1 à L. 2131-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Allocation transparente des sillons et corridors de fret."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Libéralisation intégrale des taxis et VTC (statut unique)",
+      "anciens_articles": "L. 3120-1 à L. 3120-5; L. 3121-1 à L. 3121-11",
+      "statut": "NOUVEAU",
+      "observation": "Abroge la distinction taxi/VTC et les quotas locaux."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Liberté tarifaire et transparence du transport particulier",
+      "anciens_articles": "L. 3121-1 à L. 3121-11",
+      "statut": "NOUVEAU",
+      "observation": "Libéralise les tarifs sous obligation d'information préalable."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Accompagnement patrimonial transitoire des licences de taxi acquises à titre onéreux",
+      "anciens_articles": "L. 3121-1 à L. 3121-11",
+      "statut": "NOUVEAU",
+      "observation": "Indemnisation dégressive des licences acquises avant le 1er octobre 2014."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Liberté totale des autocars librement organisés (fin du seuil de 100 km)",
+      "anciens_articles": "L. 3111-1 à L. 3111-20",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime le seuil de 100 km et la déclaration préalable."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Transport routier de marchandises : application directe des règlements UE",
+      "anciens_articles": "L. 3211-1 à L. 3211-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoi direct aux règlements (CE) n° 1071/2009 et 1072/2009."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Temps de conduite, repos et tachygraphe (strict socle UE)",
+      "anciens_articles": "L. 3311-1 à L. 3311-5",
+      "statut": "REPRIS",
+      "observation": "Application exclusive des règlements européens en vigueur."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Liberté de circulation du fret routier",
+      "anciens_articles": "L. 121-1 à L. 121-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les interdictions générales de circulation des poids lourds le week-end."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Contrats de transport routier libres",
+      "anciens_articles": "L. 1431-1 à L. 1431-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les contrats types réglementaires au profit de la liberté contractuelle."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Commissionnaires de transport : liberté d'exercice",
+      "anciens_articles": "L. 1411-1 à L. 1411-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les conditions de diplôme et d'inscription au registre."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Concessions autoroutières et péages",
+      "anciens_articles": "L. 122-1 à L. 122-7",
+      "statut": "REPRIS",
+      "observation": "Renvoie au Code de la commande publique et à la directive 1999/62/CE."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Circulation et déploiement des véhicules autonomes",
+      "anciens_articles": "L. 121-1 à L. 121-3",
+      "statut": "NOUVEAU",
+      "observation": "Fixe le régime de circulation et de responsabilité des véhicules autonomes."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Véhicules de transport sanitaire : ouverture concurrentielle",
+      "anciens_articles": "L. 1421-1 à L. 1421-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les quotas départementaux d'ambulances et de VSL."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Liberté des liaisons aériennes",
+      "anciens_articles": "L. 6411-1 à L. 6411-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge l'interdiction des vols intérieurs avec alternative ferroviaire."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Sécurité aérienne et drones : application directe du règlement AESA",
+      "anciens_articles": "L. 6221-1 à L. 6221-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Applique directement les règlements européens sans surcouche nationale."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Redevances aéroportuaires transparentes",
+      "anciens_articles": "L. 6325-1 à L. 6325-5",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 2009/12/CE sur les redevances aéroportuaires."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Ouverture de l'assistance en escale et des créneaux horaires",
+      "anciens_articles": "L. 6331-1 à L. 6331-5",
+      "statut": "REPRIS",
+      "observation": "Ouvre l'assistance en escale et confie les créneaux à un coordonnateur indépendant."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Continuité du contrôle aérien et des survols européens",
+      "anciens_articles": "L. 6231-1 à L. 6231-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend la déclaration de grève et garantit le service minimum."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Ouverture à la concurrence des services portuaires",
+      "anciens_articles": "L. 5311-1 à L. 5311-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les monopoles dockers et ouvre les services portuaires."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Contrôle maritime par l'État du port",
+      "anciens_articles": "L. 5241-1 à L. 5241-5",
+      "statut": "REPRIS",
+      "observation": "Applique la directive 2009/16/CE sur le contrôle par l'État du port."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Pavillon français et RIF compétitif",
+      "anciens_articles": "L. 5611-1 à L. 5611-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Simplifie l'immatriculation et aligne sur la MLC 2006."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Libre prestation des services maritimes et cabotage UE",
+      "anciens_articles": "L. 5211-1 à L. 5211-3",
+      "statut": "REPRIS",
+      "observation": "Libéralise le cabotage maritime pour les armateurs communautaires."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Gestion autonome et ouverture du capital des ports et aéroports",
+      "anciens_articles": "L. 5311-1 à L. 5311-3, L. 6321-1 à L. 6321-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de l'obligation de statut d'établissement public et exclusion du transfert au privé."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Liberté de la navigation fluviale et recentrage de VNF",
+      "anciens_articles": "L. 4411-1 à L. 4411-3, L. 4311-1 à L. 4311-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Recentrage de VNF sur l'entretien et l'exploitation technique du réseau."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Navigation de plaisance simplifiée",
+      "anciens_articles": "L. 4111-1 à L. 4111-3, L. 4211-1 à L. 4211-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Enregistrement gratuit en ligne et suppression de l'acte de francisation redondant."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Sûreté des transports (alignement strict UE)",
+      "anciens_articles": "L. 6341-1 à L. 6341-3, L. 5331-1 à L. 5331-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement strict sur les règlements européens de sûreté aéroportuaire et portuaire."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Autorité de régulation des transports (ART) indépendante et recentrée",
+      "anciens_articles": "L. 2131-1 à L. 2131-6, L. 6325-1 à L. 6325-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Recentrage de l'ART sur les missions de contrôle de la concurrence et d'accès équitable."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Règlement rapide des différends et contrôle juridictionnel",
+      "anciens_articles": "L. 2131-7 à L. 2131-9, L. 2131-10 à L. 2131-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Délai maximal de six semaines et recours juridictionnel effectif garanti."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Sanctions proportionnées et dépénalisation des manquements formels",
+      "anciens_articles": "L. 2131-13 à L. 2131-15, L. 2131-16 à L. 2131-18",
+      "statut": "SIMPLIFIE",
+      "observation": "Plafonnement des sanctions administratives et dépénalisation des manquements formels."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Consentement à l'impôt et fin des taxes affectées hors loi de finances",
+      "anciens_articles": "L. 1111-1 à L. 1111-3, L. 1111-4 à L. 1111-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Institution ou majoration des impositions affectées uniquement par loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Responsabilité des transporteurs alignée sur les conventions internationales",
+      "anciens_articles": "L. 1211-1 à L. 1211-3, L. 1211-4 à L. 1211-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Responsabilité civile régie exclusivement par les conventions internationales ratifiées."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Règlement amiable et arbitrage libre",
+      "anciens_articles": "L. 1211-7 à L. 1211-9, L. 1211-10 à L. 1211-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Possibilité de soumettre librement les différends à la médiation ou à l'arbitrage."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Clause de fermeture anti-inflation réglementaire",
+      "anciens_articles": "L. 1111-7 à L. 1111-9, L. 1111-10 à L. 1111-12",
+      "statut": "NOUVEAU",
+      "observation": "Interdiction au pouvoir réglementaire d'instituer des restrictions générales."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Non-rétroactivité et maintien des concessions et contrats en cours",
+      "anciens_articles": "L. 1111-13 à L. 1111-15, L. 1111-16 à L. 1111-18",
+      "statut": "SIMPLIFIE",
+      "observation": "Maintien des concessions et contrats en cours jusqu'à leur terme."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Suppression des instances consultatives et observatoires redondants",
+      "anciens_articles": "L. 1111-19 à L. 1111-21, L. 1111-22 à L. 1111-24",
+      "statut": "SIMPLIFIE",
+      "observation": "Dissolution des commissions consultatives et observatoires sectoriels redondants."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Abrogation intégrale du Code des transports antérieur (9 178 articles)",
+      "anciens_articles": "L. 1111-25 à L. 1111-27, L. 1111-28 à L. 1111-30",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation intégrale du code antérieur sous réserve des dispositions maintenues."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Entrée en vigueur et caractère de loi ordinaire",
+      "anciens_articles": "L. 1111-31 à L. 1111-33, L. 1111-34 à L. 1111-36",
+      "statut": "NOUVEAU",
+      "observation": "Entrée en vigueur au premier jour du septième mois suivant la promulgation."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Autorités nationales désignées",
+      "anciens_articles": "L. 2100-1 à L. 2100-6 ; L. 4100-1 à L. 4100-3",
+      "statut": "REPRIS",
+      "observation": "Désignation des autorités nationales et pouvoirs d'enquête, d'accès et d'injonction."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Transfert des personnels",
+      "anciens_articles": "L. 1224-1 à L. 1224-4 ; L. 2121-1 à L. 2121-3",
+      "statut": "REPRIS",
+      "observation": "Maintien des garanties salariales et statutaires lors du changement d'exploitant."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Outre-mer et concordance",
+      "anciens_articles": "L. 1000-1 à L. 1000-3 ; L. 1900-1 à L. 1900-2",
+      "statut": "REPRIS",
+      "observation": "Maintien en vigueur outre-mer et renvois à la table de concordance."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 2213-4-1 à L. 2213-4-3",
+      "theme": "Zones à faibles émissions mobilité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de l'obligation légale d'instaurer des ZFE-m."
+    },
+    {
+      "anciens_articles": "L. 1211-1 à L. 1215-4",
+      "theme": "Plans de mobilité obligatoires",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Fin de la planification bureaucratique nationale des mobilités."
+    },
+    {
+      "anciens_articles": "L. 2141-1 à L. 2141-5",
+      "theme": "Monopoles RATP et SNCF",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Ouverture à la concurrence de tous les contrats de service public."
+    },
+    {
+      "anciens_articles": "L. 1431-1 à L. 1431-3",
+      "theme": "Bilans carbone transport",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de l'obligation d'affichage réglementaire des émissions."
+    },
+    {
+      "anciens_articles": "L. 1111-1 à L. 1111-8",
+      "theme": "Droits des passagers (surcouche nationale)",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi direct aux règlements européens applicables par mode."
+    },
+    {
+      "anciens_articles": "L. 1251-1 à L. 1251-6",
+      "theme": "Marchandises dangereuses (prescriptions nationales)",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Alignement exclusif sur la directive 2008/68/CE et accords internationaux."
+    },
+    {
+      "anciens_articles": "L. 1511-1 à L. 1511-4",
+      "theme": "Normes RTE-T et aides d'État",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Application directe du droit de l'Union européenne."
+    },
+    {
+      "anciens_articles": "L. 2111-1 à L. 2111-9",
+      "theme": "Organisation du groupe public ferroviaire",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Dispositions constitutives renvoyées au décret jusqu'à réorganisation législative."
+    },
+    {
+      "anciens_articles": "L. 1221-1 à L. 1221-3",
+      "theme": "Service minimum (régime antérieur)",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par le nouveau régime de déclaration préalable et service minimum."
+    },
+    {
+      "anciens_articles": "L. 1621-1 à L. 1621-8",
+      "theme": "Enquêtes techniques accidents",
+      "sort": "REPRIS",
+      "justification": "Maintien du régime des enquêtes techniques indépendantes."
+    }
+  ],
+  "in_tokens": 9444,
+  "out_tokens": 7171,
+  "est_cost_usd": 0.0057
+}

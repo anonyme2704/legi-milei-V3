@@ -1,0 +1,434 @@
+{
+  "slug": "code_penitentiaire_minimal",
+  "title": "Code pénitentiaire minimal",
+  "old_name": "Code pénitentiaire",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Finalité de la peine",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "REPRIS",
+      "observation": "Consacre les finalités de la peine et la dignité des conditions de détention."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Construction accélérée de places de prison",
+      "anciens_articles": "L. 112-1 à L. 112-5",
+      "statut": "NOUVEAU",
+      "observation": "Crée un régime dérogatoire d'intérêt public majeur pour les constructions pénitentiaires."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Centres de courtes peines",
+      "anciens_articles": "L. 113-1 à L. 113-4",
+      "statut": "NOUVEAU",
+      "observation": "Institue des centres dédiés à l'exécution immédiate des courtes peines."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Classification et séparation des détenus",
+      "anciens_articles": "L. 114-1 à L. 114-6",
+      "statut": "REPRIS",
+      "observation": "Renforce la séparation entre prévenus, condamnés et détenus dangereux."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Régime de haute sécurité",
+      "anciens_articles": "L. 115-1 à L. 115-8",
+      "statut": "NOUVEAU",
+      "observation": "Crée un quartier de haute sécurité inspiré du régime italien 41-bis."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Lutte contre les téléphones et drogues",
+      "anciens_articles": "L. 116-1 à L. 116-5",
+      "statut": "NOUVEAU",
+      "observation": "Impose brouilleurs, détection anti-drones et portiques millimétriques."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Discipline et fouilles de sécurité",
+      "anciens_articles": "L. 117-1 à L. 117-7",
+      "statut": "REPRIS",
+      "observation": "Encadre les fouilles intégrales et le placement préventif en quartier disciplinaire."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Encellulement individuel",
+      "anciens_articles": "L. 118-1 à L. 118-3",
+      "statut": "REPRIS",
+      "observation": "Érige l'encellulement individuel de nuit en règle de construction."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Protection des surveillants",
+      "anciens_articles": "L. 119-1 à L. 119-6",
+      "statut": "NOUVEAU",
+      "observation": "Instaure l'anonymisation et la protection fonctionnelle des agents pénitentiaires."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Visioconférence sécurisée",
+      "anciens_articles": "L. 120-1 à L. 120-5",
+      "statut": "NOUVEAU",
+      "observation": "Encadre le recours à la visioconférence pour les détenus à haut risque."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Suppression des permissions de sortir",
+      "anciens_articles": "L. 121-1 à L. 121-4",
+      "statut": "NOUVEAU",
+      "observation": "Exclut les criminels violents des permissions de sortir et activités récréatives."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Partenariats public-privé",
+      "anciens_articles": "L. 122-1 à L. 122-5",
+      "statut": "REPRIS",
+      "observation": "Maintient le monopole public de la garde et ouvre les fonctions support au privé."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Transfert des détenus étrangers",
+      "anciens_articles": "L. 123-1 à L. 123-7",
+      "statut": "REPRIS",
+      "observation": "Organise le transfèrement des détenus étrangers selon le droit de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Contrôle indépendant",
+      "anciens_articles": "L. 124-1 à L. 124-4",
+      "statut": "REPRIS",
+      "observation": "Confirme les visites libres des magistrats et du CGLPL."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Travail pénitentiaire obligatoire",
+      "anciens_articles": "L. 125-1 à L. 125-6",
+      "statut": "NOUVEAU",
+      "observation": "Rend le travail obligatoire pour les détenus condamnés valides."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Affectation prioritaire des revenus du travail carcéral",
+      "anciens_articles": "L. 412-1 à L. 412-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Priorité donnée aux victimes et pécule, contribution aux frais."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Ouverture des ateliers aux entreprises privées",
+      "anciens_articles": "L. 413-1 à L. 413-4",
+      "statut": "REPRIS",
+      "observation": "Convention soumise au code de la commande publique."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Formation professionnelle qualifiante",
+      "anciens_articles": "L. 413-5 à L. 413-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Parcours intensif pour les détenus sans bases."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Saisie encadrée sur compte nominatif",
+      "anciens_articles": "L. 414-1 à L. 414-6",
+      "statut": "NOUVEAU",
+      "observation": "Fraction saisissable fixée par décret, part insaisissable garantie."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Travail d'intérêt général rapide",
+      "anciens_articles": "L. 415-1 à L. 415-3",
+      "statut": "REPRIS",
+      "observation": "Exécution dans les soixante jours, mise à exécution en cas d'inexécution."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Santé en détention et soins psychiatriques",
+      "anciens_articles": "L. 416-1 à L. 416-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Soins par professionnels indépendants, hospitalisation sécurisée sous contrôle du JLD."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Maintien des liens familiaux encadré",
+      "anciens_articles": "L. 417-1 à L. 417-4",
+      "statut": "REPRIS",
+      "observation": "Visites familiales contrôlées sous réserve de sécurité."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Confidentialité des échanges avec l'avocat",
+      "anciens_articles": "L. 418-1 à L. 418-3",
+      "statut": "REPRIS",
+      "observation": "Locaux et lignes non soumis à enregistrement ni brouillage."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Liberté de culte et laïcité",
+      "anciens_articles": "L. 419-1 à L. 419-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Prosélytisme radical entraîne placement immédiat en isolement."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Interdiction des avantages et passe-droits",
+      "anciens_articles": "L. 420-1 à L. 420-3",
+      "statut": "REPRIS",
+      "observation": "Corruption et introduction illicite punies de cinq ans."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Préparation encadrée de la sortie",
+      "anciens_articles": "L. 421-1 à L. 421-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Mise en relation directe avec employeurs partenaires."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Suppression des crédits automatiques de réduction de peine",
+      "anciens_articles": "L. 422-1 à L. 422-4",
+      "statut": "NOUVEAU",
+      "observation": "Réduction exceptionnelle plafonnée à dix pour cent par le JAP."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Fin de la libération sous contrainte automatique",
+      "anciens_articles": "L. 423-1 à L. 423-6",
+      "statut": "NOUVEAU",
+      "observation": "Libération conditionnelle après période de sûreté et évaluation de dangerosité."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Surveillance électronique stricte",
+      "anciens_articles": "L. 424-1 à L. 424-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Bracelet GPS pour délits non violents ou fins de peine, révocation encadrée."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Suivi socio-judiciaire et rétention de sûreté",
+      "anciens_articles": "L. 425-1 à L. 425-7",
+      "statut": "REPRIS",
+      "observation": "Suivi strict ou rétention pour criminels extrêmement dangereux."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Information des victimes avant libération",
+      "anciens_articles": "Art. 712-16-1 C. pr. pén.",
+      "statut": "REPRIS",
+      "observation": "Reprend l'obligation d'information des victimes avant libération."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Suspension médicale de peine",
+      "anciens_articles": "Art. 720-1-1 C. pr. pén.",
+      "statut": "SIMPLIFIE",
+      "observation": "Restreint la suspension médicale aux pronostics vitaux engagés."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Appel suspensif du parquet",
+      "anciens_articles": "Art. 712-14 C. pr. pén.",
+      "statut": "MODIFIE",
+      "observation": "Instaure un appel suspensif du parquet contre les libérations anticipées."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Éloignement des étrangers sous OQTF",
+      "anciens_articles": "Art. L. 512-1 à L. 512-8 CESEDA",
+      "statut": "NOUVEAU",
+      "observation": "Organise l'identification consulaire six mois avant la fin de peine."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Recours contre conditions indignes",
+      "anciens_articles": "Art. L. 521-1 CJA",
+      "statut": "NOUVEAU",
+      "observation": "Crée un recours juridictionnel rapide pour conditions indignes."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Dossier pénitentiaire numérique",
+      "anciens_articles": "Art. 40 à 42 loi n° 78-17",
+      "statut": "NOUVEAU",
+      "observation": "Informatise le dossier pénitentiaire sous contrôle de la CNIL."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Autonomie budgétaire des directeurs",
+      "anciens_articles": "Art. 15 loi n° 2009-1436",
+      "statut": "NOUVEAU",
+      "observation": "Dote chaque directeur d'un budget autonome de fonctionnement."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Open data pénitentiaire trimestriel",
+      "anciens_articles": "Art. 10 loi n° 2009-1436",
+      "statut": "NOUVEAU",
+      "observation": "Impose la publication trimestrielle de données pénitentiaires."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Travaux d'intérêt général avec les communes",
+      "anciens_articles": "Art. 131-36 C. pén.",
+      "statut": "SIMPLIFIE",
+      "observation": "Facilite l'accueil des condamnés TIG par convention électronique."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Interdiction des réseaux sociaux en détention",
+      "anciens_articles": "Art. R. 57-7-1 C. pr. pén.",
+      "statut": "NOUVEAU",
+      "observation": "Érige en faute disciplinaire toute publication sur réseau social."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Programmation pluriannuelle carcérale",
+      "anciens_articles": "Art. 1 loi n° 2018-701",
+      "statut": "NOUVEAU",
+      "observation": "Inscrit la construction de prisons en loi de finances pluriannuelle."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Location de places de prison dans l'UE",
+      "anciens_articles": "Art. 728-1 à 728-8 C. pr. pén.",
+      "statut": "NOUVEAU",
+      "observation": "Autorise des accords bilatéraux d'exécution de peines dans l'UE."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Non-rétroactivité des mesures d'exécution",
+      "anciens_articles": "Art. 112-1 C. pén.",
+      "statut": "NOUVEAU",
+      "observation": "Précise l'application différée des dispositions aggravant le régime."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Procédure disciplinaire contradictoire",
+      "anciens_articles": "Art. R. 57-7-1 à R. 57-7-33 C. pr. pén.",
+      "statut": "REPRIS",
+      "observation": "Encadre la procédure disciplinaire et les sanctions proportionnées."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Adaptation outre-mer des capacités",
+      "anciens_articles": "Art. 2 loi n° 2018-701",
+      "statut": "NOUVEAU",
+      "observation": "Priorise les territoires d'outre-mer dans le programme de construction."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Évaluation triennale de la récidive et du coût par détenu",
+      "anciens_articles": "Aucun",
+      "statut": "NOUVEAU",
+      "observation": "Disposition nouvelle instituant une évaluation triennale par la Cour des comptes."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Cohérence avec le code pénal et le code de procédure pénale",
+      "anciens_articles": "Aucun",
+      "statut": "NOUVEAU",
+      "observation": "Rappelle le principe de non-préjudice des codes pénal et de procédure pénale."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Dignité et protection des femmes détenues et détenus vulnérables",
+      "anciens_articles": "L. 411-1 à L. 411-3",
+      "statut": "REPRIS",
+      "observation": "Reprend les dispositions relatives à la séparation des femmes détenues."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Abrogation ciblée et table de concordance du Code pénitentiaire antérieur",
+      "anciens_articles": "L. 1 à L. 1786",
+      "statut": "FUSIONNE",
+      "observation": "Abroge les dispositions contraires et renvoie à une table de concordance annexée."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "Aucun",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur à six mois après promulgation, sous réserve de l'article 43."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 111-1 à L. 111-10",
+      "theme": "Finalités et principes du service public pénitentiaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par les nouveaux articles 1 à 3 du code minimal."
+    },
+    {
+      "anciens_articles": "L. 112-1 à L. 112-15",
+      "theme": "Régime de détention et encellulement",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réécrit pour renforcer la discipline et l'encellulement individuel."
+    },
+    {
+      "anciens_articles": "L. 113-1 à L. 113-12",
+      "theme": "Aménagement des peines et permissions de sortir",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des permissions pour les criminels violents et réorganisation."
+    },
+    {
+      "anciens_articles": "L. 114-1 à L. 114-10",
+      "theme": "Sécurité des établissements et fouilles",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Renforcé par les articles 6 et 7 du code minimal."
+    },
+    {
+      "anciens_articles": "L. 115-1 à L. 115-8",
+      "theme": "Discipline et quartier disciplinaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réécrit pour inclure le placement préventif et les poursuites prioritaires."
+    },
+    {
+      "anciens_articles": "L. 116-1 à L. 116-6",
+      "theme": "Travail pénitentiaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Rendu obligatoire pour les détenus valides avec rémunération plancher."
+    },
+    {
+      "anciens_articles": "L. 117-1 à L. 117-5",
+      "theme": "Contrôle des lieux de privation de liberté",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Maintenu et précisé à l'article 14."
+    },
+    {
+      "anciens_articles": "L. 118-1 à L. 118-7",
+      "theme": "Transfert des détenus étrangers",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réorganisé conformément au droit de l'Union européenne."
+    },
+    {
+      "anciens_articles": "L. 119-1 à L. 119-4",
+      "theme": "Protection des agents pénitentiaires",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Renforcé par l'article 9 (anonymisation et protection fonctionnelle)."
+    },
+    {
+      "anciens_articles": "L. 120-1 à L. 120-3",
+      "theme": "Visioconférence et extractions",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Encadré par l'article 10 pour réduire les extractions dangereuses."
+    },
+    {
+      "anciens_articles": "L. 121-1 à L. 121-5",
+      "theme": "Partenariats public-privé",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réaffirmé à l'article 12 avec monopole public de la garde."
+    },
+    {
+      "anciens_articles": "L. 122-1 à L. 122-4",
+      "theme": "Construction et extension des établissements",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par le régime accéléré de l'article 2."
+    }
+  ],
+  "in_tokens": 6393,
+  "out_tokens": 5473,
+  "est_cost_usd": 0.0042
+}

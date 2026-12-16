@@ -1,0 +1,406 @@
+{
+  "slug": "code_proc_civ_exec_minimal",
+  "title": "Code des procédures civiles d'exécution minimal",
+  "old_name": "Code des procédures civiles d'exécution",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Droit à l'exécution effective",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "REPRIS",
+      "observation": "Consacre le droit constitutionnel à l'exécution et les mesures conservatoires."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Titres exécutoires",
+      "anciens_articles": "L. 111-3, L. 111-4, L. 211-1",
+      "statut": "REPRIS",
+      "observation": "Liste actualisée incluant médiation, arbitrage et titres étrangers."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Proportionnalité et choix des mesures",
+      "anciens_articles": "L. 111-2, L. 121-1 à L. 121-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la liberté de choix et sanctionne l'abus manifeste."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Concours de la force publique",
+      "anciens_articles": "L. 153-1, L. 153-2",
+      "statut": "REPRIS",
+      "observation": "Fixe un délai maximal de quinze jours pour le concours."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Indemnisation en cas de refus",
+      "anciens_articles": "L. 153-1 à L. 153-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Responsabilité automatique de l'État et indemnité mensuelle."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Commissaires de justice",
+      "anciens_articles": "L. 122-1 à L. 122-12",
+      "statut": "REPRIS",
+      "observation": "Supprime le monopole territorial et maintient la concurrence amiable."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Frais d'exécution",
+      "anciens_articles": "L. 111-7, L. 111-8, R. 444-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Tarifs plafonnés et publiés, honoraires amiables libres."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Responsabilité des tiers",
+      "anciens_articles": "L. 121-1, L. 211-3, L. 221-2",
+      "statut": "REPRIS",
+      "observation": "Sanctionne le tiers saisi défaillant ou mensonger."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Prescription décennale",
+      "anciens_articles": "L. 111-3, L. 111-4, L. 311-1",
+      "statut": "REPRIS",
+      "observation": "Délai de dix ans interrompu par acte d'exécution."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Accès numérique aux informations",
+      "anciens_articles": "L. 151-1 à L. 151-3, L. 152-1",
+      "statut": "NOUVEAU",
+      "observation": "Accès électronique encadré par la CNIL et journalisé."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Principe de saisissabilité",
+      "anciens_articles": "L. 112-1, L. 112-2",
+      "statut": "REPRIS",
+      "observation": "Inclut expressément les actifs numériques."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Biens insaisissables",
+      "anciens_articles": "L. 112-2, L. 112-3, R. 112-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Liste consolidée des biens de première nécessité."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Solde bancaire insaisissable",
+      "anciens_articles": "L. 162-1, L. 162-2, R. 162-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Automatisation du SBI et responsabilité de la banque."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Exécution contre personnes publiques",
+      "anciens_articles": "L. 111-1, L. 111-2, L. 153-1",
+      "statut": "NOUVEAU",
+      "observation": "Délai de paiement de trente jours et mandatement d'office."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Saisie-attribution numérique",
+      "anciens_articles": "L. 211-1 à L. 211-5, R. 211-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Procédure électronique en temps réel avec contestation de quinze jours."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Saisie-vente des biens meubles corporels",
+      "anciens_articles": "L. 221-1 à L. 221-4",
+      "statut": "REPRIS",
+      "observation": "Reprend la saisie-vente avec délais de commandement et de vente amiable."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Saisie des rémunérations par commissaire de justice",
+      "anciens_articles": "L. 211-1 à L. 211-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Simplifie la procédure en confiant la saisie au commissaire de justice."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Saisie des véhicules terrestres à moteur",
+      "anciens_articles": "L. 223-1 à L. 223-3",
+      "statut": "REPRIS",
+      "observation": "Maintient la saisie par déclaration ou immobilisation."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Saisie des droits d'associés et valeurs mobilières",
+      "anciens_articles": "L. 221-1 à L. 221-3",
+      "statut": "REPRIS",
+      "observation": "Reprend la saisie des valeurs mobilières par notification électronique."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Saisie des crypto-actifs et actifs numériques",
+      "anciens_articles": "L. 221-1",
+      "statut": "NOUVEAU",
+      "observation": "Crée un régime de saisie des actifs numériques conforme au règlement européen."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Saisie immobilière simplifiée et délais maîtrisés",
+      "anciens_articles": "L. 311-1 à L. 322-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Rationalise la procédure et intègre la notification transfrontalière européenne."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Enchères immobilières numériques ouvertes",
+      "anciens_articles": "L. 322-1 à L. 322-14",
+      "statut": "SIMPLIFIE",
+      "observation": "Modernise les enchères en les ouvrant simultanément en salle et en ligne."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Saisies conservatoires et sûretés judiciaires",
+      "anciens_articles": "L. 511-1 à L. 512-1",
+      "statut": "REPRIS",
+      "observation": "Consolide le régime des saisies conservatoires et sûretés judiciaires."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Saisie conservatoire européenne des comptes",
+      "anciens_articles": "L. 511-1",
+      "statut": "NOUVEAU",
+      "observation": "Met en œuvre le règlement UE 655/2014 sur la saisie européenne des comptes."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Saisie-appréhension et délivrance forcée",
+      "anciens_articles": "L. 222-1 à L. 222-3",
+      "statut": "REPRIS",
+      "observation": "Reprend la saisie-appréhension pour remise forcée d'un bien meuble."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Distribution rapide des deniers en trente jours",
+      "anciens_articles": "L. 331-1 à L. 332-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Accélère la distribution des deniers et encadre les contestations."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Procédure de paiement direct des pensions alimentaires",
+      "anciens_articles": "L. 213-1 à L. 213-6",
+      "statut": "REPRIS",
+      "observation": "Maintient le paiement direct des pensions alimentaires dès le premier impayé."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Conditions de l'expulsion d'un local",
+      "anciens_articles": "L. 411-1 à L. 412-1",
+      "statut": "REPRIS",
+      "observation": "Rappelle les conditions de droit commun de l'expulsion."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Expulsion en quarante-huit heures des occupants sans droit ni titre",
+      "anciens_articles": "L. 412-1 à L. 412-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Renforce et accélère la procédure d'expulsion des squatteurs."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Expulsion pour impayés locatifs et trêve hivernale ciblée",
+      "anciens_articles": "L. 412-1 à L. 412-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Restreint la trêve hivernale aux locataires de bonne foi sans relogement."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Sort des meubles laissés sur place",
+      "anciens_articles": "L. 433-1 à L. 433-2",
+      "statut": "REPRIS",
+      "observation": "Reprend le régime de l'inventaire et de la mise à disposition des meubles."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Suppression des délais de grâce abusifs",
+      "anciens_articles": "L. 412-3 à L. 412-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite les délais de grâce à trois mois avec conditions strictes."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Astreinte et liquidation rapide",
+      "anciens_articles": "L. 131-1 à L. 131-4",
+      "statut": "REPRIS",
+      "observation": "Fixe un délai de trente jours pour la liquidation des astreintes."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Compétence exclusive du juge de l'exécution",
+      "anciens_articles": "L. 213-6",
+      "statut": "REPRIS",
+      "observation": "Consacre la compétence exclusive du JEX sans modification du titre."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Procédure rapide devant le JEX",
+      "anciens_articles": "L. 213-6, R. 121-1 à R. 121-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Impose un délai de trente jours et encadre le sursis à exécution."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Sanction de l'organisation frauduleuse d'insolvabilité",
+      "anciens_articles": "L. 632-1 à L. 632-4",
+      "statut": "REPRIS",
+      "observation": "Rend inopposables les actes frauduleux et permet la saisine du parquet."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Médiation et échéancier amiable d'exécution",
+      "anciens_articles": "L. 121-1 à L. 121-4",
+      "statut": "NOUVEAU",
+      "observation": "Institue un échéancier amiable formalisé par le commissaire de justice."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Interdiction des violences et respect des heures légales",
+      "anciens_articles": "L. 221-1 à L. 221-3",
+      "statut": "REPRIS",
+      "observation": "Encadre les heures d'exécution et renvoie à l'article 29 pour l'évacuation."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Plateforme numérique unique de signification et de saisies",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Crée une plateforme numérique interopérable pour les actes d'exécution."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Exécution des titres européens et étrangers",
+      "anciens_articles": "L. 111-4 à L. 111-6",
+      "statut": "REPRIS",
+      "observation": "Assure l'exécution des titres européens sous réserve des règlements applicables."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Open data des délais de concours de la force publique",
+      "anciens_articles": "L. 221-4 à L. 221-6",
+      "statut": "NOUVEAU",
+      "observation": "Impose la publication trimestrielle de données ouvertes sur les expulsions."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Suppression des formalités archaïques d'affichage papier",
+      "anciens_articles": "L. 322-1 à L. 322-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Remplace les annonces papier par une publicité numérique gratuite."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Transition des procédures d'exécution en cours",
+      "anciens_articles": "L. 111-7 à L. 111-8",
+      "statut": "NOUVEAU",
+      "observation": "Prévoit le maintien des procédures en cours et l'application différée des articles 4 et 5."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Abrogation de l'ancien Code des procédures civiles d'exécution",
+      "anciens_articles": "L. 111-1 à L. 111-8, R. 111-1 à R. 111-10",
+      "statut": "NOUVEAU",
+      "observation": "Abroge l'ancien code comprenant 754 articles à la date d'entrée en vigueur."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Entrée en vigueur et décrets d'application",
+      "anciens_articles": "L. 111-9 à L. 111-10",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur à six mois et renvoie à des décrets en Conseil d'État."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Articulation avec les autres codes",
+      "anciens_articles": "L. 111-1 à L. 111-3 ; L. 611-1 à L. 611-2",
+      "statut": "REPRIS",
+      "observation": "Reprend les réserves d'application et renvois réglementaires existants."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 111-1 à L. 111-10",
+      "theme": "Dispositions générales",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Refonte complète des principes directeurs de l'exécution."
+    },
+    {
+      "anciens_articles": "L. 112-1 à L. 112-6",
+      "theme": "Biens insaisissables",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Liste réécrite et simplifiée à l'article 12."
+    },
+    {
+      "anciens_articles": "L. 121-1 à L. 121-4",
+      "theme": "Mesures conservatoires",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Intégrées au principe de proportionnalité de l'article 3."
+    },
+    {
+      "anciens_articles": "L. 122-1 à L. 122-12",
+      "theme": "Commissaires de justice",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Monopole territorial supprimé, régime refondu à l'article 6."
+    },
+    {
+      "anciens_articles": "L. 151-1 à L. 152-1",
+      "theme": "Accès aux informations",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par l'accès numérique encadré de l'article 10."
+    },
+    {
+      "anciens_articles": "L. 153-1 à L. 153-3",
+      "theme": "Concours de la force publique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Délais et indemnisation redéfinis aux articles 4 et 5."
+    },
+    {
+      "anciens_articles": "L. 162-1 à L. 162-2",
+      "theme": "Solde bancaire insaisissable",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Automatisation et responsabilité bancaire à l'article 13."
+    },
+    {
+      "anciens_articles": "L. 211-1 à L. 211-5",
+      "theme": "Saisie-attribution",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Procédure entièrement dématérialisée à l'article 15."
+    },
+    {
+      "anciens_articles": "L. 221-1 à L. 221-3",
+      "theme": "Saisie des rémunérations",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Modalités renvoyées à un décret en Conseil d'État."
+    },
+    {
+      "anciens_articles": "L. 311-1 à L. 311-8",
+      "theme": "Saisie immobilière",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Dispositions reprises dans le nouveau code."
+    },
+    {
+      "anciens_articles": "L. 411-1 à L. 411-3",
+      "theme": "Procédures de distribution",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi au code des procédures civiles d'exécution rénové."
+    },
+    {
+      "anciens_articles": "R. 111-1 à R. 444-1",
+      "theme": "Dispositions réglementaires",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Réglementation renvoyée à des décrets d'application."
+    }
+  ],
+  "in_tokens": 6563,
+  "out_tokens": 5197,
+  "est_cost_usd": 0.0041
+}

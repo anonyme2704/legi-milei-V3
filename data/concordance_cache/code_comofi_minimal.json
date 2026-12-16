@@ -1,0 +1,506 @@
+{
+  "slug": "code_comofi_minimal",
+  "title": "Code monétaire et financier minimal (V2.1 — 62 articles)",
+  "old_name": "Code monétaire et financier (V2.1 — 62 articles)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Unité monétaire et liberté financière",
+      "anciens_articles": "L. 111-1 à L. 111-2",
+      "statut": "REPRIS",
+      "observation": "Consacre l'euro et la libre circulation des capitaux."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Liberté des paiements en espèces",
+      "anciens_articles": "L. 112-1 à L. 112-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les plafonds nationaux au profit du plafond européen."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Services de paiement et concurrence",
+      "anciens_articles": "L. 521-1 à L. 521-3",
+      "statut": "REPRIS",
+      "observation": "Ouvre la fourniture de services de paiement à la concurrence."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Open banking",
+      "anciens_articles": "L. 522-1 à L. 522-2",
+      "statut": "REPRIS",
+      "observation": "Garantit l'accès technique sécurisé aux comptes."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Authentification forte et remboursement",
+      "anciens_articles": "L. 133-1 à L. 133-3",
+      "statut": "REPRIS",
+      "observation": "Impose l'authentification forte et le remboursement immédiat."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Virements instantanés SEPA",
+      "anciens_articles": "L. 521-4 à L. 521-5",
+      "statut": "NOUVEAU",
+      "observation": "Applique directement le règlement (UE) 2024/886."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Droit au compte de base",
+      "anciens_articles": "L. 312-1 à L. 312-2",
+      "statut": "REPRIS",
+      "observation": "Consacre le droit au compte pour tout résident de l'UE."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Interdiction de la débancarisation arbitraire",
+      "anciens_articles": "L. 312-3 à L. 312-4",
+      "statut": "NOUVEAU",
+      "observation": "Encadre la résiliation et interdit les motifs idéologiques."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Mobilité bancaire gratuite",
+      "anciens_articles": "L. 312-5 à L. 312-6",
+      "statut": "REPRIS",
+      "observation": "Garantit le transfert automatisé des domiciliations en dix jours."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Liberté tarifaire et transparence",
+      "anciens_articles": "L. 312-7 à L. 312-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Maintient la liberté tarifaire sous condition de transparence."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Instruments de paiement contractuels",
+      "anciens_articles": "L. 131-1 à L. 131-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les sanctions automatiques d'interdiction bancaire."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Cours légal et libre usage des espèces",
+      "anciens_articles": "L. 112-4 à L. 112-6",
+      "statut": "REPRIS",
+      "observation": "Garantit le cours légal et l'acceptation des espèces."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Agrément bancaire et passeport européen",
+      "anciens_articles": "L. 511-1 à L. 511-3",
+      "statut": "REPRIS",
+      "observation": "Renvoie aux directives CRD et CRR sans exigence nationale."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Garantie des dépôts de 100 000 €",
+      "anciens_articles": "L. 312-9 à L. 312-10",
+      "statut": "REPRIS",
+      "observation": "Harmonise la garantie des dépôts à 100 000 euros."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Redressement et résolution bancaires",
+      "anciens_articles": "L. 613-1 à L. 613-3",
+      "statut": "REPRIS",
+      "observation": "Applique le bail-in pour protéger les contribuables."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Fin du monopole bancaire absolu sur le crédit aux entreprises",
+      "anciens_articles": "L. 511-5 à L. 511-7, L. 511-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Le monopole bancaire est limité à la réception de dépôts remboursables du public."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Liberté des taux d'intérêt et encadrement du crédit à la consommation (CCD2)",
+      "anciens_articles": "L. 313-1 à L. 313-3, L. 314-1 à L. 314-14",
+      "statut": "SIMPLIFIE",
+      "observation": "Liberté des taux sous réserve du TAEG et du contrôle de l'abus."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Suppression des normes HCSF sur le crédit immobilier et autorité macroprudentielle UE",
+      "anciens_articles": "L. 631-1 à L. 631-3, L. 631-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation des plafonds HCSF, maintien des compétences macroprudentielles européennes."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Fin du monopole de centralisation du Livret A à la Caisse des Dépôts",
+      "anciens_articles": "L. 221-1 à L. 221-5, L. 221-7, L. 221-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de la centralisation obligatoire et de la fixation administrative des taux."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Fin de la détention obligatoire d'associations agréées pour les IOBSP et CIF",
+      "anciens_articles": "L. 519-2 à L. 519-4, L. 541-1 à L. 541-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Adhésion à une association professionnelle agréée supprimée, immatriculation ORIAS suffisante."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Banques publiques : recentrage et fin des distorsions de concurrence",
+      "anciens_articles": "L. 313-3, L. 518-1 à L. 518-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Interventions de Bpifrance et CDC soumises aux conditions de l'investisseur privé avisé."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Financement participatif (crowdfunding) : règlement UE direct",
+      "anciens_articles": "L. 547-1 à L. 547-5, D. 547-1 à D. 547-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe du règlement (UE) 2020/1503 sans règles nationales additionnelles."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Titrisation et mobilisation de créances (Règl. UE direct)",
+      "anciens_articles": "L. 214-169 à L. 214-175, L. 313-23 à L. 313-35",
+      "statut": "SIMPLIFIE",
+      "observation": "Régime direct du règlement (UE) 2017/2402 et liberté contractuelle pour la cession de créances."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Surendettement simplifié",
+      "anciens_articles": "L. 711-1 à L. 711-7, L. 741-1 à L. 741-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Procédure de surendettement simplifiée privilégiant l'amiable et le rétablissement personnel rapide."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Marchés d'instruments financiers et services d'investissement (MiFID II)",
+      "anciens_articles": "L. 421-1 à L. 421-14, L. 422-1 à L. 422-6, L. 423-1 à L. 423-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Régime exclusivement régi par MiFID II et MiFIR, sans règle nationale additionnelle."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Offres au public, prospectus et abus de marché (règlements UE directs)",
+      "anciens_articles": "L. 411-1 à L. 411-3, L. 412-1 à L. 412-2, L. 621-1 à L. 621-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe des règlements européens sur les prospectus et les abus de marché."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Gestion d'actifs : OPCVM, AIFM et fonds européens (ELTIF)",
+      "anciens_articles": "L. 214-1 à L. 214-7, L. 214-24 à L. 214-26, L. 214-28 à L. 214-30",
+      "statut": "SIMPLIFIE",
+      "observation": "Régime exclusivement européen avec passeport de commercialisation libre dans l'Union."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Infrastructures de marché et résilience numérique (EMIR, CSDR, DORA)",
+      "anciens_articles": "L. 330-1 à L. 330-2, L. 441-1 à L. 441-2, L. 421-1 à L. 421-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe des règlements EMIR, CSDR et DORA, y compris le pilote DLT."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Crypto-actifs au strict socle MiCA et abrogation du PSAN renforcé",
+      "anciens_articles": "L. 54-10-1 à L. 54-10-5, L. 54-10-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Régime exclusivement régi par le règlement MiCA, abrogation du PSAN renforcé."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Garantie de l'auto-conservation (self-custody) et de la finance décentralisée",
+      "anciens_articles": "L. 54-10-1 à L. 54-10-5",
+      "statut": "NOUVEAU",
+      "observation": "Liberté de détention directe et d'usage de protocoles décentralisés sans autorisation préalable."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Abrogation TTF",
+      "anciens_articles": "L. 421-1 à L. 421-8",
+      "statut": "NOUVEAU",
+      "observation": "Abroge la taxe nationale sur les transactions financières et la taxe sur les opérations à haute fréquence."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "PEA sans plafond rigide",
+      "anciens_articles": "L. 221-1 à L. 221-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Ouvre le PEA aux investissements mondiaux sans limitation géographique."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Tokenisation des titres",
+      "anciens_articles": "L. 211-1 à L. 211-7",
+      "statut": "NOUVEAU",
+      "observation": "Reconnaît la valeur juridique des inscriptions sur blockchain."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "OPA socle UE",
+      "anciens_articles": "L. 433-1 à L. 433-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Aligne les OPA sur la directive 2004/25/CE et abroge les dispositifs anti-OPA."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Finance durable SFDR",
+      "anciens_articles": "L. 533-22-1 à L. 533-22-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite les obligations de transparence au règlement SFDR sans labels nationaux."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Arbitrage et médiation",
+      "anciens_articles": "L. 611-1 à L. 611-4",
+      "statut": "NOUVEAU",
+      "observation": "Permet le recours libre à l'arbitrage ou à la médiation pour les litiges financiers."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Lutte anti-blanchiment AMLR",
+      "anciens_articles": "L. 561-1 à L. 561-50",
+      "statut": "SIMPLIFIE",
+      "observation": "Applique directement le règlement AMLR sans surcouche administrative nationale."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Secret bancaire",
+      "anciens_articles": "L. 511-33 à L. 511-38",
+      "statut": "SIMPLIFIE",
+      "observation": "Renforce le secret bancaire et limite l'accès au registre des bénéficiaires effectifs."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Gel des avoirs",
+      "anciens_articles": "L. 562-1 à L. 562-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre les gels nationaux et assure la conformité aux actes de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Vigilance proportionnée",
+      "anciens_articles": "L. 561-15 à L. 561-22",
+      "statut": "NOUVEAU",
+      "observation": "Limite à cinq jours ouvrables la rétention de fonds pour vigilance."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Investissements étrangers",
+      "anciens_articles": "L. 151-1 à L. 151-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Restreint le filtrage aux secteurs du règlement (UE) 2019/452 et instaure le silence vaut accord."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Traçabilité des transferts",
+      "anciens_articles": "L. 561-1 à L. 561-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Applique directement le règlement (UE) 2023/1113 sur les transferts de fonds et crypto-actifs."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Déclaration argent liquide",
+      "anciens_articles": "L. 152-1 à L. 152-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie au règlement (UE) 2018/1672 pour les déclarations de liquide aux frontières."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Fraude aux paiements",
+      "anciens_articles": "L. 163-1 à L. 163-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Poursuit la fraude aux paiements conformément à la directive (UE) 2019/713."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Responsabilité des prestataires",
+      "anciens_articles": "L. 133-1 à L. 133-5",
+      "statut": "NOUVEAU",
+      "observation": "Exonère les établissements ayant respecté les diligences objectives en cas de fraude dissimulée."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Suppression des fichiers bancaires redondants",
+      "anciens_articles": "L. 511-1 à L. 511-50",
+      "statut": "NOUVEAU",
+      "observation": "Supprime les fichiers non exigés par l'UE et impose le RGPD."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Indépendance de la Banque de France au sein du SEBC",
+      "anciens_articles": "L. 141-1 à L. 141-5",
+      "statut": "REPRIS",
+      "observation": "Réaffirme l'indépendance garantie par l'article 130 du TFUE."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "ACPR et AMF recentrées sur leurs seules missions européennes",
+      "anciens_articles": "L. 612-1 à L. 612-44 ; L. 621-1 à L. 621-30",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite les missions aux exigences UE et supprime CCSF et CCLR."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Rescrit réglementaire ACPR/AMF en trente jours et bac à sable fintech",
+      "anciens_articles": "L. 612-1 à L. 612-44 ; L. 621-1 à L. 621-30",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un rescrit à trente jours et un bac à sable fintech."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Séparation stricte poursuite / jugement et droit au recours effectif",
+      "anciens_articles": "L. 612-38 à L. 612-44 ; L. 621-15 à L. 621-20",
+      "statut": "REPRIS",
+      "observation": "Garantit la séparation des fonctions et le recours de pleine juridiction."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Sanctions proportionnées et dépénalisation des manquements formels",
+      "anciens_articles": "L. 612-38 à L. 612-44 ; L. 621-15 à L. 621-20",
+      "statut": "SIMPLIFIE",
+      "observation": "Proportionne les sanctions, exclut le cumul et dépénalise les manquements formels."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Contributions de supervision plafonnées aux coûts réels et consentement à l'impôt",
+      "anciens_articles": "L. 612-20 à L. 612-24 ; L. 621-5 à L. 621-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Plafonne les contributions aux coûts réels et exige une loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Fin de la surcouche doctrinale (positions/recommandations non contraignantes)",
+      "anciens_articles": "L. 612-1 à L. 612-44 ; L. 621-1 à L. 621-30",
+      "statut": "NOUVEAU",
+      "observation": "Rend les positions indicatives et préserve le mécanisme se conformer ou s'expliquer."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Secret professionnel des superviseurs et coopération européenne",
+      "anciens_articles": "L. 612-1 à L. 612-44 ; L. 621-1 à L. 621-30",
+      "statut": "REPRIS",
+      "observation": "Soumet les personnels au secret professionnel selon le droit de l'UE."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Interdiction des restrictions nationales à la libre prestation financière UE",
+      "anciens_articles": "L. 511-1 à L. 511-50 ; L. 521-1 à L. 521-10",
+      "statut": "NOUVEAU",
+      "observation": "Autorise la libre prestation sur simple notification de l'autorité d'origine."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Non-rétroactivité et sécurité des contrats financiers en cours",
+      "anciens_articles": "L. 511-1 à L. 511-50 ; L. 221-1 à L. 221-10",
+      "statut": "NOUVEAU",
+      "observation": "Maintient les contrats et procédures en cours jusqu'à leur échéance."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Décentralisation progressive des encours Livret A / CDC",
+      "anciens_articles": "L. 221-1 à L. 221-10 ; L. 518-1 à L. 518-30",
+      "statut": "NOUVEAU",
+      "observation": "Échelonne la restitution sur cinq ans et maintient la garantie de l'État."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Clause de fermeture anti-surtransposition financière",
+      "anciens_articles": "L. 511-1 à L. 511-50 ; L. 221-1 à L. 221-10",
+      "statut": "NOUVEAU",
+      "observation": "Interdit les restrictions réglementaires excédant le code et le droit UE."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Abrogation ciblée du Code monétaire et financier antérieur",
+      "anciens_articles": "L. 111-1 à L. 999-1",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les dispositions contraires à l'entrée en vigueur du présent code."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 111-1 à L. 999-1",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur au premier jour du septième mois suivant la promulgation."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Transposition des directives et autorités compétentes",
+      "anciens_articles": "L. 511-1 à L. 511-3, L. 621-1 à L. 621-3",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles de transposition et désigne les autorités compétentes."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Continuité normative, transition MiCA et codification",
+      "anciens_articles": "L. 511-4 à L. 511-6, L. 621-4 à L. 621-6",
+      "statut": "REPRIS",
+      "observation": "Assure la continuité normative et autorise la codification par ordonnance."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 112-1 à L. 112-3",
+      "theme": "Plafonds nationaux de paiement en espèces",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par le plafond européen unique de 10 000 euros."
+    },
+    {
+      "anciens_articles": "L. 131-1 à L. 131-3",
+      "theme": "Sanctions automatiques d'interdiction bancaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Supprimées pour les incidents involontaires régularisés."
+    },
+    {
+      "anciens_articles": "L. 312-1 à L. 312-2",
+      "theme": "Droit au compte et désignation par la Banque de France",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Modalités de désignation renvoyées à un décret."
+    },
+    {
+      "anciens_articles": "L. 511-1 à L. 511-3",
+      "theme": "Agrément bancaire et exigences prudentielles nationales",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi aux règlements européens CRD et CRR."
+    },
+    {
+      "anciens_articles": "L. 521-1 à L. 521-3",
+      "theme": "Agrément des établissements de paiement",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Aligné sur la directive DSP2 et le passeport européen."
+    },
+    {
+      "anciens_articles": "L. 522-1 à L. 522-2",
+      "theme": "Accès aux comptes de paiement",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi aux articles 66 et 67 de la directive DSP2."
+    },
+    {
+      "anciens_articles": "L. 133-1 à L. 133-3",
+      "theme": "Authentification et remboursement des opérations",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi à la directive DSP2 pour les modalités techniques."
+    },
+    {
+      "anciens_articles": "L. 613-1 à L. 613-3",
+      "theme": "Résolution bancaire et sauvetage public",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi à la directive BRRD et au règlement MRU."
+    },
+    {
+      "anciens_articles": "L. 312-9 à L. 312-10",
+      "theme": "Garantie des dépôts",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi à la directive DGSD pour le délai de remboursement."
+    },
+    {
+      "anciens_articles": "L. 312-5 à L. 312-6",
+      "theme": "Mobilité bancaire",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Modalités opérationnelles précisées par décret."
+    }
+  ],
+  "in_tokens": 8584,
+  "out_tokens": 7122,
+  "est_cost_usd": 0.0056
+}

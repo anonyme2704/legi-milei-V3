@@ -1,0 +1,401 @@
+{
+  "slug": "code_cibs_minimal",
+  "title": "Code des impositions sur les biens et services (CIBS) minimal",
+  "old_name": "Code des impositions sur les biens et services (CIBS)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Champ et consentement à l'impôt",
+      "anciens_articles": "L. 111-1 à L. 111-3; L. 411-1 à L. 411-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Définit le champ des accises harmonisées et abroge les impositions non harmonisées."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Abrogation du malus automobile",
+      "anciens_articles": "L. 421-1 à L. 421-70; L. 421-80 à L. 421-100",
+      "statut": "ABROGE",
+      "observation": "Abroge les malus CO2, poids et taxes annuelles sur flottes."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Abrogation des surtaxes sur billets d'avion",
+      "anciens_articles": "L. 422-1 à L. 422-30; L. 422-40 à L. 422-50",
+      "statut": "ABROGE",
+      "observation": "Abroge la taxe de solidarité et surtaxes aviation civile."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Abrogation des taxes comportementales",
+      "anciens_articles": "L. 423-1 à L. 423-50; L. 423-60 à L. 423-100",
+      "statut": "ABROGE",
+      "observation": "Abroge environ 50 petites taxes sectorielles et comportementales."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Affectation budgétaire des accises",
+      "anciens_articles": "L. 112-1 à L. 112-5",
+      "statut": "REPRIS",
+      "observation": "Affectation au budget général sous réserve des lois de finances."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Unification du recouvrement DGFiP",
+      "anciens_articles": "L. 113-1 à L. 113-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Recouvrement, contrôle et contentieux confiés exclusivement à la DGFiP."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Transparence des prix et TVA",
+      "anciens_articles": "L. 114-1 à L. 114-5",
+      "statut": "NOUVEAU",
+      "observation": "Obligation d'afficher distinctement accise et TVA sur factures."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Neutralité concurrentielle",
+      "anciens_articles": "L. 115-1 à L. 115-3",
+      "statut": "NOUVEAU",
+      "observation": "Égalité de traitement entre opérateurs publics et privés."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Rescrit accise opposable",
+      "anciens_articles": "L. 116-1 à L. 116-5",
+      "statut": "NOUVEAU",
+      "observation": "Rescrit tacite en 30 jours opposable à l'administration."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Droit à l'erreur de bonne foi",
+      "anciens_articles": "L. 117-1 à L. 117-5",
+      "statut": "NOUVEAU",
+      "observation": "Exonération d'amendes en cas d'erreur spontanément régularisée."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Open data des recettes d'accises",
+      "anciens_articles": "L. 118-1 à L. 118-2",
+      "statut": "NOUVEAU",
+      "observation": "Publication trimestrielle des recettes par catégorie d'accise."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Régime général d'accise aligné sur la directive",
+      "anciens_articles": "L. 311-1 à L. 311-15; L. 312-1 à L. 312-10",
+      "statut": "REPRIS",
+      "observation": "Transposition du régime harmonisé de la directive (UE) 2020/262."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Entrepôt fiscal simplifié et EMCS",
+      "anciens_articles": "L. 313-1 à L. 313-20",
+      "statut": "SIMPLIFIE",
+      "observation": "Agrément entrepositaire sous 60 jours et circulation via EMCS."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Exigibilité lors de la mise à la consommation",
+      "anciens_articles": "L. 314-1 à L. 314-10",
+      "statut": "REPRIS",
+      "observation": "Exigibilité des droits à la mise à la consommation, hors pertes naturelles."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Taxation énergie au plancher UE",
+      "anciens_articles": "L. 315-1 à L. 315-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Tarifs alignés sur les minima de la directive 2003/96/CE."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Exonérations industrielles et grandes consommatrices d'énergie",
+      "anciens_articles": "L. 312-1 à L. 312-3",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive 2003/96/CE, tarif réduit sur déclaration."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Abrogation de la composante carbone nationale",
+      "anciens_articles": "L. 421-1 à L. 421-3",
+      "statut": "NOUVEAU",
+      "observation": "Suppression de la composante carbone additionnelle."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Exonération autoconsommation électrique et renouvelables",
+      "anciens_articles": "L. 311-1 à L. 311-5",
+      "statut": "REPRIS",
+      "observation": "Exonérations prouvées par garantie d'origine ou comptage."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Exonération gazole agricole, pêche et maritime",
+      "anciens_articles": "L. 312-4 à L. 312-6",
+      "statut": "REPRIS",
+      "observation": "Tarif nul pour travaux agricoles, exonération navigation maritime."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Exonération aviation commerciale et biocarburants",
+      "anciens_articles": "L. 312-7 à L. 312-9",
+      "statut": "REPRIS",
+      "observation": "Exonération carburéacteur, tarif réduit biocarburants durables."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Suppression des taxes locales additionnelles sur l'électricité",
+      "anciens_articles": "L. 233-1 à L. 233-3",
+      "statut": "NOUVEAU",
+      "observation": "Compensation par dotation globale unique du CGCT."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Achat transfrontalier libre des particuliers dans l'UE",
+      "anciens_articles": "L. 311-6 à L. 311-8",
+      "statut": "REPRIS",
+      "observation": "Quantités indicatives de la directive (UE) 2020/262."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Remboursement rapide des accises trop perçues",
+      "anciens_articles": "L. 421-4 à L. 421-5",
+      "statut": "NOUVEAU",
+      "observation": "Délai de trente jours avec intérêts moratoires automatiques."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Suppression des cautions bancaires disproportionnées pour PME",
+      "anciens_articles": "L. 421-6 à L. 421-7",
+      "statut": "NOUVEAU",
+      "observation": "Dispense de garantie d'entrepôt pour petites exploitations."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Déclaration récapitulative unique trimestrielle",
+      "anciens_articles": "L. 421-8 à L. 421-9",
+      "statut": "NOUVEAU",
+      "observation": "Déclaration numérique simplifiée pour petits producteurs."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Suppression des capsules représentatives de droits",
+      "anciens_articles": "L. 421-10 à L. 421-11",
+      "statut": "NOUVEAU",
+      "observation": "Traçabilité électronique remplace les capsules CRD."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Accises sur vins, bières et spiritueux au taux compétitif",
+      "anciens_articles": "L. 313-1 à L. 313-5",
+      "statut": "REPRIS",
+      "observation": "Tarif nul vins, tarif réduit petites brasseries et distilleries."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Accises sur les tabacs calibrées",
+      "anciens_articles": "L. 314-1 à L. 314-4",
+      "statut": "REPRIS",
+      "observation": "Respect des minima de la directive 2011/64/UE."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Exemption fiscale du vapotage sans tabac",
+      "anciens_articles": "L. 314-5 à L. 314-6",
+      "statut": "NOUVEAU",
+      "observation": "Aucune accise sur produits du vapotage sans tabac."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Fin des taxes affectées à la Sécurité sociale hors budget",
+      "anciens_articles": "L. 421-12 à L. 421-14",
+      "statut": "FUSIONNE",
+      "observation": "Cotisations comportementales fusionnées dans le tarif unique."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Traçabilité électronique anti-contrefaçon du tabac",
+      "anciens_articles": "Transposition de la directive 2014/40/UE",
+      "statut": "NOUVEAU",
+      "observation": "Dispositif européen de traçabilité des produits du tabac."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Répression de la contrebande organisée",
+      "anciens_articles": "Code des douanes, art. 414 à 429",
+      "statut": "REPRIS",
+      "observation": "Renvoi aux peines du code des douanes et confiscation proportionnée."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Ventes à distance intra-UE",
+      "anciens_articles": "Directive (UE) 2020/262, art. 14 à 16",
+      "statut": "NOUVEAU",
+      "observation": "Taxation dans l'État de destination, paiement électronique sans représentant."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Franchise des alcools dénaturés",
+      "anciens_articles": "Directive 92/83/CEE, art. 27 ; règlement (CE) n° 3199/93",
+      "statut": "REPRIS",
+      "observation": "Exonération des alcools totalement dénaturés et usages industriels."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Prélèvement unique sur les jeux et paris",
+      "anciens_articles": "CIBS, art. L. 411-1 à L. 411-8 (abrogés)",
+      "statut": "SIMPLIFIE",
+      "observation": "Remplace une dizaine de taxes par un prélèvement unique."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Contrôle fiscal et prescription",
+      "anciens_articles": "CGI minimal, art. L. 10 à L. 12",
+      "statut": "REPRIS",
+      "observation": "Garanties du CGI minimal : durée, prescription et contradictoire."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Adaptation outre-mer et octroi de mer",
+      "anciens_articles": "CIBS, art. L. 721-1 à L. 721-5 (abrogés)",
+      "statut": "NOUVEAU",
+      "observation": "Exonérations locales conformes à l'article 72-2 de la Constitution."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Vote annuel des tarifs d'accises",
+      "anciens_articles": "CIBS, art. L. 311-1 à L. 311-3 (abrogés)",
+      "statut": "NOUVEAU",
+      "observation": "Interdiction des hausses automatiques par arrêté d'inflation."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Continuité des agréments d'entrepositaires",
+      "anciens_articles": "CIBS, art. L. 131-1 à L. 131-4 (abrogés)",
+      "statut": "REPRIS",
+      "observation": "Maintien des agréments et exonérations acquis."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Interdiction de surtransposition UE",
+      "anciens_articles": "CIBS, art. L. 141-1 à L. 141-3 (abrogés)",
+      "statut": "NOUVEAU",
+      "observation": "Aucune formalité excédant les directives européennes."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Recours juridictionnel unifié",
+      "anciens_articles": "CGI minimal, art. L. 190 à L. 199",
+      "statut": "REPRIS",
+      "observation": "Procédure unifiée et rapide en matière d'accises."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Évaluation triennale d'impact",
+      "anciens_articles": "Nouveau dispositif",
+      "statut": "NOUVEAU",
+      "observation": "Bilan public open data sur pouvoir d'achat et compétitivité."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Cohérence avec CGI et code des douanes minimaux",
+      "anciens_articles": "CGI minimal ; Code des douanes minimal",
+      "statut": "NOUVEAU",
+      "observation": "Répartition des matières entre les codes minimaux."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Abrogation du CIBS antérieur",
+      "anciens_articles": "CIBS, art. L. 1 à L. 1500 (abrogés)",
+      "statut": "NOUVEAU",
+      "observation": "Abrogation intégrale et publication d'une table de concordance."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "Nouveau dispositif",
+      "statut": "NOUVEAU",
+      "observation": "Entrée en vigueur au 1er janvier suivant la promulgation."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Dispositions transitoires",
+      "anciens_articles": "Art. 15, Art. 6 (CIBS)",
+      "statut": "NOUVEAU",
+      "observation": "Régime transitoire des tarifs et transfert de compétences douanières."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Procédure, contrôle et sanctions",
+      "anciens_articles": "Art. 21, Art. 36, Art. 41, Art. 43 (CIBS)",
+      "statut": "NOUVEAU",
+      "observation": "Renvoi au LPF et code des douanes jusqu'à entrée en vigueur."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 421-1 à L. 421-100",
+      "theme": "Malus automobile et taxes sur flottes",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression intégrale des malus CO2, poids et taxes annuelles."
+    },
+    {
+      "anciens_articles": "L. 422-1 à L. 422-50",
+      "theme": "Taxes sur billets d'avion et séjour",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation des surtaxes aviation et taxes de séjour forfaitaires."
+    },
+    {
+      "anciens_articles": "L. 423-1 à L. 423-100",
+      "theme": "Petites taxes comportementales",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression d'environ 50 taxes sectorielles non harmonisées."
+    },
+    {
+      "anciens_articles": "L. 424-1 à L. 424-30",
+      "theme": "Taxes sur l'alimentation et boissons non alcoolisées",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation des taxes nutritionnelles et sur boissons sucrées."
+    },
+    {
+      "anciens_articles": "L. 425-1 à L. 425-20",
+      "theme": "Taxes sur spectacles et publicité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des taxes sur les spectacles et la publicité."
+    },
+    {
+      "anciens_articles": "L. 426-1 à L. 426-15",
+      "theme": "Taxes sur produits de la mer et engrais",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation des taxes sur produits de la mer et engrais."
+    },
+    {
+      "anciens_articles": "L. 427-1 à L. 427-10",
+      "theme": "Taxes sur services numériques nationaux",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des taxes numériques non harmonisées."
+    },
+    {
+      "anciens_articles": "L. 411-1 à L. 411-10",
+      "theme": "Dispositions générales sur les accises",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Transfert des dispositions réglementaires au décret d'application."
+    },
+    {
+      "anciens_articles": "L. 311-1 à L. 311-15",
+      "theme": "Régime général des accises",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi au régime harmonisé de la directive (UE) 2020/262."
+    },
+    {
+      "anciens_articles": "L. 312-1 à L. 312-10",
+      "theme": "Circulation et entrepôts",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi au système EMCS et aux règles européennes."
+    }
+  ],
+  "in_tokens": 6268,
+  "out_tokens": 5131,
+  "est_cost_usd": 0.004
+}

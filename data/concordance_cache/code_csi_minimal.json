@@ -1,0 +1,483 @@
+{
+  "slug": "code_csi_minimal",
+  "title": "Code de la sécurité intérieure (CSI) minimal",
+  "old_name": "Code de la sécurité intérieure (CSI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Droit constitutionnel à la sûreté et primauté de la force publique",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "REPRIS",
+      "observation": "Consacre la sûreté comme droit naturel et la force publique seule titulaire de la contrainte."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Recentrage de la police et de la gendarmerie sur le terrain",
+      "anciens_articles": "L. 411-1 à L. 411-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Recentrage des effectifs sur les missions régaliennes, externalisation des tâches administratives."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Liberté d'armement et pouvoirs renforcés des polices municipales",
+      "anciens_articles": "L. 511-1 à L. 511-6, L. 512-1 à L. 512-5",
+      "statut": "MODIFIE",
+      "observation": "Armement autorisé par le préfet, silence vaut acceptation, accès direct aux fichiers."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Liberté de manifestation et tolérance zéro contre les casseurs",
+      "anciens_articles": "L. 211-1 à L. 211-4",
+      "statut": "MODIFIE",
+      "observation": "Interdiction limitée au trouble grave, peine complémentaire d'interdiction de manifester."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Usage proportionné de la force et légitime défense des agents",
+      "anciens_articles": "L. 435-1 à L. 435-4",
+      "statut": "REPRIS",
+      "observation": "Cadre légal unifié de l'usage des armes, proportionné et nécessaire."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Caméras-piétons généralisées pour la protection des citoyens et des agents",
+      "anciens_articles": "L. 241-1 à L. 241-4",
+      "statut": "MODIFIE",
+      "observation": "Généralisation des caméras individuelles pour tous les agents en intervention."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Fermeture administrative rapide des commerces liés au narcotrafic ou blanchiment",
+      "anciens_articles": "L. 3332-1 à L. 3332-4",
+      "statut": "MODIFIE",
+      "observation": "Fermeture préfectorale jusqu'à six mois, recours en référé, caducité en cas de relaxe."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Sécurité des transports publics et pouvoirs encadrés",
+      "anciens_articles": "L. 2251-1 à L. 2251-9",
+      "statut": "MODIFIE",
+      "observation": "Inspection visuelle, palpations avec consentement, appréhension en flagrant délit."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Protection fonctionnelle immédiate et anonymisation des agents",
+      "anciens_articles": "L. 113-1 à L. 113-3",
+      "statut": "NOUVEAU",
+      "observation": "Protection fonctionnelle automatique et anonymisation levée par le juge si nécessaire."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Réserve opérationnelle de la police et de la gendarmerie libérée",
+      "anciens_articles": "L. 421-1 à L. 421-8",
+      "statut": "MODIFIE",
+      "observation": "Engagement numérique en trente jours, résiliation encadrée par procédure contradictoire."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Open data mensuel de la délinquance par commune",
+      "anciens_articles": "L. 135-1 à L. 135-3",
+      "statut": "NOUVEAU",
+      "observation": "Publication mensuelle en open data des statistiques de délinquance par commune."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Contrôle indépendant et efficace des forces de l'ordre",
+      "anciens_articles": "L. 141-1 à L. 141-4",
+      "statut": "MODIFIE",
+      "observation": "Enquêtes confiées à un service distinct de l'unité mise en cause."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Fin des schémas locaux bureaucratiques obligatoires (CLSPD)",
+      "anciens_articles": "L. 132-1 à L. 132-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Conseils locaux de prévention de la délinquance rendus facultatifs."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Protection des données policières au strict plancher Dir. (UE) 2016/680 et RGPD",
+      "anciens_articles": "L. 231-1 à L. 231-8",
+      "statut": "MODIFIE",
+      "observation": "Alignement sur la directive 2016/680, recours devant la formation spécialisée du Conseil d'État."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Vidéoprotection sur simple déclaration électronique (fin des commissions bloquantes)",
+      "anciens_articles": "L. 251-1 à L. 251-4, L. 252-1 à L. 252-3",
+      "statut": "MODIFIE",
+      "observation": "Déclaration électronique, suppression des commissions départementales, contrôle a posteriori de la CNIL."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Usage encadré des drones et caméras intelligentes",
+      "anciens_articles": "L. 223-1 à L. 223-3",
+      "statut": "NOUVEAU",
+      "observation": "Encadre les traitements algorithmiques et interdit la biométrie à distance."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Lecture automatisée des plaques d'immatriculation (LAPI) ciblée",
+      "anciens_articles": "L. 233-1 à L. 233-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite la LAPI aux véhicules volés ou recherchés avec effacement rapide."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Finalités limitatives du renseignement national",
+      "anciens_articles": "L. 811-3",
+      "statut": "REPRIS",
+      "observation": "Restreint les techniques de renseignement à des finalités énumérées."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Contrôle indépendant préalable du renseignement (CNCTR)",
+      "anciens_articles": "L. 821-1 à L. 821-3",
+      "statut": "REPRIS",
+      "observation": "Soumet toute technique de renseignement à autorisation et contrôle."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Protection absolue de la confidentialité des journalistes, avocats et magistrats",
+      "anciens_articles": "L. 821-4 à L. 821-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Renforce les garanties contre la surveillance des professions protégées."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Mesures individuelles anti-terroristes (MICAS) sous contrôle judiciaire",
+      "anciens_articles": "L. 228-1 à L. 228-7",
+      "statut": "REPRIS",
+      "observation": "Encadre les MICAS avec contrôle juridictionnel et durée limitée."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Interdiction de toute censure administrative de sites web sans juge",
+      "anciens_articles": "L. 232-1 à L. 232-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Soumet les blocages administratifs à un contrôle juridictionnel rapide."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Interopérabilité sécurisée des fichiers de police et justice",
+      "anciens_articles": "L. 234-1 à L. 234-3",
+      "statut": "REPRIS",
+      "observation": "Encadre l'interopérabilité des fichiers avec traçabilité et audits."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Coopération européenne contre le terrorisme et la cybercriminalité",
+      "anciens_articles": "L. 235-1 à L. 235-2",
+      "statut": "NOUVEAU",
+      "observation": "Organise la coopération en temps réel avec les États membres."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Classement européen des armes à feu (Dir. UE 2021/555)",
+      "anciens_articles": "L. 311-1 à L. 311-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Aligne le classement des armes sur les catégories européennes."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Fichier informatisé unique (SIA) et carte européenne d'arme à feu",
+      "anciens_articles": "L. 312-1 à L. 312-5",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne les fichiers d'armes et simplifie la carte européenne."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Droits respectés des détenteurs légaux (chasseurs, tireurs sportifs, collectionneurs)",
+      "anciens_articles": "L. 313-1 à L. 313-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Garantit des délais et durées d'autorisation sans quota arbitraire."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Liberté d'exercice des armuriers et courtiers sur agrément national unique",
+      "anciens_articles": "L. 314-1 à L. 314-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure un agrément national unique pour les professionnels."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Tolérance zéro pénale contre le trafic et la détention d'armes illégales",
+      "anciens_articles": "L. 315-1 à L. 315-5",
+      "statut": "REPRIS",
+      "observation": "Renforce les peines et rend la confiscation obligatoire."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Armes blanches et objets de défense personnelle proportionnés",
+      "anciens_articles": "L. 316-1 à L. 316-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise la détention à domicile et sanctionne le port illégitime."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Dessaisissement en cas de violences ou menace avérée",
+      "anciens_articles": "L. 312-3-1, L. 312-7",
+      "statut": "REPRIS",
+      "observation": "Inscription au fichier et saisie conservatoire des armes."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Liberté des stands de tir et associations sportives",
+      "anciens_articles": "L. 312-4, L. 312-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Fonctionnement libre sous normes de sécurité balistique."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Neutralisation harmonisée UE des armes de collection",
+      "anciens_articles": "L. 311-2, L. 311-3",
+      "statut": "REPRIS",
+      "observation": "Circulation sans formalité des armes neutralisées UE."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Certification rapide en quinze jours des entreprises et agents de sécurité privée",
+      "anciens_articles": "L. 612-6 à L. 612-9, L. 613-1 à L. 613-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Carte professionnelle numérique délivrée en quinze jours."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Liberté contractuelle de la sécurité privée préventive",
+      "anciens_articles": "L. 611-1, L. 613-1, L. 613-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Surveillance privée sans pouvoir de police judiciaire."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Reconnaissance des formations européennes d'agents de sécurité",
+      "anciens_articles": "L. 612-6 à L. 612-8",
+      "statut": "NOUVEAU",
+      "observation": "Reconnaissance des qualifications UE selon directive 2005/36/CE."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Liberté de la cybersécurité privée et des audits de sécurité",
+      "anciens_articles": "L. 621-1 à L. 621-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Exercice libre sans agrément préalable redondant."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Protection absolue du modèle des sapeurs-pompiers volontaires",
+      "anciens_articles": "L. 723-1 à L. 723-13",
+      "statut": "REPRIS",
+      "observation": "Engagement citoyen libre avec indemnités exonérées."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Gestion sobre et autonome des SDIS par les collectivités",
+      "anciens_articles": "L. 721-1 à L. 721-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Gestion libre avec publication open data des délais."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Simplification des normes de sécurité incendie des petits commerces et ERP",
+      "anciens_articles": "L. 741-1 à L. 741-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Déclaration électronique de conformité sans visite préalable."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Alerte rapide des populations et sécurité civile numérique",
+      "anciens_articles": "L. 731-1 à L. 731-3",
+      "statut": "NOUVEAU",
+      "observation": "Diffusion gratuite et instantanée des alertes d'urgence vitale."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Recours libre aux associations agréées de sécurité civile et secourisme",
+      "anciens_articles": "L. 725-1 à L. 725-5",
+      "statut": "REPRIS",
+      "observation": "Intervention libre en appui des secours publics."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Liberté des détectives privés et enquêteurs d'assurance",
+      "anciens_articles": "L. 621-1, L. 622-1 à L. 622-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Déclaration certifiée avec casier B2 vierge."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Suppression des organismes consultatifs redondants du CSI",
+      "anciens_articles": "L. 111-1 à L. 111-3, R. 111-1 à R. 111-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des organismes consultatifs nationaux redondants."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Abrogation des rapports obligatoires redondants au Parlement",
+      "anciens_articles": "L. 112-1 à L. 112-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation des rapports périodiques sauf rapport CNCTR."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Liberté des jeux et paris en ligne",
+      "anciens_articles": "L. 320-1 à L. 320-4",
+      "statut": "REPRIS",
+      "observation": "Reprend les principes de protection des mineurs et lutte anti-blanchiment."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Vote annuel des crédits de sécurité",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre le vote annuel et le suivi open data des effectifs."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Continuité des autorisations en cours",
+      "anciens_articles": "L. 411-1 à L. 411-7",
+      "statut": "REPRIS",
+      "observation": "Maintient la validité des titres et conventions existants."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Interdiction de surtransposition UE",
+      "anciens_articles": "L. 311-1 à L. 311-4",
+      "statut": "NOUVEAU",
+      "observation": "Limite les restrictions excédant la directive (UE) 2021/555."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Recours juridictionnel rapide",
+      "anciens_articles": "L. 521-1 à L. 521-2",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un délai de trente jours et une procédure asymétrique."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Dépénalisation des manquements formels",
+      "anciens_articles": "L. 611-1 à L. 611-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Subordonne la sanction à une mise en demeure préalable."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Évaluation triennale de la sécurité",
+      "anciens_articles": "L. 111-4 à L. 111-6",
+      "statut": "NOUVEAU",
+      "observation": "Prévoit un bilan public open data tous les trois ans."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Cohérence avec le CPP et le CESEDA",
+      "anciens_articles": "L. 811-1 à L. 811-4",
+      "statut": "REPRIS",
+      "observation": "Renvoie aux codes existants pour les enquêtes et le séjour."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Abrogation coordonnée du CSI antérieur",
+      "anciens_articles": "L. 891-1 à L. 891-3",
+      "statut": "REPRIS",
+      "observation": "Abroge les dispositions législatives sous réserve de l'article 57."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 892-1",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur à six mois après promulgation."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Sanctions des professions réglementées",
+      "anciens_articles": "L. 621-1 à L. 621-5",
+      "statut": "REPRIS",
+      "observation": "Punit l'exercice sans titre et prévoit des sanctions administratives."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Maintien transitoire et transfert CNAPS",
+      "anciens_articles": "L. 631-1 à L. 631-4, L. 632-1 à L. 632-3",
+      "statut": "FUSIONNE",
+      "observation": "Maintient certaines dispositions et transfère les compétences au préfet."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 111-1 à L. 111-5",
+      "theme": "Dispositions générales sur la sécurité intérieure",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacées par les nouveaux principes constitutionnels de sûreté."
+    },
+    {
+      "anciens_articles": "L. 211-1 à L. 211-5",
+      "theme": "Manifestations sur la voie publique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Régime d'interdiction assoupli et recentré sur le trouble grave."
+    },
+    {
+      "anciens_articles": "L. 221-1 à L. 221-8",
+      "theme": "Polices municipales",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Pouvoirs et armement réécrits au profit du maire et du préfet."
+    },
+    {
+      "anciens_articles": "L. 241-1 à L. 241-6",
+      "theme": "Caméras individuelles",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Généralisation et encadrement de la conservation des enregistrements."
+    },
+    {
+      "anciens_articles": "L. 251-1 à L. 252-4",
+      "theme": "Vidéoprotection",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des commissions départementales et déclaration électronique."
+    },
+    {
+      "anciens_articles": "L. 321-1 à L. 321-8",
+      "theme": "Fermeture des débits de boissons",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Procédure de fermeture administrative transférée au pouvoir réglementaire."
+    },
+    {
+      "anciens_articles": "L. 411-1 à L. 411-9",
+      "theme": "Organisation de la police nationale",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Recentrage des effectifs et externalisation des tâches non régaliennes."
+    },
+    {
+      "anciens_articles": "L. 421-1 à L. 421-8",
+      "theme": "Réserve opérationnelle",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Procédure numérique et encadrement de la résiliation."
+    },
+    {
+      "anciens_articles": "L. 511-1 à L. 511-6",
+      "theme": "Polices municipales (armement)",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Autorisation préfectorale d'armement avec silence vaut acceptation."
+    },
+    {
+      "anciens_articles": "L. 521-1 à L. 521-4",
+      "theme": "Conseils locaux de prévention de la délinquance",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Caractère obligatoire supprimé, dispositifs rendus facultatifs."
+    },
+    {
+      "anciens_articles": "L. 231-1 à L. 231-8",
+      "theme": "Traitements de données policières",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Alignement sur la directive 2016/680 et la loi Informatique et Libertés."
+    },
+    {
+      "anciens_articles": "L. 141-1 à L. 141-4",
+      "theme": "Contrôle des forces de l'ordre",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Enquêtes confiées à un service distinct de l'unité mise en cause."
+    }
+  ],
+  "in_tokens": 8113,
+  "out_tokens": 6399,
+  "est_cost_usd": 0.0051
+}

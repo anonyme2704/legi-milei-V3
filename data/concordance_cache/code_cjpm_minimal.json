@@ -1,0 +1,387 @@
+{
+  "slug": "code_cjpm_minimal",
+  "title": "Code de la justice pénale des mineurs minimal",
+  "old_name": "Code de la justice pénale des mineurs",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Finalité de la justice pénale des mineurs",
+      "anciens_articles": "L. 112-1 à L. 112-2",
+      "statut": "REPRIS",
+      "observation": "Consacre les finalités éducatives et répressives déjà présentes."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Seuil de discernement à treize ans",
+      "anciens_articles": "L. 11-1 à L. 11-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe une présomption simple de non-discernement avant treize ans."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Mesures éducatives pour les dix-treize ans",
+      "anciens_articles": "L. 112-3 à L. 112-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite les mesures aux infractions graves et exclut la privation de liberté."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Atténuation de la peine et exceptions",
+      "anciens_articles": "L. 121-1 à L. 121-7",
+      "statut": "REPRIS",
+      "observation": "Réduit de moitié la peine pour les treize-seize ans, exceptions après seize ans."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Détermination de l'âge et fraude",
+      "anciens_articles": "L. 113-1 à L. 113-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre les examens osseux et pose le doute favorable au mineur."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Droits des victimes",
+      "anciens_articles": "L. 114-1 à L. 114-2",
+      "statut": "REPRIS",
+      "observation": "Garantit information et indemnisation rapide des victimes."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Juridictions spécialisées",
+      "anciens_articles": "L. 211-1 à L. 211-3",
+      "statut": "REPRIS",
+      "observation": "Répartit la compétence entre juge des enfants, tribunal et cour d'assises."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Composition des juridictions",
+      "anciens_articles": "L. 212-1 à L. 212-2",
+      "statut": "REPRIS",
+      "observation": "Renvoie aux articles du code de l'organisation judiciaire et du CPP."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Publicité restreinte et identité",
+      "anciens_articles": "L. 213-1 à L. 213-2",
+      "statut": "REPRIS",
+      "observation": "Interdit la diffusion de l'identité et de l'image du mineur."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Articulation avec les autres codes",
+      "anciens_articles": "L. 111-1 à L. 111-2",
+      "statut": "REPRIS",
+      "observation": "Précise l'application subsidiaire du code pénal et du CPP."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Droit à l'information du mineur",
+      "anciens_articles": "L. 311-1 à L. 311-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Transpose la directive 2016/800 sur l'information et l'accompagnement."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Assistance obligatoire d'un avocat",
+      "anciens_articles": "L. 311-4 à L. 311-5",
+      "statut": "REPRIS",
+      "observation": "Rend l'avocat obligatoire dès la première audition."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Retenue et garde à vue",
+      "anciens_articles": "L. 411-1 à L. 411-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre la garde à vue et l'enregistrement audiovisuel des auditions."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Évaluation individuelle et privation de liberté",
+      "anciens_articles": "L. 421-1 à L. 421-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Impose une évaluation individualisée et un réexamen mensuel."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Contrôle judiciaire et couvre-feu",
+      "anciens_articles": "L. 422-1 à L. 422-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Permet un contrôle judiciaire strict et un placement en CEF en cas de manquement."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Réponse pénale immédiate sous quinze à trente jours",
+      "anciens_articles": "L. 422-1 à L. 422-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Délais de convocation et plafond des alternatives sans poursuite."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Audience unique de jugement",
+      "anciens_articles": "L. 521-1 à L. 521-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Fin de la césure obligatoire, césure facultative pour primo-délinquants."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Comparution rapide des mineurs de seize ans et plus",
+      "anciens_articles": "L. 422-4 à L. 422-6",
+      "statut": "NOUVEAU",
+      "observation": "Défèrement en 72 heures pour faits graves, avocat obligatoire."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Nullités procédurales subordonnées à un grief prouvé",
+      "anciens_articles": "L. 423-1 à L. 423-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Nullité conditionnée à un grief concret, sauf garanties essentielles."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Échelle claire des mesures éducatives et des peines",
+      "anciens_articles": "L. 112-1 à L. 112-5, L. 121-1 à L. 121-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Liste unifiée des mesures et peines selon âge et gravité."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Écartement de l'excuse de minorité dès seize ans",
+      "anciens_articles": "L. 121-5 à L. 121-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Motivation spéciale requise, formation collégiale du tribunal."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Peines minimales en cas de récidive des mineurs de seize ans et plus",
+      "anciens_articles": "L. 121-8 à L. 121-9",
+      "statut": "NOUVEAU",
+      "observation": "Peine plancher du tiers en récidive, dérogation motivée possible."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Interdictions de paraître, confiscation et réparation",
+      "anciens_articles": "L. 131-1 à L. 131-4",
+      "statut": "NOUVEAU",
+      "observation": "Confiscation systématique et interdiction de paraître jusqu'à trois ans."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Détention provisoire encadrée des mineurs",
+      "anciens_articles": "L. 334-1 à L. 334-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Durées maximales, réexamen périodique et dernier recours."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Séparation stricte des mineurs et des adultes en détention",
+      "anciens_articles": "L. 334-6 à L. 334-8",
+      "statut": "REPRIS",
+      "observation": "Séparation conforme à la directive (UE) 2016/800."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Centres éducatifs fermés (CEF) à discipline stricte",
+      "anciens_articles": "L. 113-1 à L. 113-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Cadre disciplinaire renforcé : tenue, éloignement, activités encadrées."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Manquements en centre éducatif fermé",
+      "anciens_articles": "L. 113-5 à L. 113-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Révocation du placement après débat contradictoire et décision motivée."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Mandat de dépôt pour les mineurs de seize ans révolus",
+      "anciens_articles": "L. 334-9 à L. 334-11",
+      "statut": "NOUVEAU",
+      "observation": "Mandat de dépôt motivé, réexamen en cas d'appel."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Responsabilité civile solidaire et recouvrement contre les parents",
+      "anciens_articles": "L. 141-1 à L. 141-3",
+      "statut": "REPRIS",
+      "observation": "Responsabilité solidaire des parents, recouvrement par titre exécutoire."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Sanction de la carence éducative grave et répétée des parents",
+      "anciens_articles": "L. 141-4 à L. 141-6",
+      "statut": "NOUVEAU",
+      "observation": "Amende civile, stage parental ou saisine du parquet."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Mise sous tutelle ou suspension ciblée des allocations familiales",
+      "anciens_articles": "Art. 375-9-1 C. civ. ; L. 552-6 CSS",
+      "statut": "REPRIS",
+      "observation": "Reprend les mesures d'aide à la gestion du budget familial et suspension des prestations."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Sanction pénale des commanditaires majeurs utilisant des mineurs",
+      "anciens_articles": "Art. 222-24-1 C. pén. ; L. 421-1 à L. 421-8",
+      "statut": "NOUVEAU",
+      "observation": "Crée une circonstance aggravante spécifique pour recrutement de mineurs."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Encadrement militaire volontaire ou service disciplinaire d'insertion",
+      "anciens_articles": "Art. L. 112-1 à L. 112-5 CJPM",
+      "statut": "NOUVEAU",
+      "observation": "Institue un centre d'insertion disciplinaire inspiré du service militaire adapté."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Régime de détention des mineurs : école, métier et discipline",
+      "anciens_articles": "Art. L. 124-1 à L. 124-3 CJPM ; Dir. (UE) 2016/800",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe vingt heures d'enseignement et prohibe les téléphones portables."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Travail d'intérêt général et réparation communautaire",
+      "anciens_articles": "Art. L. 131-8 C. pén. ; L. 121-1 à L. 121-3 CJPM",
+      "statut": "REPRIS",
+      "observation": "Étend le TIG aux dégradations et outrages commis par les mineurs."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Suivi post-carcéral obligatoire et prévention de la récidive",
+      "anciens_articles": "Art. L. 112-1 à L. 112-3 CJPM ; L. 611-1 à L. 611-5",
+      "statut": "NOUVEAU",
+      "observation": "Rend obligatoire un suivi probatoire d'un an après toute sortie."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Casier judiciaire des mineurs et prise en compte de la récidive",
+      "anciens_articles": "Art. 768 C. pr. pén. ; L. 421-1 à L. 421-8 CJPM",
+      "statut": "SIMPLIFIE",
+      "observation": "Clarifie l'effacement des condamnations et le délai de récidive."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Voies de recours et délais d'appel rapides",
+      "anciens_articles": "Art. L. 421-1 à L. 421-8 CJPM ; 498 C. pr. pén.",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit à dix jours le délai d'appel et fixe un délai maximal de deux mois."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Coordination mairie, école, police et justice",
+      "anciens_articles": "Art. L. 131-1 à L. 131-5 CJPM",
+      "statut": "NOUVEAU",
+      "observation": "Organise l'échange d'informations sur l'absentéisme et les violences scolaires."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Ouverture de la gestion des centres éducatifs fermés",
+      "anciens_articles": "Art. L. 113-1 à L. 113-8 CJPM",
+      "statut": "NOUVEAU",
+      "observation": "Permet la gestion privée des CEF sous contrôle étatique des missions de garde."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Open data judiciaire de la délinquance des mineurs",
+      "anciens_articles": "Art. L. 421-1 à L. 421-8 CJPM",
+      "statut": "NOUVEAU",
+      "observation": "Impose la publication annuelle de données anonymisées par ressort."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Évaluation indépendante des mesures éducatives",
+      "anciens_articles": "Art. L. 113-1 à L. 113-8 CJPM",
+      "statut": "NOUVEAU",
+      "observation": "Instaure une évaluation triennale indépendante avec retrait d'agrément."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Non-rétroactivité des peines plus sévères",
+      "anciens_articles": "Art. 112-1 C. pén. ; L. 421-1 à L. 421-8 CJPM",
+      "statut": "REPRIS",
+      "observation": "Rappelle le principe de non-rétroactivité des dispositions plus sévères."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Abrogation de l'ancien Code de la justice pénale des mineurs",
+      "anciens_articles": "Art. L. 421-1 à L. 421-8 CJPM (ancien code)",
+      "statut": "REPRIS",
+      "observation": "Abroge l'ancien code et maintient les procédures en cours."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Entrée en vigueur et décret unique d'application",
+      "anciens_articles": "Art. 38 Constitution ; L. 421-1 à L. 421-8 CJPM",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur à six mois et prévoit une ordonnance de coordination."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 121-1 à L. 121-7",
+      "theme": "Excuse de minorité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par le nouveau régime d'atténuation de peine."
+    },
+    {
+      "anciens_articles": "L. 112-1 à L. 112-5",
+      "theme": "Mesures éducatives",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réécrit pour clarifier les mesures applicables aux moins de treize ans."
+    },
+    {
+      "anciens_articles": "L. 211-1 à L. 211-3",
+      "theme": "Compétence des juridictions",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réorganisé au sein du nouveau code."
+    },
+    {
+      "anciens_articles": "L. 311-1 à L. 311-5",
+      "theme": "Garanties procédurales",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Transposition de la directive 2016/800."
+    },
+    {
+      "anciens_articles": "L. 411-1 à L. 411-3",
+      "theme": "Garde à vue",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Nouveau régime de retenue et de garde à vue des mineurs."
+    },
+    {
+      "anciens_articles": "L. 421-1 à L. 421-3",
+      "theme": "Évaluation et détention provisoire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Renforcé par l'évaluation individuelle et le contrôle mensuel."
+    },
+    {
+      "anciens_articles": "L. 422-1 à L. 422-3",
+      "theme": "Contrôle judiciaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Étendu avec couvre-feu et placement en CEF."
+    },
+    {
+      "anciens_articles": "L. 113-1 à L. 113-3",
+      "theme": "Âge et examens osseux",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Encadrement renforcé des examens radiologiques."
+    },
+    {
+      "anciens_articles": "L. 114-1 à L. 114-2",
+      "theme": "Droits des victimes",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Consolidé dans le nouveau code."
+    },
+    {
+      "anciens_articles": "L. 213-1 à L. 213-2",
+      "theme": "Publicité et identité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Interdiction renforcée de diffusion de l'identité."
+    }
+  ],
+  "in_tokens": 6876,
+  "out_tokens": 5170,
+  "est_cost_usd": 0.0041
+}

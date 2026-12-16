@@ -1,0 +1,372 @@
+{
+  "slug": "code_mutualite_minimal",
+  "title": "Code de la mutualité minimal",
+  "old_name": "Code de la mutualité",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Liberté de constitution et statut non lucratif",
+      "anciens_articles": "L. 111-1 à L. 111-4",
+      "statut": "REPRIS",
+      "observation": "Consacre les principes fondateurs du Livre Ier du code."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Égalité concurrentielle et prudentielle",
+      "anciens_articles": "L. 111-1, L. 211-1 à L. 211-13",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoi direct au Code des assurances et à Solvabilité II."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Immatriculation numérique et agrément ACPR",
+      "anciens_articles": "L. 211-1 à L. 211-8, R. 211-1 à R. 211-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Dématérialise le dépôt et unifie l'agrément prudentiel."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Démocratie mutualiste numérique",
+      "anciens_articles": "L. 114-1 à L. 114-10, L. 121-1 à L. 121-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Autorise le vote électronique direct des membres."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Transparence open data des frais",
+      "anciens_articles": "L. 114-1 à L. 114-5, L. 222-1 à L. 222-4",
+      "statut": "NOUVEAU",
+      "observation": "Impose publication du ratio prestations/cotisations et des rémunérations."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Indépendance des dirigeants",
+      "anciens_articles": "L. 114-1 à L. 114-8, L. 211-9 à L. 211-13",
+      "statut": "REPRIS",
+      "observation": "Reprend les exigences de compétence et d'honorabilité."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Liberté de fusion et partenariat européen",
+      "anciens_articles": "L. 211-1 à L. 211-13, L. 212-1 à L. 212-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise les opérations de restructuration sous contrôle prudentiel."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Liberté d'investissement prudente",
+      "anciens_articles": "L. 212-1 à L. 212-15, R. 212-1 à R. 212-30",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les quotas nationaux au profit du principe de prudence."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Suppression du Conseil supérieur de la mutualité",
+      "anciens_articles": "L. 411-1 à L. 411-10, R. 411-1 à R. 411-12",
+      "statut": "ABROGE",
+      "observation": "Supprime l'organisme consultatif national."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Audit annuel indépendant",
+      "anciens_articles": "L. 114-1 à L. 114-5, L. 222-1 à L. 222-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Généralise la certification des comptes et leur publication."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Liberté des activités sociales et de prévention",
+      "anciens_articles": "L. 311-1 à L. 311-5, L. 321-1 à L. 321-12",
+      "statut": "TRANSFERE",
+      "observation": "Renvoie aux Codes minimaux de la santé et de l'action sociale."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Fin de la cotisation obligatoire aux fédérations",
+      "anciens_articles": "L. 411-1 à L. 411-10, L. 421-1 à L. 421-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Rend l'adhésion fédérale strictement volontaire."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Exemption Solvabilité II des petites mutuelles",
+      "anciens_articles": "L. 211-1 à L. 211-13, R. 211-1 à R. 211-12",
+      "statut": "NOUVEAU",
+      "observation": "Crée un régime national simplifié pour les mutuelles locales."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Protection absolue des données de santé",
+      "anciens_articles": "L. 114-1 à L. 114-5, L. 222-1 à L. 222-4",
+      "statut": "NOUVEAU",
+      "observation": "Interdit la cession commerciale des données de santé."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Liberté tarifaire et contractuelle",
+      "anciens_articles": "L. 211-1 à L. 211-13, L. 221-1 à L. 221-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime toute approbation administrative préalable des tarifs."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Abrogation contrats responsables",
+      "anciens_articles": "L. 871-1 CSS ; L. 862-1 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Supprime plafonds et paniers imposés, exonérations liées à l'article 41."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Résiliation libre en trois clics",
+      "anciens_articles": "L. 113-12 Code assurances ; L. 221-10 Code mutualité",
+      "statut": "NOUVEAU",
+      "observation": "Résiliation après un an, sans frais, par voie électronique."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Fin de la surtaxe santé",
+      "anciens_articles": "L. 862-4 CSS ; L. 137-6 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Suppression de la taxe de solidarité additionnelle en loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Libre choix complémentaire santé",
+      "anciens_articles": "L. 911-7 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Dispense de couverture collective avec versement compensatoire de l'employeur."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Remboursement sous cinq jours",
+      "anciens_articles": "L. 932-1 CSS ; L. 114-1 Code mutualité",
+      "statut": "NOUVEAU",
+      "observation": "Délai maximal de cinq jours ouvrés pour remboursements télétransmis."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Tableau de garanties en euros",
+      "anciens_articles": "L. 112-1 Code mutualité ; L. 871-1 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Présentation des remboursements en exemples chiffrés comparables."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Prévoyance, dépendance, retraite",
+      "anciens_articles": "L. 111-1 Code mutualité ; L. 214-1 Code mutualité",
+      "statut": "NOUVEAU",
+      "observation": "Agrément ACPR pour retraite professionnelle supplémentaire et PEPP."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Concurrence réseaux de soins",
+      "anciens_articles": "L. 863-1 CSS ; L. 112-3 Code mutualité",
+      "statut": "NOUVEAU",
+      "observation": "Conventions tarifaires libres sans interdire le choix du praticien."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Médiation indépendante gratuite",
+      "anciens_articles": "L. 612-1 Code consommation ; L. 114-1 Code mutualité",
+      "statut": "NOUVEAU",
+      "observation": "Médiateur indépendant statuant sous trente jours gratuitement."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Distribution transparente IDD",
+      "anciens_articles": "L. 521-1 Code assurances ; L. 112-2 Code mutualité",
+      "statut": "NOUVEAU",
+      "observation": "Règles de transparence alignées sur le Code des assurances minimal."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Interdiction résiliation pour santé",
+      "anciens_articles": "L. 113-12 Code assurances ; L. 221-10 Code mutualité",
+      "statut": "NOUVEAU",
+      "observation": "Interdit toute résiliation unilatérale liée à la dégradation de santé."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Déclaration simplifiée numérique",
+      "anciens_articles": "L. 932-1 CSS ; L. 114-2 Code mutualité",
+      "statut": "NOUVEAU",
+      "observation": "Adhésions, remboursements et résiliations par voie électronique."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Portabilité des droits prévoyance",
+      "anciens_articles": "L. 911-8 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Renvoi au régime légal, clauses contractuelles seulement améliorantes."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Supervision prudentielle ACPR",
+      "anciens_articles": "L. 510-1 Code mutualité ; L. 612-1 Code monétaire et financier",
+      "statut": "NOUVEAU",
+      "observation": "ACPR seule compétente pour le contrôle de solvabilité."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Résolution ordonnée et protection",
+      "anciens_articles": "L. 211-1 Code mutualité ; L. 423-1 Code assurances",
+      "statut": "NOUVEAU",
+      "observation": "Mesures de résolution IRRD et rang des créances adhérents."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Sanctions proportionnées et pouvoirs pécuniaires de l'ACPR",
+      "anciens_articles": "L. 510-1 à L. 510-11",
+      "statut": "SIMPLIFIE",
+      "observation": "Réunit les sanctions administratives et pénales, avec plafond pécuniaire proportionné."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Continuité des contrats, agréments et statuts en cours",
+      "anciens_articles": "L. 111-1 à L. 111-4",
+      "statut": "REPRIS",
+      "observation": "Maintien des situations juridiques existantes sous réserve de trois articles."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Interdiction de toute surtransposition UE sur les mutuelles",
+      "anciens_articles": "L. 111-5",
+      "statut": "NOUVEAU",
+      "observation": "Interdit les exigences nationales excédant le droit de l'Union européenne."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Libre transformation en société d'assurance mutuelle ou transfert européen",
+      "anciens_articles": "L. 211-1 à L. 211-3",
+      "statut": "REPRIS",
+      "observation": "Facilite la transformation et le transfert transfrontalier de portefeuille."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Recours de pleine juridiction devant le Conseil d'État",
+      "anciens_articles": "L. 510-12",
+      "statut": "REPRIS",
+      "observation": "Instaure un recours direct devant le Conseil d'État statuant en quatre mois."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Évaluation triennale des frais de gestion et du coût des mutuelles",
+      "anciens_articles": "L. 510-13",
+      "statut": "NOUVEAU",
+      "observation": "Crée un rapport triennal open data remis au Parlement."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Cohérence avec le Code des assurances minimal et le Code de la sécurité sociale minimal",
+      "anciens_articles": "L. 111-6",
+      "statut": "NOUVEAU",
+      "observation": "Renvoie aux codes minimalx pour les règles techniques et l'assurance maladie."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Maintien de la vocation sociale et bénévole des petites mutuelles d'entreprise ou locales",
+      "anciens_articles": "L. 111-7",
+      "statut": "REPRIS",
+      "observation": "Accorde une comptabilité simplifiée aux mutuelles bénévoles de proximité."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Abrogation intégrale des 532 articles du Code de la mutualité antérieur",
+      "anciens_articles": "L. 111-1 à L. 531-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge l'ensemble du code antérieur et le remplace par 42 articles."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 531-2",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur à six mois après promulgation."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Principes mutualistes d'ordre public (non-sélection médicale et dévolution)",
+      "anciens_articles": "L. 112-1 à L. 112-6",
+      "statut": "REPRIS",
+      "observation": "Consacre la non-sélection médicale, la modulation encadrée et la dévolution de l'actif."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Coordination inter-codes et relais normatif",
+      "anciens_articles": "L. 531-3 à L. 531-5",
+      "statut": "NOUVEAU",
+      "observation": "Assure la coordination des références et le maintien transitoire des dispositions antérieures."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 111-1 à L. 111-4",
+      "theme": "Principes fondateurs",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par l'article 1er du code minimal."
+    },
+    {
+      "anciens_articles": "L. 211-1 à L. 211-13",
+      "theme": "Agrément et contrôle",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi au Code des assurances et à l'ACPR."
+    },
+    {
+      "anciens_articles": "L. 212-1 à L. 212-15",
+      "theme": "Investissements et actifs",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Quotas supprimés au profit du principe de prudence."
+    },
+    {
+      "anciens_articles": "L. 311-1 à L. 311-5",
+      "theme": "Établissements sanitaires",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Relèvent désormais du Code de la santé minimal."
+    },
+    {
+      "anciens_articles": "L. 321-1 à L. 321-12",
+      "theme": "Action sociale et médico-sociale",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Relèvent du Code de l'action sociale minimal."
+    },
+    {
+      "anciens_articles": "L. 411-1 à L. 411-10",
+      "theme": "Conseil supérieur de la mutualité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Organisme consultatif supprimé par l'article 9."
+    },
+    {
+      "anciens_articles": "L. 421-1 à L. 421-8",
+      "theme": "Fédérations et unions",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Adhésion fédérale rendue volontaire par l'article 12."
+    },
+    {
+      "anciens_articles": "L. 222-1 à L. 222-4",
+      "theme": "Comptes et transparence",
+      "sort": "SIMPLIFIE",
+      "justification": "Remplacés par les articles 5 et 10 du code minimal."
+    },
+    {
+      "anciens_articles": "R. 211-1 à R. 211-12",
+      "theme": "Procédures d'agrément",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi au pouvoir réglementaire et à l'ACPR."
+    },
+    {
+      "anciens_articles": "R. 212-1 à R. 212-30",
+      "theme": "Règles d'investissement",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Quotas réglementaires supprimés par l'article 8."
+    },
+    {
+      "anciens_articles": "R. 411-1 à R. 411-12",
+      "theme": "Fonctionnement du CSM",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Conséquence de la suppression du Conseil supérieur."
+    }
+  ],
+  "in_tokens": 4915,
+  "out_tokens": 4845,
+  "est_cost_usd": 0.0036
+}

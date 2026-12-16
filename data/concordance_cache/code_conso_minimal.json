@@ -1,0 +1,618 @@
+{
+  "slug": "code_conso_minimal",
+  "title": "Code de la consommation minimal (V3.1)",
+  "old_name": "Code de la consommation (V3.1)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Objet et liberté contractuelle",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la liberté contractuelle et le caractère impératif des règles protectrices."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Définitions",
+      "anciens_articles": "L. 111-1, L. 121-1, L. 221-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Définit le consommateur et le professionnel par renvoi aux directives européennes."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Caractère impératif des droits d'origine européenne",
+      "anciens_articles": "L. 111-1, L. 211-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Interdit la renonciation aux droits transposant le droit de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Choix de la loi d'un pays tiers",
+      "anciens_articles": "L. 111-1, L. 121-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Protège le consommateur contre la privation des droits européens."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Clarté de l'information",
+      "anciens_articles": "L. 111-1, L. 211-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Exige une information claire et compréhensible sur support adapté."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Computation des délais",
+      "anciens_articles": "L. 111-1, L. 121-1",
+      "statut": "NOUVEAU",
+      "observation": "Renvoie au règlement (CEE, Euratom) n° 1182/71 pour le calcul des délais."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Information précontractuelle",
+      "anciens_articles": "L. 111-1 à L. 111-3, L. 221-5, L. 221-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Reprend les informations précontractuelles de la directive 2011/83/UE."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Indication des prix",
+      "anciens_articles": "L. 112-1 à L. 112-4",
+      "statut": "REPRIS",
+      "observation": "Maintient l'obligation d'indication des prix toutes taxes comprises."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Annonces de réduction de prix",
+      "anciens_articles": "L. 112-1, L. 112-4, L. 121-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe le prix antérieur de référence à trente jours."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Interdiction des pratiques commerciales déloyales",
+      "anciens_articles": "L. 120-1, L. 121-1 à L. 121-7",
+      "statut": "REPRIS",
+      "observation": "Interdit les pratiques déloyales et définit le consommateur moyen."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Pratiques trompeuses par action",
+      "anciens_articles": "L. 121-2 à L. 121-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Énumère les pratiques trompeuses par action et par confusion."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Omissions trompeuses",
+      "anciens_articles": "L. 121-1, L. 121-2, L. 121-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Définit les omissions trompeuses et les informations substantielles."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Pratiques agressives",
+      "anciens_articles": "L. 121-6, L. 121-7",
+      "statut": "REPRIS",
+      "observation": "Définit les pratiques agressives par harcèlement ou contrainte."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Pratiques déloyales en toutes circonstances",
+      "anciens_articles": "L. 121-2 à L. 121-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Liste les pratiques déloyales et agressives en toutes circonstances."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Allégations environnementales",
+      "anciens_articles": "L. 121-2, L. 121-4, L. 121-5",
+      "statut": "NOUVEAU",
+      "observation": "Encadre les allégations environnementales par renvoi aux articles 11 à 14."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Recours individuels des victimes",
+      "anciens_articles": "L. 132-1 à L. 132-2",
+      "statut": "REPRIS",
+      "observation": "Reprend les recours existants en cas de pratique commerciale déloyale."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Publicité trompeuse et comparative (professionnels)",
+      "anciens_articles": "L. 121-1 à L. 121-6",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 2006/114/CE pour les relations entre professionnels."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Prospection non sollicitée",
+      "anciens_articles": "L. 34-5 CPCE; L. 121-20-5 à L. 121-20-7",
+      "statut": "REPRIS",
+      "observation": "Encadre la prospection électronique et téléphonique, avec renvoi au CPCE."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Fourniture non demandée",
+      "anciens_articles": "L. 121-12 à L. 121-13",
+      "statut": "REPRIS",
+      "observation": "Consacre l'absence de contrepartie en cas de fourniture non demandée."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Blocage géographique injustifié",
+      "anciens_articles": "L. 121-19-1 à L. 121-19-4",
+      "statut": "REPRIS",
+      "observation": "Met en œuvre le règlement (UE) 2018/302 sur le blocage géographique."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Liberté des pratiques commerciales",
+      "anciens_articles": "L. 121-7 à L. 121-11",
+      "statut": "REPRIS",
+      "observation": "Liste les pratiques licites sauf déloyauté au sens des articles 10 à 13."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Champ d'application",
+      "anciens_articles": "L. 221-1 à L. 221-3",
+      "statut": "REPRIS",
+      "observation": "Définit le champ des contrats à distance et hors établissement."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Information précontractuelle",
+      "anciens_articles": "L. 221-5 à L. 221-8",
+      "statut": "REPRIS",
+      "observation": "Reprend les obligations d'information précontractuelle de la directive 2011/83/UE."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Exigences formelles hors établissement",
+      "anciens_articles": "L. 221-9 à L. 221-13",
+      "statut": "REPRIS",
+      "observation": "Fixe les formalités pour les contrats hors établissement."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Exigences formelles à distance",
+      "anciens_articles": "L. 221-14 à L. 221-18",
+      "statut": "REPRIS",
+      "observation": "Encadre la commande en ligne et la confirmation du contrat à distance."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Droit de rétractation",
+      "anciens_articles": "L. 221-18 à L. 221-21",
+      "statut": "REPRIS",
+      "observation": "Pose le délai de rétractation de quatorze jours et ses modalités."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Exercice de la rétractation",
+      "anciens_articles": "L. 221-22 à L. 221-25",
+      "statut": "REPRIS",
+      "observation": "Précise les formes d'exercice et la fonction de rétractation en ligne."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Effets de la rétractation",
+      "anciens_articles": "L. 221-23 à L. 221-27",
+      "statut": "REPRIS",
+      "observation": "Régit le remboursement, le renvoi des biens et les conséquences financières."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Exceptions au droit de rétractation",
+      "anciens_articles": "L. 221-28 à L. 221-28-1",
+      "statut": "REPRIS",
+      "observation": "Renvoie aux exceptions limitatives de l'article 16 de la directive 2011/83/UE."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Services financiers à distance",
+      "anciens_articles": "L. 222-1 à L. 222-13",
+      "statut": "REPRIS",
+      "observation": "Transpose les articles 16 bis à 16 sexies de la directive 2011/83/UE."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Livraison et transfert des risques",
+      "anciens_articles": "L. 216-1 à L. 216-4",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive 2011/83/UE, articles 17 à 22."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Frais de paiement et paiements supplémentaires",
+      "anciens_articles": "L. 112-1 à L. 112-3",
+      "statut": "REPRIS",
+      "observation": "Interdiction des frais excessifs et consentement exprès."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Clauses abusives",
+      "anciens_articles": "L. 212-1 à L. 212-3",
+      "statut": "REPRIS",
+      "observation": "Définition et régime des clauses abusives."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Office du juge",
+      "anciens_articles": "L. 212-4",
+      "statut": "REPRIS",
+      "observation": "Pouvoir d'office limité aux dispositions de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Conformité des biens",
+      "anciens_articles": "L. 217-3 à L. 217-5",
+      "statut": "REPRIS",
+      "observation": "Critères objectifs de conformité, directive 2019/771."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Délai de responsabilité du vendeur",
+      "anciens_articles": "L. 217-7 à L. 217-12",
+      "statut": "REPRIS",
+      "observation": "Délai de deux ans, prolongation et biens d'occasion."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Charge de la preuve",
+      "anciens_articles": "L. 217-8",
+      "statut": "REPRIS",
+      "observation": "Présomption de défaut existant à la livraison."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Recours du consommateur",
+      "anciens_articles": "L. 217-9 à L. 217-10",
+      "statut": "REPRIS",
+      "observation": "Réparation, remplacement, réduction du prix ou résolution."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Modalités des recours",
+      "anciens_articles": "L. 217-11 à L. 217-13",
+      "statut": "REPRIS",
+      "observation": "Délai raisonnable, frais et conditions de résolution."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Garanties commerciales",
+      "anciens_articles": "L. 217-15 à L. 217-17",
+      "statut": "REPRIS",
+      "observation": "Conditions de la garantie commerciale et de durabilité."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Action récursoire du vendeur",
+      "anciens_articles": "L. 217-18",
+      "statut": "REPRIS",
+      "observation": "Recours contre les personnes en amont."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Fourniture et conformité des contenus numériques",
+      "anciens_articles": "L. 224-25-1 à L. 224-25-5",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive 2019/770."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Responsabilité, recours et action récursoire",
+      "anciens_articles": "L. 224-25-6 à L. 224-25-12",
+      "statut": "REPRIS",
+      "observation": "Responsabilité, preuve et recours pour contenus numériques."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Modification du contenu ou du service numérique",
+      "anciens_articles": "L. 224-25-13 à L. 224-25-15",
+      "statut": "REPRIS",
+      "observation": "Encadrement des modifications et droit de résolution."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Obligation de réparation du fabricant",
+      "anciens_articles": "L. 224-25-16 à L. 224-25-20",
+      "statut": "NOUVEAU",
+      "observation": "Transposition de la directive 2024/1799 sur la réparation."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Formulaire européen d'information sur la réparation",
+      "anciens_articles": "Nouveau",
+      "statut": "NOUVEAU",
+      "observation": "Transposition de l'article 4 de la directive (UE) 2024/1799."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Promotion de la réparation",
+      "anciens_articles": "Nouveau",
+      "statut": "NOUVEAU",
+      "observation": "Mesure de promotion de la réparation notifiée à la Commission."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Contrats d'utilisation de biens à temps partagé",
+      "anciens_articles": "L. 121-60 à L. 121-76",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive 2008/122/CE."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Contrats de communications électroniques",
+      "anciens_articles": "L. 121-83 à L. 121-85",
+      "statut": "REPRIS",
+      "observation": "Droits des utilisateurs finaux et indemnité forfaitaire."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Contrats de fourniture d'électricité et de gaz",
+      "anciens_articles": "L. 121-86 à L. 121-88",
+      "statut": "REPRIS",
+      "observation": "Droits contractuels des clients finals en électricité et gaz."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Champ et régime du crédit à la consommation",
+      "anciens_articles": "L. 311-1 à L. 311-6",
+      "statut": "REPRIS",
+      "observation": "Champ d'application et forclusion biennale."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Publicité du crédit",
+      "anciens_articles": "L. 312-1 à L. 312-5",
+      "statut": "REPRIS",
+      "observation": "Mentions obligatoires et avertissement."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Information précontractuelle et explications",
+      "anciens_articles": "L. 312-12 à L. 312-14",
+      "statut": "REPRIS",
+      "observation": "Informations européennes normalisées et explications adéquates."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Évaluation de la solvabilité",
+      "anciens_articles": "L. 312-16",
+      "statut": "REPRIS",
+      "observation": "Évaluation préalable de la solvabilité."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Rétractation et crédit lié",
+      "anciens_articles": "L. 312-19 à L. 312-21",
+      "statut": "REPRIS",
+      "observation": "Délai de rétractation et effets sur le crédit lié."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Remboursement anticipé",
+      "anciens_articles": "L. 312-34 à L. 312-35",
+      "statut": "REPRIS",
+      "observation": "Droit au remboursement anticipé et indemnité plafonnée."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Prévention des taux excessifs",
+      "anciens_articles": "L. 313-3 à L. 313-6",
+      "statut": "REPRIS",
+      "observation": "Définition du prêt usuraire et plafonds de frais."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Renégociation et conseil aux personnes endettées",
+      "anciens_articles": "L. 313-7 à L. 313-8",
+      "statut": "REPRIS",
+      "observation": "Mesures de renégociation et services de conseil."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Crédit immobilier",
+      "anciens_articles": "L. 313-1 à L. 313-2",
+      "statut": "REPRIS",
+      "observation": "Régime du crédit immobilier et délai de réflexion."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Prêteurs et intermédiaires de crédit",
+      "anciens_articles": "L. 313-9 à L. 313-10",
+      "statut": "REPRIS",
+      "observation": "Admission, enregistrement et surveillance des prêteurs."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Rétablissement personnel judiciaire",
+      "anciens_articles": "L. 711-1 à L. 711-6, L. 741-1 à L. 741-7, L. 742-1 à L. 742-3",
+      "statut": "REPRIS",
+      "observation": "Reprend le régime du rétablissement personnel avec vérification de la bonne foi et exceptions."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Sécurité générale des produits",
+      "anciens_articles": "L. 411-1 à L. 411-2, L. 421-1 à L. 421-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoi direct au règlement (UE) 2023/988 sans obligations nationales supplémentaires."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Surveillance du marché",
+      "anciens_articles": "L. 421-1 à L. 421-8, L. 423-1 à L. 423-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Désigne l'autorité de l'article 66 comme autorité de surveillance du marché."
+    },
+    {
+      "nouvel_article": "Art. 64",
+      "intitule": "Rappels et sanctions",
+      "anciens_articles": "L. 423-1 à L. 423-4, L. 452-1 à L. 452-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie au règlement (UE) 2023/988 pour les rappels et aux sanctions de l'article 68."
+    },
+    {
+      "nouvel_article": "Art. 65",
+      "intitule": "Composition, dénomination et étiquetage",
+      "anciens_articles": "L. 412-1 à L. 412-3, L. 431-1 à L. 431-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoi aux actes de l'Union, notamment le règlement (UE) n° 1169/2011."
+    },
+    {
+      "nouvel_article": "Art. 66",
+      "intitule": "Autorité de protection des consommateurs et pouvoirs",
+      "anciens_articles": "L. 511-1 à L. 511-7, L. 512-1 à L. 512-7, L. 521-1 à L. 521-6",
+      "statut": "REPRIS",
+      "observation": "Reprend les pouvoirs d'enquête et d'exécution du règlement (UE) 2017/2394."
+    },
+    {
+      "nouvel_article": "Art. 67",
+      "intitule": "Mise en conformité préalable",
+      "anciens_articles": "L. 522-1 à L. 522-6",
+      "statut": "NOUVEAU",
+      "observation": "Instaure une mise en demeure préalable pour les manquements de faible gravité."
+    },
+    {
+      "nouvel_article": "Art. 68",
+      "intitule": "Amendes administratives",
+      "anciens_articles": "L. 531-1 à L. 531-6, L. 532-1 à L. 532-4",
+      "statut": "REPRIS",
+      "observation": "Fixe les plafonds d'amendes et garantit les droits de la défense."
+    },
+    {
+      "nouvel_article": "Art. 69",
+      "intitule": "Sanctions pénales",
+      "anciens_articles": "L. 541-1 à L. 541-3, L. 542-1 à L. 542-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Réserve le délit à la tromperie intentionnelle dangereuse et renvoie à l'article 68."
+    },
+    {
+      "nouvel_article": "Art. 70",
+      "intitule": "Règlement extrajudiciaire des litiges",
+      "anciens_articles": "L. 611-1 à L. 611-4, L. 612-1 à L. 612-5",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 2013/11/UE et prévoit l'information du consommateur."
+    },
+    {
+      "nouvel_article": "Art. 71",
+      "intitule": "Actions en cessation et justification des allégations",
+      "anciens_articles": "L. 621-1 à L. 621-8, L. 622-1 à L. 622-3",
+      "statut": "REPRIS",
+      "observation": "Ouvre l'action en cessation aux entités qualifiées et autorise l'injonction de preuve."
+    },
+    {
+      "nouvel_article": "Art. 72",
+      "intitule": "Actions représentatives en réparation",
+      "anciens_articles": "L. 623-1 à L. 623-15",
+      "statut": "NOUVEAU",
+      "observation": "Transpose la directive (UE) 2020/1828 sur les actions représentatives."
+    },
+    {
+      "nouvel_article": "Art. 73",
+      "intitule": "Associations de consommateurs et entités qualifiées",
+      "anciens_articles": "L. 811-1 à L. 811-4, L. 812-1 à L. 812-3",
+      "statut": "REPRIS",
+      "observation": "Désigne les entités qualifiées selon la directive (UE) 2020/1828."
+    },
+    {
+      "nouvel_article": "Art. 74",
+      "intitule": "Interprétation",
+      "anciens_articles": "L. 821-1 à L. 821-5",
+      "statut": "NOUVEAU",
+      "observation": "Fixe les règles d'interprétation conforme au droit de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 75",
+      "intitule": "Articulation avec le droit commun",
+      "anciens_articles": "L. 822-1 à L. 822-4",
+      "statut": "NOUVEAU",
+      "observation": "Précise l'articulation avec le code civil et exclut certaines actions."
+    },
+    {
+      "nouvel_article": "Art. 76",
+      "intitule": "Conséquences civiles des manquements",
+      "anciens_articles": "L. 241-1 à L. 241-3, L. 311-48, L. 312-34",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe les sanctions civiles et précise les effets des manquements."
+    },
+    {
+      "nouvel_article": "Art. 77",
+      "intitule": "Abrogation et entrée en vigueur",
+      "anciens_articles": "L. 531-1, L. 531-2",
+      "statut": "NOUVEAU",
+      "observation": "Organise l'abrogation de l'ancien code et l'entrée en vigueur différée."
+    },
+    {
+      "nouvel_article": "Art. 78",
+      "intitule": "Dispositions transitoires et application outre-mer",
+      "anciens_articles": "L. 330-1, L. 331-1, L. 711-1",
+      "statut": "NOUVEAU",
+      "observation": "Fixe le régime transitoire et l'application outre-mer."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "theme": "Information précontractuelle",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par les articles 1 à 7 du nouveau code."
+    },
+    {
+      "anciens_articles": "L. 112-1 à L. 112-4",
+      "theme": "Indication des prix",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris aux articles 8 et 9."
+    },
+    {
+      "anciens_articles": "L. 120-1 à L. 121-7",
+      "theme": "Pratiques commerciales déloyales",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris aux articles 10 à 15."
+    },
+    {
+      "anciens_articles": "L. 211-1 à L. 211-20",
+      "theme": "Garantie légale de conformité",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi aux directives européennes et décrets d'application."
+    },
+    {
+      "anciens_articles": "L. 221-1 à L. 221-29",
+      "theme": "Contrats à distance et hors établissement",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Règles reprises par renvoi à la directive 2011/83/UE."
+    },
+    {
+      "anciens_articles": "L. 311-1 à L. 311-52",
+      "theme": "Crédit à la consommation",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi au code de la consommation et aux directives sectorielles."
+    },
+    {
+      "anciens_articles": "L. 411-1 à L. 411-8",
+      "theme": "Clauses abusives",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Règles impératives intégrées aux articles 1 à 4."
+    },
+    {
+      "anciens_articles": "L. 421-1 à L. 421-8",
+      "theme": "Actions en justice des associations",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi au code de procédure civile et au code de justice administrative."
+    },
+    {
+      "anciens_articles": "L. 511-1 à L. 511-22",
+      "theme": "Sanctions administratives",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Sanctions renvoyées à des décrets et règlements européens."
+    },
+    {
+      "anciens_articles": "L. 121-1 à L. 121-7",
+      "theme": "Pratiques commerciales trompeuses",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Reprises aux articles 10 à 15 du nouveau code."
+    }
+  ],
+  "in_tokens": 19038,
+  "out_tokens": 7909,
+  "est_cost_usd": 0.0076
+}

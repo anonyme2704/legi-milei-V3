@@ -1,0 +1,441 @@
+{
+  "slug": "code_energie_minimal",
+  "title": "Code de l'énergie minimal (V2.1 — 51 articles)",
+  "old_name": "Code de l'énergie (V2.1 — 51 articles)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Liberté énergétique et neutralité technologique",
+      "anciens_articles": "L. 100-1 à L. 100-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la liberté de production et la neutralité technologique."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Souveraineté du mix énergétique et programmation indicative",
+      "anciens_articles": "L. 141-1 à L. 141-3, L. 141-5",
+      "statut": "SIMPLIFIE",
+      "observation": "La PPE devient indicative et opposable à l'État seulement."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Liberté des prix et abrogation des TRVE et de l'ARENH",
+      "anciens_articles": "L. 337-1 à L. 337-15, L. 336-1 à L. 336-9",
+      "statut": "ABROGE_LIBERAL",
+      "observation": "Abroge les tarifs réglementés et le mécanisme ARENH."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Abrogation des certificats d'économies d'énergie",
+      "anciens_articles": "L. 221-1 à L. 221-12",
+      "statut": "ABROGE_LIBERAL",
+      "observation": "Supprime le dispositif des CEE et ses obligations."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Liberté des contrats d'achat direct à long terme (PPA)",
+      "anciens_articles": "L. 314-1 à L. 314-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise les PPA sans autorisation ni durée maximale."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Autoconsommation et partage d'énergie libres",
+      "anciens_articles": "L. 315-1 à L. 315-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Droit à l'autoconsommation et au partage sans agrément."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Sûreté nucléaire et autorité indépendante",
+      "anciens_articles": "L. 591-1 à L. 591-5, L. 592-1 à L. 592-3",
+      "statut": "REPRIS",
+      "observation": "Maintient le régime de sûreté nucléaire sous contrôle indépendant."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Stocks stratégiques pétroliers",
+      "anciens_articles": "L. 642-1 à L. 642-8",
+      "statut": "REPRIS",
+      "observation": "Reprend l'obligation de stocks de 90 jours."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Intégrité et transparence des marchés de gros (REMIT)",
+      "anciens_articles": "L. 131-1 à L. 131-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie directement au règlement REMIT d'application directe."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Sécurité d'approvisionnement et solidarité européenne",
+      "anciens_articles": "L. 141-7 à L. 141-9, L. 143-1 à L. 143-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie aux règlements européens sur la sécurité d'approvisionnement."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Libre choix du fournisseur et changement en 24 heures",
+      "anciens_articles": "L. 224-1 à L. 224-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Garantit le changement de fournisseur sans frais et rapide."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Droits contractuels, prix fixes et tarification dynamique",
+      "anciens_articles": "L. 224-10 à L. 224-14, L. 224-20 à L. 224-25",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre les droits contractuels et les offres à prix fixe."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Agrégation indépendante et effacement de consommation",
+      "anciens_articles": "L. 271-1 à L. 271-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise l'agrégation et l'effacement sans accord du fournisseur."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Stockage d'énergie et électromobilité concurrentiels",
+      "anciens_articles": "L. 315-6 à L. 315-10, L. 334-1 à L. 334-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Ouvre le stockage et la recharge à la concurrence."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Compteurs communicants et libre accès aux données",
+      "anciens_articles": "L. 341-1 à L. 341-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Garantit l'accès gratuit et ouvert aux données de consommation."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Protection ciblée des clients vulnérables",
+      "anciens_articles": "L. 121-1 à L. 121-5",
+      "statut": "REPRIS",
+      "observation": "Transpose les articles 28 et 28 bis de la directive 2019/944 modifiée."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Médiation indépendante de l'énergie",
+      "anciens_articles": "L. 122-1 à L. 122-4",
+      "statut": "REPRIS",
+      "observation": "Met en œuvre l'article 26 de la directive 2019/944 et l'article 25 de la directive 2024/1788."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Marchés ouverts du gaz, du biométhane et de l'hydrogène",
+      "anciens_articles": "L. 431-1 à L. 431-10",
+      "statut": "REPRIS",
+      "observation": "Régime de l'accès des tiers et certification des gaz renouvelables et bas-carbone."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Communautés énergétiques libres",
+      "anciens_articles": "L. 291-1 à L. 291-5",
+      "statut": "REPRIS",
+      "observation": "Liberté de constitution des communautés énergétiques citoyennes et renouvelables."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Libre exercice de la fourniture d'énergie et fournisseur de dernier recours",
+      "anciens_articles": "L. 333-1 à L. 333-10",
+      "statut": "REPRIS",
+      "observation": "Déclaration préalable et désignation du fournisseur de dernier recours par appel d'offres."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Fin des subventions et obligations d'achat hors concurrence",
+      "anciens_articles": "L. 314-1 à L. 314-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Clôture des tarifs d'achat garantis et recours exclusif aux appels d'offres."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Concessions hydroélectriques transparentes",
+      "anciens_articles": "L. 521-1 à L. 521-5",
+      "statut": "REPRIS",
+      "observation": "Mise en concurrence ou exploitation publique conforme au droit de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Accès non discriminatoire des tiers aux réseaux",
+      "anciens_articles": "L. 111-1 à L. 111-5",
+      "statut": "REPRIS",
+      "observation": "Accès ouvert et transparent aux réseaux d'électricité, de gaz et d'hydrogène."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Séparation des gestionnaires de réseaux (TSO et DSO)",
+      "anciens_articles": "L. 111-6 à L. 111-15",
+      "statut": "REPRIS",
+      "observation": "Indépendance juridique, fonctionnelle et comptable des gestionnaires de réseaux."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Raccordement accéléré et délais garantis",
+      "anciens_articles": "L. 342-1 à L. 342-5",
+      "statut": "NOUVEAU",
+      "observation": "Délais maximaux de raccordement et pénalité forfaitaire automatique."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Tarifs d'utilisation des réseaux fondés sur les coûts efficaces",
+      "anciens_articles": "L. 341-1 à L. 341-5",
+      "statut": "REPRIS",
+      "observation": "Méthodologies tarifaires transparentes et non discriminatoires fondées sur les coûts efficaces."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Autorité nationale de régulation indépendante (CRE)",
+      "anciens_articles": "L. 131-1 à L. 131-10",
+      "statut": "REPRIS",
+      "observation": "Indépendance, mandat des membres et coopération avec l'ACER."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Liberté des lignes directes et réseaux fermés industriels",
+      "anciens_articles": "L. 343-1 à L. 343-5",
+      "statut": "REPRIS",
+      "observation": "Liberté de construire et exploiter lignes directes et réseaux fermés."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Déploiement accéléré des ouvrages de réseau",
+      "anciens_articles": "L. 323-1 à L. 323-5",
+      "statut": "NOUVEAU",
+      "observation": "Procédure unique d'autorisation et délai maximal de douze mois."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Continuité et qualité de l'alimentation",
+      "anciens_articles": "L. 322-1 à L. 322-5",
+      "statut": "REPRIS",
+      "observation": "Indicateurs publics de qualité et indemnisation forfaitaire automatique."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Liberté de raccordement aux réseaux de chaleur et de froid",
+      "anciens_articles": "L. 712-1 à L. 712-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge le classement obligatoire et consacre le volontariat du raccordement."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Zones non interconnectées (outre-mer et îles)",
+      "anciens_articles": "L. 141-1 à L. 141-7",
+      "statut": "REPRIS",
+      "observation": "Applique les dérogations de l'article 66 de la directive 2019/944."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Permis accélérés pour les énergies renouvelables (plancher RED III)",
+      "anciens_articles": "L. 311-1 à L. 311-10",
+      "statut": "REPRIS",
+      "observation": "Transpose les articles 16 bis à 16 quinquies de la directive 2018/2001."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Garanties d'origine négociables",
+      "anciens_articles": "L. 314-14 à L. 314-18",
+      "statut": "REPRIS",
+      "observation": "Met en place un registre numérique unique conformément à l'article 19."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Durabilité des biocarburants et biogaz (plancher RED II/III)",
+      "anciens_articles": "L. 281-1 à L. 281-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les sur-critères nationaux au profit des seuls critères européens."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Géothermie et chaleur renouvelable simplifiées",
+      "anciens_articles": "L. 112-1 à L. 112-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure une déclaration numérique préalable unique valant déclaration multiple."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Audits énergétiques et systèmes de management (seuils exacts EED : 10 TJ et 85 TJ)",
+      "anciens_articles": "L. 233-1 à L. 233-5",
+      "statut": "REPRIS",
+      "observation": "Fixe les seuils de 10 TJ et 85 TJ conformément à l'article 11."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Centres de données : transparence au strict seuil UE de 500 kW",
+      "anciens_articles": "L. 233-6 à L. 233-9",
+      "statut": "REPRIS",
+      "observation": "Applique le seuil de 500 kW de l'article 12 sans taxe nationale."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Sobriété énergétique libre et fin des arrêtés prescriptifs",
+      "anciens_articles": "L. 221-1 à L. 221-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les obligations prescriptives et privilégie le signal-prix."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Exemplarité énergétique des bâtiments publics (plancher EED)",
+      "anciens_articles": "L. 241-1 à L. 241-6",
+      "statut": "REPRIS",
+      "observation": "Fixe les objectifs de réduction de 1,9 % et de rénovation de 3 %."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Comptage individuel de chaleur uniquement si rentable",
+      "anciens_articles": "L. 241-7 à L. 241-10",
+      "statut": "REPRIS",
+      "observation": "Conditionne l'installation des compteurs à la rentabilité économique."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Captage, transport et stockage géologique de CO2",
+      "anciens_articles": "L. 229-1 à L. 229-5",
+      "statut": "REPRIS",
+      "observation": "Renvoie aux conditions de sécurité de la directive 2009/31/CE."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Interprétation stricte et non-exercice des facultés de durcissement UE",
+      "anciens_articles": "L. 100-1 à L. 100-4",
+      "statut": "NOUVEAU",
+      "observation": "Consacre l'interprétation conforme et le non-exercice des facultés de durcissement."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Interdiction des taxes énergétiques extra-législatives",
+      "anciens_articles": "L. 121-1 à L. 121-3",
+      "statut": "NOUVEAU",
+      "observation": "Réserve toute contribution ou prélèvement à une loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Droit à l'erreur et mise en demeure préalable",
+      "anciens_articles": "L. 131-1 à L. 131-5",
+      "statut": "NOUVEAU",
+      "observation": "Instaure une mise en demeure préalable sauf exceptions limitativement énumérées."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Sanctions proportionnées et comité des sanctions",
+      "anciens_articles": "L. 142-30 à L. 142-39, L. 134-3 à L. 134-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe les sanctions, plafonds et renvois aux règlements européens et codes voisins."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Règlement rapide des différends d'accès aux réseaux",
+      "anciens_articles": "L. 134-19 à L. 134-22",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe un délai de deux mois conforme à l'article 60 de la directive 2019/944."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Transparence open data sur les prix et aides",
+      "anciens_articles": "L. 131-1 à L. 131-3, L. 141-1 à L. 141-5",
+      "statut": "NOUVEAU",
+      "observation": "Impose la publication en open data des prix, coûts, délais et subventions."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Maintien transitoire daté et codification par ordonnance",
+      "anciens_articles": "L. 100-1 à L. 100-4, L. 111-1 à L. 111-6, L. 121-1 à L. 121-5",
+      "statut": "NOUVEAU",
+      "observation": "Maintient les dispositions non reprises jusqu'au 31 décembre 2028 et autorise l'ordonnance."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Abrogation de l'ancien code et entrée en vigueur",
+      "anciens_articles": "L. 100-1 à L. 100-4, R. 100-1 à R. 100-4",
+      "statut": "NOUVEAU",
+      "observation": "Abroge l'ancien code sous réserve de l'article 49 et fixe l'entrée en vigueur."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Obligations de résultat européennes (RED III et EED)",
+      "anciens_articles": "L. 211-1 à L. 211-5, L. 221-1 à L. 221-7",
+      "statut": "NOUVEAU",
+      "observation": "Transpose les objectifs contraignants RED III et EED et renvoie au code des douanes."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 337-1 à L. 337-15",
+      "theme": "Tarifs réglementés de vente d'électricité et de gaz",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des tarifs administrés au profit de la liberté des prix."
+    },
+    {
+      "anciens_articles": "L. 336-1 à L. 336-9",
+      "theme": "Accès régulé à l'électricité nucléaire historique (ARENH)",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Fin du mécanisme administré d'accès à l'électricité nucléaire."
+    },
+    {
+      "anciens_articles": "L. 221-1 à L. 221-12",
+      "theme": "Certificats d'économies d'énergie (CEE)",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des obligations de CEE pesant sur les fournisseurs."
+    },
+    {
+      "anciens_articles": "L. 141-1 à L. 141-3",
+      "theme": "Programmation pluriannuelle de l'énergie (PPE)",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "La PPE devient indicative et renvoyée à un décret."
+    },
+    {
+      "anciens_articles": "L. 314-1 à L. 314-3",
+      "theme": "Obligation d'achat et tarifs d'achat",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Libéralisation des contrats d'achat direct (PPA)."
+    },
+    {
+      "anciens_articles": "L. 315-1 à L. 315-5",
+      "theme": "Autoconsommation et injection sur le réseau",
+      "sort": "SIMPLIFIE",
+      "justification": "Simplification du régime d'autoconsommation et de partage."
+    },
+    {
+      "anciens_articles": "L. 131-1 à L. 131-3",
+      "theme": "Transparence et intégrité des marchés de l'énergie",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi direct au règlement européen REMIT."
+    },
+    {
+      "anciens_articles": "L. 143-1 à L. 143-6",
+      "theme": "Sécurité d'approvisionnement en gaz",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi aux règlements européens 2017/1938 et 2019/941."
+    },
+    {
+      "anciens_articles": "L. 224-1 à L. 224-15",
+      "theme": "Droits des consommateurs et changement de fournisseur",
+      "sort": "SIMPLIFIE",
+      "justification": "Simplification et renforcement des droits contractuels."
+    },
+    {
+      "anciens_articles": "L. 271-1 à L. 271-3",
+      "theme": "Agrégation et effacement de consommation",
+      "sort": "SIMPLIFIE",
+      "justification": "Libéralisation de l'agrégation indépendante."
+    },
+    {
+      "anciens_articles": "L. 315-6 à L. 315-10",
+      "theme": "Stockage d'énergie",
+      "sort": "SIMPLIFIE",
+      "justification": "Ouverture du stockage à la concurrence."
+    },
+    {
+      "anciens_articles": "L. 341-1 à L. 341-5",
+      "theme": "Compteurs communicants et données de consommation",
+      "sort": "SIMPLIFIE",
+      "justification": "Garantie de l'accès ouvert et gratuit aux données."
+    }
+  ],
+  "in_tokens": 8247,
+  "out_tokens": 6030,
+  "est_cost_usd": 0.0049
+}

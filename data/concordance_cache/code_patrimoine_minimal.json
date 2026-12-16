@@ -1,0 +1,436 @@
+{
+  "slug": "code_patrimoine_minimal",
+  "title": "Code du patrimoine minimal",
+  "old_name": "Code du patrimoine",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Primauté du droit de propriété",
+      "anciens_articles": "L. 621-1 à L. 621-3",
+      "statut": "NOUVEAU",
+      "observation": "Affirme la primauté de la propriété et limite les servitudes aux monuments classés d'intérêt exceptionnel."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Avis ABF simple",
+      "anciens_articles": "L. 621-31 à L. 621-33",
+      "statut": "SIMPLIFIE",
+      "observation": "Transforme l'avis conforme de l'ABF en avis simple consultatif."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Abrogation rayon 500 m",
+      "anciens_articles": "L. 621-30 à L. 621-32",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime le périmètre automatique de 500 mètres autour des monuments historiques."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Rénovation énergétique de plein droit",
+      "anciens_articles": "L. 621-31 à L. 621-32",
+      "statut": "NOUVEAU",
+      "observation": "Autorise de plein droit les travaux de rénovation énergétique aux abords des monuments."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Délai 30 jours silence vaut accord",
+      "anciens_articles": "L. 621-27 à L. 621-29",
+      "statut": "NOUVEAU",
+      "observation": "Fixe un délai maximal de 30 jours avec silence vaut accord, sauf exceptions."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Classement objectif et indemnisation",
+      "anciens_articles": "L. 621-1 à L. 621-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Critères objectifs de classement et indemnisation intégrale en cas de classement d'office."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Déclassement simplifié",
+      "anciens_articles": "L. 621-8 à L. 621-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime l'inscription automatique et facilite le déclassement des édifices sans intérêt majeur."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Fin monopole architectes en chef",
+      "anciens_articles": "L. 621-24 à L. 621-26",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge le monopole des architectes en chef des monuments historiques pour les monuments privés."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Mécénat et fondations privées",
+      "anciens_articles": "L. 621-1 à L. 621-3",
+      "statut": "NOUVEAU",
+      "observation": "Encourage le mécénat et la liberté d'exploitation culturelle et touristique des monuments."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Abrogation SPR et PSMV",
+      "anciens_articles": "L. 631-1 à L. 631-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les SPR et PSMV, remplacés par un guide architectural indicatif non opposable."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Liberté des vitrines et enseignes",
+      "anciens_articles": "L. 621-31 à L. 621-32",
+      "statut": "NOUVEAU",
+      "observation": "Libéralise l'aménagement des vitrines et enseignes commerciales en centre ancien."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Recours rapide 45 jours",
+      "anciens_articles": "L. 621-29 à L. 621-30",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un délai de jugement de 45 jours pour les refus d'autorisation sur monument classé."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Fin monopole INRAP",
+      "anciens_articles": "L. 523-1 à L. 523-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge le monopole de l'INRAP et ouvre la concurrence aux opérateurs agréés."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Délais archéologiques 45/90 jours",
+      "anciens_articles": "L. 523-9 à L. 523-15",
+      "statut": "NOUVEAU",
+      "observation": "Fixe des délais maximaux pour les diagnostics et fouilles, avec démarrage de plein droit."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Exemption logements PME et abrogation RAP",
+      "anciens_articles": "L. 524-1 à L. 524-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Dispense certaines constructions de prescription archéologique et abroge la redevance RAP."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Financement des fouilles d'intérêt national majeur",
+      "anciens_articles": "L. 523-1 à L. 523-15",
+      "statut": "NOUVEAU",
+      "observation": "Prise en charge intégrale par l'État et indemnisation du maître d'ouvrage."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Propriété et indemnisation des découvertes fortuites",
+      "anciens_articles": "L. 531-1 à L. 531-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Partage par moitié et indemnité au prix du marché en cas de revendication."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Recherche archéologique associative encadrée",
+      "anciens_articles": "L. 522-1 à L. 522-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Prospections non destructives avec accord écrit et déclaration électronique."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Open data de la carte archéologique nationale",
+      "anciens_articles": "L. 522-5, L. 523-1",
+      "statut": "NOUVEAU",
+      "observation": "Publication gratuite en open data, localisation précise réservée aux ayants droit."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Suppression des CTRA",
+      "anciens_articles": "L. 522-6 à L. 522-8",
+      "statut": "NOUVEAU",
+      "observation": "Suppression des commissions territoriales de la recherche archéologique."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Sanction du pillage archéologique",
+      "anciens_articles": "L. 544-1 à L. 544-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Peines aggravées en bande organisée pour fouille illégale."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Restitution des biens culturels illicitement déplacés",
+      "anciens_articles": "L. 112-1 à L. 112-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Transposition de la directive 2014/60/UE, action devant le tribunal judiciaire."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Exportation hors UE alignée sur le règlement 116/2009",
+      "anciens_articles": "L. 111-1 à L. 111-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Seuls les seuils du règlement européen s'appliquent."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Importation de biens culturels",
+      "anciens_articles": "L. 112-1, L. 112-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe du règlement (UE) 2019/880, contrôle douanier."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Refus de sortie pour trésor national",
+      "anciens_articles": "L. 111-1 à L. 111-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Refus limité à douze mois, offre d'achat ferme obligatoire."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Certificats d'exportation en quinze jours",
+      "anciens_articles": "L. 111-2, L. 111-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Décision électronique sous quinze jours, réparation en cas de retard."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Encadrement du droit de préemption",
+      "anciens_articles": "L. 123-1 à L. 123-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Préemption limitée aux biens déclarés d'intérêt majeur sept jours avant."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Liberté des prêts et dépôts",
+      "anciens_articles": "L. 451-1 à L. 451-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Prêts et dépôts libres sous conditions d'assurance et de conservation."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Gestion des réserves muséales",
+      "anciens_articles": "L. 451-5 à L. 451-9",
+      "statut": "NOUVEAU",
+      "observation": "Cession ou échange d'œuvres inutilisées sous conditions strictes."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Open data des reproductions du domaine public",
+      "anciens_articles": "L. 451-1, L. 451-2",
+      "statut": "NOUVEAU",
+      "observation": "Réutilisation libre et gratuite des reproductions fidèles."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Autonomie de gestion et de billetterie des musées publics",
+      "anciens_articles": "L. 441-1 à L. 441-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des tarifs réglementés et des horaires imposés."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Communicabilité libre et open data des archives publiques",
+      "anciens_articles": "L. 213-1 à L. 213-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduction des délais de communicabilité et open data par défaut."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Dépôt légal numérique automatisé et gratuit",
+      "anciens_articles": "L. 131-1 à L. 131-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Dépôt électronique obligatoire, exemption pour petits tirages."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Liberté des bibliothèques municipales",
+      "anciens_articles": "L. 310-1 à L. 310-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des normes nationales obligatoires pour les bibliothèques."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Numérisation ouverte et partenariats privés",
+      "anciens_articles": "L. 321-1 à L. 321-2",
+      "statut": "NOUVEAU",
+      "observation": "Autorise les partenariats privés sans exclusivité perpétuelle."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Suppression des commissions nationales et régionales du patrimoine",
+      "anciens_articles": "L. 611-1 à L. 611-3",
+      "statut": "ABROGE",
+      "observation": "Suppression de la CNPA et des CRPA."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Fin de la tutelle normative des DRAC",
+      "anciens_articles": "L. 612-1 à L. 612-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des tutelles d'autorisation, réallocation des crédits."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Priorité absolue à la sauvegarde des monuments en péril",
+      "anciens_articles": "L. 621-1 à L. 621-2",
+      "statut": "NOUVEAU",
+      "observation": "Affectation prioritaire des crédits à la mise hors d'eau."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Liberté de reconversion des édifices patrimoniaux désaffectés",
+      "anciens_articles": "L. 631-1 à L. 631-2",
+      "statut": "NOUVEAU",
+      "observation": "Procédure simplifiée pour la reconversion des édifices désaffectés."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Guichet numérique unique patrimonial",
+      "anciens_articles": "L. 641-1 à L. 641-2",
+      "statut": "NOUVEAU",
+      "observation": "Portail unique appliquant le principe Dites-le nous une fois."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Droit à l'erreur et dépénalisation des travaux mineurs",
+      "anciens_articles": "L. 651-1 à L. 651-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Dépénalisation des travaux mineurs, amende administrative max 30 000 €."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Open data intégral des subventions patrimoniales",
+      "anciens_articles": "L. 661-1",
+      "statut": "NOUVEAU",
+      "observation": "Publication en open data des subventions supérieures à 5 000 €."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Vote annuel en loi de finances et fin des taxes affectées",
+      "anciens_articles": "L. 671-1 à L. 671-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des taxes affectées hors budget."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Libre administration des collectivités propriétaires",
+      "anciens_articles": "L. 681-1 à L. 681-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Affirmation de la libre gestion du patrimoine par les collectivités."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Sécurité juridique des autorisations et chantiers en cours",
+      "anciens_articles": "L. 691-1 à L. 691-2",
+      "statut": "NOUVEAU",
+      "observation": "Maintien des autorisations délivrées avant l'entrée en vigueur."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Interdiction de surtransposition UE",
+      "anciens_articles": "Nouveau",
+      "statut": "NOUVEAU",
+      "observation": "Disposition inédite interdisant toute surtransposition en matière d'exportation de biens culturels."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Sanctions pénales ciblées",
+      "anciens_articles": "L. 114-1 à L. 114-3; L. 111-1 à L. 111-11",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie aux articles du code pénal et du code des douanes pour réprimer le vandalisme et le trafic."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Évaluation triennale publique",
+      "anciens_articles": "Nouveau",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un rapport public open data triennal sur les délais, coûts et restaurations."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Abrogation intégrale",
+      "anciens_articles": "L. 1 à L. 999-1 (ensemble du code)",
+      "statut": "ABROGE",
+      "observation": "Abroge les 1 634 articles du code du patrimoine antérieur et les remplace."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "Nouveau",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur du code à six mois après promulgation."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Coordination inter-codes",
+      "anciens_articles": "L. 621-1 à L. 621-3; L. 641-1 à L. 641-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Adapte les renvois des autres codes et supprime les servitudes d'utilité publique patrimoniales."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Continuité et transition",
+      "anciens_articles": "L. 621-1 à L. 621-3; L. 621-25 à L. 621-29",
+      "statut": "REPRIS",
+      "observation": "Maintient les organismes et classements existants et organise la transition."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 621-1 à L. 621-10",
+      "theme": "Classement et inscription des monuments historiques",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par des critères objectifs et un déclassement simplifié."
+    },
+    {
+      "anciens_articles": "L. 621-24 à L. 621-33",
+      "theme": "Avis conforme ABF et périmètre de 500 mètres",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Avis conforme transformé en avis simple et périmètre automatique supprimé."
+    },
+    {
+      "anciens_articles": "L. 631-1 à L. 631-4",
+      "theme": "Sites patrimoniaux remarquables et PSMV",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par un guide architectural indicatif non opposable."
+    },
+    {
+      "anciens_articles": "L. 523-1 à L. 523-8",
+      "theme": "Monopole de l'INRAP",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Ouverture à la concurrence des opérateurs agréés."
+    },
+    {
+      "anciens_articles": "L. 524-1 à L. 524-16",
+      "theme": "Redevance d'archéologie préventive (RAP)",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Redevance supprimée et dispenses pour logements et PME."
+    },
+    {
+      "anciens_articles": "L. 621-11 à L. 621-23",
+      "theme": "Dispositions diverses sur les monuments historiques",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Mesures d'application renvoyées à des décrets simplifiés."
+    },
+    {
+      "anciens_articles": "L. 622-1 à L. 622-10",
+      "theme": "Monuments historiques appartenant à l'État",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Alignement sur le droit commun de la propriété publique."
+    },
+    {
+      "anciens_articles": "L. 641-1 à L. 641-10",
+      "theme": "Musées de France",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Dispositions renvoyées au code du patrimoine révisé."
+    },
+    {
+      "anciens_articles": "L. 510-1 à L. 510-5",
+      "theme": "Archéologie préventive : principes",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Principes remplacés par les nouveaux articles 13 à 15."
+    },
+    {
+      "anciens_articles": "L. 531-1 à L. 531-15",
+      "theme": "Archéologie : opérateurs et agréments",
+      "sort": "SIMPLIFIE",
+      "justification": "Agrément des opérateurs simplifié et concurrence introduite."
+    }
+  ],
+  "in_tokens": 6364,
+  "out_tokens": 5698,
+  "est_cost_usd": 0.0044
+}

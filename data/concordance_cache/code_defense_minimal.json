@@ -1,0 +1,464 @@
+{
+  "slug": "code_defense_minimal",
+  "title": "Code de la défense minimal",
+  "old_name": "Code de la défense",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Objet souverain de la défense nationale",
+      "anciens_articles": "L. 1111-1 à L. 1111-2",
+      "statut": "REPRIS",
+      "observation": "Reprend les finalités de la politique de défense."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Commandement et contrôle parlementaire",
+      "anciens_articles": "L. 1111-3 à L. 1111-4",
+      "statut": "REPRIS",
+      "observation": "Inclut le contrôle parlementaire des OPEX."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Dissuasion nucléaire",
+      "anciens_articles": "L. 1411-1 à L. 1411-3",
+      "statut": "REPRIS",
+      "observation": "Sanctuarise la dissuasion et son financement."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Programmation militaire",
+      "anciens_articles": "L. 1111-5 à L. 1111-6",
+      "statut": "REPRIS",
+      "observation": "Fixe la programmation quinquennale et le suivi."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Cyberdéfense",
+      "anciens_articles": "L. 2321-1 à L. 2321-3",
+      "statut": "REPRIS",
+      "observation": "Confie la cyberdéfense active aux armées et à l'ANSSI."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Souveraineté spatiale et maritime",
+      "anciens_articles": "L. 2321-4 à L. 2321-6",
+      "statut": "REPRIS",
+      "observation": "Étend la protection aux câbles sous-marins."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Secret de la défense nationale",
+      "anciens_articles": "L. 2311-1 à L. 2311-8",
+      "statut": "REPRIS",
+      "observation": "Maintient le régime et le contrôle de la commission."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Renseignement militaire",
+      "anciens_articles": "L. 1121-1 à L. 1121-3",
+      "statut": "REPRIS",
+      "observation": "Soumet le renseignement au contrôle parlementaire."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Réquisitions de crise",
+      "anciens_articles": "L. 2211-1 à L. 2211-5",
+      "statut": "REPRIS",
+      "observation": "Encadre les réquisitions et l'indemnisation intégrale."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Protection des bases militaires",
+      "anciens_articles": "L. 2331-1 à L. 2331-4",
+      "statut": "REPRIS",
+      "observation": "Autorise la neutralisation des drones intrus."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Conseils consultatifs militaires",
+      "anciens_articles": "L. 1121-4 à L. 1121-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les organismes consultatifs redondants."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Marchés de défense accélérés",
+      "anciens_articles": "L. 2341-1 à L. 2341-4",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 2009/81/CE et l'article 346 TFUE."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Achats de défense pour PME",
+      "anciens_articles": "L. 2341-5 à L. 2341-7",
+      "statut": "NOUVEAU",
+      "observation": "Ouvre les marchés d'innovation aux PME et startups."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Transferts intra-UE de défense",
+      "anciens_articles": "L. 2341-8 à L. 2341-10",
+      "statut": "REPRIS",
+      "observation": "Simplifie les transferts selon la directive 2009/43/CE."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Fin de la discrimination bancaire",
+      "anciens_articles": "L. 2341-11 à L. 2341-13",
+      "statut": "NOUVEAU",
+      "observation": "Interdit l'exclusion ESG des entreprises de défense."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Autorisation rapide des exportations d'armement hors UE",
+      "anciens_articles": "L. 2335-1 à L. 2335-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Guichet numérique unique et délai cible de trente jours."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Paiement garanti à trente jours pour les fournisseurs de la défense",
+      "anciens_articles": "L. 1331-1 à L. 1331-5",
+      "statut": "REPRIS",
+      "observation": "Délai de paiement de trente jours et intérêts moratoires."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Économie de guerre : permis industriels accélérés",
+      "anciens_articles": "L. 513-1 à L. 513-8",
+      "statut": "NOUVEAU",
+      "observation": "Présomption d'intérêt public majeur et permis unique en trois mois."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Délégation libre du maintien en condition opérationnelle",
+      "anciens_articles": "L. 3211-1 à L. 3211-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Contrats pluriannuels rémunérés sur taux réel de disponibilité."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Protection des brevets de défense et juste rémunération",
+      "anciens_articles": "L. 614-1 à L. 614-3",
+      "statut": "REPRIS",
+      "observation": "Indemnisation intégrale et rapide selon le code de la propriété intellectuelle."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Coopération industrielle européenne et alliée simplifiée",
+      "anciens_articles": "L. 621-1 à L. 621-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Accords de co-développement et reconnaissance mutuelle des qualifications."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Sécurité d'approvisionnement en stocks stratégiques critiques",
+      "anciens_articles": "L. 511-1 à L. 511-6",
+      "statut": "NOUVEAU",
+      "observation": "Stocks souverains minimaux pour autonomie opérationnelle de haute intensité."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Contrôle ciblé des investissements étrangers dans la BITD",
+      "anciens_articles": "L. 151-1 à L. 151-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Filtrage rapide tranché en trente jours."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Suppression des surcouches normatives sur les essais et tirs",
+      "anciens_articles": "L. 412-1 à L. 412-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Procédure accélérée fondée sur la sécurité réelle."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Cession transparente des matériels militaires réformés",
+      "anciens_articles": "L. 3211-1 à L. 3211-10",
+      "statut": "REPRIS",
+      "observation": "Cession aux alliés ou enchères publiques, autorisations requises."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Spécificité de l'état militaire et disponibilité en tout temps",
+      "anciens_articles": "L. 4111-1 à L. 4111-3",
+      "statut": "REPRIS",
+      "observation": "Disponibilité en tout temps hors directive temps de travail."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Revalorisation des soldes et primes opérationnelles",
+      "anciens_articles": "L. 4121-1 à L. 4121-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Primes liées à responsabilité, spécialité critique et engagement."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Recrutement direct de spécialistes civils",
+      "anciens_articles": "L. 4131-1 à L. 4131-4",
+      "statut": "NOUVEAU",
+      "observation": "Sélection sur capacités et rémunération alignée sur le marché."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Condition militaire, logement familial et soutien aux blessés",
+      "anciens_articles": "L. 4123-1 à L. 4123-10",
+      "statut": "REPRIS",
+      "observation": "Logement familial, protection juridique et réparation intégrale."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Reconversion libre et rapide vers le secteur privé",
+      "anciens_articles": "L. 4139-1 à L. 4139-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Chèque formation reconversion et absence de délai de carence abusif."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Réserve opérationnelle massive et incitative",
+      "anciens_articles": "L. 421-1 à L. 421-8; L. 422-1 à L. 422-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Engagement en trente jours et incitation fiscale pour les entreprises."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Protection du contrat de travail et rémunération des réservistes",
+      "anciens_articles": "L. 3141-1 à L. 3141-6; L. 421-1 à L. 421-8",
+      "statut": "REPRIS",
+      "observation": "Protection du contrat et exonération de la solde de réserve."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Liberté d'expression et associations professionnelles",
+      "anciens_articles": "L. 4111-1 à L. 4111-13; L. 4121-1 à L. 4121-5",
+      "statut": "REPRIS",
+      "observation": "Droits civiques, interdiction de grève, APNM autorisées."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Recours administratif et droits disciplinaires",
+      "anciens_articles": "L. 4121-1 à L. 4121-5; L. 4131-1 à L. 4131-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Droits de la défense et recours juridictionnel effectif."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Service national universel volontaire et recensement numérique",
+      "anciens_articles": "L. 111-1 à L. 111-3; L. 112-1 à L. 112-6; L. 113-1 à L. 113-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Recensement numérique et engagements jeunes volontaires."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Protection pénale des militaires en opérations extérieures",
+      "anciens_articles": "L. 4123-1 à L. 4123-12",
+      "statut": "REPRIS",
+      "observation": "Cause d'irresponsabilité pénale pour usage de la force."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Santé militaire autonome et hôpitaux d'instruction",
+      "anciens_articles": "L. 6141-1 à L. 6141-5; L. 6142-1 à L. 6142-4",
+      "statut": "REPRIS",
+      "observation": "Soutien médical autonome des forces armées."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Sanctuarisation des pensions militaires acquises",
+      "anciens_articles": "L. 411-1 à L. 411-5; L. 412-1 à L. 412-3",
+      "statut": "REPRIS",
+      "observation": "Droits à pension et invalidité intégralement garantis."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Commandement unifié et réduction des strates",
+      "anciens_articles": "L. 1141-1 à L. 1141-3; L. 1142-1 à L. 1142-5",
+      "statut": "NOUVEAU",
+      "observation": "Priorité à la chaîne opérationnelle et compensation des structures."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Autonomie de gestion des commandants de base",
+      "anciens_articles": "L. 3411-1 à L. 3411-5; L. 3412-1 à L. 3412-4",
+      "statut": "NOUVEAU",
+      "observation": "Budget autonome de fonctionnement courant pour achats locaux."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Externalisation des fonctions de soutien non combattantes",
+      "anciens_articles": "L. 3211-1 à L. 3211-5; L. 3212-1 à L. 3212-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Externalisation libre sur critères de coût et qualité."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Cession rapide des emprises militaires désaffectées",
+      "anciens_articles": "L. 3211-1 à L. 3211-5; L. 3212-1 à L. 3212-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Cession au prix du marché et réaffectation du produit."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Action de l'État en mer coordonnée",
+      "anciens_articles": "L. 1521-1 à L. 1521-3; L. 1522-1 à L. 1522-5",
+      "statut": "REPRIS",
+      "observation": "Coordination sous l'autorité unique du préfet maritime."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Gendarmerie nationale : statut militaire et emploi opérationnel",
+      "anciens_articles": "L. 4211-1 à L. 4211-3; L. 4212-1 à L. 4212-5",
+      "statut": "REPRIS",
+      "observation": "Maintien du statut militaire et des missions de sûreté."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Brevets et innovation duale financés directement",
+      "anciens_articles": "L. 5311-1 à L. 5311-5; L. 5312-1 à L. 5312-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Financement direct des démonstrateurs et prototypes duals."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Open data budgétaire hors secret défense",
+      "anciens_articles": "L. 1111-1 à L. 1111-3",
+      "statut": "NOUVEAU",
+      "observation": "Publication annuelle des coûts et délais des grands programmes d'armement."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Adaptation outre-mer et forces de souveraineté",
+      "anciens_articles": "L. 1211-1 à L. 1211-5",
+      "statut": "REPRIS",
+      "observation": "Protection permanente des outre-mer et espaces maritimes par les forces de souveraineté."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Continuité des marchés et procédures en cours",
+      "anciens_articles": "L. 1121-1 à L. 1121-3",
+      "statut": "REPRIS",
+      "observation": "Maintien des contrats et procédures en cours, loi pénale plus douce applicable."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Interdiction de surtransposition UE",
+      "anciens_articles": "L. 1131-1 à L. 1131-2",
+      "statut": "NOUVEAU",
+      "observation": "Aucune contrainte administrative excédant les directives européennes de défense."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Justice militaire spécialisée",
+      "anciens_articles": "L. 1141-1 à L. 1141-3",
+      "statut": "REPRIS",
+      "observation": "Juridictions de droit commun spécialisées, code de justice militaire inchangé."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Évaluation triennale de la disponibilité",
+      "anciens_articles": "L. 1151-1 à L. 1151-2",
+      "statut": "NOUVEAU",
+      "observation": "Rapport triennal au Parlement sur disponibilité, délais et réserve."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Cohérence avec commande publique et CSI",
+      "anciens_articles": "L. 1161-1 à L. 1161-2",
+      "statut": "REPRIS",
+      "observation": "Renvoi au code de la commande publique et au CSI en vigueur."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Respect du droit international humanitaire",
+      "anciens_articles": "L. 1171-1",
+      "statut": "REPRIS",
+      "observation": "Forces armées agissant dans le respect du droit international humanitaire."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Abrogation ciblée du code antérieur",
+      "anciens_articles": "L. 1181-1 à L. 1181-2",
+      "statut": "REPRIS",
+      "observation": "Abrogation des dispositions législatives sauf celles maintenues à l'article 56."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Entrée en vigueur et transition",
+      "anciens_articles": "L. 1191-1 à L. 1191-2",
+      "statut": "REPRIS",
+      "observation": "Entrée en vigueur six mois après promulgation, maintien transitoire des décrets."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Régimes législatifs maintenus",
+      "anciens_articles": "L. 1201-1 à L. 1201-9",
+      "statut": "REPRIS",
+      "observation": "Maintien de neuf régimes législatifs, habilitation à recodifier par ordonnance."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 1111-1 à L. 1111-10",
+      "theme": "Principes généraux de la défense",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les articles 1 à 4 du code minimal."
+    },
+    {
+      "anciens_articles": "L. 1121-1 à L. 1121-20",
+      "theme": "Organismes consultatifs militaires",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des organismes redondants par décret."
+    },
+    {
+      "anciens_articles": "L. 1411-1 à L. 1411-10",
+      "theme": "Dissuasion nucléaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris par l'article 3 du code minimal."
+    },
+    {
+      "anciens_articles": "L. 2211-1 à L. 2211-20",
+      "theme": "Réquisitions",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Encadrement strict repris à l'article 9."
+    },
+    {
+      "anciens_articles": "L. 2311-1 à L. 2311-20",
+      "theme": "Secret de la défense nationale",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Régime maintenu et ciblé par l'article 7."
+    },
+    {
+      "anciens_articles": "L. 2321-1 à L. 2321-20",
+      "theme": "Cyberdéfense et souveraineté numérique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris par les articles 5 et 6."
+    },
+    {
+      "anciens_articles": "L. 2331-1 à L. 2331-20",
+      "theme": "Protection des installations militaires",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris par l'article 10 avec pouvoirs de neutralisation."
+    },
+    {
+      "anciens_articles": "L. 2341-1 à L. 2341-20",
+      "theme": "Marchés de défense et transferts",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris par les articles 12 à 15."
+    },
+    {
+      "anciens_articles": "L. 3000-1 à L. 3000-10",
+      "theme": "Dispositions diverses",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi à des décrets en Conseil d'État."
+    },
+    {
+      "anciens_articles": "L. 4000-1 à L. 4000-10",
+      "theme": "Dispositions relatives à l'outre-mer",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi au code des collectivités d'outre-mer."
+    }
+  ],
+  "in_tokens": 6706,
+  "out_tokens": 6049,
+  "est_cost_usd": 0.0046
+}

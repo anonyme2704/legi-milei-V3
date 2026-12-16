@@ -1,0 +1,476 @@
+{
+  "slug": "code_commande_publique_minimal",
+  "title": "Code de la commande publique minimal (V2.1 — 56 articles)",
+  "old_name": "Code de la commande publique (V2.1 — 56 articles)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Principes constitutionnels et finalité économique",
+      "anciens_articles": "L. 3-1 à L. 3-3; L. 6; L. 2141-1 à L. 2141-2",
+      "statut": "REPRIS",
+      "observation": "Consacre les principes constitutionnels et la liberté d'accès dès le premier euro."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Définitions des marchés publics et des contrats de concession",
+      "anciens_articles": "L. 1111-1 à L. 1111-3; L. 1121-1; L. 1211-1",
+      "statut": "REPRIS",
+      "observation": "Définit marchés publics et concessions avec transfert de risque."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Pouvoirs adjudicateurs et entités adjudicatrices",
+      "anciens_articles": "L. 1211-1 à L. 1211-2; L. 1212-1 à L. 1212-2",
+      "statut": "REPRIS",
+      "observation": "Reprend les catégories d'acheteurs et les entités adjudicatrices."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Exclusions du champ d'application",
+      "anciens_articles": "L. 2111-1 à L. 2111-4; L. 2112-1 à L. 2112-5; L. 2211-1",
+      "statut": "REPRIS",
+      "observation": "Liste les exclusions et consacre la quasi-régie et la coopération."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Libre administration des collectivités et liberté d'organisation",
+      "anciens_articles": "L. 1411-1 à L. 1411-3; L. 2111-1; L. 2121-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime la commission d'appel d'offres obligatoire et consacre la libre administration."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Libre choix du marché global et abrogation de la loi MOP",
+      "anciens_articles": "L. 2171-1 à L. 2171-4; L. 2411-1 à L. 2411-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge la séparation maîtrise d'ouvrage/maîtrise d'œuvre et le concours obligatoire."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Liberté d'allotissement",
+      "anciens_articles": "L. 2113-1 à L. 2113-4; L. 2151-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Allotissement libre avec motivation seulement au-dessus des seuils européens."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Neutralité économique et suppression des clauses idéologiques obligatoires",
+      "anciens_articles": "L. 2111-1; L. 2112-1 à L. 2112-3; L. 2152-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les clauses environnementales et sociales obligatoires et les SPASER."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Neutralité des spécifications techniques et équivalences",
+      "anciens_articles": "L. 2111-1 à L. 2111-2; L. 2151-1 à L. 2151-3",
+      "statut": "REPRIS",
+      "observation": "Interdit les marques sauf justification et consacre la mention « ou équivalent »."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Prévention des conflits d'intérêts et confidentialité",
+      "anciens_articles": "L. 2141-1 à L. 2141-3; L. 2131-1 à L. 2131-2",
+      "statut": "REPRIS",
+      "observation": "Obligation de prévention des conflits d'intérêts et de confidentialité des offres."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Dématérialisation et transparence open data",
+      "anciens_articles": "L. 2132-1 à L. 2132-3; L. 2191-1 à L. 2191-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Dématérialisation au-dessus des seuils et open data dès 25 000 € HT."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Seuils de procédure formalisée de l'Union européenne",
+      "anciens_articles": "L. 2121-1 à L. 2121-2; L. 2122-1",
+      "statut": "REPRIS",
+      "observation": "Renvoie aux seuils européens directement applicables dès publication au JOUE."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Calcul de la valeur estimée et interdiction du fractionnement",
+      "anciens_articles": "L. 2121-1 à L. 2121-3; L. 2122-1 à L. 2122-2",
+      "statut": "REPRIS",
+      "observation": "Interdit le fractionnement et encadre les lots sous les seuils."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Marchés sous les seuils européens et dispense plafonnée à 100 000 € HT",
+      "anciens_articles": "L. 2122-1 à L. 2122-3; L. 2123-1 à L. 2123-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Dispense de publicité et mise en concurrence sous 100 000 € HT."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Procédures formalisées européennes",
+      "anciens_articles": "L. 2124-1 à L. 2124-4; L. 2125-1 à L. 2125-2",
+      "statut": "REPRIS",
+      "observation": "Énumère les procédures formalisées au-dessus des seuils européens."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Délais minimaux de réception des candidatures et des offres",
+      "anciens_articles": "L. 2151-1 à L. 2151-3",
+      "statut": "REPRIS",
+      "observation": "Délais réduits conformes à la directive 2014/24/UE."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Procédure négociée sans publication préalable",
+      "anciens_articles": "L. 2122-1 à L. 2122-5",
+      "statut": "REPRIS",
+      "observation": "Cas limitatifs de l'article 32 de la directive 2014/24/UE."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Accords-cadres et systèmes d'acquisition dynamiques",
+      "anciens_articles": "L. 2125-1 à L. 2125-4",
+      "statut": "REPRIS",
+      "observation": "Durée maximale de quatre ans sauf exception justifiée."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Simplification des candidatures : DUME et attestation unique",
+      "anciens_articles": "L. 2143-1 à L. 2143-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des formulaires nationaux obligatoires."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Motifs d'exclusion obligatoires et facultatifs",
+      "anciens_articles": "L. 2141-1 à L. 2141-5",
+      "statut": "REPRIS",
+      "observation": "Conforme à l'article 57 de la directive 2014/24/UE."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Mécanisme d'auto-apurement (self-cleaning)",
+      "anciens_articles": "L. 2141-6 à L. 2141-8",
+      "statut": "NOUVEAU",
+      "observation": "Preuve de fiabilité pour éviter l'exclusion."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Critères de sélection proportionnés et accès des PME",
+      "anciens_articles": "L. 2142-1 à L. 2142-4",
+      "statut": "REPRIS",
+      "observation": "Chiffre d'affaires minimal limité au double du marché."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Attribution : offre économiquement la plus avantageuse et liberté du critère unique du prix",
+      "anciens_articles": "L. 2152-1 à L. 2152-4",
+      "statut": "REPRIS",
+      "observation": "Liberté de choix entre prix, coût ou meilleur rapport qualité-prix."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Offres anormalement basses",
+      "anciens_articles": "L. 2152-5 à L. 2152-7",
+      "statut": "REPRIS",
+      "observation": "Explication obligatoire du prix ou des coûts."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Variantes et négociation",
+      "anciens_articles": "L. 2151-4 à L. 2151-6",
+      "statut": "REPRIS",
+      "observation": "Négociation libre sous les seuils européens."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Marchés réservés facultatifs",
+      "anciens_articles": "L. 2113-1 à L. 2113-3",
+      "statut": "REPRIS",
+      "observation": "Réservation facultative à 30 % de personnel handicapé."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Information des candidats et soumissionnaires",
+      "anciens_articles": "L. 2152-8 à L. 2152-10",
+      "statut": "REPRIS",
+      "observation": "Communication des motifs dans un délai de quinze jours."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Rapport de présentation et conservation des pièces",
+      "anciens_articles": "L. 2152-11 à L. 2152-13",
+      "statut": "REPRIS",
+      "observation": "Conservation du contrat pendant au moins trois ans."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Liberté contractuelle d'exécution et fin des CCAG impératifs",
+      "anciens_articles": "L. 2191-1 à L. 2191-5",
+      "statut": "SIMPLIFIE",
+      "observation": "CCAG indicatifs et droit commun supplétif."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Sous-traitance libre",
+      "anciens_articles": "L. 2193-1 à L. 2193-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Paiement direct obligatoire abrogé, paiement direct conventionnel possible."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Facturation électronique norme EN 16931",
+      "anciens_articles": "L. 219-1 à L. 219-3",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive 2014/55/UE, obligations de réception et transmission."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Délai de paiement et intérêts moratoires",
+      "anciens_articles": "L. 219-4 à L. 219-8",
+      "statut": "REPRIS",
+      "observation": "Délai de 30 jours, intérêts au taux BCE majoré et indemnité forfaitaire."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Modification des marchés en cours d'exécution",
+      "anciens_articles": "L. 219-9 à L. 219-14",
+      "statut": "REPRIS",
+      "observation": "Cas de modification sans nouvelle procédure, transposition de l'article 72."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Résiliation obligatoire prévue par le droit de l'Union",
+      "anciens_articles": "L. 219-15 à L. 219-17",
+      "statut": "REPRIS",
+      "observation": "Pouvoir de résiliation pour modification substantielle, exclusion ou manquement."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Résiliation pour motif d'intérêt général et indemnisation",
+      "anciens_articles": "L. 219-18 à L. 219-19",
+      "statut": "REPRIS",
+      "observation": "Résiliation unilatérale avec indemnisation intégrale du titulaire."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Règlement amiable et arbitrage",
+      "anciens_articles": "L. 219-20 à L. 219-22",
+      "statut": "REPRIS",
+      "observation": "Dérogation à l'article 2060 du code civil, contrôle de la juridiction administrative."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Marchés des entités adjudicatrices (secteurs spéciaux)",
+      "anciens_articles": "L. 221-1 à L. 221-5",
+      "statut": "REPRIS",
+      "observation": "Régime des secteurs spéciaux, exemption des activités exposées à la concurrence."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Liberté de la procédure négociée et systèmes de qualification",
+      "anciens_articles": "L. 221-6 à L. 221-10",
+      "statut": "REPRIS",
+      "observation": "Libre choix des procédures, qualification permanente et accords-cadres jusqu'à huit ans."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Contrats de concession et risque d'exploitation",
+      "anciens_articles": "L. 222-1 à L. 222-4",
+      "statut": "REPRIS",
+      "observation": "Définition du risque d'exploitation et seuil de la directive 2014/23/UE."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Liberté d'organisation de la passation des concessions",
+      "anciens_articles": "L. 222-5 à L. 222-11",
+      "statut": "REPRIS",
+      "observation": "Liberté procédurale, publicité européenne et critères d'attribution objectifs."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Durée des concessions",
+      "anciens_articles": "L. 222-12 à L. 222-13",
+      "statut": "REPRIS",
+      "observation": "Durée limitée à l'amortissement raisonnable des investissements."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Modification et résiliation des concessions",
+      "anciens_articles": "L. 222-14 à L. 222-18",
+      "statut": "REPRIS",
+      "observation": "Modification sans mise en concurrence et résiliation avec indemnisation."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Marchés de défense et de sécurité",
+      "anciens_articles": "L. 223-1 à L. 223-6",
+      "statut": "REPRIS",
+      "observation": "Régime de la directive 2009/81/CE, procédures et exigences de sécurité."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Exclusions de souveraineté et intérêts essentiels de sécurité",
+      "anciens_articles": "L. 223-7 à L. 223-10",
+      "statut": "REPRIS",
+      "observation": "Exclusions fondées sur l'article 346 TFUE et la directive 2009/81/CE."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Règlements européens d'application directe (IPI et subventions étrangères)",
+      "anciens_articles": "L. 224-1 à L. 224-3",
+      "statut": "NOUVEAU",
+      "observation": "Application directe des règlements (UE) 2022/1031 et 2022/2560."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Délai de suspension (standstill) avant signature",
+      "anciens_articles": "L. 2180-1 à L. 2180-3 ; R. 2180-1 à R. 2180-4",
+      "statut": "REPRIS",
+      "observation": "Reprend le standstill des marchés publics et concessions avec exceptions."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Référé précontractuel",
+      "anciens_articles": "L. 551-1 à L. 551-4 ; L. 551-9 ; R. 551-1 à R. 551-6",
+      "statut": "REPRIS",
+      "observation": "Unifie le référé précontractuel pour marchés et concessions."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Référé contractuel et absence d'effets",
+      "anciens_articles": "L. 551-13 à L. 551-23 ; R. 551-7 à R. 551-15",
+      "statut": "REPRIS",
+      "observation": "Reprend le référé contractuel et les sanctions alternatives."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Recours en contestation de validité et indemnisation",
+      "anciens_articles": "L. 551-5 à L. 551-8 ; R. 551-16 à R. 551-18",
+      "statut": "REPRIS",
+      "observation": "Consacre le recours de pleine juridiction et l'indemnisation."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Suppression des organes consultatifs et obligations administratives nationales",
+      "anciens_articles": "L. 2111-1 à L. 2111-3 ; R. 2111-1 à R. 2111-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime plans d'achats et comités consultatifs non requis."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Suivi statistique européen minimal",
+      "anciens_articles": "L. 2191-1 à L. 2191-3 ; R. 2191-1 à R. 2191-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Transmission triennale à partir des données ouvertes."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Non-rétroactivité et sécurité des contrats en cours",
+      "anciens_articles": "L. 6 ; L. 2191-4 ; R. 2191-5",
+      "statut": "NOUVEAU",
+      "observation": "Sécurise les contrats en cours et consultations engagées."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Consentement à l'impôt et interdiction des surcoûts réglementaires cachés",
+      "anciens_articles": "L. 1 ; L. 2 ; R. 1",
+      "statut": "NOUVEAU",
+      "observation": "Interdit les impositions et charges financières cachées."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Abrogation du Code de la commande publique antérieur",
+      "anciens_articles": "L. 1 à L. 2432-1 ; R. 1 à R. 2432-1",
+      "statut": "NOUVEAU",
+      "observation": "Abroge l'ensemble du code antérieur et dispositions contraires."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Entrée en vigueur et décrets d'application",
+      "anciens_articles": "L. 2432-1 ; R. 2432-1",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur et renvoie aux décrets."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Coordination inter-codes et sous-traitance",
+      "anciens_articles": "L. 2432-2 ; R. 2432-2 ; L. 2191-5",
+      "statut": "NOUVEAU",
+      "observation": "Coordonne les références et abroge partiellement la loi sous-traitance."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 123-1 à L. 123-20",
+      "theme": "Loi MOP et maîtrise d'ouvrage publique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de la séparation obligatoire et du concours d'architecture."
+    },
+    {
+      "anciens_articles": "L. 2111-1 à L. 2111-14",
+      "theme": "Clauses environnementales et sociales obligatoires",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Neutralité économique : plus d'obligation réglementaire de clauses idéologiques."
+    },
+    {
+      "anciens_articles": "L. 2112-1 à L. 2112-10",
+      "theme": "SPASER et schémas de promotion",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de l'obligation d'adopter des schémas de promotion des achats responsables."
+    },
+    {
+      "anciens_articles": "L. 2121-1 à L. 2121-12",
+      "theme": "Commission d'appel d'offres obligatoire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Constitution de la commission d'appel d'offres devenue facultative."
+    },
+    {
+      "anciens_articles": "L. 2131-1 à L. 2131-10",
+      "theme": "Publicité obligatoire sur support payant",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de l'obligation de publication payante sous les seuils."
+    },
+    {
+      "anciens_articles": "L. 2141-1 à L. 2141-12",
+      "theme": "Contrôle d'opportunité de l'État",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression du contrôle d'opportunité, seul le contrôle de légalité subsiste."
+    },
+    {
+      "anciens_articles": "L. 2151-1 à L. 2151-8",
+      "theme": "Allotissement obligatoire et encadré",
+      "sort": "SIMPLIFIE",
+      "justification": "Allotissement laissé à la libre décision de l'acheteur."
+    },
+    {
+      "anciens_articles": "L. 2161-1 à L. 2161-10",
+      "theme": "Procédures formalisées détaillées",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Modalités détaillées renvoyées au pouvoir réglementaire."
+    },
+    {
+      "anciens_articles": "L. 2171-1 à L. 2171-12",
+      "theme": "Marchés globaux de conception-réalisation",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Libre recours aux marchés globaux sans justification technique."
+    },
+    {
+      "anciens_articles": "L. 2191-1 à L. 2191-10",
+      "theme": "Données essentielles et open data",
+      "sort": "SIMPLIFIE",
+      "justification": "Seuil abaissé à 25 000 € HT et délai de publication fixé à quinze jours."
+    },
+    {
+      "anciens_articles": "L. 2211-1 à L. 2211-10",
+      "theme": "Contrats de concession",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Régime des concessions renvoyé au code de la commande publique rénové."
+    },
+    {
+      "anciens_articles": "L. 2411-1 à L. 2411-10",
+      "theme": "Maîtrise d'œuvre et concours",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Obligation légale de recours au concours d'architecture abrogée."
+    }
+  ],
+  "in_tokens": 10400,
+  "out_tokens": 6570,
+  "est_cost_usd": 0.0055
+}

@@ -1,0 +1,716 @@
+{
+  "slug": "code_route_minimal",
+  "title": "Code de la route minimal",
+  "old_name": "Code de la route",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Liberté d'aller et venir et sécurité routière proportionnée",
+      "anciens_articles": "L. 110-1 à L. 110-2",
+      "statut": "NOUVEAU",
+      "observation": "Consacre un principe de proportionnalité absent du code actuel."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Champ d'application sur toutes les voies ouvertes",
+      "anciens_articles": "L. 110-1, L. 110-2, R. 110-1 à R. 110-4",
+      "statut": "REPRIS",
+      "observation": "Reprend le champ d'application existant en l'étendant aux engins de déplacement."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Signalisation routière harmonisée (Convention de Vienne)",
+      "anciens_articles": "L. 411-1 à L. 411-9, R. 411-1 à R. 411-30",
+      "statut": "SIMPLIFIE",
+      "observation": "Ajoute une cause d'irresponsabilité en cas de signalisation défaillante."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Abrogation des ZFE et vignettes Crit'Air",
+      "anciens_articles": "L. 2213-4-1 à L. 2213-4-3, L. 318-1 à L. 318-3",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les ZFE et Crit'Air, maintient des restrictions temporaires proportionnées."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Pouvoir de police des maires et présidents de département",
+      "anciens_articles": "L. 2213-1 à L. 2213-4, L. 3221-4 à L. 3221-5",
+      "statut": "REPRIS",
+      "observation": "Consacre la libre exercice du pouvoir de police sous conditions de motivation."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Responsabilité des gestionnaires de voirie et ralentisseurs",
+      "anciens_articles": "L. 141-1 à L. 141-2, R. 411-25 à R. 411-28",
+      "statut": "SIMPLIFIE",
+      "observation": "Impose la suppression des ralentisseurs non conformes sous douze mois."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Signalisation obligatoire des radars et fin des voitures-radars privées",
+      "anciens_articles": "L. 130-1 à L. 130-13, R. 130-1 à R. 130-17",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge l'externalisation lucrative et impose la signalisation des dispositifs."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Open data intégral de l'accidentalité et des points noirs",
+      "anciens_articles": "L. 131-1 à L. 131-4, R. 131-1 à R. 131-5",
+      "statut": "NOUVEAU",
+      "observation": "Crée une obligation de publication mensuelle des statistiques d'accidentalité."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Suppression des comités bureaucratiques redondants",
+      "anciens_articles": "L. 121-1 à L. 121-4, R. 121-1 à R. 121-3",
+      "statut": "NOUVEAU",
+      "observation": "Supprime le CNSR et les observatoires administratifs redondants."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Transparence budgétaire des recettes d'amendes",
+      "anciens_articles": "L. 121-5 à L. 121-7, L. 233-1 à L. 233-2",
+      "statut": "NOUVEAU",
+      "observation": "Impose la traçabilité annuelle des recettes d'amendes en loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Conduite à droite, maîtrise constante et injonctions",
+      "anciens_articles": "L. 412-1 à L. 412-6, R. 412-1 à R. 412-20",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles de conduite et précise la primauté des injonctions."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Distances de sécurité entre véhicules",
+      "anciens_articles": "L. 412-7 à L. 412-8, R. 412-21 à R. 412-30",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe une distance minimale de deux secondes et cinquante mètres pour poids lourds."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Vitesses maximales nationales et retour au 90 km/h",
+      "anciens_articles": "L. 413-1 à L. 413-5, R. 413-1 à R. 413-17",
+      "statut": "SIMPLIFIE",
+      "observation": "Relève la limite à 90 km/h sur routes secondaires et ouvre la possibilité de 150 km/h."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Adaptation obligatoire de la vitesse aux circonstances",
+      "anciens_articles": "L. 413-6 à L. 413-8, R. 413-18 à R. 413-20",
+      "statut": "REPRIS",
+      "observation": "Reprend l'obligation d'adapter sa vitesse et fixe une limite par faible visibilité."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Intersections et règle générale de la priorité à droite",
+      "anciens_articles": "L. 414-1 à L. 414-4, R. 414-1 à R. 414-10",
+      "statut": "REPRIS",
+      "observation": "Reprend la priorité à droite et l'obligation de ne pas encombrer l'intersection."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Signalisation de priorité : STOP, Cédez-le-passage et route prioritaire",
+      "anciens_articles": "L. 415-1 à L. 415-3",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles de priorité aux panneaux STOP et Cédez-le-passage."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Carrefours à sens giratoire",
+      "anciens_articles": "L. 415-4",
+      "statut": "REPRIS",
+      "observation": "Règle de priorité aux usagers engagés dans le giratoire."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Véhicules d'intérêt général prioritaires et corridor de sécurité",
+      "anciens_articles": "L. 415-5 à L. 415-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Cession de passage aux véhicules prioritaires et corridor de sécurité."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Feux de signalisation tricolores",
+      "anciens_articles": "L. 412-1 à L. 412-3",
+      "statut": "REPRIS",
+      "observation": "Arrêt obligatoire aux feux rouges et jaunes fixes."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Marquages au sol, lignes continues et voies réservées",
+      "anciens_articles": "L. 412-4 à L. 412-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Interdiction de franchir ligne continue et de circuler sur voies réservées."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Changements de direction, clignotants et manœuvres",
+      "anciens_articles": "L. 412-7 à L. 412-9",
+      "statut": "REPRIS",
+      "observation": "Obligation d'avertir avant tout changement de direction ou dépassement."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Croisements sur voies étroites et routes de montagne",
+      "anciens_articles": "L. 414-1 à L. 414-3",
+      "statut": "REPRIS",
+      "observation": "Règles de croisement à droite et priorité au véhicule montant."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Règles de dépassement et écart latéral de protection des cyclistes",
+      "anciens_articles": "L. 414-4 à L. 414-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Dépassement par la gauche et écart latéral minimal d'un mètre."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Interdictions strictes de dépassement",
+      "anciens_articles": "L. 414-7 à L. 414-9",
+      "statut": "REPRIS",
+      "observation": "Interdictions de dépassement sans visibilité et aux passages piétons."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Circulation sur autoroutes et voies express",
+      "anciens_articles": "L. 421-1 à L. 421-4",
+      "statut": "REPRIS",
+      "observation": "Accès réservé aux véhicules rapides et interdictions sur bande d'arrêt d'urgence."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Circulation dans les tunnels routiers",
+      "anciens_articles": "L. 421-5 à L. 421-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Allumage des feux et respect des distances en tunnel."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Passages à niveau et priorité absolue aux trains et tramways",
+      "anciens_articles": "L. 422-1 à L. 422-3",
+      "statut": "REPRIS",
+      "observation": "Priorité absolue des trains et interdiction de s'engager."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Éclairage nocturne et feux de brouillard",
+      "anciens_articles": "L. 423-1 à L. 423-4",
+      "statut": "REPRIS",
+      "observation": "Obligation d'éclairage et usage restreint des feux de brouillard."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Usage de l'avertisseur sonore",
+      "anciens_articles": "L. 424-1 à L. 424-2",
+      "statut": "REPRIS",
+      "observation": "Usage limité de l'avertisseur sonore en agglomération et la nuit."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Protection absolue des piétons",
+      "anciens_articles": "L. 415-8 à L. 415-10",
+      "statut": "REPRIS",
+      "observation": "Obligation de céder le passage aux piétons engagés ou manifestant l'intention."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Règles cycles, vélos électriques et EDPM",
+      "anciens_articles": "L. 411-1 à L. 411-6, R. 412-9, R. 431-9",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles de circulation et d'équipement des cycles et EDPM."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Circulation inter-files deux-roues motorisés",
+      "anciens_articles": "L. 412-1, R. 414-4",
+      "statut": "NOUVEAU",
+      "observation": "Autorise la circulation inter-files encadrée sur autoroutes et voies rapides."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Ceinture, dispositifs enfants et casque",
+      "anciens_articles": "L. 412-1 à L. 412-3, R. 412-1 à R. 412-3",
+      "statut": "REPRIS",
+      "observation": "Obligations de ceinture, retenue enfants et casque homologué."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Interdiction téléphone et écrans vidéo",
+      "anciens_articles": "L. 412-6, R. 412-6",
+      "statut": "REPRIS",
+      "observation": "Interdit téléphone tenu en main, écouteurs et écrans vidéo en conduite."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Arrêt et stationnement dangereux, gênant, abusif",
+      "anciens_articles": "L. 417-1 à L. 417-2, R. 417-1 à R. 417-12",
+      "statut": "REPRIS",
+      "observation": "Définit les arrêts et stationnements interdits ou abusifs."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Stationnement payant et forfait post-stationnement",
+      "anciens_articles": "L. 2333-87 à L. 2333-87-9",
+      "statut": "REPRIS",
+      "observation": "Encadre le stationnement payant et le recours au forfait."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Catégories et reconnaissance mutuelle du permis",
+      "anciens_articles": "L. 221-1 à L. 221-4, R. 221-1 à R. 221-4",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 2006/126/CE sur les catégories et la reconnaissance."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Fin du monopole des auto-écoles et des vingt heures",
+      "anciens_articles": "L. 211-1 à L. 213-7, R. 211-1 à R. 213-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge le volume minimal obligatoire et ouvre la formation."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Examen du permis sous trente jours",
+      "anciens_articles": "L. 221-2, R. 221-5 à R. 221-7",
+      "statut": "NOUVEAU",
+      "observation": "Fixe un délai maximal et ouvre l'examen à des examinateurs agréés."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Validité de quinze ans sans visite médicale systématique",
+      "anciens_articles": "L. 221-2, R. 221-1, R. 221-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Renouvellement gratuit en ligne sans examen médical lié à l'âge."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Aptitude médicale ciblée poids lourds et pathologies",
+      "anciens_articles": "L. 221-2, R. 221-1 à R. 221-4",
+      "statut": "REPRIS",
+      "observation": "Maintient le contrôle médical périodique pour catégories C et D."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Capital de douze points et récupération en un an",
+      "anciens_articles": "L. 223-1 à L. 223-6, R. 223-1 à R. 223-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit les retraits et automatise la reconstitution annuelle des points."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Stages libres de récupération de quatre points",
+      "anciens_articles": "L. 223-6, R. 223-5 à R. 223-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Ouvre les stages à des organismes librement déclarés."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Apprentissage anticipé dès quinze ans et permis B dès dix-sept ans",
+      "anciens_articles": "L. 211-3, R. 211-3 à R. 211-5",
+      "statut": "REPRIS",
+      "observation": "Abaisse les âges d'accès à l'apprentissage et à l'examen."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Échange rapide des permis étrangers équivalents",
+      "anciens_articles": "L. 222-1 à L. 222-3, R. 222-1 à R. 222-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Dématérialise l'échange et fixe un délai de trente jours."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Liberté d'exercice des enseignants de la conduite indépendants",
+      "anciens_articles": "L. 213-1 à L. 213-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de l'obligation de local commercial et déclaration électronique."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Permis numérique et vérification par plaque d'immatriculation",
+      "anciens_articles": "L. 121-1 à L. 121-5, L. 325-1 à L. 325-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Vérification numérique des titres et délai de cinq jours en cas d'impossibilité."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Autorisation accélérée des véhicules à délégation de conduite",
+      "anciens_articles": "L. 121-1, L. 121-2, L. 121-3",
+      "statut": "NOUVEAU",
+      "observation": "Responsabilité pénale du constructeur lorsque le système autonome est activé."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Homologation européenne directe et fin des réceptions nationales",
+      "anciens_articles": "L. 321-1 à L. 321-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe du règlement (UE) 2018/858 sans réception nationale."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Poids et dimensions maximaux des véhicules lourds",
+      "anciens_articles": "L. 312-1 à L. 312-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe de la directive 96/53/CE sans surcharge bureaucratique."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Équipements essentiels de sécurité, freinage, pneumatiques et plaques",
+      "anciens_articles": "L. 314-1 à L. 314-4, L. 317-1 à L. 317-3",
+      "statut": "REPRIS",
+      "observation": "Maintien des exigences techniques essentielles et profondeur minimale des sculptures."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Arrimage sécurisé des chargements et prévention des chutes",
+      "anciens_articles": "L. 312-1, L. 325-1",
+      "statut": "REPRIS",
+      "observation": "Obligation d'arrimage solide pour éviter chutes et perte de stabilité."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Suppression des équipements gadgets obligatoires",
+      "anciens_articles": "L. 314-1 à L. 314-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation de l'éthylotest obligatoire, maintien gilet et triangle."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Contrôle technique périodique aligné sur la directive 2014/45/UE",
+      "anciens_articles": "L. 323-1 à L. 323-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Périodicité alignée sur la directive et limitation aux points essentiels."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Abrogation du contrôle technique moto",
+      "anciens_articles": "L. 323-1, L. 323-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Exemption prévue par la directive 2014/45/UE et mesures alternatives."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Ouverture libre des centres de contrôle technique",
+      "anciens_articles": "L. 323-1 à L. 323-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des quotas territoriaux et agrément tacite sous deux mois."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Immatriculation instantanée en ligne et plafonnement fiscal",
+      "anciens_articles": "L. 322-1 à L. 322-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Immatriculation en ligne et plafonnement des taxes en loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Liberté du rétrofit, du bioéthanol et des véhicules de collection",
+      "anciens_articles": "L. 321-1, L. 322-1, L. 326-1",
+      "statut": "NOUVEAU",
+      "observation": "Autorisation simplifiée du rétrofit et des véhicules de collection."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Assurance responsabilité civile obligatoire vérifiée automatiquement",
+      "anciens_articles": "L. 211-1 à L. 211-4",
+      "statut": "REPRIS",
+      "observation": "Vérification automatique via le fichier des véhicules assurés."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Open data kilométrique gratuit et répression de la fraude au compteur",
+      "anciens_articles": "L. 326-1 à L. 326-3",
+      "statut": "NOUVEAU",
+      "observation": "Accès gratuit à l'historique kilométrique et délit de falsification."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Nuisances sonores excessives",
+      "anciens_articles": "L. 317-1 à L. 317-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe les sanctions pour échappement modifié et nuisance sonore."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Encadrement des mises en fourrière",
+      "anciens_articles": "L. 325-1 à L. 325-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite la fourrière aux cas de danger ou stationnement abusif."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Légalité des infractions routières",
+      "anciens_articles": "L. 121-1 à L. 121-5",
+      "statut": "NOUVEAU",
+      "observation": "Consacre le principe constitutionnel de légalité et proportionnalité."
+    },
+    {
+      "nouvel_article": "Art. 64",
+      "intitule": "Contraventions de 1re classe",
+      "anciens_articles": "R. 610-1 à R. 610-5",
+      "statut": "REPRIS",
+      "observation": "Reprend les contraventions de 1re classe avec plafond à 38 euros."
+    },
+    {
+      "nouvel_article": "Art. 65",
+      "intitule": "Contraventions de 2e classe",
+      "anciens_articles": "R. 611-1 à R. 611-5",
+      "statut": "REPRIS",
+      "observation": "Reprend les contraventions de 2e classe avec plafond à 150 euros."
+    },
+    {
+      "nouvel_article": "Art. 66",
+      "intitule": "Contraventions de 3e classe",
+      "anciens_articles": "R. 612-1 à R. 612-5",
+      "statut": "REPRIS",
+      "observation": "Reprend les contraventions de 3e classe avec plafond à 450 euros."
+    },
+    {
+      "nouvel_article": "Art. 67",
+      "intitule": "Contraventions de 4e classe",
+      "anciens_articles": "R. 613-1 à R. 613-5",
+      "statut": "REPRIS",
+      "observation": "Reprend les contraventions de 4e classe avec plafond à 750 euros."
+    },
+    {
+      "nouvel_article": "Art. 68",
+      "intitule": "Contraventions de 5e classe et récidive",
+      "anciens_articles": "R. 614-1 à R. 614-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe les contraventions de 5e classe et la récidive de grand excès."
+    },
+    {
+      "nouvel_article": "Art. 69",
+      "intitule": "Plafonnement du cumul de points",
+      "anciens_articles": "L. 223-1 à L. 223-9",
+      "statut": "NOUVEAU",
+      "observation": "Introduit un plafond de huit points pour les retraits simultanés."
+    },
+    {
+      "nouvel_article": "Art. 70",
+      "intitule": "Conduite en état d'ivresse ou stupéfiants",
+      "anciens_articles": "L. 234-1 à L. 234-5",
+      "statut": "REPRIS",
+      "observation": "Reprend le délit de conduite sous emprise avec peines aggravées."
+    },
+    {
+      "nouvel_article": "Art. 71",
+      "intitule": "Refus d'obtempérer",
+      "anciens_articles": "L. 233-1 à L. 233-2",
+      "statut": "REPRIS",
+      "observation": "Reprend le délit de refus d'obtempérer avec confiscation obligatoire."
+    },
+    {
+      "nouvel_article": "Art. 72",
+      "intitule": "Délit de fuite",
+      "anciens_articles": "L. 231-1 à L. 231-2",
+      "statut": "REPRIS",
+      "observation": "Reprend le délit de fuite après accident avec confiscation."
+    },
+    {
+      "nouvel_article": "Art. 73",
+      "intitule": "Rodéo motorisé",
+      "anciens_articles": "L. 234-1 à L. 234-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe les dispositions sur les rodéos motorisés."
+    },
+    {
+      "nouvel_article": "Art. 74",
+      "intitule": "Conduite sans permis ou assurance",
+      "anciens_articles": "L. 221-1 à L. 221-6, L. 211-1 à L. 211-3",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne les infractions de conduite sans permis, assurance et contrôle technique."
+    },
+    {
+      "nouvel_article": "Art. 75",
+      "intitule": "Homicide et blessures routières aggravées",
+      "anciens_articles": "L. 221-6-1 à L. 221-6-2",
+      "statut": "REPRIS",
+      "observation": "Reprend les délits d'homicide et blessures routières aggravées."
+    },
+    {
+      "nouvel_article": "Art. 76",
+      "intitule": "Immobilisation immédiate en cas de danger grave",
+      "anciens_articles": "L. 325-1 à L. 325-3, L. 224-1 à L. 224-2",
+      "statut": "REPRIS",
+      "observation": "Reprend les cas d'immobilisation déjà prévus par le code."
+    },
+    {
+      "nouvel_article": "Art. 77",
+      "intitule": "Échange transfrontalier d'informations",
+      "anciens_articles": "L. 46-1, R. 130-11 à R. 130-13",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive 2015/413 sans modification."
+    },
+    {
+      "nouvel_article": "Art. 78",
+      "intitule": "Droit à l'erreur administratif",
+      "anciens_articles": "L. 121-1 à L. 121-5",
+      "statut": "NOUVEAU",
+      "observation": "Crée un délai de régularisation de quinze jours."
+    },
+    {
+      "nouvel_article": "Art. 79",
+      "intitule": "Contestation numérique gratuite",
+      "anciens_articles": "L. 121-1 à L. 121-5, R. 49-1 à R. 49-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime la consignation et encadre les requêtes dilatoires."
+    },
+    {
+      "nouvel_article": "Art. 80",
+      "intitule": "Présomption d'innocence et responsabilité pécuniaire",
+      "anciens_articles": "L. 121-1 à L. 121-3, R. 121-1 à R. 121-6",
+      "statut": "REPRIS",
+      "observation": "Maintient la responsabilité pécuniaire sans présomption pénale."
+    },
+    {
+      "nouvel_article": "Art. 81",
+      "intitule": "Jugement rapide des litiges de permis",
+      "anciens_articles": "L. 223-1 à L. 223-9, R. 223-1 à R. 223-8",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un délai maximal de trente jours pour statuer."
+    },
+    {
+      "nouvel_article": "Art. 82",
+      "intitule": "Notification loyale des amendes",
+      "anciens_articles": "L. 121-1 à L. 121-5, R. 49-1 à R. 49-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Exige une preuve de notification avant majoration."
+    },
+    {
+      "nouvel_article": "Art. 83",
+      "intitule": "Continuité des permis et immatriculations",
+      "anciens_articles": "L. 221-1 à L. 221-6, R. 221-1 à R. 221-6",
+      "statut": "REPRIS",
+      "observation": "Préserve la validité des titres délivrés antérieurement."
+    },
+    {
+      "nouvel_article": "Art. 84",
+      "intitule": "Interdiction de surtransposition",
+      "anciens_articles": "L. 111-1 à L. 111-3, R. 111-1 à R. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Limite les mesures réglementaires au strict nécessaire."
+    },
+    {
+      "nouvel_article": "Art. 85",
+      "intitule": "Cohérence avec les codes des transports et assurances",
+      "anciens_articles": "L. 111-1 à L. 111-3, R. 111-1 à R. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Renvoie aux codes spéciaux pour le transport et l'assurance."
+    },
+    {
+      "nouvel_article": "Art. 86",
+      "intitule": "Compétence exclusive de la loi",
+      "anciens_articles": "L. 111-1 à L. 111-3, R. 111-1 à R. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Réserve au Parlement les nouvelles incriminations routières."
+    },
+    {
+      "nouvel_article": "Art. 87",
+      "intitule": "Évaluation triennale open data",
+      "anciens_articles": "L. 111-1 à L. 111-3, R. 111-1 à R. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Instaure une évaluation indépendante tous les trois ans."
+    },
+    {
+      "nouvel_article": "Art. 88",
+      "intitule": "Instruction technique de signalisation",
+      "anciens_articles": "L. 411-1 à L. 411-9, R. 411-1 à R. 411-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe les spécifications dans une instruction unique."
+    },
+    {
+      "nouvel_article": "Art. 89",
+      "intitule": "Abrogation intégrale du code antérieur",
+      "anciens_articles": "L. 1 à L. 130-11, R. 1 à R. 130-11",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les 1 141 articles du code de la route."
+    },
+    {
+      "nouvel_article": "Art. 90",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 1 à L. 130-11, R. 1 à R. 130-11",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur à six mois, certains articles à dix-huit mois."
+    },
+    {
+      "nouvel_article": "Art. 91",
+      "intitule": "Fichier national des permis et mesures administratives",
+      "anciens_articles": "L. 223-1 à L. 223-9 ; L. 224-1 à L. 224-9",
+      "statut": "REPRIS",
+      "observation": "Reprend le SNPC, la rétention et la suspension administrative, avec renvois au CPP."
+    },
+    {
+      "nouvel_article": "Art. 92",
+      "intitule": "Dispositions transitoires et coordination inter-codes",
+      "anciens_articles": "L. 223-1 à L. 223-9 ; L. 224-1 à L. 224-9",
+      "statut": "NOUVEAU",
+      "observation": "Coordonne l'entrée en vigueur avec les codes transports et assurances minimaux."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 2213-4-1 à L. 2213-4-3",
+      "theme": "Zones à faibles émissions mobilité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression du dispositif ZFE et des restrictions fondées sur l'âge des véhicules."
+    },
+    {
+      "anciens_articles": "L. 318-1 à L. 318-3",
+      "theme": "Vignettes Crit'Air et certificats qualité de l'air",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation de l'obligation de port de la vignette Crit'Air."
+    },
+    {
+      "anciens_articles": "L. 130-1 à L. 130-13",
+      "theme": "Contrôle automatisé et externalisation des voitures-radars",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Fin de l'externalisation lucrative et obligation de signalisation des radars."
+    },
+    {
+      "anciens_articles": "L. 121-1 à L. 121-4",
+      "theme": "Conseil national de la sécurité routière et observatoires",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des comités bureaucratiques redondants de sécurité routière."
+    },
+    {
+      "anciens_articles": "L. 411-1 à L. 411-9",
+      "theme": "Signalisation routière et instruction technique",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi à une instruction technique publique pour le détail de la signalisation."
+    },
+    {
+      "anciens_articles": "R. 411-25 à R. 411-28",
+      "theme": "Ralentisseurs et normes géométriques",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Les normes techniques des ralentisseurs sont renvoyées à un décret."
+    },
+    {
+      "anciens_articles": "L. 131-1 à L. 131-4",
+      "theme": "Statistiques d'accidentalité et observatoire",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Publication en open data renvoyée au code des relations entre le public et l'administration."
+    },
+    {
+      "anciens_articles": "L. 233-1 à L. 233-2",
+      "theme": "Recettes d'amendes et affectation budgétaire",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Traçabilité des recettes renvoyée à la loi de finances et au code des juridictions financières."
+    },
+    {
+      "anciens_articles": "L. 413-1 à L. 413-5",
+      "theme": "Vitesses maximales autorisées",
+      "sort": "SIMPLIFIE",
+      "justification": "Réécriture complète des plafonds de vitesse avec retour au 90 km/h."
+    },
+    {
+      "anciens_articles": "L. 412-1 à L. 412-6",
+      "theme": "Règles générales de conduite",
+      "sort": "SIMPLIFIE",
+      "justification": "Consolidation des règles de conduite et primauté des injonctions des agents."
+    }
+  ],
+  "in_tokens": 12138,
+  "out_tokens": 9945,
+  "est_cost_usd": 0.0078
+}

@@ -1,0 +1,471 @@
+{
+  "slug": "code_casf_minimal",
+  "title": "Code de l'action sociale et des familles minimal",
+  "old_name": "Code de l'action sociale et des familles",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Socle constitutionnel de solidarité",
+      "anciens_articles": "L. 111-1 à L. 111-2",
+      "statut": "REPRIS",
+      "observation": "Consacre les alinéas 10 et 11 du Préambule de 1946."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Allocation sociale unique (ASU)",
+      "anciens_articles": "L. 262-1 à L. 262-3, L. 542-1 à L. 542-2, L. 821-1 à L. 821-2",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne RSA, ASS, APL et prime d'activité en une prestation unique."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Plafonnement de l'assistance",
+      "anciens_articles": "L. 262-2, L. 262-3",
+      "statut": "NOUVEAU",
+      "observation": "Plafonne l'ASU à 70 % du SMIC net pour les adultes valides."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Conditionnalité d'activité",
+      "anciens_articles": "L. 262-10, L. 262-11, L. 262-37 à L. 262-38",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure 15 à 20 heures d'activité hebdomadaire obligatoire avec sanctions graduées."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Dégressivité linéaire",
+      "anciens_articles": "L. 262-3, L. 262-4",
+      "statut": "NOUVEAU",
+      "observation": "Supprime les trappes à inactivité par un taux marginal de retrait plafonné."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Résidence régulière et socle UE",
+      "anciens_articles": "L. 262-4, L. 111-2",
+      "statut": "REPRIS",
+      "observation": "Conditionne l'ASU à une résidence stable et régulière conforme au droit UE."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Financement intégral par l'État",
+      "anciens_articles": "L. 262-24, L. 262-25",
+      "statut": "NOUVEAU",
+      "observation": "Met fin au transfert de charge du RSA aux départements."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Versement automatisé et anti-fraude",
+      "anciens_articles": "L. 262-32, L. 262-33, L. 262-40",
+      "statut": "SIMPLIFIE",
+      "observation": "Automatise l'éligibilité par interconnexion sécurisée des données."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Hébergement d'urgence ciblé",
+      "anciens_articles": "L. 345-1 à L. 345-2-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Met en concurrence les opérateurs sur contrats de résultats."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Liberté des œuvres caritatives",
+      "anciens_articles": "L. 111-1, L. 121-1",
+      "statut": "NOUVEAU",
+      "observation": "Supprime l'agrément préfectoral pour les initiatives de solidarité privée."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "CCAS facultatifs et domiciliation",
+      "anciens_articles": "L. 123-1 à L. 123-6, L. 264-1 à L. 264-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Rend les CCAS facultatifs et garantit le droit à domiciliation."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Prise en compte du patrimoine",
+      "anciens_articles": "L. 262-6, L. 262-7",
+      "statut": "NOUVEAU",
+      "observation": "Intègre les actifs financiers et immobiliers hors résidence principale."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Droit à l'erreur et indus",
+      "anciens_articles": "L. 262-41, L. 262-42",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure une régularisation sans pénalité pour erreur de bonne foi."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Liberté d'ouverture des crèches",
+      "anciens_articles": "L. 2324-1 à L. 2324-3, L. 421-1 à L. 421-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge l'autorisation préalable discrétionnaire de la PMI."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Chèque garde d'enfant universel",
+      "anciens_articles": "L. 531-1 à L. 531-4, L. 841-1 à L. 841-2",
+      "statut": "FUSIONNE",
+      "observation": "Remplace la PSU par un chèque universel libre choix."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Agrément national simplifié et liberté tarifaire des assistantes maternelles",
+      "anciens_articles": "L. 421-1 à L. 421-6, L. 423-1 à L. 423-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Agrément unifié et national, délai réduit et liberté tarifaire."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Aides familiales universelles et lisibles",
+      "anciens_articles": "L. 521-1 à L. 521-3, L. 531-1 à L. 531-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Allocations familiales universelles et automatiques dès le premier enfant."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Protection de l'enfance recentrée sur le danger réel sous contrôle du juge",
+      "anciens_articles": "L. 112-3 à L. 112-4, L. 221-1 à L. 221-4, L. 222-1 à L. 222-6",
+      "statut": "REPRIS",
+      "observation": "Placement judiciaire exclusif, précarité matérielle non motif de retrait."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Évaluation nationale unifiée et rapide de la minorité (MNA)",
+      "anciens_articles": "L. 221-2-2, L. 751-1 à L. 751-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Procédure nationale unifiée, délai de 15 jours, interconnexion biométrique."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Revalorisation des familles d'accueil et ouverture aux opérateurs spécialisés",
+      "anciens_articles": "L. 421-1 à L. 421-3, L. 422-1 à L. 422-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Contractualisation libre avec familles d'accueil et opérateurs contrôlés."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Simplification de l'adoption et délai maximal de quatre mois",
+      "anciens_articles": "L. 225-1 à L. 225-5, L. 225-14 à L. 225-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Agrément national unique, délai de 4 mois, refus motivé et recours."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Suppression des comités et conseils consultatifs redondants",
+      "anciens_articles": "L. 112-5, L. 224-1, L. 225-1, L. 214-1 à L. 214-3",
+      "statut": "ABROGE",
+      "observation": "Suppression des instances consultatives redondantes du code."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Accompagnement vers l'autonomie des jeunes majeurs issus de l'ASE",
+      "anciens_articles": "L. 222-5, L. 221-2-1, L. 112-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Bourse d'autonomie et accès prioritaire au logement jusqu'à 21 ans."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Respect de l'autorité parentale et de la vie privée familiale",
+      "anciens_articles": "L. 112-3 à L. 112-4, L. 221-1 à L. 221-3",
+      "statut": "REPRIS",
+      "observation": "Intervention sociale soumise au consentement parental ou à décision judiciaire."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Allocation handicap unique, déconjugalisée et attribuée à vie",
+      "anciens_articles": "L. 821-1 à L. 821-3, L. 821-5, L. 245-1 à L. 245-9",
+      "statut": "FUSIONNE",
+      "observation": "Allocation unique déconjugalisée, droits définitifs si handicap stable."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Carte européenne du handicap et carte européenne de stationnement",
+      "anciens_articles": "L. 241-3, L. 241-3-1, L. 241-3-2",
+      "statut": "NOUVEAU",
+      "observation": "Transposition directive (UE) 2024/2841, cartes physiques et numériques gratuites."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Accessibilité au strict plancher UE et exemption des microentreprises",
+      "anciens_articles": "L. 111-7-1 à L. 111-7-3, L. 111-7-5 à L. 111-7-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement strict directive (UE) 2019/882, exemption microentreprises, abrogation Ad'AP."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Délai maximal de trente jours et guichet médical direct (fin des retards MDPH)",
+      "anciens_articles": "L. 241-1 à L. 241-2, L. 241-6, L. 241-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Instruction numérique sous 30 jours, reconduction tacite après 45 jours."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Chèque autonomie grand âge et libre choix du mode de vie",
+      "anciens_articles": "L. 232-1 à L. 232-8, L. 231-1 à L. 231-8",
+      "statut": "FUSIONNE",
+      "observation": "APA et aides réunies en chèque autonomie, usage tracé et contrôlé."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Liberté d'ouverture des EHPAD et fin du numerus clausus des appels à projets",
+      "anciens_articles": "L. 313-1 à L. 313-4, L. 313-12, L. 314-1 à L. 314-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation appels à projets et numerus clausus, ouverture sur déclaration certifiée."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Liberté tarifaire des EHPAD et transparence open data",
+      "anciens_articles": "L. 342-1 à L. 342-6, L. 314-1 à L. 314-10",
+      "statut": "NOUVEAU",
+      "observation": "Tarifs libres avec publication open data et encadrement des révisions."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Contrôles inopinés renforcés et tolérance zéro maltraitance",
+      "anciens_articles": "L. 331-1 à L. 331-5, L. 313-1 à L. 313-9",
+      "statut": "NOUVEAU",
+      "observation": "Contrôles inopinés et suspension préfectorale en cas de danger grave."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Liberté de l'habitat inclusif et des colocations seniors",
+      "anciens_articles": "L. 281-1 à L. 281-3, L. 312-1 à L. 312-5",
+      "statut": "NOUVEAU",
+      "observation": "Habitat inclusif sans soins permanents soumis au droit commun du bail."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Libéralisation des services à la personne et aide à domicile",
+      "anciens_articles": "L. 7232-1 à L. 7232-8, L. 7231-1 à L. 7231-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Déclaration électronique unique avec vérification du casier B2."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Soutien direct aux aidants familiaux",
+      "anciens_articles": "L. 245-1 à L. 245-9, L. 1111-1 à L. 1111-3",
+      "statut": "NOUVEAU",
+      "observation": "Chèque autonomie mobilisable pour rémunérer un proche aidant."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Liberté de la prévoyance dépendance privée complémentaire",
+      "anciens_articles": "L. 932-1 à L. 932-14, L. 132-1 à L. 132-5",
+      "statut": "NOUVEAU",
+      "observation": "Contrats d'assurance dépendance librement commercialisés sans déduction du chèque."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Abrogation des CPOM, schémas départementaux et autorisations",
+      "anciens_articles": "L. 313-11 à L. 313-18, L. 312-4 à L. 312-5, L. 313-1 à L. 313-9",
+      "statut": "NOUVEAU",
+      "observation": "Suppression des CPOM obligatoires, schémas et renouvellements quindécennaux."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Neutralité concurrentielle entre opérateurs publics, associatifs et privés",
+      "anciens_articles": "L. 314-1 à L. 314-10, L. 313-1 à L. 313-9",
+      "statut": "NOUVEAU",
+      "observation": "Égalité d'accès aux chèques-usagers et compensations conformes au droit UE."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Open data intégral et évaluation par les résultats des subventions",
+      "anciens_articles": "L. 314-1 à L. 314-10, L. 313-1 à L. 313-9",
+      "statut": "NOUVEAU",
+      "observation": "Publication des subventions supérieures à 5 000 euros et renouvellement conditionné."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Ouverture des métiers du travail social et VAE express",
+      "anciens_articles": "L. 451-1 à L. 451-3, L. 411-1 à L. 411-5",
+      "statut": "SIMPLIFIE",
+      "observation": "VAE en trois mois et formations agréées sur résultats sans monopole."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Dématérialisation intégrale et règle Dites-le nous une fois",
+      "anciens_articles": "L. 112-1 à L. 112-5, L. 161-1 à L. 161-3",
+      "statut": "NOUVEAU",
+      "observation": "Portail numérique unique avec maintien d'un accueil physique et téléphonique."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Dissolution des hauts conseils et observatoires sociaux redondants",
+      "anciens_articles": "L. 143-1 à L. 143-6, L. 115-1 à L. 115-3",
+      "statut": "NOUVEAU",
+      "observation": "Dissolution du HCFEA, du CNLE et recentrage de la CNSA."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Abrogation des rapports obligatoires au Parlement sans sanction",
+      "anciens_articles": "L. 116-1 à L. 116-5, L. 143-1 à L. 143-6",
+      "statut": "NOUVEAU",
+      "observation": "Rapports parlementaires remplacés par un tableau de bord trimestriel open data."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Liberté des accords d'établissement dans le secteur médico-social",
+      "anciens_articles": "L. 314-1 à L. 314-10, L. 313-1 à L. 313-9",
+      "statut": "NOUVEAU",
+      "observation": "Suppression de l'agrément ministériel préalable des conventions collectives."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Recours juridictionnel unifié et jugement rapide en soixante jours",
+      "anciens_articles": "L. 142-1 à L. 142-6, L. 521-1 à L. 521-4",
+      "statut": "NOUVEAU",
+      "observation": "Compétence administrative ou pôle social selon le litige, délai de soixante jours."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Partage sécurisé des informations",
+      "anciens_articles": "L. 221-1 à L. 221-4, L. 226-2-2, L. 311-3",
+      "statut": "NOUVEAU",
+      "observation": "Crée un cadre de partage d'informations sous RGPD pour la protection des vulnérables."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Vote annuel en loi de finances",
+      "anciens_articles": "L. 111-1 à L. 111-3, L. 251-1, L. 262-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie le financement des aides sociales dans le budget de l'État."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Compensation des compétences départementales",
+      "anciens_articles": "L. 121-1 à L. 121-3, L. 221-1, L. 222-1",
+      "statut": "REPRIS",
+      "observation": "Garantit la compensation financière des compétences sociales résiduelles des départements."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Sanctuarisation des droits acquis",
+      "anciens_articles": "L. 821-1 à L. 821-8, L. 232-1 à L. 232-7",
+      "statut": "NOUVEAU",
+      "observation": "Assure la transition progressive sur 24 mois sans perte de droits."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Continuité des contrats en cours",
+      "anciens_articles": "L. 311-1 à L. 311-5, L. 421-1 à L. 421-5, L. 441-1",
+      "statut": "REPRIS",
+      "observation": "Maintient la validité des contrats et agréments existants sans formalité."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Interdiction de surtransposition",
+      "anciens_articles": "L. 111-1, L. 241-1 à L. 241-3, L. 312-1",
+      "statut": "NOUVEAU",
+      "observation": "Limite les contraintes administratives au strict plancher européen."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Évaluation triennale par la Cour des comptes",
+      "anciens_articles": "L. 111-1 à L. 111-5, L. 262-1 à L. 262-5",
+      "statut": "NOUVEAU",
+      "observation": "Instaure une évaluation mesurable et ouverte des résultats du code."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Dépénalisation des manquements formels",
+      "anciens_articles": "L. 321-1 à L. 321-4, L. 331-1 à L. 331-3, L. 342-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Réserve les peines pénales aux maltraitances et fraudes organisées."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Abrogation intégrale du CASF antérieur",
+      "anciens_articles": "L. 111-1 à L. 544-4 (ensemble du CASF)",
+      "statut": "REPRIS",
+      "observation": "Abroge les 3 660 articles et renvoie à une table de concordance."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Entrée en vigueur échelonnée",
+      "anciens_articles": "L. 262-1 à L. 262-5, L. 821-1 à L. 821-8, L. 232-1 à L. 232-7",
+      "statut": "NOUVEAU",
+      "observation": "Échelonne l'application sur 24 mois avec maintien des droits antérieurs."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Garanties législatives maintenues",
+      "anciens_articles": "L. 221-1 à L. 221-6, L. 311-1 à L. 311-8, L. 121-1 à L. 121-4",
+      "statut": "REPRIS",
+      "observation": "Maintient en vigueur les dispositions législatives antérieures jusqu'à codification."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Régime déclaratif et sanctions",
+      "anciens_articles": "L. 321-1 à L. 321-4, L. 331-1 à L. 331-3, L. 342-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre les déclarations, oppositions et sanctions pénales proportionnées."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 262-1 à L. 262-50",
+      "theme": "Revenu de solidarité active (RSA)",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par l'Allocation sociale unique."
+    },
+    {
+      "anciens_articles": "L. 542-1 à L. 542-12",
+      "theme": "Allocation de solidarité spécifique (ASS)",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Fusionnée dans l'ASU."
+    },
+    {
+      "anciens_articles": "L. 821-1 à L. 821-8",
+      "theme": "Prime d'activité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Intégrée à l'ASU."
+    },
+    {
+      "anciens_articles": "L. 831-1 à L. 831-8",
+      "theme": "Aides personnelles au logement",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacées par la composante logement de l'ASU."
+    },
+    {
+      "anciens_articles": "L. 123-1 à L. 123-9",
+      "theme": "Centres communaux d'action sociale (CCAS)",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Création et maintien rendus facultatifs."
+    },
+    {
+      "anciens_articles": "L. 2324-1 à L. 2324-6",
+      "theme": "Autorisation des établissements d'accueil du jeune enfant",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Régime d'autorisation remplacé par déclaration."
+    },
+    {
+      "anciens_articles": "L. 531-1 à L. 531-5",
+      "theme": "Prestation de service unique (PSU)",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Monopole tarifaire supprimé au profit du chèque garde d'enfant."
+    },
+    {
+      "anciens_articles": "L. 345-1 à L. 345-2-3",
+      "theme": "Hébergement d'urgence",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Modalités renvoyées à des contrats de résultats."
+    },
+    {
+      "anciens_articles": "L. 262-24 à L. 262-30",
+      "theme": "Financement départemental du RSA",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Financement intégral transféré à l'État."
+    },
+    {
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "theme": "Principes généraux de l'action sociale",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Principes repris dans le socle constitutionnel de l'article 1er."
+    }
+  ],
+  "in_tokens": 8723,
+  "out_tokens": 7146,
+  "est_cost_usd": 0.0056
+}

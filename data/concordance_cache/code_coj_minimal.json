@@ -1,0 +1,387 @@
+{
+  "slug": "code_coj_minimal",
+  "title": "Code de l'organisation judiciaire (COJ) minimal",
+  "old_name": "Code de l'organisation judiciaire (COJ)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Indépendance et impartialité",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "REPRIS",
+      "observation": "Consacre les principes d'indépendance, d'impartialité et d'inamovibilité."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Délai raisonnable et responsabilité de l'État",
+      "anciens_articles": "L. 141-1 à L. 141-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Précise le déni de justice et instaure une indemnité forfaitaire."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Gratuité et publicité des audiences",
+      "anciens_articles": "L. 111-4 à L. 111-6",
+      "statut": "REPRIS",
+      "observation": "Réaffirme la gratuité et la publicité, avec exceptions légales."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Justice numérique et visioconférence",
+      "anciens_articles": "L. 111-7 à L. 111-12",
+      "statut": "NOUVEAU",
+      "observation": "Met en œuvre le règlement UE 2023/2844 sur la numérisation."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Reconnaissance des jugements européens",
+      "anciens_articles": "L. 111-13 à L. 111-15",
+      "statut": "NOUVEAU",
+      "observation": "Applique le règlement Bruxelles I bis sans exequatur."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Open data des décisions judiciaires",
+      "anciens_articles": "L. 111-16 à L. 111-22",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend l'open data avec occultation et sanctions pénales."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Langage clair et motivation structurée",
+      "anciens_articles": "L. 111-23",
+      "statut": "NOUVEAU",
+      "observation": "Impose un style clair et structuré des décisions."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Médiation, conciliation et arbitrage",
+      "anciens_articles": "L. 111-24 à L. 111-26",
+      "statut": "REPRIS",
+      "observation": "Favorise les modes alternatifs de règlement des litiges."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Équipes autour du juge et budget",
+      "anciens_articles": "L. 111-27 à L. 111-30",
+      "statut": "SIMPLIFIE",
+      "observation": "Dote les chefs de juridiction d'un budget opérationnel déconcentré."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Abstention et récusation",
+      "anciens_articles": "L. 111-31 à L. 111-35",
+      "statut": "REPRIS",
+      "observation": "Encadre la récusation et l'impartialité objective."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Responsabilité et discipline des magistrats",
+      "anciens_articles": "L. 111-36 à L. 111-38",
+      "statut": "REPRIS",
+      "observation": "Renvoie au statut de la magistrature pour la discipline."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Open data des délais de jugement",
+      "anciens_articles": "L. 111-39",
+      "statut": "NOUVEAU",
+      "observation": "Oblige les tribunaux à publier leurs délais médians."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Tribunal judiciaire",
+      "anciens_articles": "L. 211-1 à L. 211-5",
+      "statut": "REPRIS",
+      "observation": "Consacre le tribunal judiciaire comme juridiction de droit commun."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Justice de proximité rapide",
+      "anciens_articles": "L. 211-6 à L. 211-8",
+      "statut": "NOUVEAU",
+      "observation": "Instaure une procédure simplifiée pour les petits litiges."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Tribunaux des activités économiques",
+      "anciens_articles": "L. 211-9 à L. 211-15",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne les tribunaux de commerce en TAE avec chambres internationales."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Contentieux du travail",
+      "anciens_articles": "L. 511-1 à L. 511-3, L. 512-1 à L. 512-2",
+      "statut": "REPRIS",
+      "observation": "Compétence des conseils de prud'hommes et délai de six mois."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Juge des libertés et de la détention",
+      "anciens_articles": "L. 213-1 à L. 213-8, L. 512-1 à L. 512-2",
+      "statut": "REPRIS",
+      "observation": "Compétences et recours contre les décisions du JLD."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Juridictions pénales",
+      "anciens_articles": "L. 211-1 à L. 211-2, L. 212-1 à L. 212-2, L. 221-1 à L. 221-2",
+      "statut": "REPRIS",
+      "observation": "Répartition des crimes, délits et contraventions entre juridictions."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Justice des mineurs",
+      "anciens_articles": "L. 251-1 à L. 251-4, L. 252-1 à L. 252-2",
+      "statut": "REPRIS",
+      "observation": "Juridictions spécialisées pour mineurs délinquants ou en danger."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Juge de l'exécution",
+      "anciens_articles": "L. 213-6, L. 311-12-1",
+      "statut": "REPRIS",
+      "observation": "Compétence et délai de trente jours pour statuer."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Cours d'appel",
+      "anciens_articles": "L. 311-1 à L. 311-3, L. 312-1 à L. 312-2",
+      "statut": "REPRIS",
+      "observation": "Délai cible de huit mois et collégialité des formations."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Cour de cassation",
+      "anciens_articles": "L. 411-1 à L. 411-3, L. 421-1 à L. 421-2",
+      "statut": "REPRIS",
+      "observation": "Unité d'interprétation et filtrage des pourvois."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Saisine pour avis",
+      "anciens_articles": "L. 441-1 à L. 441-2",
+      "statut": "REPRIS",
+      "observation": "Avis de la Cour de cassation sous soixante jours."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Pôles spécialisés",
+      "anciens_articles": "L. 411-1 à L. 411-2, L. 421-1 à L. 421-2",
+      "statut": "NOUVEAU",
+      "observation": "Pôles judiciaires nationaux pour criminalité organisée et cybercriminalité."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Tribunal des conflits",
+      "anciens_articles": "L. 511-1 à L. 511-2",
+      "statut": "REPRIS",
+      "observation": "Délai de soixante jours pour trancher les conflits de compétence."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Juge unique en matière civile",
+      "anciens_articles": "L. 212-1 à L. 212-2, L. 311-1 à L. 311-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Juge unique par défaut, collégialité pour affaires complexes."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Expertises judiciaires",
+      "anciens_articles": "L. 111-1 à L. 111-6, L. 211-1 à L. 211-2",
+      "statut": "REPRIS",
+      "observation": "Délai maximal de quatre mois et sanctions en cas de retard."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Exécution provisoire",
+      "anciens_articles": "L. 311-1 à L. 311-3, L. 411-1 à L. 411-2",
+      "statut": "REPRIS",
+      "observation": "Exécution provisoire de droit et sanction des appels dilatoires."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Greffes numérisés",
+      "anciens_articles": "L. 121-1 à L. 121-2, L. 221-1 à L. 221-2",
+      "statut": "NOUVEAU",
+      "observation": "Open data des registres publics par API ouverte."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Aide juridictionnelle",
+      "anciens_articles": "L. 441-1 à L. 441-2, L. 511-1 à L. 511-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Instruction automatisée en dix jours sur justificatif fiscal."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Recrutement latéral des magistrats",
+      "anciens_articles": "L. 221-1 à L. 221-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Élargit les voies d'accès latérales aux professionnels expérimentés."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Remboursement des frais de justice",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "REPRIS",
+      "observation": "Encadre les frais d'avocat et de procédure en matière civile."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Police de l'audience",
+      "anciens_articles": "L. 111-4 à L. 111-6",
+      "statut": "REPRIS",
+      "observation": "Le président d'audience assure la sécurité des personnes présentes."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Justice foraine outre-mer",
+      "anciens_articles": "L. 931-1 à L. 931-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Organisation libre des audiences foraines et visioconférences."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Coopération judiciaire européenne",
+      "anciens_articles": "L. 111-7 à L. 111-9",
+      "statut": "NOUVEAU",
+      "observation": "Coopération électronique directe entre juridictions de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Question prioritaire de constitutionnalité",
+      "anciens_articles": "L. 111-10 à L. 111-12",
+      "statut": "REPRIS",
+      "observation": "Transmission sans délai à la Cour de cassation."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Budget pluriannuel de la justice",
+      "anciens_articles": "L. 111-13 à L. 111-15",
+      "statut": "NOUVEAU",
+      "observation": "Moyens votés annuellement en loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Continuité des procédures",
+      "anciens_articles": "L. 111-16 à L. 111-18",
+      "statut": "REPRIS",
+      "observation": "Transfert de plein droit des procédures pendantes."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Renvois inter-codes",
+      "anciens_articles": "L. 111-19 à L. 111-21",
+      "statut": "NOUVEAU",
+      "observation": "Table de concordance et actualisation des renvois législatifs."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Carte judiciaire transparente",
+      "anciens_articles": "L. 111-22 à L. 111-24",
+      "statut": "SIMPLIFIE",
+      "observation": "Révision du ressort selon les flux réels d'affaires."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Évaluation triennale",
+      "anciens_articles": "L. 111-25 à L. 111-27",
+      "statut": "NOUVEAU",
+      "observation": "Rapport indépendant en open data sur les délais."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Cohérence avec le CJA",
+      "anciens_articles": "L. 111-28 à L. 111-30",
+      "statut": "REPRIS",
+      "observation": "Articulation avec les codes de procédure civile et pénale."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Statut constitutionnel des magistrats",
+      "anciens_articles": "L. 111-31 à L. 111-33",
+      "statut": "REPRIS",
+      "observation": "Respect de la loi organique prise pour l'article 64."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Abrogation du COJ antérieur",
+      "anciens_articles": "L. 111-34 à L. 111-36",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge 986 articles et maintient les compétences spécialisées."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 111-37 à L. 111-39",
+      "statut": "NOUVEAU",
+      "observation": "Entrée en vigueur différée de dix-huit mois."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 111-1 à L. 111-40",
+      "theme": "Principes généraux de l'organisation judiciaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les nouveaux articles 1 à 12 du code."
+    },
+    {
+      "anciens_articles": "L. 211-1 à L. 211-15",
+      "theme": "Tribunal judiciaire et tribunaux de commerce",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Refondus dans les articles 13 à 15 du nouveau code."
+    },
+    {
+      "anciens_articles": "L. 311-1 à L. 311-15",
+      "theme": "Cour d'appel",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Organisation transférée par décret en Conseil d'État."
+    },
+    {
+      "anciens_articles": "L. 411-1 à L. 411-10",
+      "theme": "Cour de cassation",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Compétences et organisation renvoyées à décret."
+    },
+    {
+      "anciens_articles": "L. 121-1 à L. 121-5",
+      "theme": "Conseil supérieur de la magistrature",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi à l'ordonnance statutaire de la magistrature."
+    },
+    {
+      "anciens_articles": "L. 131-1 à L. 131-10",
+      "theme": "Statut des magistrats",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Discipline et statut régis par ordonnance n° 58-1270."
+    },
+    {
+      "anciens_articles": "L. 221-1 à L. 221-10",
+      "theme": "Tribunaux de commerce",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les tribunaux des activités économiques."
+    },
+    {
+      "anciens_articles": "L. 511-1 à L. 511-5",
+      "theme": "Juridictions de proximité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Supprimées et remplacées par la procédure simplifiée."
+    },
+    {
+      "anciens_articles": "L. 141-1 à L. 141-3",
+      "theme": "Responsabilité de l'État",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris et simplifié à l'article 2 du nouveau code."
+    },
+    {
+      "anciens_articles": "L. 111-16 à L. 111-22",
+      "theme": "Open data des décisions",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par l'article 6 avec occultation renforcée."
+    }
+  ],
+  "in_tokens": 6020,
+  "out_tokens": 4842,
+  "est_cost_usd": 0.0038
+}

@@ -1,0 +1,436 @@
+{
+  "slug": "code_assurances_minimal",
+  "title": "Code des assurances minimal (V2.0 — 52 articles)",
+  "old_name": "Code des assurances (V2.0 — 52 articles)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Liberté contractuelle en assurance",
+      "anciens_articles": "L. 111-1 à L. 111-3; L. 112-1 à L. 112-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la liberté contractuelle sous réserve de l'ordre public."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Liberté tarifaire et vérité actuarielle",
+      "anciens_articles": "L. 310-1 à L. 310-12; L. 321-1 à L. 321-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime l'approbation tarifaire et le bonus-malus réglementaire."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Déclaration du risque et bonne foi",
+      "anciens_articles": "L. 113-2 à L. 113-9",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles de déclaration et de nullité pour fausse déclaration."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Information précontractuelle standardisée",
+      "anciens_articles": "L. 112-1 à L. 112-11; L. 132-5-1 à L. 132-5-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie à l'IPID et au règlement PRIIPs d'application directe."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Durée et résiliation libres",
+      "anciens_articles": "L. 113-12 à L. 113-15; L. 112-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge la résiliation infra-annuelle obligatoire."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Paiement de la prime et suspension",
+      "anciens_articles": "L. 113-3 à L. 113-4",
+      "statut": "REPRIS",
+      "observation": "Maintient la suspension et la résiliation pour non-paiement."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Déclaration et règlement des sinistres",
+      "anciens_articles": "L. 113-5 à L. 113-7; L. 121-12 à L. 121-13",
+      "statut": "REPRIS",
+      "observation": "Consacre le principe indemnitaire et la subrogation."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Clauses d'exclusion",
+      "anciens_articles": "L. 113-1 à L. 113-1; L. 112-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Exige des clauses claires et renvoie au code de la consommation."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Assurance de responsabilité et action directe",
+      "anciens_articles": "L. 124-1 à L. 124-5; L. 211-1 à L. 211-27",
+      "statut": "REPRIS",
+      "observation": "Maintient l'action directe du tiers lésé."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Assurance-vie et épargne retraite libres",
+      "anciens_articles": "L. 132-1 à L. 132-30; L. 132-5-1 à L. 132-5-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les quotas d'allocation et maintient le délai de renonciation."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Liberté de choix de l'assurance emprunteur",
+      "anciens_articles": "L. 313-29 à L. 313-35",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 2014/17/UE sur l'assurance emprunteur."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Grands risques professionnels et coassurance",
+      "anciens_articles": "L. 111-6 à L. 111-6; L. 112-2 à L. 112-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Dispense les grands risques des obligations d'information et conseil."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Prescription",
+      "anciens_articles": "L. 114-1 à L. 114-3",
+      "statut": "REPRIS",
+      "observation": "Maintient les délais de prescription biennale et quinquennale."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Assurances collectives et de groupe",
+      "anciens_articles": "L. 141-1 à L. 141-7",
+      "statut": "REPRIS",
+      "observation": "Consacre la liberté de souscription des contrats de groupe."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Liberté de s'assurer et abrogation",
+      "anciens_articles": "L. 211-1 à L. 211-27; L. 241-1 à L. 242-1; L. 111-1 à L. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les obligations nationales d'assurance non exigées par l'UE."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Assurance responsabilité civile automobile obligatoire",
+      "anciens_articles": "L. 211-1 à L. 211-8",
+      "statut": "REPRIS",
+      "observation": "Transposition directe de la directive 2009/103/CE modifiée."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Relevé d'informations harmonisé et offre motivée",
+      "anciens_articles": "L. 121-1 à L. 121-2",
+      "statut": "REPRIS",
+      "observation": "Reprend les obligations d'information et d'offre de la directive."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Fonds de garantie automobile et insolvabilité",
+      "anciens_articles": "L. 421-1 à L. 421-8",
+      "statut": "REPRIS",
+      "observation": "Couvre véhicules non identifiés, non assurés et insolvabilité."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Accès de dernier recours pour l'assurance automobile",
+      "anciens_articles": "L. 212-1 à L. 212-3",
+      "statut": "REPRIS",
+      "observation": "Bureau de tarification pour conducteurs à risque aggravé."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Liberté de couverture des catastrophes naturelles",
+      "anciens_articles": "L. 125-1 à L. 125-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge surprime CatNat et monopole de réassurance publique."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Assurance responsabilité décennale des constructeurs",
+      "anciens_articles": "L. 241-1 à L. 241-2",
+      "statut": "REPRIS",
+      "observation": "Maintient l'obligation d'assurance décennale pour professionnels."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Financement du fonds de garantie automobile",
+      "anciens_articles": "L. 421-4 à L. 421-6",
+      "statut": "REPRIS",
+      "observation": "Contribution assise sur primes d'assurance automobile obligatoire."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Assurances aériennes et maritimes",
+      "anciens_articles": "L. 141-1 à L. 141-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoi direct aux règlements et directives internationaux."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Protection juridique et libre choix de l'avocat",
+      "anciens_articles": "L. 127-1 à L. 127-3",
+      "statut": "REPRIS",
+      "observation": "Conforme aux articles 200 et 201 de Solvabilité II."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Agrément unique et passeport européen",
+      "anciens_articles": "L. 321-1 à L. 321-2",
+      "statut": "REPRIS",
+      "observation": "Agrément unique et libre établissement dans l'EEE."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Application directe du règlement délégué Solvabilité II",
+      "anciens_articles": "L. 331-1 à L. 331-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoi au règlement (UE) 2015/35 sans exigence nationale."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Provisions techniques, SCR et MCR",
+      "anciens_articles": "L. 331-1 à L. 331-2",
+      "statut": "REPRIS",
+      "observation": "Exigences de provisions techniques et fonds propres prudentiels."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Gouvernance, ORSA et liberté d'investissement",
+      "anciens_articles": "L. 336-1 à L. 336-3",
+      "statut": "REPRIS",
+      "observation": "Système de gouvernance, ORSA et principe de la personne prudente."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Proportionnalité pour les petits assureurs et captives",
+      "anciens_articles": "L. 336-4 à L. 336-6",
+      "statut": "REPRIS",
+      "observation": "Application proportionnée des exigences selon la taille et le risque."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Libre recours à la réassurance internationale",
+      "anciens_articles": "L. 350-1 à L. 350-3",
+      "statut": "REPRIS",
+      "observation": "Liberté de cession aux réassureurs agréés ou équivalents."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Autorité de contrôle prudentiel indépendante (ACPR)",
+      "anciens_articles": "L. 310-1 à L. 310-12, L. 612-1 à L. 612-44",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive Solvabilité II, articles 27 à 36."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Résilience opérationnelle numérique (DORA)",
+      "anciens_articles": "L. 354-1 à L. 354-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe du règlement DORA, sans surtransposition."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Redressement et résolution des assureurs (IRRD)",
+      "anciens_articles": "L. 311-1 à L. 311-8, L. 323-1 à L. 323-8",
+      "statut": "NOUVEAU",
+      "observation": "Transposition stricte de la directive IRRD avec seuils minimaux."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Liquidation et privilège absolu des assurés",
+      "anciens_articles": "L. 326-1 à L. 326-16, L. 327-1 à L. 327-6",
+      "statut": "REPRIS",
+      "observation": "Conforme aux articles 267 à 296 de la directive Solvabilité II."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Comptes annuels et rapport sur la solvabilité (SFCR)",
+      "anciens_articles": "L. 341-1 à L. 341-10, L. 355-1 à L. 355-6",
+      "statut": "REPRIS",
+      "observation": "Directive comptable 91/674/CEE et article 51 Solvabilité II."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Immatriculation unique des intermédiaires et fin des associations obligatoires",
+      "anciens_articles": "L. 511-1 à L. 511-7, L. 512-1 à L. 512-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de l'obligation d'adhésion à une association professionnelle."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Exemption des intermédiaires à titre accessoire (seuil UE 600 €)",
+      "anciens_articles": "L. 511-1 à L. 511-5",
+      "statut": "REPRIS",
+      "observation": "Seuils de prime conformes à l'article 1er, paragraphe 3, de la directive IDD."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Compétence, formation 15h et assurance RC professionnelle",
+      "anciens_articles": "L. 512-1 à L. 512-8, L. 513-1 à L. 513-5",
+      "statut": "REPRIS",
+      "observation": "Exigences minimales de l'article 10 de la directive IDD."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Transparence et liberté des commissions",
+      "anciens_articles": "L. 520-1 à L. 520-2, L. 521-1 à L. 521-3",
+      "statut": "REPRIS",
+      "observation": "Information sur la rémunération, liberté des commissions maintenue."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Devoir de conseil proportionné",
+      "anciens_articles": "L. 520-1 à L. 520-2, L. 521-1 à L. 521-2",
+      "statut": "REPRIS",
+      "observation": "Conforme à l'article 20 de la directive IDD, exemption grands risques."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Ventes croisées libres",
+      "anciens_articles": "L. 521-1 à L. 521-3",
+      "statut": "REPRIS",
+      "observation": "Information sur la possibilité d'achat séparé, sans interdiction des offres groupées."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Gouvernance produits et produits d'investissement (IBIP)",
+      "anciens_articles": "L. 522-1 à L. 522-6, L. 523-1 à L. 523-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Régime exclusif des articles 25 à 30 de la directive IDD."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Médiation des litiges d'assurance",
+      "anciens_articles": "L. 611-1 à L. 611-4, L. 612-1 à L. 612-5",
+      "statut": "REPRIS",
+      "observation": "Accès à une procédure extrajudiciaire indépendante, article 15 IDD."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Interprétation stricte et conformité européenne",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Principe d'interprétation conforme et de stricte interprétation des restrictions."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Sécurité juridique et non-rétroactivité des contrats en cours",
+      "anciens_articles": "L. 112-1 à L. 112-4, L. 114-1 à L. 114-3",
+      "statut": "NOUVEAU",
+      "observation": "Maintien des contrats en cours jusqu'à première échéance annuelle."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Consentement à l'impôt et fin des taxes cachées sur les primes",
+      "anciens_articles": "L. 112-1 à L. 112-4",
+      "statut": "NOUVEAU",
+      "observation": "Consacre le principe constitutionnel de consentement à l'impôt pour les prélèvements sur primes."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Droit à l'erreur et mise en demeure préalable",
+      "anciens_articles": "L. 310-18 à L. 310-20",
+      "statut": "SIMPLIFIE",
+      "observation": "Généralise la mise en demeure préalable avant sanction, sauf insuffisance de solvabilité ou fraude."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Sanctions proportionnées et dépénalisation",
+      "anciens_articles": "L. 310-18 à L. 310-20, L. 363-1 à L. 363-6",
+      "statut": "FUSIONNE",
+      "observation": "Unifie les sanctions ACPR et dépénalise les manquements purement formels."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Clause de sauvegarde européenne",
+      "anciens_articles": "L. 111-2 à L. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Préserve l'effet des dispositions européennes non reprises jusqu'à leur codification."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Abrogation de l'ancien code des assurances et entrée en vigueur",
+      "anciens_articles": "L. 111-1 à L. 111-2",
+      "statut": "REPRIS",
+      "observation": "Abroge l'ancien code sous réserve de continuité et fixe l'entrée en vigueur à douze mois."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Continuité inter-codes et organismes",
+      "anciens_articles": "L. 111-2 à L. 111-3, L. 421-1 à L. 421-8, L. 132-27 à L. 132-28",
+      "statut": "FUSIONNE",
+      "observation": "Assure la continuité des renvois et maintient les organismes existants dans leur statut."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Contrats conclus à distance",
+      "anciens_articles": "L. 112-2 à L. 112-3, L. 132-5 à L. 132-6",
+      "statut": "REPRIS",
+      "observation": "Reprend le droit de renonciation à distance et l'étend aux nouvelles directives européennes."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 310-1 à L. 310-12",
+      "theme": "Approbation tarifaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de l'approbation préalable des tarifs."
+    },
+    {
+      "anciens_articles": "L. 321-1 à L. 321-8",
+      "theme": "Bonus-malus réglementaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation de la clause réglementaire de réduction-majoration."
+    },
+    {
+      "anciens_articles": "L. 113-12 à L. 113-15",
+      "theme": "Résiliation infra-annuelle",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Fin de l'obligation de résiliation à tout moment."
+    },
+    {
+      "anciens_articles": "L. 132-1 à L. 132-30",
+      "theme": "Quotas d'allocation assurance-vie",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des quotas étatiques d'allocation d'actifs."
+    },
+    {
+      "anciens_articles": "L. 211-1 à L. 211-27",
+      "theme": "Obligations nationales d'assurance",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation des obligations non exigées par le droit de l'Union."
+    },
+    {
+      "anciens_articles": "L. 241-1 à L. 242-1",
+      "theme": "Assurance dommages-ouvrage",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de l'obligation pour les particuliers."
+    },
+    {
+      "anciens_articles": "L. 112-1 à L. 112-11",
+      "theme": "Information précontractuelle",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi aux documents IPID et PRIIPs d'application directe."
+    },
+    {
+      "anciens_articles": "L. 111-6 à L. 111-6",
+      "theme": "Grands risques",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Dispense des obligations d'information pour les grands risques."
+    },
+    {
+      "anciens_articles": "L. 141-1 à L. 141-7",
+      "theme": "Assurances de groupe",
+      "sort": "REPRIS",
+      "justification": "Maintien du cadre des assurances collectives."
+    },
+    {
+      "anciens_articles": "L. 114-1 à L. 114-3",
+      "theme": "Prescription",
+      "sort": "REPRIS",
+      "justification": "Conservation des délais de prescription."
+    }
+  ],
+  "in_tokens": 7798,
+  "out_tokens": 5849,
+  "est_cost_usd": 0.0047
+}

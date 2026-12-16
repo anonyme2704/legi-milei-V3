@@ -1,0 +1,394 @@
+{
+  "slug": "code_recherche_minimal",
+  "title": "Code de la recherche minimal",
+  "old_name": "Code de la recherche",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Liberté de la recherche et indépendance scientifique",
+      "anciens_articles": "L. 111-1 à L. 111-6; L. 952-2",
+      "statut": "REPRIS",
+      "observation": "Consacre la liberté de recherche et l'indépendance des chercheurs."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Financement par dotations pluriannuelles",
+      "anciens_articles": "L. 111-1 à L. 111-6; L. 114-1 à L. 114-3-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit les appels à projets et privilégie les dotations directes."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Autonomie financière des laboratoires",
+      "anciens_articles": "L. 711-1 à L. 711-9; L. 719-1 à L. 719-14",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime le visa préalable de tutelle, sous contrôle comptable."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Recrutement international et rémunérations",
+      "anciens_articles": "L. 952-1 à L. 952-23; L. 411-1 à L. 411-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise le recrutement et supprime le plafond indiciaire."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Chaires d'excellence et accueil des chercheurs",
+      "anciens_articles": "L. 421-1 à L. 421-8; L. 313-1 à L. 313-10",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive (UE) 2016/801 avec délai de 30 jours."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Participation à Horizon Europe",
+      "anciens_articles": "L. 111-1 à L. 111-6; L. 114-1 à L. 114-3-1",
+      "statut": "REPRIS",
+      "observation": "Supprime l'autorisation ministérielle préalable pour les programmes européens."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Tutelle unique des laboratoires",
+      "anciens_articles": "L. 711-1 à L. 711-9; L. 719-1 à L. 719-14",
+      "statut": "FUSIONNE",
+      "observation": "Met fin aux doubles tutelles entre organismes et universités."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Évaluation indépendante par les pairs",
+      "anciens_articles": "L. 114-1 à L. 114-3-1; L. 114-3-2 à L. 114-3-7",
+      "statut": "REPRIS",
+      "observation": "Crée l'Autorité d'évaluation de la recherche succédant au HCERES."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Liberté des fondations privées",
+      "anciens_articles": "L. 111-1 à L. 111-6; L. 511-1 à L. 511-6",
+      "statut": "REPRIS",
+      "observation": "Confirme la liberté des fondations et du mécénat scientifique."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Liberté de recherche en IA et biotechnologies",
+      "anciens_articles": "L. 111-1 à L. 111-6; L. 531-1 à L. 531-5",
+      "statut": "NOUVEAU",
+      "observation": "Affirme la liberté de recherche sans interdiction nationale isolée."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Accès aux grandes infrastructures de recherche",
+      "anciens_articles": "L. 111-1 à L. 111-6; L. 114-1 à L. 114-3-1",
+      "statut": "NOUVEAU",
+      "observation": "Ouvre les infrastructures aux entreprises à tarification transparente."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Intégrité scientifique et discipline",
+      "anciens_articles": "L. 411-1 à L. 411-3; L. 952-1 à L. 952-23",
+      "statut": "REPRIS",
+      "observation": "Définit les fautes disciplinaires et la procédure contradictoire."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Mobilité recherche publique-industrie",
+      "anciens_articles": "L. 411-1 à L. 411-3; L. 952-1 à L. 952-23",
+      "statut": "SIMPLIFIE",
+      "observation": "Autorise les missions de conseil et la suspension sur déclaration."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Fin du monopole des SATT",
+      "anciens_articles": "L. 111-1 à L. 111-6; L. 511-1 à L. 511-6",
+      "statut": "NOUVEAU",
+      "observation": "Abroge le monopole des SATT et libère la valorisation."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Part majoritaire des chercheurs-inventeurs",
+      "anciens_articles": "L. 111-1 à L. 111-6; L. 611-7 CPI",
+      "statut": "NOUVEAU",
+      "observation": "Garantit au moins 50 % des revenus nets à l'agent inventeur."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Création libre de startups deep-tech par les chercheurs",
+      "anciens_articles": "L. 531-1 à L. 531-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des autorisations préalables, simple déclaration d'intérêts."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Contrats de recherche partenariale libres et rapides",
+      "anciens_articles": "L. 513-1 à L. 513-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Liberté contractuelle sur la propriété intellectuelle, sans clause type."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Droit de reprise du brevet par le chercheur en cas d'inaction",
+      "anciens_articles": "L. 611-7 à L. 611-8",
+      "statut": "NOUVEAU",
+      "observation": "Licence exclusive de droit après douze mois d'inaction de l'établissement."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Sécurité juridique du CIR et rescrit 30 jours",
+      "anciens_articles": "L. 80 B du LPF",
+      "statut": "NOUVEAU",
+      "observation": "Prise de position formelle en trente jours, silence vaut accord."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Liberté de la recherche privée et essais en bac à sable",
+      "anciens_articles": "L. 511-1 à L. 511-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Expérimentations encadrées sur simple déclaration électronique."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Bourses doctorales en entreprise (CIFRE) simplifiées",
+      "anciens_articles": "L. 412-1 à L. 412-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Conventions CIFRE conclues librement, enregistrement électronique."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Protection du secret des affaires et souveraineté technologique",
+      "anciens_articles": "L. 411-1 à L. 411-5",
+      "statut": "REPRIS",
+      "observation": "Mesures proportionnées pour défense nationale et technologies duales."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Liberté des logiciels open source issus de la recherche",
+      "anciens_articles": "L. 533-1 à L. 533-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Diffusion libre sous licence open source des logiciels de recherche."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Transparence open data des aides publiques à l'innovation",
+      "anciens_articles": "L. 111-1 à L. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Publication en open data des subventions supérieures à 5 000 euros."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Accès ouvert gratuit aux publications scientifiques",
+      "anciens_articles": "L. 533-1 à L. 533-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Accès ouvert immédiat conforme au règlement (UE) 2021/695."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Réutilisation sécurisée et altruisme des données de recherche",
+      "anciens_articles": "L. 112-1 à L. 112-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe du règlement (UE) 2022/868 sans surcouche nationale."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Protection des animaux utilisés à des fins scientifiques",
+      "anciens_articles": "L. 214-1 à L. 214-8",
+      "statut": "REPRIS",
+      "observation": "Socle strict de la directive 2010/63/UE, délais et comités d'éthique."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Liberté de la fouille de textes et de données (TDM)",
+      "anciens_articles": "L. 122-5-3 à L. 122-5-4",
+      "statut": "REPRIS",
+      "observation": "TDM pour la recherche conforme aux articles 3 et 4 de la directive 2019/790."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Simplification des recherches impliquant la personne humaine",
+      "anciens_articles": "L. 1121-1 à L. 1121-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe du règlement (UE) 536/2014, suppression du double guichet."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Coopération éthique européenne et essais cliniques",
+      "anciens_articles": "L. 1121-4 à L. 1121-6",
+      "statut": "NOUVEAU",
+      "observation": "Procédure coordonnée européenne et avis d'un comité d'éthique étranger."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Interopérabilité des données de recherche (FAIR)",
+      "anciens_articles": "L. 111-1 à L. 111-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Reprend les principes FAIR en renvoyant au RGPD et à la loi Informatique et Libertés."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Liberté de la recherche sur les semences et NGT",
+      "anciens_articles": "L. 112-1 à L. 112-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Affirme la liberté de recherche dans le cadre des autorisations européennes."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Suppression des comités consultatifs redondants",
+      "anciens_articles": "L. 120-1 à L. 120-5",
+      "statut": "ABROGE",
+      "observation": "Supprime le Conseil stratégique et les alliances redondantes."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Abrogation du rapport triennal au Parlement",
+      "anciens_articles": "L. 121-1 à L. 121-3",
+      "statut": "ABROGE",
+      "observation": "Remplace le rapport par un tableau de bord open data."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Guichet numérique unique de la recherche",
+      "anciens_articles": "L. 122-1 à L. 122-2",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un portail unique appliquant la règle Dites-le nous une fois."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Vote annuel des crédits de recherche",
+      "anciens_articles": "L. 123-1 à L. 123-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Inscrit les dotations dans une trajectoire pluriannuelle votée en loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Sanctuarisation des droits acquis des chercheurs",
+      "anciens_articles": "L. 124-1 à L. 124-3",
+      "statut": "REPRIS",
+      "observation": "Garantit le maintien du statut avec option volontaire pour les nouveaux contrats."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Continuité des contrats et bourses en cours",
+      "anciens_articles": "L. 125-1 à L. 125-2",
+      "statut": "REPRIS",
+      "observation": "Maintient l'exécution des contrats, bourses, brevets et licences antérieurs."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Interdiction de surtransposition UE",
+      "anciens_articles": "L. 126-1 à L. 126-2",
+      "statut": "NOUVEAU",
+      "observation": "Limite les restrictions réglementaires aux exigences européennes et exceptions justifiées."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Contentieux accéléré en matière scientifique",
+      "anciens_articles": "L. 127-1 à L. 127-3",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un délai de trois mois et un référé-suspension sans condition d'urgence."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Dépénalisation des manquements formels",
+      "anciens_articles": "L. 128-1 à L. 128-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Remplace les sanctions pénales par une mise en demeure et une amende administrative."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Évaluation triennale de la compétitivité scientifique",
+      "anciens_articles": "L. 129-1 à L. 129-2",
+      "statut": "NOUVEAU",
+      "observation": "Prévoit un bilan public open data tous les trois ans."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Cohérence inter-codes",
+      "anciens_articles": "L. 130-1",
+      "statut": "REPRIS",
+      "observation": "Renvoie aux codes de l'éducation, de la propriété intellectuelle et de la santé publique."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Abrogation intégrale du Code de la recherche antérieur",
+      "anciens_articles": "L. 1 à L. 1027",
+      "statut": "ABROGE",
+      "observation": "Abroge les 1 027 articles antérieurs et les remplace par 46 articles."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 131-1",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur à six mois après promulgation."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Coordination et dispositions transitoires",
+      "anciens_articles": "Code de la recherche (ensemble)",
+      "statut": "NOUVEAU",
+      "observation": "Dispositions transitoires et table de concordance publiée au Journal officiel."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 111-1 à L. 111-6",
+      "theme": "Principes généraux de la recherche",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les nouveaux principes de liberté et d'indépendance."
+    },
+    {
+      "anciens_articles": "L. 114-1 à L. 114-3-1",
+      "theme": "Évaluation et HCERES",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Remplacé par l'Autorité d'évaluation de la recherche."
+    },
+    {
+      "anciens_articles": "L. 411-1 à L. 411-3",
+      "theme": "Statut des personnels de recherche",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Libéralisation du recrutement et de la mobilité."
+    },
+    {
+      "anciens_articles": "L. 421-1 à L. 421-8",
+      "theme": "Accueil des chercheurs étrangers",
+      "sort": "REPRIS",
+      "justification": "Repris et simplifié conformément à la directive 2016/801."
+    },
+    {
+      "anciens_articles": "L. 511-1 à L. 511-6",
+      "theme": "Valorisation et transfert de technologie",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Monopole des SATT abrogé au profit de la liberté de valorisation."
+    },
+    {
+      "anciens_articles": "L. 531-1 à L. 531-5",
+      "theme": "Recherche sur les biotechnologies",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des interdictions nationales isolées."
+    },
+    {
+      "anciens_articles": "L. 711-1 à L. 711-9",
+      "theme": "Tutelle des organismes de recherche",
+      "sort": "FUSIONNE",
+      "justification": "Tutelle unique des laboratoires rattachés aux universités."
+    },
+    {
+      "anciens_articles": "L. 719-1 à L. 719-14",
+      "theme": "Gestion financière des établissements",
+      "sort": "SIMPLIFIE",
+      "justification": "Autonomie financière et comptable des laboratoires."
+    },
+    {
+      "anciens_articles": "L. 952-1 à L. 952-23",
+      "theme": "Statut des enseignants-chercheurs",
+      "sort": "SIMPLIFIE",
+      "justification": "Recrutement sur avis de comité majoritairement externe."
+    },
+    {
+      "anciens_articles": "L. 313-1 à L. 313-10",
+      "theme": "Visa et séjour des chercheurs",
+      "sort": "REPRIS",
+      "justification": "Procédure accélérée de délivrance du visa et du titre de séjour."
+    }
+  ],
+  "in_tokens": 6241,
+  "out_tokens": 5214,
+  "est_cost_usd": 0.0041
+}

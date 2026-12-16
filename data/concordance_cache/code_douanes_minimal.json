@@ -1,0 +1,395 @@
+{
+  "slug": "code_douanes_minimal",
+  "title": "Code des douanes minimal",
+  "old_name": "Code des douanes",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Application directe et exclusive du Code des douanes de l'Union",
+      "anciens_articles": "Art. 1 à 3, Art. 5, Art. 6",
+      "statut": "REPRIS",
+      "observation": "Consacre la primauté du CDU et désigne la DGDDI comme autorité compétente."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Libre circulation intégrale au sein du marché intérieur européen",
+      "anciens_articles": "Art. 1, Art. 3, Art. 4",
+      "statut": "REPRIS",
+      "observation": "Réaffirme la libre circulation sans formalités douanières entre États membres."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Dédouanement numérique continu et guichet unique",
+      "anciens_articles": "Art. 7, Art. 8, Art. 9",
+      "statut": "SIMPLIFIE",
+      "observation": "Généralise le dédouanement électronique 24h/24 via guichet unique."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Opérateur économique agréé (OEA) et circuits verts accélérés",
+      "anciens_articles": "Art. 10, Art. 11",
+      "statut": "REPRIS",
+      "observation": "Accorde des avantages douaniers aux titulaires du statut OEA."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Rescrits tarifaires et d'origine contraignants rapides (RTC/RCO)",
+      "anciens_articles": "Art. 12, Art. 13",
+      "statut": "SIMPLIFIE",
+      "observation": "Délivrance gratuite et numérique des RTC et RCO dans les délais du CDU."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Liberté de la représentation en douane",
+      "anciens_articles": "Art. 14, Art. 15, Art. 16",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime le monopole corporatiste et libéralise la représentation en douane."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Autoliquidation généralisée de la TVA à l'importation",
+      "anciens_articles": "Art. 17, Art. 18",
+      "statut": "NOUVEAU",
+      "observation": "Permet l'autoliquidation de la TVA import pour les assujettis identifiés en France."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Zones franches, entrepôts douaniers et perfectionnement actif simplifiés",
+      "anciens_articles": "Art. 19 à 22",
+      "statut": "SIMPLIFIE",
+      "observation": "Accorde sous trente jours les régimes particuliers sur critères objectifs."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Droit d'être entendu avant toute décision défavorable",
+      "anciens_articles": "Art. 23, Art. 24",
+      "statut": "REPRIS",
+      "observation": "Garantit un délai de trente jours pour présenter des observations avant décision."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Remboursement rapide des droits indûment perçus avec intérêts",
+      "anciens_articles": "Art. 25, Art. 26",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe un délai maximal de trente jours pour le remboursement avec intérêts moratoires."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Dématérialisation des certificats d'origine et fin des timbres papier",
+      "anciens_articles": "Art. 27, Art. 28",
+      "statut": "SIMPLIFIE",
+      "observation": "Impose l'établissement électronique et la conservation numérique des certificats."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Suppression des petites taxes douanières sectorielles et droits annexes",
+      "anciens_articles": "Art. 29 à 35",
+      "statut": "ABROGE",
+      "observation": "Abroge les impositions et redevances douanières sectorielles au 1er janvier suivant."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Aide au dédouanement pour les TPE et e-commerçants",
+      "anciens_articles": "Art. 36, Art. 37",
+      "statut": "NOUVEAU",
+      "observation": "Met à disposition un calculateur public et une interface simplifiée de déclaration."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Recentrage des douanes sur la sécurité des frontières et la lutte contre les trafics",
+      "anciens_articles": "Art. 38 à 42",
+      "statut": "REPRIS",
+      "observation": "Concentre l'action opérationnelle sur la lutte contre les trafics et la contrebande."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Contrôle des mouvements d'argent liquide aux frontières externes",
+      "anciens_articles": "Art. 43, Art. 44",
+      "statut": "REPRIS",
+      "observation": "Applique le règlement (UE) 2018/1672 et abroge la déclaration intra-européenne redondante."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Retenue douanière anti-contrefaçon",
+      "anciens_articles": "L. 716-1 à L. 716-8",
+      "statut": "REPRIS",
+      "observation": "Alignement sur le règlement (UE) 608/2013."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Contrôle des biens à double usage",
+      "anciens_articles": "L. 233-1 à L. 233-5",
+      "statut": "REPRIS",
+      "observation": "Respect des règlements européens et engagements de défense."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Contrôles sanitaires et phytosanitaires",
+      "anciens_articles": "L. 236-1 à L. 236-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Coordination en point de passage unique."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Ciblage par analyse de risques",
+      "anciens_articles": "L. 237-1 à L. 237-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Recours aux scanners et analyse informatisée."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Coopération douanière européenne",
+      "anciens_articles": "L. 238-1 à L. 238-4",
+      "statut": "REPRIS",
+      "observation": "Échange en temps réel avec OLAF et Parquet européen."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Surveillance maritime et garde-côtes",
+      "anciens_articles": "L. 239-1 à L. 239-5",
+      "statut": "REPRIS",
+      "observation": "Conforme à la Convention de Montego Bay et ordonnance 2016-1687."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Franchises voyageurs",
+      "anciens_articles": "L. 240-1 à L. 240-3",
+      "statut": "REPRIS",
+      "observation": "Alignement strict sur les seuils de l'Union européenne."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Vente ou destruction des saisies",
+      "anciens_articles": "L. 241-1 à L. 241-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Procédure transparente et contradictoire."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Protection des agents des douanes",
+      "anciens_articles": "L. 242-1 à L. 242-2",
+      "statut": "NOUVEAU",
+      "observation": "Protection fonctionnelle et équipements adaptés."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Visites de véhicules et marchandises",
+      "anciens_articles": "L. 243-1 à L. 243-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadrement constitutionnel selon QPC 2022-1010."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Visites domiciliaires sur ordonnance",
+      "anciens_articles": "L. 244-1 à L. 244-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Ordonnance motivée du JLD et contrôle effectif."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Retenue douanière",
+      "anciens_articles": "L. 245-1 à L. 245-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement sur les garanties de la garde à vue."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Droit à l'erreur douanier",
+      "anciens_articles": "L. 246-1 à L. 246-3",
+      "statut": "NOUVEAU",
+      "observation": "Fin de la présomption de culpabilité."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Proportionnalité des sanctions",
+      "anciens_articles": "L. 247-1 à L. 247-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Conforme à l'article 42 CDU et à l'article 8 DDHC."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Répression pénale ciblée",
+      "anciens_articles": "L. 248-1 à L. 248-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Peines réservées aux trafics graves et contrebande organisée."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Transaction douanière transparente",
+      "anciens_articles": "L. 247 à L. 251",
+      "statut": "SIMPLIFIE",
+      "observation": "Transaction encadrée avec délai de réflexion et conseil d'avocat."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Droit de recours effectif",
+      "anciens_articles": "L. 252 à L. 256",
+      "statut": "SIMPLIFIE",
+      "observation": "Recours administratif et juridictionnel conforme au CDU."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Prescription uniforme de trois ans",
+      "anciens_articles": "L. 169 à L. 172",
+      "statut": "SIMPLIFIE",
+      "observation": "Prescription alignée sur le CDU sauf manœuvre pénale."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Droit de communication ciblé",
+      "anciens_articles": "L. 81 à L. 85",
+      "statut": "SIMPLIFIE",
+      "observation": "Droit de communication encadré par le RGPD et secret professionnel."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Mainlevée contre garantie",
+      "anciens_articles": "L. 34 à L. 36",
+      "statut": "REPRIS",
+      "observation": "Mainlevée immédiate en cas de litige commercial non pénal."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Responsabilité de l'État",
+      "anciens_articles": "L. 37 à L. 39",
+      "statut": "NOUVEAU",
+      "observation": "Réparation du préjudice en cas de blocage fautif."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Transparence budgétaire",
+      "anciens_articles": "L. 40 à L. 42",
+      "statut": "NOUVEAU",
+      "observation": "Moyens et recettes retracés en loi de finances et open data."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Transfert fiscalité intérieure",
+      "anciens_articles": "L. 43 à L. 45",
+      "statut": "NOUVEAU",
+      "observation": "Recouvrement des taxes intérieures unifié à la DGFiP."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Continuité des agréments",
+      "anciens_articles": "L. 46 à L. 48",
+      "statut": "NOUVEAU",
+      "observation": "Agréments OEA et autorisations maintenus sans formalité."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Interdiction de surtransposition",
+      "anciens_articles": "L. 49 à L. 51",
+      "statut": "NOUVEAU",
+      "observation": "Aucune formalité nationale excédant le droit de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Open data trimestriel",
+      "anciens_articles": "L. 52 à L. 54",
+      "statut": "NOUVEAU",
+      "observation": "Publication trimestrielle des délais et saisies."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Évaluation triennale compétitivité",
+      "anciens_articles": "L. 55 à L. 57",
+      "statut": "NOUVEAU",
+      "observation": "Évaluation indépendante de la fluidité douanière."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Cohérence avec le CGI",
+      "anciens_articles": "L. 58 à L. 60",
+      "statut": "NOUVEAU",
+      "observation": "TVA et accises renvoyées au code général des impôts."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Abrogation du code antérieur",
+      "anciens_articles": "L. 1 à L. 1354",
+      "statut": "NOUVEAU",
+      "observation": "Abrogation intégrale sous réserve de l'article 47."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 1355 à L. 1356",
+      "statut": "NOUVEAU",
+      "observation": "Entrée en vigueur différée de dix-huit mois."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Délits douaniers, peines et confiscation",
+      "anciens_articles": "L. 421-1 à L. 421-8 ; L. 627-1 à L. 627-8",
+      "statut": "REPRIS",
+      "observation": "Reprend les incriminations, peines aggravées et confiscation des délits douaniers."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Dispositions transitoires et continuité des missions",
+      "anciens_articles": "L. 900-1 à L. 900-5",
+      "statut": "NOUVEAU",
+      "observation": "Dispositions transitoires nouvelles assurant la continuité des procédures et missions."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "Art. 1 à 6",
+      "theme": "Dispositions générales et champ d'application",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacées par l'application directe du CDU et la libre circulation."
+    },
+    {
+      "anciens_articles": "Art. 7 à 11",
+      "theme": "Formalités de dédouanement et OEA",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Simplifiées par le dédouanement numérique et les circuits verts OEA."
+    },
+    {
+      "anciens_articles": "Art. 12 à 16",
+      "theme": "Rescrits et représentation en douane",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Libéralisation de la représentation et dématérialisation des rescrits."
+    },
+    {
+      "anciens_articles": "Art. 17 à 22",
+      "theme": "TVA à l'importation et régimes particuliers",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Autoliquidation TVA et simplification des régimes douaniers."
+    },
+    {
+      "anciens_articles": "Art. 23 à 28",
+      "theme": "Garanties procédurales et remboursements",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Renforcement du droit d'être entendu et délais de remboursement."
+    },
+    {
+      "anciens_articles": "Art. 29 à 35",
+      "theme": "Taxes et redevances douanières sectorielles",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des petites taxes douanières et droits annexes."
+    },
+    {
+      "anciens_articles": "Art. 36 à 37",
+      "theme": "Aide aux opérateurs et TPE",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Nouveaux dispositifs d'aide au dédouanement pour les TPE."
+    },
+    {
+      "anciens_articles": "Art. 38 à 42",
+      "theme": "Missions opérationnelles des douanes",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Recentrage sur la sécurité des frontières et la lutte contre les trafics."
+    },
+    {
+      "anciens_articles": "Art. 43 à 44",
+      "theme": "Contrôle des capitaux aux frontières",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Alignement sur le règlement (UE) 2018/1672 et suppression des obligations redondantes."
+    }
+  ],
+  "in_tokens": 6147,
+  "out_tokens": 4823,
+  "est_cost_usd": 0.0038
+}

@@ -1,0 +1,492 @@
+{
+  "slug": "code_proc_civ_minimal",
+  "title": "Code de procédure civile minimal",
+  "old_name": "Code de procédure civile",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Objet et célérité du procès civil",
+      "anciens_articles": "Art. 1 à 2, Art. 12",
+      "statut": "REPRIS",
+      "observation": "Consacre les principes directeurs du procès et la célérité."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Maîtrise du litige par les parties",
+      "anciens_articles": "Art. 4 à 5, Art. 12",
+      "statut": "REPRIS",
+      "observation": "Réaffirme le principe dispositif et l'office du juge."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Impartialité et indépendance du juge",
+      "anciens_articles": "Art. 341 à 355, Art. 6-1",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles de récusation et de déport."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Principe inviolable du contradictoire",
+      "anciens_articles": "Art. 14 à 16, Art. 132",
+      "statut": "REPRIS",
+      "observation": "Renforce la communication des moyens et preuves."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Intérêt et qualité à agir",
+      "anciens_articles": "Art. 31 à 32, Art. 122 à 126",
+      "statut": "REPRIS",
+      "observation": "Précise l'intérêt légitime et l'action associative."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Sanction réelle de l'abus d'ester en justice",
+      "anciens_articles": "Art. 32-1, Art. 559, Art. 628",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie le régime de l'amende civile et de la réparation."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Compétence matérielle lisible",
+      "anciens_articles": "Art. 33 à 41, Art. 75 à 99",
+      "statut": "SIMPLIFIE",
+      "observation": "Clarifie la compétence du tribunal judiciaire et les incidents."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Compétence territoriale et liberté de représentation",
+      "anciens_articles": "Art. 42 à 48, Art. 5 et 8 loi 71-1130",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime la postulation territoriale et simplifie la compétence."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Dispense d'avocat obligatoire sous dix mille euros",
+      "anciens_articles": "Art. 751 à 761, Art. 828 à 829",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend la dispense de représentation pour les petits litiges."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Loyauté de la preuve et production de pièces",
+      "anciens_articles": "Art. 9, Art. 132 à 142, Art. 138 à 141",
+      "statut": "REPRIS",
+      "observation": "Encadre la production forcée de pièces décisives."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Égalité des armes et publicité des débats",
+      "anciens_articles": "Art. 430 à 434, Art. 450 à 455",
+      "statut": "REPRIS",
+      "observation": "Réaffirme la publicité et la motivation des jugements."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Procédure 100 % numérique par défaut",
+      "anciens_articles": "Art. 748-1 à 748-7, Art. 930-1",
+      "statut": "NOUVEAU",
+      "observation": "Généralise la procédure numérique avec garanties d'accès."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Visioconférence de plein droit",
+      "anciens_articles": "Art. 706-71, Art. 748-1",
+      "statut": "NOUVEAU",
+      "observation": "Autorise la visioconférence pour les audiences civiles."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Saisine simplifiée par requête ou assignation numérique",
+      "anciens_articles": "Art. 54 à 57, Art. 750 à 755, Art. 817",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie les modes de saisine par voie électronique."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Signification et notification électroniques",
+      "anciens_articles": "Art. 640 à 694, Art. 748-1 à 748-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Modernise les notifications avec consentement pour les particuliers."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Signification européenne et primauté du droit de l'Union",
+      "anciens_articles": "Art. 683 à 688-1; Règl. UE 2020/1784",
+      "statut": "REPRIS",
+      "observation": "Intègre le règlement UE 2020/1784 et la primauté du droit de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Délais de procédure et calcul uniforme",
+      "anciens_articles": "Art. 640 à 647-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie le calcul des délais et les prorogations outre-mer et à l'étranger."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Intervention volontaire ou forcée et jonction",
+      "anciens_articles": "Art. 325 à 338; Art. 367 à 368",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles d'intervention et de jonction d'instances."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Nullités de forme et de fond",
+      "anciens_articles": "Art. 114 à 121",
+      "statut": "REPRIS",
+      "observation": "Subordonne les nullités de forme à la preuve d'un grief."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Audience d'orientation et calendrier impératif",
+      "anciens_articles": "Art. 764 à 765; Art. 776 à 781",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe un calendrier impératif avec deux échanges écrits maximum."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Concentration des moyens et conclusions synthétiques",
+      "anciens_articles": "Art. 753 à 755; Art. 783",
+      "statut": "SIMPLIFIE",
+      "observation": "Impose la concentration des moyens et écarte les conclusions tardives."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Délai cible de six mois en première instance",
+      "anciens_articles": "Art. 2; Art. 754",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un délai cible de six mois pour juger les affaires civiles."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Pouvoirs du juge de la mise en état",
+      "anciens_articles": "Art. 763 à 778",
+      "statut": "REPRIS",
+      "observation": "Renforce les pouvoirs du juge de la mise en état."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Mesures d'instruction in futurum",
+      "anciens_articles": "Art. 145",
+      "statut": "REPRIS",
+      "observation": "Reprend les mesures d'instruction avant tout procès."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Expertises judiciaires plafonnées à quatre mois",
+      "anciens_articles": "Art. 232 à 248; Art. 263 à 284",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite la durée des expertises à quatre mois renouvelables."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Attestations, témoignages et constats certifiés",
+      "anciens_articles": "Art. 199 à 231; Art. 202",
+      "statut": "SIMPLIFIE",
+      "observation": "Admet les attestations électroniques et constats certifiés."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Référé d'urgence",
+      "anciens_articles": "Art. 808 à 811; Art. 484 à 492",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe des délais de quinze jours ou quarante-huit heures en urgence."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Procédure de proximité en soixante jours",
+      "anciens_articles": "Art. 761; Art. 827 à 837",
+      "statut": "NOUVEAU",
+      "observation": "Crée une procédure simplifiée pour les litiges inférieurs à 10 000 €."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Petits litiges européens",
+      "anciens_articles": "Règl. CE 861/2007; Règl. UE 2015/2421",
+      "statut": "REPRIS",
+      "observation": "Met en œuvre la procédure européenne des petits litiges."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Ordonnance sur requête non contradictoire",
+      "anciens_articles": "Art. 493 à 498",
+      "statut": "REPRIS",
+      "observation": "Organise la rétractation de l'ordonnance sur requête sous huit jours."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Injonction de payer numérique",
+      "anciens_articles": "Art. 1405 à 1425",
+      "statut": "SIMPLIFIE",
+      "observation": "Procédure dématérialisée et délai réduit à quinze jours."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Actions collectives ciblées",
+      "anciens_articles": "Art. 808 à 811-2",
+      "statut": "NOUVEAU",
+      "observation": "Introduit l'opt-in sans préjudice des actions de groupe existantes."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Délibéré et motivation",
+      "anciens_articles": "Art. 450 à 455",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe un délai de trente jours et clarifie la motivation."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Chose jugée et rectification",
+      "anciens_articles": "Art. 480 à 482, Art. 462 à 464",
+      "statut": "REPRIS",
+      "observation": "Consacre l'autorité dès prononcé et rectification rapide."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Astreinte judiciaire",
+      "anciens_articles": "Art. L. 131-1 à L. 131-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Généralise l'astreinte et simplifie sa liquidation."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Exécution provisoire",
+      "anciens_articles": "Art. 514 à 526",
+      "statut": "SIMPLIFIE",
+      "observation": "Exécution provisoire de droit avec exceptions encadrées."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Dépens et frais d'avocat",
+      "anciens_articles": "Art. 695 à 700",
+      "statut": "SIMPLIFIE",
+      "observation": "Remboursement des frais réels et raisonnables sur justificatif."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Péremption d'instance",
+      "anciens_articles": "Art. 386 à 390",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit le délai de péremption à douze mois."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Droit d'appel",
+      "anciens_articles": "Art. 542 à 546, Art. 538",
+      "statut": "SIMPLIFIE",
+      "observation": "Délai unique de trente jours et seuil de dix mille euros."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Appels dilatoires",
+      "anciens_articles": "Art. 909 à 913-1",
+      "statut": "NOUVEAU",
+      "observation": "Sanctionne les appels abusifs par amende civile et dommages-intérêts."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Délai cible en appel",
+      "anciens_articles": "Art. 905 à 912",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure un calendrier numérique et un délai cible de six mois."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Opposition et tierce opposition",
+      "anciens_articles": "Art. 571 à 586",
+      "statut": "REPRIS",
+      "observation": "Maintient les recours avec délai d'opposition de trente jours."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Recours en révision",
+      "anciens_articles": "Art. 593 à 603",
+      "statut": "REPRIS",
+      "observation": "Consacre la rétractation pour fraude, faux ou témoignage mensonger."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Pourvoi en cassation",
+      "anciens_articles": "Art. 973 à 1019-1, Art. 1009-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Filtrage des pourvois et retrait du rôle en cas d'inexécution."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Question prioritaire de constitutionnalité",
+      "anciens_articles": "Art. 23-1 à 23-12",
+      "statut": "REPRIS",
+      "observation": "Rappelle le mécanisme de la QPC en instance civile."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Priorité aux modes amiables",
+      "anciens_articles": "Art. 21 à 21-5, Art. 131-1 à 131-15, Art. 1531 à 1541",
+      "statut": "REPRIS",
+      "observation": "Consacre la médiation et la conciliation avec confidentialité renforcée."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Homologation express des accords amiables",
+      "anciens_articles": "Art. 1565 à 1567, Art. 1541",
+      "statut": "SIMPLIFIE",
+      "observation": "Délai de quinze jours pour l'homologation des accords."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Liberté de la convention d'arbitrage",
+      "anciens_articles": "Art. 1442 à 1450, Art. 1492 à 1493",
+      "statut": "REPRIS",
+      "observation": "Réaffirme la validité et l'autonomie de la clause compromissoire."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Liberté de la procédure arbitrale",
+      "anciens_articles": "Art. 1456 à 1460, Art. 1494 à 1495",
+      "statut": "REPRIS",
+      "observation": "Les parties et arbitres fixent librement les règles de procédure."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Exequatur rapide des sentences arbitrales",
+      "anciens_articles": "Art. 1487 à 1491, Art. 1498 à 1500, Art. 1520 à 1527",
+      "statut": "SIMPLIFIE",
+      "observation": "Exequatur en quinze jours et recours limités."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Reconnaissance directe des jugements européens",
+      "anciens_articles": "Règlement (UE) n° 1215/2012, Art. 509-1 à 509-3",
+      "statut": "REPRIS",
+      "observation": "Application directe du règlement Bruxelles I bis."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Exequatur des jugements extra-européens",
+      "anciens_articles": "Art. 509-4 à 509-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Conditions de l'exequatur des jugements hors UE."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Aide juridictionnelle ciblée",
+      "anciens_articles": "Loi n° 91-647 du 10 juillet 1991, Art. 13 à 50",
+      "statut": "SIMPLIFIE",
+      "observation": "Prise en charge rapide des frais de défense et d'expertise."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Liaison avec le Code des procédures civiles d'exécution",
+      "anciens_articles": "Art. 500 à 503, Art. 509-8",
+      "statut": "REPRIS",
+      "observation": "Renvoi direct au Code des procédures civiles d'exécution minimal."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Responsabilité de l'État pour délai déraisonnable",
+      "anciens_articles": "Art. L. 141-1 à L. 141-3 du Code de l'organisation judiciaire",
+      "statut": "NOUVEAU",
+      "observation": "Indemnisation forfaitaire rapide en cas de délai excessif."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Open data des décisions et délais civils",
+      "anciens_articles": "Art. L. 111-13 à L. 111-14 du Code de l'organisation judiciaire",
+      "statut": "NOUVEAU",
+      "observation": "Publication mensuelle des décisions anonymisées et statistiques."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Simplification des procédures familiales, commerciales et prud'homales",
+      "anciens_articles": "Art. 1072 à 1075, Art. 873 à 880, Art. R. 1451 à R. 1454",
+      "statut": "SIMPLIFIE",
+      "observation": "Application du tronc commun sous réserve des règles particulières."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Application aux instances nouvelles et transition",
+      "anciens_articles": "Art. 1 à 3, Art. 749 à 750",
+      "statut": "REPRIS",
+      "observation": "Entrée en vigueur immédiate pour les instances nouvelles."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Abrogation ciblée de l'ancien Code de procédure civile",
+      "anciens_articles": "Loi n° 75-1123 du 5 décembre 1975, Art. 1 à 2",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les dispositions législatives contraires du code de 1975."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Entrée en vigueur et décrets d'application",
+      "anciens_articles": "Art. 1 à 2 du décret n° 75-1123 du 5 décembre 1975",
+      "statut": "NOUVEAU",
+      "observation": "Entrée en vigueur différée de six mois et décrets en Conseil d'État."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "Art. 1 à 13",
+      "theme": "Principes directeurs du procès",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les nouveaux articles 1 à 4."
+    },
+    {
+      "anciens_articles": "Art. 30 à 32-1",
+      "theme": "Action en justice et abus",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Refondus dans les articles 5 et 6."
+    },
+    {
+      "anciens_articles": "Art. 33 à 99",
+      "theme": "Compétence matérielle et territoriale",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Simplifiés par les articles 7 et 8."
+    },
+    {
+      "anciens_articles": "Art. 341 à 355",
+      "theme": "Récusation du juge",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 3."
+    },
+    {
+      "anciens_articles": "Art. 430 à 455",
+      "theme": "Débats et jugement",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réorganisés dans l'article 11."
+    },
+    {
+      "anciens_articles": "Art. 640 à 694",
+      "theme": "Notifications et significations",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Modernisées par l'article 15."
+    },
+    {
+      "anciens_articles": "Art. 748-1 à 748-7",
+      "theme": "Communication électronique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Intégrées aux articles 12 et 15."
+    },
+    {
+      "anciens_articles": "Art. 750 à 761",
+      "theme": "Saisine du tribunal judiciaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Refondue à l'article 14."
+    },
+    {
+      "anciens_articles": "Art. 828 à 829",
+      "theme": "Représentation devant le tribunal judiciaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacées par l'article 9."
+    },
+    {
+      "anciens_articles": "Art. 930-1",
+      "theme": "Procédure électronique en appel",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi aux dispositions réglementaires sur la communication électronique."
+    }
+  ],
+  "in_tokens": 7209,
+  "out_tokens": 6114,
+  "est_cost_usd": 0.0047
+}
