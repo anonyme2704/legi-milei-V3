@@ -1,6 +1,6 @@
-# Code de procédure pénale minimal (V1.0 — 80 articles)
+# Code de procédure pénale minimal (V2.0 — 81 articles)
 
-- **Remplace** : 2,033 articles (230,893 mots) → **80 articles (2,215 mots)** (`-96.06 %`).
+- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (3,304 mots)** (`-96.02 %`).
 
 ## Livre I — Principes directeurs, action publique et droits des victimes
 
@@ -12,7 +12,7 @@ La procédure pénale garantit à la fois la protection efficace de la société
 ### Article 2 — Action publique et principe de poursuite ferme
 *Constitution · Fin du classement sans suite massif des délits élucidés*
 
-L'action publique est exercée par le procureur de la République. Toute infraction élucidée portant atteinte aux personnes, aux biens ou à la paix publique donne lieu à une réponse pénale systématique et rapide.
+L'action publique est exercée par le procureur de la République. Toute infraction élucidée portant atteinte aux personnes, aux biens ou à la paix publique donne lieu à une réponse pénale rapide, que le procureur de la République apprécie au regard des circonstances de l'infraction et de la personnalité de son auteur.
 
 ### Article 3 — Action civile et droits fondamentaux des victimes (Dir. 2012/29/UE)
 *Plancher UE · Dir. 2012/29/UE (Droits, soutien et protection des victimes de la criminalité)*
@@ -47,7 +47,7 @@ L'enquête est secrète ; le procureur peut communiquer des éléments objectifs
 ### Article 9 — Rôle du procureur de la République dans la conduite de l'enquête
 *Constitution · Unification de la direction d'enquête pour agir vite*
 
-Le procureur de la République dirige la police judiciaire, décide des poursuites, requiert l'application ferme de la loi et assure l'exécution immédiate des peines.
+Le procureur de la République dirige la police judiciaire, décide des poursuites, requiert l'application de la loi en toute impartialité et veille à l'exécution des peines.
 
 ### Article 10 — Juge des libertés et de la détention (JLD) : garant indépendant (Art. 66 Const.)
 *Constitution · Art. 66 Constitution*
@@ -82,7 +82,7 @@ Les autorités judiciaires exécutent sans délai les mandats d'arrêt européen
 ### Article 16 — Droit à l'interprète et à la traduction des pièces essentielles
 *Plancher UE · Dir. 2010/64/UE*
 
-Tout suspect ou victime ne comprenant pas le français bénéficie gratuitement d'un interprète et de la traduction des pièces essentielles de la procédure.
+Tout suspect ou victime ne comprenant pas le français bénéficie gratuitement d'un interprète et de la traduction des pièces essentielles de la procédure. L'interprète est inscrit sur une liste d'experts ou présente des garanties de compétence. La personne peut contester le refus d'interprète ou de traduction, ou leur qualité insuffisante, devant l'autorité saisie de la procédure.
 
 ## Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs
 
@@ -99,7 +99,7 @@ Hors flagrance, la police judiciaire conduit l'enquête préliminaire sous la di
 ### Article 19 — Garde à vue : durées fermes (48h, 96h criminalité organisée, 144h terrorisme)
 *Constitution · Art. 66 Const. ; Contrôle du procureur puis du JLD au-delà de 48h*
 
-Toute personne à l'encontre de laquelle existent des raisons plausibles de soupçonner un crime ou un délit puni d'emprisonnement peut être placée en garde à vue pour vingt-quatre heures, prolongeables jusqu'à quarante-huit heures sur décision du procureur, et jusqu'à quatre-vingt-seize heures en criminalité organisée ou cent quarante-quatre heures en terrorisme sur autorisation du JLD.
+La garde à vue ne peut être décidée par un officier de police judiciaire, sous le contrôle du procureur de la République, que si elle constitue l'unique moyen de parvenir à l'un des objectifs suivants : exécuter les investigations impliquant la présence de la personne, garantir sa présentation devant un magistrat, empêcher la modification des preuves, prévenir une pression sur les témoins ou victimes ou une concertation avec des complices, faire cesser l'infraction. Elle dure vingt-quatre heures. Elle peut être prolongée une fois de vingt-quatre heures par décision écrite et motivée du procureur, après présentation de la personne, pour un crime ou un délit puni d'au moins un an d'emprisonnement. En criminalité organisée et en terrorisme, toute prolongation au-delà de quarante-huit heures est décidée par le juge des libertés et de la détention, après présentation de la personne. Ces prolongations interviennent par tranches de vingt-quatre heures, dans la limite de quatre-vingt-seize heures, ou de cent quarante-quatre heures en cas de risque sérieux d'action terroriste imminente. L'avocat peut présenter des observations à chaque prolongation.
 
 ### Article 20 — Droit à l'information du suspect (Dir. 2012/13/UE)
 *Plancher UE · Dir. 2012/13/UE (Droit à l'information dans le cadre des procédures pénales)*
@@ -109,37 +109,37 @@ Conformément à la directive 2012/13/UE, toute personne placée en garde à vue
 ### Article 21 — Droit d'accès à un avocat (Dir. 2013/48/UE)
 *Plancher UE · Dir. 2013/48/UE (Droit d'accès à un avocat dans le cadre des procédures pénales)*
 
-Conformément à la directive 2013/48/UE, la personne gardée à vue bénéficie de l'assistance d'un avocat dès le début de la mesure et lors de ses auditions, sans que l'absence ou le retard de l'avocat choisi puisse bloquer une audition urgente autorisée par le procureur.
+Conformément à la directive 2013/48/UE, la personne gardée à vue bénéficie de l'assistance d'un avocat dès le début de la mesure et lors de chaque audition et confrontation. Si l'avocat ne s'est pas présenté dans les deux heures suivant l'avis qui lui a été adressé, l'audition peut débuter. À titre exceptionnel, le procureur de la République peut, par décision écrite et motivée, différer l'intervention de l'avocat pour une durée de douze heures au plus. Il ne peut le faire que pour éviter une atteinte grave et imminente à la vie, à la liberté ou à l'intégrité physique d'une personne, ou lorsqu'une action immédiate est impérative pour prévenir une atteinte grave à la procédure. En criminalité organisée et en terrorisme, le juge des libertés et de la détention peut porter ce report à quarante-huit heures, ou soixante-douze heures en terrorisme. Aucune déclaration faite hors la présence de l'avocat durant ce report ne peut fonder à elle seule une condamnation. Les droits procéduraux complémentaires sont précisés à l'article 81.
 
 ### Article 22 — Contrôles et vérifications d'identité efficaces
 *Constitution · Art. 66 Const. ; Contrôles sur réquisition du procureur et zones sensibles*
 
-Les forces de l'ordre peuvent contrôler l'identité de toute personne soupçonnée d'infraction, pour prévenir une atteinte à l'ordre public ou sur réquisition écrite du procureur dans une zone et une plage déterminées.
+Les forces de l'ordre peuvent contrôler l'identité de toute personne soupçonnée d'infraction, pour prévenir une atteinte à l'ordre public ou sur réquisition écrite du procureur dans une zone et une plage déterminées. La réquisition précise les infractions recherchées, le lieu et la durée de l'opération, qui ne peut excéder douze heures, renouvelable par décision expresse. Le contrôle se fonde exclusivement sur des critères excluant toute discrimination.
 
 ### Article 23 — Perquisitions diurnes et perquisitions nocturnes anti-narcos/anti-gangs
 *Constitution · Art. 66 Const. ; Perquisitions de nuit autorisées par le JLD pour criminalité organisée et terrorisme*
 
-Les perquisitions ont lieu entre 6 heures et 21 heures ; en matière de terrorisme, de narcotrafic, de trafic d'armes ou d'appartenance à un gang criminel, le JLD peut autoriser par ordonnance motivée des perquisitions à toute heure de la nuit.
+Les perquisitions ont lieu entre 6 heures et 21 heures ; en matière de terrorisme, de narcotrafic, de trafic d'armes ou d'appartenance à un gang criminel, le JLD peut autoriser des perquisitions à toute heure de la nuit par ordonnance motivée au regard des éléments de fait et de droit justifiant que ces opérations sont nécessaires et ne peuvent être réalisées de jour.
 
 ### Article 24 — Interceptions de communications et captation de données informatiques
 *Constitution · Art. 66 Const. ; Autorisation JLD pour crimes et délits graves (>= 3 ans)*
 
-Sur autorisation du JLD, les enquêteurs peuvent procéder aux interceptions téléphoniques, à l'usage d'IMSI-catchers et à la captation à distance de données informatiques chiffrées pour les crimes et délits punis d'au moins trois ans d'emprisonnement.
+Sur autorisation du JLD, les enquêteurs peuvent procéder aux interceptions téléphoniques, à l'usage d'IMSI-catchers et à la captation à distance de données informatiques chiffrées pour les crimes et délits punis d'au moins trois ans d'emprisonnement. Ces mesures sont autorisées par ordonnance écrite et motivée, si les nécessités de l'enquête l'exigent et à défaut d'autre moyen moins attentatoire. Leur durée est d'un mois, renouvelable une fois en enquête et dans la limite d'un an en criminalité organisée. Elles s'exercent sous le contrôle du juge qui peut y mettre fin à tout moment. Les correspondances avec un avocat relevant des droits de la défense et celles d'un journaliste permettant d'identifier une source sont exclues, sous réserve de l'article 32.
 
 ### Article 25 — Géolocalisation, sonorisation et fixation d'images en criminalité organisée
 *Constitution · Moyens anti-mafia et anti-narcos sous contrôle du JLD*
 
-Pour les enquêtes de criminalité organisée, narcotrafic, gangs et terrorisme, le JLD peut autoriser la géolocalisation en temps réel, la sonorisation et la captation d'images de véhicules et lieux privés.
+Pour les enquêtes de criminalité organisée, narcotrafic, gangs et terrorisme, le JLD peut autoriser la géolocalisation en temps réel, la sonorisation et la captation d'images de véhicules et lieux privés. Les articles 24, alinéa 2, et 32 sont applicables. La sonorisation d'un domicile est autorisée pour une durée de deux mois au plus, renouvelable dans la limite de deux ans.
 
 ### Article 26 — Enquêtes sous pseudonyme et opérations d'infiltration
 *Ordre public minimal · Coup d'achat, infiltration physique et numérique des réseaux criminels*
 
-Des agents spécialement habilités peuvent procéder à des enquêtes sous pseudonyme numérique et à des opérations d'infiltration au sein de réseaux criminels ou terroristes sous le contrôle du procureur.
+Pour les infractions relevant de la criminalité organisée ou du terrorisme, le procureur de la République ou le juge d'instruction peut autoriser une opération d'infiltration ou d'enquête sous pseudonyme, par décision écrite et motivée, pour quatre mois renouvelables. Les agents habilités ne sont pas pénalement responsables des actes strictement nécessaires à l'opération qui sont limitativement énumérés par la loi. À peine de nullité, ces actes ne peuvent constituer une incitation à commettre une infraction.
 
 ### Article 27 — Statut renforcé des repentis (collaborateurs de justice) anti-mafia
 *Souplesse libérale · Inspiration anti-mafia italienne : réduction de peine + nouvelle identité protégée pour faire tomber les chefs de gangs*
 
-Tout membre d'un gang criminel, réseau de narcotrafic ou organisation terroriste qui permet d'empêcher un crime ou d'identifier les dirigeants du réseau bénéficie d'une réduction substantielle de peine et d'une protection absolue incluant le changement d'identité.
+Le collaborateur de justice bénéficie des exemptions et réductions de peine prévues par le Code pénal minimal. Une commission nationale fixe les mesures de protection, qui peuvent inclure un changement d'identité. Aucune condamnation ne peut être prononcée sur le seul fondement de ses déclarations.
 
 ### Article 28 — Témoins anonymes protégés face aux gangs
 *Constitution · Art. 6 § 3 CEDH ; Anonymat garanti en cas de risque grave de représailles*
@@ -159,7 +159,7 @@ Tout suspect ou condamné pour crime ou délit grave fait l'objet d'un relevé d
 ### Article 31 — Audition libre simplifiée
 *Plancher UE · Dir. 2012/13 & 2013/48 ; Droit de quitter les locaux et d'être assisté d'un avocat*
 
-Une personne soupçonnée peut être entendue librement sans placement en garde à vue après notification de son droit de quitter les lieux, de se taire et d'être assistée d'un avocat.
+Une personne soupçonnée peut être entendue librement sans placement en garde à vue après notification de son droit de quitter les lieux, de se taire et d'être assistée d'un avocat. La personne est préalablement informée par écrit de la qualification, de la date et du lieu présumés de l'infraction, ainsi que de son droit à l'interprète et à l'aide juridictionnelle.
 
 ### Article 32 — Protection absolue du secret professionnel de l'avocat et des sources journalistiques
 *Constitution · Art. 11 & 16 DDHC*
@@ -206,7 +206,7 @@ Toute personne mise en examen dispose dès son premier interrogatoire d'un accè
 ### Article 40 — Contrôle judiciaire strict et assignation électronique (ARSE)
 *Constitution · Interdiction de paraître, pointage, cautionnement, bracelet électronique*
 
-Le juge peut astreindre tout mis en examen ou prévenu à un contrôle judiciaire strict ou à une assignation à résidence sous surveillance électronique ; toute violation entraîne révocation et incarcération immédiate.
+Le juge peut astreindre tout mis en examen ou prévenu à un contrôle judiciaire strict ou à une assignation à résidence sous surveillance électronique ; toute violation peut entraîner, à l'issue d'un débat contradictoire devant le juge des libertés et de la détention, la révocation de la mesure et le placement en détention provisoire.
 
 ### Article 41 — Détention provisoire ferme pour protéger l'ordre public et prévenir la récidive
 *Constitution · Art. 66 Const. ; Ordonnée par le JLD pour crimes, violences graves, narcotrafic, risque de fuite ou réitération*
@@ -226,7 +226,7 @@ Toute personne ayant subi une détention provisoire suivie d'un non-lieu, d'une 
 ### Article 44 — Demandes d'actes et expertises rapides (quatre mois max)
 *Souplesse libérale · Fin des expertises psychiatriques ou techniques retardant un procès de 2 ans*
 
-Les experts désignés déposent leur rapport dans un délai maximal de quatre mois ; toute demande d'acte dilatoire est rejetée par ordonnance motivée.
+Les experts désignés déposent leur rapport dans un délai maximal de quatre mois ; le juge ne peut rejeter une demande d'acte que par ordonnance motivée constatant qu'elle n'est pas utile à la manifestation de la vérité ou qu'elle est manifestement dilatoire. Cette ordonnance est susceptible d'appel devant la chambre de l'instruction.
 
 ### Article 45 — Chambre de l'instruction rapide (jugement sous vingt jours)
 *Constitution · Appel rapide des ordonnances de détention et nullités*
@@ -246,22 +246,22 @@ Toute personne visée par des indices simples peut être entendue comme témoin 
 ### Article 48 — Interdiction des requêtes dilatoires répétitives
 *Souplesse libérale · Purge unique des nullités à la clôture de l'instruction*
 
-Les requêtes en nullité de l'instruction sont présentées dans un délai couperet de soixante jours après la mise en examen, toute nullité non soulevée étant définitivement purgée.
+Les moyens de nullité des actes accomplis avant un interrogatoire sont soulevés dans les six mois de celui-ci. Il en va de même des actes dont la personne a eu ou aurait pu avoir connaissance par l'accès au dossier. À défaut, ils sont irrecevables, sauf si la partie n'a pu connaître l'irrégularité. À compter de l'avis de fin d'information, les moyens non soulevés sont purgés.
 
 ### Article 49 — Mandat de dépôt criminel ou délictuel en cas de non-respect du contrôle judiciaire
 *Ordre public minimal · Zéro tolérance face à la violation d'un contrôle judiciaire*
 
-La violation volontaire d'une obligation du contrôle judiciaire ou d'une interdiction d'approcher une victime entraîne le placement immédiat en détention provisoire.
+La violation volontaire d'une obligation du contrôle judiciaire ou d'une interdiction d'approcher la victime autorise l'arrestation immédiate de la personne. Celle-ci est présentée dans les vingt-quatre heures au juge des libertés et de la détention. À l'issue d'un débat contradictoire, il peut ordonner son placement en détention provisoire, quelle que soit la peine encourue.
 
 ### Article 50 — Fin des vices de forme absurdes : nulle nullité sans grief substantiel prouvé
 *Souplesse libérale · Empêcher la libération de criminels sur une erreur matérielle sans atteinte aux droits de la défense*
 
-Aucune irrégularité purement formelle ou erreur matérielle de procédure ne peut entraîner l'annulation d'un acte ou la remise en liberté d'un suspect si elle n'a pas porté une atteinte concrète, substantielle et prouvée aux droits essentiels de la défense.
+Aucune irrégularité purement formelle ou erreur matérielle de procédure ne peut entraîner l'annulation d'un acte ou la remise en liberté d'un suspect si elle n'a pas porté une atteinte concrète, substantielle et prouvée aux droits essentiels de la défense. Toutefois, la nullité est encourue sans que la preuve d'un grief soit exigée en cas d'incompétence, de défaut de titre ou d'autorisation légalement requis, de violation du secret des échanges avec l'avocat, de privation du droit à l'avocat, de méconnaissance des durées légales de privation de liberté ou de traitements contraires à l'article 3 de la Convention européenne des droits de l'homme.
 
 ### Article 51 — Rectification immédiate des erreurs matérielles
 *Souplesse libérale · Correction simple sans annuler toute la procédure*
 
-Toute erreur de plume, d'heure ou de référence matérielle dans un procès-verbal ou mandat est rectifiée sans délai sans invalider l'acte.
+L'erreur purement matérielle affectant un procès-verbal ou un mandat peut être rectifiée par mention datée et signée de son auteur, versée au dossier et notifiée aux parties. Ces dernières peuvent la contester devant la juridiction compétente. La rectification ne peut modifier l'heure ou la date d'un placement en garde à vue, d'une perquisition, d'une notification de droits ou de tout acte faisant courir un délai.
 
 ### Article 52 — Saisine directe du tribunal sans instruction pour les délits prêts à être jugés
 *Souplesse libérale · Rapidité maximale de la justice pénale*
@@ -288,7 +288,7 @@ Le tribunal correctionnel juge tous les délits dans un délai cible de soixante
 ### Article 56 — Comparution immédiate généralisée en 48 à 72 heures
 *Souplesse libérale · Réponse pénale immédiate pour flagrance, violences, narcotrafic, armes et récidive*
 
-Pour tout délit flagrant ou en état de récidive puni d'emprisonnement jusqu'à dix ans, le procureur défère le prévenu en comparution immédiate devant le tribunal correctionnel qui statue dans les quarante-huit à soixante-douze heures ; si le prévenu demande un délai de préparation, le tribunal statue immédiatement sur son placement en détention provisoire.
+Pour tout délit flagrant ou en état de récidive puni d'emprisonnement jusqu'à dix ans, le procureur défère le prévenu en comparution immédiate devant le tribunal correctionnel qui statue dans les quarante-huit à soixante-douze heures ; si le prévenu demande un délai, qui ne peut lui être refusé, le tribunal statue par décision motivée sur son éventuel placement en détention provisoire selon les critères de l'article 41.
 
 ### Article 57 — Mandat de dépôt à l'audience par défaut pour violences, armes, narcotrafic et récidive
 *Souplesse libérale · Fin des condamnés qui ressortent libres du tribunal et ne purgent jamais leur peine*
@@ -353,12 +353,12 @@ Pour les détenus classés à haut risque (narcotrafic, gangs, terrorisme), les 
 ### Article 69 — Protection des jurés, magistrats et greffiers
 *Ordre public minimal · Tolérance zéro contre l'intimidation judiciaire*
 
-Toute menace ou tentative d'intimidation visant un magistrat, un juré, un greffier ou un avocat entraîne incarcération immédiate et poursuites prioritaires.
+Toute menace ou intimidation visant un magistrat, un juré, un greffier ou un avocat en raison de ses fonctions fait l'objet de poursuites prioritaires. Son auteur peut être placé en détention provisoire dans les conditions de l'article 41.
 
 ### Article 70 — Jugement en l'absence du prévenu régulièrement convoqué
 *Souplesse libérale · Fin des renvois à répétition par absence calculée*
 
-Le prévenu régulièrement convoqué qui ne comparaît pas sans excuse légitime grave est jugé contradictoirement avec délivrance immédiate d'un mandat d'arrêt en cas d'emprisonnement ferme.
+Le prévenu régulièrement cité à personne, ou dont il est établi qu'il a eu connaissance de la citation, qui ne comparaît pas sans excuse reconnue valable, est jugé par décision contradictoire à signifier. Dans les autres cas, il est jugé par défaut et peut former opposition. Le tribunal peut décerner mandat d'arrêt s'il prononce une peine d'emprisonnement ferme d'au moins un an. La signification informe le condamné de son droit à un nouveau procès ou à un recours dans les conditions de la directive (UE) 2016/343.
 
 ## Livre V — Débureaucratisation, transition et abrogation
 
@@ -411,3 +411,10 @@ Les 2 033 articles du Code de procédure pénale antérieurement en vigueur sont
 *Souplesse libérale · Application sous 6 mois*
 
 Le présent code entre en vigueur six mois après sa promulgation.
+
+## Livre II — Enquête, garde à vue et moyens spéciaux anti-gangs
+
+### Article 81 — Droits procéduraux complémentaires (Dir. 2013/48/UE, 2012/13/UE, 2016/343, 2016/1919)
+*UE · V2.0 Red/Blue Team*
+
+I. L'entretien de la personne avec son avocat est confidentiel, quel qu'en soit le support. L'avocat assiste la personne lors des auditions, confrontations, séances d'identification et reconstitutions. II. La personne privée de liberté peut faire prévenir un tiers, son employeur et, si elle est étrangère, ses autorités consulaires, et communiquer avec l'un d'eux. Le procureur peut différer ou refuser cet avis par décision motivée, pour le temps strictement nécessaire, sur les motifs prévus par l'article 21. III. L'avocat accède, dès le début de la mesure, aux procès-verbaux d'audition de son client, au certificat médical et aux pièces essentielles permettant de contester la légalité de la privation de liberté. IV. Nul ne peut être présenté publiquement comme coupable avant condamnation définitive. La charge de la preuve incombe à l'accusation. Le silence de la personne ne peut fonder à lui seul sa culpabilité. La personne poursuivie ne comparaît pas en tenue pénitentiaire, et elle ne fait l'objet de mesures de contrainte physique à l'audience que si sa dangerosité le justifie. V. Le suspect ou la personne poursuivie privé de liberté bénéficie de l'aide juridictionnelle provisoire dès le début de la garde à vue, sans examen préalable de ses ressources. VI. Les dérogations prévues aux II et III sont temporaires, motivées et susceptibles d'être contestées devant la juridiction saisie du fond ou devant la chambre de l'instruction.

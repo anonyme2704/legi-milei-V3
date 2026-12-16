@@ -1,6 +1,6 @@
-# Code civil minimal (V1.0 — 90 articles)
+# Code civil minimal (V2.0 — 92 articles)
 
-- **Remplace** : 2,897 articles (268,000 mots) → **90 articles (3,427 mots)** (`-96.89 %`).
+- **Remplace** : 2,897 articles (268,000 mots) → **92 articles (3,954 mots)** (`-96.82 %`).
 
 ## Livre I — Personnes, état civil & famille
 
@@ -22,7 +22,7 @@ Chacun a droit au respect de sa vie privée, de son intégrité corporelle et de
 ### Article 4 — Inviolabilité du corps humain et non-patrimonialité
 *Constitutionnel · Dignité humaine (CC 94-343 DC)*
 
-Le corps humain est inviolable. Il ne peut être porté atteinte à son intégrité qu'en cas de nécessité médicale avec le consentement libre et éclairé de l'intéressé. Le corps humain, ses éléments et ses produits ne peuvent faire l'objet d'un droit patrimonial.
+Le corps humain est inviolable. Il ne peut être porté atteinte à son intégrité qu'en cas de nécessité médicale avec le consentement libre et éclairé de l'intéressé. Le corps humain, ses éléments et ses produits ne peuvent faire l'objet d'un droit patrimonial. Toute convention portant sur la procréation ou la gestation pour le compte d'autrui, ou conférant une valeur patrimoniale au corps humain, à ses éléments ou à ses produits, est nulle de nullité absolue.
 
 ### Article 5 — Nationalité française
 *Souverain · Socle clair de la nationalité*
@@ -32,7 +32,7 @@ Est français l'enfant dont l'un des parents au moins est français. La national
 ### Article 6 — État civil numérique unique
 *Souverain · Modernisation de l'état civil*
 
-Les actes de naissance, de mariage et de décès sont établis et conservés dans un registre national numérique sécurisé accessible gratuitement en ligne par chaque citoyen pour ses propres actes. Les administrations ne peuvent réclamer d'extrait papier.
+Les actes de naissance, de mariage et de décès sont établis et conservés dans un registre national numérique sécurisé accessible gratuitement en ligne par chaque citoyen pour ses propres actes. Les administrations ne peuvent réclamer d'extrait papier. Une copie ou un extrait certifié, revêtu le cas échéant du formulaire multilingue prévu par le règlement (UE) 2016/1191, est délivré sur demande pour usage à l'étranger.
 
 ### Article 7 — Nom, prénom et domicile
 *Souverain · Liberté civile*
@@ -67,7 +67,7 @@ Deux personnes majeures peuvent conclure un PACS par enregistrement numérique s
 ### Article 13 — Divorce simplifié par consentement mutuel ou judiciaire
 *Souverain · Désengorgement familial*
 
-Le divorce par consentement mutuel s'opère par convention signée par les époux et leurs avocats, déposée au registre numérique des notaires. À défaut d'accord, le juge prononce le divorce pour altération définitive du lien conjugal après six mois de séparation ou pour faute grave.
+Le divorce par consentement mutuel s'opère par convention signée par les époux et leurs avocats, déposée au registre numérique des notaires. À défaut d'accord, le juge prononce le divorce pour altération définitive du lien conjugal après six mois de séparation ou pour faute grave. La voie conventionnelle est fermée lorsqu'un enfant mineur capable de discernement demande à être entendu par le juge, ou en cas de violences conjugales alléguées.
 
 ### Article 14 — Prestation compensatoire prévisible
 *Souverain · Fin de l'aléa judiciaire*
@@ -102,7 +102,7 @@ Les enfants doivent des aliments à leurs père et mère ou autres ascendants qu
 ### Article 20 — Reconnaissance européenne familiale (Règl. UE 2019/1111)
 *UE · Règl. (UE) 2019/1111 (Bruxelles II ter), art. 1er & 7*
 
-Conformément au règlement (UE) 2019/1111, les décisions rendues dans un État membre de l'Union européenne en matière matrimoniale et en matière de responsabilité parentale, y compris pour le retour rapide d'enfants illicitement déplacés, sont reconnues et exécutées de plein droit en France sans procédure d'exequatur.
+Conformément au règlement (UE) 2019/1111, les décisions rendues dans un État membre de l'Union européenne en matière matrimoniale et en matière de responsabilité parentale, y compris pour le retour rapide d'enfants illicitement déplacés, sont reconnues et exécutées en France sans procédure d'exequatur, sous réserve des motifs de refus prévus par ce règlement. Les régimes matrimoniaux et les effets patrimoniaux des partenariats enregistrés sont régis par les règlements (UE) 2016/1103 et 2016/1104.
 
 ### Article 21 — Majorité civile et émancipation
 *Souverain · Capacité juridique*
@@ -112,7 +112,7 @@ La majorité est fixée à dix-huit ans accomplis ; à cet âge, chacun est capa
 ### Article 22 — Primauté du mandat de protection future
 *Souverain · Liberté d'anticipation*
 
-Toute personne majeure peut désigner à l'avance, par mandat de protection future sous seing privé ou notarié enregistré en ligne, un ou plusieurs mandataires chargés de la représenter si elle ne peut plus pourvoir seule à ses intérêts. Ce mandat prévaut sur toute mesure judiciaire.
+Toute personne majeure peut désigner à l'avance, par mandat de protection future sous seing privé ou notarié enregistré en ligne, un ou plusieurs mandataires chargés de la représenter si elle ne peut plus pourvoir seule à ses intérêts. Ce mandat prévaut sur toute mesure judiciaire. Tout intéressé peut saisir le juge pour contester la mise en œuvre du mandat, son exécution ou l'aptitude du mandataire. Le juge peut le révoquer en cas d'abus ou d'insuffisance de protection.
 
 ### Article 23 — Habilitation familiale, curatelle et tutelle subsidiaires
 *Constitutionnel · Protection proportionnée des vulnérables*
@@ -122,7 +122,7 @@ Toute personne majeure peut désigner à l'avance, par mandat de protection futu
 ### Article 24 — Personnalité morale des associations et fondations
 *Constitutionnel · Liberté d'association (CC 71-44 DC)*
 
-Toute association ou fondation licite acquiert librement la pleine personnalité morale et la capacité patrimoniale par simple déclaration électronique, sans autorisation préalable de l'État.
+Toute association ou fondation licite acquiert librement la pleine personnalité morale et la capacité patrimoniale par simple déclaration électronique, sans autorisation préalable de l'État. Le tribunal judiciaire prononce, à la demande du ministère public ou de tout intéressé, la dissolution de la personne morale dont l'objet ou l'activité est illicite.
 
 ## Livre II — Biens, propriété privée & indivision
 
@@ -139,7 +139,7 @@ Les biens sont immeubles par nature ou destination, meubles corporels, créances
 ### Article 27 — Protection absolue contre l'occupation illicite (squat)
 *Constitutionnel · Art. 17 DDHC — Expulsion 48h*
 
-Toute occupation d'un immeuble bâti ou non bâti sans droit ni titre constitue une voie de fait. Sur justification de son titre de propriété ou de jouissance, le propriétaire obtient du préfet ou du juge en référé l'évacuation forcée dans un délai de quarante-huit heures, sans trêve hivernale applicable aux squatteurs.
+Constitue une voie de fait l'introduction et le maintien dans le domicile ou l'immeuble d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte. Sur justification de son titre, le propriétaire ou le titulaire du droit de jouissance obtient soit du préfet une mise en demeure de quitter les lieux sous vingt-quatre heures, suivie de l'évacuation forcée, cette décision pouvant faire l'objet d'un recours suspensif devant le juge administratif, qui statue sous quarante-huit heures ; soit du juge des référés, après débat contradictoire, l'expulsion sous quarante-huit heures. La trêve hivernale et les délais de grâce ne sont pas applicables. L'occupant entré dans les lieux en vertu d'un titre, même expiré ou résilié, relève de l'article 79.
 
 ### Article 28 — Accession et bornage
 *Souverain · Sécurité foncière*
@@ -184,12 +184,12 @@ Tout transfert de propriété immobilière ou constitution de droit réel est in
 ### Article 36 — Fiducie libérale ouverte aux particuliers
 *Souverain · Équivalent français moderne du trust*
 
-Toute personne physique ou morale peut transférer tout ou partie de ses biens, droits ou sûretés dans un patrimoine fiduciaire autonome géré par un fiduciaire agréé (avocat, notaire, établissement financier ou société de gestion) dans un but déterminé, y compris de gestion patrimoniale ou de transmission familiale.
+Toute personne physique ou morale peut transférer tout ou partie de ses biens, droits ou sûretés dans un patrimoine fiduciaire autonome géré par un fiduciaire agréé (avocat, notaire, établissement financier ou société de gestion) dans un but déterminé, y compris de gestion patrimoniale ou de transmission familiale. La fiducie est déclarée au registre des bénéficiaires effectifs et soumise aux obligations de lutte contre le blanchiment de capitaux et le financement du terrorisme du code monétaire et financier.
 
 ### Article 37 — Propriété publique et biens sans maître
 *Souverain · Articulation CG3P*
 
-Les biens des personnes publiques sont régis par le Code général de la propriété des personnes publiques minimal. Les biens sans maître reviennent à la commune ou à l'État après constatation publique et délai d'opposition d'un an.
+Les biens des personnes publiques sont régis par le code général de la propriété des personnes publiques. Les biens sans maître reviennent à la commune ou à l'État après constatation publique et délai d'opposition d'un an.
 
 ### Article 38 — Respect des animaux en tant qu'êtres sensibles
 *Souverain · Équilibre civil*
@@ -251,7 +251,7 @@ Les capitaux versés au bénéficiaire d'un contrat d'assurance-vie ou d'une fid
 ### Article 49 — Successions européennes et certificat successoral (Règl. UE 650/2012)
 *UE · Règl. (UE) n° 650/2012, art. 21, 22 & 62*
 
-Conformément au règlement (UE) n° 650/2012, la succession internationale est régie par la loi de l'État de la résidence habituelle du défunt au moment du décès, sauf choix exprès par le défunt de la loi de sa nationalité. Le certificat successoral européen produit directement ses effets en France sans formalité supplémentaire.
+Conformément au règlement (UE) n° 650/2012, la succession internationale est régie par la loi de l'État de la résidence habituelle du défunt au moment du décès, sauf choix de la loi de sa nationalité formulé dans les conditions de l'article 22 de ce règlement. Le certificat successoral européen produit directement ses effets en France sans formalité supplémentaire.
 
 ### Article 50 — Partage amiable rapide et règlement en six mois
 *Souverain · Accélération des successions*
@@ -313,7 +313,7 @@ La partie envers laquelle l'engagement n'a pas été exécuté peut suspendre so
 ### Article 61 — Clauses pénales et clauses limitatives respectées
 *Souverain · Respect de l'équilibre négocié*
 
-Les clauses fixant forfaitairement l'indemnité due en cas d'inexécution ou limitant la responsabilité contractuelle s'appliquent pleinement entre parties, hors dol ou faute lourde et sous réserve des règles impératives du Code de la consommation minimal.
+Les clauses fixant forfaitairement l'indemnité due en cas d'inexécution ou limitant la responsabilité contractuelle s'appliquent pleinement entre parties, hors dol ou faute lourde, et sauf si elles privent de sa substance l'obligation essentielle du débiteur. Elles sont soumises à l'article 91.
 
 ### Article 62 — Force majeure
 *Souverain · Définition stricte*
@@ -333,12 +333,12 @@ Celui qui réclame l'exécution d'une obligation doit la prouver. La preuve est 
 ### Article 65 — Contrats internationaux et liberté de choix (Règl. Rome I)
 *UE · Règl. (CE) n° 593/2008 (Rome I), art. 1er & 3*
 
-Conformément au règlement (CE) n° 593/2008 relatif à la loi applicable aux obligations contractuelles, le contrat international est régi par la loi choisie par les parties en vertu du principe de liberté de choix, sans autre limite que les lois de police impératives.
+Conformément au règlement (CE) n° 593/2008 relatif à la loi applicable aux obligations contractuelles, le contrat international est régi par la loi choisie par les parties en vertu du principe de liberté de choix, dans les limites prévues par ce règlement, notamment en faveur des consommateurs et des travailleurs et au titre des lois de police. Les obligations non contractuelles sont régies par le règlement (CE) n° 864/2007.
 
 ### Article 66 — Vente et transfert immédiat de propriété
 *Souverain · Simplicité de la vente*
 
-La vente est parfaite dès l'accord sur la chose et sur le prix ; la propriété est acquise de droit à l'acheteur sauf clause de réserve de propriété. Le vendeur garantit la délivrance conforme et l'absence de vices cachés connus ou non exclus par convention licite.
+La vente est parfaite dès l'accord sur la chose et sur le prix ; la propriété est acquise de droit à l'acheteur sauf clause de réserve de propriété. Le vendeur garantit la délivrance conforme et l'absence de vices cachés. Entre professionnels, cette garantie peut être exclue ou limitée par une clause licite, sauf vices connus du vendeur.
 
 ### Article 67 — Mandat, entreprise, prêt et dépôt
 *Souverain · Contrats spéciaux unifiés*
@@ -405,7 +405,7 @@ Le bailleur délivre un logement décent et sûr permettant une jouissance paisi
 ### Article 79 — Résiliation rapide en cas d'impayé de loyer
 *Souverain · Sécurisation des bailleurs*
 
-À défaut de paiement de deux termes de loyer après commandement resté infructueux pendant trente jours, la clause résolutoire acquiert plein effet. Le juge constate la résiliation en référé sous trente jours et ordonne la libération des lieux, avec indemnisation directe du propriétaire par l'État en cas de refus de concours de la force publique.
+À défaut de paiement de deux termes de loyer après commandement resté infructueux pendant trente jours, la clause résolutoire acquiert plein effet. Le juge statue en référé sous trente jours ; il peut, au vu de la situation de l'occupant de bonne foi, accorder un délai de grâce n'excédant pas trois mois. Le refus de concours de la force publique engage la responsabilité de l'État dans les conditions du droit commun.
 
 ### Article 80 — Cautionnement simplifié et proportionné
 *Souverain · Fin du formalisme manuscrit piégeux*
@@ -415,7 +415,7 @@ Le cautionnement est constaté par un écrit papier ou électronique exprimant c
 ### Article 81 — Sûretés mobilières unifiées (gage, nantissement, propriété-sûreté)
 *Souverain · Modernisation du crédit*
 
-Tout bien meuble corporel, créance, stock ou actif numérique peut être affecté en garantie d'une obligation par simple convention électronique inscrite au registre national unique des sûretés. La réalisation amiable ou par pacte commissoire s'opère librement à valeur d'expert ou de marché.
+Tout bien meuble corporel, créance, stock ou actif numérique peut être affecté en garantie d'une obligation par simple convention électronique inscrite au registre national unique des sûretés. La réalisation amiable ou par pacte commissoire s'opère librement à valeur d'expert ou de marché. Le pacte commissoire est sans effet lorsque le constituant est un consommateur.
 
 ### Article 82 — Hypothèque simplifiée et rechargeable
 *Souverain · Coût réduit du crédit immobilier*
@@ -430,7 +430,7 @@ Un registre national unique, interopérable et accessible en données ouvertes r
 ### Article 84 — Privilèges légaux limités
 *Souverain · Égalité des créanciers*
 
-Les privilèges généraux de l'État et des organismes sociaux ne priment plus les sûretés réelles régulièrement publiées antérieurement, afin de sécuriser le financement privé des ménages et des entreprises.
+Sous réserve des privilèges et garanties des créances salariales prévus par le code du travail et des règles des procédures collectives du code de commerce, les privilèges généraux de l'État et des organismes sociaux ne priment pas les sûretés réelles régulièrement publiées antérieurement.
 
 ### Article 85 — Droit international privé civil
 *Souverain · Clarté transfrontalière*
@@ -450,14 +450,28 @@ Les contrats conclus, les baux signés et les successions ouvertes antérieureme
 ### Article 88 — Open data de la jurisprudence civile
 *Souverain · Prévisibilité juridique*
 
-Toutes les décisions civiles définitives rendues par les juridictions judiciaires sont publiées gratuitement en données ouvertes pseudonymisées sous quinze jours afin de garantir l'accès égal au droit.
+Toutes les décisions civiles définitives rendues par les juridictions judiciaires sont publiées gratuitement en données ouvertes pseudonymisées dans des conditions prévenant tout risque de réidentification des personnes, conformément au règlement (UE) 2016/679, sous quinze jours afin de garantir l'accès égal au droit.
 
 ### Article 89 — Abrogation de l'ancien Code civil
 *Souverain · Abrogation intégrale (2 897 articles)*
 
-L'ancien Code civil, comprenant 2 897 articles, ainsi que les lois non codifiées sur l'encadrement des loyers et les baux civils contraires au présent code, sont abrogés à la date d'entrée en vigueur du présent code.
+L'ancien Code civil, comprenant 2 897 articles, ainsi que les lois non codifiées sur l'encadrement des loyers et les baux civils contraires au présent code, sont abrogés à la date d'entrée en vigueur du présent code. Les dispositions légales et réglementaires faisant référence aux articles abrogés s'entendent comme visant les articles correspondants du présent code, selon la table de concordance prévue à l'article 92.
 
 ### Article 90 — Entrée en vigueur et sobriété réglementaire
 *Souverain · Simplicité durable*
 
-Le présent code entre en vigueur six mois après sa promulgation. Ses modalités matérielles relatives aux registres numériques sont fixées par un décret en Conseil d'État unique ne pouvant excéder cinquante articles.
+Le présent code entre en vigueur six mois après sa promulgation. Les articles 6, 35, 47, 81, 82 et 83 entrent en vigueur à la date d'ouverture des registres numériques fixée par décret en Conseil d'État, et au plus tard vingt-quatre mois après la promulgation. Jusqu'à cette date, les registres existants demeurent applicables.
+
+## Livre IV — Contrats, obligations & responsabilité civile
+
+### Article 91 — Protection impérative du consommateur
+*UE · V2.0 Red/Blue Team*
+
+Les dispositions du présent code s'appliquent sans préjudice des règles impératives du code de la consommation. Ces règles transposent notamment les directives 93/13/CEE, 2011/83/UE, (UE) 2019/770, (UE) 2019/771 et (UE) 2024/2853 et portent sur les clauses abusives, relevées d'office par le juge, sur la garantie légale de conformité et sur la responsabilité du fait des produits défectueux. Aucune clause ne peut y déroger au détriment du consommateur.
+
+## Livre V — Baux libres, sûretés modernes & dispositions finales
+
+### Article 92 — Concordance et transition
+*Souverain · V2.0 Red/Blue Team*
+
+Une table de concordance entre les articles abrogés et ceux du présent code est annexée à la loi de promulgation et publiée en données ouvertes. Les baux en cours demeurent régis par la loi ancienne jusqu'à leur prochain renouvellement ou tacite reconduction.

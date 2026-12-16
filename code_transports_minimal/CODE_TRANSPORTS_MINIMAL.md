@@ -1,7 +1,7 @@
-# Code des transports minimal (V1.0 — 60 articles)
+# Code des transports minimal (V2.0 — 60 articles)
 
 > **Avant (LEGI)** : `9,178` articles · `1,050,370` mots  
-> **Après (Code minimal)** : **`60` articles** (`-99.35 %`) · **`2,565` mots** (`-99.76 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-99.31 %`) · **`3,556` mots** (`-99.66 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 14, 16, 17 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
@@ -15,7 +15,7 @@ La liberté d'aller et venir et la liberté d'entreprendre garantissent à chacu
 
 ### Article 2 — Abrogation des zones à faibles émissions (ZFE) obligatoires *(`Souplesse libérale`)*
 
-L'obligation légale imposant aux collectivités territoriales d'instaurer des zones à faibles émissions mobilité (ZFE-m) et les interdictions nationales automatiques de circulation fondées sur les vignettes Crit'Air sont abrogées. Le respect des valeurs limites européennes de qualité de l'air est assuré par des mesures proportionnées et non confiscatoires qui ne privent pas les ménages de l'usage de leur véhicule légalement immatriculé.
+L'obligation légale imposant aux collectivités territoriales d'instaurer des zones à faibles émissions mobilité (ZFE-m) et les interdictions nationales automatiques de circulation fondées sur les vignettes Crit'Air sont abrogées. Sans préjudice des mesures prises par le représentant de l'État et les autorités de police, notamment dans le cadre des plans de protection de l'atmosphère prévus par le code de l'environnement, pour assurer dans le délai le plus court possible le respect des valeurs limites fixées par le droit de l'Union européenne, ces mesures sont proportionnées, limitées dans le temps et dans l'espace, et privilégient les instruments qui ne privent pas les ménages de l'usage de leur véhicule légalement immatriculé.
 
 - **Base** : Art. 2 & 4 DDHC ; Fin de l'interdiction nationale automatique des véhicules Crit'Air
 
@@ -33,7 +33,7 @@ Tout monopole légal d'exploitation des réseaux de transport urbain, suburbain 
 
 ### Article 5 — Service minimum garanti en heures de pointe (conciliation constitutionnelle) *(`Constitution`)*
 
-Dans les services publics de transport terrestre et aérien de voyageurs, l'exercice du droit de grève est concilié avec la continuité du service public et la liberté d'aller et venir par une déclaration individuelle obligatoire de participation au moins quarante-huit heures à l'avance. L'opérateur organise un plan de transport adapté garantissant au minimum 50 % du trafic aux heures de pointe ; en cas d'insuffisance, des réquisitions strictement proportionnées aux postes indispensables à la sécurité et au service minimum peuvent être prononcées sous contrôle du juge des référés.
+Dans les services publics de transport terrestre et aérien de voyageurs, l'exercice du droit de grève est concilié avec la continuité du service public et la liberté d'aller et venir par une déclaration individuelle obligatoire de participation au moins quarante-huit heures à l'avance. L'opérateur organise un plan de transport adapté garantissant au minimum 50 % du trafic aux heures de pointe ; en cas d'insuffisance, des réquisitions strictement proportionnées aux postes indispensables à la sécurité et au service minimum peuvent être prononcées sous contrôle du juge des référés. Est passible d'une sanction disciplinaire, à l'exclusion de toute sanction pécuniaire, le salarié qui n'a pas informé son employeur de son intention de participer à la grève dans le délai prévu au premier alinéa.
 
 - **Base** : Principe constitutionnel de continuité du service public (CC 79-105 DC & 2007-556 DC) ; Préambule 1946
 
@@ -89,7 +89,7 @@ Conformément à la directive 2012/34/UE modifiée par la directive (UE) 2016/23
 
 ### Article 14 — Indépendance stricte du gestionnaire d'infrastructure *(`UE`)*
 
-Le gestionnaire de l'infrastructure ferroviaire est juridiquement et financièrement indépendant de toute entreprise ferroviaire exploitante. Ses fonctions essentielles — notamment la répartition des capacités (sillons) et la tarification de l'infrastructure — sont exercées en totale indépendance décisionnelle, toute subvention croisée ou partage d'informations confidentielles avec un opérateur historique étant strictement interdit.
+Le gestionnaire de l'infrastructure ferroviaire est juridiquement et financièrement indépendant de toute entreprise ferroviaire exploitante. Ses fonctions essentielles — notamment la répartition des capacités (sillons) et la tarification de l'infrastructure — sont exercées en totale indépendance décisionnelle, toute subvention croisée ou partage d'informations confidentielles avec un opérateur historique étant strictement interdit. Jusqu'à l'entrée en vigueur de la loi réorganisant le groupe public ferroviaire, SNCF Réseau demeure régi par ses dispositions constitutives, sous réserve du respect des garanties d'indépendance prévues aux articles 7 à 7 quinquies de la directive 2012/34/UE, dont l'Autorité de régulation des transports contrôle l'application.
 
 - **Base** : Art. 7 & 7 bis dir. 2012/34/UE modifiée par dir. (UE) 2016/2370
 
@@ -119,13 +119,13 @@ L'accès au réseau est subordonné à la détention d'un certificat de sécurit
 
 ### Article 19 — Mise en concurrence des TER et transfert du matériel roulant *(`UE + Souplesse`)*
 
-Lors de l'attribution concurrentielle d'un service régional ou national de transport ferroviaire, les matériels roulants financés par l'autorité organisatrice sont mis à disposition du nouvel exploitant dans des conditions transparentes et neutres, sans surcoût ni blocage de l'opérateur sortant.
+Lors de l'attribution concurrentielle d'un service régional ou national de transport ferroviaire, les matériels roulants financés par l'autorité organisatrice sont mis à disposition du nouvel exploitant dans des conditions transparentes et neutres, sans surcoût ni blocage de l'opérateur sortant. À la demande de l'autorité organisatrice, la propriété des matériels roulants et des pièces de rechange qu'elle a financés lui est transférée de plein droit, moyennant le versement à l'opérateur sortant de la valeur nette comptable de la part non financée par elle.
 
 - **Base** : Règlement (CE) n° 1370/2007 ; Art. 72 Const.
 
 ### Article 20 — Concession libre des petites lignes ferroviaires locales *(`Constitution + Souplesse`)*
 
-Les régions peuvent librement reprendre la gestion, concéder à un opérateur privé ou convertir en voie dédiée tout tronçon ferroviaire d'intérêt local afin de réduire les coûts d'entretien et d'adapter l'offre aux besoins réels des usagers.
+Les régions peuvent librement reprendre la gestion, concéder à un opérateur privé ou convertir en voie dédiée tout tronçon ferroviaire d'intérêt local afin de réduire les coûts d'entretien et d'adapter l'offre aux besoins réels des usagers. La conversion ou la cession d'une emprise est précédée de son déclassement dans les conditions du code général de la propriété des personnes publiques, après avis du gestionnaire de l'infrastructure. L'emprise demeure réservée à un usage de transport permettant son rétablissement ferroviaire.
 
 - **Base** : Art. 72 Constitution ; Ouverture à la gestion privée ou locale
 
@@ -169,7 +169,7 @@ Les tarifs des courses de transport particulier de personnes sont librement fix�
 
 ### Article 27 — Accompagnement patrimonial transitoire des licences de taxi acquises à titre onéreux *(`Constitution`)*
 
-Une loi de finances organise un mécanisme transitoire d'amortissement fiscal exceptionnel ou de compensation plafonnée au bénéfice des artisans taxis ayant acquis à titre onéreux une autorisation de stationnement avant la promulgation du présent code et ne l'ayant pas encore amortie.
+Les titulaires d'une autorisation de stationnement délivrée avant le 1er octobre 2014 et acquise à titre onéreux perçoivent une indemnité égale au prix d'acquisition, diminué d'un quinzième par année d'exploitation écoulée, dans la limite d'un plafond fixé par la loi de finances. L'article 25 n'entre en vigueur qu'après la promulgation de cette loi de finances.
 
 - **Base** : Art. 17 DDHC (sécurité patrimoniale)
 
@@ -217,7 +217,7 @@ La construction, l'exploitation et la tarification des infrastructures autorouti
 
 ### Article 35 — Circulation et déploiement des véhicules autonomes *(`UE + Souplesse`)*
 
-Tout véhicule à délégation de conduite homologué selon les normes techniques de l'Union européenne ou de la CEE-ONU peut circuler librement sur les voies ouvertes à la circulation publique, la responsabilité civile du fabricant ou de l'exploitant du système automatisé s'appliquant pendant l'activation du mode autonome.
+Tout véhicule à délégation de conduite homologué selon les normes techniques de l'Union européenne ou de la CEE-ONU peut circuler librement sur les voies ouvertes à la circulation publique, la responsabilité civile du fabricant ou de l'exploitant du système automatisé s'appliquant pendant l'activation du mode autonome. Ces dispositions s'appliquent sans préjudice de la loi n° 85-677 du 5 juillet 1985 et de l'obligation d'assurance prévue à l'article L. 211-1 du code des assurances. Les données des enregistreurs prévus par le règlement (UE) 2019/2144 sont communiquées sur demande aux organismes d'enquête et à l'autorité judiciaire.
 
 - **Base** : Règlement (UE) 2019/2144 ; Innovation mobilités
 
@@ -285,7 +285,7 @@ Les transports maritimes internationaux et le cabotage maritime sont libres pour
 
 ### Article 46 — Gestion autonome et ouverture du capital des ports et aéroports *(`Constitution + Souplesse`)*
 
-L'État et les collectivités territoriales peuvent librement concéder l'exploitation des terminaux portuaires et aéroports ou ouvrir le capital des sociétés gestionnaires selon le Code de la commande publique minimal, sans obligation de statut d'établissement public.
+L'État et les collectivités territoriales peuvent librement concéder l'exploitation des terminaux portuaires et aéroports ou ouvrir le capital des sociétés gestionnaires selon le Code de la commande publique minimal, sans obligation de statut d'établissement public. Le transfert au secteur privé de la majorité du capital d'une société dont l'exploitation présente le caractère d'un service public national ou d'un monopole de fait au sens du neuvième alinéa du Préambule de la Constitution de 1946 est exclu.
 
 - **Base** : Art. 72 Const. ; Gestion concurrentielle des infrastructures
 
@@ -323,13 +323,17 @@ Saisie d'un recours d'un opérateur sur l'accès à une infrastructure, la répa
 
 ### Article 52 — Sanctions proportionnées et dépénalisation des manquements formels *(`Constitution + Souplesse`)*
 
-Les manquements aux obligations d'accès non discriminatoire ou de transparence sont passibles d'une sanction administrative proportionnée plafonnée à 3 % du chiffre d'affaires national hors taxes après procédure contradictoire. Les délits pénaux sanctionnant des manquements purement administratifs ou déclaratifs (hors mise en danger de la vie d'autrui et sécurité des transports) sont abrogés.
+I. Les manquements aux obligations d'accès non discriminatoire ou de transparence sont passibles d'une sanction administrative proportionnée. Celle-ci est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, et portée à 5 % en cas de réitération. Elle est prononcée après procédure contradictoire.
+
+II. Le fait d'exercer l'activité mentionnée à l'article 25 sans enregistrement, ou au moyen d'un enregistrement obtenu par fraude, est puni d'un an d'emprisonnement et de 15 000 € d'amende.
+
+III. Les infractions pénales du code abrogé à l'article 59 sont abrogées, à l'exception de celles maintenues par le II de cet article.
 
 - **Base** : Art. 8 DDHC (nécessité et proportionnalité des peines)
 
 ### Article 53 — Consentement à l'impôt et fin des taxes affectées hors loi de finances *(`Constitution`)*
 
-Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, aucune taxe affectée sur les billets d'avion, le fret, les carburants ou la mobilité ne peut être instituée ou majorée hors d'une loi de finances. Les redevances d'infrastructures couvrent exclusivement les coûts réels du service rendu.
+Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, les impositions de toute nature affectées au secteur des transports sont établies par la loi dans les conditions de la loi organique relative aux lois de finances, et ne peuvent être instituées ou majorées hors d'une loi de finances. Les redevances d'infrastructures couvrent exclusivement les coûts du service rendu, sous réserve des majorations autorisées par le droit de l'Union européenne.
 
 - **Base** : Art. 14 DDHC ; Art. 34 Constitution
 
@@ -347,13 +351,13 @@ Tout différend commercial ou d'exécution contractuelle relatif aux transports 
 
 ### Article 56 — Clause de fermeture anti-inflation réglementaire *(`Souplesse libérale`)*
 
-Aucune disposition réglementaire ne peut rétablir un numerus clausus, une interdiction de ligne, une ZFE obligatoire, un tarif imposé ou une formalité non prévue par le présent code ou le droit de l'Union européenne.
+Sauf disposition législative expresse ou obligation résultant du droit de l'Union européenne, le pouvoir réglementaire ne peut instituer de numerus clausus, d'interdiction générale de ligne, de tarif imposé ou de formalité préalable à l'exercice d'une activité de transport. Ces dispositions s'appliquent sans préjudice des pouvoirs de police administrative.
 
 - **Base** : Sécurité juridique
 
 ### Article 57 — Non-rétroactivité et maintien des concessions et contrats en cours *(`Constitution`)*
 
-Les concessions autoroutières, aéroportuaires et portuaires, les contrats de service public de transport et les droits acquis des personnels en poste avant l'entrée en vigueur du présent code demeurent intégralement régis par leurs stipulations initiales jusqu'à leur terme.
+Les concessions et contrats de service public en cours demeurent régis par leurs stipulations initiales jusqu'à leur terme. Ils peuvent toutefois être modifiés dans les conditions du code de la commande publique et sont soumis aux dispositions d'ordre public du présent code et du droit de l'Union européenne. Les personnels en poste conservent les garanties définies au II de l'article 62.
 
 - **Base** : Art. 4, 16 & 17 DDHC (sécurité juridique)
 
@@ -365,12 +369,56 @@ Les commissions nationales et locales consultatives des transports, comités de 
 
 ### Article 59 — Abrogation intégrale du Code des transports antérieur (9 178 articles) *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 9 178 articles des parties législative et réglementaire du Code des transports en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+I. Le code des transports, dans ses parties législative et réglementaire, soit l'ensemble de ses 9 178 articles, est abrogé à la date d'entrée en vigueur du présent code, ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve du II et de l'article 63.
+
+II. Demeurent en vigueur jusqu'à l'entrée en vigueur de la loi qui les remplace :
+- 1° les dispositions instituant et organisant l'Autorité de régulation des transports, l'Établissement public de sécurité ferroviaire, la société SNCF et ses filiales, Voies navigables de France et Île-de-France Mobilités ;
+- 2° les dispositions relatives à la police des transports, notamment la répression de la fraude et les pouvoirs des agents assermentés, dont ceux de la SUGE et du GPSR ;
+- 3° les délits relatifs à la sécurité des transports, notamment l'alcoolémie des conducteurs de trains et la sûreté aéroportuaire ;
+- 4° les infractions pénales maintenues par le II de l'article 52.
 
 - **Base** : Abrogation des 9 178 articles du Code des transports en vigueur
 
 ### Article 60 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
 
-Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.
+Le présent code relève du domaine de la loi ordinaire. Sous réserve de l'article 27 et de l'article 63, il entre en vigueur le premier jour du septième mois suivant sa promulgation. Les contrats et concessions en cours sont régis par l'article 57. Les dispositions applicables outre-mer sont fixées par l'article 63.
 
 - **Base** : Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)
+
+### Article 61 — Autorités nationales désignées *(`UE`)*
+
+I. Pour l'application des actes de l'Union européenne mentionnés au présent code :
+- 1° l'Établissement public de sécurité ferroviaire est l'autorité nationale de sécurité au sens de la directive (UE) 2016/798 et l'autorité compétente au sens de la directive 2007/59/CE ;
+- 2° l'Autorité de régulation des transports est l'organisme de contrôle au sens de l'article 55 de la directive 2012/34/UE et l'autorité de supervision indépendante au sens de la directive 2009/12/CE ;
+- 3° le ministre chargé des transports délivre les licences d'entreprise ferroviaire et les autorisations d'exercer la profession de transporteur routier ;
+- 4° le Bureau d'enquêtes et d'analyses pour la sécurité de l'aviation civile, le Bureau d'enquêtes sur les accidents de transport terrestre et le Bureau d'enquêtes sur les événements de mer sont les organismes d'enquête au sens du règlement (UE) n° 996/2010, de la directive (UE) 2016/798 et de la directive 2009/18/CE. Ils bénéficient des garanties d'indépendance, d'accès aux preuves et de protection des enregistrements et déclarations prévues par ces actes. La communication d'éléments à l'autorité judiciaire n'intervient que dans les conditions qu'ils fixent.
+
+II. Un décret désigne les organismes chargés de l'application des règlements relatifs aux droits des passagers. Les manquements à ces règlements sont passibles d'une amende administrative de 7 500 € par manquement, portée à 15 000 € en cas de réitération dans un délai d'un an. L'amende est prononcée après procédure contradictoire et est susceptible d'un recours de pleine juridiction.
+
+III. Ces autorités disposent des pouvoirs d'enquête, d'accès aux documents et d'injonction que leur confèrent ces actes.
+
+- **Base** : V2.0 Red/Blue Team
+
+## Livre I — Liberté de circulation, mobilités et continuité
+
+### Article 62 — Transfert des personnels lors d'un changement d'exploitant *(`Souverain`)*
+
+I. En cas de changement d'exploitant d'un service public de transport de voyageurs, les contrats de travail des salariés affectés à titre principal à ce service sont transférés au nouvel exploitant. L'avis de mise en concurrence mentionne le nombre et les catégories des salariés concernés.
+
+II. Les salariés transférés conservent :
+- leur rémunération annuelle, qui ne peut être inférieure à celle des douze mois précédant le transfert ;
+- leur ancienneté ;
+- leur affiliation au régime spécial de retraite dont ils relevaient ;
+- la garantie d'emploi dont ils bénéficiaient.
+
+- **Base** : V2.0 Red/Blue Team
+
+## Livre V — Régulateur, fiscalité transparente et transition
+
+### Article 63 — Outre-mer et table de concordance des renvois *(`Constitutionnel`)*
+
+I. Les dispositions du code des transports applicables dans les collectivités mentionnées à l'article 74 de la Constitution et en Nouvelle-Calédonie demeurent en vigueur jusqu'à l'intervention des lois organiques et des dispositions statutaires prévues par la Constitution.
+
+II. Les renvois opérés par d'autres textes législatifs ou réglementaires aux articles du code abrogé à l'article 59 s'entendent comme faits aux dispositions correspondantes du présent code, selon une table de concordance annexée par décret.
+
+- **Base** : V2.0 Red/Blue Team

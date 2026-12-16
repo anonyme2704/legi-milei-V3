@@ -1,9 +1,9 @@
 # Audit Global Inter-Codes — 50 Codes Minimaux (100 % LEGI)
 
 - **Statut global** : **PASS** (`50/50` codes PASS · `0` lien inter-codes cassé · `6/6` preuves SymPy OK)
-- **Volume** : `159,121` → **`2,834` articles** (`-98.22 %`) · `20,344,687` → **`185,088` mots** (`-99.09 %`)
+- **Volume** : `159,121` → **`2,857` articles** (`-98.2 %`) · `20,344,687` → **`196,137` mots** (`-99.04 %`)
 - **Socle UE CELLAR** : `1,463/1,463` exigences vérifiées (`100 %`) · **`502`** tests unitaires PASS · **`264`** risques résiduels tracés
-- **Renvois inter-codes vérifiés** : `58` liens valides, `0` cassés.
+- **Renvois inter-codes vérifiés** : `55` liens valides, `0` cassés.
 
 ## Preuves formelles SymPy (0 €)
 
@@ -16,28 +16,28 @@
 
 ## Cohérence des grands principes transversaux
 
-- `open_data` : présent et harmonisé dans **117 articles** à travers le corpus.
-- `silence_accord_30j` : présent et harmonisé dans **12 articles** à travers le corpus.
+- `open_data` : présent et harmonisé dans **118 articles** à travers le corpus.
+- `silence_accord_30j` : présent et harmonisé dans **13 articles** à travers le corpus.
 - `non_retroactivite` : présent et harmonisé dans **40 articles** à travers le corpus.
-- `seuil_10000_euros` : présent et harmonisé dans **14 articles** à travers le corpus.
-- `majorite_18_ans` : présent et harmonisé dans **7 articles** à travers le corpus.
+- `seuil_10000_euros` : présent et harmonisé dans **15 articles** à travers le corpus.
+- `majorite_18_ans` : présent et harmonisé dans **8 articles** à travers le corpus.
 
 ## Top 15 des codes prioritaires pour l'enrichissement V2 (compression la plus forte)
 
 | Rang | Code | Avant → Après | Compression | Mots/art. | UE CELLAR | Score priorité V2 |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | Code de la santé publique minimal (V1.0 — 60 articles) | 13,551 → 60 | ×225.8 | 39.8 | 14/14 | 306.0 |
-| 2 | Code rural et de la pêche maritime minimal (V1.0 — 55 articles) | 9,736 → 55 | ×177.0 | 39.7 | 14/14 | 172.3 |
-| 3 | Code des transports minimal (V1.0 — 60 articles) | 9,178 → 60 | ×153.0 | 42.8 | 14/14 | 140.4 |
+| 1 | Code de la santé publique minimal (V2.0 — 60 articles) | 13,551 → 63 | ×215.1 | 60.7 | 14/14 | 291.5 |
+| 2 | Code rural et de la pêche maritime minimal (V2.0 — 55 articles) | 9,736 → 55 | ×177.0 | 58.9 | 14/14 | 172.3 |
+| 3 | Code des transports minimal (V2.0 — 60 articles) | 9,178 → 63 | ×145.7 | 56.4 | 14/14 | 133.7 |
 | 4 | Code du travail minimal (V4.0 — 106 articles) | 11,479 → 106 | ×108.3 | 135.9 | 238/238 | 124.3 |
-| 5 | Code de la sécurité sociale minimal (V1.0 — 60 articles) | 7,338 → 60 | ×122.3 | 42.3 | 14/14 | 89.7 |
-| 6 | Code de l'environnement minimal (V1.0 — 60 articles) | 7,232 → 60 | ×120.5 | 47.6 | 16/16 | 87.1 |
+| 5 | Code de la sécurité sociale minimal (V2.0 — 60 articles) | 7,338 → 62 | ×118.4 | 57.2 | 14/14 | 86.9 |
+| 6 | Code de l'environnement minimal (V2.0 — 60 articles) | 7,232 → 63 | ×114.8 | 61.4 | 16/16 | 83.0 |
 | 7 | Code général des collectivités territoriales minimal (V1.0 — 55 articles) | 6,547 → 55 | ×119.0 | 38.0 | 9/9 | 77.9 |
-| 8 | Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles) | 6,513 → 60 | ×108.5 | 59.0 | 15/15 | 70.7 |
+| 8 | Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles) | 6,513 → 62 | ×105.0 | 75.5 | 15/15 | 68.4 |
 | 9 | Code de l'éducation minimal (V1.0 — 55 articles) | 5,017 → 55 | ×91.2 | 37.9 | 9/9 | 45.8 |
 | 10 | Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V1.0 — 55 articles) | 4,995 → 55 | ×90.8 | 48.8 | 15/15 | 45.4 |
-| 11 | Code général des impôts & procédures fiscales minimal (V1.0 — 60 articles) | 5,176 → 60 | ×86.3 | 45.9 | 15/15 | 44.7 |
-| 12 | Code monétaire et financier minimal (V1.0 — 60 articles) | 5,171 → 60 | ×86.2 | 38.8 | 15/15 | 44.6 |
+| 11 | Code monétaire et financier minimal (V1.0 — 60 articles) | 5,171 → 60 | ×86.2 | 38.8 | 15/15 | 44.6 |
+| 12 | Code général des impôts & procédures fiscales minimal (V2.0 — 60 articles) | 5,176 → 63 | ×82.2 | 64.2 | 15/15 | 42.5 |
 | 13 | Code général de la fonction publique minimal (V1.0 — 50 articles) | 4,239 → 50 | ×84.8 | 40.3 | 12/12 | 35.9 |
 | 14 | Code de commerce minimal (V1.0) | 7,246 → 151 | ×48.0 | 462.4 | 655/655 | 34.8 |
 | 15 | Code de l'action sociale et des familles minimal | 3,660 → 55 | ×66.5 | 42.6 | 8/8 | 24.3 |

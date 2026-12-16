@@ -1,7 +1,7 @@
-# Code général des impôts et des procédures fiscales minimal (V1.0 — 60 articles)
+# Code général des impôts et des procédures fiscales minimal (V2.0 — 60 articles)
 
 > **Avant (LEGI — 6 codes/textes fiscaux)** : `5,176` articles (`CGI 2 030 + Annexes I–IV 2 331 + LPF 815`) · `1,135,691` mots  
-> **Après (Code minimal)** : **`60` articles** (`-98.84 %`) · **`2,755` mots** (`-99.76 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,043` mots** (`-99.64 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **loi de finances / loi ordinaire** (Art. 2, 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72-2 Const.)
 
@@ -9,13 +9,17 @@
 
 ### Article 1 — Légalité fiscale, consentement à l'impôt et clarté de la loi *(`Constitution`)*
 
-Conformément aux articles 13 et 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, seule la loi fixe l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures. Nul impôt, taxe affectée ou contribution parafiscale ne peut être perçu en dehors des impôts limitativement énumérés par le présent code et autorisés annuellement par la loi de finances.
+Conformément aux articles 13 et 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, seule la loi fixe l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures. Nul impôt, taxe affectée ou contribution parafiscale ne peut être perçu en dehors des impôts limitativement énumérés par le présent code et autorisés annuellement par la loi de finances. Sont seules maintenues, au titre des impositions de toutes natures non régies par le présent code, la contribution sociale généralisée et la contribution au remboursement de la dette sociale, dont l'assiette et les taux sont fixés par le code de la sécurité sociale et l'ordonnance n° 96-50 du 24 janvier 1996. Les prélèvements assis sur les revenus du patrimoine et de placement y sont régis exclusivement.
 
 - **Base** : Art. 13 & 14 DDHC ; Art. 34 Constitution
 
 ### Article 2 — Non-rétroactivité fiscale et bouclier anti-confiscatoire *(`Constitution`)*
 
-Toute création d'impôt, hausse de taux ou suppression d'avantage fiscal s'applique exclusivement aux revenus perçus et aux opérations réalisées postérieurement à la promulgation de la loi. Afin de garantir le caractère non confiscatoire de l'impôt au sens des articles 13 et 17 de la Déclaration des droits de l'homme et du citoyen, le montant cumulé des impôts directs sur le revenu dus par un foyer fiscal ne peut jamais excéder 50 % des revenus réels perçus au titre de l'année.
+I. — Une disposition fiscale plus rigoureuse ne s'applique pas aux revenus perçus ni aux opérations réalisées avant son entrée en vigueur, sauf motif impérieux d'intérêt général expressément énoncé par la loi.
+
+II. — Afin de garantir le caractère non confiscatoire de l'impôt au sens des articles 13 et 17 de la Déclaration des droits de l'homme et du citoyen, le total de l'impôt sur le revenu, de l'additionnel local de l'article 39 et des contributions mentionnées au dernier alinéa de l'article 1er, dus par un foyer au titre d'une année, ne peut excéder 50 % de ses revenus de cette année. Ces revenus s'entendent des revenus nets imposables, des produits soumis au prélèvement de l'article 5 et des revenus exonérés, réalisés ou encaissés, à l'exclusion des plus-values latentes.
+
+III. — L'excédent est restitué sur réclamation présentée avant le 31 décembre de la deuxième année suivant celle de la perception des revenus.
 
 - **Base** : Art. 13, 16 & 17 DDHC (CC 2012-662 DC)
 
@@ -107,7 +111,7 @@ Le déficit constaté au titre d'un exercice constitue une charge déductible sa
 
 ### Article 17 — Régime mère-filiale UE sans quote-part de frais et charges *(`UE + Souplesse`)*
 
-Conformément à la directive 2011/96/UE, les dividendes distribués par une filiale établie en France ou dans l'Union européenne à une société mère détenant au moins 10 % de son capital (ou 5 % en droit interne) sont exonérés à 100 % d'impôt sur les sociétés et de retenue à la source. La réintégration d'une quote-part forfaitaire de frais et charges de 5 % ou 1 % est abrogée.
+Conformément à la directive 2011/96/UE, les dividendes distribués par une filiale établie en France ou dans l'Union européenne à une société mère détenant au moins 10 % de son capital (ou 5 % en droit interne) sont exonérés à 100 % d'impôt sur les sociétés et de retenue à la source. La réintégration d'une quote-part forfaitaire de frais et charges de 5 % ou 1 % est abrogée. L'exonération ne s'applique pas aux dividendes déductibles chez la filiale, ni aux distributions réalisées dans le cadre d'un montage non authentique au sens de l'article 1er, paragraphes 2 et 3, de la directive 2011/96/UE.
 
 - **Base** : Art. 3 & 4 dir. 2011/96/UE (Mère-Filiale)
 
@@ -119,13 +123,17 @@ Les groupes de sociétés détenues directement ou indirectement à au moins 75 
 
 ### Article 19 — Limitation des intérêts nets au strict socle UE (ATAD) *(`UE`)*
 
-Conformément à l'article 4 de la directive (UE) 2016/1164, les surcoûts d'emprunt nets d'une société sont déductibles jusqu'au plus élevé des deux montants suivants : 30 % de son résultat avant intérêts, impôts, dépréciations et amortissements (EBITDA fiscal) ou 3 000 000 euros. Les entreprises autonomes qui ne font pas partie d'un groupe consolidé sont intégralement exemptées de cette limitation.
+Conformément à l'article 4 de la directive (UE) 2016/1164, les surcoûts d'emprunt nets d'une société sont déductibles jusqu'au plus élevé des deux montants suivants : 30 % de son résultat avant intérêts, impôts, dépréciations et amortissements (EBITDA fiscal) ou 3 000 000 euros. Les entreprises autonomes qui ne font pas partie d'un groupe consolidé sont intégralement exemptées de cette limitation. Sont exclus de la limitation les emprunts conclus avant le 17 juin 2016, pour leur montant et leur durée non modifiés.
 
 - **Base** : Art. 4 dir. (UE) 2016/1164 (ATAD)
 
 ### Article 20 — Clause anti-abus générale (GAAR) et dispositifs hybrides UE *(`UE`)*
 
-Conformément à l'article 6 de la directive (UE) 2016/1164, un montage non authentique mis en place dans le but principal d'obtenir un avantage fiscal contraire à l'objet de la loi n'est pas pris en compte pour le calcul de l'impôt sur les sociétés ; un montage ayant des motifs commerciaux valables reflétant la réalité économique est toujours opposable à l'administration. Les règles sur les sociétés étrangères contrôlées et les dispositifs hybrides s'appliquent au strict minimum de ladite directive.
+Conformément à l'article 6 de la directive (UE) 2016/1164, un montage ou une série de montages qui, ayant été mis en place pour obtenir, à titre d'objectif principal ou au titre d'un des objectifs principaux, un avantage fiscal allant à l'encontre de l'objet ou de la finalité de la loi fiscale, n'est pas authentique compte tenu de l'ensemble des faits et circonstances pertinents. Ce montage non authentique est écarté pour l'établissement de tout impôt.
+
+Un montage n'est pas authentique s'il n'est pas mis en place pour des motifs commerciaux valables qui reflètent la réalité économique.
+
+Les règles relatives aux sociétés étrangères contrôlées et aux dispositifs hybrides, y compris avec les États tiers, sont celles des directives (UE) 2016/1164 et 2017/952.
 
 - **Base** : Art. 6, 7 & 9 dir. (UE) 2016/1164 (ATAD)
 
@@ -137,7 +145,7 @@ Conformément à la directive (UE) 2022/2523, un impôt complémentaire garantis
 
 ### Article 22 — Intérêts et redevances intra-UE exonérés de retenue à la source *(`UE`)*
 
-Les paiements d'intérêts et de redevances effectués entre sociétés associées établies dans des États membres différents de l'Union européenne sont exonérés de toute retenue à la source conformément à la directive 2003/49/CE.
+Les paiements d'intérêts et de redevances effectués entre sociétés associées détenant directement au moins 25 % du capital, la société bénéficiaire étant le bénéficiaire effectif des paiements, établies dans des États membres différents de l'Union européenne sont exonérés de toute retenue à la source conformément à la directive 2003/49/CE.
 
 - **Base** : Dir. 2003/49/CE (Intérêts et redevances)
 
@@ -149,7 +157,7 @@ Les transactions entre entreprises liées sont valorisées selon le principe de 
 
 ### Article 24 — Transparence fiscale optionnelle des PME *(`Souplesse libérale`)*
 
-Les sociétés employant moins de cinquante salariés peuvent librement opter pour la transparence fiscale (imposition directe des associés à l'impôt sur le revenu) ou pour l'impôt sur les sociétés sans condition de durée restrictive.
+Les sociétés employant moins de cinquante salariés peuvent librement opter pour la transparence fiscale (imposition directe des associés à l'impôt sur le revenu) ou pour l'impôt sur les sociétés, l'option étant irrévocable pendant trois exercices.
 
 - **Base** : Liberté de choix IS / IR pour les petites sociétés
 
@@ -163,25 +171,34 @@ Sont soumises à la taxe sur la valeur ajoutée (TVA) les livraisons de biens et
 
 ### Article 26 — Structure simplifiée à deux taux de TVA (20 % et 5,5 %) *(`UE + Souplesse`)*
 
-Le taux normal de la TVA est fixé à 20 % (conformément au plancher minimal de 15 % de l'article 97 de la directive 2006/112/CE). Un taux réduit unique de 5,5 % s'applique exclusivement aux produits alimentaires de première nécessité, à l'eau, aux médicaments, aux livres et aux équipements pour personnes handicapées, les taux intermédiaires et super-réduits sectoriels étant supprimés pour éliminer tout contentieux de qualification.
+Le taux normal de la TVA est fixé à 20 % (conformément au plancher minimal de 15 % de l'article 97 de la directive 2006/112/CE). Un taux réduit unique de 5,5 % s'applique exclusivement aux produits alimentaires de première nécessité, à l'eau, aux médicaments, aux livres et aux équipements pour personnes handicapées, dans les limites des catégories de l'annexe III de la directive 2006/112/CE, les taux intermédiaires et super-réduits sectoriels étant supprimés pour éliminer tout contentieux de qualification.
 
 - **Base** : Art. 96 à 99 dir. 2006/112/CE ; Fin du labyrinthe des 4 taux
 
 ### Article 27 — Franchise en base PME relevée au plafond européen (85 000 €) *(`UE + Souplesse`)*
 
-Les petites entreprises et travailleurs indépendants dont le chiffre d'affaires annuel hors taxes n'excède pas 85 000 euros bénéficient de plein droit de la franchise en base de TVA (dispense de facturation et de déclaration de TVA), conformément au plafond européen de l'article 284 de la directive 2006/112/CE, tout en conservant la faculté d'opter pour le paiement de la TVA.
+Les petites entreprises et travailleurs indépendants dont le chiffre d'affaires annuel hors taxes n'excède pas 85 000 euros bénéficient de plein droit de la franchise en base de TVA (dispense de facturation et de déclaration de TVA), conformément au plafond européen de l'article 284 de la directive 2006/112/CE, tout en conservant la faculté d'opter pour le paiement de la TVA. Les factures portent la mention « TVA non applicable — franchise en base ». Le dépassement du seuil en cours d'année entraîne l'exigibilité dès l'opération qui le franchit. Les assujettis établis dans un autre État membre bénéficient de la franchise dans les conditions de la directive (UE) 2020/285, sous réserve d'un chiffre d'affaires dans l'Union n'excédant pas 100 000 euros.
 
 - **Base** : Art. 284 dir. 2006/112/CE modifiée par dir. (UE) 2020/285
 
 ### Article 28 — Droit à déduction intégrale et remboursement garanti en 30 jours *(`UE + Souplesse`)*
 
-Tout assujetti a le droit de déduire intégralement et immédiatement la TVA grevant les biens et services acquis pour les besoins de ses opérations taxées, conformément à l'article 168 de la directive 2006/112/CE. Tout crédit de TVA dont le remboursement est demandé est versé dans un délai maximal de trente jours, au-delà duquel des intérêts moratoires courent automatiquement au profit de l'entreprise.
+Tout assujetti a le droit de déduire intégralement et immédiatement la TVA grevant les biens et services acquis pour les besoins de ses opérations taxées, conformément à l'article 168 de la directive 2006/112/CE, sous réserve des règles de prorata et de régularisation de l'article 61. Tout crédit de TVA dont le remboursement est demandé est versé dans un délai maximal de trente jours, au-delà duquel des intérêts moratoires courent automatiquement au profit de l'entreprise. Ce délai est suspendu, sur décision motivée notifiée, pendant un contrôle de la réalité du crédit qui ne peut excéder soixante jours.
 
 - **Base** : Art. 167, 168 & 183 dir. 2006/112/CE
 
 ### Article 29 — Exonérations harmonisées de l'Union européenne *(`UE`)*
 
-Sont exonérés de TVA, conformément aux articles 132, 135 et 146 de la directive 2006/112/CE : les prestations médicales et paramédicales, l'enseignement, les opérations d'assurance et de réassurance, les opérations financières et bancaires, la location d'immeubles à usage d'habitation, ainsi que les livraisons intracommunautaires et les exportations hors de l'Union européenne.
+I. — Sont exonérés de TVA, dans les conditions et limites prévues par le titre IX, chapitre 2 et chapitre 3, de la directive 2006/112/CE (exonérations en faveur de certaines activités d'intérêt général et exonérations d'autres activités) :
+- les soins dispensés par les professions médicales et paramédicales réglementées ;
+- l'enseignement scolaire, universitaire et la formation professionnelle dispensés par des organismes de droit public ou des organismes reconnus ;
+- les opérations d'assurance et de réassurance ;
+- les opérations bancaires et financières énumérées par la directive au titre des exonérations d'autres activités, paragraphe 1, points b) à g) ;
+- la location d'immeubles d'habitation, à l'exclusion des prestations d'hébergement hôtelier ou para-hôtelier.
+
+II. — Les assujettis peuvent opter pour la taxation de la location d'immeubles professionnels, en application des dispositions de la directive relatives au droit d'option.
+
+III. — Sont exonérées les livraisons intracommunautaires, au sens des dispositions de la directive relatives aux exonérations des livraisons de biens expédiés ou transportés hors de l'État membre, et les exportations hors de l'Union, au sens des dispositions de la directive relatives aux exonérations à l'exportation.
 
 - **Base** : Art. 132, 135 & 146 dir. 2006/112/CE
 
@@ -243,7 +260,11 @@ La taxe foncière sur les propriétés bâties et non bâties est assise sur une
 
 ### Article 39 — Additionnel local optionnel plafonné et suppression de la CFE *(`Constitution + Souplesse`)*
 
-La cotisation foncière des entreprises (CFE), la taxe sur les bureaux et la taxe d'aménagement sont abrogées. En contrepartie, les collectivités peuvent voter un additionnel local optionnel plafonné entre 0 % et 3 % sur le revenu imposable de leurs résidents ou les bénéfices localisés, créant une saine concurrence fiscale locale au profit des contribuables.
+La cotisation foncière des entreprises (CFE), la taxe sur les bureaux et la taxe d'aménagement sont abrogées. En contrepartie, chaque commune ou établissement public de coopération intercommunale peut voter un taux additionnel compris entre 0 % et 3 %, applicable :
+- au revenu imposable, défini à l'article 3, des personnes domiciliées sur son territoire au 1er janvier ;
+- au bénéfice imposable à l'impôt sur les sociétés, réparti entre les collectivités au prorata des valeurs locatives des établissements de l'entreprise.
+
+Le produit est recouvré par l'État et reversé mensuellement. Il en résulte une saine concurrence fiscale locale au profit des contribuables.
 
 - **Base** : Art. 72-2 Const. ; Abrogation CFE et surcouches économiques locales
 
@@ -293,13 +314,21 @@ Toute recette fiscale est versée au budget général de l'État ou aux budgets 
 
 ### Article 47 — Présomption de bonne foi et droit à l'erreur *(`Constitution + Souplesse`)*
 
-Le contribuable est présumé de bonne foi. Toute première erreur déclarative commise de bonne foi et régularisée spontanément ou dans les trente jours d'une demande n'entraîne aucune pénalité ni majoration, et les intérêts de retard sont réduits de moitié.
+Le contribuable est présumé de bonne foi. Toute première erreur déclarative afférente à un même impôt au cours des trois dernières années, commise de bonne foi et régularisée spontanément ou dans les trente jours d'une demande, n'entraîne aucune pénalité ni majoration, et les intérêts de retard sont réduits de moitié. Est de bonne foi l'erreur qui ne procède ni d'un manquement délibéré ni de manœuvres frauduleuses.
 
 - **Base** : Art. 16 DDHC ; Relation de confiance contribuable / administration
 
 ### Article 48 — Rescrit fiscal opposable en trente jours (silence vaut accord) *(`Souplesse libérale`)*
 
-Tout contribuable peut interroger l'administration fiscale par voie électronique sur l'application d'une règle fiscale à sa situation précise. L'administration répond dans un délai maximal de trente jours ; à défaut de réponse dans ce délai, l'interprétation exposée de bonne foi par le contribuable est réputée approuvée et pleinement opposable à l'administration, qui ne peut procéder à aucun rehaussement ultérieur.
+Tout contribuable peut interroger l'administration fiscale par voie électronique sur l'application d'une règle fiscale à sa situation précise. L'administration répond dans un délai maximal de trente jours ; à défaut de réponse dans ce délai à une demande complète et sincère, l'interprétation exposée est réputée approuvée et opposable à l'administration pour les seuls faits décrits.
+
+Cette garantie cesse :
+- en cas de présentation inexacte ou incomplète des faits ;
+- en cas de montage relevant de l'article 20 ;
+- en cas de modification de la loi ou du droit de l'Union, pour l'avenir ;
+- lorsque l'interprétation est contraire au droit de l'Union.
+
+L'administration peut rapporter l'accord tacite pour l'avenir par décision motivée.
 
 - **Base** : Sécurité juridique maximale pour les entreprises et particuliers
 
@@ -312,6 +341,10 @@ Le contribuable peut toujours opposer à l'administration la doctrine fiscale pu
 ### Article 50 — Prescription fiscale unifiée à trois ans *(`Souplesse libérale`)*
 
 Le droit de reprise de l'administration fiscale s'exerce jusqu'à la fin de la troisième année suivant celle au titre de laquelle l'imposition est due, sauf en cas d'activité occulte ou de fraude pénale caractérisée où le délai est porté à six ans.
+
+La prescription est interrompue par la proposition de rectification, la déclaration ou la notification d'un procès-verbal, et suspendue pendant la durée d'une procédure d'assistance administrative internationale ou d'une procédure pénale.
+
+Le délai de six ans s'applique en cas d'activité occulte ou lorsque l'administration a déposé plainte pour fraude fiscale.
 
 - **Base** : Fin des délais de reprise dérogatoires jusqu'à 10 ans
 
@@ -341,13 +374,17 @@ L'administration fiscale assure l'échange d'informations et la coopération adm
 
 ### Article 55 — Sanctions fiscales proportionnées et fin du cumul disproportionné *(`Constitution`)*
 
-Tout retard de paiement non excusé donne lieu à un intérêt de retard égal au taux légal et à une majoration de 10 %. La majoration de 40 % ne s'applique qu'en cas de manquement délibéré prouvé par l'administration, et de 80 % uniquement pour manœuvres frauduleuses caractérisées. Le cumul des sanctions fiscales et pénales ne peut jamais excéder le maximum légal le plus élevé.
+Tout retard de paiement non excusé donne lieu à un intérêt de retard égal au taux légal et à une majoration de 10 %. La majoration de 40 % ne s'applique qu'en cas de manquement délibéré prouvé par l'administration, et de 80 % uniquement pour manœuvres frauduleuses caractérisées. Le cumul des sanctions fiscales et pénales ne peut jamais excéder le maximum légal le plus élevé. Est délibéré le manquement commis sciemment, la preuve incombant à l'administration. Une même personne ne peut être poursuivie pénalement pour des faits ayant donné lieu à majoration de 40 % ou de 80 % que si ces faits présentent une particulière gravité, appréciée selon le montant éludé, la nature des agissements ou les circonstances. Les défauts et retards déclaratifs sont sanctionnés conformément à l'article 62.
 
 - **Base** : Art. 8 DDHC (proportionnalité des peines)
 
 ### Article 56 — Unification du juge de l'impôt et délai de jugement *(`Constitution`)*
 
-Le contribuable dispose d'un recours juridictionnel effectif contre toute décision de rejet de réclamation ou de sanction fiscale ; les frais d'avocat et d'expertise du contribuable ayant obtenu gain de cause sont intégralement remboursés par l'État.
+Le contentieux des impôts directs et des taxes sur le chiffre d'affaires relève de la juridiction administrative. Celui des droits d'enregistrement, de la taxe de publicité foncière et des accises relève de la juridiction judiciaire.
+
+Le contribuable dispose d'un recours effectif contre toute décision de rejet de réclamation ou de sanction.
+
+Le contribuable ayant obtenu gain de cause se voit allouer, en application de l'article L. 761-1 du code de justice administrative ou de l'article 700 du code de procédure civile, une somme couvrant ses frais exposés dans la limite d'un barème fixé par décret en Conseil d'État.
 
 - **Base** : Art. 16 DDHC
 
@@ -365,12 +402,57 @@ Les rescrits, agréments, déficits reportables et engagements pluriannuels vala
 
 ### Article 59 — Abrogation intégrale du CGI, de ses 4 Annexes et du LPF (5 176 articles) *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 5 176 articles du Code général des impôts (2 030 articles), de ses annexes I à IV (2 331 articles) et du Livre des procédures fiscales (815 articles), ainsi que toutes dispositions réglementaires contraires.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 5 176 articles du Code général des impôts (2 030 articles), de ses annexes I à IV (2 331 articles) et du Livre des procédures fiscales (815 articles), ainsi que toutes dispositions réglementaires contraires, sous réserve de l'article 63.
 
 - **Base** : Abrogation CGI (2 030) + Annexes I-IV (2 331) + LPF (815) = 5 176 articles
 
 ### Article 60 — Entrée en vigueur en loi de finances *(`Codification`)*
 
-Le présent code relève intégralement du domaine de la loi ordinaire et des lois de finances et entre en vigueur au 1er janvier suivant sa promulgation.
+Le présent code relève intégralement du domaine de la loi ordinaire et des lois de finances et entre en vigueur au 1er janvier de la deuxième année suivant sa promulgation.
 
 - **Base** : Art. 34 Constitution (adoption par loi de finances sans révision constitutionnelle)
+
+## Livre III — TVA au strict plancher européen
+
+### Article 61 — Déduction partielle, régularisations et régimes spéciaux de TVA *(`UE`)*
+
+I. — L'assujetti réalisant des opérations ouvrant droit et n'ouvrant pas droit à déduction déduit la taxe selon un prorata annuel, conformément aux dispositions de la directive 2006/112/CE relatives au prorata de déduction.
+
+II. — Les déductions afférentes aux biens d'investissement sont régularisées sur cinq ans, et sur vingt ans pour les immeubles, en cas de modification de l'utilisation, conformément aux dispositions de la directive relatives à la régularisation des déductions.
+
+III. — Sont soumises à la TVA les livraisons de terrains à bâtir et d'immeubles neufs de moins de cinq ans, conformément aux dispositions de la directive 2006/112/CE relatives aux exonérations des livraisons de bâtiments et de terrains et à la définition du bâtiment neuf.
+
+IV. — S'appliquent, dans les conditions de la directive, les régimes particuliers :
+- des agences de voyages (régime particulier prévu par le titre XII, chapitre 3, de la directive) ;
+- des producteurs agricoles forfaitaires (régime commun forfaitaire prévu par le titre XII, chapitre 2, de la directive) ;
+- de l'or d'investissement (régime particulier prévu par le titre XII, chapitre 4, de la directive).
+
+- **Base** : V2.0 Red/Blue Team
+
+## Livre V — Procédures fiscales, garanties du contribuable et transition
+
+### Article 62 — Sanctions des obligations déclaratives *(`Souverain`)*
+
+Le défaut ou retard de déclaration entraîne une majoration de 10 %, portée à 40 % après une mise en demeure restée sans effet pendant trente jours.
+
+Le refus de communication de documents en cours de contrôle est sanctionné d'une amende de 5 000 euros par exercice contrôlé.
+
+L'omission d'une déclaration exigée par la directive 2011/16/UE est sanctionnée d'une amende de 5 000 euros par manquement, plafonnée à 100 000 euros par an.
+
+- **Base** : V2.0 Red/Blue Team
+
+### Article 63 — Maintien transitoire et continuité *(`Souverain`)*
+
+I. — Demeurent applicables, jusqu'à l'entrée en vigueur d'une loi les remplaçant et au plus tard jusqu'au 31 décembre de la troisième année suivant celle de l'entrée en vigueur du présent code, dans leur rédaction antérieure et en tant qu'ils ne sont pas contraires au présent code, les dispositions du code général des impôts et du livre des procédures fiscales relatives :
+1° aux modalités d'exigibilité, de déclaration et de recouvrement de la TVA, aux taux applicables dans les collectivités régies par les articles 73 et 74 de la Constitution et à la fiscalité de ces collectivités ;
+2° au recouvrement, aux privilèges du Trésor et à la prescription de l'action en recouvrement ;
+3° aux retenues à la source sur les revenus des non-résidents ;
+4° à l'assurance-vie, aux organismes de placement collectif et aux revenus fonciers ;
+5° à la transposition des directives (UE) 2016/1164, 2017/952 et 2022/2523 ;
+6° à la facturation électronique.
+
+II. — Les procédures de contrôle, de recouvrement et les instances contentieuses en cours se poursuivent selon les règles applicables à la date de leur engagement. Les créances nées avant l'entrée en vigueur restent dues.
+
+III. — Les renvois opérés par d'autres codes à des dispositions abrogées s'entendent des dispositions correspondantes du présent code, selon une table de concordance publiée par décret dans les trois mois de la promulgation.
+
+- **Base** : V2.0 Red/Blue Team

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de la sécurité sociale minimal (V1.0 — 60 articles) ».
+Compilateur du « Code de la sécurité sociale minimal (V2.0 — 60 articles) ».
 Remplace les 7 338 articles (1 167 435 mots) du Code de la sécurité sociale en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 14 exigences UE dans les
 5 actes CELLAR téléchargés, blindage Préambule 1946 (loi ordinaire/LFSS) et 12 tests exécutables.
@@ -81,7 +81,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
 
 
 def main() -> int:
-    n_expected = 60
+    n_expected = 62
     nums = [a["num"] for a in ARTICLES]
     assert nums == list(range(1, n_expected + 1)), f"Attendu 1..{n_expected}, obtenu {len(nums)}"
     amap = {a["num"]: a["texte"] for a in ARTICLES}
@@ -132,7 +132,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code de la sécurité sociale minimal (V1.0 — 60 articles)",
+        "title": "Code de la sécurité sociale minimal (V2.0 — 60 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -168,7 +168,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code de la sécurité sociale minimal (V1.0 — 60 articles)",
+        "# Code de la sécurité sociale minimal (V2.0 — 60 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",

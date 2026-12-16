@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles) ».
+Compilateur du « Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles) ».
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
 9 actes CELLAR téléchargés, et 10 tests exécutables. 100 % local, 0 €.
 """
@@ -77,7 +77,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
 
 def main() -> int:
     nums = [a["num"] for a in ARTICLES]
-    assert nums == list(range(1, 61)), f"Numérotation attendue 1..60, obtenu {len(nums)}"
+    assert nums == list(range(1, 63)), f"Numérotation attendue 1..62, obtenu {len(nums)}"
     amap = {a["num"]: a["texte"] for a in ARTICLES}
 
     broken = []
@@ -125,7 +125,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)",
+        "title": "Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -161,7 +161,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)",
+        "# Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
         "",
         f"> **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `{old_arts:,}` articles · `{old_words:,}` mots · `413` autorisations préalables  ",
         f"> **Après (Code minimal)** : **`60` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",

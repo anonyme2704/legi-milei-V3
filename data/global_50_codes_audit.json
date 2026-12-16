@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-16 12:28",
+  "generated_at": "2026-12-16 13:07",
   "global_status": "PASS",
   "codes_count": 50,
   "totals": {
     "old_articles": 159121,
-    "new_articles": 2834,
-    "reduction_pct": 98.22,
+    "new_articles": 2857,
+    "reduction_pct": 98.2,
     "old_words": 20344687,
-    "new_words": 185088,
-    "words_reduction_pct": 99.09,
+    "new_words": 196137,
+    "words_reduction_pct": 99.04,
     "eu_ok": 1463,
     "eu_tot": 1463,
     "tests_passed": 502,
     "residual_risks": 264
   },
   "failed_codes": [],
-  "cross_code_edges_count": 58,
+  "cross_code_edges_count": 55,
   "broken_cross_code_edges": [],
   "cross_code_edges": [
     {
@@ -88,18 +88,6 @@
       "from": "code_cgfp_minimal",
       "art": 43,
       "to": "code_travail_minimal",
-      "valid": true
-    },
-    {
-      "from": "code_civil_minimal",
-      "art": 37,
-      "to": "code_cg3p_minimal",
-      "valid": true
-    },
-    {
-      "from": "code_civil_minimal",
-      "art": 61,
-      "to": "code_conso_minimal",
       "valid": true
     },
     {
@@ -296,6 +284,12 @@
     },
     {
       "from": "code_proc_pen_minimal",
+      "art": 27,
+      "to": "code_penal_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_proc_pen_minimal",
       "art": 78,
       "to": "code_penal_minimal",
       "valid": true
@@ -326,20 +320,8 @@
     },
     {
       "from": "code_rural_minimal",
-      "art": 20,
-      "to": "code_environnement_minimal",
-      "valid": true
-    },
-    {
-      "from": "code_rural_minimal",
       "art": 21,
       "to": "code_travail_minimal",
-      "valid": true
-    },
-    {
-      "from": "code_sante_minimal",
-      "art": 9,
-      "to": "code_secu_minimal",
       "valid": true
     },
     {
@@ -368,11 +350,11 @@
     }
   ],
   "shared_thresholds_counts": {
-    "open_data": 117,
-    "silence_accord_30j": 12,
+    "open_data": 118,
+    "silence_accord_30j": 13,
     "non_retroactivite": 40,
-    "seuil_10000_euros": 14,
-    "majorite_18_ans": 7
+    "seuil_10000_euros": 15,
+    "majorite_18_ans": 8
   },
   "sympy_formal_proofs": [
     {
@@ -409,26 +391,26 @@
   "top_15_v2_enrichment_priorities": [
     {
       "slug": "code_sante_minimal",
-      "title": "Code de la santé publique minimal (V1.0 — 60 articles)",
+      "title": "Code de la santé publique minimal (V2.0 — 60 articles)",
       "old_articles": 13551,
-      "new_articles": 60,
-      "compression_x": 225.8,
-      "new_words": 2386,
-      "avg_words_per_art": 39.8,
+      "new_articles": 63,
+      "compression_x": 215.1,
+      "new_words": 3827,
+      "avg_words_per_art": 60.7,
       "eu_ok": 14,
       "eu_tot": 14,
       "risks": 5,
       "status": "PASS",
-      "v2_priority_score": 306.0
+      "v2_priority_score": 291.5
     },
     {
       "slug": "code_rural_minimal",
-      "title": "Code rural et de la pêche maritime minimal (V1.0 — 55 articles)",
+      "title": "Code rural et de la pêche maritime minimal (V2.0 — 55 articles)",
       "old_articles": 9736,
       "new_articles": 55,
       "compression_x": 177.0,
-      "new_words": 2186,
-      "avg_words_per_art": 39.7,
+      "new_words": 3237,
+      "avg_words_per_art": 58.9,
       "eu_ok": 14,
       "eu_tot": 14,
       "risks": 5,
@@ -437,17 +419,17 @@
     },
     {
       "slug": "code_transports_minimal",
-      "title": "Code des transports minimal (V1.0 — 60 articles)",
+      "title": "Code des transports minimal (V2.0 — 60 articles)",
       "old_articles": 9178,
-      "new_articles": 60,
-      "compression_x": 153.0,
-      "new_words": 2565,
-      "avg_words_per_art": 42.8,
+      "new_articles": 63,
+      "compression_x": 145.7,
+      "new_words": 3556,
+      "avg_words_per_art": 56.4,
       "eu_ok": 14,
       "eu_tot": 14,
       "risks": 5,
       "status": "PASS",
-      "v2_priority_score": 140.4
+      "v2_priority_score": 133.7
     },
     {
       "slug": "code_travail_minimal",
@@ -465,31 +447,31 @@
     },
     {
       "slug": "code_secu_minimal",
-      "title": "Code de la sécurité sociale minimal (V1.0 — 60 articles)",
+      "title": "Code de la sécurité sociale minimal (V2.0 — 60 articles)",
       "old_articles": 7338,
-      "new_articles": 60,
-      "compression_x": 122.3,
-      "new_words": 2538,
-      "avg_words_per_art": 42.3,
+      "new_articles": 62,
+      "compression_x": 118.4,
+      "new_words": 3547,
+      "avg_words_per_art": 57.2,
       "eu_ok": 14,
       "eu_tot": 14,
       "risks": 5,
       "status": "PASS",
-      "v2_priority_score": 89.7
+      "v2_priority_score": 86.9
     },
     {
       "slug": "code_environnement_minimal",
-      "title": "Code de l'environnement minimal (V1.0 — 60 articles)",
+      "title": "Code de l'environnement minimal (V2.0 — 60 articles)",
       "old_articles": 7232,
-      "new_articles": 60,
-      "compression_x": 120.5,
-      "new_words": 2858,
-      "avg_words_per_art": 47.6,
+      "new_articles": 63,
+      "compression_x": 114.8,
+      "new_words": 3867,
+      "avg_words_per_art": 61.4,
       "eu_ok": 16,
       "eu_tot": 16,
       "risks": 5,
       "status": "PASS",
-      "v2_priority_score": 87.1
+      "v2_priority_score": 83.0
     },
     {
       "slug": "code_cgct_minimal",
@@ -507,17 +489,17 @@
     },
     {
       "slug": "code_urba_construction_minimal",
-      "title": "Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)",
+      "title": "Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
       "old_articles": 6513,
-      "new_articles": 60,
-      "compression_x": 108.5,
-      "new_words": 3537,
-      "avg_words_per_art": 59.0,
+      "new_articles": 62,
+      "compression_x": 105.0,
+      "new_words": 4681,
+      "avg_words_per_art": 75.5,
       "eu_ok": 15,
       "eu_tot": 15,
       "risks": 6,
       "status": "PASS",
-      "v2_priority_score": 70.7
+      "v2_priority_score": 68.4
     },
     {
       "slug": "code_education_minimal",
@@ -548,20 +530,6 @@
       "v2_priority_score": 45.4
     },
     {
-      "slug": "code_cgi_minimal",
-      "title": "Code général des impôts & procédures fiscales minimal (V1.0 — 60 articles)",
-      "old_articles": 5176,
-      "new_articles": 60,
-      "compression_x": 86.3,
-      "new_words": 2755,
-      "avg_words_per_art": 45.9,
-      "eu_ok": 15,
-      "eu_tot": 15,
-      "risks": 5,
-      "status": "PASS",
-      "v2_priority_score": 44.7
-    },
-    {
       "slug": "code_comofi_minimal",
       "title": "Code monétaire et financier minimal (V1.0 — 60 articles)",
       "old_articles": 5171,
@@ -574,6 +542,20 @@
       "risks": 5,
       "status": "PASS",
       "v2_priority_score": 44.6
+    },
+    {
+      "slug": "code_cgi_minimal",
+      "title": "Code général des impôts & procédures fiscales minimal (V2.0 — 60 articles)",
+      "old_articles": 5176,
+      "new_articles": 63,
+      "compression_x": 82.2,
+      "new_words": 4043,
+      "avg_words_per_art": 64.2,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 42.5
     },
     {
       "slug": "code_cgfp_minimal",
@@ -719,17 +701,17 @@
     },
     {
       "slug": "code_cgi_minimal",
-      "title": "Code général des impôts & procédures fiscales minimal (V1.0 — 60 articles)",
+      "title": "Code général des impôts & procédures fiscales minimal (V2.0 — 60 articles)",
       "old_articles": 5176,
-      "new_articles": 60,
-      "compression_x": 86.3,
-      "new_words": 2755,
-      "avg_words_per_art": 45.9,
+      "new_articles": 63,
+      "compression_x": 82.2,
+      "new_words": 4043,
+      "avg_words_per_art": 64.2,
       "eu_ok": 15,
       "eu_tot": 15,
       "risks": 5,
       "status": "PASS",
-      "v2_priority_score": 44.7
+      "v2_priority_score": 42.5
     },
     {
       "slug": "code_cibs_minimal",
@@ -749,15 +731,15 @@
       "slug": "code_civil_minimal",
       "title": "Code civil minimal",
       "old_articles": 2897,
-      "new_articles": 90,
-      "compression_x": 32.2,
-      "new_words": 3427,
-      "avg_words_per_art": 38.1,
+      "new_articles": 92,
+      "compression_x": 31.5,
+      "new_words": 3954,
+      "avg_words_per_art": 43.0,
       "eu_ok": 6,
       "eu_tot": 6,
       "risks": 3,
       "status": "PASS",
-      "v2_priority_score": 9.3
+      "v2_priority_score": 9.1
     },
     {
       "slug": "code_cja_minimal",
@@ -999,17 +981,17 @@
     },
     {
       "slug": "code_environnement_minimal",
-      "title": "Code de l'environnement minimal (V1.0 — 60 articles)",
+      "title": "Code de l'environnement minimal (V2.0 — 60 articles)",
       "old_articles": 7232,
-      "new_articles": 60,
-      "compression_x": 120.5,
-      "new_words": 2858,
-      "avg_words_per_art": 47.6,
+      "new_articles": 63,
+      "compression_x": 114.8,
+      "new_words": 3867,
+      "avg_words_per_art": 61.4,
       "eu_ok": 16,
       "eu_tot": 16,
       "risks": 5,
       "status": "PASS",
-      "v2_priority_score": 87.1
+      "v2_priority_score": 83.0
     },
     {
       "slug": "code_expropriation_minimal",
@@ -1099,15 +1081,15 @@
       "slug": "code_penal_minimal",
       "title": "Code pénal minimal",
       "old_articles": 1213,
-      "new_articles": 80,
-      "compression_x": 15.2,
-      "new_words": 2882,
-      "avg_words_per_art": 36.0,
+      "new_articles": 84,
+      "compression_x": 14.4,
+      "new_words": 4382,
+      "avg_words_per_art": 52.2,
       "eu_ok": 4,
       "eu_tot": 4,
       "risks": 3,
       "status": "PASS",
-      "v2_priority_score": 1.8
+      "v2_priority_score": 1.7
     },
     {
       "slug": "code_penitentiaire_minimal",
@@ -1183,15 +1165,15 @@
       "slug": "code_proc_pen_minimal",
       "title": "Code de procédure pénale minimal",
       "old_articles": 2033,
-      "new_articles": 80,
-      "compression_x": 25.4,
-      "new_words": 2215,
-      "avg_words_per_art": 27.7,
+      "new_articles": 81,
+      "compression_x": 25.1,
+      "new_words": 3304,
+      "avg_words_per_art": 40.8,
       "eu_ok": 6,
       "eu_tot": 6,
       "risks": 3,
       "status": "PASS",
-      "v2_priority_score": 5.2
+      "v2_priority_score": 5.1
     },
     {
       "slug": "code_recherche_minimal",
@@ -1223,12 +1205,12 @@
     },
     {
       "slug": "code_rural_minimal",
-      "title": "Code rural et de la pêche maritime minimal (V1.0 — 55 articles)",
+      "title": "Code rural et de la pêche maritime minimal (V2.0 — 55 articles)",
       "old_articles": 9736,
       "new_articles": 55,
       "compression_x": 177.0,
-      "new_words": 2186,
-      "avg_words_per_art": 39.7,
+      "new_words": 3237,
+      "avg_words_per_art": 58.9,
       "eu_ok": 14,
       "eu_tot": 14,
       "risks": 5,
@@ -1237,45 +1219,45 @@
     },
     {
       "slug": "code_sante_minimal",
-      "title": "Code de la santé publique minimal (V1.0 — 60 articles)",
+      "title": "Code de la santé publique minimal (V2.0 — 60 articles)",
       "old_articles": 13551,
-      "new_articles": 60,
-      "compression_x": 225.8,
-      "new_words": 2386,
-      "avg_words_per_art": 39.8,
+      "new_articles": 63,
+      "compression_x": 215.1,
+      "new_words": 3827,
+      "avg_words_per_art": 60.7,
       "eu_ok": 14,
       "eu_tot": 14,
       "risks": 5,
       "status": "PASS",
-      "v2_priority_score": 306.0
+      "v2_priority_score": 291.5
     },
     {
       "slug": "code_secu_minimal",
-      "title": "Code de la sécurité sociale minimal (V1.0 — 60 articles)",
+      "title": "Code de la sécurité sociale minimal (V2.0 — 60 articles)",
       "old_articles": 7338,
-      "new_articles": 60,
-      "compression_x": 122.3,
-      "new_words": 2538,
-      "avg_words_per_art": 42.3,
+      "new_articles": 62,
+      "compression_x": 118.4,
+      "new_words": 3547,
+      "avg_words_per_art": 57.2,
       "eu_ok": 14,
       "eu_tot": 14,
       "risks": 5,
       "status": "PASS",
-      "v2_priority_score": 89.7
+      "v2_priority_score": 86.9
     },
     {
       "slug": "code_transports_minimal",
-      "title": "Code des transports minimal (V1.0 — 60 articles)",
+      "title": "Code des transports minimal (V2.0 — 60 articles)",
       "old_articles": 9178,
-      "new_articles": 60,
-      "compression_x": 153.0,
-      "new_words": 2565,
-      "avg_words_per_art": 42.8,
+      "new_articles": 63,
+      "compression_x": 145.7,
+      "new_words": 3556,
+      "avg_words_per_art": 56.4,
       "eu_ok": 14,
       "eu_tot": 14,
       "risks": 5,
       "status": "PASS",
-      "v2_priority_score": 140.4
+      "v2_priority_score": 133.7
     },
     {
       "slug": "code_travail_minimal",
@@ -1293,17 +1275,17 @@
     },
     {
       "slug": "code_urba_construction_minimal",
-      "title": "Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)",
+      "title": "Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
       "old_articles": 6513,
-      "new_articles": 60,
-      "compression_x": 108.5,
-      "new_words": 3537,
-      "avg_words_per_art": 59.0,
+      "new_articles": 62,
+      "compression_x": 105.0,
+      "new_words": 4681,
+      "avg_words_per_art": 75.5,
       "eu_ok": 15,
       "eu_tot": 15,
       "risks": 6,
       "status": "PASS",
-      "v2_priority_score": 70.7
+      "v2_priority_score": 68.4
     },
     {
       "slug": "code_voirie_minimal",

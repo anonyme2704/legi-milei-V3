@@ -1,18 +1,18 @@
 {
   "title": "Code civil minimal",
-  "version": "V1.0",
-  "generated_at": "2026-12-15 19:04",
+  "version": "V2.0",
+  "generated_at": "2026-12-16 12:53",
   "before_after": {
     "old_articles": 2897,
-    "new_articles": 90,
-    "articles_reduction_pct": 96.89,
+    "new_articles": 92,
+    "articles_reduction_pct": 96.82,
     "old_words": 268000,
-    "new_words": 3427,
-    "words_reduction_pct": 98.72
+    "new_words": 3954,
+    "words_reduction_pct": 98.52
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 1,
+    "internal_edges": 11,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 6,
@@ -22,8 +22,8 @@
     "executable_tests_passed": 6,
     "nature_breakdown": {
       "Constitutionnel": 15,
-      "Souverain": 72,
-      "UE": 3
+      "Souverain": 73,
+      "UE": 4
     }
   },
   "eu_matrix": [
@@ -334,7 +334,7 @@
       "titre": "Inviolabilité du corps humain et non-patrimonialité",
       "nature": "Constitutionnel",
       "base": "Dignité humaine (CC 94-343 DC)",
-      "texte": "Le corps humain est inviolable. Il ne peut être porté atteinte à son intégrité qu'en cas de nécessité médicale avec le consentement libre et éclairé de l'intéressé. Le corps humain, ses éléments et ses produits ne peuvent faire l'objet d'un droit patrimonial.",
+      "texte": "Le corps humain est inviolable. Il ne peut être porté atteinte à son intégrité qu'en cas de nécessité médicale avec le consentement libre et éclairé de l'intéressé. Le corps humain, ses éléments et ses produits ne peuvent faire l'objet d'un droit patrimonial. Toute convention portant sur la procréation ou la gestation pour le compte d'autrui, ou conférant une valeur patrimoniale au corps humain, à ses éléments ou à ses produits, est nulle de nullité absolue.",
       "titre_section": "Livre I — Personnes, état civil & famille",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -356,7 +356,7 @@
       "titre": "État civil numérique unique",
       "nature": "Souverain",
       "base": "Modernisation de l'état civil",
-      "texte": "Les actes de naissance, de mariage et de décès sont établis et conservés dans un registre national numérique sécurisé accessible gratuitement en ligne par chaque citoyen pour ses propres actes. Les administrations ne peuvent réclamer d'extrait papier.",
+      "texte": "Les actes de naissance, de mariage et de décès sont établis et conservés dans un registre national numérique sécurisé accessible gratuitement en ligne par chaque citoyen pour ses propres actes. Les administrations ne peuvent réclamer d'extrait papier. Une copie ou un extrait certifié, revêtu le cas échéant du formulaire multilingue prévu par le règlement (UE) 2016/1191, est délivré sur demande pour usage à l'étranger.",
       "titre_section": "Livre I — Personnes, état civil & famille",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -433,7 +433,7 @@
       "titre": "Divorce simplifié par consentement mutuel ou judiciaire",
       "nature": "Souverain",
       "base": "Désengorgement familial",
-      "texte": "Le divorce par consentement mutuel s'opère par convention signée par les époux et leurs avocats, déposée au registre numérique des notaires. À défaut d'accord, le juge prononce le divorce pour altération définitive du lien conjugal après six mois de séparation ou pour faute grave.",
+      "texte": "Le divorce par consentement mutuel s'opère par convention signée par les époux et leurs avocats, déposée au registre numérique des notaires. À défaut d'accord, le juge prononce le divorce pour altération définitive du lien conjugal après six mois de séparation ou pour faute grave. La voie conventionnelle est fermée lorsqu'un enfant mineur capable de discernement demande à être entendu par le juge, ou en cas de violences conjugales alléguées.",
       "titre_section": "Livre I — Personnes, état civil & famille",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -510,7 +510,7 @@
       "titre": "Reconnaissance européenne familiale (Règl. UE 2019/1111)",
       "nature": "UE",
       "base": "Règl. (UE) 2019/1111 (Bruxelles II ter), art. 1er & 7",
-      "texte": "Conformément au règlement (UE) 2019/1111, les décisions rendues dans un État membre de l'Union européenne en matière matrimoniale et en matière de responsabilité parentale, y compris pour le retour rapide d'enfants illicitement déplacés, sont reconnues et exécutées de plein droit en France sans procédure d'exequatur.",
+      "texte": "Conformément au règlement (UE) 2019/1111, les décisions rendues dans un État membre de l'Union européenne en matière matrimoniale et en matière de responsabilité parentale, y compris pour le retour rapide d'enfants illicitement déplacés, sont reconnues et exécutées en France sans procédure d'exequatur, sous réserve des motifs de refus prévus par ce règlement. Les régimes matrimoniaux et les effets patrimoniaux des partenariats enregistrés sont régis par les règlements (UE) 2016/1103 et 2016/1104.",
       "titre_section": "Livre I — Personnes, état civil & famille",
       "sources_ue": [
         "Règl. (UE) 2019/1111 (Bruxelles II ter), art. 1er & 7"
@@ -534,7 +534,7 @@
       "titre": "Primauté du mandat de protection future",
       "nature": "Souverain",
       "base": "Liberté d'anticipation",
-      "texte": "Toute personne majeure peut désigner à l'avance, par mandat de protection future sous seing privé ou notarié enregistré en ligne, un ou plusieurs mandataires chargés de la représenter si elle ne peut plus pourvoir seule à ses intérêts. Ce mandat prévaut sur toute mesure judiciaire.",
+      "texte": "Toute personne majeure peut désigner à l'avance, par mandat de protection future sous seing privé ou notarié enregistré en ligne, un ou plusieurs mandataires chargés de la représenter si elle ne peut plus pourvoir seule à ses intérêts. Ce mandat prévaut sur toute mesure judiciaire. Tout intéressé peut saisir le juge pour contester la mise en œuvre du mandat, son exécution ou l'aptitude du mandataire. Le juge peut le révoquer en cas d'abus ou d'insuffisance de protection.",
       "titre_section": "Livre I — Personnes, état civil & famille",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -556,7 +556,7 @@
       "titre": "Personnalité morale des associations et fondations",
       "nature": "Constitutionnel",
       "base": "Liberté d'association (CC 71-44 DC)",
-      "texte": "Toute association ou fondation licite acquiert librement la pleine personnalité morale et la capacité patrimoniale par simple déclaration électronique, sans autorisation préalable de l'État.",
+      "texte": "Toute association ou fondation licite acquiert librement la pleine personnalité morale et la capacité patrimoniale par simple déclaration électronique, sans autorisation préalable de l'État. Le tribunal judiciaire prononce, à la demande du ministère public ou de tout intéressé, la dissolution de la personne morale dont l'objet ou l'activité est illicite.",
       "titre_section": "Livre I — Personnes, état civil & famille",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -589,7 +589,7 @@
       "titre": "Protection absolue contre l'occupation illicite (squat)",
       "nature": "Constitutionnel",
       "base": "Art. 17 DDHC — Expulsion 48h",
-      "texte": "Toute occupation d'un immeuble bâti ou non bâti sans droit ni titre constitue une voie de fait. Sur justification de son titre de propriété ou de jouissance, le propriétaire obtient du préfet ou du juge en référé l'évacuation forcée dans un délai de quarante-huit heures, sans trêve hivernale applicable aux squatteurs.",
+      "texte": "Constitue une voie de fait l'introduction et le maintien dans le domicile ou l'immeuble d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte. Sur justification de son titre, le propriétaire ou le titulaire du droit de jouissance obtient soit du préfet une mise en demeure de quitter les lieux sous vingt-quatre heures, suivie de l'évacuation forcée, cette décision pouvant faire l'objet d'un recours suspensif devant le juge administratif, qui statue sous quarante-huit heures ; soit du juge des référés, après débat contradictoire, l'expulsion sous quarante-huit heures. La trêve hivernale et les délais de grâce ne sont pas applicables. L'occupant entré dans les lieux en vertu d'un titre, même expiré ou résilié, relève de l'article 79.",
       "titre_section": "Livre II — Biens, propriété privée & indivision",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -688,7 +688,7 @@
       "titre": "Fiducie libérale ouverte aux particuliers",
       "nature": "Souverain",
       "base": "Équivalent français moderne du trust",
-      "texte": "Toute personne physique ou morale peut transférer tout ou partie de ses biens, droits ou sûretés dans un patrimoine fiduciaire autonome géré par un fiduciaire agréé (avocat, notaire, établissement financier ou société de gestion) dans un but déterminé, y compris de gestion patrimoniale ou de transmission familiale.",
+      "texte": "Toute personne physique ou morale peut transférer tout ou partie de ses biens, droits ou sûretés dans un patrimoine fiduciaire autonome géré par un fiduciaire agréé (avocat, notaire, établissement financier ou société de gestion) dans un but déterminé, y compris de gestion patrimoniale ou de transmission familiale. La fiducie est déclarée au registre des bénéficiaires effectifs et soumise aux obligations de lutte contre le blanchiment de capitaux et le financement du terrorisme du code monétaire et financier.",
       "titre_section": "Livre II — Biens, propriété privée & indivision",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -699,7 +699,7 @@
       "titre": "Propriété publique et biens sans maître",
       "nature": "Souverain",
       "base": "Articulation CG3P",
-      "texte": "Les biens des personnes publiques sont régis par le Code général de la propriété des personnes publiques minimal. Les biens sans maître reviennent à la commune ou à l'État après constatation publique et délai d'opposition d'un an.",
+      "texte": "Les biens des personnes publiques sont régis par le code général de la propriété des personnes publiques. Les biens sans maître reviennent à la commune ou à l'État après constatation publique et délai d'opposition d'un an.",
       "titre_section": "Livre II — Biens, propriété privée & indivision",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -831,7 +831,7 @@
       "titre": "Successions européennes et certificat successoral (Règl. UE 650/2012)",
       "nature": "UE",
       "base": "Règl. (UE) n° 650/2012, art. 21, 22 & 62",
-      "texte": "Conformément au règlement (UE) n° 650/2012, la succession internationale est régie par la loi de l'État de la résidence habituelle du défunt au moment du décès, sauf choix exprès par le défunt de la loi de sa nationalité. Le certificat successoral européen produit directement ses effets en France sans formalité supplémentaire.",
+      "texte": "Conformément au règlement (UE) n° 650/2012, la succession internationale est régie par la loi de l'État de la résidence habituelle du défunt au moment du décès, sauf choix de la loi de sa nationalité formulé dans les conditions de l'article 22 de ce règlement. Le certificat successoral européen produit directement ses effets en France sans formalité supplémentaire.",
       "titre_section": "Livre III — Successions, libéralités & liberté testamentaire",
       "sources_ue": [
         "Règl. (UE) n° 650/2012, art. 21, 22 & 62"
@@ -965,7 +965,7 @@
       "titre": "Clauses pénales et clauses limitatives respectées",
       "nature": "Souverain",
       "base": "Respect de l'équilibre négocié",
-      "texte": "Les clauses fixant forfaitairement l'indemnité due en cas d'inexécution ou limitant la responsabilité contractuelle s'appliquent pleinement entre parties, hors dol ou faute lourde et sous réserve des règles impératives du Code de la consommation minimal.",
+      "texte": "Les clauses fixant forfaitairement l'indemnité due en cas d'inexécution ou limitant la responsabilité contractuelle s'appliquent pleinement entre parties, hors dol ou faute lourde, et sauf si elles privent de sa substance l'obligation essentielle du débiteur. Elles sont soumises à l'article 91.",
       "titre_section": "Livre IV — Contrats, obligations & responsabilité civile",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1009,7 +1009,7 @@
       "titre": "Contrats internationaux et liberté de choix (Règl. Rome I)",
       "nature": "UE",
       "base": "Règl. (CE) n° 593/2008 (Rome I), art. 1er & 3",
-      "texte": "Conformément au règlement (CE) n° 593/2008 relatif à la loi applicable aux obligations contractuelles, le contrat international est régi par la loi choisie par les parties en vertu du principe de liberté de choix, sans autre limite que les lois de police impératives.",
+      "texte": "Conformément au règlement (CE) n° 593/2008 relatif à la loi applicable aux obligations contractuelles, le contrat international est régi par la loi choisie par les parties en vertu du principe de liberté de choix, dans les limites prévues par ce règlement, notamment en faveur des consommateurs et des travailleurs et au titre des lois de police. Les obligations non contractuelles sont régies par le règlement (CE) n° 864/2007.",
       "titre_section": "Livre IV — Contrats, obligations & responsabilité civile",
       "sources_ue": [
         "Règl. (CE) n° 593/2008 (Rome I), art. 1er & 3"
@@ -1022,7 +1022,7 @@
       "titre": "Vente et transfert immédiat de propriété",
       "nature": "Souverain",
       "base": "Simplicité de la vente",
-      "texte": "La vente est parfaite dès l'accord sur la chose et sur le prix ; la propriété est acquise de droit à l'acheteur sauf clause de réserve de propriété. Le vendeur garantit la délivrance conforme et l'absence de vices cachés connus ou non exclus par convention licite.",
+      "texte": "La vente est parfaite dès l'accord sur la chose et sur le prix ; la propriété est acquise de droit à l'acheteur sauf clause de réserve de propriété. Le vendeur garantit la délivrance conforme et l'absence de vices cachés. Entre professionnels, cette garantie peut être exclue ou limitée par une clause licite, sauf vices connus du vendeur.",
       "titre_section": "Livre IV — Contrats, obligations & responsabilité civile",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1165,7 +1165,7 @@
       "titre": "Résiliation rapide en cas d'impayé de loyer",
       "nature": "Souverain",
       "base": "Sécurisation des bailleurs",
-      "texte": "À défaut de paiement de deux termes de loyer après commandement resté infructueux pendant trente jours, la clause résolutoire acquiert plein effet. Le juge constate la résiliation en référé sous trente jours et ordonne la libération des lieux, avec indemnisation directe du propriétaire par l'État en cas de refus de concours de la force publique.",
+      "texte": "À défaut de paiement de deux termes de loyer après commandement resté infructueux pendant trente jours, la clause résolutoire acquiert plein effet. Le juge statue en référé sous trente jours ; il peut, au vu de la situation de l'occupant de bonne foi, accorder un délai de grâce n'excédant pas trois mois. Le refus de concours de la force publique engage la responsabilité de l'État dans les conditions du droit commun.",
       "titre_section": "Livre V — Baux libres, sûretés modernes & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1187,7 +1187,7 @@
       "titre": "Sûretés mobilières unifiées (gage, nantissement, propriété-sûreté)",
       "nature": "Souverain",
       "base": "Modernisation du crédit",
-      "texte": "Tout bien meuble corporel, créance, stock ou actif numérique peut être affecté en garantie d'une obligation par simple convention électronique inscrite au registre national unique des sûretés. La réalisation amiable ou par pacte commissoire s'opère librement à valeur d'expert ou de marché.",
+      "texte": "Tout bien meuble corporel, créance, stock ou actif numérique peut être affecté en garantie d'une obligation par simple convention électronique inscrite au registre national unique des sûretés. La réalisation amiable ou par pacte commissoire s'opère librement à valeur d'expert ou de marché. Le pacte commissoire est sans effet lorsque le constituant est un consommateur.",
       "titre_section": "Livre V — Baux libres, sûretés modernes & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1220,7 +1220,7 @@
       "titre": "Privilèges légaux limités",
       "nature": "Souverain",
       "base": "Égalité des créanciers",
-      "texte": "Les privilèges généraux de l'État et des organismes sociaux ne priment plus les sûretés réelles régulièrement publiées antérieurement, afin de sécuriser le financement privé des ménages et des entreprises.",
+      "texte": "Sous réserve des privilèges et garanties des créances salariales prévus par le code du travail et des règles des procédures collectives du code de commerce, les privilèges généraux de l'État et des organismes sociaux ne priment pas les sûretés réelles régulièrement publiées antérieurement.",
       "titre_section": "Livre V — Baux libres, sûretés modernes & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1264,7 +1264,7 @@
       "titre": "Open data de la jurisprudence civile",
       "nature": "Souverain",
       "base": "Prévisibilité juridique",
-      "texte": "Toutes les décisions civiles définitives rendues par les juridictions judiciaires sont publiées gratuitement en données ouvertes pseudonymisées sous quinze jours afin de garantir l'accès égal au droit.",
+      "texte": "Toutes les décisions civiles définitives rendues par les juridictions judiciaires sont publiées gratuitement en données ouvertes pseudonymisées dans des conditions prévenant tout risque de réidentification des personnes, conformément au règlement (UE) 2016/679, sous quinze jours afin de garantir l'accès égal au droit.",
       "titre_section": "Livre V — Baux libres, sûretés modernes & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1275,7 +1275,7 @@
       "titre": "Abrogation de l'ancien Code civil",
       "nature": "Souverain",
       "base": "Abrogation intégrale (2 897 articles)",
-      "texte": "L'ancien Code civil, comprenant 2 897 articles, ainsi que les lois non codifiées sur l'encadrement des loyers et les baux civils contraires au présent code, sont abrogés à la date d'entrée en vigueur du présent code.",
+      "texte": "L'ancien Code civil, comprenant 2 897 articles, ainsi que les lois non codifiées sur l'encadrement des loyers et les baux civils contraires au présent code, sont abrogés à la date d'entrée en vigueur du présent code. Les dispositions légales et réglementaires faisant référence aux articles abrogés s'entendent comme visant les articles correspondants du présent code, selon la table de concordance prévue à l'article 92.",
       "titre_section": "Livre V — Baux libres, sûretés modernes & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": "Abrogation intégrale (2 897 articles)"
@@ -1286,7 +1286,29 @@
       "titre": "Entrée en vigueur et sobriété réglementaire",
       "nature": "Souverain",
       "base": "Simplicité durable",
-      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Ses modalités matérielles relatives aux registres numériques sont fixées par un décret en Conseil d'État unique ne pouvant excéder cinquante articles.",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Les articles 6, 35, 47, 81, 82 et 83 entrent en vigueur à la date d'ouverture des registres numériques fixée par décret en Conseil d'État, et au plus tard vingt-quatre mois après la promulgation. Jusqu'à cette date, les registres existants demeurent applicables.",
+      "titre_section": "Livre V — Baux libres, sûretés modernes & dispositions finales",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 91,
+      "livre": "Livre IV — Contrats, obligations & responsabilité civile",
+      "titre": "Protection impérative du consommateur",
+      "nature": "UE",
+      "base": "V2.0 Red/Blue Team",
+      "texte": "Les dispositions du présent code s'appliquent sans préjudice des règles impératives du code de la consommation. Ces règles transposent notamment les directives 93/13/CEE, 2011/83/UE, (UE) 2019/770, (UE) 2019/771 et (UE) 2024/2853 et portent sur les clauses abusives, relevées d'office par le juge, sur la garantie légale de conformité et sur la responsabilité du fait des produits défectueux. Aucune clause ne peut y déroger au détriment du consommateur.",
+      "titre_section": "Livre IV — Contrats, obligations & responsabilité civile",
+      "sources_ue": [],
+      "surtranspositions_supprimees": ""
+    },
+    {
+      "num": 92,
+      "livre": "Livre V — Baux libres, sûretés modernes & dispositions finales",
+      "titre": "Concordance et transition",
+      "nature": "Souverain",
+      "base": "V2.0 Red/Blue Team",
+      "texte": "Une table de concordance entre les articles abrogés et ceux du présent code est annexée à la loi de promulgation et publiée en données ouvertes. Les baux en cours demeurent régis par la loi ancienne jusqu'à leur prochain renouvellement ou tacite reconduction.",
       "titre_section": "Livre V — Baux libres, sûretés modernes & dispositions finales",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

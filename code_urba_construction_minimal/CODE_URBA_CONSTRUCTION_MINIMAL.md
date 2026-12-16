@@ -1,7 +1,7 @@
-# Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)
+# Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)
 
 > **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `6,513` articles · `1,030,567` mots · `413` autorisations préalables  
-> **Après (Code minimal)** : **`60` articles** (`-99.08 %`) · **`3,537` mots** (`-99.66 %`)  
+> **Après (Code minimal)** : **`60` articles** (`-99.05 %`) · **`4,681` mots** (`-99.55 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `10` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté de construire, propriété et planification simplifiée
@@ -32,6 +32,7 @@ Aucune commune n'est tenue de respecter un quota légal minimal de logements soc
 #### Article 4 — Abrogation de l'objectif national Zéro Artificialisation Nette (ZAN) *(`ORDRE_PUBLIC_MINIMAL`)*
 
 Les plafonds nationaux et régionaux de consommation d'espace et d'artificialisation nette des sols (ZAN) sont abrogés. La protection des espaces naturels et agricoles relève du plan parcellaire communal dans le seul respect des zones protégées par le droit de l'Union européenne (article 6) et des zones de risques majeurs (article 7).
+Les dispositions des documents d'urbanisme approuvés avant l'entrée en vigueur du présent code ayant pour seul objet la mise en œuvre des plafonds mentionnés au premier alinéa cessent d'être opposables à cette date.
 
 - **Surtranspositions supprimées** : Suppression du rationnement foncier centralisé ZAN (100 % franco-français).
 
@@ -68,7 +69,7 @@ Les cartes de bruit stratégiques et plans d'action relatifs aux agglomérations
 
 #### Article 9 — Densification, surélévation et division de plein droit en zone urbaine *(`ORDRE_PUBLIC_MINIMAL`)*
 
-En zone déjà urbanisée desservie par les réseaux, la surélévation d'un bâtiment existant dans la limite d'un niveau supplémentaire ou de la hauteur des constructions voisines, ainsi que la division d'une maison ou d'un immeuble en plusieurs logements, sont autorisées de plein droit, nonobstant toute règle contraire de densité, d'emprise au sol ou de nombre minimal de places de stationnement, sous la seule réserve de la solidité structurelle, des articles 6, 7 et 12, et d'une opposition motivée de la commune fondée exclusivement sur la saturation avérée et objective des réseaux publics d'eau, d'assainissement ou d'électricité.
+En zone déjà urbanisée desservie par les réseaux, la surélévation d'un bâtiment existant dans la limite d'un niveau supplémentaire ou de la hauteur des constructions voisines, ainsi que la division d'une maison ou d'un immeuble en plusieurs logements, sont autorisées de plein droit, nonobstant toute règle contraire de densité, d'emprise au sol ou de nombre minimal de places de stationnement, sous la seule réserve de la solidité structurelle, des droits des tiers et des servitudes de droit privé, des stipulations des règlements de copropriété et cahiers des charges de lotissement, des articles 6, 7, 12 et 13, des plans de prévention des risques approuvés, et d'une opposition motivée de la commune fondée exclusivement sur la saturation avérée et objective des réseaux publics d'eau, d'assainissement ou d'électricité.
 
 - **Surtranspositions supprimées** : Libération immédiate de la surélévation et de la division parcellaire sans risque de censure art. 72.
 
@@ -116,19 +117,20 @@ Toute demande d'autorisation de construire, d'aménager ou de démolir s'effectu
 
 1. Le délai maximal d'instruction d'une autorisation de construire est de trente jours calendaires pour une maison individuelle, une extension ou une transformation de locaux en logements (article 10), et de soixante jours calendaires pour un immeuble collectif ou un bâtiment d'activité.
 2. À l'expiration de ce délai, le silence de l'administration vaut autorisation tacite de plein droit, immédiatement exécutoire, attestée automatiquement par un certificat généré par le guichet numérique.
-3. Aucune prorogation unilatérale de délai n'est admise, hors les projets soumis à une évaluation environnementale européenne (article 18).
+3. Aucune prorogation unilatérale de délai n'est admise. Pour les projets soumis à l'évaluation prévue à l'article 18 ou à l'évaluation appropriée prévue à l'article 6, le délai d'instruction est porté au délai fixé par ces articles, sans pouvoir excéder quatre-vingt-dix jours à compter de la clôture de la participation du public ; l'autorisation tacite n'est pas applicable à ces projets.
 
 - **Surtranspositions supprimées** : Division par deux à trois des délais de permis et fin des prorogations dilatoires.
 
 #### Article 17 — Travaux dispensés de toute autorisation préalable *(`ORDRE_PUBLIC_MINIMAL`)*
 
 Sont dispensés de toute autorisation d'urbanisme et de toute déclaration préalable : les travaux d'aménagement intérieur sans changement de structure portante, les ravalements courants, l'installation de panneaux solaires en toiture, de pompes à chaleur ou de bornes de recharge, ainsi que les extensions ou annexes d'une surface de plancher n'excédant pas quarante mètres carrés respectant les règles du plan parcellaire.
+La dispense ne s'applique pas lorsque la surface cumulée des extensions et annexes réalisées sur une même unité foncière depuis moins de dix ans excède quarante mètres carrés, ni aux travaux situés dans un site Natura 2000, dans le périmètre mentionné à l'article 12 ou dans une zone mentionnée à l'article 7.
 
 - **Surtranspositions supprimées** : Suppression des déclarations préalables bureaucratiques pour les petits travaux et extensions <= 40 m².
 
 #### Article 18 — Évaluation des incidences sur l'environnement (strict plancher UE EIA) *(`ORDRE_PUBLIC_UE`)*
 
-Conformément à la directive 2011/92/UE modifiée par la directive 2014/52/UE, seuls les grands projets relevant de son annexe I ainsi que ceux de son annexe II dépassant les seuils objectifs fixés par décret sans abaissement national excessif sont soumis à une évaluation des incidences sur l'environnement. L'autorité rend sa décision motivée dans un délai maximal de quatre-vingt-dix jours à compter de la clôture de la consultation.
+Conformément à la directive 2011/92/UE modifiée, les projets relevant de son annexe I sont soumis à évaluation des incidences sur l'environnement. Les projets relevant de son annexe II y sont soumis soit lorsqu'ils dépassent les seuils fixés par décret, soit à l'issue d'un examen au cas par cas mené au regard des critères de son annexe III lorsqu'ils se situent en deçà de ces seuils et sont susceptibles d'incidences notables, notamment en raison de leur localisation ou de leur cumul avec d'autres projets. L'autorité rend sa décision motivée dans un délai maximal de quatre-vingt-dix jours à compter de la clôture de la consultation.
 
 - **Plancher UE** : 32011L0092 (Directive 2011/92/UE EIA modifiée 2014/52/UE, art. 2, 4, 5 et 8 bis)
 - **Surtranspositions supprimées** : Alignement sur les seuls grands projets requis par la directive EIA sans abaissement franco-français.
@@ -151,32 +153,32 @@ Les autorisations d'implantation d'équipements d'énergie solaire sur des struc
 
 #### Article 21 — Intérêt à agir strictement réservé au voisin directement lésé *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Une personne autre que l'État ou la commune n'est recevable à former un recours contre une autorisation de construire que si la construction est de nature à affecter directement, personnellement et matériellement les conditions d'occupation, d'utilisation ou de jouissance du bien qu'elle détient ou occupe dans le voisinage immédiat. Une association n'est recevable que si ses statuts ont été déposés au moins un an avant l'affichage en mairie de la demande.
+Une personne autre que l'État ou la commune n'est recevable à former un recours contre une autorisation de construire que si la construction est de nature à affecter directement, personnellement et matériellement les conditions d'occupation, d'utilisation ou de jouissance du bien qu'elle détient ou occupe dans le voisinage immédiat. Une association n'est recevable que si ses statuts ont été déposés au moins un an avant l'affichage en mairie de la demande ; cette condition n'est pas opposable aux associations agréées de protection de l'environnement agissant, conformément à l'article 9 de la convention d'Aarhus, contre une autorisation relevant des articles 6 ou 18.
 
 - **Surtranspositions supprimées** : Fermeture des recours dilatoires d'associations créées ad hoc, calée sur le seuil déjà validé par le Conseil constitutionnel.
 
 #### Article 22 — Délai de recours d'un mois et jugement rapide en 6 mois *(`ORDRE_PUBLIC_MINIMAL`)*
 
 1. Le délai de recours contentieux contre une autorisation de construire est fixé à un mois à compter de l'affichage continu sur le terrain et de la publication sur le guichet numérique unique.
-2. Les moyens sont cristallisés dès le dépôt de la requête. La juridiction administrative statue dans un délai cible de six mois, en premier et dernier ressort pour les opérations de construction de logements situées en zone tendue.
+2. Aucun moyen nouveau ne peut être invoqué après l'expiration d'un délai de deux mois à compter de la communication aux parties du premier mémoire en défense. La juridiction statue dans un délai de six mois. Pour les opérations de construction de logements en zone tendue, le tribunal administratif statue en premier et dernier ressort, sous réserve du pourvoi en cassation devant le Conseil d'État.
 
 - **Surtranspositions supprimées** : Suppression de l'effet prorogatif du recours gracieux et jugement rapide en 6 mois.
 
 #### Article 23 — Sanction des recours abusifs et du chantage au retrait *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Lorsque le recours contre une autorisation de construire excède la défense des intérêts légitimes du requérant et cause un préjudice au bénéficiaire du permis, le juge condamne le requérant à indemniser l'intégralité du surcoût financier, des pénalités et de la perte de chance liés au retard, assorti d'une amende civile proportionnée. Toute transaction monnayant le désistement d'un recours manifestement infondé est nulle et restituable.
+Lorsque le droit de former un recours contre une autorisation de construire est mis en œuvre dans des conditions qui traduisent un comportement manifestement abusif de la part du requérant, le juge peut, sur demande du bénéficiaire, condamner le requérant à réparer le préjudice certain et direct qui en résulte, y compris le surcoût lié au retard, et prononcer une amende civile qui ne peut excéder 10 000 euros. Cette condamnation ne peut être prononcée à l'encontre d'une association agréée mentionnée à l'article 21 que si le recours est entaché d'une intention de nuire. Toute transaction monnayant le désistement d'un recours manifestement infondé est nulle et restituable.
 
 - **Surtranspositions supprimées** : Réparation intégrale obligatoire des retards causés par les recours mafieux ou abusifs.
 
 #### Article 24 — Régularisation en cours d'instance *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Lorsqu'un vice susceptible d'entraîner l'illégalité d'une autorisation de construire peut être régularisé, le juge est tenu de surseoir à statuer et de fixer un délai permettant au bénéficiaire d'obtenir une mesure de régularisation, sans pouvoir prononcer l'annulation totale du projet ni ordonner la démolition d'une construction achevée en l'absence de danger grave.
+Lorsqu'un vice entachant une autorisation de construire est susceptible d'être régularisé, le juge sursoit à statuer et fixe un délai de régularisation. Il prononce l'annulation partielle lorsque le vice n'affecte qu'une partie divisible du projet. Il ne prononce l'annulation totale que si le vice n'est pas régularisable. La démolition d'une construction achevée conformément à une autorisation annulée ne peut être ordonnée que si la construction est située dans une zone mentionnée aux articles 6, 7 ou 13 ou présente un danger grave.
 
 - **Surtranspositions supprimées** : Sanctuarisation de la régularisation et fin des démolitions disproportionnées pour vice de forme.
 
 #### Article 25 — Déclaration simplifiée d'achèvement et de conformité *(`ORDRE_PUBLIC_MINIMAL`)*
 
-À l'achèvement des travaux, le bénéficiaire ou son maître d'œuvre dépose une attestation numérique d'achèvement et de conformité sur le guichet unique. La conformité est définitivement acquise à défaut de contestation motivée de l'administration dans un délai de trente jours.
+À l'achèvement des travaux, le bénéficiaire ou son maître d'œuvre dépose une attestation numérique d'achèvement et de conformité sur le guichet unique. La conformité est définitivement acquise à défaut de contestation motivée de l'administration dans un délai de trente jours. Cette acquisition est sans effet en cas de déclaration frauduleuse ou inexacte ; l'auteur d'une attestation sciemment inexacte encourt une amende administrative pouvant atteindre 50 000 euros, sans préjudice des sanctions pénales en cas de fraude grave.
 
 - **Surtranspositions supprimées** : Réduction du délai de contestation de conformité à 30 jours.
 
@@ -198,7 +200,7 @@ Tout bâtiment est conçu et construit de manière à garantir, dans des conditi
 
 #### Article 28 — Produits de construction : application directe du règlement UE (marquage CE) *(`ORDRE_PUBLIC_UE`)*
 
-La mise sur le marché et l'utilisation des produits de construction sont exclusivement régies par le règlement (UE) 2024/3110 (et, à titre transitoire, le règlement (UE) n° 305/2011). Tout produit régulièrement revêtu du marquage CE peut être librement commercialisé et mis en œuvre en France sans aucune certification, marque NF, avis technique ou agrément national supplémentaire.
+La mise sur le marché et l'utilisation des produits de construction sont exclusivement régies par le règlement (UE) 2024/3110 (et, à titre transitoire, le règlement (UE) n° 305/2011). Tout produit régulièrement revêtu du marquage CE peut être librement commercialisé et mis en œuvre en France sans certification, marque ou agrément national supplémentaire portant sur les caractéristiques essentielles couvertes par la norme harmonisée, sans préjudice des exigences de conception, de mise en œuvre et de performance des ouvrages fixées au Livre III.
 
 - **Plancher UE** : 32024R3110 (Règlement (UE) 2024/3110 Produits de construction, d'application directe)
 - **Surtranspositions supprimées** : Libre circulation totale des matériaux marqués CE et fin des surcoûts de certifications nationales.
@@ -218,7 +220,7 @@ Conformément à l'article 7 de la directive (UE) 2024/1275 sur la performance �
 
 #### Article 31 — Rénovation du parc et abrogation des interdictions de louer par DPE *(`ORDRE_PUBLIC_UE`)*
 
-1. Conformément à l'article 9, paragraphe 2, de la directive (UE) 2024/1275, l'objectif national de réduction de la consommation moyenne d'énergie primaire du parc résidentiel est poursuivi par une trajectoire globale incitative et la rénovation des bâtiments publics, sans aucune obligation individuelle de travaux ni interdiction de mise en location fondée sur la classe énergétique.
+1. L'État atteint la trajectoire de réduction de la consommation moyenne d'énergie primaire du parc résidentiel prévue à l'article 9, paragraphe 2, de la directive (UE) 2024/1275, en assurant qu'au moins 55 % de cette réduction résulte de la rénovation des 43 % de bâtiments résidentiels les moins performants. Il y parvient par une trajectoire globale reposant sur des incitations financières et fiscales, sur la rénovation du parc public et sur des mesures d'accompagnement, sans aucune obligation individuelle de travaux ni interdiction de mise en location fondée sur la classe énergétique. Le Gouvernement établit, publie et transmet à la Commission européenne le plan national de rénovation des bâtiments prévu à l'article 3 de la directive (UE) 2024/1275 et met à disposition, à titre facultatif, de tout propriétaire qui en fait la demande, le passeport de rénovation prévu à l'article 12 de cette directive ; si le rapport d'étape constate un écart à la trajectoire, il soumet au Parlement des mesures correctrices dans un délai de six mois.
 2. Les interdictions françaises de location des logements classés G, F et E (loi Climat et Résilience) ainsi que les gels de loyers associés sont abrogés.
 3. Pour les bâtiments non résidentiels, seules s'appliquent les normes minimales prévues à l'article 9, paragraphe 1, de la directive (UE) 2024/1275 (rénovation des 16 % les moins performants d'ici 2030 et 26 % d'ici 2033, avec toutes les exemptions de l'article 9, paragraphe 6).
 
@@ -241,7 +243,7 @@ Les exigences d'installation d'énergie solaire sur les bâtiments publics et gr
 
 #### Article 34 — Ascenseurs (strict plancher directive 2014/33/UE) *(`ORDRE_PUBLIC_UE`)*
 
-La mise sur le marché, la mise en service et la conformité des ascenseurs et de leurs composants de sécurité sont exclusivement régies par la directive 2014/33/UE (exigences essentielles de sécurité de son annexe I et marquage CE). Les ascenseurs en service font l'objet d'un contrat de maintenance librement conclu et d'un contrôle technique de sécurité tous les cinq ans.
+La mise sur le marché, la mise en service et la conformité des ascenseurs et de leurs composants de sécurité sont exclusivement régies par la directive 2014/33/UE (exigences essentielles de sécurité de son annexe I et marquage CE). Le contrôle technique quinquennal des ascenseurs en service constitue une exigence nationale de sécurité d'utilisation.
 
 - **Plancher UE** : 32014L0033 (Directive 2014/33/UE Ascenseurs, art. 4 à 6 et annexe I)
 - **Surtranspositions supprimées** : Maintien de la sécurité UE sans surcouche réglementaire française.
@@ -262,7 +264,8 @@ La réaction et la résistance au feu des matériaux et des structures sont appr
 
 #### Article 37 — Garantie décennale et liberté d'assurance *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Tout constructeur d'un ouvrage demeure responsable pendant dix ans des dommages compromettant la solidité de l'ouvrage ou le rendant impropre à sa destination, conformément aux articles 1792 et suivants du code civil. L'obligation d'assurance dommages-ouvrage est supprimée pour les particuliers construisant pour eux-mêmes ou leurs proches.
+Tout constructeur d'un ouvrage demeure responsable pendant dix ans des dommages compromettant la solidité de l'ouvrage ou le rendant impropre à sa destination, conformément aux articles 1792 et suivants du code civil. L'obligation d'assurance dommages-ouvrage est supprimée pour les personnes physiques construisant un logement pour elles-mêmes, leur conjoint, leurs ascendants ou leurs descendants. L'obligation d'assurance de responsabilité décennale des constructeurs professionnels prévue au code des assurances est maintenue.
+En cas de vente dans les dix ans de l'achèvement, l'acte mentionne expressément l'absence d'assurance dommages-ouvrage, à peine pour l'acquéreur de pouvoir demander la réduction du prix.
 
 - **Surtranspositions supprimées** : Économie directe de 3 000 à 8 000 € pour les ménages faisant construire leur maison.
 
@@ -309,9 +312,9 @@ Le bailleur remet au locataire un logement ne présentant pas de risque manifest
 
 #### Article 44 — Expulsion rapide en cas d'impayé ou de squat *(`ORDRE_PUBLIC_CONSTITUTION`)*
 
-1. En cas d'occupation sans droit ni titre (squat) d'un logement ou d'un local, le préfet met en demeure l'occupant de quitter les lieux et procède à l'évacuation forcée dans un délai maximal de quarante-huit heures sur simple preuve de la propriété, sous réserve du droit au recours en référé suspensif devant le juge administratif statuant sous quarante-huit heures.
-2. En cas de défaut de paiement du loyer pendant deux mois consécutifs, la clause résolutoire acquiert plein effet après un commandement demeuré infructueux quinze jours ; le juge constate la résiliation en référé sous trente jours et ordonne l'expulsion.
-3. La trêve hivernale ne s'applique pas aux occupants sans droit ni titre ni aux locataires de mauvaise foi n'ayant entrepris aucune démarche de règlement. Tout refus ou retard de l'État à accorder le concours de la force publique ouvre droit de plein droit au remboursement mensuel intégral du loyer et des charges par l'État au propriétaire.
+1. En cas d'introduction et de maintien dans le domicile d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte, le propriétaire ou l'occupant légitime peut, après dépôt de plainte, preuve que le logement constitue son domicile ou sa propriété et constat de l'occupation illicite par un officier de police judiciaire, demander au préfet de mettre en demeure l'occupant de quitter les lieux. La mise en demeure est assortie d'un délai d'exécution qui ne peut être inférieur à vingt-quatre heures. Le préfet statue dans un délai de quarante-huit heures. Il peut refuser pour un motif impérieux d'intérêt général et prend en compte la situation personnelle et familiale de l'occupant. À défaut d'exécution, il procède sans délai à l'évacuation forcée, sous réserve d'un référé suspensif devant le juge administratif, qui statue dans les quarante-huit heures. Les autres locaux relèvent de la procédure judiciaire de droit commun.
+2. En cas de défaut de paiement du loyer ou des charges pendant deux mois consécutifs, la clause résolutoire produit effet un mois après un commandement demeuré infructueux. Le juge, saisi en référé, statue dans un délai de trente jours. Il peut accorder des délais de paiement au regard de la situation du locataire et de sa capacité de règlement. À défaut, il constate la résiliation et ordonne l'expulsion.
+3. Le sursis hivernal ne s'applique pas aux occupants mentionnés au 1. Il ne s'applique pas davantage au locataire qui, constaté par le juge, n'a effectué aucun paiement ni sollicité aucun délai, aide ou plan d'apurement depuis le commandement. Le refus ou le retard de l'État à prêter le concours de la force publique engage sa responsabilité sans faute ; l'indemnité couvre au minimum les loyers et charges échus à compter de l'expiration d'un délai de deux mois suivant la réquisition.
 
 - **Surtranspositions supprimées** : Fin du risque d'impayé interminable, blindé sur la jurisprudence 2023-853 DC du Conseil constitutionnel.
 
@@ -333,6 +336,7 @@ Les assemblées générales de copropriété peuvent se tenir par voie électron
 #### Article 47 — Recentrage du logement social et vente libre aux occupants *(`ORDRE_PUBLIC_MINIMAL`)*
 
 Les baux de logements sociaux sont réexaminés tous les trois ans au regard des ressources effectives du foyer ; tout dépassement durable des plafonds met fin au droit au maintien dans les lieux moyennant un préavis de douze mois ou entraîne l'application du loyer de marché. Les organismes de logement social peuvent librement vendre leurs logements vacants ou occupés à leurs locataires au prix du marché décoté, sans autorisation préfectorale.
+Les dispositions du premier alinéa relatives au maintien dans les lieux ne s'appliquent qu'aux baux conclus après l'entrée en vigueur du présent code. Le produit des cessions est affecté au financement de logements sociaux ou à leur rénovation.
 
 - **Surtranspositions supprimées** : Fluidification du parc social et accès facilité à la propriété pour les locataires.
 
@@ -376,6 +380,7 @@ Le traitement des données personnelles des acquéreurs, locataires et candidats
 #### Article 53 — Interdiction des surcouches techniques locales ou réglementaires *(`ORDRE_PUBLIC_MINIMAL`)*
 
 Aucun document d'urbanisme local, arrêté municipal ou décret ne peut imposer de norme technique de construction, de performance énergétique ou de matériaux plus contraignante que les exigences du Livre III et des actes de l'Union européenne qui y sont mentionnés.
+Le présent article ne fait pas obstacle à l'exercice des pouvoirs de police générale du maire ni aux mesures prises en application du code de l'environnement pour la prévention des risques et la protection de la ressource en eau.
 
 - **Surtranspositions supprimées** : Fin des « chartes promoteurs » municipales et des sur-normes locales renchérissant le logement.
 
@@ -387,13 +392,18 @@ Hors danger grave et imminent pour la sécurité publique ou construction réali
 
 #### Article 55 — Dépénalisation et sanctions proportionnées *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Les infractions aux dispositions d'ordre public du présent code sont sanctionnées par des amendes civiles ou administratives proportionnées. Les sanctions pénales privatives de liberté sont exclusivement réservées aux atteintes délibérées mettant gravement en danger la vie ou l'intégrité physique des occupants ou du public, ainsi qu'à la fraude grave.
+1. L'exécution de travaux en méconnaissance d'une autorisation exigée par le présent code ou du plan parcellaire est passible d'une amende administrative prononcée par le maire ou le préfet. Cette amende ne peut excéder 1 200 euros par mètre carré de surface irrégulière ou 50 000 euros dans les autres cas. Elle est assortie, le cas échéant, d'une mise en conformité ou d'une remise en état sous astreinte de 500 euros par jour au plus.
+2. Constituent des délits punis de deux ans d'emprisonnement et de 150 000 euros d'amende :
+a) l'exécution délibérée de travaux en fraude dans une zone mentionnée aux articles 6 ou 7 ;
+b) l'exécution ou la direction délibérée de travaux mettant gravement en danger la vie ou l'intégrité physique des occupants ou du public ;
+c) la fraude grave aux autorisations et attestations prévues par le présent code.
+3. Les infractions sont constatées par des agents commissionnés et assermentés, selon une procédure contradictoire.
 
 - **Surtranspositions supprimées** : Dépénalisation massive du droit de l'urbanisme et de la construction.
 
 #### Article 56 — Prescription courte des irrégularités formelles *(`ORDRE_PUBLIC_MINIMAL`)*
 
-L'action administrative ou civile fondée sur une irrégularité formelle de construction ou d'urbanisme se prescrit par deux ans à compter de l'achèvement des travaux, sans préjudice de la garantie décennale de solidité (article 37).
+L'action administrative ou civile fondée sur une irrégularité formelle de construction ou d'urbanisme se prescrit par deux ans à compter de l'achèvement des travaux, sans préjudice de la garantie décennale de solidité (article 37). Est formelle l'irrégularité qui ne porte atteinte ni à la sécurité des personnes, ni aux règles de fond du plan parcellaire, ni aux zones mentionnées aux articles 6 et 7. Cette prescription n'est pas applicable en cas de fraude ni de déclaration sciemment inexacte.
 
 - **Surtranspositions supprimées** : Sécurisation rapide du patrimoine bâti après 2 ans.
 
@@ -412,13 +422,32 @@ Chaque commune publie annuellement en open data le nombre de demandes de permis 
 
 #### Article 59 — Clause de sauvegarde européenne *(`ORDRE_PUBLIC_UE`)*
 
-Aucune disposition transposant un acte de l'Union européenne non reprise au présent code ne cesse de produire effet avant sa reprise ou sa codification dédiée.
+Les dispositions du droit national transposant un acte de l'Union européenne et non reprises au présent code ne sont pas abrogées par l'article 60 ; elles demeurent en vigueur jusqu'à leur recodification à droit constant, qui est opérée par ordonnance.
 
 - **Surtranspositions supprimées** : Sécurité juridique absolue contre tout défaut involontaire de transposition UE.
 
 #### Article 60 — Abrogation des anciens codes et entrée en vigueur *(`ORDRE_PUBLIC_MINIMAL`)*
 
-1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'urbanisme (2 450 articles) et de l'ancien code de la construction et de l'habitation (4 063 articles) est abrogé, sous réserve de l'article 59.
+1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'urbanisme (2 450 articles) et de l'ancien code de la construction et de l'habitation (4 063 articles) est abrogé, à l'exclusion des dispositions de transposition visées à l'article 59.
 2. Le présent code entre en vigueur douze mois après sa promulgation. Les baux et autorisations antérieurs demeurent régis par la loi en vigueur lors de leur conclusion ou délivrance, sauf accord des parties ou dispositions immédiatement applicables des articles 31 et 44.
+3. Les plans locaux d'urbanisme et documents en tenant lieu demeurent applicables, dans leurs seules dispositions de gabarit, d'implantation, de risques et de protection environnementale, jusqu'à l'approbation du plan parcellaire de la commune et au plus tard à l'expiration d'un délai de vingt-quatre mois suivant l'entrée en vigueur du présent code.
 
 - **Surtranspositions supprimées** : Abrogation intégrale de 6 513 articles et 413 autorisations préalables au profit d'un code unifié de 60 articles.
+
+## Livre III — Règles techniques de construction : sécurité et plancher UE
+
+### 
+
+#### Article 61 — Plan national et passeport de rénovation (EPBD art. 3 et 12) *(`UE`)*
+
+1. Le Gouvernement établit, publie et transmet à la Commission européenne le plan national de rénovation des bâtiments prévu à l'article 3 de la directive (UE) 2024/1275, incluant la trajectoire mentionnée à l'article 31 et les mesures d'incitation correspondantes, et le met à jour selon le calendrier de cette directive.
+2. Un passeport de rénovation conforme à l'article 12 et à l'annexe VIII de cette directive est mis à disposition, à titre facultatif, de tout propriétaire qui en fait la demande.
+3. Si le rapport d'étape prévu par la directive constate un écart à la trajectoire, le Gouvernement soumet au Parlement des mesures correctrices dans un délai de six mois.
+
+
+## Livre V — Clauses de fermeture, sanctions et abrogation
+
+#### Article 62 — Agents de constat et sanctions des attestations inexactes *(`Souverain`)*
+
+Les infractions mentionnées à l'article 55 sont constatées par des agents commissionnés et assermentés, selon une procédure contradictoire. L'auteur d'une attestation sciemment inexacte, notamment au titre de l'article 25, encourt une amende administrative pouvant atteindre 50 000 euros, sans préjudice des sanctions pénales de l'article 55 en cas de fraude grave.
+

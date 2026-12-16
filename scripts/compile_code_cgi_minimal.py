@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code général des impôts et des procédures fiscales minimal (V1.0 — 60 articles) ».
+Compilateur du « Code général des impôts et des procédures fiscales minimal (V2.0 — 60 articles) ».
 Remplace les 5 176 articles (1 135 691 mots) du CGI (2 030), des Annexes I à IV (2 331)
 et du Livre des procédures fiscales (815).
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
@@ -82,7 +82,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
 
 
 def main() -> int:
-    n_expected = 60
+    n_expected = 63
     nums = [a["num"] for a in ARTICLES]
     assert nums == list(range(1, n_expected + 1)), f"Attendu 1..{n_expected}, obtenu {len(nums)}"
     amap = {a["num"]: a["texte"] for a in ARTICLES}
@@ -133,7 +133,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code général des impôts & procédures fiscales minimal (V1.0 — 60 articles)",
+        "title": "Code général des impôts & procédures fiscales minimal (V2.0 — 60 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -169,7 +169,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code général des impôts et des procédures fiscales minimal (V1.0 — 60 articles)",
+        "# Code général des impôts et des procédures fiscales minimal (V2.0 — 60 articles)",
         "",
         f"> **Avant (LEGI — 6 codes/textes fiscaux)** : `{old_arts:,}` articles (`CGI 2 030 + Annexes I–IV 2 331 + LPF 815`) · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",

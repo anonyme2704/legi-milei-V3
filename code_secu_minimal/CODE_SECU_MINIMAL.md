@@ -1,7 +1,7 @@
-# Code de la sécurité sociale minimal (V1.0 — 60 articles)
+# Code de la sécurité sociale minimal (V2.0 — 60 articles)
 
 > **Avant (LEGI)** : `7,338` articles · `1,167,435` mots  
-> **Après (Code minimal)** : **`60` articles** (`-99.18 %`) · **`2,538` mots** (`-99.78 %`)  
+> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`3,547` mots** (`-99.7 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire / LFSS** (Alinéa 11 Préambule 1946 ; Art. 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -21,7 +21,7 @@ Le présent code s'applique uniformément à l'ensemble des actifs — salariés
 
 ### Article 3 — Séparation stricte entre assurance et solidarité nationale *(`Constitution`)*
 
-Les prestations d'assurance (maladie, retraite capitalisée, accidents du travail) sont financées exclusivement par des primes ou cotisations ouvrant des droits personnels directs. Les prestations de solidarité nationale non contributives (minimum vieillesse, handicap, aide médicale ciblée, allocation unique de solidarité) sont financées exclusivement par le budget général de l'État voté en loi de finances.
+Les prestations d'assurance (maladie, retraite capitalisée, accidents du travail) sont financées par des primes ou cotisations ouvrant des droits personnels directs. Les prestations de solidarité nationale non contributives sont financées par le budget de l'État voté en loi de finances. Toute compétence en matière de prestations de solidarité exercée par les collectivités territoriales à la date d'entrée en vigueur du présent code fait l'objet, en cas de transfert, de création ou d'extension, de la compensation prévue à l'article 72-2 de la Constitution.
 
 - **Base** : Art. 14 DDHC ; Art. 34 Constitution
 
@@ -45,13 +45,13 @@ Tout assuré affilié auprès d'un organisme agréé en application du présent 
 
 ### Article 7 — Condition de résidence régulière et effective *(`Souplesse libérale`)*
 
-Le bénéfice des prestations non contributives de solidarité nationale est subordonné à une résidence régulière, stable et effective en France d'au moins deux ans, hors ressortissants européens exerçant une activité économique conformément au droit de l'Union européenne.
+Sous réserve des droits conférés par le droit de l'Union européenne et les engagements internationaux de la France, notamment le règlement (CE) n° 883/2004, la directive 2004/38/CE et le règlement (UE) n° 492/2011, le bénéfice des prestations non contributives de solidarité nationale est subordonné à une résidence régulière, stable et effective en France d'au moins deux ans. Cette durée n'est pas opposable aux prestations mentionnées à l'annexe X du règlement (CE) n° 883/2004, qui sont servies selon le critère de la résidence habituelle. Elle ne l'est pas davantage aux mineurs, aux réfugiés, aux bénéficiaires de la protection subsidiaire et aux apatrides.
 
 - **Base** : Lutte contre la fraude sociale ; Clarté des critères d'ouverture
 
 ### Article 8 — Compétence exclusive du Parlement en loi de financement (LFSS) *(`Constitution`)*
 
-Chaque année, la loi de financement de la sécurité sociale détermine l'équilibre financier des régimes obligatoires subsistants, plafonne les cotisations et valide la trajectoire d'extinction de la dette sociale.
+Dans les conditions et limites prévues par l'article 47-1 de la Constitution et par la loi organique relative aux lois de financement de la sécurité sociale, la loi de financement de la sécurité sociale fixe chaque année les conditions générales de l'équilibre financier des régimes obligatoires de base subsistants et les taux des cotisations et contributions qui leur sont affectées.
 
 - **Base** : Art. 34 Constitution (LFSS)
 
@@ -79,17 +79,23 @@ Les comptes détaillés, frais de gestion, délais de traitement et taux de rend
 
 Le monopole légal de l'assurance maladie obligatoire est abrogé. Toute personne résidant régulièrement en France souscrit librement un contrat d'assurance maladie couvrant le panier de soins essentiels défini à l'article 13 auprès de tout assureur, mutuelle ou institution de prévoyance agréé dans l'Union européenne, ou auprès de la caisse publique mise en concurrence sans subvention cachée.
 
+Toute personne résidant en France est tenue d'être assurée pour le panier de soins essentiels. À défaut de souscription dans un délai de trois mois, elle est affiliée d'office auprès de la caisse publique, sans préjudice de son droit de changer d'assureur à l'échéance suivante. La caisse publique tient une comptabilité séparée de ses activités et ne reçoit aucune ressource autre que les primes, la péréquation prévue à l'article 13 et les compensations prévues à l'article 61.
+
 - **Base** : Concurrence Solvabilité II (Code des assurances minimal) ; Modèle suisse/néerlandais
 
 ### Article 13 — Panier de soins essentiels universel et zéro sélection médicale *(`Constitution`)*
 
-Tout assureur proposant l'assurance maladie de base est tenu d'accepter sans sélection médicale, sans questionnaire de santé et sans délai de carence toute personne qui en fait la demande pour la couverture du panier de soins essentiels (hospitalisation, médecine de ville, médicaments essentiels et affections de longue durée). Un mécanisme actuariel neutre de péréquation des risques lourds compense entre assureurs les écarts objectifs de morbidité liés à l'âge et aux pathologies chroniques.
+Tout assureur proposant l'assurance maladie de base est tenu d'accepter, sans sélection médicale, sans questionnaire de santé et sans délai de carence, toute personne qui en fait la demande pour la couverture du panier de soins essentiels. Le contenu de ce panier est fixé par décret en Conseil d'État après avis de la Haute Autorité de santé.
+
+Pour un même contrat, la prime est identique pour tous les assurés et ne peut varier qu'en fonction de la franchise choisie et de la qualité de mineur.
+
+La couverture du panier de soins essentiels constitue un service d'intérêt économique général. Un fonds de péréquation des risques compense entre assureurs les écarts objectifs de morbidité liés à l'âge, au sexe et aux affections de longue durée, selon des paramètres définis à l'avance, transparents et excluant toute surcompensation, conformément à la décision 2012/21/UE de la Commission. Les conditions générales des contrats sont notifiées à l'autorité mentionnée à l'article 61, conformément à l'article 206 de la directive 2009/138/CE.
 
 - **Base** : Alinéa 11 Préambule 1946 (garantie effective de protection de la santé)
 
 ### Article 14 — Aide budgétaire ciblée pour les ménages modestes *(`Constitution`)*
 
-Afin qu'aucun résident ne soit privé d'assurance santé en raison de ses revenus, l'État verse un chèque santé dégressif financé en loi de finances aux ménages modestes, plafonnant le reste à charge de leur prime d'assurance de base à 8 % de leur revenu disponible.
+Les ménages modestes bénéficient d'un crédit d'impôt remboursable, versé mensuellement par anticipation, égal à la fraction de la prime de référence du panier de soins essentiels excédant 8 % de leur revenu disponible. La prime de référence est la prime moyenne pondérée constatée l'année précédente, sans franchise. Ce crédit constitue un droit et n'est pas subordonné à l'existence de crédits disponibles.
 
 - **Base** : Alinéa 11 Préambule 1946 ; Solidarité ciblée transparente
 
@@ -143,7 +149,7 @@ Tout assuré peut changer librement d'assureur maladie à chaque échéance annu
 
 ### Article 23 — Aide médicale d'urgence ciblée *(`Constitution`)*
 
-Les personnes étrangères en situation irrégulière bénéficient exclusivement d'une aide médicale d'urgence couvrant les soins vitaux, les maladies contagieuses graves et la maternité, financée sur crédits budgétaires votés en loi de finances.
+Les personnes étrangères en situation irrégulière bénéficient d'une aide médicale couvrant les soins urgents et vitaux, la prévention et le traitement des maladies contagieuses graves et la maternité. Cette aide est financée sur crédits budgétaires votés en loi de finances. Les mineurs bénéficient de la prise en charge intégrale du panier de soins essentiels. Les demandeurs de protection internationale bénéficient des soins nécessaires prévus par le droit de l'Union européenne relatif aux conditions d'accueil.
 
 - **Base** : Alinéa 11 Préambule 1946 ; Maîtrise budgétaire
 
@@ -151,7 +157,7 @@ Les personnes étrangères en situation irrégulière bénéficient exclusivemen
 
 ### Article 24 — Sanctuarisation intégrale des droits acquis (non-rétroactivité) *(`Constitution`)*
 
-L'intégralité des pensions de retraite déjà liquidées ainsi que tous les trimestres et points acquis dans les régimes de base et complémentaires antérieurement à l'entrée en vigueur du présent code sont pleinement sanctuarisés et garantis par l'État. Les droits acquis antérieurement sont convertis de manière transparente en un capital de droits garantis revalorisé chaque année sur l'inflation.
+L'intégralité des pensions de retraite déjà liquidées ainsi que tous les trimestres et points acquis dans les régimes de base et complémentaires antérieurement à l'entrée en vigueur du présent code sont pleinement sanctuarisés et garantis par l'État. Les droits acquis sont maintenus dans leur régime d'origine selon les règles de calcul et de revalorisation applicables à la date d'entrée en vigueur du présent code. Leur titulaire peut opter, de manière irrévocable, pour leur conversion en un capital de droits garantis, d'une valeur actuarielle au moins égale, certifiée par un actuaire indépendant selon des tables de mortalité unisexes et revalorisée chaque année au moins sur l'inflation. À défaut d'option, aucune conversion n'intervient.
 
 - **Base** : Art. 4, 16 & 17 DDHC ; Art. 1er Protocole 1 CEDH
 
@@ -163,13 +169,13 @@ Pour les périodes cotisées à compter de l'entrée en vigueur du présent code
 
 ### Article 26 — Socle universel de répartition plafonnée et âge libre à la carte *(`Constitution + Souplesse`)*
 
-Le socle universel de répartition ouvre droit, à compter d'un âge d'équilibre de référence de soixante-cinq ans indexé sur l'espérance de vie, à une pension forfaitaire uniforme financée par une cotisation plafonnée. Chaque actif choisit librement son âge de départ dès soixante-deux ans moyennant un coefficient de neutralité actuarielle (décote en cas de départ anticipé, surcote en cas de départ différé).
+Le socle universel de répartition ouvre droit, à compter d'un âge d'équilibre de référence de soixante-cinq ans indexé sur l'espérance de vie, à une pension forfaitaire uniforme financée par une cotisation plafonnée. Chaque actif choisit librement son âge de départ dès soixante-deux ans moyennant un coefficient de neutralité actuarielle (décote en cas de départ anticipé, surcote en cas de départ différé). Les coefficients de décote et de surcote ainsi que tout calcul de rente viagère sont établis sur des tables de mortalité unisexes.
 
 - **Base** : Équilibre actuariel automatique ; Liberté de choix de l'âge de départ
 
 ### Article 27 — Compte individuel de retraite par capitalisation (patrimonial et transmissible) *(`Constitution + Souplesse`)*
 
-Chaque actif dispose d'un compte individuel de retraite alimenté par une cotisation obligatoire affectée (part salariale et employeur) ainsi que par des versements volontaires libres déductibles de l'impôt sur le revenu. Les sommes inscrites sur ce compte constituent la propriété privée incessible et insaisissable du titulaire ; en cas de décès avant liquidation totale, le capital accumulé est intégralement transmis aux héritiers ou bénéficiaires désignés.
+Chaque actif dispose d'un compte individuel de retraite alimenté par une cotisation obligatoire affectée (part salariale et employeur) ainsi que par des versements volontaires libres déductibles de l'impôt sur le revenu. Les sommes inscrites sur ce compte constituent la propriété privée incessible et insaisissable du titulaire ; en cas de décès avant liquidation totale, le capital accumulé est intégralement transmis aux héritiers ou bénéficiaires désignés. Sauf renonciation expresse, le conjoint ou partenaire lié par un pacte civil de solidarité survivant est bénéficiaire de droit d'au moins la moitié du capital ou, après conversion en rente, d'une réversion au moins égale à 50 %. L'insaisissabilité ne fait pas obstacle au recouvrement des créances alimentaires.
 
 - **Base** : Art. 17 DDHC (propriété du capital retraite)
 
@@ -205,13 +211,13 @@ Tout retraité peut librement reprendre ou poursuivre une activité salariée ou
 
 ### Article 33 — Fermeture des régimes complémentaires obligatoires par répartition (Agirc-Arrco) *(`Souplesse libérale`)*
 
-Les réserves financières des régimes complémentaires obligatoires par répartition sont cantonnées au paiement exclusif des points déjà acquis avant l'entrée en vigueur du présent code ; les cotisations futures des actifs sont intégralement orientées vers leur compte individuel de capitalisation.
+Les institutions gestionnaires des régimes complémentaires obligatoires par répartition conservent la propriété de leurs réserves. Celles-ci sont affectées au paiement des points acquis avant l'entrée en vigueur du présent code. Les cotisations dues au titre des périodes postérieures sont orientées vers le compte individuel de capitalisation. L'État garantit le paiement des points acquis en cas d'insuffisance des réserves.
 
 - **Base** : Bascule des cotisations complémentaires vers la capitalisation individuelle
 
-### Article 34 — Départ anticipé pour pénibilité avérée ou incapacité *(`Constitution`)*
+### Article 34 — Départ anticipé pour incapacité permanente *(`Constitution`)*
 
-Les actifs justifiant d'une incapacité permanente reconnue médicalement bénéficient d'une liquidation anticipée à taux plein du socle universel et de leur compte individuel dès soixante ans.
+Les actifs justifiant d'une incapacité permanente d'au moins 10 %, reconnue médicalement, d'origine professionnelle ou résultant d'une exposition à des facteurs de risques professionnels définis par décret bénéficient d'une liquidation anticipée à taux plein du socle universel et de leur compte individuel dès soixante ans.
 
 - **Base** : Alinéa 11 Préambule 1946
 
@@ -231,7 +237,7 @@ Chaque actif reçoit chaque année par voie électronique un relevé unique et l
 
 ### Article 37 — Ouverture à la concurrence de l'assurance Accidents du Travail (AT-MP) *(`Souplesse libérale`)*
 
-Tout employeur assure obligatoirement ses salariés contre les accidents du travail et maladies professionnelles auprès de l'assureur agréé Solvabilité II de son choix, mettant fin au monopole public de la branche AT-MP. La tarification reflète la sinistralité réelle de l'entreprise afin d'inciter directement à la prévention.
+Tout employeur assure obligatoirement ses salariés contre les accidents du travail et maladies professionnelles auprès de l'assureur agréé Solvabilité II de son choix, mettant fin au monopole public de la branche AT-MP. La tarification reflète la sinistralité réelle de l'entreprise afin d'inciter directement à la prévention. La responsabilité de l'employeur en cas de faute inexcusable, l'indemnisation forfaitaire de la victime et l'action récursoire demeurent régies par la loi. En cas de défaut d'assurance ou d'insolvabilité de l'assureur, la victime est indemnisée par le Fonds de garantie des assurances obligatoires de dommages, qui est subrogé dans ses droits.
 
 - **Base** : Tarification réelle incitant à la prévention ; Fin du monopole branche AT-MP
 
@@ -305,7 +311,7 @@ Le recouvrement des cotisations obligatoires résiduelles est unifié au sein du
 
 ### Article 49 — Droit à l'erreur social et rescrit social opposable en trente jours *(`Constitution + Souplesse`)*
 
-Tout employeur ou travailleur indépendant est présumé de bonne foi ; aucune majoration ni pénalité ne peut être appliquée lors d'une première erreur déclarative régularisée dans les trente jours. Tout rescrit social électronique demeuré sans réponse pendant trente jours vaut approbation tacite opposable à l'organisme de recouvrement.
+Tout employeur ou travailleur indépendant est présumé de bonne foi ; aucune majoration ni pénalité ne peut être appliquée lors d'une première erreur déclarative régularisée dans les trente jours. Tout rescrit social électronique demeuré sans réponse pendant trente jours vaut approbation tacite opposable à l'organisme de recouvrement. L'approbation tacite ne vaut que pour la situation de fait exactement et complètement décrite. Elle est inopposable en cas de fraude, de présentation inexacte des faits ou de travail dissimulé et ne peut conférer aucun droit contraire à une disposition législative ou au droit de l'Union.
 
 - **Base** : Art. 16 DDHC ; Sécurité juridique des employeurs et indépendants
 
@@ -317,7 +323,7 @@ Le contrôle social sur place des entreprises de moins de cinquante salariés ne
 
 ### Article 51 — Sursis de paiement de plein droit et recours effectif *(`Constitution`)*
 
-Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'à la décision du tribunal judiciaire. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.
+Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'au jugement de première instance, sauf en cas de travail dissimulé, d'abus de droit ou de risque de non-recouvrement constaté par le juge des référés. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.
 
 - **Base** : Art. 16 DDHC ; Fin de l'obligation de payer avant de contester
 
@@ -341,7 +347,7 @@ Les heures supplémentaires et primes d'intéressement ou de performance libreme
 
 ### Article 55 — Dépénalisation des manquements purement déclaratifs sociaux *(`Constitution + Souplesse`)*
 
-Seuls le travail dissimulé délibéré à grande échelle et la fraude organisée aux prestations sont passibles de sanctions pénales ; les retards ou erreurs purement déclaratifs relèvent exclusivement de pénalités civiles proportionnées.
+Le travail dissimulé intentionnel, l'emploi de ressortissants de pays tiers en séjour irrégulier et la fraude aux prestations sont passibles des sanctions pénales prévues par le code du travail et le code pénal. Les retards ou erreurs purement déclaratifs commis sans intention frauduleuse relèvent exclusivement de pénalités civiles proportionnées.
 
 - **Base** : Art. 8 DDHC (proportionnalité des peines)
 
@@ -359,18 +365,32 @@ Les pensions liquidées, rentes d'incapacité, prestations en cours et droits à
 
 ### Article 58 — Transition ordonnée des organismes sociaux sur vingt-quatre mois *(`Codification`)*
 
-Un décret en Conseil d'État organise sur vingt-quatre mois la bascule informatique des comptes individuels de retraite, la mise en concurrence des assureurs maladie et le reclassement ou transfert des personnels des caisses réformées dans le respect de leurs droits acquis.
+Un décret en Conseil d'État organise sur vingt-quatre mois la bascule informatique des comptes individuels de retraite, la mise en concurrence des assureurs maladie et le reclassement ou transfert des personnels des caisses réformées dans le respect de leurs droits acquis. Ce décret fixe notamment le calendrier d'agrément des assureurs, les modalités d'affiliation d'office, les règles de transfert des contrats de travail, conformément à l'article L. 1224-1 du code du travail, et les conditions de reprise des droits des assurés en cours d'indemnisation.
 
 - **Base** : Sécurité opérationnelle de la transition santé & retraite
 
 ### Article 59 — Abrogation intégrale du Code de la sécurité sociale antérieur (7 338 articles) *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 7 338 articles des parties législative et réglementaire du Code de la sécurité sociale en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+Les dispositions législatives et réglementaires du code de la sécurité sociale antérieur, soit l'ensemble de ses 7 338 articles, sont abrogées à l'expiration du délai de vingt-quatre mois prévu à l'article 58. Jusqu'à cette date, elles demeurent applicables à toute situation et à tout organisme non encore régis par le présent code. Les prestations en cours sont servies sans interruption jusqu'à leur reprise effective par l'organisme compétent.
 
 - **Base** : Abrogation des 7 338 articles du Code de la sécurité sociale en vigueur
 
 ### Article 60 — Entrée en vigueur et caractère de loi ordinaire / LFSS *(`Codification`)*
 
-Le présent code relève intégralement du domaine de la loi ordinaire et des lois de financement de la sécurité sociale et entre en vigueur le 1er janvier de la deuxième année suivant sa promulgation.
+Le présent code relève de la loi ordinaire. Les mesures relatives aux ressources et à l'équilibre financier des régimes obligatoires de base sont prises en loi de financement de la sécurité sociale dans le respect de la loi organique qui la régit. Le présent code entre en vigueur le 1er janvier de la deuxième année suivant sa promulgation, sous réserve de l'article 59.
 
 - **Base** : Art. 34 Constitution (adoption par loi ordinaire et LFSS sans révision constitutionnelle)
+
+### Article 61 — Autorité de contrôle et sanctions *(`Souverain`)*
+
+L'Autorité de contrôle prudentiel et de résolution agrée et contrôle les assureurs maladie de base, les assureurs accidents du travail et les gestionnaires de comptes de retraite. Elle veille au respect des articles 13, 28 et 37 et gère le fonds de péréquation. En cas de manquement, notamment un refus d'adhésion, une sélection des risques ou une méconnaissance du principe de la personne prudente, elle peut prononcer les sanctions prévues à l'article L. 612-39 du code monétaire et financier, jusqu'au retrait d'agrément.
+
+- **Base** : V2.0 Red/Blue Team
+
+### Article 62 — Coordination inter-codes et protection des données *(`Souverain`)*
+
+I. — Les références aux dispositions abrogées par l'article 59 qui figurent dans d'autres codes et textes sont remplacées de plein droit par les références aux dispositions correspondantes du présent code. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à procéder par ordonnance, dans un délai de dix-huit mois, aux coordinations nécessaires dans le code du travail, le code rural et de la pêche maritime, le code général des impôts, le code de l'action sociale et des familles, le code de la mutualité et le code des pensions civiles et militaires de retraite.
+
+II. — Par dérogation à l'article L. 103 du livre des procédures fiscales, les agents du guichet unique fiscal et social sont autorisés à échanger les seules données strictement nécessaires au calcul, au versement et au contrôle des prestations. Les traitements correspondants, y compris l'identification numérique mentionnée à l'article 10 conforme au règlement (UE) n° 910/2014 modifié, sont autorisés par décret en Conseil d'État pris après analyse d'impact et avis de la Commission nationale de l'informatique et des libertés. Les données de santé n'y figurent pas.
+
+- **Base** : V2.0 Red/Blue Team

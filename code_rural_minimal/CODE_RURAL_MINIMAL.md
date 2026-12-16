@@ -1,7 +1,7 @@
-# Code rural et de la pêche maritime (CRPM) minimal (V1.0 — 55 articles)
+# Code rural et de la pêche maritime (CRPM) minimal (V2.0 — 55 articles)
 
 > **Avant (LEGI)** : `9,736` articles · `1,230,711` mots  
-> **Après (Code minimal)** : **`55` articles** (`-99.44 %`) · **`2,186` mots** (`-99.82 %`)  
+> **Après (Code minimal)** : **`55` articles** (`-99.44 %`) · **`3,237` mots** (`-99.74 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 14, 16, 17 DDHC ; Art. 34 & 72 Const. ; Charte env. Art. 1–5)
 
@@ -9,7 +9,7 @@
 
 ### Article 1 — Liberté d'entreprendre agricole et principe de zéro surtransposition *(`Constitution + UE`)*
 
-L'exercice des activités agricoles, d'élevage, forestières, aquacoles et de pêche maritime est libre, conformément aux articles 2, 4 et 17 de la Déclaration des droits de l'homme et du citoyen. Aucune norme réglementaire nationale ne peut imposer aux producteurs français des interdictions d'intrants, des seuils environnementaux ou des formalités plus contraignants que le droit de l'Union européenne en vigueur.
+L'exercice des activités agricoles, d'élevage, forestières, aquacoles et de pêche maritime est libre, conformément aux articles 2, 4 et 17 de la Déclaration des droits de l'homme et du citoyen, dans le respect de la Charte de l'environnement. Aucune mesure nationale ne peut imposer aux producteurs des interdictions d'intrants, seuils environnementaux ou formalités plus contraignants que ceux résultant du droit de l'Union européenne, sauf dans l'un des deux cas suivants : le droit de l'Union impose ou autorise expressément une telle mesure ; la mesure est justifiée par une donnée scientifique nouvelle relative à la santé ou à l'environnement. Dans ce second cas, la mesure fait l'objet d'une motivation spéciale et d'une évaluation de son impact économique, et elle est notifiée à la Commission européenne lorsque le droit de l'Union le prévoit.
 
 - **Base** : Art. 2, 4 & 17 DDHC ; Art. 39 TFUE
 
@@ -39,7 +39,7 @@ Les exploitants agricoles choisissent librement toute forme sociale du Code de c
 
 ### Article 6 — Liberté d'installation et de transmission des exploitations *(`Souplesse libérale`)*
 
-L'installation en tant qu'agriculteur est libre sur simple déclaration électronique au Registre national des entreprises, sans condition obligatoire de diplôme agricole ou de stage préalable.
+L'installation en tant qu'agriculteur est libre sur simple déclaration électronique au Registre national des entreprises, sans condition obligatoire de diplôme agricole ou de stage préalable. Le bénéfice des aides réservées aux jeunes agriculteurs et nouveaux installés reste subordonné aux critères de formation ou d'expérience définis par le plan stratégique national, conformément à l'article 4 §6 du règlement (UE) 2021/2115.
 
 - **Base** : Fin des parcours administratifs obligatoires d'installation
 
@@ -63,7 +63,7 @@ Les propriétaires forestiers privés gèrent et récoltent librement leurs bois
 
 ### Article 10 — Bâtiments agricoles et agrivoltaïsme *(`Souplesse libérale`)*
 
-La construction de bâtiments d'exploitation, serres, unités de méthanisation agricole et installations agrivoltaïques bénéficie du permis unique tacite prévu par le Code Construction & Urbanisme minimal et de la liberté de raccordement du Code de l'énergie minimal.
+La construction de bâtiments d'exploitation, serres, unités de méthanisation agricole et installations agrivoltaïques bénéficie du permis unique tacite prévu par le Code Construction & Urbanisme minimal et de la liberté de raccordement du Code de l'énergie minimal. Le bénéfice du permis tacite ne dispense pas des évaluations environnementales et des évaluations des incidences requises par les directives 2011/92/UE et 92/43/CEE. Jusqu'à l'entrée en vigueur des codes auxquels renvoient le présent article et les articles 20 et 21, les dispositions législatives en vigueur demeurent applicables.
 
 - **Base** : Cohérence Code Construction & Urbanisme minimal et Code de l'énergie minimal
 
@@ -77,19 +77,19 @@ Les chemins ruraux et servitudes de passage nécessaires à l'exploitation des p
 
 ### Article 12 — Application stricte du règlement PAC 2021/2115 sans surcouche *(`UE`)*
 
-Les aides directes aux agriculteurs, les programmes sectoriels et les aides au développement rural sont mis en œuvre conformément au règlement (UE) 2021/2115 établissant les plans stratégiques relevant de la politique agricole commune (PAC). La conditionnalité (bonnes conditions agricoles et environnementales — BCAE) est strictement alignée sur les normes minimales de l'annexe III dudit règlement, toute exigence française additionnelle sur les haies, prairies permanentes ou jachères étant abrogée.
+Les aides directes aux agriculteurs, les programmes sectoriels et les aides au développement rural de la politique agricole commune (PAC) sont mis en œuvre par le plan stratégique national approuvé en application du règlement (UE) 2021/2115, qui précise notamment : les normes de bonnes conditions agricoles et environnementales (BCAE) ; les exigences réglementaires en matière de gestion (ERMG) ; la conditionnalité sociale ; les éco-régimes. Ces normes sont fixées au niveau minimal requis par les articles 12 à 14, 31 et les annexes III et IV de ce règlement. Toute exigence nationale additionnelle est abrogée.
 
 - **Base** : Art. 1er, 12 & 16 règlement (UE) 2021/2115 (PAC)
 
 ### Article 13 — Versement rapide des aides PAC et droit à l'erreur de bonne foi *(`UE + Souplesse`)*
 
-L'organisme payeur unique verse les avances et soldes des aides de la PAC aux dates les plus précoces autorisées par le droit de l'Union européenne. Les contrôles sont coordonnés sur une visite annuelle unique ; toute erreur déclarative de bonne foi peut être corrigée sans pénalité financière.
+L'organisme payeur unique verse les avances et soldes des aides de la PAC aux dates les plus précoces autorisées par le droit de l'Union européenne. Les contrôles sont réalisés dans le cadre du système intégré de gestion et de contrôle prévu par le règlement (UE) 2021/2116, et coordonnés afin de limiter à une visite par an les contrôles sur place, sauf constat de risque. Les dispositions suivantes s'appliquent : une erreur manifeste ou une erreur déclarative de bonne foi est rectifiée sans pénalité, dans les cas et limites prévus par ce règlement ; les autres manquements donnent lieu aux réductions et pénalités administratives qu'il prévoit.
 
 - **Base** : Règlement (UE) 2021/2116 (financement PAC) ; Simplification contrôles
 
 ### Article 14 — Produits phytopharmaceutiques : alignement intégral sur l'EFSA (Règl. 1107/2009) *(`UE + Souplesse`)*
 
-La mise sur le marché et l'utilisation des produits phytopharmaceutiques sont régies exclusivement par le règlement (CE) n° 1107/2009 et les évaluations scientifiques de l'Autorité européenne de sécurité des aliments (EFSA). Toute interdiction nationale isolée d'une substance active régulièrement approuvée au niveau de l'Union européenne est abrogée. Les produits autorisés dans un autre État membre de la même zone bénéficient de la procédure de reconnaissance mutuelle accélérée prévue à l'article 40 dudit règlement.
+La mise sur le marché et l'utilisation des produits phytopharmaceutiques sont régies exclusivement par le règlement (CE) n° 1107/2009 et les évaluations scientifiques de l'Autorité européenne de sécurité des aliments (EFSA). Une substance active approuvée au niveau de l'Union européenne ne peut faire l'objet d'une interdiction nationale générale. Demeurent réservés : les décisions d'autorisation, de restriction et de retrait de produits prises par l'autorité nationale compétente en application des articles 36, 44 et 50 du règlement (CE) n° 1107/2009 ; les mesures d'urgence prises en application des dispositions de ce même règlement relatives aux procédures d'urgence (chapitre XI dudit règlement). Les produits autorisés dans un autre État membre de la même zone bénéficient de la procédure de reconnaissance mutuelle accélérée prévue à l'article 40 dudit règlement.
 
 - **Base** : Art. 4 & 40 règlement (CE) n° 1107/2009 ; Fin des interdictions françaises isolées
 
@@ -101,13 +101,13 @@ L'obligation de séparation capitalistique et fonctionnelle entre les activités
 
 ### Article 16 — Zones de non-traitement (ZNT) fondées sur la seule science EFSA *(`UE + Souplesse`)*
 
-Les distances de sécurité lors de l'application de produits phytopharmaceutiques correspondent exclusivement aux prescriptions scientifiques fixées dans l'autorisation de mise sur le marché de chaque produit en fonction du matériel anti-dérive utilisé, les arrêtés locaux divergents et chartes départementales imposées étant abrogés.
+Les distances de sécurité lors de l'application de produits phytopharmaceutiques correspondent exclusivement aux prescriptions scientifiques fixées dans l'autorisation de mise sur le marché de chaque produit en fonction du matériel anti-dérive utilisé, les arrêtés locaux divergents et chartes départementales imposées étant abrogés. Le plan d'action national, la formation des utilisateurs, le contrôle des matériels d'application, l'interdiction de la pulvérisation aérienne et les mesures de protection des zones spécifiques prévus par la directive 2009/128/CE sont fixés par décret, dans les limites strictement requises par cette directive.
 
 - **Base** : Règlement (CE) n° 1107/2009 ; Fin des chartes préfectorales divergentes
 
 ### Article 17 — Directive Nitrates au strict socle européen *(`UE + Souplesse`)*
 
-La protection des eaux contre la pollution par les nitrates d'origine agricole s'applique au strict périmètre de la directive 91/676/CEE (plafond de 170 kg d'azote/ha/an en zone vulnérable avérée), avec adaptation souple des périodes d'épandage aux conditions météorologiques et agronomiques réelles.
+La protection des eaux contre la pollution par les nitrates d'origine agricole est assurée dans les conditions suivantes : les zones vulnérables sont désignées et révisées selon les critères de l'article 3 et de l'annexe I de la directive 91/676/CEE ; un programme d'action est arrêté par l'autorité administrative dans chaque zone, conformément à l'article 5 et aux annexes II et III de cette directive, sans exigence excédant celles-ci ; les quantités d'effluents d'élevage épandues ne peuvent excéder 170 kg d'azote par hectare et par an, sous réserve des dérogations accordées par la Commission européenne ; les périodes d'épandage peuvent être adaptées aux conditions météorologiques et agronomiques dans les limites fixées par le programme d'action.
 
 - **Base** : Dir. 91/676/CEE (Nitrates)
 
@@ -125,7 +125,7 @@ La couverture des aléas climatiques repose sur des contrats d'assurance récolt
 
 ### Article 20 — Stockage d'eau agricole et irrigation sécurisée *(`Souplesse libérale`)*
 
-Les ouvrages de stockage hivernal d'eau agricole et les réseaux d'irrigation bénéficient de la dérogation d'intérêt général majeur prévue à l'article 26 du Code de l'environnement minimal dès lors qu'ils respectent le débit biologique minimal des cours d'eau.
+Les ouvrages de stockage hivernal d'eau et les réseaux d'irrigation peuvent être reconnus d'intérêt public majeur au sens de l'article 4 §7 de la directive 2000/60/CE, aux conditions cumulatives suivantes : ils respectent le débit minimal biologique du cours d'eau ; ils ont fait l'objet des évaluations environnementales et des évaluations des incidences Natura 2000 requises par le droit de l'Union.
 
 - **Base** : Renvoi Art. 26 Code de l'environnement minimal (Art. 4 § 7 DCE)
 
@@ -193,7 +193,7 @@ Les organisations de producteurs et organisations interprofessionnelles agricole
 
 ### Article 31 — Appellations d'origine, IGP et vins (application directe UE) *(`UE`)*
 
-Les appellations d'origine protégées (AOP), indications géographiques protégées (IGP), spécialités traditionnelles garanties et l'étiquetage vitivinicole sont directement régis par le règlement (UE) 2024/1143, les procédures administratives nationales redondantes étant supprimées.
+Les appellations d'origine protégées (AOP), indications géographiques protégées (IGP), spécialités traditionnelles garanties et l'étiquetage vitivinicole sont directement régis par le règlement (UE) 2024/1143, les procédures administratives nationales redondantes étant supprimées. L'Institut national de l'origine et de la qualité est l'autorité compétente chargée de la procédure nationale d'opposition et des contrôles prévus par le règlement (UE) 2024/1143. Les groupements de producteurs y exercent les missions que ce règlement leur confie.
 
 - **Base** : Règlement (UE) 2024/1143 (IG agricoles et vins)
 
@@ -205,7 +205,7 @@ Les statuts des coopératives agricoles garantissent la transparence financière
 
 ### Article 33 — Bien-être animal dans les élevages et abattoirs (strict socle UE) *(`UE`)*
 
-La protection des animaux pendant le transport et au moment de leur mise à mort est exclusivement régie par les règlements européens en vigueur.
+La protection des animaux dans les élevages, pendant le transport et au moment de leur mise à mort est régie par les règlements de l'Union européenne en vigueur, ainsi que par les mesures de transposition des directives 98/58/CE, 1999/74/CE, 2007/43/CE et 2008/120/CE. Ces mesures sont fixées par décret, sans exigence excédant ces directives.
 
 - **Base** : Règlements (CE) n° 1/2005 (transport) & n° 1099/2009 (abattage)
 
@@ -225,7 +225,7 @@ La conservation des ressources biologiques marines, l'exploitation durable au ni
 
 ### Article 36 — Quotas de pêche transparents et transférables *(`UE + Souplesse`)*
 
-Les possibilités de pêche (quotas) attribuées à la France sont réparties entre les navires sur la base de critères transparents et objectifs conformément à l'article 17 du règlement (UE) n° 1380/2013. Les armateurs peuvent librement échanger ou transférer temporairement ou définitivement leurs quotas de pêche sur un registre numérique ouvert afin d'optimiser la rentabilité de leur flotte.
+Les possibilités de pêche (quotas) attribuées à la France sont réparties entre les navires sur la base de critères transparents et objectifs conformément à l'article 17 du règlement (UE) n° 1380/2013. Les armateurs peuvent librement échanger ou transférer temporairement ou définitivement leurs quotas de pêche sur un registre numérique ouvert afin d'optimiser la rentabilité de leur flotte. Les possibilités de pêche constituent une ressource publique : leur attribution ne crée aucun droit de propriété. Les transferts s'effectuent dans le cadre des concessions de pêche transférables prévues à l'article 21 du règlement (UE) n° 1380/2013, avec les garanties suivantes : l'autorité administrative peut les révoquer ou les réduire sans indemnité, pour motif de conservation ; leur durée est limitée ; un plafond de concentration est fixé par décret.
 
 - **Base** : Art. 17 & 21 règlement (UE) n° 1380/2013
 
@@ -243,7 +243,7 @@ Les pêcheurs professionnels peuvent librement commercialiser leurs captures en 
 
 ### Article 39 — Concessions de cultures marines et aquaculture simplifiées *(`Souplesse libérale`)*
 
-Les concessions d'exploitation de cultures marines (ostréiculture, mytiliculture, aquaculture) sur le domaine public maritime sont accordées pour une durée minimale de trente-cinq ans, librement cessibles et instruites en soixante jours via le guichet unique numérique.
+Les concessions de cultures marines (ostréiculture, mytiliculture, aquaculture) sur le domaine public maritime sont accordées pour une durée de vingt-cinq ans au plus, la durée minimale de trente-cinq ans étant ainsi remplacée, au terme d'une procédure de sélection impartiale et transparente lorsque les emplacements disponibles sont en nombre limité, conformément à l'article 12 de la directive 2006/123/CE. La demande est instruite en soixante jours via le guichet unique numérique. La concession peut être transmise à un repreneur agréé par l'autorité concédante, pour la durée restant à courir et sans prolongation.
 
 - **Base** : Sécurité des investissements conchylicoles et aquacoles
 
@@ -255,7 +255,7 @@ L'affiliation obligatoire et les cotisations professionnelles obligatoires aux c
 
 ### Article 41 — Pêche maritime de loisir libre *(`Souplesse libérale`)*
 
-La pêche maritime de loisir est libre sans permis payant, dans le respect des tailles minimales de capture et de l'interdiction de vente des prises.
+La pêche maritime de loisir est libre sans permis payant, dans le respect des tailles minimales de capture et de l'interdiction de vente des prises. Les pêcheurs de loisir respectent les obligations d'enregistrement et de déclaration des captures prévues par le règlement (CE) n° 1224/2009 modifié par le règlement (UE) 2023/2842.
 
 - **Base** : Art. 2 DDHC ; Respect des tailles minimales biologiques UE
 
@@ -275,13 +275,13 @@ Tout établissement public ou privé peut librement dispenser des formations agr
 
 ### Article 44 — Fin de la taxe et de l'adhésion obligatoires aux Chambres d'agriculture *(`Constitution + Souplesse`)*
 
-La taxe additionnelle à la taxe foncière sur les propriétés non bâties affectée aux Chambres d'agriculture est abrogée. Les Chambres d'agriculture deviennent des organismes privés de conseil agronomique et technique financés librement par les adhésions volontaires et la vente de prestations concurrentielles.
+La taxe additionnelle à la taxe foncière sur les propriétés non bâties affectée aux Chambres d'agriculture est abrogée. Les Chambres d'agriculture deviennent des organismes privés de conseil agronomique et technique financés librement par les adhésions volontaires et la vente de prestations concurrentielles. L'abrogation de cette taxe prend effet le 1er janvier de l'année suivant la publication du décret prévu à l'article 53.
 
 - **Base** : Art. 14 DDHC & Art. 34 Const. ; Fin de la taxe foncière additionnelle CMA/CA
 
 ### Article 45 — Dissolution de FranceAgriMer et opérateur payeur unique PAC *(`Souplesse libérale`)*
 
-L'établissement FranceAgriMer, l'Agence Bio et les offices agricoles sectoriels redondants sont dissous ; l'organisme payeur unique (ASP) assure exclusivement le paiement rapide des aides européennes PAC et FEAMPA.
+L'établissement FranceAgriMer, l'Agence Bio et les offices agricoles sectoriels sont dissous. Leurs missions sont transférées dans les conditions suivantes : les missions d'organisme payeur, d'intervention publique, d'aide au stockage privé et de gestion des programmes sectoriels relevant des règlements (UE) n° 1308/2013, 2021/2115 et 2021/2116 sont transférées à l'Agence de services et de paiement (ASP), organisme payeur agréé, qui assure le paiement rapide des aides européennes PAC et FEAMPA ; la mission d'organisme de coordination est confiée au ministre chargé de l'agriculture. Les biens, droits, obligations et personnels sont transférés de plein droit à la date d'effet de la dissolution.
 
 - **Base** : Rationalisation des agences agricoles
 
@@ -293,7 +293,7 @@ Les taux et assiettes des cotisations sociales de base des exploitants et salari
 
 ### Article 47 — Consentement à l'impôt et suppression des taxes affectées agricoles *(`Constitution`)*
 
-Conformément à l'article 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, aucune taxe affectée, redevance interprofessionnelle obligatoire ou cotisation consulaire ne peut être prélevée sur les agriculteurs ou pêcheurs hors d'une loi de finances.
+Aucune taxe affectée, redevance ou cotisation obligatoire ne peut être perçue sur les agriculteurs ou pêcheurs si elle n'est instituée par la loi, conformément à l'article 34 de la Constitution. Toute affectation de son produit est autorisée par une loi de finances, dans le respect de la loi organique relative aux lois de finances.
 
 - **Base** : Art. 14 DDHC ; Art. 34 Constitution
 
@@ -305,7 +305,7 @@ Toute décision administrative individuelle de refus d'aide, d'abattage sanitair
 
 ### Article 49 — Dépénalisation des manquements purement administratifs agricoles *(`Constitution + Souplesse`)*
 
-Les délits pénaux sanctionnant des manquements purement déclaratifs ou administratifs en matière agricole ou halieutique sont abrogés. Seuls demeurent pénalement sanctionnés la fraude alimentaire délibérée, la mise en danger sanitaire grave, la cruauté envers les animaux et la pêche illégale commerciale.
+Les manquements purement déclaratifs ou administratifs en matière agricole et halieutique sont passibles d'une amende administrative, prononcée après une procédure contradictoire, qui ne peut excéder 1 500 € pour une personne physique et 7 500 € pour une personne morale. Sont punis de deux ans d'emprisonnement et de 150 000 € d'amende : 1° la mise sur le marché d'une denrée ou d'un aliment pour animaux dangereux, ou la fraude délibérée sur leur nature ou leur origine ; 2° l'inobservation d'une mesure de police sanitaire ordonnée en application du règlement (UE) 2016/429, ou le défaut volontaire d'identification d'animaux ; 3° la pêche illicite, non déclarée et non réglementée au sens de l'article 3 du règlement (CE) n° 1005/2008 ; 4° les infractions graves aux règlements (UE) 2017/625, 2018/848 et (CE) n° 1224/2009 que ces règlements imposent de sanctionner. Les sévices et actes de cruauté envers les animaux restent réprimés par le code pénal.
 
 - **Base** : Art. 8 DDHC (proportionnalité des peines)
 
@@ -323,24 +323,24 @@ Aucune circulaire, note de service ou arrêté préfectoral ne peut imposer aux 
 
 ### Article 52 — Non-rétroactivité et respect intégral des baux ruraux en cours *(`Constitution`)*
 
-Les baux ruraux, concessions de cultures marines et contrats pluriannuels conclus avant l'entrée en vigueur du présent code demeurent intégralement régis par leurs stipulations et le statut antérieur jusqu'à leur terme, sauf accord exprès des parties.
+Les baux ruraux, concessions de cultures marines et contrats pluriannuels conclus avant l'entrée en vigueur du présent code demeurent intégralement régis par leurs stipulations et le statut antérieur jusqu'à leur terme, sauf accord exprès des parties. Par dérogation à l'article 54, les dispositions du livre IV du Code rural et de la pêche maritime dans sa rédaction antérieure demeurent applicables aux baux, concessions et contrats mentionnés au premier alinéa. Les instances introduites devant les tribunaux paritaires des baux ruraux avant l'entrée en vigueur du présent code sont jugées par ces juridictions jusqu'à leur terme.
 
 - **Base** : Art. 4, 16 & 17 DDHC (sécurité juridique)
 
 ### Article 53 — Transition ordonnée des organismes réformés *(`Codification`)*
 
-Un décret en Conseil d'État organise dans un délai de douze mois la transformation des Chambres d'agriculture et comités des pêches ainsi que le transfert des missions de FranceAgriMer, dans le strict respect des droits acquis des personnels.
+Les chambres d'agriculture et les comités des pêches maritimes et des élevages marins sont transformés, à la date fixée par décret en Conseil d'État et au plus tard dix-huit mois après la promulgation du présent code, en associations régies par la loi du 1er juillet 1901. Cette transformation obéit aux règles suivantes : leurs biens, droits et obligations leur sont transférés de plein droit, à titre gratuit ; les biens affectés à une mission de service public sont transférés à l'État ; les agents de droit public peuvent opter entre leur maintien dans un emploi public et un contrat de droit privé reprenant leur ancienneté. Jusqu'à la date de transformation, ces organismes conservent leur statut et leurs ressources.
 
 - **Base** : Transition budgétaire et sociale sur 12 mois
 
 ### Article 54 — Abrogation intégrale du Code rural et de la pêche maritime antérieur (9 736 articles) *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 9 736 articles des parties législative et réglementaire du Code rural et de la pêche maritime en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+Sous réserve des articles 52 et 53, sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 9 736 articles des parties législative et réglementaire du Code rural et de la pêche maritime en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
 
 - **Base** : Abrogation des 9 736 articles du CRPM en vigueur
 
 ### Article 55 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
 
-Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.
+Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation. Jusqu'à la date de transformation prévue à l'article 53, les chambres d'agriculture et les comités des pêches conservent leur statut et leurs ressources, et les dispositions législatives en vigueur demeurent applicables aux matières renvoyées à des codes non encore entrés en vigueur.
 
 - **Base** : Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)

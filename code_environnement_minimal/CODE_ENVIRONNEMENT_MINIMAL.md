@@ -1,7 +1,7 @@
-# Code de l'environnement minimal (V1.0 — 60 articles)
+# Code de l'environnement minimal (V2.0 — 60 articles)
 
 > **Avant (LEGI)** : `7,232` articles · `1,094,189` mots  
-> **Après (Code minimal)** : **`60` articles** (`-99.17 %`) · **`2,858` mots** (`-99.74 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-99.13 %`) · **`3,867` mots** (`-99.65 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Charte de l'environnement Art. 1–7 ; CC 2016-737 DC & 2011-183 QPC ; Art. 4, 8, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -15,37 +15,37 @@ Conformément à la Charte de l'environnement de 2004, chacun a le droit de vivr
 
 ### Article 2 — Principe de précaution strictement recadré sur l'article 5 de la Charte *(`Constitution`)*
 
-Conformément à l'article 5 de la Charte de l'environnement, lorsque la réalisation d'un dommage, bien qu'incertaine en l'état des connaissances scientifiques, pourrait affecter de manière grave et irréversible l'environnement, les autorités publiques veillent à la mise en œuvre de procédures d'évaluation des risques et à l'adoption de mesures provisoires et proportionnées afin de parer à la réalisation du dommage. Le principe de précaution ne peut fonder une interdiction définitive ni s'appliquer à un risque hypothétique dépourvu d'indice scientifique sérieux.
+Conformément à l'article 5 de la Charte de l'environnement, lorsque la réalisation d'un dommage, bien qu'incertaine en l'état des connaissances scientifiques, pourrait affecter de manière grave et irréversible l'environnement, les autorités publiques veillent, par application du principe de précaution, à la mise en œuvre de procédures d'évaluation des risques et à l'adoption de mesures provisoires et proportionnées afin de parer à la réalisation du dommage. Ces mesures sont réexaminées à la lumière de l'évolution des connaissances scientifiques.
 
 - **Base** : Art. 5 Charte de l'environnement
 
 ### Article 3 — Principe de prévention et principe pollueur-payeur *(`Constitution + UE`)*
 
-Toute personne prévient les atteintes graves qu'elle est susceptible de porter à l'environnement ou, à défaut, en limite les conséquences, et contribue à la réparation des dommages écologiques graves qu'elle cause de manière directe et avérée, conformément aux articles 3 et 4 de la Charte de l'environnement.
+Toute personne doit prévenir les atteintes qu'elle est susceptible de porter à l'environnement ou, à défaut, en limiter les conséquences, et contribuer à la réparation des dommages qu'elle cause à l'environnement, conformément aux articles 3 et 4 de la Charte de l'environnement. Les obligations prévues par le présent code sont proportionnées à la gravité du risque et à la nature de l'activité.
 
 - **Base** : Art. 3 & 4 Charte de l'environnement ; Dir. 2004/35/CE
 
 ### Article 4 — Interdiction des surtranspositions environnementales nationales *(`Souplesse libérale`)*
 
-Aucune disposition réglementaire ne peut fixer de seuil d'émission, d'interdiction de substance, de délai d'instruction ou d'obligation de déclaration plus contraignant que le droit de l'Union européenne en vigueur, sauf disposition législative expresse motivée par une étude d'impact économique et scientifique.
+Aucune disposition réglementaire ne peut fixer de seuil d'émission, d'interdiction de substance, de délai d'instruction ou d'obligation de déclaration plus contraignant que le droit de l'Union européenne en vigueur, sauf disposition législative expresse motivée par une étude d'impact. Le présent article ne fait pas obstacle aux mesures nationales exigées par le droit de l'Union ou par la Charte de l'environnement.
 
 - **Base** : Principe de transposition stricte du droit de l'UE
 
 ### Article 5 — Évaluation des incidences sur l'environnement (strict plancher EIE) *(`UE`)*
 
-Les projets susceptibles d'avoir des incidences notables sur l'environnement font l'objet d'une évaluation des incidences sur l'environnement exclusivement dans les cas prévus par la directive 2011/92/UE modifiée par la directive 2014/52/UE : de plein droit pour les projets de l'annexe I de ladite directive, et après examen au cas par cas rapide (trente jours maximum) pour les projets de l'annexe II. Le rapport d'évaluation est proportionné et réutilise les données environnementales publiques existantes.
+Les projets susceptibles d'avoir des incidences notables sur l'environnement font l'objet d'une évaluation des incidences sur l'environnement exclusivement dans les cas prévus par la directive 2011/92/UE modifiée par la directive 2014/52/UE : de plein droit pour les projets de l'annexe I de ladite directive, et pour les projets de l'annexe II, après un examen au cas par cas fondé sur les critères de l'annexe III de ladite directive, tenant compte des effets cumulés avec d'autres projets existants ou approuvés. Ce cas par cas donne lieu à une décision motivée et publiée dans un délai de trente jours ; le silence de l'autorité ne vaut pas dispense d'évaluation. Le rapport d'évaluation est proportionné et réutilise les données environnementales publiques existantes.
 
 - **Base** : Art. 4 & 5 dir. 2011/92/UE modifiée par dir. 2014/52/UE (EIE)
 
 ### Article 6 — Participation du public dématérialisée et accès en mairie (Art. 7 Charte) *(`Constitution + UE`)*
 
-Conformément à l'article 7 de la Charte de l'environnement et à l'article 6 de la directive 2014/52/UE, toute décision publique ayant une incidence directe et significative sur l'environnement fait l'objet d'une consultation du public par voie électronique d'une durée de trente jours pour les projets soumis à évaluation environnementale et de quinze jours dans les autres cas, avec mise à disposition gratuite d'un dossier papier consultable en mairie pour garantir l'accès effectif de tous les citoyens. L'enquête publique papier lourde, le commissaire enquêteur obligatoire et la Commission nationale du débat public (CNDP) sont abrogés.
+Conformément à l'article 7 de la Charte de l'environnement, à l'article 6 de la directive 2011/92/UE et à l'article 6 de la directive 2001/42/CE, toute décision publique, plan ou programme ayant une incidence sur l'environnement fait l'objet, à un stade où toutes les options sont encore ouvertes, d'une participation et d'une consultation du public par voie électronique. La durée de cette consultation du public est de trente jours au moins pour les projets soumis à évaluation environnementale et pour les plans et programmes, et de quinze jours au moins dans les autres cas. Un dossier papier est consultable gratuitement en mairie pour garantir l'accès effectif de tous les citoyens. L'autorité compétente rend publique une synthèse des observations et indique les motifs de sa décision. L'enquête publique, le commissaire enquêteur et la Commission nationale du débat public (CNDP) sont supprimés.
 
 - **Base** : Art. 7 Charte de l'environnement (CC 2011-183/184 QPC) ; Art. 6 dir. 2014/52/UE
 
 ### Article 7 — Évaluation environnementale des plans et programmes (strict plancher UE) *(`UE`)*
 
-L'évaluation environnementale des plans et programmes est strictement limitée au champ obligatoire de la directive 2001/42/CE et est menée conjointement avec la procédure d'adoption du plan afin d'éviter toute redondance.
+L'évaluation environnementale des plans et programmes est strictement limitée au champ obligatoire de la directive 2001/42/CE, y compris les plans et programmes soumis à évaluation en application de l'article 6 §3 de la directive 92/43/CEE, et est menée conjointement avec la procédure d'adoption du plan afin d'éviter toute redondance.
 
 - **Base** : Dir. 2001/42/CE (Plans et programmes)
 
@@ -57,19 +57,19 @@ Toute personne a le droit d'accéder gratuitement aux informations relatives à 
 
 ### Article 9 — Sécurisation et célérité du contentieux environnemental *(`Constitution + UE`)*
 
-Le délai de recours contentieux contre toute autorisation environnementale est unifié à deux mois à compter de sa publication électronique. Lorsqu'il constate un vice susceptible de régularisation, le juge sursoit à statuer pour permettre la régularisation sans annuler l'ensemble du projet. Le juge statue dans un délai cible de dix mois sur les projets industriels, énergétiques et d'infrastructures.
+Le délai de recours est de deux mois à compter de la publication de l'autorisation sur le site internet de la préfecture, complétée d'un affichage sur le terrain d'assiette. Lorsqu'il constate un vice susceptible de régularisation, le juge sursoit à statuer pour permettre la régularisation sans annuler l'ensemble du projet. Le juge peut également prononcer une annulation partielle limitée à la phase ou à la partie viciée. Le juge statue dans un délai cible de dix mois sur les projets industriels, énergétiques et d'infrastructures.
 
 - **Base** : Art. 16 DDHC ; Art. 11 dir. 2011/92/UE (Aarhus)
 
 ### Article 10 — Intérêt à agir objectif et sanction des recours abusifs *(`Constitution + Souplesse`)*
 
-L'intérêt à agir contre une autorisation environnementale appartient aux personnes directement lésées dans leurs conditions de vie ou de propriété et aux associations de protection de l'environnement régulièrement déclarées depuis au moins un an avant l'affichage de la demande et justifiant d'un objet et d'un ressort territorial en lien direct avec le projet. Tout recours exercé de manière dilatoire ou abusive engage la responsabilité civile de son auteur à hauteur du préjudice économique causé au porteur de projet.
+L'intérêt à agir contre une autorisation environnementale appartient aux personnes directement lésées dans leurs conditions de vie ou de propriété et aux associations de protection de l'environnement régulièrement déclarées depuis au moins un an avant l'affichage de la demande et justifiant d'un objet et d'un ressort territorial en lien direct avec le projet. Lorsque le droit de former un recours est mis en œuvre de manière abusive, dans des conditions qui excèdent la défense d'intérêts légitimes et causent un préjudice excessif au bénéficiaire, le juge peut condamner l'auteur du recours à des dommages et intérêts. Le montant est apprécié en tenant compte de la bonne foi et des capacités contributives de l'auteur, sans rendre la procédure prohibitivement coûteuse au sens de l'article 9 §4 de la Convention d'Aarhus.
 
 - **Base** : Art. 16 DDHC ; CC 2018-772 DC (condition d'ancienneté objective)
 
 ### Article 11 — Liberté d'affichage et fin de la police bureaucratique de la publicité extérieure *(`Constitution + Souplesse`)*
 
-L'affichage et les enseignes commerciales sont libres hors monuments historiques classés et sites naturels inscrits, dans le respect des règles de sécurité routière et des règlements locaux éventuellement adoptés par les communes.
+L'affichage et les enseignes commerciales sont libres hors monuments historiques classés et sites naturels inscrits, sites classés, abords des monuments historiques et sites patrimoniaux remarquables, dans le respect des règles de sécurité routière et des règlements locaux éventuellement adoptés par les communes.
 
 - **Base** : Art. 11 DDHC ; Art. 72 Const.
 
@@ -83,7 +83,7 @@ L'État publie en données ouvertes la cartographie scientifique des zones inond
 
 ### Article 13 — Autorisation environnementale unique alignée sur les seuils européens IED *(`UE + Souplesse`)*
 
-Seules les installations industrielles et d'élevage atteignant les seuils de l'annexe I de la directive 2010/75/UE relative aux émissions industrielles (IED) ou relevant de la directive 2012/18/UE (SEVESO III) sont soumises à une autorisation environnementale unique. L'ensemble des petites installations industrielles, artisanales ou agricoles situées en dessous des seuils européens relève d'une simple déclaration électronique gratuite emportant droit immédiat d'exploitation dans le respect de prescriptions générales standards.
+Sont soumises à l'autorisation environnementale unique : 1° les installations de l'annexe I de la directive 2010/75/UE relative aux émissions industrielles (IED) ; 2° les établissements relevant de la directive 2012/18/UE (SEVESO III) ; 3° les installations de traitement de déchets soumises à permis par l'article 23 de la directive 2008/98/CE. Les autres installations industrielles, artisanales ou agricoles relèvent d'une déclaration électronique gratuite. Celle-ci vaut enregistrement au sens de la directive (UE) 2015/2193 et du chapitre V de la directive 2010/75/UE lorsque ces textes s'appliquent. Elle emporte droit d'exploiter dans le respect de prescriptions générales fixées par décret, au niveau des exigences du droit de l'Union. La déclaration ne dispense pas de l'examen au cas par cas prévu à l'article 5 lorsque le projet relève de l'annexe II de la directive 2011/92/UE. Les projets fonctionnellement liés sont appréciés globalement. La déclaration est publiée et peut faire l'objet d'un recours dans les conditions de l'article 9.
 
 - **Base** : Art. 4 & 10 dir. 2010/75/UE (IED) ; Fin du mille-feuille ICPE sous les seuils UE
 
@@ -119,7 +119,7 @@ La fabrication, l'importation, l'utilisation et la mise sur le marché des subst
 
 ### Article 19 — Sûreté nucléaire indépendante et souveraineté bas-carbone *(`UE`)*
 
-La sûreté des installations nucléaires civiles et la gestion responsable des combustibles usés et déchets radioactifs sont contrôlées par une autorité de sûreté nucléaire indépendante sur des critères exclusivement scientifiques et techniques conformément aux directives Euratom en vigueur, sans plafond politique de puissance ni fermeture administrative d'un réacteur jugé sûr.
+La sûreté des installations nucléaires civiles et la gestion responsable des combustibles usés et déchets radioactifs sont contrôlées par une autorité de sûreté nucléaire indépendante sur des critères exclusivement scientifiques et techniques conformément aux directives Euratom en vigueur, sans plafond politique de puissance ni fermeture administrative d'un réacteur jugé sûr. L'Autorité de sûreté nucléaire et de radioprotection exerce ces missions. Les dispositions législatives et réglementaires relatives à cette autorité, aux installations nucléaires de base, au transport de substances radioactives, au plan national de gestion des matières et déchets radioactifs et à la responsabilité civile nucléaire demeurent en vigueur par dérogation à l'article 59.
 
 - **Base** : Dir. 2009/71/Euratom modifiée par 2014/87/Euratom ; Dir. 2011/70/Euratom
 
@@ -193,7 +193,7 @@ Les redevances liées aux services de l'eau respectent le principe de récupéra
 
 ### Article 31 — Qualité de l'air ambiant (strict socle UE sans ZFE ni PCAET imposés) *(`UE + Souplesse`)*
 
-La surveillance et le respect des valeurs limites de qualité de l'air ambiant s'exercent conformément au droit de l'Union européenne. L'obligation faite aux intercommunalités d'adopter des plans climat-air-énergie territoriaux (PCAET) et d'instaurer des zones à faibles émissions (ZFE) est abrogée.
+La surveillance et le respect des valeurs limites de qualité de l'air ambiant s'exercent conformément au droit de l'Union européenne. L'obligation faite aux intercommunalités d'adopter des plans climat-air-énergie territoriaux (PCAET) et d'instaurer des zones à faibles émissions (ZFE) est abrogée. En cas de dépassement d'une valeur limite, le préfet arrête dans un délai de neuf mois un plan relatif à la qualité de l'air comportant les mesures permettant que la période de dépassement soit la plus courte possible, conformément au droit de l'Union. Il peut y inclure des restrictions de circulation.
 
 - **Base** : Dir. 2008/50/CE & (UE) 2024/2881 (Qualité de l'air) ; Art. 72 Const.
 
@@ -231,25 +231,25 @@ La conservation des habitats naturels et espèces d'intérêt communautaire des 
 
 ### Article 37 — Dérogation RIIPM pour les projets industriels, énergétiques et d'infrastructures *(`UE + Souplesse`)*
 
-Conformément aux articles 6 paragraphe 4 et 16 de la directive 92/43/CEE, lorsqu'un projet affecte un site Natura 2000 ou une espèce protégée, il peut être autorisé pour des raisons impératives d'intérêt public majeur (RIIPM), y compris de nature sociale ou économique, en l'absence de solution alternative raisonnable et moyennant des mesures compensatoires proportionnées. Les projets d'industrie stratégique, d'énergie décarbonée, de logement en zone tendue et d'infrastructures essentielles bénéficient d'une présomption légale de raison impérative d'intérêt public majeur.
+Conformément aux articles 6 paragraphe 4 et 16 de la directive 92/43/CEE, lorsqu'un projet affecte un site Natura 2000 ou une espèce protégée, il peut être autorisé pour des raisons impératives d'intérêt public majeur (RIIPM), y compris de nature sociale ou économique, en l'absence de solution alternative raisonnable et moyennant des mesures compensatoires proportionnées. Les projets d'industrie stratégique, d'énergie décarbonée, de logement en zone tendue et d'infrastructures essentielles bénéficient d'une présomption légale de raison impérative d'intérêt public majeur. La présomption ne dispense ni de l'examen des solutions alternatives ni des mesures compensatoires. Pour les habitats et espèces prioritaires, seules les considérations de santé humaine, de sécurité publique ou d'effets bénéfiques primordiaux pour l'environnement peuvent être invoquées, sauf avis de la Commission européenne. Pour les espèces protégées, la dérogation ne peut nuire au maintien de leur état de conservation favorable.
 
 - **Base** : Art. 6 § 4 & Art. 16 dir. 92/43/CEE (Habitats)
 
 ### Article 38 — Espèces protégées : liste strictement alignée sur l'Union européenne *(`UE + Souplesse`)*
 
-La liste des espèces animales et végétales strictement protégées est alignée sur les annexes des directives 92/43/CEE et 2009/147/CE. L'atteinte involontaire et mineure dans le cadre d'une activité agricole, forestière ou de construction légalement autorisée ne constitue pas une infraction dès lors que l'état de conservation de la population concernée n'est pas menacé.
+Sont protégées les espèces de l'annexe IV de la directive 92/43/CEE et toutes les espèces d'oiseaux visées à l'article 1er de la directive 2009/147/CE, selon le régime de ces directives. Sont interdites la capture, la mise à mort ou la perturbation délibérées de ces espèces, ce qui inclut l'acceptation de leur possibilité. La détérioration ou la destruction des sites de reproduction et aires de repos de l'annexe IV est également interdite. Seule l'atteinte accidentelle à des spécimens, survenue lors d'une activité autorisée et respectant les mesures d'évitement prescrites, n'est pas pénalement sanctionnée. Cette exemption ne vaut que si l'état de conservation de la population n'est pas menacé.
 
 - **Base** : Annexe IV dir. 92/43/CEE ; Fin des extensions nationales abusives
 
 ### Article 39 — Régulation proportionnée des grands prédateurs (loup, ours) *(`UE + Souplesse`)*
 
-Conformément à l'article 16 de la directive 92/43/CEE, la défense immédiate des troupeaux et les prélèvements de régulation des grands prédateurs (loup, ours) sont autorisés sur simple déclaration lorsque des dommages importants à l'élevage sont constatés, dans le respect de l'état de conservation favorable de l'espèce.
+La défense des troupeaux et les prélèvements du loup sont autorisés sur déclaration dans les limites fixées en application de l'article 14 de la directive 92/43/CEE, lorsque des dommages importants à l'élevage sont constatés, dans le respect de l'état de conservation favorable de l'espèce. Ceux de l'ours sont autorisés par décision motivée du préfet en application de l'article 16 de cette directive.
 
 - **Base** : Art. 16 § 1 b) dir. 92/43/CEE (prévention dommages importants à l'élevage)
 
 ### Article 40 — Parcs nationaux, réserves et respect du droit de propriété *(`Constitution`)*
 
-Aucune création ou extension de réserve naturelle ou de parc national ne peut restreindre l'usage d'une propriété privée sans l'accord du propriétaire ou une indemnisation juste et préalable. Les droits de préemption environnementaux abusifs sont abrogés.
+Aucune création ou extension de réserve naturelle ou de parc national ne peut restreindre l'usage d'une propriété privée sans l'accord du propriétaire ou une indemnisation juste et préalable. Les droits de préemption environnementaux abusifs sont abrogés. Les classements, servitudes et mesures de protection institués avant l'entrée en vigueur du présent code demeurent applicables.
 
 - **Base** : Art. 17 DDHC ; Art. 72 Const.
 
@@ -261,7 +261,7 @@ L'exercice de la chasse et de la pêche de loisir est libre sur les propriétés
 
 ### Article 42 — Dissolution de la police autonome de l'OFB *(`Souplesse libérale`)*
 
-L'Office français de la biodiversité (OFB) est dissous en tant que corps de police environnementale autonome. Ses missions de police judiciaire sont transférées à la gendarmerie nationale et à la police nationale sous l'autorité exclusive du procureur de la République, et ses missions scientifiques aux instituts publics de recherche.
+L'Office français de la biodiversité (OFB) est dissous en tant que corps de police environnementale autonome. Ses missions de police judiciaire sont transférées à la gendarmerie nationale et à la police nationale sous l'autorité exclusive du procureur de la République, et ses missions scientifiques aux instituts publics de recherche. Les inspecteurs de l'environnement commissionnés et assermentés conservent leurs pouvoirs de constatation jusqu'à leur reprise par des agents habilités. L'inspection des installations reste assurée par des agents spécialisés conformément à l'article 23 de la directive 2010/75/UE.
 
 - **Base** : Recentrage régalien (gendarmerie/police) ; Fin des contrôles armés intrusifs
 
@@ -273,7 +273,7 @@ La gestion des déchets respecte la hiérarchie européenne (prévention, réemp
 
 ### Article 44 — Sortie automatique du statut de déchet (économie circulaire industrielle) *(`UE + Souplesse`)*
 
-Conformément aux articles 5 et 6 de la directive 2008/98/CE, tout sous-produit industriel ou toute matière ayant subi une opération de recyclage ou de valorisation cesse de plein droit d'être un déchet dès lors qu'il répond à un marché ou à une demande et satisfait aux normes techniques applicables aux produits, sans autorisation administrative préalable.
+Une substance ou un objet issu d'un processus de production est un sous-produit, et non un déchet, lorsque les conditions de l'article 5 §1 de la directive 2008/98/CE sont réunies. Une matière ayant subi une opération de valorisation cesse de plein droit d'être un déchet lorsque les conditions cumulatives suivantes, prévues à l'article 6 §1 de cette directive, sont réunies : elle est destinée à des fins spécifiques ; il existe un marché ou une demande ; elle satisfait aux exigences techniques et normes applicables ; son utilisation n'aura pas d'effets globaux nocifs pour l'environnement ou la santé humaine. Aucune autorisation préalable n'est requise. Le producteur établit une attestation de conformité tenue à la disposition de l'administration.
 
 - **Base** : Art. 5 & 6 dir. 2008/98/CE (Sous-produits et sortie du statut de déchet)
 
@@ -311,7 +311,7 @@ Les normes de protection des animaux dans les élevages et lors du transport son
 
 ### Article 50 — Responsabilité environnementale (Directive 2004/35/CE) *(`UE + Constitution`)*
 
-Conformément à la directive 2004/35/CE et à l'article 4 de la Charte de l'environnement, l'exploitant dont l'activité professionnelle cause un dommage environnemental grave et avéré aux espèces et habitats protégés, aux eaux ou aux sols (risque grave pour la santé humaine), ou une menace imminente d'un tel dommage, prend sans délai les mesures de prévention et de réparation primaires nécessaires et en supporte le coût réel.
+Conformément à la directive 2004/35/CE et à l'article 4 de la Charte de l'environnement, l'exploitant dont l'activité professionnelle cause un dommage environnemental grave et avéré aux espèces et habitats protégés, aux eaux ou aux sols (risque grave pour la santé humaine), ou une menace imminente d'un tel dommage, prend sans délai les mesures de prévention et de réparation primaires nécessaires et en supporte le coût réel. Le présent article ne fait pas obstacle à la réparation du préjudice écologique prévue aux articles 1246 à 1252 du Code civil, ni à la mise en jeu de la responsabilité pour faute.
 
 - **Base** : Art. 1er, 5 & 6 dir. 2004/35/CE ; Art. 4 Charte de l'environnement
 
@@ -323,7 +323,7 @@ Conformément à l'article 8 paragraphe 4 de la directive 2004/35/CE, l'exploita
 
 ### Article 52 — Sanctions pénales recentrées sur les pollutions graves intentionnelles *(`UE + Constitution`)*
 
-Seules les pollutions graves, les trafics illicites de déchets dangereux ou d'espèces protégées et les atteintes majeures commis intentionnellement ou par négligence grave sont passibles de sanctions pénales proportionnées conformément à la directive (UE) 2024/1203. Les délits pénaux sanctionnant des manquements purement formels, déclaratifs ou involontaires mineurs sont abrogés.
+Seules les pollutions graves, les trafics illicites de déchets dangereux ou d'espèces protégées et les atteintes majeures commis intentionnellement ou par négligence grave sont passibles de sanctions pénales proportionnées conformément à la directive (UE) 2024/1203. Les autres manquements aux obligations du présent code et des actes européens directement applicables relèvent des sanctions administratives de l'article 62.
 
 - **Base** : Dir. (UE) 2024/1203 (Criminalité environnementale) ; Art. 8 DDHC
 
@@ -347,7 +347,7 @@ Toute décision individuelle de refus, de mise en demeure ou de sanction prise e
 
 ### Article 56 — Clause de fermeture anti-surtransposition *(`Souplesse libérale`)*
 
-Aucune circulaire, instruction ministérielle, doctrine administrative ou arrêté préfectoral ne peut opposer aux entreprises, agriculteurs ou citoyens une exigence environnementale plus stricte que le texte du présent code ou des actes européens directement applicables.
+Aucune circulaire, instruction ministérielle, doctrine administrative ou arrêté préfectoral ne peut opposer aux entreprises, agriculteurs ou citoyens une exigence environnementale plus stricte que le texte du présent code ou des actes européens directement applicables, sous réserve des décrets pris pour son application, des mesures exigées par le droit de l'Union et de l'interprétation conforme à celui-ci.
 
 - **Base** : Sécurité juridique
 
@@ -365,7 +365,7 @@ Un décret en Conseil d'État organise dans un délai de douze mois le transfert
 
 ### Article 59 — Abrogation intégrale du Code de l'environnement antérieur (7 232 articles) *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 7 232 articles des parties législative et réglementaire du Code de l'environnement en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 7 232 articles des parties législative et réglementaire du Code de l'environnement en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve des articles 19, 61 et 63. Les mesures réglementaires nécessaires à l'application du droit de l'Union demeurent en vigueur jusqu'à l'intervention des décrets qui les remplacent, au plus tard vingt-quatre mois après l'entrée en vigueur.
 
 - **Base** : Abrogation des 7 232 articles du Code de l'environnement en vigueur
 
@@ -374,3 +374,21 @@ Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, 
 Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.
 
 - **Base** : Art. 34 Constitution (adoption par loi ordinaire sans révision constitutionnelle)
+
+### Article 61 — Autorités compétentes et police administrative *(`Souverain`)*
+
+Le préfet est l'autorité compétente au sens des actes de l'Union mis en œuvre par le présent code, sauf désignation contraire par décret. En cas de manquement, il met l'intéressé en demeure de régulariser dans un délai qu'il fixe. À défaut de régularisation, il peut : suspendre l'activité ; faire exécuter d'office les mesures aux frais de l'exploitant ; en cas de danger grave, ordonner la fermeture. Ces décisions sont prises après procédure contradictoire, sauf urgence.
+
+- **Base** : V2.0 Red/Blue Team
+
+### Article 62 — Sanctions administratives effectives, proportionnées et dissuasives *(`Souverain`)*
+
+Les manquements aux obligations du présent code et des actes européens directement applicables qui ne relèvent pas des sanctions pénales de l'article 52 sont passibles de sanctions administratives effectives, proportionnées et dissuasives, prononcées par l'autorité compétente mentionnée à l'article 61 après procédure contradictoire et sous le contrôle du juge. Leur montant tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive. Elles sont prononcées après mise en demeure préalable lorsque la régularisation est possible, et les décisions de sanction sont motivées conformément à l'article 55.
+
+- **Base** : V2.0 Red/Blue Team
+
+### Article 63 — Coordination avec les autres codes et continuité des renvois *(`Souverain`)*
+
+Les renvois opérés par d'autres codes et lois vers des dispositions du Code de l'environnement antérieur sont maintenus lorsque ces dispositions subsistent en application de l'article 19 et de l'article 59 ; à défaut, ils s'entendent comme renvoyant aux dispositions correspondantes du présent code. Un décret en Conseil d'État établit, dans un délai de douze mois, la table de concordance et procède aux coordinations nécessaires afin qu'aucune référence ne demeure sans objet.
+
+- **Base** : V2.0 Red/Blue Team
