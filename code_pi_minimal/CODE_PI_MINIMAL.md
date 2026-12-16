@@ -1,7 +1,7 @@
 # Code de la propriété intellectuelle (CPI) minimal (V2.0 — 57 articles)
 
 > **Avant (LEGI)** : `1,891` articles · `229,820` mots  
-> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,415` mots** (`-98.08 %`)  
+> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,503` mots** (`-98.04 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -187,7 +187,7 @@ L'enregistrement de la marque produit ses effets pour une période de dix ans à
 
 ### Article 30 — Droits conférés par la marque et limitations loyales *(`UE`)*
 
-L'enregistrement de la marque confère à son titulaire le droit exclusif d'interdire tout usage dans la vie des affaires d'un signe identique ou similaire entraînant un risque de confusion, ou tirant indûment profit d'une marque renommée. La marque ne permet pas d'interdire à un tiers l'usage conforme aux usages honnêtes en matière industrielle ou commerciale de son nom, d'indications descriptives, ou de la marque lorsqu'elle est nécessaire pour indiquer la destination d'un produit ou service, notamment en tant qu'accessoire ou pièce détachée.
+L'enregistrement de la marque confère à son titulaire le droit exclusif d'interdire à tout tiers, sans son consentement, tout usage dans la vie des affaires, pour des produits ou services : 1° d'un signe identique à la marque pour des produits ou services identiques à ceux pour lesquels elle est enregistrée ; 2° d'un signe identique ou similaire pour des produits ou services identiques ou similaires, s'il existe dans l'esprit du public un risque de confusion, incluant le risque d'association ; 3° d'un signe identique ou similaire à une marque renommée, pour des produits ou services identiques, similaires ou non similaires, lorsque cet usage sans juste motif tire indûment profit du caractère distinctif ou de la renommée de la marque ou leur porte préjudice. La marque ne permet pas d'interdire à un tiers l'usage conforme aux usages honnêtes en matière industrielle ou commerciale de son nom, d'indications descriptives, ou de la marque lorsqu'elle est nécessaire pour indiquer la destination d'un produit ou service, notamment en tant qu'accessoire ou pièce détachée.
 
 - **Base** : Art. 10 & 14 dir. (UE) 2015/2436
 

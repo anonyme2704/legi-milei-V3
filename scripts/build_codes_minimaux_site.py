@@ -634,7 +634,7 @@ def main() -> int:
     c_assu = _slim_code(PROJECT_ROOT / "code_assurances_minimal" / "code_assurances_minimal.json", "assurances", "Code des assurances minimal", "V2.0")
     c_cmdp = _slim_code(PROJECT_ROOT / "code_commande_publique_minimal" / "code_commande_publique_minimal.json", "commande_publique", "Code de la commande publique minimal", "V2.0")
     c_cpce = _slim_code(PROJECT_ROOT / "code_cpce_minimal" / "code_cpce_minimal.json", "cpce", "CPCE (Télécoms & Postes) minimal", "V2.0")
-    c_pi = _slim_code(PROJECT_ROOT / "code_pi_minimal" / "code_pi_minimal.json", "pi", "Code de la propriété intellectuelle minimal", "V2.0")
+    c_pi = _slim_code(PROJECT_ROOT / "code_pi_minimal" / "code_pi_minimal.json", "pi", "Code de la propriété intellectuelle minimal", "V2.1")
     c_act = _slim_code(PROJECT_ROOT / "code_activites_minimal" / "code_activites_minimal.json", "activites", "Code unique Artisanat, Tourisme, Sport & Cinéma", "V2.0")
     c_trp = _slim_code(PROJECT_ROOT / "code_transports_minimal" / "code_transports_minimal.json", "transports", "Code des transports minimal", "V2.0")
     c_env = _slim_code(PROJECT_ROOT / "code_environnement_minimal" / "code_environnement_minimal.json", "environnement", "Code de l'environnement minimal", "V2.0")

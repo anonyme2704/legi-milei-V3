@@ -387,8 +387,10 @@ ARTICLES: list[dict] = [
         "nature": "UE",
         "base": "Art. 10 & 14 dir. (UE) 2015/2436",
         "texte": (
-            "L'enregistrement de la marque confère à son titulaire le droit exclusif d'interdire tout usage dans la vie des affaires d'un signe identique ou similaire entraînant un risque de confusion, "
-            "ou tirant indûment profit d'une marque renommée. "
+            "L'enregistrement de la marque confère à son titulaire le droit exclusif d'interdire à tout tiers, sans son consentement, tout usage dans la vie des affaires, pour des produits ou services : "
+            "1° d'un signe identique à la marque pour des produits ou services identiques à ceux pour lesquels elle est enregistrée ; "
+            "2° d'un signe identique ou similaire pour des produits ou services identiques ou similaires, s'il existe dans l'esprit du public un risque de confusion, incluant le risque d'association ; "
+            "3° d'un signe identique ou similaire à une marque renommée, pour des produits ou services identiques, similaires ou non similaires, lorsque cet usage sans juste motif tire indûment profit du caractère distinctif ou de la renommée de la marque ou leur porte préjudice. "
             "La marque ne permet pas d'interdire à un tiers l'usage conforme aux usages honnêtes en matière industrielle ou commerciale de son nom, d'indications descriptives, "
             "ou de la marque lorsqu'elle est nécessaire pour indiquer la destination d'un produit ou service, notamment en tant qu'accessoire ou pièce détachée."
         ),
