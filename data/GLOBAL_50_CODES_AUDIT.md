@@ -1,9 +1,9 @@
 # Audit Global Inter-Codes — 50 Codes Minimaux (100 % LEGI)
 
 - **Statut global** : **PASS** (`50/50` codes PASS · `0` lien inter-codes cassé · `6/6` preuves SymPy OK)
-- **Volume** : `159,121` → **`2,902` articles** (`-98.18 %`) · `20,344,687` → **`230,866` mots** (`-98.87 %`)
+- **Volume** : `159,121` → **`2,902` articles** (`-98.18 %`) · `20,344,687` → **`231,973` mots** (`-98.86 %`)
 - **Socle UE CELLAR** : `1,463/1,463` exigences vérifiées (`100 %`) · **`521`** tests unitaires PASS · **`264`** risques résiduels tracés
-- **Renvois inter-codes vérifiés** : `41` liens valides, `0` cassés.
+- **Renvois inter-codes vérifiés** : `43` liens valides, `0` cassés.
 
 ## Preuves formelles SymPy (0 €)
 
@@ -32,7 +32,7 @@
 | 4 | Code du travail minimal (V4.1 — 106 articles) | 11,479 → 106 | ×108.3 | 135.9 | 238/238 | 124.3 |
 | 5 | Code de la sécurité sociale minimal (V3.1 — 62 articles) | 7,338 → 62 | ×118.4 | 59.0 | 14/14 | 86.9 |
 | 6 | Code de l'environnement minimal (V3.0 — 63 articles) | 7,232 → 63 | ×114.8 | 62.0 | 16/16 | 83.0 |
-| 7 | Code général des collectivités territoriales minimal (V3.2 — 57 articles) | 6,547 → 57 | ×114.9 | 57.1 | 9/9 | 75.2 |
+| 7 | Code général des collectivités territoriales minimal (V3.3 — 57 articles) | 6,547 → 57 | ×114.9 | 60.6 | 9/9 | 75.2 |
 | 8 | Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles) | 6,513 → 62 | ×105.0 | 77.2 | 15/15 | 68.4 |
 | 9 | Code de l'éducation minimal (V2.0 — 56 articles) | 5,017 → 56 | ×89.6 | 49.6 | 9/9 | 45.0 |
 | 10 | Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.1 — 56 articles) | 4,995 → 56 | ×89.2 | 58.6 | 15/15 | 44.6 |
@@ -40,4 +40,4 @@
 | 12 | Code général des impôts & procédures fiscales minimal (V3.1 — 63 articles) | 5,176 → 63 | ×82.2 | 69.0 | 15/15 | 42.5 |
 | 13 | Code général de la fonction publique minimal (V2.0 — 51 articles) | 4,239 → 51 | ×83.1 | 53.0 | 12/12 | 35.2 |
 | 14 | Code de commerce minimal (V2.0) | 7,246 → 151 | ×48.0 | 464.1 | 655/655 | 34.8 |
-| 15 | Code de l'action sociale et des familles minimal | 3,660 → 57 | ×64.2 | 62.0 | 8/8 | 23.5 |
+| 15 | Code de l'action sociale et des familles minimal | 3,660 → 57 | ×64.2 | 65.5 | 8/8 | 23.5 |

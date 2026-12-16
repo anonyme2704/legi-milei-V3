@@ -1,18 +1,18 @@
 {
   "title": "Code de la sécurité intérieure (CSI) minimal",
-  "version": "V3.1",
-  "generated_at": "2026-12-16 22:00",
+  "version": "V3.2",
+  "generated_at": "2026-12-16 22:54",
   "before_after": {
     "old_articles": 2888,
     "new_articles": 57,
     "articles_reduction_pct": 98.03,
     "old_words": 411487,
-    "new_words": 3214,
-    "words_reduction_pct": 99.22
+    "new_words": 3563,
+    "words_reduction_pct": 99.13
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 5,
+    "internal_edges": 8,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 6,
@@ -532,10 +532,10 @@
     {
       "num": 21,
       "livre": "Livre II — Vidéoprotection simplifiée, protection des données et renseignement",
-      "titre": "Mesures individuelles anti-terroristes (MICAS) sous contrôle judiciaire",
+      "titre": "Mesures individuelles (MICAS) et visites domiciliaires anti-terroristes sous contrôle judiciaire",
       "nature": "Constitution",
-      "base": "Prévention ciblée des attentats ; Art. 66 Const. ; CC 2017-695 QPC",
-      "texte": "Aux seules fins de prévenir un acte de terrorisme, le ministre de l'intérieur peut prendre une mesure individuelle de contrôle administratif et de surveillance. Il doit exister des raisons sérieuses de penser que le comportement de la personne constitue une menace d'une particulière gravité, et que cette personne soit entretient des relations habituelles avec des personnes ou organisations terroristes, soit soutient ou adhère à des thèses incitant au terrorisme. La mesure peut comporter l'interdiction de sortir d'un périmètre au moins communal, une obligation de présentation au plus une fois par jour, la déclaration du domicile et l'interdiction d'entrer en relation avec des personnes nommément désignées. Elle est prise pour trois mois au plus, renouvelable par décision motivée dans la limite de douze mois cumulés ; tout renouvellement au-delà de six mois exige des éléments nouveaux ou complémentaires. La personne peut saisir le tribunal administratif, qui statue dans un délai de soixante-douze heures, sans préjudice des référés.",
+      "base": "Prévention ciblée des attentats ; Art. 66 Const. ; CC 2017-695 QPC & visites/saisies JLD",
+      "texte": "Aux seules fins de prévenir un acte de terrorisme, le ministre de l'intérieur peut prendre une mesure individuelle de contrôle administratif et de surveillance. Il doit exister des raisons sérieuses de penser que le comportement de la personne constitue une menace d'une particulière gravité, et que cette personne soit entretient des relations habituelles avec des personnes ou organisations terroristes, soit soutient ou adhère à des thèses incitant au terrorisme. La mesure peut comporter l'interdiction de sortir d'un périmètre au moins communal, une obligation de présentation au plus une fois par jour, la déclaration du domicile et l'interdiction d'entrer en relation avec des personnes nommément désignées. Elle est prise pour trois mois au plus, renouvelable par décision motivée dans la limite de douze mois cumulés ; tout renouvellement au-delà de six mois exige des éléments nouveaux ou complémentaires. La personne peut saisir le tribunal administratif, qui statue dans un délai de soixante-douze heures, sans préjudice des référés. Aux mêmes fins de prévention du terrorisme, lorsque des raisons sérieuses font penser qu'un lieu est fréquenté par une personne répondant aux mêmes conditions, le préfet peut solliciter du juge des libertés et de la détention (JLD) du tribunal judiciaire de Paris une ordonnance motivée préalable autorisant la visite domiciliaire et la saisie de documents, objets ou données informatiques en lien avec la menace. Les notes des services de renseignement (« notes blanches ») versées au dossier doivent être précises, circonstanciées et soumises au débat contradictoire devant le juge saisi du recours. L'exploitation des documents et données saisis est subordonnée à une autorisation préalable motivée du JLD, qui vérifie leur lien avec la prévention du terrorisme et ordonne la restitution ou la destruction des éléments étrangers à celle-ci dans un délai maximal de trois mois. Les ordonnances du JLD autorisant ou refusant la visite ou l'exploitation des saisies, ainsi que le déroulement des opérations, peuvent faire l'objet d'un appel devant le premier président de la cour d'appel de Paris par l'occupant des lieux, le propriétaire ou le préfet, dans un délai de quinze jours à compter de leur notification ; l'appel suspend l'exploitation des saisies jusqu'à la décision du premier président.",
       "titre_section": "Livre II — Vidéoprotection simplifiée, protection des données et renseignement",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -688,7 +688,7 @@
       "titre": "Certification rapide en quinze jours des entreprises et agents de sécurité privée",
       "nature": "Souplesse libérale",
       "base": "Fin des blocages lents du CNAPS ; soulagement des forces de l'ordre",
-      "texte": "Toute entreprise ou agent de sécurité privée (gardiennage, télésurveillance, événements, transports) exerce sur carte professionnelle numérique délivrée en quinze jours après vérification du casier B2 et de la formation objective ; le monopole bureaucratique du CNAPS est remplacé par un guichet numérique léger.",
+      "texte": "Toute entreprise ou agent de sécurité privée (gardiennage, télésurveillance, événements, transports) exerce sur carte professionnelle numérique délivrée en quinze jours après vérification du casier B2 et de la formation objective ; le monopole bureaucratique du CNAPS est remplacé par un guichet numérique léger. Nul ne peut être employé pour exercer une activité de sécurité privée s'il ne détient une carte professionnelle ou un agrément en cours de validité. L'absence, le défaut de renouvellement ou le retrait définitif de l'agrément ou de la carte professionnelle requis pour exercer entraîne la rupture de plein droit du contrat de travail dans les conditions prévues par le Code du travail minimal.",
       "titre_section": "Livre IV — Sécurité privée libérée et sécurité civile",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des blocages lents du CNAPS ; soulagement des forces de l'ordre"
@@ -844,7 +844,7 @@
       "titre": "Continuité des cartes professionnelles, agréments et autorisations d'armes en cours",
       "nature": "Constitution",
       "base": "Art. 4 & 16 DDHC",
-      "texte": "Toutes les autorisations d'armes, cartes professionnelles de sécurité privée et conventions de police municipale en cours demeurent pleinement valables.",
+      "texte": "Toutes les autorisations d'armes, cartes professionnelles de sécurité privée et conventions de police municipale en cours demeurent pleinement valables. En cas d'absence, de défaut de renouvellement ou de retrait définitif de l'agrément ou de la carte professionnelle requis pour exercer une activité de sécurité privée, le contrat de travail est rompu de plein droit conformément à l'article 34 et au Code du travail minimal.",
       "titre_section": "Livre V — Budget, sécurité juridique et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -868,7 +868,7 @@
       "titre": "Recours juridictionnel rapide en trente jours",
       "nature": "Constitution",
       "base": "Art. 16 DDHC",
-      "texte": "Sans préjudice des articles L. 521-1 et L. 521-2 du code de justice administrative, le recours au fond contre un refus ou un retrait de carte professionnelle ou d'autorisation d'arme est jugé dans un délai de trente jours. Lorsque la décision administrative contestée devant le juge administratif se fonde sur des motifs couverts par le secret de la défense nationale ou intéressant la sûreté de l'État, la juridiction, ou la formation spécialisée du Conseil d'État lorsqu'elle est compétente, met en œuvre une procédure contradictoire asymétrique : les éléments classifiés lui sont communiqués pour vérifier leur exactitude et leur pertinence, sans être divulgués au requérant, qui reçoit les éléments non couverts par le secret et peut présenter ses observations.",
+      "texte": "Sans préjudice des articles L. 521-1 et L. 521-2 du code de justice administrative, le recours au fond contre un refus ou un retrait de carte professionnelle ou d'autorisation d'arme est jugé dans un délai de trente jours. Lorsque la décision administrative contestée devant le juge administratif se fonde sur des motifs couverts par le secret de la défense nationale ou intéressant la sûreté de l'État, la juridiction, ou la formation spécialisée du Conseil d'État lorsqu'elle est compétente, met en œuvre une procédure contradictoire asymétrique : les éléments classifiés lui sont communiqués pour vérifier leur exactitude et leur pertinence, sans être divulgués au requérant, qui reçoit les éléments non couverts par le secret et peut présenter ses observations. Les recours judiciaires contre les ordonnances de visite domiciliaire, de saisie et d'exploitation antiterroristes relèvent du premier président de la cour d'appel dans les conditions de l'article 21.",
       "titre_section": "Livre V — Budget, sécurité juridique et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -945,7 +945,7 @@
       "titre": "Maintien transitoire, transfert CNAPS et outre-mer",
       "nature": "Constitution",
       "base": "Sécurité juridique — Continuité, transfert CNAPS & art. 73-74 Const.",
-      "texte": "I. — Demeurent applicables jusqu'à l'entrée en vigueur des ordonnances prévues au III : les dispositions relatives au renseignement, aux fichiers de police, aux statuts des agents de surveillance de la voie publique, des gardes champêtres et de la réserve civile, à la sécurité des grands événements ainsi que les dispositions d'applicabilité outre-mer. II. — Les compétences d'agrément, de contrôle et de sanction du Conseil national des activités privées de sécurité (CNAPS) sont transférées au préfet à l'entrée en vigueur du présent code. Le guichet numérique de l'article 34 instruit les demandes ; les procédures en cours sont reprises en l'état. III. — Dans les conditions de l'article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois, la coordination des autres codes avec le présent code, l'extension et l'adaptation de celui-ci à Mayotte, aux collectivités de l'article 74 de la Constitution et à la Nouvelle-Calédonie, ainsi que l'abrogation des dispositions maintenues au I. Un projet de loi de ratification est déposé dans les trois mois suivant la publication de chaque ordonnance.",
+      "texte": "I. — Demeurent applicables jusqu'à l'entrée en vigueur des ordonnances prévues au III : les dispositions relatives au renseignement, aux fichiers de police, aux statuts des agents de surveillance de la voie publique, des gardes champêtres et de la réserve civile, à la sécurité des grands événements ainsi que les dispositions d'applicabilité outre-mer. Les visites domiciliaires et saisies administratives antiterroristes relèvent de l'article 21. II. — Les compétences d'agrément, de contrôle et de sanction du Conseil national des activités privées de sécurité (CNAPS) sont transférées au préfet à l'entrée en vigueur du présent code. Le guichet numérique de l'article 34 instruit les demandes ; les procédures en cours sont reprises en l'état. III. — Dans les conditions de l'article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois, la coordination des autres codes avec le présent code, l'extension et l'adaptation de celui-ci à Mayotte, aux collectivités de l'article 74 de la Constitution et à la Nouvelle-Calédonie, ainsi que l'abrogation des dispositions maintenues au I. Un projet de loi de ratification est déposé dans les trois mois suivant la publication de chaque ordonnance.",
       "titre_section": "Livre V — Budget, sécurité juridique et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

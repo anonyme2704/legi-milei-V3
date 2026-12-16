@@ -1,6 +1,6 @@
-# Code de procédure civile minimal (V3.1 — 60 articles)
+# Code de procédure civile minimal (V3.2 — 60 articles)
 
-- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (2,754 mots)** (`-97.04 %`).
+- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (3,112 mots)** (`-97.04 %`).
 
 ## Livre I — Principes directeurs, action & compétence
 
@@ -54,10 +54,10 @@ Devant le tribunal judiciaire statuant en première instance et le juge des réf
 
 Il incombe à chaque partie de prouver les faits nécessaires au succès de sa prétention. Le juge peut ordonner sous astreinte la production d'une pièce décisive détenue par une partie ou un tiers, dans le respect du secret professionnel et du secret des affaires.
 
-### Article 11 — Égalité des armes et publicité des débats
-*Constitutionnel · Art. 6 CEDH*
+### Article 11 — Égalité des armes, publicité des débats et audition du mineur
+*Constitutionnel · Art. 6 CEDH ; CIDE art. 12*
 
-Les débats sont publics, sauf atteinte à la vie privée, au secret des affaires ou à l'intérêt d'un mineur. Les jugements sont toujours motivés de façon claire et compréhensible.
+Les débats sont publics, sauf atteinte à la vie privée, au secret des affaires ou à l'intérêt d'un mineur. Les jugements sont toujours motivés de façon claire et compréhensible. Dans toute procédure le concernant, le mineur capable de discernement est informé par ses représentants légaux ou, à défaut, par le juge, de son droit à être entendu et à être assisté d'un avocat ; le juge vérifie que cette information a été délivrée et statue par décision motivée s'il refuse l'audition.
 
 ### Article 12 — Procédure 100 % numérique par défaut
 *Souverain · Fin du papier judiciaire*
@@ -84,10 +84,10 @@ Tout acte de procédure peut être notifié par lettre recommandée électroniqu
 
 Conformément au règlement (UE) 2020/1784 relatif à la signification et à la notification dans les États membres des actes judiciaires et extrajudiciaires, la transmission transfrontalière des actes s'effectue directement par voie électronique sécurisée ou par voie postale recommandée dans toute l'Union européenne. Les dispositions du présent code s'appliquent sous réserve des règlements de l'Union européenne et des conventions internationales applicables en matière civile et commerciale ; ces textes prévalent en cas de conflit.
 
-### Article 17 — Délais de procédure clairs et calcul uniforme
-*Souverain · Fin des pièges de délais et délais de distance*
+### Article 17 — Délais de procédure clairs, calcul uniforme et forclusion
+*Souverain · Fin des pièges de délais, délais de distance et forclusion de 2 ans*
 
-Tous les délais de procédure s'expriment en jours calendaires, mois ou années et expirent le dernier jour à vingt-quatre heures, prorogés au premier jour ouvrable suivant s'il s'agit d'un samedi, d'un dimanche ou d'un jour férié. Le délai court à compter de l'acte, de l'événement ou de la notification qui le fait courir ; le jour de ce point de départ n'est pas compté. Les délais de comparution, d'appel, d'opposition et de pourvoi sont augmentés d'un mois pour les personnes demeurant outre-mer et de deux mois pour celles demeurant à l'étranger.
+Tous les délais de procédure s'expriment en jours calendaires, mois ou années et expirent le dernier jour à vingt-quatre heures, prorogés au premier jour ouvrable suivant s'il s'agit d'un samedi, d'un dimanche ou d'un jour férié. Le délai court à compter de l'acte, de l'événement ou de la notification qui le fait courir ; le jour de ce point de départ n'est pas compté. Les délais de comparution, d'appel, d'opposition et de pourvoi sont augmentés d'un mois pour les personnes demeurant outre-mer et de deux mois pour celles demeurant à l'étranger. Si le jugement n'a pas été notifié dans le délai de deux ans de son prononcé, la partie qui a comparu n'est plus recevable à exercer un recours à titre principal après l'expiration de ce délai de forclusion de deux ans, qui n'est pas augmenté des délais de distance.
 
 ### Article 18 — Intervention volontaire ou forcée et jonction
 *Souverain · Économie d'instance*
@@ -198,20 +198,20 @@ L'instance est périmée de plein droit lorsqu'aucune des parties n'accomplit de
 
 ## Livre III — Voies de recours, médiation & arbitrage
 
-### Article 39 — Droit d'appel encadré et délai de trente jours
-*Souverain · Double degré efficace*
+### Article 39 — Droit d'appel encadré, délai de trente jours et appel-compétence
+*Souverain · Double degré efficace et appel-compétence à jour fixe*
 
-L'appel est ouvert dans un délai de trente jours à compter de la notification du jugement pour les litiges dépassant dix mille euros ou d'un montant indéterminé. L'appel tend à la réformation ou à l'annulation des chefs expressément critiqués.
+L'appel est ouvert dans un délai de trente jours à compter de la notification du jugement pour les litiges dépassant dix mille euros ou d'un montant indéterminé. L'appel tend à la réformation ou à l'annulation des chefs expressément critiqués. Lorsque le jugement statue exclusivement sur la compétence, l'appel est formé dans un délai de quinze jours à compter de la notification ; l'appelant saisit le premier président de la cour d'appel dans le même délai aux fins d'être autorisé à assigner à jour fixe, à peine de caducité de la déclaration d'appel.
 
 ### Article 40 — Sanction des appels dilatoires et filtrage rapide
 *Souverain · Désengorgement des cours d'appel ; Art. 8 DDHC*
 
 Les appels manifestement irrecevables ou dépourvus de moyen sérieux sont rejetés par ordonnance motivée sous soixante jours, assortie d'une amende civile d'un montant maximal de dix mille euros, prononcée dans les conditions de l'article 6, et de dommages-intérêts pour appel abusif.
 
-### Article 41 — Délai cible de six mois en appel
-*Souverain · Célérité de la cour d'appel*
+### Article 41 — Délai cible de six mois et délais impératifs d'échange en appel
+*Souverain · Célérité de la cour d'appel ; Caducité et irrecevabilité*
 
-La cour d'appel instruit le dossier selon un calendrier numérique strict avec un unique échange d'écritures par partie et statue dans un délai cible de six mois.
+La cour d'appel instruit le dossier selon un calendrier numérique strict avec un unique échange d'écritures par partie et statue dans un délai cible de six mois. Sauf procédure à bref délai ou à jour fixe, l'appelant dispose d'un délai impératif de trois mois à compter de la déclaration d'appel pour remettre ses conclusions au greffe, à peine de caducité de la déclaration d'appel relevée d'office. L'intimé dispose d'un délai impératif de trois mois à compter de la notification des conclusions de l'appelant pour remettre ses conclusions et former, le cas échéant, appel incident, à peine d'irrecevabilité relevée d'office. Devant la cour d'appel de renvoi après cassation, ces délais sont réduits à deux mois à compter de la déclaration de saisine, les parties ne pouvant reprendre des conclusions déjà déclarées irrecevables avant l'arrêt de cassation.
 
 ### Article 42 — Opposition et tierce opposition
 *Souverain · Protection des absents et tiers*
@@ -223,10 +223,10 @@ La partie condamnée par défaut sans avoir eu connaissance de la procédure peu
 
 Le recours en révision permet de rétracter un jugement passé en force de chose jugée lorsqu'il a été surpris par fraude, faux document ou témoignage mensonger judiciairement établi.
 
-### Article 44 — Pourvoi en cassation, filtrage et retrait du rôle
-*Constitutionnel · Unité de la jurisprudence ; Retrait du rôle et péremption en cassation*
+### Article 44 — Pourvoi en cassation, filtrage, retrait du rôle et renvoi après cassation
+*Constitutionnel · Unité de la jurisprudence ; Retrait du rôle, péremption et saisine sur renvoi*
 
-Le pourvoi en cassation est formé dans un délai de deux mois pour violation de la loi ou excès de pouvoir. La Cour de cassation écarte par décision brève les pourvois ne soulevant aucune question juridique sérieuse et peut statuer directement au fond pour mettre fin au litige. Lorsque le demandeur au pourvoi ne justifie pas avoir exécuté la décision attaquée, le premier président de la Cour de cassation ou son délégué peut ordonner le retrait du rôle de l'affaire, à moins que l'exécution ne soit de nature à entraîner des conséquences manifestement excessives ou que le demandeur ne soit dans l'impossibilité d'exécuter ; la réinscription au rôle est autorisée sur justification de l'exécution. Le premier président ou son délégué est également compétent pour constater la péremption de l'instance en cassation.
+Le pourvoi en cassation est formé dans un délai de deux mois pour violation de la loi ou excès de pouvoir. La Cour de cassation écarte par décision brève les pourvois ne soulevant aucune question juridique sérieuse et peut statuer directement au fond pour mettre fin au litige. Lorsque le demandeur au pourvoi ne justifie pas avoir exécuté la décision attaquée, le premier président de la Cour de cassation ou son délégué peut ordonner le retrait du rôle de l'affaire, à moins que l'exécution ne soit de nature à entraîner des conséquences manifestement excessives ou que le demandeur ne soit dans l'impossibilité d'exécuter ; la réinscription au rôle est autorisée sur justification de l'exécution. Le premier président ou son délégué est également compétent pour constater la péremption de l'instance en cassation. En cas de cassation avec renvoi, la juridiction de renvoi est saisie par déclaration numérique remise à son greffe dans un délai de deux mois à compter de la notification de l'arrêt de cassation faite à la partie, à peine d'irrecevabilité relevée d'office ; l'instance se poursuit devant la juridiction de renvoi selon les règles de l'article 41.
 
 ### Article 45 — Question prioritaire de constitutionnalité (QPC)
 *Constitutionnel · Art. 61-1 Constitution*
@@ -256,7 +256,7 @@ Les parties et les arbitres déterminent librement les règles, la langue et le 
 ### Article 50 — Exequatur rapide des sentences arbitrales (15 jours) et recours limité
 *Souverain · Efficacité des sentences*
 
-La sentence arbitrale a immédiatement autorité de la chose jugée et reçoit l'exequatur par ordonnance non contradictoire sous quinze jours. Le recours en annulation n'est ouvert que si le tribunal arbitral s'est déclaré à tort compétent ou incompétent, a été irrégulièrement constitué, a statué sans se conformer à sa mission, a méconnu le contradictoire, si la sentence n'est pas motivée, ou si sa reconnaissance ou son exécution est contraire à l'ordre public, interne pour l'arbitrage interne et international pour l'arbitrage international.
+La sentence arbitrale a immédiatement autorité de la chose jugée et reçoit l'exequatur par ordonnance non contradictoire sous quinze jours. Le recours en annulation est porté devant la cour d'appel du lieu où la sentence a été rendue, dans un délai d'un mois à compter de sa notification, et est instruit selon la procédure d'appel prévue aux articles 39 et 41. Il n'est ouvert que si le tribunal arbitral s'est déclaré à tort compétent ou incompétent, a été irrégulièrement constitué, a statué sans se conformer à sa mission, a méconnu le contradictoire, si la sentence n'est pas motivée, ou si sa reconnaissance ou son exécution est contraire à l'ordre public, interne pour l'arbitrage interne et international pour l'arbitrage international.
 
 ### Article 51 — Reconnaissance directe des jugements européens (Bruxelles I bis)
 *UE · Règl. (UE) 1215/2012 — Articulation COJ*

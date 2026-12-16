@@ -24,8 +24,8 @@ Plutôt que de se limiter à cocher des articles à abroger dans un mille-feuill
 | **Couverture LEGI** | **100 % des 68 codes** remplacés par **50 codes minimaux** |
 | **Articles** | **`159 121` ➔ `2 902` articles (`-98,2 %`)** |
 | **Audit adversarial** | **50 / 50 codes audités & patchés *cross-model*** (Red/Blue Team **Claude Opus 5.5** + contre-audit **DeepSeek V4 Pro**, 40 failles UE/CC corrigées) |
-| **Stress-Test jurisprudence** | **16 941 vraies décisions** (Cour de cassation, Cours d'appel Judilibre 2023–2026, Conseil d'État, QPC) testées via **DeepSeek V4.1-Flash** |
-| **Concordance juristes** | **Tables de concordance 50 / 50 codes** ([interface filtrable](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html) : `2 902 / 2 902` articles LEGI → minimal + `552` blocs abrogés) |
+| **Stress-Test jurisprudence** | **16 941 vraies décisions** (Cour de cassation, Cours d'appel Judilibre 2023–2026, Conseil d'État, QPC) + contre-épreuve Avant/Après (**`569 → 63`** lacunes sur les 10 codes patchés, **`-88,9 %`**) |
+| **Concordance juristes** | **Tables de concordance 50 / 50 codes** ([interface filtrable](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html) : `2 902 / 2 902` art., **`98,98 %` vérifié sur LEGI** + `552` blocs abrogés) |
 | **Compilateurs automatiques** | **`50 / 50` PASS** (`0` lien interne cassé, `0` coquille) |
 | **Socle UE CELLAR** | **100 % des exigences UE ancrées verbatim** sur EUR-Lex |
 | **Transparence juridique** | **Risques résiduels** (OIT, CEDH, Constitution, Aarhus) documentés code par code |

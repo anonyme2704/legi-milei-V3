@@ -1,7 +1,7 @@
-# Code général des collectivités territoriales (CGCT) minimal (V3.2 — 57 articles)
+# Code général des collectivités territoriales (CGCT) minimal (V3.3 — 57 articles)
 
 > **Avant (LEGI)** : `6,547` articles · `849,996` mots  
-> **Après (Code minimal)** : **`57` articles** (`-99.13 %`) · **`3,256` mots** (`-99.62 %`)  
+> **Après (Code minimal)** : **`57` articles** (`-99.13 %`) · **`3,455` mots** (`-99.59 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`9/9` exigences UE ancrées** · `11` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 72, 72-1, 72-2, 73, 74, 88-3 Const. ; Art. 4, 14, 15, 16, 17 DDHC)
 
@@ -33,7 +33,7 @@ Dans les conditions prévues au quatrième alinéa de l'article 72 de la Constit
 
 ### Article 5 — Contrôle de légalité exclusivement a posteriori *(`Constitution`)*
 
-Les actes des collectivités territoriales sont exécutoires dès leur publication électronique. Les actes énumérés par décret en Conseil d'État, notamment les budgets, les actes de police, les marchés et concessions ainsi que les actes d'urbanisme, ne le deviennent qu'après transmission électronique au représentant de l'État. Celui-ci assure le contrôle administratif a posteriori prévu au sixième alinéa de l'article 72 de la Constitution par voie de déféré au tribunal administratif, assorti le cas échéant d'une demande de suspension. Toute tutelle d'opportunité est interdite.
+Les actes des collectivités territoriales sont exécutoires dès leur publication électronique. Les actes énumérés par décret en Conseil d'État, notamment les budgets, les actes de police, les marchés et concessions ainsi que les actes d'urbanisme, ne le deviennent qu'après transmission électronique au représentant de l'État. Celui-ci assure le contrôle administratif a posteriori prévu au sixième alinéa de l'article 72 de la Constitution par voie de déféré au tribunal administratif, assorti le cas échéant d'une demande de suspension. Toute tutelle d'opportunité est interdite. Les titres exécutoires de recettes émis par les collectivités territoriales et leurs établissements publics sont notifiés au débiteur par voie électronique sécurisée ou postale et comportent, à peine de nullité, les bases de liquidation de la créance, l'identification de l'ordonnateur ainsi que les voies et délais de recours ; ils peuvent être contestés devant la juridiction compétente dans un délai de deux mois à compter de leur notification, l'action en contestation suspendant le recouvrement forcé.
 
 - **Base** : Art. 72 al. 6 Constitution ; Suppression de toute tutelle d'opportunité
 
@@ -151,7 +151,7 @@ Toute création, extension ou transfert de compétence est accompagné des resso
 
 ### Article 24 — Libre choix du mode de gestion des services publics locaux *(`Constitution + Souplesse`)*
 
-Chaque collectivité choisit librement de gérer ses services locaux (eau, assainissement, déchets, cantines, transports, équipements sportifs ou culturels, stationnement) en régie directe, par marché public ou concession conformément au Code de la commande publique minimal, ou de les céder au secteur privé lorsque le marché assure un service satisfaisant.
+Chaque collectivité choisit librement de gérer ses services locaux (eau, assainissement, déchets, cantines, transports, équipements sportifs ou culturels, stationnement) en régie directe, par marché public, délégation de service public ou concession, ou de les céder au secteur privé lorsque le marché assure un service satisfaisant. Les délégations de service public et concessions locales sont passées, exécutées et modifiées selon les règles du Code de la commande publique minimal ; les contrats en cours à la date d'entrée en vigueur du présent code demeurent régis par leurs stipulations jusqu'à leur terme dans les conditions prévues à l'article 51.
 
 - **Base** : Art. 72 Constitution ; Liberté d'externalisation et de privatisation
 
@@ -169,7 +169,7 @@ Le maire assure la tranquillité, la sécurité et la salubrité publiques sur l
 
 ### Article 27 — Fin de la tarification sociale arbitraire et compétence juridictionnelle des SPIC *(`Constitution + Souplesse`)*
 
-Les collectivités fixent librement les tarifs de leurs services publics locaux (eau, déchets, stationnement, cantines, équipements), les services publics industriels et commerciaux devant être équilibrés en recettes et en dépenses par la redevance des usagers. Les litiges individuels entre un service public industriel et commercial (eau, assainissement, redevance d'enlèvement des ordures ménagères) et ses usagers relèvent du juge judiciaire ; les litiges relatifs à l'organisation du service, aux actes réglementaires et aux taxes fiscales relèvent du juge administratif.
+Les collectivités fixent librement les tarifs de leurs services publics locaux (eau, assainissement, déchets, stationnement, cantines, équipements), les services publics industriels et commerciaux devant être équilibrés en recettes et en dépenses par la redevance des usagers. Pour les services publics industriels et commerciaux, notamment d'eau potable et d'assainissement, les tarifs, redevances, délais de paiement, réductions et majorations de retard sont fixés par délibération de l'assemblée délibérante dans le respect du règlement de service publié ; les titres exécutoires émis pour leur recouvrement obéissent aux règles de notification, de mentions obligatoires et de recours prévues à l'article 5. Les litiges individuels entre un service public industriel et commercial (eau, assainissement, redevance d'enlèvement des ordures ménagères) et ses usagers, y compris ceux portant sur la facturation, les délais, réductions ou majorations, relèvent du juge judiciaire ; les litiges relatifs à l'organisation du service, aux actes réglementaires et aux taxes fiscales relèvent du juge administratif.
 
 - **Base** : Art. 72 Constitution ; Vérité des prix des services locaux ; Répartition juge judiciaire / juge administratif
 
@@ -317,7 +317,7 @@ Aucune circulaire préfectorale ou ministérielle ne peut imposer aux collectivi
 
 ### Article 51 — Non-rétroactivité et continuité des contrats et emprunts locaux en cours *(`Constitution`)*
 
-Les marchés publics, délégations de service public, emprunts et conventions pluriannuelles légalement conclus par les collectivités territoriales et EPCI avant l'entrée en vigueur du présent code demeurent intégralement régis par leurs stipulations initiales jusqu'à leur échéance.
+Les marchés publics, délégations de service public, concessions locales, emprunts et conventions pluriannuelles légalement conclus par les collectivités territoriales et EPCI avant l'entrée en vigueur du présent code demeurent intégralement régis par leurs stipulations initiales jusqu'à leur terme.
 
 - **Base** : Art. 4, 16 & 17 DDHC
 

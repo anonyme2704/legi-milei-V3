@@ -1,0 +1,626 @@
+{
+  "summary": {
+    "verified_at": "2026-12-16 22:54",
+    "legi_articles_indexed": 159121,
+    "total_rows": 2902,
+    "exact_legi_match": 1731,
+    "section_range_match": 403,
+    "nouveau_or_external": 746,
+    "to_review": 22,
+    "verified_pct_of_cited": 98.98
+  },
+  "per_code": [
+    {
+      "slug": "code_travail_minimal",
+      "title": "Code du travail minimal",
+      "total": 106,
+      "exact": 90,
+      "prefix": 1,
+      "nouveau_ext": 13,
+      "a_verifier": 2,
+      "verified_pct": 97.8
+    },
+    {
+      "slug": "code_civil_minimal",
+      "title": "Code civil minimal",
+      "total": 92,
+      "exact": 77,
+      "prefix": 1,
+      "nouveau_ext": 13,
+      "a_verifier": 1,
+      "verified_pct": 98.7
+    },
+    {
+      "slug": "code_penal_minimal",
+      "title": "Code pénal minimal",
+      "total": 84,
+      "exact": 67,
+      "prefix": 8,
+      "nouveau_ext": 8,
+      "a_verifier": 1,
+      "verified_pct": 98.7
+    },
+    {
+      "slug": "code_proc_pen_minimal",
+      "title": "Code de procédure pénale minimal",
+      "total": 81,
+      "exact": 0,
+      "prefix": 65,
+      "nouveau_ext": 12,
+      "a_verifier": 4,
+      "verified_pct": 94.2
+    },
+    {
+      "slug": "code_cgi_minimal",
+      "title": "Code général des impôts minimal",
+      "total": 63,
+      "exact": 43,
+      "prefix": 1,
+      "nouveau_ext": 18,
+      "a_verifier": 1,
+      "verified_pct": 97.8
+    },
+    {
+      "slug": "code_secu_minimal",
+      "title": "Code de la sécurité sociale minimal",
+      "total": 62,
+      "exact": 21,
+      "prefix": 4,
+      "nouveau_ext": 37,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_urba_construction_minimal",
+      "title": "Code de l'urbanisme & construction minimal",
+      "total": 62,
+      "exact": 36,
+      "prefix": 5,
+      "nouveau_ext": 21,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_commerce_minimal",
+      "title": "Code de commerce minimal",
+      "total": 151,
+      "exact": 119,
+      "prefix": 14,
+      "nouveau_ext": 17,
+      "a_verifier": 1,
+      "verified_pct": 99.3
+    },
+    {
+      "slug": "code_environnement_minimal",
+      "title": "Code de l'environnement minimal",
+      "total": 63,
+      "exact": 54,
+      "prefix": 2,
+      "nouveau_ext": 7,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_sante_minimal",
+      "title": "Code de la santé publique minimal",
+      "total": 63,
+      "exact": 49,
+      "prefix": 3,
+      "nouveau_ext": 11,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_activites_minimal",
+      "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.1 — 56 articles)",
+      "total": 56,
+      "exact": 39,
+      "prefix": 2,
+      "nouveau_ext": 15,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_assurances_minimal",
+      "title": "Code des assurances minimal (V2.0 — 52 articles)",
+      "total": 52,
+      "exact": 40,
+      "prefix": 6,
+      "nouveau_ext": 6,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_casf_minimal",
+      "title": "Code de l'action sociale et des familles minimal",
+      "total": 57,
+      "exact": 31,
+      "prefix": 2,
+      "nouveau_ext": 24,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_ceseda_minimal",
+      "title": "CESEDA (Étrangers et Asile) minimal",
+      "total": 57,
+      "exact": 34,
+      "prefix": 5,
+      "nouveau_ext": 18,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_cg3p_minimal",
+      "title": "Code général de la propriété des personnes publiques (CG3P) minimal",
+      "total": 46,
+      "exact": 27,
+      "prefix": 0,
+      "nouveau_ext": 19,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_cgct_minimal",
+      "title": "Code général des collectivités territoriales minimal (V3.2 — 57 articles)",
+      "total": 57,
+      "exact": 36,
+      "prefix": 3,
+      "nouveau_ext": 18,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_cgfp_minimal",
+      "title": "Code général de la fonction publique minimal (V2.0 — 51 articles)",
+      "total": 51,
+      "exact": 30,
+      "prefix": 2,
+      "nouveau_ext": 19,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_cibs_minimal",
+      "title": "Code des impositions sur les biens et services (CIBS) minimal",
+      "total": 47,
+      "exact": 15,
+      "prefix": 8,
+      "nouveau_ext": 24,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_cja_minimal",
+      "title": "Code de justice administrative (CJA) minimal",
+      "total": 47,
+      "exact": 27,
+      "prefix": 4,
+      "nouveau_ext": 16,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_cjf_minimal",
+      "title": "Code des juridictions financières (CJF) minimal",
+      "total": 47,
+      "exact": 20,
+      "prefix": 5,
+      "nouveau_ext": 22,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_cjpm_minimal",
+      "title": "Code de la justice pénale des mineurs minimal",
+      "total": 45,
+      "exact": 26,
+      "prefix": 6,
+      "nouveau_ext": 13,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_cloture_minimal",
+      "title": "Code de clôture Outre-mer, Distinctions & Micro-codes minimal",
+      "total": 37,
+      "exact": 18,
+      "prefix": 11,
+      "nouveau_ext": 8,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_coj_minimal",
+      "title": "Code de l'organisation judiciaire (COJ) minimal",
+      "total": 45,
+      "exact": 20,
+      "prefix": 13,
+      "nouveau_ext": 12,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_commande_publique_minimal",
+      "title": "Code de la commande publique minimal (V2.1 — 56 articles)",
+      "total": 56,
+      "exact": 28,
+      "prefix": 19,
+      "nouveau_ext": 7,
+      "a_verifier": 2,
+      "verified_pct": 95.9
+    },
+    {
+      "slug": "code_comofi_minimal",
+      "title": "Code monétaire et financier minimal (V2.1 — 62 articles)",
+      "total": 62,
+      "exact": 44,
+      "prefix": 1,
+      "nouveau_ext": 17,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_conso_minimal",
+      "title": "Code de la consommation minimal (V3.1)",
+      "total": 78,
+      "exact": 56,
+      "prefix": 11,
+      "nouveau_ext": 11,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_cpce_minimal",
+      "title": "Code des postes et des communications électroniques minimal (V3.1 — 51 articles)",
+      "total": 51,
+      "exact": 29,
+      "prefix": 18,
+      "nouveau_ext": 4,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_crpa_minimal",
+      "title": "Code des relations entre le public et l'administration (CRPA) minimal",
+      "total": 45,
+      "exact": 25,
+      "prefix": 4,
+      "nouveau_ext": 15,
+      "a_verifier": 1,
+      "verified_pct": 96.7
+    },
+    {
+      "slug": "code_csi_minimal",
+      "title": "Code de la sécurité intérieure (CSI) minimal",
+      "total": 57,
+      "exact": 42,
+      "prefix": 4,
+      "nouveau_ext": 10,
+      "a_verifier": 1,
+      "verified_pct": 97.9
+    },
+    {
+      "slug": "code_defense_minimal",
+      "title": "Code de la défense minimal",
+      "total": 56,
+      "exact": 26,
+      "prefix": 18,
+      "nouveau_ext": 10,
+      "a_verifier": 2,
+      "verified_pct": 95.7
+    },
+    {
+      "slug": "code_douanes_minimal",
+      "title": "Code des douanes minimal",
+      "total": 47,
+      "exact": 4,
+      "prefix": 28,
+      "nouveau_ext": 15,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_education_minimal",
+      "title": "Code de l'éducation minimal (V2.0 — 56 articles)",
+      "total": 56,
+      "exact": 25,
+      "prefix": 0,
+      "nouveau_ext": 31,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_electoral_minimal",
+      "title": "Code électoral minimal",
+      "total": 55,
+      "exact": 41,
+      "prefix": 5,
+      "nouveau_ext": 9,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_energie_minimal",
+      "title": "Code de l'énergie minimal (V2.1 — 51 articles)",
+      "total": 51,
+      "exact": 36,
+      "prefix": 6,
+      "nouveau_ext": 9,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_expropriation_minimal",
+      "title": "Code de l'expropriation minimal",
+      "total": 35,
+      "exact": 1,
+      "prefix": 20,
+      "nouveau_ext": 13,
+      "a_verifier": 1,
+      "verified_pct": 95.5
+    },
+    {
+      "slug": "code_forestier_minimal",
+      "title": "Code forestier minimal",
+      "total": 46,
+      "exact": 30,
+      "prefix": 6,
+      "nouveau_ext": 10,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_justice_mil_sn_minimal",
+      "title": "Code unique Justice militaire & Service national minimal",
+      "total": 40,
+      "exact": 15,
+      "prefix": 13,
+      "nouveau_ext": 11,
+      "a_verifier": 1,
+      "verified_pct": 96.6
+    },
+    {
+      "slug": "code_minier_minimal",
+      "title": "Code minier minimal",
+      "total": 46,
+      "exact": 27,
+      "prefix": 5,
+      "nouveau_ext": 14,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_mutualite_minimal",
+      "title": "Code de la mutualité minimal",
+      "total": 42,
+      "exact": 15,
+      "prefix": 4,
+      "nouveau_ext": 23,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_patrimoine_minimal",
+      "title": "Code du patrimoine minimal",
+      "total": 52,
+      "exact": 28,
+      "prefix": 3,
+      "nouveau_ext": 21,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_penitentiaire_minimal",
+      "title": "Code pénitentiaire minimal",
+      "total": 50,
+      "exact": 6,
+      "prefix": 16,
+      "nouveau_ext": 24,
+      "a_verifier": 4,
+      "verified_pct": 84.6
+    },
+    {
+      "slug": "code_pensions_minimal",
+      "title": "Code unique des pensions publiques, militaires & marins minimal",
+      "total": 46,
+      "exact": 23,
+      "prefix": 4,
+      "nouveau_ext": 19,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_pi_minimal",
+      "title": "Code de la propriété intellectuelle minimal (V2.0 — 57 articles)",
+      "total": 57,
+      "exact": 49,
+      "prefix": 1,
+      "nouveau_ext": 7,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_proc_civ_exec_minimal",
+      "title": "Code des procédures civiles d'exécution minimal",
+      "total": 46,
+      "exact": 35,
+      "prefix": 1,
+      "nouveau_ext": 10,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_proc_civ_minimal",
+      "title": "Code de procédure civile minimal",
+      "total": 60,
+      "exact": 49,
+      "prefix": 0,
+      "nouveau_ext": 11,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_recherche_minimal",
+      "title": "Code de la recherche minimal",
+      "total": 46,
+      "exact": 21,
+      "prefix": 11,
+      "nouveau_ext": 14,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_route_minimal",
+      "title": "Code de la route minimal",
+      "total": 92,
+      "exact": 47,
+      "prefix": 24,
+      "nouveau_ext": 21,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_rural_minimal",
+      "title": "Code rural et de la pêche maritime minimal (V2.1 — 55 articles)",
+      "total": 55,
+      "exact": 48,
+      "prefix": 0,
+      "nouveau_ext": 7,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_transports_minimal",
+      "title": "Code des transports minimal (V2.0 — 60 articles)",
+      "total": 63,
+      "exact": 43,
+      "prefix": 9,
+      "nouveau_ext": 11,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    },
+    {
+      "slug": "code_voirie_minimal",
+      "title": "Code de la voirie routière minimal",
+      "total": 41,
+      "exact": 19,
+      "prefix": 1,
+      "nouveau_ext": 21,
+      "a_verifier": 0,
+      "verified_pct": 100.0
+    }
+  ],
+  "to_review_samples": [
+    {
+      "slug": "code_travail_minimal",
+      "nouvel_article": "Art. 12",
+      "anciens_articles": "L. 1351-1 ; L. 1351-2"
+    },
+    {
+      "slug": "code_travail_minimal",
+      "nouvel_article": "Art. 31",
+      "anciens_articles": "L. 1229-1 à L. 1229-3"
+    },
+    {
+      "slug": "code_civil_minimal",
+      "nouvel_article": "Art. 36",
+      "anciens_articles": "Art. 2011 à 2031"
+    },
+    {
+      "slug": "code_penal_minimal",
+      "nouvel_article": "Art. 18",
+      "anciens_articles": "Art. 706-141 à 706-164"
+    },
+    {
+      "slug": "code_proc_pen_minimal",
+      "nouvel_article": "Art. 15",
+      "anciens_articles": "Art. 695-11 à 695-47 CPP"
+    },
+    {
+      "slug": "code_proc_pen_minimal",
+      "nouvel_article": "Art. 20",
+      "anciens_articles": "Art. 63-1, 63-2, 63-3 CPP"
+    },
+    {
+      "slug": "code_proc_pen_minimal",
+      "nouvel_article": "Art. 42",
+      "anciens_articles": "145-1, 145-2, 145-3, 145-4"
+    },
+    {
+      "slug": "code_proc_pen_minimal",
+      "nouvel_article": "Art. 71",
+      "anciens_articles": "Art. 801-1"
+    },
+    {
+      "slug": "code_cgi_minimal",
+      "nouvel_article": "Art. 31",
+      "anciens_articles": "Art. 283-2 à 283-2 nonies CGI"
+    },
+    {
+      "slug": "code_commerce_minimal",
+      "nouvel_article": "Art. 99",
+      "anciens_articles": "L. 823-19 à L. 823-21, L. 823-22, L. 823-23"
+    },
+    {
+      "slug": "code_commande_publique_minimal",
+      "nouvel_article": "Art. 36",
+      "anciens_articles": "L. 219-20 à L. 219-22"
+    },
+    {
+      "slug": "code_commande_publique_minimal",
+      "nouvel_article": "Art. 46",
+      "anciens_articles": "L. 2180-1 à L. 2180-3 ; R. 2180-1 à R. 2180-4"
+    },
+    {
+      "slug": "code_crpa_minimal",
+      "nouvel_article": "Art. 34",
+      "anciens_articles": "L. 911-9 CJA"
+    },
+    {
+      "slug": "code_csi_minimal",
+      "nouvel_article": "Art. 54",
+      "anciens_articles": "L. 891-1 à L. 891-3"
+    },
+    {
+      "slug": "code_defense_minimal",
+      "nouvel_article": "Art. 55",
+      "anciens_articles": "L. 1191-1 à L. 1191-2"
+    },
+    {
+      "slug": "code_defense_minimal",
+      "nouvel_article": "Art. 56",
+      "anciens_articles": "L. 1201-1 à L. 1201-9"
+    },
+    {
+      "slug": "code_expropriation_minimal",
+      "nouvel_article": "Art. 30",
+      "anciens_articles": "L. 21-1 à L. 21-2, R. 21-1 à R. 21-3"
+    },
+    {
+      "slug": "code_justice_mil_sn_minimal",
+      "nouvel_article": "Art. 1",
+      "anciens_articles": "L. 1-1 à L. 1-3"
+    },
+    {
+      "slug": "code_penitentiaire_minimal",
+      "nouvel_article": "Art. 24",
+      "anciens_articles": "L. 419-1 à L. 419-4"
+    },
+    {
+      "slug": "code_penitentiaire_minimal",
+      "nouvel_article": "Art. 31",
+      "anciens_articles": "Art. 712-16-1 C. pr. pén."
+    },
+    {
+      "slug": "code_penitentiaire_minimal",
+      "nouvel_article": "Art. 32",
+      "anciens_articles": "Art. 720-1-1 C. pr. pén."
+    },
+    {
+      "slug": "code_penitentiaire_minimal",
+      "nouvel_article": "Art. 44",
+      "anciens_articles": "Art. R. 57-7-1 à R. 57-7-33 C. pr. pén."
+    }
+  ]
+}

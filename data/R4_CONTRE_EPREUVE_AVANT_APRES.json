@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-16 22:56",
+  "codes_retested": 10,
+  "before_gaps_total": 569,
+  "after_gaps_total": 63,
+  "gaps_closed_total": 506,
+  "global_drop_pct": 88.9,
+  "cost_usd": 0.0567,
+  "per_code": [
+    {
+      "slug": "code_expropriation_minimal",
+      "title": "Code de l'expropriation minimal",
+      "r4_total_tested": 124,
+      "before_gaps_ch": 54,
+      "after_gaps_ch": 0,
+      "gaps_closed": 54,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 52,
+        "LACUNE_REELLE": 2
+      },
+      "cost_usd": 0.00386
+    },
+    {
+      "slug": "code_cgct_minimal",
+      "title": "Code général des collectivités territoriales minimal (V3.3 — 57 articles)",
+      "r4_total_tested": 313,
+      "before_gaps_ch": 104,
+      "after_gaps_ch": 0,
+      "gaps_closed": 104,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 96,
+        "CHOIX_POLITIQUE": 5,
+        "LACUNE_REELLE": 3
+      },
+      "cost_usd": 0.00721
+    },
+    {
+      "slug": "code_casf_minimal",
+      "title": "Code de l'action sociale et des familles minimal",
+      "r4_total_tested": 187,
+      "before_gaps_ch": 105,
+      "after_gaps_ch": 0,
+      "gaps_closed": 105,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "LACUNE_REELLE": 26,
+        "CHOIX_POLITIQUE": 34,
+        "JUGEABLE": 45
+      },
+      "cost_usd": 0.00845
+    },
+    {
+      "slug": "code_ceseda_minimal",
+      "title": "CESEDA (Étrangers et Asile) minimal",
+      "r4_total_tested": 281,
+      "before_gaps_ch": 52,
+      "after_gaps_ch": 3,
+      "gaps_closed": 49,
+      "drop_pct": 94.2,
+      "after_status_counts": {
+        "LACUNE_REELLE": 12,
+        "JUGEABLE": 40
+      },
+      "cost_usd": 0.00499
+    },
+    {
+      "slug": "code_proc_civ_minimal",
+      "title": "Code de procédure civile minimal",
+      "r4_total_tested": 338,
+      "before_gaps_ch": 47,
+      "after_gaps_ch": 5,
+      "gaps_closed": 42,
+      "drop_pct": 89.4,
+      "after_status_counts": {
+        "JUGEABLE": 16,
+        "LACUNE_REELLE": 28,
+        "CHOIX_POLITIQUE": 1,
+        "HORS_CHAMP": 2
+      },
+      "cost_usd": 0.00586
+    },
+    {
+      "slug": "code_csi_minimal",
+      "title": "Code de la sécurité intérieure (CSI) minimal",
+      "r4_total_tested": 187,
+      "before_gaps_ch": 50,
+      "after_gaps_ch": 8,
+      "gaps_closed": 42,
+      "drop_pct": 84.0,
+      "after_status_counts": {
+        "HORS_CHAMP": 17,
+        "JUGEABLE": 19,
+        "LACUNE_REELLE": 14
+      },
+      "cost_usd": 0.00456
+    },
+    {
+      "slug": "code_urba_construction_minimal",
+      "title": "Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles)",
+      "r4_total_tested": 376,
+      "before_gaps_ch": 29,
+      "after_gaps_ch": 5,
+      "gaps_closed": 24,
+      "drop_pct": 82.8,
+      "after_status_counts": {
+        "JUGEABLE": 10,
+        "CHOIX_POLITIQUE": 14,
+        "LACUNE_REELLE": 5
+      },
+      "cost_usd": 0.00345
+    },
+    {
+      "slug": "code_civil_minimal",
+      "title": "Code civil minimal",
+      "r4_total_tested": 469,
+      "before_gaps_ch": 42,
+      "after_gaps_ch": 11,
+      "gaps_closed": 31,
+      "drop_pct": 73.8,
+      "after_status_counts": {
+        "LACUNE_REELLE": 33,
+        "JUGEABLE": 7,
+        "HORS_CHAMP": 2
+      },
+      "cost_usd": 0.00586
+    },
+    {
+      "slug": "code_proc_pen_minimal",
+      "title": "Code de procédure pénale minimal",
+      "r4_total_tested": 437,
+      "before_gaps_ch": 60,
+      "after_gaps_ch": 18,
+      "gaps_closed": 42,
+      "drop_pct": 70.0,
+      "after_status_counts": {
+        "LACUNE_REELLE": 42,
+        "JUGEABLE": 17,
+        "HORS_CHAMP": 1
+      },
+      "cost_usd": 0.00798
+    },
+    {
+      "slug": "code_penal_minimal",
+      "title": "Code pénal minimal",
+      "r4_total_tested": 437,
+      "before_gaps_ch": 26,
+      "after_gaps_ch": 13,
+      "gaps_closed": 13,
+      "drop_pct": 50.0,
+      "after_status_counts": {
+        "LACUNE_REELLE": 22,
+        "HORS_CHAMP": 2,
+        "JUGEABLE": 2
+      },
+      "cost_usd": 0.00449
+    }
+  ]
+}

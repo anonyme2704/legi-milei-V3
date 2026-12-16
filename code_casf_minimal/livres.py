@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code de l'action sociale et des familles minimal (V2.1 — 57 articles, 5 Livres).
+Code de l'action sociale et des familles minimal (V2.2 — 57 articles, 5 Livres).
 Remplace les 3 660 articles (610 634 mots) du CASF en vigueur.
 100 % compatible avec le socle UE (Dir. 2004/38/CE, Dir. 2003/109/CE, Dir. 2019/882 Accessibilité,
 Dir. 2024/2841 Carte européenne du handicap) et 100 % adoptable par simple loi ordinaire
@@ -336,7 +336,8 @@ ARTICLES: list[dict] = [
             "Conformément à la directive (UE) 2024/2841, les personnes handicapées résidant en France reçoivent gratuitement, en format physique et numérique, "
             "la carte européenne du handicap et la carte européenne de stationnement pour personnes handicapées, "
             "garantissant la reconnaissance mutuelle de leurs droits d'accès et conditions préférentielles dans tous les États membres. "
-            "Les cartes sont délivrées, sans condition de nationalité, aux personnes dont le handicap est reconnu en application de l'article 28. Tout refus est motivé et susceptible du recours prévu à l'article 45. Le présent article entre en vigueur au plus tard le 5 juin 2027."
+            "Les cartes sont délivrées, sans condition de nationalité, aux personnes dont le handicap est reconnu en application de l'article 28. Tout refus est motivé et susceptible du recours prévu à l'article 45. Le présent article entre en vigueur au plus tard le 5 juin 2027. "
+            "En complément de la carte européenne du handicap et de la carte européenne de stationnement, les conditions de délivrance et les mentions de la carte mobilité inclusion demeurent fixées par décret en Conseil d'État ; les dispositions réglementaires en vigueur restent applicables jusqu'à la publication de ce décret."
         ),
     },
     {
@@ -359,7 +360,8 @@ ARTICLES: list[dict] = [
         "base": "Fin des délais MDPH de 6 à 12 mois ; silence = reconduction",
         "texte": (
             "Les demandes de reconnaissance du handicap et de compensation sont instruites par voie numérique sur certificat médical dans un délai maximal de trente jours. "
-            "Pour tout renouvellement, le silence de l'administration au-delà de quarante-cinq jours vaut reconduction automatique des droits."
+            "Pour tout renouvellement, le silence de l'administration au-delà de quarante-cinq jours vaut reconduction automatique des droits. "
+            "Les barèmes d'évaluation du taux d'incapacité, notamment le guide-barème pour l'évaluation des déficiences et incapacités et le référentiel d'accès à la prestation de compensation du handicap (PCH), demeurent fixés par décret en Conseil d'État ; les annexes réglementaires en vigueur restent applicables jusqu'à la publication du nouveau décret."
         ),
     },
     {
@@ -686,9 +688,12 @@ ARTICLES: list[dict] = [
             "Demeurent en vigueur, jusqu'à leur codification dans le présent code, les dispositions législatives antérieures relatives : "
             "1° au secret professionnel et à l'accès des personnes à leur dossier ; "
             "2° aux droits des usagers des établissements et services, notamment à la personne de confiance et au contrat de séjour ; "
-            "3° à l'aide sociale légale départementale à l'hébergement, ainsi qu'à l'obligation alimentaire et aux recours en récupération ; "
+            "3° à l'aide sociale légale départementale à l'hébergement, à l'obligation alimentaire et aux recours en récupération sur succession, donation, legs ou retour à meilleure fortune (anciens articles L. 113-1 et L. 132-8) ; "
             "4° à la procédure d'assistance éducative et au recueil des informations préoccupantes ; "
-            "5° à la domiciliation."
+            "5° à la domiciliation ; "
+            "6° à la protection du salarié ou agent lanceur d'alerte ayant témoigné ou signalé de bonne foi des mauvais traitements ou privations infligés à une personne accueillie (ancien article L. 313-24) ; "
+            "7° au régime de responsabilité en cas de handicap non décelé pendant la grossesse à la suite d'une faute caractérisée (ancien article L. 114-5, alinéa 3) ; "
+            "8° au contrôle des actes patrimoniaux et à l'interdiction de recevoir des libéralités faite aux professionnels et établissements accueillant une personne âgée, handicapée ou majeure protégée (ancien article L. 116-4)."
         ),
     },
     {
