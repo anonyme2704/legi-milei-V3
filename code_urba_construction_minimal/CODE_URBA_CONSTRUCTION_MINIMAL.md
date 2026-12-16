@@ -1,7 +1,7 @@
-# Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)
+# Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles)
 
 > **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `6,513` articles · `1,030,567` mots · `413` autorisations préalables  
-> **Après (Code minimal)** : **`60` articles** (`-99.05 %`) · **`4,681` mots** (`-99.55 %`)  
+> **Après (Code minimal)** : **`60` articles** (`-99.05 %`) · **`4,789` mots** (`-99.54 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `10` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté de construire, propriété et planification simplifiée
@@ -392,12 +392,12 @@ Hors danger grave et imminent pour la sécurité publique ou construction réali
 
 #### Article 55 — Dépénalisation et sanctions proportionnées *(`ORDRE_PUBLIC_MINIMAL`)*
 
-1. L'exécution de travaux en méconnaissance d'une autorisation exigée par le présent code ou du plan parcellaire est passible d'une amende administrative prononcée par le maire ou le préfet. Cette amende ne peut excéder 1 200 euros par mètre carré de surface irrégulière ou 50 000 euros dans les autres cas. Elle est assortie, le cas échéant, d'une mise en conformité ou d'une remise en état sous astreinte de 500 euros par jour au plus.
+1. L'exécution de travaux en méconnaissance d'une autorisation exigée par le présent code ou du plan parcellaire est passible d'une amende administrative prononcée par le maire ou le préfet. Cette amende ne peut excéder 1 200 euros par mètre carré de surface irrégulière ou 50 000 euros dans les autres cas. Elle est assortie, le cas échéant, d'une mise en conformité ou d'une remise en état sous astreinte de 500 euros par jour au plus. L'astreinte administrative est prononcée après procédure contradictoire préalable ; elle peut être liquidée, révisée ou levée par l'autorité compétente en cas de régularisation ou de circonstances extérieures à l'intéressé, et son prononcé comme sa liquidation sont susceptibles d'un recours de plein contentieux devant le juge administratif.
 2. Constituent des délits punis de deux ans d'emprisonnement et de 150 000 euros d'amende :
 a) l'exécution délibérée de travaux en fraude dans une zone mentionnée aux articles 6 ou 7 ;
 b) l'exécution ou la direction délibérée de travaux mettant gravement en danger la vie ou l'intégrité physique des occupants ou du public ;
 c) la fraude grave aux autorisations et attestations prévues par le présent code.
-3. Les infractions sont constatées par des agents commissionnés et assermentés, selon une procédure contradictoire.
+3. Les infractions sont constatées par des agents commissionnés et assermentés, selon une procédure contradictoire. Dans le respect de l'inviolabilité du domicile garantie par l'article 66 de la Constitution, toute visite de locaux à usage d'habitation sans l'assentiment exprès de l'occupant requiert l'autorisation préalable motivée du juge des libertés et de la détention, désignant nominativement les agents habilités, précisant l'objet et la durée de la visite et susceptible d'appel devant le premier président de la cour d'appel.
 
 - **Surtranspositions supprimées** : Dépénalisation massive du droit de l'urbanisme et de la construction.
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code général des collectivités territoriales (CGCT) minimal (V3.1 — 57 articles, 5 Livres).
+Code général des collectivités territoriales (CGCT) minimal (V3.2 — 57 articles, 5 Livres).
 Remplace les 6 547 articles (849 996 mots) du CGCT en vigueur.
 100 % compatible avec le socle UE (2011/85 Cadres budgétaires, 2019/1024 Open Data, 94/80 Vote municipal UE)
 et 100 % adoptable par simple loi ordinaire sans révision constitutionnelle
@@ -661,7 +661,8 @@ ARTICLES: list[dict] = [
         "nature": "Codification",
         "base": "Art. 34, 46 & 72 Constitution",
         "texte": (
-            "Les articles 2, 4 et 34, deuxième phrase, ainsi que l'article 56 ont le caractère de loi organique et sont adoptés selon l'article 46 de la Constitution. "
+            "Les dispositions relevant de la loi organique, figurant aux articles 2, 4, 34, deuxième phrase, et 56, font l'objet d'un projet de loi organique distinct, "
+            "adopté selon la procédure de l'article 46 de la Constitution et soumis au Conseil constitutionnel avant sa promulgation. "
             "Les autres dispositions ont valeur de loi ordinaire. Le présent code entre en vigueur dans les conditions prévues à l'article 57."
         ),
     },
@@ -672,6 +673,7 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 46, 72 & 72-1 Constitution ; LO 2003-704 et 2003-705",
         "texte": (
+            "Dans le cadre de la loi organique distincte mentionnée à l'article 55 : "
             "I. Le code général des collectivités territoriales, dans sa rédaction issue de la loi organique n° 2003-705 du 1er août 2003, est modifié comme suit. "
             "L'initiative d'un référendum local décisionnel appartient à l'assemblée délibérante ou à 5 % des électeurs inscrits dans les cas prévus à l'article 2 du présent code. "
             "Le résultat lie l'assemblée si la participation atteint le quart des électeurs inscrits. "

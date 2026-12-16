@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de la commande publique minimal (V2.0 — 56 articles) ».
+Compilateur du « Code de la commande publique minimal (V2.1 — 56 articles) ».
 Vérifie numérotation, renvois internes, coquilles, ancrage des 16 exigences UE dans les
 6 directives CELLAR téléchargées, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -131,7 +131,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code de la commande publique minimal (V2.0 — 56 articles)",
+        "title": "Code de la commande publique minimal (V2.1 — 56 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -167,7 +167,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code de la commande publique minimal (V2.0 — 56 articles)",
+        "# Code de la commande publique minimal (V2.1 — 56 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -183,7 +183,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CODE DE LA COMMANDE PUBLIQUE MINIMAL (V2.0) ========")
+    print("\n======== COMPILATION CODE DE LA COMMANDE PUBLIQUE MINIMAL (V2.1) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

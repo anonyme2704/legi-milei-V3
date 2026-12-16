@@ -1,14 +1,14 @@
 {
   "title": "Code des impositions sur les biens et services (CIBS) minimal",
-  "version": "V2.0",
-  "generated_at": "2026-12-16 13:18",
+  "version": "V2.1",
+  "generated_at": "2026-12-16 21:58",
   "before_after": {
     "old_articles": 1500,
     "new_articles": 47,
     "articles_reduction_pct": 96.87,
     "old_words": 97897,
-    "new_words": 2113,
-    "words_reduction_pct": 97.84
+    "new_words": 2137,
+    "words_reduction_pct": 97.82
   },
   "compiler_checks": {
     "status": "PASS",
@@ -224,7 +224,7 @@
       "detail": "Choc fiscal"
     },
     {
-      "name": "Art.12 & 13: Dir. 2020/262 accises & entrepositaire agréé EMCS 15j",
+      "name": "Art.12 & 13: Dir. 2020/262 accises & entrepositaire agréé EMCS 60j",
       "passed": true,
       "detail": "Socle UE 2020/262"
     },
@@ -390,7 +390,7 @@
       "titre": "Entrepôt fiscal simplifié et circulation informatisée (EMCS)",
       "nature": "Plancher UE",
       "base": "Dir. (UE) 2020/262 art. 15 & 20 (Entrepositaire agréé & EMCS)",
-      "texte": "L'agrément d'entrepositaire agréé est délivré par décision expresse de l'administration dans un délai de quinze jours à compter du dépôt d'une demande complète par voie numérique. À défaut, le demandeur peut saisir le supérieur hiérarchique, qui statue sous huit jours. La circulation en suspension de droits et la circulation des produits mis à la consommation dans un autre État membre s'effectuent exclusivement par le système informatisé (EMCS) prévu par la directive (UE) 2020/262.",
+      "texte": "L'agrément d'entrepositaire agréé est délivré par décision expresse de l'administration dans un délai maximal de soixante jours à compter du dépôt d'une demande complète par voie numérique, conformément à la directive (UE) 2020/262. À défaut, le demandeur peut saisir le supérieur hiérarchique, qui statue sous huit jours. La circulation en suspension de droits et la circulation des produits mis à la consommation dans un autre État membre s'effectuent exclusivement par le système informatisé (EMCS) prévu par la directive (UE) 2020/262.",
       "titre_section": "Livre II — Régime général d'accise et énergie au strict plancher UE",
       "sources_ue": [
         "Dir. (UE) 2020/262 art. 15 & 20 (Entrepositaire agréé & EMCS)"
@@ -781,7 +781,7 @@
       "titre": "Dispositions transitoires",
       "nature": "Constitution",
       "base": "Sécurité juridique ; Continuité tarifaire et transfert DGDDI vers DGFiP",
-      "texte": "I. Jusqu'au premier tableau tarifaire annexé à une loi de finances en application de l'article 15, les tarifs applicables sont les minima de l'Union en vigueur à la date d'entrée en vigueur du présent code. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.",
+      "texte": "I. Jusqu'au premier tableau tarifaire annexé à une loi de finances en application de l'article 15, les tarifs applicables sont les minima de l'Union en vigueur au 1er janvier de l'année d'imposition ; toute modification de ces minima s'applique au 1er janvier suivant son entrée en vigueur, en cohérence avec l'article 15. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.",
       "titre_section": "Livre IV — Outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

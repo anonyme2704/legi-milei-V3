@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code du patrimoine minimal (V2.0 — 52 articles)."""
+"""Compilateur du Code du patrimoine minimal (V2.1 — 52 articles)."""
 from __future__ import annotations
 
 import html
@@ -107,7 +107,7 @@ def main() -> int:
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 12) else "FAIL"
     payload = {
         "title": "Code du patrimoine minimal",
-        "version": "V2.0",
+        "version": "V2.1",
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "before_after": {
             "old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES),
@@ -123,7 +123,7 @@ def main() -> int:
         "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched,
     }
     (OUT_DIR / "code_patrimoine_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code du patrimoine minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code du patrimoine minimal (V2.1 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur:

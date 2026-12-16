@@ -1,7 +1,7 @@
-# Code général des collectivités territoriales (CGCT) minimal (V3.1 — 57 articles)
+# Code général des collectivités territoriales (CGCT) minimal (V3.2 — 57 articles)
 
 > **Avant (LEGI)** : `6,547` articles · `849,996` mots  
-> **Après (Code minimal)** : **`57` articles** (`-99.13 %`) · **`3,227` mots** (`-99.62 %`)  
+> **Après (Code minimal)** : **`57` articles** (`-99.13 %`) · **`3,256` mots** (`-99.62 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`9/9` exigences UE ancrées** · `11` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 72, 72-1, 72-2, 73, 74, 88-3 Const. ; Art. 4, 14, 15, 16, 17 DDHC)
 
@@ -341,13 +341,13 @@ Sous réserve de l'article 57, sont abrogées les dispositions contraires au pr�
 
 ### Article 55 — Répartition organique et ordinaire et entrée en vigueur *(`Codification`)*
 
-Les articles 2, 4 et 34, deuxième phrase, ainsi que l'article 56 ont le caractère de loi organique et sont adoptés selon l'article 46 de la Constitution. Les autres dispositions ont valeur de loi ordinaire. Le présent code entre en vigueur dans les conditions prévues à l'article 57.
+Les dispositions relevant de la loi organique, figurant aux articles 2, 4, 34, deuxième phrase, et 56, font l'objet d'un projet de loi organique distinct, adopté selon la procédure de l'article 46 de la Constitution et soumis au Conseil constitutionnel avant sa promulgation. Les autres dispositions ont valeur de loi ordinaire. Le présent code entre en vigueur dans les conditions prévues à l'article 57.
 
 - **Base** : Art. 34, 46 & 72 Constitution
 
 ### Article 56 — Dispositions organiques *(`Constitution`)*
 
-I. Le code général des collectivités territoriales, dans sa rédaction issue de la loi organique n° 2003-705 du 1er août 2003, est modifié comme suit. L'initiative d'un référendum local décisionnel appartient à l'assemblée délibérante ou à 5 % des électeurs inscrits dans les cas prévus à l'article 2 du présent code. Le résultat lie l'assemblée si la participation atteint le quart des électeurs inscrits. II. L'expérimentation prévue à l'article 4 est autorisée dans les conditions fixées par la loi organique n° 2003-704 du 1er août 2003. Elle fait l'objet d'une déclaration préalable au représentant de l'État et d'une évaluation publiée avant son terme.
+Dans le cadre de la loi organique distincte mentionnée à l'article 55 : I. Le code général des collectivités territoriales, dans sa rédaction issue de la loi organique n° 2003-705 du 1er août 2003, est modifié comme suit. L'initiative d'un référendum local décisionnel appartient à l'assemblée délibérante ou à 5 % des électeurs inscrits dans les cas prévus à l'article 2 du présent code. Le résultat lie l'assemblée si la participation atteint le quart des électeurs inscrits. II. L'expérimentation prévue à l'article 4 est autorisée dans les conditions fixées par la loi organique n° 2003-704 du 1er août 2003. Elle fait l'objet d'une déclaration préalable au représentant de l'État et d'une évaluation publiée avant son terme.
 
 - **Base** : Art. 46, 72 & 72-1 Constitution ; LO 2003-704 et 2003-705
 

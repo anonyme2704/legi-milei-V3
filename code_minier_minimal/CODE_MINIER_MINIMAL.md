@@ -1,6 +1,6 @@
-# Code minier minimal (V2.0 — 46 articles)
+# Code minier minimal (V2.1 — 46 articles)
 
-- **Remplace** : 569 articles (42,641 mots) → **46 articles (1,795 mots)** (`-91.92 %`).
+- **Remplace** : 569 articles (42,641 mots) → **46 articles (1,830 mots)** (`-91.92 %`).
 
 ## Livre I — Souveraineté minière, matières critiques et permis unique
 
@@ -40,9 +40,9 @@ Les concessions minières sont accordées pour une durée initiale pouvant attei
 Le titulaire d'un titre minier indemnise intégralement et préalablement le propriétaire de surface pour toute occupation temporaire ou servitude, et lui verse une redevance contractuelle librement négociée.
 
 ### Article 8 — Partage direct de la redevance minière avec les communes d'accueil
-*Constitution + Souplesse · Art. 72-2 Const. ; Acceptabilité locale par retour fiscal direct*
+*Constitution + Souplesse · Art. 72-2 Const. ; Art. 36 LOLF ; Acceptabilité locale par retour fiscal direct*
 
-La loi de finances affecte au moins cinquante pour cent du produit de la redevance minière aux communes et départements accueillant le site d'extraction.
+Dans les conditions déterminées par la loi de finances, une part au moins égale à cinquante pour cent du produit de la redevance minière est attribuée aux communes et départements accueillant le site d'extraction.
 
 ### Article 9 — Open data géologique national gratuit (BRGM)
 *Souplesse libérale · Accès libre aux données du sous-sol pour stimuler l'exploration*
@@ -238,4 +238,4 @@ Le présent code entre en vigueur six mois après sa promulgation. Un décret en
 ### Article 46 — Maintien transitoire des régimes d'après-mine et des droits acquis
 *Constitution · Sécurité juridique ; Prévention des risques miniers et stockages souterrains*
 
-Demeurent en vigueur jusqu'à leur remplacement par un décret en Conseil d'État, et au plus tard pendant trois ans : 1° les servitudes et plans de prévention des risques miniers approuvés ; 2° la substitution de l'État aux exploitants disparus ou défaillants, ainsi que les missions de surveillance et de prévention de l'après-mine ; 3° les autorisations et prescriptions relatives aux stockages souterrains ; 4° les droits et obligations des titulaires de titres en cours. Le premier contrôle quinquennal prévu à l'article 29 intervient au plus tard cinq ans après l'entrée en vigueur du présent code.
+Demeurent en vigueur jusqu'à leur remplacement par un décret en Conseil d'État, et au plus tard pendant trois ans : 1° les servitudes et plans de prévention des risques miniers approuvés ; 2° la substitution de l'État aux exploitants disparus ou défaillants, ainsi que les missions de surveillance et de prévention de l'après-mine ; 3° les autorisations et prescriptions relatives aux stockages souterrains ; 4° les droits et obligations des titulaires de titres en cours ; 5° les dispositions assurant la transposition des directives de l'Union européenne non reprises dans le présent code, notamment les directives 92/91/CEE, 2006/21/CE et 2009/31/CE. Le premier contrôle quinquennal prévu à l'article 29 intervient au plus tard cinq ans après l'entrée en vigueur du présent code.

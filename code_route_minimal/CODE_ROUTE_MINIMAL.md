@@ -1,6 +1,6 @@
-# Code de la route minimal (V2.0 — 92 articles)
+# Code de la route minimal (V2.1 — 92 articles)
 
-- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (4,408 mots)** (`-91.94 %`).
+- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (4,449 mots)** (`-91.94 %`).
 
 - **Compilation** : `PASS` · `0` renvoi cassé · `0` coquille · `10/10` exigences UE (5 actes CELLAR) · `12/12` tests PASS.
 
@@ -208,7 +208,7 @@ Les épreuves théorique et pratique du permis de conduire sont organisées dans
 ### Article 40 — Validité de quinze ans sans visite médicale systématique liée à l'âge
 *Plancher UE + Souplesse · Dir. 2006/126/CE annexe III (catégorie B sans visite médicale imposée)*
 
-Le renouvellement administratif du titre de permis de conduire de catégorie B tous les quinze ans s'effectue gratuitement en ligne sans examen médical systématique lié à l'âge. La délivrance et le renouvellement de tout permis sont subordonnés au respect des normes minimales d'aptitude physique et mentale de l'annexe III de la directive 2006/126/CE, attestées par déclaration du demandeur ; tout médecin peut signaler au préfet une incompatibilité, qui donne lieu à examen.
+Le renouvellement administratif du titre de permis de conduire de catégorie B tous les quinze ans s'effectue gratuitement en ligne sans examen médical systématique lié à l'âge. Sous réserve des examens médicaux obligatoires prévus à l'article 41 pour les catégories C et D et en cas de pathologie incompatible déclarée ou constatée, la délivrance et le renouvellement du permis sont subordonnés au respect des normes minimales d'aptitude physique et mentale de l'annexe III de la directive 2006/126/CE, attestées par déclaration du demandeur ; tout médecin peut signaler au préfet une incompatibilité, qui donne lieu à examen.
 
 ### Article 41 — Aptitude médicale ciblée pour les poids lourds et pathologies graves
 *Plancher UE · Dir. 2006/126/CE annexe III (catégories C et D)*
@@ -412,7 +412,7 @@ Tout conducteur peut contester gratuitement une amende forfaitaire par voie num�
 ### Article 80 — Présomption d'innocence et responsabilité pécuniaire en contrôle automatisé
 *Constitution · Art. 9 DDHC ; CC 99-411 DC ; Dir. 2015/413*
 
-En matière de contrôle automatisé sans interception, le titulaire du certificat d'immatriculation ne peut être pénalement présumé auteur de l'infraction s'il n'est pas identifié ; il est redevable pécuniairement de l'amende encourue, sans retrait de points, sauf vol, usurpation de plaque ou désignation du conducteur dans un délai de quarante-cinq jours. Pour une personne morale, l'absence de désignation par son représentant légal est punie de l'amende prévue pour les contraventions de 4e classe.
+En matière de contrôle automatisé sans interception, le titulaire du certificat d'immatriculation ne peut être pénalement présumé auteur de l'infraction s'il n'est pas identifié ; il est redevable pécuniairement de l'amende encourue, sans retrait de points, sauf vol, usurpation de plaque, événement de force majeure, désignation du conducteur dans un délai de quarante-cinq jours, ou s'il apporte tous éléments permettant d'établir qu'il n'est pas l'auteur véritable de l'infraction. Pour une personne morale, l'absence de désignation par son représentant légal est punie de l'amende prévue pour les contraventions de 4e classe.
 
 ### Article 81 — Jugement rapide en trente jours des litiges de permis ou suspension
 *Constitution · Art. 16 DDHC*

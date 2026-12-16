@@ -1,6 +1,6 @@
-# Code de la mutualité minimal (V2.0 — 42 articles)
+# Code de la mutualité minimal (V2.1 — 42 articles)
 
-- **Remplace** : 532 articles (93,340 mots) → **42 articles (1,623 mots)** (`-92.11 %`).
+- **Remplace** : 532 articles (93,340 mots) → **42 articles (1,640 mots)** (`-92.11 %`).
 
 ## Livre I — Liberté mutualiste, gouvernance et transparence des frais
 
@@ -161,7 +161,7 @@ En cas de défaillance d'une mutuelle agréée, l'Autorité de contrôle prudent
 ### Article 31 — Sanctions proportionnées et pouvoirs pécuniaires de l'ACPR
 *Constitution · Art. 8 DDHC ; Effectivité des obligations de transparence et délais*
 
-Les manquements administratifs formels relèvent de mises en demeure proportionnées ; les peines pénales sont réservées à l'escroquerie, à l'abus de confiance et à l'exercice illégal. Après mise en demeure restée sans effet, l'Autorité de contrôle prudentiel et de résolution peut prononcer contre la mutuelle qui méconnaît les articles 5, 20, 21 ou 24 une sanction pécuniaire. Celle-ci ne peut excéder 1 % des cotisations annuelles et est rendue publique. Les délais des articles 20 et 24 courent à compter de la réception de la demande complète.
+Les manquements administratifs formels relèvent de mises en demeure proportionnées ; les peines pénales sont réservées à l'escroquerie, à l'abus de confiance et à l'exercice illégal. Après mise en demeure restée sans effet, l'Autorité de contrôle prudentiel et de résolution peut prononcer contre la mutuelle qui méconnaît les articles 5, 20, 21 ou 24 une sanction pécuniaire. Celle-ci ne peut excéder 1 % des cotisations annuelles et peut être rendue publique, le cas échéant de manière anonyme, sauf si cette publication risque de causer un préjudice disproportionné. Les délais des articles 20 et 24 courent à compter de la réception de la demande complète.
 
 ### Article 32 — Continuité des contrats, agréments et statuts en cours
 *Constitution · Art. 4 & 16 DDHC*

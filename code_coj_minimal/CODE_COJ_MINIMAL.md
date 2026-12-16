@@ -1,6 +1,6 @@
-# COJ minimal (V3.0 — 45 articles)
+# COJ minimal (V3.1 — 45 articles)
 
-- **Remplace** : 986 articles (120,932 mots) → **45 articles (2,338 mots)** (`-95.44 %`).
+- **Remplace** : 986 articles (120,932 mots) → **45 articles (2,392 mots)** (`-95.44 %`).
 
 ## Livre I — Principes constitutionnels, indépendance et accessibilité
 
@@ -32,7 +32,7 @@ Conformément au règlement (UE) n° 1215/2012, les décisions rendues dans un a
 ### Article 6 — Open data intégral et gratuit des décisions judiciaires
 *Constitution + Souplesse · Prévisibilité du droit et égalité d'accès à la jurisprudence*
 
-Les décisions rendues publiquement par les juridictions judiciaires sont mises à la disposition du public, à titre gratuit et sous forme électronique, dans un délai de quinze jours suivant leur prononcé. Les nom et prénoms des personnes physiques parties ou tiers sont occultés. Est également occulté tout élément permettant d'identifier ces personnes ou les magistrats et membres du greffe, lorsque sa divulgation porte atteinte à leur sécurité ou au respect de leur vie privée. Les données relatives aux condamnations pénales et aux infractions ne sont traitées que dans les limites de l'article 10 du règlement (UE) 2016/679. Les données d'identité des magistrats et des membres du greffe ne peuvent faire l'objet d'aucune réutilisation ayant pour objet ou pour effet d'évaluer, d'analyser, de comparer ou de prédire leurs pratiques professionnelles réelles ou supposées. Toute violation est punie des peines prévues aux articles 226-18, 226-24 et 226-31 du code pénal. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés, précise les modalités d'occultation.
+Les décisions rendues publiquement par les juridictions judiciaires sont mises à la disposition du public, à titre gratuit et sous forme électronique, dans un délai de quinze jours suivant leur prononcé. Les nom et prénoms des personnes physiques parties ou tiers sont occultés. Est également occulté tout élément permettant d'identifier ces personnes ou les magistrats et membres du greffe, lorsque sa divulgation porte atteinte à leur sécurité ou au respect de leur vie privée. Les données relatives aux condamnations pénales et aux infractions ne sont traitées que dans les limites de l'article 10 du règlement (UE) 2016/679 ; toute réutilisation des décisions mises à la disposition du public ayant pour objet ou pour effet de réidentifier les personnes physiques parties ou tiers, notamment en matière pénale, est interdite. Les données d'identité des magistrats et des membres du greffe ne peuvent faire l'objet d'aucune réutilisation ayant pour objet ou pour effet d'évaluer, d'analyser, de comparer ou de prédire leurs pratiques professionnelles réelles ou supposées. Toute violation est punie des peines prévues aux articles 226-18, 226-24 et 226-31 du code pénal. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés, précise les modalités d'occultation.
 
 ### Article 7 — Langage clair et motivation structurée
 *Souplesse libérale · Décisions compréhensibles par les citoyens et chefs d'entreprise*
@@ -203,7 +203,7 @@ Les instances introduites avant l'entrée en vigueur du présent code se poursui
 ### Article 39 — Renvois inter-codes et table de concordance
 *Constitution · Sécurité juridique — Coordination inter-codes*
 
-Dans tous les codes et lois en vigueur, les références aux dispositions abrogées du code de l'organisation judiciaire sont remplacées par les références aux dispositions correspondantes du présent code, selon la table de concordance annexée à la présente loi. Une ordonnance prise dans les conditions de l'article 38 de la Constitution assure dans un délai de douze mois l'actualisation des renvois législatifs.
+Dans tous les codes et lois en vigueur, les références aux dispositions abrogées du code de l'organisation judiciaire sont remplacées par les références aux dispositions correspondantes du présent code, selon la table de concordance annexée à la présente loi. Une ordonnance prise dans les conditions de l'article 38 de la Constitution assure dans un délai de douze mois l'actualisation des renvois législatifs ; un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de sa publication.
 
 ### Article 40 — Carte judiciaire transparente adaptée aux flux réels
 *Souplesse libérale · Implantation fondée sur les volumes d'affaires et l'accès numérique*

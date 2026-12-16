@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code de la commande publique minimal (V2.0 — 56 articles, 5 Livres).
+Code de la commande publique minimal (V2.1 — 56 articles, 5 Livres).
 Remplace les 1 790 articles (148 890 mots) du Code de la commande publique en vigueur.
 100 % compatible avec le socle UE (2014/24, 2014/25, 2014/23, 2009/81, 2007/66, 2014/55)
 et 100 % adoptable par simple loi ordinaire (Art. 6, 14, 16 DDHC ; Art. 34, 72 Const.).
@@ -222,7 +222,7 @@ ARTICLES: list[dict] = [
         "texte": (
             "Au-dessus des seuils européens, l'acheteur applique les délais minimaux réduits autorisés par la directive 2014/24/UE en cas de transmission électronique : "
             "trente jours en procédure ouverte (ramenés à quinze jours en cas d'avis de préinformation ou d'urgence dûment justifiée), "
-            "et trente jours pour les candidatures puis vingt-cinq jours pour les offres en procédure restreinte (ramenés à quinze et dix jours en cas d'urgence). "
+            "et trente jours pour les candidatures puis vingt-cinq jours pour les offres en procédure restreinte (ramenés à quinze et dix jours en cas d'urgence dûment justifiée). "
             "Les autorités sous-centrales peuvent fixer le délai de réception des offres en procédure restreinte d'un commun accord avec les candidats sélectionnés."
         ),
     },

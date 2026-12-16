@@ -1,6 +1,6 @@
-# Code forestier minimal (V2.0 — 46 articles)
+# Code forestier minimal (V2.1 — 46 articles)
 
-- **Remplace** : 1,367 articles (129,117 mots) → **46 articles (1,771 mots)** (`-96.63 %`).
+- **Remplace** : 1,367 articles (129,117 mots) → **46 articles (1,821 mots)** (`-96.63 %`).
 
 ## Livre I — Propriété forestière libérée et gestion sylvicole
 
@@ -32,7 +32,7 @@ Le propriétaire choisit librement les essences forestières de renouvellement a
 ### Article 6 — Défrichement simplifié, examen au cas par cas et Natura 2000
 *Souplesse libérale · Compensations proportionnées limitées aux massifs > 10 ha ; Dir. 2011/92/UE*
 
-I. Constitue un défrichement toute opération volontaire ayant pour effet de détruire l'état boisé d'un terrain et de mettre fin à sa destination forestière. II. Est soumis à autorisation le défrichement portant sur plus de deux hectares dans un massif boisé de plus de dix hectares, ainsi que tout défrichement situé dans un site Natura 2000. Sont exemptés, hors site Natura 2000, les boisements de moins de dix hectares, les accrus naturels de moins de trente ans sur terres agricoles, et les projets de logement ou d'énergie situés en zone constructible ou autorisée. III. Le défrichement soumis à autorisation fait l'objet d'un examen au cas par cas au titre de l'article L. 122-1 du code de l'environnement. L'autorisation est délivrée dans un délai de soixante jours et le silence vaut accord, sauf lorsqu'une évaluation environnementale ou une évaluation des incidences Natura 2000 est requise. Dans ce cas, le silence vaut rejet.
+I. Constitue un défrichement toute opération volontaire ayant pour effet de détruire l'état boisé d'un terrain et de mettre fin à sa destination forestière. II. Est soumis à autorisation le défrichement portant sur plus de deux hectares dans un massif boisé de plus de dix hectares, ainsi que tout défrichement situé dans un site Natura 2000. Sont exemptés, hors site Natura 2000, les boisements de moins de dix hectares, les accrus naturels de moins de trente ans sur terres agricoles, et les projets de logement ou d'énergie situés en zone constructible ou autorisée. III. Le défrichement soumis à autorisation fait l'objet d'un examen au cas par cas au titre de l'article L. 122-1 du code de l'environnement. Sans préjudice des exemptions d'autorisation prévues au II, tout défrichement susceptible d'avoir des incidences notables sur l'environnement, notamment en raison de sa localisation ou de ses effets cumulés, demeure soumis à l'examen au cas par cas prévu par la directive 2011/92/UE. L'autorisation est délivrée dans un délai de soixante jours et le silence vaut accord, sauf lorsqu'une évaluation environnementale ou une évaluation des incidences Natura 2000 est requise. Dans ce cas, le silence vaut rejet.
 
 ### Article 7 — Abrogation du droit de préférence et de préemption forestier de l'État et des communes
 *Souplesse libérale · Fluidité du marché foncier forestier et regroupement volontaire des parcelles*
@@ -126,7 +126,7 @@ La création et l'entretien des pistes de défense des forêts contre l'incendie
 ### Article 24 — Obligations légales de débroussaillement (OLD) ciblées et claires
 *Ordre public minimal · Protection des habitations en zones à risque feu avéré (50 m)*
 
-I. Dans les communes classées à risque d'incendie par arrêté préfectoral, tout propriétaire d'une construction débroussaille sur un rayon de cinquante mètres autour de celle-ci, y compris sur les fonds voisins. Le propriétaire voisin ne peut s'opposer à l'accès. Il conserve la propriété des bois coupés. II. En cas d'inexécution, le maire met en demeure l'obligé. Faute d'exécution dans un délai d'un mois, le maire fait procéder d'office aux travaux aux frais de l'obligé et peut prononcer une amende administrative de 30 € par mètre carré non débroussaillé. III. Les travaux sont dispensés de formalité préalable, sous réserve de l'article 46.
+I. Dans les communes classées à risque d'incendie par arrêté préfectoral, tout propriétaire d'une construction débroussaille sur un rayon de cinquante mètres autour de celle-ci, y compris sur les fonds voisins. Le propriétaire voisin ne peut s'opposer à l'accès. Il conserve la propriété des bois coupés. II. En cas d'inexécution, le maire met en demeure l'obligé. Faute d'exécution dans un délai d'un mois, le maire fait procéder d'office aux travaux aux frais de l'obligé et peut prononcer une amende administrative proportionnée à la gravité du manquement, dans la limite de 30 € par mètre carré non débroussaillé. III. Les travaux sont dispensés de formalité préalable, sous réserve de l'article 46.
 
 ### Article 25 — Répression pénale exemplaire des incendiaires
 *Ordre public minimal · Art. 322-6 Code pénal ; Réparation du préjudice écologique*

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code de l'expropriation minimal (V2.0 — 35 articles)."""
+"""Compilateur du Code de l'expropriation minimal (V2.1 — 35 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -41,6 +41,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.18, 20 & 21: exonération fiscale remploi, frais d'avocat & rétrocession 5 ans", "exonérée d'impôt" in amap[18] and "avocat" in amap[20] and "cinq ans" in amap[21], "Garanties propriétaire")
     check("Art.24 & 25: extrême urgence 100 % provision & expropriation déguisée", "extrême urgence" in amap[24] and "rachat intégral" in amap[25], "CC 89-256 DC")
     check("Art.28 & 34: transition encadrée & abrogation avec maintiens ciblés", "force de chose jugée" in amap[28] and "abrogées" in amap[34], "Sécurité juridique")
+    check("Art.13, 14, 21 & 34 (V2.1): perte base légale transfert, date de référence & terrain à bâtir, délai rétrocession 2m & caducité appel 3m", "dépourvue de base légale" in amap[13] and "date de référence" in amap[14] and "terrain à bâtir" in amap[14] and "deux mois" in amap[21] and "trois mois" in amap[34] and "caducité" in amap[34], "Correctifs R4")
     return tests
 
 def main() -> int:
@@ -66,16 +67,16 @@ def main() -> int:
         ok = anc_ok and not missing; eu_anchored += int(anc_ok); eu_ok += int(ok)
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
-    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 6) else "FAIL"
-    payload = {"title": "Code de l'expropriation minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 7) else "FAIL"
+    payload = {"title": "Code de l'expropriation minimal", "version": "V2.1", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_expropriation_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code de l'expropriation minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code de l'expropriation minimal (V2.1 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")
         md.append(f"### Article {a['num']} — {a['titre']}\n*{a['nature']} · {a['base']}*\n\n{a['texte']}\n")
     (OUT_DIR / "CODE_EXPROPRIATION_MINIMAL.md").write_text("\n".join(md), encoding="utf-8")
-    print(f"EXPROPRIATION: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/6 | broken={broken}")
+    print(f"EXPROPRIATION: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/7 | broken={broken}")
     for e in eu_details:
         if not e["ok"]: print(f"  ECHEC {e['id']} ancre={e['ancre_trouvee']} manquants={e['mots_manquants']}")
     return 0 if status == "PASS" else 1

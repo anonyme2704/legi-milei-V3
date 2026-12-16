@@ -1,6 +1,6 @@
-# Code pénal minimal (V3.0 — 84 articles)
+# Code pénal minimal (V3.1 — 84 articles)
 
-- **Remplace** : 1,213 articles (120,180 mots) → **84 articles (4,426 mots)** (`-93.08 %`).
+- **Remplace** : 1,213 articles (120,180 mots) → **84 articles (4,502 mots)** (`-93.08 %`).
 
 ## Livre I — Principes, responsabilité pénale et échelle des peines
 
@@ -62,12 +62,12 @@ Les peines criminelles sont la réclusion ou détention criminelle à perpétuit
 ### Article 12 — Échelle des peines délictuelles et contraventionnelles
 *Constitution · Lisibilité maximale des peines*
 
-Les peines délictuelles comportent l'emprisonnement jusqu'à dix ans, l'amende, le travail d'intérêt général, les jours-amendes et la confiscation ; les contraventions sont punies d'amendes de 1re à 5e classe jusqu'à 1 500 €, portés à 3 000 € en cas de récidive lorsque le règlement le prévoit.
+Les peines délictuelles comportent l'emprisonnement jusqu'à dix ans, l'amende, le travail d'intérêt général, les jours-amendes et la confiscation ; les contraventions sont punies d'amendes de 1re à 5e classe jusqu'à 1 500 €, portés à 3 000 € en cas de récidive lorsque le règlement le prévoit. Lorsqu'elle est encourue à titre de peine complémentaire, la peine d'inéligibilité ne peut excéder dix ans en cas de condamnation pour crime et cinq ans en cas de condamnation pour délit, conformément à l'article 8 de la DDHC.
 
 ### Article 13 — Confiscation systématique des avoirs criminels et interdiction du territoire
 *Ordre public minimal · Frapper les délinquants au portefeuille et éloigner les criminels étrangers*
 
-Pour tout crime ou délit ayant procuré un profit direct ou indirect, la juridiction prononce, sauf décision spécialement motivée, la confiscation de l'instrument et du produit de l'infraction, sous réserve des droits du propriétaire et des tiers de bonne foi. Elle peut prononcer, à titre définitif ou pour dix ans au plus, l'interdiction du territoire français contre l'étranger condamné pour crime ou délit grave, par décision motivée au regard de sa situation personnelle et familiale.
+Pour tout crime ou délit ayant procuré un profit direct ou indirect, la juridiction prononce, sauf décision spécialement motivée, la confiscation de l'instrument et du produit de l'infraction, sous réserve des droits du propriétaire et des tiers de bonne foi. Préalablement au prononcé de la confiscation, la personne poursuivie ainsi que tout tiers propriétaire de bonne foi identifié sont mis en mesure de présenter leurs observations sur l'origine et la propriété des biens dont la confiscation est envisagée. Elle peut prononcer, à titre définitif ou pour dix ans au plus, l'interdiction du territoire français contre l'étranger condamné pour crime ou délit grave, par décision motivée au regard de sa situation personnelle et familiale.
 
 ### Article 14 — Peines planchers graduées en récidive (1/2 puis 2/3) et période de sûreté (CC 2007-554 DC)
 *Constitution + Souplesse · Inspiration fermeté anti-récidive (3 strikes individualisé) blindée CC 2007-554 DC*

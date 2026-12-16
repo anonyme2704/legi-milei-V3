@@ -1,6 +1,6 @@
-# Code de procédure pénale minimal (V3.2 — 81 articles)
+# Code de procédure pénale minimal (V3.3 — 81 articles)
 
-- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (3,742 mots)** (`-96.02 %`).
+- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (4,004 mots)** (`-96.02 %`).
 
 ## Livre I — Principes directeurs, action publique et droits des victimes
 
@@ -67,7 +67,7 @@ Les enquêtes préliminaires sont conduites avec célérité dans un délai maxi
 ### Article 13 — Saisie conservatoire immédiate des avoirs criminels (AGRASC)
 *Ordre public minimal · Saisie dès l'enquête des véhicules, cash, biens immobiliers et crypto-actifs*
 
-Dès le stade de l'enquête, le procureur ou le JLD peut ordonner le gel et la saisie immédiate des comptes bancaires, crypto-actifs, véhicules de luxe et biens immobiliers susceptibles de confiscation.
+Dès le stade de l'enquête, le procureur ou le JLD peut ordonner le gel et la saisie immédiate des comptes bancaires, crypto-actifs, véhicules de luxe et biens immobiliers susceptibles de confiscation. Tout créancier muni d'un titre exécutoire constatant une créance liquide et exigible peut solliciter du juge ayant ordonné la saisie pénale l'autorisation d'engager ou de reprendre une procédure civile d'exécution sur le bien saisi, sous réserve des droits des tiers de bonne foi et des victimes.
 
 ### Article 14 — Ordonnance pénale et amende forfaitaire délictuelle pour délits simples
 *Souplesse libérale · Réponse immédiate et désengorgement des tribunaux*
@@ -206,12 +206,12 @@ Toute personne mise en examen dispose dès son premier interrogatoire d'un accè
 ### Article 40 — Contrôle judiciaire strict et assignation électronique (ARSE)
 *Constitution · Interdiction de paraître, pointage, cautionnement, bracelet électronique*
 
-Le juge peut astreindre tout mis en examen ou prévenu à un contrôle judiciaire strict ou à une assignation à résidence sous surveillance électronique ; toute violation peut entraîner, à l'issue d'un débat contradictoire devant le juge des libertés et de la détention, la révocation de la mesure et le placement en détention provisoire.
+Le juge peut astreindre tout mis en examen ou prévenu à un contrôle judiciaire strict ou à une assignation à résidence sous surveillance électronique ; toute violation peut entraîner, à l'issue d'un débat contradictoire devant le juge des libertés et de la détention, la révocation de la mesure et le placement en détention provisoire. Les ordonnances du juge des libertés et de la détention prononçant, modifiant ou prolongeant une mesure de sûreté privative ou restrictive de liberté à l'égard d'une personne déclarée pénalement irresponsable sont susceptibles d'appel devant la chambre de l'instruction, qui statue dans le délai prévu à l'article 45.
 
 ### Article 41 — Détention provisoire ferme pour protéger l'ordre public et prévenir la récidive
 *Constitution · Art. 66 Const. ; Ordonnée par le JLD pour crimes, violences graves, narcotrafic, risque de fuite ou réitération*
 
-Le juge des libertés et de la détention ordonne le placement en détention provisoire lorsqu'elle constitue l'unique moyen de prévenir le renouvellement de l'infraction, protéger les victimes ou témoins, empêcher la fuite ou mettre fin à un trouble exceptionnel à l'ordre public.
+Le juge des libertés et de la détention ordonne le placement en détention provisoire lorsqu'elle constitue l'unique moyen de prévenir le renouvellement de l'infraction, protéger les victimes ou témoins, empêcher la fuite ou mettre fin à un trouble exceptionnel à l'ordre public. Lorsque la personne concernée fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est obligatoirement avisé de la date et de l'heure de tout débat contradictoire préalable au placement en détention provisoire ou à sa prolongation.
 
 ### Article 42 — Durées encadrées de la détention provisoire (Art. 5 § 3 CEDH)
 *Constitution · Contrôle périodique JLD ; 1 à 2 ans en délit, 2 à 4 ans en crime/terrorisme*
@@ -333,7 +333,7 @@ Toute personne définitivement condamnée peut obtenir la révision de son proc�
 ### Article 65 — Exécution immédiate des peines d'amende et confiscations
 *Souplesse libérale · Prélèvement direct sur comptes bancaires et biens saisis*
 
-Les amendes pénales et dommages-intérêts dus aux victimes sont recouvrés immédiatement par prélèvement bancaire ou vente rapide des biens saisis.
+Les amendes pénales et dommages-intérêts dus aux victimes sont recouvrés immédiatement par prélèvement bancaire ou vente rapide des biens saisis. La décision d'autorisation ou de refus rendue sur la demande d'un créancier muni d'un titre exécutoire prévue à l'article 13 est motivée et susceptible de recours devant la chambre de l'instruction ou la chambre des appels correctionnels dans un délai de dix jours.
 
 ### Article 66 — Casier judiciaire numérique unique et interopérable en Europe (ECRIS)
 *Plancher UE · Échange instantané des condamnations dans l'UE*
@@ -400,7 +400,7 @@ Les juridictions d'outre-mer recourent librement à la visioconférence et aux a
 ### Article 78 — Cohérence avec le Code pénal minimal, le Code pénitentiaire et le CJPM
 *Constitution · Sécurité juridique*
 
-Les incriminations relèvent du Code pénal minimal, la détention du Code pénitentiaire minimal et les mineurs du CJPM minimal.
+Les incriminations relèvent du Code pénal minimal, la détention du Code pénitentiaire minimal et les mineurs du CJPM minimal. Quelle que soit la nature de la peine ou la durée restant à subir, la juridiction de l'application des peines peut ordonner la suspension de peine pour raison médicale grave, après expertise médicale, lorsque le pronostic vital du condamné est engagé ou que son état de santé physique ou mentale est durablement incompatible avec le maintien en détention ; le juge vérifie en toute hypothèse que le maintien en détention ne constitue pas un traitement contraire à l'article 3 de la Convention européenne des droits de l'homme.
 
 ### Article 79 — Abrogation intégrale des 2 033 articles du CPP antérieur
 *Souplesse libérale · Simplification rigoureuse : 2 033 articles (230 893 mots) -> 80 articles (-96,1 %)*

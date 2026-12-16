@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du CESEDA minimal (V2.0 — 57 articles)."""
+"""Compilateur du CESEDA minimal (V2.2 — 57 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -43,6 +43,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.37 & 38: expulsion délinquants & recours unique 30j", "proportionnalité" in amap[37] and "recours unique" in amap[38], "Art. 16 DDHC")
     check("Art.40 & 43: ITF dès sortie prison & zéro rétention mineurs isolés", "levée d'écrou" in amap[40] and "mineur étranger non accompagné" in amap[43], "Fermeté & droits")
     check("Art.47, 48 & 54: open data subventions, fin rapports & abrogation 2 466 art.", "loi de finances" in amap[47] and "2 466 articles" in amap[54], "Transparence")
+    check("Art.36, 38, 41 & 45 (V2.2): appel rétention 24h/48h, avis tuteur/curateur & poursuites OQTF post-rétention", "tuteur ou son curateur" in amap[36] and "premier président de la cour d'appel" in amap[38] and "vingt-quatre heures" in amap[38] and "quarante-huit heures" in amap[38] and "à l'issue des mesures coercitives de rétention" in amap[41] and "premier président de la cour d'appel" in amap[45], "Correctifs R4")
     return tests
 
 def main() -> int:
@@ -68,16 +69,16 @@ def main() -> int:
         ok = anc_ok and not missing; eu_anchored += int(anc_ok); eu_ok += int(ok)
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
-    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 8) else "FAIL"
-    payload = {"title": "CESEDA (Étrangers et Asile) minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 9) else "FAIL"
+    payload = {"title": "CESEDA (Étrangers et Asile) minimal", "version": "V2.2", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_ceseda_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# CESEDA minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# CESEDA minimal (V2.2 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")
         md.append(f"### Article {a['num']} — {a['titre']}\n*{a['nature']} · {a['base']}*\n\n{a['texte']}\n")
     (OUT_DIR / "CODE_CESEDA_MINIMAL.md").write_text("\n".join(md), encoding="utf-8")
-    print(f"CESEDA: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/8 | broken={broken}")
+    print(f"CESEDA: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/9 | broken={broken}")
     for e in eu_details:
         if not e["ok"]: print(f"  ECHEC {e['id']} ancre={e['ancre_trouvee']} manquants={e['mots_manquants']}")
     return 0 if status == "PASS" else 1

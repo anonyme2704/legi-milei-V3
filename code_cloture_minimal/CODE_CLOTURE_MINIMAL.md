@@ -1,6 +1,6 @@
-# Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.0 — 37 articles)
+# Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.1 — 37 articles)
 
-- **Remplace** : 1,108 articles (96,000 mots) → **37 articles (1,713 mots)** (`-96.66 %`).
+- **Remplace** : 1,108 articles (96,000 mots) → **37 articles (1,769 mots)** (`-96.66 %`).
 
 ## Livre I — Communes de Nouvelle-Calédonie (808 art. remplacés)
 
@@ -96,7 +96,7 @@ Les honoraires d'architecture sont librement convenus par contrat écrit. La pub
 ### Article 18 — Reconnaissance européenne des diplômes d'architecte
 *UE · Dir. 2005/36/CE — Libre prestation UE*
 
-Les titres d'architecte délivrés dans un autre État membre de l'Union européenne ou de l'Espace économique européen sont reconnus de plein droit pour les titres conformes aux articles 46 à 49 de la directive 2005/36/CE et à son annexe V.7, et selon le système général des articles 10 à 14 de la directive 2005/36/CE dans les autres cas, avec mesures de compensation proportionnées. La libre prestation de services temporaire et occasionnelle est soumise à la seule déclaration préalable prévue à l'article 7 de la directive 2005/36/CE. Le ministre chargé de l'architecture est l'autorité compétente.
+Les titres d'architecte délivrés dans un autre État membre de l'Union européenne ou de l'Espace économique européen sont reconnus de plein droit pour les titres conformes aux articles 46 à 49 de la directive 2005/36/CE et à son annexe V.7, et selon le système général des articles 10 à 14 de la directive 2005/36/CE dans les autres cas, avec mesures de compensation proportionnées laissant au demandeur le choix entre un stage d'adaptation et une épreuve d'aptitude. L'autorité compétente accuse réception dans le délai d'un mois et statue par décision motivée, susceptible de recours juridictionnel, dans un délai maximal de trois mois, porté à quatre mois dans le cadre du système général, conformément à l'article 51 de la directive 2005/36/CE. La libre prestation de services temporaire et occasionnelle est soumise à la seule déclaration préalable prévue à l'article 7 de la directive 2005/36/CE. Le ministre chargé de l'architecture est l'autorité compétente.
 
 ### Article 19 — Assurance responsabilité civile et conflits d'intérêts
 *Souverain · Protection des maîtres d'ouvrage*

@@ -1,7 +1,7 @@
-# Code rural et de la pêche maritime (CRPM) minimal (V2.0 — 55 articles)
+# Code rural et de la pêche maritime (CRPM) minimal (V2.1 — 55 articles)
 
 > **Avant (LEGI)** : `9,736` articles · `1,230,711` mots  
-> **Après (Code minimal)** : **`55` articles** (`-99.44 %`) · **`3,237` mots** (`-99.74 %`)  
+> **Après (Code minimal)** : **`55` articles** (`-99.44 %`) · **`3,265` mots** (`-99.73 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 14, 16, 17 DDHC ; Art. 34 & 72 Const. ; Charte env. Art. 1–5)
 
@@ -305,9 +305,9 @@ Toute décision administrative individuelle de refus d'aide, d'abattage sanitair
 
 ### Article 49 — Dépénalisation des manquements purement administratifs agricoles *(`Constitution + Souplesse`)*
 
-Les manquements purement déclaratifs ou administratifs en matière agricole et halieutique sont passibles d'une amende administrative, prononcée après une procédure contradictoire, qui ne peut excéder 1 500 € pour une personne physique et 7 500 € pour une personne morale. Sont punis de deux ans d'emprisonnement et de 150 000 € d'amende : 1° la mise sur le marché d'une denrée ou d'un aliment pour animaux dangereux, ou la fraude délibérée sur leur nature ou leur origine ; 2° l'inobservation d'une mesure de police sanitaire ordonnée en application du règlement (UE) 2016/429, ou le défaut volontaire d'identification d'animaux ; 3° la pêche illicite, non déclarée et non réglementée au sens de l'article 3 du règlement (CE) n° 1005/2008 ; 4° les infractions graves aux règlements (UE) 2017/625, 2018/848 et (CE) n° 1224/2009 que ces règlements imposent de sanctionner. Les sévices et actes de cruauté envers les animaux restent réprimés par le code pénal.
+Les manquements purement déclaratifs ou administratifs en matière agricole et halieutique sont passibles d'une amende administrative, prononcée après une procédure contradictoire, qui ne peut excéder 1 500 € pour une personne physique et 7 500 € pour une personne morale. Sont punis de deux ans d'emprisonnement et de 150 000 € d'amende : 1° la mise sur le marché d'une denrée ou d'un aliment pour animaux dangereux, ou la fraude délibérée sur leur nature ou leur origine ; 2° l'inobservation d'une mesure de police sanitaire ordonnée en application du règlement (UE) 2016/429, ou le défaut volontaire d'identification d'animaux ; 3° la pêche illicite, non déclarée et non réglementée au sens de l'article 3 du règlement (CE) n° 1005/2008 ; 4° l'entrave délibérée aux contrôles officiels ou la falsification de certificats officiels au sens du règlement (UE) 2017/625, l'usage frauduleux d'une mention ou certification d'agriculture biologique au sens du règlement (UE) 2018/848, et les infractions graves de pêche définies à l'article 90 du règlement (CE) n° 1224/2009. Les sévices et actes de cruauté envers les animaux restent réprimés par le code pénal.
 
-- **Base** : Art. 8 DDHC (proportionnalité des peines)
+- **Base** : Art. 8 DDHC (légalité et proportionnalité des peines)
 
 ### Article 50 — Libre administration des collectivités rurales *(`Constitution`)*
 

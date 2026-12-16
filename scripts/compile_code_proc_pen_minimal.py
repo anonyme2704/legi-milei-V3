@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code de procédure pénale minimal (V3.2 — 81 articles)."""
+"""Compilateur du Code de procédure pénale minimal (V3.3 — 81 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -43,6 +43,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.68, 71 & 79: visio haut risque, dossier 100 % numérique & abrogation 2 033 art.", "visioconférence" in amap[68] and "plateforme numérique unique" in amap[71] and "2 033 articles" in amap[79], "Modernisation")
     check("Art.3, 43 & 64 (V3.1): prescription action civile, appel CNID 10j & réexamen post-CEDH 1 an", "Code civil minimal" in amap[3] and "dix jours" in amap[43] and "commission nationale d'indemnisation des détentions" in amap[43] and "Cour de révision et de réexamen" in amap[64] and "délai d'un an" in amap[64], "Correctifs jurisprudence R2")
     check("Art.21 (V3.2): report initial avocat 12h confié au JLD indépendant sur circonstances impérieuses in concreto", "juge des libertés et de la détention, autorité judiciaire indépendante" in amap[21] and "circonstances exceptionnelles impérieuses" in amap[21] and "procureur" not in amap[21].lower(), "Dir. 2013/48/UE & CEDH Salduz")
+    check("Art.13, 40, 41, 65 & 78 (V3.3): suspension médicale art. 3 CEDH, avis tuteur/curateur DP, appel mesures sûreté irresponsable & créancier sur bien saisi", "titre exécutoire" in amap[13] and "pénalement irresponsable" in amap[40] and "tuteur ou son curateur" in amap[41] and "titre exécutoire" in amap[65] and "suspension de peine pour raison médicale grave" in amap[78] and "article 3 de la Convention européenne" in amap[78], "Correctifs R4")
     return tests
 
 def main() -> int:
@@ -68,16 +69,16 @@ def main() -> int:
         ok = anc_ok and not missing; eu_anchored += int(anc_ok); eu_ok += int(ok)
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
-    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 8) else "FAIL"
-    payload = {"title": "Code de procédure pénale minimal", "version": "V3.2", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 9) else "FAIL"
+    payload = {"title": "Code de procédure pénale minimal", "version": "V3.3", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_proc_pen_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code de procédure pénale minimal (V3.2 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code de procédure pénale minimal (V3.3 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")
         md.append(f"### Article {a['num']} — {a['titre']}\n*{a['nature']} · {a['base']}*\n\n{a['texte']}\n")
     (OUT_DIR / "CODE_PROC_PEN_MINIMAL.md").write_text("\n".join(md), encoding="utf-8")
-    print(f"PROC_PEN: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/8 | broken={broken}")
+    print(f"PROC_PEN: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/9 | broken={broken}")
     for e in eu_details:
         if not e["ok"]: print(f"  ECHEC {e['id']} ancre={e['ancre_trouvee']} manquants={e['mots_manquants']}")
     return 0 if status == "PASS" else 1

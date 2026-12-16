@@ -1,6 +1,6 @@
-# Code de l'expropriation minimal (V2.0 — 35 articles)
+# Code de l'expropriation minimal (V2.1 — 35 articles)
 
-- **Remplace** : 372 articles (35,036 mots) → **35 articles (1,498 mots)** (`-90.59 %`).
+- **Remplace** : 372 articles (35,036 mots) → **35 articles (1,737 mots)** (`-90.59 %`).
 
 ## Livre I — Nécessité publique stricte et fin des expropriations abusives
 
@@ -69,12 +69,12 @@ Les immeubles ayant fait l'objet d'un arrêté de mise en sécurité ou de trait
 ### Article 13 — Compétence exclusive du juge judiciaire pour le transfert et l'indemnité
 *Constitution · Art. 66 Const. ; CC 89-256 DC (Autorité judiciaire gardienne de la propriété immobilière)*
 
-Le transfert de propriété et la fixation de l'indemnité d'expropriation relèvent de la compétence exclusive du juge judiciaire de l'expropriation, indépendant de l'administration.
+Le transfert de propriété et la fixation de l'indemnité d'expropriation relèvent de la compétence exclusive du juge judiciaire de l'expropriation, indépendant de l'administration. En cas d'annulation par une décision définitive du juge administratif de la déclaration d'utilité publique ou de l'arrêté de cessibilité, tout exproprié peut faire constater par le juge de l'expropriation que l'ordonnance portant transfert de propriété est dépourvue de base légale et demander son annulation, la restitution du bien ou, lorsque celle-ci est impossible, la réparation intégrale de son préjudice.
 
 ### Article 14 — Indemnisation intégrale au prix réel du marché et indemnité de remploi de 15 %
 *Constitution + Souplesse · Art. 17 DDHC ; Indemnité de remploi forfaitaire protégeant le propriétaire*
 
-L'indemnité couvre l'intégralité du préjudice direct, matériel et certain. Elle comprend : la valeur vénale du bien, estimée au jour du jugement d'après son usage effectif un an avant l'ouverture de l'enquête, sans tenir compte des plus-values ou moins-values résultant de l'annonce du projet ; une indemnité de remploi forfaitaire de quinze pour cent de cette valeur ; les frais de déménagement, de réinstallation et de perte d'exploitation justifiés.
+L'indemnité couvre l'intégralité du préjudice direct, matériel et certain. Elle comprend : la valeur vénale du bien, estimée au jour du jugement d'après son usage effectif à la date de référence, fixée à un an avant l'ouverture de l'enquête publique ou, lorsque le bien est soumis à un droit de préemption, à la date de la dernière approbation, révision ou modification du document d'urbanisme délimitant la zone concernée, sans tenir compte des plus-values ou moins-values résultant de l'annonce du projet ; une indemnité de remploi forfaitaire de quinze pour cent de cette valeur ; les frais de déménagement, de réinstallation et de perte d'exploitation justifiés. La qualification de terrain à bâtir est réservée aux terrains qui, à la date de référence, sont simultanément situés dans un secteur désigné comme constructible par un document d'urbanisme et effectivement desservis par une voie d'accès et par des réseaux d'eau potable, d'électricité et, le cas échéant, d'assainissement de capacité suffisante.
 
 ### Article 15 — Paiement strictement préalable avant toute prise de possession
 *Constitution · Art. 17 DDHC (Indemnité préalable)*
@@ -109,7 +109,7 @@ Les frais raisonnables d'avocat, de notaire et d'expertise immobilière exposés
 ### Article 21 — Droit de rétrocession après cinq ans d'inaction
 *Constitution + Souplesse · Sanction efficace des expropriations non suivies d'affectation*
 
-Si les biens expropriés n'ont pas reçu, dans un délai de cinq ans à compter de l'ordonnance, la destination prévue par la déclaration d'utilité publique, ou cessent de la recevoir, l'ancien propriétaire ou ses ayants droit peuvent en demander la rétrocession. Cette demande est faite dans un délai de trente ans à compter de l'ordonnance, sauf renonciation après notification par l'expropriant. Le prix de rétrocession est fixé par le juge de l'expropriation, à défaut d'accord, et ne peut excéder l'indemnité perçue actualisée.
+Si les biens expropriés n'ont pas reçu, dans un délai de cinq ans à compter de l'ordonnance, la destination prévue par la déclaration d'utilité publique, ou cessent de la recevoir, l'ancien propriétaire ou ses ayants droit peuvent en demander la rétrocession. Cette demande est faite dans un délai de trente ans à compter de l'ordonnance, sauf renonciation après notification par l'expropriant. Le prix de rétrocession est fixé par le juge de l'expropriation, à défaut d'accord, et ne peut excéder l'indemnité perçue actualisée. En cas de décision administrative explicite ou implicite de rejet de la demande de rétrocession, le demandeur dispose d'un délai de deux mois à compter de sa notification pour saisir le tribunal judiciaire.
 
 ### Article 22 — Délai de jugement judiciaire et provision
 *Constitution · Art. 16 DDHC*
@@ -176,7 +176,7 @@ Tous les trois ans, un bilan public évalue la part des acquisitions réalisées
 ### Article 34 — Abrogation du Code de l'expropriation antérieur et maintiens transitoires
 *Souplesse libérale · Simplification radicale : 372 articles (35 036 mots) -> 35 articles*
 
-Les dispositions législatives et réglementaires du code de l'expropriation pour cause d'utilité publique sont abrogées. Demeurent toutefois en vigueur, en tant qu'elles ne sont pas contraires au présent code et jusqu'à leur recodification par la loi, celles relatives : à l'ordonnance d'expropriation et à ses effets sur les droits réels et personnels, y compris la purge des hypothèques et privilèges et l'extinction des baux ; à la publicité foncière ; à la consignation des indemnités ; à la représentation des mineurs, des majeurs protégés et des indivisaires ; aux voies de recours devant le juge de l'expropriation. Une table de concordance est annexée au présent code.
+Les dispositions législatives et réglementaires du code de l'expropriation pour cause d'utilité publique sont abrogées. Demeurent toutefois en vigueur, en tant qu'elles ne sont pas contraires au présent code et jusqu'à leur recodification par la loi, celles relatives : à l'ordonnance d'expropriation et à ses effets sur les droits réels et personnels, y compris la purge des hypothèques et privilèges et l'extinction des baux ; à la publicité foncière ; à la consignation des indemnités ; à la représentation des mineurs, des majeurs protégés et des indivisaires ; aux voies de recours devant le juge de l'expropriation. En appel devant la cour d'appel, l'appelant dépose ou adresse son mémoire et les pièces justificatives au greffe, à peine de caducité de la déclaration d'appel, dans un délai de trois mois à compter de celle-ci ; l'intimé et le commissaire du gouvernement disposent du même délai à compter de la notification du mémoire de l'appelant, à peine d'irrecevabilité. Une table de concordance est annexée au présent code.
 
 ### Article 35 — Entrée en vigueur
 *Souplesse libérale · Application sous 12 mois*

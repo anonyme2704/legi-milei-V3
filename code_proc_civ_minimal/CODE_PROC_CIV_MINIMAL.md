@@ -1,6 +1,6 @@
-# Code de procédure civile minimal (V3.0 — 60 articles)
+# Code de procédure civile minimal (V3.1 — 60 articles)
 
-- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (2,700 mots)** (`-97.04 %`).
+- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (2,754 mots)** (`-97.04 %`).
 
 ## Livre I — Principes directeurs, action & compétence
 
@@ -234,9 +234,9 @@ Le pourvoi en cassation est formé dans un délai de deux mois pour violation de
 À l'occasion de toute instance civile, une partie peut soutenir par écrit distinct et motivé qu'une disposition législative porte atteinte aux droits et libertés que la Constitution garantit, selon les règles organiques applicables.
 
 ### Article 46 — Priorité aux modes amiables (médiation, conciliation, procédure participative)
-*Souverain · Justice apaisée et libre*
+*Souverain · Justice apaisée et libre ; Dir. 2008/52/CE art. 7 § 1*
 
-Les parties peuvent à tout moment convenir de recourir à un médiateur ou conciliateur librement choisi. Les échanges tenus en médiation sont strictement confidentiels et inopposables devant le juge.
+Les parties peuvent à tout moment convenir de recourir à un médiateur ou conciliateur librement choisi. Les échanges tenus en médiation sont strictement confidentiels et inopposables devant le juge, sauf accord contraire des parties, raisons impérieuses d'ordre public — notamment la protection de l'intérêt supérieur de l'enfant ou la prévention d'une atteinte à l'intégrité physique ou psychologique d'une personne — ou lorsque la révélation du contenu de l'accord issu de la médiation est nécessaire à sa mise en œuvre ou à son exécution.
 
 ### Article 47 — Homologation express des accords amiables en quinze jours
 *Souverain · Force exécutoire rapide*

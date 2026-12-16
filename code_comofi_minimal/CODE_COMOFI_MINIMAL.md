@@ -1,7 +1,7 @@
-# Code monétaire et financier (COMOFI) minimal (V2.0 — 62 articles)
+# Code monétaire et financier (COMOFI) minimal (V2.1 — 62 articles)
 
 > **Avant (LEGI)** : `5,171` articles · `909,380` mots  
-> **Après (Code minimal)** : **`62` articles** (`-98.8 %`) · **`2,943` mots** (`-99.68 %`)  
+> **Après (Code minimal)** : **`62` articles** (`-98.8 %`) · **`2,989` mots** (`-99.67 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -353,7 +353,7 @@ Les contrats de prêt, livrets d'épargne, émissions obligataires et agréments
 
 ### Article 57 — Décentralisation progressive des encours Livret A / CDC *(`Codification`)*
 
-La restitution aux établissements collecteurs des encours antérieurement centralisés auprès de la Caisse des dépôts et consignations s'échelonne de manière ordonnée sur cinq ans afin de préserver la stabilité du financement des prêts en cours. Un décret en Conseil d'État fixe le calendrier annuel de restitution, le sort des actifs et passifs du fonds d'épargne et la garantie de l'État attachée aux prêts en cours.
+La restitution aux établissements collecteurs des encours antérieurement centralisés auprès de la Caisse des dépôts et consignations s'échelonne de manière ordonnée sur cinq ans afin de préserver la stabilité du financement des prêts en cours. Les droits des épargnants et la garantie de l'État attachée aux prêts antérieurement accordés par le fonds d'épargne sont intégralement maintenus jusqu'à leur extinction, toute nouvelle garantie de l'État relevant de la loi de finances. Un décret en Conseil d'État fixe le calendrier annuel de restitution et les modalités techniques de transfert des actifs et passifs du fonds d'épargne.
 
 - **Base** : Stabilité financière de la transition
 
@@ -383,6 +383,6 @@ I. — Lorsque le présent code se réfère à une directive, celle-ci s'appliqu
 
 ### Article 62 — Continuité normative, transition MiCA et codification *(`Constitution + UE`)*
 
-I. — Demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles sont compatibles avec le présent code : 1° les dispositions assurant la transposition des directives de l'Union ; 2° les dispositions désignant les autorités compétentes et fixant leurs pouvoirs, procédures et sanctions ; 3° les incriminations et peines, notamment en matière d'abus de marché et d'exercice illégal ; 4° les dispositions relatives à l'ORIAS, à l'inscription en DEEP et au fichier des incidents de remboursement des crédits aux particuliers. II. — Les prestataires de services sur actifs numériques enregistrés ou agréés avant l'entrée en vigueur du présent code peuvent poursuivre leurs services jusqu'au terme de la période transitoire fixée en application de l'article 143 du règlement (UE) 2023/1114. III. — Dans les conditions de l'article 38 de la Constitution, le Gouvernement est autorisé à procéder par ordonnance, dans un délai de dix-huit mois, à la codification à droit constant des dispositions mentionnées au I. Un projet de loi de ratification est déposé dans les trois mois suivant sa publication.
+I. — Demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles sont compatibles avec le présent code : 1° les dispositions assurant la transposition des directives de l'Union ; 2° les dispositions désignant les autorités compétentes et fixant leurs pouvoirs, procédures et sanctions ; 3° les incriminations et peines, notamment en matière d'abus de marché et d'exercice illégal, à l'exclusion des délits abrogés par l'article 51 et des opérations de crédit libéralisées par l'article 16 ; 4° les dispositions relatives à l'ORIAS, à l'inscription en DEEP et au fichier des incidents de remboursement des crédits aux particuliers. II. — Les prestataires de services sur actifs numériques enregistrés ou agréés avant l'entrée en vigueur du présent code peuvent poursuivre leurs services jusqu'au terme de la période transitoire fixée en application de l'article 143 du règlement (UE) 2023/1114. III. — Dans les conditions de l'article 38 de la Constitution, le Gouvernement est autorisé à procéder par ordonnance, dans un délai de dix-huit mois, à la codification à droit constant des dispositions mentionnées au I. Un projet de loi de ratification est déposé dans les trois mois suivant sa publication.
 
 - **Base** : Sécurité juridique — Continuité transposition, pénal financier & MiCA art. 143

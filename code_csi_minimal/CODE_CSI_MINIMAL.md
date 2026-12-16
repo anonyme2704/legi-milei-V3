@@ -1,6 +1,6 @@
-# CSI minimal (V3.0 — 57 articles)
+# CSI minimal (V3.1 — 57 articles)
 
-- **Remplace** : 2,888 articles (411,487 mots) → **57 articles (3,186 mots)** (`-98.03 %`).
+- **Remplace** : 2,888 articles (411,487 mots) → **57 articles (3,214 mots)** (`-98.03 %`).
 
 ## Livre I — Force publique régalienne, ordre public et police municipale
 
@@ -17,7 +17,7 @@ Les effectifs de la police nationale et de la gendarmerie nationale sont recentr
 ### Article 3 — Liberté d'armement et pouvoirs renforcés des polices municipales
 *Constitution + Souplesse · Art. 72 Const. ; Cadre national de coordination et agrément*
 
-Le maire décide de la création, des effectifs et des équipements de la police municipale, y compris les caméras individuelles. Les agents sont agréés par le procureur de la République et le préfet. Le préfet, à la demande motivée du maire, autorise l'armement des agents. Il statue dans un délai d'un mois au vu d'une convention de coordination avec les forces de sécurité de l'État. Son silence vaut acceptation. Il ne peut refuser que pour un motif tiré de la formation ou de la probité des agents. Un décret en Conseil d'État fixe les catégories d'armes et la formation exigée. Les agents de police municipale consultent directement les fichiers des véhicules volés, de l'assurance des véhicules et des personnes recherchées, dans la stricte limite des besoins de leurs missions. Chaque consultation est journalisée.
+Le maire décide de la création, des effectifs et des équipements de la police municipale, y compris les caméras individuelles. Les agents sont agréés par le procureur de la République et le préfet. Le préfet, à la demande motivée du maire, autorise l'armement des agents. Il statue dans un délai d'un mois au vu d'une convention de coordination avec les forces de sécurité de l'État. Son silence vaut acceptation. Il ne peut refuser que pour un motif tiré de la formation ou de la probité des agents. Un décret en Conseil d'État fixe les catégories d'armes et la formation exigée. Les agents de police municipale, individuellement désignés et spécialement habilités, consultent directement les fichiers des véhicules volés, de l'assurance des véhicules et des personnes recherchées, dans la stricte limite des besoins de leurs missions. Chaque consultation est journalisée.
 
 ### Article 4 — Liberté de manifestation et tolérance zéro contre les casseurs
 *Constitution · Art. 11 DDHC ; Déclaration simple 3 jours avant ; Sanctions fermes sur violences*
@@ -84,7 +84,7 @@ L'installation de caméras de vidéoprotection par une commune ou un commerce ou
 ### Article 16 — Usage encadré des drones et caméras intelligentes pour la sécurité publique
 *Constitution + Plancher UE · Détection d'incidents/armes/mouvements de foule — Interdiction identification biométrique*
 
-Le recours à des drones et à des traitements algorithmiques d'images est autorisé par le préfet, pour une durée et un périmètre limités. Il a pour seules finalités la détection d'incidents graves, de mouvements de foule, d'armes abandonnées ou de véhicules signalés. Il est précédé d'une analyse d'impact au sens de l'article 27 de la directive (UE) 2016/680. Tout système d'identification biométrique à distance, en temps réel ou a posteriori, est interdit dans les espaces accessibles au public.
+Le recours à des drones et à des traitements algorithmiques d'images est autorisé par le préfet, pour une durée et un périmètre limités. Il a pour seules finalités la détection d'incidents graves, de mouvements de foule, d'armes abandonnées ou de véhicules signalés. Il est précédé d'une analyse d'impact au sens de l'article 27 de la directive (UE) 2016/680. Le public est préalablement informé par tout moyen approprié, sauf lorsque les circonstances l'interdisent ; les dispositifs ne peuvent capter l'intérieur des domiciles. Tout système d'identification biométrique à distance, en temps réel ou a posteriori, est interdit dans les espaces accessibles au public.
 
 ### Article 17 — Lecture automatisée des plaques d'immatriculation (LAPI) ciblée
 *Plancher UE · Dir. 2016/680 ; Véhicules volés, non assurés ou recherchés*

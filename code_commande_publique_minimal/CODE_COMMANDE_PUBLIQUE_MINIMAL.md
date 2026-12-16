@@ -1,7 +1,7 @@
-# Code de la commande publique minimal (V2.0 — 56 articles)
+# Code de la commande publique minimal (V2.1 — 56 articles)
 
 > **Avant (LEGI)** : `1,790` articles · `148,890` mots  
-> **Après (Code minimal)** : **`56` articles** (`-96.87 %`) · **`4,607` mots** (`-96.91 %`)  
+> **Après (Code minimal)** : **`56` articles** (`-96.87 %`) · **`4,609` mots** (`-96.9 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 6, 14, 16 DDHC ; CC 2003-473 DC & 2020-807 DC ; Art. 34 & 72 Const.)
 
@@ -101,7 +101,7 @@ Au-dessus des seuils européens, l'acheteur attribue le marché selon l'une des 
 
 ### Article 16 — Délais minimaux de réception des candidatures et des offres *(`UE + Souplesse`)*
 
-Au-dessus des seuils européens, l'acheteur applique les délais minimaux réduits autorisés par la directive 2014/24/UE en cas de transmission électronique : trente jours en procédure ouverte (ramenés à quinze jours en cas d'avis de préinformation ou d'urgence dûment justifiée), et trente jours pour les candidatures puis vingt-cinq jours pour les offres en procédure restreinte (ramenés à quinze et dix jours en cas d'urgence). Les autorités sous-centrales peuvent fixer le délai de réception des offres en procédure restreinte d'un commun accord avec les candidats sélectionnés.
+Au-dessus des seuils européens, l'acheteur applique les délais minimaux réduits autorisés par la directive 2014/24/UE en cas de transmission électronique : trente jours en procédure ouverte (ramenés à quinze jours en cas d'avis de préinformation ou d'urgence dûment justifiée), et trente jours pour les candidatures puis vingt-cinq jours pour les offres en procédure restreinte (ramenés à quinze et dix jours en cas d'urgence dûment justifiée). Les autorités sous-centrales peuvent fixer le délai de réception des offres en procédure restreinte d'un commun accord avec les candidats sélectionnés.
 
 - **Base** : Art. 27 à 29 & 47 dir. 2014/24/UE
 

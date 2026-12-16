@@ -1,7 +1,7 @@
-# Code de l'énergie minimal (V2.0 — 51 articles)
+# Code de l'énergie minimal (V2.1 — 51 articles)
 
 > **Avant (LEGI)** : `3,219` articles · `467,086` mots · `31` renvois UE abrogés  
-> **Après (Code minimal)** : **`51` articles** (`-98.42 %`) · **`3,091` mots** (`-99.34 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-98.42 %`) · **`3,129` mots** (`-99.33 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `8` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté énergétique, neutralité technologique et souveraineté
@@ -364,7 +364,7 @@ L'autorité de régulation publie en open data les prix moyens de détail, les c
 
 #### Article 49 — Maintien transitoire daté et codification par ordonnance *(`ORDRE_PUBLIC_UE`)*
 
-Les dispositions de l'ancien code de l'énergie énumérées à l'annexe du présent code demeurent en vigueur jusqu'au 31 décembre 2028. Il s'agit notamment des dispositions relatives aux définitions, à la police des installations, aux servitudes, aux expropriations et à la concession de distribution, aux obligations de service public et aux mesures de transposition non reprises. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à les codifier par ordonnance avant cette date. Cette codification se fait à droit constant ou dans le sens du présent code, sans régression de la protection de l'environnement.
+Les dispositions de l'ancien code de l'énergie relatives aux définitions, à la police des installations, aux servitudes, aux expropriations, aux concessions de distribution, aux obligations de service public et aux mesures de transposition du droit de l'Union européenne non reprises dans le présent code demeurent en vigueur jusqu'au 31 décembre 2028. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à les codifier par ordonnance avant cette date, à droit constant, sous réserve des seules modifications nécessaires pour assurer le respect de la hiérarchie des normes, la cohérence rédactionnelle et l'harmonisation de l'état du droit avec le présent code, sans régression de la protection de l'environnement. Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de chaque ordonnance.
 
 - **Surtranspositions supprimées** : Garantie anti-infraction UE et sécurité juridique transitoire.
 

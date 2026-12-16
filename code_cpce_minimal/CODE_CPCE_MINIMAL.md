@@ -1,7 +1,7 @@
-# Code des postes et des communications électroniques (CPCE) minimal (V3.0 — 51 articles)
+# Code des postes et des communications électroniques (CPCE) minimal (V3.1 — 51 articles)
 
 > **Avant (LEGI)** : `733` articles · `148,759` mots  
-> **Après (Code minimal)** : **`51` articles** (`-93.04 %`) · **`3,490` mots** (`-97.65 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-93.04 %`) · **`3,508` mots** (`-97.64 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `9` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 11, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -187,7 +187,7 @@ Les données relatives au trafic concernant les abonnés et les utilisateurs son
 
 ### Article 30 — Conservation des données de connexion conforme à la Constitution et à la CJUE *(`Constitution + UE`)*
 
-La conservation généralisée et indifférenciée permanente des données de trafic et de localisation est interdite. Seules peuvent être imposées : 1° la conservation des données d'identité civile et des adresses IP attribuées à la source d'une connexion ; 2° une injonction temporaire et révisable de conservation généralisée en cas de menace grave, réelle et actuelle pour la sécurité nationale, soumise au contrôle effectif d'une juridiction ou d'une autorité indépendante ; 3° la conservation rapide (gel) ou ciblée sur autorisation judiciaire pour la lutte contre la criminalité grave.
+La conservation généralisée et indifférenciée permanente des données de trafic et de localisation est interdite. Seules peuvent être imposées : 1° la conservation des données d'identité civile et des adresses IP attribuées à la source d'une connexion ; 2° une injonction temporaire et révisable de conservation généralisée en cas de menace grave, réelle et actuelle pour la sécurité nationale, d'une durée maximale d'un an renouvelable uniquement si la menace persiste, limitée au strict nécessaire et soumise au contrôle effectif et contraignant d'une juridiction ou d'une autorité indépendante ; 3° la conservation rapide (gel) ou ciblée sur autorisation judiciaire pour la lutte contre la criminalité grave.
 
 - **Base** : Art. 15 dir. 2002/58/CE ; CJUE La Quadrature du Net (2020) ; Art. 2 DDHC
 

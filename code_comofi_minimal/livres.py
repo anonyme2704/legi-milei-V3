@@ -667,7 +667,8 @@ ARTICLES: list[dict] = [
         "texte": (
             "La restitution aux établissements collecteurs des encours antérieurement centralisés auprès de la Caisse des dépôts et consignations "
             "s'échelonne de manière ordonnée sur cinq ans afin de préserver la stabilité du financement des prêts en cours. "
-            "Un décret en Conseil d'État fixe le calendrier annuel de restitution, le sort des actifs et passifs du fonds d'épargne et la garantie de l'État attachée aux prêts en cours."
+            "Les droits des épargnants et la garantie de l'État attachée aux prêts antérieurement accordés par le fonds d'épargne sont intégralement maintenus jusqu'à leur extinction, toute nouvelle garantie de l'État relevant de la loi de finances. "
+            "Un décret en Conseil d'État fixe le calendrier annuel de restitution et les modalités techniques de transfert des actifs et passifs du fonds d'épargne."
         ),
     },
     {
@@ -723,7 +724,7 @@ ARTICLES: list[dict] = [
             "I. — Demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles sont compatibles avec le présent code : "
             "1° les dispositions assurant la transposition des directives de l'Union ; "
             "2° les dispositions désignant les autorités compétentes et fixant leurs pouvoirs, procédures et sanctions ; "
-            "3° les incriminations et peines, notamment en matière d'abus de marché et d'exercice illégal ; "
+            "3° les incriminations et peines, notamment en matière d'abus de marché et d'exercice illégal, à l'exclusion des délits abrogés par l'article 51 et des opérations de crédit libéralisées par l'article 16 ; "
             "4° les dispositions relatives à l'ORIAS, à l'inscription en DEEP et au fichier des incidents de remboursement des crédits aux particuliers. "
             "II. — Les prestataires de services sur actifs numériques enregistrés ou agréés avant l'entrée en vigueur du présent code peuvent poursuivre leurs services jusqu'au terme de la période transitoire fixée en application de l'article 143 du règlement (UE) 2023/1114. "
             "III. — Dans les conditions de l'article 38 de la Constitution, le Gouvernement est autorisé à procéder par ordonnance, dans un délai de dix-huit mois, à la codification à droit constant des dispositions mentionnées au I. Un projet de loi de ratification est déposé dans les trois mois suivant sa publication."

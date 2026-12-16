@@ -1,7 +1,7 @@
-# Code de la consommation minimal (V3.0 — 78 articles)
+# Code de la consommation minimal (V3.1 — 78 articles)
 
 > **Avant (LEGI en vigueur)** : `1 928` articles · `210 806` mots (~`16,0` heures de lecture)  
-> **Après** : **`78` articles** (`-95,95 %`) · **`9 553` mots** (`-95,47 %`, ~`43` minutes de lecture)  
+> **Après** : **`78` articles** (`-95,95 %`) · **`9 579` mots** (`-95,46 %`, ~`44` minutes de lecture)  
 > **Conformité UE** : **`194/194` exigences** (dont `189` ancrées mot pour mot dans le texte officiel de `26` actes de l'Union) · `26` facultés de souplesse exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `19/19` tests exécutables · statut **PASS**
 
@@ -716,7 +716,7 @@ Les associations de consommateurs se constituent librement. Sont entités qualif
 1. Les dispositions du présent code qui transposent un acte de l'Union s'interprètent conformément à cet acte et à la jurisprudence de la Cour de justice de l'Union européenne.  
 2. Les autres dispositions qui restreignent la liberté contractuelle ou la liberté d'entreprendre sont d'interprétation stricte. Elles ne peuvent être étendues par analogie à des situations qu'elles ne visent pas, notamment à des personnes qui ne sont pas des consommateurs.  
 3. Lorsqu'un acte de l'Union auquel renvoie le présent code permet aux États membres d'imposer des obligations supplémentaires ou plus strictes, cette faculté n'est pas exercée, sauf disposition expresse du présent code. Lorsqu'il leur permet d'alléger une obligation, la faculté est exercée dans la mesure prévue par le présent code.  
-4. Lorsque le présent code rend applicables des dispositions d'un acte de l'Union comme dispositions du présent code, les obligations que ces dispositions demandent aux États membres de mettre à la charge des professionnels s'imposent directement à ceux-ci, et les droits qu'elles demandent de reconnaître aux consommateurs leur sont directement reconnus. En cas de divergence entre un article du présent code et la disposition de l'Union qu'il transpose, celle-ci prévaut.
+4. Lorsque le présent code rend applicables des dispositions d'un acte de l'Union comme dispositions du présent code, les obligations que ces dispositions demandent aux États membres de mettre à la charge des professionnels s'imposent directement à ceux-ci, et les droits qu'elles demandent de reconnaître aux consommateurs leur sont directement reconnus. En cas de divergence entre un article du présent code et une directive qu'il transpose, le juge interprète le présent code conformément à cette directive ; lorsqu'une disposition d'un règlement de l'Union ou d'un acte rendu applicable par le présent code s'applique directement, celle-ci prévaut.
 
 - **Droit de l'Union** : 31993L0013 (art. 8 : faculté de dispositions plus strictes, non exercée)
 - **Constitution / jurisprudence** : CJUE 13 nov. 1990, Marleasing, C-106/89 (interprétation conforme) ; Art. 4 DDHC

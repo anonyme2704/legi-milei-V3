@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Compilateur et vérificateur du Code de l'action sociale et des familles minimal (V2.0 — 57 articles).
+Compilateur et vérificateur du Code de l'action sociale et des familles minimal (V2.1 — 57 articles).
 Vérifie :
   - numérotation 1..55, intégrité des renvois internes, 0 coquille lexicale ;
   - ancrage verbatim des 8 exigences UE dans les 4 actes CELLAR (extracted/opendata/eu_casf/) ;
@@ -133,7 +133,7 @@ def main() -> int:
 
     payload = {
         "title": "Code de l'action sociale et des familles minimal",
-        "version": "V2.0",
+        "version": "V2.1",
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "before_after": {
             "old_articles": OLD_ARTICLES,
@@ -167,7 +167,7 @@ def main() -> int:
     )
 
     md_lines = [
-        f"# Code de l'action sociale et des familles minimal (V2.0 — {len(ARTICLES)} articles)",
+        f"# Code de l'action sociale et des familles minimal (V2.1 — {len(ARTICLES)} articles)",
         "",
         f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %` articles, `-{payload['before_after']['words_reduction_pct']} %` mots).",
         f"- **Compilation** : `{status}` · `0` renvoi cassé · `0` coquille · `{eu_ok}/{len(EXIGENCES)}` exigences UE ancrées CELLAR · `{len(SOUPLESSES)}` souplesses · `{len(tests)}/12` tests PASS.",
@@ -183,7 +183,7 @@ def main() -> int:
         md_lines.append(a["texte"] + "\n")
     (OUT_DIR / "CODE_CASF_MINIMAL.md").write_text("\n".join(md_lines), encoding="utf-8")
 
-    print(f"\n======== COMPILATION CODE DE L'ACTION SOCIALE MINIMAL (V2.0) ========")
+    print(f"\n======== COMPILATION CODE DE L'ACTION SOCIALE MINIMAL (V2.1) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {OLD_ARTICLES:,} -> {len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {OLD_WORDS:,} -> {words:,} (-{payload['before_after']['words_reduction_pct']} %)")

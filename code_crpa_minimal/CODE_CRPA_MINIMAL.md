@@ -1,6 +1,6 @@
-# CRPA minimal (V2.0 — 45 articles)
+# CRPA minimal (V2.1 — 45 articles)
 
-- **Remplace** : 475 articles (44,211 mots) → **45 articles (1,907 mots)** (`-90.53 %`).
+- **Remplace** : 475 articles (44,211 mots) → **45 articles (1,975 mots)** (`-90.53 %`).
 
 ## Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois
 
@@ -27,7 +27,7 @@ Toute personne physique ou morale ayant méconnu pour la première fois une règ
 ### Article 5 — Rescrit administratif opposable en trente jours
 *Souplesse libérale · Sécurité juridique universelle pour les citoyens et entreprises*
 
-Tout citoyen ou entreprise peut interroger l'administration sur l'application d'une règle à sa situation précise ; la réponse écrite engage juridiquement l'administration. À défaut de réponse dans un délai de trente jours, l'interprétation loyale proposée par le demandeur est réputée approuvée.
+Tout citoyen ou entreprise peut interroger l'administration sur l'application d'une règle à sa situation précise ; la réponse écrite engage juridiquement l'administration. À défaut de réponse dans un délai de trente jours, l'interprétation loyale proposée par le demandeur est réputée approuvée ; elle est opposable à l'administration pour la seule situation de fait exposée de bonne foi par le demandeur, sans préjudice des droits des tiers, des engagements européens de la France et de la faculté pour l'administration d'y mettre fin pour l'avenir par décision motivée.
 
 ### Article 6 — Dématérialisation complète et droit garanti à un interlocuteur humain
 *Constitution + Souplesse · Portail numérique unique 2018/1724 + continuité d'accueil humain pour les personnes vulnérables*
@@ -228,7 +228,7 @@ Les garanties de délai, de silence vaut accord, de droit à l'erreur et d'open 
 ### Article 44 — Abrogation coordonnée du CRPA antérieur et codification à droit constant
 *Souplesse libérale · Simplification sécurisée du CRPA antérieur*
 
-Les dispositions législatives du code des relations entre le public et l'administration contraires au présent code sont abrogées. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à procéder par ordonnance, dans un délai de douze mois, à la codification à droit constant des dispositions non contraires, assortie d'un tableau de concordance. Jusqu'à cette codification, elles demeurent en vigueur.
+Les dispositions législatives du code des relations entre le public et l'administration contraires au présent code sont abrogées. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à procéder par ordonnance, dans un délai de douze mois, à la codification à droit constant des dispositions non contraires, assortie d'un tableau de concordance ; un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de sa publication. Jusqu'à cette codification, elles demeurent en vigueur.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Transition opérationnelle sous 12 mois*

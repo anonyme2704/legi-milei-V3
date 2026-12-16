@@ -1,6 +1,6 @@
-# Code du patrimoine minimal (V2.0 — 52 articles)
+# Code du patrimoine minimal (V2.1 — 52 articles)
 
-- **Remplace** : 1,634 articles (178,752 mots) → **52 articles (2,212 mots)** (`-96.82 %`).
+- **Remplace** : 1,634 articles (178,752 mots) → **52 articles (2,255 mots)** (`-96.82 %`).
 
 ## Livre I — Liberté de propriété, fin du veto ABF et périmètres recentrés
 
@@ -116,7 +116,7 @@ Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait de ré
 ### Article 22 — Restitution des biens culturels illicitement déplacés (Dir. 2014/60/UE)
 *Plancher UE · Dir. 2014/60/UE (Restitution de biens culturels)*
 
-Conformément à la directive 2014/60/UE, le ministre chargé de la culture est l'autorité centrale. L'action en restitution d'un bien culturel classé trésor national par un État membre et ayant quitté illicitement son territoire est portée devant le tribunal judiciaire. Elle se prescrit par trois ans à compter du jour où l'autorité centrale requérante a eu connaissance du lieu où se trouve le bien et de l'identité de son possesseur ou détenteur. Elle se prescrit en tout état de cause par trente ans à compter de la sortie illicite ; ce délai est porté à soixante-quinze ans pour les biens des collections publiques et des inventaires ecclésiastiques. Le possesseur ayant exercé la diligence requise lors de l'acquisition perçoit une indemnité équitable.
+Conformément à la directive 2014/60/UE, le ministre chargé de la culture est l'autorité centrale. Il coopère avec les autorités centrales des autres États membres, assure la recherche, la notification et la conservation matérielle des biens concernés et échange les informations via le système d'information du marché intérieur, conformément aux articles 5 et 7 de la directive 2014/60/UE. L'action en restitution d'un bien culturel classé trésor national par un État membre et ayant quitté illicitement son territoire est portée devant le tribunal judiciaire. Elle se prescrit par trois ans à compter du jour où l'autorité centrale requérante a eu connaissance du lieu où se trouve le bien et de l'identité de son possesseur ou détenteur. Elle se prescrit en tout état de cause par trente ans à compter de la sortie illicite ; ce délai est porté à soixante-quinze ans pour les biens des collections publiques et des inventaires ecclésiastiques. Le possesseur ayant exercé la diligence requise lors de l'acquisition perçoit une indemnité équitable.
 
 ### Article 23 — Exportation hors UE alignée strictement sur le règlement (CE) n° 116/2009
 *Plancher UE + Souplesse · Règl. (CE) 116/2009 ; Abrogation des seuils nationaux plus bas*

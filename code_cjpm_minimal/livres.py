@@ -198,7 +198,7 @@ ARTICLES: list[dict] = [
         "titre": "Détention provisoire encadrée des mineurs",
         "nature": "UE",
         "base": "Dir. (UE) 2016/800, art. 10 & 11",
-        "texte": "Conformément à la directive (UE) 2016/800, la privation de liberté provisoire d'un mineur est ordonnée par le juge des libertés et de la détention lorsque le contrôle judiciaire ou le placement en centre éducatif fermé est insuffisant ou a été violé, pour les crimes dès treize ans et pour les délits punis d'au moins trois ans d'emprisonnement dès seize ans. Elle ne peut excéder six mois en matière délictuelle et un an en matière criminelle, prolongeable une fois pour une même durée par décision motivée.",
+        "texte": "Conformément à la directive (UE) 2016/800, la privation de liberté provisoire d'un mineur est ordonnée par le juge des libertés et de la détention lorsque le contrôle judiciaire ou le placement en centre éducatif fermé est insuffisant ou a été violé, pour les crimes dès treize ans et pour les délits punis d'au moins trois ans d'emprisonnement dès seize ans. Elle ne peut excéder six mois en matière délictuelle et un an en matière criminelle, prolongeable une fois pour une même durée par décision motivée. Elle s'exerce dans les conditions de dernier recours et de réexamen périodique, d'office ou à la demande du mineur ou de son avocat, prévues à l'article 14.",
     },
     {
         "num": 25,
@@ -230,7 +230,7 @@ ARTICLES: list[dict] = [
         "titre": "Mandat de dépôt pour les mineurs de seize ans révolus",
         "nature": "Souverain",
         "base": "Mandat de dépôt effectif",
-        "texte": "Lorsque le tribunal pour enfants prononce une peine d'emprisonnement ferme d'au moins un an à l'encontre d'un mineur âgé de seize ans révolus, en état de récidive légale ou pour violences graves ou trafic de stupéfiants, il peut, par décision spécialement motivée au regard de la nécessité de l'incarcération, décerner mandat de dépôt à l'audience.",
+        "texte": "Lorsque le tribunal pour enfants prononce une peine d'emprisonnement ferme d'au moins un an à l'encontre d'un mineur âgé de seize ans révolus, en état de récidive légale ou pour violences graves ou trafic de stupéfiants, il peut, par décision spécialement motivée au regard de la nécessité de l'incarcération, décerner mandat de dépôt à l'audience. En cas d'appel, la détention résultant du mandat de dépôt fait l'objet du réexamen périodique prévu aux articles 14 et 24.",
     },
     {
         "num": 29,

@@ -1,6 +1,6 @@
-# Code des douanes minimal (V2.0 — 47 articles)
+# Code des douanes minimal (V2.1 — 47 articles)
 
-- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,061 mots)** (`-96.53 %`).
+- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,089 mots)** (`-96.53 %`).
 
 ## Livre I — Application directe du Code des douanes de l'Union et fluidité des échanges
 
@@ -136,7 +136,7 @@ En dehors des points de passage frontaliers externes, ports et aéroports intern
 ### Article 26 — Visites domiciliaires uniquement sur ordonnance du juge judiciaire (Art. 66 Const.)
 *Constitution · Art. 66 Const. ; Inviolabilité du domicile et contrôle du JLD*
 
-Toute visite de locaux d'habitation ou professionnels privés par les douanes requiert une ordonnance préalable motivée du juge des libertés et de la détention, exécutée sous son contrôle effectif avec droit à l'assistance d'un avocat. En cas de flagrant délit douanier, les agents habilités peuvent procéder à la visite immédiate, dans les conditions des articles 56 à 59 du code de procédure pénale, sous le contrôle du procureur de la République.
+Toute visite de locaux d'habitation ou professionnels privés par les douanes requiert une ordonnance préalable motivée du juge des libertés et de la détention, exécutée sous son contrôle effectif avec droit à l'assistance d'un avocat. En cas d'urgence résultant d'un flagrant délit douanier, l'autorisation du juge des libertés et de la détention peut être délivrée par tout moyen et confirmée par écrit dans les vingt-quatre heures, ou la perquisition est conduite exclusivement par un officier de police judiciaire ou un officier de douane judiciaire dans les conditions des articles 28-1 et 56 à 59 du code de procédure pénale.
 
 ### Article 27 — Retenue douanière alignée sur les garanties de la garde à vue
 *Constitution · Art. 66 Const. ; Art. 9 & 16 DDHC*

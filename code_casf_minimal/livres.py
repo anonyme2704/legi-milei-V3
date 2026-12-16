@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code de l'action sociale et des familles minimal (V2.0 — 57 articles, 5 Livres).
+Code de l'action sociale et des familles minimal (V2.1 — 57 articles, 5 Livres).
 Remplace les 3 660 articles (610 634 mots) du CASF en vigueur.
 100 % compatible avec le socle UE (Dir. 2004/38/CE, Dir. 2003/109/CE, Dir. 2019/882 Accessibilité,
 Dir. 2024/2841 Carte européenne du handicap) et 100 % adoptable par simple loi ordinaire
@@ -95,6 +95,7 @@ ARTICLES: list[dict] = [
             "3° les bénéficiaires d'une protection internationale, conformément à l'article 29 de la directive 2011/95/UE ; "
             "4° les résidents de longue durée au sens de la directive 2003/109/CE, l'ASU constituant l'une des prestations essentielles au sens de son article 11. "
             "Les autres citoyens de l'Union ne peuvent prétendre à l'ASU durant les trois premiers mois de séjour, ni lorsque leur séjour a pour seul objet l'obtention de l'assistance sociale ou qu'ils constituent une charge déraisonnable pour le système d'assistance sociale, conformément à l'article 24 de la directive 2004/38/CE. "
+            "La qualification de charge déraisonnable résulte d'un examen individuel et proportionné de la situation personnelle de l'intéressé ; le recours à l'assistance sociale n'entraîne pas automatiquement une mesure d'éloignement, conformément à l'article 14, paragraphe 3, de la directive 2004/38/CE. "
             "L'ASU est une prestation spéciale en espèces à caractère non contributif inscrite à l'annexe X du règlement (CE) n° 883/2004 ; elle n'est pas exportable. "
             "Le présent article est applicable sans préjudice de l'hébergement d'urgence et de la protection de l'enfance."
         ),

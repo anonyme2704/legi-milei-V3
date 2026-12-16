@@ -4,7 +4,8 @@
 > **`159 121` articles ➔ `2 902` articles (`-98,2 %`)** · Conforme au **droit de l'UE** (ancré verbatim sur EUR-Lex CELLAR) et au **bloc de constitutionnalité** (adoptable par simple loi ordinaire, **0 révision constitutionnelle**).
 
 👉 **[Explorer les 50 codes minimaux en ligne (interface interactive)](https://anonyme2704.github.io/legi-milei-V3/codes-minimaux.html)**
-👉 **[📄 Télécharger l'édition PDF intégrale — 126 pages A4 · 1,22 Mo](https://anonyme2704.github.io/legi-milei-V3/50_CODES_MINIMAUX_FRANCE.pdf)** *(contre ~11 341 pages pour les 68 codes actuels au même format)*
+👉 **[📑 Tables de concordance article-par-article — Top 10 des codes (pour juristes)](https://anonyme2704.github.io/legi-milei-V3/concordance-top10.html)** *(827 articles mappés + 120 blocs abrogés)*
+👉 **[📄 Télécharger l'édition PDF intégrale — 129 pages A4 · 1,24 Mo](https://anonyme2704.github.io/legi-milei-V3/50_CODES_MINIMAUX_FRANCE.pdf)** *(contre ~11 368 pages pour les 68 codes actuels au même format)*
 👉 **[Proposer un amendement ou signaler un article manquant (Issues)](https://github.com/anonyme2704/legi-milei-V3/issues/new)** · **[Guide de contribution (`CONTRIBUTING.md`)](CONTRIBUTING.md)**
 
 ---
@@ -22,8 +23,9 @@ Plutôt que de se limiter à cocher des articles à abroger dans un mille-feuill
 |---|---|
 | **Couverture LEGI** | **100 % des 68 codes** remplacés par **50 codes minimaux** |
 | **Articles** | **`159 121` ➔ `2 902` articles (`-98,2 %`)** |
-| **Audit adversarial** | **50 / 50 codes audités *cross-model*** (Red/Blue Team **Claude Opus 5.5** + contre-audit **DeepSeek V4 Pro**) |
-| **Stress-Test jurisprudence** | **6 970 vraies décisions** (Cour de cassation, Conseil d'État, QPC 2020–2026) testées via **DeepSeek V4.1-Flash** |
+| **Audit adversarial** | **50 / 50 codes audités & patchés *cross-model*** (Red/Blue Team **Claude Opus 5.5** + contre-audit **DeepSeek V4 Pro**, 40 failles UE/CC corrigées) |
+| **Stress-Test jurisprudence** | **16 941 vraies décisions** (Cour de cassation, Cours d'appel Judilibre 2023–2026, Conseil d'État, QPC) testées via **DeepSeek V4.1-Flash** |
+| **Concordance juristes** | **Tables de concordance Top 10** ([interface filtrable](https://anonyme2704.github.io/legi-milei-V3/concordance-top10.html) : `827` articles LEGI → minimal + `120` blocs abrogés) |
 | **Compilateurs automatiques** | **`50 / 50` PASS** (`0` lien interne cassé, `0` coquille) |
 | **Socle UE CELLAR** | **100 % des exigences UE ancrées verbatim** sur EUR-Lex |
 | **Transparence juridique** | **Risques résiduels** (OIT, CEDH, Constitution, Aarhus) documentés code par code |

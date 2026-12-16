@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V2.0 — 56 articles, 5 Livres).
+Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V2.1 — 56 articles, 5 Livres).
 Remplace les 4 995 articles (634 973 mots) des Codes de l'artisanat (392), du tourisme (641),
 du sport (1 905) et du cinéma et de l'image animée (2 057).
 100 % compatible avec le socle UE (2006/123 Services, 2005/36 Qualifications, 2018/958 Proportionnalité,
@@ -203,12 +203,13 @@ ARTICLES: list[dict] = [
         "livre": "Livre II — Tourisme, hébergement et voyages à forfait",
         "titre": "Protection contre l'insolvabilité librement assurée dans l'UE",
         "nature": "UE + Souplesse",
-        "base": "Art. 17 & 19 dir. (UE) 2015/2302 ; Fin du monopole de fait APST",
+        "base": "Art. 17, 18 & 19 dir. (UE) 2015/2302 ; Fin du monopole de fait APST",
         "texte": (
             "Tout organisateur de voyages à forfait et tout professionnel facilitant des prestations de voyage liées souscrit une garantie financière effective contre l'insolvabilité "
             "couvrant le remboursement des paiements effectués et, si le transport est inclus, le rapatriement des voyageurs, conformément à l'article 17 de la directive (UE) 2015/2302. "
             "Cette garantie est librement souscrite auprès de tout assureur, établissement de crédit ou fonds de garantie agréé dans l'Union européenne. "
-            "Toute protection contre l'insolvabilité constituée par un organisateur conformément au droit de son État membre d'établissement est reconnue de plein droit en France."
+            "Toute protection contre l'insolvabilité constituée par un organisateur conformément au droit de son État membre d'établissement est reconnue de plein droit en France. "
+            "Un point de contact central, désigné par décret, assure la coopération administrative transfrontalière et répond aux demandes des autres États membres dans les délais fixés à l'article 18 de la directive (UE) 2015/2302."
         ),
     },
     {

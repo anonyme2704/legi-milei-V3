@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles) ».
+Compilateur du « Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles) ».
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
 9 actes CELLAR téléchargés, et 10 tests exécutables. 100 % local, 0 €.
 """
@@ -29,7 +29,7 @@ OUT_MD = OUT_DIR / "CODE_URBA_CONSTRUCTION_MINIMAL.md"
 _ART_REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:,|\bet\b|\b[àa]\b)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(
     r"^(?:,?\s*(?:et\s+suivants|paragraphes?|§|alin[eé]as?|points?)\s*[^,.;()]{0,30},?)?\s*"
-    r"(?:de\s+la\s+directive|du\s+trait[eé]|du\s+r[eè]glement|du\s+code|de\s+la\s+charte|de\s+la\s+d[eé]claration)",
+    r"(?:de\s+la\s+directive|du\s+trait[eé]|du\s+r[eè]glement|du\s+code|de\s+la\s+charte|de\s+la\s+d[eé]claration|de\s+la\s+constitution)",
     re.I,
 )
 _DUP_RE = re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
@@ -125,7 +125,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
+        "title": "Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -161,7 +161,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
+        "# Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles)",
         "",
         f"> **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `{old_arts:,}` articles · `{old_words:,}` mots · `413` autorisations préalables  ",
         f"> **Après (Code minimal)** : **`60` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -184,7 +184,7 @@ def main() -> int:
         md.append("")
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CODE CONSTRUCTION & URBANISME MINIMAL (V1.0) ========")
+    print("\n======== COMPILATION CODE CONSTRUCTION & URBANISME MINIMAL (V2.1) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

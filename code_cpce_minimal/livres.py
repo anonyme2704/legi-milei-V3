@@ -374,7 +374,7 @@ ARTICLES: list[dict] = [
         "texte": (
             "La conservation généralisée et indifférenciée permanente des données de trafic et de localisation est interdite. "
             "Seules peuvent être imposées : 1° la conservation des données d'identité civile et des adresses IP attribuées à la source d'une connexion ; "
-            "2° une injonction temporaire et révisable de conservation généralisée en cas de menace grave, réelle et actuelle pour la sécurité nationale, soumise au contrôle effectif d'une juridiction ou d'une autorité indépendante ; "
+            "2° une injonction temporaire et révisable de conservation généralisée en cas de menace grave, réelle et actuelle pour la sécurité nationale, d'une durée maximale d'un an renouvelable uniquement si la menace persiste, limitée au strict nécessaire et soumise au contrôle effectif et contraignant d'une juridiction ou d'une autorité indépendante ; "
             "3° la conservation rapide (gel) ou ciblée sur autorisation judiciaire pour la lutte contre la criminalité grave."
         ),
     },

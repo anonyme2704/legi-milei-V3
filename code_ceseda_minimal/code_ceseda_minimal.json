@@ -1,33 +1,33 @@
 {
   "title": "CESEDA (Étrangers et Asile) minimal",
-  "version": "V2.0",
-  "generated_at": "2026-12-16 13:14",
+  "version": "V2.2",
+  "generated_at": "2026-12-16 22:08",
   "before_after": {
     "old_articles": 2466,
     "new_articles": 57,
     "articles_reduction_pct": 97.69,
     "old_words": 324292,
-    "new_words": 2892,
-    "words_reduction_pct": 99.11
+    "new_words": 3106,
+    "words_reduction_pct": 99.04
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 12,
+    "internal_edges": 13,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 8,
     "eu_requirements_total": 8,
     "eu_anchors_verified": 8,
     "eu_flexibilities_used": 10,
-    "executable_tests_passed": 8,
+    "executable_tests_passed": 9,
     "nature_breakdown": {
       "Constitution": 13,
       "Plancher UE": 12,
-      "Souplesse libérale": 20,
+      "Souplesse libérale": 19,
       "Ordre public minimal": 4,
       "Plancher UE + Souplesse": 4,
       "Plancher UE + Constitution": 2,
-      "Constitution + Souplesse": 2
+      "Constitution + Souplesse": 3
     }
   },
   "eu_matrix": [
@@ -340,6 +340,11 @@
       "name": "Art.47, 48 & 54: open data subventions, fin rapports & abrogation 2 466 art.",
       "passed": true,
       "detail": "Transparence"
+    },
+    {
+      "name": "Art.36, 38, 41 & 45 (V2.2): appel rétention 24h/48h, avis tuteur/curateur & poursuites OQTF post-rétention",
+      "passed": true,
+      "detail": "Correctifs R4"
     }
   ],
   "articles": [
@@ -755,11 +760,11 @@
       "livre": "Livre IV — Éloignement effectif, rétention UE et recours unifié",
       "titre": "Alignement de la durée de rétention sur le plafond européen (jusqu'à dix-huit mois)",
       "nature": "Plancher UE + Constitution",
-      "base": "Dir. 2008/115/CE art. 15 § 5-6 (6 mois + 12 mois) ; Contrôle juge judiciaire Art. 66 Const.",
-      "texte": "Le placement en rétention n'est décidé qu'en cas de risque de fuite ou d'obstruction à l'éloignement, lorsque l'assignation à résidence prévue à l'article 39 est insuffisante ; il est maintenu aussi longtemps qu'une perspective raisonnable d'éloignement subsiste. Conformément à l'article 15 de la directive 2008/115/CE et sous le contrôle périodique du juge judiciaire garant de la liberté individuelle (article 66 de la Constitution), le placement en centre de rétention administrative peut atteindre six mois, prolongeables de douze mois supplémentaires (soit dix-huit mois au total) en cas de défaut de coopération de l'étranger ou de retard d'obtention des laissez-passer.",
+      "base": "Dir. 2008/115/CE art. 15 § 4-6 (6 mois + 12 mois ; CJUE Kadzoev) ; Contrôle juge judiciaire Art. 66 Const.",
+      "texte": "Le placement en rétention n'est décidé qu'en cas de risque de fuite ou d'obstruction à l'éloignement, lorsque l'assignation à résidence prévue à l'article 39 est insuffisante ; il est maintenu aussi longtemps qu'une perspective raisonnable d'éloignement subsiste. Conformément à l'article 15 de la directive 2008/115/CE et sous le contrôle périodique du juge judiciaire garant de la liberté individuelle (article 66 de la Constitution), le placement en centre de rétention administrative peut atteindre six mois. Il ne peut être prolongé, dans la limite de douze mois supplémentaires (soit dix-huit mois au total), que sur décision motivée du juge judiciaire constatant qu'en dépit de tous les efforts raisonnables déployés par l'administration, la perspective raisonnable d'éloignement subsiste et que l'opération d'éloignement est susceptible de durer plus longtemps en raison du défaut de coopération de l'étranger ou des retards subis pour obtenir les laissez-passer auprès des pays tiers. Lorsque l'étranger placé en rétention fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est avisé sans délai du placement, de toute audience devant le juge judiciaire et des modalités d'exercice de ses droits.",
       "titre_section": "Livre IV — Éloignement effectif, rétention UE et recours unifié",
       "sources_ue": [
-        "Dir. 2008/115/CE art. 15 § 5-6 (6 mois + 12 mois) ; Contrôle juge judiciaire Art. 66 Const."
+        "Dir. 2008/115/CE art. 15 § 4-6 (6 mois + 12 mois ; CJUE Kadzoev) ; Contrôle juge judiciaire Art. 66 Const."
       ],
       "surtranspositions_supprimees": ""
     },
@@ -780,7 +785,7 @@
       "titre": "Unification des douze procédures contentieuses en un recours unique rapide",
       "nature": "Constitution + Souplesse",
       "base": "Art. 16 DDHC ; Fin du maquis contentieux paralysant les tribunaux administratifs",
-      "texte": "Les décisions relatives au séjour et à l'éloignement relèvent d'un recours unique devant le tribunal administratif, organisé par le code de justice administrative. Le délai de recours est de quinze jours, ramené à quarante-huit heures en cas de rétention ou de procédure à la frontière ; le délai de jugement est de trente jours, ramené à quatre-vingt-seize heures en rétention ; le recours contre une décision d'éloignement est suspensif d'exécution. Le contrôle de la régularité et de la prolongation des mesures privatives de liberté demeure de la compétence exclusive du magistrat du siège du tribunal judiciaire. Les audiences mentionnées à l'article 45 ne peuvent se tenir par visioconférence que dans une salle relevant du ministère de la justice et sous les garanties prévues audit article.",
+      "texte": "Les décisions relatives au séjour et à l'éloignement relèvent d'un recours unique devant le tribunal administratif, organisé par le code de justice administrative. Le délai de recours est de quinze jours, ramené à quarante-huit heures en cas de rétention ou de procédure à la frontière ; le délai de jugement est de trente jours, ramené à quatre-vingt-seize heures en rétention ; le recours contre une décision d'éloignement est suspensif d'exécution. Le contrôle de la régularité et de la prolongation des mesures privatives de liberté demeure de la compétence exclusive du magistrat du siège du tribunal judiciaire. Les ordonnances du juge judiciaire statuant sur le placement ou la prolongation de la rétention sont susceptibles d'appel devant le premier président de la cour d'appel ou son délégué dans un délai de vingt-quatre heures à compter de leur prononcé ; celui-ci statue par ordonnance motivée dans les quarante-huit heures de sa saisine. Les audiences mentionnées à l'article 45 ne peuvent se tenir par visioconférence que dans une salle relevant du ministère de la justice et sous les garanties prévues audit article.",
       "titre_section": "Livre IV — Éloignement effectif, rétention UE et recours unifié",
       "sources_ue": [],
       "surtranspositions_supprimees": "Art. 16 DDHC ; Fin du maquis contentieux paralysant les tribunaux administratifs"
@@ -813,7 +818,7 @@
       "titre": "Sanction pénale du maintien irrégulier après OQTF et récidive",
       "nature": "Plancher UE",
       "base": "Conformité CJUE El Dridi / Achughbabian (sanction après échec des mesures d'éloignement)",
-      "texte": "Est puni d'un an d'emprisonnement et de 3 750 euros d'amende le fait, pour un étranger : 1° de se soustraire, en connaissance de cause, à l'exécution d'une obligation de quitter le territoire après le placement en rétention ou l'assignation à résidence ayant été mis en œuvre sans que l'éloignement ait pu aboutir de son fait ; 2° ou de pénétrer sur le territoire en violation d'une interdiction de retour.",
+      "texte": "Est puni d'un an d'emprisonnement et de 3 750 euros d'amende le fait, pour un étranger : 1° de se soustraire, en connaissance de cause, à l'exécution d'une obligation de quitter le territoire ; les poursuites pénales à ce titre ne peuvent être engagées qu'à l'issue des mesures coercitives de rétention ou d'assignation à résidence, lorsque celles-ci ont pris fin sans que l'éloignement ait pu aboutir du fait de l'intéressé ; 2° ou de pénétrer sur le territoire en violation d'une interdiction de retour.",
       "titre_section": "Livre IV — Éloignement effectif, rétention UE et recours unifié",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -855,12 +860,12 @@
       "num": 45,
       "livre": "Livre IV — Éloignement effectif, rétention UE et recours unifié",
       "titre": "Visio-audience et numérisation complète du contentieux des étrangers",
-      "nature": "Souplesse libérale",
-      "base": "Fin des escortes policières coûteuses pour des audiences de procédure",
-      "texte": "Les audiences relatives à la rétention et au séjour peuvent se tenir par visioconférence sécurisée garantissant la publicité des débats et l'assistance effective de l'avocat et de l'interprète.",
+      "nature": "Constitution + Souplesse",
+      "base": "Art. 66 Const. (CC 2019-778 DC & 2020-872 DC) ; Numérisation du contentieux",
+      "texte": "Les audiences relatives au séjour peuvent se tenir par visioconférence sécurisée garantissant la publicité des débats et l'assistance effective de l'avocat et de l'interprète. En matière de rétention administrative, le recours à la visioconférence devant le juge judiciaire est subordonné au consentement écrit et éclairé de l'étranger, sauf circonstances exceptionnelles tenant à des risques graves de trouble à l'ordre public, à l'éloignement géographique ou à une impossibilité matérielle d'extraction constatée par le juge. Ces garanties s'appliquent également devant le premier président de la cour d'appel saisi de l'appel prévu à l'article 38.",
       "titre_section": "Livre IV — Éloignement effectif, rétention UE et recours unifié",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Fin des escortes policières coûteuses pour des audiences de procédure"
+      "surtranspositions_supprimees": ""
     },
     {
       "num": 46,

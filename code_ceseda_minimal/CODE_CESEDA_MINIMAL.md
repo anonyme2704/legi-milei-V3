@@ -1,6 +1,6 @@
-# CESEDA minimal (V2.0 — 57 articles)
+# CESEDA minimal (V2.2 — 57 articles)
 
-- **Remplace** : 2,466 articles (324,292 mots) → **57 articles (2,892 mots)** (`-97.69 %`).
+- **Remplace** : 2,466 articles (324,292 mots) → **57 articles (3,106 mots)** (`-97.69 %`).
 
 ## Livre I — Frontières Schengen, visas et contrôle souverain
 
@@ -186,9 +186,9 @@ Tout réfugié reconnu reçoit un titre pluriannuel immédiat, un accès priorit
 Conformément à la directive 2008/115/CE, l'étranger en situation irrégulière fait l'objet d'une décision de retour (obligation de quitter le territoire français). L'obligation est assortie d'un délai de départ volontaire de trente jours, qui peut être refusé par décision motivée en cas de risque de fuite, de demande manifestement frauduleuse ou de menace pour l'ordre public. L'autorité peut prononcer une interdiction de retour d'une durée au plus égale à cinq ans, fixée après examen de la situation individuelle, pouvant excéder cinq ans en cas de menace grave pour l'ordre public. L'autorité tient compte de l'intérêt supérieur de l'enfant, de la vie familiale, de l'état de santé et du principe de non-refoulement. Le risque de fuite est apprécié au regard des critères objectifs suivants : soustraction à une précédente mesure, absence de document d'identité, fraude documentaire, absence de résidence effective ou refus déclaré de se conformer à la mesure.
 
 ### Article 36 — Alignement de la durée de rétention sur le plafond européen (jusqu'à dix-huit mois)
-*Plancher UE + Constitution · Dir. 2008/115/CE art. 15 § 5-6 (6 mois + 12 mois) ; Contrôle juge judiciaire Art. 66 Const.*
+*Plancher UE + Constitution · Dir. 2008/115/CE art. 15 § 4-6 (6 mois + 12 mois ; CJUE Kadzoev) ; Contrôle juge judiciaire Art. 66 Const.*
 
-Le placement en rétention n'est décidé qu'en cas de risque de fuite ou d'obstruction à l'éloignement, lorsque l'assignation à résidence prévue à l'article 39 est insuffisante ; il est maintenu aussi longtemps qu'une perspective raisonnable d'éloignement subsiste. Conformément à l'article 15 de la directive 2008/115/CE et sous le contrôle périodique du juge judiciaire garant de la liberté individuelle (article 66 de la Constitution), le placement en centre de rétention administrative peut atteindre six mois, prolongeables de douze mois supplémentaires (soit dix-huit mois au total) en cas de défaut de coopération de l'étranger ou de retard d'obtention des laissez-passer.
+Le placement en rétention n'est décidé qu'en cas de risque de fuite ou d'obstruction à l'éloignement, lorsque l'assignation à résidence prévue à l'article 39 est insuffisante ; il est maintenu aussi longtemps qu'une perspective raisonnable d'éloignement subsiste. Conformément à l'article 15 de la directive 2008/115/CE et sous le contrôle périodique du juge judiciaire garant de la liberté individuelle (article 66 de la Constitution), le placement en centre de rétention administrative peut atteindre six mois. Il ne peut être prolongé, dans la limite de douze mois supplémentaires (soit dix-huit mois au total), que sur décision motivée du juge judiciaire constatant qu'en dépit de tous les efforts raisonnables déployés par l'administration, la perspective raisonnable d'éloignement subsiste et que l'opération d'éloignement est susceptible de durer plus longtemps en raison du défaut de coopération de l'étranger ou des retards subis pour obtenir les laissez-passer auprès des pays tiers. Lorsque l'étranger placé en rétention fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est avisé sans délai du placement, de toute audience devant le juge judiciaire et des modalités d'exercice de ses droits.
 
 ### Article 37 — Levée des protections contre l'expulsion en cas de délinquance grave
 *Constitution + Souplesse · Expulsion effective des délinquants étrangers menaçant l'ordre public*
@@ -198,7 +198,7 @@ Aucune ancienneté de séjour ni attache familiale ne fait obstacle à l'expulsi
 ### Article 38 — Unification des douze procédures contentieuses en un recours unique rapide
 *Constitution + Souplesse · Art. 16 DDHC ; Fin du maquis contentieux paralysant les tribunaux administratifs*
 
-Les décisions relatives au séjour et à l'éloignement relèvent d'un recours unique devant le tribunal administratif, organisé par le code de justice administrative. Le délai de recours est de quinze jours, ramené à quarante-huit heures en cas de rétention ou de procédure à la frontière ; le délai de jugement est de trente jours, ramené à quatre-vingt-seize heures en rétention ; le recours contre une décision d'éloignement est suspensif d'exécution. Le contrôle de la régularité et de la prolongation des mesures privatives de liberté demeure de la compétence exclusive du magistrat du siège du tribunal judiciaire. Les audiences mentionnées à l'article 45 ne peuvent se tenir par visioconférence que dans une salle relevant du ministère de la justice et sous les garanties prévues audit article.
+Les décisions relatives au séjour et à l'éloignement relèvent d'un recours unique devant le tribunal administratif, organisé par le code de justice administrative. Le délai de recours est de quinze jours, ramené à quarante-huit heures en cas de rétention ou de procédure à la frontière ; le délai de jugement est de trente jours, ramené à quatre-vingt-seize heures en rétention ; le recours contre une décision d'éloignement est suspensif d'exécution. Le contrôle de la régularité et de la prolongation des mesures privatives de liberté demeure de la compétence exclusive du magistrat du siège du tribunal judiciaire. Les ordonnances du juge judiciaire statuant sur le placement ou la prolongation de la rétention sont susceptibles d'appel devant le premier président de la cour d'appel ou son délégué dans un délai de vingt-quatre heures à compter de leur prononcé ; celui-ci statue par ordonnance motivée dans les quarante-huit heures de sa saisine. Les audiences mentionnées à l'article 45 ne peuvent se tenir par visioconférence que dans une salle relevant du ministère de la justice et sous les garanties prévues audit article.
 
 ### Article 39 — Assignation à résidence sécurisée avec contrôle électronique
 *Constitution · Alternative efficace à la rétention sous contrôle judiciaire*
@@ -213,7 +213,7 @@ Toute peine d'interdiction du territoire français prononcée par le juge pénal
 ### Article 41 — Sanction pénale du maintien irrégulier après OQTF et récidive
 *Plancher UE · Conformité CJUE El Dridi / Achughbabian (sanction après échec des mesures d'éloignement)*
 
-Est puni d'un an d'emprisonnement et de 3 750 euros d'amende le fait, pour un étranger : 1° de se soustraire, en connaissance de cause, à l'exécution d'une obligation de quitter le territoire après le placement en rétention ou l'assignation à résidence ayant été mis en œuvre sans que l'éloignement ait pu aboutir de son fait ; 2° ou de pénétrer sur le territoire en violation d'une interdiction de retour.
+Est puni d'un an d'emprisonnement et de 3 750 euros d'amende le fait, pour un étranger : 1° de se soustraire, en connaissance de cause, à l'exécution d'une obligation de quitter le territoire ; les poursuites pénales à ce titre ne peuvent être engagées qu'à l'issue des mesures coercitives de rétention ou d'assignation à résidence, lorsque celles-ci ont pris fin sans que l'éloignement ait pu aboutir du fait de l'intéressé ; 2° ou de pénétrer sur le territoire en violation d'une interdiction de retour.
 
 ### Article 42 — Prise d'empreintes biométriques obligatoire sous contrainte proportionnée
 *Ordre public minimal · Identification fiable des personnes en situation irrégulière*
@@ -231,9 +231,9 @@ Aucun mineur, accompagné ou non, ne peut être placé en rétention administrat
 Un dispositif simple d'aide au retour volontaire est réservé aux étrangers quittant le territoire dans les trente jours, versé exclusivement après franchissement constaté de la frontière.
 
 ### Article 45 — Visio-audience et numérisation complète du contentieux des étrangers
-*Souplesse libérale · Fin des escortes policières coûteuses pour des audiences de procédure*
+*Constitution + Souplesse · Art. 66 Const. (CC 2019-778 DC & 2020-872 DC) ; Numérisation du contentieux*
 
-Les audiences relatives à la rétention et au séjour peuvent se tenir par visioconférence sécurisée garantissant la publicité des débats et l'assistance effective de l'avocat et de l'interprète.
+Les audiences relatives au séjour peuvent se tenir par visioconférence sécurisée garantissant la publicité des débats et l'assistance effective de l'avocat et de l'interprète. En matière de rétention administrative, le recours à la visioconférence devant le juge judiciaire est subordonné au consentement écrit et éclairé de l'étranger, sauf circonstances exceptionnelles tenant à des risques graves de trouble à l'ordre public, à l'éloignement géographique ou à une impossibilité matérielle d'extraction constatée par le juge. Ces garanties s'appliquent également devant le premier président de la cour d'appel saisi de l'appel prévu à l'article 38.
 
 ### Article 46 — Respect de la dignité et des soins en centre de rétention
 *Constitution · Art. 66 Const. ; Contrôle indépendant des conditions matérielles*

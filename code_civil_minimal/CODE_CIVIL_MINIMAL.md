@@ -1,6 +1,6 @@
-# Code civil minimal (V3.0 — 92 articles)
+# Code civil minimal (V3.1 — 92 articles)
 
-- **Remplace** : 2,897 articles (268,000 mots) → **92 articles (4,241 mots)** (`-96.82 %`).
+- **Remplace** : 2,897 articles (268,000 mots) → **92 articles (4,366 mots)** (`-96.82 %`).
 
 ## Livre I — Personnes, état civil & famille
 
@@ -27,12 +27,12 @@ Le corps humain est inviolable. Il ne peut être porté atteinte à son intégri
 ### Article 5 — Nationalité française
 *Souverain · Socle clair de la nationalité*
 
-Est français l'enfant dont l'un des parents au moins est français. La nationalité peut également s'acquérir par déclaration à raison du mariage avec un conjoint français après quatre ans de communauté de vie effective et maîtrise suffisante de la langue française, ou par naturalisation fondée sur la résidence régulière continue de cinq ans, la maîtrise de la langue française, l'adhésion aux principes républicains et l'absence de condamnation pénale grave. Le ministère public peut contester l'enregistrement de la déclaration de nationalité par mariage devant le tribunal judiciaire dans un délai de deux ans à compter de son enregistrement, ou à compter de la découverte de la fraude ou de la cessation de la communauté de vie dans les douze mois suivant cet enregistrement, par assignation régulièrement notifiée à l'intéressé. Hors fraude, l'action en négation de la nationalité française se prescrit par dix ans à compter de la délivrance du titre ou de la possession d'état de Français.
+Est français l'enfant dont l'un des parents au moins est français. La nationalité peut également s'acquérir par déclaration à raison du mariage avec un conjoint français après quatre ans de communauté de vie effective et maîtrise suffisante de la langue française, ou par naturalisation fondée sur la résidence régulière continue de cinq ans, la maîtrise de la langue française, l'adhésion aux principes républicains et l'absence de condamnation pénale grave. Le ministère public peut contester l'enregistrement de la déclaration de nationalité par mariage devant le tribunal judiciaire dans un délai de deux ans à compter de son enregistrement, ou à compter de la découverte de la fraude ou de la cessation de la communauté de vie dans les douze mois suivant cet enregistrement, par assignation régulièrement notifiée à l'intéressé. Hors fraude, l'action en négation de la nationalité française se prescrit par dix ans à compter de la délivrance du titre ou de la possession d'état de Français. Toute décision constatant ou prononçant la perte, le retrait ou la déchéance de la nationalité française qui emporte la perte de la citoyenneté de l'Union européenne est précédée d'un examen individuel de proportionnalité appréciant ses conséquences, au regard du droit de l'Union, sur la situation personnelle et familiale de l'intéressé.
 
 ### Article 6 — État civil numérique unique
 *Souverain · Modernisation de l'état civil*
 
-Les actes de naissance, de mariage et de décès sont établis et conservés dans un registre national numérique sécurisé accessible gratuitement en ligne par chaque citoyen pour ses propres actes. Les administrations ne peuvent réclamer d'extrait papier. Une copie ou un extrait certifié, revêtu le cas échéant du formulaire multilingue prévu par le règlement (UE) 2016/1191, est délivré sur demande pour usage à l'étranger.
+Les actes de naissance, de mariage et de décès sont établis et conservés dans un registre national numérique sécurisé accessible gratuitement en ligne par chaque citoyen pour ses propres actes. Les administrations ne peuvent réclamer d'extrait papier. Une copie ou un extrait certifié, revêtu le cas échéant du formulaire multilingue prévu par le règlement (UE) 2016/1191, est délivré sur demande pour usage à l'étranger. Lorsqu'une personne résidant en France est dépourvue d'acte de naissance étranger exploitable ou se trouve dans l'impossibilité matérielle ou juridique de se le procurer, le juge judiciaire peut, sur requête et au vu de tout élément de preuve probant, rendre un jugement supplétif d'acte de naissance transcrit au registre national numérique.
 
 ### Article 7 — Nom, prénom et domicile
 *Souverain · Liberté civile*
@@ -77,7 +77,7 @@ Lors du divorce, le juge peut accorder une prestation compensatoire en capital d
 ### Article 15 — Filiation par naissance, reconnaissance ou adoption
 *Souverain · Sécurité de la filiation*
 
-La filiation s'établit par l'acte de naissance, la reconnaissance volontaire, la possession d'état ou le jugement. L'adoption plénière ou simple est prononcée par le juge dans l'intérêt exclusif de l'enfant selon une procédure simplifiée de six mois. En cas d'assistance médicale à la procréation avec tiers donneur, aucun lien de filiation ne peut être établi entre l'auteur du don et l'enfant issu de la procréation, et aucune action en responsabilité ne peut être exercée contre le donneur. À sa majorité, la personne née d'un tel don peut accéder aux données non identifiantes et à l'identité du tiers donneur, sous réserve du consentement de celui-ci pour les dons antérieurs à l'ouverture de ce droit.
+La filiation s'établit par l'acte de naissance, la reconnaissance volontaire, la possession d'état ou le jugement. L'adoption plénière ou simple est prononcée par le juge dans l'intérêt exclusif de l'enfant selon une procédure simplifiée de six mois. Lorsque l'adopté est âgé de plus de treize ans, son consentement personnel à l'adoption est requis et peut être rétracté jusqu'au prononcé du jugement. En cas d'assistance médicale à la procréation avec tiers donneur, aucun lien de filiation ne peut être établi entre l'auteur du don et l'enfant issu de la procréation, et aucune action en responsabilité ne peut être exercée contre le donneur. À sa majorité, la personne née d'un tel don peut accéder aux données non identifiantes et à l'identité du tiers donneur, sous réserve du consentement de celui-ci pour les dons antérieurs à l'ouverture de ce droit.
 
 ### Article 16 — Autorité parentale conjointe
 *Constitutionnel · Intérêt supérieur de l'enfant*

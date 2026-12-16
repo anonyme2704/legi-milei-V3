@@ -1,6 +1,6 @@
-# Code de la justice pénale des mineurs minimal (V2.0 — 45 articles)
+# Code de la justice pénale des mineurs minimal (V2.1 — 45 articles)
 
-- **Remplace** : 471 articles (38,310 mots) → **45 articles (2,820 mots)** (`-90.45 %`).
+- **Remplace** : 471 articles (38,310 mots) → **45 articles (2,868 mots)** (`-90.45 %`).
 
 ## Livre I — Principes, responsabilité pénale & juridictions spécialisées
 
@@ -126,7 +126,7 @@ Toute condamnation pour trafic, violences urbaines ou dégradations s'accompagne
 ### Article 24 — Détention provisoire encadrée des mineurs
 *UE · Dir. (UE) 2016/800, art. 10 & 11*
 
-Conformément à la directive (UE) 2016/800, la privation de liberté provisoire d'un mineur est ordonnée par le juge des libertés et de la détention lorsque le contrôle judiciaire ou le placement en centre éducatif fermé est insuffisant ou a été violé, pour les crimes dès treize ans et pour les délits punis d'au moins trois ans d'emprisonnement dès seize ans. Elle ne peut excéder six mois en matière délictuelle et un an en matière criminelle, prolongeable une fois pour une même durée par décision motivée.
+Conformément à la directive (UE) 2016/800, la privation de liberté provisoire d'un mineur est ordonnée par le juge des libertés et de la détention lorsque le contrôle judiciaire ou le placement en centre éducatif fermé est insuffisant ou a été violé, pour les crimes dès treize ans et pour les délits punis d'au moins trois ans d'emprisonnement dès seize ans. Elle ne peut excéder six mois en matière délictuelle et un an en matière criminelle, prolongeable une fois pour une même durée par décision motivée. Elle s'exerce dans les conditions de dernier recours et de réexamen périodique, d'office ou à la demande du mineur ou de son avocat, prévues à l'article 14.
 
 ### Article 25 — Séparation stricte des mineurs et des adultes en détention
 *UE · Dir. (UE) 2016/800, art. 12*
@@ -146,7 +146,7 @@ Toute fugue, violence contre le personnel ou violation grave du règlement d'un 
 ### Article 28 — Mandat de dépôt pour les mineurs de seize ans révolus
 *Souverain · Mandat de dépôt effectif*
 
-Lorsque le tribunal pour enfants prononce une peine d'emprisonnement ferme d'au moins un an à l'encontre d'un mineur âgé de seize ans révolus, en état de récidive légale ou pour violences graves ou trafic de stupéfiants, il peut, par décision spécialement motivée au regard de la nécessité de l'incarcération, décerner mandat de dépôt à l'audience.
+Lorsque le tribunal pour enfants prononce une peine d'emprisonnement ferme d'au moins un an à l'encontre d'un mineur âgé de seize ans révolus, en état de récidive légale ou pour violences graves ou trafic de stupéfiants, il peut, par décision spécialement motivée au regard de la nécessité de l'incarcération, décerner mandat de dépôt à l'audience. En cas d'appel, la détention résultant du mandat de dépôt fait l'objet du réexamen périodique prévu aux articles 14 et 24.
 
 ### Article 29 — Responsabilité civile solidaire et recouvrement contre les parents
 *Souverain · Indemnisation effective des victimes*

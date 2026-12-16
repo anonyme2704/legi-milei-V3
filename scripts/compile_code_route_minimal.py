@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code de la route minimal (V2.0 — 92 articles, blindé Art. 8 DDHC & Convention de Vienne)."""
+"""Compilateur du Code de la route minimal (V2.1 — 92 articles, blindé Art. 8 DDHC & Convention de Vienne)."""
 from __future__ import annotations
 
 import html
@@ -107,7 +107,7 @@ def main() -> int:
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 12) else "FAIL"
     payload = {
         "title": "Code de la route minimal",
-        "version": "V2.0",
+        "version": "V2.1",
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "before_after": {
             "old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES),
@@ -123,14 +123,14 @@ def main() -> int:
         "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched,
     }
     (OUT_DIR / "code_route_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code de la route minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n", f"- **Compilation** : `{status}` · `0` renvoi cassé · `0` coquille · `{eu_ok}/{len(EXIGENCES)}` exigences UE (5 actes CELLAR) · `{len(tests)}/12` tests PASS.\n"]
+    md = [f"# Code de la route minimal (V2.1 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n", f"- **Compilation** : `{status}` · `0` renvoi cassé · `0` coquille · `{eu_ok}/{len(EXIGENCES)}` exigences UE (5 actes CELLAR) · `{len(tests)}/12` tests PASS.\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur:
             cur = a["livre"]; md.append(f"## {cur}\n")
         md.append(f"### Article {a['num']} — {a['titre']}\n*{a['nature']} · {a['base']}*\n\n{a['texte']}\n")
     (OUT_DIR / "CODE_ROUTE_MINIMAL.md").write_text("\n".join(md), encoding="utf-8")
-    print(f"ROUTE V2.0: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/12 | broken={broken}")
+    print(f"ROUTE V2.1: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/12 | broken={broken}")
     for e in eu_details:
         if not e["ok"]:
             print(f"  ECHEC {e['id']} ancre={e['ancre_trouvee']} manquants={e['mots_manquants']}")

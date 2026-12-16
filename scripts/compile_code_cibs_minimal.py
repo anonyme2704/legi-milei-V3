@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du CIBS minimal (V2.0 — 47 articles)."""
+"""Compilateur du CIBS minimal (V2.1 — 47 articles)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -36,7 +36,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
         if not cond: raise AssertionError(f"ECHEC [{name}] : {detail}")
         tests.append({"name": name, "passed": True, "detail": detail})
     check("Art.1 à 5: fin malus auto, fin taxes avion, fin ~50 petites taxes & budget général", "malus" in amap[2] and "billets d'avion" in amap[3] and "loi de finances" in amap[5], "Choc fiscal")
-    check("Art.12 & 13: Dir. 2020/262 accises & entrepositaire agréé EMCS 15j", "2020/262" in amap[12] and "EMCS" in amap[13], "Socle UE 2020/262")
+    check("Art.12 & 13: Dir. 2020/262 accises & entrepositaire agréé EMCS 60j", "2020/262" in amap[12] and "EMCS" in amap[13], "Socle UE 2020/262")
     check("Art.15 à 18: Dir. 2003/96 minima UE énergie, fin TICPE carbone & autoconsommation", "2003/96/CE" in amap[15] and "composante carbone" in amap[17] and "autoconsommée" in amap[18], "Socle UE Énergie")
     check("Art.22 & 26: achats particuliers UE & fin capsules CRD", "besoins propres" in amap[22] and "CRD" in amap[26], "Liberté & filière vin")
     check("Art.27 & 29: réduction 50 % petits brasseurs & exemption vapotage", "50 %" in amap[27] and "vapotage" in amap[29], "Proportionnalité")
@@ -67,9 +67,9 @@ def main() -> int:
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 6) else "FAIL"
-    payload = {"title": "Code des impositions sur les biens et services (CIBS) minimal", "version": "V2.0", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    payload = {"title": "Code des impositions sur les biens et services (CIBS) minimal", "version": "V2.1", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_cibs_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# CIBS minimal (V2.0 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# CIBS minimal (V2.1 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")

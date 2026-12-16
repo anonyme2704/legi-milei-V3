@@ -1,25 +1,25 @@
 {
   "title": "Code de procédure pénale minimal",
-  "version": "V3.2",
-  "generated_at": "2026-12-16 21:48",
+  "version": "V3.3",
+  "generated_at": "2026-12-16 22:08",
   "before_after": {
     "old_articles": 2033,
     "new_articles": 81,
     "articles_reduction_pct": 96.02,
     "old_words": 230893,
-    "new_words": 3742,
-    "words_reduction_pct": 98.38
+    "new_words": 4004,
+    "words_reduction_pct": 98.27
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 7,
+    "internal_edges": 10,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 6,
     "eu_requirements_total": 6,
     "eu_anchors_verified": 6,
     "eu_flexibilities_used": 10,
-    "executable_tests_passed": 8,
+    "executable_tests_passed": 9,
     "nature_breakdown": {
       "Constitution": 34,
       "Plancher UE": 7,
@@ -318,6 +318,11 @@
       "name": "Art.21 (V3.2): report initial avocat 12h confié au JLD indépendant sur circonstances impérieuses in concreto",
       "passed": true,
       "detail": "Dir. 2013/48/UE & CEDH Salduz"
+    },
+    {
+      "name": "Art.13, 40, 41, 65 & 78 (V3.3): suspension médicale art. 3 CEDH, avis tuteur/curateur DP, appel mesures sûreté irresponsable & créancier sur bien saisi",
+      "passed": true,
+      "detail": "Correctifs R4"
     }
   ],
   "articles": [
@@ -461,7 +466,7 @@
       "titre": "Saisie conservatoire immédiate des avoirs criminels (AGRASC)",
       "nature": "Ordre public minimal",
       "base": "Saisie dès l'enquête des véhicules, cash, biens immobiliers et crypto-actifs",
-      "texte": "Dès le stade de l'enquête, le procureur ou le JLD peut ordonner le gel et la saisie immédiate des comptes bancaires, crypto-actifs, véhicules de luxe et biens immobiliers susceptibles de confiscation.",
+      "texte": "Dès le stade de l'enquête, le procureur ou le JLD peut ordonner le gel et la saisie immédiate des comptes bancaires, crypto-actifs, véhicules de luxe et biens immobiliers susceptibles de confiscation. Tout créancier muni d'un titre exécutoire constatant une créance liquide et exigible peut solliciter du juge ayant ordonné la saisie pénale l'autorisation d'engager ou de reprendre une procédure civile d'exécution sur le bien saisi, sous réserve des droits des tiers de bonne foi et des victimes.",
       "titre_section": "Livre I — Principes directeurs, action publique et droits des victimes",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -766,7 +771,7 @@
       "titre": "Contrôle judiciaire strict et assignation électronique (ARSE)",
       "nature": "Constitution",
       "base": "Interdiction de paraître, pointage, cautionnement, bracelet électronique",
-      "texte": "Le juge peut astreindre tout mis en examen ou prévenu à un contrôle judiciaire strict ou à une assignation à résidence sous surveillance électronique ; toute violation peut entraîner, à l'issue d'un débat contradictoire devant le juge des libertés et de la détention, la révocation de la mesure et le placement en détention provisoire.",
+      "texte": "Le juge peut astreindre tout mis en examen ou prévenu à un contrôle judiciaire strict ou à une assignation à résidence sous surveillance électronique ; toute violation peut entraîner, à l'issue d'un débat contradictoire devant le juge des libertés et de la détention, la révocation de la mesure et le placement en détention provisoire. Les ordonnances du juge des libertés et de la détention prononçant, modifiant ou prolongeant une mesure de sûreté privative ou restrictive de liberté à l'égard d'une personne déclarée pénalement irresponsable sont susceptibles d'appel devant la chambre de l'instruction, qui statue dans le délai prévu à l'article 45.",
       "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -777,7 +782,7 @@
       "titre": "Détention provisoire ferme pour protéger l'ordre public et prévenir la récidive",
       "nature": "Constitution",
       "base": "Art. 66 Const. ; Ordonnée par le JLD pour crimes, violences graves, narcotrafic, risque de fuite ou réitération",
-      "texte": "Le juge des libertés et de la détention ordonne le placement en détention provisoire lorsqu'elle constitue l'unique moyen de prévenir le renouvellement de l'infraction, protéger les victimes ou témoins, empêcher la fuite ou mettre fin à un trouble exceptionnel à l'ordre public.",
+      "texte": "Le juge des libertés et de la détention ordonne le placement en détention provisoire lorsqu'elle constitue l'unique moyen de prévenir le renouvellement de l'infraction, protéger les victimes ou témoins, empêcher la fuite ou mettre fin à un trouble exceptionnel à l'ordre public. Lorsque la personne concernée fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est obligatoirement avisé de la date et de l'heure de tout débat contradictoire préalable au placement en détention provisoire ou à sa prolongation.",
       "titre_section": "Livre III — Instruction recentrée, détention provisoire et nullités",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1041,7 +1046,7 @@
       "titre": "Exécution immédiate des peines d'amende et confiscations",
       "nature": "Souplesse libérale",
       "base": "Prélèvement direct sur comptes bancaires et biens saisis",
-      "texte": "Les amendes pénales et dommages-intérêts dus aux victimes sont recouvrés immédiatement par prélèvement bancaire ou vente rapide des biens saisis.",
+      "texte": "Les amendes pénales et dommages-intérêts dus aux victimes sont recouvrés immédiatement par prélèvement bancaire ou vente rapide des biens saisis. La décision d'autorisation ou de refus rendue sur la demande d'un créancier muni d'un titre exécutoire prévue à l'article 13 est motivée et susceptible de recours devant la chambre de l'instruction ou la chambre des appels correctionnels dans un délai de dix jours.",
       "titre_section": "Livre IV — Jugement rapide, comparution immédiate et voies de recours",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1186,7 +1191,7 @@
       "titre": "Cohérence avec le Code pénal minimal, le Code pénitentiaire et le CJPM",
       "nature": "Constitution",
       "base": "Sécurité juridique",
-      "texte": "Les incriminations relèvent du Code pénal minimal, la détention du Code pénitentiaire minimal et les mineurs du CJPM minimal.",
+      "texte": "Les incriminations relèvent du Code pénal minimal, la détention du Code pénitentiaire minimal et les mineurs du CJPM minimal. Quelle que soit la nature de la peine ou la durée restant à subir, la juridiction de l'application des peines peut ordonner la suspension de peine pour raison médicale grave, après expertise médicale, lorsque le pronostic vital du condamné est engagé ou que son état de santé physique ou mentale est durablement incompatible avec le maintien en détention ; le juge vérifie en toute hypothèse que le maintien en détention ne constitue pas un traitement contraire à l'article 3 de la Convention européenne des droits de l'homme.",
       "titre_section": "Livre V — Débureaucratisation, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

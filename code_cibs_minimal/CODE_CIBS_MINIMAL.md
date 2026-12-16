@@ -1,6 +1,6 @@
-# CIBS minimal (V2.0 — 47 articles)
+# CIBS minimal (V2.1 — 47 articles)
 
-- **Remplace** : 1,500 articles (97,897 mots) → **47 articles (2,113 mots)** (`-96.87 %`).
+- **Remplace** : 1,500 articles (97,897 mots) → **47 articles (2,137 mots)** (`-96.87 %`).
 
 ## Livre I — Fin des petites taxes sectorielles et principes constitutionnels
 
@@ -69,7 +69,7 @@ Conformément à la directive (UE) 2020/262, la production, la détention, la ci
 ### Article 13 — Entrepôt fiscal simplifié et circulation informatisée (EMCS)
 *Plancher UE · Dir. (UE) 2020/262 art. 15 & 20 (Entrepositaire agréé & EMCS)*
 
-L'agrément d'entrepositaire agréé est délivré par décision expresse de l'administration dans un délai de quinze jours à compter du dépôt d'une demande complète par voie numérique. À défaut, le demandeur peut saisir le supérieur hiérarchique, qui statue sous huit jours. La circulation en suspension de droits et la circulation des produits mis à la consommation dans un autre État membre s'effectuent exclusivement par le système informatisé (EMCS) prévu par la directive (UE) 2020/262.
+L'agrément d'entrepositaire agréé est délivré par décision expresse de l'administration dans un délai maximal de soixante jours à compter du dépôt d'une demande complète par voie numérique, conformément à la directive (UE) 2020/262. À défaut, le demandeur peut saisir le supérieur hiérarchique, qui statue sous huit jours. La circulation en suspension de droits et la circulation des produits mis à la consommation dans un autre État membre s'effectuent exclusivement par le système informatisé (EMCS) prévu par la directive (UE) 2020/262.
 
 ### Article 14 — Exigibilité claire lors de la mise à la consommation
 *Plancher UE · Dir. 2020/262 art. 6*
@@ -238,7 +238,7 @@ Le présent code entre en vigueur au 1er janvier suivant sa promulgation.
 ### Article 46 — Dispositions transitoires
 *Constitution · Sécurité juridique ; Continuité tarifaire et transfert DGDDI vers DGFiP*
 
-I. Jusqu'au premier tableau tarifaire annexé à une loi de finances en application de l'article 15, les tarifs applicables sont les minima de l'Union en vigueur à la date d'entrée en vigueur du présent code. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.
+I. Jusqu'au premier tableau tarifaire annexé à une loi de finances en application de l'article 15, les tarifs applicables sont les minima de l'Union en vigueur au 1er janvier de l'année d'imposition ; toute modification de ces minima s'applique au 1er janvier suivant son entrée en vigueur, en cohérence avec l'article 15. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.
 
 ### Article 47 — Procédure, contrôle et sanctions
 *Constitution · Continuité procédurale LPF et code des douanes*
