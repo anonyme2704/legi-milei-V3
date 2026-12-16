@@ -1,0 +1,453 @@
+{
+  "slug": "code_assurances_minimal",
+  "title": "Code des assurances minimal (V2.0 — 52 articles)",
+  "cases_submitted": 60,
+  "cases_evaluated": 60,
+  "cost_usd": 0.00814,
+  "cache_hit_tokens": 32000,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 2,
+    "JUGEABLE": 42,
+    "HORS_CHAMP": 11,
+    "LACUNE_REELLE": 5
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_assur-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7",
+      "lacune": "Le code ne prévoit aucune procédure de référé ou d'indemnisation provisionnelle permettant à la victime d'obtenir une avance sur indemnité avant le règlement définitif du sinistre."
+    },
+    {
+      "id": "code_assur-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7",
+      "lacune": "Le code ne prévoit aucune action directe ni privilège du créancier gagiste sur l'indemnité d'assurance, alors que l'article 7 ne consacre que la subrogation de l'assureur."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_assur-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 21",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 5",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 13, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7",
+      "lacune": "Le code ne prévoit aucune procédure de référé ou d'indemnisation provisionnelle permettant à la victime d'obtenir une avance sur indemnité avant le règlement définitif du sinistre."
+    },
+    {
+      "id": "code_assur-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 5",
+      "lacune": "Le code ne règle pas la transmission du contrat d'assurance en cas de cession du bien ou du fonds de commerce assuré, ni les modalités de résiliation par l'acquéreur."
+    },
+    {
+      "id": "code_assur-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 6",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7",
+      "lacune": "Le code ne prévoit aucune action directe ni privilège du créancier gagiste sur l'indemnité d'assurance, alors que l'article 7 ne consacre que la subrogation de l'assureur."
+    },
+    {
+      "id": "code_assur-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 17",
+      "lacune": "Le code ne règle pas la valeur probante de l'attestation d'assurance ni la procédure accélérée de recouvrement de l'indemnité par la victime."
+    },
+    {
+      "id": "code_assur-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 17, 18",
+      "lacune": "Le code ne prévoit pas la procédure d'assignation en référé de l'assureur par la victime pour obtenir paiement provisionnel de l'indemnité."
+    },
+    {
+      "id": "code_assur-040",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 5",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 5",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 7",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 21",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 13",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "code_assur-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7",
+      "lacune": ""
+    }
+  ]
+}

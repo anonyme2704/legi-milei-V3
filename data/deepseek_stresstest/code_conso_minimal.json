@@ -1,0 +1,369 @@
+{
+  "slug": "code_conso_minimal",
+  "title": "Code de la consommation minimal (V2.0)",
+  "cases_submitted": 36,
+  "cases_evaluated": 36,
+  "cost_usd": 0.00704,
+  "cache_hit_tokens": 49536,
+  "status_counts": {
+    "HORS_CHAMP": 11,
+    "JUGEABLE": 4,
+    "CHOIX_POLITIQUE": 1,
+    "LACUNE_REELLE": 20
+  },
+  "critical_or_high_gaps_count": 14,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_conso-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 66, 68",
+      "lacune": "Le code ne prévoit pas la notification du droit de se taire à la personne faisant l'objet d'une procédure de sanction administrative, alors que l'article 66 confère des pouvoirs d'enquête et d'exécution sans garantie procédurale correspondante."
+    },
+    {
+      "id": "code_conso-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 68",
+      "lacune": "Le code ne règle pas le cumul des poursuites et sanctions pour prospection directe non sollicitée, laissant le juge sans règle de non bis in idem ou de proportionnalité."
+    },
+    {
+      "id": "code_conso-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne précise pas si le juge peut accorder un différé de paiement avec suppression des intérêts en dehors d'un plan conventionnel ou de recommandations, créant un vide procédural pour le surendettement."
+    },
+    {
+      "id": "code_conso-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code minimal ne prévoit aucun délai de forclusion biennal pour les crédits à la consommation ni ne précise si le juge doit le relever d'office, rendant le litige sur la forclusion sans base textuelle."
+    },
+    {
+      "id": "code_conso-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne régit pas les plans conventionnels de surendettement ni la priorité de règlement des créances de loyer par rapport aux créances fiscales, laissant le juge sans règle de répartition."
+    },
+    {
+      "id": "code_conso-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit pas la recevabilité d'une nouvelle demande de surendettement après un plan homologué ni les critères d'appréciation de la bonne foi du débiteur, privant le juge de base pour statuer."
+    },
+    {
+      "id": "code_conso-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne définit pas l'étendue des pouvoirs du juge saisi d'un recours contre une décision de recevabilité de la commission de surendettement, ni l'interdiction d'ordonner la vente du bien immobilier à ce stade."
+    },
+    {
+      "id": "code_conso-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne précise pas si la recevabilité d'une demande commune de surendettement de deux époux est subordonnée au maintien du mariage lors de l'examen de la commission."
+    },
+    {
+      "id": "code_conso-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne définit pas la notion de dettes non professionnelles ouvrant la procédure de surendettement ni n'interdit de distinguer selon que leur paiement sera reporté ou réaménagé."
+    },
+    {
+      "id": "code_conso-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne fixe pas les modalités d'appréciation de la bonne foi du débiteur ni la date à laquelle le juge doit se placer pour l'examiner, laissant le litige sans règle."
+    },
+    {
+      "id": "code_conso-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code minimal ne prévoit pas le point de départ du délai biennal de forclusion en matière de crédit renouvelable, notamment en cas de dépassement du plafond autorisé avant résiliation."
+    },
+    {
+      "id": "code_conso-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code ne fixe aucun délai de forclusion pour l'action en paiement du crédit à la consommation ni ne règle le point de départ du délai en cas de simple autorisation de découvert, alors que l'article 76, §2, ne prévoit que la déchéance du droit aux intérêts."
+    },
+    {
+      "id": "code_conso-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne confère pas au juge de l'exécution le pouvoir de suspendre un avis à tiers détenteur délivré avant la demande de surendettement, ni ne règle la compétence et les effets de cette suspension."
+    },
+    {
+      "id": "code_conso-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe pas les pouvoirs du juge saisi d'une contestation des mesures recommandées par la commission de surendettement, notamment l'interdiction de contrôler d'office la condition de bonne foi ou d'impossibilité manifeste en l'absence de contestation."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_conso-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 68",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-005",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 11, 68, 69",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 66, 68",
+      "lacune": "Le code ne prévoit pas la notification du droit de se taire à la personne faisant l'objet d'une procédure de sanction administrative, alors que l'article 66 confère des pouvoirs d'enquête et d'exécution sans garantie procédurale correspondante."
+    },
+    {
+      "id": "code_conso-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 68",
+      "lacune": "Le code ne règle pas le cumul des poursuites et sanctions pour prospection directe non sollicitée, laissant le juge sans règle de non bis in idem ou de proportionnalité."
+    },
+    {
+      "id": "code_conso-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 76",
+      "lacune": "L'article 76, 2°, ne précise pas si la déchéance du droit aux intérêts s'étend aux intérêts légaux ou seulement conventionnels, ni si elle s'applique à l'ensemble du solde débiteur ou seulement à la période postérieure au manquement."
+    },
+    {
+      "id": "code_conso-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code ne fixe pas le point de départ du délai de forclusion pour le crédit renouvelable, laissant le juge sans règle pour déterminer si le délai court dès la première échéance impayée ou à la clôture du compte."
+    },
+    {
+      "id": "code_conso-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne précise pas si le juge peut accorder un différé de paiement avec suppression des intérêts en dehors d'un plan conventionnel ou de recommandations, créant un vide procédural pour le surendettement."
+    },
+    {
+      "id": "code_conso-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "Le code ne définit pas les dettes alimentaires exclues du rétablissement personnel, laissant incertain le traitement des dettes envers les maisons de retraite."
+    },
+    {
+      "id": "code_conso-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "Le code ne précise pas la qualification des dettes courantes envers un établissement d'hébergement, ni leur exclusion éventuelle du rétablissement personnel."
+    },
+    {
+      "id": "code_conso-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code minimal ne prévoit aucun délai de forclusion biennal pour les crédits à la consommation ni ne précise si le juge doit le relever d'office, rendant le litige sur la forclusion sans base textuelle."
+    },
+    {
+      "id": "code_conso-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne régit pas les plans conventionnels de surendettement ni la priorité de règlement des créances de loyer par rapport aux créances fiscales, laissant le juge sans règle de répartition."
+    },
+    {
+      "id": "code_conso-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 75",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 75",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit pas la recevabilité d'une nouvelle demande de surendettement après un plan homologué ni les critères d'appréciation de la bonne foi du débiteur, privant le juge de base pour statuer."
+    },
+    {
+      "id": "code_conso-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne définit pas l'étendue des pouvoirs du juge saisi d'un recours contre une décision de recevabilité de la commission de surendettement, ni l'interdiction d'ordonner la vente du bien immobilier à ce stade."
+    },
+    {
+      "id": "code_conso-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne précise pas si la recevabilité d'une demande commune de surendettement de deux époux est subordonnée au maintien du mariage lors de l'examen de la commission."
+    },
+    {
+      "id": "code_conso-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne définit pas la notion de dettes non professionnelles ouvrant la procédure de surendettement ni n'interdit de distinguer selon que leur paiement sera reporté ou réaménagé."
+    },
+    {
+      "id": "code_conso-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne fixe pas les modalités d'appréciation de la bonne foi du débiteur ni la date à laquelle le juge doit se placer pour l'examiner, laissant le litige sans règle."
+    },
+    {
+      "id": "code_conso-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code minimal ne prévoit pas le point de départ du délai biennal de forclusion en matière de crédit renouvelable, notamment en cas de dépassement du plafond autorisé avant résiliation."
+    },
+    {
+      "id": "code_conso-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code ne fixe aucun délai de forclusion pour l'action en paiement du crédit à la consommation ni ne règle le point de départ du délai en cas de simple autorisation de découvert, alors que l'article 76, §2, ne prévoit que la déchéance du droit aux intérêts."
+    },
+    {
+      "id": "code_conso-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne confère pas au juge de l'exécution le pouvoir de suspendre un avis à tiers détenteur délivré avant la demande de surendettement, ni ne règle la compétence et les effets de cette suspension."
+    },
+    {
+      "id": "code_conso-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_conso-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne précise pas si la bonne foi s'apprécie au regard de la seule demande en cours ou de l'ensemble du comportement du débiteur, ni les conséquences d'une omission de déclaration dans une précédente demande."
+    },
+    {
+      "id": "code_conso-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe pas les pouvoirs du juge saisi d'une contestation des mesures recommandées par la commission de surendettement, notamment l'interdiction de contrôler d'office la condition de bonne foi ou d'impossibilité manifeste en l'absence de contestation."
+    },
+    {
+      "id": "code_conso-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne règle pas la recevabilité du pourvoi immédiat contre une décision du juge de l'exécution qui, statuant sur contestation des mesures recommandées, rouvre les débats sur le montant d'une créance."
+    }
+  ]
+}

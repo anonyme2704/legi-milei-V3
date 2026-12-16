@@ -1,0 +1,957 @@
+{
+  "slug": "code_civil_minimal",
+  "title": "Code civil minimal",
+  "cases_submitted": 120,
+  "cases_evaluated": 120,
+  "cost_usd": 0.01438,
+  "cache_hit_tokens": 91520,
+  "status_counts": {
+    "HORS_CHAMP": 74,
+    "CHOIX_POLITIQUE": 8,
+    "JUGEABLE": 13,
+    "LACUNE_REELLE": 25
+  },
+  "critical_or_high_gaps_count": 14,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_civil-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 15",
+      "lacune": "Le code ne régit pas l'accès des personnes nées d'une AMP avec tiers donneur aux données non identifiantes et à l'identité du donneur, ni les conditions de levée de l'anonymat."
+    },
+    {
+      "id": "code_civil-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 15",
+      "lacune": "Le code ne prévoit pas l'interdiction ou l'encadrement de l'établissement d'un lien de filiation entre l'enfant issu d'une AMP et le tiers donneur."
+    },
+    {
+      "id": "code_civil-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 74",
+      "lacune": "L'article 74 laisse les statuts fixer librement la valeur des droits sociaux sans prévoir de procédure d'expertise judiciaire en cas de désaccord sur l'évaluation."
+    },
+    {
+      "id": "code_civil-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 23",
+      "lacune": "Le code ne règle pas la qualité pour agir en nullité d'un acte pour insanité d'esprit du vivant de l'intéressé ni après son décès."
+    },
+    {
+      "id": "code_civil-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 75",
+      "lacune": "Absence de délai de prescription pour l'action en négation de la nationalité française, créant une insécurité juridique permanente."
+    },
+    {
+      "id": "code_civil-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 15",
+      "lacune": "Le code ne prévoit aucune procédure ni conditions d'autorisation judiciaire pour les expertises génétiques sur personne décédée en matière de filiation."
+    },
+    {
+      "id": "code_civil-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne fixe aucun délai ni procédure de contestation par le procureur de l'acquisition de la nationalité par mariage, ni les garanties de publicité/notification permettant un recours effectif."
+    },
+    {
+      "id": "code_civil-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne prévoit aucun délai, motif ni procédure de contestation par le procureur de l'acquisition de la nationalité par mariage, ni les conditions de communauté de vie et de connaissance de la langue."
+    },
+    {
+      "id": "code_civil-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 16",
+      "lacune": "Le code ne fixe ni délai de recours, ni point de départ, ni notification de l'arrêté d'admission en qualité de pupille de l'État, privant les personnes ayant qualité pour agir d'un recours effectif."
+    },
+    {
+      "id": "code_civil-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 4",
+      "lacune": "Le code ne régit ni les examens radiologiques osseux de détermination de l'âge ni les garanties entourant une atteinte à l'intégrité corporelle d'un mineur non consentant, en contradiction avec l'article 4."
+    },
+    {
+      "id": "code_civil-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne règle pas le sort de l'enfant né sous le secret (accouchement anonyme) ni le placement en vue de l'adoption avant l'établissement de la filiation, laissant le juge sans délai ni procédure."
+    },
+    {
+      "id": "code_civil-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 72",
+      "lacune": "Le code ne définit pas le préjudice écologique réparable ni ses modalités de réparation, l'article 69 exigeant une faute prouvée et l'article 72 ne visant que le préjudice matériel et moral."
+    },
+    {
+      "id": "code_civil-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 15",
+      "lacune": "Le code interdit toute convention de procréation pour autrui (art. 4) sans organiser l'accès aux données non identifiantes et à l'identité du tiers donneur ni la commission compétente, contrairement à la loi bioéthique."
+    },
+    {
+      "id": "code_civil-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne régit que l'acquisition de la nationalité et ne prévoit aucune règle sur la perte de la nationalité française par désuétude ni sur la charge de la preuve, de sorte que le juge ne peut trancher le litige."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_civil-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-023",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 71, 91",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 15",
+      "lacune": "Le code ne régit pas l'accès des personnes nées d'une AMP avec tiers donneur aux données non identifiantes et à l'identité du donneur, ni les conditions de levée de l'anonymat."
+    },
+    {
+      "id": "code_civil-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 15",
+      "lacune": "Le code ne prévoit pas l'interdiction ou l'encadrement de l'établissement d'un lien de filiation entre l'enfant issu d'une AMP et le tiers donneur."
+    },
+    {
+      "id": "code_civil-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 89",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-034",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-036",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-037",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-039",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 87",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-043",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-045",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 87",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-046",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 87",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 74",
+      "lacune": "L'article 74 laisse les statuts fixer librement la valeur des droits sociaux sans prévoir de procédure d'expertise judiciaire en cas de désaccord sur l'évaluation."
+    },
+    {
+      "id": "code_civil-048",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 87",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 23",
+      "lacune": "Le code ne règle pas la qualité pour agir en nullité d'un acte pour insanité d'esprit du vivant de l'intéressé ni après son décès."
+    },
+    {
+      "id": "code_civil-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-056",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 75",
+      "lacune": "Absence de délai de prescription pour l'action en négation de la nationalité française, créant une insécurité juridique permanente."
+    },
+    {
+      "id": "code_civil-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 5",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "Absence de distances légales pour les plantations en limite de propriété, obligeant le juge à statuer sans règle claire."
+    },
+    {
+      "id": "code_civil-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-065",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 30",
+      "lacune": "Le code ne prévoit aucune procédure ni faculté de rendre un mur mitoyen par remboursement de la moitié de la dépense, l'article 28 ne visant que le bornage et l'article 30 les servitudes."
+    },
+    {
+      "id": "code_civil-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 23",
+      "lacune": "Le code ne fixe ni les modalités de financement des mesures de protection des majeurs ni la répartition de leur coût entre la personne protégée et l'État."
+    },
+    {
+      "id": "code_civil-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 25",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 15",
+      "lacune": "Le code ne prévoit aucune procédure ni conditions d'autorisation judiciaire pour les expertises génétiques sur personne décédée en matière de filiation."
+    },
+    {
+      "id": "code_civil-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 82",
+      "lacune": "Le code ne fixe aucune procédure de saisie immobilière ni de contrôle judiciaire du montant de la mise à prix."
+    },
+    {
+      "id": "code_civil-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne fixe aucun délai ni procédure de contestation par le procureur de l'acquisition de la nationalité par mariage, ni les garanties de publicité/notification permettant un recours effectif."
+    },
+    {
+      "id": "code_civil-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 23",
+      "lacune": "Le code ne règle pas l'autorisation du curateur ou du juge requise pour le mariage d'une personne majeure protégée, alors que l'article 9 exige un consentement libre et personnel sans organiser cette protection."
+    },
+    {
+      "id": "code_civil-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9",
+      "lacune": "L'article 9 prohibe le mariage forcé et le frappe de nullité absolue mais ne prévoit ni l'opposition du ministère public ni les modalités de contestation du consentement, laissant le juge sans procédure."
+    },
+    {
+      "id": "code_civil-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne prévoit aucun délai, motif ni procédure de contestation par le procureur de l'acquisition de la nationalité par mariage, ni les conditions de communauté de vie et de connaissance de la langue."
+    },
+    {
+      "id": "code_civil-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 16",
+      "lacune": "Le code ne fixe ni délai de recours, ni point de départ, ni notification de l'arrêté d'admission en qualité de pupille de l'État, privant les personnes ayant qualité pour agir d'un recours effectif."
+    },
+    {
+      "id": "code_civil-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 77, 78",
+      "lacune": "Le code ne fixe aucun délai de restitution du dépôt de garantie ni majoration en cas de retard, laissant le locataire sans sanction opérationnelle."
+    },
+    {
+      "id": "code_civil-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 4",
+      "lacune": "Le code ne régit ni les examens radiologiques osseux de détermination de l'âge ni les garanties entourant une atteinte à l'intégrité corporelle d'un mineur non consentant, en contradiction avec l'article 4."
+    },
+    {
+      "id": "code_civil-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne règle pas le sort de l'enfant né sous le secret (accouchement anonyme) ni le placement en vue de l'adoption avant l'établissement de la filiation, laissant le juge sans délai ni procédure."
+    },
+    {
+      "id": "code_civil-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14",
+      "lacune": "L'article 14 ne prévoit ni les conditions ni la procédure de révision de la prestation compensatoire fixée sous forme de rente, alors que le litige porte précisément sur ces conditions."
+    },
+    {
+      "id": "code_civil-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 13",
+      "lacune": "Le code ne règle pas la révocation des avantages matrimoniaux en cas de divorce, l'article 11 laissant les conventions matrimoniales libres sans régime de révocation."
+    },
+    {
+      "id": "code_civil-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 72",
+      "lacune": "Le code ne définit pas le préjudice écologique réparable ni ses modalités de réparation, l'article 69 exigeant une faute prouvée et l'article 72 ne visant que le préjudice matériel et moral."
+    },
+    {
+      "id": "code_civil-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 15",
+      "lacune": "Le code interdit toute convention de procréation pour autrui (art. 4) sans organiser l'accès aux données non identifiantes et à l'identité du tiers donneur ni la commission compétente, contrairement à la loi bioéthique."
+    },
+    {
+      "id": "code_civil-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 38",
+      "lacune": "Le code ne règle pas le sort des métaux issus de la crémation, l'article 4 interdisant la patrimonialité du corps et l'article 38 soumettant les animaux au régime des biens sans traiter les restes humains."
+    },
+    {
+      "id": "code_civil-101",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-102",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne régit que l'acquisition de la nationalité et ne prévoit aucune règle sur la perte de la nationalité française par désuétude ni sur la charge de la preuve, de sorte que le juge ne peut trancher le litige."
+    },
+    {
+      "id": "code_civil-104",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 autorise l'adoption plénière ou simple sans fixer de règle sur le nombre d'adoptants successifs ni sur l'interdiction d'adoptions successives par deux beaux-parents d'un même enfant."
+    },
+    {
+      "id": "code_civil-106",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-107",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-108",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-109",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-111",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-112",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-113",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-114",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-117",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-118",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-119",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_civil-120",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

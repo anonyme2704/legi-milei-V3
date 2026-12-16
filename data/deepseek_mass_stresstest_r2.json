@@ -1,0 +1,1901 @@
+{
+  "generated_at": "2026-12-16 21:24",
+  "model": "deepseek-flash",
+  "codes_tested": 46,
+  "total_decisions_evaluated": 4124,
+  "total_cost_usd": 0.4901,
+  "verdict_distribution": {
+    "HORS_CHAMP": 1016,
+    "CHOIX_POLITIQUE": 1242,
+    "LACUNE_REELLE": 475,
+    "JUGEABLE": 1391
+  },
+  "critical_or_high_gaps_total": 171,
+  "per_code": [
+    {
+      "slug": "code_secu_minimal",
+      "title": "Code de la sécurité sociale minimal (V2.0 — 60 articles)",
+      "cases_submitted": 260,
+      "cases_evaluated": 260,
+      "cost_usd": 0.02927,
+      "cache_hit_tokens": 196352,
+      "status_counts": {
+        "HORS_CHAMP": 36,
+        "CHOIX_POLITIQUE": 193,
+        "LACUNE_REELLE": 31
+      },
+      "critical_or_high_gaps_count": 25,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_sec-045",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 59, 62",
+          "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+        },
+        {
+          "id": "R2-code_sec-046",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 59, 62",
+          "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+        },
+        {
+          "id": "R2-code_sec-048",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 59, 62",
+          "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+        },
+        {
+          "id": "R2-code_sec-049",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 59, 62",
+          "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+        },
+        {
+          "id": "R2-code_sec-050",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 59, 62",
+          "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+        },
+        {
+          "id": "R2-code_sec-062",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 46, 59, 62",
+          "lacune": "Le code abroge les caisses et juridictions sociales sans fixer la répartition des compétences entre juge judiciaire et juge administratif pour les litiges de responsabilité des collectivités et organismes sociaux."
+        },
+        {
+          "id": "R2-code_sec-063",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 59, 61, 62",
+          "lacune": "Le code ne détermine pas la juridiction compétente pour connaître de l'action en responsabilité dirigée contre un organisme de sécurité sociale à raison des agissements de son médecin conseil."
+        },
+        {
+          "id": "R2-code_sec-065",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 59, 62",
+          "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges d'incapacité et de tarification AT-MP après suppression des tribunaux du contentieux de l'incapacité."
+        },
+        {
+          "id": "R2-code_sec-066",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 59, 62",
+          "lacune": "Le code ne fixe pas la juridiction compétente pour connaître des litiges relatifs aux conventions d'aide financière conclues entre caisses régionales et établissements."
+        },
+        {
+          "id": "R2-code_sec-068",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 48, 51, 59, 62",
+          "lacune": "Le code unifie le recouvrement à la DGFiP sans déterminer la juridiction compétente pour l'opposition à poursuites contre un commandement de payer de cotisations sociales."
+        },
+        {
+          "id": "R2-code_sec-069",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 48, 51, 59, 62",
+          "lacune": "Le code ne désigne pas la juridiction compétente pour connaître de la légalité en la forme des actes de mise en recouvrement émis par l'ACOSS."
+        },
+        {
+          "id": "R2-code_sec-070",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 51, 59, 62",
+          "lacune": "Le code supprime les commissions de recours amiable et les TASS sans instituer de juridiction ni de procédure de recours contre les décisions de sanction ou de refus des organismes sociaux."
+        },
+        {
+          "id": "R2-code_sec-087",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 45, 51",
+          "lacune": "L'article 45 fixe une pénalité de 50 % sans plafond ni proportionnalité et sans prévoir le contrôle juridictionnel de son montant, en contradiction avec l'exigence de proportionnalité des sanctions."
+        },
+        {
+          "id": "R2-code_sec-090",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 37",
+          "lacune": "L'article 37 ouvre l'assurance AT-MP à la concurrence sans prévoir de recours subrogatoire de l'assureur contre le tiers responsable, laissant sans base légale l'action récursoire de l'organisme assureur."
+        },
+        {
+          "id": "R2-code_sec-105",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 51, 59",
+          "lacune": "Le code supprime les commissions de recours amiable (art. 51) et abroge le contentieux de la sécurité sociale (art. 59) sans instituer de juridiction compétente pour connaître des litiges de sécurité sociale."
+        },
+        {
+          "id": "R2-code_sec-116",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 37",
+          "lacune": "L'article 37 renvoie à la loi pour la faute inexcusable sans préciser les règles de non-rétroactivité applicables aux expositions antérieures, laissant le juge sans norme de référence."
+        },
+        {
+          "id": "R2-code_sec-117",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 37",
+          "lacune": "L'article 37 ne fixe pas les règles de cumul des taux d'incapacité en cas d'accidents du travail successifs pour l'attribution d'une rente, créant un vide juridique."
+        },
+        {
+          "id": "R2-code_sec-120",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 37",
+          "lacune": "L'article 37 ne prévoit pas de procédure contradictoire de communication du dossier à l'employeur avant la décision de prise en charge d'une maladie professionnelle, permettant à la victime d'obtenir l'inopposabilité."
+        },
+        {
+          "id": "R2-code_sec-182",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 42, 58, 59",
+          "lacune": "Le code ne règle pas la répartition des compétences juridictionnelles entre l'ordre judiciaire et l'ordre administratif pour les litiges relatifs aux organismes de protection sociale, ni le sort des instances pendantes devant les juridictions administratives."
+        },
+        {
+          "id": "R2-code_sec-184",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 37, 58, 59",
+          "lacune": "Le code ne prévoit ni le délai de contestation par l'assureur AT-MP du caractère professionnel d'un accident, ni la sanction de l'absence de contestation dans ce délai, ni le régime transitoire des déclarations antérieures."
+        },
+        {
+          "id": "R2-code_sec-188",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 37, 58, 59",
+          "lacune": "Le code ne définit pas la présomption d'imputabilité au travail des accidents survenus pendant une mission, ni les conditions de renversement de cette présomption par l'assureur ou l'employeur."
+        },
+        {
+          "id": "R2-code_sec-189",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 51, 58, 59",
+          "lacune": "Le code supprime les commissions de recours amiable sans fixer le point de départ du délai de recours contentieux ni les modalités de notification des décisions des organismes, laissant le justiciable sans voie de recours organisée."
+        },
+        {
+          "id": "R2-code_sec-196",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 37, 51, 59",
+          "lacune": "Le code ne fixe aucun délai de recours ni de forclusion contre les décisions de refus de prise en charge d'accident du travail ou de rechute, laissant le juge sans règle de recevabilité."
+        },
+        {
+          "id": "R2-code_sec-219",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 5, 26",
+          "lacune": "Le code ne prévoit aucune procédure d'expertise médicale technique pour établir le taux d'incapacité permanente ouvrant droit à majoration de durée d'assurance ou à liquidation anticipée (art. 34), ni ne renvoie à l'article L. 141-1 abrogé."
+        },
+        {
+          "id": "R2-code_sec-220",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 5, 26",
+          "lacune": "Le code ne prévoit aucune procédure d'expertise médicale technique pour établir le taux d'incapacité permanente ouvrant droit à majoration de durée d'assurance ou à liquidation anticipée (art. 34), ni ne renvoie à l'article L. 141-1 abrogé."
+        }
+      ]
+    },
+    {
+      "slug": "code_electoral_minimal",
+      "title": "Code électoral minimal",
+      "cases_submitted": 120,
+      "cases_evaluated": 120,
+      "cost_usd": 0.01659,
+      "cache_hit_tokens": 53504,
+      "status_counts": {
+        "LACUNE_REELLE": 51,
+        "CHOIX_POLITIQUE": 38,
+        "HORS_CHAMP": 2,
+        "JUGEABLE": 29
+      },
+      "critical_or_high_gaps_count": 18,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_ele-001",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 7",
+          "lacune": "Le code minimal ne fixe plus la liste des condamnations entraînant l'incapacité électorale, renvoyant seulement aux articles 131-26 et 131-26-2 du code pénal, sans préciser les condamnations fiscales ou les modalités de radiation, ce qui prive le juge de base légale pour contrôler une radiation."
+        },
+        {
+          "id": "R2-code_ele-022",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6",
+          "lacune": "L'article 6 fixe le délai de pourvoi en cassation à dix jours de la notification, mais ne prévoit pas de point de départ du délai lorsque la décision n'est pas susceptible de notification (absence de contradictoire), créant un vide procédural bloquant le justiciable."
+        },
+        {
+          "id": "R2-code_ele-023",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6",
+          "lacune": "L'article 6 ne prévoit ni la dénonciation du pourvoi aux défendeurs ni les modalités de cette dénonciation, alors que la recevabilité du pourvoi en dépend, privant le juge de base légale pour statuer."
+        },
+        {
+          "id": "R2-code_ele-024",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6",
+          "lacune": "L'article 6 omet de régir la dénonciation du pourvoi aux défendeurs et le délai dans lequel elle doit intervenir, laissant sans fondement la sanction d'irrecevabilité prononcée par le juge."
+        },
+        {
+          "id": "R2-code_ele-028",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6",
+          "lacune": "L'article 6 ne précise pas si le tiers électeur qui n'a pas présenté de demande d'inscription dans le délai réglementaire conserve qualité pour saisir le tribunal, ni ne règle la recevabilité de son recours, créant un vide contentieux."
+        },
+        {
+          "id": "R2-code_ele-029",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6",
+          "lacune": "L'article 6 ne détermine pas les personnes ayant qualité pour former un recours en matière d'inscription ou de radiation, ni celles admises à se pourvoir en cassation, laissant le juge sans base légale pour apprécier la recevabilité."
+        },
+        {
+          "id": "R2-code_ele-031",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 4, 6",
+          "lacune": "Le code ne fixe aucune règle de détermination du domicile réel ou de la résidence de six mois pour l'inscription sur la liste électorale, ni ne précise la compétence du tribunal judiciaire pour trancher ces contestations d'inscription."
+        },
+        {
+          "id": "R2-code_ele-032",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 4, 6",
+          "lacune": "Le code ne prévoit aucune condition d'inscription spécifique pour les militaires ou élèves officiers liés par contrat, ni la procédure applicable à leur demande d'inscription."
+        },
+        {
+          "id": "R2-code_ele-033",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 4, 6",
+          "lacune": "Le code ne définit pas les conditions de domicile ou de résidence de six mois exigées pour l'inscription sur la liste électorale, ni les modalités d'appréciation souveraine par le juge."
+        },
+        {
+          "id": "R2-code_ele-061",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6, 34",
+          "lacune": "Le code minimal ne fixe ni le délai ni les formes du pourvoi en cassation contre les décisions du tribunal judiciaire en matière de listes électorales, l'article 6 ne prévoyant qu'un pourvoi dans les dix jours sans préciser les modalités de forme (requête, mandataire, dénonciation)."
+        },
+        {
+          "id": "R2-code_ele-062",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6, 34",
+          "lacune": "Le code minimal ne précise pas les conditions de forme et de recevabilité du pourvoi en cassation (pouvoir spécial, signature du demandeur, dénonciation), l'article 6 se bornant à ouvrir un pourvoi dans les dix jours sans en régler la procédure."
+        },
+        {
+          "id": "R2-code_ele-064",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6, 34",
+          "lacune": "Le code minimal ne règle pas le point de départ du délai de pourvoi en cassation lorsque le jugement n'a pas été notifié faute de contradicteur, l'article 6 ne prévoyant qu'un délai de dix jours à compter de la notification sans hypothèse de décision non contradictoire."
+        },
+        {
+          "id": "R2-code_ele-067",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6, 34",
+          "lacune": "Le code minimal ne prévoit pas l'obligation de joindre à la requête en cassation une copie signifiée ou une expédition en forme de la décision attaquée, ni les conséquences de son absence, l'article 6 ne régissant pas les pièces du pourvoi."
+        },
+        {
+          "id": "R2-code_ele-068",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6, 34",
+          "lacune": "Le code minimal ne fixe pas la date légale du dépôt de la requête en cassation au greffe du tribunal judiciaire ni l'ordre des formalités (dépôt puis dénonciation), l'article 6 ne réglant pas la procédure de pourvoi."
+        },
+        {
+          "id": "R2-code_ele-069",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6, 34",
+          "lacune": "Le code minimal n'impose pas au demandeur au pourvoi en cassation de dénoncer sa requête aux défendeurs par lettre recommandée dans les dix jours ni de rapporter la preuve de cette dénonciation, l'article 6 ne prévoyant aucune formalité de dénonciation."
+        },
+        {
+          "id": "R2-code_ele-070",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6, 34",
+          "lacune": "Le code minimal ne règle pas les modalités de forme et de recevabilité du pourvoi en cassation contre les jugements du tribunal judiciaire en matière de listes électorales, l'article 6 se limitant à ouvrir un pourvoi dans les dix jours sans en organiser la procédure."
+        },
+        {
+          "id": "R2-code_ele-111",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6, 34",
+          "lacune": "L'article 6 fixe un pourvoi en cassation dans les dix jours de la notification, mais ne prévoit pas de point de départ du délai lorsque le jugement n'est pas susceptible de notification (absence de contradicteur), ni la date de dépôt au greffe comme seule date certaine du pourvoi."
+        },
+        {
+          "id": "R2-code_ele-112",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6",
+          "lacune": "L'article 6 ne prévoit ni la dénonciation du pourvoi aux défendeurs par lettre recommandée dans les dix jours, ni la charge de la preuve de cette dénonciation pesant sur le demandeur."
+        }
+      ]
+    },
+    {
+      "slug": "code_cgct_minimal",
+      "title": "Code général des collectivités territoriales minimal (V3.0 — 57 articles)",
+      "cases_submitted": 51,
+      "cases_evaluated": 51,
+      "cost_usd": 0.00697,
+      "cache_hit_tokens": 34560,
+      "status_counts": {
+        "JUGEABLE": 10,
+        "HORS_CHAMP": 11,
+        "LACUNE_REELLE": 24,
+        "CHOIX_POLITIQUE": 6
+      },
+      "critical_or_high_gaps_count": 17,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_cgc-021",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 25, 57",
+          "lacune": "Le code ne fixe pas la répartition de compétence juridictionnelle (juge judiciaire/juge administratif) pour les litiges individuels nés des rapports entre un service public industriel et commercial et ses usagers, renvoyant au code antérieur sans trancher la question de compétence."
+        },
+        {
+          "id": "R2-code_cgc-022",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 30, 57",
+          "lacune": "Le code ne règle pas la compétence juridictionnelle en cas de conflit négatif entre ordres de juridiction pour la rupture d'une convention d'occupation du domaine public, ni la répartition entre juge administratif et judiciaire."
+        },
+        {
+          "id": "R2-code_cgc-024",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 27, 57",
+          "lacune": "Le code ne fixe pas la nature juridique (redevance de droit privé ou taxe) de la redevance d'enlèvement des ordures ménagères ni la compétence juridictionnelle correspondante, renvoyant aux articles L. 2333-76 et L. 2333-79 abrogés."
+        },
+        {
+          "id": "R2-code_cgc-025",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 27, 57",
+          "lacune": "Le code ne tranche pas la compétence juridictionnelle pour la contestation de la qualité d'usager d'un service public industriel et commercial de collecte des ordures, ni la double perception de redevance."
+        },
+        {
+          "id": "R2-code_cgc-027",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 27, 57",
+          "lacune": "Le code ne précise pas la nature juridique de la redevance d'enlèvement des ordures ménagères substituée à la taxe, ni la compétence juridictionnelle pour les litiges correspondants."
+        },
+        {
+          "id": "R2-code_cgc-029",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 27, 57",
+          "lacune": "Le code ne tranche pas la compétence juridictionnelle pour les litiges nés de la redevance d'enlèvement des ordures ménagères perçue par un SMIRTOM, renvoyant aux articles abrogés L. 2333-76 et L. 2333-79."
+        },
+        {
+          "id": "R2-code_cgc-030",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 27, 57",
+          "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges relatifs à la redevance d'assainissement perçue par un syndicat mixte, ni la nature juridique de cette redevance."
+        },
+        {
+          "id": "R2-code_cgc-031",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 5, 57",
+          "lacune": "Le code ne règle pas la répartition des compétences juridictionnelles pour les litiges individuels nés des rapports entre un service public industriel et commercial et ses usagers, ni le sort des conflits négatifs entre ordres de juridiction."
+        },
+        {
+          "id": "R2-code_cgc-032",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 30, 57",
+          "lacune": "Le code ne détermine pas la juridiction compétente pour connaître des actes de gestion du domaine privé communal, notamment le refus de renouvellement d'un titre d'occupation."
+        },
+        {
+          "id": "R2-code_cgc-033",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 5, 57",
+          "lacune": "Le code ne fixe pas la répartition des compétences entre juge judiciaire et juge administratif pour les litiges opposant un usager à une communauté de communes relatifs à un service public industriel et commercial."
+        },
+        {
+          "id": "R2-code_cgc-034",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 27, 57",
+          "lacune": "Le code ne précise pas la juridiction compétente pour connaître des contestations relatives aux redevances d'enlèvement des ordures ménagères instituées par les collectivités."
+        },
+        {
+          "id": "R2-code_cgc-035",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 57",
+          "lacune": "Le code ne détermine pas la juridiction compétente pour connaître de la responsabilité d'une commune à raison de travaux d'assainissement non collectif réalisés dans le cadre d'un marché public."
+        },
+        {
+          "id": "R2-code_cgc-036",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 57",
+          "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges relatifs aux dommages subis par un usager d'un service public industriel et commercial de distribution d'eau."
+        },
+        {
+          "id": "R2-code_cgc-037",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 27, 57",
+          "lacune": "Le code ne précise pas la juridiction compétente pour apprécier la légalité d'une clause contractuelle d'indexation des tarifs des droits de place."
+        },
+        {
+          "id": "R2-code_cgc-038",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 24, 57",
+          "lacune": "Le code ne détermine pas la juridiction compétente pour connaître de l'homologation d'une transaction relative à l'indemnisation d'un usager d'un service public industriel et commercial."
+        },
+        {
+          "id": "R2-code_cgc-039",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 27, 57",
+          "lacune": "Le code ne fixe pas la juridiction compétente pour connaître des contestations relatives à la redevance d'enlèvement des ordures ménagères substituée à la taxe."
+        },
+        {
+          "id": "R2-code_cgc-040",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 27, 57",
+          "lacune": "Le code ne précise pas la compétence du juge de l'exécution pour connaître de l'opposition à exécution d'un titre de perception de la redevance d'enlèvement des ordures ménagères."
+        }
+      ]
+    },
+    {
+      "slug": "code_proc_civ_minimal",
+      "title": "Code de procédure civile minimal",
+      "cases_submitted": 220,
+      "cases_evaluated": 220,
+      "cost_usd": 0.02442,
+      "cache_hit_tokens": 123904,
+      "status_counts": {
+        "HORS_CHAMP": 73,
+        "JUGEABLE": 27,
+        "CHOIX_POLITIQUE": 93,
+        "LACUNE_REELLE": 27
+      },
+      "critical_or_high_gaps_count": 16,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_pro-010",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 36, 38, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle ni de réinscription d'une affaire devant la Cour de cassation en cas d'inexécution de la décision frappée de pourvoi, ni ne désigne l'autorité compétente pour statuer sur la péremption de l'instance en cassation."
+        },
+        {
+          "id": "R2-code_pro-013",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 38, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle ni de réinscription d'une affaire devant la Cour de cassation en cas d'inexécution de la décision attaquée, ni ne règle la compétence du Premier président pour constater la péremption en cassation."
+        },
+        {
+          "id": "R2-code_pro-015",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 38, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle ni de réinscription d'une affaire devant la Cour de cassation en cas d'inexécution de la décision attaquée, ni ne règle la compétence du Premier président pour constater la péremption en cassation."
+        },
+        {
+          "id": "R2-code_pro-016",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 38, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle ni de réinscription d'une affaire devant la Cour de cassation en cas d'inexécution de la décision attaquée, ni ne règle la compétence du Premier président pour constater la péremption en cassation."
+        },
+        {
+          "id": "R2-code_pro-017",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 38, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle ni de réinscription d'une affaire devant la Cour de cassation en cas d'inexécution de la décision attaquée, ni ne règle la compétence du Premier président pour constater la péremption en cassation."
+        },
+        {
+          "id": "R2-code_pro-018",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 38, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle ni de réinscription d'une affaire devant la Cour de cassation en cas d'inexécution de la décision attaquée, ni ne règle la compétence du Premier président pour constater la péremption en cassation."
+        },
+        {
+          "id": "R2-code_pro-019",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 38, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle ni de réinscription d'une affaire devant la Cour de cassation en cas d'inexécution de la décision attaquée, ni ne règle la compétence du Premier président pour constater la péremption en cassation."
+        },
+        {
+          "id": "R2-code_pro-020",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 38, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle ni de réinscription d'une affaire devant la Cour de cassation en cas d'inexécution de la décision attaquée, ni ne règle la compétence du Premier président pour constater la péremption en cassation."
+        },
+        {
+          "id": "R2-code_pro-027",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 44",
+          "lacune": "L'article 44 fixe le délai de pourvoi mais ne prévoit aucun délai de dépôt du mémoire ampliatif ni la sanction de déchéance en cas de non-dépôt."
+        },
+        {
+          "id": "R2-code_pro-046",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 36, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle d'un pourvoi en cassation en cas d'inexécution de la décision attaquée (ex-art. 1009-1 CPC), laissant le premier président sans fondement pour sanctionner l'inexécution."
+        },
+        {
+          "id": "R2-code_pro-049",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 36, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle d'un pourvoi en cassation en cas d'inexécution de la décision attaquée (ex-art. 1009-1 CPC), laissant le premier président sans fondement pour sanctionner l'inexécution."
+        },
+        {
+          "id": "R2-code_pro-050",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 36, 44",
+          "lacune": "Le code ne prévoit aucune procédure de retrait du rôle d'un pourvoi en cassation en cas d'inexécution de la décision attaquée (ex-art. 1009-1 CPC), laissant le premier président sans fondement pour sanctionner l'inexécution."
+        },
+        {
+          "id": "R2-code_pro-177",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 31, 36",
+          "lacune": "L'article 31 ne règle pas le sort de l'exécution provisoire de l'ordonnance d'injonction de payer en cas d'opposition recevable, laissant le juge de l'exécution sans réponse sur la validité de la saisie-attribution."
+        },
+        {
+          "id": "R2-code_pro-204",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 34, 43",
+          "lacune": "Aucune procédure ni délai n'est prévu pour résoudre le conflit entre deux décisions inconciliables devenues irrévocables, la tierce opposition et le recours en révision ne couvrant pas ce cas."
+        },
+        {
+          "id": "R2-code_pro-212",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 2, 34",
+          "lacune": "Le code ne règle pas l'épuisement du droit d'agir par une première action pénale fondée sur les mêmes faits, ni l'autorité de chose jugée attachée à une condamnation pénale dans le procès civil ultérieur."
+        },
+        {
+          "id": "R2-code_pro-217",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 54, 58",
+          "lacune": "Le code ne prévoit aucune règle de transition pour les procédures de saisie immobilière engagées sous l'empire des textes abrogés, ni la conduite à tenir lorsque l'adjudication est reportée sans incident tranché."
+        }
+      ]
+    },
+    {
+      "slug": "code_proc_pen_minimal",
+      "title": "Code de procédure pénale minimal",
+      "cases_submitted": 280,
+      "cases_evaluated": 280,
+      "cost_usd": 0.03224,
+      "cache_hit_tokens": 214272,
+      "status_counts": {
+        "HORS_CHAMP": 105,
+        "JUGEABLE": 89,
+        "LACUNE_REELLE": 54,
+        "CHOIX_POLITIQUE": 32
+      },
+      "critical_or_high_gaps_count": 16,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_pro-021",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 3, 75",
+          "lacune": "Le code ne fixe aucun délai de prescription de l'action civile en réparation du dommage dérivant d'une infraction, ni son point de départ, alors que l'article 75 maintient l'application immédiate aux procédures en cours."
+        },
+        {
+          "id": "R2-code_pro-158",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 64",
+          "lacune": "L'article 64 ne prévoit que la révision pour fait nouveau ou élément inconnu et omet le réexamen d'une condamnation définitive consécutif à un arrêt de la CEDH, pourtant imposé par l'article 626-1 du CPP et la jurisprudence de la Cour européenne."
+        },
+        {
+          "id": "R2-code_pro-167",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 64",
+          "lacune": "L'article 64 ne prévoit pas de procédure de réexamen consécutive à un arrêt de la Cour européenne des droits de l'homme constatant une violation de la Convention."
+        },
+        {
+          "id": "R2-code_pro-172",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 43",
+          "lacune": "L'article 43 garantit une indemnisation intégrale en 60 jours mais ne fixe ni délai ni procédure de recours contre la décision d'indemnisation, ni compétence pour statuer sur ce recours."
+        },
+        {
+          "id": "R2-code_pro-176",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 43",
+          "lacune": "L'article 43 garantit une indemnisation intégrale en 60 jours mais ne fixe ni délai ni procédure de recours contre la décision d'indemnisation, ni compétence pour statuer sur ce recours."
+        },
+        {
+          "id": "R2-code_pro-178",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 43",
+          "lacune": "L'article 43 garantit une indemnisation intégrale en 60 jours mais ne fixe ni délai ni procédure de recours contre la décision d'indemnisation, ni compétence pour statuer sur ce recours."
+        },
+        {
+          "id": "R2-code_pro-191",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 64",
+          "lacune": "L'article 64 ne prévoit ni la procédure de réexamen consécutive à un arrêt de la CEDH, ni la compétence de la commission de réexamen, ni les délais et voies de recours applicables."
+        },
+        {
+          "id": "R2-code_pro-192",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 64",
+          "lacune": "L'article 64 ne fixe ni la compétence de la Cour de révision, ni la procédure applicable, ni les conditions de saisine et les délais de la demande en révision."
+        },
+        {
+          "id": "R2-code_pro-194",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 43",
+          "lacune": "L'article 43 ne prévoit ni la compétence de la Commission nationale de réparation des détentions, ni la procédure de recours, ni les délais applicables à l'indemnisation."
+        },
+        {
+          "id": "R2-code_pro-195",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 64",
+          "lacune": "L'article 64 ne prévoit ni la procédure de réexamen consécutive à un arrêt de la CEDH, ni la compétence de la commission de réexamen, ni les délais et voies de recours applicables."
+        },
+        {
+          "id": "R2-code_pro-198",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 43",
+          "lacune": "L'article 43 ne prévoit ni la compétence de la Commission nationale de réparation des détentions, ni la procédure de recours, ni les délais applicables à l'indemnisation."
+        },
+        {
+          "id": "R2-code_pro-199",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 64",
+          "lacune": "L'article 64 ne fixe ni la compétence de la Commission de révision, ni la procédure applicable, ni les conditions de saisine et les délais de la demande en révision."
+        },
+        {
+          "id": "R2-code_pro-200",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 64",
+          "lacune": "L'article 64 ne prévoit ni la procédure de réexamen consécutive à un arrêt de la CEDH, ni la compétence de la commission de réexamen, ni les délais et voies de recours applicables."
+        },
+        {
+          "id": "R2-code_pro-251",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 65, 75",
+          "lacune": "Aucune disposition du code minimal ne règle la compétence du tribunal correctionnel pour connaître des incidents d'exécution relatifs à une confusion de peines ordonnée illégalement, ni ne précise si une décision illégale favorable au condamné doit être exécutée."
+        },
+        {
+          "id": "R2-code_pro-275",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 64",
+          "lacune": "Le code ne prévoit aucune procédure de réexamen des condamnations définitives prononcées en violation d'une décision de la CEDH, l'article 64 ne visant que la révision pour fait nouveau ou élément inconnu."
+        },
+        {
+          "id": "R2-code_pro-276",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 43",
+          "lacune": "L'article 43 ne couvre que la détention provisoire suivie de non-lieu, relaxe ou acquittement, sans régime d'indemnisation pour l'écrou extraditionnel injustifié."
+        }
+      ]
+    },
+    {
+      "slug": "code_coj_minimal",
+      "title": "Code de l'organisation judiciaire (COJ) minimal",
+      "cases_submitted": 100,
+      "cases_evaluated": 100,
+      "cost_usd": 0.01158,
+      "cache_hit_tokens": 48640,
+      "status_counts": {
+        "JUGEABLE": 27,
+        "HORS_CHAMP": 37,
+        "CHOIX_POLITIQUE": 16,
+        "LACUNE_REELLE": 20
+      },
+      "critical_or_high_gaps_count": 14,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_coj-017",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 10",
+          "lacune": "Le code ne prévoit pas de règle interdisant à un magistrat ayant participé à une décision cassée de siéger à nouveau sur renvoi, portant atteinte à l'impartialité."
+        },
+        {
+          "id": "R2-code_coj-018",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 21",
+          "lacune": "Le code ne fixe pas la règle de composition collégiale en nombre impair pour les arrêts des cours d'appel, alors que son absence entraîne nullité."
+        },
+        {
+          "id": "R2-code_coj-036",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 13, 20",
+          "lacune": "Le code ne désigne pas la juridiction compétente pour autoriser les mesures conservatoires douanières, créant un vide de compétence."
+        },
+        {
+          "id": "R2-code_coj-041",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 20",
+          "lacune": "L'article 20 ne précise pas si le juge de l'exécution doit se prononcer sur la recevabilité d'un recours à effet suspensif préalable à la mainlevée, créant un vide procédural."
+        },
+        {
+          "id": "R2-code_coj-042",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 20",
+          "lacune": "L'article 20 ne définit pas les pouvoirs du juge de l'exécution pour statuer sur la nullité d'un commandement de saisie-vente, laissant une incertitude sur sa compétence."
+        },
+        {
+          "id": "R2-code_coj-043",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 20",
+          "lacune": "L'article 20 ne prévoit pas les conséquences de l'annulation du titre exécutoire sur la mainlevée de la saisie, créant un vide juridique."
+        },
+        {
+          "id": "R2-code_coj-044",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 20",
+          "lacune": "L'article 20 ne traite pas de la qualification de titre exécutoire d'une décision déclarant opposable à l'AGS le montant des dommages-intérêts, laissant une lacune."
+        },
+        {
+          "id": "R2-code_coj-045",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 13, 34",
+          "lacune": "Les articles 13 et 34 ne règlent pas la compétence des sections détachées du tribunal judiciaire en Nouvelle-Calédonie, créant un conflit de compétence non résolu."
+        },
+        {
+          "id": "R2-code_coj-046",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 20",
+          "lacune": "L'article 20 ne précise pas si le juge de l'exécution peut connaître d'une contestation relative à un titre exécutoire émis par une autorité administrative, laissant une lacune."
+        },
+        {
+          "id": "R2-code_coj-047",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9",
+          "lacune": "L'article 9 ne prévoit pas les modalités de communication des documents comptables du greffe en cas de suspension d'un greffier, créant un vide procédural."
+        },
+        {
+          "id": "R2-code_coj-048",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 13",
+          "lacune": "L'article 13 ne règle pas la compétence pour connaître d'une action en responsabilité de l'État pour faute de l'administration, laissant une lacune."
+        },
+        {
+          "id": "R2-code_coj-049",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 20",
+          "lacune": "L'article 20 ne précise pas si le juge de l'exécution peut ordonner la mainlevée d'une saisie-attribution en cas de contestation sur le fond du droit, créant une incertitude."
+        },
+        {
+          "id": "R2-code_coj-050",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 2, 30",
+          "lacune": "Les articles 2 et 30 ne prévoient pas les conditions d'engagement de la responsabilité de l'État pour faute lourde du bureau d'aide juridictionnelle, laissant une lacune."
+        },
+        {
+          "id": "R2-code_coj-075",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 44",
+          "lacune": "Le code abroge les articles R. 121-3, R. 123-7, R. 312-2, R. 312-38 et R. 312-39 du COJ relatifs à la délégation de signature et aux fonctions de directeur de greffe, sans édicter de règles de suppléance ou de délégation, rendant indéterminée la validité des décisions signées par un adjoint administratif."
+        }
+      ]
+    },
+    {
+      "slug": "code_proc_civ_exec_minimal",
+      "title": "Code des procédures civiles d'exécution minimal",
+      "cases_submitted": 120,
+      "cases_evaluated": 120,
+      "cost_usd": 0.01409,
+      "cache_hit_tokens": 59904,
+      "status_counts": {
+        "LACUNE_REELLE": 43,
+        "HORS_CHAMP": 45,
+        "JUGEABLE": 31,
+        "CHOIX_POLITIQUE": 1
+      },
+      "critical_or_high_gaps_count": 11,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_pro-001",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 34, 35",
+          "lacune": "Le code ne prévoit aucune obligation de convoquer et d'entendre les parties avant que le JEX ne statue, ni aucune sanction procédurale de ce défaut, alors que l'article 35 impose un délai de 30 jours."
+        },
+        {
+          "id": "R2-code_pro-009",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 39",
+          "lacune": "Le code ne prévoit aucune règle de notification transfrontalière du commandement de payer valant saisie immobilière à un débiteur domicilié à l'étranger, ni la sanction de son irrégularité."
+        },
+        {
+          "id": "R2-code_pro-037",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 34",
+          "lacune": "Le code ne fixe pas le délai dans lequel le créancier poursuivant doit assigner le débiteur à l'audience d'orientation après publication du commandement valant saisie, ni la sanction de la caducité de ce commandement."
+        },
+        {
+          "id": "R2-code_pro-063",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 9, 21",
+          "lacune": "Le code ne règle pas les effets de la caducité d'une mesure d'exécution sur l'interruption de la prescription, ni les conséquences de la caducité d'un commandement de saisie immobilière."
+        },
+        {
+          "id": "R2-code_pro-076",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 2, 9",
+          "lacune": "L'article 9 fixe un délai décennal pour tous les titres exécutoires sans distinguer selon la nature de la créance, contredisant les régimes de prescription plus courts applicables à certaines créances (ex. sécurité sociale)."
+        },
+        {
+          "id": "R2-code_pro-077",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 2, 9",
+          "lacune": "L'article 9 ne prévoit pas de délai de prescription spécifique pour les titres exécutoires délivrés par les organismes de sécurité sociale, créant une incertitude sur le délai applicable."
+        },
+        {
+          "id": "R2-code_pro-096",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 26, 46",
+          "lacune": "L'article 46 renvoie la distribution du prix à un décret sans fixer ni le délai de contestation de la procédure amiable de distribution ni la compétence du juge de l'exécution pour en connaître, bloquant le contrôle juridictionnel de l'homologation."
+        },
+        {
+          "id": "R2-code_pro-097",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 26, 46",
+          "lacune": "L'article 46 renvoie la distribution du prix à un décret sans fixer le délai de notification du projet de distribution ni les conditions de saisine du juge de l'exécution en distribution judiciaire, rendant le contentieux de la distribution impraticable."
+        },
+        {
+          "id": "R2-code_pro-098",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 26, 46",
+          "lacune": "L'article 46 renvoie la distribution du prix à un décret sans préciser les règles de contestation et de répartition entre créanciers, privant le juge de l'exécution de tout cadre procédural pour trancher le litige de distribution."
+        },
+        {
+          "id": "R2-code_pro-104",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 34, 35",
+          "lacune": "Le code ne règle pas l'effet suspensif de l'opposition à contrainte (notamment en matière de sécurité sociale) sur les mesures d'exécution forcée, alors que l'article 35 pose le principe du non-suspensif pour la saisine du JEX, créant une contradiction avec le droit de l'opposition à contrainte."
+        },
+        {
+          "id": "R2-code_pro-118",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 46",
+          "lacune": "Le code ne règle pas le régime de caducité du commandement valant saisie immobilière dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, créant une différence de traitement procédural non justifiée."
+        }
+      ]
+    },
+    {
+      "slug": "code_cgi_minimal",
+      "title": "Code général des impôts & procédures fiscales minimal (V3.0 — 63 articles)",
+      "cases_submitted": 260,
+      "cases_evaluated": 260,
+      "cost_usd": 0.03057,
+      "cache_hit_tokens": 220800,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 168,
+        "JUGEABLE": 37,
+        "HORS_CHAMP": 37,
+        "LACUNE_REELLE": 18
+      },
+      "critical_or_high_gaps_count": 10,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_cgi-036",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 53",
+          "lacune": "L'article 53 interdit la collecte automatisée de données bancaires sans indice de fraude mais ne fixe aucune durée de conservation ni régime d'effacement des données collectées par l'administration auprès des établissements bancaires."
+        },
+        {
+          "id": "R2-code_cgi-050",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 56",
+          "lacune": "Le code ne règle pas la répartition de compétence entre juge administratif et juge judiciaire pour le contentieux indemnitaire né du dépôt d'une plainte pénale pour fraude fiscale, ni les conditions de mise en cause de la responsabilité de l'État à ce titre."
+        },
+        {
+          "id": "R2-code_cgi-064",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 3, 10, 55",
+          "lacune": "Le code ne règle pas la solidarité fiscale entre époux/PACS ni l'imputation du comportement fiscal de l'un sur l'autre, alors que l'article 1691 bis du CGI est abrogé sans disposition de remplacement."
+        },
+        {
+          "id": "R2-code_cgi-086",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 38, 56",
+          "lacune": "Le code ne prévoit aucune procédure ni juridiction compétente pour contester les décisions de la commission départementale des valeurs locatives, alors que l'article 38 renvoie à une valeur locative actualisée à partir des prix de marché."
+        },
+        {
+          "id": "R2-code_cgi-108",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 53, 56",
+          "lacune": "Le code ne prévoit aucune procédure de contrôle a priori de la constitutionnalité des dispositions fiscales (QPC) ni ne fixe la répartition des compétences entre juge judiciaire et administratif pour les mesures d'enquête fiscale."
+        },
+        {
+          "id": "R2-code_cgi-109",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 53, 56",
+          "lacune": "Le code ne prévoit aucune procédure de contrôle a priori de la constitutionnalité des dispositions fiscales (QPC) ni ne fixe la répartition des compétences entre juge judiciaire et administratif pour les mesures d'enquête fiscale."
+        },
+        {
+          "id": "R2-code_cgi-110",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 53, 56",
+          "lacune": "Le code ne prévoit aucune procédure de contrôle a priori de la constitutionnalité des dispositions fiscales (QPC) ni ne fixe la répartition des compétences entre juge judiciaire et administratif pour les mesures d'enquête fiscale."
+        },
+        {
+          "id": "R2-code_cgi-173",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 52, 63",
+          "lacune": "Le code abroge le LPF (art. 59) et ne prévoit aucune procédure de contestation préalable à la saisie administrative à tiers détenteur (SATD) ni de délai de recours contre le commandement, l'article 52 n'exigeant qu'une mise en demeure préalable de quinze jours sans organiser la voie de droit ouverte au tiers détenteur."
+        },
+        {
+          "id": "R2-code_cgi-252",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 52, 63",
+          "lacune": "Le code maintient transitoirement le recouvrement (art. 63 I 2°) mais ne fixe aucune procédure de contrainte administrative préalable à une saisie-arrêt, laissant le juge sans règle de compétence et de forme."
+        },
+        {
+          "id": "R2-code_cgi-257",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 8, 55, 59",
+          "lacune": "Le code abroge les droits de succession et leurs majorations (art. 8 et 55) sans prévoir de régime transitoire pour les successions ouvertes avant l'entrée en vigueur, laissant le juge sans règle applicable aux avis de recouvrement en cours."
+        }
+      ]
+    },
+    {
+      "slug": "code_cloture_minimal",
+      "title": "Code de clôture Outre-mer, Distinctions & Micro-codes minimal",
+      "cases_submitted": 15,
+      "cases_evaluated": 15,
+      "cost_usd": 0.00202,
+      "cache_hit_tokens": 7424,
+      "status_counts": {
+        "LACUNE_REELLE": 10,
+        "CHOIX_POLITIQUE": 3,
+        "HORS_CHAMP": 2
+      },
+      "critical_or_high_gaps_count": 7,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_clo-001",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 22, 24",
+          "lacune": "Le code minimal renvoie au droit européen et au Code des transports pour la sécurité aérienne, mais ne règle pas la responsabilité civile de l'exploitant d'aéronef pour les dommages causés aux biens en surface, matière pourtant soumise à la Convention de Rome de 1952 et non couverte par le règlement (UE) 2018/1139."
+        },
+        {
+          "id": "R2-code_clo-002",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 22, 24",
+          "lacune": "Le code minimal ne définit pas le champ du contrat de transport aérien ni le régime de responsabilité applicable aux opérations de secours en montagne, laissant le juge sans texte pour qualifier le transport et appliquer la Convention de Varsovie ou Montréal."
+        },
+        {
+          "id": "R2-code_clo-003",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 22, 24",
+          "lacune": "Le code minimal abroge les dispositions du Code de l'aviation civile relatives au transfert de responsabilité en cas de location ou prêt de matériels aéronautiques à des associations agréées, sans reprendre cette règle dans le Code des transports minimal."
+        },
+        {
+          "id": "R2-code_clo-004",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 22, 24",
+          "lacune": "Le code minimal ne fixe pas le régime de responsabilité du transporteur aérien ni les causes d'exonération (faute inexcusable du pilote, convention de Varsovie), laissant le juge sans base légale pour apprécier la faute de l'instructeur."
+        },
+        {
+          "id": "R2-code_clo-005",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 22, 24",
+          "lacune": "Le code minimal ne qualifie pas le parapente comme aéronef ni ne détermine le régime de prescription applicable aux actions en remboursement des caisses, la Convention de Varsovie n'étant pas reprise dans le Code des transports minimal."
+        },
+        {
+          "id": "R2-code_clo-006",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 22, 24",
+          "lacune": "Le code minimal ne tranche pas la qualification du baptême de l'air en parapente biplace comme transport aérien ni le régime de responsabilité applicable, le juge restant sans texte pour écarter la responsabilité contractuelle de droit commun."
+        },
+        {
+          "id": "R2-code_clo-007",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 22, 24",
+          "lacune": "Le code minimal ne définit pas la notion de transport aérien pour les vols de loisir en ULM, laissant le juge sans critère légal pour qualifier la promenade aérienne de transport."
+        }
+      ]
+    },
+    {
+      "slug": "code_civil_minimal",
+      "title": "Code civil minimal",
+      "cases_submitted": 300,
+      "cases_evaluated": 300,
+      "cost_usd": 0.03608,
+      "cache_hit_tokens": 252416,
+      "status_counts": {
+        "HORS_CHAMP": 73,
+        "LACUNE_REELLE": 30,
+        "JUGEABLE": 185,
+        "CHOIX_POLITIQUE": 12
+      },
+      "critical_or_high_gaps_count": 6,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_civ-003",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 23, 70",
+          "lacune": "Le code ne règle pas la responsabilité de l'État ou du département envers les tiers pour les dommages causés par un majeur protégé placé sous tutelle et hébergé dans un foyer, ni la compétence juridictionnelle en cas de contrariété de jugements définitifs."
+        },
+        {
+          "id": "R2-code_civ-094",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 72",
+          "lacune": "Le code ne prévoit aucune règle de déduction des prestations sociales (accident du travail) de l'indemnité due par le tiers responsable, ni le sort de la créance de la caisse défaillante."
+        },
+        {
+          "id": "R2-code_civ-096",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 70, 72",
+          "lacune": "Le code ne règle pas l'imputation des prestations sociales ni l'immunité de l'employeur et de son assureur en cas d'accident du travail, laissant le recours en garantie sans fondement textuel."
+        },
+        {
+          "id": "R2-code_civ-112",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 69, 70, 72",
+          "lacune": "Le code minimal ne prévoit aucune règle d'indemnisation ou de partage de responsabilité entre conducteurs impliqués dans un accident de la circulation, ni de régime spécial dérogeant au droit commun de la responsabilité."
+        },
+        {
+          "id": "R2-code_civ-121",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 69, 72",
+          "lacune": "Le code ne règle pas l'articulation entre la responsabilité civile de droit commun (art. 69) et les régimes spéciaux de responsabilité (loi sur la presse), permettant une réparation par contournement du régime spécial."
+        },
+        {
+          "id": "R2-code_civ-221",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 69, 70",
+          "lacune": "Le code minimal ne règle pas l'autorité de la chose jugée du pénal sur le civil (art. 1351 ancien), laissant le juge civil sans norme pour articuler relaxe pénale et responsabilité civile."
+        }
+      ]
+    },
+    {
+      "slug": "code_douanes_minimal",
+      "title": "Code des douanes minimal",
+      "cases_submitted": 100,
+      "cases_evaluated": 100,
+      "cost_usd": 0.01182,
+      "cache_hit_tokens": 48512,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 66,
+        "HORS_CHAMP": 9,
+        "LACUNE_REELLE": 13,
+        "JUGEABLE": 12
+      },
+      "critical_or_high_gaps_count": 5,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_dou-024",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 23, 46, 47",
+          "lacune": "Le code ne prévoit aucune procédure de vente avant jugement des moyens de transport saisis ni les modalités d'information des créanciers titulaires d'une inscription hypothécaire."
+        },
+        {
+          "id": "R2-code_dou-026",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 25, 26, 32",
+          "lacune": "Le code ne prévoit aucune mesure conservatoire d'inscription d'hypothèque provisoire sur les biens du redevable avant jugement, ni les conditions d'urgence et de péril du recouvrement."
+        },
+        {
+          "id": "R2-code_dou-028",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 23, 46, 47",
+          "lacune": "Le code ne règle pas le sort des marchandises saisies et vendues en exécution d'un jugement rendu par défaut lorsque le prévenu décède avant que ce jugement ne devienne définitif."
+        },
+        {
+          "id": "R2-code_dou-076",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 25, 26, 34",
+          "lacune": "Le code ne prévoit aucune sanction de nullité des procès-verbaux irréguliers ni les conséquences procédurales de l'inobservation des garanties des articles 25 et 26."
+        },
+        {
+          "id": "R2-code_dou-080",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 29, 46",
+          "lacune": "Le code ne prévoit pas la responsabilité pénale des personnes morales pour les délits douaniers, ni le régime des amendes applicables aux sociétés commissionnaires en douane."
+        }
+      ]
+    },
+    {
+      "slug": "code_urba_construction_minimal",
+      "title": "Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
+      "cases_submitted": 240,
+      "cases_evaluated": 240,
+      "cost_usd": 0.0272,
+      "cache_hit_tokens": 224256,
+      "status_counts": {
+        "HORS_CHAMP": 73,
+        "CHOIX_POLITIQUE": 129,
+        "JUGEABLE": 28,
+        "LACUNE_REELLE": 10
+      },
+      "critical_or_high_gaps_count": 4,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_urb-146",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 2, 9, 60",
+          "lacune": "Le code ne prévoit aucune procédure de création amiable ou judiciaire de servitudes de cour commune, pourtant indispensables à la délivrance de permis imposant des distances entre constructions."
+        },
+        {
+          "id": "R2-code_urb-164",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 22, 24",
+          "lacune": "Absence de règle réglant l'articulation entre le recours administratif contre le permis (art. 21-22) et l'action civile en démolition pour trouble de voisinage, laissant incertain le sort de l'action civile avant annulation du permis."
+        },
+        {
+          "id": "R2-code_urb-168",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 37",
+          "lacune": "L'article 37 maintient la responsabilité décennale et l'assurance des constructeurs professionnels mais ne traite pas du régime de la caution ou garantie financière d'achèvement en cas de défaillance du constructeur de maison individuelle, laissant un vide pour les litiges de ce type."
+        },
+        {
+          "id": "R2-code_urb-207",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 21, 22, 24",
+          "lacune": "Le code ne règle pas la compétence du juge judiciaire des référés pour suspendre des travaux couverts par une autorisation administrative non annulée, ni l'articulation avec le sursis à statuer de l'article 24."
+        }
+      ]
+    },
+    {
+      "slug": "code_penal_minimal",
+      "title": "Code pénal minimal",
+      "cases_submitted": 280,
+      "cases_evaluated": 280,
+      "cost_usd": 0.03243,
+      "cache_hit_tokens": 265216,
+      "status_counts": {
+        "HORS_CHAMP": 129,
+        "LACUNE_REELLE": 36,
+        "JUGEABLE": 103,
+        "CHOIX_POLITIQUE": 12
+      },
+      "critical_or_high_gaps_count": 4,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_pen-079",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 3, 81",
+          "lacune": "Absence de définition du principe ne bis in idem et de règles sur le cumul des sanctions pénales et disciplinaires, alors que la matière pénale au sens de la CEDH inclut les sanctions disciplinaires."
+        },
+        {
+          "id": "R2-code_pen-159",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 5, 32",
+          "lacune": "Le code minimal ne comporte aucune incrimination de détention ou diffusion d'ouvrages pornographiques et ne précise pas si l'élément intentionnel est requis pour les infractions d'exportation, créant un vide d'incrimination."
+        },
+        {
+          "id": "R2-code_pen-176",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 63, 64, 65",
+          "lacune": "Le code minimal ne comporte aucune incrimination d'ingérence d'un élu ou agent public dans une affaire dont il a la charge, laissant sans base légale la poursuite de faits de cette nature."
+        },
+        {
+          "id": "R2-code_pen-261",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 79, 84",
+          "lacune": "Le code minimal abroge l'article 400 alinéa 5 du Code pénal (détournement de gage) sans créer d'incrimination équivalente, créant un vide de répression pour les faits antérieurs faute de loi plus douce applicable."
+        }
+      ]
+    },
+    {
+      "slug": "code_ceseda_minimal",
+      "title": "CESEDA (Étrangers et Asile) minimal",
+      "cases_submitted": 24,
+      "cases_evaluated": 24,
+      "cost_usd": 0.00301,
+      "cache_hit_tokens": 19584,
+      "status_counts": {
+        "LACUNE_REELLE": 15,
+        "JUGEABLE": 9
+      },
+      "critical_or_high_gaps_count": 3,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_ces-002",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 36",
+          "lacune": "L'article 36 ne fixe aucun délai maximal pour la saisine des autorités consulaires après le placement en rétention, condition pourtant déterminante de la prolongation."
+        },
+        {
+          "id": "R2-code_ces-012",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 36, 38",
+          "lacune": "Le code ne règle pas l'imputation de la durée de la garde à vue sur le délai de rétention administrative, question déterminante pour la prolongation et le contrôle du juge judiciaire."
+        },
+        {
+          "id": "R2-code_ces-024",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 41, 42",
+          "lacune": "Le code ne prévoit aucune incrimination ni sanction du refus de se soumettre aux obligations sanitaires nécessaires à l'exécution d'une mesure d'éloignement, l'article 41 ne visant que la soustraction à l'OQTF et la violation d'une interdiction de retour."
+        }
+      ]
+    },
+    {
+      "slug": "code_pi_minimal",
+      "title": "Code de la propriété intellectuelle minimal (V2.0 — 57 articles)",
+      "cases_submitted": 82,
+      "cases_evaluated": 82,
+      "cost_usd": 0.00894,
+      "cache_hit_tokens": 80640,
+      "status_counts": {
+        "JUGEABLE": 64,
+        "LACUNE_REELLE": 13,
+        "CHOIX_POLITIQUE": 4,
+        "HORS_CHAMP": 1
+      },
+      "critical_or_high_gaps_count": 2,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_pi_-027",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 44",
+          "lacune": "L'article 44 ne prévoit pas l'indépendance de l'expert assistant l'huissier lors d'une saisie-contrefaçon, exigence pourtant imposée par l'article 6 § 1 CEDH."
+        },
+        {
+          "id": "R2-code_pi_-030",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 44",
+          "lacune": "L'article 44 ne prévoit pas l'indépendance de l'expert assistant l'huissier lors d'une saisie-contrefaçon, exigence pourtant imposée par l'article 6 § 1 CEDH."
+        }
+      ]
+    },
+    {
+      "slug": "code_environnement_minimal",
+      "title": "Code de l'environnement minimal (V2.0 — 60 articles)",
+      "cases_submitted": 7,
+      "cases_evaluated": 7,
+      "cost_usd": 0.0009,
+      "cache_hit_tokens": 8192,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 4,
+        "LACUNE_REELLE": 3
+      },
+      "critical_or_high_gaps_count": 2,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_env-003",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 5, 9, 59",
+          "lacune": "Le code abroge le régime du contentieux des autorisations d'urbanisme (permis de construire) sans définir la compétence, le délai de recours ni les pouvoirs du juge pour les recours contre un permis de construire d'éoliennes, renvoyant au Code de l'urbanisme non coordonné."
+        },
+        {
+          "id": "R2-code_env-005",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 52, 59",
+          "lacune": "Le code ne prévoit aucune incrimination ni peine pour les pollutions marines par rejet d'hydrocarbures (art. L. 218-23 et L. 218-30 abrogés), l'article 52 ne visant que les pollutions graves intentionnelles sans renvoi aux textes maritimes."
+        }
+      ]
+    },
+    {
+      "slug": "code_voirie_minimal",
+      "title": "Code de la voirie routière minimal",
+      "cases_submitted": 4,
+      "cases_evaluated": 4,
+      "cost_usd": 0.00052,
+      "cache_hit_tokens": 3456,
+      "status_counts": {
+        "LACUNE_REELLE": 2,
+        "JUGEABLE": 2
+      },
+      "critical_or_high_gaps_count": 2,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_voi-001",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 5, art. 39",
+          "lacune": "Le code minimal ne fixe aucun délai de prescription pour les créances d'indemnisation liées à la prise de possession d'un terrain par une collectivité, l'article 39 ne maintenant que les actes réglementaires d'application et non les règles de prescription antérieures."
+        },
+        {
+          "id": "R2-code_voi-002",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 5, art. 39",
+          "lacune": "Le code minimal ne prévoit aucun point de départ ni délai de prescription pour l'action en indemnisation d'une emprise irrégulière incorporée à la voirie, laissant le juge sans règle de forclusion applicable."
+        }
+      ]
+    },
+    {
+      "slug": "code_expropriation_minimal",
+      "title": "Code de l'expropriation minimal",
+      "cases_submitted": 80,
+      "cases_evaluated": 80,
+      "cost_usd": 0.01011,
+      "cache_hit_tokens": 28672,
+      "status_counts": {
+        "JUGEABLE": 50,
+        "LACUNE_REELLE": 23,
+        "CHOIX_POLITIQUE": 4,
+        "HORS_CHAMP": 3
+      },
+      "critical_or_high_gaps_count": 2,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_exp-044",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 6",
+          "lacune": "L'article 6 impose une notification individuelle par lettre recommandée avec avis de réception mais ne précise pas la sanction du défaut de preuve de réception ni les modalités de vérification par le juge."
+        },
+        {
+          "id": "R2-code_exp-049",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 14",
+          "lacune": "L'article 14 renvoie à l'usage effectif un an avant l'enquête mais ne définit pas les critères de qualification des terrains à bâtir (desserte par réseaux, proximité immédiate, dimensions adaptées)."
+        }
+      ]
+    },
+    {
+      "slug": "code_assurances_minimal",
+      "title": "Code des assurances minimal (V2.0 — 52 articles)",
+      "cases_submitted": 140,
+      "cases_evaluated": 140,
+      "cost_usd": 0.0167,
+      "cache_hit_tokens": 89600,
+      "status_counts": {
+        "JUGEABLE": 130,
+        "LACUNE_REELLE": 4,
+        "CHOIX_POLITIQUE": 6
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_ass-134",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 13, 18",
+          "lacune": "L'article 13 fixe la prescription à deux ans mais l'article 18 ne précise pas le régime de prescription applicable aux demandes dirigées contre le fonds de garantie automobile, laissant le juge sans délai pour statuer sur la recevabilité."
+        }
+      ]
+    },
+    {
+      "slug": "code_cja_minimal",
+      "title": "Code de justice administrative (CJA) minimal",
+      "cases_submitted": 160,
+      "cases_evaluated": 160,
+      "cost_usd": 0.01632,
+      "cache_hit_tokens": 65280,
+      "status_counts": {
+        "JUGEABLE": 155,
+        "LACUNE_REELLE": 5
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_cja-100",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 1, 30",
+          "lacune": "Le code ne définit pas la compétence du juge administratif sur les actes de gouvernement ni les critères de leur justiciabilité, laissant un vide contentieux majeur."
+        }
+      ]
+    },
+    {
+      "slug": "code_route_minimal",
+      "title": "Code de la route minimal",
+      "cases_submitted": 140,
+      "cases_evaluated": 140,
+      "cost_usd": 0.01624,
+      "cache_hit_tokens": 136192,
+      "status_counts": {
+        "JUGEABLE": 88,
+        "HORS_CHAMP": 45,
+        "CHOIX_POLITIQUE": 3,
+        "LACUNE_REELLE": 4
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_rou-051",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 62, 63",
+          "lacune": "L'article 62 encadre la mise en fourrière mais ne fixe ni le régime de responsabilité ni les voies de recours contre une mise en fourrière irrégulière, laissant le juge sans base pour trancher la contestation."
+        }
+      ]
+    },
+    {
+      "slug": "code_commerce_minimal",
+      "title": "Code de commerce minimal (V2.0)",
+      "cases_submitted": 240,
+      "cases_evaluated": 240,
+      "cost_usd": 0.03525,
+      "cache_hit_tokens": 2770944,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 123,
+        "HORS_CHAMP": 62,
+        "JUGEABLE": 54,
+        "LACUNE_REELLE": 1
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_com-201",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 5, 6, 119, 145",
+          "lacune": "Le code ne règle pas la reconnaissance en France d'une sentence arbitrale étrangère ni l'effet d'une demande d'exequatur sur la répartition des sommes issues de la réalisation d'un gage dans une procédure collective."
+        }
+      ]
+    },
+    {
+      "slug": "code_rural_minimal",
+      "title": "Code rural et de la pêche maritime minimal (V2.0 — 55 articles)",
+      "cases_submitted": 140,
+      "cases_evaluated": 140,
+      "cost_usd": 0.01651,
+      "cache_hit_tokens": 98560,
+      "status_counts": {
+        "HORS_CHAMP": 24,
+        "JUGEABLE": 7,
+        "CHOIX_POLITIQUE": 105,
+        "LACUNE_REELLE": 4
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_rur-115",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 8, 54",
+          "lacune": "Le code abroge le régime du remembrement (art. 54) sans prévoir de régime transitoire pour les actions en revendication ou en rectification des plans de remembrement en cours, laissant le juge sans texte applicable."
+        }
+      ]
+    },
+    {
+      "slug": "code_travail_minimal",
+      "title": "Code du travail minimal (V4.0 — 106 articles)",
+      "cases_submitted": 300,
+      "cases_evaluated": 300,
+      "cost_usd": 0.03419,
+      "cache_hit_tokens": 783360,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 71,
+        "HORS_CHAMP": 182,
+        "JUGEABLE": 45,
+        "LACUNE_REELLE": 2
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_tra-296",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 98, 100",
+          "lacune": "Le code ne fixe aucune règle de compétence territoriale internationale ni de validité des clauses attributives de compétence pour les litiges du travail, laissant le juge sans base textuelle pour trancher."
+        }
+      ]
+    },
+    {
+      "slug": "code_casf_minimal",
+      "title": "Code de l'action sociale et des familles minimal",
+      "cases_submitted": 1,
+      "cases_evaluated": 1,
+      "cost_usd": 0.0002,
+      "cache_hit_tokens": 7296,
+      "status_counts": {
+        "LACUNE_REELLE": 1
+      },
+      "critical_or_high_gaps_count": 1,
+      "critical_or_high_gaps": [
+        {
+          "id": "R2-code_cas-001",
+          "statut": "LACUNE_REELLE",
+          "gravite": "HAUTE",
+          "articles": "art. 18, 54, 56",
+          "lacune": "Le code minimal abroge l'article L. 224-8 du CASF (art. 54) sans reprendre le régime de recours contre l'arrêté d'admission en qualité de pupille de l'État ni fixer de délai ou de publicité, privant le juge de tout cadre pour statuer sur le recours effectif."
+        }
+      ]
+    },
+    {
+      "slug": "code_conso_minimal",
+      "title": "Code de la consommation minimal (V3.0)",
+      "cases_submitted": 190,
+      "cases_evaluated": 190,
+      "cost_usd": 0.02315,
+      "cache_hit_tokens": 306432,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 37,
+        "JUGEABLE": 132,
+        "LACUNE_REELLE": 15,
+        "HORS_CHAMP": 6
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_cjpm_minimal",
+      "title": "Code de la justice pénale des mineurs minimal",
+      "cases_submitted": 31,
+      "cases_evaluated": 31,
+      "cost_usd": 0.00377,
+      "cache_hit_tokens": 23040,
+      "status_counts": {
+        "HORS_CHAMP": 1,
+        "JUGEABLE": 24,
+        "LACUNE_REELLE": 6
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_justice_mil_sn_minimal",
+      "title": "Code unique Justice militaire & Service national minimal",
+      "cases_submitted": 49,
+      "cases_evaluated": 49,
+      "cost_usd": 0.00581,
+      "cache_hit_tokens": 19840,
+      "status_counts": {
+        "JUGEABLE": 22,
+        "CHOIX_POLITIQUE": 23,
+        "HORS_CHAMP": 2,
+        "LACUNE_REELLE": 2
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_comofi_minimal",
+      "title": "Code monétaire et financier minimal (V2.0 — 62 articles)",
+      "cases_submitted": 14,
+      "cases_evaluated": 14,
+      "cost_usd": 0.0015,
+      "cache_hit_tokens": 13568,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 5,
+        "JUGEABLE": 8,
+        "HORS_CHAMP": 1
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_commande_publique_minimal",
+      "title": "Code de la commande publique minimal (V2.0 — 56 articles)",
+      "cases_submitted": 11,
+      "cases_evaluated": 11,
+      "cost_usd": 0.00121,
+      "cache_hit_tokens": 18176,
+      "status_counts": {
+        "HORS_CHAMP": 10,
+        "CHOIX_POLITIQUE": 1
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_sante_minimal",
+      "title": "Code de la santé publique minimal (V2.0 — 60 articles)",
+      "cases_submitted": 130,
+      "cases_evaluated": 130,
+      "cost_usd": 0.01453,
+      "cache_hit_tokens": 106496,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 68,
+        "HORS_CHAMP": 34,
+        "JUGEABLE": 23,
+        "LACUNE_REELLE": 5
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_forestier_minimal",
+      "title": "Code forestier minimal",
+      "cases_submitted": 11,
+      "cases_evaluated": 11,
+      "cost_usd": 0.00132,
+      "cache_hit_tokens": 8448,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 9,
+        "HORS_CHAMP": 2
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_pensions_minimal",
+      "title": "Code unique des pensions publiques, militaires & marins minimal",
+      "cases_submitted": 10,
+      "cases_evaluated": 10,
+      "cost_usd": 0.0011,
+      "cache_hit_tokens": 4352,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 6,
+        "HORS_CHAMP": 4
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_mutualite_minimal",
+      "title": "Code de la mutualité minimal",
+      "cases_submitted": 8,
+      "cases_evaluated": 8,
+      "cost_usd": 0.00094,
+      "cache_hit_tokens": 3968,
+      "status_counts": {
+        "HORS_CHAMP": 3,
+        "CHOIX_POLITIQUE": 2,
+        "LACUNE_REELLE": 3
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_cg3p_minimal",
+      "title": "Code général de la propriété des personnes publiques (CG3P) minimal",
+      "cases_submitted": 2,
+      "cases_evaluated": 2,
+      "cost_usd": 0.00096,
+      "cache_hit_tokens": 0,
+      "status_counts": {
+        "HORS_CHAMP": 2
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_cgfp_minimal",
+      "title": "Code général de la fonction publique minimal (V2.0 — 51 articles)",
+      "cases_submitted": 1,
+      "cases_evaluated": 1,
+      "cost_usd": 0.00015,
+      "cache_hit_tokens": 5760,
+      "status_counts": {
+        "HORS_CHAMP": 1
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_activites_minimal",
+      "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.0 — 56 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_cpce_minimal",
+      "title": "Code des postes et des communications électroniques minimal (V3.0 — 51 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_defense_minimal",
+      "title": "Code de la défense minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_education_minimal",
+      "title": "Code de l'éducation minimal (V2.0 — 56 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_energie_minimal",
+      "title": "Code de l'énergie minimal (V2.0 — 51 articles)",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_minier_minimal",
+      "title": "Code minier minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_penitentiaire_minimal",
+      "title": "Code pénitentiaire minimal",
+      "cases_submitted": 0,
+      "cases_evaluated": 0,
+      "cost_usd": 0.0,
+      "cache_hit_tokens": 0,
+      "status_counts": {},
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_csi_minimal",
+      "title": "Code de la sécurité intérieure (CSI) minimal",
+      "cases_submitted": 1,
+      "cases_evaluated": 1,
+      "cost_usd": 0.00115,
+      "cache_hit_tokens": 0,
+      "status_counts": {
+        "HORS_CHAMP": 1
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_patrimoine_minimal",
+      "title": "Code du patrimoine minimal",
+      "cases_submitted": 1,
+      "cases_evaluated": 1,
+      "cost_usd": 0.00015,
+      "cache_hit_tokens": 4992,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 1
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    },
+    {
+      "slug": "code_transports_minimal",
+      "title": "Code des transports minimal (V2.0 — 60 articles)",
+      "cases_submitted": 1,
+      "cases_evaluated": 1,
+      "cost_usd": 0.00016,
+      "cache_hit_tokens": 7680,
+      "status_counts": {
+        "CHOIX_POLITIQUE": 1
+      },
+      "critical_or_high_gaps_count": 0,
+      "critical_or_high_gaps": []
+    }
+  ]
+}

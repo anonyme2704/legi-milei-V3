@@ -1,0 +1,1005 @@
+{
+  "slug": "code_assurances_minimal",
+  "title": "Code des assurances minimal (V2.0 — 52 articles)",
+  "cases_submitted": 140,
+  "cases_evaluated": 140,
+  "cost_usd": 0.0167,
+  "cache_hit_tokens": 89600,
+  "status_counts": {
+    "JUGEABLE": 130,
+    "LACUNE_REELLE": 4,
+    "CHOIX_POLITIQUE": 6
+  },
+  "critical_or_high_gaps_count": 1,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_ass-134",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 18",
+      "lacune": "L'article 13 fixe la prescription à deux ans mais l'article 18 ne précise pas le régime de prescription applicable aux demandes dirigées contre le fonds de garantie automobile, laissant le juge sans délai pour statuer sur la recevabilité."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_ass-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 7",
+      "lacune": "Le code ne règle pas le régime des assurances multiples (concours d'assureurs, proportionnalité, clause d'ordre des dates ou de solidarité), laissant le juge sans règle de répartition."
+    },
+    {
+      "id": "R2-code_ass-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "Le code fixe le délai de prescription biennale mais ne précise pas les modalités d'interruption de la prescription (lettre simple, recommandée, assignation), laissant le juge sans règle."
+    },
+    {
+      "id": "R2-code_ass-040",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8, 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7, 9, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-072",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 38, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-087",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 4",
+      "lacune": "Le code ne fixe aucun délai de réponse à une proposition d'assurance ni aucune règle de silence valant acceptation, laissant le juge sans norme pour trancher la formation du contrat."
+    },
+    {
+      "id": "R2-code_ass-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 1",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-102",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 1",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-118",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-121",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-128",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-132",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-133",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-134",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 18",
+      "lacune": "L'article 13 fixe la prescription à deux ans mais l'article 18 ne précise pas le régime de prescription applicable aux demandes dirigées contre le fonds de garantie automobile, laissant le juge sans délai pour statuer sur la recevabilité."
+    },
+    {
+      "id": "R2-code_ass-135",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-138",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ass-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8",
+      "lacune": ""
+    }
+  ]
+}

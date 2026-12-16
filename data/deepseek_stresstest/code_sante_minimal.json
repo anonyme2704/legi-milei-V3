@@ -1,0 +1,593 @@
+{
+  "slug": "code_sante_minimal",
+  "title": "Code de la santé publique minimal (V2.0 — 60 articles)",
+  "cases_submitted": 80,
+  "cases_evaluated": 80,
+  "cost_usd": 0.00976,
+  "cache_hit_tokens": 57344,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 45,
+    "HORS_CHAMP": 24,
+    "JUGEABLE": 8,
+    "LACUNE_REELLE": 3
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_sante-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 III soumet l'isolement au-delà de 48h et la contention au-delà de 24h au contrôle du JLD, mais ne fixe pas de délai pour la saisine du juge ni de sanction en cas de défaut, créant un vide procédural."
+    },
+    {
+      "id": "code_sante-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 ne prévoit pas l'obligation d'informer la personne chargée d'une mesure de protection juridique de l'isolement ou de la contention, ni le contrôle judiciaire de cette information, alors que la décision QPC sanctionne cette absence."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_sante-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 40, 46",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-005",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 26, 27",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 21",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 8, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-009",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 19",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-014",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 55",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-017",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-018",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 26",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-023",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 55",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-037",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-040",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-043",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11",
+      "lacune": "L'article 11 renvoie strictement à la directive (UE) 2020/2184 sans prévoir le régime transitoire des périmètres de protection des captages d'eau potable, laissant un vide pour les instances en cours."
+    },
+    {
+      "id": "code_sante-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 III soumet l'isolement au-delà de 48h et la contention au-delà de 24h au contrôle du JLD, mais ne fixe pas de délai pour la saisine du juge ni de sanction en cas de défaut, créant un vide procédural."
+    },
+    {
+      "id": "code_sante-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 ne prévoit pas l'obligation d'informer la personne chargée d'une mesure de protection juridique de l'isolement ou de la contention, ni le contrôle judiciaire de cette information, alors que la décision QPC sanctionne cette absence."
+    },
+    {
+      "id": "code_sante-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 59, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-053",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-058",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 27, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-065",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-068",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-070",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 20",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 26",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 34",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 34",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_sante-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 21",
+      "lacune": ""
+    }
+  ]
+}

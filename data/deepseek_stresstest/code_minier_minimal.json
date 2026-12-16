@@ -1,0 +1,73 @@
+{
+  "slug": "code_minier_minimal",
+  "title": "Code minier minimal",
+  "cases_submitted": 8,
+  "cases_evaluated": 8,
+  "cost_usd": 0.0015,
+  "cache_hit_tokens": 0,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 4,
+    "HORS_CHAMP": 3,
+    "JUGEABLE": 1
+  },
+  "critical_or_high_gaps_count": 0,
+  "critical_or_high_gaps": [],
+  "verdicts": [
+    {
+      "id": "code_minie-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 46",
+      "lacune": ""
+    },
+    {
+      "id": "code_minie-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 22, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_minie-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "code_minie-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_minie-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "code_minie-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 44, 46",
+      "lacune": ""
+    },
+    {
+      "id": "code_minie-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "code_minie-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 44",
+      "lacune": ""
+    }
+  ]
+}

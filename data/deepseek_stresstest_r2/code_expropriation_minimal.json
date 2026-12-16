@@ -1,0 +1,593 @@
+{
+  "slug": "code_expropriation_minimal",
+  "title": "Code de l'expropriation minimal",
+  "cases_submitted": 80,
+  "cases_evaluated": 80,
+  "cost_usd": 0.01011,
+  "cache_hit_tokens": 28672,
+  "status_counts": {
+    "JUGEABLE": 50,
+    "LACUNE_REELLE": 23,
+    "CHOIX_POLITIQUE": 4,
+    "HORS_CHAMP": 3
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_exp-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 impose une notification individuelle par lettre recommandée avec avis de réception mais ne précise pas la sanction du défaut de preuve de réception ni les modalités de vérification par le juge."
+    },
+    {
+      "id": "R2-code_exp-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "L'article 14 renvoie à l'usage effectif un an avant l'enquête mais ne définit pas les critères de qualification des terrains à bâtir (desserte par réseaux, proximité immédiate, dimensions adaptées)."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_exp-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours devant le juge de l'expropriation sans fixer la procédure de notification du pourvoi en cassation ni la sanction de son défaut, renvoyant à des textes abrogés non recodifiés."
+    },
+    {
+      "id": "R2-code_exp-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 34",
+      "lacune": "Le code ne prévoit pas la procédure de rectification des erreurs matérielles de l'ordonnance d'expropriation ni la saisine du juge par simple requête d'une partie."
+    },
+    {
+      "id": "R2-code_exp-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code ne fixe pas le délai de dépôt du mémoire ampliatif devant la Cour de cassation en matière d'ordonnance d'expropriation."
+    },
+    {
+      "id": "R2-code_exp-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours devant le juge de l'expropriation sans fixer la forme et le lieu de déclaration du pourvoi en cassation contre une ordonnance d'expropriation."
+    },
+    {
+      "id": "R2-code_exp-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours devant le juge de l'expropriation sans fixer la forme et le lieu de déclaration du pourvoi en cassation contre une ordonnance d'expropriation."
+    },
+    {
+      "id": "R2-code_exp-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours devant le juge de l'expropriation sans fixer les délais et formes de l'appel et du dépôt du mémoire d'appel."
+    },
+    {
+      "id": "R2-code_exp-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les effets de l'ordonnance d'expropriation et la publicité foncière sans préciser les mentions obligatoires de l'ordonnance ni la sanction de leur omission."
+    },
+    {
+      "id": "R2-code_exp-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les effets de l'ordonnance d'expropriation et la publicité foncière sans préciser les mentions obligatoires de l'ordonnance ni la sanction de leur omission."
+    },
+    {
+      "id": "R2-code_exp-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 6, 34",
+      "lacune": "Le code impose une enquête publique unique mais ne précise pas les mentions obligatoires de l'ordonnance d'expropriation ni les pièces d'enquête qu'elle doit viser."
+    },
+    {
+      "id": "R2-code_exp-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, art. 34",
+      "lacune": "Le code ne précise pas les pièces obligatoires du dossier transmis au juge de l'expropriation ni la sanction du défaut de copie certifiée conforme de l'avis de la CDOI."
+    },
+    {
+      "id": "R2-code_exp-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, art. 9",
+      "lacune": "Le code ne règle pas les modalités de notification des décisions du juge de l'expropriation ni les conditions de recevabilité de l'appel contre ces décisions."
+    },
+    {
+      "id": "R2-code_exp-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 impose une notification individuelle par lettre recommandée avec avis de réception mais ne précise pas la sanction du défaut de preuve de réception ni les modalités de vérification par le juge."
+    },
+    {
+      "id": "R2-code_exp-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, art. 26",
+      "lacune": "Le code ne précise pas les pièces que le juge de l'expropriation doit vérifier avant de rendre l'ordonnance d'expropriation ni les modalités de preuve de la publication de l'avis d'enquête."
+    },
+    {
+      "id": "R2-code_exp-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, art. 26",
+      "lacune": "Le code ne précise pas les modalités de preuve de l'affichage de l'arrêté d'ouverture de l'enquête parcellulaire ni les pièces que le juge doit viser."
+    },
+    {
+      "id": "R2-code_exp-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "L'article 14 renvoie à l'usage effectif un an avant l'enquête mais ne définit pas les critères de qualification des terrains à bâtir (desserte par réseaux, proximité immédiate, dimensions adaptées)."
+    },
+    {
+      "id": "R2-code_exp-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, art. 34",
+      "lacune": "Le code ne précise pas les mentions obligatoires de l'ordonnance d'expropriation ni les pièces dont la vérification est soumise au juge (acte de naissance, désignation des personnes et des biens)."
+    },
+    {
+      "id": "R2-code_exp-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours devant le juge de l'expropriation sans fixer le délai de dépôt du mémoire d'appel ni les effets de l'absence de notification du jugement, laissant le juge sans règle de procédure applicable."
+    },
+    {
+      "id": "R2-code_exp-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours sans préciser si l'irrégularité de la signification du jugement fait obstacle au point de départ du délai de mémoire d'appel, vide procédural que le juge doit combler."
+    },
+    {
+      "id": "R2-code_exp-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code impose la notification individuelle de l'ouverture de l'enquête mais ne précise pas les renseignements d'identité et d'indemnité que le propriétaire doit fournir ni la sanction de leur omission, alors que l'article 34 maintient les dispositions antérieures sans les identifier."
+    },
+    {
+      "id": "R2-code_exp-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours sans régler la qualité du maire pour interjeter appel ni la couverture des irrégularités de fond avant clôture des débats, laissant le juge sans règle de procédure."
+    },
+    {
+      "id": "R2-code_exp-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-072",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 6, 34",
+      "lacune": "Le code ne fixe aucun délai pour la remise du procès-verbal et de l'avis du commissaire enquêteur après la clôture de l'enquête parcellaire, ni la sanction de leur dépassement."
+    },
+    {
+      "id": "R2-code_exp-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 34",
+      "lacune": "Le code ne prévoit ni la durée du mandat du juge de l'expropriation, ni les conditions de sa désignation ou de son renouvellement, ni la sanction de l'expiration de ses pouvoirs."
+    },
+    {
+      "id": "R2-code_exp-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 6, 34",
+      "lacune": "Le code ne fixe aucun délai entre la publication de l'arrêté ouvrant l'enquête parcellaire et l'ouverture de celle-ci, ni les modalités précises de publicité de cet arrêté."
+    },
+    {
+      "id": "R2-code_exp-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_exp-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    }
+  ]
+}

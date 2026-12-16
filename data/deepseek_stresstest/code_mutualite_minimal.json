@@ -1,0 +1,80 @@
+{
+  "slug": "code_mutualite_minimal",
+  "title": "Code de la mutualité minimal",
+  "cases_submitted": 9,
+  "cases_evaluated": 9,
+  "cost_usd": 0.00164,
+  "cache_hit_tokens": 0,
+  "status_counts": {
+    "HORS_CHAMP": 6,
+    "CHOIX_POLITIQUE": 1,
+    "LACUNE_REELLE": 2
+  },
+  "critical_or_high_gaps_count": 0,
+  "critical_or_high_gaps": [],
+  "verdicts": [
+    {
+      "id": "code_mutua-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_mutua-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_mutua-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_mutua-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_mutua-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_mutua-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_mutua-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4",
+      "lacune": ""
+    },
+    {
+      "id": "code_mutua-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4",
+      "lacune": "Le code ne fixe aucune règle de procédure électorale ni de sort des actes accomplis par un conseil d'administration dont l'élection est annulée."
+    },
+    {
+      "id": "code_mutua-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 9",
+      "lacune": "Le code ne protège pas l'usage des appellations mutualistes contre les groupements tiers, l'ancien article L. 122-3 al. 4 ayant été abrogé sans reprise."
+    }
+  ]
+}

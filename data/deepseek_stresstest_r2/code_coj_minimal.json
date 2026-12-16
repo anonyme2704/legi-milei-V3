@@ -1,0 +1,817 @@
+{
+  "slug": "code_coj_minimal",
+  "title": "Code de l'organisation judiciaire (COJ) minimal",
+  "cases_submitted": 100,
+  "cases_evaluated": 100,
+  "cost_usd": 0.01158,
+  "cache_hit_tokens": 48640,
+  "status_counts": {
+    "JUGEABLE": 27,
+    "HORS_CHAMP": 37,
+    "CHOIX_POLITIQUE": 16,
+    "LACUNE_REELLE": 20
+  },
+  "critical_or_high_gaps_count": 14,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_coj-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 10",
+      "lacune": "Le code ne prévoit pas de règle interdisant à un magistrat ayant participé à une décision cassée de siéger à nouveau sur renvoi, portant atteinte à l'impartialité."
+    },
+    {
+      "id": "R2-code_coj-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 21",
+      "lacune": "Le code ne fixe pas la règle de composition collégiale en nombre impair pour les arrêts des cours d'appel, alors que son absence entraîne nullité."
+    },
+    {
+      "id": "R2-code_coj-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 20",
+      "lacune": "Le code ne désigne pas la juridiction compétente pour autoriser les mesures conservatoires douanières, créant un vide de compétence."
+    },
+    {
+      "id": "R2-code_coj-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne précise pas si le juge de l'exécution doit se prononcer sur la recevabilité d'un recours à effet suspensif préalable à la mainlevée, créant un vide procédural."
+    },
+    {
+      "id": "R2-code_coj-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne définit pas les pouvoirs du juge de l'exécution pour statuer sur la nullité d'un commandement de saisie-vente, laissant une incertitude sur sa compétence."
+    },
+    {
+      "id": "R2-code_coj-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne prévoit pas les conséquences de l'annulation du titre exécutoire sur la mainlevée de la saisie, créant un vide juridique."
+    },
+    {
+      "id": "R2-code_coj-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne traite pas de la qualification de titre exécutoire d'une décision déclarant opposable à l'AGS le montant des dommages-intérêts, laissant une lacune."
+    },
+    {
+      "id": "R2-code_coj-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 34",
+      "lacune": "Les articles 13 et 34 ne règlent pas la compétence des sections détachées du tribunal judiciaire en Nouvelle-Calédonie, créant un conflit de compétence non résolu."
+    },
+    {
+      "id": "R2-code_coj-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne précise pas si le juge de l'exécution peut connaître d'une contestation relative à un titre exécutoire émis par une autorité administrative, laissant une lacune."
+    },
+    {
+      "id": "R2-code_coj-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9",
+      "lacune": "L'article 9 ne prévoit pas les modalités de communication des documents comptables du greffe en cas de suspension d'un greffier, créant un vide procédural."
+    },
+    {
+      "id": "R2-code_coj-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 ne règle pas la compétence pour connaître d'une action en responsabilité de l'État pour faute de l'administration, laissant une lacune."
+    },
+    {
+      "id": "R2-code_coj-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne précise pas si le juge de l'exécution peut ordonner la mainlevée d'une saisie-attribution en cas de contestation sur le fond du droit, créant une incertitude."
+    },
+    {
+      "id": "R2-code_coj-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 30",
+      "lacune": "Les articles 2 et 30 ne prévoient pas les conditions d'engagement de la responsabilité de l'État pour faute lourde du bureau d'aide juridictionnelle, laissant une lacune."
+    },
+    {
+      "id": "R2-code_coj-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 44",
+      "lacune": "Le code abroge les articles R. 121-3, R. 123-7, R. 312-2, R. 312-38 et R. 312-39 du COJ relatifs à la délégation de signature et aux fonctions de directeur de greffe, sans édicter de règles de suppléance ou de délégation, rendant indéterminée la validité des décisions signées par un adjoint administratif."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_coj-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27",
+      "lacune": "L'article 27 renvoie à la loi n° 71-498 du 29 juin 1971 pour les critères d'inscription des experts, mais ne précise pas la procédure de recours contre les décisions de non-inscription, créant un vide procédural."
+    },
+    {
+      "id": "R2-code_coj-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 10",
+      "lacune": "Le code ne prévoit pas de règle interdisant à un magistrat ayant participé à une décision cassée de siéger à nouveau sur renvoi, portant atteinte à l'impartialité."
+    },
+    {
+      "id": "R2-code_coj-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 21",
+      "lacune": "Le code ne fixe pas la règle de composition collégiale en nombre impair pour les arrêts des cours d'appel, alors que son absence entraîne nullité."
+    },
+    {
+      "id": "R2-code_coj-019",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-023",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": "Le code ne fixe pas la composition des formations solennelles des cours d'appel ni le nombre minimal de magistrats requis pour statuer."
+    },
+    {
+      "id": "R2-code_coj-034",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 28",
+      "lacune": "Le code ne prévoit pas le régime du sursis à exécution des décisions du juge de l'exécution devant le premier président de la cour d'appel."
+    },
+    {
+      "id": "R2-code_coj-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 20",
+      "lacune": "Le code ne désigne pas la juridiction compétente pour autoriser les mesures conservatoires douanières, créant un vide de compétence."
+    },
+    {
+      "id": "R2-code_coj-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9",
+      "lacune": "Le code ne précise pas les conditions de qualité et de serment des greffiers dont la mention est requise pour la régularité des décisions."
+    },
+    {
+      "id": "R2-code_coj-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2",
+      "lacune": "Le code ne règle pas le régime de responsabilité de l'État envers les auxiliaires de justice collaborateurs du service public (faute lourde ou préjudice anormal et spécial)."
+    },
+    {
+      "id": "R2-code_coj-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne précise pas si le juge de l'exécution doit se prononcer sur la recevabilité d'un recours à effet suspensif préalable à la mainlevée, créant un vide procédural."
+    },
+    {
+      "id": "R2-code_coj-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne définit pas les pouvoirs du juge de l'exécution pour statuer sur la nullité d'un commandement de saisie-vente, laissant une incertitude sur sa compétence."
+    },
+    {
+      "id": "R2-code_coj-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne prévoit pas les conséquences de l'annulation du titre exécutoire sur la mainlevée de la saisie, créant un vide juridique."
+    },
+    {
+      "id": "R2-code_coj-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne traite pas de la qualification de titre exécutoire d'une décision déclarant opposable à l'AGS le montant des dommages-intérêts, laissant une lacune."
+    },
+    {
+      "id": "R2-code_coj-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 34",
+      "lacune": "Les articles 13 et 34 ne règlent pas la compétence des sections détachées du tribunal judiciaire en Nouvelle-Calédonie, créant un conflit de compétence non résolu."
+    },
+    {
+      "id": "R2-code_coj-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne précise pas si le juge de l'exécution peut connaître d'une contestation relative à un titre exécutoire émis par une autorité administrative, laissant une lacune."
+    },
+    {
+      "id": "R2-code_coj-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9",
+      "lacune": "L'article 9 ne prévoit pas les modalités de communication des documents comptables du greffe en cas de suspension d'un greffier, créant un vide procédural."
+    },
+    {
+      "id": "R2-code_coj-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 ne règle pas la compétence pour connaître d'une action en responsabilité de l'État pour faute de l'administration, laissant une lacune."
+    },
+    {
+      "id": "R2-code_coj-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 ne précise pas si le juge de l'exécution peut ordonner la mainlevée d'une saisie-attribution en cas de contestation sur le fond du droit, créant une incertitude."
+    },
+    {
+      "id": "R2-code_coj-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 30",
+      "lacune": "Les articles 2 et 30 ne prévoient pas les conditions d'engagement de la responsabilité de l'État pour faute lourde du bureau d'aide juridictionnelle, laissant une lacune."
+    },
+    {
+      "id": "R2-code_coj-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-072",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 44",
+      "lacune": "Le code abroge les articles R. 121-3, R. 123-7, R. 312-2, R. 312-38 et R. 312-39 du COJ relatifs à la délégation de signature et aux fonctions de directeur de greffe, sans édicter de règles de suppléance ou de délégation, rendant indéterminée la validité des décisions signées par un adjoint administratif."
+    },
+    {
+      "id": "R2-code_coj-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44",
+      "lacune": "L'article 44 abroge l'article L. 131-6 du COJ sans reprendre la règle d'indivisibilité des appels en matière de liquidation judiciaire, laissant sans base légale l'irrecevabilité prononcée pour appel non indivisible."
+    },
+    {
+      "id": "R2-code_coj-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-083",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-089",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-094",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-096",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-098",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_coj-100",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

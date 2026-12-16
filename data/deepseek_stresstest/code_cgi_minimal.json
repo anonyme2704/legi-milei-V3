@@ -1,0 +1,761 @@
+{
+  "slug": "code_cgi_minimal",
+  "title": "Code général des impôts & procédures fiscales minimal (V2.0 — 60 articles)",
+  "cases_submitted": 100,
+  "cases_evaluated": 100,
+  "cost_usd": 0.01191,
+  "cache_hit_tokens": 76032,
+  "status_counts": {
+    "HORS_CHAMP": 34,
+    "CHOIX_POLITIQUE": 52,
+    "JUGEABLE": 7,
+    "LACUNE_REELLE": 7
+  },
+  "critical_or_high_gaps_count": 6,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_cgi_m-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 63",
+      "lacune": "Le régime fiscal des sommes versées au titre de contrats d'assurance-vie en cas de décès n'est pas fixé par le code, l'article 63 renvoyant seulement à titre transitoire aux dispositions abrogées du CGI sans définir le régime de droit commun."
+    },
+    {
+      "id": "code_cgi_m-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune sanction pour le défaut de déclaration de comptes bancaires ouverts, utilisés ou clos à l'étranger, ni de plafond proportionnel à l'infraction, alors que l'article 55 exige des sanctions proportionnées."
+    },
+    {
+      "id": "code_cgi_m-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 22, 63",
+      "lacune": "Le régime de retenue à la source sur les revenus distribués à des sociétés non-résidentes n'est pas fixé par le code (art. 63 I 3° renvoie au CGI abrogé sans règle de fond), ce qui empêche de trancher la conformité de la retenue."
+    },
+    {
+      "id": "code_cgi_m-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne fixe aucun plafond ni proportionnalité pour l'amende fiscale égale au montant de l'avantage fiscal indûment obtenu, ni ne règle son cumul avec les sanctions de droit commun, en méconnaissance de l'exigence de proportionnalité des sanctions."
+    },
+    {
+      "id": "code_cgi_m-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "Absence de sanction spécifique pour défaut de déclaration de comptes bancaires à l'étranger, l'article 62 ne visant que les obligations déclaratives générales sans amende proportionnelle ni plafond."
+    },
+    {
+      "id": "code_cgi_m-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38",
+      "lacune": "Absence de règles de détermination de la valeur locative des locaux professionnels et de validation des évaluations par comparaison, l'article 38 ne visant que la taxe foncière simplifiée."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_cgi_m-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-013",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 3",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 39",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 63",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-034",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 63",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 39",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-038",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 63",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 63",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 63",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 11",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-043",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 17",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-045",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 63",
+      "lacune": "Le régime fiscal des sommes versées au titre de contrats d'assurance-vie en cas de décès n'est pas fixé par le code, l'article 63 renvoyant seulement à titre transitoire aux dispositions abrogées du CGI sans définir le régime de droit commun."
+    },
+    {
+      "id": "code_cgi_m-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 11",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-048",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-049",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-050",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-052",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-057",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune sanction pour le défaut de déclaration de comptes bancaires ouverts, utilisés ou clos à l'étranger, ni de plafond proportionnel à l'infraction, alors que l'article 55 exige des sanctions proportionnées."
+    },
+    {
+      "id": "code_cgi_m-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 42",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 39",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 8",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-065",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 55",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 22, 63",
+      "lacune": "Le régime de retenue à la source sur les revenus distribués à des sociétés non-résidentes n'est pas fixé par le code (art. 63 I 3° renvoie au CGI abrogé sans règle de fond), ce qui empêche de trancher la conformité de la retenue."
+    },
+    {
+      "id": "code_cgi_m-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-068",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne fixe aucun plafond ni proportionnalité pour l'amende fiscale égale au montant de l'avantage fiscal indûment obtenu, ni ne règle son cumul avec les sanctions de droit commun, en méconnaissance de l'exigence de proportionnalité des sanctions."
+    },
+    {
+      "id": "code_cgi_m-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-081",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "Absence de sanction spécifique pour défaut de déclaration de comptes bancaires à l'étranger, l'article 62 ne visant que les obligations déclaratives générales sans amende proportionnelle ni plafond."
+    },
+    {
+      "id": "code_cgi_m-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 56",
+      "lacune": "Absence de règle de représentation mutuelle des époux imposés communément et de leurs effets postérieurs à la séparation, le code ne traitant pas des actes de procédure opposables à l'autre conjoint."
+    },
+    {
+      "id": "code_cgi_m-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 20",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38",
+      "lacune": "Absence de règles de détermination de la valeur locative des locaux professionnels et de validation des évaluations par comparaison, l'article 38 ne visant que la taxe foncière simplifiée."
+    },
+    {
+      "id": "code_cgi_m-090",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-091",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-093",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 55",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-094",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-095",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-096",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 17, 20",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-099",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgi_m-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 2",
+      "lacune": ""
+    }
+  ]
+}

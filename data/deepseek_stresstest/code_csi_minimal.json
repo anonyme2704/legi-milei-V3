@@ -1,0 +1,404 @@
+{
+  "slug": "code_csi_minimal",
+  "title": "Code de la sécurité intérieure (CSI) minimal",
+  "cases_submitted": 37,
+  "cases_evaluated": 37,
+  "cost_usd": 0.00546,
+  "cache_hit_tokens": 19200,
+  "status_counts": {
+    "HORS_CHAMP": 5,
+    "JUGEABLE": 11,
+    "CHOIX_POLITIQUE": 2,
+    "LACUNE_REELLE": 19
+  },
+  "critical_or_high_gaps_count": 18,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_csi_m-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 50",
+      "lacune": "Le code ne prévoit aucune procédure contradictoire asymétrique ni régime de communication des motifs classifiés devant le juge administratif pour les décisions fondées sur la sûreté de l'État."
+    },
+    {
+      "id": "code_csi_m-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 57",
+      "lacune": "L'article 10 ne fixe ni les conditions de résiliation du contrat d'engagement dans la réserve opérationnelle ni la procédure contradictoire applicable, et l'article 57 I maintient les dispositions antérieures relatives à la réserve civile sans préciser le régime contentieux de la résiliation."
+    },
+    {
+      "id": "code_csi_m-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 renvoie aux conditions de la loi n° 78-17 sans fixer le régime de la formation spécialisée du Conseil d'État ni les modalités de contrôle des traitements intéressant la sûreté de l'État, et l'article 57 I maintient les dispositions relatives aux fichiers de police sans encadrer le contentieux de l'accès indirect."
+    },
+    {
+      "id": "code_csi_m-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 ne prévoit ni la procédure d'accès indirect aux fichiers de police ni les garanties de la formation spécialisée, et l'article 57 I maintient les dispositions antérieures relatives aux fichiers de police sans préciser le régime de publication des actes autorisant les traitements."
+    },
+    {
+      "id": "code_csi_m-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 renvoie à la loi n° 78-17 sans organiser la procédure devant la formation spécialisée du Conseil d'État ni les modalités de contrôle des traitements de sécurité publique, et l'article 57 I maintient les dispositions relatives aux fichiers de police sans combler ce vide procédural."
+    },
+    {
+      "id": "code_csi_m-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 ne fixe pas les modalités de saisine et d'instruction devant la formation spécialisée du Conseil d'État pour les traitements intéressant la sécurité publique, et l'article 57 I maintient les dispositions antérieures sans préciser le régime de l'accès indirect."
+    },
+    {
+      "id": "code_csi_m-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 renvoie aux conditions de la loi n° 78-17 sans encadrer le refus d'accès aux données de police ni le contrôle juridictionnel de ce refus, et l'article 57 I maintient les dispositions relatives aux fichiers de police sans préciser les garanties procédurales."
+    },
+    {
+      "id": "code_csi_m-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 ne prévoit ni la procédure de contrôle des traitements de sécurité publique par la formation spécialisée ni les modalités de communication des données à la CNIL, et l'article 57 I maintient les dispositions antérieures sans combler ce vide."
+    },
+    {
+      "id": "code_csi_m-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 renvoie à la loi n° 78-17 sans organiser le plein contentieux de l'accès indirect aux fichiers de police ni la compétence de la formation spécialisée, et l'article 57 I maintient les dispositions antérieures sans préciser ce régime."
+    },
+    {
+      "id": "code_csi_m-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne fixe ni la procédure ni le délai de traitement des demandes d'accès indirect aux fichiers de police (art. 14 renvoie à la loi 78-17 sans délai propre), alors que l'article 57 maintient transitoirement les dispositions relatives aux fichiers de police sans encadrer le contentieux de la formation spécialisée."
+    },
+    {
+      "id": "code_csi_m-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne prévoit aucune procédure ni délai pour l'examen des demandes d'accès indirect aux traitements intéressant la sûreté de l'État, la défense ou la sécurité publique, l'article 57 renvoyant à des dispositions maintenues sans coordination."
+    },
+    {
+      "id": "code_csi_m-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Absence de délai et de procédure encadrant les demandes d'accès indirect aux fichiers de police et le recours devant la formation spécialisée, l'article 14 renvoyant à la loi 78-17 sans règle propre."
+    },
+    {
+      "id": "code_csi_m-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne fixe ni délai de réponse ni voie de recours spécifique pour les demandes d'accès aux traitements de données de police, l'article 57 maintenant les dispositions antérieures sans les coordonner."
+    },
+    {
+      "id": "code_csi_m-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne prévoit pas de délai de traitement des demandes d'accès et de rectification des données de police, ni de sanction du silence de l'administration, alors que l'article 14 renvoie à la loi 78-17."
+    },
+    {
+      "id": "code_csi_m-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Absence de délai de trois mois pour l'information sur l'état d'avancement des demandes d'accès aux données de police et de mention du recours juridictionnel, l'article 14 ne renvoyant qu'à la loi 78-17."
+    },
+    {
+      "id": "code_csi_m-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 23, 57",
+      "lacune": "Le code ne fixe ni délai ni procédure de recours pour les demandes d'accès aux données du système d'information Schengen, l'article 23 se bornant à prévoir l'interopérabilité sans encadrer les droits des personnes."
+    },
+    {
+      "id": "code_csi_m-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Absence de délai et de procédure spécifiques pour l'examen des demandes d'accès indirect aux fichiers de police, l'article 14 renvoyant à la loi 78-17 sans règle propre."
+    },
+    {
+      "id": "code_csi_m-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne prévoit ni délai de réponse ni recours encadré contre les décisions de la CNIL relatives aux demandes d'accès aux traitements de données de police, l'article 57 maintenant les dispositions antérieures sans coordination."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_csi_m-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-002",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 19",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-003",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-005",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-006",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 19",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 44, 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-008",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 19, 20",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 50",
+      "lacune": "Le code ne prévoit aucune procédure contradictoire asymétrique ni régime de communication des motifs classifiés devant le juge administratif pour les décisions fondées sur la sûreté de l'État."
+    },
+    {
+      "id": "code_csi_m-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 57",
+      "lacune": "L'article 10 ne fixe ni les conditions de résiliation du contrat d'engagement dans la réserve opérationnelle ni la procédure contradictoire applicable, et l'article 57 I maintient les dispositions antérieures relatives à la réserve civile sans préciser le régime contentieux de la résiliation."
+    },
+    {
+      "id": "code_csi_m-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 renvoie aux conditions de la loi n° 78-17 sans fixer le régime de la formation spécialisée du Conseil d'État ni les modalités de contrôle des traitements intéressant la sûreté de l'État, et l'article 57 I maintient les dispositions relatives aux fichiers de police sans encadrer le contentieux de l'accès indirect."
+    },
+    {
+      "id": "code_csi_m-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 ne prévoit ni la procédure d'accès indirect aux fichiers de police ni les garanties de la formation spécialisée, et l'article 57 I maintient les dispositions antérieures relatives aux fichiers de police sans préciser le régime de publication des actes autorisant les traitements."
+    },
+    {
+      "id": "code_csi_m-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 renvoie à la loi n° 78-17 sans organiser la procédure devant la formation spécialisée du Conseil d'État ni les modalités de contrôle des traitements de sécurité publique, et l'article 57 I maintient les dispositions relatives aux fichiers de police sans combler ce vide procédural."
+    },
+    {
+      "id": "code_csi_m-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 ne fixe pas les modalités de saisine et d'instruction devant la formation spécialisée du Conseil d'État pour les traitements intéressant la sécurité publique, et l'article 57 I maintient les dispositions antérieures sans préciser le régime de l'accès indirect."
+    },
+    {
+      "id": "code_csi_m-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 renvoie aux conditions de la loi n° 78-17 sans encadrer le refus d'accès aux données de police ni le contrôle juridictionnel de ce refus, et l'article 57 I maintient les dispositions relatives aux fichiers de police sans préciser les garanties procédurales."
+    },
+    {
+      "id": "code_csi_m-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 ne prévoit ni la procédure de contrôle des traitements de sécurité publique par la formation spécialisée ni les modalités de communication des données à la CNIL, et l'article 57 I maintient les dispositions antérieures sans combler ce vide."
+    },
+    {
+      "id": "code_csi_m-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "L'article 14 renvoie à la loi n° 78-17 sans organiser le plein contentieux de l'accès indirect aux fichiers de police ni la compétence de la formation spécialisée, et l'article 57 I maintient les dispositions antérieures sans préciser ce régime."
+    },
+    {
+      "id": "code_csi_m-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne fixe ni la procédure ni le délai de traitement des demandes d'accès indirect aux fichiers de police (art. 14 renvoie à la loi 78-17 sans délai propre), alors que l'article 57 maintient transitoirement les dispositions relatives aux fichiers de police sans encadrer le contentieux de la formation spécialisée."
+    },
+    {
+      "id": "code_csi_m-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne prévoit aucune procédure ni délai pour l'examen des demandes d'accès indirect aux traitements intéressant la sûreté de l'État, la défense ou la sécurité publique, l'article 57 renvoyant à des dispositions maintenues sans coordination."
+    },
+    {
+      "id": "code_csi_m-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Absence de délai et de procédure encadrant les demandes d'accès indirect aux fichiers de police et le recours devant la formation spécialisée, l'article 14 renvoyant à la loi 78-17 sans règle propre."
+    },
+    {
+      "id": "code_csi_m-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne fixe ni délai de réponse ni voie de recours spécifique pour les demandes d'accès aux traitements de données de police, l'article 57 maintenant les dispositions antérieures sans les coordonner."
+    },
+    {
+      "id": "code_csi_m-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne prévoit pas de délai de traitement des demandes d'accès et de rectification des données de police, ni de sanction du silence de l'administration, alors que l'article 14 renvoie à la loi 78-17."
+    },
+    {
+      "id": "code_csi_m-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Absence de délai de trois mois pour l'information sur l'état d'avancement des demandes d'accès aux données de police et de mention du recours juridictionnel, l'article 14 ne renvoyant qu'à la loi 78-17."
+    },
+    {
+      "id": "code_csi_m-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne précise pas les destinataires autorisés de la décision de la CNIL sur une demande d'accès indirect, ni les règles de notification, l'article 14 renvoyant à la loi 78-17 sans encadrement propre."
+    },
+    {
+      "id": "code_csi_m-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 23, 57",
+      "lacune": "Le code ne fixe ni délai ni procédure de recours pour les demandes d'accès aux données du système d'information Schengen, l'article 23 se bornant à prévoir l'interopérabilité sans encadrer les droits des personnes."
+    },
+    {
+      "id": "code_csi_m-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Absence de délai et de procédure spécifiques pour l'examen des demandes d'accès indirect aux fichiers de police, l'article 14 renvoyant à la loi 78-17 sans règle propre."
+    },
+    {
+      "id": "code_csi_m-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne prévoit ni délai de réponse ni recours encadré contre les décisions de la CNIL relatives aux demandes d'accès aux traitements de données de police, l'article 57 maintenant les dispositions antérieures sans coordination."
+    },
+    {
+      "id": "code_csi_m-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-036",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_csi_m-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    }
+  ]
+}

@@ -1,0 +1,2161 @@
+{
+  "slug": "code_civil_minimal",
+  "title": "Code civil minimal",
+  "cases_submitted": 300,
+  "cases_evaluated": 300,
+  "cost_usd": 0.03608,
+  "cache_hit_tokens": 252416,
+  "status_counts": {
+    "HORS_CHAMP": 73,
+    "LACUNE_REELLE": 30,
+    "JUGEABLE": 185,
+    "CHOIX_POLITIQUE": 12
+  },
+  "critical_or_high_gaps_count": 6,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_civ-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 70",
+      "lacune": "Le code ne règle pas la responsabilité de l'État ou du département envers les tiers pour les dommages causés par un majeur protégé placé sous tutelle et hébergé dans un foyer, ni la compétence juridictionnelle en cas de contrariété de jugements définitifs."
+    },
+    {
+      "id": "R2-code_civ-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 72",
+      "lacune": "Le code ne prévoit aucune règle de déduction des prestations sociales (accident du travail) de l'indemnité due par le tiers responsable, ni le sort de la créance de la caisse défaillante."
+    },
+    {
+      "id": "R2-code_civ-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70, 72",
+      "lacune": "Le code ne règle pas l'imputation des prestations sociales ni l'immunité de l'employeur et de son assureur en cas d'accident du travail, laissant le recours en garantie sans fondement textuel."
+    },
+    {
+      "id": "R2-code_civ-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 70, 72",
+      "lacune": "Le code minimal ne prévoit aucune règle d'indemnisation ou de partage de responsabilité entre conducteurs impliqués dans un accident de la circulation, ni de régime spécial dérogeant au droit commun de la responsabilité."
+    },
+    {
+      "id": "R2-code_civ-121",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 72",
+      "lacune": "Le code ne règle pas l'articulation entre la responsabilité civile de droit commun (art. 69) et les régimes spéciaux de responsabilité (loi sur la presse), permettant une réparation par contournement du régime spécial."
+    },
+    {
+      "id": "R2-code_civ-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 70",
+      "lacune": "Le code minimal ne règle pas l'autorité de la chose jugée du pénal sur le civil (art. 1351 ancien), laissant le juge civil sans norme pour articuler relaxe pénale et responsabilité civile."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_civ-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 70",
+      "lacune": "Le code ne règle pas la responsabilité de l'État ou du département envers les tiers pour les dommages causés par un majeur protégé placé sous tutelle et hébergé dans un foyer, ni la compétence juridictionnelle en cas de contrariété de jugements définitifs."
+    },
+    {
+      "id": "R2-code_civ-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 83, 84",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-009",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 87, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 53",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50",
+      "lacune": "Le code ne prévoit aucune action en rescision pour lésion de plus du quart ni de règle de calcul du complément en valeur actuelle, le partage amiable étant libre et le juge ne pouvant ordonner que le partage ou la licitation."
+    },
+    {
+      "id": "R2-code_civ-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 67",
+      "lacune": "Le code ne règle ni le droit du praticien de subordonner la délivrance des attestations de remboursement au paiement préalable de ses honoraires, ni l'obligation corrélative de délivrance."
+    },
+    {
+      "id": "R2-code_civ-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 79",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 87, 92",
+      "lacune": "Le code ne règle pas le sort des arrêts interlocutoires et de l'autorité de chose jugée en cas de cassation suivie de renvoi dans les litiges antérieurs à son entrée en vigueur."
+    },
+    {
+      "id": "R2-code_civ-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 87, 92",
+      "lacune": "Le code ne prévoit aucune règle de transition sur l'autorité de la chose jugée attachée aux arrêts antérieurs rendus dans une même instance après cassation."
+    },
+    {
+      "id": "R2-code_civ-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46, 87",
+      "lacune": "Le code ne règle pas la validité des libéralités entre époux par acte unique à terme successif ni l'articulation avec les contrats de rente viagère antérieurs."
+    },
+    {
+      "id": "R2-code_civ-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "Le code ne définit pas les conditions de l'abandon d'enfant ni la procédure de déclaration judiciaire d'abandon ouvrant la voie à l'adoption."
+    },
+    {
+      "id": "R2-code_civ-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "Le code ne règle pas la recevabilité de l'action en recherche de maternité naturelle après annulation d'une légitimation ni les effets de la chose jugée antérieure."
+    },
+    {
+      "id": "R2-code_civ-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 21, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-036",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-040",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-043",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-045",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-047",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 81",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 58",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-090",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56, 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 72",
+      "lacune": "Le code ne prévoit aucune règle de déduction des prestations sociales (accident du travail) de l'indemnité due par le tiers responsable, ni le sort de la créance de la caisse défaillante."
+    },
+    {
+      "id": "R2-code_civ-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70, 72",
+      "lacune": "Le code ne règle pas l'imputation des prestations sociales ni l'immunité de l'employeur et de son assureur en cas d'accident du travail, laissant le recours en garantie sans fondement textuel."
+    },
+    {
+      "id": "R2-code_civ-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-098",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 31, 83",
+      "lacune": "Le code ne fixe aucune règle de répartition du prix d'adjudication d'un bien commun entre le liquidateur et le juge des ordres, ni l'articulation des procédures de distribution."
+    },
+    {
+      "id": "R2-code_civ-101",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-102",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-104",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-105",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-106",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-107",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 89, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 79",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 58, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 58",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 70, 72",
+      "lacune": "Le code minimal ne prévoit aucune règle d'indemnisation ou de partage de responsabilité entre conducteurs impliqués dans un accident de la circulation, ni de régime spécial dérogeant au droit commun de la responsabilité."
+    },
+    {
+      "id": "R2-code_civ-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-114",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 70",
+      "lacune": "Le code minimal ne comporte aucune disposition sur le régime de responsabilité des opérateurs postaux ni sur la faute lourde comme cause d'exclusion des clauses limitatives de responsabilité."
+    },
+    {
+      "id": "R2-code_civ-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 67",
+      "lacune": "Le code minimal ne prévoit aucun régime impératif spécifique encadrant les clauses limitatives de responsabilité dans les contrats de remorquage portuaire ou de sauvetage maritime."
+    },
+    {
+      "id": "R2-code_civ-117",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-118",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 45, 73",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 72",
+      "lacune": "Le code minimal ne règle pas l'articulation entre la responsabilité civile de droit commun et les régimes spéciaux de responsabilité de la presse, ni l'exclusion de l'article 69 pour les abus réprimés par une loi spéciale."
+    },
+    {
+      "id": "R2-code_civ-121",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 72",
+      "lacune": "Le code ne règle pas l'articulation entre la responsabilité civile de droit commun (art. 69) et les régimes spéciaux de responsabilité (loi sur la presse), permettant une réparation par contournement du régime spécial."
+    },
+    {
+      "id": "R2-code_civ-122",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-128",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-129",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-130",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-132",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-134",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-135",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-136",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-137",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-142",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-143",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-144",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-147",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-148",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-149",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-150",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-151",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-152",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-153",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-154",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-155",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-156",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-157",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-158",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-159",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-160",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-161",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-162",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 78, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-163",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-164",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-165",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-166",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-167",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-168",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-169",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-170",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-172",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-173",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-175",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-178",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 82, 83, 84",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-181",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-182",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-183",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-185",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66",
+      "lacune": "Le code ne prévoit ni l'action en rescision pour lésion ni le droit d'option de l'acheteur avec délai et point de départ."
+    },
+    {
+      "id": "R2-code_civ-188",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-189",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 40, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-191",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-192",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-193",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-194",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-196",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-197",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-198",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-200",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 78, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-201",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-202",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-203",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 58, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-204",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-205",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-207",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-208",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-209",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-211",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 85",
+      "lacune": "L'article 85 ne prévoit pas de chef de compétence territoriale pour un défendeur français établi à l'étranger sans domicile ni résidence en France, laissant le juge sans for de rattachement."
+    },
+    {
+      "id": "R2-code_civ-212",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-213",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-214",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 ne règle pas le sort de l'instance en divorce lorsque l'un des époux décède avant que la décision soit devenue définitive."
+    },
+    {
+      "id": "R2-code_civ-215",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-216",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 23, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-217",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-218",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 54, 56",
+      "lacune": "Le code ne régit pas le désistement d'instance et son acceptation par le défendeur, ni ses effets sur la demande initiale."
+    },
+    {
+      "id": "R2-code_civ-219",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-220",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 70",
+      "lacune": "Le code minimal ne règle pas l'autorité de la chose jugée du pénal sur le civil (art. 1351 ancien), laissant le juge civil sans norme pour articuler relaxe pénale et responsabilité civile."
+    },
+    {
+      "id": "R2-code_civ-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 70",
+      "lacune": "Le code minimal ne fixe pas les conditions d'autorité de la chose jugée entre juridictions civiles et administratives (identité de parties, objet et cause), vide procédural pour trancher le conflit."
+    },
+    {
+      "id": "R2-code_civ-223",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-224",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-225",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-226",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-227",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-228",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-229",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 72",
+      "lacune": "Le code minimal ne prévoit aucune règle sur l'autorité de la chose jugée en matière d'aggravation du préjudice corporel, laissant le juge sans cadre pour réévaluer un dommage déjà indemnisé."
+    },
+    {
+      "id": "R2-code_civ-230",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-231",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-232",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-234",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-235",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-237",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-238",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-239",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-240",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-241",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 56, 58",
+      "lacune": "Le code ne règle pas l'effet dévolutif de l'appel ni l'interdiction de reformer au détriment de l'appelant sans appel incident, laissant le juge sans norme procédurale pour trancher."
+    },
+    {
+      "id": "R2-code_civ-242",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-243",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-244",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-245",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-246",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-247",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 33",
+      "lacune": "Le code ne fixe aucune distance légale ni régime des vues et jours de souffrance entre fonds voisins, privant le juge de norme pour ordonner la transformation d'une ouverture."
+    },
+    {
+      "id": "R2-code_civ-248",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-249",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 46",
+      "lacune": "Le code ne prévoit ni le régime de la réduction des libéralités excédant la réserve ni la date d'évaluation de l'indemnité de réduction, laissant le juge sans règle pour le legs excédentaire."
+    },
+    {
+      "id": "R2-code_civ-250",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 59",
+      "lacune": "Le code ne règle pas la recevabilité de la demande nouvelle en appel ni l'action oblique des créanciers, laissant le juge sans norme procédurale pour trancher."
+    },
+    {
+      "id": "R2-code_civ-251",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-252",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 73",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-253",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-254",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-255",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-256",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-257",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-258",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-259",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-260",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-261",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 64",
+      "lacune": "Le code ne règle pas la recevabilité des lettres adressées au juge-commissaire par un témoin ou un témoin défaillant, ni les conséquences procédurales de leur production aux débats en matière de preuve."
+    },
+    {
+      "id": "R2-code_civ-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-263",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-264",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-265",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 85",
+      "lacune": "Le code ne fixe pas de chef de compétence territoriale pour les litiges commerciaux internationaux impliquant une société étrangère ayant un établissement en France, l'article 85 ne régissant que la loi applicable."
+    },
+    {
+      "id": "R2-code_civ-266",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-267",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-269",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-270",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-272",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 27, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-273",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-274",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-275",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-276",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-277",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-278",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-279",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-280",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 34, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-281",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-282",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-283",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 78, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-284",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-285",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-286",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 ne prévoit aucune formalité de procédure (débat en chambre du conseil, audition du ministère public) dont l'omission entraînerait la nullité du jugement de divorce."
+    },
+    {
+      "id": "R2-code_civ-287",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-288",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-289",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-290",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-291",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-292",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-293",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-294",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-295",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-296",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-297",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-298",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-299",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_civ-300",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    }
+  ]
+}

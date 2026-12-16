@@ -1,0 +1,74 @@
+{
+  "slug": "code_energie_minimal",
+  "title": "Code de l'énergie minimal (V2.0 — 51 articles)",
+  "cases_submitted": 7,
+  "cases_evaluated": 7,
+  "cost_usd": 0.00183,
+  "cache_hit_tokens": 0,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 4,
+    "HORS_CHAMP": 1,
+    "LACUNE_REELLE": 2
+  },
+  "critical_or_high_gaps_count": 1,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_energ-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 46",
+      "lacune": "Le code ne prévoit pas la notification du droit de se taire à la personne mise en cause devant le comité des sanctions de l'autorité de régulation, alors que l'article 46 impose une procédure contradictoire."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_energ-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 49",
+      "lacune": ""
+    },
+    {
+      "id": "code_energ-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 49",
+      "lacune": ""
+    },
+    {
+      "id": "code_energ-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 21, 44, 49",
+      "lacune": ""
+    },
+    {
+      "id": "code_energ-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 49",
+      "lacune": ""
+    },
+    {
+      "id": "code_energ-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "code_energ-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 46",
+      "lacune": "Le code ne prévoit pas la notification du droit de se taire à la personne mise en cause devant le comité des sanctions de l'autorité de régulation, alors que l'article 46 impose une procédure contradictoire."
+    },
+    {
+      "id": "code_energ-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 49",
+      "lacune": "Le code ne règle pas la répartition de compétence juridictionnelle (juge administratif ou judiciaire) pour les litiges relatifs aux contrats de raccordement aux réseaux, la codification à droit constant étant renvoyée à l'article 49."
+    }
+  ]
+}

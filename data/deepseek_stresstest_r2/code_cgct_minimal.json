@@ -1,0 +1,495 @@
+{
+  "slug": "code_cgct_minimal",
+  "title": "Code général des collectivités territoriales minimal (V3.0 — 57 articles)",
+  "cases_submitted": 51,
+  "cases_evaluated": 51,
+  "cost_usd": 0.00697,
+  "cache_hit_tokens": 34560,
+  "status_counts": {
+    "JUGEABLE": 10,
+    "HORS_CHAMP": 11,
+    "LACUNE_REELLE": 24,
+    "CHOIX_POLITIQUE": 6
+  },
+  "critical_or_high_gaps_count": 17,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_cgc-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 25, 57",
+      "lacune": "Le code ne fixe pas la répartition de compétence juridictionnelle (juge judiciaire/juge administratif) pour les litiges individuels nés des rapports entre un service public industriel et commercial et ses usagers, renvoyant au code antérieur sans trancher la question de compétence."
+    },
+    {
+      "id": "R2-code_cgc-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 30, 57",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle en cas de conflit négatif entre ordres de juridiction pour la rupture d'une convention d'occupation du domaine public, ni la répartition entre juge administratif et judiciaire."
+    },
+    {
+      "id": "R2-code_cgc-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne fixe pas la nature juridique (redevance de droit privé ou taxe) de la redevance d'enlèvement des ordures ménagères ni la compétence juridictionnelle correspondante, renvoyant aux articles L. 2333-76 et L. 2333-79 abrogés."
+    },
+    {
+      "id": "R2-code_cgc-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne tranche pas la compétence juridictionnelle pour la contestation de la qualité d'usager d'un service public industriel et commercial de collecte des ordures, ni la double perception de redevance."
+    },
+    {
+      "id": "R2-code_cgc-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne précise pas la nature juridique de la redevance d'enlèvement des ordures ménagères substituée à la taxe, ni la compétence juridictionnelle pour les litiges correspondants."
+    },
+    {
+      "id": "R2-code_cgc-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne tranche pas la compétence juridictionnelle pour les litiges nés de la redevance d'enlèvement des ordures ménagères perçue par un SMIRTOM, renvoyant aux articles abrogés L. 2333-76 et L. 2333-79."
+    },
+    {
+      "id": "R2-code_cgc-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges relatifs à la redevance d'assainissement perçue par un syndicat mixte, ni la nature juridique de cette redevance."
+    },
+    {
+      "id": "R2-code_cgc-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code ne règle pas la répartition des compétences juridictionnelles pour les litiges individuels nés des rapports entre un service public industriel et commercial et ses usagers, ni le sort des conflits négatifs entre ordres de juridiction."
+    },
+    {
+      "id": "R2-code_cgc-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 57",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître des actes de gestion du domaine privé communal, notamment le refus de renouvellement d'un titre d'occupation."
+    },
+    {
+      "id": "R2-code_cgc-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code ne fixe pas la répartition des compétences entre juge judiciaire et juge administratif pour les litiges opposant un usager à une communauté de communes relatifs à un service public industriel et commercial."
+    },
+    {
+      "id": "R2-code_cgc-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne précise pas la juridiction compétente pour connaître des contestations relatives aux redevances d'enlèvement des ordures ménagères instituées par les collectivités."
+    },
+    {
+      "id": "R2-code_cgc-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître de la responsabilité d'une commune à raison de travaux d'assainissement non collectif réalisés dans le cadre d'un marché public."
+    },
+    {
+      "id": "R2-code_cgc-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges relatifs aux dommages subis par un usager d'un service public industriel et commercial de distribution d'eau."
+    },
+    {
+      "id": "R2-code_cgc-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne précise pas la juridiction compétente pour apprécier la légalité d'une clause contractuelle d'indexation des tarifs des droits de place."
+    },
+    {
+      "id": "R2-code_cgc-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître de l'homologation d'une transaction relative à l'indemnisation d'un usager d'un service public industriel et commercial."
+    },
+    {
+      "id": "R2-code_cgc-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne fixe pas la juridiction compétente pour connaître des contestations relatives à la redevance d'enlèvement des ordures ménagères substituée à la taxe."
+    },
+    {
+      "id": "R2-code_cgc-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne précise pas la compétence du juge de l'exécution pour connaître de l'opposition à exécution d'un titre de perception de la redevance d'enlèvement des ordures ménagères."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_cgc-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 25, 57",
+      "lacune": "Le code ne fixe pas la répartition de compétence juridictionnelle (juge judiciaire/juge administratif) pour les litiges individuels nés des rapports entre un service public industriel et commercial et ses usagers, renvoyant au code antérieur sans trancher la question de compétence."
+    },
+    {
+      "id": "R2-code_cgc-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 30, 57",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle en cas de conflit négatif entre ordres de juridiction pour la rupture d'une convention d'occupation du domaine public, ni la répartition entre juge administratif et judiciaire."
+    },
+    {
+      "id": "R2-code_cgc-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne précise pas le régime de compétence juridictionnelle applicable aux agents d'un service public industriel et commercial (droit privé sauf agent de direction), laissant un vide pour les conflits de compétence."
+    },
+    {
+      "id": "R2-code_cgc-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne fixe pas la nature juridique (redevance de droit privé ou taxe) de la redevance d'enlèvement des ordures ménagères ni la compétence juridictionnelle correspondante, renvoyant aux articles L. 2333-76 et L. 2333-79 abrogés."
+    },
+    {
+      "id": "R2-code_cgc-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne tranche pas la compétence juridictionnelle pour la contestation de la qualité d'usager d'un service public industriel et commercial de collecte des ordures, ni la double perception de redevance."
+    },
+    {
+      "id": "R2-code_cgc-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne règle pas la répartition de compétence entre juge judiciaire et administratif pour les litiges relatifs au principe même de l'indemnisation prévue par l'ordonnance n° 59-63 du 6 janvier 1959."
+    },
+    {
+      "id": "R2-code_cgc-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne précise pas la nature juridique de la redevance d'enlèvement des ordures ménagères substituée à la taxe, ni la compétence juridictionnelle pour les litiges correspondants."
+    },
+    {
+      "id": "R2-code_cgc-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne fixe pas la compétence juridictionnelle pour les litiges relatifs aux redevances dues par un aéro-club occupant le domaine public communal."
+    },
+    {
+      "id": "R2-code_cgc-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne tranche pas la compétence juridictionnelle pour les litiges nés de la redevance d'enlèvement des ordures ménagères perçue par un SMIRTOM, renvoyant aux articles abrogés L. 2333-76 et L. 2333-79."
+    },
+    {
+      "id": "R2-code_cgc-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges relatifs à la redevance d'assainissement perçue par un syndicat mixte, ni la nature juridique de cette redevance."
+    },
+    {
+      "id": "R2-code_cgc-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code ne règle pas la répartition des compétences juridictionnelles pour les litiges individuels nés des rapports entre un service public industriel et commercial et ses usagers, ni le sort des conflits négatifs entre ordres de juridiction."
+    },
+    {
+      "id": "R2-code_cgc-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 57",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître des actes de gestion du domaine privé communal, notamment le refus de renouvellement d'un titre d'occupation."
+    },
+    {
+      "id": "R2-code_cgc-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code ne fixe pas la répartition des compétences entre juge judiciaire et juge administratif pour les litiges opposant un usager à une communauté de communes relatifs à un service public industriel et commercial."
+    },
+    {
+      "id": "R2-code_cgc-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne précise pas la juridiction compétente pour connaître des contestations relatives aux redevances d'enlèvement des ordures ménagères instituées par les collectivités."
+    },
+    {
+      "id": "R2-code_cgc-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître de la responsabilité d'une commune à raison de travaux d'assainissement non collectif réalisés dans le cadre d'un marché public."
+    },
+    {
+      "id": "R2-code_cgc-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges relatifs aux dommages subis par un usager d'un service public industriel et commercial de distribution d'eau."
+    },
+    {
+      "id": "R2-code_cgc-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne précise pas la juridiction compétente pour apprécier la légalité d'une clause contractuelle d'indexation des tarifs des droits de place."
+    },
+    {
+      "id": "R2-code_cgc-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître de l'homologation d'une transaction relative à l'indemnisation d'un usager d'un service public industriel et commercial."
+    },
+    {
+      "id": "R2-code_cgc-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne fixe pas la juridiction compétente pour connaître des contestations relatives à la redevance d'enlèvement des ordures ménagères substituée à la taxe."
+    },
+    {
+      "id": "R2-code_cgc-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne précise pas la compétence du juge de l'exécution pour connaître de l'opposition à exécution d'un titre de perception de la redevance d'enlèvement des ordures ménagères."
+    },
+    {
+      "id": "R2-code_cgc-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code ne règle pas la représentation en justice de la commune lorsque le maire conteste une délibération du conseil municipal, ni la répartition des compétences entre maire et conseil pour agir en justice."
+    },
+    {
+      "id": "R2-code_cgc-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 57",
+      "lacune": "Le code plafonne les garanties d'emprunt à 30 % des recettes réelles de fonctionnement mais ne précise pas la juridiction compétente ni le régime de validité des cautionnements communaux antérieurs."
+    },
+    {
+      "id": "R2-code_cgc-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code ne fixe pas les règles de contestation incidente de la légalité d'un arrêté de délégation devant le juge judiciaire ni l'obligation de surseoir à statuer et de renvoyer au juge administratif."
+    },
+    {
+      "id": "R2-code_cgc-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-045",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-046",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-047",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-048",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 57",
+      "lacune": "Le code ne précise pas les conditions de constitution de partie civile d'une collectivité territoriale ni la recevabilité du pourvoi de la commune représentée par son maire en matière pénale."
+    },
+    {
+      "id": "R2-code_cgc-050",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_cgc-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 54",
+      "lacune": ""
+    }
+  ]
+}

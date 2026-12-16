@@ -1,0 +1,73 @@
+{
+  "slug": "code_mutualite_minimal",
+  "title": "Code de la mutualité minimal",
+  "cases_submitted": 8,
+  "cases_evaluated": 8,
+  "cost_usd": 0.00094,
+  "cache_hit_tokens": 3968,
+  "status_counts": {
+    "HORS_CHAMP": 3,
+    "CHOIX_POLITIQUE": 2,
+    "LACUNE_REELLE": 3
+  },
+  "critical_or_high_gaps_count": 0,
+  "critical_or_high_gaps": [],
+  "verdicts": [
+    {
+      "id": "R2-code_mut-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_mut-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_mut-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_mut-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 23, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_mut-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4",
+      "lacune": "L'article 4 autorise le vote électronique direct mais ne fixe aucune règle de procédure électorale (modalités de convocation, scrutin, contentieux) pour les élections des délégués et administrateurs."
+    },
+    {
+      "id": "R2-code_mut-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_mut-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4",
+      "lacune": "L'article 4 ne prévoit aucune garantie de secret du vote ni modalités d'acheminement et de contrôle du vote par correspondance ou électronique."
+    },
+    {
+      "id": "R2-code_mut-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4",
+      "lacune": "L'article 4 ne définit pas la répartition des compétences entre assemblée générale et conseil d'administration ni les conditions de contestation des opérations électorales."
+    }
+  ]
+}

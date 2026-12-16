@@ -1,0 +1,81 @@
+{
+  "slug": "code_proc_civ_exec_minimal",
+  "title": "Code des procédures civiles d'exécution minimal",
+  "cases_submitted": 7,
+  "cases_evaluated": 7,
+  "cost_usd": 0.00165,
+  "cache_hit_tokens": 0,
+  "status_counts": {
+    "HORS_CHAMP": 2,
+    "JUGEABLE": 1,
+    "LACUNE_REELLE": 4
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_proc_-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 46",
+      "lacune": "Absence de règle de compétence et de procédure pour la vente d'un immeuble en liquidation judiciaire lorsque la déclaration d'insaisissabilité est inopposable au créancier inscrit."
+    },
+    {
+      "id": "code_proc_-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 46",
+      "lacune": "Absence de règle sur la prorogation des effets de l'ordonnance du juge-commissaire ordonnant la vente immobilière et sur la compétence du juge de l'exécution pour y statuer."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_proc_-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 46",
+      "lacune": "Absence de règle de compétence et de procédure pour la vente d'un immeuble en liquidation judiciaire lorsque la déclaration d'insaisissabilité est inopposable au créancier inscrit."
+    },
+    {
+      "id": "code_proc_-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 34",
+      "lacune": "Absence de disposition sur l'autorité de chose jugée de la mention du montant de la créance retenue par le juge de l'exécution à l'audience d'orientation."
+    },
+    {
+      "id": "code_proc_-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 46",
+      "lacune": "Absence de règle sur la prorogation des effets de l'ordonnance du juge-commissaire ordonnant la vente immobilière et sur la compétence du juge de l'exécution pour y statuer."
+    },
+    {
+      "id": "code_proc_-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Absence de disposition sur la représentation et l'assistance des personnes publiques devant le juge de l'exécution."
+    },
+    {
+      "id": "code_proc_-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

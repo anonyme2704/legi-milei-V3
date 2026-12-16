@@ -1,0 +1,732 @@
+{
+  "slug": "code_secu_minimal",
+  "title": "Code de la sécurité sociale minimal (V2.0 — 60 articles)",
+  "cases_submitted": 100,
+  "cases_evaluated": 100,
+  "cost_usd": 0.0116,
+  "cache_hit_tokens": 67968,
+  "status_counts": {
+    "HORS_CHAMP": 44,
+    "CHOIX_POLITIQUE": 54,
+    "LACUNE_REELLE": 2
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_secu_-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code maintient les règles de calcul et de revalorisation des pensions liquidées sans prévoir de mécanisme corrigeant la cristallisation des pensions des ressortissants étrangers résidant hors de France, ce qui perpétue une différence de traitement non justifiée."
+    },
+    {
+      "id": "code_secu_-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56, 58",
+      "lacune": "Le code abroge les circulaires créatrices de droits mais ne prévoit aucune procédure ni délai pour l'édiction des mesures réglementaires d'application de la LFSS 2026, laissant le juge sans norme pour statuer sur le refus de l'ACOSS de préciser les modalités d'application."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_secu_-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-022",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-023",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-024",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 40, 46",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 25, 33",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-029",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 25, 26",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 25, 33",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 15, 22",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 48",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 25, 33",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 27, 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-043",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 3, 25",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-045",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 58",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-048",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-050",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-053",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code maintient les règles de calcul et de revalorisation des pensions liquidées sans prévoir de mécanisme corrigeant la cristallisation des pensions des ressortissants étrangers résidant hors de France, ce qui perpétue une différence de traitement non justifiée."
+    },
+    {
+      "id": "code_secu_-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 51, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-063",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-065",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 39, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 40, 46, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 18, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 47, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-070",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 25, 26",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 17, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 47, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 25, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-084",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56, 58",
+      "lacune": "Le code abroge les circulaires créatrices de droits mais ne prévoit aucune procédure ni délai pour l'édiction des mesures réglementaires d'application de la LFSS 2026, laissant le juge sans norme pour statuer sur le refus de l'ACOSS de préciser les modalités d'application."
+    },
+    {
+      "id": "code_secu_-089",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-091",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-094",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-095",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-096",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-097",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 59",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-098",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_secu_-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 59",
+      "lacune": ""
+    }
+  ]
+}

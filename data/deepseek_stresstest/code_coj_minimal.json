@@ -1,0 +1,327 @@
+{
+  "slug": "code_coj_minimal",
+  "title": "Code de l'organisation judiciaire (COJ) minimal",
+  "cases_submitted": 40,
+  "cases_evaluated": 40,
+  "cost_usd": 0.00547,
+  "cache_hit_tokens": 14592,
+  "status_counts": {
+    "HORS_CHAMP": 3,
+    "JUGEABLE": 26,
+    "LACUNE_REELLE": 10,
+    "CHOIX_POLITIQUE": 1
+  },
+  "critical_or_high_gaps_count": 4,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_coj_m-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 38",
+      "lacune": "Le code minimal ne prévoit aucune procédure de rectification d'erreur matérielle ni de réexamen d'une décision de la Cour de cassation, alors que l'article 38 ne règle que les instances en cours."
+    },
+    {
+      "id": "code_coj_m-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27",
+      "lacune": "L'article 27 ne fixe ni la composition, ni la procédure de réinscription sur les listes d'experts judiciaires, ni les voies de recours contre les décisions des commissions."
+    },
+    {
+      "id": "code_coj_m-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27",
+      "lacune": "Le code minimal ne régit ni la composition des assemblées générales des magistrats du siège, ni la procédure d'inscription sur les listes d'experts judiciaires."
+    },
+    {
+      "id": "code_coj_m-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 13",
+      "lacune": "Le code minimal ne prévoit ni la présence obligatoire du greffier à l'audience ni les mentions devant figurer dans les décisions, notamment en matière d'expropriation."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_coj_m-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 ne précise pas les règles de calcul des ressources pour l'aide juridictionnelle, notamment le traitement des pensions alimentaires versées ou perçues."
+    },
+    {
+      "id": "code_coj_m-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 38",
+      "lacune": "Le code minimal ne prévoit aucune procédure de rectification d'erreur matérielle ni de réexamen d'une décision de la Cour de cassation, alors que l'article 38 ne règle que les instances en cours."
+    },
+    {
+      "id": "code_coj_m-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27",
+      "lacune": "L'article 27 ne fixe ni la composition, ni la procédure de réinscription sur les listes d'experts judiciaires, ni les voies de recours contre les décisions des commissions."
+    },
+    {
+      "id": "code_coj_m-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27",
+      "lacune": "Le code minimal ne régit ni la composition des assemblées générales des magistrats du siège, ni la procédure d'inscription sur les listes d'experts judiciaires."
+    },
+    {
+      "id": "code_coj_m-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22",
+      "lacune": "Le code minimal ne précise pas les conditions de recevabilité du pourvoi en cassation, notamment l'interdiction de former un pourvoi au nom d'une personne décédée."
+    },
+    {
+      "id": "code_coj_m-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_coj_m-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "L'article 38 ne règle que les instances en cours et non l'application dans le temps des lois de fond aux effets d'une procédure antérieure."
+    },
+    {
+      "id": "code_coj_m-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14",
+      "lacune": "Le code minimal ne fixe pas le régime des appels et des compétences en dernier ressort pour les contestations électorales associatives."
+    },
+    {
+      "id": "code_coj_m-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 16",
+      "lacune": "Le code minimal ne règle pas la répartition de compétence entre tribunal judiciaire et tribunal paritaire des baux ruraux ni l'obligation pour la cour d'appel de trancher la question de fond conditionnant la compétence."
+    },
+    {
+      "id": "code_coj_m-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 13",
+      "lacune": "Le code minimal ne prévoit ni la présence obligatoire du greffier à l'audience ni les mentions devant figurer dans les décisions, notamment en matière d'expropriation."
+    },
+    {
+      "id": "code_coj_m-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22",
+      "lacune": "Le code minimal ne précise pas les formes de la déclaration de pourvoi en cassation ni l'obligation de ministère d'avocat aux Conseils."
+    }
+  ]
+}

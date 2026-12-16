@@ -1,0 +1,866 @@
+{
+  "slug": "code_travail_minimal",
+  "title": "Code du travail minimal (V4.0 — 106 articles)",
+  "cases_submitted": 120,
+  "cases_evaluated": 120,
+  "cost_usd": 0.01707,
+  "cache_hit_tokens": 287232,
+  "status_counts": {
+    "HORS_CHAMP": 70,
+    "CHOIX_POLITIQUE": 41,
+    "JUGEABLE": 8,
+    "LACUNE_REELLE": 1
+  },
+  "critical_or_high_gaps_count": 1,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_trava-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 98, 103",
+      "lacune": "Le code ne fixe aucune règle de compétence ni de procédure pour la création ou la modification des conseils de prud'hommes, alors que l'article 98 ne vise que la chambre sociale du tribunal judiciaire."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_trava-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87, 92",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93, 94, 95",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-008",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 10, 13, 104",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 92, 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 91, 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 98, 103",
+      "lacune": "Le code ne fixe aucune règle de compétence ni de procédure pour la création ou la modification des conseils de prud'hommes, alors que l'article 98 ne vise que la chambre sociale du tribunal judiciaire."
+    },
+    {
+      "id": "code_trava-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 66, 88",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86, 87",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 96, 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-036",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-037",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-038",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-039",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-043",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-045",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-047",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-048",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 49",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72, 86",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-058",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-063",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66, 67",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-065",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 98",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-068",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-070",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3, 93",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-072",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 99 §2, 105 §2",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86, 87, 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103 §2",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86 §2, 79",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 103 §2",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93, 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-079",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45 §1, 62 §3",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42 §2",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-081",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 53, 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 87, 92, 93",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-083",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 65, 67",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 53, 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-086",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 99, 104, 105",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 53, 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58, 71 à 74",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-089",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-090",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 86, 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-094",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-096",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-097",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 92",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-098",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-099",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 53, 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 50",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-101",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-102",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-104",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-105",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 92, 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-106",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-107",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-108",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-109",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-110",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 94",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-111",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-112",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 87, 92, 93",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-113",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-114",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 87, 92, 93",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-115",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-116",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-117",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-118",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 69",
+      "lacune": ""
+    },
+    {
+      "id": "code_trava-120",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 99, 102, 105",
+      "lacune": ""
+    }
+  ]
+}

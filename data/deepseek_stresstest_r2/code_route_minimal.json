@@ -1,0 +1,1006 @@
+{
+  "slug": "code_route_minimal",
+  "title": "Code de la route minimal",
+  "cases_submitted": 140,
+  "cases_evaluated": 140,
+  "cost_usd": 0.01624,
+  "cache_hit_tokens": 136192,
+  "status_counts": {
+    "JUGEABLE": 88,
+    "HORS_CHAMP": 45,
+    "CHOIX_POLITIQUE": 3,
+    "LACUNE_REELLE": 4
+  },
+  "critical_or_high_gaps_count": 1,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_rou-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62, 63",
+      "lacune": "L'article 62 encadre la mise en fourrière mais ne fixe ni le régime de responsabilité ni les voies de recours contre une mise en fourrière irrégulière, laissant le juge sans base pour trancher la contestation."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_rou-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 21, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-022",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 20",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 45",
+      "lacune": "Le code minimal ne fixe aucune règle de reconnaissance des permis étrangers délivrés hors accord de réciprocité ni de condition de domicile, laissant le juge sans norme pour trancher la validité d'un permis marocain."
+    },
+    {
+      "id": "R2-code_rou-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-036",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-037",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-047",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62, 63",
+      "lacune": "L'article 62 encadre la mise en fourrière mais ne fixe ni le régime de responsabilité ni les voies de recours contre une mise en fourrière irrégulière, laissant le juge sans base pour trancher la contestation."
+    },
+    {
+      "id": "R2-code_rou-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 ne prévoit aucune procédure de contestation ni de restitution des frais de fourrière, privant le juge de tout cadre pour statuer sur la restitution d'une somme versée pour récupérer un véhicule."
+    },
+    {
+      "id": "R2-code_rou-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-065",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-070",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 36, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 36, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 30, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-083",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 65, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 30, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 30, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-096",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-101",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-102",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-104",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-106",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-108",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 91",
+      "lacune": "Absence de règle fixant le point de départ du délai de suspension du permis (date de la décision ou de la remise du titre)."
+    },
+    {
+      "id": "R2-code_rou-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 64, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-114",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 19, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-118",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 91",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-121",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-127",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-128",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 44, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-131",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-132",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 52, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-135",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_rou-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16, 75",
+      "lacune": ""
+    }
+  ]
+}

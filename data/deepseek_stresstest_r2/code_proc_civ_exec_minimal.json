@@ -1,0 +1,936 @@
+{
+  "slug": "code_proc_civ_exec_minimal",
+  "title": "Code des procédures civiles d'exécution minimal",
+  "cases_submitted": 120,
+  "cases_evaluated": 120,
+  "cost_usd": 0.01409,
+  "cache_hit_tokens": 59904,
+  "status_counts": {
+    "LACUNE_REELLE": 43,
+    "HORS_CHAMP": 45,
+    "JUGEABLE": 31,
+    "CHOIX_POLITIQUE": 1
+  },
+  "critical_or_high_gaps_count": 11,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_pro-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 35",
+      "lacune": "Le code ne prévoit aucune obligation de convoquer et d'entendre les parties avant que le JEX ne statue, ni aucune sanction procédurale de ce défaut, alors que l'article 35 impose un délai de 30 jours."
+    },
+    {
+      "id": "R2-code_pro-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 39",
+      "lacune": "Le code ne prévoit aucune règle de notification transfrontalière du commandement de payer valant saisie immobilière à un débiteur domicilié à l'étranger, ni la sanction de son irrégularité."
+    },
+    {
+      "id": "R2-code_pro-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 34",
+      "lacune": "Le code ne fixe pas le délai dans lequel le créancier poursuivant doit assigner le débiteur à l'audience d'orientation après publication du commandement valant saisie, ni la sanction de la caducité de ce commandement."
+    },
+    {
+      "id": "R2-code_pro-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 21",
+      "lacune": "Le code ne règle pas les effets de la caducité d'une mesure d'exécution sur l'interruption de la prescription, ni les conséquences de la caducité d'un commandement de saisie immobilière."
+    },
+    {
+      "id": "R2-code_pro-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 9",
+      "lacune": "L'article 9 fixe un délai décennal pour tous les titres exécutoires sans distinguer selon la nature de la créance, contredisant les régimes de prescription plus courts applicables à certaines créances (ex. sécurité sociale)."
+    },
+    {
+      "id": "R2-code_pro-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 9",
+      "lacune": "L'article 9 ne prévoit pas de délai de prescription spécifique pour les titres exécutoires délivrés par les organismes de sécurité sociale, créant une incertitude sur le délai applicable."
+    },
+    {
+      "id": "R2-code_pro-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 46",
+      "lacune": "L'article 46 renvoie la distribution du prix à un décret sans fixer ni le délai de contestation de la procédure amiable de distribution ni la compétence du juge de l'exécution pour en connaître, bloquant le contrôle juridictionnel de l'homologation."
+    },
+    {
+      "id": "R2-code_pro-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 46",
+      "lacune": "L'article 46 renvoie la distribution du prix à un décret sans fixer le délai de notification du projet de distribution ni les conditions de saisine du juge de l'exécution en distribution judiciaire, rendant le contentieux de la distribution impraticable."
+    },
+    {
+      "id": "R2-code_pro-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 46",
+      "lacune": "L'article 46 renvoie la distribution du prix à un décret sans préciser les règles de contestation et de répartition entre créanciers, privant le juge de l'exécution de tout cadre procédural pour trancher le litige de distribution."
+    },
+    {
+      "id": "R2-code_pro-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 35",
+      "lacune": "Le code ne règle pas l'effet suspensif de l'opposition à contrainte (notamment en matière de sécurité sociale) sur les mesures d'exécution forcée, alors que l'article 35 pose le principe du non-suspensif pour la saisine du JEX, créant une contradiction avec le droit de l'opposition à contrainte."
+    },
+    {
+      "id": "R2-code_pro-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 46",
+      "lacune": "Le code ne règle pas le régime de caducité du commandement valant saisie immobilière dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, créant une différence de traitement procédural non justifiée."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_pro-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 35",
+      "lacune": "Le code ne prévoit aucune obligation de convoquer et d'entendre les parties avant que le JEX ne statue, ni aucune sanction procédurale de ce défaut, alors que l'article 35 impose un délai de 30 jours."
+    },
+    {
+      "id": "R2-code_pro-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39",
+      "lacune": "Le code ne règle pas les modalités de notification des décisions du JEX lorsque l'envoi recommandé revient non réclamé, ni la sanction de l'absence de signification par commissaire de justice."
+    },
+    {
+      "id": "R2-code_pro-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 35",
+      "lacune": "Le code ne précise pas si les décisions du JEX fixant la date d'adjudication après appel sont susceptibles de pourvoi immédiat ou si elles sont des mesures d'administration judiciaire."
+    },
+    {
+      "id": "R2-code_pro-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 39",
+      "lacune": "Le code ne prévoit aucune règle de notification transfrontalière du commandement de payer valant saisie immobilière à un débiteur domicilié à l'étranger, ni la sanction de son irrégularité."
+    },
+    {
+      "id": "R2-code_pro-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 34, 46",
+      "lacune": "L'article 46 renvoie la distribution du prix à un décret sans fixer ni le délai de recours contre l'ordonnance d'homologation ni la compétence du juge de l'exécution pour en connaître."
+    },
+    {
+      "id": "R2-code_pro-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 23, 34",
+      "lacune": "Le code ne règle pas la recevabilité de la contestation d'un tiers sur la déclaration du tiers saisi en saisie conservatoire, ni la compétence du juge de l'exécution pour trancher ce litige."
+    },
+    {
+      "id": "R2-code_pro-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 34, 35",
+      "lacune": "Le code ne précise pas si le jugement du juge de l'exécution refusant de constater la vente amiable est immédiatement susceptible de pourvoi ou seulement après le jugement d'adjudication."
+    },
+    {
+      "id": "R2-code_pro-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 22, 46",
+      "lacune": "Le code ne fixe ni le délai ni les formes de la déclaration de surenchère, ni les garanties exigées du surenchérisseur, renvoyés à un décret non encore pris."
+    },
+    {
+      "id": "R2-code_pro-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 34",
+      "lacune": "Le code ne règle pas le régime d'appel du jugement d'adjudication statuant sur une demande de subrogation du créancier poursuivant, laissant incertaine la voie de recours ouverte contre ce jugement."
+    },
+    {
+      "id": "R2-code_pro-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 46",
+      "lacune": "Le code ne fixe ni le délai ni les modalités de notification aux créanciers inscrits de la demande d'actualisation de leurs créances après publication du titre de vente, renvoyant implicitement à un règlement non précisé."
+    },
+    {
+      "id": "R2-code_pro-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 22",
+      "lacune": "Le code ne précise pas les conditions d'opposabilité à l'adjudicataire d'un bail antérieur à la saisie immobilière, laissant le juge sans règle de fond pour trancher ce conflit."
+    },
+    {
+      "id": "R2-code_pro-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 46",
+      "lacune": "Le code ne prévoit pas la procédure de vérification et de contestation du projet de distribution avant octroi de la formule exécutoire, ni le délai imparti aux créanciers et au débiteur pour formuler leurs réclamations."
+    },
+    {
+      "id": "R2-code_pro-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 46",
+      "lacune": "Le code ne régit ni le contenu obligatoire du cahier des conditions de vente (désignation, origine de propriété, servitudes, baux, procès-verbal de description) ni les nullités sanctionnant ses omissions."
+    },
+    {
+      "id": "R2-code_pro-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 34",
+      "lacune": "Le code ne fixe pas le délai dans lequel le créancier poursuivant doit assigner le débiteur à l'audience d'orientation après publication du commandement valant saisie, ni la sanction de la caducité de ce commandement."
+    },
+    {
+      "id": "R2-code_pro-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 46",
+      "lacune": "Le code ne détermine pas les mentions obligatoires du commandement de payer valant saisie immobilière, notamment l'information du débiteur sur la possibilité de vente amiable, ni la sanction de leur omission."
+    },
+    {
+      "id": "R2-code_pro-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 34",
+      "lacune": "Le code ne qualifie pas les décisions du bâtonnier statuant sur les honoraires d'avocat comme titres exécutoires et ne règle pas leur régime d'exécution forcée ni les recours ouverts contre elles."
+    },
+    {
+      "id": "R2-code_pro-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-047",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 35",
+      "lacune": "Le code ne fixe pas la voie de recours ni la procédure applicable à l'appel du jugement d'orientation, l'article 21 se bornant à mentionner l'audience d'orientation sans régime d'appel."
+    },
+    {
+      "id": "R2-code_pro-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 34",
+      "lacune": "Le code ne règle pas la recevabilité des interventions volontaires de tiers à la procédure de saisie immobilière ni le sort des contestations qu'ils soulèvent à l'audience d'orientation."
+    },
+    {
+      "id": "R2-code_pro-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 35",
+      "lacune": "Le code ne prévoit pas la forme de l'appel contre le jugement d'orientation (procédure à jour fixe) ni la sanction de son inobservation, l'article 35 ne régissant que l'appel des décisions du JEX."
+    },
+    {
+      "id": "R2-code_pro-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 34",
+      "lacune": "Le code ne précise pas les règles de signification des actes d'exécution aux personnes morales, notamment la qualité requise du destinataire pour que la signification soit valable."
+    },
+    {
+      "id": "R2-code_pro-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 21",
+      "lacune": "Le code ne règle pas les effets de la caducité d'une mesure d'exécution sur l'interruption de la prescription, ni les conséquences de la caducité d'un commandement de saisie immobilière."
+    },
+    {
+      "id": "R2-code_pro-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8",
+      "lacune": "Le code ne définit pas la qualité de tiers saisi, notamment pour le gestionnaire d'une personne morale détenant la signature sur un compte bancaire."
+    },
+    {
+      "id": "R2-code_pro-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23",
+      "lacune": "Le code ne précise pas les conditions de mainlevée d'une hypothèque judiciaire provisoire, ni les conséquences de l'absence de contestation dans les délais."
+    },
+    {
+      "id": "R2-code_pro-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 39",
+      "lacune": "Le code ne règle pas les modalités de publication des commandements de saisie immobilière, ni les effets des rejets du conservateur sur les délais de publication."
+    },
+    {
+      "id": "R2-code_pro-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 35",
+      "lacune": "Le code ne prévoit pas expressément la possibilité pour le juge de l'exécution d'ordonner le sursis à la vente forcée immobilière en cas d'action engagée par le débiteur."
+    },
+    {
+      "id": "R2-code_pro-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 34",
+      "lacune": "Le code ne précise pas les modalités de contestation de la recevabilité de l'appel contre un jugement d'orientation, ni les conséquences du non-respect du formalisme de la déclaration d'appel."
+    },
+    {
+      "id": "R2-code_pro-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": "L'article 21 ne précise pas si le juge doit statuer sur une demande de vente amiable formée oralement à l'audience d'orientation, ni les conséquences de son omission."
+    },
+    {
+      "id": "R2-code_pro-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 9",
+      "lacune": "L'article 9 fixe un délai décennal pour tous les titres exécutoires sans distinguer selon la nature de la créance, contredisant les régimes de prescription plus courts applicables à certaines créances (ex. sécurité sociale)."
+    },
+    {
+      "id": "R2-code_pro-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 9",
+      "lacune": "L'article 9 ne prévoit pas de délai de prescription spécifique pour les titres exécutoires délivrés par les organismes de sécurité sociale, créant une incertitude sur le délai applicable."
+    },
+    {
+      "id": "R2-code_pro-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33",
+      "lacune": "L'article 33 ne précise pas que la liquidation de l'astreinte provisoire doit tenir compte du comportement du débiteur après le prononcé de l'injonction, ni les critères d'appréciation."
+    },
+    {
+      "id": "R2-code_pro-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 12",
+      "lacune": "L'article 12 ne mentionne pas les souvenirs de famille comme biens insaisissables, alors que leur insaisissabilité est traditionnellement reconnue."
+    },
+    {
+      "id": "R2-code_pro-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-083",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne prévoit pas l'obligation pour la banque de fournir un relevé des opérations affectant le compte saisi, ni la sanction de ce manquement."
+    },
+    {
+      "id": "R2-code_pro-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-089",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 46",
+      "lacune": "L'article 46 renvoie la distribution du prix à un décret sans fixer ni le délai de contestation de la procédure amiable de distribution ni la compétence du juge de l'exécution pour en connaître, bloquant le contrôle juridictionnel de l'homologation."
+    },
+    {
+      "id": "R2-code_pro-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 46",
+      "lacune": "L'article 46 renvoie la distribution du prix à un décret sans fixer le délai de notification du projet de distribution ni les conditions de saisine du juge de l'exécution en distribution judiciaire, rendant le contentieux de la distribution impraticable."
+    },
+    {
+      "id": "R2-code_pro-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 46",
+      "lacune": "L'article 46 renvoie la distribution du prix à un décret sans préciser les règles de contestation et de répartition entre créanciers, privant le juge de l'exécution de tout cadre procédural pour trancher le litige de distribution."
+    },
+    {
+      "id": "R2-code_pro-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-101",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26",
+      "lacune": "L'article 26 fixe un délai de distribution de trente jours mais ne précise pas le délai de contestation du projet de distribution ni le délai de saisine du juge après expiration de ce délai, laissant le juge sans base légale pour vérifier la recevabilité de la requête."
+    },
+    {
+      "id": "R2-code_pro-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 35",
+      "lacune": "Le code ne règle pas l'effet suspensif de l'opposition à contrainte (notamment en matière de sécurité sociale) sur les mesures d'exécution forcée, alors que l'article 35 pose le principe du non-suspensif pour la saisine du JEX, créant une contradiction avec le droit de l'opposition à contrainte."
+    },
+    {
+      "id": "R2-code_pro-105",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 22",
+      "lacune": "Le code ne prévoit pas la procédure à jour fixe pour contester les décisions du juge de l'exécution en matière de saisie immobilière, ni les modalités de convocation des parties à l'audience d'orientation, laissant un vide procédural."
+    },
+    {
+      "id": "R2-code_pro-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 22",
+      "lacune": "Le code ne règle pas les effets de la saisine de la commission de surendettement sur la procédure de saisie immobilière en cours, notamment le report de l'adjudication, alors que l'article 46 renvoie au livre VII du code de la consommation sans préciser les conséquences procédurales."
+    },
+    {
+      "id": "R2-code_pro-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 35",
+      "lacune": "Le code ne prévoit aucune procédure d'appel à jour fixe ni de délai de comparution pour l'appel du jugement d'orientation, laissant le juge sans cadre procédural pour statuer sur la régularité de la signification."
+    },
+    {
+      "id": "R2-code_pro-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 34",
+      "lacune": "Le code ne fixe aucun délai ni régime de recevabilité des contestations et demandes incidentes formées avant l'audience d'orientation en saisie immobilière, ni la portée de la concentration des moyens."
+    },
+    {
+      "id": "R2-code_pro-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 35",
+      "lacune": "Le code ne prévoit aucune mention obligatoire des modalités d'appel dans l'acte de signification du jugement d'orientation, ni la sanction de leur omission."
+    },
+    {
+      "id": "R2-code_pro-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 46",
+      "lacune": "Le code ne règle pas le régime de caducité du commandement valant saisie immobilière dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, créant une différence de traitement procédural non justifiée."
+    },
+    {
+      "id": "R2-code_pro-119",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-120",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

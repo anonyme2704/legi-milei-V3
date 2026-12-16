@@ -1,0 +1,838 @@
+{
+  "slug": "code_proc_pen_minimal",
+  "title": "Code de procédure pénale minimal",
+  "cases_submitted": 100,
+  "cases_evaluated": 100,
+  "cost_usd": 0.01269,
+  "cache_hit_tokens": 67968,
+  "status_counts": {
+    "HORS_CHAMP": 39,
+    "JUGEABLE": 27,
+    "LACUNE_REELLE": 32,
+    "CHOIX_POLITIQUE": 2
+  },
+  "critical_or_high_gaps_count": 17,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_proc_-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 25",
+      "lacune": "Le code ne prévoit pas de régime d'autorisation et de contrôle des interceptions de sécurité administratives (hors enquête judiciaire) ni de compétence de la CNCTR, laissant sans encadrement légal les mesures de surveillance pourtant visées par la décision."
+    },
+    {
+      "id": "code_proc_-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Absence de procédure d'exécution en France des décisions de confiscation prononcées par les autorités judiciaires étrangères."
+    },
+    {
+      "id": "code_proc_-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de droit de recours effectif contre la décision du procureur relative à l'exécution en France d'une peine privative de liberté prononcée par un État membre de l'UE."
+    },
+    {
+      "id": "code_proc_-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 7, 18, 24",
+      "lacune": "Absence de régime juridique encadrant les réquisitions de données informatiques par le procureur en enquête préliminaire (conditions, durée, contrôle JLD), créant un vide procédural contraire aux droits de la défense."
+    },
+    {
+      "id": "code_proc_-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 21, 81",
+      "lacune": "Le code ne prévoit pas l'information du droit de se taire lors d'un examen technique ordonné par le procureur, ni l'information du tuteur/curateur pour désigner un avocat, violant les directives 2012/13/UE et 2013/48/UE."
+    },
+    {
+      "id": "code_proc_-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 24, 32",
+      "lacune": "Absence de cadre légal pour l'utilisation des moyens des services de l'État soumis au secret de la défense nationale dans les procédures pénales, compromettant le contradictoire et les droits de la défense."
+    },
+    {
+      "id": "code_proc_-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 7, 17, 24",
+      "lacune": "Absence de régime encadrant les réquisitions de données informatiques en enquête de flagrance (conditions, durée, contrôle), créant un vide procédural."
+    },
+    {
+      "id": "code_proc_-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 7, 24, 38",
+      "lacune": "Absence de régime encadrant les réquisitions de données informatiques en information judiciaire (conditions, durée, contrôle), créant un vide procédural."
+    },
+    {
+      "id": "code_proc_-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 47, 48",
+      "lacune": "Le code ne prévoit aucune voie de recours pour le témoin assisté contre une décision du juge d'instruction refusant de constater la prescription de l'action publique."
+    },
+    {
+      "id": "code_proc_-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 65",
+      "lacune": "Le code ne prévoit aucune procédure de contestation de la mise à exécution d'une peine d'emprisonnement ferme par le ministère public."
+    },
+    {
+      "id": "code_proc_-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42",
+      "lacune": "Le code ne prévoit pas de règle spécifique sur la durée de la détention provisoire d'un accusé en cas de renvoi d'audience par la cour d'assises."
+    },
+    {
+      "id": "code_proc_-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62, 63",
+      "lacune": "Absence de disposition attribuant compétence à la juridiction correctionnelle d'appel pour statuer sur une demande de mise en liberté formée en cas de pourvoi en cassation."
+    },
+    {
+      "id": "code_proc_-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9",
+      "lacune": "Absence de disposition garantissant l'indépendance des magistrats du parquet à l'égard du pouvoir exécutif."
+    },
+    {
+      "id": "code_proc_-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 81",
+      "lacune": "Absence d'obligation d'aviser le tuteur ou curateur d'un majeur protégé de son placement en garde à vue."
+    },
+    {
+      "id": "code_proc_-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50",
+      "lacune": "Absence de sanction procédurale (nullité) en cas de méconnaissance de l'obligation d'enregistrement sonore des débats de cour d'assises, alors que l'article 50 n'admet la nullité sans grief que pour des cas limitativement énumérés."
+    },
+    {
+      "id": "code_proc_-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 81",
+      "lacune": "Absence de régime des permis de visite et autorisations de téléphone en détention provisoire, alors que l'article 81 ne traite que des droits procéduraux."
+    },
+    {
+      "id": "code_proc_-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de procédure d'écrou extraditionnel et de contrôle judiciaire spécifique pour les personnes réclamées par un État étranger."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_proc_-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 19, 23, 24, 25, 26, 27, 28, 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 19, 23, 24, 25, 26, 27, 28, 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 7, 29",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 25",
+      "lacune": "Le code ne prévoit pas de régime d'autorisation et de contrôle des interceptions de sécurité administratives (hors enquête judiciaire) ni de compétence de la CNCTR, laissant sans encadrement légal les mesures de surveillance pourtant visées par la décision."
+    },
+    {
+      "id": "code_proc_-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 77, 80",
+      "lacune": "L'article 77 renvoie à une adaptation outre-mer sans fixer les conditions de consultation des assemblées territoriales ni le régime transitoire d'application, ce qui bloque l'entrée en vigueur dans les territoires concernés."
+    },
+    {
+      "id": "code_proc_-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 56, 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Absence de procédure d'exécution en France des décisions de confiscation prononcées par les autorités judiciaires étrangères."
+    },
+    {
+      "id": "code_proc_-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 81",
+      "lacune": "Absence d'obligation d'informer la personne des voies et délais de recours contre les refus de restitution d'objets placés sous main de justice."
+    },
+    {
+      "id": "code_proc_-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de droit de recours effectif contre la décision du procureur relative à l'exécution en France d'une peine privative de liberté prononcée par un État membre de l'UE."
+    },
+    {
+      "id": "code_proc_-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 7, 18, 24",
+      "lacune": "Absence de régime juridique encadrant les réquisitions de données informatiques par le procureur en enquête préliminaire (conditions, durée, contrôle JLD), créant un vide procédural contraire aux droits de la défense."
+    },
+    {
+      "id": "code_proc_-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 21, 81",
+      "lacune": "Le code ne prévoit pas l'information du droit de se taire lors d'un examen technique ordonné par le procureur, ni l'information du tuteur/curateur pour désigner un avocat, violant les directives 2012/13/UE et 2013/48/UE."
+    },
+    {
+      "id": "code_proc_-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne règle pas l'interdiction d'aggravation du sort du prévenu par la juridiction de renvoi après cassation sur son seul pourvoi, laissant un vide procédural."
+    },
+    {
+      "id": "code_proc_-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 24, 32",
+      "lacune": "Absence de cadre légal pour l'utilisation des moyens des services de l'État soumis au secret de la défense nationale dans les procédures pénales, compromettant le contradictoire et les droits de la défense."
+    },
+    {
+      "id": "code_proc_-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "Le code ne prévoit pas de voie de recours contre la condition de renvoi vers l'État membre d'exécution d'un mandat d'arrêt européen, lacune opérationnelle."
+    },
+    {
+      "id": "code_proc_-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 7, 17, 24",
+      "lacune": "Absence de régime encadrant les réquisitions de données informatiques en enquête de flagrance (conditions, durée, contrôle), créant un vide procédural."
+    },
+    {
+      "id": "code_proc_-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 32, 81",
+      "lacune": "Le code ne précise pas les modalités de délivrance du permis de communiquer aux avocats, notamment en cas de désignation nominative, lacune opérationnelle."
+    },
+    {
+      "id": "code_proc_-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 48",
+      "lacune": "Absence de procédure de contestation du mandat d'arrêt délivré par un juge français contre une personne placée sous écrou extraditionnel à l'étranger, lacune opérationnelle."
+    },
+    {
+      "id": "code_proc_-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 7, 24, 38",
+      "lacune": "Absence de régime encadrant les réquisitions de données informatiques en information judiciaire (conditions, durée, contrôle), créant un vide procédural."
+    },
+    {
+      "id": "code_proc_-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 47, 48",
+      "lacune": "Le code ne prévoit aucune voie de recours pour le témoin assisté contre une décision du juge d'instruction refusant de constater la prescription de l'action publique."
+    },
+    {
+      "id": "code_proc_-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 33",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 47",
+      "lacune": "Le code ne prévoit pas les modalités d'accès au dossier d'instruction pour un tiers demandant la restitution d'un bien saisi."
+    },
+    {
+      "id": "code_proc_-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code ne précise pas si un journaliste non partie ni témoin assisté peut déposer une requête en nullité d'un acte d'investigation."
+    },
+    {
+      "id": "code_proc_-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 65",
+      "lacune": "Le code ne prévoit aucune procédure de contestation de la mise à exécution d'une peine d'emprisonnement ferme par le ministère public."
+    },
+    {
+      "id": "code_proc_-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 77",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 32",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 47",
+      "lacune": "Le code ne prévoit pas les conditions de communication des pièces du dossier d'instruction à un tiers."
+    },
+    {
+      "id": "code_proc_-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42",
+      "lacune": "Le code ne prévoit pas de règle spécifique sur la durée de la détention provisoire d'un accusé en cas de renvoi d'audience par la cour d'assises."
+    },
+    {
+      "id": "code_proc_-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne prévoit pas de double degré de juridiction pour l'examen d'une demande de relèvement d'une interdiction, déchéance ou incapacité."
+    },
+    {
+      "id": "code_proc_-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62, 63",
+      "lacune": "Absence de disposition attribuant compétence à la juridiction correctionnelle d'appel pour statuer sur une demande de mise en liberté formée en cas de pourvoi en cassation."
+    },
+    {
+      "id": "code_proc_-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53",
+      "lacune": "Absence de disposition permettant le huis clos à la demande de la victime partie civile pour le jugement de certains crimes."
+    },
+    {
+      "id": "code_proc_-057",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9",
+      "lacune": "Absence de disposition garantissant l'indépendance des magistrats du parquet à l'égard du pouvoir exécutif."
+    },
+    {
+      "id": "code_proc_-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 81",
+      "lacune": "Absence d'obligation d'aviser le tuteur ou curateur d'un majeur protégé de son placement en garde à vue."
+    },
+    {
+      "id": "code_proc_-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 21, 81",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 33",
+      "lacune": "Absence de disposition organisant la conservation d'un échantillon des produits stupéfiants saisis avant destruction, alors que l'article 13 permet la saisie et l'article 33 le gel des avoirs."
+    },
+    {
+      "id": "code_proc_-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 21, 81",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 70",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 14",
+      "lacune": "Absence de procédure de transaction pénale sur l'action publique en matière environnementale, alors que l'article 14 ne prévoit que l'amende forfaitaire délictuelle pour délits simples sans victime physique."
+    },
+    {
+      "id": "code_proc_-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 65",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-087",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 65",
+      "lacune": "Absence de procédure de contestation des décisions de restitution ou de non-restitution des objets saisis, et de délai pour statuer sur ces demandes."
+    },
+    {
+      "id": "code_proc_-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50",
+      "lacune": "Absence de sanction procédurale (nullité) en cas de méconnaissance de l'obligation d'enregistrement sonore des débats de cour d'assises, alors que l'article 50 n'admet la nullité sans grief que pour des cas limitativement énumérés."
+    },
+    {
+      "id": "code_proc_-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 50",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-094",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 81",
+      "lacune": "Absence de régime des permis de visite et autorisations de téléphone en détention provisoire, alors que l'article 81 ne traite que des droits procéduraux."
+    },
+    {
+      "id": "code_proc_-096",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "code_proc_-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de procédure d'écrou extraditionnel et de contrôle judiciaire spécifique pour les personnes réclamées par un État étranger."
+    },
+    {
+      "id": "code_proc_-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45",
+      "lacune": "Absence de délai et de procédure de communication des réquisitions du ministère public devant la chambre de l'instruction."
+    }
+  ]
+}

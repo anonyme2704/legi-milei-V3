@@ -1,0 +1,59 @@
+{
+  "slug": "code_voirie_minimal",
+  "title": "Code de la voirie routière minimal",
+  "cases_submitted": 4,
+  "cases_evaluated": 4,
+  "cost_usd": 0.00052,
+  "cache_hit_tokens": 3456,
+  "status_counts": {
+    "LACUNE_REELLE": 2,
+    "JUGEABLE": 2
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_voi-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, art. 39",
+      "lacune": "Le code minimal ne fixe aucun délai de prescription pour les créances d'indemnisation liées à la prise de possession d'un terrain par une collectivité, l'article 39 ne maintenant que les actes réglementaires d'application et non les règles de prescription antérieures."
+    },
+    {
+      "id": "R2-code_voi-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, art. 39",
+      "lacune": "Le code minimal ne prévoit aucun point de départ ni délai de prescription pour l'action en indemnisation d'une emprise irrégulière incorporée à la voirie, laissant le juge sans règle de forclusion applicable."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_voi-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, art. 39",
+      "lacune": "Le code minimal ne fixe aucun délai de prescription pour les créances d'indemnisation liées à la prise de possession d'un terrain par une collectivité, l'article 39 ne maintenant que les actes réglementaires d'application et non les règles de prescription antérieures."
+    },
+    {
+      "id": "R2-code_voi-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, art. 39",
+      "lacune": "Le code minimal ne prévoit aucun point de départ ni délai de prescription pour l'action en indemnisation d'une emprise irrégulière incorporée à la voirie, laissant le juge sans règle de forclusion applicable."
+    },
+    {
+      "id": "R2-code_voi-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_voi-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    }
+  ]
+}

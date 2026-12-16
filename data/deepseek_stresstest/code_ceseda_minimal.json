@@ -1,0 +1,250 @@
+{
+  "slug": "code_ceseda_minimal",
+  "title": "CESEDA (Étrangers et Asile) minimal",
+  "cases_submitted": 31,
+  "cases_evaluated": 31,
+  "cost_usd": 0.00444,
+  "cache_hit_tokens": 19584,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 4,
+    "JUGEABLE": 18,
+    "LACUNE_REELLE": 4,
+    "HORS_CHAMP": 5
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_cesed-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43, 52",
+      "lacune": "Le code ne prévoit aucun régime de traitement des données des mineurs non accompagnés (fichier d'appui à l'évaluation de la minorité), ni les garanties CNIL spécifiques exigées par le Conseil constitutionnel."
+    },
+    {
+      "id": "code_cesed-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 38, 45",
+      "lacune": "Le code ne prévoit pas l'assistance effective de l'avocat lors du refus d'entrée et du maintien en zone d'attente, ni les modalités de sa saisine et de son intervention dans les délais contraints."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_cesed-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 35, 36, 39",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 54, 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 54, 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 41",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43, 52",
+      "lacune": "Le code ne prévoit aucun régime de traitement des données des mineurs non accompagnés (fichier d'appui à l'évaluation de la minorité), ni les garanties CNIL spécifiques exigées par le Conseil constitutionnel."
+    },
+    {
+      "id": "code_cesed-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 28, 38",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle (juge administratif ou judiciaire) en cas de contestation du maintien en rétention consécutif à une demande d'asile formée en rétention."
+    },
+    {
+      "id": "code_cesed-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 38, 45",
+      "lacune": "Le code ne prévoit pas l'assistance effective de l'avocat lors du refus d'entrée et du maintien en zone d'attente, ni les modalités de sa saisine et de son intervention dans les délais contraints."
+    },
+    {
+      "id": "code_cesed-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 5, 35",
+      "lacune": "Le code ne fixe pas le régime de refus de visa opposable à l'étranger ayant fait l'objet d'une OQTF non exécutée, ni les garanties procédurales et la réserve d'interprétation correspondantes."
+    },
+    {
+      "id": "code_cesed-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 39",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 39",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cesed-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 39",
+      "lacune": ""
+    }
+  ]
+}

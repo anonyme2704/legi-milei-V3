@@ -1,0 +1,1727 @@
+{
+  "slug": "code_urba_construction_minimal",
+  "title": "Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
+  "cases_submitted": 240,
+  "cases_evaluated": 240,
+  "cost_usd": 0.0272,
+  "cache_hit_tokens": 224256,
+  "status_counts": {
+    "HORS_CHAMP": 73,
+    "CHOIX_POLITIQUE": 129,
+    "JUGEABLE": 28,
+    "LACUNE_REELLE": 10
+  },
+  "critical_or_high_gaps_count": 4,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_urb-146",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 9, 60",
+      "lacune": "Le code ne prévoit aucune procédure de création amiable ou judiciaire de servitudes de cour commune, pourtant indispensables à la délivrance de permis imposant des distances entre constructions."
+    },
+    {
+      "id": "R2-code_urb-164",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 22, 24",
+      "lacune": "Absence de règle réglant l'articulation entre le recours administratif contre le permis (art. 21-22) et l'action civile en démolition pour trouble de voisinage, laissant incertain le sort de l'action civile avant annulation du permis."
+    },
+    {
+      "id": "R2-code_urb-168",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 maintient la responsabilité décennale et l'assurance des constructeurs professionnels mais ne traite pas du régime de la caution ou garantie financière d'achèvement en cas de défaillance du constructeur de maison individuelle, laissant un vide pour les litiges de ce type."
+    },
+    {
+      "id": "R2-code_urb-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 22, 24",
+      "lacune": "Le code ne règle pas la compétence du juge judiciaire des référés pour suspendre des travaux couverts par une autorisation administrative non annulée, ni l'articulation avec le sursis à statuer de l'article 24."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_urb-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 43, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-012",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-013",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-014",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-017",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-018",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-019",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-024",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-040",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-043",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-045",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-048",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-050",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 43, 47, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-055",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-057",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 22, 24",
+      "lacune": "Le code ne prévoit aucune procédure de référé-suspension des travaux devant le juge judiciaire ni ne règle l'articulation entre le recours administratif contre le permis et l'action civile en démolition."
+    },
+    {
+      "id": "R2-code_urb-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-070",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 9, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-081",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-084",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-089",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-090",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-094",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-096",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-100",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-101",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-102",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-103",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-107",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-108",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 47, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-109",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-110",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-111",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-112",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-113",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-114",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-115",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-118",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-119",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-120",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-121",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-124",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-125",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-126",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-127",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-128",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 43, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-129",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-130",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 40, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-132",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-133",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 2",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-134",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-136",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-137",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 21, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-138",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-139",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-140",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-141",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-142",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-143",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-144",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-145",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-146",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 9, 60",
+      "lacune": "Le code ne prévoit aucune procédure de création amiable ou judiciaire de servitudes de cour commune, pourtant indispensables à la délivrance de permis imposant des distances entre constructions."
+    },
+    {
+      "id": "R2-code_urb-147",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-148",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-149",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-150",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-151",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 41, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-153",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-154",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-155",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-156",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-157",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-158",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-159",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-160",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-161",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 40, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-162",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-163",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-164",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 22, 24",
+      "lacune": "Absence de règle réglant l'articulation entre le recours administratif contre le permis (art. 21-22) et l'action civile en démolition pour trouble de voisinage, laissant incertain le sort de l'action civile avant annulation du permis."
+    },
+    {
+      "id": "R2-code_urb-165",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-166",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "L'article 38 ne précise pas le régime de restitution du dépôt de garantie versé lors d'un contrat préliminaire en cas de non-réalisation de la condition suspensive de prêt, laissant un vide procédural."
+    },
+    {
+      "id": "R2-code_urb-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "L'article 38 omet de régler la restitution du dépôt de garantie en cas de défaillance de la condition suspensive de prêt dans le contrat préliminaire, créant une incertitude sur le droit à restitution."
+    },
+    {
+      "id": "R2-code_urb-168",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 maintient la responsabilité décennale et l'assurance des constructeurs professionnels mais ne traite pas du régime de la caution ou garantie financière d'achèvement en cas de défaillance du constructeur de maison individuelle, laissant un vide pour les litiges de ce type."
+    },
+    {
+      "id": "R2-code_urb-169",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-170",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-171",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-172",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 41, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-173",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-174",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-175",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-176",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-177",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-178",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38",
+      "lacune": "Le code supprime la garantie de livraison au prix convenu sans prévoir de régime de protection de l'accédant en cas de défaillance du constructeur."
+    },
+    {
+      "id": "R2-code_urb-179",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 16, 22, 24",
+      "lacune": "Le code ne prévoit pas de procédure de suspension des travaux en cas de contestation d'un permis de démolir ou de construire devant le juge civil."
+    },
+    {
+      "id": "R2-code_urb-180",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-181",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-182",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-183",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-184",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-185",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-186",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-187",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-188",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-189",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-190",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-191",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-192",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-193",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-194",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-196",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-197",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-198",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-200",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-201",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-202",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-203",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-204",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-205",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 22, 24",
+      "lacune": "Le code ne règle pas la compétence du juge judiciaire des référés pour suspendre des travaux couverts par une autorisation administrative non annulée, ni l'articulation avec le sursis à statuer de l'article 24."
+    },
+    {
+      "id": "R2-code_urb-208",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-209",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-211",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-212",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-213",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-214",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 43, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-215",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-216",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-217",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-218",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-219",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-220",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-221",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-222",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-223",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-224",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-225",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-226",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-227",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-228",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-229",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 53",
+      "lacune": "Le code ne traite pas des nuisances de voisinage causées par des activités préexistantes et ne fixe pas de régime de responsabilité pour troubles anormaux de voisinage."
+    },
+    {
+      "id": "R2-code_urb-230",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-231",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-232",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-233",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-234",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-235",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-236",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-237",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-238",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-239",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 41, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_urb-240",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 41, 60",
+      "lacune": ""
+    }
+  ]
+}

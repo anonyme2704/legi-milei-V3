@@ -1,0 +1,754 @@
+{
+  "slug": "code_penal_minimal",
+  "title": "Code pénal minimal",
+  "cases_submitted": 100,
+  "cases_evaluated": 100,
+  "cost_usd": 0.01216,
+  "cache_hit_tokens": 85248,
+  "status_counts": {
+    "HORS_CHAMP": 67,
+    "JUGEABLE": 20,
+    "LACUNE_REELLE": 11,
+    "CHOIX_POLITIQUE": 2
+  },
+  "critical_or_high_gaps_count": 5,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_penal-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "",
+      "lacune": "Le code ne prévoit aucune disposition relative à la conservation des données de connexion pour les besoins de la recherche, de la constatation et de la poursuite des infractions pénales, ni n'encadre cette mesure sous le contrôle d'une autorité indépendante."
+    },
+    {
+      "id": "code_penal-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16, 81",
+      "lacune": "Le code minimal ne règle pas le cumul des poursuites pénales pour banqueroute avec la liquidation judiciaire ni le cumul des mesures de faillite ou d'interdiction, faute de disposition sur le non-cumul des sanctions professionnelles et pénales."
+    },
+    {
+      "id": "code_penal-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 73",
+      "lacune": "Le code minimal ne comporte aucune incrimination du délit de communication irrégulière avec un détenu, laissant un vide d'incrimination que l'article 73 ne comble pas."
+    },
+    {
+      "id": "code_penal-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 60",
+      "lacune": "Le code minimal incrimine l'entraînement et le déplacement à des fins terroristes mais ne définit pas l'entreprise individuelle terroriste ni les actes préparatoires matériels qui la caractérisent."
+    },
+    {
+      "id": "code_penal-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "",
+      "lacune": "Absence d'incrimination de l'achat de services sexuels rémunérés, alors que la pénalisation des clients est une exigence de la loi française."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_penal-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 30, 31, 32",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-036",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33, 81",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "",
+      "lacune": "Le code ne prévoit aucune disposition relative à la conservation des données de connexion pour les besoins de la recherche, de la constatation et de la poursuite des infractions pénales, ni n'encadre cette mesure sous le contrôle d'une autorité indépendante."
+    },
+    {
+      "id": "code_penal-038",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-039",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 32",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 73",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 57",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 49",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-047",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 31",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 73",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-053",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-055",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-057",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16, 81",
+      "lacune": "Le code minimal ne règle pas le cumul des poursuites pénales pour banqueroute avec la liquidation judiciaire ni le cumul des mesures de faillite ou d'interdiction, faute de disposition sur le non-cumul des sanctions professionnelles et pénales."
+    },
+    {
+      "id": "code_penal-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 73",
+      "lacune": "Le code minimal ne comporte aucune incrimination du délit de communication irrégulière avec un détenu, laissant un vide d'incrimination que l'article 73 ne comble pas."
+    },
+    {
+      "id": "code_penal-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39",
+      "lacune": "L'article 39 définit le secret professionnel mais ne précise pas le régime de l'obligation de discrétion du défenseur syndical, laissant incertaine l'étendue de la protection pénale."
+    },
+    {
+      "id": "code_penal-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 60",
+      "lacune": "Le code minimal incrimine l'entraînement et le déplacement à des fins terroristes mais ne définit pas l'entreprise individuelle terroriste ni les actes préparatoires matériels qui la caractérisent."
+    },
+    {
+      "id": "code_penal-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 73",
+      "lacune": "Le code minimal ne prévoit pas d'incrimination spécifique de la perception frauduleuse de prestations d'aide sociale, renvoyant à l'escroquerie sans adapter les éléments constitutifs."
+    },
+    {
+      "id": "code_penal-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 13",
+      "lacune": "Le code minimal ne prévoit pas la peine complémentaire d'interdiction des droits civiques et civils ni ses effets de déchéance de mandat électif."
+    },
+    {
+      "id": "code_penal-070",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 32",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 32",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "",
+      "lacune": "Absence d'incrimination spécifique de la revente irrégulière de titres d'accès à des événements sportifs, culturels ou commerciaux."
+    },
+    {
+      "id": "code_penal-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "",
+      "lacune": "Absence d'incrimination de l'achat de services sexuels rémunérés, alors que la pénalisation des clients est une exigence de la loi française."
+    },
+    {
+      "id": "code_penal-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "",
+      "lacune": "Absence de disposition imposant à l'administration fiscale de dénoncer au procureur les faits de fraude fiscale grave."
+    },
+    {
+      "id": "code_penal-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "",
+      "lacune": "Absence de règle sur le cumul des poursuites et sanctions en cas de gestion de fait, notamment l'articulation entre l'amende de la Cour des comptes et les poursuites pénales pour usurpation de fonction."
+    },
+    {
+      "id": "code_penal-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-094",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-096",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-098",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-099",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_penal-100",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    }
+  ]
+}

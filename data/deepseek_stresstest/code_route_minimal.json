@@ -1,0 +1,437 @@
+{
+  "slug": "code_route_minimal",
+  "title": "Code de la route minimal",
+  "cases_submitted": 60,
+  "cases_evaluated": 60,
+  "cost_usd": 0.00853,
+  "cache_hit_tokens": 48640,
+  "status_counts": {
+    "HORS_CHAMP": 9,
+    "JUGEABLE": 49,
+    "CHOIX_POLITIQUE": 2
+  },
+  "critical_or_high_gaps_count": 0,
+  "critical_or_high_gaps": [],
+  "verdicts": [
+    {
+      "id": "code_route-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 81, 91",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 81, 91",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 39, 46",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 63, 91",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 21",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 21, 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 23, 28",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 11, 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 22",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 22",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 6",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 21",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 22",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 40, 83",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 11",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 23",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 12",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 31",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-048",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 22",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 31, 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 31",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 19",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 92",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 5",
+      "lacune": ""
+    },
+    {
+      "id": "code_route-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 23",
+      "lacune": ""
+    }
+  ]
+}

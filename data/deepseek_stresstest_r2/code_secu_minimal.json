@@ -1,0 +1,2013 @@
+{
+  "slug": "code_secu_minimal",
+  "title": "Code de la sécurité sociale minimal (V2.0 — 60 articles)",
+  "cases_submitted": 260,
+  "cases_evaluated": 260,
+  "cost_usd": 0.02927,
+  "cache_hit_tokens": 196352,
+  "status_counts": {
+    "HORS_CHAMP": 36,
+    "CHOIX_POLITIQUE": 193,
+    "LACUNE_REELLE": 31
+  },
+  "critical_or_high_gaps_count": 25,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_sec-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 46, 59, 62",
+      "lacune": "Le code abroge les caisses et juridictions sociales sans fixer la répartition des compétences entre juge judiciaire et juge administratif pour les litiges de responsabilité des collectivités et organismes sociaux."
+    },
+    {
+      "id": "R2-code_sec-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 59, 61, 62",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître de l'action en responsabilité dirigée contre un organisme de sécurité sociale à raison des agissements de son médecin conseil."
+    },
+    {
+      "id": "R2-code_sec-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 59, 62",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges d'incapacité et de tarification AT-MP après suppression des tribunaux du contentieux de l'incapacité."
+    },
+    {
+      "id": "R2-code_sec-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 59, 62",
+      "lacune": "Le code ne fixe pas la juridiction compétente pour connaître des litiges relatifs aux conventions d'aide financière conclues entre caisses régionales et établissements."
+    },
+    {
+      "id": "R2-code_sec-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 48, 51, 59, 62",
+      "lacune": "Le code unifie le recouvrement à la DGFiP sans déterminer la juridiction compétente pour l'opposition à poursuites contre un commandement de payer de cotisations sociales."
+    },
+    {
+      "id": "R2-code_sec-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 48, 51, 59, 62",
+      "lacune": "Le code ne désigne pas la juridiction compétente pour connaître de la légalité en la forme des actes de mise en recouvrement émis par l'ACOSS."
+    },
+    {
+      "id": "R2-code_sec-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 51, 59, 62",
+      "lacune": "Le code supprime les commissions de recours amiable et les TASS sans instituer de juridiction ni de procédure de recours contre les décisions de sanction ou de refus des organismes sociaux."
+    },
+    {
+      "id": "R2-code_sec-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 51",
+      "lacune": "L'article 45 fixe une pénalité de 50 % sans plafond ni proportionnalité et sans prévoir le contrôle juridictionnel de son montant, en contradiction avec l'exigence de proportionnalité des sanctions."
+    },
+    {
+      "id": "R2-code_sec-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 ouvre l'assurance AT-MP à la concurrence sans prévoir de recours subrogatoire de l'assureur contre le tiers responsable, laissant sans base légale l'action récursoire de l'organisme assureur."
+    },
+    {
+      "id": "R2-code_sec-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 59",
+      "lacune": "Le code supprime les commissions de recours amiable (art. 51) et abroge le contentieux de la sécurité sociale (art. 59) sans instituer de juridiction compétente pour connaître des litiges de sécurité sociale."
+    },
+    {
+      "id": "R2-code_sec-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 renvoie à la loi pour la faute inexcusable sans préciser les règles de non-rétroactivité applicables aux expositions antérieures, laissant le juge sans norme de référence."
+    },
+    {
+      "id": "R2-code_sec-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 ne fixe pas les règles de cumul des taux d'incapacité en cas d'accidents du travail successifs pour l'attribution d'une rente, créant un vide juridique."
+    },
+    {
+      "id": "R2-code_sec-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 ne prévoit pas de procédure contradictoire de communication du dossier à l'employeur avant la décision de prise en charge d'une maladie professionnelle, permettant à la victime d'obtenir l'inopposabilité."
+    },
+    {
+      "id": "R2-code_sec-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 42, 58, 59",
+      "lacune": "Le code ne règle pas la répartition des compétences juridictionnelles entre l'ordre judiciaire et l'ordre administratif pour les litiges relatifs aux organismes de protection sociale, ni le sort des instances pendantes devant les juridictions administratives."
+    },
+    {
+      "id": "R2-code_sec-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37, 58, 59",
+      "lacune": "Le code ne prévoit ni le délai de contestation par l'assureur AT-MP du caractère professionnel d'un accident, ni la sanction de l'absence de contestation dans ce délai, ni le régime transitoire des déclarations antérieures."
+    },
+    {
+      "id": "R2-code_sec-188",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37, 58, 59",
+      "lacune": "Le code ne définit pas la présomption d'imputabilité au travail des accidents survenus pendant une mission, ni les conditions de renversement de cette présomption par l'assureur ou l'employeur."
+    },
+    {
+      "id": "R2-code_sec-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 58, 59",
+      "lacune": "Le code supprime les commissions de recours amiable sans fixer le point de départ du délai de recours contentieux ni les modalités de notification des décisions des organismes, laissant le justiciable sans voie de recours organisée."
+    },
+    {
+      "id": "R2-code_sec-196",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37, 51, 59",
+      "lacune": "Le code ne fixe aucun délai de recours ni de forclusion contre les décisions de refus de prise en charge d'accident du travail ou de rechute, laissant le juge sans règle de recevabilité."
+    },
+    {
+      "id": "R2-code_sec-219",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 26",
+      "lacune": "Le code ne prévoit aucune procédure d'expertise médicale technique pour établir le taux d'incapacité permanente ouvrant droit à majoration de durée d'assurance ou à liquidation anticipée (art. 34), ni ne renvoie à l'article L. 141-1 abrogé."
+    },
+    {
+      "id": "R2-code_sec-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 26",
+      "lacune": "Le code ne prévoit aucune procédure d'expertise médicale technique pour établir le taux d'incapacité permanente ouvrant droit à majoration de durée d'assurance ou à liquidation anticipée (art. 34), ni ne renvoie à l'article L. 141-1 abrogé."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_sec-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-005",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-009",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-012",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-013",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-014",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-017",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-018",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-019",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 38, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-022",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-023",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-024",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-029",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-034",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-038",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-040",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-043",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code abroge le contentieux général de la sécurité sociale (art. L. 142-1 et suivants) sans instituer de juridiction compétente pour les litiges d'application des nouvelles prestations, créant un vide de compétence juridictionnelle."
+    },
+    {
+      "id": "R2-code_sec-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-052",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-053",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-058",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 7, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 46, 59, 62",
+      "lacune": "Le code abroge les caisses et juridictions sociales sans fixer la répartition des compétences entre juge judiciaire et juge administratif pour les litiges de responsabilité des collectivités et organismes sociaux."
+    },
+    {
+      "id": "R2-code_sec-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 59, 61, 62",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître de l'action en responsabilité dirigée contre un organisme de sécurité sociale à raison des agissements de son médecin conseil."
+    },
+    {
+      "id": "R2-code_sec-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 59, 62",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges d'incapacité et de tarification AT-MP après suppression des tribunaux du contentieux de l'incapacité."
+    },
+    {
+      "id": "R2-code_sec-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 59, 62",
+      "lacune": "Le code ne fixe pas la juridiction compétente pour connaître des litiges relatifs aux conventions d'aide financière conclues entre caisses régionales et établissements."
+    },
+    {
+      "id": "R2-code_sec-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 59, 62",
+      "lacune": "Le code ne précise pas la juridiction compétente pour l'attribution de la carte européenne de stationnement aux personnes handicapées."
+    },
+    {
+      "id": "R2-code_sec-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 48, 51, 59, 62",
+      "lacune": "Le code unifie le recouvrement à la DGFiP sans déterminer la juridiction compétente pour l'opposition à poursuites contre un commandement de payer de cotisations sociales."
+    },
+    {
+      "id": "R2-code_sec-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 48, 51, 59, 62",
+      "lacune": "Le code ne désigne pas la juridiction compétente pour connaître de la légalité en la forme des actes de mise en recouvrement émis par l'ACOSS."
+    },
+    {
+      "id": "R2-code_sec-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 51, 59, 62",
+      "lacune": "Le code supprime les commissions de recours amiable et les TASS sans instituer de juridiction ni de procédure de recours contre les décisions de sanction ou de refus des organismes sociaux."
+    },
+    {
+      "id": "R2-code_sec-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 38, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-081",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 17, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 17, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-084",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 42, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 51",
+      "lacune": "L'article 45 fixe une pénalité de 50 % sans plafond ni proportionnalité et sans prévoir le contrôle juridictionnel de son montant, en contradiction avec l'exigence de proportionnalité des sanctions."
+    },
+    {
+      "id": "R2-code_sec-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-089",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 12, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 ouvre l'assurance AT-MP à la concurrence sans prévoir de recours subrogatoire de l'assureur contre le tiers responsable, laissant sans base légale l'action récursoire de l'organisme assureur."
+    },
+    {
+      "id": "R2-code_sec-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-094",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-095",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-096",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-099",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-100",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-101",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-102",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-103",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-104",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 59",
+      "lacune": "Le code supprime les commissions de recours amiable (art. 51) et abroge le contentieux de la sécurité sociale (art. 59) sans instituer de juridiction compétente pour connaître des litiges de sécurité sociale."
+    },
+    {
+      "id": "R2-code_sec-106",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-107",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-108",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-109",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-110",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-111",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-112",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-113",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-114",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 renvoie à la loi pour la faute inexcusable sans préciser les règles de non-rétroactivité applicables aux expositions antérieures, laissant le juge sans norme de référence."
+    },
+    {
+      "id": "R2-code_sec-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 ne fixe pas les règles de cumul des taux d'incapacité en cas d'accidents du travail successifs pour l'attribution d'une rente, créant un vide juridique."
+    },
+    {
+      "id": "R2-code_sec-118",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-119",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37",
+      "lacune": "L'article 37 ne prévoit pas de procédure contradictoire de communication du dossier à l'employeur avant la décision de prise en charge d'une maladie professionnelle, permettant à la victime d'obtenir l'inopposabilité."
+    },
+    {
+      "id": "R2-code_sec-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 25, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 7, 39, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-124",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-125",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 38, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-126",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 25, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-127",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 25, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-128",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 49, 50, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-129",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 12, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-130",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-132",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-133",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-134",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-135",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-136",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-137",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-138",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-139",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-140",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-141",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-142",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-143",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-144",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-145",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-146",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-147",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-148",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-149",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-150",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-151",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-152",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-153",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-154",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-155",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-156",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-157",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-158",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-159",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-160",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-161",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-162",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-163",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-164",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-165",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-166",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-167",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-168",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-169",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-170",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-171",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-172",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-173",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-174",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-175",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-176",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-177",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-178",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-179",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-180",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-181",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 42, 58, 59",
+      "lacune": "Le code ne règle pas la répartition des compétences juridictionnelles entre l'ordre judiciaire et l'ordre administratif pour les litiges relatifs aux organismes de protection sociale, ni le sort des instances pendantes devant les juridictions administratives."
+    },
+    {
+      "id": "R2-code_sec-183",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 57, 59",
+      "lacune": "Le code ne fixe aucun délai de prescription ni de forclusion pour la révision ou la contestation des pensions liquidées avant l'entrée en vigueur, laissant le juge sans règle de droit transitoire."
+    },
+    {
+      "id": "R2-code_sec-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37, 58, 59",
+      "lacune": "Le code ne prévoit ni le délai de contestation par l'assureur AT-MP du caractère professionnel d'un accident, ni la sanction de l'absence de contestation dans ce délai, ni le régime transitoire des déclarations antérieures."
+    },
+    {
+      "id": "R2-code_sec-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 39, 42, 59",
+      "lacune": "Le code ne règle ni la subrogation de l'organisme débiteur de l'allocation de soutien familial dans les droits du créancier d'aliments, ni les modalités de recouvrement public des pensions alimentaires impayées."
+    },
+    {
+      "id": "R2-code_sec-186",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 17, 61, 59",
+      "lacune": "Le code ne prévoit aucune procédure d'expertise technique spécifique ni de contestation des cotations de la nomenclature des actes professionnels par les professionnels de santé."
+    },
+    {
+      "id": "R2-code_sec-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 39, 42, 59",
+      "lacune": "Le code ne règle ni la subrogation de l'organisme débiteur de l'allocation de soutien familial dans les droits du créancier d'aliments, ni les modalités de recouvrement public des pensions alimentaires impayées."
+    },
+    {
+      "id": "R2-code_sec-188",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37, 58, 59",
+      "lacune": "Le code ne définit pas la présomption d'imputabilité au travail des accidents survenus pendant une mission, ni les conditions de renversement de cette présomption par l'assureur ou l'employeur."
+    },
+    {
+      "id": "R2-code_sec-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 58, 59",
+      "lacune": "Le code supprime les commissions de recours amiable sans fixer le point de départ du délai de recours contentieux ni les modalités de notification des décisions des organismes, laissant le justiciable sans voie de recours organisée."
+    },
+    {
+      "id": "R2-code_sec-190",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 40, 59",
+      "lacune": "Le code ne prévoit ni le régime de récupération sur succession des allocations de solidarité servies avant l'entrée en vigueur, ni la prescription applicable à cette récupération."
+    },
+    {
+      "id": "R2-code_sec-191",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-192",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-193",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-194",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-195",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 48, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-196",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37, 51, 59",
+      "lacune": "Le code ne fixe aucun délai de recours ni de forclusion contre les décisions de refus de prise en charge d'accident du travail ou de rechute, laissant le juge sans règle de recevabilité."
+    },
+    {
+      "id": "R2-code_sec-197",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 53, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-198",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 12, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-199",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 39, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-200",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-201",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 25, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-202",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 27, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-203",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-204",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-205",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-206",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-207",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 13, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-208",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 39, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-209",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 53, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-210",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-211",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-212",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-213",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-214",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-215",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-216",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-217",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-218",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-219",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 26",
+      "lacune": "Le code ne prévoit aucune procédure d'expertise médicale technique pour établir le taux d'incapacité permanente ouvrant droit à majoration de durée d'assurance ou à liquidation anticipée (art. 34), ni ne renvoie à l'article L. 141-1 abrogé."
+    },
+    {
+      "id": "R2-code_sec-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 26",
+      "lacune": "Le code ne prévoit aucune procédure d'expertise médicale technique pour établir le taux d'incapacité permanente ouvrant droit à majoration de durée d'assurance ou à liquidation anticipée (art. 34), ni ne renvoie à l'article L. 141-1 abrogé."
+    },
+    {
+      "id": "R2-code_sec-221",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 20",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-222",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 13, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-223",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-224",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 13, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-225",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-226",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-227",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-228",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-229",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-230",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-231",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-232",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-233",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-234",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-235",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-236",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-237",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-238",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-239",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-240",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-241",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-242",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 48, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-243",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-244",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-245",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-246",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-247",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-248",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-249",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-250",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-251",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-252",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-253",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-254",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-255",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-256",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-257",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-258",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-259",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_sec-260",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 55, 59",
+      "lacune": ""
+    }
+  ]
+}

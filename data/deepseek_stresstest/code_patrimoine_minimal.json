@@ -1,0 +1,51 @@
+{
+  "slug": "code_patrimoine_minimal",
+  "title": "Code du patrimoine minimal",
+  "cases_submitted": 5,
+  "cases_evaluated": 5,
+  "cost_usd": 0.00127,
+  "cache_hit_tokens": 0,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 3,
+    "HORS_CHAMP": 2
+  },
+  "critical_or_high_gaps_count": 0,
+  "critical_or_high_gaps": [],
+  "verdicts": [
+    {
+      "id": "code_patri-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 51",
+      "lacune": ""
+    },
+    {
+      "id": "code_patri-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 49",
+      "lacune": ""
+    },
+    {
+      "id": "code_patri-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 49",
+      "lacune": ""
+    },
+    {
+      "id": "code_patri-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_patri-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

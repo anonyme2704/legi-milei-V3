@@ -1,0 +1,206 @@
+{
+  "slug": "code_ceseda_minimal",
+  "title": "CESEDA (Étrangers et Asile) minimal",
+  "cases_submitted": 24,
+  "cases_evaluated": 24,
+  "cost_usd": 0.00301,
+  "cache_hit_tokens": 19584,
+  "status_counts": {
+    "LACUNE_REELLE": 15,
+    "JUGEABLE": 9
+  },
+  "critical_or_high_gaps_count": 3,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_ces-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36",
+      "lacune": "L'article 36 ne fixe aucun délai maximal pour la saisine des autorités consulaires après le placement en rétention, condition pourtant déterminante de la prolongation."
+    },
+    {
+      "id": "R2-code_ces-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne règle pas l'imputation de la durée de la garde à vue sur le délai de rétention administrative, question déterminante pour la prolongation et le contrôle du juge judiciaire."
+    },
+    {
+      "id": "R2-code_ces-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code ne prévoit aucune incrimination ni sanction du refus de se soumettre aux obligations sanitaires nécessaires à l'exécution d'une mesure d'éloignement, l'article 41 ne visant que la soustraction à l'OQTF et la violation d'une interdiction de retour."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_ces-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 38, 45",
+      "lacune": "Le code ne fixe aucune règle sur l'heure d'accès au lieu d'hébergement ni sur la portée substantielle de cette mention pour le contrôle du juge judiciaire en zone d'attente."
+    },
+    {
+      "id": "R2-code_ces-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36",
+      "lacune": "L'article 36 ne fixe aucun délai maximal pour la saisine des autorités consulaires après le placement en rétention, condition pourtant déterminante de la prolongation."
+    },
+    {
+      "id": "R2-code_ces-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46",
+      "lacune": "L'article 46 garantit l'accès aux soins en rétention mais n'impose pas à l'administration d'établir effectivement la mise à disposition d'un service médical ni d'en consigner les modalités."
+    },
+    {
+      "id": "R2-code_ces-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ces-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "Le code ne précise pas si le juge judiciaire saisi du maintien en rétention peut connaître de la légalité de la décision administrative désignant le centre de rétention."
+    },
+    {
+      "id": "R2-code_ces-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 35, 36",
+      "lacune": "Le code ne règle pas la régularité de l'interpellation d'un étranger en situation irrégulière dans les locaux d'une préfecture aux fins de placement en rétention."
+    },
+    {
+      "id": "R2-code_ces-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code n'impose pas expressément à l'administration d'exercer toute diligence pour la saisine de l'OFPRA ou des autorités consulaires durant la rétention."
+    },
+    {
+      "id": "R2-code_ces-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ces-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ces-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne prévoit aucune procédure ni délai pour la demande de mise fin à la rétention formée par l'étranger devant le juge des libertés et de la détention."
+    },
+    {
+      "id": "R2-code_ces-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46",
+      "lacune": "L'article 46 garantit l'accès à un avocat et à un interprète en centre de rétention mais ne fixe pas le point de départ de ce droit (arrivée au lieu de rétention), laissant le juge sans critère pour apprécier le délai de mise en œuvre."
+    },
+    {
+      "id": "R2-code_ces-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne règle pas l'imputation de la durée de la garde à vue sur le délai de rétention administrative, question déterminante pour la prolongation et le contrôle du juge judiciaire."
+    },
+    {
+      "id": "R2-code_ces-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 45",
+      "lacune": "L'article 38 fixe les délais de recours et de jugement mais ne précise pas si des moyens nouveaux peuvent être développés dans le délai de recours de 24 heures devant le premier président, ni les modalités de complétion des moyens."
+    },
+    {
+      "id": "R2-code_ces-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46",
+      "lacune": "L'article 46 garantit l'accès à un avocat et à un interprète mais ne fixe aucun délai raisonnable pour l'exercice effectif du droit de communiquer avec la famille ou une personne de son choix."
+    },
+    {
+      "id": "R2-code_ces-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne précise pas le délai légal de saisine du juge des libertés et de la détention aux fins de prolongation de la rétention (délai de seize heures), laissant le juge sans base textuelle pour sanctionner un dépassement."
+    },
+    {
+      "id": "R2-code_ces-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ces-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ces-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 36",
+      "lacune": "Le code ne fixe aucune règle sur la loyauté des convocations en préfecture dans le cadre de la détermination de l'État membre responsable, ni sur les conséquences d'une convocation trompeuse suivie d'une mesure de réadmission et de placement en rétention."
+    },
+    {
+      "id": "R2-code_ces-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39",
+      "lacune": "L'article 39 permet l'assignation à résidence avec pointage ou dispositif électronique mais ne précise pas si la remise du passeport doit être constatée préalablement à la décision d'assignation ou peut intervenir après."
+    },
+    {
+      "id": "R2-code_ces-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ces-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ces-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ces-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ces-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code ne prévoit aucune incrimination ni sanction du refus de se soumettre aux obligations sanitaires nécessaires à l'exécution d'une mesure d'éloignement, l'article 41 ne visant que la soustraction à l'OQTF et la violation d'une interdiction de retour."
+    }
+  ]
+}

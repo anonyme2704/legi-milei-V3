@@ -1,0 +1,985 @@
+{
+  "slug": "code_electoral_minimal",
+  "title": "Code électoral minimal",
+  "cases_submitted": 120,
+  "cases_evaluated": 120,
+  "cost_usd": 0.01659,
+  "cache_hit_tokens": 53504,
+  "status_counts": {
+    "LACUNE_REELLE": 51,
+    "CHOIX_POLITIQUE": 38,
+    "HORS_CHAMP": 2,
+    "JUGEABLE": 29
+  },
+  "critical_or_high_gaps_count": 18,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_ele-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 7",
+      "lacune": "Le code minimal ne fixe plus la liste des condamnations entraînant l'incapacité électorale, renvoyant seulement aux articles 131-26 et 131-26-2 du code pénal, sans préciser les condamnations fiscales ou les modalités de radiation, ce qui prive le juge de base légale pour contrôler une radiation."
+    },
+    {
+      "id": "R2-code_ele-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 fixe le délai de pourvoi en cassation à dix jours de la notification, mais ne prévoit pas de point de départ du délai lorsque la décision n'est pas susceptible de notification (absence de contradictoire), créant un vide procédural bloquant le justiciable."
+    },
+    {
+      "id": "R2-code_ele-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne prévoit ni la dénonciation du pourvoi aux défendeurs ni les modalités de cette dénonciation, alors que la recevabilité du pourvoi en dépend, privant le juge de base légale pour statuer."
+    },
+    {
+      "id": "R2-code_ele-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 omet de régir la dénonciation du pourvoi aux défendeurs et le délai dans lequel elle doit intervenir, laissant sans fondement la sanction d'irrecevabilité prononcée par le juge."
+    },
+    {
+      "id": "R2-code_ele-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas si le tiers électeur qui n'a pas présenté de demande d'inscription dans le délai réglementaire conserve qualité pour saisir le tribunal, ni ne règle la recevabilité de son recours, créant un vide contentieux."
+    },
+    {
+      "id": "R2-code_ele-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne détermine pas les personnes ayant qualité pour former un recours en matière d'inscription ou de radiation, ni celles admises à se pourvoir en cassation, laissant le juge sans base légale pour apprécier la recevabilité."
+    },
+    {
+      "id": "R2-code_ele-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 4, 6",
+      "lacune": "Le code ne fixe aucune règle de détermination du domicile réel ou de la résidence de six mois pour l'inscription sur la liste électorale, ni ne précise la compétence du tribunal judiciaire pour trancher ces contestations d'inscription."
+    },
+    {
+      "id": "R2-code_ele-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 4, 6",
+      "lacune": "Le code ne prévoit aucune condition d'inscription spécifique pour les militaires ou élèves officiers liés par contrat, ni la procédure applicable à leur demande d'inscription."
+    },
+    {
+      "id": "R2-code_ele-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 4, 6",
+      "lacune": "Le code ne définit pas les conditions de domicile ou de résidence de six mois exigées pour l'inscription sur la liste électorale, ni les modalités d'appréciation souveraine par le juge."
+    },
+    {
+      "id": "R2-code_ele-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne fixe ni le délai ni les formes du pourvoi en cassation contre les décisions du tribunal judiciaire en matière de listes électorales, l'article 6 ne prévoyant qu'un pourvoi dans les dix jours sans préciser les modalités de forme (requête, mandataire, dénonciation)."
+    },
+    {
+      "id": "R2-code_ele-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne précise pas les conditions de forme et de recevabilité du pourvoi en cassation (pouvoir spécial, signature du demandeur, dénonciation), l'article 6 se bornant à ouvrir un pourvoi dans les dix jours sans en régler la procédure."
+    },
+    {
+      "id": "R2-code_ele-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne règle pas le point de départ du délai de pourvoi en cassation lorsque le jugement n'a pas été notifié faute de contradicteur, l'article 6 ne prévoyant qu'un délai de dix jours à compter de la notification sans hypothèse de décision non contradictoire."
+    },
+    {
+      "id": "R2-code_ele-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne prévoit pas l'obligation de joindre à la requête en cassation une copie signifiée ou une expédition en forme de la décision attaquée, ni les conséquences de son absence, l'article 6 ne régissant pas les pièces du pourvoi."
+    },
+    {
+      "id": "R2-code_ele-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne fixe pas la date légale du dépôt de la requête en cassation au greffe du tribunal judiciaire ni l'ordre des formalités (dépôt puis dénonciation), l'article 6 ne réglant pas la procédure de pourvoi."
+    },
+    {
+      "id": "R2-code_ele-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal n'impose pas au demandeur au pourvoi en cassation de dénoncer sa requête aux défendeurs par lettre recommandée dans les dix jours ni de rapporter la preuve de cette dénonciation, l'article 6 ne prévoyant aucune formalité de dénonciation."
+    },
+    {
+      "id": "R2-code_ele-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne règle pas les modalités de forme et de recevabilité du pourvoi en cassation contre les jugements du tribunal judiciaire en matière de listes électorales, l'article 6 se limitant à ouvrir un pourvoi dans les dix jours sans en organiser la procédure."
+    },
+    {
+      "id": "R2-code_ele-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "L'article 6 fixe un pourvoi en cassation dans les dix jours de la notification, mais ne prévoit pas de point de départ du délai lorsque le jugement n'est pas susceptible de notification (absence de contradicteur), ni la date de dépôt au greffe comme seule date certaine du pourvoi."
+    },
+    {
+      "id": "R2-code_ele-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne prévoit ni la dénonciation du pourvoi aux défendeurs par lettre recommandée dans les dix jours, ni la charge de la preuve de cette dénonciation pesant sur le demandeur."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_ele-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 7",
+      "lacune": "Le code minimal ne fixe plus la liste des condamnations entraînant l'incapacité électorale, renvoyant seulement aux articles 131-26 et 131-26-2 du code pénal, sans préciser les condamnations fiscales ou les modalités de radiation, ce qui prive le juge de base légale pour contrôler une radiation."
+    },
+    {
+      "id": "R2-code_ele-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas les formes de la notification du pourvoi en cassation ni les personnes recevables à le former, laissant subsister un vide procédural sur la dénonciation et la qualité pour agir."
+    },
+    {
+      "id": "R2-code_ele-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 omet d'énumérer limitativement les personnes habilitées à contester une inscription ou radiation (électeurs, préfet, sous-préfet, maire) et ne règle pas la recevabilité du pourvoi du maire ou de la commission administrative."
+    },
+    {
+      "id": "R2-code_ele-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "Le code ne détermine pas si la commission administrative ou le maire peut former un pourvoi en cassation contre un jugement d'inscription, l'article 6 ne visant que la saisine du tribunal judiciaire par tout électeur."
+    },
+    {
+      "id": "R2-code_ele-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne fixe pas les modalités de dénonciation du pourvoi ni la qualité des tiers électeurs intervenants, créant un vide sur la recevabilité des recours en cassation."
+    },
+    {
+      "id": "R2-code_ele-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "Le code ne précise pas si la commission administrative ou ses membres peuvent se pourvoir en cassation, l'article 6 ne reconnaissant ce droit qu'aux électeurs et au tribunal judiciaire."
+    },
+    {
+      "id": "R2-code_ele-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne régit pas la forme de la dénonciation du pourvoi (lettre recommandée ou acte d'huissier) ni la preuve de son contenu, laissant un vide procédural."
+    },
+    {
+      "id": "R2-code_ele-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas les décisions susceptibles de pourvoi en cassation ni les conditions de recevabilité, notamment l'exigence d'un jugement effectivement rendu."
+    },
+    {
+      "id": "R2-code_ele-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "Le code ne fixe pas la forme obligatoire de la dénonciation du pourvoi (lettre recommandée) ni les conséquences de son irrégularité, laissant le juge sans règle procédurale."
+    },
+    {
+      "id": "R2-code_ele-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-012",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-013",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-014",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-017",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-018",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-019",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 fixe le délai de pourvoi en cassation à dix jours de la notification, mais ne prévoit pas de point de départ du délai lorsque la décision n'est pas susceptible de notification (absence de contradictoire), créant un vide procédural bloquant le justiciable."
+    },
+    {
+      "id": "R2-code_ele-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne prévoit ni la dénonciation du pourvoi aux défendeurs ni les modalités de cette dénonciation, alors que la recevabilité du pourvoi en dépend, privant le juge de base légale pour statuer."
+    },
+    {
+      "id": "R2-code_ele-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 omet de régir la dénonciation du pourvoi aux défendeurs et le délai dans lequel elle doit intervenir, laissant sans fondement la sanction d'irrecevabilité prononcée par le juge."
+    },
+    {
+      "id": "R2-code_ele-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne fixe aucun délai pour que le tribunal statue sur les recours en inscription ou radiation, ni ne précise si ce délai est prescrit à peine de nullité, laissant le juge sans règle de procédure."
+    },
+    {
+      "id": "R2-code_ele-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas si le tiers électeur qui n'a pas présenté de demande d'inscription dans le délai réglementaire conserve qualité pour saisir le tribunal, ni ne règle la recevabilité de son recours, créant un vide contentieux."
+    },
+    {
+      "id": "R2-code_ele-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne détermine pas les personnes ayant qualité pour former un recours en matière d'inscription ou de radiation, ni celles admises à se pourvoir en cassation, laissant le juge sans base légale pour apprécier la recevabilité."
+    },
+    {
+      "id": "R2-code_ele-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 4, 6",
+      "lacune": "Le code ne fixe aucune règle de détermination du domicile réel ou de la résidence de six mois pour l'inscription sur la liste électorale, ni ne précise la compétence du tribunal judiciaire pour trancher ces contestations d'inscription."
+    },
+    {
+      "id": "R2-code_ele-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 4, 6",
+      "lacune": "Le code ne prévoit aucune condition d'inscription spécifique pour les militaires ou élèves officiers liés par contrat, ni la procédure applicable à leur demande d'inscription."
+    },
+    {
+      "id": "R2-code_ele-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 4, 6",
+      "lacune": "Le code ne définit pas les conditions de domicile ou de résidence de six mois exigées pour l'inscription sur la liste électorale, ni les modalités d'appréciation souveraine par le juge."
+    },
+    {
+      "id": "R2-code_ele-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "Le code ne prévoit pas l'obligation d'avertir les parties intéressées avant l'audience en matière de contestation d'inscription sur la liste électorale, ni les conséquences de ce défaut d'avertissement."
+    },
+    {
+      "id": "R2-code_ele-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "Le code ne précise pas si le maire, en sa qualité d'autorité administrative, a qualité pour former un pourvoi en cassation contre une décision judiciaire d'inscription sur la liste électorale."
+    },
+    {
+      "id": "R2-code_ele-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 6",
+      "lacune": "Le code ne prévoit pas de procédure de rattrapage pour l'électeur omis par erreur matérielle de l'administration, ni ne fixe les conditions de recevabilité d'une demande d'inscription tardive."
+    },
+    {
+      "id": "R2-code_ele-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "Le code ne précise pas les règles de représentation ou de mandat applicables au pourvoi en cassation formé au nom d'un tiers électeur devant le tribunal judiciaire."
+    },
+    {
+      "id": "R2-code_ele-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 6",
+      "lacune": "Le code ne prévoit pas les modalités de notification de la décision de la commission de contrôle des listes électorales à l'électeur dont l'inscription est refusée, ni les voies de recours contre cette décision."
+    },
+    {
+      "id": "R2-code_ele-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 6",
+      "lacune": "Le code ne fixe pas la forme de la saisine du tribunal judiciaire par un électeur contestant une décision de la commission de contrôle des listes électorales, ni les conséquences d'une saisine irrégulière."
+    },
+    {
+      "id": "R2-code_ele-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "Le code ne précise pas si un tiers électeur doit préalablement saisir la commission de contrôle des listes électorales avant de contester une inscription devant le tribunal judiciaire."
+    },
+    {
+      "id": "R2-code_ele-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne fixe pas les modalités de dénonciation du pourvoi en cassation ni les personnes habilitées à le former, laissant le juge sans règle de procédure."
+    },
+    {
+      "id": "R2-code_ele-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas qui peut former un pourvoi en cassation contre la décision du tribunal judiciaire ni l'exigence d'un pouvoir spécial du mandataire."
+    },
+    {
+      "id": "R2-code_ele-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 omet de lister limitativement les personnes habilitées à contester une inscription ou radiation et à se pourvoir en cassation, notamment le maire et le préfet."
+    },
+    {
+      "id": "R2-code_ele-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne détermine pas les personnes recevables à contester une inscription ou radiation, ni si le maire ou la commission administrative peuvent se pourvoir en cassation."
+    },
+    {
+      "id": "R2-code_ele-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne prévoit pas l'exigence d'un pouvoir spécial pour le pourvoi formé au nom d'un tiers, ni les conditions de recevabilité."
+    },
+    {
+      "id": "R2-code_ele-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-052",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-053",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne fixe ni le délai de convocation des parties ni la sanction du défaut d'avertissement préalable devant le tribunal judiciaire."
+    },
+    {
+      "id": "R2-code_ele-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas le point de départ du délai de pourvoi en cassation lorsque le jugement est rendu sans contradicteur."
+    },
+    {
+      "id": "R2-code_ele-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne prévoit ni la dénonciation du pourvoi au défendeur ni la charge de la preuve de cette dénonciation dans le délai de dix jours."
+    },
+    {
+      "id": "R2-code_ele-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne fixe ni le délai ni les formes du pourvoi en cassation contre les décisions du tribunal judiciaire en matière de listes électorales, l'article 6 ne prévoyant qu'un pourvoi dans les dix jours sans préciser les modalités de forme (requête, mandataire, dénonciation)."
+    },
+    {
+      "id": "R2-code_ele-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne précise pas les conditions de forme et de recevabilité du pourvoi en cassation (pouvoir spécial, signature du demandeur, dénonciation), l'article 6 se bornant à ouvrir un pourvoi dans les dix jours sans en régler la procédure."
+    },
+    {
+      "id": "R2-code_ele-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "Le code minimal ne fixe pas le délai de convocation des parties à l'audience du tribunal judiciaire statuant sur les contestations de liste électorale, l'article 6 ne prévoyant qu'un délai de jugement de huit jours sans organiser la convocation préalable."
+    },
+    {
+      "id": "R2-code_ele-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne règle pas le point de départ du délai de pourvoi en cassation lorsque le jugement n'a pas été notifié faute de contradicteur, l'article 6 ne prévoyant qu'un délai de dix jours à compter de la notification sans hypothèse de décision non contradictoire."
+    },
+    {
+      "id": "R2-code_ele-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne prévoit pas l'obligation de joindre à la requête en cassation une copie signifiée ou une expédition en forme de la décision attaquée, ni les conséquences de son absence, l'article 6 ne régissant pas les pièces du pourvoi."
+    },
+    {
+      "id": "R2-code_ele-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne fixe pas la date légale du dépôt de la requête en cassation au greffe du tribunal judiciaire ni l'ordre des formalités (dépôt puis dénonciation), l'article 6 ne réglant pas la procédure de pourvoi."
+    },
+    {
+      "id": "R2-code_ele-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal n'impose pas au demandeur au pourvoi en cassation de dénoncer sa requête aux défendeurs par lettre recommandée dans les dix jours ni de rapporter la preuve de cette dénonciation, l'article 6 ne prévoyant aucune formalité de dénonciation."
+    },
+    {
+      "id": "R2-code_ele-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne règle pas les modalités de forme et de recevabilité du pourvoi en cassation contre les jugements du tribunal judiciaire en matière de listes électorales, l'article 6 se limitant à ouvrir un pourvoi dans les dix jours sans en organiser la procédure."
+    },
+    {
+      "id": "R2-code_ele-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-081",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas quelles personnes (électeur inscrit, préfet, maire) ont qualité pour former un pourvoi en cassation contre une décision du tribunal judiciaire en matière d'inscription sur les listes électorales."
+    },
+    {
+      "id": "R2-code_ele-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne fixe pas les modalités de forme et de dénonciation du pourvoi en cassation (requête, dénonciation aux défendeurs, délai de dix jours) contre une décision du tribunal judiciaire en matière électorale."
+    },
+    {
+      "id": "R2-code_ele-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne fixe pas les modalités de forme et de dénonciation du pourvoi en cassation (requête, dénonciation aux défendeurs, délai de dix jours) contre une décision du tribunal judiciaire en matière électorale."
+    },
+    {
+      "id": "R2-code_ele-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas les conditions de représentation du demandeur au pourvoi en cassation (pouvoir spécial, postériorité à la décision attaquée) en matière d'inscription sur les listes électorales."
+    },
+    {
+      "id": "R2-code_ele-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas quelles personnes (électeur inscrit, préfet, maire) ont qualité pour former un pourvoi en cassation contre une décision du tribunal judiciaire en matière d'inscription sur les listes électorales."
+    },
+    {
+      "id": "R2-code_ele-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas quelles personnes (électeur inscrit, préfet, maire) ont qualité pour former un pourvoi en cassation contre une décision du tribunal judiciaire en matière d'inscription sur les listes électorales."
+    },
+    {
+      "id": "R2-code_ele-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-102",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 34",
+      "lacune": "L'article 6 fixe un pourvoi en cassation dans les dix jours de la notification, mais ne prévoit pas de point de départ du délai lorsque le jugement n'est pas susceptible de notification (absence de contradicteur), ni la date de dépôt au greffe comme seule date certaine du pourvoi."
+    },
+    {
+      "id": "R2-code_ele-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne prévoit ni la dénonciation du pourvoi aux défendeurs par lettre recommandée dans les dix jours, ni la charge de la preuve de cette dénonciation pesant sur le demandeur."
+    },
+    {
+      "id": "R2-code_ele-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas la liste limitative des personnes habilitées à saisir le tribunal judiciaire (électeurs, préfet, sous-préfet) ni si le maire, en cette qualité, peut se pourvoir en cassation."
+    },
+    {
+      "id": "R2-code_ele-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-118",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_ele-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne précise pas la forme de la saisine du tribunal judiciaire (déclaration au greffe ou lettre recommandée) ni si l'irrégularité de la saisine peut être relevée d'office par le juge."
+    },
+    {
+      "id": "R2-code_ele-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    }
+  ]
+}

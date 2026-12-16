@@ -1,0 +1,621 @@
+{
+  "slug": "code_cgct_minimal",
+  "title": "Code général des collectivités territoriales minimal (V2.0 — 57 articles)",
+  "cases_submitted": 80,
+  "cases_evaluated": 80,
+  "cost_usd": 0.00978,
+  "cache_hit_tokens": 45696,
+  "status_counts": {
+    "HORS_CHAMP": 31,
+    "JUGEABLE": 12,
+    "CHOIX_POLITIQUE": 27,
+    "LACUNE_REELLE": 10
+  },
+  "critical_or_high_gaps_count": 6,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_cgct_-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "L'article 38 fusionne les dotations en une dotation globale unique sans prévoir de régime transitoire pour les dotations de compensation spécifiques aux collectivités d'outre-mer, créant un vide juridique pour les litiges en cours."
+    },
+    {
+      "id": "code_cgct_-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9",
+      "lacune": "Absence de disposition sur le cumul des mandats électifs locaux avec un mandat parlementaire européen, alors que l'article 9 ne régit que le plafonnement des indemnités."
+    },
+    {
+      "id": "code_cgct_-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 54",
+      "lacune": "Le régime des sections de commune (transfert des biens, commission syndicale) n'est ni maintenu par l'article 57 ni recodifié, créant un vide juridique sur la dévolution des biens sectionnaux."
+    },
+    {
+      "id": "code_cgct_-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 54",
+      "lacune": "La procédure de suspension et de révocation du maire et des adjoints (art. L. 2122-16 ancien) n'est ni maintenue par l'article 57 ni remplacée, privant l'État de tout pouvoir disciplinaire sur les exécutifs locaux."
+    },
+    {
+      "id": "code_cgct_-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 54",
+      "lacune": "Les règles de vente ou de changement d'usage des biens de section de commune par le conseil municipal ne sont ni maintenues ni recodifiées, laissant sans cadre la gestion du patrimoine sectionnal."
+    },
+    {
+      "id": "code_cgct_-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "L'article 57 maintient les dispositions relatives aux opérations funéraires sans préciser les modalités d'information des tiers lors de la reprise d'une sépulture en terrain commun, créant un vide procédural."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_cgct_-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 56",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 56",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 38, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-017",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-018",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7",
+      "lacune": "L'article 7 permet aux conseils de fixer librement leur règlement intérieur mais ne précise pas les conditions de recours au scrutin secret, laissant un vide procédural pour les délibérations."
+    },
+    {
+      "id": "code_cgct_-024",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 16",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 18",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "L'article 38 fusionne les dotations en une dotation globale unique sans prévoir de régime transitoire pour les dotations de compensation spécifiques aux collectivités d'outre-mer, créant un vide juridique pour les litiges en cours."
+    },
+    {
+      "id": "code_cgct_-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-033",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-034",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-039",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 45",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9",
+      "lacune": "Absence de disposition sur le cumul des mandats électifs locaux avec un mandat parlementaire européen, alors que l'article 9 ne régit que le plafonnement des indemnités."
+    },
+    {
+      "id": "code_cgct_-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 45",
+      "lacune": "L'article 38 fusionne les dotations en une dotation globale de péréquation sans prévoir de régime transitoire ni de calcul spécifique pour les collectivités d'outre-mer, rendant le contentieux de la dotation globale de compensation de Saint-Barthélemy sans base juridique."
+    },
+    {
+      "id": "code_cgct_-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 23",
+      "lacune": "L'article 12 confie les écoles primaires à la commune sans préciser la répartition des charges d'accueil des élèves pendant le temps scolaire ni la compensation par l'État, laissant le litige sur le droit d'accueil sans fondement."
+    },
+    {
+      "id": "code_cgct_-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 23",
+      "lacune": "L'article 12 attribue l'état civil à la commune mais ne règle pas la charge des missions de réception et de saisie des demandes de cartes nationales d'identité et passeports, ni la compensation due par l'État, laissant le litige indemnitaire sans base."
+    },
+    {
+      "id": "code_cgct_-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-050",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 54",
+      "lacune": "Le régime des sections de commune (transfert des biens, commission syndicale) n'est ni maintenu par l'article 57 ni recodifié, créant un vide juridique sur la dévolution des biens sectionnaux."
+    },
+    {
+      "id": "code_cgct_-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 13, 24",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 53",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 54",
+      "lacune": "La procédure de suspension et de révocation du maire et des adjoints (art. L. 2122-16 ancien) n'est ni maintenue par l'article 57 ni remplacée, privant l'État de tout pouvoir disciplinaire sur les exécutifs locaux."
+    },
+    {
+      "id": "code_cgct_-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 54",
+      "lacune": "Les règles de vente ou de changement d'usage des biens de section de commune par le conseil municipal ne sont ni maintenues ni recodifiées, laissant sans cadre la gestion du patrimoine sectionnal."
+    },
+    {
+      "id": "code_cgct_-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 32",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-061",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-065",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "L'article 57 maintient les dispositions relatives aux opérations funéraires sans préciser les modalités d'information des tiers lors de la reprise d'une sépulture en terrain commun, créant un vide procédural."
+    },
+    {
+      "id": "code_cgct_-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "code_cgct_-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "code_cjf_minimal",
+  "title": "Code des juridictions financières (CJF) minimal",
+  "cases_submitted": 7,
+  "cases_evaluated": 7,
+  "cost_usd": 0.00152,
+  "cache_hit_tokens": 0,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 4,
+    "JUGEABLE": 2,
+    "LACUNE_REELLE": 1
+  },
+  "critical_or_high_gaps_count": 1,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_cjf_m-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 47",
+      "lacune": "Le code minimal ne prévoit aucune procédure disciplinaire devant le Conseil supérieur des chambres régionales des comptes ni l'information du magistrat poursuivi sur son droit de se taire."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_cjf_m-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 46, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_cjf_m-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 46, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_cjf_m-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 44, 46",
+      "lacune": ""
+    },
+    {
+      "id": "code_cjf_m-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 44, 46",
+      "lacune": ""
+    },
+    {
+      "id": "code_cjf_m-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 19, 47",
+      "lacune": ""
+    },
+    {
+      "id": "code_cjf_m-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 47",
+      "lacune": "Le code minimal ne prévoit aucune procédure disciplinaire devant le Conseil supérieur des chambres régionales des comptes ni l'information du magistrat poursuivi sur son droit de se taire."
+    },
+    {
+      "id": "code_cjf_m-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 22",
+      "lacune": ""
+    }
+  ]
+}

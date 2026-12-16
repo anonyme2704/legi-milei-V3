@@ -1,0 +1,80 @@
+{
+  "slug": "code_environnement_minimal",
+  "title": "Code de l'environnement minimal (V2.0 — 60 articles)",
+  "cases_submitted": 7,
+  "cases_evaluated": 7,
+  "cost_usd": 0.0009,
+  "cache_hit_tokens": 8192,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 4,
+    "LACUNE_REELLE": 3
+  },
+  "critical_or_high_gaps_count": 2,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_env-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 9, 59",
+      "lacune": "Le code abroge le régime du contentieux des autorisations d'urbanisme (permis de construire) sans définir la compétence, le délai de recours ni les pouvoirs du juge pour les recours contre un permis de construire d'éoliennes, renvoyant au Code de l'urbanisme non coordonné."
+    },
+    {
+      "id": "R2-code_env-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "Le code ne prévoit aucune incrimination ni peine pour les pollutions marines par rejet d'hydrocarbures (art. L. 218-23 et L. 218-30 abrogés), l'article 52 ne visant que les pollutions graves intentionnelles sans renvoi aux textes maritimes."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_env-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_env-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_env-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 9, 59",
+      "lacune": "Le code abroge le régime du contentieux des autorisations d'urbanisme (permis de construire) sans définir la compétence, le délai de recours ni les pouvoirs du juge pour les recours contre un permis de construire d'éoliennes, renvoyant au Code de l'urbanisme non coordonné."
+    },
+    {
+      "id": "R2-code_env-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 47, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_env-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "Le code ne prévoit aucune incrimination ni peine pour les pollutions marines par rejet d'hydrocarbures (art. L. 218-23 et L. 218-30 abrogés), l'article 52 ne visant que les pollutions graves intentionnelles sans renvoi aux textes maritimes."
+    },
+    {
+      "id": "R2-code_env-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 52, 59",
+      "lacune": "L'interdiction d'utilisation d'engins motorisés sur neige à des fins de loisirs (art. L. 362-3) est abrogée sans incrimination de remplacement, l'article 52 ne couvrant pas ces atteintes."
+    },
+    {
+      "id": "R2-code_env-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    }
+  ]
+}

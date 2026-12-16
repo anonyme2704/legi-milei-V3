@@ -1,0 +1,145 @@
+{
+  "slug": "code_cg3p_minimal",
+  "title": "Code général de la propriété des personnes publiques (CG3P) minimal",
+  "cases_submitted": 11,
+  "cases_evaluated": 11,
+  "cost_usd": 0.00212,
+  "cache_hit_tokens": 4736,
+  "status_counts": {
+    "HORS_CHAMP": 1,
+    "CHOIX_POLITIQUE": 1,
+    "JUGEABLE": 2,
+    "LACUNE_REELLE": 7
+  },
+  "critical_or_high_gaps_count": 7,
+  "critical_or_high_gaps": [
+    {
+      "id": "code_cg3p_-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32, 42",
+      "lacune": "Le code ne règle pas la répartition de compétence entre juge judiciaire et juge administratif pour les litiges d'occupation du domaine public, alors que l'article 32 ne vise que le délai de jugement sans désigner la juridiction compétente."
+    },
+    {
+      "id": "code_cg3p_-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 32",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître des litiges relatifs à l'occupation du domaine public, l'article 32 se bornant à fixer un délai de jugement sans attribuer la compétence."
+    },
+    {
+      "id": "code_cg3p_-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 32, 42",
+      "lacune": "Le code ne précise pas si les conventions d'occupation conclues par un concessionnaire personne privée avec un tiers sont des contrats administratifs, ni la juridiction compétente pour en connaître."
+    },
+    {
+      "id": "code_cg3p_-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 32, 42",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges relatifs aux conventions d'occupation du domaine public conclues entre personnes privées dans le cadre d'une délégation de service public."
+    },
+    {
+      "id": "code_cg3p_-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 32",
+      "lacune": "Le code prévoit une évacuation sous 48 heures sous contrôle du juge des référés sans désigner la juridiction compétente (judiciaire ou administrative), ce qui laisse subsister un conflit négatif de compétence."
+    },
+    {
+      "id": "code_cg3p_-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 32, 42",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour les litiges nés d'une convention d'occupation du domaine public conclue avec un gestionnaire privé d'un port de plaisance."
+    },
+    {
+      "id": "code_cg3p_-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 24, 32",
+      "lacune": "Le code ne tranche pas la qualification domaniale d'un local situé dans un mur de soutènement communal ni la juridiction compétente pour ordonner l'expulsion, l'article 24 renvoyant au juge des référés sans préciser son ordre."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "code_cg3p_-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 21",
+      "lacune": ""
+    },
+    {
+      "id": "code_cg3p_-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 25",
+      "lacune": ""
+    },
+    {
+      "id": "code_cg3p_-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 46 III",
+      "lacune": ""
+    },
+    {
+      "id": "code_cg3p_-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32, 42",
+      "lacune": "Le code ne règle pas la répartition de compétence entre juge judiciaire et juge administratif pour les litiges d'occupation du domaine public, alors que l'article 32 ne vise que le délai de jugement sans désigner la juridiction compétente."
+    },
+    {
+      "id": "code_cg3p_-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 32",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour connaître des litiges relatifs à l'occupation du domaine public, l'article 32 se bornant à fixer un délai de jugement sans attribuer la compétence."
+    },
+    {
+      "id": "code_cg3p_-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 32, 42",
+      "lacune": "Le code ne précise pas si les conventions d'occupation conclues par un concessionnaire personne privée avec un tiers sont des contrats administratifs, ni la juridiction compétente pour en connaître."
+    },
+    {
+      "id": "code_cg3p_-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 32, 42",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour les litiges relatifs aux conventions d'occupation du domaine public conclues entre personnes privées dans le cadre d'une délégation de service public."
+    },
+    {
+      "id": "code_cg3p_-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 32",
+      "lacune": "Le code prévoit une évacuation sous 48 heures sous contrôle du juge des référés sans désigner la juridiction compétente (judiciaire ou administrative), ce qui laisse subsister un conflit négatif de compétence."
+    },
+    {
+      "id": "code_cg3p_-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 32, 42",
+      "lacune": "Le code ne détermine pas la juridiction compétente pour les litiges nés d'une convention d'occupation du domaine public conclue avec un gestionnaire privé d'un port de plaisance."
+    },
+    {
+      "id": "code_cg3p_-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 24, 32",
+      "lacune": "Le code ne tranche pas la qualification domaniale d'un local situé dans un mur de soutènement communal ni la juridiction compétente pour ordonner l'expulsion, l'article 24 renvoyant au juge des référés sans préciser son ordre."
+    },
+    {
+      "id": "code_cg3p_-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 24, 25",
+      "lacune": ""
+    }
+  ]
+}

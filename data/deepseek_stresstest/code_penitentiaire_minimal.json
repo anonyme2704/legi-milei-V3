@@ -1,0 +1,43 @@
+{
+  "slug": "code_penitentiaire_minimal",
+  "title": "Code pénitentiaire minimal",
+  "cases_submitted": 4,
+  "cases_evaluated": 4,
+  "cost_usd": 0.00117,
+  "cache_hit_tokens": 0,
+  "status_counts": {
+    "JUGEABLE": 4
+  },
+  "critical_or_high_gaps_count": 0,
+  "critical_or_high_gaps": [],
+  "verdicts": [
+    {
+      "id": "code_penit-001",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 24, 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_penit-002",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 14, 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_penit-003",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 35",
+      "lacune": ""
+    },
+    {
+      "id": "code_penit-004",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 35, 44",
+      "lacune": ""
+    }
+  ]
+}

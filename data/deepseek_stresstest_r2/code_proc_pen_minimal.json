@@ -1,0 +1,2091 @@
+{
+  "slug": "code_proc_pen_minimal",
+  "title": "Code de procédure pénale minimal",
+  "cases_submitted": 280,
+  "cases_evaluated": 280,
+  "cost_usd": 0.03224,
+  "cache_hit_tokens": 214272,
+  "status_counts": {
+    "HORS_CHAMP": 105,
+    "JUGEABLE": 89,
+    "LACUNE_REELLE": 54,
+    "CHOIX_POLITIQUE": 32
+  },
+  "critical_or_high_gaps_count": 16,
+  "critical_or_high_gaps": [
+    {
+      "id": "R2-code_pro-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 75",
+      "lacune": "Le code ne fixe aucun délai de prescription de l'action civile en réparation du dommage dérivant d'une infraction, ni son point de départ, alors que l'article 75 maintient l'application immédiate aux procédures en cours."
+    },
+    {
+      "id": "R2-code_pro-158",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit que la révision pour fait nouveau ou élément inconnu et omet le réexamen d'une condamnation définitive consécutif à un arrêt de la CEDH, pourtant imposé par l'article 626-1 du CPP et la jurisprudence de la Cour européenne."
+    },
+    {
+      "id": "R2-code_pro-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit pas de procédure de réexamen consécutive à un arrêt de la Cour européenne des droits de l'homme constatant une violation de la Convention."
+    },
+    {
+      "id": "R2-code_pro-172",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 garantit une indemnisation intégrale en 60 jours mais ne fixe ni délai ni procédure de recours contre la décision d'indemnisation, ni compétence pour statuer sur ce recours."
+    },
+    {
+      "id": "R2-code_pro-176",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 garantit une indemnisation intégrale en 60 jours mais ne fixe ni délai ni procédure de recours contre la décision d'indemnisation, ni compétence pour statuer sur ce recours."
+    },
+    {
+      "id": "R2-code_pro-178",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 garantit une indemnisation intégrale en 60 jours mais ne fixe ni délai ni procédure de recours contre la décision d'indemnisation, ni compétence pour statuer sur ce recours."
+    },
+    {
+      "id": "R2-code_pro-191",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit ni la procédure de réexamen consécutive à un arrêt de la CEDH, ni la compétence de la commission de réexamen, ni les délais et voies de recours applicables."
+    },
+    {
+      "id": "R2-code_pro-192",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne fixe ni la compétence de la Cour de révision, ni la procédure applicable, ni les conditions de saisine et les délais de la demande en révision."
+    },
+    {
+      "id": "R2-code_pro-194",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 ne prévoit ni la compétence de la Commission nationale de réparation des détentions, ni la procédure de recours, ni les délais applicables à l'indemnisation."
+    },
+    {
+      "id": "R2-code_pro-195",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit ni la procédure de réexamen consécutive à un arrêt de la CEDH, ni la compétence de la commission de réexamen, ni les délais et voies de recours applicables."
+    },
+    {
+      "id": "R2-code_pro-198",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 ne prévoit ni la compétence de la Commission nationale de réparation des détentions, ni la procédure de recours, ni les délais applicables à l'indemnisation."
+    },
+    {
+      "id": "R2-code_pro-199",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne fixe ni la compétence de la Commission de révision, ni la procédure applicable, ni les conditions de saisine et les délais de la demande en révision."
+    },
+    {
+      "id": "R2-code_pro-200",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit ni la procédure de réexamen consécutive à un arrêt de la CEDH, ni la compétence de la commission de réexamen, ni les délais et voies de recours applicables."
+    },
+    {
+      "id": "R2-code_pro-251",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 65, 75",
+      "lacune": "Aucune disposition du code minimal ne règle la compétence du tribunal correctionnel pour connaître des incidents d'exécution relatifs à une confusion de peines ordonnée illégalement, ni ne précise si une décision illégale favorable au condamné doit être exécutée."
+    },
+    {
+      "id": "R2-code_pro-275",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "Le code ne prévoit aucune procédure de réexamen des condamnations définitives prononcées en violation d'une décision de la CEDH, l'article 64 ne visant que la révision pour fait nouveau ou élément inconnu."
+    },
+    {
+      "id": "R2-code_pro-276",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 ne couvre que la détention provisoire suivie de non-lieu, relaxe ou acquittement, sans régime d'indemnisation pour l'écrou extraditionnel injustifié."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R2-code_pro-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 63",
+      "lacune": "Le code ne prévoit aucune procédure de réexamen d'une décision pénale à la suite d'un arrêt de la CEDH constatant une violation de l'article 6 § 1."
+    },
+    {
+      "id": "R2-code_pro-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 65",
+      "lacune": "Le code ne règle pas le sort de l'action publique et de l'exécution des peines pécuniaires en cas de décès du prévenu ou du condamné."
+    },
+    {
+      "id": "R2-code_pro-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 75",
+      "lacune": "Le code ne fixe aucun délai de prescription de l'action civile en réparation du dommage dérivant d'une infraction, ni son point de départ, alors que l'article 75 maintient l'application immédiate aux procédures en cours."
+    },
+    {
+      "id": "R2-code_pro-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 65, 71",
+      "lacune": "Le code ne prévoit aucune procédure ni juridiction compétente pour ordonner la mainlevée des scellés ou la levée d'une mesure de fermeture définitive prononcée par une juridiction pénale."
+    },
+    {
+      "id": "R2-code_pro-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 61, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 5",
+      "lacune": "Le code ne règle pas la mise en cause de l'État ou de son assureur devant la juridiction répressive lorsque sa responsabilité est substituée à celle d'un agent public auteur de l'infraction."
+    },
+    {
+      "id": "R2-code_pro-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-037",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-039",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-043",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-045",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-047",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-048",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-052",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-053",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-057",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-070",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Le code ne prévoit aucune procédure d'examen immédiat du pourvoi ni de suspension de l'exécution en cas de pourvoi contre un arrêt avant dire droit, l'article 63 ne régissant que le pourvoi contre la décision définitive."
+    },
+    {
+      "id": "R2-code_pro-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Le code ne prévoit aucune procédure d'examen immédiat du pourvoi ni de suspension de l'exécution en cas de pourvoi contre un arrêt avant dire droit, l'article 63 ne régissant que le pourvoi contre la décision définitive."
+    },
+    {
+      "id": "R2-code_pro-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne prévoit aucun régime d'appel ou de pourvoi immédiat contre les ordonnances du juge d'instruction (disjonction, règlement), l'article 62 ne visant que les jugements correctionnels et arrêts criminels."
+    },
+    {
+      "id": "R2-code_pro-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-084",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 59, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 3, 5",
+      "lacune": "Le code ne fixe aucune règle de recevabilité ni de délai pour l'action civile directe contre l'État ou un agent public, ni ne précise si la victime doit mettre en cause l'État plutôt que l'agent."
+    },
+    {
+      "id": "R2-code_pro-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 5",
+      "lacune": "Le code ne règle pas la transmission de l'action civile en réparation du préjudice moral personnel subi par la victime décédée avant d'avoir agi, ni la dévolution aux héritiers."
+    },
+    {
+      "id": "R2-code_pro-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 5",
+      "lacune": "Le code ne précise pas si l'action civile en réparation des souffrances physiques subies par la victime décédée est transmissible à ses héritiers, ni les conditions de cette transmission."
+    },
+    {
+      "id": "R2-code_pro-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 44, 45",
+      "lacune": "Le code ne prévoit aucune procédure ni voie de recours contre la désignation ou l'annulation de la désignation d'un administrateur ad hoc de victime mineure, ni ne fixe de délai pour statuer sur un supplément d'information."
+    },
+    {
+      "id": "R2-code_pro-091",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-093",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-095",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-096",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-097",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-099",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63, 64",
+      "lacune": "Le code minimal ne règle pas la rétractation d'un désistement de pourvoi par production de moyens avant l'ordonnance de désistement, ni le sort du pourvoi dans cette hypothèse."
+    },
+    {
+      "id": "R2-code_pro-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code minimal ne prévoit pas la recevabilité d'une demande de mise en liberté formée par un détenu pour autre cause au titre d'une procédure distincte, ni le contrôle du titre de détention invoqué."
+    },
+    {
+      "id": "R2-code_pro-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code minimal ne prévoit pas l'examen immédiat du pourvoi contre un arrêt avant dire droit constatant l'absence de requête d'exécution provisoire, ni le régime de l'appel différé de ces décisions."
+    },
+    {
+      "id": "R2-code_pro-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 62",
+      "lacune": "Le code minimal ne règle pas le pourvoi immédiat contre un arrêt de chambre de l'instruction modifiant les obligations du contrôle judiciaire ou accordant un délai de caution."
+    },
+    {
+      "id": "R2-code_pro-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 37",
+      "lacune": "Le code minimal ne prévoit pas la procédure de renvoi d'une procédure au juge d'instruction compétent en matière de criminalité organisée ni le régime du pourvoi immédiat contre cette décision."
+    },
+    {
+      "id": "R2-code_pro-107",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-108",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 62",
+      "lacune": "Le code minimal ne prévoit pas le régime du pourvoi immédiat contre un arrêt de chambre de l'instruction confirmant le rejet d'une demande d'investigations complémentaires."
+    },
+    {
+      "id": "R2-code_pro-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-111",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 44, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-112",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 44, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-113",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-114",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 44, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-116",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 24, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-117",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-118",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 18, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-119",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 44, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-120",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 37, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-124",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne désigne pas les personnes habilitées à demander la révision après le décès du condamné (conjoint, descendants, légataire, ministère public), laissant le juge sans critère de recevabilité."
+    },
+    {
+      "id": "R2-code_pro-125",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 garantit l'indemnisation en soixante jours mais ne prévoit ni la juridiction compétente, ni la procédure de recours contre la décision d'indemnisation."
+    },
+    {
+      "id": "R2-code_pro-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-127",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-128",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 ne fixe aucun délai pour saisir la juridiction d'indemnisation ni ne précise la procédure applicable, rendant la recevabilité temporelle indéterminée."
+    },
+    {
+      "id": "R2-code_pro-129",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne délimite pas les décisions susceptibles de révision (crimes et délits seulement, ou contraventions incluses), laissant le champ d'application indéterminé."
+    },
+    {
+      "id": "R2-code_pro-130",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-132",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-133",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne prévoit pas de régime de recevabilité des pourvois contre les mesures d'administration judiciaire (disjonction), laissant le juge sans critère pour statuer sur leur contestation."
+    },
+    {
+      "id": "R2-code_pro-134",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Le code ne prévoit pas la procédure de désistement du pourvoi en cassation ni ses effets, laissant le juge sans base pour constater le désistement."
+    },
+    {
+      "id": "R2-code_pro-135",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne prévoit pas de procédure de non-admission des pourvois manifestement irrecevables, obligeant le juge à statuer sans filtre préalable."
+    },
+    {
+      "id": "R2-code_pro-136",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne prévoit pas de procédure de non-lieu à statuer sur les pourvois devenus sans objet, laissant le juge sans cadre pour clore ces recours."
+    },
+    {
+      "id": "R2-code_pro-137",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code ne prévoit pas de voie de recours contre les ordonnances du président de la chambre d'instruction ni de procédure de rabat/rétractation, laissant le justiciable sans recours effectif."
+    },
+    {
+      "id": "R2-code_pro-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-140",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne prévoit pas de procédure de pourvoi en cassation devant l'Assemblée plénière ni de renvoi pour avis, laissant le juge sans cadre pour ces recours."
+    },
+    {
+      "id": "R2-code_pro-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-142",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-146",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Le code ne prévoit aucune procédure d'opposition ni de recours contre les arrêts de la chambre criminelle rejetant un pourvoi, ni de régime des mesures d'administration judiciaire échappant au contrôle de la Cour."
+    },
+    {
+      "id": "R2-code_pro-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-148",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Le code ne régit pas l'opposition aux arrêts de la chambre criminelle ni l'irrecevabilité d'un nouveau pourvoi après rejet, laissant sans cadre procédural ces recours."
+    },
+    {
+      "id": "R2-code_pro-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-151",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-154",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-155",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53",
+      "lacune": "Le code ne fixe aucune règle de déroulement des débats d'assises (dépôt séparé des témoins, prestation de serment, témoins reprochables), l'article 53 se limitant à la publicité, l'oralité et le contradictoire."
+    },
+    {
+      "id": "R2-code_pro-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-157",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-158",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit que la révision pour fait nouveau ou élément inconnu et omet le réexamen d'une condamnation définitive consécutif à un arrêt de la CEDH, pourtant imposé par l'article 626-1 du CPP et la jurisprudence de la Cour européenne."
+    },
+    {
+      "id": "R2-code_pro-159",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Le code ne prévoit aucune procédure de traitement des pourvois formés contre une décision inexistante ou irrecevables (déchéance, irrecevabilité manifeste, rejet d'office), l'article 63 se bornant au délai de cinq jours."
+    },
+    {
+      "id": "R2-code_pro-160",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Le code ne règle ni la déchéance du pourvoi, ni l'opposition aux arrêts de la chambre criminelle, ni l'interdiction de se pourvoir à nouveau contre le même arrêt après rejet."
+    },
+    {
+      "id": "R2-code_pro-161",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-162",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-163",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-164",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit pas la transmission de la demande de révision aux ayants droit en cas de décès du condamné, ni la reprise de la demande par une personne visée."
+    },
+    {
+      "id": "R2-code_pro-165",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-166",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit pas de procédure de réexamen consécutive à un arrêt de la Cour européenne des droits de l'homme constatant une violation de la Convention."
+    },
+    {
+      "id": "R2-code_pro-168",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-169",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-170",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-172",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 garantit une indemnisation intégrale en 60 jours mais ne fixe ni délai ni procédure de recours contre la décision d'indemnisation, ni compétence pour statuer sur ce recours."
+    },
+    {
+      "id": "R2-code_pro-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-175",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-176",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 garantit une indemnisation intégrale en 60 jours mais ne fixe ni délai ni procédure de recours contre la décision d'indemnisation, ni compétence pour statuer sur ce recours."
+    },
+    {
+      "id": "R2-code_pro-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-178",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 garantit une indemnisation intégrale en 60 jours mais ne fixe ni délai ni procédure de recours contre la décision d'indemnisation, ni compétence pour statuer sur ce recours."
+    },
+    {
+      "id": "R2-code_pro-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-181",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-182",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-183",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-185",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-187",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-188",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-189",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-190",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-191",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit ni la procédure de réexamen consécutive à un arrêt de la CEDH, ni la compétence de la commission de réexamen, ni les délais et voies de recours applicables."
+    },
+    {
+      "id": "R2-code_pro-192",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne fixe ni la compétence de la Cour de révision, ni la procédure applicable, ni les conditions de saisine et les délais de la demande en révision."
+    },
+    {
+      "id": "R2-code_pro-193",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-194",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 ne prévoit ni la compétence de la Commission nationale de réparation des détentions, ni la procédure de recours, ni les délais applicables à l'indemnisation."
+    },
+    {
+      "id": "R2-code_pro-195",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit ni la procédure de réexamen consécutive à un arrêt de la CEDH, ni la compétence de la commission de réexamen, ni les délais et voies de recours applicables."
+    },
+    {
+      "id": "R2-code_pro-196",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 58",
+      "lacune": "L'article 58 ne précise pas si la présence du parquet est obligatoire ou facultative à l'audience d'homologation de la peine proposée dans le cadre de la CRPC."
+    },
+    {
+      "id": "R2-code_pro-197",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-198",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 ne prévoit ni la compétence de la Commission nationale de réparation des détentions, ni la procédure de recours, ni les délais applicables à l'indemnisation."
+    },
+    {
+      "id": "R2-code_pro-199",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne fixe ni la compétence de la Commission de révision, ni la procédure applicable, ni les conditions de saisine et les délais de la demande en révision."
+    },
+    {
+      "id": "R2-code_pro-200",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne prévoit ni la procédure de réexamen consécutive à un arrêt de la CEDH, ni la compétence de la commission de réexamen, ni les délais et voies de recours applicables."
+    },
+    {
+      "id": "R2-code_pro-201",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-202",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-203",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-204",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-205",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-207",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-208",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-209",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-211",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-212",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-213",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-214",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-215",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-216",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-217",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-218",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 52, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-219",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-220",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-221",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-222",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-223",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-224",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-225",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-226",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-227",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-228",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-229",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-230",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-231",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-232",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-234",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-235",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-237",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-238",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-239",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-240",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-241",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-242",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-243",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-244",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-245",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-246",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-247",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-248",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-249",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-250",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-251",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 65, 75",
+      "lacune": "Aucune disposition du code minimal ne règle la compétence du tribunal correctionnel pour connaître des incidents d'exécution relatifs à une confusion de peines ordonnée illégalement, ni ne précise si une décision illégale favorable au condamné doit être exécutée."
+    },
+    {
+      "id": "R2-code_pro-252",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-253",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-254",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-255",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-256",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-257",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne précise ni la procédure de saisine de la commission de révision, ni les conditions de recevabilité et d'examen de la demande, ni les effets de la révision."
+    },
+    {
+      "id": "R2-code_pro-258",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 garantit une indemnisation intégrale en soixante jours mais ne fixe ni la juridiction compétente, ni la procédure de demande, ni les modalités d'évaluation du préjudice."
+    },
+    {
+      "id": "R2-code_pro-259",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 64",
+      "lacune": "L'article 64 ne précise ni la procédure de saisine de la commission de révision, ni les conditions de recevabilité et d'examen de la demande, ni les effets de la révision."
+    },
+    {
+      "id": "R2-code_pro-260",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-261",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-262",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-263",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-264",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-265",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-266",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-267",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-268",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 78",
+      "lacune": "Le code ne règle pas le point de départ de la période de sûreté lorsque la détention provisoire a été mise à profit pour exécuter d'autres peines."
+    },
+    {
+      "id": "R2-code_pro-269",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-270",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-272",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-273",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-274",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-275",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 64",
+      "lacune": "Le code ne prévoit aucune procédure de réexamen des condamnations définitives prononcées en violation d'une décision de la CEDH, l'article 64 ne visant que la révision pour fait nouveau ou élément inconnu."
+    },
+    {
+      "id": "R2-code_pro-276",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 ne couvre que la détention provisoire suivie de non-lieu, relaxe ou acquittement, sans régime d'indemnisation pour l'écrou extraditionnel injustifié."
+    },
+    {
+      "id": "R2-code_pro-277",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-278",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-279",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 25, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R2-code_pro-280",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    }
+  ]
+}

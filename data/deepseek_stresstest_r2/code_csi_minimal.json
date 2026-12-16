@@ -1,0 +1,22 @@
+{
+  "slug": "code_csi_minimal",
+  "title": "Code de la sécurité intérieure (CSI) minimal",
+  "cases_submitted": 1,
+  "cases_evaluated": 1,
+  "cost_usd": 0.00115,
+  "cache_hit_tokens": 0,
+  "status_counts": {
+    "HORS_CHAMP": 1
+  },
+  "critical_or_high_gaps_count": 0,
+  "critical_or_high_gaps": [],
+  "verdicts": [
+    {
+      "id": "R2-code_csi-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    }
+  ]
+}
