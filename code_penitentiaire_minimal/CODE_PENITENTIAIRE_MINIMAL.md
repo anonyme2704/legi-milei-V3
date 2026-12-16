@@ -1,6 +1,6 @@
-# Code pénitentiaire minimal (V2.0 — 50 articles)
+# Code pénitentiaire minimal (V2.1 — 50 articles)
 
-- **Remplace** : 1,786 articles (148,109 mots) → **50 articles (2,165 mots)** (`-97.2 %`).
+- **Remplace** : 1,786 articles (148,109 mots) → **50 articles (2,395 mots)** (`-97.2 %`).
 
 ## Livre I — Exécution effective des peines, capacité carcérale et discipline
 
@@ -109,7 +109,7 @@ Les peines de travail d'intérêt général sont exécutées dans les soixante j
 ### Article 21 — Santé en détention et soins psychiatriques sécurisés
 *Constitution · Unité sanitaire indépendante ; Contrôle du JLD (Art. 66 Const.)*
 
-Les détenus bénéficient de soins médicaux et psychiatriques assurés par des professionnels de santé indépendants ; les détenus dont les troubles mentaux rendent impossible leur consentement et compromettent la sûreté des personnes sont hospitalisés en unité sécurisée dans les conditions du code de la santé publique, sous le contrôle du juge des libertés et de la détention.
+Les détenus bénéficient de soins médicaux et psychiatriques assurés par des professionnels de santé indépendants ; les détenus dont les troubles mentaux rendent impossible leur consentement et compromettent la sûreté des personnes sont hospitalisés en unité sécurisée dans les conditions du code de la santé publique, sous le contrôle du juge des libertés et de la détention. L'admission en soins psychiatriques sans consentement est décidée par le représentant de l'État sur certificat médical circonstancié et soumise au contrôle de plein droit du juge des libertés et de la détention dans un délai de douze jours à compter de l'admission, puis tous les six mois, conformément aux articles L. 3211-12-1 et suivants du code de la santé publique.
 
 ### Article 22 — Maintien des liens familiaux encadré pour les détenus respectant la discipline
 *Constitution · Art. 8 CEDH ; Parloirs contrôlés hors haute sécurité*
@@ -119,7 +119,7 @@ Sous réserve des impératifs de sécurité et du régime de l'article 5, les d�
 ### Article 23 — Droit absolu à la confidentialité des échanges avec l'avocat
 *Constitution · Art. 16 DDHC & Art. 6 CEDH*
 
-La correspondance et les entretiens entre un détenu et son avocat demeurent strictement confidentiels en toutes circonstances. L'administration met à disposition des locaux et lignes non soumis à l'enregistrement ni au brouillage pour ces échanges.
+La correspondance et les entretiens entre un détenu et son avocat demeurent strictement confidentiels en toutes circonstances. L'administration met à disposition des locaux et lignes non soumis à l'enregistrement ni au brouillage pour ces échanges. Hors les échanges avec l'avocat, toute interception, écoute ou enregistrement administratif des communications téléphoniques en détention n'est autorisé que pour des motifs de sécurité ou de prévention des infractions, sous le contrôle du juge administratif et, lorsque les éléments recueillis sont versés à une procédure pénale, sous le contrôle de régularité de l'autorité judiciaire.
 
 ### Article 24 — Liberté de culte dans le respect strict de la laïcité et de la sécurité
 *Constitution · Art. 10 DDHC ; Prévention ferme de la radicalisation en détention*
@@ -176,12 +176,12 @@ L'appel formé par le procureur de la République dans les vingt-quatre heures d
 ### Article 34 — Éloignement encadré des détenus étrangers sous OQTF/ITF dès la levée d'écrou
 *Ordre public minimal · Dir. 2008/115/CE ; Art. 3 CEDH ; Coordination avec l'article 13*
 
-Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une décision de retour, l'administration pénitentiaire et les services de police engagent l'identification consulaire six mois avant la fin de peine afin d'exécuter l'éloignement dès la levée d'écrou dans les conditions prévues à l'article 13.
+Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une décision de retour, l'administration pénitentiaire et les services de police engagent l'identification consulaire six mois avant la fin de peine afin d'exécuter l'éloignement dès la levée d'écrou dans les conditions prévues à l'article 13. La levée d'écrou intervient sans délai à l'expiration de la peine ; la décision de placement en rétention administrative est notifiée immédiatement à la sortie de l'établissement, toute retenue sans titre au-delà de la levée d'écrou entraînant la nullité du placement en rétention.
 
 ### Article 35 — Recours juridictionnel rapide en cas de sanction disciplinaire ou conditions indignes
 *Constitution · Art. 13 CEDH & Art. 16 DDHC (CC 2020-858/859 QPC)*
 
-Tout détenu dispose d'un recours juridictionnel effectif en quinze jours devant le juge judiciaire ou administratif pour faire cesser des conditions matérielles contraires à la dignité humaine.
+Tout détenu dispose d'un recours juridictionnel effectif devant le juge judiciaire ou le juge administratif des référés, qui statue dans un délai de quinze jours, pour faire cesser des conditions matérielles contraires à la dignité humaine. Lorsque le requérant présente des allégations circonstanciées, personnelles et actuelles de conditions indignes, le juge vérifie leur bien-fondé, enjoint à l'administration pénitentiaire d'y mettre fin dans un délai qu'il fixe — au besoin par transfèrement ou sous astreinte — et, en cas d'inexécution ou de persistance de l'atteinte, ordonne la mise en liberté ou l'aménagement de peine pour les détenus relevant de sa compétence.
 
 ### Article 36 — Dossier pénitentiaire 100 % numérique
 *Souplesse libérale · Dir. (UE) 2016/680 ; Loi n° 78-17 titre III ; Avis CNIL*

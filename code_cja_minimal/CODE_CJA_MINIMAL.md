@@ -1,6 +1,6 @@
-# CJA minimal (V3.0 — 47 articles)
+# CJA minimal (V3.1 — 47 articles)
 
-- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (1,848 mots)** (`-96.33 %`).
+- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (2,041 mots)** (`-96.33 %`).
 
 ## Livre I — Indépendance, organisation et séparation conseil/juge
 
@@ -69,7 +69,7 @@ Les parties peuvent à tout moment recourir à une médiation confidentielle qui
 ### Article 13 — Délai maximal de jugement de six mois au fond et soixante jours sur projets stratégiques
 *Constitution + Souplesse · Art. 16 DDHC ; Art. 6 § 1 CEDH (Délai raisonnable effectif)*
 
-Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile.
+Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile. Lorsque l'étranger est placé en rétention administrative ou maintenu en zone d'attente, le juge administratif statue à juge unique dans les délais brefs fixés par le code de l'entrée et du séjour des étrangers et du droit d'asile, qui ne peuvent excéder quatre-vingt-seize heures en rétention et soixante-douze heures en zone d'attente.
 
 ### Article 14 — Intérêt à agir strict, personnel et direct (conforme Aarhus)
 *Plancher UE + Souplesse · Conv. Aarhus art. 9 ; Dir. 2011/92/UE art. 11 ; Fin du blocage systématique par des tiers sans préjudice direct*
@@ -114,7 +114,7 @@ Le juge accorde en quinze jours une provision égale à la créance non sérieus
 ### Article 22 — Délai de recours uniforme de deux mois
 *Constitution · Sécurité juridique et lisibilité*
 
-Sauf délai plus court prévu par la loi pour les contentieux urgents, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable n'excédant pas un an, sauf circonstances particulières. Un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Les délais se computent conformément aux règles du code de procédure civile.
+Sauf délai plus court prévu par la loi pour les contentieux urgents, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable n'excédant pas un an, sauf circonstances particulières. Un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Lorsqu'un recours administratif préalable obligatoire est prévu par la loi, le délai de recours contentieux de deux mois ne court qu'à compter de la notification de la décision expresse rendue sur ce recours ou, à défaut de réponse dans un délai de deux mois valant décision implicite de rejet, à compter de la naissance de cette décision implicite, sous réserve de l'accusé de réception mentionnant les voies et délais de recours. Les délais se computent conformément aux règles du code de procédure civile.
 
 ### Article 23 — Instruction contradictoire loyale et délais stricts opposables à l'administration
 *Constitution · Égalité des armes et office du juge*
@@ -176,7 +176,7 @@ Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension 
 ### Article 34 — Coordination claire avec l'ordre judiciaire (Tribunal des conflits simplifié)
 *Constitution · Fin des dénis de justice sur les questions de compétence*
 
-Tout conflit de compétence entre l'ordre administratif et l'ordre judiciaire est tranché en soixante jours par le Tribunal des conflits paritaire.
+Tout conflit de compétence entre l'ordre administratif et l'ordre judiciaire est tranché en soixante jours par le Tribunal des conflits paritaire. Lorsqu'une juridiction judiciaire ou administrative est saisie d'une question sérieuse relevant de la compétence de l'autre ordre et nécessaire à la solution du litige, elle sursoit à statuer et transmet directement la question préjudicielle par décision motivée à la juridiction compétente de l'autre ordre, qui statue dans un délai de trois mois ; le sursis suspend l'instance au principal jusqu'à la notification de la décision rendue sur la question préjudicielle.
 
 ### Article 35 — Saisine pour avis rapide du Conseil d'État sur une question de droit nouvelle
 *Souplesse libérale · Sécurité juridique en 60 jours*

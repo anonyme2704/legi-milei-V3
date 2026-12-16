@@ -1,7 +1,7 @@
-# Code de la propriété intellectuelle (CPI) minimal (V2.0 — 57 articles)
+# Code de la propriété intellectuelle (CPI) minimal (V2.1 — 57 articles)
 
 > **Avant (LEGI)** : `1,891` articles · `229,820` mots  
-> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,503` mots** (`-98.04 %`)  
+> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,634` mots** (`-97.98 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -45,7 +45,7 @@ Conformément à la directive 2009/24/CE, lorsqu'un programme d'ordinateur est c
 
 ### Article 7 — Liberté contractuelle des cessions, licences et créations salariées *(`Souplesse libérale`)*
 
-Tout contrat de cession ou de licence de droits d'auteur est librement négocié par les parties quant à son étendue, sa durée, son territoire et sa rémunération — forfaitaire, proportionnelle ou mixte — sous réserve d'une rémunération appropriée et proportionnée au sens de l'article 18 de la directive (UE) 2019/790. Sauf stipulation contraire, les droits patrimoniaux sur une œuvre créée par un salarié dans le cadre de son contrat de travail sont dévolus à l'employeur dans la mesure nécessaire à son activité. Le formalisme national imposant des mentions détaillées à peine de nullité absolue et l'interdiction générale de cession d'œuvres futures sont abrogés. Conformément aux articles 19 à 22 de la directive (UE) 2019/790, l'auteur et l'artiste-interprète bénéficient : 1° d'une information au moins annuelle, actualisée, pertinente et complète sur l'exploitation de leur œuvre ou de leur interprétation et sur les revenus générés ; 2° du droit d'obtenir une rémunération supplémentaire appropriée et juste lorsque la rémunération convenue se révèle exagérément faible par rapport aux revenus ultérieurs tirés de l'exploitation ; 3° du droit de résilier, après mise en demeure restée sans effet dans un délai raisonnable, la cession ou la licence exclusive en cas d'absence d'exploitation. Toute stipulation contraire aux 1° et 2° est inopposable à l'auteur et à l'artiste-interprète ; les 1° à 3° ne s'appliquent pas aux auteurs de programmes d'ordinateur, et les litiges relatifs aux 1° et 2° peuvent être soumis à une procédure volontaire de règlement extrajudiciaire.
+Tout contrat de cession ou de licence de droits d'auteur est librement négocié par les parties quant à son étendue, sa durée, son territoire et sa rémunération — forfaitaire, proportionnelle ou mixte — sous réserve d'une rémunération appropriée et proportionnée au sens de l'article 18 de la directive (UE) 2019/790. Sauf stipulation contraire, les droits patrimoniaux sur une œuvre créée par un salarié dans le cadre de son contrat de travail sont dévolus à l'employeur dans la mesure nécessaire à son activité. Le formalisme national imposant des mentions détaillées à peine de nullité absolue et l'interdiction générale de cession d'œuvres futures sont abrogés. Conformément aux articles 19 à 22 de la directive (UE) 2019/790, l'auteur et l'artiste-interprète bénéficient : 1° d'une information au moins annuelle, actualisée, pertinente et complète sur l'exploitation de leur œuvre ou de leur interprétation et sur les revenus générés ; 2° du droit d'obtenir une rémunération supplémentaire appropriée et juste lorsque la rémunération convenue se révèle exagérément faible par rapport aux revenus ultérieurs tirés de l'exploitation ; 3° du droit de résilier, après mise en demeure restée sans effet dans un délai raisonnable, la cession ou la licence exclusive en cas d'absence d'exploitation. Toute stipulation contraire aux 1° et 2° est inopposable à l'auteur et à l'artiste-interprète ; les 1° à 3° ne s'appliquent pas aux auteurs de programmes d'ordinateur, et les litiges relatifs aux 1° et 2° peuvent être soumis à une procédure volontaire de règlement extrajudiciaire. Le contrat d'édition est constaté par écrit ; il précise sa durée et la rémunération proportionnelle ou forfaitaire convenue, oblige l'éditeur à une reddition annuelle des comptes et ouvre à l'auteur le droit de résiliation de plein droit, après mise en demeure restée sans effet pendant six mois, en cas de défaut d'exploitation permanente et suivie.
 
 - **Base** : Art. 4 DDHC ; Fin du formalisme rigide et du monopole proportionnel
 
@@ -317,7 +317,7 @@ Tout litige patrimonial relatif aux droits de propriété intellectuelle peut ê
 
 ### Article 51 — INPI recentré : guichet numérique unique et open data gratuit *(`Souplesse libérale`)*
 
-L'Institut national de la propriété industrielle (INPI), établissement public administratif de l'État, assure la réception électronique, l'examen, la délivrance et la tenue des registres publics des brevets, marques et dessins ou modèles. Les procédures administratives d'opposition, de nullité et de déchéance devant l'INPI respectent le principe du contradictoire ; les décisions du directeur général de l'INPI sont susceptibles de recours devant la cour d'appel désignée par voie réglementaire. L'intégralité des registres, titres, textes de brevets et décisions de l'INPI est publiée gratuitement en données ouvertes librement réutilisables.
+L'Institut national de la propriété industrielle (INPI), établissement public administratif de l'État, assure la réception électronique, l'examen, la délivrance et la tenue des registres publics des brevets, marques et dessins ou modèles. Les procédures administratives d'opposition, de nullité et de déchéance devant l'INPI respectent le principe du contradictoire ; les décisions du directeur général de l'INPI sont susceptibles de recours devant la cour d'appel désignée par voie réglementaire dans un délai d'un mois à compter de leur notification. À peine de caducité relevée d'office, le requérant remet ses conclusions au greffe dans un délai de trois mois à compter de l'acte de recours ; la cour d'appel peut ordonner le sursis à statuer dans l'intérêt d'une bonne administration de la justice, notamment dans l'attente d'une décision portant sur la validité d'un titre antérieur. L'intégralité des registres, titres, textes de brevets et décisions de l'INPI est publiée gratuitement en données ouvertes librement réutilisables.
 
 - **Base** : Modernisation INPI ; Données ouvertes
 
@@ -341,7 +341,7 @@ Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 
 
 ### Article 55 — Entrée en vigueur et décrets d'application *(`Codification`)*
 
-Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation. Des décrets en Conseil d'État précisent ses modalités d'application, notamment les procédures devant l'INPI et les juridictions spécialisées.
+Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation. Des décrets en Conseil d'État précisent ses modalités d'application, notamment les procédures devant l'INPI, les modalités d'instruction des recours devant les cours d'appel désignées et les juridictions spécialisées.
 
 - **Base** : Art. 34 & 37 Constitution
 

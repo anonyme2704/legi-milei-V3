@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code général de la fonction publique (CGFP) minimal (V2.0 — 51 articles) ».
+Compilateur du « Code général de la fonction publique (CGFP) minimal (V2.1 — 51 articles) ».
 Remplace les 4 239 articles (298 423 mots) du CGFP en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 12 exigences UE dans les
 5 directives CELLAR téléchargées, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
@@ -132,7 +132,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code général de la fonction publique minimal (V2.0 — 51 articles)",
+        "title": "Code général de la fonction publique minimal (V2.1 — 51 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -168,7 +168,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code général de la fonction publique (CGFP) minimal (V2.0 — 51 articles)",
+        "# Code général de la fonction publique (CGFP) minimal (V2.1 — 51 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -184,7 +184,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CGFP MINIMAL (V2.0) ========")
+    print("\n======== COMPILATION CGFP MINIMAL (V2.1) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

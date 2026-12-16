@@ -113,13 +113,33 @@ TARGET_WAVE2 = [
 ]
 
 
+TARGET_WAVE3 = [
+    "code_energie_minimal",
+    "code_douanes_minimal",
+    "code_travail_minimal",
+    "code_crpa_minimal",
+    "code_pi_minimal",
+    "code_cjpm_minimal",
+    "code_cja_minimal",
+    "code_cgfp_minimal",
+    "code_penitentiaire_minimal",
+]
+
+
 def main() -> int:
     global OUT_JSON, OUT_MD
     wave2 = "--wave2" in sys.argv
-    targets = TARGET_WAVE2 if wave2 else TARGET_10
-    if wave2:
+    wave3 = "--wave3" in sys.argv
+    if wave3:
+        targets = TARGET_WAVE3
+        OUT_JSON = PROJECT_ROOT / "data" / "R4_CONTRE_EPREUVE_WAVE3_9CODES.json"
+        OUT_MD = PROJECT_ROOT / "data" / "R4_CONTRE_EPREUVE_WAVE3_9CODES.md"
+    elif wave2:
+        targets = TARGET_WAVE2
         OUT_JSON = PROJECT_ROOT / "data" / "R4_CONTRE_EPREUVE_WAVE2_16CODES.json"
         OUT_MD = PROJECT_ROOT / "data" / "R4_CONTRE_EPREUVE_WAVE2_16CODES.md"
+    else:
+        targets = TARGET_10
     api_key = os.getenv("DEEPSEEK_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("DEEPSEEK_API_KEY manquante")

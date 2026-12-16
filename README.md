@@ -5,7 +5,7 @@
 
 👉 **[Explorer les 50 codes minimaux en ligne (interface interactive)](https://anonyme2704.github.io/legi-milei-V3/codes-minimaux.html)**
 👉 **[📑 Tables de concordance intégrales — 50 / 50 codes (pour juristes)](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html)** *(2 902 / 2 902 articles mappés + 552 blocs abrogés)*
-👉 **[⚖️ Prototypes de Partie réglementaire minimale — Environnement & Travail](https://anonyme2704.github.io/legi-milei-V3/reglementaire-minimal.html)** *(12 096 articles R/D/A ➔ 85 articles R., -99,3 % + verrou anti-rebureaucratisation)*
+👉 **[⚖️ Partie réglementaire minimale — 4 Codes emblématiques (Environnement, Travail, Urbanisme, CGI)](https://anonyme2704.github.io/legi-milei-V3/reglementaire-minimal.html)** *(18 864 articles R/D/A ➔ 160 articles R., -99,15 % + verrou anti-rebureaucratisation)*
 👉 **[📄 Télécharger l'édition PDF intégrale — 129 pages A4 · 1,24 Mo](https://anonyme2704.github.io/legi-milei-V3/50_CODES_MINIMAUX_FRANCE.pdf)** *(contre ~11 368 pages pour les 68 codes actuels au même format)*
 👉 **[Proposer un amendement ou signaler un article manquant (Issues)](https://github.com/anonyme2704/legi-milei-V3/issues/new)** · **[Guide de contribution (`CONTRIBUTING.md`)](CONTRIBUTING.md)**
 
@@ -25,9 +25,9 @@ Plutôt que de se limiter à cocher des articles à abroger dans un mille-feuill
 | **Couverture LEGI** | **100 % des 68 codes** remplacés par **50 codes minimaux** |
 | **Articles** | **`159 121` ➔ `2 902` articles (`-98,2 %`)** |
 | **Audit adversarial** | **50 / 50 codes audités & patchés *cross-model*** (Red/Blue Team **Claude Opus 5.5** + contre-audit **DeepSeek V4 Pro**, 40 failles UE/CC corrigées) |
-| **Stress-Test jurisprudence** | **16 941 vraies décisions** (Cour de cassation, Cours d'appel Judilibre 2023–2026, Conseil d'État, QPC) + contre-épreuve Avant/Après sur 26 codes (**`926 → 104`** lacunes, **`-88,8 %`**, taux résiduel `2,1 %`) |
+| **Stress-Test jurisprudence** | **16 941 vraies décisions** (Cour de cassation, Cours d'appel Judilibre 2023–2026, Conseil d'État, QPC) + contre-épreuve Avant/Après sur **35 codes** (**`1 010 → 104`** lacunes, **`-89,7 %`**, taux résiduel **`1,26 %`**) |
 | **Concordance juristes** | **Tables de concordance 50 / 50 codes** ([interface filtrable](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html) : `2 902 / 2 902` art., **`98,98 %` vérifié sur LEGI** + `552` blocs abrogés) |
-| **Partie réglementaire** | **2 prototypes complets** ([Environnement `R. 1–40` + Travail `R. 1–45`](https://anonyme2704.github.io/legi-milei-V3/reglementaire-minimal.html) : `12 096 → 85` art. R., **`-99,3 %`**, clause verrou anti-rebureaucratisation) |
+| **Partie réglementaire** | **4 codes complets** ([Environnement, Travail, Urbanisme, CGI](https://anonyme2704.github.io/legi-milei-V3/reglementaire-minimal.html) : `18 864 → 160` art. R., **`-99,15 %`**, clause verrou anti-rebureaucratisation) |
 | **Compilateurs automatiques** | **`50 / 50` PASS** (`0` lien interne cassé, `0` coquille) |
 | **Socle UE CELLAR** | **100 % des exigences UE ancrées verbatim** sur EUR-Lex |
 | **Transparence juridique** | **Risques résiduels** (OIT, CEDH, Constitution, Aarhus) documentés code par code |

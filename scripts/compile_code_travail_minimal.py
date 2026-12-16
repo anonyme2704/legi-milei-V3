@@ -34,10 +34,11 @@ from code_travail_minimal.amendements_v3_2 import AMENDEMENTS_V32
 from code_travail_minimal.amendements_v3_3 import AMENDEMENTS_V33
 from code_travail_minimal.amendements_v4 import AMENDEMENTS_V4
 from code_travail_minimal.amendements_v4_1 import AMENDEMENTS_V41
+from code_travail_minimal.amendements_v4_2 import AMENDEMENTS_V42
 from code_travail_minimal.exigences_ue import EXIGENCES, SOUPLESSES
 from code_travail_minimal.risques_residuels import RISQUES
 
-VERSION = "V4.1"
+VERSION = "V4.2"
 OUT_DIR = PROJECT_ROOT / "code_travail_minimal"
 OUT_JSON = OUT_DIR / "code_travail_minimal.json"
 OUT_MD = OUT_DIR / "CODE_DU_TRAVAIL_MINIMAL.md"
@@ -104,7 +105,7 @@ def merge_v1_v2() -> tuple[list[dict], list[dict]]:
         })
         v1[num] = after
     # V3 : opérations (remplacement de champs, remplacements dans le texte, ajouts, nouveaux articles)
-    for version, num, amd in [("V3", n, x) for n, x in sorted(AMENDEMENTS_V3.items())] + [("V3.1", n, x) for n, x in sorted(AMENDEMENTS_V31.items())] + [("V3.2", n, x) for n, x in sorted(AMENDEMENTS_V32.items())] + [("V3.3", n, x) for n, x in sorted(AMENDEMENTS_V33.items())] + [("V4.0", n, x) for n, x in sorted(AMENDEMENTS_V4.items())] + [("V4.1", n, x) for n, x in sorted(AMENDEMENTS_V41.items())]:
+    for version, num, amd in [("V3", n, x) for n, x in sorted(AMENDEMENTS_V3.items())] + [("V3.1", n, x) for n, x in sorted(AMENDEMENTS_V31.items())] + [("V3.2", n, x) for n, x in sorted(AMENDEMENTS_V32.items())] + [("V3.3", n, x) for n, x in sorted(AMENDEMENTS_V33.items())] + [("V4.0", n, x) for n, x in sorted(AMENDEMENTS_V4.items())] + [("V4.1", n, x) for n, x in sorted(AMENDEMENTS_V41.items())] + [("V4.2", n, x) for n, x in sorted(AMENDEMENTS_V42.items())]:
         before = v1.get(num)
         after = dict(before) if before else {"sources_ue": [], "sources_const_juris": [], "replaces_old": "", "surtranspositions_supprimees": ""}
         for k, v in amd.items():
@@ -304,6 +305,9 @@ def run_executable_rule_tests(art: dict[int, str]) -> list[dict]:
     check("Art.18 : intérimaires comptés chez l'entreprise de travail temporaire", in_art(18, r"entreprise de travail temporaire"), "Art. 7 § 1 dir. 2008/104")
     check("Art.103 : clause de sauvegarde des transpositions", in_art(103, r"non repris par le présent code"), "Aucune transposition ne disparaît par l'abrogation")
     check("Art.36 : congé parental ouvert après 1 an d'ancienneté", not parental_leave_open(11) and parental_leave_open(12) and in_art(36, r"un an d'ancienneté"), "Art. 5 § 4 dir. 2019/1158")
+    check("Art.45-46 (V4.2) : indemnité congés maladie (dixième / maintien, limite 80 % hors MP)", in_art(45, r"dixi[eè]me") and in_art(46, r"80\s*%") and in_art(46, r"maladie professionnelle"), "Calcul congés payés acquis pendant l'arrêt maladie")
+    check("Art.56 (V4.2) : transfert SPA vers personne publique (contrat de droit public)", in_art(56, r"service public administratif") and in_art(56, r"contrat de droit public") and in_art(56, r"clauses substantielles"), "Reprise des contrats en cas de transfert SPA")
+    check("Art.75/83/98 (V4.2) : contestation accélérée avis d'inaptitude (15 j, médecin inspecteur)", in_art(75, r"quinze jours") and in_art(75, r"m[eé]decin inspecteur du travail") and in_art(83, r"quinze jours") and in_art(98, r"proc[eé]dure acc[eé]l[eé]r[eé]e"), "Contestation de l'avis d'inaptitude")
     return tests
 
 

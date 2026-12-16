@@ -13,6 +13,8 @@ from datetime import datetime
 PROJECT_ROOT = pathlib.Path(__file__).resolve().parent.parent
 ENV_JSON = PROJECT_ROOT / "code_environnement_minimal" / "reglementaire_environnement_minimal.json"
 TRAV_JSON = PROJECT_ROOT / "code_travail_minimal" / "reglementaire_travail_minimal.json"
+URBA_JSON = PROJECT_ROOT / "code_urba_construction_minimal" / "reglementaire_urba_minimal.json"
+CGI_JSON = PROJECT_ROOT / "code_cgi_minimal" / "reglementaire_cgi_minimal.json"
 OUT_HTML = PROJECT_ROOT / "docs" / "reglementaire-minimal.html"
 
 
@@ -67,23 +69,29 @@ def render_code_section(data: dict, slug: str, old_rda: int, leg_count: int) -> 
 def main() -> int:
     env_data = json.loads(ENV_JSON.read_text(encoding="utf-8"))
     trav_data = json.loads(TRAV_JSON.read_text(encoding="utf-8"))
+    urba_data = json.loads(URBA_JSON.read_text(encoding="utf-8"))
+    cgi_data = json.loads(CGI_JSON.read_text(encoding="utf-8"))
     gen_at = datetime.now().strftime("%Y-%m-%d %H:%M")
 
     env_n = len(env_data.get("articles", []))
     trav_n = len(trav_data.get("articles", []))
-    tot_new = env_n + trav_n
-    tot_old = 5011 + 7085
+    urba_n = len(urba_data.get("articles", []))
+    cgi_n = len(cgi_data.get("articles", []))
+    tot_new = env_n + trav_n + urba_n + cgi_n
+    tot_old = 5011 + 7085 + 4064 + 2704
     tot_red = round(100.0 * (1.0 - tot_new / tot_old), 2)
 
     sec_env = render_code_section(env_data, "env", 5011, 63)
     sec_trav = render_code_section(trav_data, "trav", 7085, 106)
+    sec_urba = render_code_section(urba_data, "urba", 4064, 62)
+    sec_cgi = render_code_section(cgi_data, "cgi", 2704, 63)
 
     page = f"""<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Partie réglementaire minimale — Prototypes Environnement & Travail (85 art. R.)</title>
+<title>Partie réglementaire minimale — 4 Codes emblématiques (160 art. R.)</title>
 <style>
   :root {{ --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --border:#334155; }}
   body {{ margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.58; }}
@@ -125,7 +133,7 @@ def main() -> int:
 <body>
 <header>
   <div class="wrap">
-    <h1>Partie réglementaire minimale — Prototypes Environnement &amp; Travail</h1>
+    <h1>Partie réglementaire minimale — 4 Codes emblématiques (Environnement, Travail, Urbanisme, CGI)</h1>
     <div class="sub">Réponse concrète à l'objection « les décrets vont recréer la complexité » : <strong>{tot_old:,} articles réglementaires (R/D/A) &rarr; {tot_new} articles R. (-{tot_red} %)</strong>, verrouillés par une clause anti-rebureaucratisation et un renvoi direct aux annexes techniques européennes (sans recopie franco-française). Généré le {gen_at}.</div>
     <div class="nav-top">
       <a class="btn" href="codes-minimaux.html">&larr; Retour aux 50 Codes Minimaux</a>
@@ -147,15 +155,19 @@ def main() -> int:
 </div>
 <div class="bar">
   <div class="wrap bar-in">
-    <button class="tab active" onclick="showTab('all', this)">Les 2 codes ({tot_new} art. R.)</button>
-    <button class="tab" onclick="showTab('env', this)">Environnement ({env_n} art. R. · vs 5 011)</button>
-    <button class="tab" onclick="showTab('trav', this)">Travail ({trav_n} art. R. · vs 7 085)</button>
+    <button class="tab active" onclick="showTab('all', this)">Les 4 codes ({tot_new} art. R.)</button>
+    <button class="tab" onclick="showTab('env', this)">Environnement ({env_n} vs 5 011)</button>
+    <button class="tab" onclick="showTab('trav', this)">Travail ({trav_n} vs 7 085)</button>
+    <button class="tab" onclick="showTab('urba', this)">Urbanisme &amp; CCH ({urba_n} vs 4 064)</button>
+    <button class="tab" onclick="showTab('cgi', this)">CGI &amp; LPF ({cgi_n} vs 2 704)</button>
     <input id="q" type="search" placeholder="Filtrer par mot-clé (ex: MTD, BREF, CERFA, DUERP, paie, 48 h, EIE, silence)..." oninput="filterCards()">
   </div>
 </div>
 <main class="wrap">
   {sec_env}
   {sec_trav}
+  {sec_urba}
+  {sec_cgi}
 </main>
 <script>
 let currentTab = 'all';

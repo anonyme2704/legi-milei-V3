@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16 21:48:16",
-  "title": "Code du travail minimal (V4.1 — 106 articles)",
+  "generated_at": "2026-12-16 23:17:11",
+  "title": "Code du travail minimal (V4.2 — 106 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 106,
-    "words_count": 14401,
+    "words_count": 14798,
     "broken_internal_refs": 0,
     "broken_refs_detail": [],
-    "internal_edges_count": 288,
+    "internal_edges_count": 292,
     "mutual_2cycles": [
       [
         3,
@@ -36,6 +36,10 @@
       [
         38,
         50
+      ],
+      [
+        45,
+        46
       ],
       [
         66,
@@ -84,7 +88,7 @@
       "32023L0970",
       "32024L2831"
     ],
-    "executable_tests_passed": 34,
+    "executable_tests_passed": 37,
     "nature_breakdown": {
       "ORDRE_PUBLIC_MINIMAL": 29,
       "ORDRE_PUBLIC_UE": 58,
@@ -92,10 +96,10 @@
       "SUPPLETIF": 15
     },
     "ig2_restrictions_new": 15,
-    "v2_amended_articles": 144,
+    "v2_amended_articles": 150,
     "v2_amendment_types": {
       "CONFORMITE_UE": 121,
-      "CORRECTION": 12,
+      "CORRECTION": 18,
       "SOUPLESSE_UE": 12,
       "CONCORDANCE": 9,
       "FERMETURE": 3,
@@ -108,12 +112,12 @@
     "new_articles": 106,
     "articles_reduction_pct": 99.08,
     "old_words": 1048342,
-    "new_words": 14401,
-    "words_reduction_pct": 98.63,
+    "new_words": 14798,
+    "words_reduction_pct": 98.59,
     "old_ig2_restrictions": 1129,
     "new_ig2_restrictions": 15,
     "reading_time_old_hours": 79.4,
-    "reading_time_new_minutes": 65
+    "reading_time_new_minutes": 67
   },
   "eu_conformity_matrix": [
     {
@@ -4984,6 +4988,78 @@
       "texte_v1": "1. Le contrat de travail est la convention par laquelle une personne physique s'engage à exécuter une prestation de travail pour le compte et sous la subordination juridique d'un employeur, moyennant une rémunération.\n2. Les personnes immatriculées en qualité de travailleur indépendant sont présumées ne pas être liées par un contrat de travail. Cette présomption simple cède devant la preuve d'une subordination juridique.\n3. Par exception au paragraphe 2, la relation entre une plateforme de travail numérique et une personne exécutant un travail via cette plateforme est présumée être une relation de travail lorsque sont constatés des faits témoignant d'une direction et d'un contrôle. Il incombe à la plateforme qui conteste cette qualification de prouver que la relation n'est pas une relation de travail. Cette présomption s'applique dans toute procédure civile ou administrative portant sur le statut professionnel, à l'exclusion des procédures fiscales, pénales et de sécurité sociale ; pour les relations en cours au 2 décembre 2026, elle ne vaut que pour la période postérieure à cette date.\n4. Les articles 3 et 7 à 23 de la directive (UE) 2024/2831, relatifs notamment aux intermédiaires, à la gestion algorithmique, à la déclaration du travail via une plateforme, à l'accès aux informations, aux voies de recours et à la protection contre les représailles, s'appliquent comme dispositions du présent code dans le champ personnel que cette directive détermine. Lorsque la plateforme recourt à un intermédiaire, les personnes concernées bénéficient du même niveau de protection, et la plateforme et l'intermédiaire en répondent solidairement.\n5. En application des articles 7 à 14 de la directive (UE) 2024/2831, les plateformes de travail numériques respectent les règles impératives suivantes à l'égard de toute personne exécutant un travail par leur intermédiaire, quel que soit son statut :\na) interdiction de traiter, au moyen de systèmes automatisés de surveillance ou de prise de décision, des données relatives à l'état émotionnel ou psychologique, aux conversations privées, aux activités exercées hors connexion, à la prédiction de l'exercice des droits fondamentaux ou syndicaux, aux données biométriques d'identification ou aux catégories particulières de données ;\nb) information écrite, claire et actualisée sur l'existence, le fonctionnement, les paramètres et le poids des systèmes automatisés de surveillance et de prise de décision affectant l'attribution des tâches, la rémunération, le temps de travail, l'évaluation ou la suspension du compte ;\nc) supervision humaine régulière de l'incidence de ces systèmes (au moins tous les deux ans) par des personnes disposant des compétences, de la formation et de l'autorité nécessaires pour annuler une décision automatisée ; interdiction de toute décision de restriction, de suspension ou de clôture de compte ou de licenciement prise exclusivement par un système automatisé ;\nd) droit pour la personne concernée d'obtenir sans retard injustifié une explication orale ou écrite de toute décision automatisée ayant une incidence sur ses conditions de travail, d'en demander la révision motivée par un interlocuteur humain dans un délai de deux semaines, et d'obtenir sa rectification ou une indemnisation en cas d'atteinte à ses droits.\n6. Les plateformes déclarent le travail exécuté par leur intermédiaire aux autorités compétentes et mettent à disposition des personnes concernées des canaux de communication sécurisés ; toute mesure de représailles à l'encontre d'une personne ayant exercé les droits prévus au présent article est interdite.",
       "texte_v2": "1. Le contrat de travail est la convention par laquelle une personne physique s'engage à exécuter une prestation de travail pour le compte et sous la subordination juridique d'un employeur, moyennant une rémunération.\n2. Les personnes immatriculées en qualité de travailleur indépendant sont présumées ne pas être liées par un contrat de travail. Cette présomption simple cède devant la preuve d'une subordination juridique.\n3. Par exception au paragraphe 2, la relation entre une plateforme de travail numérique et une personne exécutant un travail via cette plateforme est présumée être une relation de travail lorsque sont constatés des faits témoignant d'une direction et d'un contrôle. Il incombe à la plateforme qui conteste cette qualification de prouver que la relation n'est pas une relation de travail. Cette présomption s'applique dans toute procédure civile, administrative ou de sécurité sociale portant sur le statut professionnel, à l'exclusion des procédures fiscales et pénales ; pour les relations en cours au 2 décembre 2026, elle ne vaut que pour la période postérieure à cette date.\n4. Les articles 3 et 7 à 23 de la directive (UE) 2024/2831, relatifs notamment aux intermédiaires, à la gestion algorithmique, à la déclaration du travail via une plateforme, à l'accès aux informations, aux voies de recours et à la protection contre les représailles, s'appliquent comme dispositions du présent code dans le champ personnel que cette directive détermine. Lorsque la plateforme recourt à un intermédiaire, les personnes concernées bénéficient du même niveau de protection, et la plateforme et l'intermédiaire en répondent solidairement.\n5. En application des articles 7 à 14 de la directive (UE) 2024/2831, les plateformes de travail numériques respectent les règles impératives suivantes à l'égard de toute personne exécutant un travail par leur intermédiaire, quel que soit son statut :\na) interdiction de traiter, au moyen de systèmes automatisés de surveillance ou de prise de décision, des données relatives à l'état émotionnel ou psychologique, aux conversations privées, aux activités exercées hors connexion, à la prédiction de l'exercice des droits fondamentaux ou syndicaux, aux données biométriques d'identification ou aux catégories particulières de données ;\nb) information écrite, claire et actualisée sur l'existence, le fonctionnement, les paramètres et le poids des systèmes automatisés de surveillance et de prise de décision affectant l'attribution des tâches, la rémunération, le temps de travail, l'évaluation ou la suspension du compte ;\nc) supervision humaine régulière de l'incidence de ces systèmes (au moins tous les deux ans) par des personnes disposant des compétences, de la formation et de l'autorité nécessaires pour annuler une décision automatisée ; interdiction de toute décision de restriction, de suspension ou de clôture de compte ou de licenciement prise exclusivement par un système automatisé ;\nd) droit pour la personne concernée d'obtenir sans retard injustifié une explication orale ou écrite de toute décision automatisée ayant une incidence sur ses conditions de travail, d'en demander la révision motivée par un interlocuteur humain dans un délai de deux semaines, et d'obtenir sa rectification ou une indemnisation en cas d'atteinte à ses droits.\n6. Les plateformes déclarent le travail exécuté par leur intermédiaire aux autorités compétentes et mettent à disposition des personnes concernées des canaux de communication sécurisés ; toute mesure de représailles à l'encontre d'une personne ayant exercé les droits prévus au présent article est interdite.",
       "texte_modifie": true
+    },
+    {
+      "num": 45,
+      "version": "V4.2",
+      "titre": "Congé annuel payé de quatre semaines (strict plancher UE)",
+      "types": [
+        "CORRECTION"
+      ],
+      "motif": "V4.2 (Stress-test R4) — Précision de la règle de calcul de l'indemnité de congés payés (dixième ou maintien de salaire) et renvoi à l'article 46 pour les périodes d'arrêt maladie.",
+      "texte_v1": "1. Tout salarié bénéficie d'un congé annuel payé d'au moins quatre semaines par année de travail, acquis dès le début de la relation de travail au prorata de sa durée ; les périodes de congé de maternité ou de paternité et d'arrêt pour maladie ou accident sont assimilées à du travail pour cette acquisition, dans la limite de l'article 46. Pendant le congé, le salarié perçoit sa rémunération normale. Ce congé minimal ne peut être remplacé par une indemnité financière, sauf en cas de fin de la relation de travail, y compris par décès du salarié.\n2. Le droit au congé de l'année ne s'éteint à la fin de la période de prise que si l'employeur a mis le salarié en mesure de l'exercer, en l'informant en temps utile et avec précision du solde de ses congés et du risque de les perdre.\n3. Tout droit à congé supplémentaire au-delà de quatre semaines est librement fixé par le contrat de travail ou par accord d'entreprise, y compris quant à sa monétisation éventuelle.",
+      "texte_v2": "1. Tout salarié bénéficie d'un congé annuel payé d'au moins quatre semaines par année de travail, acquis dès le début de la relation de travail au prorata de sa durée ; les périodes de congé de maternité ou de paternité et d'arrêt pour maladie ou accident sont assimilées à du travail pour cette acquisition, dans la limite de l'article 46. Pendant le congé, le salarié perçoit sa rémunération normale. L'indemnité de congé payé est égale au dixième de la rémunération brute totale perçue au cours de la période de référence, sans pouvoir être inférieure à la rémunération qu'il aurait perçue s'il avait continué à travailler (règle du maintien), sous réserve des modalités prévues à l'article 46 pour les périodes d'arrêt maladie. Ce congé minimal ne peut être remplacé par une indemnité financière, sauf en cas de fin de la relation de travail, y compris par décès du salarié.\n2. Le droit au congé de l'année ne s'éteint à la fin de la période de prise que si l'employeur a mis le salarié en mesure de l'exercer, en l'informant en temps utile et avec précision du solde de ses congés et du risque de les perdre.\n3. Tout droit à congé supplémentaire au-delà de quatre semaines est librement fixé par le contrat de travail ou par accord d'entreprise, y compris quant à sa monétisation éventuelle.",
+      "texte_modifie": true
+    },
+    {
+      "num": 46,
+      "version": "V4.2",
+      "titre": "Congés payés pendant la maladie et plafond de report de 15 mois (CJUE)",
+      "types": [
+        "CORRECTION"
+      ],
+      "motif": "V4.2 (Stress-test R4) — Précision du calcul de l'indemnité de congés payés acquis pendant l'arrêt maladie (règle du dixième / maintien dans la limite de 80 % de la rémunération hors accident du travail ou maladie professionnelle).",
+      "texte_v1": "1. Les périodes d'arrêt de travail pour maladie ou accident ouvrent droit à l'acquisition du congé annuel payé dans la stricte limite du plancher européen de quatre semaines par an.\n2. Les droits à congés qui n'ont pu être pris en raison d'une maladie sont reportés pendant une période maximale de quinze mois à compter de la fin de la période de référence, au terme de laquelle ils s'éteignent de plein droit dès lors que l'employeur a informé le salarié du solde et de la date limite.",
+      "texte_v2": "1. Les périodes d'arrêt de travail pour maladie ou accident ouvrent droit à l'acquisition du congé annuel payé dans la stricte limite du plancher européen de quatre semaines par an.\n2. Les droits à congés qui n'ont pu être pris en raison d'une maladie sont reportés pendant une période maximale de quinze mois à compter de la fin de la période de référence, au terme de laquelle ils s'éteignent de plein droit dès lors que l'employeur a informé le salarié du solde et de la date limite.\n3. Pour le calcul de l'indemnité de congé payé selon la règle du dixième ou du maintien prévue à l'article 45, la rémunération afférente aux périodes d'arrêt de travail pour maladie ou accident d'origine non professionnelle est prise en compte dans la limite de 80 % de la rémunération correspondant à ces périodes ; les arrêts pour accident du travail ou maladie professionnelle sont pris en compte sans réduction.",
+      "texte_modifie": true
+    },
+    {
+      "num": 56,
+      "version": "V4.2",
+      "titre": "Maintien des contrats de travail en cas de transfert d'entreprise",
+      "types": [
+        "CORRECTION"
+      ],
+      "motif": "V4.2 (Stress-test R4) — Reprise des contrats de travail en cas de transfert d'une entité économique à une personne publique gérant un service public administratif (proposition d'un contrat de droit public reprenant les clauses substantielles).",
+      "texte_v1": "En cas de transfert légal ou conventionnel d'une entreprise, d'un établissement ou d'une entité économique autonome qui maintient son identité au sens de l'article 1er de la directive 2001/23/CE, les droits et obligations résultant des contrats de travail en cours à la date du transfert sont automatiquement transférés au cessionnaire.",
+      "texte_v2": "En cas de transfert légal ou conventionnel d'une entreprise, d'un établissement ou d'une entité économique autonome qui maintient son identité au sens de l'article 1er de la directive 2001/23/CE, les droits et obligations résultant des contrats de travail en cours à la date du transfert sont automatiquement transférés au cessionnaire.\nLorsque l'activité d'une entité économique employant des salariés de droit privé est transférée à une personne publique gérant un service public administratif, celle-ci propose aux salariés concernés un contrat de droit public, à durée déterminée ou indéterminée selon la nature du contrat dont ils sont titulaires, reprenant les clauses substantielles de leur contrat antérieur, notamment celles relatives à la rémunération. En cas de refus du salarié d'accepter le contrat proposé, son contrat prend fin de plein droit et la personne publique applique les dispositions relatives aux agents licenciés prévues par le droit du travail et par leur contrat.",
+      "texte_modifie": true
+    },
+    {
+      "num": 75,
+      "version": "V4.2",
+      "titre": "Inaptitude médicale constatée",
+      "types": [
+        "CORRECTION"
+      ],
+      "motif": "V4.2 (Stress-test R4) — Procédure accélérée de contestation de l'avis d'inaptitude du médecin du travail dans un délai de quinze jours avec désignation possible d'un médecin inspecteur du travail.",
+      "texte_v1": "Lorsqu'un médecin constate l'inaptitude définitive d'un salarié à son poste et qu'aucun poste disponible et compatible n'existe dans l'entreprise — après examen d'un aménagement raisonnable au sens de l'article 8 le cas échéant —, l'employeur peut résilier le contrat selon les modalités simples du Titre I, sans obligation de recherche de reclassement au sein d'un groupe de sociétés ni consultation d'instances.",
+      "texte_v2": "Lorsqu'un médecin constate l'inaptitude définitive d'un salarié à son poste et qu'aucun poste disponible et compatible n'existe dans l'entreprise — après examen d'un aménagement raisonnable au sens de l'article 8 le cas échéant —, l'employeur peut résilier le contrat selon les modalités simples du Titre I, sans obligation de recherche de reclassement au sein d'un groupe de sociétés ni consultation d'instances.\nL'employeur ou le salarié peut contester l'avis d'inaptitude, les propositions ou les conclusions écrites du médecin du travail ou du médecin agréé dans un délai de quinze jours à compter de leur notification, selon la procédure accélérée au fond devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire mentionnée à l'article 98. Le juge peut désigner un médecin inspecteur du travail pour procéder à toute mesure d'instruction ; sa décision se substitue aux éléments contestés.",
+      "texte_modifie": true
+    },
+    {
+      "num": 83,
+      "version": "V4.2",
+      "titre": "Suivi médical ciblé sur les seuls postes à risques",
+      "types": [
+        "CORRECTION"
+      ],
+      "motif": "V4.2 (Stress-test R4) — Articulation du suivi médical avec la contestation accélérée des avis du médecin du travail (délai de quinze jours, médecin inspecteur du travail).",
+      "texte_v1": "Conformément à l'article 14 de la directive 89/391/CEE, une surveillance de santé appropriée n'est obligatoire que pour les travailleurs exposés à des risques spécifiques identifiés par l'évaluation des risques ou visés par les directives particulières, et pour les travailleurs de nuit dans les conditions de l'article 43 ; tout salarié qui le souhaite peut en outre en bénéficier à intervalles réguliers. Elle peut être assurée par tout médecin agréé. L'affiliation obligatoire et les cotisations forfaitaires aux services de prévention et de santé au travail interentreprises pour les postes sans risque particulier sont supprimées.\nLes salariés en contrat à durée déterminée et les intérimaires affectés à des travaux soumis à une surveillance médicale spéciale en bénéficient dans les mêmes conditions.",
+      "texte_v2": "Conformément à l'article 14 de la directive 89/391/CEE, une surveillance de santé appropriée n'est obligatoire que pour les travailleurs exposés à des risques spécifiques identifiés par l'évaluation des risques ou visés par les directives particulières, et pour les travailleurs de nuit dans les conditions de l'article 43 ; tout salarié qui le souhaite peut en outre en bénéficier à intervalles réguliers. Elle peut être assurée par tout médecin agréé. L'affiliation obligatoire et les cotisations forfaitaires aux services de prévention et de santé au travail interentreprises pour les postes sans risque particulier sont supprimées.\nLes salariés en contrat à durée déterminée et les intérimaires affectés à des travaux soumis à une surveillance médicale spéciale en bénéficient dans les mêmes conditions.\nLes avis, propositions ou conclusions écrits émis par le médecin du travail ou le médecin agréé peuvent être contestés dans un délai de quinze jours selon la procédure accélérée prévue aux articles 75 et 98, le juge pouvant désigner un médecin inspecteur du travail.",
+      "texte_modifie": true
+    },
+    {
+      "num": 98,
+      "version": "V4.2",
+      "titre": "Juridiction du travail professionnalisée et jugement rapide",
+      "types": [
+        "CORRECTION"
+      ],
+      "motif": "V4.2 (Stress-test R4) — Compétence et procédure accélérée au fond en quinze jours pour la contestation des avis du médecin du travail, avec désignation possible d'un médecin inspecteur du travail.",
+      "texte_v1": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.",
+      "texte_v2": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.\nLes contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.",
+      "texte_modifie": true
     }
   ],
   "executable_tests": [
@@ -5156,6 +5232,21 @@
       "name": "Art.36 : congé parental ouvert après 1 an d'ancienneté",
       "passed": true,
       "detail": "Art. 5 § 4 dir. 2019/1158"
+    },
+    {
+      "name": "Art.45-46 (V4.2) : indemnité congés maladie (dixième / maintien, limite 80 % hors MP)",
+      "passed": true,
+      "detail": "Calcul congés payés acquis pendant l'arrêt maladie"
+    },
+    {
+      "name": "Art.56 (V4.2) : transfert SPA vers personne publique (contrat de droit public)",
+      "passed": true,
+      "detail": "Reprise des contrats en cas de transfert SPA"
+    },
+    {
+      "name": "Art.75/83/98 (V4.2) : contestation accélérée avis d'inaptitude (15 j, médecin inspecteur)",
+      "passed": true,
+      "detail": "Contestation de l'avis d'inaptitude"
     }
   ],
   "concordance_8_parties": [
@@ -6278,7 +6369,7 @@
       "titre_section": "Titre III — Congé annuel payé, jours fériés et jeunes",
       "titre": "Congé annuel payé de quatre semaines (strict plancher UE)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Tout salarié bénéficie d'un congé annuel payé d'au moins quatre semaines par année de travail, acquis dès le début de la relation de travail au prorata de sa durée ; les périodes de congé de maternité ou de paternité et d'arrêt pour maladie ou accident sont assimilées à du travail pour cette acquisition, dans la limite de l'article 46. Pendant le congé, le salarié perçoit sa rémunération normale. Ce congé minimal ne peut être remplacé par une indemnité financière, sauf en cas de fin de la relation de travail, y compris par décès du salarié.\n2. Le droit au congé de l'année ne s'éteint à la fin de la période de prise que si l'employeur a mis le salarié en mesure de l'exercer, en l'informant en temps utile et avec précision du solde de ses congés et du risque de les perdre.\n3. Tout droit à congé supplémentaire au-delà de quatre semaines est librement fixé par le contrat de travail ou par accord d'entreprise, y compris quant à sa monétisation éventuelle.",
+      "texte": "1. Tout salarié bénéficie d'un congé annuel payé d'au moins quatre semaines par année de travail, acquis dès le début de la relation de travail au prorata de sa durée ; les périodes de congé de maternité ou de paternité et d'arrêt pour maladie ou accident sont assimilées à du travail pour cette acquisition, dans la limite de l'article 46. Pendant le congé, le salarié perçoit sa rémunération normale. L'indemnité de congé payé est égale au dixième de la rémunération brute totale perçue au cours de la période de référence, sans pouvoir être inférieure à la rémunération qu'il aurait perçue s'il avait continué à travailler (règle du maintien), sous réserve des modalités prévues à l'article 46 pour les périodes d'arrêt maladie. Ce congé minimal ne peut être remplacé par une indemnité financière, sauf en cas de fin de la relation de travail, y compris par décès du salarié.\n2. Le droit au congé de l'année ne s'éteint à la fin de la période de prise que si l'employeur a mis le salarié en mesure de l'exercer, en l'informant en temps utile et avec précision du solde de ses congés et du risque de les perdre.\n3. Tout droit à congé supplémentaire au-delà de quatre semaines est librement fixé par le contrat de travail ou par accord d'entreprise, y compris quant à sa monétisation éventuelle.",
       "sources_ue": [
         "32003L0088 (Directive 2003/88/CE, art. 7) ; Charte DFUE art. 31 § 2"
       ],
@@ -6298,8 +6389,8 @@
         "types": [
           "CORRECTION"
         ],
-        "motif": "Note reformulée : l'allègement est un choix national, non une conséquence de la transposition (clauses de non-régression).",
-        "version": "V3.2"
+        "motif": "V4.2 (Stress-test R4) — Précision de la règle de calcul de l'indemnité de congés payés (dixième ou maintien de salaire) et renvoi à l'article 46 pour les périodes d'arrêt maladie.",
+        "version": "V4.2"
       }
     },
     {
@@ -6308,7 +6399,7 @@
       "titre_section": "Titre III — Congé annuel payé, jours fériés et jeunes",
       "titre": "Congés payés pendant la maladie et plafond de report de 15 mois (CJUE)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Les périodes d'arrêt de travail pour maladie ou accident ouvrent droit à l'acquisition du congé annuel payé dans la stricte limite du plancher européen de quatre semaines par an.\n2. Les droits à congés qui n'ont pu être pris en raison d'une maladie sont reportés pendant une période maximale de quinze mois à compter de la fin de la période de référence, au terme de laquelle ils s'éteignent de plein droit dès lors que l'employeur a informé le salarié du solde et de la date limite.",
+      "texte": "1. Les périodes d'arrêt de travail pour maladie ou accident ouvrent droit à l'acquisition du congé annuel payé dans la stricte limite du plancher européen de quatre semaines par an.\n2. Les droits à congés qui n'ont pu être pris en raison d'une maladie sont reportés pendant une période maximale de quinze mois à compter de la fin de la période de référence, au terme de laquelle ils s'éteignent de plein droit dès lors que l'employeur a informé le salarié du solde et de la date limite.\n3. Pour le calcul de l'indemnité de congé payé selon la règle du dixième ou du maintien prévue à l'article 45, la rémunération afférente aux périodes d'arrêt de travail pour maladie ou accident d'origine non professionnelle est prise en compte dans la limite de 80 % de la rémunération correspondant à ces périodes ; les arrêts pour accident du travail ou maladie professionnelle sont pris en compte sans réduction.",
       "sources_ue": [
         "32003L0088 (Directive 2003/88/CE, art. 7)"
       ],
@@ -6319,7 +6410,14 @@
         "Cass. soc. 13 sept. 2023"
       ],
       "replaces_old": "Art. L3141-5 et L3141-19-1 (règles complexes à 2 vitesses maladie pro / non pro)",
-      "surtranspositions_supprimees": "Règle unifiée et verrouillée à 4 semaines + report 15 mois exact CJUE, tuant le risque de cumul illimité."
+      "surtranspositions_supprimees": "Règle unifiée et verrouillée à 4 semaines + report 15 mois exact CJUE, tuant le risque de cumul illimité.",
+      "v3": {
+        "types": [
+          "CORRECTION"
+        ],
+        "motif": "V4.2 (Stress-test R4) — Précision du calcul de l'indemnité de congés payés acquis pendant l'arrêt maladie (règle du dixième / maintien dans la limite de 80 % de la rémunération hors accident du travail ou maladie professionnelle).",
+        "version": "V4.2"
+      }
     },
     {
       "num": 47,
@@ -6519,7 +6617,7 @@
       "titre_section": "Titre III — Transfert d'entreprise (strict plancher UE 2001/23/CE)",
       "titre": "Maintien des contrats de travail en cas de transfert d'entreprise",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "En cas de transfert légal ou conventionnel d'une entreprise, d'un établissement ou d'une entité économique autonome qui maintient son identité au sens de l'article 1er de la directive 2001/23/CE, les droits et obligations résultant des contrats de travail en cours à la date du transfert sont automatiquement transférés au cessionnaire.",
+      "texte": "En cas de transfert légal ou conventionnel d'une entreprise, d'un établissement ou d'une entité économique autonome qui maintient son identité au sens de l'article 1er de la directive 2001/23/CE, les droits et obligations résultant des contrats de travail en cours à la date du transfert sont automatiquement transférés au cessionnaire.\nLorsque l'activité d'une entité économique employant des salariés de droit privé est transférée à une personne publique gérant un service public administratif, celle-ci propose aux salariés concernés un contrat de droit public, à durée déterminée ou indéterminée selon la nature du contrat dont ils sont titulaires, reprenant les clauses substantielles de leur contrat antérieur, notamment celles relatives à la rémunération. En cas de refus du salarié d'accepter le contrat proposé, son contrat prend fin de plein droit et la personne publique applique les dispositions relatives aux agents licenciés prévues par le droit du travail et par leur contrat.",
       "sources_ue": [
         "32001L0023 (Directive 2001/23/CE, art. 1 et 3 § 1)"
       ],
@@ -6527,7 +6625,14 @@
         "CJUE C-24/85 (Spijkers)"
       ],
       "replaces_old": "Art. L1224-1 à L1224-4",
-      "surtranspositions_supprimees": "Alignement strict sur la définition UE (fin des extensions conventionnelles forcées type propreté/sécurité)."
+      "surtranspositions_supprimees": "Alignement strict sur la définition UE (fin des extensions conventionnelles forcées type propreté/sécurité).",
+      "v3": {
+        "types": [
+          "CORRECTION"
+        ],
+        "motif": "V4.2 (Stress-test R4) — Reprise des contrats de travail en cas de transfert d'une entité économique à une personne publique gérant un service public administratif (proposition d'un contrat de droit public reprenant les clauses substantielles).",
+        "version": "V4.2"
+      }
     },
     {
       "num": 57,
@@ -6925,13 +7030,20 @@
       "titre_section": "Titre II — Licenciements collectifs (strict plancher UE 98/59/CE)",
       "titre": "Inaptitude médicale constatée",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Lorsqu'un médecin constate l'inaptitude définitive d'un salarié à son poste et qu'aucun poste disponible et compatible n'existe dans l'entreprise — après examen d'un aménagement raisonnable au sens de l'article 8 le cas échéant —, l'employeur peut résilier le contrat selon les modalités simples du Titre I, sans obligation de recherche de reclassement au sein d'un groupe de sociétés ni consultation d'instances.",
+      "texte": "Lorsqu'un médecin constate l'inaptitude définitive d'un salarié à son poste et qu'aucun poste disponible et compatible n'existe dans l'entreprise — après examen d'un aménagement raisonnable au sens de l'article 8 le cas échéant —, l'employeur peut résilier le contrat selon les modalités simples du Titre I, sans obligation de recherche de reclassement au sein d'un groupe de sociétés ni consultation d'instances.\nL'employeur ou le salarié peut contester l'avis d'inaptitude, les propositions ou les conclusions écrites du médecin du travail ou du médecin agréé dans un délai de quinze jours à compter de leur notification, selon la procédure accélérée au fond devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire mentionnée à l'article 98. Le juge peut désigner un médecin inspecteur du travail pour procéder à toute mesure d'instruction ; sa décision se substitue aux éléments contestés.",
       "sources_ue": [
         "32000L0078 art. 5 (aménagement raisonnable si handicap)"
       ],
       "sources_const_juris": [],
       "replaces_old": "Art. L1226-2 à L1226-12 (obligation de reclassement tentaculaire dans tout le groupe + consultation CSE obligatoire + reprise de salaire forcée au bout d'1 mois)",
-      "surtranspositions_supprimees": "Suppression de l'obligation de reclassement de groupe et de la consultation CSE sur l'inaptitude individuelle."
+      "surtranspositions_supprimees": "Suppression de l'obligation de reclassement de groupe et de la consultation CSE sur l'inaptitude individuelle.",
+      "v3": {
+        "types": [
+          "CORRECTION"
+        ],
+        "motif": "V4.2 (Stress-test R4) — Procédure accélérée de contestation de l'avis d'inaptitude du médecin du travail dans un délai de quinze jours avec désignation possible d'un médecin inspecteur du travail.",
+        "version": "V4.2"
+      }
     },
     {
       "num": 76,
@@ -7119,7 +7231,7 @@
       "titre_section": "Titre I — Santé et sécurité au travail (strict plancher UE 89/391/CEE)",
       "titre": "Suivi médical ciblé sur les seuls postes à risques",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Conformément à l'article 14 de la directive 89/391/CEE, une surveillance de santé appropriée n'est obligatoire que pour les travailleurs exposés à des risques spécifiques identifiés par l'évaluation des risques ou visés par les directives particulières, et pour les travailleurs de nuit dans les conditions de l'article 43 ; tout salarié qui le souhaite peut en outre en bénéficier à intervalles réguliers. Elle peut être assurée par tout médecin agréé. L'affiliation obligatoire et les cotisations forfaitaires aux services de prévention et de santé au travail interentreprises pour les postes sans risque particulier sont supprimées.\nLes salariés en contrat à durée déterminée et les intérimaires affectés à des travaux soumis à une surveillance médicale spéciale en bénéficient dans les mêmes conditions.",
+      "texte": "Conformément à l'article 14 de la directive 89/391/CEE, une surveillance de santé appropriée n'est obligatoire que pour les travailleurs exposés à des risques spécifiques identifiés par l'évaluation des risques ou visés par les directives particulières, et pour les travailleurs de nuit dans les conditions de l'article 43 ; tout salarié qui le souhaite peut en outre en bénéficier à intervalles réguliers. Elle peut être assurée par tout médecin agréé. L'affiliation obligatoire et les cotisations forfaitaires aux services de prévention et de santé au travail interentreprises pour les postes sans risque particulier sont supprimées.\nLes salariés en contrat à durée déterminée et les intérimaires affectés à des travaux soumis à une surveillance médicale spéciale en bénéficient dans les mêmes conditions.\nLes avis, propositions ou conclusions écrits émis par le médecin du travail ou le médecin agréé peuvent être contestés dans un délai de quinze jours selon la procédure accélérée prévue aux articles 75 et 98, le juge pouvant désigner un médecin inspecteur du travail.",
       "sources_ue": [
         "31989L0391 (Directive 89/391/CEE, art. 14)",
         "31991L0383 (art. 5)"
@@ -7135,10 +7247,10 @@
       },
       "v3": {
         "types": [
-          "CONFORMITE_UE"
+          "CORRECTION"
         ],
-        "motif": "Les salariés en CDD et les intérimaires affectés à des travaux sous surveillance médicale spéciale doivent en bénéficier (dir. 91/383 art. 5 § 2), la France n'utilisant pas la faculté d'interdire ces affectations.",
-        "version": "V3"
+        "motif": "V4.2 (Stress-test R4) — Articulation du suivi médical avec la contestation accélérée des avis du médecin du travail (délai de quinze jours, médecin inspecteur du travail).",
+        "version": "V4.2"
       }
     },
     {
@@ -7434,7 +7546,7 @@
       "titre_section": "Titre IV — Contrôle, médiation, justice et dispositions finales",
       "titre": "Juridiction du travail professionnalisée et jugement rapide",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.",
+      "texte": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.\nLes contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.",
       "sources_ue": [
         "Charte DFUE art. 47 (droit à un tribunal impartial dans un délai raisonnable)",
         "32019L1152 (art. 16)",
@@ -7448,10 +7560,10 @@
       "surtranspositions_supprimees": "Échevinage dès la première instance (comme en Alsace-Moselle et en Allemagne) pour diviser par quatre les délais.",
       "v3": {
         "types": [
-          "CONCORDANCE"
+          "CORRECTION"
         ],
-        "motif": "Rattachement du droit à un recours effectif des directives 2019/1152 (art. 16), 2000/78 (art. 9 § 1) et 2023/970 (art. 14).",
-        "version": "V3"
+        "motif": "V4.2 (Stress-test R4) — Compétence et procédure accélérée au fond en quinze jours pour la contestation des avis du médecin du travail, avec désignation possible d'un médecin inspecteur du travail.",
+        "version": "V4.2"
       }
     },
     {

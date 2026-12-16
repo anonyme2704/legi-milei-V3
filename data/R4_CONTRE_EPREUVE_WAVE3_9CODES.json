@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-16 23:18",
+  "codes_retested": 9,
+  "before_gaps_total": 84,
+  "after_gaps_total": 0,
+  "gaps_closed_total": 84,
+  "global_drop_pct": 100.0,
+  "cost_usd": 0.017,
+  "per_code": [
+    {
+      "slug": "code_cja_minimal",
+      "title": "Code de justice administrative (CJA) minimal",
+      "r4_total_tested": 250,
+      "before_gaps_ch": 6,
+      "after_gaps_ch": 0,
+      "gaps_closed": 6,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 6
+      },
+      "cost_usd": 0.00114
+    },
+    {
+      "slug": "code_cgfp_minimal",
+      "title": "Code général de la fonction publique minimal (V2.1 — 51 articles)",
+      "r4_total_tested": 218,
+      "before_gaps_ch": 6,
+      "after_gaps_ch": 0,
+      "gaps_closed": 6,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 6
+      },
+      "cost_usd": 0.00123
+    },
+    {
+      "slug": "code_penitentiaire_minimal",
+      "title": "Code pénitentiaire minimal",
+      "r4_total_tested": 60,
+      "before_gaps_ch": 6,
+      "after_gaps_ch": 0,
+      "gaps_closed": 6,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 6
+      },
+      "cost_usd": 0.00127
+    },
+    {
+      "slug": "code_cjpm_minimal",
+      "title": "Code de la justice pénale des mineurs minimal",
+      "r4_total_tested": 87,
+      "before_gaps_ch": 7,
+      "after_gaps_ch": 0,
+      "gaps_closed": 7,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 7
+      },
+      "cost_usd": 0.00135
+    },
+    {
+      "slug": "code_crpa_minimal",
+      "title": "Code des relations entre le public et l'administration (CRPA) minimal",
+      "r4_total_tested": 124,
+      "before_gaps_ch": 12,
+      "after_gaps_ch": 0,
+      "gaps_closed": 12,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 10,
+        "HORS_CHAMP": 2
+      },
+      "cost_usd": 0.00135
+    },
+    {
+      "slug": "code_pi_minimal",
+      "title": "Code de la propriété intellectuelle minimal (V2.1 — 57 articles)",
+      "r4_total_tested": 187,
+      "before_gaps_ch": 7,
+      "after_gaps_ch": 0,
+      "gaps_closed": 7,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 7
+      },
+      "cost_usd": 0.00176
+    },
+    {
+      "slug": "code_douanes_minimal",
+      "title": "Code des douanes minimal",
+      "r4_total_tested": 156,
+      "before_gaps_ch": 13,
+      "after_gaps_ch": 0,
+      "gaps_closed": 13,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 11,
+        "HORS_CHAMP": 1,
+        "CHOIX_POLITIQUE": 1
+      },
+      "cost_usd": 0.00176
+    },
+    {
+      "slug": "code_travail_minimal",
+      "title": "Code du travail minimal (V4.2 — 106 articles)",
+      "r4_total_tested": 469,
+      "before_gaps_ch": 12,
+      "after_gaps_ch": 0,
+      "gaps_closed": 12,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "CHOIX_POLITIQUE": 4,
+        "JUGEABLE": 6,
+        "HORS_CHAMP": 2
+      },
+      "cost_usd": 0.00504
+    },
+    {
+      "slug": "code_energie_minimal",
+      "title": "Code de l'énergie minimal (V2.2 — 51 articles)",
+      "r4_total_tested": 124,
+      "before_gaps_ch": 15,
+      "after_gaps_ch": 0,
+      "gaps_closed": 15,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 12,
+        "LACUNE_REELLE": 3
+      },
+      "cost_usd": 0.00212
+    }
+  ]
+}

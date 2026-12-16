@@ -1,10 +1,10 @@
-# Code du travail minimal (V4.1 — 106 articles)
+# Code du travail minimal (V4.2 — 106 articles)
 
 > **Avant (LEGI en vigueur)** : `11,479` articles · `1,048,342` mots (~`79.4` heures de lecture)  
-> **Après (Code minimal)** : **`100` articles** (`-99.08 %`) · **`14,401` mots** (`-98.63 %`, ~`65` minutes de lecture)  
+> **Après (Code minimal)** : **`100` articles** (`-99.08 %`) · **`14,798` mots** (`-98.59 %`, ~`67` minutes de lecture)  
 > **Conformité UE** : **`238/238` exigences satisfaites** (dont `228` ancrées mot pour mot dans le texte officiel de `30` actes de l'Union) · `35` facultés de souplesse UE exploitées  
-> **Compilateur** : `0` renvoi interne cassé · `0` coquille · `34/34` tests exécutables · statut **PASS**  
-> **Version V4.1** : `144` amendements depuis la V1.0 (121 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 12 corrections, 9 rattachements de concordance) — voir l'annexe A.
+> **Compilateur** : `0` renvoi interne cassé · `0` coquille · `37/37` tests exécutables · statut **PASS**  
+> **Version V4.2** : `150` amendements depuis la V1.0 (121 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 18 corrections, 9 rattachements de concordance) — voir l'annexe A.
 
 **Principe** : le code reprend toutes les obligations du droit de l'Union et les garanties constitutionnelles. Au-delà, il fait le choix national de laisser au contrat et à l'accord d'entreprise tout ce que ni l'Union ni la Constitution n'imposent, en utilisant les facultés d'allègement que les directives laissent aux États membres. Les allègements de la protection antérieure sont des **choix nationaux de politique de l'emploi et de liberté contractuelle** : ils ne sont ni imposés ni justifiés par la transposition des directives, dont plusieurs interdisent d'invoquer leur mise en œuvre pour réduire la protection (article 100, paragraphe 5). Les mentions « Allègement » qui suivent chaque article décrivent ces choix.
 
@@ -443,9 +443,9 @@ Pour tout salarié auquel s'appliquent les articles 38 à 43, y compris celui qu
 
 ### Titre III — Congé annuel payé, jours fériés et jeunes
 
-#### Article 45 — Congé annuel payé de quatre semaines (strict plancher UE) *(`ORDRE_PUBLIC_UE`)* — *modifié en V3.2*
+#### Article 45 — Congé annuel payé de quatre semaines (strict plancher UE) *(`ORDRE_PUBLIC_UE`)* — *modifié en V4.2*
 
-1. Tout salarié bénéficie d'un congé annuel payé d'au moins quatre semaines par année de travail, acquis dès le début de la relation de travail au prorata de sa durée ; les périodes de congé de maternité ou de paternité et d'arrêt pour maladie ou accident sont assimilées à du travail pour cette acquisition, dans la limite de l'article 46. Pendant le congé, le salarié perçoit sa rémunération normale. Ce congé minimal ne peut être remplacé par une indemnité financière, sauf en cas de fin de la relation de travail, y compris par décès du salarié.  
+1. Tout salarié bénéficie d'un congé annuel payé d'au moins quatre semaines par année de travail, acquis dès le début de la relation de travail au prorata de sa durée ; les périodes de congé de maternité ou de paternité et d'arrêt pour maladie ou accident sont assimilées à du travail pour cette acquisition, dans la limite de l'article 46. Pendant le congé, le salarié perçoit sa rémunération normale. L'indemnité de congé payé est égale au dixième de la rémunération brute totale perçue au cours de la période de référence, sans pouvoir être inférieure à la rémunération qu'il aurait perçue s'il avait continué à travailler (règle du maintien), sous réserve des modalités prévues à l'article 46 pour les périodes d'arrêt maladie. Ce congé minimal ne peut être remplacé par une indemnité financière, sauf en cas de fin de la relation de travail, y compris par décès du salarié.  
 2. Le droit au congé de l'année ne s'éteint à la fin de la période de prise que si l'employeur a mis le salarié en mesure de l'exercer, en l'informant en temps utile et avec précision du solde de ses congés et du risque de les perdre.  
 3. Tout droit à congé supplémentaire au-delà de quatre semaines est librement fixé par le contrat de travail ou par accord d'entreprise, y compris quant à sa monétisation éventuelle.
 
@@ -453,10 +453,11 @@ Pour tout salarié auquel s'appliquent les articles 38 à 43, y compris celui qu
 - **Constitution / Jurisprudence / OIT** : CJUE C-173/99 (BECTU) ; C-342/01 (Merino Gómez) ; C-155/10 (Williams) ; CJUE C-619/16 (Kreuziger) ; C-684/16 (Max-Planck) ; C-569/16 (Bauer)
 - **Allègement (choix national)** : Choix national : le congé payé légal est limité aux quatre semaines garanties par le droit de l'Union ; la cinquième semaine relève du contrat ou de l'accord ; suppression des jours de fractionnement.
 
-#### Article 46 — Congés payés pendant la maladie et plafond de report de 15 mois (CJUE) *(`ORDRE_PUBLIC_UE`)*
+#### Article 46 — Congés payés pendant la maladie et plafond de report de 15 mois (CJUE) *(`ORDRE_PUBLIC_UE`)* — *modifié en V4.2*
 
 1. Les périodes d'arrêt de travail pour maladie ou accident ouvrent droit à l'acquisition du congé annuel payé dans la stricte limite du plancher européen de quatre semaines par an.  
-2. Les droits à congés qui n'ont pu être pris en raison d'une maladie sont reportés pendant une période maximale de quinze mois à compter de la fin de la période de référence, au terme de laquelle ils s'éteignent de plein droit dès lors que l'employeur a informé le salarié du solde et de la date limite.
+2. Les droits à congés qui n'ont pu être pris en raison d'une maladie sont reportés pendant une période maximale de quinze mois à compter de la fin de la période de référence, au terme de laquelle ils s'éteignent de plein droit dès lors que l'employeur a informé le salarié du solde et de la date limite.  
+3. Pour le calcul de l'indemnité de congé payé selon la règle du dixième ou du maintien prévue à l'article 45, la rémunération afférente aux périodes d'arrêt de travail pour maladie ou accident d'origine non professionnelle est prise en compte dans la limite de 80 % de la rémunération correspondant à ces périodes ; les arrêts pour accident du travail ou maladie professionnelle sont pris en compte sans réduction.
 
 - **Plancher UE** : 32003L0088 (Directive 2003/88/CE, art. 7)
 - **Constitution / Jurisprudence / OIT** : CJUE C-350/06 (Schultz-Hoff) ; CJUE C-214/10 (KHS : report plafonné à 15 mois) ; CJUE C-684/16 (Max-Planck : extinction si information) ; Cass. soc. 13 sept. 2023
@@ -547,9 +548,10 @@ Les retenues sur salaire ne peuvent excéder la fraction saisissable déterminé
 
 ### Titre III — Transfert d'entreprise (strict plancher UE 2001/23/CE)
 
-#### Article 56 — Maintien des contrats de travail en cas de transfert d'entreprise *(`ORDRE_PUBLIC_UE`)*
+#### Article 56 — Maintien des contrats de travail en cas de transfert d'entreprise *(`ORDRE_PUBLIC_UE`)* — *modifié en V4.2*
 
-En cas de transfert légal ou conventionnel d'une entreprise, d'un établissement ou d'une entité économique autonome qui maintient son identité au sens de l'article 1er de la directive 2001/23/CE, les droits et obligations résultant des contrats de travail en cours à la date du transfert sont automatiquement transférés au cessionnaire.
+En cas de transfert légal ou conventionnel d'une entreprise, d'un établissement ou d'une entité économique autonome qui maintient son identité au sens de l'article 1er de la directive 2001/23/CE, les droits et obligations résultant des contrats de travail en cours à la date du transfert sont automatiquement transférés au cessionnaire.  
+Lorsque l'activité d'une entité économique employant des salariés de droit privé est transférée à une personne publique gérant un service public administratif, celle-ci propose aux salariés concernés un contrat de droit public, à durée déterminée ou indéterminée selon la nature du contrat dont ils sont titulaires, reprenant les clauses substantielles de leur contrat antérieur, notamment celles relatives à la rémunération. En cas de refus du salarié d'accepter le contrat proposé, son contrat prend fin de plein droit et la personne publique applique les dispositions relatives aux agents licenciés prévues par le droit du travail et par leur contrat.
 
 - **Plancher UE** : 32001L0023 (Directive 2001/23/CE, art. 1 et 3 § 1)
 - **Constitution / Jurisprudence / OIT** : CJUE C-24/85 (Spijkers)
@@ -720,9 +722,10 @@ L'autorité administrative destinataire de la notification prévue à l'article 
 - **Constitution / Jurisprudence / OIT** : Art. 4 DDHC (liberté d'entreprendre)
 - **Allègement (choix national)** : Garantie légale contre toute reconstitution d'une autorisation administrative de licenciement.
 
-#### Article 75 — Inaptitude médicale constatée *(`ORDRE_PUBLIC_MINIMAL`)*
+#### Article 75 — Inaptitude médicale constatée *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V4.2*
 
-Lorsqu'un médecin constate l'inaptitude définitive d'un salarié à son poste et qu'aucun poste disponible et compatible n'existe dans l'entreprise — après examen d'un aménagement raisonnable au sens de l'article 8 le cas échéant —, l'employeur peut résilier le contrat selon les modalités simples du Titre I, sans obligation de recherche de reclassement au sein d'un groupe de sociétés ni consultation d'instances.
+Lorsqu'un médecin constate l'inaptitude définitive d'un salarié à son poste et qu'aucun poste disponible et compatible n'existe dans l'entreprise — après examen d'un aménagement raisonnable au sens de l'article 8 le cas échéant —, l'employeur peut résilier le contrat selon les modalités simples du Titre I, sans obligation de recherche de reclassement au sein d'un groupe de sociétés ni consultation d'instances.  
+L'employeur ou le salarié peut contester l'avis d'inaptitude, les propositions ou les conclusions écrites du médecin du travail ou du médecin agréé dans un délai de quinze jours à compter de leur notification, selon la procédure accélérée au fond devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire mentionnée à l'article 98. Le juge peut désigner un médecin inspecteur du travail pour procéder à toute mesure d'instruction ; sa décision se substitue aux éléments contestés.
 
 - **Plancher UE** : 32000L0078 art. 5 (aménagement raisonnable si handicap)
 - **Allègement (choix national)** : Suppression de l'obligation de reclassement de groupe et de la consultation CSE sur l'inaptitude individuelle.
@@ -799,10 +802,11 @@ d) la coordination de la sécurité sur les chantiers temporaires ou mobiles (d�
 - **Plancher UE** : 31989L0391 (Directive 89/391/CEE, art. 16 et directives particulières) ; 32004L0037 ; 32009L0148 ; Directive 2013/59/Euratom ; CJUE 26 févr. 1986, Marshall, 152/84 ; CJUE 14 juill. 1994, Faccini Dori, C-91/92
 - **Allègement (choix national)** : Suppression de plus de 2 200 articles réglementaires français ; le décret ne peut que reprendre les choix laissés aux États membres, sans rien ajouter (interdiction de surtransposer).
 
-#### Article 83 — Suivi médical ciblé sur les seuls postes à risques *(`ORDRE_PUBLIC_UE`)* — *modifié en V3*
+#### Article 83 — Suivi médical ciblé sur les seuls postes à risques *(`ORDRE_PUBLIC_UE`)* — *modifié en V4.2*
 
 Conformément à l'article 14 de la directive 89/391/CEE, une surveillance de santé appropriée n'est obligatoire que pour les travailleurs exposés à des risques spécifiques identifiés par l'évaluation des risques ou visés par les directives particulières, et pour les travailleurs de nuit dans les conditions de l'article 43 ; tout salarié qui le souhaite peut en outre en bénéficier à intervalles réguliers. Elle peut être assurée par tout médecin agréé. L'affiliation obligatoire et les cotisations forfaitaires aux services de prévention et de santé au travail interentreprises pour les postes sans risque particulier sont supprimées.  
-Les salariés en contrat à durée déterminée et les intérimaires affectés à des travaux soumis à une surveillance médicale spéciale en bénéficient dans les mêmes conditions.
+Les salariés en contrat à durée déterminée et les intérimaires affectés à des travaux soumis à une surveillance médicale spéciale en bénéficient dans les mêmes conditions.  
+Les avis, propositions ou conclusions écrits émis par le médecin du travail ou le médecin agréé peuvent être contestés dans un délai de quinze jours selon la procédure accélérée prévue aux articles 75 et 98, le juge pouvant désigner un médecin inspecteur du travail.
 
 - **Plancher UE** : 31989L0391 (Directive 89/391/CEE, art. 14) ; 31991L0383 (art. 5)
 - **Allègement (choix national)** : Fin de la taxe/cotisation obligatoire médecine du travail pour les postes sans risque et libre choix du médecin de ville.
@@ -924,9 +928,10 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 - **Plancher UE** : Directive 2008/52/CE (médiation) ; 32000L0078 (art. 9) ; 32006L0054 (art. 17) ; 32023L0970 (art. 14) ; 32019L1937 (art. 21) ; Charte DFUE art. 47
 - **Allègement (choix national)** : Ouverture de la médiation et de l'arbitrage rapide pour désengorger la justice du travail.
 
-#### Article 98 — Juridiction du travail professionnalisée et jugement rapide *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V3*
+#### Article 98 — Juridiction du travail professionnalisée et jugement rapide *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V4.2*
 
-Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.
+Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.  
+Les contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.
 
 - **Plancher UE** : Charte DFUE art. 47 (droit à un tribunal impartial dans un délai raisonnable) ; 32019L1152 (art. 16) ; 32023L0970 (art. 14) ; 31992L0085 (art. 12)
 - **Constitution / Jurisprudence / OIT** : CEDH art. 6 § 1 (condamnations répétées de la France pour délais excessifs des prud'hommes)
@@ -1168,6 +1173,12 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 | V4.0 | 105 | Infractions pénales strictes | CONSTITUTIONNEL, CONFORMITE_UE | V4.0 (T-02) — Incriminations pénales strictes (travail forcé, travail dissimulé, emploi illégal d'étrangers Dir. 2009/52, exposition délibérée à un danger mortel) évitant toute abrogation pénale accidentelle. |
 | V4.0 | 106 | Valeurs de référence pour les autres législations | SECURITE_JURIDIQUE | V4.0 (T-03) — Valeurs techniques de référence pour les législations externes (Sécu, cotisations, trimestres retraite, apprentissage) afin d'éviter tout effet de bord sans rétablir ni SMIC ni 35h dans la relation de travail. |
 | V4.1 | 2 | Définition du contrat de travail, travailleurs indépendants et plateformes | CONFORMITE_UE | V4.1 (Contre-audit DeepSeek V4 Pro) — Extension de la présomption de salariat des travailleurs de plateformes aux procédures de sécurité sociale (seules les procédures fiscales et pénales restant exclues), conformément à l'article 5 § 1 de la directive (UE) 2024/2831. |
+| V4.2 | 45 | Congé annuel payé de quatre semaines (strict plancher UE) | CORRECTION | V4.2 (Stress-test R4) — Précision de la règle de calcul de l'indemnité de congés payés (dixième ou maintien de salaire) et renvoi à l'article 46 pour les périodes d'arrêt maladie. |
+| V4.2 | 46 | Congés payés pendant la maladie et plafond de report de 15 mois (CJUE) | CORRECTION | V4.2 (Stress-test R4) — Précision du calcul de l'indemnité de congés payés acquis pendant l'arrêt maladie (règle du dixième / maintien dans la limite de 80 % de la rémunération hors accident du travail ou maladie professionnelle). |
+| V4.2 | 56 | Maintien des contrats de travail en cas de transfert d'entreprise | CORRECTION | V4.2 (Stress-test R4) — Reprise des contrats de travail en cas de transfert d'une entité économique à une personne publique gérant un service public administratif (proposition d'un contrat de droit public reprenant les clauses substantielles). |
+| V4.2 | 75 | Inaptitude médicale constatée | CORRECTION | V4.2 (Stress-test R4) — Procédure accélérée de contestation de l'avis d'inaptitude du médecin du travail dans un délai de quinze jours avec désignation possible d'un médecin inspecteur du travail. |
+| V4.2 | 83 | Suivi médical ciblé sur les seuls postes à risques | CORRECTION | V4.2 (Stress-test R4) — Articulation du suivi médical avec la contestation accélérée des avis du médecin du travail (délai de quinze jours, médecin inspecteur du travail). |
+| V4.2 | 98 | Juridiction du travail professionnalisée et jugement rapide | CORRECTION | V4.2 (Stress-test R4) — Compétence et procédure accélérée au fond en quinze jours pour la contestation des avis du médecin du travail, avec désignation possible d'un médecin inspecteur du travail. |
 
 ## Annexe B — Matrice de conformité au droit de l'Union (238/238)
 
@@ -1470,7 +1481,7 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 | R-10 | Clauses de fermeture (art. 100 à 102) : primauté du droit de l'UE et Constitution | 100, 101, 102 | Les clauses de fermeture empêchent le juge de créer des obligations (sécurité de résultat, reclassement, préjudice présumé, requalifications sans texte) ou des sanctions d'origine nationale. Elles ne peuvent pas l'empêcher d'appliquer le droit de l'Union tel qu'interprété par la CJUE, réservé expressément. Elles réservent aussi la responsabilité pour faute (Cons. const. 82-144 DC). La faute inexcusable en matière d'accidents du travail relève du code de la sécurité sociale et n'est pas touchée. | Garder la fermeture complète (texte) ou réintroduire, comme choix nationaux explicites, certaines obligations jurisprudentielles (reclassement interne avant licenciement économique, par exemple). |
 | R-11 | Clauses de non-régression (dir. 1999/70 clause 8 § 3, 97/81 clause 6 § 2, 2003/88 art. 23, 94/33 art. 16, 2019/1152 art. 20…) ; CJUE Mangold C-144/04, Angelidaki C-378/07 | 100 | Ces clauses n'interdisent pas de réduire la protection, mais d'invoquer la transposition pour le faire. Le code affirme donc (art. 100 § 5) que ses allègements sont des choix nationaux autonomes de politique de l'emploi et de liberté contractuelle. Les travaux préparatoires d'une éventuelle loi devront tenir le même discours et motiver ces choix par leurs objectifs propres (emploi, simplification), faute de quoi la CJUE pourrait juger qu'ils sont liés à la transposition. | Motiver chaque allègement par un objectif national dans l'exposé des motifs ; ne pas présenter la réforme comme une « transposition minimale ». |
 
-## Annexe E — Tests exécutables (34/34)
+## Annexe E — Tests exécutables (37/37)
 
 - ✔ **Art.37-38 : 45 h sans 35 h autorisé** — 45 h ≤ 48 h UE, pas de durée légale de 35 h
 - ✔ **Art.38 : 52 h sans opt-out refusé** — 52 h > 48 h sans accord écrit (art. 39)
@@ -1506,6 +1517,9 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 - ✔ **Art.18 : intérimaires comptés chez l'entreprise de travail temporaire** — Art. 7 § 1 dir. 2008/104
 - ✔ **Art.103 : clause de sauvegarde des transpositions** — Aucune transposition ne disparaît par l'abrogation
 - ✔ **Art.36 : congé parental ouvert après 1 an d'ancienneté** — Art. 5 § 4 dir. 2019/1158
+- ✔ **Art.45-46 (V4.2) : indemnité congés maladie (dixième / maintien, limite 80 % hors MP)** — Calcul congés payés acquis pendant l'arrêt maladie
+- ✔ **Art.56 (V4.2) : transfert SPA vers personne publique (contrat de droit public)** — Reprise des contrats en cas de transfert SPA
+- ✔ **Art.75/83/98 (V4.2) : contestation accélérée avis d'inaptitude (15 j, médecin inspecteur)** — Contestation de l'avis d'inaptitude
 
 ## Annexe F — Table de concordance article par article
 

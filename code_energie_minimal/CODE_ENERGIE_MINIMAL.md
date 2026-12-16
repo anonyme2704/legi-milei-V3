@@ -1,7 +1,7 @@
-# Code de l'énergie minimal (V2.1 — 51 articles)
+# Code de l'énergie minimal (V2.2 — 51 articles)
 
 > **Avant (LEGI)** : `3,219` articles · `467,086` mots · `31` renvois UE abrogés  
-> **Après (Code minimal)** : **`51` articles** (`-98.42 %`) · **`3,129` mots** (`-99.33 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-98.42 %`) · **`3,290` mots** (`-99.3 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `8` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté énergétique, neutralité technologique et souveraineté
@@ -364,7 +364,7 @@ L'autorité de régulation publie en open data les prix moyens de détail, les c
 
 #### Article 49 — Maintien transitoire daté et codification par ordonnance *(`ORDRE_PUBLIC_UE`)*
 
-Les dispositions de l'ancien code de l'énergie relatives aux définitions, à la police des installations, aux servitudes, aux expropriations, aux concessions de distribution, aux obligations de service public et aux mesures de transposition du droit de l'Union européenne non reprises dans le présent code demeurent en vigueur jusqu'au 31 décembre 2028. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à les codifier par ordonnance avant cette date, à droit constant, sous réserve des seules modifications nécessaires pour assurer le respect de la hiérarchie des normes, la cohérence rédactionnelle et l'harmonisation de l'état du droit avec le présent code, sans régression de la protection de l'environnement. Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de chaque ordonnance.
+Les dispositions de l'ancien code de l'énergie relatives aux définitions, à la police des installations, aux servitudes, aux expropriations, aux concessions de distribution, aux missions des gestionnaires de réseaux de distribution — y compris le déploiement et la gestion des dispositifs de comptage communicants —, aux obligations de service public et aux mesures de transposition du droit de l'Union européenne non reprises dans le présent code demeurent en vigueur jusqu'au 31 décembre 2028. Les délibérations et décisions réglementaires adoptées par la Commission de régulation de l'énergie avant l'entrée en vigueur du présent code demeurent en vigueur jusqu'à leur abrogation ou modification par cette autorité. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à codifier ces dispositions législatives par ordonnance avant le 31 décembre 2028, à droit constant, sous réserve des seules modifications nécessaires pour assurer le respect de la hiérarchie des normes, la cohérence rédactionnelle et l'harmonisation de l'état du droit avec le présent code, sans régression de la protection de l'environnement. Un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de la publication de chaque ordonnance.
 
 - **Surtranspositions supprimées** : Garantie anti-infraction UE et sécurité juridique transitoire.
 
@@ -372,6 +372,7 @@ Les dispositions de l'ancien code de l'énergie relatives aux définitions, à l
 
 1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'énergie (3 219 articles) est abrogé, sous réserve de l'article 49.
 2. Le présent code entre en vigueur douze mois après sa promulgation. Les contrats d'achat ou de complément de rémunération régulièrement conclus, ainsi que les lauréats désignés d'appels d'offres, demeurent régis par les dispositions antérieures jusqu'à leur terme, sans reconduction. Les clients aux tarifs réglementés de vente sont basculés de plein droit vers une offre de marché de leur fournisseur, résiliable sans frais. Ils sont informés au moins six mois avant l'échéance.
+3. Les contrats de fourniture d'énergie en cours à la date d'entrée en vigueur du présent code, y compris ceux conclus avec des consommateurs non domestiques, demeurent régis jusqu'à leur terme par les stipulations contractuelles et les dispositions légales en vigueur à la date de leur conclusion, notamment en matière d'information précontractuelle, de modification tarifaire et d'indemnités de résiliation anticipée. Les litiges et instances nés de faits, d'actes, de délibérations de la Commission de régulation de l'énergie ou de manquements antérieurs à l'entrée en vigueur du présent code sont instruits et jugés selon les dispositions légales et réglementaires applicables à la date des faits.
 
 - **Surtranspositions supprimées** : Abrogation intégrale de 3 219 articles (dont 31 renvois à des textes UE abrogés) au profit d'un code unifié de 51 articles.
 

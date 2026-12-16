@@ -1,6 +1,6 @@
-# Code des douanes minimal (V2.1 — 47 articles)
+# Code des douanes minimal (V2.2 — 47 articles)
 
-- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,089 mots)** (`-96.53 %`).
+- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,319 mots)** (`-96.53 %`).
 
 ## Livre I — Application directe du Code des douanes de l'Union et fluidité des échanges
 
@@ -131,7 +131,7 @@ Les agents des douanes bénéficient de la protection fonctionnelle de l'État e
 ### Article 25 — Encadrement constitutionnel des visites de véhicules et marchandises (CC 2022-1010 QPC)
 *Constitution · Art. 66 Const. ; CC 2022-1010 QPC (Encadrement strict de l'ex-art. 60)*
 
-En dehors des points de passage frontaliers externes, ports et aéroports internationaux, la visite des véhicules, bagages et marchandises par les agents des douanes ne peut intervenir que sur la base d'indices objectifs de fraude ou sur réquisition écrite et limitée dans le temps et l'espace du procureur de la République. La fouille de personnes, le contrôle d'identité et l'inspection des moyens de transport s'exercent dans les conditions et sous les garanties prévues par le code de procédure pénale.
+En dehors des points de passage frontaliers externes, ports et aéroports internationaux, la visite des véhicules, bagages et marchandises par les agents des douanes ne peut intervenir que sur la base d'indices objectifs de fraude ou sur réquisition écrite et limitée dans le temps et l'espace du procureur de la République. La visite d'un véhicule s'effectue en présence de son conducteur ou de son occupant, sauf abandon ou refus dûment constaté au procès-verbal. La durée des contrôles et visites ne peut excéder le temps strictement nécessaire aux vérifications, dans la limite de quatre heures renouvelable une fois sur autorisation du procureur de la République ; les heures de début et de fin des opérations sont consignées au procès-verbal. La fouille de personnes, le contrôle d'identité et l'inspection des moyens de transport s'exercent dans les conditions et sous les garanties prévues par le code de procédure pénale.
 
 ### Article 26 — Visites domiciliaires uniquement sur ordonnance du juge judiciaire (Art. 66 Const.)
 *Constitution · Art. 66 Const. ; Inviolabilité du domicile et contrôle du JLD*
@@ -141,7 +141,7 @@ Toute visite de locaux d'habitation ou professionnels privés par les douanes re
 ### Article 27 — Retenue douanière alignée sur les garanties de la garde à vue
 *Constitution · Art. 66 Const. ; Art. 9 & 16 DDHC*
 
-En cas de flagrant délit douanier puni d'une peine d'emprisonnement, les agents peuvent placer la personne en retenue douanière, après en avoir informé immédiatement le procureur de la République. La durée de la retenue est de vingt-quatre heures au plus. Elle peut être prolongée une fois, pour la même durée, sur autorisation écrite et motivée de ce magistrat. La personne bénéficie dès la première heure des droits prévus aux articles 63-1 à 63-4-3 du code de procédure pénale. La durée de la retenue s'impute sur celle de la garde à vue.
+En cas de flagrant délit douanier puni d'une peine d'emprisonnement et lorsque la mesure est justifiée par les nécessités de l'enquête, les agents peuvent placer la personne en retenue douanière, après en avoir informé immédiatement le procureur de la République. La durée de la retenue est de vingt-quatre heures au plus. Elle peut être prolongée une fois, pour la même durée, sur autorisation écrite et motivée de ce magistrat. La personne bénéficie dès la première heure des droits prévus aux articles 63-1 à 63-4-3 du code de procédure pénale. La durée de la retenue s'impute sur celle de la garde à vue. Les agents des douanes peuvent recourir à des experts techniques externes qualifiés pour examiner ou analyser les marchandises, supports ou objets saisis. En dehors de toute contrainte, ils peuvent recueillir les déclarations des personnes concernées par un contrôle dans le cadre d'une audition libre, dans le respect des droits de la défense, après notification du droit de quitter les lieux à tout moment, du droit de se taire et, pour un délit puni d'emprisonnement, du droit à l'assistance d'un avocat.
 
 ### Article 28 — Droit à l'erreur douanier et fin de la présomption de culpabilité napoléonienne
 *Constitution + Souplesse · Art. 9 DDHC ; Fin de la pénalisation automatique (99,1 % d'articles sanctionnateurs)*
@@ -166,12 +166,12 @@ Toute transaction proposée par l'administration est librement consentie par éc
 ### Article 32 — Droit de recours effectif devant le tribunal judiciaire
 *Plancher UE + Constitution · Règl. (UE) 952/2013, art. 44 & 45 ; Art. 16 DDHC*
 
-Conformément à l'article 44 du règlement (UE) n° 952/2013, les décisions douanières peuvent faire l'objet d'un recours administratif gratuit puis d'un recours devant le tribunal judiciaire, qui statue dans un délai raisonnable. Le recours n'est suspensif que dans les conditions de l'article 45 du règlement (UE) n° 952/2013.
+Conformément à l'article 44 du règlement (UE) n° 952/2013, les décisions douanières peuvent faire l'objet d'un recours administratif gratuit puis d'un recours devant le tribunal judiciaire, qui statue dans un délai raisonnable. Le recours n'est suspensif que dans les conditions de l'article 45 du règlement (UE) n° 952/2013. Devant le tribunal judiciaire, l'instance est introduite, instruite et jugée selon les règles du code de procédure civile minimal, notamment en ce qui concerne l'oralité ou la mise en état, les délais de notification, les dépens et les intérêts moratoires au taux légal.
 
 ### Article 33 — Prescription uniforme de trois ans
 *Plancher UE · Règl. (UE) 952/2013, art. 103*
 
-L'action en recouvrement de la dette douanière se prescrit par trois ans conformément au CDU, sauf manœuvre pénalement qualifiée.
+L'action en recouvrement de la dette douanière se prescrit par trois ans conformément au CDU, sauf manœuvre pénalement qualifiée. Le même délai de trois ans s'applique, à peine de forclusion, à l'action en recouvrement et en répétition des droits, redevances et taxes annexes recouvrés par l'administration des douanes.
 
 ### Article 34 — Droit de communication ciblé et respect du RGPD
 *Constitution · Protection des données des entreprises et particuliers*

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code de la propriété intellectuelle (CPI) minimal (V2.0 — 57 articles, 5 Livres).
+Code de la propriété intellectuelle (CPI) minimal (V2.1 — 57 articles, 5 Livres).
 Remplace les 1 891 articles (229 820 mots) du CPI en vigueur.
 100 % compatible avec le socle UE (2001/29 InfoSoc, 2019/790 DSM, 2009/24 Logiciels,
 2015/2436 Marques, 2024/2823 Dessins & modèles, 2004/48 Respect des droits)
@@ -101,7 +101,8 @@ ARTICLES: list[dict] = [
             "Sauf stipulation contraire, les droits patrimoniaux sur une œuvre créée par un salarié dans le cadre de son contrat de travail sont dévolus à l'employeur dans la mesure nécessaire à son activité. "
             "Le formalisme national imposant des mentions détaillées à peine de nullité absolue et l'interdiction générale de cession d'œuvres futures sont abrogés. "
             "Conformément aux articles 19 à 22 de la directive (UE) 2019/790, l'auteur et l'artiste-interprète bénéficient : 1° d'une information au moins annuelle, actualisée, pertinente et complète sur l'exploitation de leur œuvre ou de leur interprétation et sur les revenus générés ; 2° du droit d'obtenir une rémunération supplémentaire appropriée et juste lorsque la rémunération convenue se révèle exagérément faible par rapport aux revenus ultérieurs tirés de l'exploitation ; 3° du droit de résilier, après mise en demeure restée sans effet dans un délai raisonnable, la cession ou la licence exclusive en cas d'absence d'exploitation. "
-            "Toute stipulation contraire aux 1° et 2° est inopposable à l'auteur et à l'artiste-interprète ; les 1° à 3° ne s'appliquent pas aux auteurs de programmes d'ordinateur, et les litiges relatifs aux 1° et 2° peuvent être soumis à une procédure volontaire de règlement extrajudiciaire."
+            "Toute stipulation contraire aux 1° et 2° est inopposable à l'auteur et à l'artiste-interprète ; les 1° à 3° ne s'appliquent pas aux auteurs de programmes d'ordinateur, et les litiges relatifs aux 1° et 2° peuvent être soumis à une procédure volontaire de règlement extrajudiciaire. "
+            "Le contrat d'édition est constaté par écrit ; il précise sa durée et la rémunération proportionnelle ou forfaitaire convenue, oblige l'éditeur à une reddition annuelle des comptes et ouvre à l'auteur le droit de résiliation de plein droit, après mise en demeure restée sans effet pendant six mois, en cas de défaut d'exploitation permanente et suivie."
         ),
     },
     {
@@ -640,7 +641,8 @@ ARTICLES: list[dict] = [
         "base": "Modernisation INPI ; Données ouvertes",
         "texte": (
             "L'Institut national de la propriété industrielle (INPI), établissement public administratif de l'État, assure la réception électronique, l'examen, la délivrance et la tenue des registres publics des brevets, marques et dessins ou modèles. "
-            "Les procédures administratives d'opposition, de nullité et de déchéance devant l'INPI respectent le principe du contradictoire ; les décisions du directeur général de l'INPI sont susceptibles de recours devant la cour d'appel désignée par voie réglementaire. "
+            "Les procédures administratives d'opposition, de nullité et de déchéance devant l'INPI respectent le principe du contradictoire ; les décisions du directeur général de l'INPI sont susceptibles de recours devant la cour d'appel désignée par voie réglementaire dans un délai d'un mois à compter de leur notification. "
+            "À peine de caducité relevée d'office, le requérant remet ses conclusions au greffe dans un délai de trois mois à compter de l'acte de recours ; la cour d'appel peut ordonner le sursis à statuer dans l'intérêt d'une bonne administration de la justice, notamment dans l'attente d'une décision portant sur la validité d'un titre antérieur. "
             "L'intégralité des registres, titres, textes de brevets et décisions de l'INPI est publiée gratuitement en données ouvertes librement réutilisables."
         ),
     },
@@ -686,7 +688,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 34 & 37 Constitution",
         "texte": (
             "Le présent code entre en vigueur le premier jour du septième mois suivant sa promulgation. "
-            "Des décrets en Conseil d'État précisent ses modalités d'application, notamment les procédures devant l'INPI et les juridictions spécialisées."
+            "Des décrets en Conseil d'État précisent ses modalités d'application, notamment les procédures devant l'INPI, les modalités d'instruction des recours devant les cours d'appel désignées et les juridictions spécialisées."
         ),
     },
     {

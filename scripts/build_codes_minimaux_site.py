@@ -769,7 +769,7 @@ def main() -> int:
     <a class="nav-btn" href="index.html">← Analyse V3</a>
     <a class="nav-btn" style="background:#f59e0b;border-color:#fbbf24;color:#451a03;font-weight:800" href="50_CODES_MINIMAUX_FRANCE.pdf" target="_blank" rel="noopener">📄 PDF intégral (129 p. · 1,24 Mo)</a>
     <a class="nav-btn" style="background:#7c3aed;border-color:#a78bfa;color:#f5f3ff;font-weight:700" href="concordance-50-codes.html">📑 Tables de concordance (50/50 codes · 2 902 art.)</a>
-    <a class="nav-btn" style="background:#0f766e;border-color:#2dd4bf;color:#f0fdfa;font-weight:700" href="reglementaire-minimal.html">⚖️ Partie réglementaire (2 prototypes · -99,3 %)</a>
+    <a class="nav-btn" style="background:#0f766e;border-color:#2dd4bf;color:#f0fdfa;font-weight:700" href="reglementaire-minimal.html">⚖️ Partie réglementaire (4 codes · -99,2 %)</a>
     <a class="nav-btn" style="background:#059669;border-color:#34d399;color:#ecfdf5;font-weight:700" href="https://github.com/anonyme2704/legi-milei-V3/issues/new" target="_blank" rel="noopener">🤝 Contribuer / Enrichir un code</a>
     <a class="nav-btn" style="background:#064e3b;border-color:#10b981;color:#d1fae5" href="https://anonyme2704.github.io/compilateur-droit-fr/">🇫🇷 Compilateur FR (Apolitique)</a>
     <a class="nav-btn" style="background:#1e3a8a;border-color:#3b82f6;color:#dbeafe" href="https://anonyme2704.github.io/audit-droit-ue/">🇪🇺 Audit UE (Apolitique)</a>

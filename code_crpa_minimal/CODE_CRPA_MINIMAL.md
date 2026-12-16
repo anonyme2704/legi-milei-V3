@@ -1,6 +1,6 @@
-# CRPA minimal (V2.1 — 45 articles)
+# CRPA minimal (V2.2 — 45 articles)
 
-- **Remplace** : 475 articles (44,211 mots) → **45 articles (1,975 mots)** (`-90.53 %`).
+- **Remplace** : 475 articles (44,211 mots) → **45 articles (2,128 mots)** (`-90.53 %`).
 
 ## Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois
 
@@ -12,7 +12,7 @@ Conformément à l'article 15 de la Déclaration des droits de l'homme et du cit
 ### Article 2 — Silence vaut accord généralisé en trente jours (fin des exceptions réglementaires)
 *Souplesse libérale · Règle générale : silence de 30 jours = acceptation ; exclusions légales précises*
 
-I. — Le silence gardé pendant trente jours par l'administration sur une demande complète vaut décision d'acceptation. II. — La demande est réputée complète si l'administration n'a pas, dans les dix jours de sa réception et en une seule fois, notifié la liste exhaustive des pièces manquantes exigées par un texte publié ; le délai court à compter de la réception de ces pièces. III. — Le silence vaut rejet, ou un délai différent fixé par la loi s'applique : lorsque la demande ne tend pas à l'adoption d'une décision individuelle ; lorsque l'acceptation implicite serait incompatible avec le respect des engagements internationaux et européens de la France, notamment lorsqu'une évaluation environnementale, une évaluation des incidences Natura 2000 ou une participation du public est requise ; lorsque la demande intéresse la défense nationale, la sûreté de l'État, l'ordre public, la protection de la santé ou de l'environnement, l'entrée et le séjour des étrangers, la commande publique ou présente un caractère financier. IV. — Les décrets listant des exceptions qui ne relèvent pas du III sont abrogés.
+I. — Le silence gardé pendant trente jours par l'administration sur une demande complète vaut décision d'acceptation. II. — La demande est réputée complète si l'administration n'a pas, dans les dix jours de sa réception et en une seule fois, notifié la liste exhaustive des pièces manquantes exigées par un texte publié ; le délai court à compter de la réception de ces pièces. III. — Le silence vaut rejet, ou un délai différent fixé par la loi s'applique : lorsque la demande ne tend pas à l'adoption d'une décision individuelle ; lorsque l'acceptation implicite serait incompatible avec le respect des engagements internationaux et européens de la France, notamment lorsqu'une évaluation environnementale, une évaluation des incidences Natura 2000 ou une participation du public est requise ; lorsque la demande intéresse la défense nationale, la sûreté de l'État, l'ordre public, la protection de la santé ou de l'environnement, l'entrée et le séjour des étrangers, la commande publique ou présente un caractère financier. En matière d'entrée, de séjour, d'éloignement et de rétention des étrangers, les procédures, délais et voies de recours sont exclusivement régis par le code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). IV. — Les décrets listant des exceptions qui ne relèvent pas du III sont abrogés.
 
 ### Article 3 — Principe « une fois pour toutes » opposable (Règl. UE 2018/1724)
 *Plancher UE + Souplesse · Règl. (UE) 2018/1724 (Portail numérique unique & principe une fois pour toutes)*
@@ -49,10 +49,10 @@ Lorsqu'une demande est adressée à une administration incompétente, celle-ci l
 
 Toute décision, notification et démarche administrative est rédigée en langage clair et compréhensible ; les formulaires papier redondants sont supprimés.
 
-### Article 10 — Motivation obligatoire et contradictoire préalable des décisions défavorables
-*Constitution · Art. 16 DDHC ; Droits de la défense*
+### Article 10 — Motivation obligatoire, mentions substantielles et contradictoire préalable
+*Constitution · Art. 16 DDHC ; Droits de la défense ; Ancien art. L. 212-1 CRPA*
 
-Toute décision individuelle défavorable, sanction, refus ou retrait de droit est précédée d'une procédure contradictoire d'au moins quinze jours et motivée de manière précise en fait et en droit, à peine de nullité.
+I. — Toute décision individuelle défavorable, sanction, refus ou retrait de droit est précédée d'une procédure contradictoire d'au moins quinze jours et motivée de manière précise en fait et en droit, à peine de nullité. La procédure contradictoire préalable de quinze jours ne s'applique pas en cas d'urgence ou de circonstances exceptionnelles, ni aux mesures d'éloignement ou de placement en rétention régies par le code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). II. — Toute décision administrative comporte, outre la signature de son auteur, les mentions substantielles de l'identité de son signataire, à savoir son prénom, son nom et sa qualité en caractères lisibles, à peine d'illégalité. III. — La notification d'une décision individuelle mentionne les voies et délais de recours ainsi que la désignation et l'adresse de la juridiction compétente ; à défaut, les délais de recours ne sont pas opposables à son destinataire.
 
 ### Article 11 — Interdiction des demandes de justificatifs légalisés ou timbres fiscaux archaïques
 *Souplesse libérale · Fin de la paperasse inutile*

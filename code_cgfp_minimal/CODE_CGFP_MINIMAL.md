@@ -1,7 +1,7 @@
-# Code général de la fonction publique (CGFP) minimal (V2.0 — 51 articles)
+# Code général de la fonction publique (CGFP) minimal (V2.1 — 51 articles)
 
 > **Avant (LEGI)** : `4,239` articles · `298,423` mots  
-> **Après (Code minimal)** : **`51` articles** (`-98.8 %`) · **`2,704` mots** (`-99.09 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-98.8 %`) · **`2,785` mots** (`-99.07 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`12/12` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 4, 6, 10, 11, 13, 14, 15, 16 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
@@ -305,7 +305,7 @@ Un décret en Conseil d'État organise dans un délai de douze mois la transform
 
 ### Article 49 — Abrogation intégrale du Code général de la fonction publique antérieur (4 239 articles) *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 239 articles des parties législative et réglementaire du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires, sous réserve de l'article 51 et sans préjudice des dispositions de nature organique.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 239 articles des parties législative et réglementaire du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires, sous réserve de l'article 51, du maintien du recours subrogatoire des personnes publiques contre les tiers responsables et sans préjudice des dispositions de nature organique.
 
 - **Base** : Abrogation des 4 239 articles du CGFP en vigueur
 
@@ -317,6 +317,6 @@ Le présent code entre en vigueur le premier jour du septième mois suivant sa p
 
 ### Article 51 — Régime transitoire des fonctionnaires titulaires *(`Constitution`)*
 
-I. Les fonctionnaires titulaires à la date d'entrée en vigueur du présent code demeurent régis, pour les positions statutaires, les congés, la mobilité, le reclassement et la discipline, par les dispositions du code général de la fonction publique et de leurs statuts particuliers dans leur rédaction antérieure, en tant qu'elles ne sont pas contraires aux articles 21 à 23, 32 et 42. II. Les droits à pension acquis avant cette date restent liquidés selon le code des pensions civiles et militaires de retraite et les règles de la CNRACL, dont les régimes sont maintenus en extinction. L'article 31 ne s'applique qu'aux périodes postérieures. III. Un décret en Conseil d'État fixe, dans un délai de six mois, la classification par métiers et niveaux prévue à l'article 3 et les équivalences avec les corps et grades antérieurs.
+I. Les fonctionnaires titulaires à la date d'entrée en vigueur du présent code demeurent régis, pour les positions statutaires, les congés, la mobilité, le reclassement et la discipline, par les dispositions du code général de la fonction publique et de leurs statuts particuliers dans leur rédaction antérieure, en tant qu'elles ne sont pas contraires aux articles 21 à 23, 32 et 42. II. Les droits à pension acquis avant cette date restent liquidés selon le code des pensions civiles et militaires de retraite et les règles de la CNRACL, dont les régimes sont maintenus en extinction. L'article 31 ne s'applique qu'aux périodes postérieures. III. Un décret en Conseil d'État fixe, dans un délai de six mois, la classification par métiers et niveaux prévue à l'article 3 et les équivalences avec les corps et grades antérieurs. IV. Le recours subrogatoire des personnes publiques contre le tiers responsable en cas d'accident, de décès, d'infirmité ou d'atteinte causé à leurs agents demeure expressément régi par les dispositions de l'ordonnance n° 59-76 du 7 janvier 1959 et des anciens articles L. 825-1 à L. 825-8 du code général de la fonction publique, y compris pour les instances en cours à la date d'entrée en vigueur du présent code.
 
 - **Base** : Sécurité juridique ; Survie du régime de gestion et des pensions des titulaires

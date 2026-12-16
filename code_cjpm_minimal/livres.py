@@ -18,7 +18,7 @@ ARTICLES: list[dict] = [
         "titre": "Seuil de discernement pénal à treize ans",
         "nature": "Souverain",
         "base": "Clarification du seuil de responsabilité pénale",
-        "texte": "Les mineurs de moins de treize ans sont présumés ne pas être capables de discernement. Cette présomption simple ne peut être renversée que par décision motivée du juge des enfants ou de la juridiction de jugement, au vu des éléments de l'enquête et du recueil de personnalité, la charge de la preuve incombant au ministère public. À compter de treize ans révolus, le mineur est présumé capable de discernement.",
+        "texte": "Les mineurs de moins de treize ans sont présumés ne pas être capables de discernement. Est capable de discernement le mineur qui a compris et voulu son acte et qui est apte à comprendre le sens de la procédure pénale dont il fait l'objet. Cette présomption simple ne peut être renversée que par décision motivée du juge des enfants ou de la juridiction de jugement, au vu des éléments de l'enquête et du recueil de personnalité, la charge de la preuve incombant au ministère public. À compter de treize ans révolus, le mineur est présumé capable de discernement.",
     },
     {
         "num": 3,
@@ -100,7 +100,7 @@ ARTICLES: list[dict] = [
         "titre": "Assistance obligatoire d'un avocat dès la première audition",
         "nature": "UE",
         "base": "Dir. (UE) 2016/800, art. 6 — Art. 16 DDHC",
-        "texte": "En application de la directive (UE) 2016/800, tout mineur entendu comme suspect, placé en retenue ou en garde à vue, ou poursuivi devant une juridiction bénéficie obligatoirement de l'assistance d'un avocat dès la première audition. À défaut de choix par le mineur ou ses parents, un avocat est commis d'office sans délai.",
+        "texte": "En application de la directive (UE) 2016/800, tout mineur entendu comme suspect, placé en retenue ou en garde à vue, ou poursuivi devant une juridiction bénéficie obligatoirement de l'assistance d'un avocat dès la première audition. Lorsque le mineur ou ses représentants légaux n'ont pas choisi d'avocat, le procureur de la République, le juge des enfants ou la juridiction saisie demande sans délai au bâtonnier la désignation d'office d'un avocat. Tout acte d'audition, de mise en examen ou de jugement accompli en méconnaissance de cette assistance obligatoire est entaché de nullité.",
     },
     {
         "num": 13,
@@ -156,7 +156,7 @@ ARTICLES: list[dict] = [
         "titre": "Nullités procédurales subordonnées à un grief prouvé",
         "nature": "Souverain",
         "base": "Circonscription stricte des vices de forme",
-        "texte": "Hors la violation des garanties essentielles de la directive (UE) 2016/800 relatives à l'assistance de l'avocat, à l'information des droits, à l'avis au titulaire de la responsabilité parentale, à l'examen médical, à l'enregistrement audiovisuel, à l'évaluation individuelle et à la séparation des adultes, aucune nullité de procédure ne peut être prononcée si l'irrégularité n'a pas porté une atteinte concrète et démontrée aux droits de la défense du mineur.",
+        "texte": "Hors la violation des garanties essentielles de la directive (UE) 2016/800 relatives à l'assistance de l'avocat, à l'information des droits, à l'avis au titulaire de la responsabilité parentale, à l'examen médical, à l'enregistrement audiovisuel, à l'évaluation individuelle et à la séparation des adultes, dont la méconnaissance entraîne de plein droit la nullité des actes accomplis, aucune nullité de procédure ne peut être prononcée si l'irrégularité n'a pas porté une atteinte concrète et démontrée aux droits de la défense du mineur.",
     },
 
     # === LIVRE III : SANCTIONS FERMES, CEF, DETENTION & PARENTS DEFAILLANTS (Art. 20 à 35) ===
@@ -198,7 +198,7 @@ ARTICLES: list[dict] = [
         "titre": "Détention provisoire encadrée des mineurs",
         "nature": "UE",
         "base": "Dir. (UE) 2016/800, art. 10 & 11",
-        "texte": "Conformément à la directive (UE) 2016/800, la privation de liberté provisoire d'un mineur est ordonnée par le juge des libertés et de la détention lorsque le contrôle judiciaire ou le placement en centre éducatif fermé est insuffisant ou a été violé, pour les crimes dès treize ans et pour les délits punis d'au moins trois ans d'emprisonnement dès seize ans. Elle ne peut excéder six mois en matière délictuelle et un an en matière criminelle, prolongeable une fois pour une même durée par décision motivée. Elle s'exerce dans les conditions de dernier recours et de réexamen périodique, d'office ou à la demande du mineur ou de son avocat, prévues à l'article 14.",
+        "texte": "Conformément à la directive (UE) 2016/800, la privation de liberté provisoire d'un mineur est ordonnée par le juge des libertés et de la détention lorsque le contrôle judiciaire ou le placement en centre éducatif fermé est insuffisant ou a été violé, pour les crimes dès treize ans et pour les délits punis d'au moins trois ans d'emprisonnement dès seize ans. Elle ne peut excéder six mois en matière délictuelle et un an en matière criminelle, prolongeable une fois pour une même durée par décision motivée. Elle s'exerce dans les conditions de dernier recours et de réexamen périodique, d'office ou à la demande du mineur ou de son avocat, prévues à l'article 14. Les détentions provisoires régulièrement ordonnées avant l'entrée en vigueur du présent code se poursuivent jusqu'à l'échéance du titre en cours ; toute prolongation postérieure est soumise aux conditions, plafonds de durée et réexamens périodiques du présent article, sans que la durée totale déjà exécutée puisse excéder les maxima les plus favorables au mineur.",
     },
     {
         "num": 25,
