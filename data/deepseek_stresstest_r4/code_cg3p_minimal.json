@@ -1,0 +1,922 @@
+{
+  "slug": "code_cg3p_minimal",
+  "title": "Code général de la propriété des personnes publiques (CG3P) minimal",
+  "cases_submitted": 124,
+  "cases_evaluated": 124,
+  "cost_usd": 0.0089,
+  "cache_hit_tokens": 53504,
+  "status_counts": {
+    "JUGEABLE": 81,
+    "HORS_CHAMP": 5,
+    "LACUNE_REELLE": 36,
+    "CHOIX_POLITIQUE": 2
+  },
+  "critical_or_high_gaps_count": 5,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_cg3-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12",
+      "lacune": "L'article 12 ne précise pas les modalités de restitution ou d'indemnisation lorsque le bien a été aliéné ou affecté à un service public avant que le propriétaire ou ses ayants droit ne se fassent connaître, ni le délai dans lequel la demande doit être formée."
+    },
+    {
+      "id": "R4-code_cg3-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12",
+      "lacune": "L'article 12 ne fixe pas le point de départ du délai de prescription acquisitive pour les biens sans maître, ni les conditions de computation de ce délai, rendant la présomption de propriété inopérante."
+    },
+    {
+      "id": "R4-code_cg3-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12",
+      "lacune": "L'article 12 ne définit pas les biens sans maître de manière exhaustive, renvoyant implicitement à des catégories non précisées, et ne règle pas le sort des biens situés dans les zones où la taxe foncière n'est pas due."
+    },
+    {
+      "id": "R4-code_cg3-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 ne règle pas la compétence juridictionnelle pour les litiges relatifs aux travaux sur le domaine public (ex. : réparation de dommages), laissant un vide contentieux."
+    },
+    {
+      "id": "R4-code_cg3-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 25",
+      "lacune": "Absence de définition des contraventions de grande voirie et des sanctions applicables, ainsi que des règles de procédure devant le juge administratif, créant un vide juridique pour la répression des atteintes au domaine public."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_cg3-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 ne précise pas la répartition des compétences entre juge judiciaire et juge administratif pour les litiges relatifs aux occupations du domaine public autres que les autorisations, contrats, déclassement, redevances et contraventions de grande voirie, créant un vide juridictionnel."
+    },
+    {
+      "id": "R4-code_cg3-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33",
+      "lacune": "L'article 33 ne prévoit pas de procédure d'exécution forcée ni de sanction en cas de défaut de mandatement d'office par l'autorité de tutelle, laissant le créancier sans recours effectif."
+    },
+    {
+      "id": "R4-code_cg3-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 ne règle pas la compétence juridictionnelle pour les litiges relatifs aux contrats de droit privé conclus par les personnes publiques en dehors d'une occupation du domaine public, créant un risque de conflit de juridictions."
+    },
+    {
+      "id": "R4-code_cg3-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12",
+      "lacune": "L'article 12 ne précise pas les modalités de restitution ou d'indemnisation lorsque le bien a été aliéné ou affecté à un service public avant que le propriétaire ou ses ayants droit ne se fassent connaître, ni le délai dans lequel la demande doit être formée."
+    },
+    {
+      "id": "R4-code_cg3-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12",
+      "lacune": "L'article 12 ne fixe pas le point de départ du délai de prescription acquisitive pour les biens sans maître, ni les conditions de computation de ce délai, rendant la présomption de propriété inopérante."
+    },
+    {
+      "id": "R4-code_cg3-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33",
+      "lacune": "L'article 33 ne prévoit pas de dispense de comparution pour les personnes publiques défenderesses, ni de règles de représentation obligatoire, ce qui peut entraîner des difficultés procédurales."
+    },
+    {
+      "id": "R4-code_cg3-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12",
+      "lacune": "L'article 12 ne définit pas les biens sans maître de manière exhaustive, renvoyant implicitement à des catégories non précisées, et ne règle pas le sort des biens situés dans les zones où la taxe foncière n'est pas due."
+    },
+    {
+      "id": "R4-code_cg3-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 ne traite pas des litiges relatifs aux droits de préemption et aux cessions immobilières impliquant des personnes publiques, laissant incertaine la compétence juridictionnelle."
+    },
+    {
+      "id": "R4-code_cg3-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16",
+      "lacune": "L'article 16 ne précise pas les modalités de calcul et de contestation des redevances domaniales, ni les voies de recours contre leur montant."
+    },
+    {
+      "id": "R4-code_cg3-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 ne règle pas la compétence du juge des référés pour les demandes de provision relatives aux redevances domaniales, créant un risque de conflit entre juge judiciaire et juge administratif."
+    },
+    {
+      "id": "R4-code_cg3-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 ne précise pas si les litiges relatifs aux redevances de stationnement et d'amarrage relèvent du juge judiciaire ou du juge administratif, alors qu'ils concernent l'occupation du domaine public."
+    },
+    {
+      "id": "R4-code_cg3-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 ne règle pas la compétence juridictionnelle pour les litiges relatifs aux redevances domaniales lorsque le titre d'occupation est contesté, ni les modalités de saisine du juge des référés."
+    },
+    {
+      "id": "R4-code_cg3-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 12, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 16, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 12, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12",
+      "lacune": "L'article 12 ne précise pas les modalités de recherche des ayants droit (obligation de moyens ou de résultat) ni les conséquences de leur carence, créant une incertitude sur la validité de l'incorporation."
+    },
+    {
+      "id": "R4-code_cg3-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-039",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 ne règle pas la compétence juridictionnelle pour les litiges relatifs aux travaux sur le domaine public (ex. : réparation de dommages), laissant un vide contentieux."
+    },
+    {
+      "id": "R4-code_cg3-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12",
+      "lacune": "L'article 12 ne précise pas les modalités de recherche des ayants droit (obligation de moyens ou de résultat) ni les conséquences de leur carence, créant une incertitude sur la validité de l'incorporation."
+    },
+    {
+      "id": "R4-code_cg3-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 10, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 28, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 16, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-061",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-062",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-063",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-064",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-065",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-066",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-067",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-068",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-069",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-070",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-071",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 21",
+      "lacune": "Le code ne définit pas la consistance exacte du domaine public fluvial (berges, chemins de halage, contre-halage) ni les modalités de revendication, laissant le juge sans critère pour trancher le litige."
+    },
+    {
+      "id": "R4-code_cg3-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 14, 16",
+      "lacune": "Absence de régime procédural précis pour les occupations sans titre du domaine public (constatation, mise en demeure, sanction) et de règles de compétence pour les litiges relatifs aux redevances domaniales."
+    },
+    {
+      "id": "R4-code_cg3-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12",
+      "lacune": "La procédure d'incorporation des biens sans maître manque de précision sur la compétence de la personne publique (commune, État, établissement public) et sur les modalités de restitution ou d'indemnisation en cas de revendication tardive."
+    },
+    {
+      "id": "R4-code_cg3-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 32",
+      "lacune": "Le code ne précise pas le régime contentieux des baux commerciaux conclus sur le domaine public (compétence juridictionnelle, office du juge) ni les conséquences de l'irrégularité de l'occupation."
+    },
+    {
+      "id": "R4-code_cg3-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 25",
+      "lacune": "Absence de définition des contraventions de grande voirie et des sanctions applicables, ainsi que des règles de procédure devant le juge administratif, créant un vide juridique pour la répression des atteintes au domaine public."
+    },
+    {
+      "id": "R4-code_cg3-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 32",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour l'expulsion des occupants sans titre du domaine public lorsque l'occupation est le fait d'une personne privée et que le juge judiciaire est saisi, ni les rapports avec les procédures civiles d'exécution."
+    },
+    {
+      "id": "R4-code_cg3-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12",
+      "lacune": "Les actions possessoires relatives aux biens sans maître ne sont pas régies par le code, qui ne précise pas les conditions de recevabilité et les délais de prescription applicables."
+    },
+    {
+      "id": "R4-code_cg3-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 32",
+      "lacune": "Le code ne traite pas de la résiliation des baux d'habitation sur le domaine public et de la compétence du juge judiciaire pour connaître de ces litiges, créant une incertitude juridictionnelle."
+    },
+    {
+      "id": "R4-code_cg3-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "Les règles de procédure applicables devant le juge administratif en matière de contraventions de grande voirie (délais, mémoire, représentation) ne sont pas précisées, renvoyant à des textes abrogés."
+    },
+    {
+      "id": "R4-code_cg3-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 16, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 6, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-087",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 6, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-090",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 24, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-093",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 12, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 24, 28, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 24, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "Le code minimal ne précise pas la répartition des compétences entre juge judiciaire et juge administratif pour les litiges relatifs aux autorisations d'occupation du domaine public, ni les règles de procédure applicables devant le juge judiciaire (ex. représentation obligatoire), ce qui empêche de trancher la fin de non-recevoir tirée de l'article R. 2331-2 abrogé."
+    },
+    {
+      "id": "R4-code_cg3-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 32",
+      "lacune": "Le code minimal ne définit pas les critères précis permettant de distinguer le domaine public du domaine privé pour les biens affectés à un service public, ni les conséquences procédurales (compétence juridictionnelle) qui en découlent, rendant impossible l'application des articles L. 2111-17 et L. 2331-1 abrogés."
+    },
+    {
+      "id": "R4-code_cg3-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "Le code minimal ne prévoit pas de régime de responsabilité pour les dommages causés par l'action directe d'une personne publique sur le domaine public, ni les règles de compétence pour les demandes indemnitaires correspondantes, ce qui empêche de statuer sur la demande de réparation."
+    },
+    {
+      "id": "R4-code_cg3-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "Le code minimal ne précise pas les règles de représentation obligatoire par avocat devant le juge judiciaire pour les litiges relatifs au domaine public, ni les exceptions, rendant impossible l'application de l'article R. 2331-10 abrogé."
+    },
+    {
+      "id": "R4-code_cg3-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 28",
+      "lacune": "Le code minimal ne définit pas les critères d'appartenance au domaine public des biens concourant à l'utilisation d'un bien appartenant à une personne publique, ni le régime des baux d'habitation sur le domaine public, ce qui empêche de trancher la validité du congé et l'expulsion."
+    },
+    {
+      "id": "R4-code_cg3-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "Le code minimal ne précise pas les règles de représentation obligatoire par avocat devant le juge judiciaire pour les litiges relatifs au domaine public, ni les exceptions, rendant impossible l'application de l'article R. 2331-10 abrogé."
+    },
+    {
+      "id": "R4-code_cg3-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "Le code minimal ne précise pas les conséquences de l'inaliénabilité du domaine public sur les droits des tiers, notamment en cas de construction sur un terrain appartenant à une personne publique, ni les règles de démolition, ce qui empêche de statuer sur la demande."
+    },
+    {
+      "id": "R4-code_cg3-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12",
+      "lacune": "Le code minimal ne prévoit pas de procédure de restitution des biens incorporés au domaine public à la suite d'une succession en déshérence, ni les conditions de revendication par les ayants droit, ce qui empêche de statuer sur la demande de restitution."
+    },
+    {
+      "id": "R4-code_cg3-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 32",
+      "lacune": "Le code minimal ne précise pas le régime des redevances domaniales pour occupation du domaine public par des dispositifs de stationnement payant, ni les règles de compétence pour les litiges relatifs aux saisies mobilières en cette matière, ce qui empêche de trancher la demande de mainlevée."
+    },
+    {
+      "id": "R4-code_cg3-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "Le code minimal ne précise pas les règles de représentation obligatoire par avocat devant le juge judiciaire pour les litiges relatifs au domaine public, ni les exceptions, rendant impossible l'application de l'article R. 2331-10 abrogé."
+    },
+    {
+      "id": "R4-code_cg3-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 12",
+      "lacune": "Le code minimal ne précise pas les règles de revendication d'un bien immobilier dépendant du domaine public, ni les conditions de prescription acquisitive à son égard, ce qui empêche de statuer sur la demande."
+    },
+    {
+      "id": "R4-code_cg3-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 34",
+      "lacune": "Le code minimal ne précise pas les conditions de formation et de perfection de la vente d'un bien immobilier public, ni les règles de publicité foncière applicables, ce qui empêche de statuer sur la validité de la vente."
+    },
+    {
+      "id": "R4-code_cg3-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-111",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 16, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-118",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 11, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cg3-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 32",
+      "lacune": ""
+    }
+  ]
+}

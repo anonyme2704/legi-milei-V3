@@ -1,0 +1,728 @@
+{
+  "slug": "code_civil_minimal",
+  "title": "Code civil minimal",
+  "old_name": "Code civil (2 938 art. LEGI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Entrée en vigueur et non-rétroactivité",
+      "anciens_articles": "Art. 1 à 2",
+      "statut": "REPRIS",
+      "observation": "Reprend les principes classiques de publication et de non-rétroactivité."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Droits civils et liberté",
+      "anciens_articles": "Art. 7 à 8, Art. 6",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la primauté de la liberté et le caractère supplétif du code."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Vie privée et présomption d'innocence",
+      "anciens_articles": "Art. 9, Art. 9-1",
+      "statut": "REPRIS",
+      "observation": "Reprend les protections existantes et ajoute le référé proportionné."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Inviolabilité du corps humain",
+      "anciens_articles": "Art. 16 à 16-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe les principes bioéthiques et sanctionne les conventions patrimoniales."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Nationalité française",
+      "anciens_articles": "Art. 17 à 23-9, Art. 21-1 à 21-29",
+      "statut": "SIMPLIFIE",
+      "observation": "Condense les modes d'acquisition et les garanties contentieuses."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "État civil numérique",
+      "anciens_articles": "Art. 34 à 63, Art. 70 à 75",
+      "statut": "SIMPLIFIE",
+      "observation": "Institue un registre national numérique et un jugement supplétif."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Nom, prénom et domicile",
+      "anciens_articles": "Art. 57 à 61, Art. 102 à 111",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise le choix du nom et facilite le changement de nom."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Absence et disparition",
+      "anciens_articles": "Art. 112 à 132",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit les délais et unifie la procédure de déclaration de décès."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Mariage civil",
+      "anciens_articles": "Art. 143 à 147, Art. 165 à 171",
+      "statut": "REPRIS",
+      "observation": "Ouvre le mariage aux couples de même sexe et sanctionne les prohibitions."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Devoirs des époux et autonomie bancaire",
+      "anciens_articles": "Art. 212 à 226",
+      "statut": "SIMPLIFIE",
+      "observation": "Réaffirme les devoirs conjugaux et la libre disposition des comptes."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Liberté des conventions matrimoniales",
+      "anciens_articles": "Art. 1387 à 1397, Art. 1400 à 1491",
+      "statut": "SIMPLIFIE",
+      "observation": "Élargit la liberté contractuelle et fixe un régime légal supplétif."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "PACS et concubinage",
+      "anciens_articles": "Art. 515-1 à 515-7",
+      "statut": "REPRIS",
+      "observation": "Simplifie l'enregistrement du PACS et définit le concubinage."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Divorce simplifié",
+      "anciens_articles": "Art. 229 à 247, Art. 251 à 274",
+      "statut": "SIMPLIFIE",
+      "observation": "Rationalise les cas de divorce et encadre la voie conventionnelle."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Prestation compensatoire prévisible",
+      "anciens_articles": "Art. 270 à 280-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure un barème indicatif transparent pour la prestation compensatoire."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Filiation et adoption",
+      "anciens_articles": "Art. 310 à 342-13, Art. 343 à 370-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe filiation, adoption et accès aux origines des dons."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Autorité parentale conjointe",
+      "anciens_articles": "Art. 371-1 à 373-2-9",
+      "statut": "REPRIS",
+      "observation": "Consacre l'exercice conjoint et la résidence alternée prioritaire."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Contribution alimentaire et recouvrement direct",
+      "anciens_articles": "Art. 203, 371-2, 373-2-2",
+      "statut": "REPRIS",
+      "observation": "Précise la contribution et le recouvrement direct sur revenus."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Médiation familiale préalable",
+      "anciens_articles": "Art. 373-2-10, 255",
+      "statut": "SIMPLIFIE",
+      "observation": "Rend la médiation préalable sauf violences et homologation rapide."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Obligation alimentaire entre ascendants et descendants",
+      "anciens_articles": "Art. 205 à 207",
+      "statut": "REPRIS",
+      "observation": "Ajoute la décharge pour manquement grave du créancier."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Reconnaissance européenne familiale",
+      "anciens_articles": "Règl. UE 2019/1111, 2016/1103, 2016/1104",
+      "statut": "NOUVEAU",
+      "observation": "Intègre la reconnaissance sans exequatur des décisions familiales européennes."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Majorité civile et émancipation",
+      "anciens_articles": "Art. 414, 413-1 à 413-8",
+      "statut": "REPRIS",
+      "observation": "Fixe la majorité à 18 ans et l'émancipation dès 16 ans."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Primauté du mandat de protection future",
+      "anciens_articles": "Art. 477 à 494",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la primauté du mandat et le contrôle judiciaire."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Habilitation familiale, curatelle et tutelle subsidiaires",
+      "anciens_articles": "Art. 414-1 à 425, 428, 440, 464, 504",
+      "statut": "FUSIONNE",
+      "observation": "Regroupe les mesures de protection et l'action en nullité pour insanité."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Personnalité morale des associations et fondations",
+      "anciens_articles": "Art. 1832, L. 2131-1 à L. 2131-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Acquisition simplifiée de la personnalité morale par déclaration électronique."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Droit de propriété inviolable et sacré",
+      "anciens_articles": "Art. 544, 545",
+      "statut": "REPRIS",
+      "observation": "Réaffirme le caractère absolu et l'expropriation pour nécessité publique."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Distinction des biens meubles, immeubles et numériques",
+      "anciens_articles": "Art. 516 à 528, L. 54-10-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Intègre les actifs numériques comme biens meubles appropriables."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Protection absolue contre l'occupation illicite",
+      "anciens_articles": "Art. 226-4, L. 412-1 à L. 412-7",
+      "statut": "NOUVEAU",
+      "observation": "Crée une procédure accélérée d'expulsion sans trêve hivernale."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Accession et bornage",
+      "anciens_articles": "Art. 552, 646",
+      "statut": "REPRIS",
+      "observation": "Maintient les principes d'accession et de bornage à frais communs."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Usufruit, usage et habitation",
+      "anciens_articles": "Art. 578, 582, 605, 606",
+      "statut": "SIMPLIFIE",
+      "observation": "Permet l'aménagement conventionnel des charges et pouvoirs de gestion."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Servitudes conventionnelles et passage",
+      "anciens_articles": "Art. 686, 682",
+      "statut": "REPRIS",
+      "observation": "Consacre la liberté des servitudes et le droit de passage pour enclave."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Indivision débloquée par la majorité des deux tiers",
+      "anciens_articles": "Art. 815 à 815-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit les majorités et introduit préemption."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Copropriété simplifiée et libre",
+      "anciens_articles": "Loi 65-557 du 10 juillet 1965, art. 1 à 47",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise les règles de majorité et de gestion."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Troubles anormaux de voisinage et antériorité",
+      "anciens_articles": "Art. 544, 651, 1382 ancien",
+      "statut": "REPRIS",
+      "observation": "Consacre l'exception d'antériorité pour activités préexistantes."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Possession et prescription acquisitive",
+      "anciens_articles": "Art. 2276, 2227, 2229, 2265",
+      "statut": "REPRIS",
+      "observation": "Réduit la prescription immobilière à dix ans avec juste titre."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Publicité foncière numérique ouverte",
+      "anciens_articles": "Art. 1 à 6 décret 55-22 du 4 janvier 1955",
+      "statut": "NOUVEAU",
+      "observation": "Crée un registre foncier national numérique instantané."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Fiducie libérale ouverte aux particuliers",
+      "anciens_articles": "Art. 2011 à 2031",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend la fiducie aux personnes physiques et à la gestion patrimoniale."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Propriété publique et biens sans maître",
+      "anciens_articles": "Art. 713, 714, 539, 540",
+      "statut": "REPRIS",
+      "observation": "Renvoie au code général de la propriété des personnes publiques."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Respect des animaux en tant qu'êtres sensibles",
+      "anciens_articles": "Art. 515-14",
+      "statut": "REPRIS",
+      "observation": "Codifie la sensibilité animale sans changer le régime des biens."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Ouverture des successions et saisine immédiate",
+      "anciens_articles": "Art. 720, 724, 725",
+      "statut": "REPRIS",
+      "observation": "Maintient le principe de saisine de plein droit."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Dévolution légale supplétive ab intestat",
+      "anciens_articles": "Art. 731 à 757-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Simplifie l'ordre successoral et les droits du conjoint."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Liberté testamentaire étendue et réserve plancher d'un tiers",
+      "anciens_articles": "Art. 913 à 930-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit la réserve globale à un tiers et crée créance alimentaire."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Libre transmission d'entreprise par testament",
+      "anciens_articles": "Art. 831 à 832-4, 924-3",
+      "statut": "NOUVEAU",
+      "observation": "Permet attribution libre des titres professionnels avec soulte étalée."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Indignité successorale",
+      "anciens_articles": "Art. 726, 727",
+      "statut": "REPRIS",
+      "observation": "Étend l'indignité aux violences graves et abus de faiblesse."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Pacte successoral et renonciation anticipée libres",
+      "anciens_articles": "Art. 929 à 930-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Ouvre le pacte successoral à tous les héritiers présomptifs."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Option successorale et protection contre les dettes",
+      "anciens_articles": "Art. 768 à 810-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Permet acceptation à concurrence de l'actif net sans formalisme."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Donations simples, graduelles et résiduelles",
+      "anciens_articles": "Art. 893 à 957, Art. 1075 à 1080",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles des donations entre vifs et donations-partages avec formalisme allégé."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Testament olographe, authentique ou électronique certifié",
+      "anciens_articles": "Art. 967 à 980, Art. 1001 à 1007",
+      "statut": "SIMPLIFIE",
+      "observation": "Ajoute le testament électronique certifié et l'horodatage au fichier central."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Assurance-vie et fiducie hors succession",
+      "anciens_articles": "Art. 911, Art. 922, Art. 2011 à 2031",
+      "statut": "REPRIS",
+      "observation": "Consacre l'exclusion des capitaux d'assurance-vie et fiducie-libéralité du rapport."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Successions européennes et certificat successoral",
+      "anciens_articles": "Art. 720-1 à 720-5, Règl. UE 650/2012",
+      "statut": "NOUVEAU",
+      "observation": "Intègre le règlement européen et l'effet direct du certificat successoral."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Partage amiable rapide et règlement en six mois",
+      "anciens_articles": "Art. 815 à 842, Art. 840 à 842",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe des délais contraignants pour le partage amiable et judiciaire."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Droit au logement du conjoint survivant",
+      "anciens_articles": "Art. 763 à 766",
+      "statut": "REPRIS",
+      "observation": "Maintient le droit temporaire d'un an et le droit viager d'habitation."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Mandat à effet posthume",
+      "anciens_articles": "Art. 812 à 812-7",
+      "statut": "REPRIS",
+      "observation": "Reprend le mandat posthume pour l'administration de la succession."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Liberté contractuelle fondamentale",
+      "anciens_articles": "Art. 1102, Art. 1104",
+      "statut": "REPRIS",
+      "observation": "Consacre la liberté de contracter, de choisir le cocontractant et le contenu."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Formation du contrat et vices du consentement",
+      "anciens_articles": "Art. 1113 à 1144",
+      "statut": "SIMPLIFIE",
+      "observation": "Restreint les vices du consentement à l'erreur essentielle, au dol et à la violence."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Consensualisme, écrit électronique et contrats intelligents",
+      "anciens_articles": "Art. 1172 à 1177, Art. 1366 à 1369",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend la force de l'écrit électronique aux contrats intelligents sur registre distribué."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Force obligatoire absolue du contrat",
+      "anciens_articles": "Art. 1103, Art. 1193",
+      "statut": "REPRIS",
+      "observation": "Réaffirme la force obligatoire et les modes de modification ou révocation."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Exclusion de la révision judiciaire pour imprévision",
+      "anciens_articles": "Art. 1195",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime la révision judiciaire pour imprévision sauf clause expresse."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Exécution de bonne foi et interprétation littérale",
+      "anciens_articles": "Art. 1104, Art. 1188 à 1192",
+      "statut": "SIMPLIFIE",
+      "observation": "Impose l'interprétation littérale des clauses claires et la commune intention."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Effet relatif des contrats et stipulation pour autrui",
+      "anciens_articles": "Art. 1199, Art. 1205 à 1209",
+      "statut": "REPRIS",
+      "observation": "Maintient l'effet relatif et la stipulation pour autrui."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Sanctions de l'inexécution et résolution unilatérale",
+      "anciens_articles": "Art. 1217 à 1231-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe les sanctions de l'inexécution et encadre la résolution unilatérale."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Clauses pénales et limitatives",
+      "anciens_articles": "Art. 1152, 1231-5, 1170",
+      "statut": "REPRIS",
+      "observation": "Reprend le régime des clauses pénales et limitatives de responsabilité."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Force majeure",
+      "anciens_articles": "Art. 1147, 1148, 1218",
+      "statut": "REPRIS",
+      "observation": "Codifie la définition de la force majeure contractuelle."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Cession de créance et paiement",
+      "anciens_articles": "Art. 1321 à 1326, 1342 à 1347",
+      "statut": "SIMPLIFIE",
+      "observation": "Simplifie la cession de créance et le paiement."
+    },
+    {
+      "nouvel_article": "Art. 64",
+      "intitule": "Preuve et charge de la preuve",
+      "anciens_articles": "Art. 1315, 1341 à 1348",
+      "statut": "SIMPLIFIE",
+      "observation": "Allège les règles de preuve en matière civile et commerciale."
+    },
+    {
+      "nouvel_article": "Art. 65",
+      "intitule": "Contrats internationaux",
+      "anciens_articles": "Art. 3, 6, 8 Règl. Rome I",
+      "statut": "NOUVEAU",
+      "observation": "Introduit la liberté de choix de la loi applicable."
+    },
+    {
+      "nouvel_article": "Art. 66",
+      "intitule": "Vente et transfert de propriété",
+      "anciens_articles": "Art. 1583, 1604, 1641 à 1649",
+      "statut": "REPRIS",
+      "observation": "Maintient le transfert immédiat de propriété et les garanties."
+    },
+    {
+      "nouvel_article": "Art. 67",
+      "intitule": "Mandat, entreprise, prêt, dépôt",
+      "anciens_articles": "Art. 1984 à 2010, 1708 à 1778",
+      "statut": "SIMPLIFIE",
+      "observation": "Simplifie le régime de plusieurs contrats spéciaux."
+    },
+    {
+      "nouvel_article": "Art. 68",
+      "intitule": "Transaction et arbitrage",
+      "anciens_articles": "Art. 2044 à 2058, 2059 à 2061",
+      "statut": "REPRIS",
+      "observation": "Consacre l'autorité de la transaction et l'arbitrage."
+    },
+    {
+      "nouvel_article": "Art. 69",
+      "intitule": "Responsabilité pour faute",
+      "anciens_articles": "Art. 1382, 1383",
+      "statut": "REPRIS",
+      "observation": "Reprend le principe de responsabilité pour faute prouvée."
+    },
+    {
+      "nouvel_article": "Art. 70",
+      "intitule": "Responsabilité du fait des choses et personnes",
+      "anciens_articles": "Art. 1384, 1385, 1386",
+      "statut": "REPRIS",
+      "observation": "Maintient la responsabilité du fait des choses et d'autrui."
+    },
+    {
+      "nouvel_article": "Art. 71",
+      "intitule": "Produits défectueux",
+      "anciens_articles": "Art. 1386-1 à 1386-18",
+      "statut": "REPRIS",
+      "observation": "Reprend le régime de responsabilité du fait des produits."
+    },
+    {
+      "nouvel_article": "Art. 72",
+      "intitule": "Réparation intégrale",
+      "anciens_articles": "Art. 1382, 1149, 1150",
+      "statut": "REPRIS",
+      "observation": "Consacre la réparation intégrale sans enrichissement."
+    },
+    {
+      "nouvel_article": "Art. 73",
+      "intitule": "Enrichissement injustifié et gestion d'affaires",
+      "anciens_articles": "Art. 1371 à 1376, 1301 à 1304",
+      "statut": "REPRIS",
+      "observation": "Reprend l'enrichissement sans cause et la gestion d'affaires."
+    },
+    {
+      "nouvel_article": "Art. 74",
+      "intitule": "Sociétés civiles",
+      "anciens_articles": "Art. 1832 à 1844-17",
+      "statut": "SIMPLIFIE",
+      "observation": "Simplifie le régime des sociétés civiles."
+    },
+    {
+      "nouvel_article": "Art. 75",
+      "intitule": "Prescription civile",
+      "anciens_articles": "Art. 2224, 2225, 2226, 2232",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie les délais de prescription civile."
+    },
+    {
+      "nouvel_article": "Art. 76",
+      "intitule": "Aménagement conventionnel de la prescription",
+      "anciens_articles": "Art. 2254 à 2257",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre la liberté contractuelle entre un et dix ans, sauf exceptions."
+    },
+    {
+      "nouvel_article": "Art. 77",
+      "intitule": "Liberté totale des baux civils et d'habitation",
+      "anciens_articles": "Loi n° 89-462 du 6 juillet 1989, art. 1 à 25",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime l'encadrement administratif des loyers et fixe la liberté contractuelle."
+    },
+    {
+      "nouvel_article": "Art. 78",
+      "intitule": "Obligations réciproques du bailleur et du locataire",
+      "anciens_articles": "Art. 1719 à 1762 ; Loi n° 89-462, art. 6 à 7",
+      "statut": "REPRIS",
+      "observation": "Reprend les obligations essentielles du bailleur et du preneur."
+    },
+    {
+      "nouvel_article": "Art. 79",
+      "intitule": "Résiliation rapide en cas d'impayé de loyer",
+      "anciens_articles": "Loi n° 89-462, art. 24 ; Art. 1244-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Accélère la procédure et encadre le délai de grâce."
+    },
+    {
+      "nouvel_article": "Art. 80",
+      "intitule": "Cautionnement simplifié et proportionné",
+      "anciens_articles": "Art. 2288 à 2320",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge la mention manuscrite et consacre la réduction pour disproportion."
+    },
+    {
+      "nouvel_article": "Art. 81",
+      "intitule": "Sûretés mobilières unifiées",
+      "anciens_articles": "Art. 2333 à 2374 ; Art. 2071 à 2091",
+      "statut": "FUSIONNE",
+      "observation": "Unifie gage, nantissement et propriété-sûreté avec registre unique."
+    },
+    {
+      "nouvel_article": "Art. 82",
+      "intitule": "Hypothèque simplifiée et rechargeable",
+      "anciens_articles": "Art. 2393 à 2434 ; Art. 2414 à 2420",
+      "statut": "SIMPLIFIE",
+      "observation": "Permet la recharge sans frais et simplifie la constitution."
+    },
+    {
+      "nouvel_article": "Art. 83",
+      "intitule": "Registre national numérique unique des sûretés",
+      "anciens_articles": "Art. 2338 ; Art. 2393",
+      "statut": "NOUVEAU",
+      "observation": "Crée un registre interopérable déterminant le rang des sûretés."
+    },
+    {
+      "nouvel_article": "Art. 84",
+      "intitule": "Privilèges légaux limités",
+      "anciens_articles": "Art. 2331 ; Art. 2375 à 2383",
+      "statut": "SIMPLIFIE",
+      "observation": "Subordonne les privilèges généraux aux sûretés publiées antérieurement."
+    },
+    {
+      "nouvel_article": "Art. 85",
+      "intitule": "Droit international privé civil",
+      "anciens_articles": "Art. 3 ; Art. 14 à 15",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe des rattachements clairs sous réserve du droit européen."
+    },
+    {
+      "nouvel_article": "Art. 86",
+      "intitule": "Ordre public international",
+      "anciens_articles": "Art. 3 ; Art. 6",
+      "statut": "SIMPLIFIE",
+      "observation": "Énonce les valeurs fondamentales écartant la loi étrangère."
+    },
+    {
+      "nouvel_article": "Art. 87",
+      "intitule": "Protection intégrale des situations et contrats en cours",
+      "anciens_articles": "Art. 2 ; Loi n° 89-462, art. 1",
+      "statut": "NOUVEAU",
+      "observation": "Garantit la survie des contrats et successions sous l'ancienne loi."
+    },
+    {
+      "nouvel_article": "Art. 88",
+      "intitule": "Open data de la jurisprudence civile",
+      "anciens_articles": "Art. 20 à 21 ; Loi n° 2016-1321, art. 1",
+      "statut": "NOUVEAU",
+      "observation": "Impose la publication pseudonymisée des décisions sous quinze jours."
+    },
+    {
+      "nouvel_article": "Art. 89",
+      "intitule": "Abrogation de l'ancien Code civil",
+      "anciens_articles": "Art. 1 à 2281 ; Loi n° 89-462",
+      "statut": "NOUVEAU",
+      "observation": "Abroge l'ancien code et renvoie à la table de concordance."
+    },
+    {
+      "nouvel_article": "Art. 90",
+      "intitule": "Entrée en vigueur et sobriété réglementaire",
+      "anciens_articles": "Art. 1 ; Loi n° 2004-1343, art. 78",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur et le calendrier des registres numériques."
+    },
+    {
+      "nouvel_article": "Art. 91",
+      "intitule": "Protection impérative du consommateur",
+      "anciens_articles": "Code de la consommation (partie législative)",
+      "statut": "NOUVEAU",
+      "observation": "Renvoi aux règles impératives du code de la consommation et aux directives transposées."
+    },
+    {
+      "nouvel_article": "Art. 92",
+      "intitule": "Concordance et transition",
+      "anciens_articles": "Loi ancienne (baux en cours)",
+      "statut": "NOUVEAU",
+      "observation": "Table de concordance annexée et maintien de la loi ancienne pour les baux en cours."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "Art. 1 à 6",
+      "theme": "Principes directeurs",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les nouveaux articles 1 à 3."
+    },
+    {
+      "anciens_articles": "Art. 16 à 16-9",
+      "theme": "Bioéthique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Intégrés à l'article 4."
+    },
+    {
+      "anciens_articles": "Art. 17 à 23-9",
+      "theme": "Nationalité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Condensés à l'article 5."
+    },
+    {
+      "anciens_articles": "Art. 34 à 63",
+      "theme": "État civil",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par le registre numérique de l'article 6."
+    },
+    {
+      "anciens_articles": "Art. 112 à 132",
+      "theme": "Absence",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Simplifiés à l'article 8."
+    },
+    {
+      "anciens_articles": "Art. 143 à 171",
+      "theme": "Mariage",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réécrits aux articles 9 et 10."
+    },
+    {
+      "anciens_articles": "Art. 1387 à 1491",
+      "theme": "Régimes matrimoniaux",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par l'article 11."
+    },
+    {
+      "anciens_articles": "Art. 229 à 280-1",
+      "theme": "Divorce",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Refondus aux articles 13 et 14."
+    },
+    {
+      "anciens_articles": "Art. 310 à 342-13",
+      "theme": "Filiation",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Regroupés à l'article 15."
+    },
+    {
+      "anciens_articles": "Art. 343 à 370-5",
+      "theme": "Adoption",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Intégrés à l'article 15."
+    },
+    {
+      "anciens_articles": "Art. 515-1 à 515-7",
+      "theme": "PACS",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 12."
+    },
+    {
+      "anciens_articles": "Art. 57 à 61",
+      "theme": "Nom et prénom",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Libéralisés à l'article 7."
+    }
+  ],
+  "in_tokens": 11274,
+  "out_tokens": 9153,
+  "est_cost_usd": 0.0072
+}

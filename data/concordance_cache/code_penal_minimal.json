@@ -1,0 +1,672 @@
+{
+  "slug": "code_penal_minimal",
+  "title": "Code pénal minimal",
+  "old_name": "Code pénal (2 195 art. LEGI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Principe de légalité",
+      "anciens_articles": "Art. 111-3 à 111-4",
+      "statut": "REPRIS",
+      "observation": "Consacre la légalité et l'interprétation stricte de la loi pénale."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Non-rétroactivité et loi plus douce",
+      "anciens_articles": "Art. 112-1 à 112-4",
+      "statut": "REPRIS",
+      "observation": "Reprend les principes de non-rétroactivité et d'application immédiate de la loi plus douce."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Classification des infractions",
+      "anciens_articles": "Art. 111-1 à 111-2 ; Art. 131-1 à 131-2",
+      "statut": "REPRIS",
+      "observation": "Classe les infractions en crimes, délits et contraventions selon leur gravité."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Application territoriale",
+      "anciens_articles": "Art. 113-2 à 113-12",
+      "statut": "REPRIS",
+      "observation": "Fixe le champ d'application territorial et extraterritorial de la loi pénale."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Responsabilité personnelle et intention",
+      "anciens_articles": "Art. 121-1 à 121-3",
+      "statut": "REPRIS",
+      "observation": "Pose la responsabilité personnelle, l'intention et les fautes d'imprudence."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Tentative et complicité",
+      "anciens_articles": "Art. 121-4 à 121-7",
+      "statut": "REPRIS",
+      "observation": "Définit la tentative et la complicité comme modes de participation punissables."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Responsabilité des personnes morales",
+      "anciens_articles": "Art. 121-2 ; Art. 131-37 à 131-39",
+      "statut": "REPRIS",
+      "observation": "Étend la responsabilité pénale des personnes morales avec amende quintuplée."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Trouble mental",
+      "anciens_articles": "Art. 122-1 à 122-2",
+      "statut": "REPRIS",
+      "observation": "Exclut la responsabilité en cas de trouble mental abolissant le discernement."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Légitime défense",
+      "anciens_articles": "Art. 122-5 à 122-6",
+      "statut": "REPRIS",
+      "observation": "Clarifie la légitime défense et instaure une présomption pour le domicile."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "État de nécessité et contrainte",
+      "anciens_articles": "Art. 122-3 ; Art. 122-7",
+      "statut": "REPRIS",
+      "observation": "Exonère en cas de contrainte irrésistible ou d'état de nécessité proportionné."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Peines criminelles",
+      "anciens_articles": "Art. 131-1 ; Art. 132-23",
+      "statut": "REPRIS",
+      "observation": "Fixe l'échelle des peines criminelles et la période de sûreté incompressible."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Peines délictuelles et contraventionnelles",
+      "anciens_articles": "Art. 131-3 à 131-18 ; Art. 131-13",
+      "statut": "REPRIS",
+      "observation": "Établit l'échelle des peines délictuelles et contraventionnelles avec plafonds."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Confiscation et interdiction du territoire",
+      "anciens_articles": "Art. 131-21 ; Art. 131-30",
+      "statut": "REPRIS",
+      "observation": "Rend la confiscation systématique et encadre l'interdiction du territoire."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Peines planchers et période de sûreté",
+      "anciens_articles": "Art. 132-18 à 132-19 ; Art. 132-23",
+      "statut": "REPRIS",
+      "observation": "Instaure des peines planchers graduées en récidive et une période de sûreté."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Exécution des peines",
+      "anciens_articles": "Art. 132-25 à 132-28 ; Art. 721 à 721-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les aménagements automatiques et encadre les réductions de peine."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Cumul réel des peines et révocation du sursis",
+      "anciens_articles": "Art. 132-2 à 132-5, 132-36, 132-48",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles du concours réel et de la révocation du sursis."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Circonstances aggravantes générales",
+      "anciens_articles": "Art. 132-71 à 132-75, 222-8, 222-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie les circonstances aggravantes générales et spéciales."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Indemnisation prioritaire des victimes",
+      "anciens_articles": "Art. 706-141 à 706-164",
+      "statut": "REPRIS",
+      "observation": "Affectation prioritaire du produit des confiscations à l'indemnisation des victimes."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Prescription de l'action publique et des peines",
+      "anciens_articles": "Art. 7 à 9, 213-5, 706-47",
+      "statut": "REPRIS",
+      "observation": "Fixe les délais de prescription, imprescriptibilité des crimes contre l'humanité."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Droit à la réhabilitation",
+      "anciens_articles": "Art. 133-1 à 133-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Réhabilitation de plein droit après exécution complète et probité durable."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Crimes contre l'humanité et génocide",
+      "anciens_articles": "Art. 211-1 à 213-5",
+      "statut": "REPRIS",
+      "observation": "Inclut le renvoi au Statut de Rome et l'irresponsabilité de la qualité officielle."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Meurtre",
+      "anciens_articles": "Art. 221-1",
+      "statut": "REPRIS",
+      "observation": "Définition et peine du meurtre simple."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Assassinat et meurtre aggravé",
+      "anciens_articles": "Art. 221-2 à 221-4",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne assassinat et meurtre aggravé en une disposition unique."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Empoisonnement",
+      "anciens_articles": "Art. 221-5",
+      "statut": "REPRIS",
+      "observation": "Reprend l'empoisonnement avec circonstance aggravante."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Homicide involontaire et homicide routier",
+      "anciens_articles": "Art. 221-6 à 221-6-2, 221-7",
+      "statut": "FUSIONNE",
+      "observation": "Regroupe homicide involontaire et homicide routier aggravé."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Tortures et actes de barbarie",
+      "anciens_articles": "Art. 222-1 à 222-6",
+      "statut": "REPRIS",
+      "observation": "Reprend les tortures et actes de barbarie avec aggravations."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Violences volontaires graduées",
+      "anciens_articles": "Art. 222-7 à 222-13",
+      "statut": "SIMPLIFIE",
+      "observation": "Graduation des violences selon la gravité des conséquences."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Menaces, chantage et harcèlement moral",
+      "anciens_articles": "Art. 222-17 à 222-18, 222-33-2 à 222-33-2-2",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne menaces, chantage et harcèlement moral, y compris numérique."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Mise en danger délibérée d'autrui",
+      "anciens_articles": "Art. 223-1",
+      "statut": "REPRIS",
+      "observation": "Reprend la mise en danger délibérée d'autrui."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Viol et inceste",
+      "anciens_articles": "Art. 222-23 à 222-26, 222-27 à 222-31",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne viol et agressions sexuelles, inclut l'inceste."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Agressions sexuelles et harcèlement sexuel",
+      "anciens_articles": "L. 222-22 à L. 222-33",
+      "statut": "REPRIS",
+      "observation": "Reprend les infractions sexuelles et le harcèlement sexuel du Code pénal."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Protection pénale des mineurs contre les abus sexuels",
+      "anciens_articles": "L. 227-22 à L. 227-27, L. 227-23",
+      "statut": "REPRIS",
+      "observation": "Inclut les infractions sexuelles sur mineurs et la pédopornographie."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Trafic de stupéfiants et narco-criminalité",
+      "anciens_articles": "L. 3421-1 à L. 3421-8, L. 5132-7",
+      "statut": "REPRIS",
+      "observation": "Reprend les infractions de trafic de stupéfiants et leurs aggravations."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Enlèvement et séquestration",
+      "anciens_articles": "L. 224-1 à L. 224-5",
+      "statut": "REPRIS",
+      "observation": "Reprend les infractions d'enlèvement et de séquestration."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Traite des êtres humains et réduction en esclavage",
+      "anciens_articles": "L. 225-4-1 à L. 225-4-9, L. 225-13 à L. 225-16",
+      "statut": "REPRIS",
+      "observation": "Reprend la traite, le travail forcé, l'esclavage et l'immunité des victimes."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Proxénétisme et exploitation de la prostitution",
+      "anciens_articles": "L. 225-5 à L. 225-12",
+      "statut": "REPRIS",
+      "observation": "Reprend le proxénétisme et l'exploitation de la prostitution d'autrui."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Non-assistance à personne en péril",
+      "anciens_articles": "L. 223-6, L. 223-3",
+      "statut": "REPRIS",
+      "observation": "Reprend l'omission de porter assistance et le délaissement de vulnérable."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Violation de domicile et occupation illicite",
+      "anciens_articles": "L. 226-4, L. 226-4-1",
+      "statut": "REPRIS",
+      "observation": "Reprend la violation de domicile et l'occupation illicite avec évacuation."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Atteintes graves à la vie privée et secret professionnel",
+      "anciens_articles": "L. 226-1 à L. 226-3, L. 226-13",
+      "statut": "REPRIS",
+      "observation": "Reprend l'atteinte à la vie privée, l'usurpation d'identité et le secret professionnel."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Abandon de famille et soustraction d'enfant",
+      "anciens_articles": "L. 227-3, L. 227-5 à L. 227-7",
+      "statut": "REPRIS",
+      "observation": "Reprend le non-paiement de pension et la non-représentation d'enfant."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Discriminations illicites avérées",
+      "anciens_articles": "L. 225-2, L. 225-1",
+      "statut": "REPRIS",
+      "observation": "Reprend le refus discriminatoire de bien, service ou emploi."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Liberté d'expression et provocation à la violence",
+      "anciens_articles": "L. 411-1 à L. 411-2, L. 412-1",
+      "statut": "REPRIS",
+      "observation": "Reprend la provocation à la violence et l'incitation à la haine."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Vol simple et vol aggravé",
+      "anciens_articles": "L. 311-3 à L. 311-15",
+      "statut": "REPRIS",
+      "observation": "Reprend le vol simple et les vols aggravés (cambriolage, violence)."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Extorsion, racket et chantage",
+      "anciens_articles": "L. 312-1 à L. 312-2, L. 312-10",
+      "statut": "REPRIS",
+      "observation": "Reprend l'extorsion, le chantage et leurs aggravations."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Escroquerie",
+      "anciens_articles": "L. 313-1 à L. 313-3",
+      "statut": "REPRIS",
+      "observation": "Reprend l'escroquerie et les circonstances aggravantes."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Abus de confiance et abus de biens sociaux",
+      "anciens_articles": "Art. 314-1 à 314-2, L. 241-3",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne abus de confiance et abus de biens sociaux avec peines unifiées."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Abus frauduleux de l'état d'ignorance ou de faiblesse",
+      "anciens_articles": "Art. 223-15-2",
+      "statut": "REPRIS",
+      "observation": "Reprend l'incrimination en étendant aux mineurs et personnes vulnérables."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Recel",
+      "anciens_articles": "Art. 321-1 à 321-5",
+      "statut": "REPRIS",
+      "observation": "Reprend le recel avec peines aggravées en bande organisée."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Blanchiment de capitaux criminels",
+      "anciens_articles": "Art. 324-1 à 324-6",
+      "statut": "REPRIS",
+      "observation": "Reprend le blanchiment avec confiscation intégrale et aggravations."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Destructions, dégradations et incendies volontaires",
+      "anciens_articles": "Art. 322-1 à 322-11, 322-6 à 322-10",
+      "statut": "REPRIS",
+      "observation": "Regroupe destructions et incendies avec échelle de peines graduée."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Cybercriminalité, intrusion et rançongiciels",
+      "anciens_articles": "Art. 323-1 à 323-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Simplifie les infractions numériques et introduit le rançongiciel."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Faux et usage de faux",
+      "anciens_articles": "Art. 441-1 à 441-12",
+      "statut": "REPRIS",
+      "observation": "Reprend faux et usage avec extension aux supports électroniques."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Fausse monnaie et fraude aux moyens de paiement",
+      "anciens_articles": "Art. 442-1 à 442-16",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne contrefaçon monétaire et fraude aux paiements."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Contrefaçon organisée portant atteinte à la sécurité ou en bande",
+      "anciens_articles": "Art. 442-6, 442-7, 442-9",
+      "statut": "REPRIS",
+      "observation": "Reprend les circonstances aggravantes de contrefaçon organisée."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Organisation frauduleuse d'insolvabilité",
+      "anciens_articles": "Art. 314-7",
+      "statut": "REPRIS",
+      "observation": "Reprend l'incrimination sans modification substantielle."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Sévices graves et actes de cruauté envers les animaux",
+      "anciens_articles": "Art. 521-1",
+      "statut": "REPRIS",
+      "observation": "Reprend les peines en les portant à trois ans et 45 000 euros."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Infractions terroristes et financement du terrorisme",
+      "anciens_articles": "Art. 421-1 à 421-8, 422-1 à 422-8",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 2017/541 et regroupe les infractions terroristes."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Trahison, espionnage et atteintes aux intérêts fondamentaux",
+      "anciens_articles": "Art. 411-1 à 411-11, 412-1 à 412-8",
+      "statut": "REPRIS",
+      "observation": "Reprend les atteintes aux intérêts fondamentaux et sanctions UE."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Attentat et complot contre les institutions de la République",
+      "anciens_articles": "Art. 412-1 à 412-2",
+      "statut": "REPRIS",
+      "observation": "Reprend l'attentat contre les institutions avec peine de trente ans."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Appartenance à un gang criminel ou réseau organisé",
+      "anciens_articles": "Art. 450-1 à 450-5",
+      "statut": "NOUVEAU",
+      "observation": "Crée une infraction autonome anti-gangs avec confiscation et régime spécial."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Participation à un groupement violent, émeutes et pillages",
+      "anciens_articles": "L. 431-3 à L. 431-8, L. 322-6 à L. 322-9",
+      "statut": "REPRIS",
+      "observation": "Reprend les infractions d'attroupement, émeute et pillages avec obligation de réparation."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Rébellion, violences et menaces contre dépositaires de l'autorité",
+      "anciens_articles": "L. 433-6 à L. 433-10, L. 433-3, L. 433-5",
+      "statut": "REPRIS",
+      "observation": "Regroupe rébellion et outrages avec extension aux enseignants et élus."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Corruption active et passive et trafic d'influence",
+      "anciens_articles": "L. 432-11, L. 433-1 à L. 433-2, L. 434-1 à L. 434-2",
+      "statut": "REPRIS",
+      "observation": "Unifie corruption et trafic d'influence avec peines aggravées."
+    },
+    {
+      "nouvel_article": "Art. 64",
+      "intitule": "Détournement de fonds publics et concussion",
+      "anciens_articles": "L. 432-10, L. 432-15, L. 433-4",
+      "statut": "REPRIS",
+      "observation": "Fusionne détournement et concussion avec amende portée à 1 000 000 euros."
+    },
+    {
+      "nouvel_article": "Art. 65",
+      "intitule": "Prise illégale d'intérêts et favoritisme",
+      "anciens_articles": "L. 432-12, L. 432-14",
+      "statut": "REPRIS",
+      "observation": "Regroupe prise illégale d'intérêts et favoritisme dans un article unique."
+    },
+    {
+      "nouvel_article": "Art. 66",
+      "intitule": "Abus d'autorité et atteintes arbitraires aux libertés",
+      "anciens_articles": "L. 432-4 à L. 432-6, L. 432-8",
+      "statut": "REPRIS",
+      "observation": "Consacre les atteintes arbitraires à la liberté individuelle et au domicile."
+    },
+    {
+      "nouvel_article": "Art. 67",
+      "intitule": "Entrave à la justice, menaces sur témoins et destruction de preuves",
+      "anciens_articles": "L. 434-5 à L. 434-8, L. 434-15, L. 434-6",
+      "statut": "REPRIS",
+      "observation": "Regroupe subornation, intimidation, destruction de preuves et recel de criminel."
+    },
+    {
+      "nouvel_article": "Art. 68",
+      "intitule": "Faux témoignage et dénonciation calomnieuse",
+      "anciens_articles": "L. 434-13 à L. 434-14, L. 226-10",
+      "statut": "REPRIS",
+      "observation": "Réunit faux témoignage et dénonciation calomnieuse sous un même régime."
+    },
+    {
+      "nouvel_article": "Art. 69",
+      "intitule": "Évasion et violation des obligations de contrôle judiciaire",
+      "anciens_articles": "L. 434-27 à L. 434-30, L. 434-31",
+      "statut": "REPRIS",
+      "observation": "Maintient les peines aggravées en cas de violence, effraction ou arme."
+    },
+    {
+      "nouvel_article": "Art. 70",
+      "intitule": "Port et trafic d'armes illégales de guerre",
+      "anciens_articles": "L. 2339-2 à L. 2339-11, L. 2339-14",
+      "statut": "REPRIS",
+      "observation": "Reprend les infractions relatives aux armes de guerre et explosifs."
+    },
+    {
+      "nouvel_article": "Art. 71",
+      "intitule": "Crimes et délits de guerre",
+      "anciens_articles": "L. 461-1 à L. 461-3, L. 461-5",
+      "statut": "REPRIS",
+      "observation": "Incorpore les crimes de guerre au sens du Statut de Rome."
+    },
+    {
+      "nouvel_article": "Art. 72",
+      "intitule": "Atteintes graves à l'environnement",
+      "anciens_articles": "L. 218-73, L. 216-6, L. 173-1",
+      "statut": "REPRIS",
+      "observation": "Aggrave les peines pour pollution toxique causant un préjudice majeur."
+    },
+    {
+      "nouvel_article": "Art. 73",
+      "intitule": "Principe de nécessité pénale",
+      "anciens_articles": "L. 131-1 à L. 131-3",
+      "statut": "NOUVEAU",
+      "observation": "Consacre le principe de nécessité et dépénalise les manquements formels."
+    },
+    {
+      "nouvel_article": "Art. 74",
+      "intitule": "Interdiction de créer des peines d'emprisonnement hors de la loi",
+      "anciens_articles": "L. 111-2 à L. 111-3",
+      "statut": "REPRIS",
+      "observation": "Rappelle le monopole législatif en matière de peines privatives de liberté."
+    },
+    {
+      "nouvel_article": "Art. 75",
+      "intitule": "Open data annuel des condamnations et peines exécutées",
+      "anciens_articles": "L. 12 à L. 12-1",
+      "statut": "NOUVEAU",
+      "observation": "Instaure une publication annuelle anonymisée des données pénales."
+    },
+    {
+      "nouvel_article": "Art. 76",
+      "intitule": "Cohérence avec les codes satellites",
+      "anciens_articles": "N/A",
+      "statut": "NOUVEAU",
+      "observation": "Coordination avec CPP, code pénitentiaire et CJPM minimaux."
+    },
+    {
+      "nouvel_article": "Art. 77",
+      "intitule": "Continuité des poursuites et peines",
+      "anciens_articles": "N/A",
+      "statut": "NOUVEAU",
+      "observation": "Maintien des condamnations antérieures et loi plus douce."
+    },
+    {
+      "nouvel_article": "Art. 78",
+      "intitule": "Interdiction de surtransposition pénale UE",
+      "anciens_articles": "N/A",
+      "statut": "NOUVEAU",
+      "observation": "Transposition proportionnée sans extension au-delà des exigences UE."
+    },
+    {
+      "nouvel_article": "Art. 79",
+      "intitule": "Abrogation du Code pénal antérieur",
+      "anciens_articles": "Art. 1 à 1213 (ancien Code pénal)",
+      "statut": "REPRIS",
+      "observation": "Abroge les 1213 articles de l'ancien code sous réserve transitoire."
+    },
+    {
+      "nouvel_article": "Art. 80",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "N/A",
+      "statut": "NOUVEAU",
+      "observation": "Entrée en vigueur six mois après promulgation, sous réserve article 84."
+    },
+    {
+      "nouvel_article": "Art. 81",
+      "intitule": "Définitions",
+      "anciens_articles": "Art. 132-1 à 132-16 (ancien Code pénal)",
+      "statut": "SIMPLIFIE",
+      "observation": "Définitions harmonisées : délit grave, bande organisée, vulnérabilité, récidive."
+    },
+    {
+      "nouvel_article": "Art. 82",
+      "intitule": "Régime de la prescription",
+      "anciens_articles": "Art. 7 à 9, 65 à 65-3 (ancien CPP)",
+      "statut": "SIMPLIFIE",
+      "observation": "Prescription action publique et peines, avec plafonds et interruption."
+    },
+    {
+      "nouvel_article": "Art. 83",
+      "intitule": "Infractions graves contre l'environnement",
+      "anciens_articles": "Art. L. 173-1 à L. 173-4 (code environnement)",
+      "statut": "REPRIS",
+      "observation": "Transposition directive (UE) 2024/1203 avec peines aggravées."
+    },
+    {
+      "nouvel_article": "Art. 84",
+      "intitule": "Droit transitoire et continuité des incriminations",
+      "anciens_articles": "N/A",
+      "statut": "NOUVEAU",
+      "observation": "Maintien des textes applicables et absence de vide d'incrimination."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "Art. 111-1 à 111-5",
+      "theme": "Principes généraux",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les articles 1 à 3 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 112-1 à 112-4",
+      "theme": "Application dans le temps",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 2 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 113-1 à 113-12",
+      "theme": "Application dans l'espace",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 4 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 121-1 à 121-7",
+      "theme": "Responsabilité pénale",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris aux articles 5 à 7 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 122-1 à 122-7",
+      "theme": "Causes d'irresponsabilité",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris aux articles 8 à 10 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 131-1 à 131-18",
+      "theme": "Peines et classification",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris aux articles 11 et 12 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 131-21 à 131-30",
+      "theme": "Confiscation et interdiction",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 13 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 132-18 à 132-19",
+      "theme": "Peines planchers",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 14 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 132-23",
+      "theme": "Période de sûreté",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris aux articles 11 et 14 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 132-25 à 132-28",
+      "theme": "Aménagement des peines",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par l'article 15 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 721 à 721-3",
+      "theme": "Réductions de peine",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 15 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 131-37 à 131-39",
+      "theme": "Peines des personnes morales",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 7 du code minimal."
+    }
+  ],
+  "in_tokens": 11612,
+  "out_tokens": 8715,
+  "est_cost_usd": 0.007
+}

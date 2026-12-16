@@ -1,0 +1,815 @@
+{
+  "slug": "code_cloture_minimal",
+  "title": "Code de clôture Outre-mer, Distinctions & Micro-codes minimal",
+  "cases_submitted": 93,
+  "cases_evaluated": 93,
+  "cost_usd": 0.00677,
+  "cache_hit_tokens": 26880,
+  "status_counts": {
+    "LACUNE_REELLE": 23,
+    "HORS_CHAMP": 70
+  },
+  "critical_or_high_gaps_count": 21,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_clo-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 123-9 et suivants applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 426-15-2 et R. 6527-24 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 426-13 et R. 4626-13 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 426-1 et suivants et L. 6527-1 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 224-3 et R. 233-3-3 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien de l'article R. 426-24 applicable au litige."
+    },
+    {
+      "id": "R4-code_clo-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 123-3 et suivants et R. 123-6 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 426-19 et R. 426-20 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien de l'article R. 224-3 applicable au litige."
+    },
+    {
+      "id": "R4-code_clo-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien de l'article R. 423-5 applicable au litige."
+    },
+    {
+      "id": "R4-code_clo-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des dispositions applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas le sort des dispositions du code de l'aviation civile relatives aux relations de travail (ex. R. 423-1), créant un vide juridique pour les litiges sociaux en cours."
+    },
+    {
+      "id": "R4-code_clo-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Idem : l'abrogation partielle du code de l'aviation civile sans reprise expresse des règles de droit du travail applicables aux navigants laisse un vide juridique."
+    },
+    {
+      "id": "R4-code_clo-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "L'article R. 423-1 du code de l'aviation civile, relatif au préavis, n'est pas repris dans le code minimal ni dans le code des transports, privant le juge de base légale pour trancher le litige."
+    },
+    {
+      "id": "R4-code_clo-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Les articles R. 123-1 et suivants du code de l'aviation civile, relatifs à la vente forcée des aéronefs, ne sont pas repris dans le code minimal, rendant impossible la résolution du litige."
+    },
+    {
+      "id": "R4-code_clo-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "L'article R. 423-1 2° du code de l'aviation civile, combiné avec L. 6523-7 du code des transports, n'est pas repris, créant un vide pour la détermination du préavis."
+    },
+    {
+      "id": "R4-code_clo-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Les articles R. 216-1 et R. 216-14 du code de l'aviation civile, relatifs aux critères conventionnels et à l'aérodrome, ne sont pas repris dans le code minimal, bloquant la requalification du contrat."
+    },
+    {
+      "id": "R4-code_clo-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Les articles R. 426-19 et R. 426-20 du code de l'aviation civile, concernant les enfants, ne sont pas repris, privant le juge de règles pour statuer sur les droits des ayants cause."
+    },
+    {
+      "id": "R4-code_clo-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "L'article D. 422-5-1 du code de l'aviation civile, relatif aux accords d'entreprise, n'est pas repris, créant un vide pour l'application de l'accord collectif."
+    },
+    {
+      "id": "R4-code_clo-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Idem : l'article D. 422-5-1 du code de l'aviation civile n'est pas repris, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_clo-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Les articles R. 123-3 et R. 123-6 du code de l'aviation civile, relatifs à la publicité de la vente forcée, ne sont pas repris, rendant impossible la régularité de la procédure."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_clo-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 123-9 et suivants applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 426-15-2 et R. 6527-24 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 426-13 et R. 4626-13 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 426-1 et suivants et L. 6527-1 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 224-3 et R. 233-3-3 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien de l'article R. 426-24 applicable au litige."
+    },
+    {
+      "id": "R4-code_clo-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 123-3 et suivants et R. 123-6 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des articles R. 426-19 et R. 426-20 applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien de l'article R. 224-3 applicable au litige."
+    },
+    {
+      "id": "R4-code_clo-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien de l'article R. 423-5 applicable au litige."
+    },
+    {
+      "id": "R4-code_clo-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas lesquelles sont reprises, créant une incertitude sur le maintien des dispositions applicables au litige."
+    },
+    {
+      "id": "R4-code_clo-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-036",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "L'article 34 abroge les dispositions du code de l'aviation civile non reprises au code des transports, mais ne précise pas le sort des dispositions du code de l'aviation civile relatives aux relations de travail (ex. R. 423-1), créant un vide juridique pour les litiges sociaux en cours."
+    },
+    {
+      "id": "R4-code_clo-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Idem : l'abrogation partielle du code de l'aviation civile sans reprise expresse des règles de droit du travail applicables aux navigants laisse un vide juridique."
+    },
+    {
+      "id": "R4-code_clo-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "L'article R. 423-1 du code de l'aviation civile, relatif au préavis, n'est pas repris dans le code minimal ni dans le code des transports, privant le juge de base légale pour trancher le litige."
+    },
+    {
+      "id": "R4-code_clo-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Les dispositions du code de l'aviation civile invoquées ne sont pas identifiées dans le code minimal, et leur abrogation sans reprise crée une incertitude sur le droit applicable."
+    },
+    {
+      "id": "R4-code_clo-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Les articles R. 123-1 et suivants du code de l'aviation civile, relatifs à la vente forcée des aéronefs, ne sont pas repris dans le code minimal, rendant impossible la résolution du litige."
+    },
+    {
+      "id": "R4-code_clo-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "L'article R. 423-1 2° du code de l'aviation civile, combiné avec L. 6523-7 du code des transports, n'est pas repris, créant un vide pour la détermination du préavis."
+    },
+    {
+      "id": "R4-code_clo-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Les articles R. 216-1 et R. 216-14 du code de l'aviation civile, relatifs aux critères conventionnels et à l'aérodrome, ne sont pas repris dans le code minimal, bloquant la requalification du contrat."
+    },
+    {
+      "id": "R4-code_clo-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Les articles R. 426-19 et R. 426-20 du code de l'aviation civile, concernant les enfants, ne sont pas repris, privant le juge de règles pour statuer sur les droits des ayants cause."
+    },
+    {
+      "id": "R4-code_clo-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "L'article D. 132-6 du code de l'aviation civile, relatif aux servitudes aéronautiques, n'est pas repris dans le code minimal, alors qu'il est nécessaire pour trancher le litige de construction."
+    },
+    {
+      "id": "R4-code_clo-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "L'article D. 422-5-1 du code de l'aviation civile, relatif aux accords d'entreprise, n'est pas repris, créant un vide pour l'application de l'accord collectif."
+    },
+    {
+      "id": "R4-code_clo-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Idem : l'article D. 422-5-1 du code de l'aviation civile n'est pas repris, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_clo-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 24, 34",
+      "lacune": "Les articles R. 123-3 et R. 123-6 du code de l'aviation civile, relatifs à la publicité de la vente forcée, ne sont pas repris, rendant impossible la régularité de la procédure."
+    },
+    {
+      "id": "R4-code_clo-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-057",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-065",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-070",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-083",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-089",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_clo-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

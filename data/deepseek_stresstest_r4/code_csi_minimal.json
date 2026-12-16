@@ -1,0 +1,1678 @@
+{
+  "slug": "code_csi_minimal",
+  "title": "Code de la sécurité intérieure (CSI) minimal",
+  "cases_submitted": 187,
+  "cases_evaluated": 187,
+  "cost_usd": 0.01488,
+  "cache_hit_tokens": 101760,
+  "status_counts": {
+    "LACUNE_REELLE": 78,
+    "HORS_CHAMP": 55,
+    "CHOIX_POLITIQUE": 49,
+    "JUGEABLE": 5
+  },
+  "critical_or_high_gaps_count": 50,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_csi-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 48, 56",
+      "lacune": "Le code minimal ne prévoit plus la rupture de plein droit du contrat de travail de l'agent de sécurité privée privé de carte professionnelle valide, ni le régime de la carte professionnelle conditionnant l'exercice, créant un vide sur les conséquences contractuelles du défaut de carte."
+    },
+    {
+      "id": "R4-code_csi-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 19",
+      "lacune": "Le code minimal ne prévoit pas le régime des visites domiciliaires et saisies administratives antiterroristes autorisées par le juge judiciaire, ni les conditions de prise en compte des notes des services de renseignement."
+    },
+    {
+      "id": "R4-code_csi-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 50",
+      "lacune": "Le code minimal ne prévoit ni la procédure d'exploitation des documents saisis lors des visites administratives antiterroristes, ni les voies de recours du préfet contre l'ordonnance de refus du juge des libertés et de la détention."
+    },
+    {
+      "id": "R4-code_csi-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 50",
+      "lacune": "Le code minimal ne fixe pas les conditions de production et de débat contradictoire des notes des services de renseignement devant le juge des libertés et de la détention ou le juge d'appel en matière de visites administratives antiterroristes."
+    },
+    {
+      "id": "R4-code_csi-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 48, 56",
+      "lacune": "Le code minimal ne prévoit plus le régime de la carte professionnelle des agents de sécurité privée ni les conséquences de son absence sur le contrat de travail, privant le juge de base légale pour apprécier le licenciement."
+    },
+    {
+      "id": "R4-code_csi-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police (art. 57 I) sans reprendre le régime des visites domiciliaires de l'article L. 229-1 du CSI, laissant sans base légale les mesures de visite et saisies ordonnées sur ce fondement."
+    },
+    {
+      "id": "R4-code_csi-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre le régime des articles L. 229-1 à L. 229-5 du CSI encadrant les visites et saisies, privant le juge de tout cadre légal pour contrôler ces mesures."
+    },
+    {
+      "id": "R4-code_csi-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre le régime des articles L. 251-1 et suivants du CSI sur les contrôles et visites, laissant sans base légale les mesures de contrainte qui y sont fondées."
+    },
+    {
+      "id": "R4-code_csi-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre les articles L. 229-1 et L. 229-2 du CSI relatifs à l'enregistrement des déclarations de nationalité, privant le juge du fondement légal de son contrôle."
+    },
+    {
+      "id": "R4-code_csi-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre l'article L. 272-1 du CSI autorisant les fouilles et saisies, laissant sans base légale les perquisitions et saisies opérées sur ce fondement."
+    },
+    {
+      "id": "R4-code_csi-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre l'article L. 272-1 du CSI encadrant les perquisitions, privant le juge de la base légale lui permettant d'apprécier la régularité des opérations."
+    },
+    {
+      "id": "R4-code_csi-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans définir le régime des contrôles d'identité et visites de parties communes (art. L. 272-1 CSI), laissant le juge sans base légale opérationnelle."
+    },
+    {
+      "id": "R4-code_csi-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "L'article L. 229-1 CSI (autorisations de techniques de renseignement par le juge des libertés) est maintenu transitoirement sans coordination avec les art. 18-19, créant un vide de compétence et de procédure pour le juge."
+    },
+    {
+      "id": "R4-code_csi-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des autorisations judiciaires de techniques de renseignement (art. L. 229-1 CSI) est maintenu transitoirement sans que le code fixe la compétence, le délai ou les voies de recours, bloquant le juge des libertés."
+    },
+    {
+      "id": "R4-code_csi-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Même vide : l'article L. 229-1 CSI maintenu transitoirement ne précise ni l'autorité compétente ni le contrôle juridictionnel effectif, en contradiction avec les art. 18-19."
+    },
+    {
+      "id": "R4-code_csi-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le contentieux des autorisations de techniques de renseignement (art. L. 229-1 CSI) reste régi par des dispositions maintenues transitoirement sans procédure ni délai définis, bloquant le juge."
+    },
+    {
+      "id": "R4-code_csi-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Même vide procédural : l'article L. 229-1 CSI maintenu transitoirement ne fixe ni compétence ni recours, en contradiction avec les art. 18-19."
+    },
+    {
+      "id": "R4-code_csi-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le contentieux des autorisations de renseignement (art. L. 229-1 CSI) demeure sans procédure ni délai opérationnels, bloquant le juge saisi."
+    },
+    {
+      "id": "R4-code_csi-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Le régime des visites domiciliaires sur autorisation du JLD (art. L. 229-1 CSI) n'est pas repris dans le code minimal et n'est maintenu qu'implicitement par l'art. 57-I, sans base légale claire ni renvoi exprès."
+    },
+    {
+      "id": "R4-code_csi-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les opérations de visite et de saisie autorisées par le JLD sur le fondement de l'art. L. 229-1 CSI ne figurent pas dans le code minimal, qui ne les maintient que par renvoi implicite à l'art. 57-I."
+    },
+    {
+      "id": "R4-code_csi-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Le régime des visites domiciliaires et saisies sur autorisation du JLD (art. L. 229-1 et suivants CSI) est absent du code minimal et seulement maintenu implicitement par l'art. 57-I."
+    },
+    {
+      "id": "R4-code_csi-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les conditions de fond et de procédure des visites et saisies autorisées par le JLD (art. L. 229-1 et L. 229-5 CSI) ne sont pas reprises dans le code minimal, créant un vide de compétence et de contrôle."
+    },
+    {
+      "id": "R4-code_csi-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 54, 57",
+      "lacune": "Le régime de l'usage des armes par les agents des forces de l'ordre (art. L. 272-1 CSI) n'est pas repris ; l'art. 5 énonce un principe sans base légale opérationnelle ni renvoi exprès."
+    },
+    {
+      "id": "R4-code_csi-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les visites de lieux et saisies de documents (ex-art. L. 229-1 CSI) ne sont pas reprises dans le code minimal et ne figurent pas au maintien transitoire de l'article 57, laissant sans base légale les autorisations préfectorales et le régime de contrôle afférent."
+    },
+    {
+      "id": "R4-code_csi-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les visites de lieux et saisies de documents (ex-art. L. 229-1 CSI) ne sont pas reprises dans le code minimal et ne figurent pas au maintien transitoire de l'article 57, laissant sans base légale les autorisations préfectorales et le régime de contrôle afférent."
+    },
+    {
+      "id": "R4-code_csi-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les visites de lieux et saisies de documents (ex-art. L. 229-1 CSI) ne sont pas reprises dans le code minimal et ne figurent pas au maintien transitoire de l'article 57, laissant sans base légale les autorisations préfectorales et le régime de contrôle afférent."
+    },
+    {
+      "id": "R4-code_csi-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57 I",
+      "lacune": "Le code minimal ne fixe qu'un principe général d'usage proportionné de la force (art. 5) sans reprendre le régime détaillé des conditions d'emploi des armes des articles L. 211-9 et R. 211-9 du CSI, maintenus seulement transitoirement."
+    },
+    {
+      "id": "R4-code_csi-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "L'article 5 pose un cadre unifié d'usage des armes mais ne fixe aucune procédure ni régime de responsabilité pour les agents en cas d'usage de la force, et l'article 57 maintient transitoirement les dispositions réglementaires antérieures sans préciser leur articulation avec ce cadre."
+    },
+    {
+      "id": "R4-code_csi-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 29, 30",
+      "lacune": "Le code classe les armes selon les catégories européennes A, B et C et réprime la détention illégale, mais ne définit pas la notion d'arme ni les critères techniques de classement (calibre, énergie, mode de propulsion), laissant un vide pour qualifier les objets litigieux."
+    },
+    {
+      "id": "R4-code_csi-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "L'article 5 encadre l'usage des armes par la force publique mais ne traite pas de la légitime défense des agents ni de l'usage d'armes non létales ou d'armes de service par les agents de sécurité, et l'article 57 maintient transitoirement les dispositions antérieures sans coordination."
+    },
+    {
+      "id": "R4-code_csi-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Aucune disposition du code minimal n'encadre les palpations de sécurité et contrôles d'identité (art. R. 434-16 abrogé), privant le juge de norme de légalité pour apprécier leur régularité."
+    },
+    {
+      "id": "R4-code_csi-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code minimal ne fixe ni les conditions ni le régime juridique des palpations de sécurité (consentement, motif, agent du même sexe, procès-verbal), l'article 8 ne visant que les transports publics et l'article 54 laissant un vide réglementaire."
+    },
+    {
+      "id": "R4-code_csi-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Aucune disposition du code minimal n'encadre les palpations de sécurité hors transports publics (consentement exprès, nécessité, notification), créant un vide procédural pour le juge."
+    },
+    {
+      "id": "R4-code_csi-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code minimal omet d'encadrer les palpations de sécurité et le consentement exprès de la personne hors transports publics, laissant le juge sans norme applicable."
+    },
+    {
+      "id": "R4-code_csi-125",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 57",
+      "lacune": "Le code maintient transitoirement les dispositions relatives au renseignement (art. 57 I) sans encadrer les mesures de prévention de la radicalisation (art. L. 229-1 CSI) ni fixer de délai, de contrôle juridictionnel ou de voie de recours."
+    },
+    {
+      "id": "R4-code_csi-127",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 57",
+      "lacune": "Le code maintient transitoirement les dispositions relatives au renseignement (art. 57 I) sans organiser l'appel devant le premier président de la cour d'appel de Paris contre les ordonnances du JLD en matière de techniques de renseignement."
+    },
+    {
+      "id": "R4-code_csi-128",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "Le code maintient transitoirement les dispositions relatives au renseignement (art. 57 I) sans encadrer les pouvoirs d'enquête des agents des services de renseignement ni les garanties procédurales applicables."
+    },
+    {
+      "id": "R4-code_csi-130",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 57",
+      "lacune": "Le code maintient transitoirement les dispositions relatives au renseignement (art. 57 I) sans fixer les conditions de recevabilité et de délai des recours contre les mesures individuelles de contrôle administratif et de surveillance."
+    },
+    {
+      "id": "R4-code_csi-132",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 29, 54",
+      "lacune": "Le code abroge le CSI antérieur (art. 54) sans reprendre les infractions d'acquisition, cession ou détention illégale d'armes de catégorie C ni les peines applicables, créant un vide répressif."
+    },
+    {
+      "id": "R4-code_csi-133",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le maintien transitoire des dispositions relatives aux fichiers de police et au renseignement sans texte de fond applicable aux contrôles d'identité et vérifications (art. 39-3 CPP, R.434-9/R.434-11 CSI) laisse le juge sans norme pour trancher la légalité des mesures."
+    },
+    {
+      "id": "R4-code_csi-136",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Identique au R4-code_csi-133 : le maintien transitoire des fichiers de police sans norme de fond applicable prive le juge de tout référentiel pour statuer sur la légalité des vérifications."
+    },
+    {
+      "id": "R4-code_csi-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 53",
+      "lacune": "Le code minimal ne régit pas les palpations de sécurité lors des contrôles d'identité (art. 78-2 CPP), renvoyant au CPP sans encadrer la proportionnalité ni la sanction de l'irrégularité."
+    },
+    {
+      "id": "R4-code_csi-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 53",
+      "lacune": "Le code minimal ne fixe aucune condition d'utilisation des caméras individuelles lors des contrôles d'identité (R. 434-17 CSI), laissant le juge sans norme de proportionnalité."
+    },
+    {
+      "id": "R4-code_csi-157",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des autorisations d'opérations de renseignement (art. L229-1 CSI) est maintenu transitoirement sans encadrement dans le code minimal, laissant le juge sans norme de contrôle applicable."
+    },
+    {
+      "id": "R4-code_csi-166",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Les dispositions du CSI issues de la loi n° 2016-731 sur lesquelles se fonde la chambre criminelle sont maintenues transitoirement sans être identifiées ni encadrées dans le code minimal."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_csi-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 48, 56",
+      "lacune": "Le code minimal ne prévoit plus la rupture de plein droit du contrat de travail de l'agent de sécurité privée privé de carte professionnelle valide, ni le régime de la carte professionnelle conditionnant l'exercice, créant un vide sur les conséquences contractuelles du défaut de carte."
+    },
+    {
+      "id": "R4-code_csi-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 14",
+      "lacune": "L'article 17 autorise les dispositifs LAPI mais ne fixe ni les conditions d'habilitation des agents consultants, ni les modalités de traçabilité du visa sur les résultats, laissant le juge sans base pour apprécier la régularité de la consultation."
+    },
+    {
+      "id": "R4-code_csi-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 impose le port de caméras-piétons mais ne prévoit ni l'obligation d'information des personnes filmées, ni l'exception lorsque leur état (ébriété) les empêche de comprendre cette information."
+    },
+    {
+      "id": "R4-code_csi-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 19",
+      "lacune": "Le code minimal ne prévoit pas le régime des visites domiciliaires et saisies administratives antiterroristes autorisées par le juge judiciaire, ni les conditions de prise en compte des notes des services de renseignement."
+    },
+    {
+      "id": "R4-code_csi-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 14",
+      "lacune": "Le code minimal ne règle pas l'articulation entre les pouvoirs de réquisition judiciaire des images de vidéoprotection et les conditions d'habilitation ou de désignation des agents destinataires."
+    },
+    {
+      "id": "R4-code_csi-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 50",
+      "lacune": "Le code minimal ne prévoit ni la procédure d'exploitation des documents saisis lors des visites administratives antiterroristes, ni les voies de recours du préfet contre l'ordonnance de refus du juge des libertés et de la détention."
+    },
+    {
+      "id": "R4-code_csi-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 50",
+      "lacune": "Le code minimal ne fixe pas les conditions de production et de débat contradictoire des notes des services de renseignement devant le juge des libertés et de la détention ou le juge d'appel en matière de visites administratives antiterroristes."
+    },
+    {
+      "id": "R4-code_csi-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 48, 56",
+      "lacune": "Le code minimal ne prévoit plus le régime de la carte professionnelle des agents de sécurité privée ni les conséquences de son absence sur le contrat de travail, privant le juge de base légale pour apprécier le licenciement."
+    },
+    {
+      "id": "R4-code_csi-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police (art. 57 I) sans reprendre le régime des visites domiciliaires de l'article L. 229-1 du CSI, laissant sans base légale les mesures de visite et saisies ordonnées sur ce fondement."
+    },
+    {
+      "id": "R4-code_csi-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre le régime des articles L. 229-1 à L. 229-5 du CSI encadrant les visites et saisies, privant le juge de tout cadre légal pour contrôler ces mesures."
+    },
+    {
+      "id": "R4-code_csi-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre le régime des articles L. 251-1 et suivants du CSI sur les contrôles et visites, laissant sans base légale les mesures de contrainte qui y sont fondées."
+    },
+    {
+      "id": "R4-code_csi-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre les articles L. 229-1 et L. 229-2 du CSI relatifs à l'enregistrement des déclarations de nationalité, privant le juge du fondement légal de son contrôle."
+    },
+    {
+      "id": "R4-code_csi-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre l'article L. 272-1 du CSI autorisant les fouilles et saisies, laissant sans base légale les perquisitions et saisies opérées sur ce fondement."
+    },
+    {
+      "id": "R4-code_csi-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-022",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre l'article L. 272-1 du CSI encadrant les perquisitions, privant le juge de la base légale lui permettant d'apprécier la régularité des opérations."
+    },
+    {
+      "id": "R4-code_csi-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans reprendre l'article R. 434-16 du CSI, laissant sans fondement réglementaire la sanction disciplinaire ou pénale qui s'y réfère."
+    },
+    {
+      "id": "R4-code_csi-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code maintient transitoirement les dispositions relatives aux fichiers de police sans définir le régime des contrôles d'identité et visites de parties communes (art. L. 272-1 CSI), laissant le juge sans base légale opérationnelle."
+    },
+    {
+      "id": "R4-code_csi-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "L'article L. 229-1 CSI (autorisations de techniques de renseignement par le juge des libertés) est maintenu transitoirement sans coordination avec les art. 18-19, créant un vide de compétence et de procédure pour le juge."
+    },
+    {
+      "id": "R4-code_csi-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 57 I",
+      "lacune": "L'article L. 435-1 CSI sur l'usage des armes par les agents de la force publique est maintenu transitoirement sans articulation avec l'article 5, laissant deux régimes concurrents et un vide sur la légitime défense des agents."
+    },
+    {
+      "id": "R4-code_csi-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des autorisations judiciaires de techniques de renseignement (art. L. 229-1 CSI) est maintenu transitoirement sans que le code fixe la compétence, le délai ou les voies de recours, bloquant le juge des libertés."
+    },
+    {
+      "id": "R4-code_csi-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Même vide : l'article L. 229-1 CSI maintenu transitoirement ne précise ni l'autorité compétente ni le contrôle juridictionnel effectif, en contradiction avec les art. 18-19."
+    },
+    {
+      "id": "R4-code_csi-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 57 I",
+      "lacune": "L'article L. 253-5 CSI sur l'accès aux enregistrements de vidéosurveillance est maintenu transitoirement sans articulation avec l'article 15, laissant indéterminé le droit d'accès du justiciable aux images."
+    },
+    {
+      "id": "R4-code_csi-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le contentieux des autorisations de techniques de renseignement (art. L. 229-1 CSI) reste régi par des dispositions maintenues transitoirement sans procédure ni délai définis, bloquant le juge."
+    },
+    {
+      "id": "R4-code_csi-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Même vide procédural : l'article L. 229-1 CSI maintenu transitoirement ne fixe ni compétence ni recours, en contradiction avec les art. 18-19."
+    },
+    {
+      "id": "R4-code_csi-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, 53",
+      "lacune": "Les articles L. 272-4 CSI (contrôle d'identité dans les parties communes) sont maintenus transitoirement sans base légale claire, le code renvoyant au CPP sans définir les pouvoirs des agents."
+    },
+    {
+      "id": "R4-code_csi-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le contentieux des autorisations de renseignement (art. L. 229-1 CSI) demeure sans procédure ni délai opérationnels, bloquant le juge saisi."
+    },
+    {
+      "id": "R4-code_csi-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Le régime des visites domiciliaires sur autorisation du JLD (art. L. 229-1 CSI) n'est pas repris dans le code minimal et n'est maintenu qu'implicitement par l'art. 57-I, sans base légale claire ni renvoi exprès."
+    },
+    {
+      "id": "R4-code_csi-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 15, 54, 57",
+      "lacune": "Le régime de la vidéoprotection dans les lieux de rétention et l'accès des agents aux systèmes de visionnage (art. L. 251-2, L. 252-2, L. 252-3 CSI) ne sont pas repris, l'art. 15 ne visant que communes et commerces."
+    },
+    {
+      "id": "R4-code_csi-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les opérations de visite et de saisie autorisées par le JLD sur le fondement de l'art. L. 229-1 CSI ne figurent pas dans le code minimal, qui ne les maintient que par renvoi implicite à l'art. 57-I."
+    },
+    {
+      "id": "R4-code_csi-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 54, 57",
+      "lacune": "Les enquêtes administratives et judiciaires préalables à l'agrément ou à l'emploi (art. R. 434-21 CSI) ne sont pas encadrées dans le code minimal, qui ne prévoit que la vérification du casier B2 (art. 34)."
+    },
+    {
+      "id": "R4-code_csi-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Le régime des visites domiciliaires et saisies sur autorisation du JLD (art. L. 229-1 et suivants CSI) est absent du code minimal et seulement maintenu implicitement par l'art. 57-I."
+    },
+    {
+      "id": "R4-code_csi-045",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les conditions de fond et de procédure des visites et saisies autorisées par le JLD (art. L. 229-1 et L. 229-5 CSI) ne sont pas reprises dans le code minimal, créant un vide de compétence et de contrôle."
+    },
+    {
+      "id": "R4-code_csi-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 54, 57",
+      "lacune": "Le régime de l'usage des armes par les agents des forces de l'ordre (art. L. 272-1 CSI) n'est pas repris ; l'art. 5 énonce un principe sans base légale opérationnelle ni renvoi exprès."
+    },
+    {
+      "id": "R4-code_csi-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 57",
+      "lacune": "Les obligations déontologiques des agents lors des contrôles et retenues (art. R. 434-16 CSI) ne sont pas reprises dans le code minimal, privant le juge de base textuelle pour sanctionner l'irrégularité."
+    },
+    {
+      "id": "R4-code_csi-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les visites de lieux et saisies de documents (ex-art. L. 229-1 CSI) ne sont pas reprises dans le code minimal et ne figurent pas au maintien transitoire de l'article 57, laissant sans base légale les autorisations préfectorales et le régime de contrôle afférent."
+    },
+    {
+      "id": "R4-code_csi-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-052",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 57",
+      "lacune": "Le régime des traitements de données de vidéoprotection et de sécurité publique (ex-art. L. 233-1 et L. 233-2 CSI) n'est pas repris ni maintenu transitoirement, privant de base légale les fichiers et dispositifs concernés."
+    },
+    {
+      "id": "R4-code_csi-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les visites de lieux et saisies de documents (ex-art. L. 229-1 CSI) ne sont pas reprises dans le code minimal et ne figurent pas au maintien transitoire de l'article 57, laissant sans base légale les autorisations préfectorales et le régime de contrôle afférent."
+    },
+    {
+      "id": "R4-code_csi-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 57",
+      "lacune": "Les visites de lieux et saisies de documents (ex-art. L. 229-1 CSI) ne sont pas reprises dans le code minimal et ne figurent pas au maintien transitoire de l'article 57, laissant sans base légale les autorisations préfectorales et le régime de contrôle afférent."
+    },
+    {
+      "id": "R4-code_csi-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 57",
+      "lacune": "Le régime des frais de surveillance et de gardiennage (ex-art. L. 271-1 CSI) n'est pas repris ni maintenu transitoirement, privant de fondement légal la mise à la charge du propriétaire des frais de garde des biens saisis."
+    },
+    {
+      "id": "R4-code_csi-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 57 II",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57 I",
+      "lacune": "Le code minimal ne fixe qu'un principe général d'usage proportionné de la force (art. 5) sans reprendre le régime détaillé des conditions d'emploi des armes des articles L. 211-9 et R. 211-9 du CSI, maintenus seulement transitoirement."
+    },
+    {
+      "id": "R4-code_csi-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 57 II",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-070",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 57 II",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 57 II",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des visites domiciliaires et saisies de l'article L. 229-1 du CSI n'est pas repris dans le code minimal et demeure seulement maintenu transitoirement par l'article 57 I, sans délai ni cadre procédural consolidé."
+    },
+    {
+      "id": "R4-code_csi-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 39, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "L'article 5 pose un cadre unifié d'usage des armes mais ne fixe aucune procédure ni régime de responsabilité pour les agents en cas d'usage de la force, et l'article 57 maintient transitoirement les dispositions réglementaires antérieures sans préciser leur articulation avec ce cadre."
+    },
+    {
+      "id": "R4-code_csi-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 23, 57",
+      "lacune": "Le code ne prévoit aucune disposition relative aux fichiers de police judiciaire et aux habilitations des agents y accédant, renvoyant ces matières au maintien transitoire de l'article 57 sans encadrement des conditions d'accès et de traçabilité."
+    },
+    {
+      "id": "R4-code_csi-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 29, 30",
+      "lacune": "Le code classe les armes selon les catégories européennes A, B et C et réprime la détention illégale, mais ne définit pas la notion d'arme ni les critères techniques de classement (calibre, énergie, mode de propulsion), laissant un vide pour qualifier les objets litigieux."
+    },
+    {
+      "id": "R4-code_csi-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "L'article 5 encadre l'usage des armes par la force publique mais ne traite pas de la légitime défense des agents ni de l'usage d'armes non létales ou d'armes de service par les agents de sécurité, et l'article 57 maintient transitoirement les dispositions antérieures sans coordination."
+    },
+    {
+      "id": "R4-code_csi-084",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-089",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-094",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-096",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-100",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-101",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 57",
+      "lacune": "L'article 38 protège le volontariat sans fixer les obligations de l'employeur (mise à disposition, indemnisation, sanction), renvoyées aux dispositions maintenues par l'article 57 I."
+    },
+    {
+      "id": "R4-code_csi-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-104",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-105",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code minimal ne fixe aucun code de déontologie ni obligation positive des forces de l'ordre (art. R. 434-2 abrogé), l'article 5 ne régissant que l'usage des armes."
+    },
+    {
+      "id": "R4-code_csi-107",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Aucune disposition du code minimal n'encadre les palpations de sécurité et contrôles d'identité (art. R. 434-16 abrogé), privant le juge de norme de légalité pour apprécier leur régularité."
+    },
+    {
+      "id": "R4-code_csi-109",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-111",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code minimal ne fixe ni les conditions ni le régime juridique des palpations de sécurité (consentement, motif, agent du même sexe, procès-verbal), l'article 8 ne visant que les transports publics et l'article 54 laissant un vide réglementaire."
+    },
+    {
+      "id": "R4-code_csi-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Aucune disposition du code minimal n'encadre les palpations de sécurité hors transports publics (consentement exprès, nécessité, notification), créant un vide procédural pour le juge."
+    },
+    {
+      "id": "R4-code_csi-114",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-116",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-117",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-118",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-119",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code minimal omet d'encadrer les palpations de sécurité et le consentement exprès de la personne hors transports publics, laissant le juge sans norme applicable."
+    },
+    {
+      "id": "R4-code_csi-121",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-122",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-124",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-125",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 57",
+      "lacune": "Le code maintient transitoirement les dispositions relatives au renseignement (art. 57 I) sans encadrer les mesures de prévention de la radicalisation (art. L. 229-1 CSI) ni fixer de délai, de contrôle juridictionnel ou de voie de recours."
+    },
+    {
+      "id": "R4-code_csi-126",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-127",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 57",
+      "lacune": "Le code maintient transitoirement les dispositions relatives au renseignement (art. 57 I) sans organiser l'appel devant le premier président de la cour d'appel de Paris contre les ordonnances du JLD en matière de techniques de renseignement."
+    },
+    {
+      "id": "R4-code_csi-128",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "Le code maintient transitoirement les dispositions relatives au renseignement (art. 57 I) sans encadrer les pouvoirs d'enquête des agents des services de renseignement ni les garanties procédurales applicables."
+    },
+    {
+      "id": "R4-code_csi-129",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-130",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 57",
+      "lacune": "Le code maintient transitoirement les dispositions relatives au renseignement (art. 57 I) sans fixer les conditions de recevabilité et de délai des recours contre les mesures individuelles de contrôle administratif et de surveillance."
+    },
+    {
+      "id": "R4-code_csi-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-132",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 29, 54",
+      "lacune": "Le code abroge le CSI antérieur (art. 54) sans reprendre les infractions d'acquisition, cession ou détention illégale d'armes de catégorie C ni les peines applicables, créant un vide répressif."
+    },
+    {
+      "id": "R4-code_csi-133",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le maintien transitoire des dispositions relatives aux fichiers de police et au renseignement sans texte de fond applicable aux contrôles d'identité et vérifications (art. 39-3 CPP, R.434-9/R.434-11 CSI) laisse le juge sans norme pour trancher la légalité des mesures."
+    },
+    {
+      "id": "R4-code_csi-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-135",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 57 I",
+      "lacune": "Le renvoi au CESEDA et le maintien transitoire ne règlent pas l'articulation entre la retenue pour vérification (art. 78-3 CPP) et les mesures de police administrative, laissant le juge des étrangers sans base pour apprécier l'imputation des délais."
+    },
+    {
+      "id": "R4-code_csi-136",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Identique au R4-code_csi-133 : le maintien transitoire des fichiers de police sans norme de fond applicable prive le juge de tout référentiel pour statuer sur la légalité des vérifications."
+    },
+    {
+      "id": "R4-code_csi-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-138",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-139",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 57 I",
+      "lacune": "Le code minimal renvoie au CESEDA sans régler la compétence et les modalités de contrôle des mesures de rétention prises sur le fondement des fichiers de police maintenus transitoirement, bloquant le juge de la rétention."
+    },
+    {
+      "id": "R4-code_csi-140",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 57 I",
+      "lacune": "Les palpations de sécurité en rétention ne sont encadrées que par l'article 8 pour les transports publics ; aucun texte du code minimal ne fixe les conditions de dignité et de consentement des palpations en centre de rétention, le juge ne pouvant statuer sur l'atteinte à la dignité."
+    },
+    {
+      "id": "R4-code_csi-141",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-142",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 53",
+      "lacune": "Le code minimal ne régit pas les palpations de sécurité lors des contrôles d'identité (art. 78-2 CPP), renvoyant au CPP sans encadrer la proportionnalité ni la sanction de l'irrégularité."
+    },
+    {
+      "id": "R4-code_csi-146",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 57",
+      "lacune": "Les fichiers de police (L. 225-1 à L. 225-3 CSI) sont maintenus transitoirement sans régime d'habilitation ni de consultation opposable, privant le juge de tout standard de contrôle."
+    },
+    {
+      "id": "R4-code_csi-147",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-148",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 57",
+      "lacune": "Même vide : les fichiers L. 225-1 à L. 225-3 CSI maintenus sans encadrement des habilitations et des consultations, le juge ne peut apprécier la régularité."
+    },
+    {
+      "id": "R4-code_csi-149",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-150",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 57",
+      "lacune": "Les fichiers L. 225-1 à L. 225-3 CSI et R. 632-14 CSI sont maintenus sans régime d'habilitation ni de traçabilité opposable, empêchant le contrôle juridictionnel."
+    },
+    {
+      "id": "R4-code_csi-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 53",
+      "lacune": "Le code minimal ne fixe aucune condition d'utilisation des caméras individuelles lors des contrôles d'identité (R. 434-17 CSI), laissant le juge sans norme de proportionnalité."
+    },
+    {
+      "id": "R4-code_csi-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57",
+      "lacune": "Les attributions du juge des libertés et de la détention (L. 29-1 CSI) sont maintenues transitoirement sans coordination avec le présent code, créant un vide de compétence."
+    },
+    {
+      "id": "R4-code_csi-153",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 57",
+      "lacune": "Le contrôle fondé sur L. 272-1 CSI (rétention) n'est pas repris ni coordonné, le renvoi au CESEDA (art. 53) ne couvrant pas les pouvoirs de contrôle."
+    },
+    {
+      "id": "R4-code_csi-154",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-155",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 53",
+      "lacune": "Le code minimal ne régit pas les conditions de mention des caméras individuelles (L. 251-1 CSI) dans les procès-verbaux, laissant le juge pénal sans norme de régularité."
+    },
+    {
+      "id": "R4-code_csi-156",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-157",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le régime des autorisations d'opérations de renseignement (art. L229-1 CSI) est maintenu transitoirement sans encadrement dans le code minimal, laissant le juge sans norme de contrôle applicable."
+    },
+    {
+      "id": "R4-code_csi-158",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 57 I",
+      "lacune": "Les règles d'usage des armes par les agents (art. R434-17 et R434-18 CSI) ne sont pas reprises dans le code minimal, qui ne fixe que le principe de proportionnalité sans régime procédural."
+    },
+    {
+      "id": "R4-code_csi-159",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-160",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 35, 57 I",
+      "lacune": "L'article R631-20 CSI (obligations des entreprises de sécurité privée envers leurs clients) n'est pas repris, laissant sans base légale les manquements contractuels invoqués."
+    },
+    {
+      "id": "R4-code_csi-161",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-162",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 57 I",
+      "lacune": "Les obligations des employeurs de sécurité privée (art. L252-5 et R613-1 CSI) ne sont pas reprises, privant le juge social de la norme de référence."
+    },
+    {
+      "id": "R4-code_csi-163",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-164",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-165",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-166",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Les dispositions du CSI issues de la loi n° 2016-731 sur lesquelles se fonde la chambre criminelle sont maintenues transitoirement sans être identifiées ni encadrées dans le code minimal."
+    },
+    {
+      "id": "R4-code_csi-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I",
+      "lacune": "Les articles L613-2 et L613-3 CSI (déclaration des opérations suspectes à la Banque de France) ne sont pas repris, laissant sans base légale la sanction disciplinaire du salarié protégé."
+    },
+    {
+      "id": "R4-code_csi-168",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-169",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-170",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-171",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-172",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-174",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-175",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-176",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-177",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-178",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-179",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-180",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-181",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-182",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-183",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-184",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-185",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-186",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_csi-187",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35",
+      "lacune": ""
+    }
+  ]
+}

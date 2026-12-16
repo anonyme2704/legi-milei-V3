@@ -1,0 +1,782 @@
+{
+  "slug": "code_mutualite_minimal",
+  "title": "Code de la mutualité minimal",
+  "cases_submitted": 93,
+  "cases_evaluated": 93,
+  "cost_usd": 0.00757,
+  "cache_hit_tokens": 27776,
+  "status_counts": {
+    "LACUNE_REELLE": 44,
+    "HORS_CHAMP": 8,
+    "CHOIX_POLITIQUE": 32,
+    "JUGEABLE": 9
+  },
+  "critical_or_high_gaps_count": 16,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_mut-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 32",
+      "lacune": "Le code minimal ne prévoit aucune obligation de notification individuelle préalable des modifications de garanties ni de délai raisonnable pour résilier, ce qui prive le juge de base légale pour trancher le litige."
+    },
+    {
+      "id": "R4-code_mut-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal abroge les articles L.114-7-1, L.221-5 et L.114-7 du code de la mutualité sans prévoir de régime transitoire pour les litiges en cours fondés sur ces dispositions, l'article 42 ne renvoyant qu'au code des assurances pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L.114-7, L.221-5, L.211-2 et L.114-7-1 du code de la mutualité, fondement des demandes, sont abrogés sans régime transitoire ni renvoi exprès, l'article 42 ne visant que les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles R.325-3 et R.325-5 du code de la mutualité sur le rachat, la réduction et la note d'information sont abrogés sans reprise expresse dans le code minimal, l'article 42 ne renvoyant au code des assurances que pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-11 du code de la mutualité fixant la prescription biennale/quinquennale est abrogé sans reprise expresse dans le code minimal, l'article 42 ne renvoyant au code des assurances que pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-11 du code de la mutualité fixant la prescription biennale/quinquennale est abrogé sans reprise expresse dans le code minimal, l'article 42 ne renvoyant au code des assurances que pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-14 du code de la mutualité (nullité pour fausse déclaration) est abrogé sans disposition de remplacement dans le code minimal, laissant le juge sans fondement textuel pour statuer sur la nullité et la restitution des prestations."
+    },
+    {
+      "id": "R4-code_mut-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L.121-14 et L.121-15 du code de la mutualité (information précontractuelle et délais) sont abrogés sans renvoi exprès au code des assurances minimal, privant le juge du fondement applicable aux litiges en cours."
+    },
+    {
+      "id": "R4-code_mut-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-8 du code de la mutualité (délai de prescription biennale) est abrogé sans disposition de prescription de remplacement, bloquant le juge sur la recevabilité de l'action."
+    },
+    {
+      "id": "R4-code_mut-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-14 du code de la mutualité, fondement de la nullité du contrat d'assurance emprunteur, est abrogé sans texte de substitution, laissant le juge sans base légale pour prononcer la nullité."
+    },
+    {
+      "id": "R4-code_mut-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L.221-13 et L.221-14 du code de la mutualité sont abrogés sans renvoi au code des assurances minimal, privant le juge du fondement de la nullité pour fausse déclaration."
+    },
+    {
+      "id": "R4-code_mut-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-14 du code de la mutualité (nullité spéciale pour fausse déclaration intentionnelle) est abrogé sans disposition équivalente, laissant le juge sans texte pour statuer sur la nullité et le remboursement des indemnités."
+    },
+    {
+      "id": "R4-code_mut-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-8 du code de la mutualité (prescription biennale) est abrogé sans disposition de prescription de substitution, bloquant le juge sur la recevabilité de la demande en paiement."
+    },
+    {
+      "id": "R4-code_mut-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-8 du code de la mutualité (prescription biennale) est abrogé sans disposition de prescription de substitution, bloquant le juge sur la recevabilité de la demande en paiement."
+    },
+    {
+      "id": "R4-code_mut-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-6 du code de la mutualité (délai de prescription de deux ans à compter du sinistre) est abrogé sans disposition de prescription de remplacement, privant le juge du fondement pour statuer sur la prescription."
+    },
+    {
+      "id": "R4-code_mut-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 37, 42",
+      "lacune": "Le code minimal ne comporte aucune disposition sur la fausse déclaration de l'adhérent (sanctions, nullité, réduction d'indemnité), renvoyant au Code des assurances minimal non encore en vigueur, ce qui prive le juge de texte applicable."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_mut-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 32",
+      "lacune": "Le code minimal ne prévoit aucune obligation de notification individuelle préalable des modifications de garanties ni de délai raisonnable pour résilier, ce qui prive le juge de base légale pour trancher le litige."
+    },
+    {
+      "id": "R4-code_mut-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 37",
+      "lacune": "Le code minimal renvoie au Code des assurances minimal pour les règles techniques d'assurance, mais ce code n'est pas encore en vigueur, laissant un vide pour les délais de prescription et de nullité du contrat."
+    },
+    {
+      "id": "R4-code_mut-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 37",
+      "lacune": "Le code minimal ne fixe pas les règles de nullité du contrat pour fausse déclaration ni les interruptions de prescription, renvoyant à un code des assurances minimal non encore adopté."
+    },
+    {
+      "id": "R4-code_mut-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 3",
+      "lacune": "Le code minimal ne prévoit aucune règle de compétence territoriale pour les litiges impliquant une mutuelle, laissant le juge sans fondement textuel."
+    },
+    {
+      "id": "R4-code_mut-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 37",
+      "lacune": "Le code minimal ne prévoit pas de délai de prescription biennale pour les actions en remboursement, renvoyant au Code des assurances minimal non encore en vigueur."
+    },
+    {
+      "id": "R4-code_mut-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4",
+      "lacune": "Le code minimal ne régit pas les modalités des élections professionnelles internes aux mutuelles (parité, forclusion), laissant le juge sans règles applicables."
+    },
+    {
+      "id": "R4-code_mut-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4",
+      "lacune": "Le code minimal ne prévoit aucune règle de parité ou de forclusion pour les élections des représentants du personnel, créant un vide juridique."
+    },
+    {
+      "id": "R4-code_mut-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal abroge les articles L.114-7-1, L.221-5 et L.114-7 du code de la mutualité sans prévoir de régime transitoire pour les litiges en cours fondés sur ces dispositions, l'article 42 ne renvoyant qu'au code des assurances pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L.221-2 et L.221-6 du code de la mutualité, visés par le litige, sont abrogés sans disposition de reprise expresse dans le code minimal, l'article 42 ne renvoyant au code des assurances que pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-8 du code de la mutualité sur les conséquences du non-paiement des cotisations est abrogé sans reprise expresse dans le code minimal, l'article 42 ne renvoyant qu'aux règles techniques d'assurance du code des assurances."
+    },
+    {
+      "id": "R4-code_mut-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L.114-7, L.221-5, L.211-2 et L.114-7-1 du code de la mutualité, fondement des demandes, sont abrogés sans régime transitoire ni renvoi exprès, l'article 42 ne visant que les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L.111-1 et L.211-1 du code de la mutualité, visés par le litige, sont abrogés sans disposition de reprise expresse dans le code minimal, l'article 42 ne renvoyant au code des assurances que pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.223-19 du code de la mutualité, relatif à la procédure de consultation des instances, est abrogé sans reprise expresse dans le code minimal, l'article 42 ne renvoyant qu'aux règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles R.325-3 et R.325-5 du code de la mutualité sur le rachat, la réduction et la note d'information sont abrogés sans reprise expresse dans le code minimal, l'article 42 ne renvoyant au code des assurances que pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-8 du code de la mutualité sur les conséquences du non-paiement des cotisations est abrogé sans reprise expresse dans le code minimal, l'article 42 ne renvoyant qu'aux règles techniques d'assurance du code des assurances."
+    },
+    {
+      "id": "R4-code_mut-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-11 du code de la mutualité fixant la prescription biennale/quinquennale est abrogé sans reprise expresse dans le code minimal, l'article 42 ne renvoyant au code des assurances que pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-11 du code de la mutualité fixant la prescription biennale/quinquennale est abrogé sans reprise expresse dans le code minimal, l'article 42 ne renvoyant au code des assurances que pour les règles techniques d'assurance."
+    },
+    {
+      "id": "R4-code_mut-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-029",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-034",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-14 du code de la mutualité (nullité pour fausse déclaration) est abrogé sans disposition de remplacement dans le code minimal, laissant le juge sans fondement textuel pour statuer sur la nullité et la restitution des prestations."
+    },
+    {
+      "id": "R4-code_mut-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L.121-14 et L.121-15 du code de la mutualité (information précontractuelle et délais) sont abrogés sans renvoi exprès au code des assurances minimal, privant le juge du fondement applicable aux litiges en cours."
+    },
+    {
+      "id": "R4-code_mut-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-8 du code de la mutualité (délai de prescription biennale) est abrogé sans disposition de prescription de remplacement, bloquant le juge sur la recevabilité de l'action."
+    },
+    {
+      "id": "R4-code_mut-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-14 du code de la mutualité, fondement de la nullité du contrat d'assurance emprunteur, est abrogé sans texte de substitution, laissant le juge sans base légale pour prononcer la nullité."
+    },
+    {
+      "id": "R4-code_mut-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L.221-13 et L.221-14 du code de la mutualité sont abrogés sans renvoi au code des assurances minimal, privant le juge du fondement de la nullité pour fausse déclaration."
+    },
+    {
+      "id": "R4-code_mut-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-14 du code de la mutualité (nullité spéciale pour fausse déclaration intentionnelle) est abrogé sans disposition équivalente, laissant le juge sans texte pour statuer sur la nullité et le remboursement des indemnités."
+    },
+    {
+      "id": "R4-code_mut-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L.114-35 (prescription) et L.114-19 (qualité de dirigeant salarié) du code de la mutualité sont abrogés sans disposition de remplacement, privant le juge du fondement pour trancher la prescription et la qualité de dirigeant."
+    },
+    {
+      "id": "R4-code_mut-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-8 du code de la mutualité (prescription biennale) est abrogé sans disposition de prescription de substitution, bloquant le juge sur la recevabilité de la demande en paiement."
+    },
+    {
+      "id": "R4-code_mut-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-8 du code de la mutualité (prescription biennale) est abrogé sans disposition de prescription de substitution, bloquant le juge sur la recevabilité de la demande en paiement."
+    },
+    {
+      "id": "R4-code_mut-046",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.221-6 du code de la mutualité (délai de prescription de deux ans à compter du sinistre) est abrogé sans disposition de prescription de remplacement, privant le juge du fondement pour statuer sur la prescription."
+    },
+    {
+      "id": "R4-code_mut-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L.114-24 du code de la mutualité (protection des salariés protégés en cas d'annulation) est abrogé sans disposition de remplacement, privant le juge du fondement pour statuer sur les conséquences de l'annulation."
+    },
+    {
+      "id": "R4-code_mut-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal abroge les articles R. 325-3 et R. 325-5 du code de la mutualité sans prévoir de disposition transitoire ou de renvoi pour les litiges fondés sur ces articles réglementaires antérieurs."
+    },
+    {
+      "id": "R4-code_mut-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal abroge les articles R. 325-3 et R. 325-5 du code de la mutualité sans prévoir de disposition transitoire ou de renvoi pour les litiges fondés sur ces articles réglementaires antérieurs."
+    },
+    {
+      "id": "R4-code_mut-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L. 221-11 et L. 114-1 du code de la mutualité sont abrogés sans disposition de reprise, privant le juge de base légale pour les contrats en cours."
+    },
+    {
+      "id": "R4-code_mut-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal abroge les articles R. 325-3 et R. 325-5 du code de la mutualité sans prévoir de disposition transitoire ou de renvoi pour les litiges fondés sur ces articles réglementaires antérieurs."
+    },
+    {
+      "id": "R4-code_mut-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal abroge les articles R. 325-3 et R. 325-5 du code de la mutualité sans prévoir de disposition transitoire ou de renvoi pour les litiges fondés sur ces articles réglementaires antérieurs."
+    },
+    {
+      "id": "R4-code_mut-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal abroge les articles R. 325-3 et R. 325-5 du code de la mutualité sans prévoir de disposition transitoire ou de renvoi pour les litiges fondés sur ces articles réglementaires antérieurs."
+    },
+    {
+      "id": "R4-code_mut-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal abroge les articles R. 325-3 et R. 325-5 du code de la mutualité sans prévoir de disposition transitoire ou de renvoi pour les litiges fondés sur ces articles réglementaires antérieurs."
+    },
+    {
+      "id": "R4-code_mut-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L. 224-9 du code de la mutualité est abrogé sans disposition de reprise, privant le juge de base légale pour les contrats en cours."
+    },
+    {
+      "id": "R4-code_mut-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal ne prévoit aucune disposition sur le régime des organismes de mutualité sociale agricole, laissant un vide pour les litiges les concernant."
+    },
+    {
+      "id": "R4-code_mut-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "L'article L. 211-11 du code de la mutualité est abrogé sans disposition de reprise sur la prescription, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_mut-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Les articles L. 221-4 et L. 221-14 du code de la mutualité sont abrogés sans disposition de reprise sur la fausse déclaration, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_mut-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal ne prévoit aucune disposition sur le régime des organismes de mutualité sociale agricole, laissant un vide pour les litiges les concernant."
+    },
+    {
+      "id": "R4-code_mut-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-063",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 37, 42",
+      "lacune": "Le code minimal renvoie au Code des assurances minimal pour les règles techniques d'assurance (délais de prescription, déclaration de sinistre) sans les énoncer, et l'article 42 II maintient les dispositions antérieures jusqu'à l'entrée en vigueur de ce code, laissant le juge sans texte déterminé pour trancher."
+    },
+    {
+      "id": "R4-code_mut-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 37, 42",
+      "lacune": "Le code minimal ne règle pas le régime de responsabilité des mutuelles en matière de pratiques anticoncurrentielles (rupture brutale de relation commerciale), renvoyant implicitement au droit commun sans coordination expresse avec le code de commerce."
+    },
+    {
+      "id": "R4-code_mut-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 37, 42",
+      "lacune": "Le code minimal ne comporte aucune disposition sur la fausse déclaration de l'adhérent (sanctions, nullité, réduction d'indemnité), renvoyant au Code des assurances minimal non encore en vigueur, ce qui prive le juge de texte applicable."
+    },
+    {
+      "id": "R4-code_mut-068",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 37, 42",
+      "lacune": "Le code minimal ne définit pas le régime des règlements mutualistes (contenu, opposabilité, modification) ni les délais de prescription applicables aux adhérents, renvoyant au Code des assurances minimal non encore en vigueur."
+    },
+    {
+      "id": "R4-code_mut-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-081",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-084",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 37, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 37, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_mut-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 42",
+      "lacune": ""
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "slug": "code_secu_minimal",
+  "title": "Code de la sécurité sociale minimal",
+  "old_name": "Code de la sécurité sociale (7 996 art. LEGI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Garantie constitutionnelle de solidarité sans monopole d'État",
+      "anciens_articles": "Préambule Constitution 1946, al. 11; CSS L. 111-1 à L. 111-2-1",
+      "statut": "NOUVEAU",
+      "observation": "Consacre la solidarité nationale hors monopole public de gestion."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Universalité et abrogation des 42 régimes spéciaux pour l'avenir",
+      "anciens_articles": "CSS L. 711-1 à L. 711-2; L. 721-1 à L. 721-2; L. 731-1 à L. 731-2",
+      "statut": "FUSIONNE",
+      "observation": "Ferme les régimes spéciaux à toute nouvelle affiliation."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Séparation stricte entre assurance et solidarité nationale",
+      "anciens_articles": "CSS L. 111-1; L. 121-1 à L. 121-2; L. 136-1 à L. 136-2",
+      "statut": "NOUVEAU",
+      "observation": "Distingue financement assurantiel et solidarité budgétaire."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Égalité de traitement entre les hommes et les femmes",
+      "anciens_articles": "CSS L. 111-2; L. 114-1 à L. 114-2",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 79/7/CEE en droit interne."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Coordination européenne des systèmes de sécurité sociale",
+      "anciens_articles": "CSS L. 111-2-2; L. 114-1; R. 111-1 à R. 111-2",
+      "statut": "REPRIS",
+      "observation": "Renvoie directement au règlement (CE) n° 883/2004."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Carte européenne d'assurance maladie (CEAM)",
+      "anciens_articles": "CSS L. 161-1; R. 161-1 à R. 161-2",
+      "statut": "REPRIS",
+      "observation": "Garantit la délivrance gratuite de la CEAM."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Condition de résidence régulière et effective",
+      "anciens_articles": "CSS L. 111-2-3; L. 512-1 à L. 512-2; L. 821-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Subordonne les prestations non contributives à deux ans de résidence."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Compétence exclusive du Parlement en loi de financement (LFSS)",
+      "anciens_articles": "CSS L. 111-3; L. 111-4; L. 111-5 à L. 111-5-2",
+      "statut": "REPRIS",
+      "observation": "Confirme le rôle de la LFSS dans l'équilibre financier."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Fin de la gestion paritaire opaque et des conseils d'administration pléthoriques",
+      "anciens_articles": "CSS L. 211-1 à L. 211-2; L. 215-1 à L. 215-2; L. 216-1 à L. 216-2",
+      "statut": "NOUVEAU",
+      "observation": "Supprime les conseils paritaires au profit d'une gouvernance auditée."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Interopérabilité et identifiant numérique sécurisé anti-fraude",
+      "anciens_articles": "CSS L. 161-31 à L. 161-32; L. 114-9 à L. 114-10",
+      "statut": "NOUVEAU",
+      "observation": "Instaure une carte numérique sécurisée conforme eIDAS."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Transparence intégrale des comptes sociaux en open data",
+      "anciens_articles": "CSS L. 114-1 à L. 114-2; L. 161-1; D. 114-1 à D. 114-2",
+      "statut": "NOUVEAU",
+      "observation": "Impose la publication annuelle des comptes en données ouvertes."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Fin du monopole d'assurance maladie et libre choix de l'assureur",
+      "anciens_articles": "CSS L. 111-1; L. 160-1 à L. 160-2; L. 380-1 à L. 380-2",
+      "statut": "NOUVEAU",
+      "observation": "Abroge le monopole et instaure l'assurance obligatoire libre."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Panier de soins essentiels universel et zéro sélection médicale",
+      "anciens_articles": "CSS L. 321-1 à L. 321-2; L. 322-1 à L. 322-2; L. 871-1 à L. 871-2",
+      "statut": "NOUVEAU",
+      "observation": "Définit le panier et interdit la sélection médicale."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Aide budgétaire ciblée pour les ménages modestes",
+      "anciens_articles": "CSS L. 861-1 à L. 861-2; L. 862-1 à L. 862-2; L. 863-1 à L. 863-2",
+      "statut": "NOUVEAU",
+      "observation": "Crée un crédit d'impôt remboursable pour les primes."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Suppression de la double gestion Sécu + Mutuelle et libre choix de franchise",
+      "anciens_articles": "CSS L. 911-1 à L. 911-2; L. 871-1; R. 871-1 à R. 871-2",
+      "statut": "NOUVEAU",
+      "observation": "Abroge la double affiliation et le cahier des charges responsable."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Soins de santé transfrontaliers dans l'Union européenne",
+      "anciens_articles": "L. 111-1 à L. 111-3, L. 160-1 à L. 160-18, R. 160-1 à R. 160-5",
+      "statut": "NOUVEAU",
+      "observation": "Transpose la directive 2011/24/UE sur les soins transfrontaliers."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Liberté tarifaire, d'installation et de conventionnement des soignants",
+      "anciens_articles": "L. 162-1-7 à L. 162-1-16, L. 162-5 à L. 162-38, L. 4113-1 à L. 4113-12",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les pénalités de parcours de soins et libéralise le conventionnement."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Égalité hôpital public / cliniques privées (tarification à l'activité neutre)",
+      "anciens_articles": "L. 162-22-1 à L. 162-22-20, L. 6111-1 à L. 6111-4, R. 162-22-1 à R. 162-22-18",
+      "statut": "NOUVEAU",
+      "observation": "Instaure des tarifs identiques public/privé à qualité égale."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Accès rapide aux médicaments et dispositifs médicaux autorisés par l'EMA",
+      "anciens_articles": "L. 5121-8 à L. 5121-21, L. 162-16-1 à L. 162-16-6, R. 5121-1 à R. 5121-30",
+      "statut": "NOUVEAU",
+      "observation": "Commercialisation immédiate après AMM EMA et délai de 90 jours pour le panier."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Indemnités journalières : délai de carence unifié à trois jours",
+      "anciens_articles": "L. 323-1 à L. 323-12, L. 433-1 à L. 433-2, R. 323-1 à R. 323-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie le délai de carence à trois jours pour tous les assurés."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Congé de maternité et de paternité (socle UE)",
+      "anciens_articles": "L. 331-1 à L. 331-6, L. 3141-1 à L. 3141-6, R. 331-1 à R. 331-5",
+      "statut": "REPRIS",
+      "observation": "Garantit les congés maternité et paternité conformément au droit de l'UE."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Changement annuel libre d'assureur maladie",
+      "anciens_articles": "L. 160-1 à L. 160-18, L. 871-1 à L. 871-2, R. 160-1 à R. 160-5",
+      "statut": "NOUVEAU",
+      "observation": "Permet le changement annuel d'assureur sans frais ni interruption."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Aide médicale d'urgence ciblée",
+      "anciens_articles": "L. 251-1 à L. 251-2, L. 380-1 à L. 380-2, R. 251-1 à R. 251-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Cible l'aide médicale d'urgence et la finance par crédits budgétaires."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Sanctuarisation intégrale des droits acquis (non-rétroactivité)",
+      "anciens_articles": "L. 351-1 à L. 351-14, L. 161-17 à L. 161-17-3, R. 351-1 à R. 351-10",
+      "statut": "NOUVEAU",
+      "observation": "Garantit les pensions liquidées et les droits acquis avant l'entrée en vigueur."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Architecture pérenne à deux étages : socle universel + capitalisation individuelle",
+      "anciens_articles": "L. 351-1 à L. 351-14, L. 921-1 à L. 922-4, R. 351-1 à R. 351-10",
+      "statut": "NOUVEAU",
+      "observation": "Crée un système à deux étages : répartition plafonnée et capitalisation individuelle."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Socle universel de répartition plafonnée et âge libre à la carte",
+      "anciens_articles": "L. 351-1 à L. 351-14, L. 161-17 à L. 161-17-3, R. 351-1 à R. 351-10",
+      "statut": "NOUVEAU",
+      "observation": "Instaure un socle forfaitaire avec âge de départ libre et coefficients actuariels."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Compte individuel de retraite par capitalisation (patrimonial et transmissible)",
+      "anciens_articles": "L. 224-1 à L. 224-8, L. 132-1 à L. 132-24, R. 224-1 à R. 224-7",
+      "statut": "NOUVEAU",
+      "observation": "Crée un compte individuel de capitalisation propriété du titulaire et transmissible."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Fonds de pension européens (Directive IORP II — 2016/2341)",
+      "anciens_articles": "L. 931-1 à L. 931-24, L. 370-1 à L. 370-3, R. 931-1 à R. 931-12",
+      "statut": "NOUVEAU",
+      "observation": "Ouvre la gestion des comptes aux fonds de pension agréés dans l'UE."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Produit paneuropéen d'épargne-retraite individuelle (PEPP — Règl. 2019/1238)",
+      "anciens_articles": "L. 224-1 à L. 224-8, L. 132-1 à L. 132-24, R. 224-1 à R. 224-7",
+      "statut": "NOUVEAU",
+      "observation": "Autorise le logement de l'épargne retraite dans un PEPP."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Portabilité totale et liberté de sortie en capital ou en rente",
+      "anciens_articles": "L. 224-1 à L. 224-8, L. 132-1 à L. 132-24, R. 224-1 à R. 224-7",
+      "statut": "NOUVEAU",
+      "observation": "Garantit la portabilité gratuite et le choix de sortie en capital ou rente."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Financement transparent de la transition",
+      "anciens_articles": "L. 135-1 à L. 135-8, L. 921-1 à L. 921-7",
+      "statut": "NOUVEAU",
+      "observation": "Fonds de transition financé par cessions d'actifs et contribution dégressive."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Cumul emploi-retraite libre",
+      "anciens_articles": "L. 161-22, R. 161-1 à R. 161-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des plafonds et délais de carence, cotisations génératrices de droits."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Fermeture des régimes complémentaires",
+      "anciens_articles": "L. 921-1 à L. 921-7, L. 931-1 à L. 931-5",
+      "statut": "NOUVEAU",
+      "observation": "Réserves affectées aux points acquis, cotisations futures vers comptes individuels."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Départ anticipé incapacité permanente",
+      "anciens_articles": "L. 351-1 à L. 351-3, R. 351-1 à R. 351-5",
+      "statut": "NOUVEAU",
+      "observation": "Liquidation anticipée à 60 ans pour incapacité permanente d'au moins 10 %."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Épargne retraite d'entreprise",
+      "anciens_articles": "L. 224-1 à L. 224-8, L. 137-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation du forfait social sur l'épargne retraite et salariale."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Information actuarielle annuelle",
+      "anciens_articles": "L. 161-17, R. 161-10 à R. 161-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Relevé unique électronique annuel avec valeur exacte du capital retraite."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Concurrence assurance AT-MP",
+      "anciens_articles": "L. 411-1 à L. 411-5, L. 431-1 à L. 431-2, L. 452-1 à L. 452-5",
+      "statut": "NOUVEAU",
+      "observation": "Fin du monopole public, tarification selon sinistralité, Fonds de garantie subrogé."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Allocation familiale universelle",
+      "anciens_articles": "L. 521-1 à L. 521-3, L. 531-1 à L. 531-5, L. 542-1 à L. 542-3",
+      "statut": "FUSIONNE",
+      "observation": "Fusion des aides familiales en allocation unique mensuelle par enfant à charge."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Allocation unique de solidarité",
+      "anciens_articles": "L. 262-1 à L. 262-5, L. 841-1 à L. 841-5, L. 815-1 à L. 815-5",
+      "statut": "FUSIONNE",
+      "observation": "Fusion RSA, prime d'activité, APL et ASPA en allocation différentielle plafonnée."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Protection handicap et autonomie",
+      "anciens_articles": "L. 245-1 à L. 245-5, L. 232-1 à L. 232-5",
+      "statut": "NOUVEAU",
+      "observation": "Allocation dédiée financée par l'impôt, sans récupération sur résidence principale."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Assurance dépendance volontaire",
+      "anciens_articles": "L. 911-1 à L. 911-5",
+      "statut": "NOUVEAU",
+      "observation": "Cotisations déductibles de l'assiette de l'impôt sur le revenu."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Suppression des CAF",
+      "anciens_articles": "L. 211-1 à L. 211-5, R. 211-1 à R. 211-5",
+      "statut": "NOUVEAU",
+      "observation": "Dissolution des CAF, versement assuré par le guichet fiscal et social unique."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Libre choix des modes de garde",
+      "anciens_articles": "L. 531-1 à L. 531-5, L. 841-1 à L. 841-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Crédit ou chèque garde neutre utilisable auprès de tout mode d'accueil agréé."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Victimes d'accidents médicaux",
+      "anciens_articles": "L. 1142-1 à L. 1142-5, L. 1142-15 à L. 1142-20",
+      "statut": "REPRIS",
+      "observation": "Indemnisation de l'aléa thérapeutique maintenue par fonds de solidarité nationale."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Lutte contre la fraude sociale",
+      "anciens_articles": "L. 114-1 à L. 114-5, L. 161-1 à L. 161-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Restitution intégrale, pénalité de 50 % et suspension temporaire des aides non vitales."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Libre administration locale en matière d'action sociale",
+      "anciens_articles": "Art. L. 121-1 à L. 121-3 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Consacre la libre administration locale sans transfert de charges non compensées."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Allègement de la fiche de paie et plafonnement de la CSG salariale",
+      "anciens_articles": "Art. L. 136-1 à L. 136-8 CSS",
+      "statut": "SIMPLIFIE",
+      "observation": "Plafonne la CSG à 6,6 % et abroge les taxes sectorielles affectées."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Fusion du recouvrement URSSAF avec l'administration fiscale",
+      "anciens_articles": "Art. L. 213-1 à L. 213-4 CSS",
+      "statut": "FUSIONNE",
+      "observation": "Unifie le recouvrement au sein du guichet unique fiscal et social."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Droit à l'erreur social et rescrit social opposable",
+      "anciens_articles": "Art. L. 243-6-1 à L. 243-6-3 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Instaure la présomption de bonne foi et le rescrit tacite en trente jours."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Contrôle social plafonné et prescription unifiée",
+      "anciens_articles": "Art. L. 243-7 à L. 243-13 CSS",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite le contrôle à trois mois et unifie la prescription à trois ans."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Compétence juridictionnelle et sursis de paiement",
+      "anciens_articles": "Art. L. 142-1 à L. 142-8 CSS",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les CRA et instaure le sursis de paiement de plein droit."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Simplification radicale du bulletin de paie",
+      "anciens_articles": "Art. L. 3243-1 à L. 3243-3 CT",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite le bulletin de paie à cinq lignes synthétiques."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Indépendants et micro-entrepreneurs : cotisation en temps réel",
+      "anciens_articles": "Art. L. 131-6 à L. 131-6-2 CSS",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les appels provisionnels fondés sur les revenus antérieurs."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Exonération de cotisations sur les heures supplémentaires",
+      "anciens_articles": "Art. L. 241-17 à L. 241-18 CSS",
+      "statut": "REPRIS",
+      "observation": "Exonère les heures supplémentaires et primes de performance de cotisations."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Dépénalisation des manquements purement déclaratifs",
+      "anciens_articles": "Art. L. 8221-1 à L. 8221-5 CT",
+      "statut": "SIMPLIFIE",
+      "observation": "Réserve les sanctions pénales aux manquements intentionnels."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Clause de fermeture anti-inflation réglementaire sociale",
+      "anciens_articles": "Art. L. 111-1 à L. 111-3 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Interdit aux circulaires de créer des assiettes ou conditions non légales."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Non-rétroactivité intégrale sur les droits et pensions en cours",
+      "anciens_articles": "Art. L. 351-1 à L. 351-10 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Maintient intégralement les pensions et droits acquis avant l'entrée en vigueur."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Transition ordonnée des organismes sociaux sur vingt-quatre mois",
+      "anciens_articles": "Art. L. 1224-1 CT",
+      "statut": "NOUVEAU",
+      "observation": "Organise par décret la bascule informatique et le reclassement des personnels."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Abrogation intégrale du Code de la sécurité sociale antérieur",
+      "anciens_articles": "Art. L. 1 à L. 999-1 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les 7 338 articles à l'expiration du délai de vingt-quatre mois."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Entrée en vigueur et caractère de loi ordinaire / LFSS",
+      "anciens_articles": "Art. L.O. 111-1 à L.O. 111-3 CSS",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur au 1er janvier de la deuxième année suivant la promulgation."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Autorité de contrôle et sanctions",
+      "anciens_articles": "L. 612-39 code monétaire et financier",
+      "statut": "NOUVEAU",
+      "observation": "Agrément et contrôle des assureurs maladie et retraite par l'ACPR."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Coordination inter-codes et protection des données",
+      "anciens_articles": "L. 103 livre des procédures fiscales",
+      "statut": "NOUVEAU",
+      "observation": "Coordination par ordonnance et échange de données encadré."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "CSS L. 111-1 à L. 111-2-3",
+      "theme": "Principes généraux et monopole",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les nouveaux principes de concurrence et solidarité."
+    },
+    {
+      "anciens_articles": "CSS L. 211-1 à L. 216-2",
+      "theme": "Conseils d'administration des caisses",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de la gestion paritaire au profit d'une gouvernance publique."
+    },
+    {
+      "anciens_articles": "CSS L. 711-1 à L. 731-2",
+      "theme": "Régimes spéciaux et autonomes",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Fermeture à toute nouvelle affiliation et unification."
+    },
+    {
+      "anciens_articles": "CSS L. 160-1 à L. 160-2",
+      "theme": "Affiliation obligatoire au régime général",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacée par l'obligation d'assurance maladie libre."
+    },
+    {
+      "anciens_articles": "CSS L. 321-1 à L. 322-2",
+      "theme": "Prestations en nature de l'assurance maladie",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Contenu du panier de soins renvoyé à un décret en Conseil d'État."
+    },
+    {
+      "anciens_articles": "CSS L. 861-1 à L. 863-2",
+      "theme": "Couverture maladie universelle complémentaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacée par le crédit d'impôt remboursable ciblé."
+    },
+    {
+      "anciens_articles": "CSS L. 911-1 à L. 911-2",
+      "theme": "Complémentaire santé d'entreprise obligatoire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de la double affiliation Sécu et mutuelle."
+    },
+    {
+      "anciens_articles": "CSS L. 871-1 à R. 871-2",
+      "theme": "Contrats responsables",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation du cahier des charges réglementaire des contrats responsables."
+    },
+    {
+      "anciens_articles": "CSS L. 136-1 à L. 136-2",
+      "theme": "Contribution sociale généralisée",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Financement de la solidarité renvoyé à la loi de finances."
+    },
+    {
+      "anciens_articles": "CSS L. 114-1 à L. 114-2",
+      "theme": "Contrôle et lutte contre la fraude",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Modalités de contrôle renvoyées à des décrets et à l'eIDAS."
+    },
+    {
+      "anciens_articles": "CSS L. 161-1 à L. 161-32",
+      "theme": "Immatriculation et carte Vitale",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Remplacées par la carte numérique sécurisée et l'interopérabilité."
+    },
+    {
+      "anciens_articles": "CSS L. 111-3 à L. 111-5-2",
+      "theme": "Lois de financement de la sécurité sociale",
+      "sort": "REPRIS",
+      "justification": "Maintenues dans le cadre constitutionnel de l'article 47-1."
+    }
+  ],
+  "in_tokens": 9350,
+  "out_tokens": 7998,
+  "est_cost_usd": 0.0062
+}

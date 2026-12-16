@@ -1,0 +1,525 @@
+{
+  "slug": "code_cgi_minimal",
+  "title": "Code général des impôts minimal",
+  "old_name": "CGI + LPF (4 568 art. LEGI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Légalité fiscale et consentement à l'impôt",
+      "anciens_articles": "LPF art. L. 1 à L. 3; CGI art. 1 à 5",
+      "statut": "REPRIS",
+      "observation": "Consacre les principes constitutionnels et limite les impositions non régies par le code."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Non-rétroactivité et bouclier anti-confiscatoire",
+      "anciens_articles": "LPF art. L. 111 à L. 115; CGI art. 1 A",
+      "statut": "NOUVEAU",
+      "observation": "Institue un plafonnement global à 50 % des revenus et la non-rétroactivité."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Impôt sur le revenu unique et progressif",
+      "anciens_articles": "CGI art. 1 A à 5; CGI art. 156 à 168",
+      "statut": "SIMPLIFIE",
+      "observation": "Remplace le barème progressif par un abattement universel et un taux unique de 20 %."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Détermination du revenu net et frais professionnels",
+      "anciens_articles": "CGI art. 12 à 93; CGI art. 83 à 87",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie les règles de recettes-dépenses et maintient l'abattement forfaitaire de 10 %."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Prélèvement forfaitaire unique sur les revenus du capital",
+      "anciens_articles": "CGI art. 125 A à 125-0 A; CGI art. 150-0 A à 150-0 D",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe le PFU à 15 % et exonère les plus-values de titres détenus plus de dix ans."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Exonération de la résidence principale et plus-values immobilières",
+      "anciens_articles": "CGI art. 150 U à 150 V; CGI art. 150 VC à 150 VH",
+      "statut": "SIMPLIFIE",
+      "observation": "Exonère la résidence principale et les plus-values immobilières après quinze ans."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Abrogation de l'IFI et contribution exceptionnelle",
+      "anciens_articles": "CGI art. 964 à 983; CGI art. 223 sexies",
+      "statut": "NOUVEAU",
+      "observation": "Abroge l'impôt sur la fortune immobilière et la contribution exceptionnelle sur les hauts revenus."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Droits de succession, assurance-vie et transmission d'entreprise",
+      "anciens_articles": "CGI art. 777 à 787 C; CGI art. 990 I à 990 J",
+      "statut": "SIMPLIFIE",
+      "observation": "Exonère les transmissions entre époux et allège les droits en ligne directe."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Abrogation des niches fiscales opaques",
+      "anciens_articles": "CGI art. 199 ter à 200 quater; CGI art. 199 undecies A à 199 undecies C",
+      "statut": "NOUVEAU",
+      "observation": "Supprime les réductions et crédits d'impôt sectoriels non prévus par le code."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Prélèvement à la source et déclaration pré-remplie",
+      "anciens_articles": "CGI art. 204 A à 204 N; CGI art. 170 à 175",
+      "statut": "REPRIS",
+      "observation": "Généralise le prélèvement à la source et la déclaration automatique tacite."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Domicile fiscal et conventions internationales",
+      "anciens_articles": "CGI art. 4 A à 4 B; CGI art. 165 bis",
+      "statut": "REPRIS",
+      "observation": "Définit le domicile fiscal et rappelle la primauté des conventions fiscales."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Exit tax limitée au socle européen ATAD",
+      "anciens_articles": "CGI art. 167 bis; CGI art. 38",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge l'exit tax des particuliers et maintient le dispositif ATAD pour les entreprises."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Impôt sur les sociétés à 20 %",
+      "anciens_articles": "CGI art. 205 à 209; CGI art. 219 à 219 quater",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe le taux normal à 20 % et le taux réduit à 15 % pour les PME."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Amortissement immédiat des investissements productifs",
+      "anciens_articles": "CGI art. 39; CGI art. 39 A à 39 decies",
+      "statut": "NOUVEAU",
+      "observation": "Autorise la déduction intégrale dès l'exercice d'acquisition des investissements productifs."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Abrogation des impôts de production",
+      "anciens_articles": "CGI art. 231 ter; CGI art. 1586 octies; CGI art. 231",
+      "statut": "NOUVEAU",
+      "observation": "Supprime la C3S, la CVAE, la taxe sur les salaires et la TASCOM."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Report illimité des déficits fiscaux",
+      "anciens_articles": "Art. 209, I et II du CGI ; Art. 220 quinquies du CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Report en avant illimité et carry-back sur trois exercices."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Régime mère-filiale UE sans quote-part",
+      "anciens_articles": "Art. 145 et 216 du CGI ; Art. 119 ter du CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Exonération à 100 % des dividendes intra-UE, quote-part abrogée."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Intégration fiscale simplifiée et fusions neutres UE",
+      "anciens_articles": "Art. 223 A à 223 U du CGI ; Art. 210 A à 210 C du CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Option pour consolidation et neutralité des restructurations UE."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Limitation des intérêts nets (ATAD)",
+      "anciens_articles": "Art. 212 bis du CGI ; Art. 223 B bis du CGI",
+      "statut": "REPRIS",
+      "observation": "Plafond au plus élevé de 30 % EBITDA ou 3 M€, exemption PME."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Clause anti-abus générale et dispositifs hybrides",
+      "anciens_articles": "Art. 205 A du CGI ; Art. 209 B du CGI ; Art. 212 bis du CGI",
+      "statut": "FUSIONNE",
+      "observation": "GAAR et règles hybrides alignées sur les directives UE."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Impôt minimal mondial 15 % (Pilier 2)",
+      "anciens_articles": "Art. 223 VJ à 223 VZ du CGI",
+      "statut": "NOUVEAU",
+      "observation": "Impôt complémentaire pour groupes dont le CA atteint 750 M€."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Intérêts et redevances intra-UE exonérés de retenue",
+      "anciens_articles": "Art. 119 bis, 2 du CGI ; Art. 125 A du CGI ; Art. 182 B du CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Exonération de retenue à la source pour sociétés associées UE."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Prix de transfert alignés sur le principe de pleine concurrence",
+      "anciens_articles": "Art. 57 du CGI ; Art. L. 13 B du LPF",
+      "statut": "REPRIS",
+      "observation": "Principe OCDE et accords préalables instruits en six mois."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Transparence fiscale optionnelle des PME",
+      "anciens_articles": "Art. 8 du CGI ; Art. 206, 3 du CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Option pour transparence ou IS, irrévocable trois exercices."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Système commun de TVA",
+      "anciens_articles": "Art. 256 à 256 bis du CGI ; Art. 291 du CGI",
+      "statut": "REPRIS",
+      "observation": "Champ d'application de la TVA conforme à la directive 2006/112/CE."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Structure simplifiée à deux taux de TVA",
+      "anciens_articles": "Art. 278 à 281 du CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Taux normal 20 % et taux réduit unique 5,5 %."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Franchise en base PME relevée à 85 000 €",
+      "anciens_articles": "Art. 293 B du CGI ; Art. 293 D du CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Seuil unique 85 000 €, option possible, mention obligatoire."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Droit à déduction intégrale et remboursement en 30 jours",
+      "anciens_articles": "Art. 271 à 273 du CGI ; Art. 242-0 A à 242-0 Z quater de l'annexe II",
+      "statut": "SIMPLIFIE",
+      "observation": "Déduction immédiate et remboursement sous trente jours avec intérêts."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Exonérations harmonisées de l'Union européenne",
+      "anciens_articles": "Art. 261 à 263 du CGI ; Art. 262 ter du CGI",
+      "statut": "REPRIS",
+      "observation": "Exonérations alignées sur les chapitres 2 et 3 de la directive."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Territorialité et guichet unique européen (OSS / IOSS)",
+      "anciens_articles": "Art. 259 à 259 D du CGI ; Art. 298 sexdecies du CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Lieu des prestations B2B et déclaration via OSS/IOSS."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Auto-liquidation TVA B2B anti-fraude",
+      "anciens_articles": "Art. 283-2 à 283-2 nonies CGI",
+      "statut": "REPRIS",
+      "observation": "Transposition optionnelle de l'article 199 bis de la directive TVA."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "TVA sur la marge biens d'occasion",
+      "anciens_articles": "Art. 297 A à 297 G CGI",
+      "statut": "REPRIS",
+      "observation": "Régime des assujettis revendeurs conservé sans modification."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Facturation électronique interopérable",
+      "anciens_articles": "Art. 289 bis CGI ; Art. L. 102 B LPF",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement sur la norme EN 16931 et suppression des obligations nationales anticipées."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Option TVA sur encaissements PME",
+      "anciens_articles": "Art. 293 B à 293 B quater CGI",
+      "statut": "REPRIS",
+      "observation": "Seuil porté à deux millions d'euros pour les prestations de services."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Récupération TVA créances impayées",
+      "anciens_articles": "Art. 272 CGI ; Art. 283-1 CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Délai unique de six mois et récupération automatique sur déclaration suivante."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Groupe TVA optionnel",
+      "anciens_articles": "Art. 256 A à 256 C CGI",
+      "statut": "REPRIS",
+      "observation": "Assujetti unique conservé avec conditions de lien financier, économique et organisationnel."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Autonomie financière locale",
+      "anciens_articles": "Art. 72-2 Constitution ; Art. 1380 à 1391 CGI",
+      "statut": "NOUVEAU",
+      "observation": "Ressources fiscales propres limitées à la taxe foncière simplifiée et à l'additionnel local."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Taxe foncière simplifiée",
+      "anciens_articles": "Art. 1380 à 1391 CGI ; Art. 1494 à 1518 CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Assiette actualisée sur prix de marché et taux communal voté dans un plafond légal."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Additionnel local et suppression CFE",
+      "anciens_articles": "Art. 1447 à 1478 CGI ; Art. 231 ter CGI ; Art. 1635 quater CGI",
+      "statut": "FUSIONNE",
+      "observation": "CFE, taxe sur les bureaux et taxe d'aménagement abrogées au profit d'un taux additionnel plafonné."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Plafonnement DMTO à 2 %",
+      "anciens_articles": "Art. 683 à 683 bis CGI ; Art. 1594 D CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Droits de mutation plafonnés à 2 % avec exonération pour la première résidence principale."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Accises harmonisées socle européen",
+      "anciens_articles": "Art. 265 à 267 CGI ; Art. 402 bis à 403 CGI ; Art. 575 à 575 A CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement sur la directive (UE) 2020/262 et suppression des surtaxes nationales non prévues."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Suppression des petites taxes",
+      "anciens_articles": "Art. 1613 bis à 1613 ter CGI ; Art. 1635 quater A à 1635 quater J CGI",
+      "statut": "NOUVEAU",
+      "observation": "Abrogation de toutes les taxes sectorielles, comportementales et à faible rendement."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Code des douanes de l'Union",
+      "anciens_articles": "Art. 1 à 4 Code des douanes ; Règlement (UE) 952/2013",
+      "statut": "REPRIS",
+      "observation": "Application directe du Code des douanes de l'Union aux frontières extérieures."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Dons et mécénat sans tutelle fiscale",
+      "anciens_articles": "Art. 200 CGI ; Art. 238 bis CGI",
+      "statut": "SIMPLIFIE",
+      "observation": "Déduction simple de l'assiette dans la limite de 10 % du revenu ou bénéfice imposable."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Transparence de la dépense fiscale",
+      "anciens_articles": "Art. L. 131-1 à L. 131-10 LPF ; Art. 51 LFI",
+      "statut": "NOUVEAU",
+      "observation": "Publication annuelle en données ouvertes de tous les impôts, rendements, coûts et affectations."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Interdiction des taxes affectées hors budget général",
+      "anciens_articles": "CGI art. 2, 4, 5; LPF art. L. 131-1 à L. 131-3",
+      "statut": "NOUVEAU",
+      "observation": "Consacre le principe d'universalité budgétaire et interdit les taxes affectées."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Présomption de bonne foi et droit à l'erreur",
+      "anciens_articles": "LPF art. L. 80 A, L. 80 B; CGI art. 1727 à 1732",
+      "statut": "NOUVEAU",
+      "observation": "Instaure une présomption de bonne foi et un droit à l'erreur déclarative."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Rescrit fiscal opposable en trente jours",
+      "anciens_articles": "LPF art. L. 80 A à L. 80 C; CGI art. 1727",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit le délai de réponse et instaure un accord tacite opposable."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Opposabilité unilatérale de la doctrine administrative",
+      "anciens_articles": "LPF art. L. 80 A, L. 80 B; CGI art. 1727",
+      "statut": "REPRIS",
+      "observation": "Consacre l'opposabilité de la doctrine publiée et interdit les circulaires impositives."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Prescription fiscale unifiée à trois ans",
+      "anciens_articles": "LPF art. L. 169 à L. 189; CGI art. 1727",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie le délai de reprise à trois ans et le porte à six ans en cas de fraude."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Contrôle fiscal contradictoire et plafonné à trois mois pour les PME",
+      "anciens_articles": "LPF art. L. 10 à L. 47; CGI art. 1727",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre la durée des vérifications sur place et renforce les garanties."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Sursis de paiement de plein droit et encadrement des saisies (SATD)",
+      "anciens_articles": "LPF art. L. 277 à L. 280; LPF art. L. 262 à L. 273",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure un sursis de paiement de plein droit et encadre les SATD."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Protection de la vie privée et interdiction de la surveillance fiscale généralisée",
+      "anciens_articles": "LPF art. L. 16 B, L. 38; CGI art. 1727",
+      "statut": "NOUVEAU",
+      "observation": "Soumet les visites domiciliaires à autorisation judiciaire et interdit la surveillance généralisée."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Coopération administrative fiscale européenne (Directive DAC)",
+      "anciens_articles": "LPF art. L. 114 à L. 114-1; CGI art. 1649 A à 1649 AB",
+      "statut": "REPRIS",
+      "observation": "Transpose la directive 2011/16/UE sans obligation déclarative excédant le droit de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Sanctions fiscales proportionnées et fin du cumul disproportionné",
+      "anciens_articles": "CGI art. 1727 à 1732; CGI art. 1728, 1729, 1730, 1731, 1732",
+      "statut": "SIMPLIFIE",
+      "observation": "Plafonne les amendes et limite le cumul des sanctions fiscales et pénales."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Unification du juge de l'impôt et délai de jugement",
+      "anciens_articles": "LPF art. L. 199 à L. 200; CGI art. 1727",
+      "statut": "SIMPLIFIE",
+      "observation": "Clarifie la répartition juridictionnelle et garantit un recours effectif."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Médiation fiscale et transaction ouverte",
+      "anciens_articles": "LPF art. L. 247 à L. 251; CGI art. 1727",
+      "statut": "NOUVEAU",
+      "observation": "Ouvre la transaction sur pénalités et la médiation fiscale indépendante."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Non-rétroactivité et sécurité des régimes pluriannuels en cours",
+      "anciens_articles": "LPF art. L. 80 A, L. 80 B; CGI art. 1727",
+      "statut": "NOUVEAU",
+      "observation": "Garantit la survie des rescrits et engagements pluriannuels antérieurs."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Abrogation intégrale du CGI, de ses 4 Annexes et du LPF (5 176 articles)",
+      "anciens_articles": "CGI art. 1 à 2030; Annexes I à IV; LPF art. L. 1 à L. 815",
+      "statut": "NOUVEAU",
+      "observation": "Abroge l'ensemble du CGI, des annexes et du LPF à l'entrée en vigueur."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Entrée en vigueur en loi de finances",
+      "anciens_articles": "LPF art. L. 1 à L. 815; CGI art. 1 à 2030",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur au 1er janvier de la deuxième année suivant la promulgation."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "TVA : déduction partielle, régularisations et régimes spéciaux",
+      "anciens_articles": "CGI art. 271 à 273, 297 à 298, 204 à 208",
+      "statut": "REPRIS",
+      "observation": "Transposition fidèle des règles de prorata, régularisation et régimes particuliers."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Sanctions déclaratives et comptes à l'étranger",
+      "anciens_articles": "LPF art. L. 80 à L. 102, CGI art. 1728 à 1736, 1649 A",
+      "statut": "FUSIONNE",
+      "observation": "Fusion et simplification des sanctions déclaratives et comptes étrangers."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Maintien transitoire et continuité",
+      "anciens_articles": "CGI art. 1 à 2000, LPF art. L. 1 à L. 300",
+      "statut": "NOUVEAU",
+      "observation": "Dispositions transitoires nouvelles assurant la continuité juridique."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "CGI art. 964 à 983",
+      "theme": "Impôt sur la fortune immobilière",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de l'IFI conformément à l'article 7."
+    },
+    {
+      "anciens_articles": "CGI art. 199 ter à 200 quater",
+      "theme": "Niches fiscales sectorielles",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation des réductions et crédits d'impôt non prévus par le code."
+    },
+    {
+      "anciens_articles": "CGI art. 231 ter; CGI art. 1586 octies",
+      "theme": "Impôts de production",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de la C3S, CVAE, taxe sur les salaires et TASCOM."
+    },
+    {
+      "anciens_articles": "CGI art. 167 bis",
+      "theme": "Exit tax des particuliers",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation de l'imposition des plus-values latentes lors du transfert de domicile."
+    },
+    {
+      "anciens_articles": "CGI art. 223 sexies",
+      "theme": "Contribution exceptionnelle sur les hauts revenus",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression de la contribution exceptionnelle."
+    },
+    {
+      "anciens_articles": "CGI art. 150-0 A à 150-0 D",
+      "theme": "Plus-values mobilières",
+      "sort": "SIMPLIFIE",
+      "justification": "Régime simplifié par le PFU et exonération après dix ans de détention."
+    },
+    {
+      "anciens_articles": "CGI art. 150 U à 150 VH",
+      "theme": "Plus-values immobilières",
+      "sort": "SIMPLIFIE",
+      "justification": "Exonération de la résidence principale et des plus-values après quinze ans."
+    },
+    {
+      "anciens_articles": "CGI art. 777 à 787 C",
+      "theme": "Droits de succession et donation",
+      "sort": "SIMPLIFIE",
+      "justification": "Allègement des droits et exonération entre époux."
+    },
+    {
+      "anciens_articles": "CGI art. 990 I à 990 J",
+      "theme": "Assurance-vie au décès",
+      "sort": "SIMPLIFIE",
+      "justification": "Alignement du régime de l'assurance-vie sur le droit commun des successions."
+    },
+    {
+      "anciens_articles": "CGI art. 39 A à 39 decies",
+      "theme": "Amortissements dérogatoires",
+      "sort": "SIMPLIFIE",
+      "justification": "Remplacement par l'amortissement immédiat intégral."
+    },
+    {
+      "anciens_articles": "CGI art. 219 à 219 quater",
+      "theme": "Taux et contributions sur l'IS",
+      "sort": "SIMPLIFIE",
+      "justification": "Réduction du taux de l'IS à 20 % et suppression des surtaxes."
+    },
+    {
+      "anciens_articles": "CGI art. 204 A à 204 N",
+      "theme": "Prélèvement à la source",
+      "sort": "REPRIS",
+      "justification": "Maintien et simplification du prélèvement à la source."
+    }
+  ],
+  "in_tokens": 10568,
+  "out_tokens": 7558,
+  "est_cost_usd": 0.0061
+}

@@ -1,0 +1,1678 @@
+{
+  "slug": "code_route_minimal",
+  "title": "Code de la route minimal",
+  "cases_submitted": 218,
+  "cases_evaluated": 218,
+  "cost_usd": 0.01548,
+  "cache_hit_tokens": 177408,
+  "status_counts": {
+    "JUGEABLE": 136,
+    "HORS_CHAMP": 36,
+    "LACUNE_REELLE": 40,
+    "CHOIX_POLITIQUE": 6
+  },
+  "critical_or_high_gaps_count": 19,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_rou-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70",
+      "lacune": "Le code minimal incrimine la conduite après usage de stupéfiants (art. 70) mais ne fixe aucune procédure de dépistage, de prélèvement ni de contrôle par l'OPJ, renvoyant implicitement au code abrogé sans base légale autonome."
+    },
+    {
+      "id": "R4-code_rou-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70",
+      "lacune": "Aucune disposition ne garantit au conducteur le droit à un examen technique ou à une expertise contradictoire après dépistage salivaire, ni les conséquences du défaut de prélèvement sanguin."
+    },
+    {
+      "id": "R4-code_rou-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70",
+      "lacune": "Le code minimal ne précise ni la valeur probatoire des épreuves de dépistage de stupéfiants ni les obligations de contrôle des OPJ, laissant le régime probatoire sans base légale."
+    },
+    {
+      "id": "R4-code_rou-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70",
+      "lacune": "Le code minimal incrimine la conduite après usage de stupéfiants (art. 70) mais ne fixe aucune procédure de dépistage, d'analyse ni de contestation des résultats, renvoyant à des textes abrogés."
+    },
+    {
+      "id": "R4-code_rou-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 encadre la mise en fourrière mais ne fixe ni les modalités de cession du véhicule non réclamé ni la répartition du produit de la vente, renvoyant implicitement à un code abrogé sans disposition de coordination."
+    },
+    {
+      "id": "R4-code_rou-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 ne prévoit aucune procédure de contestation ni de délai pour la mise en fourrière, alors que le litige porte sur les formalités d'application des articles R. 327-1 et suivants abrogés."
+    },
+    {
+      "id": "R4-code_rou-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 81, 91, 89",
+      "lacune": "Le code minimal ne prévoit aucune procédure ni délai de restitution du permis de conduire après expiration d'une suspension ou d'une rétention, ni de recours spécifique, alors que l'ancien article L. 224-12 organisait cette restitution."
+    },
+    {
+      "id": "R4-code_rou-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 66, 76",
+      "lacune": "Le code minimal ne prévoit aucune procédure ni base légale pour l'immobilisation ou la mise en fourrière d'un véhicule présentant un danger mécanique, l'article 76 ne visant que l'alcool, les stupéfiants, le défaut de permis, le grand excès de vitesse ou la défaillance dangereuse sans encadrer la mesure."
+    },
+    {
+      "id": "R4-code_rou-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 63, 70, 80",
+      "lacune": "Le code minimal ne fixe pas le régime de la preuve ni les garanties procédurales applicables aux contrôles d'alcoolémie et de stupéfiants (art. 70), renvoyant implicitement à des dispositions abrogées sans les reprendre."
+    },
+    {
+      "id": "R4-code_rou-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code minimal ne prévoit ni la procédure d'information du propriétaire avant mise en fourrière ni les modalités de contestation de l'indemnité d'assurance liée à un véhicule non assuré, laissant le juge sans cadre procédural."
+    },
+    {
+      "id": "R4-code_rou-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 encadre la mise en fourrière mais ne fixe ni les conditions de prescription préalable, ni le régime de réduction du prix ou d'indemnisation du prestataire, privant le juge de tout critère de contrôle."
+    },
+    {
+      "id": "R4-code_rou-157",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 encadre la mise en fourrière mais ne fixe ni délai ni procédure de restitution ni régime de responsabilité du gestionnaire en cas de non-respect des formalités préalables à la restitution, de sorte que le juge ne peut trancher le litige relatif à la récupération du véhicule."
+    },
+    {
+      "id": "R4-code_rou-163",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "Le code minimal ne comporte aucune disposition relative à la procédure de destruction ou de cession pour destruction d'un véhicule ni au refus du propriétaire, de sorte que le litige relatif à l'article L. 327-3 du code de la route abrogé est sans fondement."
+    },
+    {
+      "id": "R4-code_rou-165",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 85",
+      "lacune": "Le code minimal renvoie au Code des assurances minimal pour l'indemnisation en cas de cession pour destruction mais ne prévoit aucune règle sur la résiliation de l'assurance et le sort de l'indemnité, de sorte que le juge ne peut statuer sur la demande en paiement de l'indemnité d'assurance."
+    },
+    {
+      "id": "R4-code_rou-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "L'article 57 ne prévoit ni les formalités de changement de propriétaire (déclaration, certificat de cession, attestation) ni la sanction administrative attachée à leur omission, de sorte que le juge ne peut apprécier la légalité de la sanction administrative litigieuse."
+    },
+    {
+      "id": "R4-code_rou-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 62",
+      "lacune": "Le code minimal ne régit ni la procédure de cession/opposition administrative ni les conditions de restitution du véhicule saisi, laissant le juge sans norme pour trancher le litige."
+    },
+    {
+      "id": "R4-code_rou-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "Le code minimal ne prévoit aucune procédure ni délai de déclaration de cession de véhicule, alors que le litige porte sur le respect des délais de cession."
+    },
+    {
+      "id": "R4-code_rou-209",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "Le code minimal ne comporte aucune disposition sur l'indemnisation en perte totale ou la cession de véhicule, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_rou-216",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "Le code minimal encadre la mise en fourrière sans fixer de procédure de contestation ni de régime de responsabilité de l'État, laissant le juge sans norme pour statuer sur le fonctionnement défectueux du service."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_rou-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 91",
+      "lacune": "L'article 91 ne prévoit l'imputation sur la suspension judiciaire que de la suspension administrative, sans régler le sort des mesures de restriction (éthylotest anti-démarrage) ni leur articulation avec la suspension."
+    },
+    {
+      "id": "R4-code_rou-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70",
+      "lacune": "Le code minimal incrimine la conduite après usage de stupéfiants (art. 70) mais ne fixe aucune procédure de dépistage, de prélèvement ni de contrôle par l'OPJ, renvoyant implicitement au code abrogé sans base légale autonome."
+    },
+    {
+      "id": "R4-code_rou-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70",
+      "lacune": "Aucune disposition ne garantit au conducteur le droit à un examen technique ou à une expertise contradictoire après dépistage salivaire, ni les conséquences du défaut de prélèvement sanguin."
+    },
+    {
+      "id": "R4-code_rou-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70",
+      "lacune": "Le code minimal ne précise ni la valeur probatoire des épreuves de dépistage de stupéfiants ni les obligations de contrôle des OPJ, laissant le régime probatoire sans base légale."
+    },
+    {
+      "id": "R4-code_rou-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 64, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 32, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 64-68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 64-67, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 39",
+      "lacune": "Le code ne fixe aucune durée de validité de l'examen théorique du code de la route ni de règle de prorogation, alors que le litige porte précisément sur l'expiration de cette validité."
+    },
+    {
+      "id": "R4-code_rou-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 63, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 79, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 64, 65, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-040",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 67, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 63, 67, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 65, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 65, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64-68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 21, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 70",
+      "lacune": "Le code minimal incrimine la conduite après usage de stupéfiants (art. 70) mais ne fixe aucune procédure de dépistage, d'analyse ni de contestation des résultats, renvoyant à des textes abrogés."
+    },
+    {
+      "id": "R4-code_rou-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "Le code minimal encadre la mise en fourrière (art. 62) mais ne prévoit aucune procédure de restitution du véhicule au propriétaire non identifié ni de contestation devant le juge."
+    },
+    {
+      "id": "R4-code_rou-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 13, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 encadre la mise en fourrière mais ne fixe ni les modalités de cession du véhicule non réclamé ni la répartition du produit de la vente, renvoyant implicitement à un code abrogé sans disposition de coordination."
+    },
+    {
+      "id": "R4-code_rou-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 ne prévoit aucune procédure de contestation ni de délai pour la mise en fourrière, alors que le litige porte sur les formalités d'application des articles R. 327-1 et suivants abrogés."
+    },
+    {
+      "id": "R4-code_rou-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57, 62",
+      "lacune": "L'article 57 impose l'immatriculation en ligne mais ne règle pas les conséquences civiles du défaut de déclaration de changement de propriétaire (art. R. 322-5 ancien), laissant le juge civil sans fondement textuel."
+    },
+    {
+      "id": "R4-code_rou-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 79, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 65, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 65, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 83",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 89",
+      "lacune": "Le code minimal ne fixe aucune règle de responsabilité civile ni de présomption d'imputabilité en matière d'accident de la circulation, renvoyant implicitement à un droit antérieur abrogé sans coordination."
+    },
+    {
+      "id": "R4-code_rou-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 54, 89",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'examen technique ou d'expertise contradictoire des véhicules ni de contestation des constats de contrôle technique, alors que l'ancien article R. 235-11 organisait cette garantie."
+    },
+    {
+      "id": "R4-code_rou-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 89",
+      "lacune": "Le code minimal encadre la mise en fourrière (art. 62) mais ne règle pas la charge des frais d'enlèvement et de garde ni la procédure de contestation devant le juge, laissant un vide opérationnel."
+    },
+    {
+      "id": "R4-code_rou-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 65, 66, 80, 89",
+      "lacune": "Le code minimal ne définit pas la responsabilité pécuniaire du titulaire du certificat d'immatriculation pour les contraventions autres que le contrôle automatisé (art. 80), ni les modalités de désignation du conducteur, créant un vide pour les infractions relevées sans interception."
+    },
+    {
+      "id": "R4-code_rou-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 81, 91, 89",
+      "lacune": "Le code minimal ne prévoit aucune procédure ni délai de restitution du permis de conduire après expiration d'une suspension ou d'une rétention, ni de recours spécifique, alors que l'ancien article L. 224-12 organisait cette restitution."
+    },
+    {
+      "id": "R4-code_rou-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 65, 66, 80, 89",
+      "lacune": "Le code minimal ne définit pas la responsabilité pécuniaire du titulaire du certificat d'immatriculation pour les contraventions autres que le contrôle automatisé (art. 80), ni les modalités de désignation du conducteur, créant un vide pour les infractions relevées sans interception."
+    },
+    {
+      "id": "R4-code_rou-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 89",
+      "lacune": "Le code minimal encadre la mise en fourrière (art. 62) mais ne règle pas la charge des frais d'enlèvement et de garde ni la procédure de contestation devant le juge, laissant un vide opérationnel."
+    },
+    {
+      "id": "R4-code_rou-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 89",
+      "lacune": "Le code minimal impose de céder le passage aux véhicules d'intérêt général (art. 18) mais ne précise pas les conditions d'annonce sonore et lumineuse ni les conséquences de leur absence, laissant le juge sans norme de contrôle."
+    },
+    {
+      "id": "R4-code_rou-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 66, 76",
+      "lacune": "Le code minimal ne prévoit aucune procédure ni base légale pour l'immobilisation ou la mise en fourrière d'un véhicule présentant un danger mécanique, l'article 76 ne visant que l'alcool, les stupéfiants, le défaut de permis, le grand excès de vitesse ou la défaillance dangereuse sans encadrer la mesure."
+    },
+    {
+      "id": "R4-code_rou-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 64-68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 63, 70, 80",
+      "lacune": "Le code minimal ne fixe pas le régime de la preuve ni les garanties procédurales applicables aux contrôles d'alcoolémie et de stupéfiants (art. 70), renvoyant implicitement à des dispositions abrogées sans les reprendre."
+    },
+    {
+      "id": "R4-code_rou-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 encadre la mise en fourrière mais ne prévoit ni les modalités de restitution, ni le régime de responsabilité du gestionnaire en cas de dommage au véhicule saisi, ni le délai de contestation."
+    },
+    {
+      "id": "R4-code_rou-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 79, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 67, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-106",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-108",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-109",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-111",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-112",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-113",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-114",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-115",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-116",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-117",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-118",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-119",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-120",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63, 64, 65, 66, 67, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-121",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 65, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-128",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-132",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-133",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-134",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-135",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-137",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-138",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-139",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 79, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-142",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-144",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 62",
+      "lacune": "Le code minimal ne prévoit ni la procédure d'information du propriétaire avant mise en fourrière ni les modalités de contestation de l'indemnité d'assurance liée à un véhicule non assuré, laissant le juge sans cadre procédural."
+    },
+    {
+      "id": "R4-code_rou-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-148",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-149",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 56",
+      "lacune": "Le code minimal ne règle pas la compétence juridictionnelle ni la procédure applicable lorsque l'expert automobile constate l'inaptitude d'un véhicule au contrôle technique, laissant le juge des référés sans base pour trancher."
+    },
+    {
+      "id": "R4-code_rou-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 68, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-151",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64, 65, 66, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 encadre la mise en fourrière mais ne fixe ni les conditions de prescription préalable, ni le régime de réduction du prix ou d'indemnisation du prestataire, privant le juge de tout critère de contrôle."
+    },
+    {
+      "id": "R4-code_rou-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 14, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-156",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57, 60",
+      "lacune": "Le code minimal organise l'immatriculation en ligne et l'open data kilométrique mais ne prévoit aucune règle de délivrance du certificat de cession ni de responsabilité du vendeur en cas de changement de propriétaire, laissant le litige contractuel sans fondement routier."
+    },
+    {
+      "id": "R4-code_rou-157",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 encadre la mise en fourrière mais ne fixe ni délai ni procédure de restitution ni régime de responsabilité du gestionnaire en cas de non-respect des formalités préalables à la restitution, de sorte que le juge ne peut trancher le litige relatif à la récupération du véhicule."
+    },
+    {
+      "id": "R4-code_rou-158",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64-68, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-159",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-160",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57",
+      "lacune": "L'article 57 prévoit l'immatriculation instantanée en ligne mais ne régit ni les formalités de cession (certificat de non-gage, barrage du certificat d'immatriculation) ni les conséquences de leur omission, de sorte que le juge ne peut statuer sur la demande tendant à faire sanctionner l'inexécution de ces obligations du vendeur."
+    },
+    {
+      "id": "R4-code_rou-161",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 15, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-162",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57",
+      "lacune": "L'article 57 ne prévoit aucune obligation de délivrance des documents d'immatriculation et de non-gage lors de la cession d'un véhicule, de sorte que le juge des référés ne peut fonder une injonction de délivrance sur le code minimal."
+    },
+    {
+      "id": "R4-code_rou-163",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "Le code minimal ne comporte aucune disposition relative à la procédure de destruction ou de cession pour destruction d'un véhicule ni au refus du propriétaire, de sorte que le litige relatif à l'article L. 327-3 du code de la route abrogé est sans fondement."
+    },
+    {
+      "id": "R4-code_rou-164",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57, 80",
+      "lacune": "L'article 57 ne régit pas les conséquences de l'absence de certificat d'immatriculation au nom du conducteur ni l'imputation des infractions commises avec un véhicule non immatriculé à son nom, de sorte que le juge ne peut trancher la demande indemnitaire fondée sur ces manquements."
+    },
+    {
+      "id": "R4-code_rou-165",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59, 85",
+      "lacune": "Le code minimal renvoie au Code des assurances minimal pour l'indemnisation en cas de cession pour destruction mais ne prévoit aucune règle sur la résiliation de l'assurance et le sort de l'indemnité, de sorte que le juge ne peut statuer sur la demande en paiement de l'indemnité d'assurance."
+    },
+    {
+      "id": "R4-code_rou-166",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "L'article 57 ne prévoit ni les formalités de changement de propriétaire (déclaration, certificat de cession, attestation) ni la sanction administrative attachée à leur omission, de sorte que le juge ne peut apprécier la légalité de la sanction administrative litigieuse."
+    },
+    {
+      "id": "R4-code_rou-168",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 64-68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-170",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 64-68, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-172",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 64-68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 64-68, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 79, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-175",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 57, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-178",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-181",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-182",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-183",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64-68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 70, 91",
+      "lacune": "Le code minimal ne définit pas les modalités d'homologation et de contrôle des dispositifs de dépistage d'alcoolémie (éthylomètres) ni les conditions de contestation de leur fiabilité."
+    },
+    {
+      "id": "R4-code_rou-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64-68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-187",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 23, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-188",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 60",
+      "lacune": "Le code minimal ne prévoit pas l'obligation pour le vendeur professionnel de délivrer un certificat de situation administrative ni les conséquences de son absence sur la validité de la vente."
+    },
+    {
+      "id": "R4-code_rou-189",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-191",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-192",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 60",
+      "lacune": "Le code minimal ne prévoit pas l'obligation pour le vendeur de délivrer un certificat de situation administrative ni les conséquences de son absence sur la validité de la vente."
+    },
+    {
+      "id": "R4-code_rou-193",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-194",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-196",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64-68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-197",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 79",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-198",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64-68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-200",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-201",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 73, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-202",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 60",
+      "lacune": "Le code ne prévoit pas l'obligation pour le vendeur de délivrer un certificat de situation administrative (non-gage) lors de la vente d'un véhicule d'occasion."
+    },
+    {
+      "id": "R4-code_rou-203",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-204",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-205",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 62",
+      "lacune": "Le code minimal ne régit ni la procédure de cession/opposition administrative ni les conditions de restitution du véhicule saisi, laissant le juge sans norme pour trancher le litige."
+    },
+    {
+      "id": "R4-code_rou-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "Le code minimal ne prévoit aucune procédure ni délai de déclaration de cession de véhicule, alors que le litige porte sur le respect des délais de cession."
+    },
+    {
+      "id": "R4-code_rou-209",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "Le code minimal ne comporte aucune disposition sur l'indemnisation en perte totale ou la cession de véhicule, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_rou-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 14, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-211",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-212",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 21, 23, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-213",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-214",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 13, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-215",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-216",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 62",
+      "lacune": "Le code minimal encadre la mise en fourrière sans fixer de procédure de contestation ni de régime de responsabilité de l'État, laissant le juge sans norme pour statuer sur le fonctionnement défectueux du service."
+    },
+    {
+      "id": "R4-code_rou-217",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 89, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_rou-218",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 89, 92",
+      "lacune": ""
+    }
+  ]
+}

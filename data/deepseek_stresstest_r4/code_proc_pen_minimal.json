@@ -1,0 +1,3498 @@
+{
+  "slug": "code_proc_pen_minimal",
+  "title": "Code de procédure pénale minimal",
+  "cases_submitted": 437,
+  "cases_evaluated": 437,
+  "cost_usd": 0.04546,
+  "cache_hit_tokens": 299520,
+  "status_counts": {
+    "LACUNE_REELLE": 239,
+    "HORS_CHAMP": 59,
+    "JUGEABLE": 122,
+    "CHOIX_POLITIQUE": 17
+  },
+  "critical_or_high_gaps_count": 60,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_pro-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 45",
+      "lacune": "Le code ne fixe aucun délai pour le dépôt des réquisitions du procureur général avant l'audience de la chambre de l'instruction, ni ne prévoit la sanction de leur dépôt tardif, et ne régit pas l'écrou extraditionnel."
+    },
+    {
+      "id": "R4-code_pro-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 78",
+      "lacune": "Le code ne prévoit pas la suspension de peine pour raison médicale (pathologie engageant le pronostic vital ou état de santé durablement incompatible avec la détention) ni l'office du juge pour rechercher si le maintien en détention constitue un traitement inhumain ou dégradant."
+    },
+    {
+      "id": "R4-code_pro-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 61",
+      "lacune": "L'article 51 ne permet la rectification des erreurs matérielles que par mention de l'auteur de l'acte, sans prévoir la procédure de rectification des mentions contradictoires affectant un arrêt de la chambre de l'instruction ni l'exigence que la décision fasse preuve par elle-même de la composition légale de la juridiction."
+    },
+    {
+      "id": "R4-code_pro-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne règle pas le régime de la remise d'une personne condamnée par défaut ni les motifs de refus facultatif d'exécution d'un mandat d'arrêt européen, laissant sans cadre la distinction entre mandat d'arrêt européen d'exécution et de poursuite."
+    },
+    {
+      "id": "R4-code_pro-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 40, 41, 42",
+      "lacune": "Le code ne prévoit aucune procédure ni voie de recours contre les décisions du JLD relatives aux mesures de sûreté privatives ou restrictives de liberté prises à l'égard d'une personne irresponsable pénalement."
+    },
+    {
+      "id": "R4-code_pro-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code organise la saisie conservatoire des avoirs criminels mais ne prévoit aucune procédure permettant à un créancier muni d'un titre exécutoire de solliciter l'autorisation d'exécuter sur un bien saisi pénalement."
+    },
+    {
+      "id": "R4-code_pro-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 40, 41, 42, 81",
+      "lacune": "Le code ne prévoit aucune obligation d'aviser le tuteur ou curateur d'un majeur protégé de la date du débat contradictoire préalable à la prolongation de sa détention provisoire."
+    },
+    {
+      "id": "R4-code_pro-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code ne fixe aucun délai de dévolution à l'État des biens saisis non restitués ni le régime applicable aux créances figurant sur des contrats d'assurance sur la vie saisis."
+    },
+    {
+      "id": "R4-code_pro-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code minimal ne prévoit pas la possibilité pour la chambre de l'instruction, saisie du seul appel de la personne détenue, de modifier la durée de la détention provisoire en l'aggravant, ni de durée minimale de prolongation en criminalité organisée, créant un vide sur l'effet dévolutif et le plafond de la mesure."
+    },
+    {
+      "id": "R4-code_pro-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne fixe pas la procédure d'exécution du mandat d'arrêt européen devant la chambre de l'instruction, ni les motifs facultatifs de refus de remise (nationalité, résidence, exécution de la peine en France) exigés par le droit de l'Union."
+    },
+    {
+      "id": "R4-code_pro-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code ne prévoit aucune sanction (mise en liberté d'office ou délai contraignant) lorsque le juge d'instruction omet d'interroger le mis en examen dans le délai légal, laissant la détention provisoire se prolonger sans réexamen effectif."
+    },
+    {
+      "id": "R4-code_pro-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code ne confère à aucune juridiction le pouvoir d'autoriser l'aliénation de biens saisis à l'étranger à la demande des autorités françaises, l'article 65 ne visant que la vente rapide des biens saisis en France."
+    },
+    {
+      "id": "R4-code_pro-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42, 81",
+      "lacune": "Le code ne fixe aucun délai de convocation de l'avocat au débat contradictoire préalable à la prolongation de la détention provisoire, ni les modalités de cette convocation."
+    },
+    {
+      "id": "R4-code_pro-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 32",
+      "lacune": "Le code n'impose aucune information préalable du premier président ou du procureur général avant l'interception d'une ligne dépendant du cabinet ou du domicile d'un magistrat, ni ne sanctionne cette méconnaissance."
+    },
+    {
+      "id": "R4-code_pro-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 53, 81",
+      "lacune": "Le code ne prévoit aucun moyen de contraindre ou de faire comparaître la partie civile défaillante dont les déclarations sont incriminantes, privant la défense de confrontation."
+    },
+    {
+      "id": "R4-code_pro-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 45",
+      "lacune": "Le code impose l'exécution sans délai du mandat d'arrêt européen mais ne fixe aucun délai de convocation devant la chambre de l'instruction ni de renvoi d'audience, privant de sanction le respect des droits de la défense."
+    },
+    {
+      "id": "R4-code_pro-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 protège les échanges avocat-client mais le code minimal ne prévoit aucune procédure de contestation des saisies de documents ou objets couverts par le secret professionnel de la défense, ni le sort des remises volontaires postérieures à une perquisition."
+    },
+    {
+      "id": "R4-code_pro-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 41",
+      "lacune": "L'article 34 autorise la visioconférence pour les prolongations de garde à vue et auditions de témoins, mais le code minimal ne prévoit ni l'information de la personne détenue sur son droit de s'opposer à la visioconférence lors du débat contradictoire de détention provisoire, ni les conséquences de l'absence d'information."
+    },
+    {
+      "id": "R4-code_pro-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code ne précise pas si la chambre de l'instruction peut solliciter des informations complémentaires à l'État d'émission en l'absence de moyen tiré d'un motif facultatif de refus de remise."
+    },
+    {
+      "id": "R4-code_pro-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42, 57",
+      "lacune": "Le code ne prévoit pas le mandat de dépôt à effet différé assorti de l'exécution provisoire, ni le régime de détention applicable avant que la condamnation soit exécutoire."
+    },
+    {
+      "id": "R4-code_pro-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 10, 15",
+      "lacune": "Le code minimal ne prévoit ni le statut du procureur européen délégué ni la procédure de contestation devant le JLD des décisions de maintien ou de modification du contrôle judiciaire prises par ce magistrat, privant ainsi la personne mise en examen du recours effectif exigé par l'article 15."
+    },
+    {
+      "id": "R4-code_pro-162",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 48",
+      "lacune": "Le code minimal ne prévoit aucune voie de contestation de la mise en examen pour insuffisance d'indices graves ou concordants, ni ne distingue ce contentieux de celui de l'annulation des actes."
+    },
+    {
+      "id": "R4-code_pro-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 29",
+      "lacune": "Le code minimal ne soumet pas l'accès aux données contenues dans un téléphone portable à un contrôle préalable d'un juge ou d'une entité administrative indépendante, sauf urgence, conformément au droit de l'Union."
+    },
+    {
+      "id": "R4-code_pro-178",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 40, 81",
+      "lacune": "Le code ne précise pas si l'absence de l'avocat choisi régulièrement convoqué au débat de prolongation de la détention provisoire impose la désignation d'un avocat commis d'office."
+    },
+    {
+      "id": "R4-code_pro-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 32",
+      "lacune": "Le code protège le secret des sources journalistiques (art. 32) mais ne prévoit pas la procédure de contestation devant le JLD en cas de saisie d'objets susceptibles de porter atteinte à ce secret."
+    },
+    {
+      "id": "R4-code_pro-192",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 58, 41",
+      "lacune": "Le code ne prévoit pas l'incompatibilité entre les fonctions de juge ayant refusé d'homologuer une CRPC et celles de JLD statuant sur la détention provisoire de la même personne."
+    },
+    {
+      "id": "R4-code_pro-197",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 81",
+      "lacune": "Absence de disposition garantissant la présence effective de l'avocat devant la chambre de l'instruction statuant sur la détention provisoire."
+    },
+    {
+      "id": "R4-code_pro-201",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 59",
+      "lacune": "Absence de délai maximal de comparution devant la cour criminelle départementale et de sanction de la détention provisoire excessive."
+    },
+    {
+      "id": "R4-code_pro-206",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 58, 39, 50",
+      "lacune": "Le code ne prévoit pas le retrait ou la cancellation des pièces et mentions relatives à la demande ou à l'accord de CRPC lorsque celle-ci échoue, alors que l'article 58 organise la CRPC sans en tirer les conséquences procédurales."
+    },
+    {
+      "id": "R4-code_pro-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32, 23",
+      "lacune": "Le code protège les échanges avocat-client (art. 32) mais ne fixe aucune procédure spécifique de perquisition au cabinet d'un avocat (présence du bâtonnier, périmètre des pièces saisissables), créant un vide opérationnel."
+    },
+    {
+      "id": "R4-code_pro-211",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42, 50",
+      "lacune": "Le code ne prévoit aucune procédure de recours préventif contre des conditions de détention indignes ni ne désigne la juridiction compétente pour en connaître, alors que l'article 50 renvoie à l'article 3 CEDH sans voie de droit."
+    },
+    {
+      "id": "R4-code_pro-217",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de disposition expresse régissant le principe de spécialité en matière de reconnaissance et d'exécution des condamnations étrangères, notamment l'interdiction de mesures de contrainte pour des infractions autres que celles ayant motivé le transfèrement sans consentement de l'État de condamnation."
+    },
+    {
+      "id": "R4-code_pro-226",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de disposition expresse régissant le principe de spécialité en matière de mandat d'arrêt européen, notamment l'interdiction de mesures de contrôle judiciaire pour des infractions autres que celles ayant motivé la remise sans consentement."
+    },
+    {
+      "id": "R4-code_pro-242",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 42",
+      "lacune": "Le code minimal impose à la chambre de l'instruction de statuer sous vingt jours (art. 45) mais ne fixe pas le point de départ du délai en cas de déclaration d'appel transcrite depuis l'établissement pénitentiaire, créant un vide opérationnel sur le calcul du bref délai CEDH."
+    },
+    {
+      "id": "R4-code_pro-248",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 63",
+      "lacune": "Le code minimal fixe le délai de pourvoi à cinq jours (art. 63) sans prévoir la sanction d'une mention erronée du délai dans l'acte de signification, privant le juge de règle sur la recevabilité du pourvoi formé dans le délai erroné indiqué."
+    },
+    {
+      "id": "R4-code_pro-267",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37, 38, 78",
+      "lacune": "Le code est muet sur le régime procédural applicable en cas de décision d'irresponsabilité pénale (mesures de sûreté, expertise, contrôle), renvoyant au Code pénal minimal sans articuler la procédure correspondante."
+    },
+    {
+      "id": "R4-code_pro-272",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 29",
+      "lacune": "L'article 29 soumet les réquisitions de données de connexion à l'autorisation préalable du JLD, mais le code ne prévoit pas le contrôle de proportionnalité exigé par la CJUE sur la notion de criminalité grave ni l'injonction de conservation rapide (Convention de Budapest)."
+    },
+    {
+      "id": "R4-code_pro-275",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 41, 78",
+      "lacune": "Le code ne prévoit aucune procédure de recours préventif contre les conditions indignes de détention (article 803-8 CPP abrogé), ni l'office du juge saisi en cas de changement de cellule en cours d'instance."
+    },
+    {
+      "id": "R4-code_pro-278",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 10, 71",
+      "lacune": "Le code minimal ne prévoit ni l'habilitation spéciale et individuelle des agents pour consulter les fichiers TAJ/FPR, ni la procédure de vérification par la chambre de l'instruction de la réalité de cette habilitation."
+    },
+    {
+      "id": "R4-code_pro-280",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 13, 65",
+      "lacune": "Le code minimal ne prévoit pas l'extinction de l'action publique par le décès du prévenu en cours de pourvoi, ni la procédure de restitution des biens placés sous main de justice aux ayants droit."
+    },
+    {
+      "id": "R4-code_pro-282",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 45",
+      "lacune": "Le code minimal ne fixe aucun délai pour que la chambre de l'instruction statue sur une requête en nullité d'un mandat d'arrêt français formée par une personne placée sous écrou extraditionnel à l'étranger."
+    },
+    {
+      "id": "R4-code_pro-285",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 67",
+      "lacune": "Le code minimal garantit l'indemnisation des victimes sans fixer le délai de forclusion pour saisir la commission d'indemnisation ni les conditions de prorogation de ce délai par l'exercice de poursuites pénales."
+    },
+    {
+      "id": "R4-code_pro-290",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 19, 20, 50",
+      "lacune": "Le code ne fixe aucun délai ni formalisme pour l'information du procureur par l'OPJ du placement en garde à vue, ni la sanction attachée à son retard, alors que l'art. 19 subordonne la garde à vue au contrôle du procureur."
+    },
+    {
+      "id": "R4-code_pro-297",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 30",
+      "lacune": "Le code autorise les fichiers biométriques (art. 30) sans encadrer le recours à la reconnaissance faciale ni exiger l'autorisation préalable du JLD, alors que l'art. 10 soumet toute mesure gravement attentatoire aux libertés à son contrôle."
+    },
+    {
+      "id": "R4-code_pro-325",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, art. 40",
+      "lacune": "Le code minimal ne fixe aucun délai à la chambre de l'instruction pour statuer sur l'appel d'une ordonnance de contrôle judiciaire ou de refus de mainlevée, ni ne prévoit la mainlevée de plein droit à défaut de jugement dans ce délai."
+    },
+    {
+      "id": "R4-code_pro-336",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, art. 25, art. 10",
+      "lacune": "Le code minimal soumet la géolocalisation à l'autorisation du JLD (art. 25) sans prévoir l'exigence de motivation concrète par référence aux éléments de fait et de droit, ni la sanction de l'absence de motivation, ni la compétence du procureur en la matière."
+    },
+    {
+      "id": "R4-code_pro-341",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne règle pas la demande de remise d'une personne précédemment extradée d'un pays tiers vers la France en exécution d'un mandat d'arrêt européen, ni la condition de consentement de l'État d'extradition."
+    },
+    {
+      "id": "R4-code_pro-342",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56",
+      "lacune": "Le code minimal ne prévoit pas le cas où la réunion du tribunal est impossible le jour même en comparution immédiate, ni l'obligation pour le tribunal de statuer par un seul jugement sur les nullités du titre de détention."
+    },
+    {
+      "id": "R4-code_pro-353",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne prévoit pas le motif facultatif de refus d'exécution d'un mandat d'arrêt européen lorsque la personne fait déjà l'objet de poursuites en France pour les mêmes faits matériels, ni la définition du critère d'identité des faits."
+    },
+    {
+      "id": "R4-code_pro-358",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'extradition ni de contrôle de la durée de la détention extraditionnelle au regard de l'article 5 § 1 f) de la CEDH."
+    },
+    {
+      "id": "R4-code_pro-379",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 50",
+      "lacune": "Le code ne prévoit pas la sanction de l'utilisation d'informations d'entraide judiciaire à des fins autres que celles de la demande."
+    },
+    {
+      "id": "R4-code_pro-386",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 45, 63",
+      "lacune": "Le code ne règle pas la recevabilité des moyens tirés de l'illégalité du titre de détention dans le cadre d'une demande de mise en liberté formée par un prévenu ayant déjà pourvu contre l'arrêt de fond, laissant subsister l'interdiction jurisprudentielle contestée."
+    },
+    {
+      "id": "R4-code_pro-388",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code ne prévoit aucune obligation, pour la juridiction exécutant un mandat d'arrêt européen, d'interroger l'État d'émission sur son engagement de non-remise lorsque la personne recherchée a acquis le statut de réfugié."
+    },
+    {
+      "id": "R4-code_pro-391",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 13",
+      "lacune": "Le code ne prévoit pas l'obligation pour le juge de contrôler la proportionnalité de l'atteinte au droit au respect de la vie privée et familiale (art. 8 CEDH) lorsqu'il statue sur une demande de restitution d'un objet placé sous main de justice."
+    },
+    {
+      "id": "R4-code_pro-392",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42",
+      "lacune": "Le code ne fixe pas les critères de motivation exigés pour la prolongation exceptionnelle de la détention provisoire au-delà des durées de droit commun, notamment la caractérisation d'un risque d'une particulière gravité pour la sécurité des personnes et des biens."
+    },
+    {
+      "id": "R4-code_pro-395",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code ne règle pas la compétence et le délai de réexamen de la détention provisoire après infirmation de l'ordonnance de mise en accusation et renvoi au juge d'instruction, ni la répartition de compétence entre JLD et chambre de l'instruction."
+    },
+    {
+      "id": "R4-code_pro-396",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32",
+      "lacune": "Le code protège les échanges relevant des droits de la défense mais ne précise pas le régime des documents saisis au cabinet d'un avocat couverts par le secret professionnel de la défense et du conseil, ni la sanction de leur saisie."
+    },
+    {
+      "id": "R4-code_pro-420",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 25, 29",
+      "lacune": "Le code minimal autorise la captation à distance de données informatiques sans encadrer l'exécution de la mesure hors du territoire national, ni prévoir la notification obligatoire à un État membre de l'Union européenne."
+    },
+    {
+      "id": "R4-code_pro-423",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 68",
+      "lacune": "Le code ne prévoit pas le droit de la personne détenue provisoirement de comparaître personnellement devant la chambre de l'instruction sur demande, ni la procédure d'audience correspondante."
+    },
+    {
+      "id": "R4-code_pro-427",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code ne prévoit aucun recours préventif contre des conditions de détention indignes ni l'office du juge pour ordonner une mise en liberté ou un transfèrement."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_pro-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne prévoit pas la possibilité de subordonner la remise d'une personne recherchée à la garantie qu'elle exécutera en France la peine prononcée par l'État d'émission, ni les critères d'intégration pour en bénéficier."
+    },
+    {
+      "id": "R4-code_pro-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 45",
+      "lacune": "Le code ne fixe aucun délai pour le dépôt des réquisitions du procureur général avant l'audience de la chambre de l'instruction, ni ne prévoit la sanction de leur dépôt tardif, et ne régit pas l'écrou extraditionnel."
+    },
+    {
+      "id": "R4-code_pro-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code ne précise pas si une personne mise en examen peut invoquer la nullité d'actes issus d'une procédure distincte versés au dossier, ni les effets de l'annulation d'un acte sur son utilisation dans une autre procédure."
+    },
+    {
+      "id": "R4-code_pro-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 71",
+      "lacune": "Le code ne fixe pas le délai de transmission au greffe de la déclaration d'appel formée auprès du chef d'établissement pénitentiaire, ni ne règle la compétence de la chambre de l'instruction pour apprécier la légalité d'un acte réglementaire dont dépend la détention."
+    },
+    {
+      "id": "R4-code_pro-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne prévoit pas le motif de refus d'exécution d'un mandat d'arrêt européen tiré de la prescription de l'action publique en France, ni la compétence de la chambre de l'instruction pour apprécier la qualification des faits."
+    },
+    {
+      "id": "R4-code_pro-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 62",
+      "lacune": "Le code ne subordonne pas la déclaration d'appel par un avocat au stade de l'instruction au choix préalable de cet avocat par la partie et à l'information de la juridiction d'instruction."
+    },
+    {
+      "id": "R4-code_pro-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code n'impose pas au demandeur soulevant une nullité devant la juridiction de jugement d'indiquer précisément les actes dont il sollicite l'annulation par voie de conséquence."
+    },
+    {
+      "id": "R4-code_pro-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24",
+      "lacune": "Le code ne prévoit pas la possibilité pour le procureur de la République d'autoriser l'officier de police judiciaire à déroger, en cas d'impossibilité technique, au recours à une plate-forme nationale pour l'exécution des interceptions judiciaires."
+    },
+    {
+      "id": "R4-code_pro-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 37",
+      "lacune": "Le code ne prévoit pas les conditions et la procédure de dessaisissement d'un juge d'instruction au profit d'une juridiction interrégionale spécialisée, ni l'articulation avec d'autres cas de dessaisissement."
+    },
+    {
+      "id": "R4-code_pro-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 78",
+      "lacune": "Le code ne prévoit pas la suspension de peine pour raison médicale (pathologie engageant le pronostic vital ou état de santé durablement incompatible avec la détention) ni l'office du juge pour rechercher si le maintien en détention constitue un traitement inhumain ou dégradant."
+    },
+    {
+      "id": "R4-code_pro-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 46, 50",
+      "lacune": "Le code minimal ne prévoit aucune procédure de régularisation lorsque le tribunal correctionnel constate que l'ordonnance de règlement a renvoyé le prévenu pour des faits non couverts par la mise en examen, ni le sort de la saisine du tribunal après renvoi au ministère public."
+    },
+    {
+      "id": "R4-code_pro-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 53, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 53, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 61",
+      "lacune": "L'article 51 ne permet la rectification des erreurs matérielles que par mention de l'auteur de l'acte, sans prévoir la procédure de rectification des mentions contradictoires affectant un arrêt de la chambre de l'instruction ni l'exigence que la décision fasse preuve par elle-même de la composition légale de la juridiction."
+    },
+    {
+      "id": "R4-code_pro-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne régit que l'exécution des mandats d'arrêt européens, décisions d'enquête européennes et condamnations, sans prévoir la reconnaissance et l'exécution en France d'une décision de placement sous contrôle judiciaire émanant d'un autre État membre ni la consultation préalable entre autorités."
+    },
+    {
+      "id": "R4-code_pro-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 62, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57, 65",
+      "lacune": "Le code minimal ne fixe pas le régime de l'exécution provisoire des peines prononcées à l'encontre des personnes morales, ni les peines qui peuvent en être assorties."
+    },
+    {
+      "id": "R4-code_pro-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 impose le relevé d'empreintes génétiques et digitales sans encadrer la possibilité de recourir à du matériel biologique naturellement détaché du corps ni la condition d'impossibilité de procéder à un prélèvement sur la personne."
+    },
+    {
+      "id": "R4-code_pro-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46, 48",
+      "lacune": "Le code minimal ne prévoit ni le mécanisme de déclaration d'intention dans les quinze jours de l'avis de fin d'information, ni l'extension aux autres parties des droits exercés par une partie, ni les modalités de recevabilité des requêtes en nullité après cet avis."
+    },
+    {
+      "id": "R4-code_pro-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne règle pas le régime de la remise d'une personne condamnée par défaut ni les motifs de refus facultatif d'exécution d'un mandat d'arrêt européen, laissant sans cadre la distinction entre mandat d'arrêt européen d'exécution et de poursuite."
+    },
+    {
+      "id": "R4-code_pro-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 40, 41, 42",
+      "lacune": "Le code ne prévoit aucune procédure ni voie de recours contre les décisions du JLD relatives aux mesures de sûreté privatives ou restrictives de liberté prises à l'égard d'une personne irresponsable pénalement."
+    },
+    {
+      "id": "R4-code_pro-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code ne fixe pas le délai dans lequel la chambre de l'instruction doit statuer sur une demande de mise en liberté ni les conséquences de l'irrégularité d'une détention prolongée au-delà du délai légal."
+    },
+    {
+      "id": "R4-code_pro-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 37",
+      "lacune": "Le code ne prévoit aucune juridiction spécialisée en matière militaire ni règle de compétence pour les infractions connexes relevant de juridictions spécialisées."
+    },
+    {
+      "id": "R4-code_pro-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code organise la saisie conservatoire des avoirs criminels mais ne prévoit aucune procédure permettant à un créancier muni d'un titre exécutoire de solliciter l'autorisation d'exécuter sur un bien saisi pénalement."
+    },
+    {
+      "id": "R4-code_pro-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 40, 41, 42, 81",
+      "lacune": "Le code ne prévoit aucune obligation d'aviser le tuteur ou curateur d'un majeur protégé de la date du débat contradictoire préalable à la prolongation de sa détention provisoire."
+    },
+    {
+      "id": "R4-code_pro-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 81",
+      "lacune": "Le code ne précise pas si le droit à l'assistance de l'avocat lors d'une séance d'identification de suspects s'étend à l'audition de témoins qui suit cette séance."
+    },
+    {
+      "id": "R4-code_pro-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code ne fixe aucun délai de dévolution à l'État des biens saisis non restitués ni le régime applicable aux créances figurant sur des contrats d'assurance sur la vie saisis."
+    },
+    {
+      "id": "R4-code_pro-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42",
+      "lacune": "Le code ne règle pas les effets de l'annulation d'une qualification criminelle sur le titre de détention provisoire et le décompte des durées applicables."
+    },
+    {
+      "id": "R4-code_pro-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 7, 24",
+      "lacune": "Le code ne prévoit ni le régime des logiciels de rapprochement judiciaire, ni les conditions d'habilitation des agents, ni les modalités de contrôle de cette habilitation."
+    },
+    {
+      "id": "R4-code_pro-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code minimal ne prévoit pas la possibilité pour la chambre de l'instruction, saisie du seul appel de la personne détenue, de modifier la durée de la détention provisoire en l'aggravant, ni de durée minimale de prolongation en criminalité organisée, créant un vide sur l'effet dévolutif et le plafond de la mesure."
+    },
+    {
+      "id": "R4-code_pro-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 15",
+      "lacune": "Le code minimal ne règle pas la voie de recours contre les décisions de gel/saisie pénale prises par le juge d'instruction, ni leur articulation avec le règlement (UE) 2018/1805, laissant incertain le caractère d'acte d'instruction non appelable."
+    },
+    {
+      "id": "R4-code_pro-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 29",
+      "lacune": "Le code minimal ne prévoit pas les modalités d'habilitation et d'autorisation préalable du magistrat pour la consultation de la plateforme nationale des interceptions judiciaires, ni le régime d'accès des agents aux données interceptées."
+    },
+    {
+      "id": "R4-code_pro-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 5",
+      "lacune": "Le code minimal ne prévoit pas l'action en dommages-intérêts du prévenu pour abus de constitution de partie civile ni ses conditions de recevabilité (relaxe préalable), laissant sans fondement textuel ce recours."
+    },
+    {
+      "id": "R4-code_pro-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne fixe pas la procédure d'exécution du mandat d'arrêt européen devant la chambre de l'instruction, ni les motifs facultatifs de refus de remise (nationalité, résidence, exécution de la peine en France) exigés par le droit de l'Union."
+    },
+    {
+      "id": "R4-code_pro-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 23",
+      "lacune": "Le code minimal ne prévoit pas la possibilité de perquisition en l'absence de la personne domiciliée avec accord préalable écrit et motivé du procureur, ni les mentions obligatoires au procès-verbal, créant un vide sur les perquisitions en criminalité organisée."
+    },
+    {
+      "id": "R4-code_pro-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 59",
+      "lacune": "Le code minimal ne prévoit pas la modalité de prononcé des arrêts civils des juridictions criminelles par mise à disposition au greffe, ni les conditions d'information des parties, laissant incertaine la validité de cette pratique."
+    },
+    {
+      "id": "R4-code_pro-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 46",
+      "lacune": "Le code minimal ne prévoit pas le droit d'appel de la personne mise en examen contre l'ordonnance de renvoi devant le tribunal correctionnel lorsqu'elle conteste la nature correctionnelle des faits, ni les conditions de recevabilité de cet appel."
+    },
+    {
+      "id": "R4-code_pro-048",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code ne prévoit aucune sanction (mise en liberté d'office ou délai contraignant) lorsque le juge d'instruction omet d'interroger le mis en examen dans le délai légal, laissant la détention provisoire se prolonger sans réexamen effectif."
+    },
+    {
+      "id": "R4-code_pro-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 10, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38, 46, 48",
+      "lacune": "Le code ne désigne pas l'autorité compétente pour régulariser une ordonnance de renvoi entachée d'irrégularité ni ne fixe la procédure applicable, créant un vide de compétence entre juge d'instruction et chambre de l'instruction."
+    },
+    {
+      "id": "R4-code_pro-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 81",
+      "lacune": "Le code garantit l'accès numérique au dossier mais ne fixe aucun délai minimal de mise à disposition de l'avocat avant un interrogatoire de mise en examen supplétive, contrairement à l'exigence conventionnelle des quatre jours ouvrables."
+    },
+    {
+      "id": "R4-code_pro-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 50, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 53",
+      "lacune": "Le code ne règle pas la recevabilité de l'intervention ou de la mise en cause de l'assureur devant la juridiction répressive, laissant un vide procédural sur les intérêts civils."
+    },
+    {
+      "id": "R4-code_pro-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code ne prévoit pas de forclusion spécifique pour les nullités de l'acte d'appel soulevées pour la première fois devant la Cour de cassation, l'article 48 ne visant que les actes antérieurs à un interrogatoire ou à l'avis de fin d'information."
+    },
+    {
+      "id": "R4-code_pro-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 44",
+      "lacune": "Le code ne précise pas si l'ordonnance de saisine du JLD en vue d'une prolongation exceptionnelle de la détention provisoire doit être spécialement motivée au regard des critères de prolongation, ni ne régit la prolongation exceptionnelle au-delà des durées de l'article 42."
+    },
+    {
+      "id": "R4-code_pro-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code ne confère à aucune juridiction le pouvoir d'autoriser l'aliénation de biens saisis à l'étranger à la demande des autorités françaises, l'article 65 ne visant que la vente rapide des biens saisis en France."
+    },
+    {
+      "id": "R4-code_pro-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32, 50",
+      "lacune": "Le code interdit absolument la saisie des échanges couverts par le secret de la défense (art. 32) sans prévoir la procédure de tri contradictoire applicable lorsqu'un tel document est découvert lors d'une perquisition hors cabinet d'avocat."
+    },
+    {
+      "id": "R4-code_pro-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42",
+      "lacune": "L'article 42 fixe des durées globales de détention provisoire sans distinguer la durée initiale maximale applicable selon que l'infraction est correctionnelle ou criminelle par ses circonstances aggravantes."
+    },
+    {
+      "id": "R4-code_pro-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42, 81",
+      "lacune": "Le code ne fixe aucun délai de convocation de l'avocat au débat contradictoire préalable à la prolongation de la détention provisoire, ni les modalités de cette convocation."
+    },
+    {
+      "id": "R4-code_pro-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63, 64",
+      "lacune": "Le code ne prévoit pas la procédure de constitution d'avocat aux conseils devant la Cour de cassation ni les modalités de traitement des pourvois irrecevables ou non soutenus."
+    },
+    {
+      "id": "R4-code_pro-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 56",
+      "lacune": "Le code ne détermine pas le point de départ du délai de prolongation de la détention provisoire lorsque celle-ci est ordonnée après renvoi du dossier au procureur par le tribunal correctionnel."
+    },
+    {
+      "id": "R4-code_pro-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 42",
+      "lacune": "Le code ne règle pas la compétence de la chambre de l'instruction pour statuer sur le contrôle judiciaire d'un accusé remis en liberté d'office avant la session de jugement."
+    },
+    {
+      "id": "R4-code_pro-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 32",
+      "lacune": "Le code n'impose aucune information préalable du premier président ou du procureur général avant l'interception d'une ligne dépendant du cabinet ou du domicile d'un magistrat, ni ne sanctionne cette méconnaissance."
+    },
+    {
+      "id": "R4-code_pro-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 50, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 32, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50, 81",
+      "lacune": "Le code ne fixe pas les personnes ayant qualité pour agir en nullité d'une perquisition (titulaire du local, associé, occupant), laissant le juge sans critère de recevabilité."
+    },
+    {
+      "id": "R4-code_pro-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38, 50",
+      "lacune": "Le code ne règle pas la suppléance du juge d'instruction pour des actes isolés en cas d'empêchement ou de nomination, ni la régularité des actes pris par le suppléant."
+    },
+    {
+      "id": "R4-code_pro-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 17, 18, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 41, 42, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 62",
+      "lacune": "Le code ne prévoit ni le rapport préalable devant la cour d'appel ni les règles de jonction d'une exception au fond, laissant la régularité des débats d'appel sans cadre."
+    },
+    {
+      "id": "R4-code_pro-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 53, 81",
+      "lacune": "Le code ne prévoit aucun moyen de contraindre ou de faire comparaître la partie civile défaillante dont les déclarations sont incriminantes, privant la défense de confrontation."
+    },
+    {
+      "id": "R4-code_pro-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code ne prévoit ni la restitution des objets saisis, ni la cession à titre onéreux, ni l'ordre de statuer sur la non-restitution avant l'appel de la cession."
+    },
+    {
+      "id": "R4-code_pro-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 81",
+      "lacune": "Le code ne fixe pas les conditions de forme et de recevabilité d'une demande de mise en liberté (exigence d'une demande dépourvue d'ambiguïté), laissant le juge sans critère."
+    },
+    {
+      "id": "R4-code_pro-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 61",
+      "lacune": "Le code ne prévoit aucune disposition sur les frais irrépétibles (art. 475-1 CPP) ni sur leur cumul avec l'action civile, laissant sans cadre la condamnation du prévenu à ce titre."
+    },
+    {
+      "id": "R4-code_pro-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 45",
+      "lacune": "Le code impose l'exécution sans délai du mandat d'arrêt européen mais ne fixe aucun délai de convocation devant la chambre de l'instruction ni de renvoi d'audience, privant de sanction le respect des droits de la défense."
+    },
+    {
+      "id": "R4-code_pro-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "Le code ouvre l'appel dans un délai de dix jours mais ne précise aucune forme de déclaration d'appel (acte juridictionnel, signature du greffier), laissant sans cadre la validité d'une mention manuscrite sur une ordonnance."
+    },
+    {
+      "id": "R4-code_pro-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "Le code reconnaît l'action civile des victimes mais ne prévoit aucune recevabilité d'action civile des associations ni les conditions tenant à leur objet social."
+    },
+    {
+      "id": "R4-code_pro-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "Le code ne règle pas l'intervention des caisses de sécurité sociale exerçant une action subrogatoire dans la procédure pénale, ni la distinction entre remboursement de prestations et constitution de partie civile."
+    },
+    {
+      "id": "R4-code_pro-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 39, 44",
+      "lacune": "Le code minimal ne régit ni l'enregistrement audiovisuel des auditions de garde à vue ni les conditions de consultation de ces enregistrements par un expert, laissant sans cadre la question de l'atteinte aux droits de la défense."
+    },
+    {
+      "id": "R4-code_pro-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 45",
+      "lacune": "Le code minimal ne précise pas l'objet du contrôle de la chambre de l'instruction saisie de l'appel d'une ordonnance de détention provisoire ni ne régit les conditions d'exécution du mandat de recherche, laissant sans réponse la recevabilité d'un moyen tiré de l'irrégularité de cette exécution."
+    },
+    {
+      "id": "R4-code_pro-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 29",
+      "lacune": "Le code minimal ne régit pas le recueil des enregistrements de vidéoprotection par les enquêteurs et ne précise pas s'il constitue une réquisition soumise aux exigences de l'article 29."
+    },
+    {
+      "id": "R4-code_pro-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32",
+      "lacune": "L'article 32 protège les échanges avocat-client mais le code minimal ne prévoit aucune procédure de contestation des saisies de documents ou objets couverts par le secret professionnel de la défense, ni le sort des remises volontaires postérieures à une perquisition."
+    },
+    {
+      "id": "R4-code_pro-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 39, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2",
+      "lacune": "Le code minimal ne consacre pas expressément le principe non bis in idem ni l'autorité de chose jugée en matière pénale, laissant sans fondement textuel l'interdiction de nouvelles poursuites pour des faits déjà jugés."
+    },
+    {
+      "id": "R4-code_pro-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 41",
+      "lacune": "L'article 34 autorise la visioconférence pour les prolongations de garde à vue et auditions de témoins, mais le code minimal ne prévoit ni l'information de la personne détenue sur son droit de s'opposer à la visioconférence lors du débat contradictoire de détention provisoire, ni les conséquences de l'absence d'information."
+    },
+    {
+      "id": "R4-code_pro-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "Le code minimal fixe le délai d'appel à dix jours mais ne régit pas la procédure d'examen immédiat de l'appel ni la distinction entre jugements mettant fin à la procédure et jugements distincts, laissant sans cadre la recevabilité de l'appel d'un jugement ordonnant le maintien sous contrôle judiciaire."
+    },
+    {
+      "id": "R4-code_pro-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code ne règle pas la saisine de la chambre de l'instruction pour annulation par voie de conséquence d'une pièce après cassation, ni l'étendue de cette saisine limitée à l'exécution de l'arrêt."
+    },
+    {
+      "id": "R4-code_pro-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 39, 62",
+      "lacune": "Le code ne précise pas si la notification de l'ordonnance de mise en accusation à un accusé sous mandat d'arrêt lui ouvre le droit d'appel de cette ordonnance."
+    },
+    {
+      "id": "R4-code_pro-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 39, 62",
+      "lacune": "Le code ne règle pas la recevabilité du mémoire d'un avocat pour une personne domiciliée à l'étranger, recherchée et se soustrayant volontairement à l'information."
+    },
+    {
+      "id": "R4-code_pro-112",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 62",
+      "lacune": "Le code ne prévoit pas la faculté pour le président de la chambre de l'instruction de rendre d'office une ordonnance de non-admission de l'appel d'une ordonnance de renvoi."
+    },
+    {
+      "id": "R4-code_pro-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 65",
+      "lacune": "Le code ne prévoit pas la procédure d'incident contentieux d'exécution d'un ordre de démolition ou de mise en conformité prononcé au titre de l'action publique, ni la parole en dernier."
+    },
+    {
+      "id": "R4-code_pro-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code ne précise pas si la chambre de l'instruction peut solliciter des informations complémentaires à l'État d'émission en l'absence de moyen tiré d'un motif facultatif de refus de remise."
+    },
+    {
+      "id": "R4-code_pro-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42, 57",
+      "lacune": "Le code ne prévoit pas le mandat de dépôt à effet différé assorti de l'exécution provisoire, ni le régime de détention applicable avant que la condamnation soit exécutoire."
+    },
+    {
+      "id": "R4-code_pro-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 53",
+      "lacune": "Le code ne prévoit pas la procédure de contestation devant la cour d'appel de la décision du procureur relative à la reconnaissance et l'exécution d'une condamnation européenne, ni la parole en dernier."
+    },
+    {
+      "id": "R4-code_pro-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 31",
+      "lacune": "Le code ne précise pas que les informations de l'audition libre doivent être délivrées à une personne morale entendue en la personne de son représentant légal."
+    },
+    {
+      "id": "R4-code_pro-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 19, 34",
+      "lacune": "Le code ne règle pas le délai de comparution après une garde à vue de 72 heures ni la possibilité de poursuivre l'interrogatoire de première comparution au-delà de ce délai."
+    },
+    {
+      "id": "R4-code_pro-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 37",
+      "lacune": "Le code ne prévoit pas le dessaisissement d'un juge d'instruction au profit d'une juridiction interrégionale spécialisée sur un fondement autre que la compétence JIRS."
+    },
+    {
+      "id": "R4-code_pro-121",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 41, 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8, 32, 47, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 21, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-125",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 3, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 37, 38, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-128",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 45, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-132",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 68, 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 3, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-136",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 46",
+      "lacune": "Le code ne fixe aucun délai de dépôt des réquisitions du procureur général ni de mise à disposition du dossier avant l'audience de la chambre de l'instruction, de sorte que la sanction de nullité pour dépôt tardif n'a plus de support textuel."
+    },
+    {
+      "id": "R4-code_pro-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 18, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-139",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 9, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-141",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-142",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38, 44",
+      "lacune": "Le code ne règle pas la réouverture de l'information après un arrêt de non-lieu de la chambre de l'instruction sur charges nouvelles, ni ne désigne l'autorité compétente pour la saisir, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 53, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 10, 15",
+      "lacune": "Le code minimal ne prévoit ni le statut du procureur européen délégué ni la procédure de contestation devant le JLD des décisions de maintien ou de modification du contrôle judiciaire prises par ce magistrat, privant ainsi la personne mise en examen du recours effectif exigé par l'article 15."
+    },
+    {
+      "id": "R4-code_pro-146",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-148",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42",
+      "lacune": "L'article 42 fixe des durées maximales de détention provisoire sans préciser le point de départ du délai lorsqu'une personne déjà placée sous mandat de dépôt délictuel est mise en examen supplétivement pour des faits criminels antérieurs, laissant le juge sans règle de computation."
+    },
+    {
+      "id": "R4-code_pro-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-150",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 44",
+      "lacune": "L'article 34 autorise la visioconférence pour les auditions et prolongations de garde à vue sans encadrer son usage pour les expertises médicales ou psychologiques, et l'article 44 ne prévoit aucune cause de nullité pour expertise réalisée par télécommunication audiovisuelle."
+    },
+    {
+      "id": "R4-code_pro-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 37",
+      "lacune": "Le code minimal ne comporte aucune règle de compétence territoriale ni de transmission de procédure entre juridictions, de sorte que le juge ne dispose d'aucun fondement pour trancher l'excès de pouvoir du procureur général déplaçant une affaire en raison de la profession du conjoint du prévenu."
+    },
+    {
+      "id": "R4-code_pro-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-153",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32, 10",
+      "lacune": "L'article 32 protège le secret des échanges avocat-client mais le code minimal ne prévoit aucune procédure de perquisition au cabinet d'un avocat, de contestation par le bâtonnier ni de recours devant le président de la chambre de l'instruction contre la décision du JLD."
+    },
+    {
+      "id": "R4-code_pro-154",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 65",
+      "lacune": "Le code minimal organise la saisie et la confiscation des avoirs criminels mais ne prévoit aucune procédure de restitution des objets saisis ni de contestation devant la chambre de l'instruction de la décision de non-restitution du ministère public."
+    },
+    {
+      "id": "R4-code_pro-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-157",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 32",
+      "lacune": "Le code minimal ne prévoit aucune règle spécifique de présence d'un représentant de l'ordre professionnel lors de la perquisition du cabinet d'un professionnel soumis au secret, ni le sort de la personne radiée de l'ordre."
+    },
+    {
+      "id": "R4-code_pro-158",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-159",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24",
+      "lacune": "L'article 24 ne distingue pas l'interception de flux en transit de la captation de données stockées sur serveurs, laissant indéterminée la technique applicable au recueil de flux de messagerie cryptée."
+    },
+    {
+      "id": "R4-code_pro-160",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 19, 31",
+      "lacune": "Le code minimal ne prévoit ni la désignation de personnes qualifiées pour assister aux auditions en garde à vue ni l'interdiction pour elles de poser des questions, ni la sanction de la délégation de pouvoirs de l'OPJ."
+    },
+    {
+      "id": "R4-code_pro-161",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51",
+      "lacune": "L'article 51 permet la rectification par mention de l'auteur sans prévoir la procédure de rectification d'une décision de justice ni l'exigence d'accord des parties ou de débat contradictoire."
+    },
+    {
+      "id": "R4-code_pro-162",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 48",
+      "lacune": "Le code minimal ne prévoit aucune voie de contestation de la mise en examen pour insuffisance d'indices graves ou concordants, ni ne distingue ce contentieux de celui de l'annulation des actes."
+    },
+    {
+      "id": "R4-code_pro-163",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 50",
+      "lacune": "Le code minimal ne régit pas la signature numérique des procès-verbaux ni les conséquences du défaut de signature par l'OPJ, l'article 50 ne visant que les irrégularités formelles sans grief."
+    },
+    {
+      "id": "R4-code_pro-164",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 39",
+      "lacune": "Le code minimal ne prévoit pas les modalités de mise à disposition d'une copie du dossier à l'avocat dans les locaux de détention ni les conditions de forme d'une telle demande par voie électronique."
+    },
+    {
+      "id": "R4-code_pro-165",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 50",
+      "lacune": "L'article 25 soumet la géolocalisation à autorisation du JLD mais ne précise pas le régime de nullité applicable à l'introduction dans un lieu privé sans autorisation, ni si elle est d'ordre public ou privé."
+    },
+    {
+      "id": "R4-code_pro-166",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 impose l'exécution des mandats d'arrêt européens sans prévoir le motif facultatif de refus tiré de l'absence de double incrimination ni l'office du juge à ce titre."
+    },
+    {
+      "id": "R4-code_pro-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 29",
+      "lacune": "Le code minimal ne soumet pas l'accès aux données contenues dans un téléphone portable à un contrôle préalable d'un juge ou d'une entité administrative indépendante, sauf urgence, conformément au droit de l'Union."
+    },
+    {
+      "id": "R4-code_pro-168",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42",
+      "lacune": "Le code minimal ne prévoit pas les modalités de prolongation ou de réexamen de la détention provisoire au-delà des durées initiales ni le rôle de l'article 803-7 relatif aux délais de détention."
+    },
+    {
+      "id": "R4-code_pro-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-170",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 40",
+      "lacune": "Le code ne prévoit aucune obligation pour le JLD de mentionner au procès-verbal ou dans son ordonnance l'absence de pièces demandées par la défense relatives aux mesures de sûreté visant d'autres mis en examen."
+    },
+    {
+      "id": "R4-code_pro-171",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-172",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53",
+      "lacune": "Le code ne règle pas le régime de l'audition des personnes définitivement condamnées témoignant dans la même affaire, notamment l'absence de prestation de serment."
+    },
+    {
+      "id": "R4-code_pro-173",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "Le code ne prévoit pas le sort des demandes indemnitaires de la partie civile en cas de relaxe du prévenu ni les frais irrépétibles."
+    },
+    {
+      "id": "R4-code_pro-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-175",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne règle pas l'étendue de la cassation en cas d'arrêt ne satisfaisant pas aux conditions essentielles de son existence légale, ni le renvoi après cassation."
+    },
+    {
+      "id": "R4-code_pro-176",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 70",
+      "lacune": "Le code ne prévoit pas les modalités de citation du prévenu libre appelant à sa dernière adresse déclarée ni le régime des citations à adresse déclarée."
+    },
+    {
+      "id": "R4-code_pro-177",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 70",
+      "lacune": "Le code ne prévoit pas les modalités de citation du prévenu libre appelant à sa dernière adresse déclarée ni le régime des citations à adresse déclarée."
+    },
+    {
+      "id": "R4-code_pro-178",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 40, 81",
+      "lacune": "Le code ne précise pas si l'absence de l'avocat choisi régulièrement convoqué au débat de prolongation de la détention provisoire impose la désignation d'un avocat commis d'office."
+    },
+    {
+      "id": "R4-code_pro-179",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-180",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "Le code ne prévoit pas la suspension de la prescription de l'action publique au profit de la victime entre le dépôt de sa plainte avec constitution de partie civile et la réponse du procureur ou l'expiration du délai de trois mois."
+    },
+    {
+      "id": "R4-code_pro-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 19, 21, 40, 41",
+      "lacune": "Le code ne prévoit pas l'obligation d'aviser l'avocat de la date de renvoi du débat contradictoire lorsqu'il a sollicité ce renvoi, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 32",
+      "lacune": "Le code protège le secret des sources journalistiques (art. 32) mais ne prévoit pas la procédure de contestation devant le JLD en cas de saisie d'objets susceptibles de porter atteinte à ce secret."
+    },
+    {
+      "id": "R4-code_pro-183",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 18, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne précise pas la composition de la chambre des appels correctionnels (juge unique ou collégiale) ni les règles de nullité pour composition irrégulière."
+    },
+    {
+      "id": "R4-code_pro-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22",
+      "lacune": "Le code autorise les contrôles d'identité mais ne précise pas le régime de visite des véhicules, notamment l'exclusion des véhicules abandonnés."
+    },
+    {
+      "id": "R4-code_pro-186",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54",
+      "lacune": "Le code ne prévoit pas les modalités de remplacement du ministère public devant le tribunal de police en cas d'empêchement du commissaire de police."
+    },
+    {
+      "id": "R4-code_pro-187",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-188",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-189",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-190",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-191",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24",
+      "lacune": "Le code ne précise pas la compétence des agents de police judiciaire pour requérir l'installation d'un dispositif d'interception en enquête préliminaire."
+    },
+    {
+      "id": "R4-code_pro-192",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 58, 41",
+      "lacune": "Le code ne prévoit pas l'incompatibilité entre les fonctions de juge ayant refusé d'homologuer une CRPC et celles de JLD statuant sur la détention provisoire de la même personne."
+    },
+    {
+      "id": "R4-code_pro-193",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 42",
+      "lacune": "Absence de disposition imposant au JLD de statuer sur l'intérêt supérieur de l'enfant mineur lors du placement en détention provisoire de son parent."
+    },
+    {
+      "id": "R4-code_pro-194",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-195",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-196",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 7",
+      "lacune": "Absence de régime de serment et de contrôle de la compétence des personnes qualifiées assistant les OPJ en enquête préliminaire."
+    },
+    {
+      "id": "R4-code_pro-197",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 81",
+      "lacune": "Absence de disposition garantissant la présence effective de l'avocat devant la chambre de l'instruction statuant sur la détention provisoire."
+    },
+    {
+      "id": "R4-code_pro-198",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-199",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "Absence de règle distinguant les majorations et pénalités punitives des intérêts indemnitaires dans l'évaluation du préjudice réparable."
+    },
+    {
+      "id": "R4-code_pro-200",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36",
+      "lacune": "Absence de disposition fixant les modalités de transfèrement et le seuil de distance pour l'exécution des mandats d'arrêt."
+    },
+    {
+      "id": "R4-code_pro-201",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 59",
+      "lacune": "Absence de délai maximal de comparution devant la cour criminelle départementale et de sanction de la détention provisoire excessive."
+    },
+    {
+      "id": "R4-code_pro-202",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 18, 26",
+      "lacune": "Absence de régime légal encadrant les opérations de livraison surveillée et les saisies subséquentes."
+    },
+    {
+      "id": "R4-code_pro-203",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 24, 25",
+      "lacune": "Absence de disposition encadrant la réquisition de données de géolocalisation embarquée auprès de plateformes techniques."
+    },
+    {
+      "id": "R4-code_pro-204",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "Absence de règle sur l'imputation du préjudice connexe et la réparation des dommages résultant d'une infraction connexe."
+    },
+    {
+      "id": "R4-code_pro-205",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 41",
+      "lacune": "Le code ne précise pas si la récidive est prise en compte pour déterminer le seuil de peine ouvrant droit à l'assignation à résidence sous surveillance électronique, laissant le juge sans règle de calcul."
+    },
+    {
+      "id": "R4-code_pro-206",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 58, 39, 50",
+      "lacune": "Le code ne prévoit pas le retrait ou la cancellation des pièces et mentions relatives à la demande ou à l'accord de CRPC lorsque celle-ci échoue, alors que l'article 58 organise la CRPC sans en tirer les conséquences procédurales."
+    },
+    {
+      "id": "R4-code_pro-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32, 23",
+      "lacune": "Le code protège les échanges avocat-client (art. 32) mais ne fixe aucune procédure spécifique de perquisition au cabinet d'un avocat (présence du bâtonnier, périmètre des pièces saisissables), créant un vide opérationnel."
+    },
+    {
+      "id": "R4-code_pro-208",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-209",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 18, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-211",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42, 50",
+      "lacune": "Le code ne prévoit aucune procédure de recours préventif contre des conditions de détention indignes ni ne désigne la juridiction compétente pour en connaître, alors que l'article 50 renvoie à l'article 3 CEDH sans voie de droit."
+    },
+    {
+      "id": "R4-code_pro-212",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-213",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 59, 60",
+      "lacune": "Le code ne règle pas la compétence de la cour d'assises spéciale pour l'action civile des infractions connexes au terrorisme, ni le renvoi devant la juridiction civile, laissant un vide de compétence."
+    },
+    {
+      "id": "R4-code_pro-214",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 12",
+      "lacune": "Le code fixe un délai de vingt jours pour la chambre de l'instruction mais ne précise pas le délai de convocation entre l'avis d'audience et l'audience en matière de détention provisoire, ni les règles de computation."
+    },
+    {
+      "id": "R4-code_pro-215",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 7, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-216",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 50",
+      "lacune": "Le code ne fixe aucune règle de contrôle de régularité des actes exécutés à l'étranger sur commission rogatoire internationale, ni le seuil de nullité en cas de violation des droits de la défense."
+    },
+    {
+      "id": "R4-code_pro-217",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de disposition expresse régissant le principe de spécialité en matière de reconnaissance et d'exécution des condamnations étrangères, notamment l'interdiction de mesures de contrainte pour des infractions autres que celles ayant motivé le transfèrement sans consentement de l'État de condamnation."
+    },
+    {
+      "id": "R4-code_pro-218",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 50, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-219",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-220",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-221",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-222",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-223",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-224",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "Absence de procédure spécifique de contestation des saisies de documents couverts par le secret professionnel de l'avocat devant le JLD et de recours devant le président de la chambre de l'instruction, ainsi que de qualité du bâtonnier pour agir."
+    },
+    {
+      "id": "R4-code_pro-225",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-226",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de disposition expresse régissant le principe de spécialité en matière de mandat d'arrêt européen, notamment l'interdiction de mesures de contrôle judiciaire pour des infractions autres que celles ayant motivé la remise sans consentement."
+    },
+    {
+      "id": "R4-code_pro-227",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 41, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-228",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "Absence de disposition régissant les effets de l'annulation d'une garde à vue sur les données biométriques et personnelles enregistrées dans les fichiers nationaux (TAJ, FNAEG) et leur exploitation ultérieure."
+    },
+    {
+      "id": "R4-code_pro-229",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 7, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-230",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 59, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-231",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29",
+      "lacune": "Absence de régime d'accès des enquêteurs au fichier DPAE pour les infractions autres que celles au code du travail, créant un vide juridique sur les conditions de consultation."
+    },
+    {
+      "id": "R4-code_pro-232",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 18, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-234",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 70",
+      "lacune": "Absence de délai précis pour l'envoi de la lettre recommandée en cas de signification à étude, laissant incertaine la validité de la citation."
+    },
+    {
+      "id": "R4-code_pro-235",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 71",
+      "lacune": "Absence de formalisme encadrant la transmission électronique des demandes de renvoi par les avocats, notamment l'adresse électronique éligible."
+    },
+    {
+      "id": "R4-code_pro-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-237",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-238",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48",
+      "lacune": "Absence de règles sur la qualité pour agir en nullité des pièces issues de l'exploitation de vidéoprotection, créant un vide sur les droits des tiers."
+    },
+    {
+      "id": "R4-code_pro-239",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-240",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 61",
+      "lacune": "Absence de contrôle de proportionnalité de l'interdiction de paraître sur un lieu appartenant au condamné, portant atteinte au droit de propriété."
+    },
+    {
+      "id": "R4-code_pro-241",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 50",
+      "lacune": "Le code minimal ne fixe pas les conditions de recevabilité de l'appel contre une ordonnance de remise à l'AGRASC d'un bien saisi, ni ne précise si le seul intérêt à agir suffit, laissant le juge sans critère textuel."
+    },
+    {
+      "id": "R4-code_pro-242",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 42",
+      "lacune": "Le code minimal impose à la chambre de l'instruction de statuer sous vingt jours (art. 45) mais ne fixe pas le point de départ du délai en cas de déclaration d'appel transcrite depuis l'établissement pénitentiaire, créant un vide opérationnel sur le calcul du bref délai CEDH."
+    },
+    {
+      "id": "R4-code_pro-243",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 63",
+      "lacune": "Le code minimal ne prévoit aucun délai de transmission du dossier au greffe de la Cour de cassation ni de dépôt du mémoire du procureur général en matière de mandat d'arrêt européen, laissant sans cadre la sanction de la tardiveté."
+    },
+    {
+      "id": "R4-code_pro-244",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-245",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "Le code minimal ouvre l'appel sans préciser les formes de la déclaration d'appel du ministère public ni les conditions d'un appel limité à la peine, laissant le juge sans règle de recevabilité."
+    },
+    {
+      "id": "R4-code_pro-246",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 18, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-247",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 39, 44",
+      "lacune": "Le code minimal ne règle pas les modalités de cosignature des ordonnances du juge d'instruction ni les voies de recours ouvertes au mis en examen contre les ordonnances de règlement, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-248",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 63",
+      "lacune": "Le code minimal fixe le délai de pourvoi à cinq jours (art. 63) sans prévoir la sanction d'une mention erronée du délai dans l'acte de signification, privant le juge de règle sur la recevabilité du pourvoi formé dans le délai erroné indiqué."
+    },
+    {
+      "id": "R4-code_pro-249",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-250",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-251",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-252",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 71",
+      "lacune": "Le code minimal garantit l'accès numérique au dossier (art. 39) mais ne précise pas les modalités de demande de mise à disposition des pièces non versées au dossier ni les conditions de recevabilité d'une demande adressée par voie électronique."
+    },
+    {
+      "id": "R4-code_pro-253",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 7",
+      "lacune": "Le code minimal ne prévoit aucune règle sur la preuve de l'habilitation des enquêteurs à consulter le TAJ ou à utiliser le logiciel ATRT, ni sur la production de l'habilitation en procédure."
+    },
+    {
+      "id": "R4-code_pro-254",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code minimal ne règle pas la procédure de contestation de la mention d'actes annulés dans les décisions postérieures de détention provisoire ou de sûreté, ni ne précise devant quelle juridiction et selon quel délai elle s'exerce."
+    },
+    {
+      "id": "R4-code_pro-255",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-256",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 45",
+      "lacune": "Le code minimal ne désigne pas la juridiction compétente pour connaître des contestations relatives à une mesure de contre-expertise ou de complément d'expertise (chambre de l'instruction ou son président)."
+    },
+    {
+      "id": "R4-code_pro-257",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-258",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-259",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-260",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 42",
+      "lacune": "Le code minimal ne prévoit pas de mécanisme permettant à la personne mise en examen de solliciter un interrogatoire du juge d'instruction à l'expiration d'un délai déterminé, ni l'obligation pour le juge d'y déférer."
+    },
+    {
+      "id": "R4-code_pro-261",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-263",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-264",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "Le code minimal ne prévoit pas la recevabilité de l'action civile des associations statutaires de lutte contre les violences familiales ou la maltraitance des mineurs, ni les conditions de leur indemnisation."
+    },
+    {
+      "id": "R4-code_pro-265",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 59, 60",
+      "lacune": "Le code ne règle pas la répartition de compétence entre la cour d'assises spéciale (recevabilité des constitutions de partie civile) et le tribunal judiciaire de Paris (examen au fond des demandes de réparation), laissant un vide procédural sur l'office respectif de ces juridictions."
+    },
+    {
+      "id": "R4-code_pro-266",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 45",
+      "lacune": "Le code ne prévoit aucune procédure de contestation des décisions de destruction de biens saisis ordonnées par le procureur, ni la compétence de la chambre de l'instruction statuant collégialement sur une telle contestation."
+    },
+    {
+      "id": "R4-code_pro-267",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 37, 38, 78",
+      "lacune": "Le code est muet sur le régime procédural applicable en cas de décision d'irresponsabilité pénale (mesures de sûreté, expertise, contrôle), renvoyant au Code pénal minimal sans articuler la procédure correspondante."
+    },
+    {
+      "id": "R4-code_pro-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-269",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 45, 62",
+      "lacune": "Le code ne précise pas les modalités de la procédure devant la cour d'appel saisie d'une demande de mise en liberté (formalité du rapport, composition, délais), créant un vide opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_pro-270",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 29",
+      "lacune": "Le code ne régit pas les transmissions spontanées de renseignements fiscaux par l'administration aux officiers de police judiciaire hors réquisition, laissant incertaine la licéité de ce mode de preuve au regard de l'article 7."
+    },
+    {
+      "id": "R4-code_pro-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-272",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 29",
+      "lacune": "L'article 29 soumet les réquisitions de données de connexion à l'autorisation préalable du JLD, mais le code ne prévoit pas le contrôle de proportionnalité exigé par la CJUE sur la notion de criminalité grave ni l'injonction de conservation rapide (Convention de Budapest)."
+    },
+    {
+      "id": "R4-code_pro-273",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-274",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 20, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-275",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 41, 78",
+      "lacune": "Le code ne prévoit aucune procédure de recours préventif contre les conditions indignes de détention (article 803-8 CPP abrogé), ni l'office du juge saisi en cas de changement de cellule en cours d'instance."
+    },
+    {
+      "id": "R4-code_pro-276",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-277",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 53",
+      "lacune": "Le code minimal ne régit pas la recevabilité des demandes nouvelles de la partie civile en appel, laissant sans fondement textuel l'interdiction de demandes nouvelles ni l'exception pour préjudice non soumis au premier juge."
+    },
+    {
+      "id": "R4-code_pro-278",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 10, 71",
+      "lacune": "Le code minimal ne prévoit ni l'habilitation spéciale et individuelle des agents pour consulter les fichiers TAJ/FPR, ni la procédure de vérification par la chambre de l'instruction de la réalité de cette habilitation."
+    },
+    {
+      "id": "R4-code_pro-279",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code minimal ne règle pas l'effet de la cassation sur la saisine de la juridiction de renvoi ni l'obligation de motivation spéciale de la détention provisoire selon la date de la décision annulée."
+    },
+    {
+      "id": "R4-code_pro-280",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 13, 65",
+      "lacune": "Le code minimal ne prévoit pas l'extinction de l'action publique par le décès du prévenu en cours de pourvoi, ni la procédure de restitution des biens placés sous main de justice aux ayants droit."
+    },
+    {
+      "id": "R4-code_pro-281",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-282",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 45",
+      "lacune": "Le code minimal ne fixe aucun délai pour que la chambre de l'instruction statue sur une requête en nullité d'un mandat d'arrêt français formée par une personne placée sous écrou extraditionnel à l'étranger."
+    },
+    {
+      "id": "R4-code_pro-283",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 68",
+      "lacune": "Le code minimal autorise la visioconférence pour les auditions et prolongations de garde à vue sans encadrer les modalités de comparution de l'avocat ni interdire sa comparution à distance lorsque son client comparaît physiquement."
+    },
+    {
+      "id": "R4-code_pro-284",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-285",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 67",
+      "lacune": "Le code minimal garantit l'indemnisation des victimes sans fixer le délai de forclusion pour saisir la commission d'indemnisation ni les conditions de prorogation de ce délai par l'exercice de poursuites pénales."
+    },
+    {
+      "id": "R4-code_pro-286",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code minimal ne prévoit pas la procédure d'incarcération provisoire avant débat contradictoire différé ni le délai maximal de quatre jours ouvrables pour la motivation du placement en détention provisoire."
+    },
+    {
+      "id": "R4-code_pro-287",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-288",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 21, 81",
+      "lacune": "Le code minimal n'impose ni ne dispense de procès-verbal distinct pour chaque diligence accomplie au titre des droits de la garde à vue, laissant incertaine la sanction de l'absence de traçabilité individuelle."
+    },
+    {
+      "id": "R4-code_pro-289",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-290",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 19, 20, 50",
+      "lacune": "Le code ne fixe aucun délai ni formalisme pour l'information du procureur par l'OPJ du placement en garde à vue, ni la sanction attachée à son retard, alors que l'art. 19 subordonne la garde à vue au contrôle du procureur."
+    },
+    {
+      "id": "R4-code_pro-291",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-292",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 5",
+      "lacune": "Le code ne fixe aucun délai de recevabilité de la constitution de partie civile ou de l'intervention des tiers payeurs à l'audience, ni ne règle leur rang par rapport aux réquisitions du ministère public."
+    },
+    {
+      "id": "R4-code_pro-293",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-294",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38, 44",
+      "lacune": "Le code ne prévoit aucune procédure d'examen de l'irresponsabilité pénale ni l'obligation d'entendre les experts, ni les modalités en cas d'obstacle de fait à leur audition."
+    },
+    {
+      "id": "R4-code_pro-295",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 50, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-296",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 59",
+      "lacune": "Le code affirme la publicité des débats mais ne règle ni la communication des pièces à la cour et au jury hors salle d'audience, ni le huis-clos partiel, ni la sanction de leur méconnaissance."
+    },
+    {
+      "id": "R4-code_pro-297",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 30",
+      "lacune": "Le code autorise les fichiers biométriques (art. 30) sans encadrer le recours à la reconnaissance faciale ni exiger l'autorisation préalable du JLD, alors que l'art. 10 soumet toute mesure gravement attentatoire aux libertés à son contrôle."
+    },
+    {
+      "id": "R4-code_pro-298",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 70",
+      "lacune": "Le code prévoit les mandats d'arrêt (art. 36, 70) mais ne fixe ni les conditions ni le moment de leur mainlevée, ni la procédure applicable."
+    },
+    {
+      "id": "R4-code_pro-299",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 50",
+      "lacune": "Le code autorise la géolocalisation (art. 25) sans définir la qualité pour agir en nullité ni les personnes protégées, et l'art. 50 n'exige un grief que pour les irrégularités formelles."
+    },
+    {
+      "id": "R4-code_pro-300",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-301",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 25, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-302",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 81",
+      "lacune": "Le code ne fixe aucun délai de mise à disposition du permis de communiquer à l'avocat, laissant sans cadre la question du délai d'accès à la personne détenue avant un interrogatoire ou un débat contradictoire."
+    },
+    {
+      "id": "R4-code_pro-303",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-304",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 81",
+      "lacune": "Le code ne prévoit aucune règle de notification de la date d'audience devant la chambre de l'instruction ni de traitement de l'adresse déclarée lorsque la personne est placée en rétention administrative."
+    },
+    {
+      "id": "R4-code_pro-305",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-306",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne règle pas la possibilité pour l'accusé de revenir à l'audience sur la limitation de son appel aux seules peines, ni l'étendue de l'appel criminel."
+    },
+    {
+      "id": "R4-code_pro-307",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-308",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-309",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 45",
+      "lacune": "Le code ne précise pas l'office de la chambre de l'instruction saisie du seul appel de l'ordonnance de renvoi, notamment quant aux mesures de sûreté."
+    },
+    {
+      "id": "R4-code_pro-310",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-311",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-312",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-313",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-314",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-315",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 39",
+      "lacune": "Le code ne prévoit aucune obligation d'enregistrement audiovisuel des interrogatoires en matière criminelle ni les conséquences de son absence."
+    },
+    {
+      "id": "R4-code_pro-316",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 81",
+      "lacune": "Le code ne prévoit pas l'information du tuteur ou curateur ni la transmission des pièces relatives à la mesure de protection lors de la mise en examen d'une personne protégée."
+    },
+    {
+      "id": "R4-code_pro-317",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50",
+      "lacune": "Le code ne régit pas les conditions de contestation et de nullité des fouilles corporelles, ni le grief exigé à leur égard."
+    },
+    {
+      "id": "R4-code_pro-318",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-319",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro_320",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code ne fixe pas les modalités de déclaration des requêtes en nullité au greffe de la chambre de l'instruction ni la date de référence en cas d'envoi par courrier."
+    },
+    {
+      "id": "R4-code_pro-321",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-322",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-323",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 62",
+      "lacune": "Le code ne précise pas les voies de recours et la procédure applicables aux décisions de la chambre de l'instruction autres que celles relatives à la détention provisoire."
+    },
+    {
+      "id": "R4-code_pro-324",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-325",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, art. 40",
+      "lacune": "Le code minimal ne fixe aucun délai à la chambre de l'instruction pour statuer sur l'appel d'une ordonnance de contrôle judiciaire ou de refus de mainlevée, ni ne prévoit la mainlevée de plein droit à défaut de jugement dans ce délai."
+    },
+    {
+      "id": "R4-code_pro-326",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 65, art. 71",
+      "lacune": "Le code minimal ne régit ni la recevabilité d'une requête en incident contentieux d'exécution non signée lorsque le requérant ne comparaît pas, ni la procédure applicable aux incidents d'exécution."
+    },
+    {
+      "id": "R4-code_pro-327",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, art. 40, art. 41",
+      "lacune": "Le code minimal autorise la visioconférence pour les prolongations de garde à vue et auditions de témoins (art. 34) mais ne prévoit ni le débat contradictoire par moyen de télécommunication audiovisuelle devant le JLD, ni le choix préalable de l'avocat, ni les modalités de convocation."
+    },
+    {
+      "id": "R4-code_pro-328",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, art. 42, art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-329",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-330",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, art. 5",
+      "lacune": "Le code minimal ne prévoit ni la consignation exigée pour la citation directe d'une partie civile, ni les conditions de recevabilité de cette citation, ni la distinction entre personne physique et personne morale."
+    },
+    {
+      "id": "R4-code_pro-331",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, art. 62",
+      "lacune": "Le code minimal ne comporte aucune règle d'impartialité ou d'incompatibilité interdisant à un magistrat ayant connu de l'affaire en qualité de juge de l'application des peines de siéger en appel."
+    },
+    {
+      "id": "R4-code_pro-332",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, art. 41",
+      "lacune": "Le code minimal ne prévoit pas les modalités de suppléance du juge des libertés et de la détention empêché, notamment la possibilité pour le président du tribunal judiciaire de le remplacer par ordonnance visant l'urgence et l'empêchement."
+    },
+    {
+      "id": "R4-code_pro-333",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, art. 63",
+      "lacune": "Le code minimal ne détermine pas la juridiction compétente pour statuer sur une demande de mise en liberté formée après un pourvoi en cassation, ni les effets de la notification de l'arrêt de cassation sur cette compétence."
+    },
+    {
+      "id": "R4-code_pro-334",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-335",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-336",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, art. 25, art. 10",
+      "lacune": "Le code minimal soumet la géolocalisation à l'autorisation du JLD (art. 25) sans prévoir l'exigence de motivation concrète par référence aux éléments de fait et de droit, ni la sanction de l'absence de motivation, ni la compétence du procureur en la matière."
+    },
+    {
+      "id": "R4-code_pro-337",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57, 63",
+      "lacune": "Le code minimal ne régit pas le mandat de dépôt à effet différé ni son régime d'exécution provisoire, laissant sans solution la distinction avec le mandat de dépôt ordinaire."
+    },
+    {
+      "id": "R4-code_pro-338",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-339",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 81",
+      "lacune": "Le code minimal ne prévoit pas les modalités de convocation et de notification en cas de pluralité d'avocats co-désignés lors d'un débat contradictoire de prolongation de détention provisoire."
+    },
+    {
+      "id": "R4-code_pro-340",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51",
+      "lacune": "Le code minimal ne fixe pas le régime de l'interprétation ou de la rectification des décisions pénales définitives ni la limite interdisant de modifier la chose jugée sous couvert de rectification."
+    },
+    {
+      "id": "R4-code_pro-341",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne règle pas la demande de remise d'une personne précédemment extradée d'un pays tiers vers la France en exécution d'un mandat d'arrêt européen, ni la condition de consentement de l'État d'extradition."
+    },
+    {
+      "id": "R4-code_pro-342",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56",
+      "lacune": "Le code minimal ne prévoit pas le cas où la réunion du tribunal est impossible le jour même en comparution immédiate, ni l'obligation pour le tribunal de statuer par un seul jugement sur les nullités du titre de détention."
+    },
+    {
+      "id": "R4-code_pro-343",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 68",
+      "lacune": "Le code minimal ne prévoit pas le droit pour la personne détenue de refuser la visioconférence lors de son audition par la chambre de l'instruction, sauf risques graves de trouble à l'ordre public ou d'évasion."
+    },
+    {
+      "id": "R4-code_pro-344",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 63",
+      "lacune": "Le code minimal ne détermine pas le point de départ de la détention provisoire après cassation d'un arrêt de remise en liberté lorsque l'intéressé est détenu pour une autre cause."
+    },
+    {
+      "id": "R4-code_pro-345",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 42",
+      "lacune": "Le code minimal ne régit pas la mesure d'isolement judiciaire ni le recours contre elle, laissant incertain son rattachement à l'article 5 de la CEDH."
+    },
+    {
+      "id": "R4-code_pro-346",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code minimal ne prévoit pas la prolongation exceptionnelle de la détention provisoire d'un accusé appelant par le président de la chambre de l'instruction ni la répartition de compétence pour la demande de mise en liberté."
+    },
+    {
+      "id": "R4-code_pro-347",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63, 71",
+      "lacune": "Le code minimal ne fixe pas les modalités de dépôt et de recevabilité du mémoire personnel du demandeur au pourvoi contre une ordonnance relative aux conditions de détention indignes."
+    },
+    {
+      "id": "R4-code_pro-348",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63, 71",
+      "lacune": "Le code minimal ne précise pas les modalités de dépôt du mémoire personnel en cassation ni les conséquences de son envoi par courrier hors du greffe."
+    },
+    {
+      "id": "R4-code_pro-349",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63, 64",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'opposition contre un arrêt de la chambre criminelle ni les formes et délais de dépôt du mémoire à l'appui de cette opposition."
+    },
+    {
+      "id": "R4-code_pro-350",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-351",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code minimal ne fixe pas le point de départ du délai de pourvoi contre un arrêt de la chambre de l'instruction statuant sur une ordonnance de saisie pénale rendue en enquête préliminaire, ni les modalités de notification applicables."
+    },
+    {
+      "id": "R4-code_pro-352",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne règle pas l'ordre des formalités préalables aux débats devant la chambre de l'instruction lors de l'exécution d'un mandat d'arrêt européen (audition de la personne recherchée et rapport du conseiller)."
+    },
+    {
+      "id": "R4-code_pro-353",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne prévoit pas le motif facultatif de refus d'exécution d'un mandat d'arrêt européen lorsque la personne fait déjà l'objet de poursuites en France pour les mêmes faits matériels, ni la définition du critère d'identité des faits."
+    },
+    {
+      "id": "R4-code_pro-354",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-355",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-356",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "Le code minimal ne prévoit pas la procédure de contestation des ordonnances de saisie pénale sans dépossession ni les personnes recevables à être entendues par la chambre de l'instruction."
+    },
+    {
+      "id": "R4-code_pro-357",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 18, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-358",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'extradition ni de contrôle de la durée de la détention extraditionnelle au regard de l'article 5 § 1 f) de la CEDH."
+    },
+    {
+      "id": "R4-code_pro-359",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 29",
+      "lacune": "Le code minimal ne règle pas le régime d'utilisation par les enquêteurs de données personnelles collectées par un logiciel administré hors de l'Union européenne, ni l'articulation avec la directive 2016/680."
+    },
+    {
+      "id": "R4-code_pro-360",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code minimal ne détermine pas les irrégularités de la procédure administrative fiscale préalable susceptibles d'entraîner l'annulation de la procédure pénale pour fraude fiscale, ni le régime de présentation des exceptions de nullité devant la cour d'appel."
+    },
+    {
+      "id": "R4-code_pro-361",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-362",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-363",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-364",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-365",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-366",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-367",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-368",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16",
+      "lacune": "L'article 16 garantit un interprète gratuit mais ne fixe ni le régime de rémunération des interprètes-traducteurs ni le traitement du temps de transport, laissant le juge sans base pour trancher le litige tarifaire."
+    },
+    {
+      "id": "R4-code_pro-369",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-370",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-371",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 53, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-372",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-373",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-374",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 45, 63",
+      "lacune": "Le code ne désigne pas la juridiction compétente pour statuer sur une demande de mise en liberté formée devant la juridiction du fond avant l'arrêt de la Cour de cassation."
+    },
+    {
+      "id": "R4-code_pro-375",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-376",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "Le code ne règle pas la possibilité de réitérer un appel déclaré irrecevable dans le délai légal."
+    },
+    {
+      "id": "R4-code_pro-377",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 48, 50",
+      "lacune": "Le code ne précise pas l'obligation pour le demandeur d'énumérer les actes dont il sollicite l'annulation par voie de conséquence."
+    },
+    {
+      "id": "R4-code_pro-378",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 53",
+      "lacune": "Le code ne définit pas les conditions de comparution personnelle et d'audition des parties devant la chambre de l'instruction."
+    },
+    {
+      "id": "R4-code_pro-379",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 50",
+      "lacune": "Le code ne prévoit pas la sanction de l'utilisation d'informations d'entraide judiciaire à des fins autres que celles de la demande."
+    },
+    {
+      "id": "R4-code_pro-380",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-381",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-382",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code ne précise pas les obligations de motivation du JLD et de la chambre de l'instruction sur la nécessité de poursuivre les investigations et le risque pour la sécurité."
+    },
+    {
+      "id": "R4-code_pro-383",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-384",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-385",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-386",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 45, 63",
+      "lacune": "Le code ne règle pas la recevabilité des moyens tirés de l'illégalité du titre de détention dans le cadre d'une demande de mise en liberté formée par un prévenu ayant déjà pourvu contre l'arrêt de fond, laissant subsister l'interdiction jurisprudentielle contestée."
+    },
+    {
+      "id": "R4-code_pro-387",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 45",
+      "lacune": "Le code ne précise pas l'étendue de l'effet dévolutif de l'appel de la personne mise en examen contre une ordonnance rejetant une demande de modification du contrôle judiciaire, ni si la chambre de l'instruction peut d'office révoquer la mesure."
+    },
+    {
+      "id": "R4-code_pro-388",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Le code ne prévoit aucune obligation, pour la juridiction exécutant un mandat d'arrêt européen, d'interroger l'État d'émission sur son engagement de non-remise lorsque la personne recherchée a acquis le statut de réfugié."
+    },
+    {
+      "id": "R4-code_pro-389",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 45",
+      "lacune": "Le code ne fixe pas la règle de l'unique objet de l'appel en matière de détention provisoire ni ne précise si l'irrégularité d'un interrogatoire préalable à la saisine du JLD peut être invoquée à l'appui de l'appel de l'ordonnance de placement."
+    },
+    {
+      "id": "R4-code_pro-390",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-391",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 13",
+      "lacune": "Le code ne prévoit pas l'obligation pour le juge de contrôler la proportionnalité de l'atteinte au droit au respect de la vie privée et familiale (art. 8 CEDH) lorsqu'il statue sur une demande de restitution d'un objet placé sous main de justice."
+    },
+    {
+      "id": "R4-code_pro-392",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42",
+      "lacune": "Le code ne fixe pas les critères de motivation exigés pour la prolongation exceptionnelle de la détention provisoire au-delà des durées de droit commun, notamment la caractérisation d'un risque d'une particulière gravité pour la sécurité des personnes et des biens."
+    },
+    {
+      "id": "R4-code_pro-393",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-394",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25",
+      "lacune": "Le code ne précise pas les modalités et le délai d'information du JLD par le procureur des actes accomplis dans le cadre d'une sonorisation autorisée, ni si la transmission des procès-verbaux dès réception satisfait à l'exigence d'information sans délai."
+    },
+    {
+      "id": "R4-code_pro-395",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 45",
+      "lacune": "Le code ne règle pas la compétence et le délai de réexamen de la détention provisoire après infirmation de l'ordonnance de mise en accusation et renvoi au juge d'instruction, ni la répartition de compétence entre JLD et chambre de l'instruction."
+    },
+    {
+      "id": "R4-code_pro-396",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32",
+      "lacune": "Le code protège les échanges relevant des droits de la défense mais ne précise pas le régime des documents saisis au cabinet d'un avocat couverts par le secret professionnel de la défense et du conseil, ni la sanction de leur saisie."
+    },
+    {
+      "id": "R4-code_pro-397",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-398",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-399",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-400",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-401",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-402",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-403",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-404",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-405",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Le code ne fixe aucun délai ni régime de production du mémoire personnel devant la Cour de cassation, ni l'effet d'une demande d'aide juridictionnelle sur ce délai."
+    },
+    {
+      "id": "R4-code_pro-406",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-407",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-408",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-409",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 50",
+      "lacune": "Le code minimal ne fixe aucune règle de composition identique de la chambre de l'instruction entre le complément d'information et le jugement au fond, ni ne prévoit l'examen au fond des moyens déjà instruits dans une autre composition."
+    },
+    {
+      "id": "R4-code_pro-410",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-411",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 44, 81",
+      "lacune": "Le code minimal ne régit ni les conditions de dépôt des mémoires devant la chambre de l'instruction, ni la recevabilité des écritures signées par un collaborateur d'avocat non personnellement désigné."
+    },
+    {
+      "id": "R4-code_pro-412",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-413",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-414",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-415",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 81",
+      "lacune": "Le code minimal impose la notification immédiate des droits sans prévoir de report pour circonstance insurmontable (imprégnation alcoolique) ni les conditions d'appréciation de l'incapacité de compréhension."
+    },
+    {
+      "id": "R4-code_pro-416",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-417",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-418",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 68",
+      "lacune": "Le code minimal autorise la visioconférence pour les prolongations de garde à vue et extractions à haut risque mais ne fixe aucune règle sur l'opposition ou le refus ultérieur de la personne à la visioconférence en cas de renvoi d'audience."
+    },
+    {
+      "id": "R4-code_pro-419",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-420",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 25, 29",
+      "lacune": "Le code minimal autorise la captation à distance de données informatiques sans encadrer l'exécution de la mesure hors du territoire national, ni prévoir la notification obligatoire à un État membre de l'Union européenne."
+    },
+    {
+      "id": "R4-code_pro-421",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-422",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code ne fixe pas le point de départ du délai de pourvoi en cassation contre les arrêts de la chambre de l'instruction (signification ou notification à la partie), ni ne règle la notification des décisions aux parties."
+    },
+    {
+      "id": "R4-code_pro-423",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 68",
+      "lacune": "Le code ne prévoit pas le droit de la personne détenue provisoirement de comparaître personnellement devant la chambre de l'instruction sur demande, ni la procédure d'audience correspondante."
+    },
+    {
+      "id": "R4-code_pro-424",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38",
+      "lacune": "Le code ne précise pas les conditions de saisine du juge d'instruction (réquisitoire du procureur, plainte avec constitution de partie civile) ni la forme de ce réquisitoire."
+    },
+    {
+      "id": "R4-code_pro-425",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-426",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39",
+      "lacune": "Le code ne règle pas la convocation en vue de la première comparution, l'étendue des faits devant y être mentionnés, ni les conséquences de leur omission."
+    },
+    {
+      "id": "R4-code_pro-427",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 42",
+      "lacune": "Le code ne prévoit aucun recours préventif contre des conditions de détention indignes ni l'office du juge pour ordonner une mise en liberté ou un transfèrement."
+    },
+    {
+      "id": "R4-code_pro-428",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29",
+      "lacune": "Le code ne prévoit pas l'habilitation individuelle des agents destinataires des images de vidéoprotection ni la procédure de réquisition auprès d'une personne habilitée."
+    },
+    {
+      "id": "R4-code_pro-429",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 33",
+      "lacune": "Le code ne prévoit pas la procédure de recours du tiers appelant contre une saisie sans dépossession ni l'accès aux pièces motivant la saisie."
+    },
+    {
+      "id": "R4-code_pro-430",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-431",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-432",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 53",
+      "lacune": "Le code ne règle pas la prestation de serment des experts à l'audience ni l'exposé d'opérations techniques issues d'une autre procédure."
+    },
+    {
+      "id": "R4-code_pro-433",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38, 46, 70",
+      "lacune": "Le code minimal ne prévoit aucune procédure permettant à un accusé non régulièrement informé de saisir le président de la chambre de l'instruction d'une requête contestant les irrégularités de l'information après que l'ordonnance de mise en accusation est devenue définitive."
+    },
+    {
+      "id": "R4-code_pro-434",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 63",
+      "lacune": "Le code minimal ne règle pas le sort des appels limités ou cantonnés du ministère public ni l'étendue de la saisine de la cour d'appel en cas d'appel partiel."
+    },
+    {
+      "id": "R4-code_pro-435",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-436",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-437",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

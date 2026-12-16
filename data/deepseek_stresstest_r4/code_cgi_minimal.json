@@ -1,0 +1,2973 @@
+{
+  "slug": "code_cgi_minimal",
+  "title": "Code général des impôts & procédures fiscales minimal (V3.1 — 63 articles)",
+  "cases_submitted": 407,
+  "cases_evaluated": 407,
+  "cost_usd": 0.02727,
+  "cache_hit_tokens": 295680,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 322,
+    "HORS_CHAMP": 37,
+    "LACUNE_REELLE": 26,
+    "JUGEABLE": 22
+  },
+  "critical_or_high_gaps_count": 15,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_cgi-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne prévoit pas de peine minimale obligatoire en matière de contributions indirectes, permettant au juge de dispenser totalement le contrevenant de pénalité, ce qui contredit l'exigence de sanction effective."
+    },
+    {
+      "id": "R4-code_cgi-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 55",
+      "lacune": "Le code ne régit pas la substitution de motif par l'administration en cours d'instance, privant le contribuable de la garantie d'une nouvelle notification contradictoire."
+    },
+    {
+      "id": "R4-code_cgi-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50, 55",
+      "lacune": "Le code ne prévoit ni le mécanisme de dénonciation obligatoire au parquet ni le régime de la déclaration rectificative spontanée exonérant de poursuites pénales."
+    },
+    {
+      "id": "R4-code_cgi-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59",
+      "lacune": "Le code abroge les articles 1791 et 1794 du CGI sans définir le régime des sanctions mixtes répressives et indemnitaires ni leur articulation avec les majorations de l'article 55."
+    },
+    {
+      "id": "R4-code_cgi-130",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62, 63",
+      "lacune": "Le code ne règle pas le sort des dettes fiscales dans la procédure de surendettement ni la rémissibilité des majorations et intérêts, l'article 63 renvoyant au CGI abrogé sans trancher la compétence et le régime applicables."
+    },
+    {
+      "id": "R4-code_cgi-154",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59, 63",
+      "lacune": "L'abrogation des articles 1727 et 1728 du CGI sans disposition transitoire ni règle de sanction équivalente pour les manquements antérieurs crée un vide sanctionnateur pour les faits commis avant l'entrée en vigueur."
+    },
+    {
+      "id": "R4-code_cgi-176",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59, 63",
+      "lacune": "Le code abroge l'article 1800 du CGI sans prévoir de disposition pénale-fiscale de substitution pour les manquements à l'enregistrement, laissant le juge pénal sans base légale de répression."
+    },
+    {
+      "id": "R4-code_cgi-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "Le code ne règle pas la solidarité du redevable légal pour les impôts fraudés ni l'articulation entre sanctions fiscales et poursuites pénales pour les mêmes faits."
+    },
+    {
+      "id": "R4-code_cgi-191",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "Le code ne fixe pas le régime de la solidarité pénale du redevable légal ni le plafond du cumul des sanctions fiscales et pénales pour fraude fiscale."
+    },
+    {
+      "id": "R4-code_cgi-248",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 59",
+      "lacune": "L'article 53 exige une autorisation préalable du JLD pour toute visite domiciliaire ou saisie informatique fiscale, mais le code ne prévoit aucune procédure ni compétence pour les visites et saisies non fiscales (fraude commerciale, concurrence) fondées sur des documents comptables, laissant un vide procédural."
+    },
+    {
+      "id": "R4-code_cgi-264",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59",
+      "lacune": "Le code abroge l'article 1743 du CGI sans définir les incriminations pénales de fraude fiscale ni articuler le cumul sanction fiscale/pénale au-delà de l'article 55, laissant le juge pénal sans texte de fond."
+    },
+    {
+      "id": "R4-code_cgi-305",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 11, 63",
+      "lacune": "Le code abroge les articles 182 B et 164 B du CGI sur les retenues à la source des non-résidents sans édicter de régime de remplacement, le maintien transitoire de l'article 63 I 3° ne couvrant que le recouvrement et non l'assiette ni le taux."
+    },
+    {
+      "id": "R4-code_cgi-341",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59",
+      "lacune": "Le code abroge les articles 1741 à 1745 du CGI sans définir les infractions fiscales pénales ni le régime de la solidarité du dirigeant, laissant le juge pénal sans base de répression."
+    },
+    {
+      "id": "R4-code_cgi-366",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne fixe pas le régime du cumul des sanctions fiscales et pénales pour fraude fiscale ni les peines applicables, renvoyant au code pénal et au CPP abrogés sans disposition de remplacement."
+    },
+    {
+      "id": "R4-code_cgi-382",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59, 63",
+      "lacune": "Le code abroge les majorations des articles 1728 et 1729 du CGI sans définir le régime des majorations non rémissibles en matière de surendettement, privant le juge de toute norme applicable."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_cgi-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50",
+      "lacune": "L'article 50 ne précise pas si un procès-verbal de constatation interrompt la prescription pour l'ensemble des faits mentionnés, créant une incertitude sur l'étendue de l'interruption."
+    },
+    {
+      "id": "R4-code_cgi-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne prévoit pas de peine minimale obligatoire en matière de contributions indirectes, permettant au juge de dispenser totalement le contrevenant de pénalité, ce qui contredit l'exigence de sanction effective."
+    },
+    {
+      "id": "R4-code_cgi-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-009",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53",
+      "lacune": "L'article 53 exige une autorisation judiciaire préalable pour les visites domiciliaires mais ne définit pas les conditions de fond (présomptions d'omissions comptables) permettant de les autoriser, laissant un vide procédural."
+    },
+    {
+      "id": "R4-code_cgi-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 35",
+      "lacune": "L'article 35 prévoit la récupération de la TVA sur créances impayées mais ne règle pas le sort de la TVA en cas d'affacturage, notamment l'absence de subrogation de l'affactureur dans la dette fiscale."
+    },
+    {
+      "id": "R4-code_cgi-012",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 55",
+      "lacune": "Le code ne régit pas la substitution de motif par l'administration en cours d'instance, privant le contribuable de la garantie d'une nouvelle notification contradictoire."
+    },
+    {
+      "id": "R4-code_cgi-014",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-017",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-019",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50, 55",
+      "lacune": "Le code ne prévoit ni le mécanisme de dénonciation obligatoire au parquet ni le régime de la déclaration rectificative spontanée exonérant de poursuites pénales."
+    },
+    {
+      "id": "R4-code_cgi-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-034",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-036",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-037",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-040",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-043",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-045",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-046",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-048",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-049",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-050",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-052",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-053",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-058",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-063",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-065",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-070",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59",
+      "lacune": "Le code abroge les articles 1791 et 1794 du CGI sans définir le régime des sanctions mixtes répressives et indemnitaires ni leur articulation avec les majorations de l'article 55."
+    },
+    {
+      "id": "R4-code_cgi-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-083",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-089",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-090",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-091",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-093",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-094",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-095",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-096",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-097",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-099",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 61, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-101",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-102",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-103",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-104",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-105",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-106",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-107",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-108",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-109",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-110",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-111",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-112",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-113",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-114",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-116",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-117",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-118",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-119",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-120",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 27, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-124",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-125",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-126",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 40, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-127",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-128",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-129",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-130",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62, 63",
+      "lacune": "Le code ne règle pas le sort des dettes fiscales dans la procédure de surendettement ni la rémissibilité des majorations et intérêts, l'article 63 renvoyant au CGI abrogé sans trancher la compétence et le régime applicables."
+    },
+    {
+      "id": "R4-code_cgi-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 55, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-132",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-133",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-134",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-136",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-137",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-138",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-139",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-140",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-141",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-142",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 54, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-143",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-144",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-145",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-146",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-147",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-148",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-149",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-150",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 59, 63",
+      "lacune": "Le code abroge les articles 156, 157 bis et 81 quater du CGI sans fixer les règles de décompte des ressources pour les allocations aux personnes handicapées, renvoyant à une loi future non adoptée."
+    },
+    {
+      "id": "R4-code_cgi-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 59, 63",
+      "lacune": "Le code abroge les articles 156, 157 bis et 81 quater du CGI sans fixer les règles de décompte des ressources pour les allocations aux personnes handicapées, renvoyant à une loi future non adoptée."
+    },
+    {
+      "id": "R4-code_cgi-153",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-154",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59, 63",
+      "lacune": "L'abrogation des articles 1727 et 1728 du CGI sans disposition transitoire ni règle de sanction équivalente pour les manquements antérieurs crée un vide sanctionnateur pour les faits commis avant l'entrée en vigueur."
+    },
+    {
+      "id": "R4-code_cgi-155",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-156",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-157",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-158",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-159",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-160",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-161",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-162",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-163",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-164",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-165",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-166",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-167",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-168",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-169",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-170",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-171",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-172",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 62, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-174",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-175",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-176",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59, 63",
+      "lacune": "Le code abroge l'article 1800 du CGI sans prévoir de disposition pénale-fiscale de substitution pour les manquements à l'enregistrement, laissant le juge pénal sans base légale de répression."
+    },
+    {
+      "id": "R4-code_cgi-177",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-178",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-179",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-180",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-181",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-182",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-183",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-184",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-185",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-186",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-187",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-188",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "Le code ne règle pas la solidarité du redevable légal pour les impôts fraudés ni l'articulation entre sanctions fiscales et poursuites pénales pour les mêmes faits."
+    },
+    {
+      "id": "R4-code_cgi-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-191",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "Le code ne fixe pas le régime de la solidarité pénale du redevable légal ni le plafond du cumul des sanctions fiscales et pénales pour fraude fiscale."
+    },
+    {
+      "id": "R4-code_cgi-192",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-193",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-194",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-196",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-197",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-198",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-200",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-201",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-202",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-203",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 52, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-204",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-205",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-206",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-207",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-208",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-209",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-210",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-211",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-212",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-213",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-214",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-215",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-216",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-217",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-218",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-219",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-220",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-221",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-222",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-223",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-224",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-225",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-226",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-227",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-228",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-229",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-230",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-231",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-232",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-233",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-234",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-235",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-236",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-237",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-238",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-239",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-240",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-241",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-242",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-243",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-244",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-245",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-246",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-247",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-248",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 59",
+      "lacune": "L'article 53 exige une autorisation préalable du JLD pour toute visite domiciliaire ou saisie informatique fiscale, mais le code ne prévoit aucune procédure ni compétence pour les visites et saisies non fiscales (fraude commerciale, concurrence) fondées sur des documents comptables, laissant un vide procédural."
+    },
+    {
+      "id": "R4-code_cgi-249",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 55, 62",
+      "lacune": "Le code ne fixe aucun délai d'enregistrement des déclarations de succession ni aucune sanction spécifique pour leur retard, l'article 62 ne visant que les obligations déclaratives générales sans délai propre aux mutations à titre gratuit."
+    },
+    {
+      "id": "R4-code_cgi-250",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-251",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-252",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 63",
+      "lacune": "L'article 8 soumet l'assurance-vie au décès au régime de droit commun avec abattement de 500 000 euros en ligne directe, mais l'article 63 I 4° maintient transitoirement les primes versées avant l'entrée en vigueur sans préciser le régime applicable aux contrats en cours, créant une incertitude sur la qualification des primes antérieures."
+    },
+    {
+      "id": "R4-code_cgi-253",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-254",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-255",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-256",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-257",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-258",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-259",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne règle pas le sort des majorations fiscales dans les procédures de surendettement (effacement ou maintien de la créance fiscale), l'article 55 ne visant que leur quantum."
+    },
+    {
+      "id": "R4-code_cgi-260",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-261",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-262",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-263",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-264",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59",
+      "lacune": "Le code abroge l'article 1743 du CGI sans définir les incriminations pénales de fraude fiscale ni articuler le cumul sanction fiscale/pénale au-delà de l'article 55, laissant le juge pénal sans texte de fond."
+    },
+    {
+      "id": "R4-code_cgi-265",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-266",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-267",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-268",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-269",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-270",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-271",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-272",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-273",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-274",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-275",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-276",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-277",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-278",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-279",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-280",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-281",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-282",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-283",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-284",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-285",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-286",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-287",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-288",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-289",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-290",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 18, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-291",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-292",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-293",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-294",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-295",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-296",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-297",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-298",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-299",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-300",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-301",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-302",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 43, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-303",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-304",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-305",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 11, 63",
+      "lacune": "Le code abroge les articles 182 B et 164 B du CGI sur les retenues à la source des non-résidents sans édicter de régime de remplacement, le maintien transitoire de l'article 63 I 3° ne couvrant que le recouvrement et non l'assiette ni le taux."
+    },
+    {
+      "id": "R4-code_cgi-306",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-307",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-308",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-309",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-310",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-311",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 59, 63",
+      "lacune": "L'article 80 duodecies du CGI sur le régime social des indemnités de rupture est abrogé sans disposition de remplacement ni maintien transitoire, laissant sans base légale le traitement des sommes versées aux salariés."
+    },
+    {
+      "id": "R4-code_cgi-312",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-313",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-314",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-315",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-316",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 43, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-317",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 49, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-318",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-319",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 40, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-320",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-321",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-322",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-323",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 26, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-324",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 40, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-325",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 27, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-326",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6, 25, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-327",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-328",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-329",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-330",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-331",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-332",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-333",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-334",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 61 III",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-335",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-336",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 61 III",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-337",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-338",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-339",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-340",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-341",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59",
+      "lacune": "Le code abroge les articles 1741 à 1745 du CGI sans définir les infractions fiscales pénales ni le régime de la solidarité du dirigeant, laissant le juge pénal sans base de répression."
+    },
+    {
+      "id": "R4-code_cgi-342",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-343",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-344",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-345",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-346",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-347",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-348",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-349",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-350",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-351",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-352",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-353",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-354",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-355",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-356",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-357",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-358",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-359",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-360",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-361",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 4, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-362",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-363",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 38, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-364",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3, 9, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-365",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-366",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne fixe pas le régime du cumul des sanctions fiscales et pénales pour fraude fiscale ni les peines applicables, renvoyant au code pénal et au CPP abrogés sans disposition de remplacement."
+    },
+    {
+      "id": "R4-code_cgi-367",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 24, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-368",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-369",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-370",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-371",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-372",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-373",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-374",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-375",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-376",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-377",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-378",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-379",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-380",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-381",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 59, 63",
+      "lacune": "Le code abroge le CGI sans régler le sort des droits d'enregistrement ni prévoir de table de concordance pour les articles abrogés, laissant le juge sans base légale pour trancher le litige."
+    },
+    {
+      "id": "R4-code_cgi-382",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 59, 63",
+      "lacune": "Le code abroge les majorations des articles 1728 et 1729 du CGI sans définir le régime des majorations non rémissibles en matière de surendettement, privant le juge de toute norme applicable."
+    },
+    {
+      "id": "R4-code_cgi-383",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-384",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-385",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-386",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 55, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-387",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-388",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-389",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-390",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-391",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-392",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-393",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-394",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-395",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-396",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-397",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-398",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-399",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-400",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-401",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-402",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-403",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-404",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-405",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgi-406",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 26, 32, 61",
+      "lacune": "Le code ne fixe pas les règles de détermination de la marge imposable en TVA sur biens d'occasion (art. 32) ni le régime des ventes en consignation, renvoyant implicitement à la directive sans transposition opérationnelle."
+    },
+    {
+      "id": "R4-code_cgi-407",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    }
+  ]
+}

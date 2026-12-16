@@ -1,0 +1,826 @@
+{
+  "slug": "code_travail_minimal",
+  "title": "Code du travail minimal",
+  "old_name": "Code du travail (11 765 art. LEGI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Liberté contractuelle et subsidiarité",
+      "anciens_articles": "L. 1221-1 ; L. 2221-1",
+      "statut": "REPRIS",
+      "observation": "Consacre la liberté contractuelle et la subsidiarité des normes."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Contrat de travail et plateformes",
+      "anciens_articles": "L. 1221-1 ; L. 7341-1 à L. 7343-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Définit le contrat de travail et encadre les plateformes numériques."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Hiérarchie des normes",
+      "anciens_articles": "L. 2251-1 ; L. 2253-1 à L. 2253-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Clarifie l'ordre public, le caractère supplétif et la primauté de l'accord d'entreprise."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Liberté d'entreprendre",
+      "anciens_articles": "L. 1233-3 ; L. 1233-4",
+      "statut": "NOUVEAU",
+      "observation": "Affirme le pouvoir d'organisation de l'employeur sans contrôle d'opportunité."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Bonne foi et libertés individuelles",
+      "anciens_articles": "L. 1222-1 ; L. 1121-1",
+      "statut": "REPRIS",
+      "observation": "Exécution de bonne foi et restrictions proportionnées aux libertés."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Travail forcé et âge minimal",
+      "anciens_articles": "L. 4153-1 à L. 4153-9 ; L. 7121-2",
+      "statut": "REPRIS",
+      "observation": "Interdit le travail forcé et fixe l'âge minimal à quinze ans."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Interdiction des discriminations",
+      "anciens_articles": "L. 1132-1 à L. 1132-4 ; L. 1133-1 à L. 1133-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Liste unifiée des motifs et exceptions de discrimination."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Aménagements raisonnables handicap",
+      "anciens_articles": "L. 5212-1 à L. 5212-2 ; L. 5213-1 à L. 5213-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Obligation d'aménagements raisonnables sans quota ni contribution."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Égalité de rémunération",
+      "anciens_articles": "L. 3221-2 à L. 3221-7",
+      "statut": "REPRIS",
+      "observation": "Égalité femmes-hommes pour un travail de valeur égale."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Transparence des rémunérations",
+      "anciens_articles": "L. 3221-1 à L. 3221-10",
+      "statut": "NOUVEAU",
+      "observation": "Transparence salariale alignée sur la directive UE 2023/970."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Harcèlement sexuel et discriminatoire",
+      "anciens_articles": "L. 1152-1 à L. 1152-2 ; L. 1153-1 à L. 1153-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Définit le harcèlement discriminatoire et sexuel."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Lanceurs d'alerte",
+      "anciens_articles": "L. 1351-1 ; L. 1351-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Canal de signalement et protection des lanceurs d'alerte."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Charge de la preuve",
+      "anciens_articles": "L. 1134-1 ; L. 1134-2 à L. 1134-4",
+      "statut": "REPRIS",
+      "observation": "Aménagement de la charge de la preuve en matière de discrimination."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Liberté syndicale",
+      "anciens_articles": "L. 2141-1 à L. 2141-5 ; L. 2131-1 à L. 2131-3",
+      "statut": "REPRIS",
+      "observation": "Liberté d'adhésion et de constitution des syndicats."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Droit de grève",
+      "anciens_articles": "L. 2511-1 ; L. 2511-2 ; L. 2512-1 à L. 2512-5",
+      "statut": "REPRIS",
+      "observation": "Encadre l'exercice du droit de grève et la liberté du travail."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Protection des données personnelles au travail",
+      "anciens_articles": "L. 1221-6 à L. 1221-9, L. 2323-8, L. 2312-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoi au RGPD et information préalable pour les systèmes d'IA à haut risque."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Loyauté et recevabilité de la preuve",
+      "anciens_articles": "L. 1222-4, L. 3171-4, L. 1221-1",
+      "statut": "NOUVEAU",
+      "observation": "Consacre la recevabilité proportionnée de la preuve obtenue irrégulièrement."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Décompte des effectifs et calcul des délais",
+      "anciens_articles": "L. 1111-2 à L. 1111-3, L. 1111-8, L. 1251-54",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie le calcul des effectifs et renvoie au règlement 1182/71 pour les délais."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Liberté de recrutement et de forme du contrat",
+      "anciens_articles": "L. 1221-1 à L. 1221-2, L. 1221-10 à L. 1221-13, L. 8251-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la liberté de recrutement et la forme électronique du contrat."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Information écrite sur les conditions essentielles",
+      "anciens_articles": "L. 1221-5 à L. 1221-6, L. 1242-12 à L. 1242-13, L. 1251-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Transpose la directive 2019/1152 avec un délai de sept jours calendaires."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Modification des conditions de travail",
+      "anciens_articles": "L. 1222-1, L. 1221-1, L. 1231-1",
+      "statut": "NOUVEAU",
+      "observation": "Encadre la modification des éléments essentiels et le pouvoir d'organisation."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Période d'essai (plafond strict UE de 6 mois)",
+      "anciens_articles": "L. 1221-19 à L. 1221-25, L. 1242-10 à L. 1242-11",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe un plafond unique de six mois et un délai de prévenance supplétif."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Emploi parallèle et cumul d'activités",
+      "anciens_articles": "L. 1222-1, L. 1221-1, L. 3121-1",
+      "statut": "NOUVEAU",
+      "observation": "Interdit les clauses de non-cumul sauf motifs objectifs limitativement énumérés."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Horaires imprévisibles et contrats à la demande",
+      "anciens_articles": "L. 3123-6 à L. 3123-9, L. 3123-14, L. 3123-17",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre les horaires imprévisibles et crée un droit à une forme d'emploi plus prévisible."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Formation légalement obligatoire (plancher UE)",
+      "anciens_articles": "L. 6321-1 à L. 6321-2, L. 6321-6, L. 6331-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite l'obligation de formation aux seules formations légalement obligatoires."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Liberté de conclusion du contrat à durée déterminée",
+      "anciens_articles": "L. 1242-1 à L. 1242-3, L. 1243-8, L. 1243-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime la liste limitative des cas de recours et l'indemnité de précarité."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Prévention de l'abus de CDD successifs et égalité de traitement",
+      "anciens_articles": "L. 1242-1, L. 1242-8-1, L. 1242-14, L. 1242-17",
+      "statut": "SIMPLIFIE",
+      "observation": "Plafonne les CDD successifs à quarante-huit mois et impose l'égalité de traitement."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Travail à temps partiel (liberté de durée)",
+      "anciens_articles": "L. 3123-1 à L. 3123-2, L. 3123-14, L. 3123-18",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime la durée minimale et la majoration légale des heures complémentaires."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Travail intérimaire (strict plancher UE)",
+      "anciens_articles": "L. 1251-1 à L. 1251-3, L. 1251-16 à L. 1251-21, L. 1251-32 à L. 1251-40",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise le recours à l'intérim et garantit l'égalité de traitement."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Télétravail et formules souples de travail",
+      "anciens_articles": "L. 1222-9 à L. 1222-11, L. 1225-1, L. 3123-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise le télétravail et crée un droit à une formule souple pour les aidants."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Clauses de confidentialité et de non-concurrence",
+      "anciens_articles": "L. 1229-1 à L. 1229-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Reprend les règles jurisprudentielles de validité de la clause de non-concurrence."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Détachement transnational de travailleurs",
+      "anciens_articles": "L. 1262-1 à L. 1262-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Transpose le noyau dur de la directive 2014/67/UE et assouplit les formalités."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Pouvoir disciplinaire",
+      "anciens_articles": "L. 1331-1 à L. 1332-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la sanction proportionnée et la prescription de deux mois."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Maladie et accident",
+      "anciens_articles": "L. 1226-1 à L. 1226-13",
+      "statut": "SIMPLIFIE",
+      "observation": "Maintient la suspension du contrat et encadre la résiliation pour perturbation objective."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Maternité et protection de la grossesse",
+      "anciens_articles": "L. 1225-1 à L. 1225-28",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe le plancher UE de quatorze semaines et renforce la protection contre le licenciement."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Congés familiaux",
+      "anciens_articles": "L. 1225-35 à L. 1225-65",
+      "statut": "SIMPLIFIE",
+      "observation": "Transpose la directive 2019/1158 avec congé de paternité et congé parental."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Liberté de fixation de la durée du travail",
+      "anciens_articles": "L. 3121-1 à L. 3121-10",
+      "statut": "NOUVEAU",
+      "observation": "Abroge la durée légale de 35 heures et renvoie à la négociation contractuelle."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Durée maximale hebdomadaire moyenne de 48 heures",
+      "anciens_articles": "L. 3121-20 à L. 3121-23",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe le plafond moyen de 48 heures sur période de référence."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Faculté individuelle de dérogation au plafond de 48 heures",
+      "anciens_articles": "L. 3121-24 à L. 3121-26",
+      "statut": "NOUVEAU",
+      "observation": "Introduit l'opt-out individuel écrit avec registre et révocation."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Cadres dirigeants et travailleurs autonomes",
+      "anciens_articles": "L. 3111-2 à L. 3111-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend la dérogation aux travailleurs autonomes et supprime l'accord collectif."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Repos quotidien de 11 heures et temps de pause",
+      "anciens_articles": "L. 3131-1 à L. 3131-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Maintient le repos quotidien de 11 heures et la pause de 20 minutes."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Repos hebdomadaire et liberté d'ouverture le dimanche",
+      "anciens_articles": "L. 3132-1 à L. 3132-29",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise le travail du dimanche sans autorisation ni majoration obligatoire."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Travail de nuit",
+      "anciens_articles": "L. 3122-1 à L. 3122-39",
+      "statut": "SIMPLIFIE",
+      "observation": "Définit le travailleur de nuit et encadre la durée et la santé."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Suivi simplifié du temps de travail",
+      "anciens_articles": "L. 3171-1 à L. 3171-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Met en place un suivi objectif, fiable et accessible du temps de travail."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Congé annuel payé de quatre semaines",
+      "anciens_articles": "L. 3141-1 à L. 3141-33",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe le plancher UE de quatre semaines et encadre la perte des congés."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Congés payés pendant la maladie et plafond de report de 15 mois",
+      "anciens_articles": "L. 3141-1 à L. 3141-5, L. 3141-19-1",
+      "statut": "REPRIS",
+      "observation": "Transposition de la jurisprudence CJUE sur l'acquisition et le report des congés."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Prise des congés et régime libre des jours fériés",
+      "anciens_articles": "L. 3141-13 à L. 3141-16, L. 3133-1 à L. 3133-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des majorations légales et des interdictions de travail les jours fériés."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Temps de travail des jeunes de moins de 18 ans",
+      "anciens_articles": "L. 3161-1 à L. 3164-9",
+      "statut": "REPRIS",
+      "observation": "Mise en conformité avec le plancher européen de protection des jeunes."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Régime des astreintes",
+      "anciens_articles": "L. 3121-9 à L. 3121-10",
+      "statut": "REPRIS",
+      "observation": "Codification de la jurisprudence CJUE sur la qualification du temps de travail."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Dérogations sectorielles et continues",
+      "anciens_articles": "L. 3121-45 à L. 3121-48, L. 3131-1 à L. 3131-3",
+      "statut": "REPRIS",
+      "observation": "Transposition de l'article 17 de la directive 2003/88/CE."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Liberté de fixation du salaire",
+      "anciens_articles": "L. 3231-1 à L. 3231-13",
+      "statut": "NOUVEAU",
+      "observation": "Suppression du SMIC légal uniforme et de l'indexation automatique."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Paiement du salaire et justificatif simplifié",
+      "anciens_articles": "L. 3242-1 à L. 3242-5, L. 3243-1 à L. 3243-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Dématérialisation par défaut et simplification du bulletin de paie."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Primes, intéressement, participation et actionnariat salarié",
+      "anciens_articles": "L. 3311-1 à L. 3315-4, L. 3321-1 à L. 3326-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des obligations légales de partage de la valeur."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Retenues, compensation et saisies sur salaire",
+      "anciens_articles": "L. 3251-1 à L. 3251-4, L. 3252-1 à L. 3252-3",
+      "statut": "REPRIS",
+      "observation": "Renvoi au code des procédures civiles d'exécution pour la fraction saisissable."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Assurance garantie des salaires (AGS)",
+      "anciens_articles": "L. 3253-1 à L. 3253-21",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive 2008/94/CE sur la protection des salariés."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Maintien des contrats de travail en cas de transfert d'entreprise",
+      "anciens_articles": "L. 1224-1",
+      "statut": "REPRIS",
+      "observation": "Transposition de l'article 1er de la directive 2001/23/CE."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Accords collectifs et réorganisation lors d'un transfert",
+      "anciens_articles": "L. 1224-2 à L. 1224-3, L. 2261-14",
+      "statut": "REPRIS",
+      "observation": "Maintien des accords collectifs pendant au moins un an après le transfert."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Souplesse maximale de reprise en procédure d'insolvabilité",
+      "anciens_articles": "L. 1224-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Dérogations aux articles 56 et 57 en cas de procédure collective."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Information préalable lors d'un transfert",
+      "anciens_articles": "L. 1224-5 à L. 1224-7",
+      "statut": "REPRIS",
+      "observation": "Information et consultation des représentants des travailleurs avant le transfert."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Prescription des créances salariales",
+      "anciens_articles": "L. 1471-1, L. 3245-1",
+      "statut": "REPRIS",
+      "observation": "Prescription de deux ans, trois ans pour l'égalité de rémunération."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Résiliation unilatérale simplifiée",
+      "anciens_articles": "L. 1231-1 à L. 1231-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de l'entretien préalable et des délais administratifs."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Préavis de résiliation",
+      "anciens_articles": "L. 1234-1 à L. 1234-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Préavis supplétif simplifié, dispense possible avec indemnisation."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Rupture d'un commun accord",
+      "anciens_articles": "L. 1237-11 à L. 1237-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de l'homologation administrative et du délai de rétractation."
+    },
+    {
+      "nouvel_article": "Art. 64",
+      "intitule": "Indemnité de résiliation",
+      "anciens_articles": "L. 1234-9 à L. 1234-11",
+      "statut": "SIMPLIFIE",
+      "observation": "Indemnité supplétive réduite à un quart de mois par année."
+    },
+    {
+      "nouvel_article": "Art. 65",
+      "intitule": "Clause de transparence internationale",
+      "anciens_articles": "L. 1232-1 à L. 1232-6",
+      "statut": "NOUVEAU",
+      "observation": "Motivation conditionnée à la Convention OIT n° 158."
+    },
+    {
+      "nouvel_article": "Art. 66",
+      "intitule": "Nullités impératives de licenciement",
+      "anciens_articles": "L. 1132-1 à L. 1132-4, L. 1235-3-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Liste consolidée des nullités, plancher UE et Constitution."
+    },
+    {
+      "nouvel_article": "Art. 67",
+      "intitule": "Réparation des litiges de rupture",
+      "anciens_articles": "L. 1235-3 à L. 1235-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Barème plafonné hors nullité, réparation intégrale en cas de nullité."
+    },
+    {
+      "nouvel_article": "Art. 68",
+      "intitule": "Rupture anticipée du CDD",
+      "anciens_articles": "L. 1243-1 à L. 1243-4",
+      "statut": "REPRIS",
+      "observation": "Cas de rupture anticipée simplifiés, clause de résiliation libre."
+    },
+    {
+      "nouvel_article": "Art. 69",
+      "intitule": "Départ et mise à la retraite",
+      "anciens_articles": "L. 1237-9 à L. 1237-10, L. 1237-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Mise à la retraite simplifiée, non discriminatoire."
+    },
+    {
+      "nouvel_article": "Art. 70",
+      "intitule": "Documents de fin de contrat",
+      "anciens_articles": "L. 1234-19 à L. 1234-20",
+      "statut": "SIMPLIFIE",
+      "observation": "Mise à disposition électronique par défaut des documents."
+    },
+    {
+      "nouvel_article": "Art. 71",
+      "intitule": "Seuils du licenciement collectif",
+      "anciens_articles": "L. 1233-8 à L. 1233-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Seuils strictement européens, suppression des seuils français."
+    },
+    {
+      "nouvel_article": "Art. 72",
+      "intitule": "Information et consultation simplifiées",
+      "anciens_articles": "L. 1233-28 à L. 1233-30, L. 1233-57-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation du PSE, consultation simplifiée des représentants."
+    },
+    {
+      "nouvel_article": "Art. 73",
+      "intitule": "Notification électronique et délai de 30 jours",
+      "anciens_articles": "L. 1233-46 à L. 1233-48",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de l'homologation DREETS, notification électronique."
+    },
+    {
+      "nouvel_article": "Art. 74",
+      "intitule": "Absence de contrôle administratif",
+      "anciens_articles": "L. 1233-50 à L. 1233-53",
+      "statut": "SIMPLIFIE",
+      "observation": "L'administration ne peut apprécier la légitimité économique."
+    },
+    {
+      "nouvel_article": "Art. 75",
+      "intitule": "Inaptitude médicale constatée",
+      "anciens_articles": "L. 1226-2 à L. 1226-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de l'obligation de reclassement groupe et consultation."
+    },
+    {
+      "nouvel_article": "Art. 76",
+      "intitule": "Prescription courte des litiges de rupture",
+      "anciens_articles": "L. 1471-1, L. 1235-7",
+      "statut": "REPRIS",
+      "observation": "Délai de six mois pour contester la rupture, exception pour égalité de rémunération."
+    },
+    {
+      "nouvel_article": "Art. 77",
+      "intitule": "Obligation générale de prévention proportionnée",
+      "anciens_articles": "L. 4121-1 à L. 4121-5",
+      "statut": "REPRIS",
+      "observation": "Obligation de moyens, principes de prévention et coordination entre employeurs."
+    },
+    {
+      "nouvel_article": "Art. 78",
+      "intitule": "Évaluation simplifiée des risques",
+      "anciens_articles": "L. 4121-3, R. 4121-1 à R. 4121-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Fiche sommaire sous 50 salariés, suppression du dépôt sur portail."
+    },
+    {
+      "nouvel_article": "Art. 79",
+      "intitule": "Organisation de la prévention, information, formation",
+      "anciens_articles": "L. 4121-3, L. 4141-1 à L. 4141-4, L. 4612-1 à L. 4612-3",
+      "statut": "REPRIS",
+      "observation": "Désignation de salariés compétents, information, formation et consultation."
+    },
+    {
+      "nouvel_article": "Art. 80",
+      "intitule": "Obligations de sécurité des travailleurs",
+      "anciens_articles": "L. 4122-1",
+      "statut": "REPRIS",
+      "observation": "Obligation de soin et signalement des dangers graves."
+    },
+    {
+      "nouvel_article": "Art. 81",
+      "intitule": "Danger grave et imminent (droit de retrait)",
+      "anciens_articles": "L. 4131-1 à L. 4131-3",
+      "statut": "REPRIS",
+      "observation": "Droit de retrait et protection contre toute conséquence dommageable."
+    },
+    {
+      "nouvel_article": "Art. 82",
+      "intitule": "Renvoi dynamique aux normes techniques européennes",
+      "anciens_articles": "L. 4111-1 à L. 4111-6, R. 4111-1 à R. 4111-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation de la partie réglementaire, renvoi direct aux directives."
+    },
+    {
+      "nouvel_article": "Art. 83",
+      "intitule": "Suivi médical ciblé sur les postes à risques",
+      "anciens_articles": "L. 4622-1 à L. 4622-6, L. 4624-1 à L. 4624-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Surveillance médicale obligatoire limitée aux risques spécifiques."
+    },
+    {
+      "nouvel_article": "Art. 84",
+      "intitule": "Travaux dangereux interdits aux jeunes et femmes enceintes",
+      "anciens_articles": "L. 4153-1 à L. 4153-9, L. 4152-1 à L. 4152-10",
+      "statut": "REPRIS",
+      "observation": "Évaluation préalable et interdictions pour jeunes et femmes enceintes."
+    },
+    {
+      "nouvel_article": "Art. 85",
+      "intitule": "Seuil unique d'information et de consultation : 50 salariés",
+      "anciens_articles": "L. 2311-2, L. 2312-1 à L. 2312-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Instance représentative obligatoire uniquement à partir de 50 salariés."
+    },
+    {
+      "nouvel_article": "Art. 86",
+      "intitule": "Objet strict de l'information et de la consultation",
+      "anciens_articles": "L. 2312-8 à L. 2312-15, L. 2312-21 à L. 2312-24",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de la BDESE et des budgets obligatoires."
+    },
+    {
+      "nouvel_article": "Art. 87",
+      "intitule": "Élection libre, ouverte et sans monopole syndical",
+      "anciens_articles": "L. 2314-1 à L. 2314-9, L. 2314-29 à L. 2314-32",
+      "statut": "SIMPLIFIE",
+      "observation": "Candidature libre sans présentation syndicale, mandat de quatre ans."
+    },
+    {
+      "nouvel_article": "Art. 88",
+      "intitule": "Confidentialité et protection judiciaire des représentants",
+      "anciens_articles": "L. 2315-3, L. 2411-1 à L. 2411-3, L. 2421-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Fin de l'autorisation administrative, licenciement nul si motif représentatif."
+    },
+    {
+      "nouvel_article": "Art. 89",
+      "intitule": "Temps de délégation (règle supplétive)",
+      "anciens_articles": "L. 2315-1 à L. 2315-2, L. 2315-6 à L. 2315-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Crédit supplétif de cinq heures par mois à défaut d'accord."
+    },
+    {
+      "nouvel_article": "Art. 90",
+      "intitule": "Comité d'entreprise européen et implication des travailleurs",
+      "anciens_articles": "L. 2341-1 à L. 2341-12, L. 2351-1 à L. 2351-8, L. 2371-1 à L. 2371-3",
+      "statut": "REPRIS",
+      "observation": "Application directe des directives 2009/38/CE, 2001/86/CE et 2003/72/CE."
+    },
+    {
+      "nouvel_article": "Art. 91",
+      "intitule": "Dialogue social libre dans les PME",
+      "anciens_articles": "L. 2312-1 à L. 2312-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression du formalisme pour les entreprises de moins de 50 salariés."
+    },
+    {
+      "nouvel_article": "Art. 92",
+      "intitule": "Liberté et conclusion de l'accord d'entreprise",
+      "anciens_articles": "L. 2232-11 à L. 2232-29",
+      "statut": "SIMPLIFIE",
+      "observation": "Référendum direct autorisé en toute taille, dérogation étendue."
+    },
+    {
+      "nouvel_article": "Art. 93",
+      "intitule": "Conventions de branche strictement volontaires",
+      "anciens_articles": "L. 2261-1 à L. 2261-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation de l'extension obligatoire, adhésion volontaire des employeurs."
+    },
+    {
+      "nouvel_article": "Art. 94",
+      "intitule": "Fin des obligations périodiques de négocier",
+      "anciens_articles": "L. 2242-1 à L. 2242-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des NAO obligatoires et pénalités financières."
+    },
+    {
+      "nouvel_article": "Art. 95",
+      "intitule": "Dépôt numérique simplifié et libre dénonciation",
+      "anciens_articles": "L. 2231-5 à L. 2231-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Dépôt numérique simple, dénonciation libre avec préavis de trois mois."
+    },
+    {
+      "nouvel_article": "Art. 96",
+      "intitule": "Inspection du travail : conseil et droit à l'erreur",
+      "anciens_articles": "L. 8112-1 à L. 8112-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Mission de conseil prioritaire, mise en demeure avant sanction."
+    },
+    {
+      "nouvel_article": "Art. 97",
+      "intitule": "Médiation et arbitrage conventionnels",
+      "anciens_articles": "L. 1471-1 à L. 1471-3",
+      "statut": "NOUVEAU",
+      "observation": "Recours à la médiation ou arbitrage pour litiges individuels."
+    },
+    {
+      "nouvel_article": "Art. 98",
+      "intitule": "Juridiction du travail professionnalisée",
+      "anciens_articles": "L. 1421-1 à L. 1421-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Chambre sociale présidée par magistrat professionnel, procédure dématérialisée."
+    },
+    {
+      "nouvel_article": "Art. 99",
+      "intitule": "Dépénalisation et sanctions proportionnées",
+      "anciens_articles": "L. 8113-1 à L. 8113-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Amendes administratives remplacent sanctions pénales, sauf infractions strictes."
+    },
+    {
+      "nouvel_article": "Art. 100",
+      "intitule": "Interprétation conforme au droit de l'Union",
+      "anciens_articles": "L. 1111-1 à L. 1111-3",
+      "statut": "NOUVEAU",
+      "observation": "Règles d'interprétation stricte et conformité au droit de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 101",
+      "intitule": "Articulation avec le droit commun et la jurisprudence",
+      "anciens_articles": "L. 1221-1 à L. 1221-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Limitation des obligations patronales, préjudice non présumé."
+    },
+    {
+      "nouvel_article": "Art. 102",
+      "intitule": "Conséquences civiles des manquements",
+      "anciens_articles": "L. 1235-1 à L. 1235-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Réparation limitée au préjudice prouvé, pas de peine privée."
+    },
+    {
+      "nouvel_article": "Art. 103",
+      "intitule": "Abrogation de l'ancien code et entrée en vigueur",
+      "anciens_articles": "L. 1 à L. 8",
+      "statut": "NOUVEAU",
+      "observation": "Abrogation de l'ancien code, entrée en vigueur différée de douze mois."
+    },
+    {
+      "nouvel_article": "Art. 104",
+      "intitule": "Amendes administratives et civiles",
+      "anciens_articles": "L. 8113-1 à L. 8113-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Amendes administratives et civiles, plafonds et procédure."
+    },
+    {
+      "nouvel_article": "Art. 105",
+      "intitule": "Infractions pénales strictes",
+      "anciens_articles": "L. 8221-1 à L. 8221-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Infractions pénales limitées au travail forcé, dissimulé et emploi d'étrangers."
+    },
+    {
+      "nouvel_article": "Art. 106",
+      "intitule": "Valeurs de référence pour les autres législations",
+      "anciens_articles": "L. 141-1 à L. 141-9",
+      "statut": "NOUVEAU",
+      "observation": "Valeurs de référence substituées au SMIC et à la durée légale pour autres législations."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 3121-27 à L. 3121-69",
+      "theme": "Durée du travail",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi à un décret pour la durée légale et les heures supplémentaires."
+    },
+    {
+      "anciens_articles": "L. 3131-1 à L. 3133-1",
+      "theme": "Repos et jours fériés",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Modalités de repos quotidien et hebdomadaire renvoyées au décret."
+    },
+    {
+      "anciens_articles": "L. 3141-1 à L. 3142-1",
+      "theme": "Congés payés",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Règles de calcul et de prise des congés renvoyées au décret."
+    },
+    {
+      "anciens_articles": "L. 1231-1 à L. 1237-19",
+      "theme": "Rupture du contrat",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Régime de la rupture supprimé au profit de la liberté contractuelle."
+    },
+    {
+      "anciens_articles": "L. 1241-1 à L. 1248-11",
+      "theme": "CDD et intérim",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Recours aux contrats précaires libéralisé sans motif obligatoire."
+    },
+    {
+      "anciens_articles": "L. 2311-1 à L. 2317-1",
+      "theme": "Représentation du personnel",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Institutions représentatives supprimées au profit de la négociation directe."
+    },
+    {
+      "anciens_articles": "L. 2321-1 à L. 2327-1",
+      "theme": "Comité social et économique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "CSE supprimé, consultation remplacée par accord d'entreprise."
+    },
+    {
+      "anciens_articles": "L. 3311-1 à L. 3335-1",
+      "theme": "Épargne salariale",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Dispositifs d'épargne salariale laissés à la libre négociation."
+    },
+    {
+      "anciens_articles": "L. 5121-1 à L. 5125-1",
+      "theme": "Licenciement économique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Procédure de licenciement économique supprimée."
+    },
+    {
+      "anciens_articles": "L. 5212-1 à L. 5214-1",
+      "theme": "Emploi des handicapés",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Quota et contribution supprimés au profit d'aménagements raisonnables."
+    },
+    {
+      "anciens_articles": "L. 6111-1 à L. 6113-1",
+      "theme": "Formation professionnelle",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Formation renvoyée au code de l'éducation et accords de branche."
+    },
+    {
+      "anciens_articles": "L. 8111-1 à L. 8113-1",
+      "theme": "Inspection du travail",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Contrôle renvoyé au code des relations entre le public et l'administration."
+    }
+  ],
+  "in_tokens": 28831,
+  "out_tokens": 11955,
+  "est_cost_usd": 0.0115
+}

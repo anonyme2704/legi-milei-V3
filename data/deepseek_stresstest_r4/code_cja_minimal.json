@@ -1,0 +1,1811 @@
+{
+  "slug": "code_cja_minimal",
+  "title": "Code de justice administrative (CJA) minimal",
+  "cases_submitted": 250,
+  "cases_evaluated": 250,
+  "cost_usd": 0.01428,
+  "cache_hit_tokens": 91392,
+  "status_counts": {
+    "LACUNE_REELLE": 18,
+    "HORS_CHAMP": 154,
+    "JUGEABLE": 43,
+    "CHOIX_POLITIQUE": 35
+  },
+  "critical_or_high_gaps_count": 6,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_cja-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code ne fixe aucune procédure ni délai pour la question préjudicielle soulevée par le juge judiciaire devant la juridiction administrative, l'article 34 ne régissant que les conflits de compétence tranchés par le Tribunal des conflits."
+    },
+    {
+      "id": "R4-code_cja-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Aucune disposition ne régit la transmission d'une question préjudicielle par le juge judiciaire à la juridiction administrative ni le sursis à statuer corrélatif, l'article 34 ne couvrant que les conflits de compétence."
+    },
+    {
+      "id": "R4-code_cja-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code omet toute procédure de question préjudicielle entre ordres de juridiction, l'article 34 se limitant au règlement des conflits de compétence par le Tribunal des conflits."
+    },
+    {
+      "id": "R4-code_cja-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 47",
+      "lacune": "Le code ne fixe aucun délai ni régime procédural pour le contentieux de la rétention et du maintien en zone d'attente, renvoyant au décret sans cadre législatif de célérité."
+    },
+    {
+      "id": "R4-code_cja-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22",
+      "lacune": "Le code minimal fixe le délai de recours contentieux mais ne précise pas les modalités de computation du délai en cas de recours administratif préalable, ni les règles de forclusion applicables aux décisions implicites, créant une incertitude sur la date de départ du délai."
+    },
+    {
+      "id": "R4-code_cja-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 42",
+      "lacune": "Le code minimal renvoie au CESEDA pour les décisions d'éloignement, mais ne prévoit pas de délai spécifique pour le jugement des recours contre les décisions de rétention ou de maintien en zone d'attente, créant un vide procédural pour ces contentieux urgents."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_cja-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code ne fixe aucune procédure ni délai pour la question préjudicielle soulevée par le juge judiciaire devant la juridiction administrative, l'article 34 ne régissant que les conflits de compétence tranchés par le Tribunal des conflits."
+    },
+    {
+      "id": "R4-code_cja-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Aucune disposition ne régit la transmission d'une question préjudicielle par le juge judiciaire à la juridiction administrative ni le sursis à statuer corrélatif, l'article 34 ne couvrant que les conflits de compétence."
+    },
+    {
+      "id": "R4-code_cja-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code omet toute procédure de question préjudicielle entre ordres de juridiction, l'article 34 se limitant au règlement des conflits de compétence par le Tribunal des conflits."
+    },
+    {
+      "id": "R4-code_cja-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-016",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-022",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-038",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 47",
+      "lacune": "Le code ne fixe pas la répartition des compétences entre l'ordre judiciaire et l'ordre administratif pour les dommages de travaux publics, renvoyant au décret d'application sans règle législative de compétence."
+    },
+    {
+      "id": "R4-code_cja-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-043",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 22, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-045",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 34, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-046",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-048",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-049",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-050",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 47",
+      "lacune": "Le code ne fixe aucun délai ni régime procédural pour le contentieux de la rétention et du maintien en zone d'attente, renvoyant au décret sans cadre législatif de célérité."
+    },
+    {
+      "id": "R4-code_cja-052",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-065",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-070",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22",
+      "lacune": "Le code minimal fixe le délai de recours contentieux mais ne précise pas les modalités de computation du délai en cas de recours administratif préalable, ni les règles de forclusion applicables aux décisions implicites, créant une incertitude sur la date de départ du délai."
+    },
+    {
+      "id": "R4-code_cja-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 47",
+      "lacune": "Le code renvoie à un décret en Conseil d'État pour fixer les règles de compétence, mais ce décret n'est pas encore intervenu, laissant un vide juridique sur la répartition des compétences entre juridictions administratives et judiciaires."
+    },
+    {
+      "id": "R4-code_cja-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 42",
+      "lacune": "Le code minimal renvoie au CESEDA pour les décisions d'éloignement, mais ne prévoit pas de délai spécifique pour le jugement des recours contre les décisions de rétention ou de maintien en zone d'attente, créant un vide procédural pour ces contentieux urgents."
+    },
+    {
+      "id": "R4-code_cja-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-083",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 47",
+      "lacune": "Le code minimal renvoie à un décret le soin de fixer les règles de compétence et de procédure pour les contentieux sociaux, mais ce décret n'est pas encore publié, laissant un vide juridique pour l'instruction de ces litiges."
+    },
+    {
+      "id": "R4-code_cja-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-087",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-094",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-100",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-101",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-102",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-104",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-105",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-106",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-107",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-108",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-109",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-111",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-112",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-113",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-114",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-115",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 34, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-116",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-117",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-118",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-119",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-120",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-121",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-122",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-123",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-124",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-125",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-126",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-127",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-128",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-129",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-130",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-131",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-132",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-133",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-134",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-136",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-137",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-138",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 42",
+      "lacune": "Le code ne fixe pas le régime procédural de la rétention administrative (compétence du JLD, délais de saisine et de prolongation), renvoyant au CESEDA sans encadrer le contentieux des droits de l'étranger retenu."
+    },
+    {
+      "id": "R4-code_cja-139",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-140",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-141",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 47",
+      "lacune": "L'article 47 renvoie aux statuts organiques de la Nouvelle-Calédonie sans préciser les règles de compétence et de procédure applicables aux litiges administratifs locaux, laissant un vide opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_cja-142",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-143",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 18, 47",
+      "lacune": "Le code ne prévoit pas de référé spécifique pour les mesures urgentes en matière de police de l'habitat ou de péril, renvoyant au décret d'application sans encadrer le délai ni l'office du juge."
+    },
+    {
+      "id": "R4-code_cja-144",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-145",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-146",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-148",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-149",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-150",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-151",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-152",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-153",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-155",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-156",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-157",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-158",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-159",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-160",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-161",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-162",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-163",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-164",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-165",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-166",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-167",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-168",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-169",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-170",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-171",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-172",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-173",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-174",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-175",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-176",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-177",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-178",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-179",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-180",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-181",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-182",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-183",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-185",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-186",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-187",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-188",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-189",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-190",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-191",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-192",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-193",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-194",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-195",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-196",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-197",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-198",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-199",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-200",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-201",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-202",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-203",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-204",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-205",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 42",
+      "lacune": "Le code minimal ne règle pas le sort des délais de forclusion douaniers (art. 352 code des douanes) ni l'articulation avec les mentions de voies de recours de l'art. R. 421-5 du CJA, laissant incertain le point de départ du délai contentieux en matière douanière."
+    },
+    {
+      "id": "R4-code_cja-206",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-207",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-208",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-209",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-210",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-211",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 42",
+      "lacune": "Le code minimal ne fixe pas les règles de computation et d'opposabilité des délais de recours applicables aux organismes de sécurité sociale, l'art. 22 renvoyant au code de procédure civile sans traiter l'articulation avec l'art. R. 421-5 du CJA."
+    },
+    {
+      "id": "R4-code_cja-212",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 47",
+      "lacune": "Le code minimal renvoie à un décret en Conseil d'État le soin de fixer les règles de compétence et de procédure des contentieux sociaux (aide sociale), sans préciser la répartition entre juge judiciaire et juge administratif, laissant un vide opérationnel."
+    },
+    {
+      "id": "R4-code_cja-213",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 47",
+      "lacune": "Le code minimal ne tranche pas la répartition des compétences entre ordre judiciaire et ordre administratif pour le contentieux des mises en demeure et contraintes (sécurité sociale, CCH), renvoyant au décret sans règle de compétence explicite."
+    },
+    {
+      "id": "R4-code_cja-214",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 42",
+      "lacune": "Le code minimal ne règle pas l'opposition à contrainte en matière de sécurité sociale ni l'application de l'art. R. 421-5 du CJA aux délais de recours des organismes sociaux, laissant incertain le régime de computation."
+    },
+    {
+      "id": "R4-code_cja-215",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-216",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 47",
+      "lacune": "Le code minimal ne fixe pas la compétence juridictionnelle pour les indus de prestations sociales (RSA, prime d'activité) ni l'articulation avec l'art. R. 222-13 du CJA, renvoyant au décret sans règle claire."
+    },
+    {
+      "id": "R4-code_cja-217",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-218",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-219",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-220",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-221",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 25, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-222",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-223",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-224",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-225",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-226",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-227",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-228",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-229",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-230",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-231",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-232",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-233",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-234",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-235",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-236",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-237",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-238",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-239",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-240",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-241",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-242",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-243",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 42, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-244",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 42, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-245",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 31, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-246",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-247",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-248",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 42, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-249",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cja-250",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 42",
+      "lacune": ""
+    }
+  ]
+}

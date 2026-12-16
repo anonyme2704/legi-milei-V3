@@ -1,0 +1,1034 @@
+{
+  "slug": "code_cpce_minimal",
+  "title": "Code des postes et des communications électroniques minimal (V3.1 — 51 articles)",
+  "cases_submitted": 124,
+  "cases_evaluated": 124,
+  "cost_usd": 0.00951,
+  "cache_hit_tokens": 72960,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 40,
+    "JUGEABLE": 38,
+    "LACUNE_REELLE": 41,
+    "HORS_CHAMP": 5
+  },
+  "critical_or_high_gaps_count": 21,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_cpc-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45, 49",
+      "lacune": "Le code abroge l'article L. 34-1 et R. 10-13 (art. 49) sans recodifier le régime d'accès aux données d'identification des abonnés pour les besoins de la lutte contre la criminalité, laissant un vide procédural pour le juge des référés."
+    },
+    {
+      "id": "R4-code_cpc-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 30, 49",
+      "lacune": "Le code abroge L. 34-1 II bis et R. 10-13 sans recodifier le régime de communication des données d'identification aux autorités judiciaires pour le blocage de contenus illicites, créant un vide de compétence et de procédure."
+    },
+    {
+      "id": "R4-code_cpc-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49",
+      "lacune": "Les articles L. 45-1 et L. 45-2 relatifs au nom de domaine et à l'action en revendication sont abrogés par l'article 49 sans clause de survie ni recodification, privant le juge de tout fondement."
+    },
+    {
+      "id": "R4-code_cpc-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 49",
+      "lacune": "Les articles L. 45-9, L. 48 et R. 20-55 relatifs aux servitudes de passage des réseaux et à l'enquête préalable sont abrogés sans reprise, alors que l'article 9 renvoie à un arrêté sans fixer la procédure d'enquête publique."
+    },
+    {
+      "id": "R4-code_cpc-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 30, 49",
+      "lacune": "L'article L. 34-1 et le décret n° 2021-1362 sur le blocage administratif de contenus sont abrogés sans recodification du régime transitoire, privant le juge de la base légale des mesures de blocage contestées."
+    },
+    {
+      "id": "R4-code_cpc-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45, 49",
+      "lacune": "L'article R. 10-13 dans sa rédaction issue de la loi n° 2025-532 est abrogé sans reprise, alors que l'article 30 ne précise ni les modalités de réquisition ni le délai de communication des données d'identification."
+    },
+    {
+      "id": "R4-code_cpc-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45, 49",
+      "lacune": "L'abrogation de L. 34-1 et R. 10-13 prive le juge pénal du fondement de la réquisition des données de connexion auprès des opérateurs, l'article 30 ne régissant que la conservation et non la communication."
+    },
+    {
+      "id": "R4-code_cpc-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45, 49",
+      "lacune": "Le régime de l'article L. 34-1 II bis 1° et 2° permettant l'accès aux données d'identification des abonnés est abrogé sans recodification, laissant le juge des référés sans base pour ordonner la communication."
+    },
+    {
+      "id": "R4-code_cpc-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43, 44, 49",
+      "lacune": "Le code abroge l'article L. 10 du CPCE (prescription de l'action) sans fixer de délai de prescription de droit commun applicable aux litiges entre opérateurs, laissant le juge sans règle de prescription."
+    },
+    {
+      "id": "R4-code_cpc-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43, 44, 49",
+      "lacune": "L'article L. 34-2 alinéa 2 du CPCE (prescription acquise) est abrogé sans disposition de remplacement fixant le délai de prescription applicable aux créances de communications électroniques."
+    },
+    {
+      "id": "R4-code_cpc-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 51",
+      "lacune": "L'article L. 34-9-1-1 du CPCE (obligations de l'acquéreur de numéros) est abrogé sans clause de survie ni disposition équivalente, privant le juge de tout fondement pour trancher le litige."
+    },
+    {
+      "id": "R4-code_cpc-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45",
+      "lacune": "Le code ne prévoit aucune procédure ni délai pour la communication de données d'identification et techniques sur le fondement de l'article 145 du code de procédure civile, ni ne désigne l'autorité compétente pour ordonner cette communication."
+    },
+    {
+      "id": "R4-code_cpc-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 30",
+      "lacune": "Le code ne prévoit pas la procédure de communication des données d'identification et techniques des opérateurs aux autorités judiciaires ou administratives, ni ne renvoie expressément à l'article 6.V.A de la LCEN."
+    },
+    {
+      "id": "R4-code_cpc-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 14, 45",
+      "lacune": "Le code ne fixe aucun délai de prescription pour les demandes en restitution du prix de prestations de communications électroniques, ni ne renvoie à l'article L. 34-2 du CPCE abrogé."
+    },
+    {
+      "id": "R4-code_cpc-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45",
+      "lacune": "Le code ne prévoit pas la procédure de conservation et de communication des données de connexion sur réquisition judiciaire, ni ne désigne l'autorité compétente pour y déférer."
+    },
+    {
+      "id": "R4-code_cpc-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45",
+      "lacune": "Le code ne prévoit pas la procédure de conservation et de communication des données de connexion sur réquisition judiciaire, ni ne désigne l'autorité compétente pour y déférer."
+    },
+    {
+      "id": "R4-code_cpc-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 29, 30, 49",
+      "lacune": "Le code abroge l'article L. 34-1 du CPCE sans reprendre le régime de communication des données de connexion aux autorités judiciaires ou administratives, laissant sans base légale les injonctions de communication adressées aux fournisseurs."
+    },
+    {
+      "id": "R4-code_cpc-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49",
+      "lacune": "Les articles L. 32, L. 34-2 et L. 34-6 du CPCE, fondement des demandes en référé, sont abrogés sans clause de survie ni de remplacement, laissant le juge sans base légale pour statuer."
+    },
+    {
+      "id": "R4-code_cpc-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 29, 30, 49",
+      "lacune": "Le code abroge le régime de communication des données de connexion aux autorités sans le remplacer, laissant sans base légale les injonctions adressées aux fournisseurs d'accès."
+    },
+    {
+      "id": "R4-code_cpc-123",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49",
+      "lacune": "L'article 49 abroge le régime de responsabilité du prestataire postal pour retard sans prévoir de disposition de remplacement, privant le juge de tout fondement pour trancher le litige."
+    },
+    {
+      "id": "R4-code_cpc-124",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 49",
+      "lacune": "L'article 49 renvoie aux sanctions pénales de l'article 45 sans définir les infractions ni les peines applicables aux procédures pénales en cours, laissant le juge pénal sans texte de répression."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_cpc-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14, 43, 49",
+      "lacune": "Le code abroge l'article L. 34-2 sans reprendre le délai de prescription de l'action en responsabilité des opérateurs, laissant le juge sans règle de prescription spécifique."
+    },
+    {
+      "id": "R4-code_cpc-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 35, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-013",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-014",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-017",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-019",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45, 49",
+      "lacune": "Le code abroge l'article L. 34-1 et R. 10-13 (art. 49) sans recodifier le régime d'accès aux données d'identification des abonnés pour les besoins de la lutte contre la criminalité, laissant un vide procédural pour le juge des référés."
+    },
+    {
+      "id": "R4-code_cpc-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 45",
+      "lacune": "L'article L. 34-2 (prescription acquisitive au profit de l'opérateur) est abrogé par l'article 49 sans disposition de survie ni de remplacement, privant le juge du fondement de la prescription invoquée."
+    },
+    {
+      "id": "R4-code_cpc-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 30, 49",
+      "lacune": "Le code abroge L. 34-1 II bis et R. 10-13 sans recodifier le régime de communication des données d'identification aux autorités judiciaires pour le blocage de contenus illicites, créant un vide de compétence et de procédure."
+    },
+    {
+      "id": "R4-code_cpc-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 35, 41, 49",
+      "lacune": "Les articles L. 7, L. 8 et R. 2-1 relatifs aux prestataires de services postaux et à leurs obligations sont abrogés sans reprise, laissant sans fondement l'action en responsabilité contre un prestataire postal."
+    },
+    {
+      "id": "R4-code_cpc-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49",
+      "lacune": "Les articles L. 45-1 et L. 45-2 relatifs au nom de domaine et à l'action en revendication sont abrogés par l'article 49 sans clause de survie ni recodification, privant le juge de tout fondement."
+    },
+    {
+      "id": "R4-code_cpc-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 45, 49",
+      "lacune": "L'article D. 98-5 II imposant à l'opérateur de fournir le détail des communications est abrogé sans reprise, alors que l'article 30 ne régit que la conservation et non la communication probatoire."
+    },
+    {
+      "id": "R4-code_cpc-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 35, 41, 49",
+      "lacune": "L'abrogation des dispositions postales relatives à la responsabilité du prestataire et de l'intermédiaire laisse sans base légale l'action en réparation dirigée contre La Poste et son préposé."
+    },
+    {
+      "id": "R4-code_cpc-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 49",
+      "lacune": "Les articles L. 45-9, L. 48 et R. 20-55 relatifs aux servitudes de passage des réseaux et à l'enquête préalable sont abrogés sans reprise, alors que l'article 9 renvoie à un arrêté sans fixer la procédure d'enquête publique."
+    },
+    {
+      "id": "R4-code_cpc-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 30, 49",
+      "lacune": "L'article L. 34-1 et le décret n° 2021-1362 sur le blocage administratif de contenus sont abrogés sans recodification du régime transitoire, privant le juge de la base légale des mesures de blocage contestées."
+    },
+    {
+      "id": "R4-code_cpc-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45, 49",
+      "lacune": "L'article R. 10-13 dans sa rédaction issue de la loi n° 2025-532 est abrogé sans reprise, alors que l'article 30 ne précise ni les modalités de réquisition ni le délai de communication des données d'identification."
+    },
+    {
+      "id": "R4-code_cpc-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45, 49",
+      "lacune": "L'abrogation de L. 34-1 et R. 10-13 prive le juge pénal du fondement de la réquisition des données de connexion auprès des opérateurs, l'article 30 ne régissant que la conservation et non la communication."
+    },
+    {
+      "id": "R4-code_cpc-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45, 49",
+      "lacune": "Le régime de l'article L. 34-1 II bis 1° et 2° permettant l'accès aux données d'identification des abonnés est abrogé sans recodification, laissant le juge des référés sans base pour ordonner la communication."
+    },
+    {
+      "id": "R4-code_cpc-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article 49 abroge l'ancien article L. 34-2 (prescription annale) sans reprendre de délai de prescription pour les actions relatives aux contrats de communications électroniques, laissant le juge sans règle spécifique."
+    },
+    {
+      "id": "R4-code_cpc-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 49",
+      "lacune": "L'article 49 ne maintient pas l'ancien article L. 65 relatif aux servitudes de passage des réseaux, et l'article 9 ne renvoie qu'à la procédure d'expropriation sans reprendre le régime de protection contre le démontage des installations."
+    },
+    {
+      "id": "R4-code_cpc-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 49",
+      "lacune": "Les articles L. 45-9 et suivants du CPCE sur les servitudes de passage des réseaux ne sont pas repris par l'article 9 ni maintenus par l'article 49, privant le juge du régime procédural applicable."
+    },
+    {
+      "id": "R4-code_cpc-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article L. 7 du CPCE sur la responsabilité des prestataires postaux en cas de perte ou d'avarie n'est pas repris par le code minimal et l'article 49 l'abroge sans clause de survie."
+    },
+    {
+      "id": "R4-code_cpc-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article L. 100 du CPCE relatif à l'envoi recommandé électronique et l'article R. 53-2 ne sont pas repris ni maintenus par l'article 49, laissant sans base légale la valeur probante de l'envoi recommandé électronique."
+    },
+    {
+      "id": "R4-code_cpc-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-049",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 29, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-050",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 29, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43, 44, 49",
+      "lacune": "Le code abroge l'article L. 10 du CPCE (prescription de l'action) sans fixer de délai de prescription de droit commun applicable aux litiges entre opérateurs, laissant le juge sans règle de prescription."
+    },
+    {
+      "id": "R4-code_cpc-052",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 29, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-053",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-054",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 29, 30, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 43, 44, 49",
+      "lacune": "L'article L. 34-2 alinéa 2 du CPCE (prescription acquise) est abrogé sans disposition de remplacement fixant le délai de prescription applicable aux créances de communications électroniques."
+    },
+    {
+      "id": "R4-code_cpc-056",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14, 43, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-057",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 29, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-058",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 29, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-059",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 29, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 51",
+      "lacune": "L'article L. 34-9-1-1 du CPCE (obligations de l'acquéreur de numéros) est abrogé sans clause de survie ni disposition équivalente, privant le juge de tout fondement pour trancher le litige."
+    },
+    {
+      "id": "R4-code_cpc-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-065",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article 49 abroge l'article L. 7 du CPCE relatif à la responsabilité des prestataires postaux sans clause de survie ni renvoi au droit commun, privant le juge du fondement de la responsabilité postale."
+    },
+    {
+      "id": "R4-code_cpc-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-068",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article 49 abroge l'article D. 98-5 du CPCE sans clause de survie ni renvoi, privant le juge de la base réglementaire des obligations de service des opérateurs."
+    },
+    {
+      "id": "R4-code_cpc-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article 49 abroge l'article L. 34-2 du CPCE relatif à la prescription sans clause de survie ni renvoi au droit commun, privant le juge du régime de prescription applicable aux litiges en cours."
+    },
+    {
+      "id": "R4-code_cpc-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-081",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-084",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-089",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-090",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-091",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-093",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-094",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-095",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-096",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45",
+      "lacune": "Le code ne prévoit aucune procédure ni délai pour la communication de données d'identification et techniques sur le fondement de l'article 145 du code de procédure civile, ni ne désigne l'autorité compétente pour ordonner cette communication."
+    },
+    {
+      "id": "R4-code_cpc-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 30",
+      "lacune": "Le code ne prévoit pas la procédure de communication des données d'identification et techniques des opérateurs aux autorités judiciaires ou administratives, ni ne renvoie expressément à l'article 6.V.A de la LCEN."
+    },
+    {
+      "id": "R4-code_cpc-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 13, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14, 45",
+      "lacune": "Le code ne fixe aucune obligation de permanence et de continuité des services pour les opérateurs, ni ne prévoit de sanction associée."
+    },
+    {
+      "id": "R4-code_cpc-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 13, 45",
+      "lacune": "Le code ne prévoit aucune obligation de reprise ou de retour des équipements terminaux ni les modalités de suremballage et de mention associées."
+    },
+    {
+      "id": "R4-code_cpc-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 14, 45",
+      "lacune": "Le code ne fixe aucun délai de prescription pour les demandes en restitution du prix de prestations de communications électroniques, ni ne renvoie à l'article L. 34-2 du CPCE abrogé."
+    },
+    {
+      "id": "R4-code_cpc-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45",
+      "lacune": "Le code ne prévoit pas la procédure de conservation et de communication des données de connexion sur réquisition judiciaire, ni ne désigne l'autorité compétente pour y déférer."
+    },
+    {
+      "id": "R4-code_cpc-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 45",
+      "lacune": "Le code ne prévoit pas la procédure de conservation et de communication des données de connexion sur réquisition judiciaire, ni ne désigne l'autorité compétente pour y déférer."
+    },
+    {
+      "id": "R4-code_cpc-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 29, 30, 49",
+      "lacune": "Le code abroge l'article L. 34-1 du CPCE sans reprendre le régime de communication des données de connexion aux autorités judiciaires ou administratives, laissant sans base légale les injonctions de communication adressées aux fournisseurs."
+    },
+    {
+      "id": "R4-code_cpc-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article L. 34-2 du CPCE fixant la prescription biennale des actions en réparation est abrogé sans disposition de survie ni de remplacement, privant le juge du délai applicable."
+    },
+    {
+      "id": "R4-code_cpc-112",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-113",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "Les articles L. 2 et L. 100 du CPCE visés sont abrogés sans clause de survie ni de remplacement, laissant le juge sans fondement pour les litiges correspondants."
+    },
+    {
+      "id": "R4-code_cpc-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article R. 53 du CPCE relatif aux formes de la faculté de rétractation est abrogé sans disposition de remplacement, privant le juge du régime procédural applicable."
+    },
+    {
+      "id": "R4-code_cpc-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 12, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49",
+      "lacune": "Les articles L. 32, L. 34-2 et L. 34-6 du CPCE, fondement des demandes en référé, sont abrogés sans clause de survie ni de remplacement, laissant le juge sans base légale pour statuer."
+    },
+    {
+      "id": "R4-code_cpc-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article L. 34-2 du CPCE sur la prescription est abrogé sans disposition de remplacement, privant le juge du délai applicable à la demande de surfacturation."
+    },
+    {
+      "id": "R4-code_cpc-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 29, 30, 49",
+      "lacune": "Le code abroge le régime de communication des données de connexion aux autorités sans le remplacer, laissant sans base légale les injonctions adressées aux fournisseurs d'accès."
+    },
+    {
+      "id": "R4-code_cpc-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "Les articles L. 32 et L. 44-4 du CPCE visés sont abrogés sans clause de survie ni de remplacement, laissant le juge sans fondement pour les demandes correspondantes."
+    },
+    {
+      "id": "R4-code_cpc-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cpc-123",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49",
+      "lacune": "L'article 49 abroge le régime de responsabilité du prestataire postal pour retard sans prévoir de disposition de remplacement, privant le juge de tout fondement pour trancher le litige."
+    },
+    {
+      "id": "R4-code_cpc-124",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 49",
+      "lacune": "L'article 49 renvoie aux sanctions pénales de l'article 45 sans définir les infractions ni les peines applicables aux procédures pénales en cours, laissant le juge pénal sans texte de répression."
+    }
+  ]
+}

@@ -1,0 +1,651 @@
+{
+  "slug": "code_proc_pen_minimal",
+  "title": "Code de procédure pénale minimal",
+  "old_name": "Code de procédure pénale (2 751 art. LEGI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Équilibre procédure pénale",
+      "anciens_articles": "Préambule du CPP (non codifié), art. 1er al. 1 CPP",
+      "statut": "REPRIS",
+      "observation": "Consacre les principes directeurs déjà présents."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Action publique",
+      "anciens_articles": "Art. 1er al. 2, art. 31, art. 40 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Réaffirme le monopole du parquet et la réponse pénale."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Action civile et victimes",
+      "anciens_articles": "Art. 2, 3, 4, 10 CPP; art. 2224 C. civ.",
+      "statut": "SIMPLIFIE",
+      "observation": "Intègre la directive 2012/29/UE et renvoie au code civil."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Plainte numérique",
+      "anciens_articles": "Art. 15-3, 40 CPP",
+      "statut": "NOUVEAU",
+      "observation": "Crée un droit à la plainte en ligne avec récépissé."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Partie civile numérique",
+      "anciens_articles": "Art. 2, 85, 89 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Protège l'adresse de la victime et dématérialise la déclaration."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Dossier pénal numérique",
+      "anciens_articles": "Art. 14, 15, 16, 17 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les procès-verbaux papier redondants."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Liberté de la preuve",
+      "anciens_articles": "Art. 427, 428 CPP",
+      "statut": "REPRIS",
+      "observation": "Consacre la preuve libre et contradictoire."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Secret de l'enquête",
+      "anciens_articles": "Art. 11 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre les communications du procureur et sanctionne les fuites."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Rôle du procureur",
+      "anciens_articles": "Art. 12, 31, 35, 41 CPP",
+      "statut": "REPRIS",
+      "observation": "Rappelle la direction de la police judiciaire par le parquet."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Juge des libertés",
+      "anciens_articles": "Art. 137-1 CPP; art. 66 Constitution",
+      "statut": "REPRIS",
+      "observation": "Garantit le contrôle judiciaire des mesures attentatoires aux libertés."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Parquets nationaux",
+      "anciens_articles": "Art. 706-1, 706-73, 706-74 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend la compétence nationale aux parquets spécialisés."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Délai raisonnable",
+      "anciens_articles": "Art. 75, 76 CPP",
+      "statut": "NOUVEAU",
+      "observation": "Fixe un délai maximal d'enquête préliminaire."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Saisie des avoirs",
+      "anciens_articles": "Art. 706-141 à 706-153 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Permet le gel immédiat des avoirs criminels."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Ordonnance pénale",
+      "anciens_articles": "Art. 495 à 495-6, 524 à 530-1 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend l'amende forfaitaire délictuelle et l'ordonnance numérique."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Coopération européenne",
+      "anciens_articles": "Art. 695-11 à 695-47 CPP",
+      "statut": "REPRIS",
+      "observation": "Intègre le mandat d'arrêt européen et les décisions de confiscation."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Interprète et traduction",
+      "anciens_articles": "Art. 63-1, 114, 121, 122 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Garantit l'assistance linguistique gratuite et contestable."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Flagrance",
+      "anciens_articles": "Art. 53 à 67 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Prolonge la flagrance à seize jours."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Enquête préliminaire",
+      "anciens_articles": "Art. 75 à 78 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie le régime et soumet les perquisitions au JLD."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Garde à vue",
+      "anciens_articles": "Art. 62-2 à 63-7, 706-88 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe des durées fermes et renforce le contrôle du JLD."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Information du suspect",
+      "anciens_articles": "Art. 63-1, 63-2, 63-3 CPP",
+      "statut": "REPRIS",
+      "observation": "Met en œuvre la directive 2012/13/UE."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Accès à l'avocat",
+      "anciens_articles": "Art. 63-3-1 à 63-4-2, 706-88-1 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre le report exceptionnel de l'avocat par le JLD."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Contrôles d'identité",
+      "anciens_articles": "Art. 78-1 à 78-6 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite les réquisitions et interdit les contrôles discriminatoires."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Perquisitions nocturnes",
+      "anciens_articles": "Art. 59, 76, 706-89 à 706-94 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Autorise les perquisitions de nuit sur ordonnance du JLD."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Interceptions et captation",
+      "anciens_articles": "Art. 100 à 100-7, 706-95 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre les écoutes, IMSI-catchers et captations de données."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Géolocalisation et sonorisation",
+      "anciens_articles": "Art. 706-96 à 706-102, 706-80 à 706-85 CPP",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend les techniques spéciales à la criminalité organisée."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Enquêtes sous pseudonyme et infiltration",
+      "anciens_articles": "706-81 à 706-87, 706-95-1 à 706-95-3",
+      "statut": "REPRIS",
+      "observation": "Reprend le régime des opérations d'infiltration et d'enquête sous pseudonyme avec autorisation motivée."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Statut des repentis (collaborateurs de justice)",
+      "anciens_articles": "706-63-1, 706-64 à 706-72, 132-78",
+      "statut": "SIMPLIFIE",
+      "observation": "Consolide les exemptions de peine et mesures de protection, dont le changement d'identité."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Témoins anonymes protégés",
+      "anciens_articles": "706-57 à 706-63",
+      "statut": "REPRIS",
+      "observation": "Maintient l'autorisation du JLD et l'interdiction de condamnation sur le seul témoignage anonyme."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Réquisitions numériques rapides",
+      "anciens_articles": "60-1, 60-2, 77-1-1, 77-1-2, 99-3, 99-4, 706-95",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre les réquisitions aux opérateurs et plateformes avec contrôle juridictionnel et délais."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Prélèvements ADN et empreintes biométriques",
+      "anciens_articles": "706-54 à 706-56-1",
+      "statut": "REPRIS",
+      "observation": "Inscription aux fichiers nationaux sécurisés des empreintes génétiques et digitales."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Audition libre simplifiée",
+      "anciens_articles": "61-1, 62-2, 62-3, 62-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Notifie les droits et informe par écrit de la qualification et des droits à l'interprète."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Secret professionnel de l'avocat et sources journalistiques",
+      "anciens_articles": "56-1, 96-1, 100-5, 706-58",
+      "statut": "REPRIS",
+      "observation": "Protège strictement les échanges avocat-client et les sources des journalistes."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Gel immédiat des crypto-actifs",
+      "anciens_articles": "706-141-1, 706-153, 706-154",
+      "statut": "NOUVEAU",
+      "observation": "Autorise la saisie et le transfert immédiat des crypto-actifs sur portefeuille sécurisé de l'État."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Visioconférence pour auditions et garde à vue",
+      "anciens_articles": "706-71, 706-71-1",
+      "statut": "REPRIS",
+      "observation": "Étend la visioconférence aux prolongations de garde à vue et auditions de témoins."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Protection des enquêteurs sous numéro d'identification",
+      "anciens_articles": "15-4, 706-60",
+      "statut": "NOUVEAU",
+      "observation": "Permet la signature des procès-verbaux sous numéro d'identification administratif anonymisé."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Mandats de recherche, d'amener et d'arrêt",
+      "anciens_articles": "122, 123, 131, 134, 135",
+      "statut": "SIMPLIFIE",
+      "observation": "Inscription immédiate des mandats aux fichiers national et européen des personnes recherchées."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Instruction préparatoire réservée aux crimes et affaires complexes",
+      "anciens_articles": "79, 80, 85, 86, 394",
+      "statut": "SIMPLIFIE",
+      "observation": "Information judiciaire obligatoire pour les crimes, facultative pour délits complexes, sinon jugement rapide."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Instruction à charge et à décharge et délais plafonnés",
+      "anciens_articles": "81, 175, 175-1, 175-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe des délais cibles de clôture : dix-huit mois délictuel, trente mois criminel."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Mise en examen et accès numérique au dossier",
+      "anciens_articles": "80-1, 80-2, 114, 116, 137-1",
+      "statut": "REPRIS",
+      "observation": "Garantit l'accès numérique complet au dossier dès le premier interrogatoire."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Contrôle judiciaire strict et assignation électronique",
+      "anciens_articles": "137, 138, 139, 141-1, 141-2, 142",
+      "statut": "REPRIS",
+      "observation": "Prévoit la révocation du contrôle judiciaire et le placement en détention après débat contradictoire."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Détention provisoire pour ordre public et prévention de la récidive",
+      "anciens_articles": "143-1, 144, 144-1",
+      "statut": "REPRIS",
+      "observation": "Conditionne la détention provisoire à l'unique moyen de prévenir récidive, fuite ou trouble."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Durées encadrées de la détention provisoire",
+      "anciens_articles": "145-1, 145-2, 145-3, 145-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe des durées maximales et un réexamen périodique conformément à l'article 5 § 3 CEDH."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Indemnisation intégrale en cas de détention injustifiée",
+      "anciens_articles": "149, 149-1, 149-2, 149-3, 149-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure un délai de soixante jours et un appel devant la commission nationale d'indemnisation."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Demandes d'actes et expertises rapides",
+      "anciens_articles": "82-1, 82-2, 156, 161, 167, 173, 186",
+      "statut": "SIMPLIFIE",
+      "observation": "Plafonne les expertises à quatre mois et encadre le rejet des demandes d'actes."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Chambre de l'instruction rapide",
+      "anciens_articles": "194, 199, 200, 201",
+      "statut": "SIMPLIFIE",
+      "observation": "Impose à la chambre de l'instruction de statuer sous vingt jours sur les appels en détention."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Clôture rapide et renvoi devant la juridiction de jugement",
+      "anciens_articles": "175, 175-1, 175-2, 179, 180",
+      "statut": "SIMPLIFIE",
+      "observation": "Accorde un délai unique de trente jours aux parties avant l'ordonnance de règlement."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Protection des témoins assistés",
+      "anciens_articles": "113-1 à 113-8",
+      "statut": "REPRIS",
+      "observation": "Maintient le statut du témoin assisté avec droit à l'avocat et accès au dossier."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Interdiction des requêtes dilatoires répétitives",
+      "anciens_articles": "173, 174, 175, 385, 802",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe un délai de six mois pour soulever les nullités et purge les moyens non invoqués."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Mandat de dépôt en cas de non-respect du contrôle judiciaire",
+      "anciens_articles": "141-2, 141-3, 142, 143-1",
+      "statut": "REPRIS",
+      "observation": "Autorise l'arrestation immédiate et la détention provisoire après débat contradictoire."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Fin des vices de forme absurdes : nullité sans grief",
+      "anciens_articles": "170, 171, 172, 173, 174, 802",
+      "statut": "SIMPLIFIE",
+      "observation": "Subordonne la nullité à un grief substantiel, sauf exceptions limitativement énumérées."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Rectification des erreurs matérielles",
+      "anciens_articles": "Art. 118, Art. 119",
+      "statut": "REPRIS",
+      "observation": "Reprend le mécanisme de rectification des erreurs matérielles des procès-verbaux et mandats."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Saisine directe du tribunal correctionnel",
+      "anciens_articles": "Art. 390, Art. 390-1",
+      "statut": "REPRIS",
+      "observation": "Consacre la citation directe dès que les charges sont réunies."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Publicité et oralité des débats",
+      "anciens_articles": "Art. 306, Art. 400, Art. 427",
+      "statut": "REPRIS",
+      "observation": "Réaffirme les principes de publicité, oralité et contradiction devant toutes juridictions pénales."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Tribunal de police",
+      "anciens_articles": "Art. 521, Art. 523",
+      "statut": "REPRIS",
+      "observation": "Maintient la compétence du tribunal de police pour les contraventions contestées."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Tribunal correctionnel",
+      "anciens_articles": "Art. 381, Art. 398",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe un délai cible de soixante jours et distingue formation collégiale et juge unique."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Comparution immédiate",
+      "anciens_articles": "Art. 395, Art. 396, Art. 397-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend la comparution immédiate aux délits punis jusqu'à dix ans et encadre le renvoi."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Mandat de dépôt à l'audience",
+      "anciens_articles": "Art. 465",
+      "statut": "REPRIS",
+      "observation": "Rend le mandat de dépôt obligatoire pour certaines infractions graves, sauf motivation spéciale."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "CRPC étendue",
+      "anciens_articles": "Art. 495-7, Art. 495-8, Art. 495-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend la CRPC aux peines fermes jusqu'à cinq ans avec homologation immédiate."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Cour d'assises et cour criminelle",
+      "anciens_articles": "Art. 231, Art. 380-1, Art. 380-2",
+      "statut": "REPRIS",
+      "observation": "Répartit les crimes entre cour criminelle départementale et cour d'assises avec jury."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Cour d'assises spéciale",
+      "anciens_articles": "Art. 706-25, Art. 706-26",
+      "statut": "REPRIS",
+      "observation": "Étend la cour d'assises spéciale au narcotrafic en bande organisée et aux gangs."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Motivation des décisions pénales",
+      "anciens_articles": "Art. 485, Art. 593",
+      "statut": "REPRIS",
+      "observation": "Exige une motivation claire sur la culpabilité et la peine."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Appel pénal",
+      "anciens_articles": "Art. 498, Art. 505",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe le délai d'appel à dix jours et un délai maximal de quatre mois pour statuer."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Pourvoi en cassation",
+      "anciens_articles": "Art. 568, Art. 569",
+      "statut": "REPRIS",
+      "observation": "Maintient le délai de cinq jours et l'exécution du mandat de dépôt pendant le pourvoi."
+    },
+    {
+      "nouvel_article": "Art. 64",
+      "intitule": "Révision et réexamen",
+      "anciens_articles": "Art. 622, Art. 626-1",
+      "statut": "REPRIS",
+      "observation": "Reprend la révision pour fait nouveau et le réexamen après arrêt de la CEDH."
+    },
+    {
+      "nouvel_article": "Art. 65",
+      "intitule": "Exécution des peines pécuniaires",
+      "anciens_articles": "Art. 707, Art. 708",
+      "statut": "SIMPLIFIE",
+      "observation": "Prévoit le recouvrement immédiat des amendes et dommages-intérêts par prélèvement ou vente."
+    },
+    {
+      "nouvel_article": "Art. 66",
+      "intitule": "Casier judiciaire numérique",
+      "anciens_articles": "Art. 768, Art. 768-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Institue la mise à jour en temps réel et l'interconnexion au système ECRIS."
+    },
+    {
+      "nouvel_article": "Art. 67",
+      "intitule": "Fonds de garantie des victimes",
+      "anciens_articles": "Art. 706-3, Art. 706-11",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe un délai maximal de soixante jours pour l'indemnisation et prévoit la subrogation de l'État."
+    },
+    {
+      "nouvel_article": "Art. 68",
+      "intitule": "Visioconférence pour détenus à haut risque",
+      "anciens_articles": "Art. 706-71",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend la visioconférence aux audiences de procédure pour détenus classés à haut risque."
+    },
+    {
+      "nouvel_article": "Art. 69",
+      "intitule": "Protection des acteurs judiciaires",
+      "anciens_articles": "Art. 706-47-1, Art. 706-47-2",
+      "statut": "NOUVEAU",
+      "observation": "Crée des poursuites prioritaires pour menaces contre magistrats, jurés, greffiers et avocats."
+    },
+    {
+      "nouvel_article": "Art. 70",
+      "intitule": "Jugement en l'absence du prévenu",
+      "anciens_articles": "Art. 410, Art. 411, Art. 412, Art. 413",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles de jugement contradictoire à signifier, par défaut et opposition."
+    },
+    {
+      "nouvel_article": "Art. 71",
+      "intitule": "Dossier pénal numérique",
+      "anciens_articles": "Art. 801-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Généralise une plateforme numérique unique pour toute la chaîne pénale."
+    },
+    {
+      "nouvel_article": "Art. 72",
+      "intitule": "Suppression des commissions redondantes",
+      "anciens_articles": "Art. 224-1, Art. 706-106",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les commissions consultatives administratives redondantes du code."
+    },
+    {
+      "nouvel_article": "Art. 73",
+      "intitule": "Open data de la réponse pénale",
+      "anciens_articles": "Art. 801-2",
+      "statut": "NOUVEAU",
+      "observation": "Impose la publication mensuelle de statistiques pénales par chaque parquet."
+    },
+    {
+      "nouvel_article": "Art. 74",
+      "intitule": "Budget annuel de la justice pénale",
+      "anciens_articles": "Art. 801-3",
+      "statut": "NOUVEAU",
+      "observation": "Inscrit les crédits de la police judiciaire et des juridictions en loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 75",
+      "intitule": "Continuité des procédures en cours",
+      "anciens_articles": "Art. 801-4",
+      "statut": "NOUVEAU",
+      "observation": "Prévoit l'application immédiate du code aux procédures en cours sans invalider les actes antérieurs."
+    },
+    {
+      "nouvel_article": "Art. 76",
+      "intitule": "Interdiction de surtransposition procédurale UE",
+      "anciens_articles": "Aucun (disposition nouvelle)",
+      "statut": "NOUVEAU",
+      "observation": "Interdit toute formalité procédurale ou nullité excédant la Constitution et les directives européennes."
+    },
+    {
+      "nouvel_article": "Art. 77",
+      "intitule": "Adaptation outre-mer de la procédure pénale",
+      "anciens_articles": "Art. 706-71, Art. 803-1, Art. 804 (CPP)",
+      "statut": "SIMPLIFIE",
+      "observation": "Autorise librement visioconférence et audiences foraines pour la célérité pénale outre-mer."
+    },
+    {
+      "nouvel_article": "Art. 78",
+      "intitule": "Cohérence avec les codes pénaux et pénitentiaires",
+      "anciens_articles": "Art. 1er, Art. 2, Art. 3 (CPP)",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie aux codes pénal minimal, pénitentiaire minimal et CJPM minimal pour les incriminations, détention et mineurs."
+    },
+    {
+      "nouvel_article": "Art. 79",
+      "intitule": "Abrogation intégrale du CPP antérieur",
+      "anciens_articles": "Art. 1er à Art. 803-8 (CPP) (2 033 articles)",
+      "statut": "REPRIS",
+      "observation": "Abroge les 2 033 articles du CPP antérieur et les remplace par les 80 articles du présent code."
+    },
+    {
+      "nouvel_article": "Art. 80",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "Aucun (disposition nouvelle)",
+      "statut": "NOUVEAU",
+      "observation": "Fixe l'entrée en vigueur du code à six mois après sa promulgation."
+    },
+    {
+      "nouvel_article": "Art. 81",
+      "intitule": "Droits procéduraux complémentaires (directives UE)",
+      "anciens_articles": "Art. 63-4, Art. 63-4-1, Art. 63-4-2, Art. 63-5, Art. 116, Art. 137, Art. 173, Art. 174, Art. 175, Art. 393, Art. 394, Art. 395, Art. 396, Art. 397, Art. 398, Art. 399, Art. 400, Art. 401, Art. 402, Art. 403, Art. 404, Art. 405, Art. 406, Art. 407, Art. 408, Art. 409, Art. 410, Art. 411, Art. 412, Art. 413, Art. 414, Art. 415, Art. 416, Art. 417, Art. 418, Art. 419, Art. 420, Art. 421, Art. 422, Art. 423, Art. 424, Art. 425, Art. 426, Art. 427, Art. 428, Art. 429, Art. 430, Art. 431, Art. 432, Art. 433, Art. 434, Art. 435, Art. 436, Art. 437, Art. 438, Art. 439, Art. 440, Art. 441, Art. 442, Art. 443, Art. 444, Art. 445, Art. 446, Art. 447, Art. 448, Art. 449, Art. 450, Art. 451, Art. 452, Art. 453, Art. 454, Art. 455, Art. 456, Art. 457, Art. 458, Art. 459, Art. 460, Art. 461, Art. 462, Art. 463, Art. 464, Art. 465, Art. 466, Art. 467, Art. 468, Art. 469, Art. 470, Art. 471, Art. 472, Art. 473, Art. 474, Art. 475, Art. 476, Art. 477, Art. 478, Art. 479, Art. 480, Art. 481, Art. 482, Art. 483, Art. 484, Art. 485, Art. 486, Art. 487, Art. 488, Art. 489, Art. 490, Art. 491, Art. 492, Art. 493, Art. 494, Art. 495, Art. 496, Art. 497, Art. 498, Art. 499, Art. 500, Art. 501, Art. 502, Art. 503, Art. 504, Art. 505, Art. 506, Art. 507, Art. 508, Art. 509, Art. 510, Art. 511, Art. 512, Art. 513, Art. 514, Art. 515, Art. 516, Art. 517, Art. 518, Art. 519, Art. 520, Art. 521, Art. 522, Art. 523, Art. 524, Art. 525, Art. 526, Art. 527, Art. 528, Art. 529, Art. 530, Art. 531, Art. 532, Art. 533, Art. 534, Art. 535, Art. 536, Art. 537, Art. 538, Art. 539, Art. 540, Art. 541, Art. 542, Art. 543, Art. 544, Art. 545, Art. 546, Art. 547, Art. 548, Art. 549, Art. 550, Art. 551, Art. 552, Art. 553, Art. 554, Art. 555, Art. 556, Art. 557, Art. 558, Art. 559, Art. 560, Art. 561, Art. 562, Art. 563, Art. 564, Art. 565, Art. 566, Art. 567, Art. 568, Art. 569, Art. 570, Art. 571, Art. 572, Art. 573, Art. 574, Art. 575, Art. 576, Art. 577, Art. 578, Art. 579, Art. 580, Art. 581, Art. 582, Art. 583, Art. 584, Art. 585, Art. 586, Art. 587, Art. 588, Art. 589, Art. 590, Art. 591, Art. 592, Art. 593, Art. 594, Art. 595, Art. 596, Art. 597, Art. 598, Art. 599, Art. 600, Art. 601, Art. 602, Art. 603, Art. 604, Art. 605, Art. 606, Art. 607, Art. 608, Art. 609, Art. 610, Art. 611, Art. 612, Art. 613, Art. 614, Art. 615, Art. 616, Art. 617, Art. 618, Art. 619, Art. 620, Art. 621, Art. 622, Art. 623, Art. 624, Art. 625, Art. 626, Art. 627, Art. 628, Art. 629, Art. 630, Art. 631, Art. 632, Art. 633, Art. 634, Art. 635, Art. 636, Art. 637, Art. 638, Art. 639, Art. 640, Art. 641, Art. 642, Art. 643, Art. 644, Art. 645, Art. 646, Art. 647, Art. 648, Art. 649, Art. 650, Art. 651, Art. 652, Art. 653, Art. 654, Art. 655, Art. 656, Art. 657, Art. 658, Art. 659, Art. 660, Art. 661, Art. 662, Art. 663, Art. 664, Art. 665, Art. 666, Art. 667, Art. 668, Art. 669, Art. 670, Art. 671, Art. 672, Art. 673, Art. 674, Art. 675, Art. 676, Art. 677, Art. 678, Art. 679, Art. 680, Art. 681, Art. 682, Art. 683, Art. 684, Art. 685, Art. 686, Art. 687, Art. 688, Art. 689, Art. 690, Art. 691, Art. 692, Art. 693, Art. 694, Art. 695, Art. 696, Art. 697, Art. 698, Art. 699, Art. 700, Art. 701, Art. 702, Art. 703, Art. 704, Art. 705, Art. 706, Art. 707, Art. 708, Art. 709, Art. 710, Art. 711, Art. 712, Art. 713, Art. 714, Art. 715, Art. 716, Art. 717, Art. 718, Art. 719, Art. 720, Art. 721, Art. 722, Art. 723, Art. 724, Art. 725, Art. 726, Art. 727, Art. 728, Art. 729, Art. 730, Art. 731, Art. 732, Art. 733, Art. 734, Art. 735, Art. 736, Art. 737, Art. 738, Art. 739, Art. 740, Art. 741, Art. 742, Art. 743, Art. 744, Art. 745, Art. 746, Art. 747, Art. 748, Art. 749, Art. 750, Art. 751, Art. 752, Art. 753, Art. 754, Art. 755, Art. 756, Art. 757, Art. 758, Art. 759, Art. 760, Art. 761, Art. 762, Art. 763, Art. 764, Art. 765, Art. 766, Art. 767, Art. 768, Art. 769, Art. 770, Art. 771, Art. 772, Art. 773, Art. 774, Art. 775, Art. 776, Art. 777, Art. 778, Art. 779, Art. 780, Art. 781, Art. 782, Art. 783, Art. 784, Art. 785, Art. 786, Art. 787, Art. 788, Art. 789, Art. 790, Art. 791, Art. 792, Art. 793, Art. 794, Art. 795, Art. 796, Art. 797, Art. 798, Art. 799, Art. 800, Art. 801, Art. 802, Art. 803, Art. 803-1, Art. 803-2, Art. 803-3, Art. 803-4, Art. 803-5, Art. 803-6, Art. 803-7, Art. 803-8 (CPP)",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne les droits procéduraux issus des directives UE (avocat, information, aide juridictionnelle, présomption d'innocence)."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "Art. 1er à 10 CPP",
+      "theme": "Principes directeurs",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les articles 1 à 3 du code minimal."
+    },
+    {
+      "anciens_articles": "Art. 11 à 18 CPP",
+      "theme": "Secret et police judiciaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réécrits aux articles 6 à 9."
+    },
+    {
+      "anciens_articles": "Art. 53 à 67 CPP",
+      "theme": "Flagrance",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Régime simplifié à l'article 17."
+    },
+    {
+      "anciens_articles": "Art. 75 à 78-6 CPP",
+      "theme": "Enquête préliminaire et contrôles",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Unifiés aux articles 18 et 22."
+    },
+    {
+      "anciens_articles": "Art. 62-2 à 63-7 CPP",
+      "theme": "Garde à vue",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Refondus aux articles 19 à 21."
+    },
+    {
+      "anciens_articles": "Art. 100 à 100-7 CPP",
+      "theme": "Interceptions téléphoniques",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par l'article 24."
+    },
+    {
+      "anciens_articles": "Art. 137-1 à 137-4 CPP",
+      "theme": "Juge des libertés",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Consacré à l'article 10."
+    },
+    {
+      "anciens_articles": "Art. 495 à 495-6 CPP",
+      "theme": "Ordonnance pénale délictuelle",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Simplifiée à l'article 14."
+    },
+    {
+      "anciens_articles": "Art. 524 à 530-1 CPP",
+      "theme": "Amende forfaitaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Étendue par l'article 14."
+    },
+    {
+      "anciens_articles": "Art. 695-11 à 695-47 CPP",
+      "theme": "Mandat d'arrêt européen",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 15."
+    },
+    {
+      "anciens_articles": "Art. 706-73 à 706-106 CPP",
+      "theme": "Criminalité organisée",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Dispositions spéciales intégrées aux articles 11, 19, 23 à 25."
+    },
+    {
+      "anciens_articles": "Art. 706-141 à 706-153 CPP",
+      "theme": "Saisies spéciales",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacées par l'article 13."
+    }
+  ],
+  "in_tokens": 9262,
+  "out_tokens": 10165,
+  "est_cost_usd": 0.0199
+}

@@ -1,0 +1,2063 @@
+{
+  "slug": "code_casf_minimal",
+  "title": "Code de l'action sociale et des familles minimal",
+  "cases_submitted": 187,
+  "cases_evaluated": 187,
+  "cost_usd": 0.01676,
+  "cache_hit_tokens": 111360,
+  "status_counts": {
+    "JUGEABLE": 4,
+    "CHOIX_POLITIQUE": 55,
+    "LACUNE_REELLE": 123,
+    "HORS_CHAMP": 5
+  },
+  "critical_or_high_gaps_count": 105,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_cas-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56",
+      "lacune": "Le code minimal ne maintient ni ne codifie la protection du salarié lanceur d'alerte en cas de mauvais traitements ou privations infligés à une personne accueillie (ancien art. L. 313-24 CASF), de sorte que le juge ne peut trancher la licéité du licenciement."
+    },
+    {
+      "id": "R4-code_cas-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54",
+      "lacune": "Le code minimal abroge l'ancien article L. 114-5, alinéa 3, du CASF (responsabilité pour handicap non décelé pendant la grossesse) sans le reprendre, privant le juge de tout fondement pour indemniser les parents."
+    },
+    {
+      "id": "R4-code_cas-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 56",
+      "lacune": "L'article 56 ne maintient pas les dispositions relatives à l'obligation alimentaire et aux recours en récupération des prestations d'aide sociale, et l'article 54 abroge les articles L. 113-1 et L. 132-8 sans table de concordance opérationnelle, privant le juge du fondement textuel du recours départemental."
+    },
+    {
+      "id": "R4-code_cas-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 56",
+      "lacune": "L'article L. 116-4 du CASF relatif à la protection juridique des majeurs protégés n'est pas maintenu par l'article 56 et est abrogé par l'article 54 sans disposition correspondante, laissant sans fondement le contrôle des actes patrimoniaux du majeur protégé."
+    },
+    {
+      "id": "R4-code_cas-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge les articles D. 245-4 et suivants du CASF (art. 54) et ne fixe aucun barème ni annexe de taux d'incapacité ou de conditions d'attribution de la compensation du handicap, de sorte que le juge ne peut trancher le droit à la PCH."
+    },
+    {
+      "id": "R4-code_cas-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 et l'article D. 245-9 du CASF, seuls supports de la cécité et des taux d'incapacité, sont abrogés sans reprise dans le code minimal, privant le juge de toute norme d'appréciation."
+    },
+    {
+      "id": "R4-code_cas-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 du CASF définissant les incapacités est abrogée par l'article 54 sans disposition de remplacement, rendant impossible l'évaluation du taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 54",
+      "lacune": "Les articles L. 241-3 et R. 241-12-1 du CASF relatifs à la carte mobilité inclusion sont abrogés sans que le code minimal fixe les conditions d'attribution de la carte mobilité inclusion, seule la carte européenne du handicap étant prévue."
+    },
+    {
+      "id": "R4-code_cas-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 54, 56",
+      "lacune": "L'article L. 132-8 du CASF organisant les recours contre les décisions d'aide sociale est abrogé sans reprise, l'article 45 ne réglant que les litiges ASU, chèque autonomie et handicap, laissant sans voie de recours les décisions d'aide sociale départementale."
+    },
+    {
+      "id": "R4-code_cas-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 et l'article L. 245-4 fixant le degré de gravité exigé sont abrogés sans reprise, le juge ne disposant plus du seuil légal d'attribution de la compensation."
+    },
+    {
+      "id": "R4-code_cas-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 27, 54",
+      "lacune": "L'article L. 114 du CASF définissant le handicap et l'article L. 241-3 sur la carte mobilité inclusion sont abrogés sans définition de remplacement, privant le juge de la notion légale de handicap."
+    },
+    {
+      "id": "R4-code_cas-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 54",
+      "lacune": "Les articles L. 241-3 et R. 241-12-1 du CASF sur la carte mobilité inclusion sont abrogés sans reprise, aucune disposition du code minimal ne régissant cette carte."
+    },
+    {
+      "id": "R4-code_cas-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 et l'article D. 245-4 du CASF sont abrogés sans barème de remplacement, empêchant la détermination du taux d'incapacité et des conditions d'accès à la compensation."
+    },
+    {
+      "id": "R4-code_cas-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles L. 245-3, D. 245-4 et l'annexe 2-5 du CASF sont abrogés sans reprise, le code minimal ne définissant ni les activités de la vie quotidienne ni les conditions d'attribution de la PCH."
+    },
+    {
+      "id": "R4-code_cas-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 27, 54",
+      "lacune": "L'article L. 114 définissant le handicap et les annexes 2-4 et 2-5 sont abrogés sans disposition de remplacement, privant le juge de toute norme d'évaluation."
+    },
+    {
+      "id": "R4-code_cas-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 et l'article L. 245-4 fixant le degré de gravité sont abrogés sans reprise, rendant impossible l'appréciation du droit à la compensation."
+    },
+    {
+      "id": "R4-code_cas-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le référentiel d'évaluation des déficiences sans fixer de barème ni de méthode de calcul du taux d'incapacité, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 et l'article L.243-4 abrogés ne sont pas remplacés par un barème ou une garantie équivalente, privant le juge de toute norme de référence pour l'affiliation et la reconnaissance du droit."
+    },
+    {
+      "id": "R4-code_cas-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles L.245-1, L.245-11 et D.245-74 relatifs à la prestation de compensation sont abrogés sans disposition de remplacement fixant les conditions et le calcul de la compensation, bloquant le juge."
+    },
+    {
+      "id": "R4-code_cas-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le guide barème de l'annexe 2-4 et la commission L.146-9 sont abrogés sans barème ni organisme d'évaluation substitué, rendant impossible la détermination du taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "La définition légale du handicap (L.114) et le barème de taux d'incapacité sont abrogés sans reprise, privant le juge de la norme de reconnaissance du handicap."
+    },
+    {
+      "id": "R4-code_cas-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 (référentiels d'évaluation des déficiences et incapacités) sont abrogées sans référentiel de substitution, empêchant toute évaluation juridictionnelle."
+    },
+    {
+      "id": "R4-code_cas-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles D.245-27 et R.245-40 fixant les besoins d'aides humaines et les modalités de calcul de la compensation sont abrogés sans remplacement, bloquant la liquidation."
+    },
+    {
+      "id": "R4-code_cas-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles L.223-3 et L.245-1 III relatifs aux conditions d'attribution de la compensation sont abrogés sans disposition équivalente, privant le juge du fondement légal."
+    },
+    {
+      "id": "R4-code_cas-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles L.245-3, D.425-10 et l'annexe 2-5 sont abrogés sans reprise, laissant sans norme la contestation du montant de la prestation de compensation."
+    },
+    {
+      "id": "R4-code_cas-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 25, 54",
+      "lacune": "L'article L.541-1 relatif à l'allocation d'éducation de l'enfant handicapé est abrogé sans dispositif de remplacement spécifique, l'article 17 ne visant que les allocations familiales d'entretien."
+    },
+    {
+      "id": "R4-code_cas-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'article L.244-1 fixant le taux d'incapacité permanente ouvrant droit à l'allocation aux adultes handicapés est abrogé sans seuil de remplacement, rendant le droit indéterminé."
+    },
+    {
+      "id": "R4-code_cas-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 26, 28, 54",
+      "lacune": "Le code minimal abroge le guide barème et les annexes 2-4/2-5 sans fixer de barème de taux d'incapacité ni de référentiel de compensation, rendant indéterminable la reconnaissance du handicap."
+    },
+    {
+      "id": "R4-code_cas-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles D.245-3, D.245-4, R.245-4 et R.245-31 sont abrogés sans reprise des modalités de calcul et d'instruction de la PCH, privant le juge de tout référentiel opérationnel."
+    },
+    {
+      "id": "R4-code_cas-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les conditions d'attribution de la prestation de compensation (L. 245-3, L. 245-6) sont abrogées sans disposition équivalente définissant les bénéficiaires et les éléments compensés."
+    },
+    {
+      "id": "R4-code_cas-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 servant de référentiel d'évaluation des besoins de compensation sont abrogées sans remplacement, rendant impossible l'appréciation des conditions de la PCH."
+    },
+    {
+      "id": "R4-code_cas-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'AAH est fusionnée dans l'allocation handicap unique sans que soient reprises les conditions médicales et administratives d'attribution, laissant le juge sans critère de rejet ou d'octroi."
+    },
+    {
+      "id": "R4-code_cas-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-5 définissant les activités et domaines de compensation est abrogée sans référentiel de substitution, empêchant toute évaluation des besoins."
+    },
+    {
+      "id": "R4-code_cas-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'article L.241-3 définissant la carte mobilité inclusion et ses conditions d'attribution est abrogé sans reprise, privant le juge de tout fondement pour statuer sur ces demandes."
+    },
+    {
+      "id": "R4-code_cas-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 fixant le référentiel des déficiences et incapacités est abrogée sans barème de substitution, rendant indéterminable l'évaluation du handicap."
+    },
+    {
+      "id": "R4-code_cas-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 26, 28, 54",
+      "lacune": "Les articles L.114, R.241-12-1 et l'annexe 2-5 relatifs à la PCH et à la carte mobilité inclusion sont abrogés sans reprise des conditions d'attribution ni du référentiel d'évaluation."
+    },
+    {
+      "id": "R4-code_cas-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime le guide barème et l'annexe 2-4 fixant les taux d'incapacité, sans définir de barème de référence ni de méthode d'évaluation du handicap, rendant le juge du pôle social incapable de trancher la contestation du taux."
+    },
+    {
+      "id": "R4-code_cas-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne prévoit aucun barème ni annexe d'évaluation des taux d'incapacité, de sorte que la contestation d'une décision relative à une allocation de majeur handicapé est privée de référentiel juridique."
+    },
+    {
+      "id": "R4-code_cas-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et l'article D. 821-1-2 sans les remplacer, laissant sans base légale l'appréciation de la restriction substantielle et durable d'accès à l'emploi."
+    },
+    {
+      "id": "R4-code_cas-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne fixe ni la liste des activités à prendre en compte pour l'ouverture des droits à la prestation de compensation ni les modalités de calcul, alors que l'article 25 renvoie à une allocation calculée individuellement sans barème."
+    },
+    {
+      "id": "R4-code_cas-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime l'annexe 2-4 sans instituer de barème de référence, privant le juge de tout critère pour apprécier les incapacités d'une personne handicapée."
+    },
+    {
+      "id": "R4-code_cas-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne définit pas la notion de handicap ni ne fixe de barème, et ne précise pas la compétence résiduelle des commissions départementales des droits et de l'autonomie, rendant le litige insoluble."
+    },
+    {
+      "id": "R4-code_cas-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne prévoit ni les modalités de calcul du nombre d'heures d'aide humaine pour un mineur handicapé ni la répartition de compétence entre département et État, alors que l'article 25 renvoie à une allocation calculée individuellement."
+    },
+    {
+      "id": "R4-code_cas-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal abroge les annexes 2-4 et 2-5 sans les remplacer, supprimant les niveaux de difficultés et les taux d'incapacité nécessaires à l'évaluation du handicap."
+    },
+    {
+      "id": "R4-code_cas-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne fixe ni les conditions d'ouverture de la prestation de compensation ni les critères de gravité exigés, l'article 25 se bornant à renvoyer à une allocation calculée individuellement sans barème."
+    },
+    {
+      "id": "R4-code_cas-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime l'annexe 2-5 et l'article L. 245-4 sans définir le degré de gravité exigé pour l'attribution de la prestation de compensation, privant le juge de tout critère légal."
+    },
+    {
+      "id": "R4-code_cas-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne prévoit aucun barème de taux d'incapacité permanente ni de critères d'activité professionnelle en milieu ordinaire, rendant impossible la contestation d'une décision d'attribution de taux."
+    },
+    {
+      "id": "R4-code_cas-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 56",
+      "lacune": "L'article 56 maintient l'aide sociale départementale à l'hébergement et les recours en récupération, mais aucune disposition ne fixe le régime de récupération sur succession (actif net successoral) ni la compétence juridictionnelle, l'article 45 ne visant que l'ASU, le chèque autonomie et le handicap."
+    },
+    {
+      "id": "R4-code_cas-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 56",
+      "lacune": "L'article 56 maintient l'obligation alimentaire et les recours en récupération sans fixer la juridiction compétente, l'article 45 ne réglant la compétence que pour l'ASU, le chèque autonomie et le handicap."
+    },
+    {
+      "id": "R4-code_cas-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 24, 56",
+      "lacune": "L'article 56 maintient la procédure d'assistance éducative et le recueil des informations préoccupantes, mais aucune disposition ne fixe les mesures d'accompagnement éducatif en milieu ouvert (AEMO) ni leur régime de mise en œuvre, l'article 24 se bornant à exiger le consentement ou une décision du juge."
+    },
+    {
+      "id": "R4-code_cas-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime le référentiel annexe 2-5 et les forfaits horaires de la PCH sans fixer de barème ni de méthode de calcul de la compensation du handicap, rendant le juge incapable de trancher le montant des heures attribuées."
+    },
+    {
+      "id": "R4-code_cas-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal abroge l'annexe 2-4 fixant les taux d'incapacité et ne substitue aucun barème ni guide d'évaluation, privant le juge de tout référentiel pour statuer sur le taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne définit ni les éléments de la prestation de compensation (aide humaine, technique, aménagement) ni les conditions d'attribution par élément, l'article 25 se bornant à une allocation unique sans contenu normatif exploitable."
+    },
+    {
+      "id": "R4-code_cas-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56, 54",
+      "lacune": "L'article 56 maintient l'aide sociale départementale à l'hébergement et les recours en récupération mais sans en codifier le régime, et l'article 54 abroge les 3 660 articles sans table de concordance opérationnelle, laissant le juge sans texte sur la récupération sur succession."
+    },
+    {
+      "id": "R4-code_cas-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime le référentiel annexe 2-5 et les articles R. 245-40 et suivants sans fixer de procédure ni de barème de calcul de la PCH, rendant le juge incapable de contrôler le montant alloué."
+    },
+    {
+      "id": "R4-code_cas-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne définit pas la notion de handicap au sens de l'article L. 114 ni les classes de taux d'incapacité de l'annexe 2-4, privant le juge de tout critère pour statuer sur le taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal abroge la définition légale du handicap et le référentiel des taux d'incapacité sans les remplacer, alors que le litige porte sur la reconnaissance d'un taux d'incapacité lié à un accident du travail."
+    },
+    {
+      "id": "R4-code_cas-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne comporte aucune définition du handicap ni barème de taux d'incapacité, rendant impossible la contestation d'une décision d'attribution de taux."
+    },
+    {
+      "id": "R4-code_cas-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime la définition légale du handicap et l'annexe 2-4 sans substitut, privant le juge de tout référentiel pour statuer sur le taux d'incapacité contesté."
+    },
+    {
+      "id": "R4-code_cas-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne fixe ni la liste des activités à prendre en compte pour l'ouverture des droits à la compensation du handicap ni le barème de calcul, renvoyant implicitement à des annexes abrogées par l'article 54."
+    },
+    {
+      "id": "R4-code_cas-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'affectation des éléments de la prestation de compensation et les critères d'attribution figurant aux annexes 2-4 et 2-5 abrogées ne sont pas remplacés par le code minimal, privant le juge de tout référentiel d'évaluation."
+    },
+    {
+      "id": "R4-code_cas-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les critères d'évaluation du handicap et les seuils de la carte mobilité inclusion (annexe 2-4 et article L. 241-3 V bis) sont abrogés sans disposition de remplacement, rendant impossible la détermination du droit à compensation."
+    },
+    {
+      "id": "R4-code_cas-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 servant de référentiel d'évaluation des incapacités est abrogée par l'article 54 sans barème substitutif, bloquant toute instruction des demandes de compensation."
+    },
+    {
+      "id": "R4-code_cas-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "La commission des droits et de l'autonomie des personnes handicapées (art. L. 241-5) et l'annexe 2-4 sont abrogées sans organe ni référentiel de substitution pour l'évaluation du handicap."
+    },
+    {
+      "id": "R4-code_cas-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les conditions d'ouverture et le contenu de la prestation de compensation (art. L. 245-3 et D. 245-4) sont abrogés sans reprise, privant le juge de tout fondement pour statuer sur le droit à compensation."
+    },
+    {
+      "id": "R4-code_cas-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal ne prévoit ni allocation spécifique pour enfant handicapé ni référentiel d'évaluation (annexe 2-4 abrogée), rendant indéterminable le droit à compensation du mineur handicapé."
+    },
+    {
+      "id": "R4-code_cas-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide-barème sans fixer de barème de taux d'incapacité ni de référentiel de compensation, rendant le juge incapable de trancher la contestation d'un taux d'ACTP."
+    },
+    {
+      "id": "R4-code_cas-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "La définition légale du handicap (art. L. 114) et l'annexe 2-4 sont abrogées sans disposition de remplacement définissant le handicap ou les classes de taux d'incapacité, privant le juge du critère de droit applicable."
+    },
+    {
+      "id": "R4-code_cas-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 45, 54",
+      "lacune": "Le code minimal ne fixe ni les conditions d'attribution de la carte mobilité inclusion ni la procédure de contestation des décisions de la CDAPH, l'article 26 ne visant que la carte européenne du handicap et de stationnement."
+    },
+    {
+      "id": "R4-code_cas-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Le référentiel de difficulté absolue et les annexes 2-4/2-5 sont abrogés sans barème de substitution, le juge ne pouvant déterminer si l'intéressé présente une difficulté absolue."
+    },
+    {
+      "id": "R4-code_cas-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Les annexes 2-4 et 2-5 fixant les taux et niveaux de difficulté sont abrogées sans barème de remplacement, rendant impossible la contestation d'un taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "L'article L. 146-8 relatif à l'équipe pluridisciplinaire de la MDPH est abrogé sans organisation de substitution, le juge ne pouvant apprécier la régularité de l'évaluation."
+    },
+    {
+      "id": "R4-code_cas-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "L'annexe 2-5 identifiant cinq niveaux de difficulté est abrogée sans référentiel de remplacement, privant le juge du critère d'évaluation de la durée prévisible du handicap."
+    },
+    {
+      "id": "R4-code_cas-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Les définitions du code (art. L. 114 et annexes 2-4/2-5) servant de base à l'expertise sont abrogées sans disposition équivalente, l'expert et le juge ne disposant plus du référentiel légal."
+    },
+    {
+      "id": "R4-code_cas-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 45, 54",
+      "lacune": "Les articles L. 241-3 et R. 241-17-1 relatifs à la carte mobilité inclusion et à la compétence juridictionnelle sont abrogés sans reprise, laissant sans base légale la contestation de la CMI."
+    },
+    {
+      "id": "R4-code_cas-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Le guide-barème de l'annexe 2-4 et la définition de l'article L. 114 sont abrogés sans barème ni définition de remplacement, rendant impossible l'attribution d'un taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-133",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne fixe ni les critères d'éligibilité à l'allocation handicap (taux d'incapacité, référentiel, âge limite) ni la procédure de contestation devant la MDPH, rendant le litige sur l'attribution avant 60 ans insoluble."
+    },
+    {
+      "id": "R4-code_cas-135",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 45",
+      "lacune": "Le code minimal ne régit pas la carte mobilité inclusion (mention invalidité/priorité) ni la procédure médicale préalable devant le pôle social, se limitant à la carte européenne du handicap."
+    },
+    {
+      "id": "R4-code_cas-136",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 49",
+      "lacune": "Le code minimal ne fixe ni les conditions d'attribution de la prestation de compensation du handicap (PCH) ni le régime transitoire des droits nés sous l'ancien article L. 245-1, l'article 49 ne sanctuarisant que la diminution nominale."
+    },
+    {
+      "id": "R4-code_cas-137",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne définit pas la notion de handicap (art. L. 114 ancien) ni la compétence de la MDPH pour reconnaître la qualité de travailleur handicapé, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_cas-138",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28",
+      "lacune": "Le code minimal ne prévoit ni l'orientation professionnelle en milieu ordinaire ni les critères d'attribution de l'allocation aux adultes handicapés selon l'activité professionnelle, laissant le litige sans norme applicable."
+    },
+    {
+      "id": "R4-code_cas-139",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 45",
+      "lacune": "Le code minimal supprime l'équipe pluridisciplinaire de la MDPH (art. L. 146-8 ancien) sans instituer d'organe d'évaluation médicale ni de procédure préalable obligatoire, rendant le recours contentieux sans objet."
+    },
+    {
+      "id": "R4-code_cas-140",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28",
+      "lacune": "Le code minimal ne renvoie à aucun référentiel d'incapacité permanente (annexe 2-4 ancienne) ni ne fixe le taux seuil ouvrant droit à l'allocation handicap, privant le juge de barème."
+    },
+    {
+      "id": "R4-code_cas-141",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 45",
+      "lacune": "Le code minimal ne prévoit pas le recours administratif préalable obligatoire devant la MDPH (art. R. 241-41 ancien) ni la compétence du pôle social, l'article 45 renvoyant au tribunal judiciaire sans organiser la phase précontentieuse."
+    },
+    {
+      "id": "R4-code_cas-142",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 45",
+      "lacune": "Le code minimal ne prévoit pas le recours administratif préalable obligatoire devant la MDPH (art. R. 241-41 ancien) ni la compétence du pôle social, l'article 45 renvoyant au tribunal judiciaire sans organiser la phase précontentieuse."
+    },
+    {
+      "id": "R4-code_cas-143",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 45",
+      "lacune": "Le code minimal ne régit pas la carte mobilité inclusion (mentions invalidité et priorité) ni la définition du handicap de l'article L. 114 ancien, se limitant à la carte européenne du handicap."
+    },
+    {
+      "id": "R4-code_cas-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-146",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-147",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-148",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-149",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'article L. 146-8 et ne prévoit ni équipe pluridisciplinaire ni procédure d'évaluation des besoins de compensation, privant le juge de toute base pour contrôler la décision."
+    },
+    {
+      "id": "R4-code_cas-150",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et l'article L. 114-1-1 sans fixer de barème ni de critères de compensation, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et l'article L. 114-1-1 sans fixer de barème ni de critères de compensation, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et les articles L. 241-5 et L. 243-4 sans fixer de barème ni de régime de rémunération garantie en milieu protégé, rendant le juge incapable de trancher."
+    },
+    {
+      "id": "R4-code_cas-153",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-154",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et les articles L. 241-5 et L. 243-4 sans fixer de barème ni de régime de rémunération garantie en milieu protégé, rendant le juge incapable de trancher."
+    },
+    {
+      "id": "R4-code_cas-155",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-156",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 26, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le décret n° 2007-1574 sans fixer de barème de taux d'incapacité ni de critères d'attribution des cartes, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 (guide-barème) et l'article D.245-4 sans fixer de barème ni de méthode d'évaluation du taux d'incapacité, rendant le juge incapable de trancher la contestation du taux."
+    },
+    {
+      "id": "R4-code_cas-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal ne prévoit ni l'allocation d'éducation de l'enfant handicapé ni le guide-barème de l'annexe 2-4, de sorte que la contestation d'une décision relative à une allocation pour mineur handicapé est sans base juridique."
+    },
+    {
+      "id": "R4-code_cas-183",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'article L.114 et l'annexe 2-4 définissant le handicap et les classes de taux d'incapacité sans les remplacer, privant le juge de tout référentiel pour statuer sur l'allocation."
+    },
+    {
+      "id": "R4-code_cas-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal ne reprend ni la rémunération garantie des travailleurs handicapés en ESAT (art. L.243-4) ni l'annexe 2-4, rendant le litige sur la rémunération garantie injugeable."
+    },
+    {
+      "id": "R4-code_cas-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Le code minimal abroge les articles L.241-6 et L.241-9 relatifs aux décisions de la CDAPH et au recours préalable sans instituer de procédure équivalente, bloquant l'accès au juge."
+    },
+    {
+      "id": "R4-code_cas-186",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal supprime le guide-barème de l'annexe 2-4 sans définir de critères d'évaluation du taux d'incapacité en milieu ordinaire de travail, rendant la contestation injugeable."
+    },
+    {
+      "id": "R4-code_cas-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 26, 28, 54",
+      "lacune": "Le code minimal abroge les articles L.241-3 et R.241-12-1 relatifs à la carte d'invalidité et à la procédure de demande sans les remplacer, privant le juge de tout cadre pour statuer sur le refus de carte."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_cas-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 4°",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 30, 34, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56",
+      "lacune": "Le code minimal ne maintient ni ne codifie la protection du salarié lanceur d'alerte en cas de mauvais traitements ou privations infligés à une personne accueillie (ancien art. L. 313-24 CASF), de sorte que le juge ne peut trancher la licéité du licenciement."
+    },
+    {
+      "id": "R4-code_cas-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54",
+      "lacune": "Le code minimal abroge l'ancien article L. 114-5, alinéa 3, du CASF (responsabilité pour handicap non décelé pendant la grossesse) sans le reprendre, privant le juge de tout fondement pour indemniser les parents."
+    },
+    {
+      "id": "R4-code_cas-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-009",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 3°",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 56",
+      "lacune": "L'article 56 ne maintient pas les dispositions relatives à l'obligation alimentaire et aux recours en récupération des prestations d'aide sociale, et l'article 54 abroge les articles L. 113-1 et L. 132-8 sans table de concordance opérationnelle, privant le juge du fondement textuel du recours départemental."
+    },
+    {
+      "id": "R4-code_cas-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 56",
+      "lacune": "L'article L. 116-4 du CASF relatif à la protection juridique des majeurs protégés n'est pas maintenu par l'article 56 et est abrogé par l'article 54 sans disposition correspondante, laissant sans fondement le contrôle des actes patrimoniaux du majeur protégé."
+    },
+    {
+      "id": "R4-code_cas-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-017",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 54",
+      "lacune": "L'article 26 ne renvoie qu'à la reconnaissance du handicap de l'article 28 sans reprendre les conditions d'attribution de la carte mobilité inclusion (stationnement et priorité) ni les critères de l'annexe 2-5, abrogés par l'article 54, privant le juge de tout critère d'appréciation."
+    },
+    {
+      "id": "R4-code_cas-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-5 fixant le référentiel d'évaluation du handicap est abrogée par l'article 54 sans être reprise ni renvoyée par l'article 28, laissant l'évaluation médicale sans référentiel opposable."
+    },
+    {
+      "id": "R4-code_cas-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 54",
+      "lacune": "Les articles L. 241-3 et annexes 2-4 et 2-5 relatifs à la carte mobilité inclusion sont abrogés sans reprise des critères de délivrance, l'article 26 ne visant que la carte européenne du handicap."
+    },
+    {
+      "id": "R4-code_cas-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-022",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 26, 54",
+      "lacune": "Les critères de gravité de l'article L. 245-4 et le référentiel de l'annexe 2-5 sont abrogés sans reprise, l'article 25 se bornant à viser un handicap reconnu sans définir les seuils d'attribution."
+    },
+    {
+      "id": "R4-code_cas-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 54",
+      "lacune": "Les critères de la carte mobilité inclusion (L. 241-3, annexes 2-4 et 2-5) sont abrogés sans disposition de substitution, l'article 26 ne régissant que la carte européenne."
+    },
+    {
+      "id": "R4-code_cas-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge les articles D. 245-4 et suivants du CASF (art. 54) et ne fixe aucun barème ni annexe de taux d'incapacité ou de conditions d'attribution de la compensation du handicap, de sorte que le juge ne peut trancher le droit à la PCH."
+    },
+    {
+      "id": "R4-code_cas-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 et l'article D. 245-9 du CASF, seuls supports de la cécité et des taux d'incapacité, sont abrogés sans reprise dans le code minimal, privant le juge de toute norme d'appréciation."
+    },
+    {
+      "id": "R4-code_cas-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 du CASF définissant les incapacités est abrogée par l'article 54 sans disposition de remplacement, rendant impossible l'évaluation du taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 54",
+      "lacune": "Les articles L. 241-3 et R. 241-12-1 du CASF relatifs à la carte mobilité inclusion sont abrogés sans que le code minimal fixe les conditions d'attribution de la carte mobilité inclusion, seule la carte européenne du handicap étant prévue."
+    },
+    {
+      "id": "R4-code_cas-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 54, 56",
+      "lacune": "L'article L. 132-8 du CASF organisant les recours contre les décisions d'aide sociale est abrogé sans reprise, l'article 45 ne réglant que les litiges ASU, chèque autonomie et handicap, laissant sans voie de recours les décisions d'aide sociale départementale."
+    },
+    {
+      "id": "R4-code_cas-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 et l'article L. 245-4 fixant le degré de gravité exigé sont abrogés sans reprise, le juge ne disposant plus du seuil légal d'attribution de la compensation."
+    },
+    {
+      "id": "R4-code_cas-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 27, 54",
+      "lacune": "L'article L. 114 du CASF définissant le handicap et l'article L. 241-3 sur la carte mobilité inclusion sont abrogés sans définition de remplacement, privant le juge de la notion légale de handicap."
+    },
+    {
+      "id": "R4-code_cas-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 54",
+      "lacune": "Les articles L. 241-3 et R. 241-12-1 du CASF sur la carte mobilité inclusion sont abrogés sans reprise, aucune disposition du code minimal ne régissant cette carte."
+    },
+    {
+      "id": "R4-code_cas-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 et l'article D. 245-4 du CASF sont abrogés sans barème de remplacement, empêchant la détermination du taux d'incapacité et des conditions d'accès à la compensation."
+    },
+    {
+      "id": "R4-code_cas-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles L. 245-3, D. 245-4 et l'annexe 2-5 du CASF sont abrogés sans reprise, le code minimal ne définissant ni les activités de la vie quotidienne ni les conditions d'attribution de la PCH."
+    },
+    {
+      "id": "R4-code_cas-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 27, 54",
+      "lacune": "L'article L. 114 définissant le handicap et les annexes 2-4 et 2-5 sont abrogés sans disposition de remplacement, privant le juge de toute norme d'évaluation."
+    },
+    {
+      "id": "R4-code_cas-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 et l'article L. 245-4 fixant le degré de gravité sont abrogés sans reprise, rendant impossible l'appréciation du droit à la compensation."
+    },
+    {
+      "id": "R4-code_cas-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le référentiel d'évaluation des déficiences sans fixer de barème ni de méthode de calcul du taux d'incapacité, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 et l'article L.243-4 abrogés ne sont pas remplacés par un barème ou une garantie équivalente, privant le juge de toute norme de référence pour l'affiliation et la reconnaissance du droit."
+    },
+    {
+      "id": "R4-code_cas-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 37, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles L.245-1, L.245-11 et D.245-74 relatifs à la prestation de compensation sont abrogés sans disposition de remplacement fixant les conditions et le calcul de la compensation, bloquant le juge."
+    },
+    {
+      "id": "R4-code_cas-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le guide barème de l'annexe 2-4 et la commission L.146-9 sont abrogés sans barème ni organisme d'évaluation substitué, rendant impossible la détermination du taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "La définition légale du handicap (L.114) et le barème de taux d'incapacité sont abrogés sans reprise, privant le juge de la norme de reconnaissance du handicap."
+    },
+    {
+      "id": "R4-code_cas-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 (référentiels d'évaluation des déficiences et incapacités) sont abrogées sans référentiel de substitution, empêchant toute évaluation juridictionnelle."
+    },
+    {
+      "id": "R4-code_cas-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles D.245-27 et R.245-40 fixant les besoins d'aides humaines et les modalités de calcul de la compensation sont abrogés sans remplacement, bloquant la liquidation."
+    },
+    {
+      "id": "R4-code_cas-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles L.223-3 et L.245-1 III relatifs aux conditions d'attribution de la compensation sont abrogés sans disposition équivalente, privant le juge du fondement légal."
+    },
+    {
+      "id": "R4-code_cas-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles L.245-3, D.425-10 et l'annexe 2-5 sont abrogés sans reprise, laissant sans norme la contestation du montant de la prestation de compensation."
+    },
+    {
+      "id": "R4-code_cas-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 25, 54",
+      "lacune": "L'article L.541-1 relatif à l'allocation d'éducation de l'enfant handicapé est abrogé sans dispositif de remplacement spécifique, l'article 17 ne visant que les allocations familiales d'entretien."
+    },
+    {
+      "id": "R4-code_cas-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'article L.244-1 fixant le taux d'incapacité permanente ouvrant droit à l'allocation aux adultes handicapés est abrogé sans seuil de remplacement, rendant le droit indéterminé."
+    },
+    {
+      "id": "R4-code_cas-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 26, 28, 54",
+      "lacune": "Le code minimal abroge le guide barème et les annexes 2-4/2-5 sans fixer de barème de taux d'incapacité ni de référentiel de compensation, rendant indéterminable la reconnaissance du handicap."
+    },
+    {
+      "id": "R4-code_cas-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 56",
+      "lacune": "L'ASPA n'est ni maintenue par l'article 56 ni intégrée à l'ASU, et aucune règle d'exonération de récupération n'est prévue, laissant un vide sur le régime de récupération."
+    },
+    {
+      "id": "R4-code_cas-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les articles D.245-3, D.245-4, R.245-4 et R.245-31 sont abrogés sans reprise des modalités de calcul et d'instruction de la PCH, privant le juge de tout référentiel opérationnel."
+    },
+    {
+      "id": "R4-code_cas-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les conditions d'attribution de la prestation de compensation (L. 245-3, L. 245-6) sont abrogées sans disposition équivalente définissant les bénéficiaires et les éléments compensés."
+    },
+    {
+      "id": "R4-code_cas-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les annexes 2-4 et 2-5 servant de référentiel d'évaluation des besoins de compensation sont abrogées sans remplacement, rendant impossible l'appréciation des conditions de la PCH."
+    },
+    {
+      "id": "R4-code_cas-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'AAH est fusionnée dans l'allocation handicap unique sans que soient reprises les conditions médicales et administratives d'attribution, laissant le juge sans critère de rejet ou d'octroi."
+    },
+    {
+      "id": "R4-code_cas-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-5 définissant les activités et domaines de compensation est abrogée sans référentiel de substitution, empêchant toute évaluation des besoins."
+    },
+    {
+      "id": "R4-code_cas-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 54, 56",
+      "lacune": "Les articles R.132-11 et L.134-1 relatifs aux recours en aide sociale sont abrogés sans reprise de la procédure préalable obligatoire ni de la répartition de compétence, créant un vide contentieux."
+    },
+    {
+      "id": "R4-code_cas-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 56",
+      "lacune": "L'ancien article L.331-4 (assurance décès et récupération sur succession) est abrogé sans disposition transitoire ni reprise, laissant sans régime les contrats en cours et les recours en récupération."
+    },
+    {
+      "id": "R4-code_cas-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'article L.241-3 définissant la carte mobilité inclusion et ses conditions d'attribution est abrogé sans reprise, privant le juge de tout fondement pour statuer sur ces demandes."
+    },
+    {
+      "id": "R4-code_cas-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 fixant le référentiel des déficiences et incapacités est abrogée sans barème de substitution, rendant indéterminable l'évaluation du handicap."
+    },
+    {
+      "id": "R4-code_cas-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 26, 28, 54",
+      "lacune": "Les articles L.114, R.241-12-1 et l'annexe 2-5 relatifs à la PCH et à la carte mobilité inclusion sont abrogés sans reprise des conditions d'attribution ni du référentiel d'évaluation."
+    },
+    {
+      "id": "R4-code_cas-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime le guide barème et l'annexe 2-4 fixant les taux d'incapacité, sans définir de barème de référence ni de méthode d'évaluation du handicap, rendant le juge du pôle social incapable de trancher la contestation du taux."
+    },
+    {
+      "id": "R4-code_cas-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne prévoit aucun barème ni annexe d'évaluation des taux d'incapacité, de sorte que la contestation d'une décision relative à une allocation de majeur handicapé est privée de référentiel juridique."
+    },
+    {
+      "id": "R4-code_cas-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et l'article D. 821-1-2 sans les remplacer, laissant sans base légale l'appréciation de la restriction substantielle et durable d'accès à l'emploi."
+    },
+    {
+      "id": "R4-code_cas-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne fixe ni la liste des activités à prendre en compte pour l'ouverture des droits à la prestation de compensation ni les modalités de calcul, alors que l'article 25 renvoie à une allocation calculée individuellement sans barème."
+    },
+    {
+      "id": "R4-code_cas-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 56, 54",
+      "lacune": "L'article 56 maintient l'obligation alimentaire et les recours en récupération mais ne codifie pas l'article L. 314-12-1 relatif aux recours contre les débiteurs alimentaires, laissant un vide sur le régime de récupération des frais d'hébergement."
+    },
+    {
+      "id": "R4-code_cas-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime l'annexe 2-4 sans instituer de barème de référence, privant le juge de tout critère pour apprécier les incapacités d'une personne handicapée."
+    },
+    {
+      "id": "R4-code_cas-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne définit pas la notion de handicap ni ne fixe de barème, et ne précise pas la compétence résiduelle des commissions départementales des droits et de l'autonomie, rendant le litige insoluble."
+    },
+    {
+      "id": "R4-code_cas-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne prévoit ni les modalités de calcul du nombre d'heures d'aide humaine pour un mineur handicapé ni la répartition de compétence entre département et État, alors que l'article 25 renvoie à une allocation calculée individuellement."
+    },
+    {
+      "id": "R4-code_cas-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal abroge les annexes 2-4 et 2-5 sans les remplacer, supprimant les niveaux de difficultés et les taux d'incapacité nécessaires à l'évaluation du handicap."
+    },
+    {
+      "id": "R4-code_cas-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne fixe ni les conditions d'ouverture de la prestation de compensation ni les critères de gravité exigés, l'article 25 se bornant à renvoyer à une allocation calculée individuellement sans barème."
+    },
+    {
+      "id": "R4-code_cas-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime l'annexe 2-5 et l'article L. 245-4 sans définir le degré de gravité exigé pour l'attribution de la prestation de compensation, privant le juge de tout critère légal."
+    },
+    {
+      "id": "R4-code_cas-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne prévoit aucun barème de taux d'incapacité permanente ni de critères d'activité professionnelle en milieu ordinaire, rendant impossible la contestation d'une décision d'attribution de taux."
+    },
+    {
+      "id": "R4-code_cas-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54, 56",
+      "lacune": "L'article 56 maintient l'aide sociale départementale à l'hébergement et les recours en récupération, mais aucune disposition ne fixe le régime de récupération sur succession (actif net successoral) ni la compétence juridictionnelle, l'article 45 ne visant que l'ASU, le chèque autonomie et le handicap."
+    },
+    {
+      "id": "R4-code_cas-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 56",
+      "lacune": "L'article 56 maintient l'obligation alimentaire et les recours en récupération sans fixer la juridiction compétente, l'article 45 ne réglant la compétence que pour l'ASU, le chèque autonomie et le handicap."
+    },
+    {
+      "id": "R4-code_cas-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-081",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 24, 56",
+      "lacune": "L'article 56 maintient la procédure d'assistance éducative et le recueil des informations préoccupantes, mais aucune disposition ne fixe les mesures d'accompagnement éducatif en milieu ouvert (AEMO) ni leur régime de mise en œuvre, l'article 24 se bornant à exiger le consentement ou une décision du juge."
+    },
+    {
+      "id": "R4-code_cas-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime le référentiel annexe 2-5 et les forfaits horaires de la PCH sans fixer de barème ni de méthode de calcul de la compensation du handicap, rendant le juge incapable de trancher le montant des heures attribuées."
+    },
+    {
+      "id": "R4-code_cas-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 45",
+      "lacune": "Le code minimal ne prévoit aucune disposition sur la prise en charge des frais de transport liés au handicap ni sur leur imputation, alors que l'article 25 renvoie à une compensation calculée individuellement sans en définir les composantes."
+    },
+    {
+      "id": "R4-code_cas-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal abroge l'annexe 2-4 fixant les taux d'incapacité et ne substitue aucun barème ni guide d'évaluation, privant le juge de tout référentiel pour statuer sur le taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne définit ni les éléments de la prestation de compensation (aide humaine, technique, aménagement) ni les conditions d'attribution par élément, l'article 25 se bornant à une allocation unique sans contenu normatif exploitable."
+    },
+    {
+      "id": "R4-code_cas-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 28, 45",
+      "lacune": "Le code minimal mentionne la carte européenne de stationnement mais ne fixe ni les conditions d'attribution de la carte mobilité inclusion française ni la procédure de demande, alors que l'article 26 renvoie à la reconnaissance du handicap sans préciser les droits à mobilité."
+    },
+    {
+      "id": "R4-code_cas-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56, 54",
+      "lacune": "L'article 56 maintient l'aide sociale départementale à l'hébergement et les recours en récupération mais sans en codifier le régime, et l'article 54 abroge les 3 660 articles sans table de concordance opérationnelle, laissant le juge sans texte sur la récupération sur succession."
+    },
+    {
+      "id": "R4-code_cas-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 50, 54",
+      "lacune": "Le code minimal libéralise l'agrément des assistantes maternelles mais ne régit ni le contrat de travail d'assistant maternel ni les modalités de rupture, l'article 50 ne visant que la validité des agréments en cours."
+    },
+    {
+      "id": "R4-code_cas-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime le référentiel annexe 2-5 et les articles R. 245-40 et suivants sans fixer de procédure ni de barème de calcul de la PCH, rendant le juge incapable de contrôler le montant alloué."
+    },
+    {
+      "id": "R4-code_cas-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne définit pas la notion de handicap au sens de l'article L. 114 ni les classes de taux d'incapacité de l'annexe 2-4, privant le juge de tout critère pour statuer sur le taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal abroge la définition légale du handicap et le référentiel des taux d'incapacité sans les remplacer, alors que le litige porte sur la reconnaissance d'un taux d'incapacité lié à un accident du travail."
+    },
+    {
+      "id": "R4-code_cas-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne comporte aucune définition du handicap ni barème de taux d'incapacité, rendant impossible la contestation d'une décision d'attribution de taux."
+    },
+    {
+      "id": "R4-code_cas-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal supprime la définition légale du handicap et l'annexe 2-4 sans substitut, privant le juge de tout référentiel pour statuer sur le taux d'incapacité contesté."
+    },
+    {
+      "id": "R4-code_cas-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne fixe ni la liste des activités à prendre en compte pour l'ouverture des droits à la compensation du handicap ni le barème de calcul, renvoyant implicitement à des annexes abrogées par l'article 54."
+    },
+    {
+      "id": "R4-code_cas-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'affectation des éléments de la prestation de compensation et les critères d'attribution figurant aux annexes 2-4 et 2-5 abrogées ne sont pas remplacés par le code minimal, privant le juge de tout référentiel d'évaluation."
+    },
+    {
+      "id": "R4-code_cas-099",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 28, 45",
+      "lacune": "Le code minimal ne prévoit pas les modalités d'attribution et de contestation de la mention 'invalidité' de la carte mobilité inclusion, ni le régime de la carte mobilité inclusion distinct de la carte européenne du handicap."
+    },
+    {
+      "id": "R4-code_cas-101",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 31, 37, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46, 54, 56",
+      "lacune": "Le code minimal ne reprend pas l'article L. 114-5 relatif à l'obligation de signalement des mauvais traitements par les professionnels, laissant sans base légale les actions en responsabilité fondées sur ce manquement."
+    },
+    {
+      "id": "R4-code_cas-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les critères d'évaluation du handicap et les seuils de la carte mobilité inclusion (annexe 2-4 et article L. 241-3 V bis) sont abrogés sans disposition de remplacement, rendant impossible la détermination du droit à compensation."
+    },
+    {
+      "id": "R4-code_cas-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "L'annexe 2-4 servant de référentiel d'évaluation des incapacités est abrogée par l'article 54 sans barème substitutif, bloquant toute instruction des demandes de compensation."
+    },
+    {
+      "id": "R4-code_cas-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 56",
+      "lacune": "Le code minimal maintient l'aide sociale à l'hébergement (art. 56) mais ne fixe ni la procédure de recours contre les décisions départementales ni la compétence juridictionnelle applicable, l'article 45 ne visant que l'ASU et le chèque autonomie."
+    },
+    {
+      "id": "R4-code_cas-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "La commission des droits et de l'autonomie des personnes handicapées (art. L. 241-5) et l'annexe 2-4 sont abrogées sans organe ni référentiel de substitution pour l'évaluation du handicap."
+    },
+    {
+      "id": "R4-code_cas-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Les conditions d'ouverture et le contenu de la prestation de compensation (art. L. 245-3 et D. 245-4) sont abrogés sans reprise, privant le juge de tout fondement pour statuer sur le droit à compensation."
+    },
+    {
+      "id": "R4-code_cas-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal ne prévoit ni allocation spécifique pour enfant handicapé ni référentiel d'évaluation (annexe 2-4 abrogée), rendant indéterminable le droit à compensation du mineur handicapé."
+    },
+    {
+      "id": "R4-code_cas-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide-barème sans fixer de barème de taux d'incapacité ni de référentiel de compensation, rendant le juge incapable de trancher la contestation d'un taux d'ACTP."
+    },
+    {
+      "id": "R4-code_cas-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "La définition légale du handicap (art. L. 114) et l'annexe 2-4 sont abrogées sans disposition de remplacement définissant le handicap ou les classes de taux d'incapacité, privant le juge du critère de droit applicable."
+    },
+    {
+      "id": "R4-code_cas-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 45, 54",
+      "lacune": "Le code minimal ne fixe ni les conditions d'attribution de la carte mobilité inclusion ni la procédure de contestation des décisions de la CDAPH, l'article 26 ne visant que la carte européenne du handicap et de stationnement."
+    },
+    {
+      "id": "R4-code_cas-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Le référentiel de difficulté absolue et les annexes 2-4/2-5 sont abrogés sans barème de substitution, le juge ne pouvant déterminer si l'intéressé présente une difficulté absolue."
+    },
+    {
+      "id": "R4-code_cas-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 54",
+      "lacune": "L'article L. 114 du CASF définissant le handicap et les adaptations du logement est abrogé sans disposition équivalente, privant le juge du fondement de l'obligation d'adaptation du logement."
+    },
+    {
+      "id": "R4-code_cas-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Les annexes 2-4 et 2-5 fixant les taux et niveaux de difficulté sont abrogées sans barème de remplacement, rendant impossible la contestation d'un taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "L'article L. 146-8 relatif à l'équipe pluridisciplinaire de la MDPH est abrogé sans organisation de substitution, le juge ne pouvant apprécier la régularité de l'évaluation."
+    },
+    {
+      "id": "R4-code_cas-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "L'annexe 2-5 identifiant cinq niveaux de difficulté est abrogée sans référentiel de remplacement, privant le juge du critère d'évaluation de la durée prévisible du handicap."
+    },
+    {
+      "id": "R4-code_cas-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Les définitions du code (art. L. 114 et annexes 2-4/2-5) servant de base à l'expertise sont abrogées sans disposition équivalente, l'expert et le juge ne disposant plus du référentiel légal."
+    },
+    {
+      "id": "R4-code_cas-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 45, 54",
+      "lacune": "Les articles L. 241-3 et R. 241-17-1 relatifs à la carte mobilité inclusion et à la compétence juridictionnelle sont abrogés sans reprise, laissant sans base légale la contestation de la CMI."
+    },
+    {
+      "id": "R4-code_cas-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Le guide-barème de l'annexe 2-4 et la définition de l'article L. 114 sont abrogés sans barème ni définition de remplacement, rendant impossible l'attribution d'un taux d'incapacité."
+    },
+    {
+      "id": "R4-code_cas-120",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-124",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-125",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-126",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-127",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-128",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-129",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-130",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-132",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-133",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne fixe ni les critères d'éligibilité à l'allocation handicap (taux d'incapacité, référentiel, âge limite) ni la procédure de contestation devant la MDPH, rendant le litige sur l'attribution avant 60 ans insoluble."
+    },
+    {
+      "id": "R4-code_cas-134",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 56",
+      "lacune": "Le code minimal ne prévoit aucune procédure de recouvrement des prestations indûment versées par les établissements médico-sociaux (art. L. 264-1 ancien), l'article 13 ne visant que les erreurs déclaratives de bonne foi de l'ASU."
+    },
+    {
+      "id": "R4-code_cas-135",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 45",
+      "lacune": "Le code minimal ne régit pas la carte mobilité inclusion (mention invalidité/priorité) ni la procédure médicale préalable devant le pôle social, se limitant à la carte européenne du handicap."
+    },
+    {
+      "id": "R4-code_cas-136",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 49",
+      "lacune": "Le code minimal ne fixe ni les conditions d'attribution de la prestation de compensation du handicap (PCH) ni le régime transitoire des droits nés sous l'ancien article L. 245-1, l'article 49 ne sanctuarisant que la diminution nominale."
+    },
+    {
+      "id": "R4-code_cas-137",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45",
+      "lacune": "Le code minimal ne définit pas la notion de handicap (art. L. 114 ancien) ni la compétence de la MDPH pour reconnaître la qualité de travailleur handicapé, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_cas-138",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28",
+      "lacune": "Le code minimal ne prévoit ni l'orientation professionnelle en milieu ordinaire ni les critères d'attribution de l'allocation aux adultes handicapés selon l'activité professionnelle, laissant le litige sans norme applicable."
+    },
+    {
+      "id": "R4-code_cas-139",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 45",
+      "lacune": "Le code minimal supprime l'équipe pluridisciplinaire de la MDPH (art. L. 146-8 ancien) sans instituer d'organe d'évaluation médicale ni de procédure préalable obligatoire, rendant le recours contentieux sans objet."
+    },
+    {
+      "id": "R4-code_cas-140",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28",
+      "lacune": "Le code minimal ne renvoie à aucun référentiel d'incapacité permanente (annexe 2-4 ancienne) ni ne fixe le taux seuil ouvrant droit à l'allocation handicap, privant le juge de barème."
+    },
+    {
+      "id": "R4-code_cas-141",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 45",
+      "lacune": "Le code minimal ne prévoit pas le recours administratif préalable obligatoire devant la MDPH (art. R. 241-41 ancien) ni la compétence du pôle social, l'article 45 renvoyant au tribunal judiciaire sans organiser la phase précontentieuse."
+    },
+    {
+      "id": "R4-code_cas-142",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 45",
+      "lacune": "Le code minimal ne prévoit pas le recours administratif préalable obligatoire devant la MDPH (art. R. 241-41 ancien) ni la compétence du pôle social, l'article 45 renvoyant au tribunal judiciaire sans organiser la phase précontentieuse."
+    },
+    {
+      "id": "R4-code_cas-143",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 28, 45",
+      "lacune": "Le code minimal ne régit pas la carte mobilité inclusion (mentions invalidité et priorité) ni la définition du handicap de l'article L. 114 ancien, se limitant à la carte européenne du handicap."
+    },
+    {
+      "id": "R4-code_cas-144",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 45",
+      "lacune": "Le code minimal ne fixe pas le délai de silence valant décision implicite de rejet des demandes MDPH (quatre mois, art. R. 241-30 ancien) ni les conditions de recevabilité du recours contentieux."
+    },
+    {
+      "id": "R4-code_cas-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-146",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-147",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-148",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-149",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'article L. 146-8 et ne prévoit ni équipe pluridisciplinaire ni procédure d'évaluation des besoins de compensation, privant le juge de toute base pour contrôler la décision."
+    },
+    {
+      "id": "R4-code_cas-150",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et l'article L. 114-1-1 sans fixer de barème ni de critères de compensation, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et l'article L. 114-1-1 sans fixer de barème ni de critères de compensation, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et les articles L. 241-5 et L. 243-4 sans fixer de barème ni de régime de rémunération garantie en milieu protégé, rendant le juge incapable de trancher."
+    },
+    {
+      "id": "R4-code_cas-153",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-154",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et les articles L. 241-5 et L. 243-4 sans fixer de barème ni de régime de rémunération garantie en milieu protégé, rendant le juge incapable de trancher."
+    },
+    {
+      "id": "R4-code_cas-155",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le guide barème sans fixer de barème de taux d'incapacité ni de critères de reconnaissance du handicap, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-156",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 26, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 et le décret n° 2007-1574 sans fixer de barème de taux d'incapacité ni de critères d'attribution des cartes, rendant le juge incapable de trancher la contestation."
+    },
+    {
+      "id": "R4-code_cas-157",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 26, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-158",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 31, 37, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-159",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-160",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-161",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-162",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-163",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-164",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-165",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 44, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-166",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-167",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-168",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 31, 37, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-169",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-170",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-171",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-172",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-173",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-174",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-175",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-176",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-177",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-178",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-179",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-180",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cas-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'annexe 2-4 (guide-barème) et l'article D.245-4 sans fixer de barème ni de méthode d'évaluation du taux d'incapacité, rendant le juge incapable de trancher la contestation du taux."
+    },
+    {
+      "id": "R4-code_cas-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal ne prévoit ni l'allocation d'éducation de l'enfant handicapé ni le guide-barème de l'annexe 2-4, de sorte que la contestation d'une décision relative à une allocation pour mineur handicapé est sans base juridique."
+    },
+    {
+      "id": "R4-code_cas-183",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal abroge l'article L.114 et l'annexe 2-4 définissant le handicap et les classes de taux d'incapacité sans les remplacer, privant le juge de tout référentiel pour statuer sur l'allocation."
+    },
+    {
+      "id": "R4-code_cas-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal ne reprend ni la rémunération garantie des travailleurs handicapés en ESAT (art. L.243-4) ni l'annexe 2-4, rendant le litige sur la rémunération garantie injugeable."
+    },
+    {
+      "id": "R4-code_cas-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 45, 54",
+      "lacune": "Le code minimal abroge les articles L.241-6 et L.241-9 relatifs aux décisions de la CDAPH et au recours préalable sans instituer de procédure équivalente, bloquant l'accès au juge."
+    },
+    {
+      "id": "R4-code_cas-186",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 28, 54",
+      "lacune": "Le code minimal supprime le guide-barème de l'annexe 2-4 sans définir de critères d'évaluation du taux d'incapacité en milieu ordinaire de travail, rendant la contestation injugeable."
+    },
+    {
+      "id": "R4-code_cas-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 26, 28, 54",
+      "lacune": "Le code minimal abroge les articles L.241-3 et R.241-12-1 relatifs à la carte d'invalidité et à la procédure de demande sans les remplacer, privant le juge de tout cadre pour statuer sur le refus de carte."
+    }
+  ]
+}

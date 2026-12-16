@@ -1,0 +1,525 @@
+{
+  "slug": "code_sante_minimal",
+  "title": "Code de la santé publique minimal",
+  "old_name": "Code de la santé publique (9 415 art. LEGI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Protection de la santé et liberté du patient",
+      "anciens_articles": "L. 1110-1 à L. 1110-3, L. 1110-8",
+      "statut": "REPRIS",
+      "observation": "Consacre le droit à la protection de la santé et la liberté de choix."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Consentement libre et éclairé",
+      "anciens_articles": "L. 1111-2 à L. 1111-4, L. 1111-11, L. 1111-13",
+      "statut": "REPRIS",
+      "observation": "Reprend les règles du consentement, de l'information et des directives anticipées."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Secret médical et dossier médical numérique",
+      "anciens_articles": "L. 1110-4, L. 1111-7, L. 1111-8, L. 1111-8-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Intègre l'accès numérique au dossier et la certification des hébergeurs."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Menaces sanitaires graves et anti-confinement",
+      "anciens_articles": "L. 1411-1 à L. 1411-3, L. 3131-1 à L. 3131-20",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadre les mesures restrictives par la loi et le contrôle du juge."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Vaccinations : liberté et transparence",
+      "anciens_articles": "L. 3111-1 à L. 3111-4, L. 3111-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Réserve à la loi toute obligation vaccinale nouvelle et garantit l'indemnisation."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Substances d'origine humaine (SoHO)",
+      "anciens_articles": "L. 1211-1 à L. 1211-8, L. 1221-1 à L. 1221-13, L. 1231-1 à L. 1231-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoie au règlement (UE) 2024/1938 et à la directive 2010/53/UE."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Liberté garantie de l'IVG",
+      "anciens_articles": "L. 2212-1 à L. 2212-11, L. 2213-1 à L. 2213-2",
+      "statut": "REPRIS",
+      "observation": "Fixe le délai à quatorze semaines et rappelle la clause de conscience."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "AMP et fin de vie",
+      "anciens_articles": "L. 2141-1 à L. 2141-12, L. 1110-5 à L. 1110-5-2",
+      "statut": "REPRIS",
+      "observation": "Renvoie à la loi les conditions éthiques de l'AMP et de la fin de vie."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Responsabilité médicale pour faute",
+      "anciens_articles": "L. 1142-1 à L. 1142-29",
+      "statut": "REPRIS",
+      "observation": "Maintient le régime de responsabilité pour faute et l'indemnisation ONIAM."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Prévention et protection des mineurs",
+      "anciens_articles": "L. 3511-1 à L. 3511-9, L. 3342-1 à L. 3342-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Interdit la vente aux mineurs et aligne l'étiquetage sur la directive 2014/40/UE."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Salubrité de l'eau potable",
+      "anciens_articles": "L. 1321-1 à L. 1321-10, L. 1321-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Aligne strictement les normes sur la directive (UE) 2020/2184."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Transparence de la qualité des soins",
+      "anciens_articles": "L. 6113-1 à L. 6113-9, L. 1112-1",
+      "statut": "NOUVEAU",
+      "observation": "Instaure la publication en open data des indicateurs de qualité et tarifs."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Abrogation du numerus clausus",
+      "anciens_articles": "L. 631-1 à L. 631-4, L. 633-1 à L. 633-4",
+      "statut": "NOUVEAU",
+      "observation": "Supprime tout contingentement et crée un examen national anonyme de compétences."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Reconnaissance automatique des diplômes UE",
+      "anciens_articles": "L. 4111-1 à L. 4111-7, L. 4221-1 à L. 4221-14",
+      "statut": "SIMPLIFIE",
+      "observation": "Applique la directive 2005/36/CE avec délai de quinze jours."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Procédure accélérée PADHUE",
+      "anciens_articles": "L. 4111-2, L. 4221-12, L. 4111-2-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Fixe un délai de soixante jours et supprime tout quota annuel."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Liberté d'installation et de cumul",
+      "anciens_articles": "L. 4111-1 à L. 4111-7, L. 4113-1 à L. 4113-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les régulations à l'installation et les restrictions de cumul d'activités."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Délégation d'actes et accès direct",
+      "anciens_articles": "L. 4161-1 à L. 4161-6, L. 4301-1 à L. 4301-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Élargit l'accès direct aux paramédicaux et encadre leur prescription par décret."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Télémédecine et IA médicale",
+      "anciens_articles": "L. 6316-1 à L. 6316-3, L. 4113-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise la télémédecine et encadre l'usage de l'IA certifiée."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Fin des Ordres et cotisations",
+      "anciens_articles": "L. 4112-1 à L. 4112-6, L. 4121-1 à L. 4121-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge l'affiliation obligatoire aux Ordres et transfère la discipline."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Actes médicaux à haut risque",
+      "anciens_articles": "L. 4161-1 à L. 4161-6, L. 4111-1",
+      "statut": "REPRIS",
+      "observation": "Maintient le monopole des actes à risque et renvoie aux articles 13 à 15."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Liberté d'ouverture des centres",
+      "anciens_articles": "L. 6323-1 à L. 6323-6, L. 6323-11 à L. 6323-13",
+      "statut": "SIMPLIFIE",
+      "observation": "Remplace l'agrément préalable par une déclaration électronique."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Formation continue libre",
+      "anciens_articles": "L. 4021-1 à L. 4021-8, L. 4133-1 à L. 4133-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Dissout l'ANDPC et libéralise le choix des organismes de formation."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Assurance responsabilité civile",
+      "anciens_articles": "L. 1142-1 à L. 1142-3, L. 1142-25",
+      "statut": "SIMPLIFIE",
+      "observation": "Obligation d'assurance libre et sanction pénale du défaut d'assurance."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Professions de bien-être",
+      "anciens_articles": "L. 4161-1 à L. 4161-6",
+      "statut": "NOUVEAU",
+      "observation": "Libéralise les activités non médicales sous interdiction de diagnostic."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Dissolution des ARS",
+      "anciens_articles": "L. 1431-1 à L. 1431-6, L. 1434-1 à L. 1434-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les ARS, PRS, conférences et GHT obligatoires."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Suppression des autorisations",
+      "anciens_articles": "L. 6122-1 à L. 6122-13, L. 6122-15 à L. 6122-21",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge les quotas territoriaux et instaure une déclaration avec contrôle."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Autonomie des hôpitaux publics",
+      "anciens_articles": "L. 6141-1 à L. 6141-5, L. 6143-1 à L. 6143-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Dote chaque hôpital d'une autonomie budgétaire et de gestion."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Permanence des soins et urgences",
+      "anciens_articles": "L. 6112-1 à L. 6112-4, L. 6314-1 à L. 6314-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Ouvre la permanence des soins aux cliniques privées et maisons de garde."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Accréditation indépendante",
+      "anciens_articles": "L. 6113-1 à L. 6113-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Confie la certification à des organismes indépendants et publie les rapports."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Soins psychiatriques sans consentement",
+      "anciens_articles": "L. 3211-1 à L. 3211-12, L. 3212-1 à L. 3212-11",
+      "statut": "SIMPLIFIE",
+      "observation": "Renforce le contrôle judiciaire dans les 48 heures et encadre l'isolement."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Libre création des EHPAD et résidences médicalisées",
+      "anciens_articles": "L. 313-1 à L. 313-9, L. 342-1 à L. 342-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de l'appel à projets contingenté, maintien des normes et de l'habilitation."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Hospitalisation à domicile libre",
+      "anciens_articles": "L. 6121-1 à L. 6121-8, L. 6122-1 à L. 6122-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralisation de la création des services de HAD et soins infirmiers à domicile."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Liberté d'achat et de sous-traitance des hôpitaux",
+      "anciens_articles": "L. 6143-1 à L. 6143-7, L. 6145-1 à L. 6145-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoi aux seules règles du code de la commande publique minimal."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Suppression des sanctions administratives de fermeture sans urgence avérée",
+      "anciens_articles": "L. 6122-13 à L. 6122-18, L. 313-14 à L. 313-18",
+      "statut": "SIMPLIFIE",
+      "observation": "Encadrement strict de la suspension d'activité avec mise en demeure et recours suspensif."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Coopération transfrontalière libre des hôpitaux",
+      "anciens_articles": "L. 6134-1 à L. 6134-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Conventions de coopération transfrontalière conclues librement."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Médicaments à usage humain au strict socle UE",
+      "anciens_articles": "L. 5121-1 à L. 5121-8, L. 5121-9 à L. 5121-13",
+      "statut": "SIMPLIFIE",
+      "observation": "AMM européenne immédiatement valable en France sans réexamen national."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Pharmacovigilance harmonisée UE et accès précoce aux thérapies innovantes",
+      "anciens_articles": "L. 5121-20 à L. 5121-25, L. 5121-12-1 à L. 5121-12-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Liaison directe avec EudraVigilance et autorisation d'accès précoce en trente jours."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Libéralisation des pharmacies : fin du numerus clausus et ouverture du capital",
+      "anciens_articles": "L. 5125-1 à L. 5125-10, L. 5125-11 à L. 5125-20",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation du contingentement démographique et de l'interdiction de détention du capital."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Vente libre des médicaments sans ordonnance (OTC) et pharmacie en ligne UE",
+      "anciens_articles": "L. 5125-21 à L. 5125-30, L. 5125-31 à L. 5125-35",
+      "statut": "SIMPLIFIE",
+      "observation": "Vente libre en parapharmacie, grande distribution et en ligne avec logo européen."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Fin de la régulation administrée des prix des médicaments non remboursés",
+      "anciens_articles": "L. 162-16-1 à L. 162-16-6, L. 162-17-1 à L. 162-17-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Prix libres pour les médicaments non remboursés, convention pour les remboursés."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Libéralisation des laboratoires de biologie médicale",
+      "anciens_articles": "L. 6211-1 à L. 6211-8, L. 6211-9 à L. 6211-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Ouverture libre sous condition d'accréditation ISO 15189 et validation par biologiste."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Dispositifs médicaux et diagnostics in vitro (Règlements MDR & IVDR)",
+      "anciens_articles": "L. 5211-1 à L. 5211-6, L. 5221-1 à L. 5221-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe des règlements (UE) 2017/745 et 2017/746 sans autorisation nationale."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Essais cliniques accélérés (Règlement 536/2014 et guichet CTIS)",
+      "anciens_articles": "L. 1121-1 à L. 1121-10, L. 1121-11 à L. 1121-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Délais européens plafonnés et évaluation via CTIS, assurance maintenue à l'article 61."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Produits cosmétiques (Règlement UE direct)",
+      "anciens_articles": "L. 5131-1 à L. 5131-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Application directe du règlement (CE) n° 1223/2009."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Stupéfiants et substances vénéneuses : contrôle strict et usage médical encadré",
+      "anciens_articles": "L. 5132-1 à L. 5132-10, L. 5132-11 à L. 5132-16",
+      "statut": "SIMPLIFIE",
+      "observation": "Maintien de l'interdiction hors autorisation médicale ou scientifique stricte."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Suppression de la loi anti-cadeaux bureaucratique",
+      "anciens_articles": "L. 4113-13 à L. 4113-15, L. 1453-1 à L. 1453-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Interdiction des avantages, déclaration publique de transparence, procédures ordinales abrogées."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Radioprotection au strict socle Euratom",
+      "anciens_articles": "L. 1333-1 à L. 1333-30",
+      "statut": "SIMPLIFIE",
+      "observation": "Régime limité à la directive 2013/59/Euratom, autorité compétente désignée."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Liberté des opticiens et audioprothésistes",
+      "anciens_articles": "L. 4362-1 à L. 4362-10, L. 4363-1 à L. 4363-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Vente libre, renouvellement d'ordonnance par l'opticien sous cinq ans."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Fusion des agences sanitaires en une Autorité scientifique unique",
+      "anciens_articles": "L. 5311-1 à L. 5311-10, L. 161-37 à L. 161-41",
+      "statut": "FUSIONNE",
+      "observation": "ANSM, HAS, Santé publique France, ABM et INCa fusionnés."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Financement budgétaire transparent et suppression des taxes affectées santé",
+      "anciens_articles": "L. 138-1 à L. 138-20, L. 245-1 à L. 245-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Financement par crédits budgétaires, taxes affectées abrogées."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Droit au recours juridictionnel effectif et référé sanitaire",
+      "anciens_articles": "L. 5121-9, L. 5312-1 à L. 5312-4",
+      "statut": "NOUVEAU",
+      "observation": "Motivation et recours effectif contre décisions sanitaires individuelles."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Dépénalisation des manquements purement administratifs",
+      "anciens_articles": "L. 5421-1 à L. 5421-16, L. 5461-1 à L. 5461-10",
+      "statut": "SIMPLIFIE",
+      "observation": "Liste limitative des infractions pénales maintenues."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Libre administration locale et santé publique de proximité",
+      "anciens_articles": "L. 1434-1 à L. 1434-10, L. 1435-1 à L. 1435-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Collectivités libres de financer équipements locaux sans autorisation."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Accompagnement patrimonial transitoire des officines pharmaceutiques",
+      "anciens_articles": "L. 5125-1 à L. 5125-20",
+      "statut": "NOUVEAU",
+      "observation": "Amortissement fiscal exceptionnel pour fonds de commerce acquis avant promulgation."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Suppression des comités, conseils et plans sanitaires nationaux redondants",
+      "anciens_articles": "L. 1411-1 à L. 1411-10, L. 1412-1 à L. 1412-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Dissolution des comités, conseils, plans et observatoires redondants."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Clause de fermeture anti-surtransposition sanitaire",
+      "anciens_articles": "L. 1434-3, L. 5125-4",
+      "statut": "NOUVEAU",
+      "observation": "Interdiction de rétablir numerus clausus ou restrictions par voie réglementaire."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Non-rétroactivité et continuité des autorisations en cours",
+      "anciens_articles": "L. 5121-8, L. 1121-1 à L. 1121-5",
+      "statut": "NOUVEAU",
+      "observation": "Maintien des AMM, essais cliniques et agréments antérieurs."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Transition ordonnée des ARS et agences fusionnées sur dix-huit mois",
+      "anciens_articles": "L. 1431-1 à L. 1431-5, L. 5311-1 à L. 5311-10",
+      "statut": "NOUVEAU",
+      "observation": "Décret en Conseil d'État organisant dissolution et fusion sur dix-huit mois."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Abrogation intégrale du Code de la santé publique antérieur",
+      "anciens_articles": "L. 1 à L. 9999, R. 1 à R. 9999",
+      "statut": "NOUVEAU",
+      "observation": "Abrogation de l'ensemble des articles à l'expiration de la transition."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Entrée en vigueur et caractère de loi ordinaire",
+      "anciens_articles": "L. 1 à L. 9999",
+      "statut": "NOUVEAU",
+      "observation": "Entrée en vigueur au septième mois, abrogations différées."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Socle législatif maintenu et ordonnance de recodification",
+      "anciens_articles": "L. 1142-1 à L. 1142-29; titre III du livre II de la première partie",
+      "statut": "REPRIS",
+      "observation": "Maintien de dispositions bioéthiques et recodification par ordonnance."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Discipline professionnelle et autorité compétente",
+      "anciens_articles": "L. 4111-1 à L. 4111-8; L. 4121-1 à L. 4121-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Transposition de la directive 2005/36/CE et juridictions disciplinaires."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Autorités de l'État compétentes en matière sanitaire",
+      "anciens_articles": "L. 1411-1 à L. 1411-4; L. 1431-1 à L. 1431-3",
+      "statut": "NOUVEAU",
+      "observation": "Désignation des autorités nationales et territoriales compétentes."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 1110-1 à L. 1110-11",
+      "theme": "Droits des malades",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les articles 1 à 3 du code minimal."
+    },
+    {
+      "anciens_articles": "L. 1111-1 à L. 1111-9",
+      "theme": "Information et consentement",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris et simplifiés à l'article 2."
+    },
+    {
+      "anciens_articles": "L. 1111-7 à L. 1111-8-1",
+      "theme": "Dossier médical et hébergement",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Intégrés à l'article 3 avec accès numérique direct."
+    },
+    {
+      "anciens_articles": "L. 1411-1 à L. 1411-11",
+      "theme": "Veille et sécurité sanitaire",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Renvoi au règlement (UE) 2022/2371 et au plan national."
+    },
+    {
+      "anciens_articles": "L. 3131-1 à L. 3131-20",
+      "theme": "État d'urgence sanitaire",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par le verrou constitutionnel de l'article 4."
+    },
+    {
+      "anciens_articles": "L. 3111-1 à L. 3111-9",
+      "theme": "Obligations vaccinales",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Réserve à la loi toute obligation nouvelle (article 5)."
+    },
+    {
+      "anciens_articles": "L. 1211-1 à L. 1231-6",
+      "theme": "Sang, tissus, cellules, organes",
+      "sort": "RENVOI_AUTRE_CODE",
+      "justification": "Renvoi au règlement (UE) 2024/1938 et directive 2010/53/UE."
+    },
+    {
+      "anciens_articles": "L. 2212-1 à L. 2213-2",
+      "theme": "Interruption volontaire de grossesse",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Repris à l'article 7 avec délai de quatorze semaines."
+    },
+    {
+      "anciens_articles": "L. 2141-1 à L. 2141-12",
+      "theme": "Assistance médicale à la procréation",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Renvoi à la loi pour les conditions éthiques (article 8)."
+    },
+    {
+      "anciens_articles": "L. 1142-1 à L. 1142-29",
+      "theme": "Responsabilité médicale et ONIAM",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Maintenus par renvoi à l'article 9."
+    },
+    {
+      "anciens_articles": "L. 631-1 à L. 633-4",
+      "theme": "Numerus clausus et apertus",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogés par l'article 13 au profit d'un examen national."
+    },
+    {
+      "anciens_articles": "L. 4111-1 à L. 4221-14",
+      "theme": "Reconnaissance des diplômes",
+      "sort": "SIMPLIFIE",
+      "justification": "Réorganisés aux articles 14 et 15 avec délais contraignants."
+    }
+  ],
+  "in_tokens": 9824,
+  "out_tokens": 7833,
+  "est_cost_usd": 0.0062
+}

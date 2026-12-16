@@ -1,0 +1,971 @@
+{
+  "slug": "code_crpa_minimal",
+  "title": "Code des relations entre le public et l'administration (CRPA) minimal",
+  "cases_submitted": 124,
+  "cases_evaluated": 124,
+  "cost_usd": 0.00882,
+  "cache_hit_tokens": 43520,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 29,
+    "JUGEABLE": 57,
+    "LACUNE_REELLE": 31,
+    "HORS_CHAMP": 7
+  },
+  "critical_or_high_gaps_count": 12,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_crp-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 10",
+      "lacune": "Le code ne règle pas la contestation de la légalité d'un arrêté de placement en rétention, car l'article 2 III exclut le silence vaut accord pour l'entrée et le séjour des étrangers, et l'article 10 impose un contradictoire préalable de quinze jours incompatible avec la rétention."
+    },
+    {
+      "id": "R4-code_crp-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 10",
+      "lacune": "Le code ne règle pas la contestation de la rétention d'un étranger, l'article 2 III excluant le silence vaut accord pour l'entrée et le séjour des étrangers et l'article 10 imposant un contradictoire préalable incompatible avec la rétention."
+    },
+    {
+      "id": "R4-code_crp-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne fixe pas les mentions substantielles des décisions administratives, renvoyées à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne fixe pas les mentions substantielles des décisions administratives, renvoyées à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge le CRPA antérieur sans reprendre l'exigence de mention de l'identité précise du signataire (art. L. 212-1 ancien), privant le juge de tout fondement pour sanctionner ce vice de forme."
+    },
+    {
+      "id": "R4-code_crp-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne prévoit aucune obligation de mentionner l'adresse de la juridiction compétente dans les notifications, l'ancien art. R. 112-5 du CRPA étant abrogé sans reprise."
+    },
+    {
+      "id": "R4-code_crp-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge les articles L. 111-2 et L. 212-2 du CRPA sans reprendre les mentions obligatoires des décisions administratives, privant le juge du fondement textuel de la sanction."
+    },
+    {
+      "id": "R4-code_crp-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne reprend pas l'exigence de mention de l'identité du signataire (ancien art. L. 212-1 CRPA), empêchant le juge de sanctionner le défaut de signature des décisions de sécurité sociale."
+    },
+    {
+      "id": "R4-code_crp-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge l'article L. 212-1 du CRPA sans reprendre les mentions obligatoires des décisions, privant le juge du fondement pour apprécier la régularité formelle des décisions de protection sociale."
+    },
+    {
+      "id": "R4-code_crp-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge l'article L. 212-1 du CRPA sans reprendre l'exigence de mention de l'identité du signataire, privant le juge du fondement textuel pour sanctionner ce vice."
+    },
+    {
+      "id": "R4-code_crp-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne reprend pas l'article L. 212-1 du CRPA sur les mentions obligatoires des décisions administratives, laissant le juge sans base légale pour apprécier la régularité formelle."
+    },
+    {
+      "id": "R4-code_crp-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge l'article L. 212-1 du CRPA sans reprendre les mentions obligatoires des décisions, privant le juge du fondement pour sanctionner le défaut de signature ou de motivation formelle."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_crp-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-005",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-009",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-012",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 10",
+      "lacune": "Le code ne règle pas la contestation de la légalité d'un arrêté de placement en rétention, car l'article 2 III exclut le silence vaut accord pour l'entrée et le séjour des étrangers, et l'article 10 impose un contradictoire préalable de quinze jours incompatible avec la rétention."
+    },
+    {
+      "id": "R4-code_crp-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 18",
+      "lacune": "Le code ne prévoit pas de délai spécifique pour la communication des documents administratifs dans le cadre d'un litige en sécurité sociale, l'article 16 fixant un délai de dix jours ouvrés sans adaptation aux procédures d'urgence."
+    },
+    {
+      "id": "R4-code_crp-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 10",
+      "lacune": "Le code ne traite pas des décisions d'organismes de protection sociale, qui ne sont pas des administrations au sens de l'article 37, laissant sans régime la contestation d'une décision d'immatriculation ou d'affiliation."
+    },
+    {
+      "id": "R4-code_crp-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 10",
+      "lacune": "Le code ne précise pas le régime de l'obligation de motivation des décisions des organismes de protection sociale, l'article 10 ne visant que les décisions individuelles défavorables des administrations."
+    },
+    {
+      "id": "R4-code_crp-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10",
+      "lacune": "Le code ne prévoit pas les mentions obligatoires devant figurer dans une mise en demeure de cotisations sociales, l'article 10 se limitant à la motivation des décisions défavorables."
+    },
+    {
+      "id": "R4-code_crp-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10",
+      "lacune": "Le code ne règle pas la nullité des décisions de protection sociale pour violation des règles de motivation, l'article 10 ne s'appliquant qu'aux administrations."
+    },
+    {
+      "id": "R4-code_crp-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37",
+      "lacune": "Le code ne précise pas si les organismes de protection sociale chargés d'une mission de service public administratif entrent dans son champ, l'article 37 visant les organismes privés chargés d'une mission de service public administratif sans trancher pour les caisses."
+    },
+    {
+      "id": "R4-code_crp-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 16",
+      "lacune": "Le code ne qualifie pas le courrier d'information d'un organisme de sécurité sociale, l'article 10 ne visant que les décisions individuelles défavorables et l'article 16 les documents administratifs."
+    },
+    {
+      "id": "R4-code_crp-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 10",
+      "lacune": "Le code ne prévoit pas de régime de preuve de la prise en charge par un organisme de protection sociale, l'article 2 ne concernant que le silence de l'administration."
+    },
+    {
+      "id": "R4-code_crp-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 10",
+      "lacune": "Le code ne règle pas la contestation de la rétention d'un étranger, l'article 2 III excluant le silence vaut accord pour l'entrée et le séjour des étrangers et l'article 10 imposant un contradictoire préalable incompatible avec la rétention."
+    },
+    {
+      "id": "R4-code_crp-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10",
+      "lacune": "Le code ne traite pas du remboursement de prestations indues par un organisme de protection sociale, l'article 10 ne visant que les décisions défavorables des administrations."
+    },
+    {
+      "id": "R4-code_crp-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 10",
+      "lacune": "Le code ne précise pas le régime applicable aux décisions des organismes de protection sociale, l'article 37 ne les mentionnant pas expressément et l'article 10 ne visant que les administrations."
+    },
+    {
+      "id": "R4-code_crp-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-037",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2 III",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2 III",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 44",
+      "lacune": "Le code minimal ne règle pas la compétence de signature des organismes de sécurité sociale, renvoyée à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 44",
+      "lacune": "Le code minimal ne règle pas la compétence de signature des organismes de sécurité sociale, renvoyée à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 44",
+      "lacune": "Le code minimal ne règle pas la compétence de signature des organismes de sécurité sociale, renvoyée à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 44",
+      "lacune": "Le code minimal ne règle pas le régime des recours contre les organismes de sécurité sociale, renvoyé à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 44",
+      "lacune": "Le code minimal ne règle pas la compétence de signature des organismes de sécurité sociale, renvoyée à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 44",
+      "lacune": "Le code minimal ne précise pas si les garanties s'appliquent aux relations avec les organismes de sécurité sociale, renvoyées à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne fixe pas les mentions substantielles des décisions administratives, renvoyées à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne fixe pas les mentions substantielles des décisions administratives, renvoyées à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 44",
+      "lacune": "Le code minimal ne règle pas le champ d'application aux organismes de sécurité sociale, renvoyé à la codification à droit constant de l'article 44."
+    },
+    {
+      "id": "R4-code_crp-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2 III, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 2-III",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 2-III",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 2-III",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-072",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 17, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2 III, 10, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2 III, 10, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-086",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-087",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-088",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-089",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-090",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-091",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-092",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-093",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-094",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-095",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-096",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-097",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-099",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 18, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-101",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-102",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-103",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-104",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-105",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-106",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-107",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2 III, 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-108",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2 III, 10, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge le CRPA antérieur sans reprendre l'exigence de mention de l'identité précise du signataire (art. L. 212-1 ancien), privant le juge de tout fondement pour sanctionner ce vice de forme."
+    },
+    {
+      "id": "R4-code_crp-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne prévoit aucune obligation de mentionner l'adresse de la juridiction compétente dans les notifications, l'ancien art. R. 112-5 du CRPA étant abrogé sans reprise."
+    },
+    {
+      "id": "R4-code_crp-111",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2 III, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne reprend pas l'obligation de motivation des décisions des organismes de sécurité sociale (ancien art. L. 211-5 CRPA), laissant le juge sans texte pour apprécier le respect de cette garantie."
+    },
+    {
+      "id": "R4-code_crp-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge les articles L. 111-2 et L. 212-2 du CRPA sans reprendre les mentions obligatoires des décisions administratives, privant le juge du fondement textuel de la sanction."
+    },
+    {
+      "id": "R4-code_crp-114",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2 III, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne reprend pas l'exigence de mention de l'identité du signataire (ancien art. L. 212-1 CRPA), empêchant le juge de sanctionner le défaut de signature des décisions de sécurité sociale."
+    },
+    {
+      "id": "R4-code_crp-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge l'article L. 212-1 du CRPA sans reprendre les mentions obligatoires des décisions, privant le juge du fondement pour apprécier la régularité formelle des décisions de protection sociale."
+    },
+    {
+      "id": "R4-code_crp-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 44",
+      "lacune": "Le code minimal ne reprend pas les articles L. 121-1, L. 122-1 et L. 123-1 du CRPA relatifs aux modalités de communication des documents administratifs, laissant le juge sans procédure précise pour statuer sur ce litige."
+    },
+    {
+      "id": "R4-code_crp-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge l'article L. 212-1 du CRPA sans reprendre l'exigence de mention de l'identité du signataire, privant le juge du fondement textuel pour sanctionner ce vice."
+    },
+    {
+      "id": "R4-code_crp-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal ne reprend pas l'article L. 212-1 du CRPA sur les mentions obligatoires des décisions administratives, laissant le juge sans base légale pour apprécier la régularité formelle."
+    },
+    {
+      "id": "R4-code_crp-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 44",
+      "lacune": "Le code minimal abroge l'article L. 212-1 du CRPA sans reprendre les mentions obligatoires des décisions, privant le juge du fondement pour sanctionner le défaut de signature ou de motivation formelle."
+    },
+    {
+      "id": "R4-code_crp-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_crp-124",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    }
+  ]
+}

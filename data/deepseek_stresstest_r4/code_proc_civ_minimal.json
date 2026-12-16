@@ -1,0 +1,2714 @@
+{
+  "slug": "code_proc_civ_minimal",
+  "title": "Code de procédure civile minimal",
+  "cases_submitted": 338,
+  "cases_evaluated": 338,
+  "cost_usd": 0.03381,
+  "cache_hit_tokens": 164864,
+  "status_counts": {
+    "LACUNE_REELLE": 150,
+    "JUGEABLE": 119,
+    "HORS_CHAMP": 58,
+    "CHOIX_POLITIQUE": 11
+  },
+  "critical_or_high_gaps_count": 47,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_pro-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50",
+      "lacune": "L'article 50 ne précise pas la compétence juridictionnelle pour connaître du recours en annulation d'une sentence arbitrale, ni la procédure applicable (cour d'appel, formation, délais), créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 impose un unique échange d'écritures en appel sans prévoir de délais impératifs pour le dépôt des conclusions, ni de sanction (caducité, irrecevabilité) en cas de manquement, laissant le juge sans moyen de contraindre les parties."
+    },
+    {
+      "id": "R4-code_pro-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44",
+      "lacune": "L'article 44 ne prévoit pas la procédure de saisine de la juridiction de renvoi après cassation, ni les délais et modalités de notification de l'arrêt de cassation, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 44",
+      "lacune": "L'article 41 ne règle pas la procédure applicable devant la cour d'appel de renvoi après cassation, notamment les échanges d'écritures et la recevabilité des conclusions déjà déclarées irrecevables."
+    },
+    {
+      "id": "R4-code_pro-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "L'article 39 ne prévoit pas de procédure spécifique pour l'appel d'un jugement statuant exclusivement sur la compétence, ni les délais et modalités de saisine du premier président aux fins d'assignation à jour fixe."
+    },
+    {
+      "id": "R4-code_pro-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 19",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'inscription de faux ni ne désigne la juridiction compétente pour statuer sur la recevabilité d'une contestation de preuve littérale formée incidemment en appel."
+    },
+    {
+      "id": "R4-code_pro-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 39, 44",
+      "lacune": "Le code minimal ne prévoit aucun délai de forclusion de deux ans pour exercer un recours après le prononcé d'une décision non notifiée, ni l'articulation de ce délai avec la prorogation pour les parties demeurant à l'étranger."
+    },
+    {
+      "id": "R4-code_pro-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 11",
+      "lacune": "Le code minimal ne prévoit pas l'information du mineur sur son droit à être entendu ni les modalités de cette information, alors que l'article 4 impose le contradictoire et que l'article 11 protège l'intérêt du mineur."
+    },
+    {
+      "id": "R4-code_pro-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code minimal ne précise pas les conséquences procédurales de l'absence de demande d'infirmation ou d'annulation dans le dispositif des conclusions de l'appelant, ni le régime de la caducité de la déclaration d'appel pour non-respect du délai de dépôt des conclusions."
+    },
+    {
+      "id": "R4-code_pro-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44",
+      "lacune": "Le code minimal ne prévoit pas les modalités de saisine de la juridiction de renvoi après cassation ni les mentions obligatoires de l'acte de notification de l'arrêt de cassation, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 51",
+      "lacune": "Absence de mention obligatoire des voies et délais de recours dans l'acte de notification de la déclaration constatant la force exécutoire d'une décision étrangère."
+    },
+    {
+      "id": "R4-code_pro-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "Absence de délais et de formalités de notification des conclusions entre avocats dans la procédure d'appel avec représentation obligatoire."
+    },
+    {
+      "id": "R4-code_pro-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 19, 39",
+      "lacune": "Absence de régime de caducité de la déclaration d'appel pour défaut de signification à l'intimé dans le délai imparti."
+    },
+    {
+      "id": "R4-code_pro-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24",
+      "lacune": "L'article 24 permet les mesures d'instruction in futurum mais ne fixe pas les garanties procédurales en cas d'atteinte au secret médical (autorisation préalable, anonymisation, proportionnalité)."
+    },
+    {
+      "id": "R4-code_pro-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 11",
+      "lacune": "Le code minimal ne prévoit pas la communication obligatoire des affaires de soins psychiatriques sans consentement au ministère public ni les modalités de son avis, alors que ces garanties procédurales sont essentielles."
+    },
+    {
+      "id": "R4-code_pro-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 19, 44",
+      "lacune": "Le code ne prévoit pas l'effet interruptif de prescription ou de forclusion attaché à la déclaration de pourvoi, ni les modalités de régularisation d'un pourvoi entaché de vice de forme pendant l'instance de cassation."
+    },
+    {
+      "id": "R4-code_pro-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 30",
+      "lacune": "Le code minimal ne prévoit pas la remise à la personne visée de la copie de la requête et de l'ordonnance sur requête avant exécution de la mesure, garantie du contradictoire absente de l'article 30."
+    },
+    {
+      "id": "R4-code_pro-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 11",
+      "lacune": "Absence de disposition imposant l'audition du mineur capable de discernement dans toute procédure le concernant, notamment en matière d'ordonnance de protection."
+    },
+    {
+      "id": "R4-code_pro-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 23",
+      "lacune": "Absence de régime procédural spécifique pour la communication de données personnelles à des parties à un litige, notamment les garanties exigées par le droit de l'Union."
+    },
+    {
+      "id": "R4-code_pro-133",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 8",
+      "lacune": "Absence de règle de compétence internationale et de connexité permettant d'attraire un défendeur étranger lorsque la demande contre le codéfendeur français n'est pas sérieuse."
+    },
+    {
+      "id": "R4-code_pro-135",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Absence de règle expresse d'extension des règles internes de compétence territoriale à l'ordre international en l'absence de convention ou règlement UE."
+    },
+    {
+      "id": "R4-code_pro-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 19",
+      "lacune": "Absence de régime de caducité pour défaut de signification de l'avis électronique de réception, l'article 15 ne régissant que la notification électronique."
+    },
+    {
+      "id": "R4-code_pro-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 44",
+      "lacune": "Absence de régime de pourvoi immédiat contre les décisions avant dire droit, l'article 44 ne prévoyant que le pourvoi contre les décisions définitives."
+    },
+    {
+      "id": "R4-code_pro-157",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 23",
+      "lacune": "Le code minimal ne règle pas la recevabilité d'une demande incidente de vérification d'écriture formée après la clôture de la mise en état, l'article 21 écartant d'office les conclusions tardives sans exception pour les demandes incidentes."
+    },
+    {
+      "id": "R4-code_pro-158",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42",
+      "lacune": "Le code minimal ne prévoit ni la qualification de jugement réputé contradictoire ni la sanction de caducité du jugement non notifié dans les six mois, l'article 42 ne régissant que l'opposition du condamné par défaut."
+    },
+    {
+      "id": "R4-code_pro-162",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 20, 21",
+      "lacune": "Le code minimal ne régit pas la procédure orale ni le moment de recevabilité de l'exception d'incompétence, l'article 7 renvoyant les incidents d'incompétence à un transfert sans préciser le stade auquel ils doivent être soulevés."
+    },
+    {
+      "id": "R4-code_pro-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code minimal ne règle pas l'effet dévolutif de la déclaration d'appel ni la sanction de l'absence de reprise des chefs critiqués dans le dispositif des conclusions, l'article 39 se bornant à viser les chefs expressément critiqués."
+    },
+    {
+      "id": "R4-code_pro-195",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 8",
+      "lacune": "Le code ne fixe aucune règle de compétence territoriale pour les demandes d'annulation de marques internationales, laissant le juge sans critère de rattachement."
+    },
+    {
+      "id": "R4-code_pro-202",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 44",
+      "lacune": "Le code ne règle pas l'étendue de la cassation ni la propagation aux dispositions indivisibles ou dépendantes, l'article 34 ne visant que l'autorité de chose jugée du jugement."
+    },
+    {
+      "id": "R4-code_pro-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 ne précise pas les modalités de remise de la copie de la requête et de l'ordonnance à la personne à laquelle la mesure est opposée, ni les conséquences de l'absence de remise."
+    },
+    {
+      "id": "R4-code_pro-227",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 11",
+      "lacune": "Le code ne prévoit pas les modalités de l'audition d'un mineur ni l'établissement et la communication d'un compte-rendu soumis au principe du contradictoire."
+    },
+    {
+      "id": "R4-code_pro-230",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 41",
+      "lacune": "Absence de régime du déféré contre les ordonnances du juge de la mise en état et d'interdiction de soulever des prétentions nouvelles en déféré."
+    },
+    {
+      "id": "R4-code_pro-232",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Absence de délai de signification des conclusions à l'intimé non constitué et de régime de la caducité partielle en cas de pluralité d'intimés."
+    },
+    {
+      "id": "R4-code_pro-239",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 23",
+      "lacune": "Absence de régime de la radiation du rôle pour défaut d'exécution et de répartition des compétences entre premier président et juge de la mise en état."
+    },
+    {
+      "id": "R4-code_pro-243",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 20",
+      "lacune": "Absence de sanction procédurale pour non-comparution du demandeur à l'audience (caducité de la citation) et de délai pour rapporter cette caducité."
+    },
+    {
+      "id": "R4-code_pro-244",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10",
+      "lacune": "Absence de critère de proportionnalité pour l'admission des preuves obtenues illicitement ou déloyalement (enregistrements clandestins)."
+    },
+    {
+      "id": "R4-code_pro-248",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 19",
+      "lacune": "Absence de régime de la déclaration d'appel unique pour plusieurs décisions distinctes et de sanction procédurale (fin de non-recevoir) en cas de saisine irrégulière."
+    },
+    {
+      "id": "R4-code_pro-264",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Absence de règles sur la compétence internationale et l'effet des clauses attributives de juridiction étrangères."
+    },
+    {
+      "id": "R4-code_pro-266",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 42",
+      "lacune": "Le code ne précise pas si le juge de la mise en état est compétent pour statuer sur la recevabilité de l'opposition formée contre un arrêt de la cour d'appel, créant un vide de compétence."
+    },
+    {
+      "id": "R4-code_pro-275",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code ne prévoit pas de régime d'appel spécifique contre les décisions du juge des libertés et de la détention en matière de soins psychiatriques, notamment l'absence d'exigence de motivation de la déclaration d'appel."
+    },
+    {
+      "id": "R4-code_pro-284",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 39",
+      "lacune": "Le code minimal ne prévoit pas le régime de l'appel en cas d'indivisibilité du litige à l'égard de plusieurs parties, ni la faculté de régulariser l'appel en appelant les parties omises."
+    },
+    {
+      "id": "R4-code_pro-300",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 44",
+      "lacune": "Absence de régime d'appel et de pourvoi immédiat contre les ordonnances de non-conciliation et les décisions provisoires."
+    },
+    {
+      "id": "R4-code_pro-309",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10",
+      "lacune": "L'article 10 ne prévoit pas la mise en balance entre le droit à la preuve et les droits antinomiques pour les preuves illicites ou déloyales, ni la possibilité de les écarter."
+    },
+    {
+      "id": "R4-code_pro-313",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50, 51, 52",
+      "lacune": "Le code minimal ne prévoit aucune voie de recours contre l'ordonnance d'exequatur d'une sentence arbitrale étrangère ni ne règle l'examen des fins de non-recevoir opposées à la demande d'exequatur, l'article 50 ne visant que le recours en annulation."
+    },
+    {
+      "id": "R4-code_pro-334",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 8",
+      "lacune": "Le code ne fixe aucun chef de compétence internationale du juge français, notamment le déni de justice, ni les conditions d'accès au juge en cas de rattachement avec la France."
+    },
+    {
+      "id": "R4-code_pro-337",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 17",
+      "lacune": "Absence de délai spécifique pour le mémoire en réponse en expropriation et de règle sur la continuité de l'instance en cas de renvoi pour incompétence, portant atteinte au contradictoire."
+    },
+    {
+      "id": "R4-code_pro-338",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 40, 44",
+      "lacune": "Absence de procédure de déféré contre les ordonnances du président de chambre statuant sur la caducité ou l'irrecevabilité de l'appel, et de règle sur la recevabilité du pourvoi en cassation contre ces ordonnances."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_pro-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50",
+      "lacune": "L'article 50 ne précise pas la compétence juridictionnelle pour connaître du recours en annulation d'une sentence arbitrale, ni la procédure applicable (cour d'appel, formation, délais), créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 impose un unique échange d'écritures en appel sans prévoir de délais impératifs pour le dépôt des conclusions, ni de sanction (caducité, irrecevabilité) en cas de manquement, laissant le juge sans moyen de contraindre les parties."
+    },
+    {
+      "id": "R4-code_pro-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": "L'article 21 interdit les conclusions tardives après clôture mais ne précise pas si le juge peut relever d'office l'irrecevabilité d'une demande nouvelle en appel, ni ne fixe de régime procédural pour les fins de non-recevoir."
+    },
+    {
+      "id": "R4-code_pro-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44",
+      "lacune": "L'article 44 ne prévoit pas la procédure de saisine de la juridiction de renvoi après cassation, ni les délais et modalités de notification de l'arrêt de cassation, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 37",
+      "lacune": "L'article 37 ne règle pas la charge des dépens en matière de mesures d'instruction in futurum (art. 24), laissant incertaine la qualité de partie perdante."
+    },
+    {
+      "id": "R4-code_pro-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17",
+      "lacune": "L'article 17 prévoit l'augmentation des délais pour les personnes demeurant outre-mer ou à l'étranger, mais ne précise pas si cette augmentation s'applique aux délais de procédure autres que ceux expressément visés (comparution, appel, opposition, pourvoi), notamment au délai d'assignation à jour fixe."
+    },
+    {
+      "id": "R4-code_pro-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42",
+      "lacune": "L'article 42 ne prévoit pas le régime du défaut faute de comparaître du demandeur en appel, ni les conséquences de l'absence du demandeur à l'audience."
+    },
+    {
+      "id": "R4-code_pro-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 44",
+      "lacune": "L'article 41 ne règle pas la procédure applicable devant la cour d'appel de renvoi après cassation, notamment les échanges d'écritures et la recevabilité des conclusions déjà déclarées irrecevables."
+    },
+    {
+      "id": "R4-code_pro-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "L'article 39 ne prévoit pas de procédure spécifique pour l'appel d'un jugement statuant exclusivement sur la compétence, ni les délais et modalités de saisine du premier président aux fins d'assignation à jour fixe."
+    },
+    {
+      "id": "R4-code_pro-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 58, 60",
+      "lacune": "Le code ne précise pas les modalités d'application territoriale outre-mer, notamment en Nouvelle-Calédonie, ni ne renvoie aux textes spéciaux applicables."
+    },
+    {
+      "id": "R4-code_pro-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 11",
+      "lacune": "Le code ne précise pas les modalités de présence du ministère public aux audiences, notamment en matière d'instruction."
+    },
+    {
+      "id": "R4-code_pro-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 19",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'inscription de faux ni ne désigne la juridiction compétente pour statuer sur la recevabilité d'une contestation de preuve littérale formée incidemment en appel."
+    },
+    {
+      "id": "R4-code_pro-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 41, 46",
+      "lacune": "Le code minimal ne fixe aucun délai de conclusion en appel ni ne prévoit l'effet interruptif d'une mesure de médiation sur les délais de procédure."
+    },
+    {
+      "id": "R4-code_pro-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 23, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "Le code minimal ne règle pas les modalités de signification à une personne morale (lieu du siège social ou établissement) ni les conditions de remise à un membre habilité."
+    },
+    {
+      "id": "R4-code_pro-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 54",
+      "lacune": "Le code minimal ne détermine pas la juridiction compétente pour connaître de la contestation d'une mesure d'instruction in futurum ni ne définit la notion de mesure conservatoire au sens de l'exécution."
+    },
+    {
+      "id": "R4-code_pro-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 39, 44",
+      "lacune": "Le code minimal ne prévoit aucun délai de forclusion de deux ans pour exercer un recours après le prononcé d'une décision non notifiée, ni l'articulation de ce délai avec la prorogation pour les parties demeurant à l'étranger."
+    },
+    {
+      "id": "R4-code_pro-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 39, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-036",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 57, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 11",
+      "lacune": "Le code minimal ne prévoit pas l'information du mineur sur son droit à être entendu ni les modalités de cette information, alors que l'article 4 impose le contradictoire et que l'article 11 protège l'intérêt du mineur."
+    },
+    {
+      "id": "R4-code_pro-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-040",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code minimal ne précise pas les conséquences procédurales de l'absence de demande d'infirmation ou d'annulation dans le dispositif des conclusions de l'appelant, ni le régime de la caducité de la déclaration d'appel pour non-respect du délai de dépôt des conclusions."
+    },
+    {
+      "id": "R4-code_pro-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44",
+      "lacune": "Le code minimal ne prévoit pas les modalités de saisine de la juridiction de renvoi après cassation ni les mentions obligatoires de l'acte de notification de l'arrêt de cassation, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57",
+      "lacune": "Absence de règles de compétence et de procédure pour la modification de la pension alimentaire due au titre du devoir de secours après séparation de corps."
+    },
+    {
+      "id": "R4-code_pro-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 51",
+      "lacune": "Absence de mention obligatoire des voies et délais de recours dans l'acte de notification de la déclaration constatant la force exécutoire d'une décision étrangère."
+    },
+    {
+      "id": "R4-code_pro-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44",
+      "lacune": "Absence de règles sur les effets de la cassation et la reprise d'instance devant la juridiction de renvoi, notamment en cas de moyen relevé d'office."
+    },
+    {
+      "id": "R4-code_pro-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32",
+      "lacune": "Absence de règles procédurales spécifiques pour les actions de groupe en matière de santé, notamment la répartition des rôles entre juge de la mise en état et juge du fond."
+    },
+    {
+      "id": "R4-code_pro-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57",
+      "lacune": "Absence de règles relatives au partage judiciaire et à la désignation d'un notaire et d'un juge surveillant."
+    },
+    {
+      "id": "R4-code_pro-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "Absence de délais et de formalités de notification des conclusions entre avocats dans la procédure d'appel avec représentation obligatoire."
+    },
+    {
+      "id": "R4-code_pro-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 19, 39",
+      "lacune": "Absence de régime de caducité de la déclaration d'appel pour défaut de signification à l'intimé dans le délai imparti."
+    },
+    {
+      "id": "R4-code_pro-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 43",
+      "lacune": "Le code minimal ne règle pas la qualité du ministère public dans le recours en révision ni les conséquences procédurales de son absence de notification."
+    },
+    {
+      "id": "R4-code_pro-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "L'article 38 prévoit la péremption pour douze mois sans diligence, mais ne précise pas si les parties ayant accompli toutes leurs charges procédurales sont dispensées de diligences ultérieures."
+    },
+    {
+      "id": "R4-code_pro-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 19, 39",
+      "lacune": "Le code minimal ne traite pas de l'effet interruptif de prescription de l'acte de saisine entaché de vice de procédure ni du délai de régularisation."
+    },
+    {
+      "id": "R4-code_pro-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": "L'article 21 impose la concentration des moyens mais ne précise pas si la cour d'appel peut se limiter aux prétentions énoncées au dispositif des conclusions."
+    },
+    {
+      "id": "R4-code_pro-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 prévoit la rétractation de l'ordonnance sur requête mais ne précise pas les pouvoirs du juge de la rétractation pour modifier la mission initialement définie."
+    },
+    {
+      "id": "R4-code_pro-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 39",
+      "lacune": "Le code minimal ne règle pas la voie de recours contre les ordonnances du juge de la mise en état allouant une provision pour le procès (ad litem)."
+    },
+    {
+      "id": "R4-code_pro-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code minimal ne précise pas les conditions dans lesquelles l'intimé peut former un appel principal contre un jugement non notifié."
+    },
+    {
+      "id": "R4-code_pro-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24",
+      "lacune": "L'article 24 permet les mesures d'instruction in futurum mais ne fixe pas les garanties procédurales en cas d'atteinte au secret médical (autorisation préalable, anonymisation, proportionnalité)."
+    },
+    {
+      "id": "R4-code_pro-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 19",
+      "lacune": "Le code minimal ne règle pas les conséquences procédurales de l'ouverture d'une tutelle en cours de délibéré (représentation par le tuteur, réouverture des débats)."
+    },
+    {
+      "id": "R4-code_pro-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50",
+      "lacune": "L'article 50 prévoit l'exequatur rapide des sentences arbitrales mais ne précise pas si l'irrecevabilité du recours en annulation emporte exequatur."
+    },
+    {
+      "id": "R4-code_pro-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 39",
+      "lacune": "Le code minimal ne précise pas les conséquences de l'absence de demande expresse d'infirmation ou d'annulation dans le dispositif des conclusions de l'appelant."
+    },
+    {
+      "id": "R4-code_pro-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 44",
+      "lacune": "Le code minimal ne règle pas l'application dans le temps de la règle jurisprudentielle sur l'absence de demande d'infirmation dans le dispositif des conclusions, notamment en cas de renvoi après cassation."
+    },
+    {
+      "id": "R4-code_pro-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 23",
+      "lacune": "Le code minimal ne précise pas si le juge commis pour surveiller les opérations de partage, qui ordonne une expertise sur les actifs à partager, reste saisi ou se dessaisit, ni ne règle les recours contre une telle ordonnance."
+    },
+    {
+      "id": "R4-code_pro-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 11",
+      "lacune": "Le code minimal ne prévoit pas la communication obligatoire des affaires de soins psychiatriques sans consentement au ministère public ni les modalités de son avis, alors que ces garanties procédurales sont essentielles."
+    },
+    {
+      "id": "R4-code_pro-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44",
+      "lacune": "Le code minimal ne règle pas l'étendue de la cassation ni la possibilité pour une partie de demander à bénéficier de la cassation par un mémoire d'association, laissant un vide procédural."
+    },
+    {
+      "id": "R4-code_pro-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 25",
+      "lacune": "Le code minimal ne désigne pas le juge compétent pour connaître des difficultés d'exécution d'une expertise ordonnée sur le fondement de l'article 1843-4 du code civil, créant un risque de blocage."
+    },
+    {
+      "id": "R4-code_pro-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 39, 44",
+      "lacune": "Le code minimal ne précise pas si un arrêt de cour d'appel qui infirme une ordonnance de référé et renvoie l'affaire au fond est susceptible de pourvoi immédiat, ni ne règle la recevabilité d'un tel pourvoi."
+    },
+    {
+      "id": "R4-code_pro-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 14, 19",
+      "lacune": "Le code minimal ne précise pas les mentions obligatoires de la déclaration d'appel, notamment l'exigence de chefs de jugement critiqués, ni les conséquences de leur absence, laissant un vide sur la validité de l'acte d'appel."
+    },
+    {
+      "id": "R4-code_pro-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 41",
+      "lacune": "Le code minimal n'impose pas que les prétentions soient récapitulées dans le dispositif des conclusions d'appel, ni ne règle la portée de la saisine de la cour en cas de demande d'irrecevabilité non énumérée au dispositif."
+    },
+    {
+      "id": "R4-code_pro-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 41",
+      "lacune": "Le code minimal ne précise pas les exigences formelles des conclusions d'appel, notamment la présentation des prétentions et moyens dans une partie discussion, ni si un intitulé formel est requis."
+    },
+    {
+      "id": "R4-code_pro-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 41",
+      "lacune": "Le code minimal ne règle pas les conséquences de l'absence de renvoi aux pièces dans les conclusions d'appel, ni l'obligation pour le juge d'examiner les pièces régulièrement versées."
+    },
+    {
+      "id": "R4-code_pro-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 31",
+      "lacune": "Le code minimal ne prévoit pas les modalités de la procédure d'injonction de payer, notamment les conditions de recevabilité de la requête et les voies de recours, renvoyant implicitement à des textes abrogés."
+    },
+    {
+      "id": "R4-code_pro-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code minimal ne précise pas les causes de caducité de la déclaration d'appel ni les effets d'une caducité prononcée sur un fondement non listé, laissant incertaine la possibilité de former un second appel."
+    },
+    {
+      "id": "R4-code_pro-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 19",
+      "lacune": "Le code ne règle pas le régime de nullité de l'acte informatif (document d'information sur la résiliation de bail) distinct de l'acte de procédure, laissant incertain si son omission constitue un vice de forme soumis au grief ou une irrégularité substantielle."
+    },
+    {
+      "id": "R4-code_pro-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "Le code prévoit la rétractation de l'ordonnance sur requête sous huit jours mais ne règle pas le sort de la rémunération de l'administrateur provisoire désigné puis rétracté, ni l'effet rétroactif de la rétractation sur les actes accomplis."
+    },
+    {
+      "id": "R4-code_pro-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 19, 44",
+      "lacune": "Le code ne prévoit pas l'effet interruptif de prescription ou de forclusion attaché à la déclaration de pourvoi, ni les modalités de régularisation d'un pourvoi entaché de vice de forme pendant l'instance de cassation."
+    },
+    {
+      "id": "R4-code_pro-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code ne règle pas les conséquences de la caducité d'une requête introductive d'instance, notamment la possibilité de rapport de la décision dans un délai de quinze jours ou de renouvellement de la demande par nouvelle requête."
+    },
+    {
+      "id": "R4-code_pro-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 57",
+      "lacune": "Le code ne précise pas si le juge statuant selon une procédure accélérée au fond peut connaître d'une demande reconventionnelle hors du champ de cette procédure, ni les limites de ses attributions en la matière."
+    },
+    {
+      "id": "R4-code_pro-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 46",
+      "lacune": "Le code ne fixe pas le point de départ du délai pour conclure après une médiation, ni ne précise si la date de fin de mission du médiateur ou une décision du juge constatant l'échec fait courir ce délai."
+    },
+    {
+      "id": "R4-code_pro-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code ne prévoit pas la procédure de déclaration de saisine d'une cour d'appel de renvoi après cassation, ni les voies de recours contre les ordonnances rejetant une demande de caducité de cette déclaration."
+    },
+    {
+      "id": "R4-code_pro-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54",
+      "lacune": "Le code ne règle pas la notification préalable du jugement pénal à la partie civile avant exécution forcée de la condamnation prononcée à son profit, renvoyant au code des procédures civiles d'exécution sans préciser cette condition."
+    },
+    {
+      "id": "R4-code_pro-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38, 44",
+      "lacune": "Le code minimal ne règle pas l'articulation entre la radiation du rôle pour inexécution (art. 44 in fine) et la suspension de l'exécution provisoire (art. 36), laissant incertain si la radiation fait obstacle à la demande de suspension."
+    },
+    {
+      "id": "R4-code_pro-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 39, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "L'article 34 prévoit la rectification des erreurs matérielles sous quinze jours mais ne précise pas la formation compétente (collégiale ou juge unique) pour rectifier un jugement rendu collégialement."
+    },
+    {
+      "id": "R4-code_pro-102",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 30",
+      "lacune": "Le code minimal ne prévoit pas la remise à la personne visée de la copie de la requête et de l'ordonnance sur requête avant exécution de la mesure, garantie du contradictoire absente de l'article 30."
+    },
+    {
+      "id": "R4-code_pro-104",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 27, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44",
+      "lacune": "Le code minimal ne règle pas le régime des recours contre les mesures d'administration judiciaire (radiation du rôle, injonction de production), notamment l'exception pour excès de pouvoir."
+    },
+    {
+      "id": "R4-code_pro-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 11",
+      "lacune": "Absence de disposition imposant l'audition du mineur capable de discernement dans toute procédure le concernant, notamment en matière d'ordonnance de protection."
+    },
+    {
+      "id": "R4-code_pro-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 23",
+      "lacune": "Absence de régime procédural spécifique pour la communication de données personnelles à des parties à un litige, notamment les garanties exigées par le droit de l'Union."
+    },
+    {
+      "id": "R4-code_pro-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Absence de règles de procédure applicables devant la cour d'appel de renvoi après cassation, notamment en matière de contestations d'honoraires d'avocat."
+    },
+    {
+      "id": "R4-code_pro-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 39",
+      "lacune": "Absence de disposition précisant les droits de recours du tuteur contre les décisions du juge des tutelles concernant la personne protégée."
+    },
+    {
+      "id": "R4-code_pro-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38",
+      "lacune": "Absence de précision sur l'étendue des dépens et frais irrépétibles que le juge peut liquider lorsqu'il constate la péremption de l'instance."
+    },
+    {
+      "id": "R4-code_pro-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 57",
+      "lacune": "Absence de régime procédural pour le recours contre les décisions du président de la chambre de discipline des commissaires de justice statuant sur un rappel à l'ordre."
+    },
+    {
+      "id": "R4-code_pro-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Absence de règles relatives à l'appel incident et aux délais applicables, notamment lorsque l'appel incident est formé contre un co-intimé."
+    },
+    {
+      "id": "R4-code_pro-121",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-124",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-128",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-132",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-133",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 8",
+      "lacune": "Absence de règle de compétence internationale et de connexité permettant d'attraire un défendeur étranger lorsque la demande contre le codéfendeur français n'est pas sérieuse."
+    },
+    {
+      "id": "R4-code_pro-134",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-135",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Absence de règle expresse d'extension des règles internes de compétence territoriale à l'ordre international en l'absence de convention ou règlement UE."
+    },
+    {
+      "id": "R4-code_pro-136",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "Absence d'exigence de motivation de l'ordonnance sur requête et de mention des circonstances justifiant le non-contradictoire."
+    },
+    {
+      "id": "R4-code_pro-137",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 24",
+      "lacune": "Absence de régime des mesures d'instruction in futurum portant sur des documents couverts par le secret professionnel de l'avocat."
+    },
+    {
+      "id": "R4-code_pro-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-139",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "Absence de règle sur le point de départ du délai de péremption en cas de diligences mises à la charge des parties et de leur connaissance effective."
+    },
+    {
+      "id": "R4-code_pro-140",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-141",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 17",
+      "lacune": "Absence de régime de l'avis de fixation et des effets d'un avis erroné ou substitué sur les délais de procédure."
+    },
+    {
+      "id": "R4-code_pro-142",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 41",
+      "lacune": "Absence de règle sur la fin de non-recevoir tirée de la tardiveté des conclusions et sur la faculté pour la cour de la relever d'office après dessaisissement du magistrat."
+    },
+    {
+      "id": "R4-code_pro-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-144",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57",
+      "lacune": "Absence de règle sur l'office du juge des mesures provisoires en matière de détermination de la loi applicable au régime matrimonial."
+    },
+    {
+      "id": "R4-code_pro-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 19",
+      "lacune": "Absence de régime de caducité pour défaut de signification de l'avis électronique de réception, l'article 15 ne régissant que la notification électronique."
+    },
+    {
+      "id": "R4-code_pro-146",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 11",
+      "lacune": "Absence de procédure spécifique pour la suspicion légitime et de règles sur la signature du greffier sur la minute."
+    },
+    {
+      "id": "R4-code_pro-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-148",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-150",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "Absence de disposition sur l'action ut singuli des membres d'une association, l'article 5 ne régissant que l'action en défense des intérêts collectifs."
+    },
+    {
+      "id": "R4-code_pro-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 44",
+      "lacune": "Absence de régime de pourvoi immédiat contre les décisions avant dire droit, l'article 44 ne prévoyant que le pourvoi contre les décisions définitives."
+    },
+    {
+      "id": "R4-code_pro-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-153",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "Absence de règles sur la signification au dernier domicile connu en cas d'ignorance légitime de l'adresse."
+    },
+    {
+      "id": "R4-code_pro-154",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-155",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-157",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 23",
+      "lacune": "Le code minimal ne règle pas la recevabilité d'une demande incidente de vérification d'écriture formée après la clôture de la mise en état, l'article 21 écartant d'office les conclusions tardives sans exception pour les demandes incidentes."
+    },
+    {
+      "id": "R4-code_pro-158",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42",
+      "lacune": "Le code minimal ne prévoit ni la qualification de jugement réputé contradictoire ni la sanction de caducité du jugement non notifié dans les six mois, l'article 42 ne régissant que l'opposition du condamné par défaut."
+    },
+    {
+      "id": "R4-code_pro-159",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-160",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-161",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 44",
+      "lacune": "Le code minimal prévoit la récusation du juge (art. 3) mais ne fixe aucune procédure de récusation ni ne détermine les parties à l'instance de récusation, rendant le pourvoi contre la décision de récusation inorganisable."
+    },
+    {
+      "id": "R4-code_pro-162",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 20, 21",
+      "lacune": "Le code minimal ne régit pas la procédure orale ni le moment de recevabilité de l'exception d'incompétence, l'article 7 renvoyant les incidents d'incompétence à un transfert sans préciser le stade auquel ils doivent être soulevés."
+    },
+    {
+      "id": "R4-code_pro-163",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 39",
+      "lacune": "Le code minimal ne définit pas l'indivisibilité du litige ni ses effets sur la recevabilité de l'appel dirigé contre une seule partie, l'article 18 ne visant que l'intervention et la jonction."
+    },
+    {
+      "id": "R4-code_pro-164",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "Le code minimal fixe la péremption à douze mois (art. 38) mais ne prévoit ni le retrait du rôle ni les actes interruptifs du délai de péremption, notamment le dépôt de conclusions sollicitant la réinscription."
+    },
+    {
+      "id": "R4-code_pro-165",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-166",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-167",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-168",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 39",
+      "lacune": "Le code minimal fixe un calcul uniforme des délais (art. 17) et un délai d'appel de trente jours (art. 39) sans prévoir de régime dérogatoire pour les délais francs applicables outre-mer, ni la computation de quantième à quantième."
+    },
+    {
+      "id": "R4-code_pro-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-170",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-171",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-172",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-173",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-175",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 26",
+      "lacune": "Le code ne prévoit pas les conséquences de l'irrégularité d'une expertise (nullité du rapport) ni la procédure de contestation."
+    },
+    {
+      "id": "R4-code_pro-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-178",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 14, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-180",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 23",
+      "lacune": "Le code minimal ne répartit pas la compétence entre le juge de l'expropriation statuant sur les indemnités de dépossession et celui statuant sur l'expulsion ou les difficultés d'exécution, ni ne prévoit la demande d'indemnité d'occupation de l'expropriant."
+    },
+    {
+      "id": "R4-code_pro-182",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-183",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code minimal ne règle pas l'effet dévolutif de la déclaration d'appel ni la sanction de l'absence de reprise des chefs critiqués dans le dispositif des conclusions, l'article 39 se bornant à viser les chefs expressément critiqués."
+    },
+    {
+      "id": "R4-code_pro-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code minimal ne définit pas l'étendue de l'effet dévolutif de l'appel ni les pouvoirs de la cour d'appel saisie d'un appel-annulation d'une ordonnance du juge de la mise en état."
+    },
+    {
+      "id": "R4-code_pro-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-187",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-188",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 41",
+      "lacune": "Le code minimal ne précise pas la compétence du juge de la mise en état en appel ni l'exclusion des fins de non-recevoir tirées de l'autorité de la chose jugée et de la prescription."
+    },
+    {
+      "id": "R4-code_pro-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41",
+      "lacune": "Le code minimal ne prévoit pas la procédure d'appel à bref délai ni la répartition des compétences entre le président de chambre et le conseiller de la mise en état pour les incidents d'irrecevabilité et de caducité."
+    },
+    {
+      "id": "R4-code_pro-190",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-191",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-192",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39",
+      "lacune": "Le code minimal ne règle pas la faculté de former une déclaration d'appel successive après un premier appel irrégulier tant qu'il n'a pas été déclaré irrecevable et avant l'expiration du délai d'appel."
+    },
+    {
+      "id": "R4-code_pro-193",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-194",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-195",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 8",
+      "lacune": "Le code ne fixe aucune règle de compétence territoriale pour les demandes d'annulation de marques internationales, laissant le juge sans critère de rattachement."
+    },
+    {
+      "id": "R4-code_pro-196",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-197",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-198",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-199",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-200",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-201",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-202",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 44",
+      "lacune": "Le code ne règle pas l'étendue de la cassation ni la propagation aux dispositions indivisibles ou dépendantes, l'article 34 ne visant que l'autorité de chose jugée du jugement."
+    },
+    {
+      "id": "R4-code_pro-203",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 21, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-204",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-205",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-207",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-208",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-209",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23",
+      "lacune": "L'article 23 ne précise pas si le juge de la mise en état peut statuer sur les fins de non-recevoir, créant une incertitude sur la répartition des compétences entre le juge de la mise en état et la cour d'appel."
+    },
+    {
+      "id": "R4-code_pro-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-211",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 12",
+      "lacune": "Le code ne prévoit pas les effets de la dénonciation du mandat par l'avocat sur la représentation en justice et les obligations du greffe."
+    },
+    {
+      "id": "R4-code_pro-212",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3",
+      "lacune": "L'article 3 prévoit la récusation mais ne fixe pas la procédure applicable, notamment les parties à l'instance en récusation et les voies de recours."
+    },
+    {
+      "id": "R4-code_pro-213",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-214",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-215",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-216",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 39, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-217",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-218",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-219",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 ne précise pas les modalités de remise de la copie de la requête et de l'ordonnance à la personne à laquelle la mesure est opposée, ni les conséquences de l'absence de remise."
+    },
+    {
+      "id": "R4-code_pro-221",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-222",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-223",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-224",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18",
+      "lacune": "L'article 18 ne traite pas des demandes additionnelles et ne précise pas les conditions de leur recevabilité, notamment le lien suffisant avec les prétentions originaires."
+    },
+    {
+      "id": "R4-code_pro-225",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-226",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-227",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 11",
+      "lacune": "Le code ne prévoit pas les modalités de l'audition d'un mineur ni l'établissement et la communication d'un compte-rendu soumis au principe du contradictoire."
+    },
+    {
+      "id": "R4-code_pro-228",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-229",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-230",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 41",
+      "lacune": "Absence de régime du déféré contre les ordonnances du juge de la mise en état et d'interdiction de soulever des prétentions nouvelles en déféré."
+    },
+    {
+      "id": "R4-code_pro-231",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-232",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Absence de délai de signification des conclusions à l'intimé non constitué et de régime de la caducité partielle en cas de pluralité d'intimés."
+    },
+    {
+      "id": "R4-code_pro-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-234",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-235",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "Absence de régime de la péremption en procédure orale, notamment l'absence d'obligation pour les parties de solliciter la fixation de l'affaire."
+    },
+    {
+      "id": "R4-code_pro-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-237",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23",
+      "lacune": "Absence de compétence du juge de la mise en état pour statuer sur les fins de non-recevoir autres que celles limitativement énumérées."
+    },
+    {
+      "id": "R4-code_pro-238",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-239",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 23",
+      "lacune": "Absence de régime de la radiation du rôle pour défaut d'exécution et de répartition des compétences entre premier président et juge de la mise en état."
+    },
+    {
+      "id": "R4-code_pro-240",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "",
+      "lacune": "Absence de régime de la demande en révision de compte et de définition de l'erreur, omission ou présentation inexacte."
+    },
+    {
+      "id": "R4-code_pro-241",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 4, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-242",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-243",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 20",
+      "lacune": "Absence de sanction procédurale pour non-comparution du demandeur à l'audience (caducité de la citation) et de délai pour rapporter cette caducité."
+    },
+    {
+      "id": "R4-code_pro-244",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10",
+      "lacune": "Absence de critère de proportionnalité pour l'admission des preuves obtenues illicitement ou déloyalement (enregistrements clandestins)."
+    },
+    {
+      "id": "R4-code_pro-245",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-246",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-247",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-248",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 19",
+      "lacune": "Absence de régime de la déclaration d'appel unique pour plusieurs décisions distinctes et de sanction procédurale (fin de non-recevoir) en cas de saisine irrégulière."
+    },
+    {
+      "id": "R4-code_pro-249",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-250",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-251",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-252",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-253",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-254",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-255",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-256",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41",
+      "lacune": "Absence de délai spécifique pour les conclusions en appel après renvoi de cassation et de sanction du dépôt tardif."
+    },
+    {
+      "id": "R4-code_pro-257",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-258",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-259",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-260",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-261",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "Absence de causes d'interruption du délai de péremption, notamment le décès de l'avocat."
+    },
+    {
+      "id": "R4-code_pro-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-263",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-264",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Absence de règles sur la compétence internationale et l'effet des clauses attributives de juridiction étrangères."
+    },
+    {
+      "id": "R4-code_pro-265",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-266",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 42",
+      "lacune": "Le code ne précise pas si le juge de la mise en état est compétent pour statuer sur la recevabilité de l'opposition formée contre un arrêt de la cour d'appel, créant un vide de compétence."
+    },
+    {
+      "id": "R4-code_pro-267",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 27, 28",
+      "lacune": "Le code ne désigne pas la juridiction compétente pour connaître de la demande de désignation d'un mandataire chargé de provoquer la délibération des associés d'une société civile, ni la procédure applicable."
+    },
+    {
+      "id": "R4-code_pro-268",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-269",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-270",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-272",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-273",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-274",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 19, 39",
+      "lacune": "Le code ne règle pas le sort des déclarations d'appel successives ni les conditions de régularisation d'une déclaration d'appel irrégulière ou incomplète."
+    },
+    {
+      "id": "R4-code_pro-275",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 42",
+      "lacune": "Le code ne prévoit pas de régime d'appel spécifique contre les décisions du juge des libertés et de la détention en matière de soins psychiatriques, notamment l'absence d'exigence de motivation de la déclaration d'appel."
+    },
+    {
+      "id": "R4-code_pro-276",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 11",
+      "lacune": "Le code ne précise pas les modalités de communication au public des conclusions écrites du ministère public lorsqu'il n'est pas partie principale, ni les conséquences de leur absence de mise à disposition."
+    },
+    {
+      "id": "R4-code_pro-277",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 18",
+      "lacune": "Le code minimal ne règle pas la recevabilité des demandes distinctes formées après le rapport du juge commis en matière de partage judiciaire, ni la concentration des moyens spécifique à cette procédure."
+    },
+    {
+      "id": "R4-code_pro-278",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-279",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 4",
+      "lacune": "Le code minimal ne prévoit pas la règle de défaut faute de comparaître du demandeur en matière de contestation d'honoraires d'avocat, ni la possibilité pour le défendeur de requérir une décision sur le fond."
+    },
+    {
+      "id": "R4-code_pro-280",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 18",
+      "lacune": "Le code minimal ne règle pas l'appel incident ni l'appel d'un jugement statuant exclusivement sur la compétence, ni les formes et délais propres à l'appelant principal en la matière."
+    },
+    {
+      "id": "R4-code_pro-281",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 23",
+      "lacune": "Le code minimal ne prévoit pas la procédure de contestation des honoraires d'avocat devant le premier président ni le sursis à statuer lorsque l'existence du mandat est contestée."
+    },
+    {
+      "id": "R4-code_pro-282",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 39",
+      "lacune": "Le code minimal ne règle pas l'effet de la notification régulière d'un jugement à une partie sur le point de départ du délai d'appel des autres parties, ni le régime procédural applicable en Polynésie française."
+    },
+    {
+      "id": "R4-code_pro-283",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-284",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 39",
+      "lacune": "Le code minimal ne prévoit pas le régime de l'appel en cas d'indivisibilité du litige à l'égard de plusieurs parties, ni la faculté de régulariser l'appel en appelant les parties omises."
+    },
+    {
+      "id": "R4-code_pro-285",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 21",
+      "lacune": "Le code minimal ne prévoit pas la caducité de la déclaration d'appel pour défaut de conclusion dans le délai imparti, ni le régime de la force majeure permettant d'y échapper."
+    },
+    {
+      "id": "R4-code_pro-286",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 19",
+      "lacune": "Le code minimal ne prévoit pas la caducité de l'assignation pour défaut de remise au greffe dans le délai requis, ni les modalités de constatation d'office de cette caducité."
+    },
+    {
+      "id": "R4-code_pro-287",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 39",
+      "lacune": "Le code minimal ne règle pas la recevabilité des demandes nouvelles en appel, ni la notion de demande complément ou accessoire des prétentions soumises au premier juge."
+    },
+    {
+      "id": "R4-code_pro-288",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 4",
+      "lacune": "Le code minimal ne prévoit pas la règle du défaut faute de comparaître du demandeur en matière de contestation d'honoraires d'avocat, ni la faculté pour le défendeur de requérir une décision sur le fond."
+    },
+    {
+      "id": "R4-code_pro-289",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-290",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-291",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-292",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-293",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-294",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-295",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 36",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-296",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "Absence de règle déterminant le lieu de signification à une personne morale, notamment en cas de siège social statutaire ou fictif."
+    },
+    {
+      "id": "R4-code_pro-297",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-298",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-299",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38",
+      "lacune": "Absence de régime de péremption spécifique pour les instances en contestation d'honoraires d'avocat devant le premier président."
+    },
+    {
+      "id": "R4-code_pro-300",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 44",
+      "lacune": "Absence de régime d'appel et de pourvoi immédiat contre les ordonnances de non-conciliation et les décisions provisoires."
+    },
+    {
+      "id": "R4-code_pro-301",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-302",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-303",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 57",
+      "lacune": "Le code ne précise pas la compétence du juge aux affaires familiales pour les intérêts patrimoniaux des concubins, renvoyant au code de l'organisation judiciaire sans texte adapté."
+    },
+    {
+      "id": "R4-code_pro-304",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 57",
+      "lacune": "Absence de régime procédural spécifique pour les recours contre les décisions du bâtonnier en matière de différends entre avocats, notamment la portée de la déclaration d'appel."
+    },
+    {
+      "id": "R4-code_pro-305",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-306",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-307",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code ne règle pas l'effet dévolutif de l'appel et les conséquences de l'absence d'indication des chefs du jugement critiqués dans la déclaration d'appel."
+    },
+    {
+      "id": "R4-code_pro-308",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-309",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10",
+      "lacune": "L'article 10 ne prévoit pas la mise en balance entre le droit à la preuve et les droits antinomiques pour les preuves illicites ou déloyales, ni la possibilité de les écarter."
+    },
+    {
+      "id": "R4-code_pro-310",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54",
+      "lacune": "Le code ne fixe pas le point de départ du taux majoré de l'intérêt légal, renvoyant au code monétaire et financier sans coordination."
+    },
+    {
+      "id": "R4-code_pro-311",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-312",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-313",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50, 51, 52",
+      "lacune": "Le code minimal ne prévoit aucune voie de recours contre l'ordonnance d'exequatur d'une sentence arbitrale étrangère ni ne règle l'examen des fins de non-recevoir opposées à la demande d'exequatur, l'article 50 ne visant que le recours en annulation."
+    },
+    {
+      "id": "R4-code_pro-314",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-315",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-316",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-317",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code minimal ne comporte aucune règle sur la recevabilité des demandes nouvelles en appel, l'article 39 se bornant à définir l'effet dévolutif sans encadrer les prétentions nouvelles."
+    },
+    {
+      "id": "R4-code_pro-318",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-319",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-320",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-321",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-322",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-323",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-324",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 54",
+      "lacune": "Le code minimal renvoie à un Code des procédures civiles d'exécution minimal non fourni et ne répartit pas les compétences entre le juge de l'exécution et le juge du fond pour les contestations connexes à l'exécution forcée."
+    },
+    {
+      "id": "R4-code_pro-325",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-326",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-327",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code ne fixe ni la répartition des pouvoirs entre le président de chambre et la cour statuant sur déféré, ni le champ de compétence d'attribution du président en procédure à bref délai."
+    },
+    {
+      "id": "R4-code_pro-328",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-329",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 41",
+      "lacune": "Le code ne précise pas les effets de l'absence de demande d'infirmation ou d'annulation dans les conclusions de l'appelant ni le régime de l'appel incident ou provoqué."
+    },
+    {
+      "id": "R4-code_pro-330",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 42",
+      "lacune": "Le code ne prévoit ni la procédure de récusation d'un expert ni les conditions d'intérêt à agir pour former tierce opposition contre une décision d'instruction."
+    },
+    {
+      "id": "R4-code_pro-331",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-332",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "Le code ne règle pas les obligations du commissaire de justice lors de la signification à personne, notamment la vérification de l'identité du destinataire."
+    },
+    {
+      "id": "R4-code_pro-333",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 33",
+      "lacune": "Le code ne prévoit ni la procédure de récusation du juge devant le premier président ni les règles de forme et de signature de l'ordonnance statuant sur cette demande."
+    },
+    {
+      "id": "R4-code_pro-334",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 8",
+      "lacune": "Le code ne fixe aucun chef de compétence internationale du juge français, notamment le déni de justice, ni les conditions d'accès au juge en cas de rattachement avec la France."
+    },
+    {
+      "id": "R4-code_pro-335",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pro-336",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 39",
+      "lacune": "Le code ne prévoit pas la radiation du rôle de l'appel faute d'exécution de la décision attaquée ni les conditions de réinscription au rôle."
+    },
+    {
+      "id": "R4-code_pro-337",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 17",
+      "lacune": "Absence de délai spécifique pour le mémoire en réponse en expropriation et de règle sur la continuité de l'instance en cas de renvoi pour incompétence, portant atteinte au contradictoire."
+    },
+    {
+      "id": "R4-code_pro-338",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 40, 44",
+      "lacune": "Absence de procédure de déféré contre les ordonnances du président de chambre statuant sur la caducité ou l'irrecevabilité de l'appel, et de règle sur la recevabilité du pourvoi en cassation contre ces ordonnances."
+    }
+  ]
+}

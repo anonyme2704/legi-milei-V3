@@ -1,0 +1,802 @@
+{
+  "slug": "code_voirie_minimal",
+  "title": "Code de la voirie routière minimal",
+  "cases_submitted": 93,
+  "cases_evaluated": 93,
+  "cost_usd": 0.00657,
+  "cache_hit_tokens": 25088,
+  "status_counts": {
+    "JUGEABLE": 61,
+    "LACUNE_REELLE": 23,
+    "HORS_CHAMP": 9
+  },
+  "critical_or_high_gaps_count": 19,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_voi-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune compétence juridictionnelle ni procédure d'expulsion des occupants sans titre du domaine public routier, l'article 41 renvoyant au juge administratif pour la contravention de grande voirie sans organiser l'expulsion."
+    },
+    {
+      "id": "R4-code_voi-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne comporte aucune disposition équivalente à l'article L. 116-1 du code de la voirie routière attribuant compétence au juge judiciaire pour l'expulsion des occupants du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne règle pas la répartition de compétence entre juge judiciaire et juge administratif pour les occupations sans titre du domaine public routier, l'article 41 ne visant que la contravention de grande voirie."
+    },
+    {
+      "id": "R4-code_voi-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune procédure de référé ni de compétence judiciaire pour faire cesser une occupation sans titre du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune compétence judiciaire ni procédure de rétractation d'ordonnance de référé relative à l'occupation du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne comporte aucune disposition permettant au juge judiciaire de constater un trouble manifestement illicite résultant d'une occupation sans titre du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne règle pas la compétence du juge judiciaire des référés pour ordonner la démolition ou l'enlèvement d'ouvrages empiétant sur le domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune compétence judiciaire en référé pour l'expulsion d'occupants sans titre d'un local dépendant du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'expulsion des occupants sans titre du domaine public routier devant le juge judiciaire des référés, l'article 41 ne renvoyant qu'au juge administratif pour la contravention de grande voirie."
+    },
+    {
+      "id": "R4-code_voi-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 attribue la répression des atteintes au domaine public routier au juge administratif, mais ne règle pas la compétence du juge judiciaire des référés pour l'expulsion d'occupants sans titre, créant un conflit de compétence non tranché."
+    },
+    {
+      "id": "R4-code_voi-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Le code ne prévoit aucune disposition sur la compétence respective des juridictions judiciaires et administratives en matière d'expulsion d'occupants sans titre du domaine public routier, alors que l'article 41 renvoie au juge administratif."
+    },
+    {
+      "id": "R4-code_voi-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 confie la répression des infractions à la police de la conservation au juge administratif sans préciser la répartition de compétence avec le juge judiciaire pour les occupations sans titre, laissant le juge sans règle de conflit."
+    },
+    {
+      "id": "R4-code_voi-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 ne traite pas de l'expulsion des occupants sans titre du domaine public routier et ne désigne pas la juridiction compétente, laissant subsister un vide procédural."
+    },
+    {
+      "id": "R4-code_voi-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour l'expulsion des occupants sans titre du domaine public routier, l'article 41 renvoyant au juge administratif sans exclure le juge judiciaire des référés."
+    },
+    {
+      "id": "R4-code_voi-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Aucune disposition ne précise si l'expulsion d'occupants sans titre du domaine public routier relève du juge judiciaire ou administratif, ni ne fixe de délai ou de procédure d'urgence."
+    },
+    {
+      "id": "R4-code_voi-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 attribue la répression au juge administratif mais ne confère pas compétence au juge judiciaire pour ordonner l'expulsion en référé, créant un blocage pour le juge saisi."
+    },
+    {
+      "id": "R4-code_voi-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Le code ne prévoit aucune règle sur la recevabilité ou la compétence juridictionnelle des demandes d'expulsion d'occupants sans titre du domaine public routier, l'article 41 étant muet sur ce point."
+    },
+    {
+      "id": "R4-code_voi-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 ne précise pas la juridiction compétente pour connaître des demandes d'expulsion et d'indemnités contre les occupants sans titre du domaine public routier, ni les pouvoirs du juge judiciaire des référés."
+    },
+    {
+      "id": "R4-code_voi-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Le code ne tranche pas le conflit de compétence entre juge judiciaire et juge administratif pour l'expulsion des occupants sans titre du domaine public routier, l'article 41 renvoyant uniquement au juge administratif pour la répression."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_voi-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 37, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 ne précise pas la juridiction compétente pour connaître des dommages causés par un ouvrage public, renvoyant implicitement au droit commun sans trancher la compétence judiciaire ou administrative."
+    },
+    {
+      "id": "R4-code_voi-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune compétence juridictionnelle ni procédure d'expulsion des occupants sans titre du domaine public routier, l'article 41 renvoyant au juge administratif pour la contravention de grande voirie sans organiser l'expulsion."
+    },
+    {
+      "id": "R4-code_voi-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne comporte aucune disposition équivalente à l'article L. 116-1 du code de la voirie routière attribuant compétence au juge judiciaire pour l'expulsion des occupants du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne règle pas la répartition de compétence entre juge judiciaire et juge administratif pour les occupations sans titre du domaine public routier, l'article 41 ne visant que la contravention de grande voirie."
+    },
+    {
+      "id": "R4-code_voi-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune procédure de référé ni de compétence judiciaire pour faire cesser une occupation sans titre du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10",
+      "lacune": "Le code minimal ne prévoit aucune procédure de cession ou d'échange des chemins ruraux désaffectés ni de règles de publicité foncière équivalentes aux articles L. 141-3 et L. 112-8 du code de la voirie routière."
+    },
+    {
+      "id": "R4-code_voi-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune compétence judiciaire ni procédure de rétractation d'ordonnance de référé relative à l'occupation du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne comporte aucune disposition permettant au juge judiciaire de constater un trouble manifestement illicite résultant d'une occupation sans titre du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne règle pas la compétence du juge judiciaire des référés pour ordonner la démolition ou l'enlèvement d'ouvrages empiétant sur le domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune compétence judiciaire en référé pour l'expulsion d'occupants sans titre d'un local dépendant du domaine public routier."
+    },
+    {
+      "id": "R4-code_voi-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 41",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'expulsion des occupants sans titre du domaine public routier devant le juge judiciaire des référés, l'article 41 ne renvoyant qu'au juge administratif pour la contravention de grande voirie."
+    },
+    {
+      "id": "R4-code_voi-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 6, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-072",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 attribue la répression des atteintes au domaine public routier au juge administratif, mais ne règle pas la compétence du juge judiciaire des référés pour l'expulsion d'occupants sans titre, créant un conflit de compétence non tranché."
+    },
+    {
+      "id": "R4-code_voi-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Le code ne prévoit aucune disposition sur la compétence respective des juridictions judiciaires et administratives en matière d'expulsion d'occupants sans titre du domaine public routier, alors que l'article 41 renvoie au juge administratif."
+    },
+    {
+      "id": "R4-code_voi-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 confie la répression des infractions à la police de la conservation au juge administratif sans préciser la répartition de compétence avec le juge judiciaire pour les occupations sans titre, laissant le juge sans règle de conflit."
+    },
+    {
+      "id": "R4-code_voi-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 5",
+      "lacune": "Le code ne prévoit aucune procédure de constatation ou de contestation du classement d'une voie dans la voirie communale, ni de recours contre ce classement, alors que l'article 4 ne régit que le classement et le déclassement par décision de la collectivité."
+    },
+    {
+      "id": "R4-code_voi-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 ne traite pas de l'expulsion des occupants sans titre du domaine public routier et ne désigne pas la juridiction compétente, laissant subsister un vide procédural."
+    },
+    {
+      "id": "R4-code_voi-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle pour l'expulsion des occupants sans titre du domaine public routier, l'article 41 renvoyant au juge administratif sans exclure le juge judiciaire des référés."
+    },
+    {
+      "id": "R4-code_voi-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Aucune disposition ne précise si l'expulsion d'occupants sans titre du domaine public routier relève du juge judiciaire ou administratif, ni ne fixe de délai ou de procédure d'urgence."
+    },
+    {
+      "id": "R4-code_voi-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 attribue la répression au juge administratif mais ne confère pas compétence au juge judiciaire pour ordonner l'expulsion en référé, créant un blocage pour le juge saisi."
+    },
+    {
+      "id": "R4-code_voi-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Le code ne prévoit aucune règle sur la recevabilité ou la compétence juridictionnelle des demandes d'expulsion d'occupants sans titre du domaine public routier, l'article 41 étant muet sur ce point."
+    },
+    {
+      "id": "R4-code_voi-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 41",
+      "lacune": "Le code ne régit pas les occupations sans titre des chemins ruraux ou voies privées ouvertes à la circulation, l'article 10 ne traitant que de la cession des chemins ruraux désaffectés."
+    },
+    {
+      "id": "R4-code_voi-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 ne précise pas la juridiction compétente pour connaître des demandes d'expulsion et d'indemnités contre les occupants sans titre du domaine public routier, ni les pouvoirs du juge judiciaire des référés."
+    },
+    {
+      "id": "R4-code_voi-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "Le code ne tranche pas le conflit de compétence entre juge judiciaire et juge administratif pour l'expulsion des occupants sans titre du domaine public routier, l'article 41 renvoyant uniquement au juge administratif pour la répression."
+    },
+    {
+      "id": "R4-code_voi-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-089",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_voi-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

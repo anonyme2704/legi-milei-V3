@@ -1,0 +1,677 @@
+{
+  "slug": "code_cjpm_minimal",
+  "title": "Code de la justice pénale des mineurs minimal",
+  "cases_submitted": 87,
+  "cases_evaluated": 87,
+  "cost_usd": 0.00712,
+  "cache_hit_tokens": 41216,
+  "status_counts": {
+    "HORS_CHAMP": 28,
+    "LACUNE_REELLE": 25,
+    "JUGEABLE": 32,
+    "CHOIX_POLITIQUE": 2
+  },
+  "critical_or_high_gaps_count": 7,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_cjp-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 43",
+      "lacune": "L'article 24 plafonne la détention provisoire à un an en matière criminelle sans prévoir de régime transitoire de prolongation au-delà du 1er juillet 2026, créant un vide juridique entre l'abrogation différée et la loi de remplacement."
+    },
+    {
+      "id": "R4-code_cjp-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 20",
+      "lacune": "Le code minimal ne définit pas la complicité ni la coaction des mineurs (art. L.121-5 et L.121-7 anciens), renvoyant au code pénal sans préciser l'imputation des actes de coauteurs mineurs."
+    },
+    {
+      "id": "R4-code_cjp-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 8, 10",
+      "lacune": "Le code minimal ne fixe pas la compétence de la chambre de l'instruction en matière de crimes sexuels commis par des mineurs ni les règles de qualification (art. 222-22 et 222-22-1 du code pénal) applicables devant elle."
+    },
+    {
+      "id": "R4-code_cjp-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 21",
+      "lacune": "Le code minimal ne règle pas la motivation des arrêts de la cour d'assises des mineurs ni l'articulation entre l'écartement de l'excuse de minorité et le quantum de la peine criminelle (art. 365-1 et 362 CPP)."
+    },
+    {
+      "id": "R4-code_cjp-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 13, 19",
+      "lacune": "Le code minimal ne prévoit pas les modalités de désignation de l'avocat commis d'office lors de la garde à vue et de la mise en examen des mineurs (art. L.413-9 ancien), ni les nullités afférentes."
+    },
+    {
+      "id": "R4-code_cjp-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 19",
+      "lacune": "Le code minimal ne règle pas la désignation d'office de l'avocat par le procureur lorsque le mineur ou ses représentants n'en ont pas choisi (art. L.413-9 ancien), ni le sort des actes accomplis sans avocat."
+    },
+    {
+      "id": "R4-code_cjp-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2",
+      "lacune": "Le code minimal présume le mineur de moins de treize ans non discernant mais ne définit pas les critères d'appréciation du discernement (aptitude à comprendre le sens de la procédure), laissant la QPC sans norme de référence."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_cjp-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17",
+      "lacune": "L'article 17 ne fixe aucune condition ni délai de versement du rapport éducatif préalable à l'audience unique, laissant sans base légale le contrôle de la saisine du tribunal."
+    },
+    {
+      "id": "R4-code_cjp-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 43",
+      "lacune": "L'article 24 plafonne la détention provisoire à un an en matière criminelle sans prévoir de régime transitoire de prolongation au-delà du 1er juillet 2026, créant un vide juridique entre l'abrogation différée et la loi de remplacement."
+    },
+    {
+      "id": "R4-code_cjp-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 24",
+      "lacune": "Le code ne précise pas que la procédure applicable reste celle de la minorité au jour des faits lorsque le mineur devient majeur en cours de procédure, ni les modalités d'information des représentants légaux dans ce cas."
+    },
+    {
+      "id": "R4-code_cjp-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24",
+      "lacune": "L'article 24 ne renvoie pas expressément à l'article 181 du code de procédure pénale pour la prolongation de la détention provisoire de l'accusé mineur renvoyé devant la cour d'assises des mineurs, laissant la procédure de prolongation sans fondement clair."
+    },
+    {
+      "id": "R4-code_cjp-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 24",
+      "lacune": "Le code impose une évaluation individuelle avant le prononcé de la sanction mais ne prévoit pas expressément le recueil de renseignements socio-éducatifs préalable à toute réquisition ou décision de détention provisoire et à sa prolongation, y compris pour le mineur devenu majeur de moins de vingt-et-un ans."
+    },
+    {
+      "id": "R4-code_cjp-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7",
+      "lacune": "Le code ne prévoit pas la désignation de magistrats du ministère public spécialement chargés des affaires de mineurs ni les conséquences de l'absence d'une telle désignation sur la validité des réquisitions de détention provisoire."
+    },
+    {
+      "id": "R4-code_cjp-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14",
+      "lacune": "Le code ne règle pas le cas des faits commis pour partie pendant la minorité et pour partie pendant la majorité, ni l'obligation de recueil de renseignements socio-éducatifs lorsque l'intéressé est devenu majeur de moins de vingt-et-un ans au jour des poursuites."
+    },
+    {
+      "id": "R4-code_cjp-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 19",
+      "lacune": "Le code ne prévoit pas le recueil de renseignements socio-éducatifs obligatoire avant toute réquisition de détention d'un majeur de moins de vingt-et-un ans poursuivi pour des faits commis mineur, ni le régime de régularisation de son omission."
+    },
+    {
+      "id": "R4-code_cjp-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 19",
+      "lacune": "Le code ne régit pas le recours à la visioconférence pour un mineur devenu majeur en cours de procédure, ni les conditions de constatation des risques graves de troubles à l'ordre public ou d'évasion."
+    },
+    {
+      "id": "R4-code_cjp-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 16, 17",
+      "lacune": "Le code ne définit pas les modes de saisine de la juridiction de jugement des mineurs ni les pièces devant figurer au dossier au jour du défèrement ou de l'audience."
+    },
+    {
+      "id": "R4-code_cjp-022",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 20",
+      "lacune": "Le code minimal ne définit pas la complicité ni la coaction des mineurs (art. L.121-5 et L.121-7 anciens), renvoyant au code pénal sans préciser l'imputation des actes de coauteurs mineurs."
+    },
+    {
+      "id": "R4-code_cjp-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 21",
+      "lacune": "Le code minimal ne règle pas l'articulation entre l'atténuation de peine et les mesures éducatives applicables aux mineurs de plus de seize ans, laissant indéterminé le régime des articles L.231-7 et L.531-2 anciens."
+    },
+    {
+      "id": "R4-code_cjp-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, 8, 10",
+      "lacune": "Le code minimal ne fixe pas la compétence de la chambre de l'instruction en matière de crimes sexuels commis par des mineurs ni les règles de qualification (art. 222-22 et 222-22-1 du code pénal) applicables devant elle."
+    },
+    {
+      "id": "R4-code_cjp-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 13, 19",
+      "lacune": "Le code minimal ne précise pas le régime de l'assistance de l'avocat lors des auditions et examens médicaux des mineurs (art. L.413-7 ancien), ni les conséquences de son absence."
+    },
+    {
+      "id": "R4-code_cjp-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 21",
+      "lacune": "Le code minimal ne règle pas la motivation des arrêts de la cour d'assises des mineurs ni l'articulation entre l'écartement de l'excuse de minorité et le quantum de la peine criminelle (art. 365-1 et 362 CPP)."
+    },
+    {
+      "id": "R4-code_cjp-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 13, 19",
+      "lacune": "Le code minimal ne prévoit pas les modalités de désignation de l'avocat commis d'office lors de la garde à vue et de la mise en examen des mineurs (art. L.413-9 ancien), ni les nullités afférentes."
+    },
+    {
+      "id": "R4-code_cjp-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 12",
+      "lacune": "Le code minimal ne précise pas les droits du mineur lors de l'information judiciaire (art. L.12-3 ancien), notamment l'accès au dossier et l'assistance de l'avocat devant la chambre de l'instruction."
+    },
+    {
+      "id": "R4-code_cjp-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 19",
+      "lacune": "Le code minimal ne règle pas la désignation d'office de l'avocat par le procureur lorsque le mineur ou ses représentants n'en ont pas choisi (art. L.413-9 ancien), ni le sort des actes accomplis sans avocat."
+    },
+    {
+      "id": "R4-code_cjp-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2",
+      "lacune": "Le code minimal présume le mineur de moins de treize ans non discernant mais ne définit pas les critères d'appréciation du discernement (aptitude à comprendre le sens de la procédure), laissant la QPC sans norme de référence."
+    },
+    {
+      "id": "R4-code_cjp-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 24",
+      "lacune": "Le code minimal ne fixe pas de délai spécifique de détention provisoire pour les crimes commis en bande organisée par des mineurs de plus de seize ans (art. L.433-6 ancien), renvoyant au seul régime général de l'article 24."
+    },
+    {
+      "id": "R4-code_cjp-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 38",
+      "lacune": "Le code minimal ne précise pas les règles de procédure applicables devant la chambre spéciale des mineurs de la cour d'appel (art. L.513-2 ancien), notamment la publicité restreinte et la présence du mineur."
+    },
+    {
+      "id": "R4-code_cjp-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 7, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 25, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 20, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 29, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-065",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 8",
+      "lacune": "Le code ne prévoit aucune règle de désignation, de spécialisation ou de contrôle du juge d'instruction chargé des affaires de mineurs, ni les conséquences de l'irrégularité de cette désignation."
+    },
+    {
+      "id": "R4-code_cjp-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 29",
+      "lacune": "Le code ne règle pas l'intervention volontaire de l'assureur de responsabilité du mineur devant la juridiction pénale ni l'articulation avec l'article 512-1-1 du code de la justice pénale des mineurs abrogé."
+    },
+    {
+      "id": "R4-code_cjp-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 29",
+      "lacune": "Le code ne prévoit pas la mise en cause de l'assureur ni la solidarité entre co-condamnés pour le règlement des dommages-intérêts, l'article L512-1-1 du code abrogé n'étant pas repris."
+    },
+    {
+      "id": "R4-code_cjp-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 29",
+      "lacune": "Le code ne règle pas la solidarité entre co-condamnés pour le règlement des dommages-intérêts ni la mise en cause de l'assureur, l'article L512-1-1 du code abrogé n'étant pas repris."
+    },
+    {
+      "id": "R4-code_cjp-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cjp-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

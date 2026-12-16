@@ -1,0 +1,1685 @@
+{
+  "slug": "code_assurances_minimal",
+  "title": "Code des assurances minimal (V2.0 — 52 articles)",
+  "cases_submitted": 218,
+  "cases_evaluated": 218,
+  "cost_usd": 0.0164,
+  "cache_hit_tokens": 121600,
+  "status_counts": {
+    "JUGEABLE": 132,
+    "CHOIX_POLITIQUE": 10,
+    "HORS_CHAMP": 12,
+    "LACUNE_REELLE": 64
+  },
+  "critical_or_high_gaps_count": 20,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_ass-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 51",
+      "lacune": "L'article 18 ne précise pas les modalités de saisine du fonds de garantie en cas de défaillance d'assureur, laissant incertaine la recevabilité des demandes directes des victimes."
+    },
+    {
+      "id": "R4-code_ass-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18",
+      "lacune": "L'article 18 ne définit pas le champ d'application de la garantie du fonds de garantie automobile, notamment pour les accidents impliquant des personnes circulant sur le sol ou des animaux, créant une incertitude sur la couverture des victimes."
+    },
+    {
+      "id": "R4-code_ass-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 9",
+      "lacune": "L'article 3 ne règle pas l'opposabilité de la nullité pour fausse déclaration aux victimes d'accidents de la circulation et à leurs ayants droit, ni à la lumière de la directive 2009/103/CE, créant une incertitude sur la protection des victimes."
+    },
+    {
+      "id": "R4-code_ass-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 16, 18",
+      "lacune": "L'article 6 permet la suspension de garantie pour non-paiement de prime sans exclure son opposabilité aux tiers lésés, en contradiction avec les articles 3 et 13 de la directive 2009/103/CE tels qu'interprétés par la CJUE."
+    },
+    {
+      "id": "R4-code_ass-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 16, 18",
+      "lacune": "L'article 6 permet la suspension de garantie pour non-paiement de prime sans exclure son opposabilité aux tiers lésés, en contradiction avec les articles 3 et 13 de la directive 2009/103/CE tels qu'interprétés par la CJUE."
+    },
+    {
+      "id": "R4-code_ass-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, art. 3",
+      "lacune": "Le code minimal ne régit pas le déclenchement de la garantie en assurance de responsabilité (fait dommageable, réclamation ou mixte) ni la connaissance du fait dommageable avant souscription, de sorte que le juge ne peut trancher le litige."
+    },
+    {
+      "id": "R4-code_ass-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 ne prévoit pas l'exclusion des pertes et dommages provenant d'une faute intentionnelle ou dolosive de l'assuré, ni la définition de la faute dolosive, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_ass-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7",
+      "lacune": "Le code minimal ne fixe pas les règles de déclenchement de la garantie en assurance de responsabilité (fait dommageable, réclamation ou mixte), rendant impossible la qualification de la clause litigieuse."
+    },
+    {
+      "id": "R4-code_ass-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10",
+      "lacune": "Le code minimal ne prévoit pas le rapport à succession des primes manifestement exagérées eu égard aux facultés du souscripteur, ni ses critères d'appréciation, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_ass-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7",
+      "lacune": "Absence de disposition sur le plafond de garantie unique pour les réclamations formées durant le délai subséquent en assurance responsabilité civile déclenchée par la réclamation (art. R. 124-4 ancien)."
+    },
+    {
+      "id": "R4-code_ass-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 51",
+      "lacune": "Le code minimal ne fixe pas les délais et modalités de l'offre d'indemnisation en assurance automobile (art. L.211-9 ancien) ni le régime du doublement des intérêts (art. L.211-13 ancien), alors que l'article 17 ne vise que l'offre motivée sous trois mois sans reprendre le doublement légal."
+    },
+    {
+      "id": "R4-code_ass-121",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 22, 51",
+      "lacune": "Le code maintient le fonds de garantie (art. 18 et 51) mais ne fixe ni les conditions de subrogation du fonds contre le responsable (art. L421-3 ancien), ni les modalités de recouvrement des sommes dues, rendant le litige de subrogation R.421-16 insoluble."
+    },
+    {
+      "id": "R4-code_ass-126",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 13, 51",
+      "lacune": "L'action directe de la victime contre l'assureur de responsabilité (art. L124-3 ancien) n'est reprise qu'en assurance obligatoire (art. 9), laissant sans base textuelle l'action directe en assurance de responsabilité facultative."
+    },
+    {
+      "id": "R4-code_ass-127",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 51",
+      "lacune": "L'article L.211-14 ancien (sanction du non-respect du délai d'offre en assurance de personnes) est abrogé sans reprise, alors que l'article 17 ne prévoit la double majoration d'intérêts qu'en accident de la circulation."
+    },
+    {
+      "id": "R4-code_ass-129",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 22, 51",
+      "lacune": "La subrogation du fonds de garantie dans les droits de la victime (art. L421-3 ancien) et la procédure de recouvrement (R.421-16) ne sont pas reprises, privant le fonds de tout titre d'action contre le responsable."
+    },
+    {
+      "id": "R4-code_ass-140",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 7",
+      "lacune": "Absence de disposition sur les modalités de déclaration et de gestion de l'aggravation du risque, notamment les conséquences du non-respect des obligations déclaratives."
+    },
+    {
+      "id": "R4-code_ass-173",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 13",
+      "lacune": "Le code minimal ne fixe ni le régime des intérêts de retard sur les sommes dues au titre des contrats d'assurance sur la vie (art. L. 132-3-1 ancien) ni les règles de prescription applicables aux bénéficiaires et aux clauses bénéficiaires (art. L. 132-8 et L. 132-23-1 anciens), laissant le juge sans norme pour trancher ces demandes."
+    },
+    {
+      "id": "R4-code_ass-178",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 13",
+      "lacune": "Le code minimal ne prévoit aucune règle sur la désignation et la révocation des bénéficiaires d'un contrat d'assurance sur la vie (art. L. 132-11 ancien), ni sur les effets de la prescription à leur égard, ce qui empêche de trancher le litige."
+    },
+    {
+      "id": "R4-code_ass-180",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10",
+      "lacune": "Le code minimal ne fixe ni les taux d'intérêt technique minimaux ni les règles de revalorisation des contrats d'assurance sur la vie (art. A. 132-1 ancien), de sorte que le juge ne dispose d'aucune norme impérative pour apprécier la conformité des clauses litigieuses."
+    },
+    {
+      "id": "R4-code_ass-212",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 4",
+      "lacune": "Le code minimal ne prévoit aucune obligation d'information du souscripteur sur les délais de prescription (ex-R112-1), alors que la Cour de cassation censure l'absence de rappel de l'article 13."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_ass-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 51",
+      "lacune": "L'article 18 ne précise pas les modalités de saisine du fonds de garantie en cas de défaillance d'assureur, laissant incertaine la recevabilité des demandes directes des victimes."
+    },
+    {
+      "id": "R4-code_ass-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18",
+      "lacune": "L'article 18 ne définit pas le champ d'application de la garantie du fonds de garantie automobile, notamment pour les accidents impliquant des personnes circulant sur le sol ou des animaux, créant une incertitude sur la couverture des victimes."
+    },
+    {
+      "id": "R4-code_ass-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-011",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 9",
+      "lacune": "L'article 3 ne règle pas l'opposabilité de la nullité pour fausse déclaration aux victimes d'accidents de la circulation et à leurs ayants droit, ni à la lumière de la directive 2009/103/CE, créant une incertitude sur la protection des victimes."
+    },
+    {
+      "id": "R4-code_ass-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 16, 18",
+      "lacune": "L'article 6 permet la suspension de garantie pour non-paiement de prime sans exclure son opposabilité aux tiers lésés, en contradiction avec les articles 3 et 13 de la directive 2009/103/CE tels qu'interprétés par la CJUE."
+    },
+    {
+      "id": "R4-code_ass-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": "L'article 21 ne définit pas le champ de l'assurance décennale obligatoire ni le régime des ouvrages existants incorporés à un ouvrage neuf (conditions cumulatives d'indivisibilité technique et d'incorporation totale), laissant le juge sans règle de droit interne."
+    },
+    {
+      "id": "R4-code_ass-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 16, 18",
+      "lacune": "L'article 6 permet la suspension de garantie pour non-paiement de prime sans exclure son opposabilité aux tiers lésés, en contradiction avec les articles 3 et 13 de la directive 2009/103/CE tels qu'interprétés par la CJUE."
+    },
+    {
+      "id": "R4-code_ass-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": "L'article 21 ne précise pas si un ouvrage accessoire exclu du champ de l'assurance décennale obligatoire reste soumis aux obligations d'assurance des articles L. 241-1, L. 241-2 et L. 242-1, laissant le juge sans règle de droit interne."
+    },
+    {
+      "id": "R4-code_ass-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10",
+      "lacune": "L'article 10 ne régit ni la désignation, ni la substitution du bénéficiaire d'un contrat d'assurance sur la vie, ni les conditions de forme et de preuve de la volonté de l'assuré, laissant le juge sans règle de droit interne."
+    },
+    {
+      "id": "R4-code_ass-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 ne définit pas la faute intentionnelle ou dolosive exclue de garantie ni ne précise si la faute dolosive de l'assuré, distincte de la faute intentionnelle, est couverte, laissant le juge sans règle de droit interne."
+    },
+    {
+      "id": "R4-code_ass-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 18",
+      "lacune": "Le code ne régit pas les recours entre assureurs de véhicules impliqués dans un accident lorsque le contrat de l'un est nul, ni l'inopposabilité de la nullité aux tiers lésés, laissant le juge sans règle de droit interne."
+    },
+    {
+      "id": "R4-code_ass-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14",
+      "lacune": "L'article 13 fixe la prescription biennale sans préciser le point de départ de l'action en paiement de la cotisation complémentaire d'une société d'assurance mutuelle à cotisations variables, laissant le juge sans règle de droit interne."
+    },
+    {
+      "id": "R4-code_ass-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 fixe la prescription biennale sans préciser le point de départ de l'action en responsabilité contre l'assureur pour manquement au devoir d'information et de conseil, ni la charge de la preuve de ce point de départ, laissant le juge sans règle de droit interne."
+    },
+    {
+      "id": "R4-code_ass-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7, art. 3",
+      "lacune": "Le code minimal ne régit pas le déclenchement de la garantie en assurance de responsabilité (fait dommageable, réclamation ou mixte) ni la connaissance du fait dommageable avant souscription, de sorte que le juge ne peut trancher le litige."
+    },
+    {
+      "id": "R4-code_ass-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 ne prévoit pas l'exclusion des pertes et dommages provenant d'une faute intentionnelle ou dolosive de l'assuré, ni la définition de la faute dolosive, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_ass-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7",
+      "lacune": "Le code minimal ne fixe pas les règles de déclenchement de la garantie en assurance de responsabilité (fait dommageable, réclamation ou mixte), rendant impossible la qualification de la clause litigieuse."
+    },
+    {
+      "id": "R4-code_ass-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10",
+      "lacune": "Le code minimal ne prévoit pas le rapport à succession des primes manifestement exagérées eu égard aux facultés du souscripteur, ni ses critères d'appréciation, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_ass-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code minimal ne règle pas le sort des cotisations et primes échues avant le retrait d'agrément ou la liquidation d'une entreprise d'assurance, ni leur exigibilité."
+    },
+    {
+      "id": "R4-code_ass-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-040",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 18",
+      "lacune": "Le code ne fixe ni la forme (lettre recommandée avec avis de réception) ni le destinataire (FGAO et victime) de la déclaration par laquelle l'assureur invoque une nullité, suspension ou non-assurance opposable à la victime."
+    },
+    {
+      "id": "R4-code_ass-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-045",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51",
+      "lacune": "Absence de disposition sur le formalisme de la demande de consignation des sommes dues au titre d'un contrat d'assurance-vie (art. L. 132-9 ancien) et sur les conditions de saisine du président du tribunal judiciaire."
+    },
+    {
+      "id": "R4-code_ass-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 7",
+      "lacune": "Absence de disposition sur le plafond de garantie unique pour les réclamations formées durant le délai subséquent en assurance responsabilité civile déclenchée par la réclamation (art. R. 124-4 ancien)."
+    },
+    {
+      "id": "R4-code_ass-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 10, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 10, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 10, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 13, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 17, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-072",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 51",
+      "lacune": "Le code minimal ne reprend ni l'article A. 132-4 ni l'article L. 132-20 relatifs aux versements sur contrats d'assurance-vie, et l'article 51 ne prévoit de maintien que pour les renvois d'autres codes, non pour les litiges fondés directement sur ces articles abrogés."
+    },
+    {
+      "id": "R4-code_ass-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 1, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 51",
+      "lacune": "Le code minimal ne reprend pas l'article R. 362-2 imposant la désignation d'un mandataire général pour les assureurs étrangers opérant en France, et l'article 51 ne maintient pas cette disposition pour les renvois directs."
+    },
+    {
+      "id": "R4-code_ass-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 8, 51",
+      "lacune": "Les articles L. 112-2 et R. 112-1 (information et remise des documents contractuels) ne sont pas repris, et l'article 51 ne préserve pas leur application aux contrats en cours ou aux renvois directs."
+    },
+    {
+      "id": "R4-code_ass-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 18, 22, 51",
+      "lacune": "Le code minimal ne fixe ni les conditions de remboursement par le fonds de garantie (art. L. 421-3) ni les modalités procédurales (art. R. 421-16), l'article 51 ne maintenant que la mission générale du fonds."
+    },
+    {
+      "id": "R4-code_ass-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 51",
+      "lacune": "Les articles L. 132-5-1 et A. 132-1 relatifs à l'opposabilité des modifications de droits et obligations de l'adhérent ne sont pas repris, et l'article 51 ne prévoit pas leur maintien pour les litiges directs."
+    },
+    {
+      "id": "R4-code_ass-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 51",
+      "lacune": "Le code minimal ne reprend pas l'obligation de mentionner dans la police les causes d'interruption de la prescription (art. R.112-1 ancien), dont l'inobservation est sanctionnée par l'inopposabilité de la prescription, créant un vide sur le régime de cette sanction."
+    },
+    {
+      "id": "R4-code_ass-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 51",
+      "lacune": "Le code minimal ne prévoit pas les causes d'interruption de la prescription biennale (art. L.114-2 ancien) ni le renvoi au droit commun, laissant le juge sans texte pour trancher l'interruption invoquée."
+    },
+    {
+      "id": "R4-code_ass-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 51",
+      "lacune": "Le code minimal ne reprend ni l'article L.114-2 (causes d'interruption de la prescription biennale) ni l'article R.112-1 (mention obligatoire de ces causes dans la police), privant le juge du fondement de la sanction d'inopposabilité."
+    },
+    {
+      "id": "R4-code_ass-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 13, 51",
+      "lacune": "Le code minimal ne reprend pas les articles L.211-1 et R.211-8 anciens relatifs à l'assurance de personnes (bénéficiaires, clause bénéficiaire, information), laissant sans texte le litige en paiement de l'indemnité d'assurance de personnes."
+    },
+    {
+      "id": "R4-code_ass-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 51",
+      "lacune": "Le code minimal ne fixe pas les délais et modalités de l'offre d'indemnisation en assurance automobile (art. L.211-9 ancien) ni le régime du doublement des intérêts (art. L.211-13 ancien), alors que l'article 17 ne vise que l'offre motivée sous trois mois sans reprendre le doublement légal."
+    },
+    {
+      "id": "R4-code_ass-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 51",
+      "lacune": "Le code minimal omet l'obligation de rappeler dans le contrat les causes d'interruption de la prescription (art. R.112-1 ancien), dont la violation est sanctionnée par l'inopposabilité."
+    },
+    {
+      "id": "R4-code_ass-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 51",
+      "lacune": "Le code minimal ne reprend pas le statut des sociétés d'assurances mutuelles (art. L.322-26-1 ancien) ni l'ordre public de protection de l'article R.114-1 ancien, laissant le juge sans base pour apprécier la validité des stipulations mutualistes."
+    },
+    {
+      "id": "R4-code_ass-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 52, 51",
+      "lacune": "Le code minimal ne reprend pas le régime de renonciation et d'information précontractuelle en assurance-vie (art. L.132-5-1 et A.132-4 anciens), l'article 10 ne prévoyant qu'un délai de trente jours sans les modalités d'information sanctionnées."
+    },
+    {
+      "id": "R4-code_ass-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 18, 51",
+      "lacune": "Le code minimal ne reprend pas le régime du fonds de garantie des assurances obligatoires de dommages (art. L.421-1 ancien) ni le doublement des intérêts de l'article L.211-13 ancien, privant le juge du fondement de la demande."
+    },
+    {
+      "id": "R4-code_ass-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 51",
+      "lacune": "Le code minimal ne reprend ni l'article L.114-2 (interruption de la prescription) ni l'article R.112-1 (mention des causes dans la police), laissant sans texte la contestation de la prescription biennale."
+    },
+    {
+      "id": "R4-code_ass-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 51",
+      "lacune": "Le code minimal omet l'article R.112-1 ancien imposant la mention des causes d'interruption de la prescription dans la police et sa sanction d'inopposabilité, ainsi que l'article L.114-2 sur les causes d'interruption."
+    },
+    {
+      "id": "R4-code_ass-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50, 51",
+      "lacune": "Le code minimal abroge l'ancien code sans reprendre les dispositions des articles L. 443-1 et 512-7 (procédures collectives et répartition des créances d'assurance) et sans table de concordance opérationnelle, privant le juge du fondement textuel applicable."
+    },
+    {
+      "id": "R4-code_ass-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50, 51",
+      "lacune": "Les articles A. 343-2-1, R. 343-11 et R. 344-1 du code des assurances (régime des organismes de retraite supplémentaire et de prévoyance) ne sont pas repris ni couverts par la clause de sauvegarde de l'article 49, laissant un vide procédural pour le juge."
+    },
+    {
+      "id": "R4-code_ass-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 9, 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 52, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 4",
+      "lacune": "Le code minimal ne reprend pas les exigences réglementaires de l'article A. 132-4 sur l'indication des valeurs de réduction et de rachat dans les contrats d'assurance-vie, privant le juge du standard de contrôle de l'information précontractuelle."
+    },
+    {
+      "id": "R4-code_ass-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 13, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 13, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-118",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 10",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-121",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 22, 51",
+      "lacune": "Le code maintient le fonds de garantie (art. 18 et 51) mais ne fixe ni les conditions de subrogation du fonds contre le responsable (art. L421-3 ancien), ni les modalités de recouvrement des sommes dues, rendant le litige de subrogation R.421-16 insoluble."
+    },
+    {
+      "id": "R4-code_ass-122",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 51",
+      "lacune": "L'article R.112-1 ancien (formalisme de la police et rappel des prescriptions) n'a pas de disposition correspondante dans le code minimal, et la clause de continuité de l'art. 51 ne précise pas si ce formalisme survit comme obligation autonome."
+    },
+    {
+      "id": "R4-code_ass-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-124",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 13, 51",
+      "lacune": "Le formalisme de l'article R.112-1 (mentions obligatoires de la police, point de départ de la prescription) est abrogé sans reprise, privant le juge du support textuel pour apprécier la validité de la clause de prescription."
+    },
+    {
+      "id": "R4-code_ass-125",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 13, 51",
+      "lacune": "L'obligation de rappel des prescriptions dans la police (R.112-1) disparaît sans disposition correspondante, alors que l'article 13 maintient un délai de prescription de deux ans dont le point de départ dépendait de ce formalisme."
+    },
+    {
+      "id": "R4-code_ass-126",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 9, 13, 51",
+      "lacune": "L'action directe de la victime contre l'assureur de responsabilité (art. L124-3 ancien) n'est reprise qu'en assurance obligatoire (art. 9), laissant sans base textuelle l'action directe en assurance de responsabilité facultative."
+    },
+    {
+      "id": "R4-code_ass-127",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 51",
+      "lacune": "L'article L.211-14 ancien (sanction du non-respect du délai d'offre en assurance de personnes) est abrogé sans reprise, alors que l'article 17 ne prévoit la double majoration d'intérêts qu'en accident de la circulation."
+    },
+    {
+      "id": "R4-code_ass-128",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51",
+      "lacune": "L'article R.114-1 ancien (communication obligatoire de la police en cours d'instance) n'a pas de disposition correspondante et la clause de continuité de l'art. 51 ne règle pas son sort procédural."
+    },
+    {
+      "id": "R4-code_ass-129",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 18, 22, 51",
+      "lacune": "La subrogation du fonds de garantie dans les droits de la victime (art. L421-3 ancien) et la procédure de recouvrement (R.421-16) ne sont pas reprises, privant le fonds de tout titre d'action contre le responsable."
+    },
+    {
+      "id": "R4-code_ass-130",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 13, 51",
+      "lacune": "Le formalisme R.112-1 conditionnant l'opposabilité des clauses de prescription est abrogé sans reprise, laissant le juge sans norme pour apprécier la validité de la clause."
+    },
+    {
+      "id": "R4-code_ass-131",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 51",
+      "lacune": "L'article L.114-2 ancien (causes d'interruption de la prescription en assurance) n'est pas repris, l'article 13 ne renvoyant qu'au droit commun sans préciser les causes spécifiques d'interruption."
+    },
+    {
+      "id": "R4-code_ass-132",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 51",
+      "lacune": "L'article L.114-2 ancien sur l'interruption de la prescription n'a pas de disposition correspondante, et l'article 13 ne règle pas les causes d'interruption propres aux contrats d'assurance."
+    },
+    {
+      "id": "R4-code_ass-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-135",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-137",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-140",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 7",
+      "lacune": "Absence de disposition sur les modalités de déclaration et de gestion de l'aggravation du risque, notamment les conséquences du non-respect des obligations déclaratives."
+    },
+    {
+      "id": "R4-code_ass-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-142",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-147",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 17",
+      "lacune": "Le code ne fixe ni la procédure d'expertise contradictoire ni les modalités de production du rapport d'expertise en assurance automobile, renvoyant à des articles R. 211-43 et R. 211-44 abrogés sans disposition correspondante."
+    },
+    {
+      "id": "R4-code_ass-148",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 22, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-151",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-157",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-158",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-159",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-160",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-161",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-162",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-163",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-164",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-165",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-166",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 10",
+      "lacune": "Le code ne fixe aucun délai de règlement des capitaux décès ni le régime des intérêts de retard applicables en assurance-vie, l'article 7 renvoyant aux seules stipulations contractuelles."
+    },
+    {
+      "id": "R4-code_ass-167",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-168",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 7, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-170",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-172",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-173",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 13",
+      "lacune": "Le code minimal ne fixe ni le régime des intérêts de retard sur les sommes dues au titre des contrats d'assurance sur la vie (art. L. 132-3-1 ancien) ni les règles de prescription applicables aux bénéficiaires et aux clauses bénéficiaires (art. L. 132-8 et L. 132-23-1 anciens), laissant le juge sans norme pour trancher ces demandes."
+    },
+    {
+      "id": "R4-code_ass-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-175",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-178",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 13",
+      "lacune": "Le code minimal ne prévoit aucune règle sur la désignation et la révocation des bénéficiaires d'un contrat d'assurance sur la vie (art. L. 132-11 ancien), ni sur les effets de la prescription à leur égard, ce qui empêche de trancher le litige."
+    },
+    {
+      "id": "R4-code_ass-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 8, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-180",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10",
+      "lacune": "Le code minimal ne fixe ni les taux d'intérêt technique minimaux ni les règles de revalorisation des contrats d'assurance sur la vie (art. A. 132-1 ancien), de sorte que le juge ne dispose d'aucune norme impérative pour apprécier la conformité des clauses litigieuses."
+    },
+    {
+      "id": "R4-code_ass-181",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-182",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-183",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-185",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-187",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-188",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-189",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-190",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 50",
+      "lacune": "Le code minimal abroge l'ancien code sans reprendre la procédure de vérification des créances et le régime de déclaration des créances en liquidation (art. R. 512-16 ancien), laissant un vide procédural pour le juge et le liquidateur."
+    },
+    {
+      "id": "R4-code_ass-191",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-192",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-193",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-194",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-196",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-197",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-198",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-200",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 5",
+      "lacune": "Le code minimal ne reprend pas l'article L.127-4 relatif à la résiliation du contrat en cas de retrait de permis, laissant sans fondement la demande de résiliation."
+    },
+    {
+      "id": "R4-code_ass-201",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-202",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-203",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-204",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-205",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 13",
+      "lacune": "Le code minimal ne fixe aucune règle de procédure ni de compétence pour l'instance en fixation d'indemnité (ex-R114-1), laissant le juge sans délai ni cadre procédural applicable."
+    },
+    {
+      "id": "R4-code_ass-208",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-209",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-211",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 13",
+      "lacune": "Le code minimal omet toute disposition procédurale relative à la fixation de l'indemnité par le juge (ex-R114-1), privant le tribunal de la règle de compétence et de délai invoquée."
+    },
+    {
+      "id": "R4-code_ass-212",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 4",
+      "lacune": "Le code minimal ne prévoit aucune obligation d'information du souscripteur sur les délais de prescription (ex-R112-1), alors que la Cour de cassation censure l'absence de rappel de l'article 13."
+    },
+    {
+      "id": "R4-code_ass-213",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 39, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-214",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 13",
+      "lacune": "Le code minimal ne comporte aucune disposition impérative de procédure d'indemnisation (ex-R114-1) permettant de trancher le caractère impératif invoqué."
+    },
+    {
+      "id": "R4-code_ass-215",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-216",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 21, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ass-217",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 50, 51",
+      "lacune": "Le code minimal abroge l'ancien code des assurances sans reprendre les articles L114-1, L114-2 et R112-1 visés par le juge, et la clause de continuité de l'article 51 ne couvre que les renvois d'autres codes, laissant sans texte la prescription et la déclaration du risque applicables au litige."
+    },
+    {
+      "id": "R4-code_ass-218",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 50, 51",
+      "lacune": "Le code minimal abroge l'ancien code des assurances sans reprendre l'article R. 322-71 relatif aux sociétés d'assurance mutuelle à cotisations variables, et l'article 14 ne régit que les contrats de groupe, privant le juge du régime de ces sociétés pour trancher le litige de cotisations."
+    }
+  ]
+}

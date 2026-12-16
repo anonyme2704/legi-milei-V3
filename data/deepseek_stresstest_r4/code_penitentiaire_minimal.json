@@ -1,0 +1,480 @@
+{
+  "slug": "code_penitentiaire_minimal",
+  "title": "Code pénitentiaire minimal",
+  "cases_submitted": 60,
+  "cases_evaluated": 60,
+  "cost_usd": 0.00404,
+  "cache_hit_tokens": 25600,
+  "status_counts": {
+    "JUGEABLE": 4,
+    "LACUNE_REELLE": 21,
+    "HORS_CHAMP": 35
+  },
+  "critical_or_high_gaps_count": 6,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_pen-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 23, 36",
+      "lacune": "Le code ne prévoit aucune procédure ni compétence juridictionnelle pour contrôler les interceptions téléphoniques administratives en détention, ni leur versement à une procédure pénale."
+    },
+    {
+      "id": "R4-code_pen-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 35",
+      "lacune": "Le code prévoit un recours en quinze jours mais ne fixe ni les conditions de recevabilité des allégations de conditions indignes, ni l'office du juge saisi."
+    },
+    {
+      "id": "R4-code_pen-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 34",
+      "lacune": "Le code impose l'éloignement dès la levée d'écrou mais ne fixe aucun délai maximal entre la levée d'écrou et la notification du placement en rétention."
+    },
+    {
+      "id": "R4-code_pen-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 34",
+      "lacune": "Le code ne prévoit pas de délai maximal entre la libération d'un étranger et son placement en rétention, ni les conséquences d'une libération non immédiate."
+    },
+    {
+      "id": "R4-code_pen-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 35, 49",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'exécution forcée ni d'astreinte pour contraindre l'administration pénitentiaire à exécuter une décision de transfèrement."
+    },
+    {
+      "id": "R4-code_pen-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 49",
+      "lacune": "Le code minimal ne fixe aucune procédure ni délai de contrôle juridictionnel de l'hospitalisation sans consentement des détenus, renvoyant au code de la santé publique sans articulation."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_pen-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 23, 36",
+      "lacune": "Le code ne prévoit aucune procédure ni compétence juridictionnelle pour contrôler les interceptions téléphoniques administratives en détention, ni leur versement à une procédure pénale."
+    },
+    {
+      "id": "R4-code_pen-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 47",
+      "lacune": "Le code ne règle pas le régime de l'écrou et du transfèrement des condamnés étrangers transférés en France pour y exécuter le reste de leur peine."
+    },
+    {
+      "id": "R4-code_pen-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 43, 47",
+      "lacune": "Le code ne détermine pas la loi applicable aux réductions de peine d'un condamné transféré de l'étranger, ni la date de référence de son écrou en France."
+    },
+    {
+      "id": "R4-code_pen-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 35",
+      "lacune": "Le code prévoit un recours en quinze jours mais ne fixe ni les conditions de recevabilité des allégations de conditions indignes, ni l'office du juge saisi."
+    },
+    {
+      "id": "R4-code_pen-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33, 35",
+      "lacune": "Le code ne prévoit pas l'information de la personne détenue de l'appel du procureur contre une décision faisant droit à sa requête sur les conditions de détention."
+    },
+    {
+      "id": "R4-code_pen-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23",
+      "lacune": "Le code garantit la confidentialité des échanges avec l'avocat mais ne fixe aucune procédure de délivrance du permis de communiquer ni de recours en cas de refus."
+    },
+    {
+      "id": "R4-code_pen-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 35",
+      "lacune": "Le code ne prévoit pas de procédure de référé pour faire cesser des conditions matérielles indignes en détention."
+    },
+    {
+      "id": "R4-code_pen-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 44",
+      "lacune": "Le code ne fixe pas le régime des mesures d'atteinte à la vie privée ou à la correspondance en détention ni les voies de recours associées."
+    },
+    {
+      "id": "R4-code_pen-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 34",
+      "lacune": "Le code impose l'éloignement dès la levée d'écrou mais ne fixe aucun délai maximal entre la levée d'écrou et la notification du placement en rétention."
+    },
+    {
+      "id": "R4-code_pen-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 34",
+      "lacune": "Le code ne prévoit pas de délai maximal entre la libération d'un étranger et son placement en rétention, ni les conséquences d'une libération non immédiate."
+    },
+    {
+      "id": "R4-code_pen-013",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-014",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "Le code minimal ne fixe aucun délai de levée d'écrou ni de sortie effective le jour de la libération, renvoyant aux dispositions réglementaires antérieures non abrogées."
+    },
+    {
+      "id": "R4-code_pen-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "Le code minimal ne fixe aucun délai de levée d'écrou ni de sortie effective le jour de la libération, renvoyant aux dispositions réglementaires antérieures non abrogées."
+    },
+    {
+      "id": "R4-code_pen-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 35, 49",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'exécution forcée ni d'astreinte pour contraindre l'administration pénitentiaire à exécuter une décision de transfèrement."
+    },
+    {
+      "id": "R4-code_pen-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "Le code minimal ne fixe aucun délai de levée d'écrou ni de sortie effective le jour de la libération, renvoyant aux dispositions réglementaires antérieures non abrogées."
+    },
+    {
+      "id": "R4-code_pen-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "Le code minimal ne fixe aucun délai de levée d'écrou ni de sortie effective le jour de la libération, renvoyant aux dispositions réglementaires antérieures non abrogées."
+    },
+    {
+      "id": "R4-code_pen-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21, 49",
+      "lacune": "Le code minimal ne fixe aucune procédure ni délai de contrôle juridictionnel de l'hospitalisation sans consentement des détenus, renvoyant au code de la santé publique sans articulation."
+    },
+    {
+      "id": "R4-code_pen-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 19, 49",
+      "lacune": "Le code minimal ne précise pas les droits procéduraux du détenu partie civile dans les procédures de saisie des rémunérations, renvoyant aux dispositions antérieures non abrogées."
+    },
+    {
+      "id": "R4-code_pen-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-030",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-033",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-036",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-037",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-039",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-040",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-041",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-042",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-043",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-044",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-045",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-047",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-048",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 35",
+      "lacune": "Le code ne prévoit aucune procédure ni délai de communication du dossier pénitentiaire au détenu demandant réparation d'une détention provisoire."
+    },
+    {
+      "id": "R4-code_pen-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 44",
+      "lacune": "Le code ne fixe aucun délai maximal entre l'incarcération provisoire et la décision sur le placement ou le maintien en détention."
+    },
+    {
+      "id": "R4-code_pen-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 8",
+      "lacune": "Le code ne prévoit aucune règle de répartition ou de séparation des prévenus co-mis en cause dans un même établissement, laissant le juge sans critère légal."
+    },
+    {
+      "id": "R4-code_pen-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 35",
+      "lacune": "Le code ne prévoit aucune procédure de délivrance du dossier pénitentiaire avant dire droit en matière d'indemnisation."
+    },
+    {
+      "id": "R4-code_pen-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

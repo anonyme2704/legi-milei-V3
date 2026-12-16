@@ -1,0 +1,2378 @@
+{
+  "slug": "code_conso_minimal",
+  "title": "Code de la consommation minimal (V3.1)",
+  "cases_submitted": 313,
+  "cases_evaluated": 313,
+  "cost_usd": 0.02571,
+  "cache_hit_tokens": 442624,
+  "status_counts": {
+    "HORS_CHAMP": 25,
+    "JUGEABLE": 244,
+    "CHOIX_POLITIQUE": 6,
+    "LACUNE_REELLE": 38
+  },
+  "critical_or_high_gaps_count": 24,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_con-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Absence de délai et de procédure de relevé de forclusion pour les créanciers non déclarants dans le cadre de la procédure de rétablissement personnel avec liquidation judiciaire."
+    },
+    {
+      "id": "R4-code_con-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61",
+      "lacune": "Absence de disposition relative à l'exclusion des dettes frauduleuses envers les organismes de protection sociale dans le cadre du rétablissement personnel."
+    },
+    {
+      "id": "R4-code_con-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61",
+      "lacune": "Absence de disposition encadrant l'effacement partiel des créances et la vente du bien immobilier dans le cadre du rétablissement personnel."
+    },
+    {
+      "id": "R4-code_con-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 61, 78",
+      "lacune": "Le code minimal ne règle pas l'effet de la procédure de surendettement sur le délai de forclusion biennal de l'article 51 (suspension ou interruption, point de départ), alors que l'article 78 ne vise que les plans et procédures en cours."
+    },
+    {
+      "id": "R4-code_con-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 33, 34, 74, 76",
+      "lacune": "Le code minimal ne fixe aucun point de départ du délai de prescription de l'action en restitution des sommes indûment versées sur le fondement d'une clause abusive, alors que la CJUE l'exige."
+    },
+    {
+      "id": "R4-code_con-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 61",
+      "lacune": "Le code minimal ne fixe aucun point de départ ni régime de forclusion pour les actions en paiement en cas de défaillance de l'emprunteur après une décision de la commission de surendettement, alors que l'article 51 ne vise que la forclusion biennale des actions en paiement."
+    },
+    {
+      "id": "R4-code_con-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61",
+      "lacune": "Le code minimal ne prévoit pas l'effet suspensif de la décision de recevabilité de la demande de surendettement sur les procédures d'exécution et sur l'interruption de la prescription, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_con-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61",
+      "lacune": "L'article 61 ne définit la situation de surendettement qu'au regard des dettes non professionnelles, alors que la loi n° 2022-172 y inclut les dettes professionnelles sans distinction de part respective."
+    },
+    {
+      "id": "R4-code_con-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 76",
+      "lacune": "L'article 55 renvoie aux articles 27 et 28 de la directive (UE) 2023/2225 sans reprendre la règle de l'article L. 312-48 du code de la consommation sur la restitution du capital et la privation de créance du prêteur fautif en cas de crédit affecté."
+    },
+    {
+      "id": "R4-code_con-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 76",
+      "lacune": "L'article 55 ne reprend pas les articles L. 312-55 et L. 312-56 du code de la consommation relatifs aux conséquences de l'annulation du contrat principal sur le crédit affecté et à la perte de créance du prêteur en cas d'insolvabilité du vendeur."
+    },
+    {
+      "id": "R4-code_con-162",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code ne fixe aucun délai de forclusion pour les incidents de paiement d'un compte de dépôt ni ne règle la nullité du contrat en cas de déblocage des fonds avant l'expiration du délai de sept jours."
+    },
+    {
+      "id": "R4-code_con-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne prévoit aucune procédure ni compétence pour les mesures imposées ou recommandations des commissions de surendettement (rééchelonnement, effacement) en dehors de la saisine du juge des contentieux de la protection."
+    },
+    {
+      "id": "R4-code_con-168",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne prévoit aucune procédure ni compétence pour les mesures imposées ou recommandations des commissions de surendettement (rééchelonnement, effacement) en dehors de la saisine du juge des contentieux de la protection."
+    },
+    {
+      "id": "R4-code_con-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe ni la procédure ni les pouvoirs du juge pour l'arrêté de créances et la liquidation dans le rétablissement personnel, renvoyant à des articles R. 742-11 et R. 742-17 abrogés sans reprise."
+    },
+    {
+      "id": "R4-code_con-216",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne règle ni la durée maximale des mesures imposées ni les modalités de la procédure de rétablissement personnel, les articles L. 733-3, L. 742-1 et R. 742-1 à R. 742-4 étant abrogés sans disposition de remplacement."
+    },
+    {
+      "id": "R4-code_con-241",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit ni la procédure de contestation des décisions de la commission de surendettement (art. L. 731-2 ancien) ni le délai ou la compétence du juge pour statuer sur ces contestations, l'article 61 ne visant que la saisine directe du juge des contentieux de la protection."
+    },
+    {
+      "id": "R4-code_con-244",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne fixe ni la procédure de contestation des mesures imposées par la commission de surendettement (art. R. 733-16 ancien), ni les délais, ni la compétence du juge saisi de cette contestation, l'article 61 ne régissant que la saisine directe en rétablissement personnel."
+    },
+    {
+      "id": "R4-code_con-246",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit pas la procédure de contestation des recommandations de rétablissement personnel sans liquidation judiciaire (art. R. 713-4, L. 741-4 anciens), ni les modalités de convocation et de communication des pièces entre parties, bloquant le juge saisi de ces recours."
+    },
+    {
+      "id": "R4-code_con-247",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit pas la procédure de contestation des recommandations de rétablissement personnel sans liquidation judiciaire (art. R. 713-4, L. 741-4 anciens), ni les modalités de convocation et de communication des pièces entre parties, bloquant le juge saisi de ces recours."
+    },
+    {
+      "id": "R4-code_con-249",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne fixe ni la procédure de contestation des décisions de la commission de surendettement (art. L. 733-10, R. 733-6 anciens), ni les délais, ni la compétence du juge saisi de cette contestation, l'article 61 ne régissant que la saisine directe en rétablissement personnel."
+    },
+    {
+      "id": "R4-code_con-263",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code ne fixe aucun délai de forclusion pour l'action en paiement du prêteur en cas de défaillance de l'emprunteur, l'article 51 ne visant que les actions en paiement engagées à l'occasion de la défaillance sans en préciser le point de départ ni la durée."
+    },
+    {
+      "id": "R4-code_con-293",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe ni le délai ni la procédure de contestation des mesures imposées ou recommandées par la commission de surendettement, alors que l'article 78 ne règle que les dossiers en cours d'instruction."
+    },
+    {
+      "id": "R4-code_con-294",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe ni le délai ni la procédure de contestation des mesures imposées ou recommandées par la commission de surendettement, alors que l'article 78 ne règle que les dossiers en cours d'instruction."
+    },
+    {
+      "id": "R4-code_con-299",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe ni le délai ni la procédure de contestation des mesures imposées ou recommandées par la commission de surendettement, alors que l'article 78 ne règle que les dossiers en cours d'instruction."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_con-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-005",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 23, 24, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 8, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 78",
+      "lacune": "Le code ne fixe aucune règle de compétence territoriale pour les litiges entre un consommateur métropolitain et un professionnel établi dans une collectivité d'outre-mer régie par l'article 74 de la Constitution."
+    },
+    {
+      "id": "R4-code_con-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 23, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "L'article 61 ne précise pas si l'effacement partiel des créances peut être subordonné à la vente préalable du bien immobilier du débiteur ni l'exception applicable à la résidence principale."
+    },
+    {
+      "id": "R4-code_con-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 35, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-029",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 28, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22, 23, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 24, 70, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-034",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Absence de délai et de procédure de relevé de forclusion pour les créanciers non déclarants dans le cadre de la procédure de rétablissement personnel avec liquidation judiciaire."
+    },
+    {
+      "id": "R4-code_con-040",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 24, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 27, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-044",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61",
+      "lacune": "Absence de disposition relative à l'exclusion des dettes frauduleuses envers les organismes de protection sociale dans le cadre du rétablissement personnel."
+    },
+    {
+      "id": "R4-code_con-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 23, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61",
+      "lacune": "Absence de disposition encadrant l'effacement partiel des créances et la vente du bien immobilier dans le cadre du rétablissement personnel."
+    },
+    {
+      "id": "R4-code_con-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 61, 78",
+      "lacune": "Le code minimal ne règle pas l'effet de la procédure de surendettement sur le délai de forclusion biennal de l'article 51 (suspension ou interruption, point de départ), alors que l'article 78 ne vise que les plans et procédures en cours."
+    },
+    {
+      "id": "R4-code_con-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne fixe pas la date de naissance des créances de restitution de prestations sociales indues ni leur sort dans le rétablissement personnel, l'article 61 ne visant que les dettes non professionnelles sans règle de date."
+    },
+    {
+      "id": "R4-code_con-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22, 23, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 33, 34, 74, 76",
+      "lacune": "Le code minimal ne fixe aucun point de départ du délai de prescription de l'action en restitution des sommes indûment versées sur le fondement d'une clause abusive, alors que la CJUE l'exige."
+    },
+    {
+      "id": "R4-code_con-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit pas la procédure de vérification des créances devant le juge des contentieux de la protection ni la qualification de la contestation tirée de la déchéance du droit aux intérêts."
+    },
+    {
+      "id": "R4-code_con-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit ni le délai de déclaration des créances ni la sanction de l'irrecevabilité en cas d'omission de la sûreté dans la déclaration, dans le cadre du rétablissement personnel avec liquidation."
+    },
+    {
+      "id": "R4-code_con-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne règle pas l'interdiction de paiement des créances non alimentaires pendant la procédure de surendettement ni l'opposabilité des mesures recommandées aux créanciers."
+    },
+    {
+      "id": "R4-code_con-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33, 34, 75, 76",
+      "lacune": "Le code minimal ne fixe pas le point de départ du délai de prescription de l'action en responsabilité de l'emprunteur contre le prêteur pour manquement au devoir d'information sur le risque de change."
+    },
+    {
+      "id": "R4-code_con-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "L'article 61 ne précise pas la compétence du juge saisi d'un recours contre une décision de recevabilité de la commission de surendettement, ni l'obligation de renvoi à la commission pour poursuite de l'instruction."
+    },
+    {
+      "id": "R4-code_con-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "L'article 61 ne régit pas les effets de l'inexécution d'un plan de rééchelonnement, notamment la caducité et le recouvrement du droit de poursuite individuelle du créancier."
+    },
+    {
+      "id": "R4-code_con-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "L'article 61 ne prévoit pas les modalités de communication des observations écrites des créanciers au débiteur dans le cadre de la procédure de surendettement."
+    },
+    {
+      "id": "R4-code_con-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 61",
+      "lacune": "Le code minimal ne fixe aucun point de départ ni régime de forclusion pour les actions en paiement en cas de défaillance de l'emprunteur après une décision de la commission de surendettement, alors que l'article 51 ne vise que la forclusion biennale des actions en paiement."
+    },
+    {
+      "id": "R4-code_con-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "Le code minimal ne règle pas l'office du juge saisi d'une contestation des mesures imposées par la commission de surendettement, notamment l'obligation d'appeler à la cause un créancier déclaré pour la première fois par le débiteur."
+    },
+    {
+      "id": "R4-code_con-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "Le code minimal ne prévoit ni le délai de contestation des créances devant la commission de surendettement ni la recevabilité d'une contestation d'une autre créance lors de l'instance en vérification d'une créance."
+    },
+    {
+      "id": "R4-code_con-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61",
+      "lacune": "Le code minimal ne prévoit pas l'effet suspensif de la décision de recevabilité de la demande de surendettement sur les procédures d'exécution et sur l'interruption de la prescription, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_con-082",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-083",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 27, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61",
+      "lacune": "L'article 61 ne définit la situation de surendettement qu'au regard des dettes non professionnelles, alors que la loi n° 2022-172 y inclut les dettes professionnelles sans distinction de part respective."
+    },
+    {
+      "id": "R4-code_con-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-089",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-090",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61",
+      "lacune": "L'article 61 ne renvoie pas aux règles de procédure du surendettement, notamment à l'article R. 713-4 du code de la consommation, de sorte que le juge ne sait pas s'il doit respecter le contradictoire sur les pièces d'un créancier absent."
+    },
+    {
+      "id": "R4-code_con-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-093",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 76",
+      "lacune": "L'article 55 renvoie aux articles 27 et 28 de la directive (UE) 2023/2225 sans reprendre la règle de l'article L. 312-48 du code de la consommation sur la restitution du capital et la privation de créance du prêteur fautif en cas de crédit affecté."
+    },
+    {
+      "id": "R4-code_con-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 76",
+      "lacune": "L'article 55 ne reprend pas les articles L. 312-55 et L. 312-56 du code de la consommation relatifs aux conséquences de l'annulation du contrat principal sur le crédit affecté et à la perte de créance du prêteur en cas d'insolvabilité du vendeur."
+    },
+    {
+      "id": "R4-code_con-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-102",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 55, 76.2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-118",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-121",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 24, 25, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 25, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-128",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26, 27, 28, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-132",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-135",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22, 23, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-142",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-148",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-151",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-157",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-158",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-159",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-160",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-161",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-162",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code ne fixe aucun délai de forclusion pour les incidents de paiement d'un compte de dépôt ni ne règle la nullité du contrat en cas de déblocage des fonds avant l'expiration du délai de sept jours."
+    },
+    {
+      "id": "R4-code_con-163",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-164",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-165",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-166",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne prévoit aucune procédure ni compétence pour les mesures imposées ou recommandations des commissions de surendettement (rééchelonnement, effacement) en dehors de la saisine du juge des contentieux de la protection."
+    },
+    {
+      "id": "R4-code_con-168",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne prévoit aucune procédure ni compétence pour les mesures imposées ou recommandations des commissions de surendettement (rééchelonnement, effacement) en dehors de la saisine du juge des contentieux de la protection."
+    },
+    {
+      "id": "R4-code_con-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-170",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-172",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-175",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22, 23, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-178",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-181",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-182",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-183",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-185",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 24, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-187",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-188",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-189",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-191",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-192",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-193",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-194",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-196",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-197",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-198",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-200",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-201",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-202",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-203",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-204",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-205",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 55, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-206",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 24, 25, 26, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-207",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-208",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-209",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-210",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33, 51, 53, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-211",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33, 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-212",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-213",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-214",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe ni la procédure ni les pouvoirs du juge pour l'arrêté de créances et la liquidation dans le rétablissement personnel, renvoyant à des articles R. 742-11 et R. 742-17 abrogés sans reprise."
+    },
+    {
+      "id": "R4-code_con-216",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne règle ni la durée maximale des mesures imposées ni les modalités de la procédure de rétablissement personnel, les articles L. 733-3, L. 742-1 et R. 742-1 à R. 742-4 étant abrogés sans disposition de remplacement."
+    },
+    {
+      "id": "R4-code_con-217",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-218",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-219",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 24, 26, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-220",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-221",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-222",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-223",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-224",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-225",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26, 27, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-226",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-227",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-228",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-229",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-230",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-231",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-232",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-234",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-235",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-237",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-238",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-239",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-240",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-241",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit ni la procédure de contestation des décisions de la commission de surendettement (art. L. 731-2 ancien) ni le délai ou la compétence du juge pour statuer sur ces contestations, l'article 61 ne visant que la saisine directe du juge des contentieux de la protection."
+    },
+    {
+      "id": "R4-code_con-242",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 77",
+      "lacune": "Le code minimal ne reprend pas les pouvoirs d'office du juge en matière de crédit à la consommation (art. R. 632-1 ancien) ni ne précise le régime transitoire applicable aux contrats antérieurs, l'article 77 §2 renvoyant à la loi ancienne sans identifier les dispositions d'ordre public européennes applicables."
+    },
+    {
+      "id": "R4-code_con-243",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-244",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne fixe ni la procédure de contestation des mesures imposées par la commission de surendettement (art. R. 733-16 ancien), ni les délais, ni la compétence du juge saisi de cette contestation, l'article 61 ne régissant que la saisine directe en rétablissement personnel."
+    },
+    {
+      "id": "R4-code_con-245",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-246",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit pas la procédure de contestation des recommandations de rétablissement personnel sans liquidation judiciaire (art. R. 713-4, L. 741-4 anciens), ni les modalités de convocation et de communication des pièces entre parties, bloquant le juge saisi de ces recours."
+    },
+    {
+      "id": "R4-code_con-247",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne prévoit pas la procédure de contestation des recommandations de rétablissement personnel sans liquidation judiciaire (art. R. 713-4, L. 741-4 anciens), ni les modalités de convocation et de communication des pièces entre parties, bloquant le juge saisi de ces recours."
+    },
+    {
+      "id": "R4-code_con-248",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-249",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code minimal ne fixe ni la procédure de contestation des décisions de la commission de surendettement (art. L. 733-10, R. 733-6 anciens), ni les délais, ni la compétence du juge saisi de cette contestation, l'article 61 ne régissant que la saisine directe en rétablissement personnel."
+    },
+    {
+      "id": "R4-code_con-250",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-251",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-252",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-253",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-254",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-255",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-256",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-257",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-258",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-259",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-260",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-261",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-262",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-263",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 51, 76",
+      "lacune": "Le code ne fixe aucun délai de forclusion pour l'action en paiement du prêteur en cas de défaillance de l'emprunteur, l'article 51 ne visant que les actions en paiement engagées à l'occasion de la défaillance sans en préciser le point de départ ni la durée."
+    },
+    {
+      "id": "R4-code_con-264",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 43, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-265",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-266",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-267",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 25, 26, 27, 28, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-269",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-270",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-272",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 30, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-273",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-274",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-275",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-276",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26, 27, 28, 29, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-277",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 76, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-278",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 59, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-279",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-280",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-281",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-282",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-283",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-284",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-285",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-286",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-287",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 52, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-288",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 53, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-289",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-290",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-291",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-292",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-293",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe ni le délai ni la procédure de contestation des mesures imposées ou recommandées par la commission de surendettement, alors que l'article 78 ne règle que les dossiers en cours d'instruction."
+    },
+    {
+      "id": "R4-code_con-294",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe ni le délai ni la procédure de contestation des mesures imposées ou recommandées par la commission de surendettement, alors que l'article 78 ne règle que les dossiers en cours d'instruction."
+    },
+    {
+      "id": "R4-code_con-295",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 22, 23, 26, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-296",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 7, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-297",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-298",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 53, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-299",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 61, 78",
+      "lacune": "Le code ne fixe ni le délai ni la procédure de contestation des mesures imposées ou recommandées par la commission de surendettement, alors que l'article 78 ne règle que les dossiers en cours d'instruction."
+    },
+    {
+      "id": "R4-code_con-300",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 51, 53, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-301",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-302",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-303",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-304",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-305",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-306",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-307",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-308",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-309",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 53, 54, 55, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-310",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 54, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-311",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 51, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-312",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_con-313",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 78",
+      "lacune": ""
+    }
+  ]
+}

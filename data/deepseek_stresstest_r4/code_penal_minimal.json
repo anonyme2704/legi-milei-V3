@@ -1,0 +1,3260 @@
+{
+  "slug": "code_penal_minimal",
+  "title": "Code pénal minimal",
+  "cases_submitted": 437,
+  "cases_evaluated": 437,
+  "cost_usd": 0.03777,
+  "cache_hit_tokens": 340992,
+  "status_counts": {
+    "HORS_CHAMP": 161,
+    "LACUNE_REELLE": 75,
+    "JUGEABLE": 200,
+    "CHOIX_POLITIQUE": 1
+  },
+  "critical_or_high_gaps_count": 26,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_pen-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4",
+      "lacune": "L'article 4 ne prévoit pas l'application de la loi française aux crimes et délits graves commis à l'étranger par un étranger dont l'extradition a été refusée, ni les conditions de ce refus."
+    },
+    {
+      "id": "R4-code_pen-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 ne prévoit pas que le condamné ou le propriétaire doit être mis en mesure de s'expliquer sur les biens dont la confiscation est envisagée et d'en justifier l'origine."
+    },
+    {
+      "id": "R4-code_pen-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 12, 63, 64",
+      "lacune": "Le code minimal prévoit l'inéligibilité comme peine complémentaire sans en fixer la durée maximale, en violation du principe de légalité des peines (art. 1 et 8 DDHC)."
+    },
+    {
+      "id": "R4-code_pen-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "L'article 16 prévoit la révocation du sursis en cas de condamnation pour des faits commis pendant le délai d'épreuve, mais ne règle pas la suspension du délai d'épreuve pendant l'incarcération, ni l'interdiction de révoquer pour des faits commis durant cette incarcération."
+    },
+    {
+      "id": "R4-code_pen-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 57",
+      "lacune": "L'article 4 ne prévoit pas la compétence extraterritoriale fondée sur la résidence habituelle en France d'un étranger auteur d'actes de terrorisme commis à l'étranger."
+    },
+    {
+      "id": "R4-code_pen-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 15, 76",
+      "lacune": "Le code ne fixe ni le délai d'exécution du travail d'intérêt général ni les modalités de mise à exécution de l'emprisonnement encouru en cas d'inexécution, renvoyant au Code pénitentiaire minimal non encore en vigueur."
+    },
+    {
+      "id": "R4-code_pen-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 40, 76",
+      "lacune": "Le code ne détermine pas le lieu de commission de la non-représentation d'enfant ni la compétence territoriale du juge français, renvoyant au Code de procédure pénale minimal non encore en vigueur."
+    },
+    {
+      "id": "R4-code_pen-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 51",
+      "lacune": "Le code ne prévoit aucune incrimination de détournement de finalité d'un traitement de données à caractère personnel, ni automatisé ni manuel, l'article 39 ne visant que l'enregistrement clandestin et l'usurpation d'identité numérique."
+    },
+    {
+      "id": "R4-code_pen-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 ne prévoit que l'abolition du discernement et non l'altération, sans fixer la diminution de peine encourue ni les conditions d'exclusion de cette diminution, privant le juge de tout régime applicable."
+    },
+    {
+      "id": "R4-code_pen-125",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "",
+      "lacune": "Le code minimal ne prévoit pas l'infraction d'instruction en famille sans autorisation (art. 227-17-1 ancien), ni les recours contre le refus d'autorisation, créant un vide pour les faits postérieurs à l'entrée en vigueur."
+    },
+    {
+      "id": "R4-code_pen-127",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "",
+      "lacune": "Le code minimal ne comporte aucune incrimination relative à la diffusion de messages pornographiques susceptibles d'être vus par un mineur, ni de disposition permettant à l'ARCOM d'ordonner le blocage d'un site, créant un vide juridique."
+    },
+    {
+      "id": "R4-code_pen-135",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 26",
+      "lacune": "L'article 4 ne prévoit la compétence extraterritoriale que pour les crimes et délits graves commis par un Français ou contre une victime française, sans régime de compétence universelle pour les tortures commises à l'étranger par un étranger contre un étranger."
+    },
+    {
+      "id": "R4-code_pen-141",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 63, 64",
+      "lacune": "Le code prévoit l'inéligibilité comme peine complémentaire sans encadrer l'exécution provisoire ni exiger du juge qu'il apprécie la proportionnalité de l'atteinte à un mandat en cours et à la liberté de l'électeur."
+    },
+    {
+      "id": "R4-code_pen-144",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 76",
+      "lacune": "L'article 8 prévoit l'irresponsabilité pour trouble mental mais le code ne fixe aucune voie de recours ni procédure spécifique contre l'ordonnance du juge d'instruction constatant les charges et déclarant la personne irresponsable."
+    },
+    {
+      "id": "R4-code_pen-161",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42",
+      "lacune": "Le code ne prévoit pas de fait justificatif pour les lanceurs d'alerte en matière de diffamation, ni les critères de protection de la liberté d'expression des fonctionnaires divulguant des informations confidentielles."
+    },
+    {
+      "id": "R4-code_pen-172",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 21, 71",
+      "lacune": "Le code pose la compétence extraterritoriale pour les crimes graves commis à l'étranger mais ne fixe aucune condition de double incrimination ni de compétence universelle pour les crimes contre l'humanité et crimes de guerre commis par un étranger contre des étrangers."
+    },
+    {
+      "id": "R4-code_pen-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 67",
+      "lacune": "Le détournement d'objet placé sous main de justice n'est pas incriminé par le code minimal, qui ne prévoit que la destruction de preuves."
+    },
+    {
+      "id": "R4-code_pen-213",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 18, 76",
+      "lacune": "Le code ne prévoit aucune procédure de notification, de délai d'appel ni de droits du tiers propriétaire pour l'exécution en France d'une décision étrangère de confiscation."
+    },
+    {
+      "id": "R4-code_pen-229",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 72, 83",
+      "lacune": "Le code minimal ne réprime pas la violation de l'obligation de diligence raisonnée du règlement (UE) n° 995/2010 sur le bois, l'article 72 n'incriminant que le rejet de substances toxiques et l'article 83 ne visant que la directive 2024/1203."
+    },
+    {
+      "id": "R4-code_pen-306",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 73, 76",
+      "lacune": "Le code minimal ne comporte aucune incrimination du refus de se soumettre au relevé signalétique ou au prélèvement biologique, alors que la jurisprudence UE impose un contrôle de nécessité et de proportionnalité de cette collecte."
+    },
+    {
+      "id": "R4-code_pen-317",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 2, 73",
+      "lacune": "Le code ne prévoit aucune règle de cumul des sanctions fiscales et pénales ni de contrôle de prévisibilité et de proportionnalité, alors que la fraude fiscale n'est pas incriminée."
+    },
+    {
+      "id": "R4-code_pen-318",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21",
+      "lacune": "Le code ne prévoit aucune immunité personnelle des chefs d'État, chefs de gouvernement et ministres des affaires étrangères en exercice, ni l'obligation pour le juge national de l'examiner d'office."
+    },
+    {
+      "id": "R4-code_pen-319",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 19, 82",
+      "lacune": "Le code fixe un délai de prescription délictuelle unique de six ans sans dérogation pour la fraude fiscale ni suspension durant la procédure devant la commission des infractions fiscales."
+    },
+    {
+      "id": "R4-code_pen-321",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 2, 73",
+      "lacune": "Le code ne prévoit aucune règle de cumul des sanctions fiscales et pénales ni de contrôle de prévisibilité et de proportionnalité, alors que la fraude fiscale n'est pas incriminée."
+    },
+    {
+      "id": "R4-code_pen-342",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 65, 73",
+      "lacune": "Le code minimal ne définit pas l'infraction de favoritisme dans la commande publique ni ne renvoie au CASF, laissant sans incrimination les manquements à l'exigence d'un acte matériel rattaché à une procédure de commande publique déterminée."
+    },
+    {
+      "id": "R4-code_pen-434",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 31",
+      "lacune": "Le code minimal ne réprime pas les envois réitérés de messages malveillants par voie électronique (art. 222-16 ancien) ni le harcèlement moral en ligne de manière autonome, l'article 28 n'englobant que les menaces de mort et le harcèlement dégradant les conditions de vie."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_pen-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 84",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 48",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4",
+      "lacune": "L'article 4 ne prévoit pas l'application de la loi française aux crimes et délits graves commis à l'étranger par un étranger dont l'extradition a été refusée, ni les conditions de ce refus."
+    },
+    {
+      "id": "R4-code_pen-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-005",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 48",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 ne prévoit pas que le condamné ou le propriétaire doit être mis en mesure de s'expliquer sur les biens dont la confiscation est envisagée et d'en justifier l'origine."
+    },
+    {
+      "id": "R4-code_pen-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 ne prévoit pas l'obligation de motiver la confiscation en valeur du produit de l'infraction au regard de la gravité des faits, de la personnalité de l'auteur et de sa situation personnelle."
+    },
+    {
+      "id": "R4-code_pen-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42",
+      "lacune": "Le code ne réprime pas l'exhibition publique d'uniformes ou emblèmes rappelant des organisations responsables de crimes contre l'humanité, laissant sans incrimination la contravention d'exhibition ostentatoire visée par l'ancien article R. 645-1."
+    },
+    {
+      "id": "R4-code_pen-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12",
+      "lacune": "Le code ne prévoit ni le suivi socio-judiciaire ni les avertissements obligatoires à délivrer au condamné, laissant sans cadre la peine complémentaire de suivi et ses modalités d'information."
+    },
+    {
+      "id": "R4-code_pen-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 16",
+      "lacune": "Le code minimal ne fixe aucun seuil minimal d'emprisonnement ferme (interdiction de la peine ferme inférieure ou égale à un mois) ni ne règle l'autorité de la chose jugée en cas de peine illégale devenue définitive."
+    },
+    {
+      "id": "R4-code_pen-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 76",
+      "lacune": "L'article 4 pose la compétence extraterritoriale sans renvoyer aux conditions de poursuite (réciprocité d'incrimination, requête du ministère public) qui relèvent du CPP minimal non fourni."
+    },
+    {
+      "id": "R4-code_pen-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 76",
+      "lacune": "Le code minimal ne comporte aucune règle d'application dans le temps des lois de compétence et d'organisation judiciaire (réserve de l'article 112-2, 1°, et effet de l'article 112-4 sur la validité des actes accomplis)."
+    },
+    {
+      "id": "R4-code_pen-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 12, 63, 64",
+      "lacune": "Le code minimal prévoit l'inéligibilité comme peine complémentaire sans en fixer la durée maximale, en violation du principe de légalité des peines (art. 1 et 8 DDHC)."
+    },
+    {
+      "id": "R4-code_pen-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 17, 76",
+      "lacune": "Le code minimal ne prévoit ni l'interdiction de rapprochement du conjoint ni le dispositif anti-rapprochement comme modalité d'exécution du sursis probatoire."
+    },
+    {
+      "id": "R4-code_pen-032",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-038",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne prévoit pas l'obligation de motivation spéciale de l'emprisonnement sans sursis (dernier recours et inadéquation de toute autre sanction), contrairement à l'article 132-19 du code pénal."
+    },
+    {
+      "id": "R4-code_pen-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7",
+      "lacune": "L'article 7 ne prévoit pas les peines complémentaires applicables aux personnes morales (affichage, diffusion), ni leur cumul, contrairement aux articles 131-35 et 131-38 du code pénal."
+    },
+    {
+      "id": "R4-code_pen-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "L'article 16 prévoit la révocation du sursis en cas de condamnation pour des faits commis pendant le délai d'épreuve, mais ne règle pas la suspension du délai d'épreuve pendant l'incarcération, ni l'interdiction de révoquer pour des faits commis durant cette incarcération."
+    },
+    {
+      "id": "R4-code_pen-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "L'article 62 ne définit pas la notion de personne chargée d'une mission de service public, ni n'incrimine l'outrage à une telle personne, contrairement à l'article 433-5 du code pénal."
+    },
+    {
+      "id": "R4-code_pen-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 11, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 16, 76",
+      "lacune": "Le code minimal ne fixe pas le point de départ du délai de probation ni le sort de la révocation prononcée avant que la condamnation soit définitive."
+    },
+    {
+      "id": "R4-code_pen-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 31, 32, 76",
+      "lacune": "Le code minimal ne régit pas le retrait de l'autorité parentale ni ses conditions de prononcé à l'encontre d'un condamné pour viols incestueux."
+    },
+    {
+      "id": "R4-code_pen-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 57",
+      "lacune": "L'article 4 ne prévoit pas la compétence extraterritoriale fondée sur la résidence habituelle en France d'un étranger auteur d'actes de terrorisme commis à l'étranger."
+    },
+    {
+      "id": "R4-code_pen-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 76",
+      "lacune": "Le code minimal ne définit pas la mutilation ou l'infirmité permanente ni les règles de contrôle de la feuille de questions et de motivation de la cour d'assises."
+    },
+    {
+      "id": "R4-code_pen-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 16, 76",
+      "lacune": "Le code minimal ne prévoit pas la prolongation du délai de probation après son expiration pour un manquement antérieur ni le report du caractère non avenu de la condamnation."
+    },
+    {
+      "id": "R4-code_pen-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 15, 76",
+      "lacune": "Le code minimal ne fixe pas les conditions de motivation du prononcé d'une peine d'emprisonnement ferme par la juridiction correctionnelle."
+    },
+    {
+      "id": "R4-code_pen-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66",
+      "lacune": "L'article 66 ne définit pas l'échec à l'exécution de la loi par un dépositaire de l'autorité publique ni la distinction entre mesure d'opportunité et obstacle direct à l'exécution de la loi."
+    },
+    {
+      "id": "R4-code_pen-061",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-062",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 15, 76",
+      "lacune": "Le code ne fixe ni le délai d'exécution du travail d'intérêt général ni les modalités de mise à exécution de l'emprisonnement encouru en cas d'inexécution, renvoyant au Code pénitentiaire minimal non encore en vigueur."
+    },
+    {
+      "id": "R4-code_pen-064",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-065",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-067",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 60, 61, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 40, 76",
+      "lacune": "Le code ne détermine pas le lieu de commission de la non-représentation d'enfant ni la compétence territoriale du juge français, renvoyant au Code de procédure pénale minimal non encore en vigueur."
+    },
+    {
+      "id": "R4-code_pen-069",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-070",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-071",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 30, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-072",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 25, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 39, 51",
+      "lacune": "Le code ne prévoit aucune incrimination de détournement de finalité d'un traitement de données à caractère personnel, ni automatisé ni manuel, l'article 39 ne visant que l'enregistrement clandestin et l'usurpation d'identité numérique."
+    },
+    {
+      "id": "R4-code_pen-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-087",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-090",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-091",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-092",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 46, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-098",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-099",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-101",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-102",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-104",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-106",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 14",
+      "lacune": "Le code minimal fixe les échelles de peines mais ne prévoit aucune obligation générale de motivation individualisée du choix de la peine (circonstances de l'infraction, personnalité, situation matérielle, familiale et sociale), laissant le juge sans norme pour censurer une motivation insuffisante."
+    },
+    {
+      "id": "R4-code_pen-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 81",
+      "lacune": "Le code minimal ne définit pas l'usurpation de titre ou de fonction (art. 433-17 ancien) ni les conditions de caractère exécutoire d'une décision d'omission du tableau, de sorte que le juge pénal ne dispose d'aucun élément constitutif pour statuer."
+    },
+    {
+      "id": "R4-code_pen-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-111",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-112",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-113",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 ne prévoit que l'abolition du discernement et non l'altération, sans fixer la diminution de peine encourue ni les conditions d'exclusion de cette diminution, privant le juge de tout régime applicable."
+    },
+    {
+      "id": "R4-code_pen-115",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20",
+      "lacune": "L'article 20 prévoit l'effacement du casier judiciaire après réhabilitation mais ne précise pas si les condamnations effacées peuvent être prises en compte comme élément de personnalité lors d'une nouvelle infraction."
+    },
+    {
+      "id": "R4-code_pen-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-118",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 27, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-121",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-122",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-123",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-124",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-125",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "",
+      "lacune": "Le code minimal ne prévoit pas l'infraction d'instruction en famille sans autorisation (art. 227-17-1 ancien), ni les recours contre le refus d'autorisation, créant un vide pour les faits postérieurs à l'entrée en vigueur."
+    },
+    {
+      "id": "R4-code_pen-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-127",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "",
+      "lacune": "Le code minimal ne comporte aucune incrimination relative à la diffusion de messages pornographiques susceptibles d'être vus par un mineur, ni de disposition permettant à l'ARCOM d'ordonner le blocage d'un site, créant un vide juridique."
+    },
+    {
+      "id": "R4-code_pen-128",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 15",
+      "lacune": "Le code minimal ne fixe pas de seuil minimal pour les peines d'emprisonnement ferme, permettant de prononcer des peines inférieures ou égales à un mois, contrairement à l'ancien article 132-19 du code pénal."
+    },
+    {
+      "id": "R4-code_pen-129",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-131",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-132",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-135",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 26",
+      "lacune": "L'article 4 ne prévoit la compétence extraterritoriale que pour les crimes et délits graves commis par un Français ou contre une victime française, sans régime de compétence universelle pour les tortures commises à l'étranger par un étranger contre un étranger."
+    },
+    {
+      "id": "R4-code_pen-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 25, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-138",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 15",
+      "lacune": "L'article 15 renvoie la libération conditionnelle au Code pénitentiaire sans fixer le régime applicable dans le temps aux condamnations terroristes antérieures, laissant le juge sans règle de transition."
+    },
+    {
+      "id": "R4-code_pen-139",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 76",
+      "lacune": "Le code ne prévoit aucune procédure de recours contre les saisies spéciales ordonnées par le juge des libertés et de la détention avant décision définitive au fond, renvoyant au CPP minimal sans délai ni compétence."
+    },
+    {
+      "id": "R4-code_pen-140",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 12",
+      "lacune": "L'article 7 fixe le plafond de l'amende des personnes morales sans imposer de motivation au regard de la gravité des faits, de la personnalité et des ressources au jour où la juridiction statue."
+    },
+    {
+      "id": "R4-code_pen-141",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 63, 64",
+      "lacune": "Le code prévoit l'inéligibilité comme peine complémentaire sans encadrer l'exécution provisoire ni exiger du juge qu'il apprécie la proportionnalité de l'atteinte à un mandat en cours et à la liberté de l'électeur."
+    },
+    {
+      "id": "R4-code_pen-142",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 15",
+      "lacune": "L'article 15 fixe un régime unique de réductions de peine sans règle de droit transitoire pour les personnes incarcérées avant l'entrée en vigueur du code, créant un vide d'application dans le temps."
+    },
+    {
+      "id": "R4-code_pen-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-144",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 76",
+      "lacune": "L'article 8 prévoit l'irresponsabilité pour trouble mental mais le code ne fixe aucune voie de recours ni procédure spécifique contre l'ordonnance du juge d'instruction constatant les charges et déclarant la personne irresponsable."
+    },
+    {
+      "id": "R4-code_pen-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 81, 6°",
+      "lacune": "L'article 81, 6° définit la récidive par référence à une condamnation définitive pour un crime ou un délit sans préciser si une condamnation prononcée par une juridiction pénale d'un État membre de l'Union européenne peut constituer le premier terme de la récidive, ni les conditions de prise en compte (date d'adhésion, décision-cadre 2008/675/JAI)."
+    },
+    {
+      "id": "R4-code_pen-146",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-148",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-149",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-151",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-154",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-157",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-158",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-159",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-160",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29",
+      "lacune": "Le code ne prévoit pas l'infraction de révélation d'informations permettant d'identifier ou localiser une personne exposant à un risque, ni les conditions de constitution de partie civile des personnes visées."
+    },
+    {
+      "id": "R4-code_pen-161",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42",
+      "lacune": "Le code ne prévoit pas de fait justificatif pour les lanceurs d'alerte en matière de diffamation, ni les critères de protection de la liberté d'expression des fonctionnaires divulguant des informations confidentielles."
+    },
+    {
+      "id": "R4-code_pen-162",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-163",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-164",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7",
+      "lacune": "L'article 7 ne prévoit pas la restriction de responsabilité pénale des collectivités territoriales aux seules activités susceptibles de délégation de service public, ni l'exclusion de la dénonciation calomnieuse."
+    },
+    {
+      "id": "R4-code_pen-165",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 10",
+      "lacune": "Le code ne prévoit pas de cause d'irresponsabilité ou d'atténuation pour l'obéissance à un ordre de l'autorité légitime ou du supérieur hiérarchique."
+    },
+    {
+      "id": "R4-code_pen-166",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "",
+      "lacune": "Le code ne comporte pas d'incrimination du délit de fuite, ni de règle sur son incompatibilité avec une infraction intentionnelle."
+    },
+    {
+      "id": "R4-code_pen-167",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-168",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "",
+      "lacune": "Le code ne prévoit pas l'infraction d'outrage à magistrat ni ses éléments constitutifs, notamment le caractère public des propos."
+    },
+    {
+      "id": "R4-code_pen-169",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-170",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-171",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 15",
+      "lacune": "Le code ne fixe ni la durée maximale de l'emprisonnement ni le montant maximal de l'amende pouvant être mis à exécution en cas de violation d'une peine complémentaire prononcée à titre principal, laissant le juge sans plafond légal."
+    },
+    {
+      "id": "R4-code_pen-172",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 4, 21, 71",
+      "lacune": "Le code pose la compétence extraterritoriale pour les crimes graves commis à l'étranger mais ne fixe aucune condition de double incrimination ni de compétence universelle pour les crimes contre l'humanité et crimes de guerre commis par un étranger contre des étrangers."
+    },
+    {
+      "id": "R4-code_pen-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-174",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12",
+      "lacune": "Le code ne prévoit aucune obligation pour la juridiction d'interroger le prévenu sur ses ressources et charges ni de mentionner cette interrogation dans sa décision avant de prononcer une amende."
+    },
+    {
+      "id": "R4-code_pen-175",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-176",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-178",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-179",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 81, 6°",
+      "lacune": "La récidive spéciale en matière douanière (art. 370 code des douanes) n'est pas régie par le code minimal, qui ne définit que la récidive légale générale."
+    },
+    {
+      "id": "R4-code_pen-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 67",
+      "lacune": "Le détournement d'objet placé sous main de justice n'est pas incriminé par le code minimal, qui ne prévoit que la destruction de preuves."
+    },
+    {
+      "id": "R4-code_pen-183",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne précise pas les modalités de motivation de l'absence d'aménagement de peine ni les conditions de délivrance d'un mandat d'arrêt, renvoyant au code de procédure pénale minimal non fourni."
+    },
+    {
+      "id": "R4-code_pen-184",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-185",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16",
+      "lacune": "Le code minimal ne prévoit pas l'inclusion des peines prononcées par un État membre de l'UE et reconnues exécutoires en France dans une opération de confusion ou de réduction au maximum légal."
+    },
+    {
+      "id": "R4-code_pen-188",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-189",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-191",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 76",
+      "lacune": "Le code minimal renvoie au code de procédure pénale minimal pour les questions subsidiaires en cour d'assises, sans préciser les règles applicables, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_pen-192",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-193",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-194",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-196",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-197",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-198",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-199",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-200",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-201",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-202",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-203",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-204",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-205",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 29, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-207",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-208",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-209",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-210",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-211",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-212",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-213",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 18, 76",
+      "lacune": "Le code ne prévoit aucune procédure de notification, de délai d'appel ni de droits du tiers propriétaire pour l'exécution en France d'une décision étrangère de confiscation."
+    },
+    {
+      "id": "R4-code_pen-214",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 65, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 76",
+      "lacune": "Le code ne fixe ni la liste ni les modalités d'exécution des peines complémentaires de publication, renvoyant au droit antérieur sans encadrement."
+    },
+    {
+      "id": "R4-code_pen-216",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-217",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 3",
+      "lacune": "Le code minimal ne traite pas de la recevabilité de l'action civile des comités sociaux d'établissement, laissant incertaine la possibilité pour ces entités d'agir sans préjudice personnel."
+    },
+    {
+      "id": "R4-code_pen-218",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-219",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-220",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-221",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-222",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-223",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-224",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-225",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-226",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-227",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40",
+      "lacune": "Le code minimal ne définit pas le délit de simulation ou dissimulation d'enfant (art. 227-13 ancien), créant un vide d'incrimination pour les atteintes à l'état civil par reconnaissance mensongère."
+    },
+    {
+      "id": "R4-code_pen-228",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-229",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 72, 83",
+      "lacune": "Le code minimal ne réprime pas la violation de l'obligation de diligence raisonnée du règlement (UE) n° 995/2010 sur le bois, l'article 72 n'incriminant que le rejet de substances toxiques et l'article 83 ne visant que la directive 2024/1203."
+    },
+    {
+      "id": "R4-code_pen-230",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-231",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 73",
+      "lacune": "Le code minimal ne comporte aucune incrimination d'usurpation de titre ou de fonction attaché à une profession réglementée, l'article 73 réservant la sanction pénale aux atteintes réelles et renvoyant les manquements formels au civil."
+    },
+    {
+      "id": "R4-code_pen-232",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-233",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-234",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 48",
+      "lacune": "Le code minimal ne règle pas le cumul idéal d'infractions (fait unique, pluralités de qualifications) ni ne prévoit l'incrimination d'acceptation par un parti politique d'un financement provenant d'une personne morale."
+    },
+    {
+      "id": "R4-code_pen-235",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-237",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-238",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-239",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-240",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-241",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-242",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-243",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-244",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-245",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-246",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-247",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-248",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-249",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-250",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 4, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-251",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-252",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-253",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-254",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12",
+      "lacune": "L'article 12 ne précise pas que l'interdiction d'exercer une fonction publique ou une activité professionnelle ne s'applique pas à l'exercice d'un mandat électif, contrairement à l'article 131-27 du code pénal."
+    },
+    {
+      "id": "R4-code_pen-255",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-256",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-257",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-258",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-259",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-260",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-261",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-263",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-264",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-265",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-266",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-267",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-269",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-270",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-272",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-273",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-274",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-275",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-276",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-277",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-278",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-279",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-280",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-281",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-282",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-283",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-284",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-285",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-286",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-287",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 30, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-288",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 63, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-289",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-290",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-291",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-292",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-293",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-294",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-295",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-296",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-297",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-298",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-299",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-300",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-301",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-302",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-303",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-304",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-305",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-306",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 73, 76",
+      "lacune": "Le code minimal ne comporte aucune incrimination du refus de se soumettre au relevé signalétique ou au prélèvement biologique, alors que la jurisprudence UE impose un contrôle de nécessité et de proportionnalité de cette collecte."
+    },
+    {
+      "id": "R4-code_pen-307",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-308",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-309",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-310",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-311",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-312",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 73, 76",
+      "lacune": "Le code minimal ne prévoit aucune incrimination du recours aux services d'une personne exerçant un travail dissimulé ni l'obligation de vérifier le certificat A1 du cocontractant établi dans un autre État membre."
+    },
+    {
+      "id": "R4-code_pen-313",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-314",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-315",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-316",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-317",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 2, 73",
+      "lacune": "Le code ne prévoit aucune règle de cumul des sanctions fiscales et pénales ni de contrôle de prévisibilité et de proportionnalité, alors que la fraude fiscale n'est pas incriminée."
+    },
+    {
+      "id": "R4-code_pen-318",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21",
+      "lacune": "Le code ne prévoit aucune immunité personnelle des chefs d'État, chefs de gouvernement et ministres des affaires étrangères en exercice, ni l'obligation pour le juge national de l'examiner d'office."
+    },
+    {
+      "id": "R4-code_pen-319",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 19, 82",
+      "lacune": "Le code fixe un délai de prescription délictuelle unique de six ans sans dérogation pour la fraude fiscale ni suspension durant la procédure devant la commission des infractions fiscales."
+    },
+    {
+      "id": "R4-code_pen-320",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-321",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 2, 73",
+      "lacune": "Le code ne prévoit aucune règle de cumul des sanctions fiscales et pénales ni de contrôle de prévisibilité et de proportionnalité, alors que la fraude fiscale n'est pas incriminée."
+    },
+    {
+      "id": "R4-code_pen-322",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-323",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-324",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-325",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-326",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-327",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-328",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-329",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 13, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-330",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-331",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 3, 12, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-332",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-333",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-334",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-335",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 31, 32, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-336",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 32, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-337",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 15, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-338",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 3, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-339",
+      "statut": "JUGEABLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 12, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-340",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-341",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-342",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 65, 73",
+      "lacune": "Le code minimal ne définit pas l'infraction de favoritisme dans la commande publique ni ne renvoie au CASF, laissant sans incrimination les manquements à l'exigence d'un acte matériel rattaché à une procédure de commande publique déterminée."
+    },
+    {
+      "id": "R4-code_pen-343",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-344",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-345",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 30, 31, 32, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-346",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-347",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 2, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-348",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 27, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-349",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-350",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-351",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-352",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-353",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-354",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-355",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-356",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-357",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-358",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-359",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-360",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-361",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-362",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-363",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-364",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-365",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-366",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-367",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-368",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-369",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-370",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-371",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-372",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-373",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 84",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-374",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 15, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-375",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-376",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 84",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-377",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-378",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 76",
+      "lacune": "L'article 39 incrimine l'enregistrement clandestin sans prévoir la condition de plainte préalable de la victime ni la compétence de poursuite, renvoyant au CPP minimal non encore en vigueur."
+    },
+    {
+      "id": "R4-code_pen-379",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46, 64",
+      "lacune": "L'article 46 ne définit l'abus de confiance que par le détournement de biens remis à titre précaire, sans incriminer les détournements comptables ni les biens remis dans le cadre d'une mission de service public."
+    },
+    {
+      "id": "R4-code_pen-380",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-381",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-382",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-383",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-384",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-385",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-386",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-387",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-388",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-389",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-390",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-391",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-392",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-393",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-394",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-395",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-396",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-397",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-398",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-399",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-400",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-401",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-402",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-403",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-404",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-405",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-406",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-407",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-408",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-409",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-410",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-411",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-412",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-413",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-414",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-415",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-416",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-417",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-418",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-419",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-420",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-421",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-422",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-423",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-424",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-425",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-426",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-427",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-428",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-429",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-430",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-431",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 48, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-432",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_pen-433",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 81",
+      "lacune": "Le code minimal ne prévoit pas la peine complémentaire d'interdiction d'exercer une profession commerciale ou industrielle, ni le régime des interdictions professionnelles du code de commerce, rendant la sanction prononcée sans base légale dans le code."
+    },
+    {
+      "id": "R4-code_pen-434",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 28, 31",
+      "lacune": "Le code minimal ne réprime pas les envois réitérés de messages malveillants par voie électronique (art. 222-16 ancien) ni le harcèlement moral en ligne de manière autonome, l'article 28 n'englobant que les menaces de mort et le harcèlement dégradant les conditions de vie."
+    },
+    {
+      "id": "R4-code_pen-435",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 12",
+      "lacune": "Le code minimal ne définit pas le champ des interdictions professionnelles limitées aux entreprises commerciales ou industrielles et aux sociétés, ni les règles de motivation des peines complémentaires, privant le juge de base légale pour statuer sur la légalité de l'interdiction."
+    },
+    {
+      "id": "R4-code_pen-436",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 16",
+      "lacune": "Le code minimal ne prévoit pas l'obligation d'individualisation et de motivation de la peine en l'absence d'informations suffisantes sur la situation du condamné, ni le régime de l'article 464-2 du CPP relatif à l'aménagement de peine."
+    },
+    {
+      "id": "R4-code_pen-437",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 81",
+      "lacune": "Le code minimal ne prévoit pas les contraventions de cinquième classe de l'article 113-13 (récidive) ni le montant maximal de l'amende contraventionnelle en cas de récidive, l'article 12 ne visant que 1 500 € portés à 3 000 € lorsque le règlement le prévoit."
+    }
+  ]
+}

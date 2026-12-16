@@ -1,0 +1,1202 @@
+{
+  "slug": "code_douanes_minimal",
+  "title": "Code des douanes minimal",
+  "cases_submitted": 156,
+  "cases_evaluated": 156,
+  "cost_usd": 0.01145,
+  "cache_hit_tokens": 58368,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 62,
+    "LACUNE_REELLE": 20,
+    "JUGEABLE": 51,
+    "HORS_CHAMP": 23
+  },
+  "critical_or_high_gaps_count": 13,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_dou-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 34",
+      "lacune": "Le code ne prévoit pas la possibilité pour les agents des douanes de recourir à des experts techniques externes pour analyser les objets saisis lors d'une retenue douanière, ce qui bloque les enquêtes en flagrant délit."
+    },
+    {
+      "id": "R4-code_dou-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27",
+      "lacune": "L'article 27 ne précise pas que la retenue douanière doit être justifiée par les nécessités de l'enquête, condition pourtant exigée par la jurisprudence pour sa validité."
+    },
+    {
+      "id": "R4-code_dou-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 34",
+      "lacune": "Le code ne prévoit pas la faculté pour les agents des douanes de recueillir des déclarations de personnes concernées par un contrôle, en dehors de toute contrainte et dans le respect des droits de la défense, ce qui prive l'administration d'un moyen d'enquête essentiel."
+    },
+    {
+      "id": "R4-code_dou-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25",
+      "lacune": "Le code ne fixe pas de durée maximale pour les visites domiciliaires ou les contrôles, ni ne précise les modalités de preuve de cette durée, permettant des contrôles sans limite temporelle."
+    },
+    {
+      "id": "R4-code_dou-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25",
+      "lacune": "Le code ne prévoit pas l'obligation de procéder à la visite d'un véhicule en présence de son occupant, garantie essentielle contre les atteintes à la vie privée et à l'authenticité des preuves."
+    },
+    {
+      "id": "R4-code_dou-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25",
+      "lacune": "L'article 25 ne précise pas les conditions d'habilitation des agents des douanes pour les opérations de surveillance au-delà de leur compétence territoriale, ni le régime de l'article 67 bis du code des douanes auquel la décision se réfère."
+    },
+    {
+      "id": "R4-code_dou-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 33, 47",
+      "lacune": "Le code ne fixe pas de délai de forclusion pour l'action en recouvrement des créances douanières autres que la dette douanière (ex. taxes annexes), l'article 33 ne visant que la prescription triennale de la dette douanière."
+    },
+    {
+      "id": "R4-code_dou-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32",
+      "lacune": "Absence de règles de procédure devant le tribunal judiciaire (instruction orale, délais de notification, intérêts moratoires) : l'article 32 renvoie au CDU sans fixer de procédure nationale, créant un vide opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_dou-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 29, 46",
+      "lacune": "Le code ne prévoit pas de sanctions fiscales pour les manquements non intentionnels autres que l'amende proportionnelle, ni de plafond pour les amendes fiscales, créant un vide pour les cas de simple irrégularité formelle."
+    },
+    {
+      "id": "R4-code_dou-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 33, 44",
+      "lacune": "Le code ne règle pas le sort des privilèges et garanties du Trésor en matière douanière ni les modalités de contestation des inscriptions de privilège, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_dou-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 32, 44",
+      "lacune": "Le code ne prévoit pas de procédure de revendication des objets saisis par des tiers propriétaires, ni les conditions de restitution ou d'indemnisation."
+    },
+    {
+      "id": "R4-code_dou-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 32, 33",
+      "lacune": "Le code ne fixe aucun délai de recours contentieux contre une décision implicite de rejet d'une demande de remboursement, ni ne précise si le délai de trois mois de l'ancien article 350 subsiste."
+    },
+    {
+      "id": "R4-code_dou-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 32, 33",
+      "lacune": "Le code ne fixe aucun délai de recours contentieux contre une décision implicite de rejet d'une demande de remboursement, ni ne précise si le délai de trois mois de l'ancien article 350 subsiste."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_dou-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 44, 45, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 34",
+      "lacune": "Le code ne prévoit pas la possibilité pour les agents des douanes de recourir à des experts techniques externes pour analyser les objets saisis lors d'une retenue douanière, ce qui bloque les enquêtes en flagrant délit."
+    },
+    {
+      "id": "R4-code_dou-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 26",
+      "lacune": "Le code ne définit pas la notion d'activité d'entreposage en cours pour l'accès aux locaux professionnels, laissant incertaine la condition d'accès prévue à l'article 25."
+    },
+    {
+      "id": "R4-code_dou-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27",
+      "lacune": "L'article 27 ne précise pas que la retenue douanière doit être justifiée par les nécessités de l'enquête, condition pourtant exigée par la jurisprudence pour sa validité."
+    },
+    {
+      "id": "R4-code_dou-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46",
+      "lacune": "Le code ne définit pas la qualité de détenteur de marchandises, élément constitutif du délit de détention sans déclaration, laissant le juge sans critère pour caractériser l'infraction."
+    },
+    {
+      "id": "R4-code_dou-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 44, 45, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 34",
+      "lacune": "Le code ne prévoit pas la faculté pour les agents des douanes de recueillir des déclarations de personnes concernées par un contrôle, en dehors de toute contrainte et dans le respect des droits de la défense, ce qui prive l'administration d'un moyen d'enquête essentiel."
+    },
+    {
+      "id": "R4-code_dou-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 46",
+      "lacune": "L'article 46 III ne précise pas que l'opération de blanchiment douanier doit porter sur des fonds et non sur des biens, laissant une incertitude sur l'élément matériel du délit."
+    },
+    {
+      "id": "R4-code_dou-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25",
+      "lacune": "Le code ne fixe pas de durée maximale pour les visites domiciliaires ou les contrôles, ni ne précise les modalités de preuve de cette durée, permettant des contrôles sans limite temporelle."
+    },
+    {
+      "id": "R4-code_dou-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29",
+      "lacune": "L'article 29 ne précise pas les critères de modulation des amendes douanières, notamment l'interdiction de prendre en compte la situation personnelle du contrevenant, laissant le juge sans cadre pour la individualisation des peines."
+    },
+    {
+      "id": "R4-code_dou-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25",
+      "lacune": "Le code ne prévoit pas l'obligation de procéder à la visite d'un véhicule en présence de son occupant, garantie essentielle contre les atteintes à la vie privée et à l'authenticité des preuves."
+    },
+    {
+      "id": "R4-code_dou-012",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 44, 45, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25",
+      "lacune": "L'article 25 ne précise pas les conditions d'habilitation des agents des douanes pour les opérations de surveillance au-delà de leur compétence territoriale, ni le régime de l'article 67 bis du code des douanes auquel la décision se réfère."
+    },
+    {
+      "id": "R4-code_dou-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33, 47",
+      "lacune": "L'article 47 ne règle pas le sort des privilèges et hypothèques douaniers (art. 379 bis ancien) ni leur publicité, créant un vide pour les créances antérieures."
+    },
+    {
+      "id": "R4-code_dou-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 33, 47",
+      "lacune": "Le code ne fixe pas de délai de forclusion pour l'action en recouvrement des créances douanières autres que la dette douanière (ex. taxes annexes), l'article 33 ne visant que la prescription triennale de la dette douanière."
+    },
+    {
+      "id": "R4-code_dou-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-029",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-034",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 32, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-038",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-039",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32",
+      "lacune": "Absence de règles de procédure devant le tribunal judiciaire (instruction orale, délais de notification, intérêts moratoires) : l'article 32 renvoie au CDU sans fixer de procédure nationale, créant un vide opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_dou-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 33",
+      "lacune": "Le code ne fixe pas le taux des intérêts moratoires (renvoi au taux légal sans précision) ni ne règle la combinaison des intérêts douaniers et fiscaux, laissant le juge sans base textuelle claire."
+    },
+    {
+      "id": "R4-code_dou-043",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 29, 46",
+      "lacune": "Le code ne prévoit pas de sanctions fiscales pour les manquements non intentionnels autres que l'amende proportionnelle, ni de plafond pour les amendes fiscales, créant un vide pour les cas de simple irrégularité formelle."
+    },
+    {
+      "id": "R4-code_dou-046",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-048",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-049",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-050",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 32, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 9, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 1, 33, 44",
+      "lacune": "Le code ne règle pas le sort des privilèges et garanties du Trésor en matière douanière ni les modalités de contestation des inscriptions de privilège, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_dou-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 32, 44",
+      "lacune": "Le code ne prévoit pas de procédure de revendication des objets saisis par des tiers propriétaires, ni les conditions de restitution ou d'indemnisation."
+    },
+    {
+      "id": "R4-code_dou-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 46, 47",
+      "lacune": "Le code ne précise pas les droits du propriétaire connu sur les marchandises consignées ou saisies avant jugement, notamment les modalités de restitution ou de vente."
+    },
+    {
+      "id": "R4-code_dou-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-070",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-071",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-076",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-079",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 10, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 25, 27, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-087",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-089",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-090",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-094",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 33, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-097",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-101",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 32, 33",
+      "lacune": "Le code ne fixe aucun délai de recours contentieux contre une décision implicite de rejet d'une demande de remboursement, ni ne précise si le délai de trois mois de l'ancien article 350 subsiste."
+    },
+    {
+      "id": "R4-code_dou-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 32, 33",
+      "lacune": "Le code ne fixe aucun délai de recours contentieux contre une décision implicite de rejet d'une demande de remboursement, ni ne précise si le délai de trois mois de l'ancien article 350 subsiste."
+    },
+    {
+      "id": "R4-code_dou-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-105",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-106",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 10, 33, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-108",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-109",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-110",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-111",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-112",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-113",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-114",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 9, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 5, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-118",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-119",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-120",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 10, 32, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-124",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 9, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-128",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-129",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-130",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-132",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-133",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-141",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-142",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-143",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 38, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 9, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-145",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-147",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-148",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-151",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 26, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 28, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-153",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_dou-156",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    }
+  ]
+}

@@ -1,0 +1,1279 @@
+{
+  "slug": "code_commerce_minimal",
+  "title": "Code de commerce minimal (V2.0)",
+  "cases_submitted": 177,
+  "cases_evaluated": 177,
+  "cost_usd": 0.01858,
+  "cache_hit_tokens": 1731840,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 58,
+    "JUGEABLE": 78,
+    "HORS_CHAMP": 33,
+    "LACUNE_REELLE": 8
+  },
+  "critical_or_high_gaps_count": 3,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_com-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 6, 120, 146",
+      "lacune": "Le code ne règle pas les voies de recours contre les jugements statuant sur la responsabilité des dirigeants pour insuffisance d'actif (art. 143), ni la recevabilité des pourvois, renvoyant au code de l'organisation judiciaire et au code de procédure civile sans disposition spéciale."
+    },
+    {
+      "id": "R4-code_com-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 133, 142, 150",
+      "lacune": "Le code ne règle pas le sort des créances antérieures à l'entrée en vigueur de la séparation des patrimoines de l'entrepreneur individuel ni l'articulation entre liquidation sur le seul patrimoine professionnel et droit de poursuite sur le patrimoine personnel."
+    },
+    {
+      "id": "R4-code_com-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 134, 140",
+      "lacune": "Le code ne prévoit aucune obligation d'information individuelle des salariés sur la nature et le montant des créances admises ou rejetées ni sur les modalités de saisine de la juridiction, de sorte que le délai de forclusion ne peut être déterminé."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_com-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6, 15, 28, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 28, 111",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-005",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 108, 110, 112",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 21, 22, 23, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 148, 149",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-009",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6, 15, 28, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 111, 146",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-012",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-013",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-014",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 112, 110",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-021",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-022",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-023",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 6, 120, 146",
+      "lacune": "Le code ne règle pas les voies de recours contre les jugements statuant sur la responsabilité des dirigeants pour insuffisance d'actif (art. 143), ni la recevabilité des pourvois, renvoyant au code de l'organisation judiciaire et au code de procédure civile sans disposition spéciale."
+    },
+    {
+      "id": "R4-code_com-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 146",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 133, 142, 150",
+      "lacune": "Le code ne règle pas le sort des créances antérieures à l'entrée en vigueur de la séparation des patrimoines de l'entrepreneur individuel ni l'articulation entre liquidation sur le seul patrimoine professionnel et droit de poursuite sur le patrimoine personnel."
+    },
+    {
+      "id": "R4-code_com-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 73, 74, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 69, 74",
+      "lacune": "Le code ne prévoit pas l'expertise de gestion demandée par les associés d'une SARL ou SAS pour examiner des opérations postérieures à l'adoption d'un plan de redressement."
+    },
+    {
+      "id": "R4-code_com-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 133, 140",
+      "lacune": "Le code ne définit pas la catégorie des créances nées des besoins de la vie courante du débiteur personne physique, ni leur rang dans la répartition."
+    },
+    {
+      "id": "R4-code_com-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 121",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 86, 97, 150",
+      "lacune": "Le code ne règle pas le sort des mandats de commissaire aux comptes en cours lors de l'entrée en vigueur des nouveaux seuils de désignation, ni les effets de la démission du titulaire sur la durée du mandat."
+    },
+    {
+      "id": "R4-code_com-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 127, 128, 129",
+      "lacune": "Le code ne prévoit pas de voie de recours contre la décision d'autoriser ou non la constitution facultative de classes de parties affectées, ni la qualification de cette décision."
+    },
+    {
+      "id": "R4-code_com-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 119, 142",
+      "lacune": "Le code ne règle pas l'articulation entre la liquidation judiciaire de l'entrepreneur individuel à patrimoine séparé et la procédure de surendettement des particuliers, ni la répartition des dettes professionnelles et non professionnelles."
+    },
+    {
+      "id": "R4-code_com-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 111, 115",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 142, 144",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-040",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 108, 113",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 127, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-046",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 148",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 110, 112",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-049",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 109, 116, 117, 147",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 148, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 135, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-053",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 134, 125",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6, 110",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 112, 113, 115",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 147",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-063",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-065",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-068",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-070",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 146",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 134, 140",
+      "lacune": "Le code ne prévoit aucune obligation d'information individuelle des salariés sur la nature et le montant des créances admises ou rejetées ni sur les modalités de saisine de la juridiction, de sorte que le délai de forclusion ne peut être déterminé."
+    },
+    {
+      "id": "R4-code_com-075",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 146",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 135",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 146",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 110, 111",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 149",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 117",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 149",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 111, 112",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 111",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-089",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-090",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-091",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 111, 112",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 15, 147",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 137",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-096",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-098",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 26, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 111, 115",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-101",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-102",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-105",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-106",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-107",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 28, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-109",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-111",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-112",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-113",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 144, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-114",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-118",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-119",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-120",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 6",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-121",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-122",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-123",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-124",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-125",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-126",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-127",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-128",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-129",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-130",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-131",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-132",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-133",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 150",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-134",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-135",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 147, 148",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133, 142",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133, 134, 140",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133, 134, 140",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 121, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133, 142",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133, 134, 140",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-142",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133, 142",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133, 134, 140",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133, 143",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-148",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-151",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-157",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 120, 133, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-158",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134, 142",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-159",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 133, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-160",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-161",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 137, 143",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-162",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 131, 133, 141",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-163",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 120, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-164",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134, 142",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-165",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-166",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-167",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134, 141",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-168",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134, 140",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-170",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 119, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 125, 133, 145",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-172",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 123, 125, 133",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-175",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_com-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 133, 134",
+      "lacune": ""
+    }
+  ]
+}

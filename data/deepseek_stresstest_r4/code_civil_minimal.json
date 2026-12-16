@@ -1,0 +1,3596 @@
+{
+  "slug": "code_civil_minimal",
+  "title": "Code civil minimal",
+  "cases_submitted": 469,
+  "cases_evaluated": 469,
+  "cost_usd": 0.04357,
+  "cache_hit_tokens": 348160,
+  "status_counts": {
+    "LACUNE_REELLE": 176,
+    "HORS_CHAMP": 93,
+    "JUGEABLE": 186,
+    "CHOIX_POLITIQUE": 14
+  },
+  "critical_or_high_gaps_count": 42,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_civ-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 85, 86",
+      "lacune": "Le code ne règle pas le conflit de lois en matière d'adoption internationale ni le renvoi opéré par une loi étrangère vers la loi française, l'article 85 ne visant que l'état, la capacité, les biens et les faits juridiques."
+    },
+    {
+      "id": "R4-code_civ-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne prévoit aucune procédure de jugement supplétif d'acte de naissance pour une personne résidant en France sans état civil étranger exploitable, bloquant le juge."
+    },
+    {
+      "id": "R4-code_civ-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 87",
+      "lacune": "Le code minimal ne prévoit aucune règle de révision des rentes viagères de prestation compensatoire antérieures à son entrée en vigueur, l'article 87 renvoyant à la loi ancienne sans définir le régime transitoire de révision."
+    },
+    {
+      "id": "R4-code_civ-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 75",
+      "lacune": "Le code minimal ne comporte aucune disposition sur le préjudice écologique ni sur la répartition des compétences entre juge judiciaire et autorité administrative en matière environnementale."
+    },
+    {
+      "id": "R4-code_civ-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 69",
+      "lacune": "Le code minimal ne prévoit aucune restriction légale à la liberté d'expression artistique ni de fondement autonome de protection de la dignité humaine permettant de concilier l'article 10 § 2 de la CEDH."
+    },
+    {
+      "id": "R4-code_civ-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 85, 86",
+      "lacune": "Absence de procédure d'examen individuel de proportionnalité avant la perte de nationalité, en violation du droit de l'UE."
+    },
+    {
+      "id": "R4-code_civ-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 85, 86",
+      "lacune": "Absence de procédure d'examen individuel de proportionnalité avant la perte de nationalité, en violation du droit de l'UE."
+    },
+    {
+      "id": "R4-code_civ-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne prévoit aucune condition de consentement de l'enfant mineur de plus de treize ans pour l'adoption, alors que la décision exige ce consentement dans les procédures d'adoption de l'enfant du conjoint."
+    },
+    {
+      "id": "R4-code_civ-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 fixe la prescription à cinq ans avec délai butoir de vingt ans, mais ne prévoit pas le report du point de départ du délai né durant la minorité au jour de la majorité, ni la réserve d'un délai butoir spécifique, rendant impossible la solution du litige."
+    },
+    {
+      "id": "R4-code_civ-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 72",
+      "lacune": "Le code pose la réparation intégrale du préjudice prouvé mais ne régit pas la perte de chance, ni le pouvoir du juge de requalifier la demande d'entier dommage en perte de chance après observations des parties, ni l'obligation d'indemniser une perte de chance constatée."
+    },
+    {
+      "id": "R4-code_civ-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "Le code minimal ne prévoit pas la déclaration judiciaire de délaissement parental ni les conditions de retrait de l'autorité parentale."
+    },
+    {
+      "id": "R4-code_civ-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 91",
+      "lacune": "Le code minimal ne transpose pas les règles impératives de la directive 2002/22/CE sur la responsabilité de plein droit du fournisseur d'accès et l'ordre public de l'article 15, I, de la LCEN."
+    },
+    {
+      "id": "R4-code_civ-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "Le code minimal ne prévoit pas les mesures d'assistance éducative ni le placement d'un mineur en danger auprès de l'aide sociale à l'enfance."
+    },
+    {
+      "id": "R4-code_civ-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54",
+      "lacune": "Absence de nullité pour contrepartie illusoire ou dérisoire dans un contrat à titre onéreux."
+    },
+    {
+      "id": "R4-code_civ-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 56, 60",
+      "lacune": "Le code ne régit pas l'interdépendance des contrats ni la caducité en chaîne d'une opération incluant une location financière, privant le juge de norme pour sanctionner la disparition d'un contrat."
+    },
+    {
+      "id": "R4-code_civ-169",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 74",
+      "lacune": "L'article 74 ne règle pas la répartition des pouvoirs entre l'expert évaluateur et le juge en cas de contestation sur le périmètre de l'évaluation des parts sociales, laissant le juge sans norme pour trancher le litige préalable."
+    },
+    {
+      "id": "R4-code_civ-171",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 85",
+      "lacune": "L'article 85 ne prévoit pas la saisine de la juridiction administrative par question préjudicielle lorsque le juge civil est confronté à une contestation sérieuse de la légalité d'un acte administratif dont dépend la solution du litige."
+    },
+    {
+      "id": "R4-code_civ-175",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 fixe la prescription du dommage corporel à dix ans après consolidation sans définir le point de départ de la consolidation en cas de préjudice d'anxiété résultant d'une exposition toxique, laissant le juge sans norme pour déterminer le dies a quo."
+    },
+    {
+      "id": "R4-code_civ-196",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45",
+      "lacune": "Absence de délai et de procédure de sommation de prendre parti, l'article 45 permettant une option successorale sans encadrement temporel."
+    },
+    {
+      "id": "R4-code_civ-201",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de régime du consentement à l'adoption et de sa rétractation, l'article 15 ne prévoyant qu'une procédure simplifiée de six mois sans détail sur le consentement."
+    },
+    {
+      "id": "R4-code_civ-205",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 34, 75",
+      "lacune": "Le code minimal ne règle pas l'insaisissabilité de la résidence principale du débiteur en procédure collective ni la charge de la preuve de cette qualité à la date d'ouverture, l'article 25 posant une propriété inviolable sans exception d'insaisissabilité et l'article 75 ne visant que la prescription."
+    },
+    {
+      "id": "R4-code_civ-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16, 21",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'urgence de placement provisoire d'un mineur par le juge des enfants dans l'attente de sa saisine, ni le délai de huit jours applicable, l'article 16 ne régissant que l'autorité parentale conjointe."
+    },
+    {
+      "id": "R4-code_civ-212",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 16",
+      "lacune": "Le code minimal ne prévoit pas la déclaration judiciaire de délaissement parental ni les conditions d'appréciation de l'empêchement des parents au regard de l'intérêt supérieur de l'enfant, l'article 15 ne visant que la filiation et l'adoption."
+    },
+    {
+      "id": "R4-code_civ-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "L'article 16 ne prévoit pas les conditions et la procédure de retrait de l'autorité parentale, ni la place de l'autre parent."
+    },
+    {
+      "id": "R4-code_civ-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23",
+      "lacune": "L'article 23 ne précise pas si le tuteur ou curateur peut se faire assister d'un tiers pour percevoir des revenus ou payer des dettes, ni n'encadre cette délégation."
+    },
+    {
+      "id": "R4-code_civ-223",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 ne prévoit pas de point de départ de la prescription pour les actions en réparation de crimes historiques, laissant le juge sans règle pour l'esclavage."
+    },
+    {
+      "id": "R4-code_civ-242",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 10, 11",
+      "lacune": "Le code ne prévoit aucune mesure conservatoire d'urgence (type art. 217 ancien) permettant à un époux d'être autorisé seul à céder un bien commun pendant la procédure de divorce, ni l'effet rétroactif du divorce sur les actes accomplis."
+    },
+    {
+      "id": "R4-code_civ-269",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 85, 86",
+      "lacune": "Le code ne fixe aucune procédure ni critère de contrôle de la régularité internationale (fraude, ordre public, intérêt de l'enfant) pour la reconnaissance des jugements étrangers hors règlements UE, laissant le juge sans cadre opérationnel."
+    },
+    {
+      "id": "R4-code_civ-277",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne prévoit pas l'acquisition de la nationalité française par déclaration fondée sur une possession d'état constante de dix ans, ni le délai raisonnable de déclaration après connaissance de l'extranéité."
+    },
+    {
+      "id": "R4-code_civ-301",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "Le code ne prévoit aucune suspension de la prescription au profit des mineurs non émancipés, ni de délai butoir adapté, ce qui rend impossible la solution de la Cour fondée sur l'article 2235 du code civil abrogé."
+    },
+    {
+      "id": "R4-code_civ-302",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 75",
+      "lacune": "Le code ne règle pas l'effet interruptif de la prescription acquisitive d'une assignation en référé-expertise tendant à établir la preuve d'un empiétement, l'article 75 ne visant que les actions personnelles ou mobilières et les actions réelles immobilières."
+    },
+    {
+      "id": "R4-code_civ-304",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 54, 66",
+      "lacune": "Le code ne comporte aucune obligation d'information du maître de l'ouvrage sur le coût total de la construction ni sur l'inclusion des ouvrages conditionnant l'autorisation de construire dans le prix forfaitaire."
+    },
+    {
+      "id": "R4-code_civ-309",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "Le code ne prévoit pas de contrôle de proportionnalité au regard de la vie privée et familiale pour le refus d'enregistrement d'une déclaration de nationalité fondée sur la filiation adoptive."
+    },
+    {
+      "id": "R4-code_civ-325",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 74",
+      "lacune": "L'article 74 ne prévoit aucune procédure de valorisation des parts sociales en cas de désaccord, ni le pouvoir du juge des référés d'enjoindre la communication de pièces à l'expert."
+    },
+    {
+      "id": "R4-code_civ-344",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 fixe la prescription du dommage corporel à dix ans après consolidation sans définir la date de consolidation du préjudice d'anxiété, laissant le point de départ de l'action indéterminé."
+    },
+    {
+      "id": "R4-code_civ-374",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 11",
+      "lacune": "Absence de règles de qualification des biens acquis par l'exercice d'options de souscription ou d'achat d'actions pendant le mariage, créant un vide juridique sur leur intégration ou non au régime matrimonial."
+    },
+    {
+      "id": "R4-code_civ-376",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "Absence de règles spécifiques sur la prescription de l'action récursoire entre assureurs, notamment en cas de subrogation, créant une incertitude sur le point de départ du délai."
+    },
+    {
+      "id": "R4-code_civ-395",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne prévoit ni l'expertise biologique de droit en matière de filiation ni l'action à fins de subsides, privant le juge de base légale pour ordonner la mesure d'instruction."
+    },
+    {
+      "id": "R4-code_civ-422",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 ne prévoit pas la suspension du délai de prescription en cas de mesure d'instruction ordonnée avant tout procès, ni la reprise pour une durée minimale de six mois après exécution."
+    },
+    {
+      "id": "R4-code_civ-446",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "L'article 14 ne fixe ni la durée maximale ni les modalités de paiement échelonné de la prestation compensatoire en capital, laissant le juge sans cadre pour statuer sur le versement périodique."
+    },
+    {
+      "id": "R4-code_civ-463",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 85, 86",
+      "lacune": "L'article 85 ne règle pas la compétence internationale des juridictions françaises ni le privilège de juridiction, de sorte que le juge français ne dispose d'aucun fondement pour se déclarer compétent en l'absence de convention internationale ou de règlement UE applicable."
+    },
+    {
+      "id": "R4-code_civ-469",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 53, 69",
+      "lacune": "Le code minimal ne régit pas le licenciement disciplinaire ni la conciliation entre vie personnelle du salarié et obligations contractuelles, de sorte que le juge ne dispose d'aucun fondement pour apprécier la validité d'un licenciement fondé sur un motif tiré de la vie privée."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_civ-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne fixe aucun délai ni procédure pour contester la déclaration de nationalité souscrite par un mineur, ni ne précise si l'état civil et la minorité s'apprécient au jour de la souscription ou peuvent être régularisés après la majorité."
+    },
+    {
+      "id": "R4-code_civ-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 85, 86",
+      "lacune": "Le code ne règle pas le conflit de lois en matière d'adoption internationale ni le renvoi opéré par une loi étrangère vers la loi française, l'article 85 ne visant que l'état, la capacité, les biens et les faits juridiques."
+    },
+    {
+      "id": "R4-code_civ-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66, 87",
+      "lacune": "L'article 87 ne règle que les contrats et baux antérieurs, sans préciser la loi applicable aux effets légaux d'un contrat de vente en l'état futur d'achèvement dont la livraison intervient après l'entrée en vigueur du code."
+    },
+    {
+      "id": "R4-code_civ-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne prévoit aucune règle de preuve de la nationalité par filiation ni de désuétude en cas de résidence prolongée à l'étranger des ascendants."
+    },
+    {
+      "id": "R4-code_civ-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 74, 75",
+      "lacune": "Le code ne fixe pas le point de départ de la prescription de l'action en paiement de la valeur de remboursement des droits sociaux fixée par expert, laissant le juge sans règle pour déterminer si le délai court du dépôt du rapport ou de la notification de la valeur."
+    },
+    {
+      "id": "R4-code_civ-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9",
+      "lacune": "Le code ne prévoit ni la procédure d'opposition à mariage par le ministère public ni les pouvoirs d'enquête complémentaire du procureur, laissant sans cadre la saisine consulaire et l'audition d'enquêteurs."
+    },
+    {
+      "id": "R4-code_civ-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 74",
+      "lacune": "Le code ne règle pas la qualité d'associé du conjoint commun en biens ayant apporté des biens communs à une société ni les modalités de renonciation à ce droit."
+    },
+    {
+      "id": "R4-code_civ-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16",
+      "lacune": "Le code ne prévoit ni le retrait total ou partiel de l'autorité parentale ni ses effets sur le droit de visite, laissant le juge sans base pour trancher la perte automatique de ce droit."
+    },
+    {
+      "id": "R4-code_civ-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 74",
+      "lacune": "Le code ne fixe pas les conditions de validité des clauses d'accroissement ou de tontine dans les sociétés civiles, laissant incertaine la sanction de la clause portant sur l'ensemble des parts."
+    },
+    {
+      "id": "R4-code_civ-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "Le code ne prévoit pas la règle de preuve de la nationalité par filiation en cas de résidence habituelle à l'étranger et de désuétude, laissant le juge sans critère pour admettre ou rejeter l'action déclaratoire."
+    },
+    {
+      "id": "R4-code_civ-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43",
+      "lacune": "L'article 43 ne précise pas si l'indignité successorale prive le conjoint survivant des seuls droits légaux ou aussi des libéralités entre époux, laissant le juge sans règle de combinaison."
+    },
+    {
+      "id": "R4-code_civ-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6",
+      "lacune": "L'article 6 ne prévoit aucune procédure de jugement supplétif d'acte de naissance pour une personne résidant en France sans état civil étranger exploitable, bloquant le juge."
+    },
+    {
+      "id": "R4-code_civ-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-031",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-035",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 87",
+      "lacune": "Le code minimal ne prévoit aucune règle de révision des rentes viagères de prestation compensatoire antérieures à son entrée en vigueur, l'article 87 renvoyant à la loi ancienne sans définir le régime transitoire de révision."
+    },
+    {
+      "id": "R4-code_civ-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-040",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 68, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 75",
+      "lacune": "Le code minimal ne comporte aucune disposition sur le préjudice écologique ni sur la répartition des compétences entre juge judiciaire et autorité administrative en matière environnementale."
+    },
+    {
+      "id": "R4-code_civ-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 11, 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 69",
+      "lacune": "Le code minimal ne prévoit aucune restriction légale à la liberté d'expression artistique ni de fondement autonome de protection de la dignité humaine permettant de concilier l'article 10 § 2 de la CEDH."
+    },
+    {
+      "id": "R4-code_civ-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45",
+      "lacune": "Le code minimal ne fixe aucune procédure de déclaration des créances ni de délai aux créanciers de la succession acceptée à concurrence de l'actif net, ni ne règle le sort du recours en contribution du codébiteur solidaire."
+    },
+    {
+      "id": "R4-code_civ-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 31, 50",
+      "lacune": "Absence de règles sur l'évaluation des créances entre indivisaires (art. 815-13 ancien) pour l'appréciation de la lésion dans le partage."
+    },
+    {
+      "id": "R4-code_civ-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 85, 86",
+      "lacune": "Absence de procédure d'examen individuel de proportionnalité avant la perte de nationalité, en violation du droit de l'UE."
+    },
+    {
+      "id": "R4-code_civ-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 85, 86",
+      "lacune": "Absence de procédure d'examen individuel de proportionnalité avant la perte de nationalité, en violation du droit de l'UE."
+    },
+    {
+      "id": "R4-code_civ-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "Absence de disposition sur l'expertise génétique de droit en matière de filiation adoptive."
+    },
+    {
+      "id": "R4-code_civ-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 74, 75",
+      "lacune": "Absence de règle de prescription pour l'action en remboursement des droits sociaux de l'associé exclu d'une société civile."
+    },
+    {
+      "id": "R4-code_civ-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 60",
+      "lacune": "Absence de disposition sur la condition suspensive défaillie par la faute du créancier."
+    },
+    {
+      "id": "R4-code_civ-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 41",
+      "lacune": "Absence de règles d'imputation des libéralités sur les droits légaux du conjoint survivant."
+    },
+    {
+      "id": "R4-code_civ-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne prévoit aucune condition de consentement de l'enfant mineur de plus de treize ans pour l'adoption, alors que la décision exige ce consentement dans les procédures d'adoption de l'enfant du conjoint."
+    },
+    {
+      "id": "R4-code_civ-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 73",
+      "lacune": "L'article 73 pose un principe de restitution de l'indu sans prévoir la réduction judiciaire des restitutions en fonction de la faute du payeur et du préjudice du receveur, ni l'exception de jeu pour les paris en ligne agréés."
+    },
+    {
+      "id": "R4-code_civ-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66, 75",
+      "lacune": "Le code ne fixe pas le point de départ du délai de prescription de l'action récursoire du constructeur contre son vendeur pour vices cachés, ni ne prévoit de report au jour de l'assignation subie par le constructeur."
+    },
+    {
+      "id": "R4-code_civ-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66, 75",
+      "lacune": "L'article 75 ne prévoit pas de délai butoir de vingt ans pour l'action en garantie des vices cachés contre le constructeur, ni de délai d'un an à compter de la découverte du vice."
+    },
+    {
+      "id": "R4-code_civ-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 31",
+      "lacune": "Le code ne régit pas la clause de tontine ni ses effets en cas de revente conjointe du bien, de sorte que le juge ne peut déterminer si l'indivision s'applique rétroactivement."
+    },
+    {
+      "id": "R4-code_civ-066",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 ne prévoit aucune cause de suspension de la prescription en cas de médiation ou de conciliation, ni les conditions d'un accord écrit ou de l'adhésion à une charte de médiateur."
+    },
+    {
+      "id": "R4-code_civ-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 74, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 60",
+      "lacune": "L'article 60 ne prévoit pas la résolution judiciaire du contrat aux torts partagés des parties ni les restitutions consécutives à une telle résolution."
+    },
+    {
+      "id": "R4-code_civ-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 67",
+      "lacune": "L'article 67 ne précise pas les effets du détournement de pouvoirs par le mandataire à l'égard du mandant et des tiers, notamment la condition de connaissance du détournement par le tiers."
+    },
+    {
+      "id": "R4-code_civ-072",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 fixe la prescription à cinq ans avec délai butoir de vingt ans, mais ne prévoit pas le report du point de départ du délai né durant la minorité au jour de la majorité, ni la réserve d'un délai butoir spécifique, rendant impossible la solution du litige."
+    },
+    {
+      "id": "R4-code_civ-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne règle pas la preuve de la nationalité française par filiation ni la condition de résidence de l'ascendant pendant cinquante ans permettant d'écarter la désuétude, de sorte que le juge ne peut trancher la recevabilité de l'action déclaratoire."
+    },
+    {
+      "id": "R4-code_civ-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 72",
+      "lacune": "Le code ne prévoit ni le point de départ de l'anatocisme sur l'indemnité offerte par l'assureur ni le doublement du taux de l'intérêt légal en matière d'accident de la circulation, renvoyant à des articles du code des assurances non repris."
+    },
+    {
+      "id": "R4-code_civ-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 18",
+      "lacune": "L'article 16 pose l'exercice conjoint de l'autorité parentale et la priorité à la résidence alternée, mais ne prévoit pas le droit de visite médiatisé en espace de rencontre ni la fixation de sa fréquence et de sa durée par le juge, notamment en assistance éducative."
+    },
+    {
+      "id": "R4-code_civ-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 87, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 15, 21",
+      "lacune": "Le code ne comporte aucune disposition sur la preuve de l'état civil d'un mineur étranger ni sur les mesures d'assistance éducative, empêchant le contrôle de la base légale de la décision au regard de l'acte de naissance."
+    },
+    {
+      "id": "R4-code_civ-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 68, 72",
+      "lacune": "Le code ne définit pas l'autorité de chose jugée (identité d'objet) ni ne prévoit le doublement du taux de l'intérêt légal dû par l'assureur, de sorte que la distinction entre demande d'intérêts au taux légal et demande de doublement ne peut être tranchée."
+    },
+    {
+      "id": "R4-code_civ-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 énonce l'adoption plénière ou simple prononcée par le juge dans l'intérêt de l'enfant, mais ne prévoit ni le consentement du parent à l'égard duquel la filiation est établie, ni son délai de rétractation de deux mois, ni la durée illimitée du consentement."
+    },
+    {
+      "id": "R4-code_civ-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 69, 72",
+      "lacune": "Le code pose la réparation intégrale du préjudice prouvé mais ne régit pas la perte de chance, ni le pouvoir du juge de requalifier la demande d'entier dommage en perte de chance après observations des parties, ni l'obligation d'indemniser une perte de chance constatée."
+    },
+    {
+      "id": "R4-code_civ-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "L'article 63 admet la cession libre de créance par écrit numérique notifié, mais ne prévoit pas le retrait litigieux ni la transmission des accessoires et de la créance contre la caution, rendant impossible l'examen de la qualité du débiteur ou de la caution à l'exercer."
+    },
+    {
+      "id": "R4-code_civ-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 81",
+      "lacune": "L'article 81 autorise le pacte commissoire à valeur d'expert ou de marché mais ne précise pas si les parties peuvent convenir d'une évaluation par expert désigné à l'amiable ou judiciairement pour des titres cotés, ni ne règle le sort du pacte commissoire antérieur à la réforme."
+    },
+    {
+      "id": "R4-code_civ-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 unifie la prescription civile à cinq ans sans prévoir la subrogation de la caisse de sécurité sociale ni l'application des règles de prescription de l'action publique lorsque l'action civile est exercée devant une juridiction répressive."
+    },
+    {
+      "id": "R4-code_civ-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 67",
+      "lacune": "Le code minimal ne fixe pas l'étendue de l'obligation de conseil de l'avocat, notamment l'obligation d'appeler en cause tout débiteur potentiel de la réparation."
+    },
+    {
+      "id": "R4-code_civ-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "Le code minimal ne précise pas si l'effet interruptif de la prescription est personnel au créancier ou peut bénéficier à un tiers, ni les effets de l'interruption entre codébiteurs."
+    },
+    {
+      "id": "R4-code_civ-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 23",
+      "lacune": "Le code minimal ne définit pas la catégorie des actes personnels que le majeur protégé peut accomplir seul, ni les actes nécessitant l'assistance du curateur."
+    },
+    {
+      "id": "R4-code_civ-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "Le code minimal ne prévoit pas la déclaration judiciaire de délaissement parental ni les conditions de retrait de l'autorité parentale."
+    },
+    {
+      "id": "R4-code_civ-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 91",
+      "lacune": "Le code minimal ne transpose pas les règles impératives de la directive 2002/22/CE sur la responsabilité de plein droit du fournisseur d'accès et l'ordre public de l'article 15, I, de la LCEN."
+    },
+    {
+      "id": "R4-code_civ-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "Le code minimal ne prévoit pas les mesures d'assistance éducative ni le placement d'un mineur en danger auprès de l'aide sociale à l'enfance."
+    },
+    {
+      "id": "R4-code_civ-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "Le code minimal ne prévoit pas l'interruption de la prescription par lettre recommandée avec accusé de réception en matière de sécurité sociale."
+    },
+    {
+      "id": "R4-code_civ-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne règle pas la condition de résidence habituelle en France depuis l'âge de six ans ni la date d'appréciation de cette condition pour la déclaration de nationalité, laissant le juge sans critère textuel."
+    },
+    {
+      "id": "R4-code_civ-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56, 58, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 6",
+      "lacune": "L'article 5 ne prévoit ni les pièces exigées pour la déclaration de nationalité ni la faculté de régulariser postérieurement l'état civil contesté par le ministère public."
+    },
+    {
+      "id": "R4-code_civ-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 23",
+      "lacune": "Le code ne fixe pas les personnes recevables à recourir contre les décisions du juge relatives à l'administration légale du mineur, ni la procédure applicable."
+    },
+    {
+      "id": "R4-code_civ-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 70",
+      "lacune": "Le code ne définit pas la notion d'ouvrage ni ne prévoit de garantie décennale de plein droit pour les constructeurs, laissant le juge sans fondement textuel."
+    },
+    {
+      "id": "R4-code_civ-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64, 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 31, 77",
+      "lacune": "Le code ne règle pas l'opposabilité au coïndivisaire donataire du bail rural consenti seul par un indivisaire avant la donation, ni la règle de l'article 1743."
+    },
+    {
+      "id": "R4-code_civ-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45",
+      "lacune": "L'article 45 ne précise pas les modalités de déclaration des créances ni le délai de forclusion en cas d'acceptation à concurrence de l'actif net, laissant un vide procédural."
+    },
+    {
+      "id": "R4-code_civ-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66",
+      "lacune": "L'article 66 ne traite pas de la réception judiciaire des ouvrages ni de la nécessité d'appeler les locateurs d'ouvrage, créant une lacune procédurale."
+    },
+    {
+      "id": "R4-code_civ-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 85, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66",
+      "lacune": "L'article 66 ne précise pas les conséquences de la découverte de servitudes non déclarées, notamment l'indemnisation distincte de la résiliation."
+    },
+    {
+      "id": "R4-code_civ-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 31, 50",
+      "lacune": "Le code ne règle pas l'autorité de chose jugée des décisions de partage fixant une récompense sans date de jouissance divise."
+    },
+    {
+      "id": "R4-code_civ-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 64, 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 ne précise pas les effets interruptifs de la prescription entre codébiteurs solidaires ou indivisaires."
+    },
+    {
+      "id": "R4-code_civ-116",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 ne traite pas du point de départ de la prescription en cas de découverte d'une fraude, ni de l'application aux actions salariales."
+    },
+    {
+      "id": "R4-code_civ-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 60",
+      "lacune": "Le code ne prévoit pas les effets de l'interdépendance contractuelle ni la caducité en cas de renonciation à un contrat lié."
+    },
+    {
+      "id": "R4-code_civ-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 72",
+      "lacune": "L'article 72 ne détaille pas les composantes du préjudice corporel, notamment le préjudice spécifique de contamination."
+    },
+    {
+      "id": "R4-code_civ-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 46, 75",
+      "lacune": "Le code ne règle pas la réduction des donations de biens communs ni le point de départ de l'action en réduction en cas de donation déguisée."
+    },
+    {
+      "id": "R4-code_civ-121",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-125",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-128",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-129",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 75",
+      "lacune": "Le code ne fixe aucun délai de tierce opposition contre un jugement d'adoption, laissant le juge sans règle de prescription applicable."
+    },
+    {
+      "id": "R4-code_civ-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 68, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-132",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-142",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 39, 45, 75",
+      "lacune": "Le code ne prévoit aucune procédure de succession vacante ni de curateur, de sorte que le créancier ne dispose d'aucun cadre pour déclarer sa créance ou obtenir un titre exécutoire différé."
+    },
+    {
+      "id": "R4-code_civ-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-144",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14",
+      "lacune": "Le code ne prévoit pas de dommages-intérêts accessoires à la demande en divorce pour les conséquences d'une particulière gravité, ni leur recevabilité pour la première fois en appel avant force de chose jugée."
+    },
+    {
+      "id": "R4-code_civ-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-148",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "Absence de règles sur la constitution des servitudes par destination du père de famille et sur le sort des servitudes discontinues."
+    },
+    {
+      "id": "R4-code_civ-149",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "Absence de définition de la possession d'état de Français et des conditions de preuve de la nationalité."
+    },
+    {
+      "id": "R4-code_civ-150",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 46",
+      "lacune": "Absence de règles d'évaluation du rapport des donations, notamment pour les sommes d'argent ayant servi à acquérir un bien."
+    },
+    {
+      "id": "R4-code_civ-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Absence de régime de la subrogation personnelle et de l'intérêt légitime au paiement."
+    },
+    {
+      "id": "R4-code_civ-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 54",
+      "lacune": "Absence de nullité pour contrepartie illusoire ou dérisoire dans un contrat à titre onéreux."
+    },
+    {
+      "id": "R4-code_civ-153",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-155",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-157",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-158",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-159",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-160",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 67",
+      "lacune": "Le code ne règle pas la délégation de paiement ni l'interdiction d'opposer les exceptions entre délégant, délégué et délégataire, laissant le juge sans norme pour trancher le litige."
+    },
+    {
+      "id": "R4-code_civ-161",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 74",
+      "lacune": "Le code ne prévoit aucune procédure de prorogation judiciaire d'une société arrivée à terme, ni la compétence du président du tribunal statuant sur requête."
+    },
+    {
+      "id": "R4-code_civ-162",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 41, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-163",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 70",
+      "lacune": "Le code ne comporte aucune garantie décennale ni régime de responsabilité des constructeurs, laissant le juge sans fondement pour qualifier les défauts de conformité."
+    },
+    {
+      "id": "R4-code_civ-164",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-165",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-166",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 56, 60",
+      "lacune": "Le code ne régit pas l'interdépendance des contrats ni la caducité en chaîne d'une opération incluant une location financière, privant le juge de norme pour sanctionner la disparition d'un contrat."
+    },
+    {
+      "id": "R4-code_civ-168",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54",
+      "lacune": "Le code ne prévoit aucun devoir d'information précontractuelle ni la sanction de sa méconnaissance, laissant le juge sans base pour apprécier le vice du consentement."
+    },
+    {
+      "id": "R4-code_civ-169",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 74",
+      "lacune": "L'article 74 ne règle pas la répartition des pouvoirs entre l'expert évaluateur et le juge en cas de contestation sur le périmètre de l'évaluation des parts sociales, laissant le juge sans norme pour trancher le litige préalable."
+    },
+    {
+      "id": "R4-code_civ-170",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7",
+      "lacune": "L'article 7 permet un changement de nom par simple déclaration numérique sans prévoir la procédure ni la charge de la preuve en cas d'opposition du procureur, laissant le juge sans cadre pour statuer sur l'intérêt légitime."
+    },
+    {
+      "id": "R4-code_civ-171",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 85",
+      "lacune": "L'article 85 ne prévoit pas la saisine de la juridiction administrative par question préjudicielle lorsque le juge civil est confronté à une contestation sérieuse de la légalité d'un acte administratif dont dépend la solution du litige."
+    },
+    {
+      "id": "R4-code_civ-172",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 85",
+      "lacune": "Les articles 5 et 85 ne prévoient pas la reconnaissance de plein droit des jugements étrangers relatifs à l'état des personnes en application d'un accord bilatéral de coopération judiciaire, laissant le juge sans norme pour apprécier la force probante d'un acte d'état civil étranger."
+    },
+    {
+      "id": "R4-code_civ-173",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-174",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 70",
+      "lacune": "Les articles 69 et 70 ne prévoient pas le régime spécifique de responsabilité du promoteur immobilier pour les désordres intermédiaires, subordonné à la démonstration d'une faute personnelle, laissant le juge sans base légale pour trancher ce litige."
+    },
+    {
+      "id": "R4-code_civ-175",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 fixe la prescription du dommage corporel à dix ans après consolidation sans définir le point de départ de la consolidation en cas de préjudice d'anxiété résultant d'une exposition toxique, laissant le juge sans norme pour déterminer le dies a quo."
+    },
+    {
+      "id": "R4-code_civ-176",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-177",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 72",
+      "lacune": "Les articles 69 et 72 ne prévoient pas les modalités d'évaluation du préjudice résultant de pratiques anticoncurrentielles cumulées, notamment la méthode contrefactuelle et la distinction entre perte de chance et gain manqué, laissant le juge sans cadre d'évaluation."
+    },
+    {
+      "id": "R4-code_civ-178",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-179",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 70",
+      "lacune": "Les articles 69 et 70 ne prévoient pas le régime de la garantie décennale des constructeurs ni la qualification d'élément d'équipement dont la fonction exclusive est de permettre l'exercice d'une activité professionnelle, laissant le juge sans base légale pour trancher ce litige."
+    },
+    {
+      "id": "R4-code_civ-180",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28, 29",
+      "lacune": "Les articles 28 et 29 ne règlent pas le sort des constructions édifiées par l'usufruitier sur le fonds du nu-propriétaire à l'extinction de l'usufruit, ni la qualité à agir du nu-propriétaire en garantie décennale, laissant le juge sans norme pour trancher ce litige."
+    },
+    {
+      "id": "R4-code_civ-181",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 28, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-182",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-183",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-185",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-186",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 75",
+      "lacune": "Le code ne prévoit aucun délai de prescription extinctive pour le non-usage des servitudes, l'article 75 ne visant que les actions personnelles, mobilières et réelles immobilières."
+    },
+    {
+      "id": "R4-code_civ-188",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 74",
+      "lacune": "L'article 74 ne régit que les sociétés civiles et ne contient aucune règle sur l'égalité des actionnaires ou le droit aux dividendes des sociétés anonymes."
+    },
+    {
+      "id": "R4-code_civ-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 71, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-191",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "Le code ne régit pas la subrogation légale ou conventionnelle ni ses effets translatifs, l'article 63 ne traitant que de la cession de créance et de la compensation."
+    },
+    {
+      "id": "R4-code_civ-192",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-193",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 72",
+      "lacune": "Absence de régime d'affectation des dommages-intérêts alloués en réparation du préjudice écologique, l'article 1249 du code civil étant abrogé sans disposition équivalente."
+    },
+    {
+      "id": "R4-code_civ-194",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-195",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-196",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45",
+      "lacune": "Absence de délai et de procédure de sommation de prendre parti, l'article 45 permettant une option successorale sans encadrement temporel."
+    },
+    {
+      "id": "R4-code_civ-197",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "Absence de régime de réclamation de nationalité par déclaration pour l'enfant recueilli en France, l'article 5 ne prévoyant que la filiation et le mariage."
+    },
+    {
+      "id": "R4-code_civ-198",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-200",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5",
+      "lacune": "Absence de reconnaissance de la kafala comme mode d'établissement de la filiation ou d'accès à la nationalité, l'article 5 ne visant que la filiation et le mariage."
+    },
+    {
+      "id": "R4-code_civ-201",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "Absence de régime du consentement à l'adoption et de sa rétractation, l'article 15 ne prévoyant qu'une procédure simplifiée de six mois sans détail sur le consentement."
+    },
+    {
+      "id": "R4-code_civ-202",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66",
+      "lacune": "Absence de garantie spécifique des vices apparents dans la vente en l'état futur d'achèvement, l'article 66 ne régissant que la vente de droit commun."
+    },
+    {
+      "id": "R4-code_civ-203",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-204",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-205",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 25, 34, 75",
+      "lacune": "Le code minimal ne règle pas l'insaisissabilité de la résidence principale du débiteur en procédure collective ni la charge de la preuve de cette qualité à la date d'ouverture, l'article 25 posant une propriété inviolable sans exception d'insaisissabilité et l'article 75 ne visant que la prescription."
+    },
+    {
+      "id": "R4-code_civ-206",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75, 76",
+      "lacune": "Le code minimal ne prévoit pas l'interruption de la prescription par une contestation devant la commission de surendettement ni son extension à la demande en paiement ultérieure, l'article 75 ne fixant que les délais et l'article 76 l'aménagement conventionnel."
+    },
+    {
+      "id": "R4-code_civ-207",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16, 21",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'urgence de placement provisoire d'un mineur par le juge des enfants dans l'attente de sa saisine, ni le délai de huit jours applicable, l'article 16 ne régissant que l'autorité parentale conjointe."
+    },
+    {
+      "id": "R4-code_civ-209",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 64, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-211",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-212",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15, 16",
+      "lacune": "Le code minimal ne prévoit pas la déclaration judiciaire de délaissement parental ni les conditions d'appréciation de l'empêchement des parents au regard de l'intérêt supérieur de l'enfant, l'article 15 ne visant que la filiation et l'adoption."
+    },
+    {
+      "id": "R4-code_civ-213",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 75",
+      "lacune": "Le code minimal ne régit pas la garantie décennale des constructeurs ni le délai de forclusion décennal et l'effet d'une reconnaissance de responsabilité sur ce délai, l'article 75 ne visant que la prescription de droit commun."
+    },
+    {
+      "id": "R4-code_civ-214",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 23",
+      "lacune": "Le code minimal ne prévoit pas l'assistance du curateur pour introduire une action en justice ni la régularisation d'un acte d'appel omettant d'intimer le majeur protégé, l'article 23 ne régissant que le prononcé des mesures de protection."
+    },
+    {
+      "id": "R4-code_civ-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "Le code minimal ne prévoit pas l'interruption de la prescription par une demande en justice, notamment une assignation aux fins de rendre opposable un jugement, l'article 75 ne fixant que les délais de prescription."
+    },
+    {
+      "id": "R4-code_civ-216",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-217",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 ne précise pas le moment d'appréciation des conditions de la servitude par destination du père de famille, laissant le juge sans règle pour les divisions successives."
+    },
+    {
+      "id": "R4-code_civ-218",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66",
+      "lacune": "L'article 66 ne fixe pas la date d'appréciation du caractère sérieux du prix dans la promesse unilatérale de vente, créant une incertitude sur le moment du contrôle."
+    },
+    {
+      "id": "R4-code_civ-219",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 74",
+      "lacune": "Le code ne prévoit pas les modalités de convocation du curateur aux assemblées de société civile ni les conséquences de son absence de convocation."
+    },
+    {
+      "id": "R4-code_civ-220",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16",
+      "lacune": "L'article 16 ne prévoit pas les conditions et la procédure de retrait de l'autorité parentale, ni la place de l'autre parent."
+    },
+    {
+      "id": "R4-code_civ-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23",
+      "lacune": "L'article 23 ne précise pas si le tuteur ou curateur peut se faire assister d'un tiers pour percevoir des revenus ou payer des dettes, ni n'encadre cette délégation."
+    },
+    {
+      "id": "R4-code_civ-223",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 ne prévoit pas de point de départ de la prescription pour les actions en réparation de crimes historiques, laissant le juge sans règle pour l'esclavage."
+    },
+    {
+      "id": "R4-code_civ-224",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-225",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 31",
+      "lacune": "L'article 31 ne fixe pas la méthode de calcul de la créance d'un indivisaire ayant remboursé un emprunt pour l'acquisition du bien indivis."
+    },
+    {
+      "id": "R4-code_civ-226",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-227",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-228",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 ne précise pas si l'action en nullité d'une transaction est soumise à la prescription de droit commun, créant une incertitude pour les litiges sociaux."
+    },
+    {
+      "id": "R4-code_civ-229",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-230",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 56, 58, 67",
+      "lacune": "Le code minimal ne fixe aucune règle sur le forfait et les travaux supplémentaires en contrat d'entreprise, laissant le juge sans critère pour qualifier l'acceptation expresse."
+    },
+    {
+      "id": "R4-code_civ-231",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-232",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-234",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-235",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-237",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 67",
+      "lacune": "Le code minimal ne définit pas la réception de l'ouvrage ni la réception tacite, privant le juge de critère pour présumer l'acceptation des travaux."
+    },
+    {
+      "id": "R4-code_civ-238",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 74",
+      "lacune": "Le code minimal ne régit pas l'abus de minorité ni le refus de prorogation du terme d'une société civile, laissant le juge sans fondement pour sanctionner ce comportement."
+    },
+    {
+      "id": "R4-code_civ-239",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-240",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-241",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-242",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 10, 11",
+      "lacune": "Le code ne prévoit aucune mesure conservatoire d'urgence (type art. 217 ancien) permettant à un époux d'être autorisé seul à céder un bien commun pendant la procédure de divorce, ni l'effet rétroactif du divorce sur les actes accomplis."
+    },
+    {
+      "id": "R4-code_civ-243",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-244",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63, 75",
+      "lacune": "Le code ne comporte aucune disposition sur l'anatocisme (capitalisation des intérêts échus), laissant sans fondement la demande de capitalisation judiciaire."
+    },
+    {
+      "id": "R4-code_civ-245",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 23",
+      "lacune": "Le code ne règle ni la compétence territoriale du juge des tutelles en cas de changement de résidence habituelle de la personne protégée, ni les conditions de remplacement du mandataire judiciaire."
+    },
+    {
+      "id": "R4-code_civ-246",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-247",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 85",
+      "lacune": "Le code ne prévoit aucune procédure d'opposition à la transcription d'un mariage célébré à l'étranger ni de délai de statuer du tribunal judiciaire sur la mainlevée."
+    },
+    {
+      "id": "R4-code_civ-248",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-249",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-250",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-251",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 91, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-252",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-253",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-254",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-255",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-256",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-257",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-258",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-259",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-260",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-261",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-263",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-264",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-265",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 71, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-266",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 71, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-267",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 77, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-269",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 85, 86",
+      "lacune": "Le code ne fixe aucune procédure ni critère de contrôle de la régularité internationale (fraude, ordre public, intérêt de l'enfant) pour la reconnaissance des jugements étrangers hors règlements UE, laissant le juge sans cadre opérationnel."
+    },
+    {
+      "id": "R4-code_civ-270",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 67, 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-272",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-273",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-274",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-275",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-276",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 26, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-277",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "L'article 5 ne prévoit pas l'acquisition de la nationalité française par déclaration fondée sur une possession d'état constante de dix ans, ni le délai raisonnable de déclaration après connaissance de l'extranéité."
+    },
+    {
+      "id": "R4-code_civ-278",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-279",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-280",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-281",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 75",
+      "lacune": "L'article 75 fixe la prescription de droit commun à cinq ans sans prévoir le délai butoir de dix ans après le décès ni le délai de deux ans suivant la découverte de l'atteinte à la réserve pour l'action en réduction."
+    },
+    {
+      "id": "R4-code_civ-282",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-283",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-284",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-285",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-286",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-287",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-288",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-289",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 69, 70",
+      "lacune": "Absence de règles sur l'obligation de non-ingérence du banquier et sur la responsabilité en cas de virements frauduleux, laissant le juge sans critère pour apprécier la faute de la banque."
+    },
+    {
+      "id": "R4-code_civ-290",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-291",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 60, 72",
+      "lacune": "Absence de règles sur la divisibilité des créances de dommages-intérêts et sur le droit des héritiers d'agir pour leur quote-part, créant une incertitude sur la recevabilité des demandes indemnitaires."
+    },
+    {
+      "id": "R4-code_civ-292",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-293",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-294",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-295",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63, 66",
+      "lacune": "Absence de règles sur la cession des contrats de distribution sélective et des licences de marque, laissant le juge sans critère pour déterminer si la cession du fonds de commerce emporte cession de ces contrats."
+    },
+    {
+      "id": "R4-code_civ-296",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 59, 69",
+      "lacune": "Absence de règles sur l'opposabilité aux tiers des conditions et limites de responsabilité contractuelle, laissant le juge sans solution pour concilier l'effet relatif des contrats et la responsabilité délictuelle."
+    },
+    {
+      "id": "R4-code_civ-297",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-298",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "Absence de règles sur la prescription de l'action en réparation de l'aggravation du préjudice et sur son autonomie par rapport à l'action initiale, créant une incertitude sur les délais applicables."
+    },
+    {
+      "id": "R4-code_civ-299",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-300",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 60, 72",
+      "lacune": "Absence de règles sur les restitutions consécutives à l'annulation d'une vente, notamment sur la valeur de jouissance due par l'acquéreur, laissant le juge sans fondement pour statuer."
+    },
+    {
+      "id": "R4-code_civ-301",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "Le code ne prévoit aucune suspension de la prescription au profit des mineurs non émancipés, ni de délai butoir adapté, ce qui rend impossible la solution de la Cour fondée sur l'article 2235 du code civil abrogé."
+    },
+    {
+      "id": "R4-code_civ-302",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 75",
+      "lacune": "Le code ne règle pas l'effet interruptif de la prescription acquisitive d'une assignation en référé-expertise tendant à établir la preuve d'un empiétement, l'article 75 ne visant que les actions personnelles ou mobilières et les actions réelles immobilières."
+    },
+    {
+      "id": "R4-code_civ-303",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 70",
+      "lacune": "Le code ne précise pas les effets du placement ou de la mainlevée d'un placement d'un mineur délinquant sur la responsabilité civile de plein droit des parents, ni la date d'effet de la décision."
+    },
+    {
+      "id": "R4-code_civ-304",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 54, 66",
+      "lacune": "Le code ne comporte aucune obligation d'information du maître de l'ouvrage sur le coût total de la construction ni sur l'inclusion des ouvrages conditionnant l'autorisation de construire dans le prix forfaitaire."
+    },
+    {
+      "id": "R4-code_civ-305",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-306",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 56, 60",
+      "lacune": "Le code ne règle pas le régime de la responsabilité contractuelle antérieure à l'ordonnance de 2016 ni la transition applicable aux contrats en cours, l'article 87 renvoyant à la loi ancienne sans en préciser le contenu."
+    },
+    {
+      "id": "R4-code_civ-307",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 87, 91",
+      "lacune": "Le code ne traite pas de la capitalisation des intérêts (anatocisme) ni de l'application dans le temps des règles de consommation aux prêts viagers hypothécaires antérieurs à la loi du 4 août 2008."
+    },
+    {
+      "id": "R4-code_civ-308",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 74",
+      "lacune": "Le code ne prévoit pas les conséquences de la perte de personnalité morale d'une société civile non immatriculée ni le sort des biens sociaux transférés aux associés en cas d'immatriculation postérieure."
+    },
+    {
+      "id": "R4-code_civ-309",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5",
+      "lacune": "Le code ne prévoit pas de contrôle de proportionnalité au regard de la vie privée et familiale pour le refus d'enregistrement d'une déclaration de nationalité fondée sur la filiation adoptive."
+    },
+    {
+      "id": "R4-code_civ-310",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "Le code ne fixe pas le point de départ de la prescription de l'action récursoire de la caisse contre l'employeur en matière de faute inexcusable, ni ne règle le régime des actions récursoires."
+    },
+    {
+      "id": "R4-code_civ-311",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-312",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-313",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 85, 86",
+      "lacune": "Le code ne règle pas la loi applicable aux régimes matrimoniaux en présence d'une nationalité commune étrangère, renvoyant seulement à l'article 85 sans reprendre la Convention de La Haye du 14 mars 1978."
+    },
+    {
+      "id": "R4-code_civ-314",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-315",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-316",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-317",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-318",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-319",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-320",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-321",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-322",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-323",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "Le code ne prévoit pas l'interruption de la prescription par une demande en justice formée devant une juridiction incompétente ni la régularisation de la fin de non-recevoir qui en résulte."
+    },
+    {
+      "id": "R4-code_civ-324",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 74, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-325",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 74",
+      "lacune": "L'article 74 ne prévoit aucune procédure de valorisation des parts sociales en cas de désaccord, ni le pouvoir du juge des référés d'enjoindre la communication de pièces à l'expert."
+    },
+    {
+      "id": "R4-code_civ-326",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-327",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-328",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-329",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-330",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-331",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 60, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-332",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-333",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-334",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-335",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-336",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-337",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 31, 34",
+      "lacune": "Le code ne régit pas la clause de tontine ni les effets de sa renonciation anticipée, laissant sans base légale l'application rétroactive des règles de l'indivision et de l'indemnisation des dépenses de conservation."
+    },
+    {
+      "id": "R4-code_civ-338",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-339",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 consacre un droit de passage pour fonds enclavé sans prévoir la limite tenant aux règles d'urbanisme ou d'environnement applicables aux parcelles du fonds divisé."
+    },
+    {
+      "id": "R4-code_civ-340",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-341",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-342",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-343",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "L'article 63 énonce la subrogation sans en préciser les effets ni les conditions, privant le juge de base pour trancher la transmission des accessoires de la créance."
+    },
+    {
+      "id": "R4-code_civ-344",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 fixe la prescription du dommage corporel à dix ans après consolidation sans définir la date de consolidation du préjudice d'anxiété, laissant le point de départ de l'action indéterminé."
+    },
+    {
+      "id": "R4-code_civ-345",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-346",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63, 73",
+      "lacune": "Le code ne prévoit pas la répétition du paiement d'une dette prescrite ni la condition de paiement sans contrainte, laissant le juge sans règle pour trancher la restitution."
+    },
+    {
+      "id": "R4-code_civ-347",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66, 69",
+      "lacune": "Le code ne régit pas la garantie d'éviction du cédant d'un droit au bail ni la restitution des loyers et indemnités d'occupation payés par le cédant évincé."
+    },
+    {
+      "id": "R4-code_civ-348",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-349",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 46",
+      "lacune": "Le code ne définit pas la donation-partage ni la répartition matérielle par l'ascendant entre descendants, laissant le juge sans critère pour qualifier l'acte."
+    },
+    {
+      "id": "R4-code_civ-350",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-351",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-352",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, 31",
+      "lacune": "Le code ne règle pas l'indemnité d'occupation d'un bien indivis ni la distinction entre indivision en nue-propriété et indivision en jouissance."
+    },
+    {
+      "id": "R4-code_civ-353",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 67, 69",
+      "lacune": "Le code ne fixe pas l'étendue du devoir de conseil et de prudence de l'avocat quant aux incertitudes du droit positif et aux risques de validité de l'opération."
+    },
+    {
+      "id": "R4-code_civ-354",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-355",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16",
+      "lacune": "Le code prévoit l'exercice conjoint de l'autorité parentale mais ne permet pas au juge de confier à un parent le pouvoir de décider seul dans un domaine déterminé."
+    },
+    {
+      "id": "R4-code_civ-356",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-357",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-358",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-359",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-360",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 77, 78",
+      "lacune": "Le code ne régit pas la convention d'occupation précaire ni ne précise si l'obligation de délivrance du bailleur s'y applique."
+    },
+    {
+      "id": "R4-code_civ-361",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 58",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-362",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-363",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-364",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-365",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-366",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 78, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-367",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 28",
+      "lacune": "Absence de régime de l'accession immobilière pour les constructions sur terrain d'autrui avec matériaux appartenant au constructeur, notamment les conditions et modalités d'indemnisation."
+    },
+    {
+      "id": "R4-code_civ-368",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-369",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-370",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-371",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-372",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-373",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 59, 60, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-374",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 11",
+      "lacune": "Absence de règles de qualification des biens acquis par l'exercice d'options de souscription ou d'achat d'actions pendant le mariage, créant un vide juridique sur leur intégration ou non au régime matrimonial."
+    },
+    {
+      "id": "R4-code_civ-375",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-376",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "Absence de règles spécifiques sur la prescription de l'action récursoire entre assureurs, notamment en cas de subrogation, créant une incertitude sur le point de départ du délai."
+    },
+    {
+      "id": "R4-code_civ-377",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-378",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 68",
+      "lacune": "Absence de disposition relative à l'autorité de la chose jugée au civil des décisions pénales statuant sur les intérêts civils, et à la possibilité de remettre en cause cette autorité en cas d'événement postérieur."
+    },
+    {
+      "id": "R4-code_civ-379",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-380",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-381",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-382",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16",
+      "lacune": "Absence de disposition permettant d'aménager l'interdiction de sortie du territoire de l'enfant, notamment en la limitant à un seul parent, ce qui peut porter atteinte aux droits de l'enfant et des parents."
+    },
+    {
+      "id": "R4-code_civ-383",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 87",
+      "lacune": "Absence de régime spécifique pour les actes de notoriété acquisitive outre-mer, notamment en ce qui concerne leur contestation et leur application dans le temps, créant une insécurité juridique."
+    },
+    {
+      "id": "R4-code_civ-384",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-385",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-386",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-387",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-388",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-389",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-390",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-391",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-392",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 39, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-393",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 60, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-394",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-395",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 ne prévoit ni l'expertise biologique de droit en matière de filiation ni l'action à fins de subsides, privant le juge de base légale pour ordonner la mesure d'instruction."
+    },
+    {
+      "id": "R4-code_civ-396",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 1, 2",
+      "lacune": "Le code ne comporte aucune disposition sur l'office du juge (interdiction du déni de justice, obligation de statuer sur l'entier litige) ni sur la répartition des compétences entre juge du fond et juge de l'exécution."
+    },
+    {
+      "id": "R4-code_civ-397",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-398",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-399",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-400",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-401",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-402",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-403",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-404",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-405",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 6",
+      "lacune": "Le code ne fixe aucune règle de preuve ni de légalisation des actes d'état civil étrangers dans le contentieux de la nationalité."
+    },
+    {
+      "id": "R4-code_civ-406",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-407",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-408",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-409",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 54, 56, 58",
+      "lacune": "Le code ne prévoit aucune procédure ni compétence (bâtonnier, premier président) pour contester ou réduire les honoraires d'avocat, ni de règle sur l'acceptation après service rendu."
+    },
+    {
+      "id": "R4-code_civ-410",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-411",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 66",
+      "lacune": "L'article 66 ne règle pas la garantie des servitudes non apparentes non déclarées ni l'interprétation d'une clause générale de non-garantie."
+    },
+    {
+      "id": "R4-code_civ-412",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-413",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-414",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-415",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-416",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 56, 58, 62",
+      "lacune": "Le code ne comporte aucune disposition sur le contrat d'assurance ni sur l'interprétation des garanties de pertes d'exploitation en cas de mesures administratives."
+    },
+    {
+      "id": "R4-code_civ-417",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 82, 83",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-418",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-419",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-420",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 75",
+      "lacune": "Le code ne fixe pas le point de départ du délai de prescription de l'action en constatation de la possession d'état (cessation ou décès)."
+    },
+    {
+      "id": "R4-code_civ-421",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 58, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-422",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75",
+      "lacune": "L'article 75 ne prévoit pas la suspension du délai de prescription en cas de mesure d'instruction ordonnée avant tout procès, ni la reprise pour une durée minimale de six mois après exécution."
+    },
+    {
+      "id": "R4-code_civ-423",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 58, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-424",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-425",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 54, 75",
+      "lacune": "L'article 9 ne fixe aucun délai de prescription de l'action en nullité du mariage pour vice du consentement, et l'article 75 ne prévoit pas de délai spécial de cinq ans à compter du mariage."
+    },
+    {
+      "id": "R4-code_civ-426",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 31",
+      "lacune": "L'article 12 ne prévoit pas de présomption légale d'indivision par moitié des biens acquis à titre onéreux pendant le PACS, ni la possibilité d'y déroger par l'acte d'acquisition."
+    },
+    {
+      "id": "R4-code_civ-427",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-428",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 78, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-429",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30",
+      "lacune": "L'article 30 ne régit pas la constitution des servitudes par destination du père de famille, notamment la condition d'appartenance des deux fonds au même propriétaire."
+    },
+    {
+      "id": "R4-code_civ-430",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54, 58, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-431",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 63",
+      "lacune": "L'article 63 ne prévoit pas la subrogation conventionnelle ou légale dans les droits du créancier désintéressé, ni la transmission des accessoires et du titre exécutoire."
+    },
+    {
+      "id": "R4-code_civ-432",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-433",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-434",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62",
+      "lacune": "Le code ne définit pas si une mesure de police administrative générale constitue un événement échappant au contrôle du débiteur au sens de la force majeure contractuelle."
+    },
+    {
+      "id": "R4-code_civ-435",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 85",
+      "lacune": "Le code ne règle pas l'autorité de chose jugée des motifs d'une décision provisoire de divorce ni l'incidence d'un jugement étranger reconnu entre-temps."
+    },
+    {
+      "id": "R4-code_civ-436",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-437",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 31",
+      "lacune": "Le code ne précise pas le sort des titres négociables acquis pendant le mariage sous le régime légal de séparation de biens avec société d'acquêts."
+    },
+    {
+      "id": "R4-code_civ-438",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-439",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-440",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-441",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-442",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-443",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-444",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "Le code ne précise pas si des conclusions déclarées irrecevables pour tardiveté constituent une demande en justice interruptive de prescription."
+    },
+    {
+      "id": "R4-code_civ-445",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-446",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "L'article 14 ne fixe ni la durée maximale ni les modalités de paiement échelonné de la prestation compensatoire en capital, laissant le juge sans cadre pour statuer sur le versement périodique."
+    },
+    {
+      "id": "R4-code_civ-447",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75",
+      "lacune": "Le code ne prévoit aucune action en sanction du recel successoral ni son régime de prescription, l'article 75 ne visant que les actions personnelles ou mobilières générales."
+    },
+    {
+      "id": "R4-code_civ-448",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-449",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56, 59, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-450",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-451",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-452",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 58",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-453",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 31",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-454",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-455",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-456",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-457",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50",
+      "lacune": "L'article 50 ne fixe que des délais de partage (six mois puis quatre mois) sans définir l'office du juge pour la formation des lots, la division d'unité économique ou la compensation des soultes, laissant le juge du partage sans critère légal pour trancher ces modalités."
+    },
+    {
+      "id": "R4-code_civ-458",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-459",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 78",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-460",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 70, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-461",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50",
+      "lacune": "L'article 50 ne prévoit aucune attribution préférentielle d'entreprise agricole ni de modalité d'attribution en nue-propriété avec soulte, privant le juge du partage de base légale pour statuer sur ces demandes."
+    },
+    {
+      "id": "R4-code_civ-462",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-463",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 85, 86",
+      "lacune": "L'article 85 ne règle pas la compétence internationale des juridictions françaises ni le privilège de juridiction, de sorte que le juge français ne dispose d'aucun fondement pour se déclarer compétent en l'absence de convention internationale ou de règlement UE applicable."
+    },
+    {
+      "id": "R4-code_civ-464",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 70, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-465",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-466",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-467",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 58, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-468",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_civ-469",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 3, 53, 69",
+      "lacune": "Le code minimal ne régit pas le licenciement disciplinaire ni la conciliation entre vie personnelle du salarié et obligations contractuelles, de sorte que le juge ne dispose d'aucun fondement pour apprécier la validité d'un licenciement fondé sur un motif tiré de la vie privée."
+    }
+  ]
+}

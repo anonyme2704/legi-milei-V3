@@ -1,0 +1,525 @@
+{
+  "slug": "code_environnement_minimal",
+  "title": "Code de l'environnement minimal",
+  "old_name": "Code de l'environnement (8 299 art. LEGI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Principes constitutionnels et liberté économique",
+      "anciens_articles": "L. 110-1 à L. 110-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Abroge le principe de non-régression et intègre la Charte de l'environnement."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Principe de précaution recadré",
+      "anciens_articles": "L. 110-1 (II, 1°)",
+      "statut": "REPRIS",
+      "observation": "Limite le principe de précaution à l'article 5 de la Charte."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Prévention et pollueur-payeur",
+      "anciens_articles": "L. 110-1 (II, 2° et 3°)",
+      "statut": "REPRIS",
+      "observation": "Consacre la proportionnalité des obligations environnementales."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Interdiction des surtranspositions",
+      "anciens_articles": "L. 110-1 (III)",
+      "statut": "NOUVEAU",
+      "observation": "Interdit les seuils nationaux plus contraignants que le droit de l'Union."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Évaluation des incidences environnementales",
+      "anciens_articles": "L. 122-1 à L. 122-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement strict sur les annexes I et II de la directive 2011/92/UE."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Participation du public dématérialisée",
+      "anciens_articles": "L. 123-1 à L. 123-19",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime l'enquête publique, le commissaire enquêteur et la CNDP."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Évaluation environnementale des plans",
+      "anciens_articles": "L. 104-1 à L. 104-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite l'évaluation au champ obligatoire de la directive 2001/42/CE."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Accès libre à l'information",
+      "anciens_articles": "L. 124-1 à L. 124-8",
+      "statut": "REPRIS",
+      "observation": "Publication proactive en données ouvertes sous réserve des secrets légaux."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Contentieux environnemental sécurisé",
+      "anciens_articles": "L. 181-17 à L. 181-18",
+      "statut": "SIMPLIFIE",
+      "observation": "Délai de recours de deux mois et régularisation par le juge."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Intérêt à agir et recours abusifs",
+      "anciens_articles": "L. 142-1 à L. 142-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Restreint l'intérêt à agir et sanctionne les recours abusifs."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Liberté d'affichage et enseignes",
+      "anciens_articles": "L. 581-1 à L. 581-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise l'affichage hors secteurs patrimoniaux protégés."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Prévention des risques naturels",
+      "anciens_articles": "L. 561-1 à L. 563-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Information transparente sans interdiction de construire injustifiée."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Autorisation environnementale unique",
+      "anciens_articles": "L. 181-1 à L. 181-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement sur les seuils IED et SEVESO III."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Guichet unique et délai d'instruction",
+      "anciens_articles": "L. 181-9 à L. 181-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Délai maximal de six mois, neuf mois pour SEVESO seuil haut."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Meilleures techniques disponibles",
+      "anciens_articles": "L. 515-28 à L. 515-30",
+      "statut": "REPRIS",
+      "observation": "Référence directe aux conclusions MTD sans surcouche préfectorale."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Sécurité des sites SEVESO III",
+      "anciens_articles": "L. 515-1 à L. 515-48",
+      "statut": "REPRIS",
+      "observation": "Application directe de la directive 2012/18/UE, sans surtransposition."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Remise en état des friches industrielles",
+      "anciens_articles": "L. 512-6-1, L. 556-1 à L. 556-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Remise en état proportionnée à l'usage futur et substitution d'un tiers aménageur."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Substances chimiques REACH, CLP et biocides",
+      "anciens_articles": "L. 521-1 à L. 523-2, L. 522-1 à L. 522-18",
+      "statut": "REPRIS",
+      "observation": "Application directe des règlements européens, suppression des interdictions nationales."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Sûreté nucléaire indépendante",
+      "anciens_articles": "L. 591-1 à L. 596-14, L. 542-1 à L. 542-14",
+      "statut": "REPRIS",
+      "observation": "Maintien du régime ASNR et des INB par dérogation à l'article 59."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "ETS et MACF",
+      "anciens_articles": "L. 229-5 à L. 229-37",
+      "statut": "SIMPLIFIE",
+      "observation": "Tarification carbone limitée au système européen, sans taxe nationale redondante."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "OGM et nouvelles techniques génomiques",
+      "anciens_articles": "L. 531-1 à L. 537-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Autorisations EFSA et droit de l'Union, clauses de sauvegarde nationales abrogées."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Suppression des bilans GES obligatoires",
+      "anciens_articles": "L. 229-25, L. 229-25-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Abrogation des obligations nationales de reporting climatique inférieures aux seuils UE."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Carrières et matières premières critiques",
+      "anciens_articles": "L. 511-1 à L. 517-2, L. 321-1 à L. 323-1",
+      "statut": "REPRIS",
+      "observation": "Délais accélérés et statut de projet stratégique du règlement (UE) 2024/1252."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Auto-contrôle et inspections proportionnées",
+      "anciens_articles": "L. 171-1 à L. 173-1, L. 514-1 à L. 514-12",
+      "statut": "SIMPLIFIE",
+      "observation": "Inspections proportionnées au risque, priorité à la mise en conformité."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Gestion de l'eau au socle DCE",
+      "anciens_articles": "L. 211-1 à L. 212-2-3, L. 212-3 à L. 212-11",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des SAGE prescriptifs redondants, plans de district hydrographique seuls."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Stockage de l'eau et hydroélectricité",
+      "anciens_articles": "L. 214-1 à L. 214-11, L. 214-12 à L. 214-18",
+      "statut": "REPRIS",
+      "observation": "Dérogation d'intérêt général majeur de l'article 4 § 7 DCE."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Simplification de la police de l'eau (IOTA)",
+      "anciens_articles": "L. 214-1 à L. 214-6, L. 215-1 à L. 215-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Entretien courant libre, autorisation unique pour altérations significatives."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Assainissement urbain et eaux de baignade",
+      "anciens_articles": "L. 2224-8 à L. 2224-12, L. 1332-1 à L. 1332-9",
+      "statut": "REPRIS",
+      "observation": "Application exclusive des directives européennes en vigueur."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Réutilisation libre des eaux usées traitées",
+      "anciens_articles": "L. 211-1 à L. 211-3, L. 214-1 à L. 214-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Réutilisation libre sous réserve des normes du règlement (UE) 2020/741."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Fin de la parafiscalité des Agences de l'eau",
+      "anciens_articles": "L. 213-8 à L. 213-14, L. 213-15 à L. 213-20",
+      "statut": "SIMPLIFIE",
+      "observation": "Budgets intégrés au budget général, fiscalité votée en loi de finances."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Qualité de l'air ambiant",
+      "anciens_articles": "L. 221-1 à L. 221-7, L. 222-1 à L. 222-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Socle UE strict, abroge PCAET et ZFE, plan préfectoral en 9 mois."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Lutte contre les nuisances sonores",
+      "anciens_articles": "L. 572-1 à L. 572-11",
+      "statut": "SIMPLIFIE",
+      "observation": "Cartographie alignée sur directive 2002/49/CE."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Protection du littoral",
+      "anciens_articles": "L. 321-1 à L. 321-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Bande des 100 m maintenue, densification des bourgs autorisée."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Stratégie pour le milieu marin",
+      "anciens_articles": "L. 219-1 à L. 219-18",
+      "statut": "SIMPLIFIE",
+      "observation": "Strict cadre directive 2008/56/CE, sans interdiction unilatérale."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Gestion des sécheresses",
+      "anciens_articles": "L. 211-3, R. 211-66 à R. 211-70",
+      "statut": "SIMPLIFIE",
+      "observation": "Seuils scientifiques publiés, mesures proportionnées et priorisées."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Réseau Natura 2000",
+      "anciens_articles": "L. 414-1 à L. 414-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Gestion contractuelle libre, respect du droit de propriété."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Dérogation RIIPM",
+      "anciens_articles": "L. 411-2, L. 414-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Priorité d'instruction et présomption simple pour projets stratégiques."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Espèces protégées",
+      "anciens_articles": "L. 411-1 à L. 411-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Liste alignée sur annexe IV et oiseaux, exemption accidentelle encadrée."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Grands prédateurs",
+      "anciens_articles": "L. 427-6 à L. 427-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Prélèvements loup sur déclaration, ours par décision préfectorale."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Parcs nationaux et réserves",
+      "anciens_articles": "L. 331-1 à L. 331-25, L. 332-1 à L. 332-27",
+      "statut": "SIMPLIFIE",
+      "observation": "Accord ou indemnisation préalable, droits de préemption abrogés."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Chasse et pêche de loisir",
+      "anciens_articles": "L. 420-1 à L. 420-3, L. 436-1 à L. 436-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Périodes fixées scientifiquement, exercice libre avec accord du propriétaire."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Dissolution police OFB",
+      "anciens_articles": "L. 172-1 à L. 172-17",
+      "statut": "SIMPLIFIE",
+      "observation": "Police judiciaire transférée, pouvoirs de constatation maintenus temporairement."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Gestion des déchets",
+      "anciens_articles": "L. 541-1 à L. 541-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Hiérarchie européenne respectée sans danger pour santé et environnement."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Sortie du statut de déchet",
+      "anciens_articles": "L. 541-4-2 à L. 541-4-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Sortie automatique sans autorisation, attestation de conformité du producteur."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "REP plancher UE",
+      "anciens_articles": "L. 541-10 à L. 541-10-25",
+      "statut": "SIMPLIFIE",
+      "observation": "Filières REP limitées à l'UE, surcouches AGEC et Triman abrogées."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Transferts transfrontaliers de déchets",
+      "anciens_articles": "L. 541-40 à L. 541-44",
+      "statut": "SIMPLIFIE",
+      "observation": "Renvoi direct au règlement (UE) 2024/1157 et libre choix du prestataire."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Fin des interdictions nationales sur emballages",
+      "anciens_articles": "L. 541-10 à L. 541-10-25",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement strict sur le droit UE, abrogation des surtranspositions nationales."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Biodéchets : collecte incitative libre",
+      "anciens_articles": "L. 541-1 à L. 541-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Collecte volontaire sans sanction, conformément à la directive 2008/98/CE."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Bien-être animal : alignement UE",
+      "anciens_articles": "L. 214-1 à L. 214-13",
+      "statut": "SIMPLIFIE",
+      "observation": "Normes strictement alignées sur les directives et règlements UE."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Responsabilité environnementale",
+      "anciens_articles": "L. 161-1 à L. 162-2",
+      "statut": "REPRIS",
+      "observation": "Transposition de la directive 2004/35/CE, sans préjudice du Code civil."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Exonérations de responsabilité environnementale",
+      "anciens_articles": "L. 162-1 à L. 162-2",
+      "statut": "REPRIS",
+      "observation": "Exonérations conformes à l'article 8§4 de la directive 2004/35/CE."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Sanctions pénales recentrées",
+      "anciens_articles": "L. 173-1 à L. 173-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Sanctions pénales limitées aux pollutions graves intentionnelles."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Suppression taxes affectées et ADEME",
+      "anciens_articles": "L. 131-1 à L. 131-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Taxes renvoyées en loi de finances, dissolution de l'ADEME."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Libre administration des collectivités",
+      "anciens_articles": "L. 110-1 à L. 110-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression des planifications nationales obligatoires."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Recours juridictionnel et médiation",
+      "anciens_articles": "L. 141-1 à L. 142-1",
+      "statut": "REPRIS",
+      "observation": "Garantie du recours effectif et de la médiation environnementale."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Clause de fermeture anti-surtransposition",
+      "anciens_articles": "L. 110-1",
+      "statut": "NOUVEAU",
+      "observation": "Interdiction des exigences administratives plus strictes que le code."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Non-rétroactivité et autorisations en cours",
+      "anciens_articles": "L. 511-1 à L. 512-1",
+      "statut": "NOUVEAU",
+      "observation": "Maintien des autorisations et bascule simplifiée sous seuils UE."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Liquidation des organismes dissous",
+      "anciens_articles": "L. 131-1 à L. 131-3",
+      "statut": "NOUVEAU",
+      "observation": "Transfert des personnels et missions sous douze mois."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Abrogation du Code de l'environnement",
+      "anciens_articles": "L. 1 à L. 999-1",
+      "statut": "NOUVEAU",
+      "observation": "Abrogation intégrale sous réserve des articles 19, 61 et 63."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Entrée en vigueur",
+      "anciens_articles": "L. 1",
+      "statut": "NOUVEAU",
+      "observation": "Loi ordinaire, entrée en vigueur au septième mois."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Autorités compétentes et police administrative",
+      "anciens_articles": "L. 171-7 à L. 171-8 ; L. 216-1 ; L. 514-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Regroupe les pouvoirs de mise en demeure et de police administrative du préfet."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Sanctions administratives proportionnées",
+      "anciens_articles": "L. 171-8 ; L. 173-1 à L. 173-2 ; L. 541-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Unifie le régime des sanctions administratives environnementales après procédure contradictoire."
+    },
+    {
+      "nouvel_article": "Art. 63",
+      "intitule": "Coordination et continuité des renvois",
+      "anciens_articles": "L. 110-1 ; L. 171-11 ; art. 19 et 59 du code",
+      "statut": "NOUVEAU",
+      "observation": "Assure la continuité des renvois et prévoit une table de concordance réglementaire."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 110-1 à L. 110-2",
+      "theme": "Principes généraux du droit de l'environnement",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacés par les articles 1 à 4 du code minimal."
+    },
+    {
+      "anciens_articles": "L. 122-1 à L. 122-3",
+      "theme": "Études d'impact",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacées par l'article 5 aligné sur la directive 2011/92/UE."
+    },
+    {
+      "anciens_articles": "L. 123-1 à L. 123-19",
+      "theme": "Enquête publique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Supprimée au profit de la participation électronique de l'article 6."
+    },
+    {
+      "anciens_articles": "L. 104-1 à L. 104-3",
+      "theme": "Évaluation environnementale des plans",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacée par l'article 7 limité au champ de la directive 2001/42/CE."
+    },
+    {
+      "anciens_articles": "L. 124-1 à L. 124-8",
+      "theme": "Accès à l'information environnementale",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par l'article 8 sur les données ouvertes."
+    },
+    {
+      "anciens_articles": "L. 142-1 à L. 142-3",
+      "theme": "Associations et intérêt à agir",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par l'article 10 restreignant l'intérêt à agir."
+    },
+    {
+      "anciens_articles": "L. 581-1 à L. 581-4",
+      "theme": "Publicité extérieure et enseignes",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Libéralisé par l'article 11 hors secteurs patrimoniaux."
+    },
+    {
+      "anciens_articles": "L. 561-1 à L. 563-1",
+      "theme": "Prévention des risques naturels",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par l'article 12 fondé sur l'information transparente."
+    },
+    {
+      "anciens_articles": "L. 181-1 à L. 181-2",
+      "theme": "Autorisation environnementale unique",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par l'article 13 aligné sur les seuils européens."
+    },
+    {
+      "anciens_articles": "L. 181-9 à L. 181-12",
+      "theme": "Instruction de l'autorisation environnementale",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par l'article 14 fixant un délai maximal de six mois."
+    },
+    {
+      "anciens_articles": "L. 515-28 à L. 515-30",
+      "theme": "Meilleures techniques disponibles",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Remplacé par l'article 15 renvoyant directement aux conclusions MTD."
+    },
+    {
+      "anciens_articles": "L. 120-1 à L. 120-2",
+      "theme": "Débat public et CNDP",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Supprimé par l'article 6 au profit de la consultation électronique."
+    }
+  ],
+  "in_tokens": 9921,
+  "out_tokens": 6938,
+  "est_cost_usd": 0.0057
+}

@@ -1,0 +1,1264 @@
+{
+  "slug": "code_expropriation_minimal",
+  "title": "Code de l'expropriation minimal",
+  "cases_submitted": 124,
+  "cases_evaluated": 124,
+  "cost_usd": 0.01149,
+  "cache_hit_tokens": 39424,
+  "status_counts": {
+    "HORS_CHAMP": 1,
+    "JUGEABLE": 14,
+    "LACUNE_REELLE": 109
+  },
+  "critical_or_high_gaps_count": 54,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_exp-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 34",
+      "lacune": "Le code ne prévoit aucune voie de recours permettant à l'exproprié de faire constater par le juge de l'expropriation que l'ordonnance de transfert est dépourvue de base légale après annulation définitive de la DUP ou de l'arrêté de cessibilité."
+    },
+    {
+      "id": "R4-code_exp-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21",
+      "lacune": "L'article 21 ne prévoit pas de délai de deux mois pour agir en rétrocession après notification de la décision administrative de rejet."
+    },
+    {
+      "id": "R4-code_exp-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient en vigueur les voies de recours devant le juge de l'expropriation sans fixer le point de départ du délai de trois mois de dépôt du mémoire d'appel, laissant le juge sans règle pour trancher la caducité."
+    },
+    {
+      "id": "R4-code_exp-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours sans régir la caducité de la déclaration d'appel ni la sanction du défaut de communication des pièces dans le délai, privant le juge de tout fondement pour arbitrer entre caducité et irrecevabilité."
+    },
+    {
+      "id": "R4-code_exp-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours sans fixer les délais et sanctions de la déclaration d'appel en matière d'expropriation, privant le juge de tout fondement pour prononcer la caducité."
+    },
+    {
+      "id": "R4-code_exp-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23",
+      "lacune": "L'article 23 impose un relogement décent mais ne fixe ni les conditions de la proposition de relogement, ni le régime de la suspension des mesures d'expulsion du locataire exproprié."
+    },
+    {
+      "id": "R4-code_exp-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "L'article 14 fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne règle pas la date de référence ni la qualification de terrains à bâtir (art. L. 322-2 et L. 322-3 anciens)."
+    },
+    {
+      "id": "R4-code_exp-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "Le code minimal ne définit pas la date de référence applicable à l'estimation ni les règles de qualification des terrains à bâtir, pourtant déterminantes pour le calcul de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "Le code minimal ne prévoit pas la date de référence ni les règles d'estimation des biens selon leur qualification urbanistique (terrains à bâtir, zones d'aménagement), créant un vide pour le juge."
+    },
+    {
+      "id": "R4-code_exp-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "Le code minimal ne fixe pas la date de référence ni les règles de qualification des terrains à bâtir (art. L. 322-2 et L. 322-3 anciens), indispensables à l'estimation."
+    },
+    {
+      "id": "R4-code_exp-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "Le code minimal ne fixe pas la date de référence de l'estimation ni ne qualifie les règles d'ordre public applicables à la fixation de l'indemnité (art. L. 322-2 et L. 322-11 anciens)."
+    },
+    {
+      "id": "R4-code_exp-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code abroge le code de l'expropriation sans reprendre les dispositions relatives à la récupération foncière (ex-art. L. 511-6) et à l'articulation avec l'art. L. 321-1, créant un vide procédural pour ces litiges."
+    },
+    {
+      "id": "R4-code_exp-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne définit pas la date de référence ni la qualification de terrain à bâtir pour l'évaluation de la valeur vénale, l'article 14 se bornant à renvoyer à l'usage effectif un an avant l'enquête."
+    },
+    {
+      "id": "R4-code_exp-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne précise pas les critères de qualification de terrain à bâtir ni la date de référence pour l'évaluation, l'article 14 étant insuffisant pour trancher ce litige."
+    },
+    {
+      "id": "R4-code_exp-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas les règles de qualification et d'évaluation des terrains à bâtir ni les mécanismes de récupération foncière, laissant un vide opérationnel pour le juge de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne définit pas la date de référence ni les critères de qualification de terrain à bâtir, indispensables au calcul de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne précise pas les modalités d'évaluation au regard de l'ensemble de la zone, laissant le juge sans grille légale pour la juste indemnité."
+    },
+    {
+      "id": "R4-code_exp-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas la date de référence prévue pour l'évaluation des terrains à bâtir, vide qui bloque la fixation de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne détermine pas la date de référence applicable selon la nature du bien, empêchant le juge de calculer la valeur vénale."
+    },
+    {
+      "id": "R4-code_exp-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne renvoie pas aux dispositions du code de l'urbanisme fixant la date de référence, créant un vide pour l'évaluation des terrains."
+    },
+    {
+      "id": "R4-code_exp-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne précise ni la qualification de terrain à bâtir ni la date de référence, laissant le juge sans base légale d'évaluation."
+    },
+    {
+      "id": "R4-code_exp-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas les règles d'évaluation des terrains à bâtir et la date de référence, vide qui affecte directement le calcul de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas la date de référence ni les règles de qualification des terrains à bâtir, pourtant essentielles au calcul de l'indemnité, et l'article 34 renvoie à des dispositions abrogées."
+    },
+    {
+      "id": "R4-code_exp-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Les critères de qualification des terrains à bâtir et les règles d'évaluation selon l'usage effectif ne sont pas précisés, créant un vide opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_exp-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "La date de référence et les règles de qualification des terrains à bâtir, déterminantes pour l'indemnisation, ne sont pas fixées par le code minimal."
+    },
+    {
+      "id": "R4-code_exp-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Absence de règles sur la date de référence et la qualification des terrains à bâtir, indispensables à la fixation de l'indemnité par le juge."
+    },
+    {
+      "id": "R4-code_exp-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne reprend pas les règles de qualification de terrains à bâtir ni les mécanismes de l'article L322-9 ancien (terrains non bâtis), indispensables au juge pour fixer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "L'article 14 fixe la valeur vénale au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne règle pas la qualification de terrains à bâtir ni la date de référence, renvoyant implicitement à des articles abrogés (L. 322-2, L. 322-3, L. 322-8) sans les reprendre, ce qui bloque l'évaluation."
+    },
+    {
+      "id": "R4-code_exp-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code ne définit pas la notion de terrain à bâtir ni la date de référence pour l'évaluation, et l'article 34 abroge le code antérieur sans maintenir ces définitions, laissant le juge sans critère légal."
+    },
+    {
+      "id": "R4-code_exp-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Absence de définition de la qualification de terrains à bâtir et de la date de référence, les articles L. 322-2, L. 322-3 et L. 322-8 étant abrogés sans reprise, ce qui empêche la fixation de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Même lacune : le code ne reprend pas les critères de qualification de terrains à bâtir ni la date de référence, rendant l'évaluation impossible."
+    },
+    {
+      "id": "R4-code_exp-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Même lacune : absence de définition des terrains à bâtir et de la date de référence, articles L. 322-2, L. 322-3 et L. 322-8 abrogés sans reprise."
+    },
+    {
+      "id": "R4-code_exp-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "L'article L. 322-9 (exceptions à la qualification de terrains à bâtir) est abrogé sans reprise, alors que son caractère d'ordre public est invoqué, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_exp-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Absence de définition de la qualification de terrains à bâtir et de la date de référence, articles L. 322-2, L. 322-3 et L. 322-8 abrogés sans reprise, bloquant l'évaluation."
+    },
+    {
+      "id": "R4-code_exp-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la valeur vénale au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la qualification de terrain à bâtir ni la date de référence, renvoyant implicitement au code abrogé sans table de concordance opérationnelle."
+    },
+    {
+      "id": "R4-code_exp-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 22, 34",
+      "lacune": "Le code minimal ne fixe aucun délai de dépôt des mémoires et pièces en appel ni la sanction de caducité de la déclaration d'appel, et ne précise pas la méthode d'évaluation applicable aux biens non bâtis."
+    },
+    {
+      "id": "R4-code_exp-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne définit ni la date de référence ni la qualification de terrain à bâtir, et ne précise pas l'étendue de la réparation du préjudice direct matériel et certain au-delà de la valeur vénale et de l'indemnité de remploi."
+    },
+    {
+      "id": "R4-code_exp-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas la date de référence applicable à l'évaluation des biens expropriés ni la qualification de terrain à bâtir, créant un vide opérationnel pour le juge de l'expropriation."
+    },
+    {
+      "id": "R4-code_exp-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code minimal ne prévoit aucun délai de dépôt des mémoires en appel ni la sanction de caducité de la déclaration d'appel, laissant le juge sans fondement textuel pour trancher."
+    },
+    {
+      "id": "R4-code_exp-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne précise pas si l'évaluation tient compte du niveau de dépollution ni ne définit l'usage effectif à retenir pour les friches, et ne règle pas la recevabilité des demandes nouvelles en appel."
+    },
+    {
+      "id": "R4-code_exp-121",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les modalités de qualification des terrains à bâtir, renvoyant à des articles abrogés du code antérieur."
+    },
+    {
+      "id": "R4-code_exp-122",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 16, 34",
+      "lacune": "Le code minimal ne prévoit ni les méthodes d'évaluation par comparaison ou capitalisation, ni la procédure de relevé d'office des moyens par le juge, ni les modalités de contradictoire devant la cour d'appel, laissant le juge sans cadre opérationnel."
+    },
+    {
+      "id": "R4-code_exp-123",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne définit pas la date de référence ni les critères de qualification de terrains à bâtir ou de terrains agricoles, renvoyant à des dispositions abrogées du code antérieur."
+    },
+    {
+      "id": "R4-code_exp-124",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 22, 34",
+      "lacune": "Le code minimal ne fixe ni la date de référence pour l'estimation, ni les modalités de procédure devant le juge de l'expropriation (échanges de mémoires, expertise), ni le régime des indemnités accessoires, renvoyant à des articles abrogés."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_exp-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 7, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 34",
+      "lacune": "Le code ne prévoit aucune voie de recours permettant à l'exproprié de faire constater par le juge de l'expropriation que l'ordonnance de transfert est dépourvue de base légale après annulation définitive de la DUP ou de l'arrêté de cessibilité."
+    },
+    {
+      "id": "R4-code_exp-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": "L'article 21 ne fixe pas le point de départ ni la durée des préjudices (perte de plus-value, jouissance) lorsque la rétrocession est devenue impossible."
+    },
+    {
+      "id": "R4-code_exp-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14",
+      "lacune": "Le code ne règle pas la qualification de terrain à bâtir ni la charge de la preuve de l'insuffisance des réseaux en zone d'aménagement d'ensemble."
+    },
+    {
+      "id": "R4-code_exp-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 17",
+      "lacune": "Le code ne précise pas si le syndicat des copropriétaires peut représenter les copropriétaires ou recevoir une indemnité de dépréciation des parties communes."
+    },
+    {
+      "id": "R4-code_exp-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14",
+      "lacune": "Le code ne fixe pas la date de référence ni l'assiette d'appréciation de la qualification et de la situation privilégiée en cas d'expropriation partielle."
+    },
+    {
+      "id": "R4-code_exp-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 21",
+      "lacune": "L'article 21 ne prévoit pas de délai de deux mois pour agir en rétrocession après notification de la décision administrative de rejet."
+    },
+    {
+      "id": "R4-code_exp-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21",
+      "lacune": "Le code ne prévoit pas de droit de priorité au profit de l'ancien propriétaire de terrains agricoles en cas de non-affectation partielle à la destination de la DUP."
+    },
+    {
+      "id": "R4-code_exp-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 34",
+      "lacune": "Le code ne précise pas les pouvoirs du juge de l'expropriation saisi par délégation du préfet, notamment l'obligation de vérifier l'existence de la délégation."
+    },
+    {
+      "id": "R4-code_exp-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient en vigueur les voies de recours devant le juge de l'expropriation sans fixer le point de départ du délai de trois mois de dépôt du mémoire d'appel, laissant le juge sans règle pour trancher la caducité."
+    },
+    {
+      "id": "R4-code_exp-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14",
+      "lacune": "L'article 14 impose une estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne précise pas le traitement des servitudes ou restrictions administratives temporaires dans l'évaluation, laissant le juge sans critère pour les écarter ou les intégrer."
+    },
+    {
+      "id": "R4-code_exp-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours sans régir la caducité de la déclaration d'appel ni la sanction du défaut de communication des pièces dans le délai, privant le juge de tout fondement pour arbitrer entre caducité et irrecevabilité."
+    },
+    {
+      "id": "R4-code_exp-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 34",
+      "lacune": "L'article 12 renvoie à une procédure accélérée devant le juge de l'expropriation pour péril imminent ou insalubrité, mais ne définit ni les délais ni le régime procédural de cette procédure dérogatoire, laissant le juge sans cadre pour statuer."
+    },
+    {
+      "id": "R4-code_exp-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code fixe le principe d'une indemnisation au prix du marché mais ne précise pas la date de référence ni les modalités de qualification des terrains à bâtir, laissant le juge sans règle pour évaluer les biens."
+    },
+    {
+      "id": "R4-code_exp-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 34",
+      "lacune": "L'article 14 retient l'usage effectif un an avant l'enquête sans définir la date de référence applicable aux terrains à bâtir ni les conditions de leur qualification, privant le juge de critère d'évaluation."
+    },
+    {
+      "id": "R4-code_exp-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 34",
+      "lacune": "Le code ne régit pas les modalités de saisine du juge de l'expropriation par mémoire ni les formes de la procédure devant lui, laissant le juge sans base pour apprécier la recevabilité des demandes."
+    },
+    {
+      "id": "R4-code_exp-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 34",
+      "lacune": "L'article 12 vise une procédure accélérée pour insalubrité ou péril sans articuler son régime avec les procédures de droit commun des procédures civiles d'exécution, laissant le juge sans règle d'articulation."
+    },
+    {
+      "id": "R4-code_exp-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code maintient les voies de recours sans fixer les délais et sanctions de la déclaration d'appel en matière d'expropriation, privant le juge de tout fondement pour prononcer la caducité."
+    },
+    {
+      "id": "R4-code_exp-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 34",
+      "lacune": "Le code ne régit pas les modalités de saisine du juge de l'expropriation par mémoire ni les formes de la procédure devant lui, laissant le juge sans base pour apprécier la recevabilité des demandes."
+    },
+    {
+      "id": "R4-code_exp-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 34",
+      "lacune": "L'article 14 retient l'usage effectif un an avant l'enquête sans définir la date de référence applicable aux terrains à bâtir ni les conditions de leur qualification, privant le juge de critère d'évaluation."
+    },
+    {
+      "id": "R4-code_exp-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 34",
+      "lacune": "Le code ne régit pas les modalités de saisine du juge de l'expropriation par mémoire ni les formes de la procédure devant lui, laissant le juge sans base pour apprécier la recevabilité des demandes."
+    },
+    {
+      "id": "R4-code_exp-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 22",
+      "lacune": "Le code minimal ne règle pas la procédure de fixation de l'indemnité devant le juge de l'expropriation (mémoires, contradictoire, article 455 CPC), laissant un vide procédural opérationnel."
+    },
+    {
+      "id": "R4-code_exp-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 22",
+      "lacune": "Le code minimal ne règle pas la procédure de fixation de l'indemnité devant le juge de l'expropriation (mémoires, contradictoire, article 455 CPC), laissant un vide procédural opérationnel."
+    },
+    {
+      "id": "R4-code_exp-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23",
+      "lacune": "L'article 23 impose un relogement décent mais ne fixe ni les conditions de la proposition de relogement, ni le régime de la suspension des mesures d'expulsion du locataire exproprié."
+    },
+    {
+      "id": "R4-code_exp-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 13, 22",
+      "lacune": "Le code minimal ne précise pas les conditions de saisine du juge de l'expropriation par l'expropriant (délais, pièces, recevabilité) ni le régime des offres amiables postérieures à l'enquête."
+    },
+    {
+      "id": "R4-code_exp-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "L'article 14 fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne règle pas la date de référence ni la qualification de terrains à bâtir (art. L. 322-2 et L. 322-3 anciens)."
+    },
+    {
+      "id": "R4-code_exp-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "Le code minimal ne définit pas la date de référence applicable à l'estimation ni les règles de qualification des terrains à bâtir, pourtant déterminantes pour le calcul de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "Le code minimal ne prévoit pas la date de référence ni les règles d'estimation des biens selon leur qualification urbanistique (terrains à bâtir, zones d'aménagement), créant un vide pour le juge."
+    },
+    {
+      "id": "R4-code_exp-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 22",
+      "lacune": "Le code minimal ne renvoie pas aux dispositions du code de procédure civile applicables devant le juge de l'expropriation ni ne règle la procédure d'audience et de représentation des parties."
+    },
+    {
+      "id": "R4-code_exp-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "Le code minimal ne fixe pas la date de référence ni les règles de qualification des terrains à bâtir (art. L. 322-2 et L. 322-3 anciens), indispensables à l'estimation."
+    },
+    {
+      "id": "R4-code_exp-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 13, 22",
+      "lacune": "Le code minimal ne règle pas les modalités de saisine du juge par l'expropriant, les pièces recevables (offres, mémoires) ni le régime des contestations préalables à la fixation de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 22, 34",
+      "lacune": "Le code minimal ne règle pas l'application du code de l'expropriation outre-mer ni les adaptations réglementaires territoriales, laissant un vide pour les litiges ultramarins."
+    },
+    {
+      "id": "R4-code_exp-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14",
+      "lacune": "Le code minimal ne fixe pas la date de référence de l'estimation ni ne qualifie les règles d'ordre public applicables à la fixation de l'indemnité (art. L. 322-2 et L. 322-11 anciens)."
+    },
+    {
+      "id": "R4-code_exp-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-040",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code abroge le code de l'expropriation sans reprendre les dispositions relatives à la récupération foncière (ex-art. L. 511-6) et à l'articulation avec l'art. L. 321-1, créant un vide procédural pour ces litiges."
+    },
+    {
+      "id": "R4-code_exp-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Le code ne fixe pas les règles de procédure d'appel (délais, caducité, RPVA) applicables devant le juge de l'expropriation, renvoyant implicitement au code abrogé sans table de concordance complète."
+    },
+    {
+      "id": "R4-code_exp-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 34",
+      "lacune": "Le code minimal ne fixe aucun délai de recours ni de caducité pour l'appel contre le jugement fixant l'indemnité, alors que l'article 34 maintient les voies de recours sans en préciser les délais."
+    },
+    {
+      "id": "R4-code_exp-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 34",
+      "lacune": "Le code minimal ne règle pas la procédure d'expulsion de l'occupant après paiement de l'indemnité, l'article 34 renvoyant aux dispositions antérieures sans les identifier précisément."
+    },
+    {
+      "id": "R4-code_exp-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 34",
+      "lacune": "Le code minimal ne prévoit pas la procédure de consignation de l'indemnité lorsque le propriétaire refuse de la recevoir ou est défaillant, l'article 34 se bornant à maintenir les dispositions antérieures."
+    },
+    {
+      "id": "R4-code_exp-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 34",
+      "lacune": "Le code minimal ne fixe aucun délai préfix pour contester l'offre ou le jugement en matière d'indemnité, l'article 34 maintenant les voies de recours sans en préciser les délais."
+    },
+    {
+      "id": "R4-code_exp-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne définit pas la date de référence ni la qualification de terrain à bâtir pour l'évaluation de la valeur vénale, l'article 14 se bornant à renvoyer à l'usage effectif un an avant l'enquête."
+    },
+    {
+      "id": "R4-code_exp-054",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne précise pas les critères de qualification de terrain à bâtir ni la date de référence pour l'évaluation, l'article 14 étant insuffisant pour trancher ce litige."
+    },
+    {
+      "id": "R4-code_exp-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_exp-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne prévoit pas les modalités de calcul de l'indemnité en cas de terrain à bâtir ou de zone d'aménagement, l'article 14 ne couvrant que la valeur vénale et l'indemnité de remploi."
+    },
+    {
+      "id": "R4-code_exp-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 34",
+      "lacune": "Le code minimal ne fixe pas les délais de procédure devant le juge de l'expropriation (mémoires, appel), l'article 34 maintenant les dispositions antérieures sans les préciser."
+    },
+    {
+      "id": "R4-code_exp-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 34",
+      "lacune": "Le code minimal ne règle pas la consignation de l'indemnité en cas de contestation ou de refus du propriétaire, l'article 34 renvoyant aux dispositions antérieures sans les identifier."
+    },
+    {
+      "id": "R4-code_exp-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne prévoit pas le transport sur les lieux ni les modalités d'expertise devant le juge de l'expropriation, l'article 34 maintenant les dispositions antérieures sans les préciser."
+    },
+    {
+      "id": "R4-code_exp-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 34",
+      "lacune": "Le code minimal ne fixe aucun délai de caducité pour l'appel ou la constitution d'avocat devant la cour d'appel en matière d'expropriation, l'article 34 maintenant les voies de recours sans en préciser les délais."
+    },
+    {
+      "id": "R4-code_exp-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 34",
+      "lacune": "Le code minimal ne règle pas la représentation électronique devant la cour d'appel ni les modalités de dépôt des pièces, renvoyant à des dispositions abrogées du code de procédure civile."
+    },
+    {
+      "id": "R4-code_exp-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas les règles de qualification et d'évaluation des terrains à bâtir ni les mécanismes de récupération foncière, laissant un vide opérationnel pour le juge de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne prévoit pas les renvois aux textes spéciaux d'urbanisme applicables à l'évaluation des biens expropriés, créant une incertitude sur le régime indemnitaire."
+    },
+    {
+      "id": "R4-code_exp-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 22, 34",
+      "lacune": "Le code minimal ne règle pas le sursis à statuer dans l'attente d'un avis ni l'articulation avec les délais de paiement et les intérêts moratoires."
+    },
+    {
+      "id": "R4-code_exp-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne définit pas la date de référence ni les critères de qualification de terrain à bâtir, indispensables au calcul de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne précise pas les modalités d'évaluation au regard de l'ensemble de la zone, laissant le juge sans grille légale pour la juste indemnité."
+    },
+    {
+      "id": "R4-code_exp-067",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas la date de référence prévue pour l'évaluation des terrains à bâtir, vide qui bloque la fixation de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 34",
+      "lacune": "Le code minimal ne prévoit pas les conséquences de l'annulation d'une déclaration d'utilité publique sur les actes subséquents ni le régime des recours en cascade."
+    },
+    {
+      "id": "R4-code_exp-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne détermine pas la date de référence applicable selon la nature du bien, empêchant le juge de calculer la valeur vénale."
+    },
+    {
+      "id": "R4-code_exp-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne renvoie pas aux dispositions du code de l'urbanisme fixant la date de référence, créant un vide pour l'évaluation des terrains."
+    },
+    {
+      "id": "R4-code_exp-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne précise ni la qualification de terrain à bâtir ni la date de référence, laissant le juge sans base légale d'évaluation."
+    },
+    {
+      "id": "R4-code_exp-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas les règles d'évaluation des terrains à bâtir et la date de référence, vide qui affecte directement le calcul de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 14, 34",
+      "lacune": "Le code minimal ne règle pas la procédure de fixation amiable de l'indemnité ni les conditions de saisine du juge en cas d'accord partiel, l'article 34 renvoyant à des dispositions réglementaires non recodifiées."
+    },
+    {
+      "id": "R4-code_exp-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 34",
+      "lacune": "Les règles de recevabilité des mémoires et pièces devant le juge de l'expropriation (délais, forme) ne sont pas fixées par le code minimal, qui renvoie implicitement aux anciens articles R.311-26 abrogés."
+    },
+    {
+      "id": "R4-code_exp-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 22, 34",
+      "lacune": "Le code minimal ne prévoit pas la procédure d'échange de mémoires et de réponse de l'exproprié avant fixation judiciaire de l'indemnité, ni les délais applicables."
+    },
+    {
+      "id": "R4-code_exp-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 34",
+      "lacune": "Les modalités d'évaluation de l'indemnité de dépossession (date de référence, qualification des terrains) ne sont pas détaillées au-delà de l'article 14, l'article 34 renvoyant à des dispositions abrogées non recodifiées."
+    },
+    {
+      "id": "R4-code_exp-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas la date de référence ni les règles de qualification des terrains à bâtir, pourtant essentielles au calcul de l'indemnité, et l'article 34 renvoie à des dispositions abrogées."
+    },
+    {
+      "id": "R4-code_exp-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Les critères de qualification des terrains à bâtir et les règles d'évaluation selon l'usage effectif ne sont pas précisés, créant un vide opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_exp-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 22, 34",
+      "lacune": "La procédure de saisine du juge de l'expropriation par mémoire et les modalités de fixation de l'indemnité ne sont pas organisées par le code minimal."
+    },
+    {
+      "id": "R4-code_exp-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 22, 34",
+      "lacune": "Identique au dossier 24/00025 : absence de procédure de saisine et de fixation judiciaire de l'indemnité dans le code minimal."
+    },
+    {
+      "id": "R4-code_exp-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 34",
+      "lacune": "Le transport sur les lieux et les modalités d'instruction devant le juge de l'expropriation ne sont pas prévus par le code minimal, qui renvoie à des articles abrogés."
+    },
+    {
+      "id": "R4-code_exp-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "La date de référence et les règles de qualification des terrains à bâtir, déterminantes pour l'indemnisation, ne sont pas fixées par le code minimal."
+    },
+    {
+      "id": "R4-code_exp-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne précise pas les modalités de calcul de l'indemnité en cas de désaccord sur la valeur, ni le régime de l'offre et de la consignation, l'article 34 renvoyant à des dispositions abrogées."
+    },
+    {
+      "id": "R4-code_exp-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Absence de règles sur la date de référence et la qualification des terrains à bâtir, indispensables à la fixation de l'indemnité par le juge."
+    },
+    {
+      "id": "R4-code_exp-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne reprend pas les règles de qualification de terrains à bâtir ni les mécanismes de l'article L322-9 ancien (terrains non bâtis), indispensables au juge pour fixer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 22, 34",
+      "lacune": "Le code minimal ne fixe pas les modalités procédurales de l'article R311-22 ancien (réponse de l'exproprié, échanges de mémoires devant le juge), laissant le juge sans cadre pour la phase contradictoire de fixation de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les règles de qualification de terrains à bâtir (art. L322-2, L322-3, L322-8 anciens), pourtant nécessaires au juge pour évaluer l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "L'article 34 maintient les dispositions relatives aux voies de recours devant le juge de l'expropriation sans préciser si les règles de procédure civile (notamment les articles R. 311-26 et R. 311-25 du code de l'expropriation) demeurent applicables, créant une incertitude sur la procédure d'appel."
+    },
+    {
+      "id": "R4-code_exp-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "L'article 34 maintient les voies de recours sans définir les délais et formes de l'appel ni la sanction de la caducité, laissant le juge sans base textuelle claire pour prononcer la caducité de l'appel."
+    },
+    {
+      "id": "R4-code_exp-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "L'article 14 fixe la valeur vénale au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne règle pas la qualification de terrains à bâtir ni la date de référence, renvoyant implicitement à des articles abrogés (L. 322-2, L. 322-3, L. 322-8) sans les reprendre, ce qui bloque l'évaluation."
+    },
+    {
+      "id": "R4-code_exp-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code ne définit pas la notion de terrain à bâtir ni la date de référence pour l'évaluation, et l'article 34 abroge le code antérieur sans maintenir ces définitions, laissant le juge sans critère légal."
+    },
+    {
+      "id": "R4-code_exp-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Absence de définition de la qualification de terrains à bâtir et de la date de référence, les articles L. 322-2, L. 322-3 et L. 322-8 étant abrogés sans reprise, ce qui empêche la fixation de l'indemnité."
+    },
+    {
+      "id": "R4-code_exp-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Même lacune : le code ne reprend pas les critères de qualification de terrains à bâtir ni la date de référence, rendant l'évaluation impossible."
+    },
+    {
+      "id": "R4-code_exp-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Même lacune : absence de définition des terrains à bâtir et de la date de référence, articles L. 322-2, L. 322-3 et L. 322-8 abrogés sans reprise."
+    },
+    {
+      "id": "R4-code_exp-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "L'article 34 maintient les dispositions relatives aux voies de recours et à la consignation sans préciser les articles L. 241-1 et L. 241-2 (procédure d'appel et consignation), laissant un vide procédural."
+    },
+    {
+      "id": "R4-code_exp-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "L'article L. 322-9 (exceptions à la qualification de terrains à bâtir) est abrogé sans reprise, alors que son caractère d'ordre public est invoqué, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_exp-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 34",
+      "lacune": "L'article L. 312-1 (compétence et procédure devant le juge de l'expropriation) est abrogé sans reprise, et l'article 13 ne règle pas la question de la différence de traitement procédural soulevée."
+    },
+    {
+      "id": "R4-code_exp-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Les articles R. 311-25 et R. 311-26 (caducité de l'appel) ne sont pas maintenus expressément, l'article 34 se bornant à maintenir les voies de recours sans en préciser les modalités."
+    },
+    {
+      "id": "R4-code_exp-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Absence de définition de la qualification de terrains à bâtir et de la date de référence, articles L. 322-2, L. 322-3 et L. 322-8 abrogés sans reprise, bloquant l'évaluation."
+    },
+    {
+      "id": "R4-code_exp-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la valeur vénale au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la qualification de terrain à bâtir ni la date de référence, renvoyant implicitement au code abrogé sans table de concordance opérationnelle."
+    },
+    {
+      "id": "R4-code_exp-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Les règles de représentation par ministère d'avocat et de recevabilité de l'appel devant le juge de l'expropriation ne sont pas reprises, le maintien transitoire de l'art. 34 ne visant que les voies de recours sans en préciser les modalités procédurales."
+    },
+    {
+      "id": "R4-code_exp-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 22, 34",
+      "lacune": "Le code minimal ne fixe aucun délai de dépôt des mémoires et pièces en appel ni la sanction de caducité de la déclaration d'appel, et ne précise pas la méthode d'évaluation applicable aux biens non bâtis."
+    },
+    {
+      "id": "R4-code_exp-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 20, 34",
+      "lacune": "Le code minimal ne règle pas l'allocation des frais de procédure ni la date de référence pour l'évaluation des terrains à bâtir, renvoyant au code abrogé sans disposition transitoire expresse sur ces points."
+    },
+    {
+      "id": "R4-code_exp-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne définit ni la date de référence ni la qualification de terrain à bâtir, et ne précise pas l'étendue de la réparation du préjudice direct matériel et certain au-delà de la valeur vénale et de l'indemnité de remploi."
+    },
+    {
+      "id": "R4-code_exp-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34",
+      "lacune": "Les modalités de déclaration d'appel, de constitution d'avocat et de caducité devant la cour d'appel en matière d'expropriation ne sont pas organisées par le code minimal, le maintien transitoire de l'art. 34 étant insuffisant pour trancher ces incidents."
+    },
+    {
+      "id": "R4-code_exp-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne fixe pas la date de référence applicable à l'évaluation des biens expropriés ni la qualification de terrain à bâtir, créant un vide opérationnel pour le juge de l'expropriation."
+    },
+    {
+      "id": "R4-code_exp-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 34",
+      "lacune": "Le code minimal ne précise pas les modalités de saisine du juge de l'expropriation, de dépôt des mémoires et de renvoi aux règles du code de procédure civile, la dématérialisation de l'art. 26 ne suffisant pas à encadrer la procédure."
+    },
+    {
+      "id": "R4-code_exp-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34",
+      "lacune": "Le code minimal ne prévoit aucun délai de dépôt des mémoires en appel ni la sanction de caducité de la déclaration d'appel, laissant le juge sans fondement textuel pour trancher."
+    },
+    {
+      "id": "R4-code_exp-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 34",
+      "lacune": "Le code minimal ne règle pas l'application de l'article 700 du code de procédure civile ni les modalités de recours et de représentation devant la cour d'appel en matière d'expropriation."
+    },
+    {
+      "id": "R4-code_exp-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne précise pas si l'évaluation tient compte du niveau de dépollution ni ne définit l'usage effectif à retenir pour les friches, et ne règle pas la recevabilité des demandes nouvelles en appel."
+    },
+    {
+      "id": "R4-code_exp-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 34",
+      "lacune": "Le code minimal ne reprend pas les règles de saisine du juge de l'expropriation en cas de délaissement ni les modalités de représentation et de recours applicables, le maintien transitoire de l'art. 34 étant trop général."
+    },
+    {
+      "id": "R4-code_exp-121",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal fixe la date d'estimation au jour du jugement d'après l'usage effectif un an avant l'enquête, mais ne définit pas la date de référence ni les modalités de qualification des terrains à bâtir, renvoyant à des articles abrogés du code antérieur."
+    },
+    {
+      "id": "R4-code_exp-122",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 16, 34",
+      "lacune": "Le code minimal ne prévoit ni les méthodes d'évaluation par comparaison ou capitalisation, ni la procédure de relevé d'office des moyens par le juge, ni les modalités de contradictoire devant la cour d'appel, laissant le juge sans cadre opérationnel."
+    },
+    {
+      "id": "R4-code_exp-123",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 34",
+      "lacune": "Le code minimal ne définit pas la date de référence ni les critères de qualification de terrains à bâtir ou de terrains agricoles, renvoyant à des dispositions abrogées du code antérieur."
+    },
+    {
+      "id": "R4-code_exp-124",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, 22, 34",
+      "lacune": "Le code minimal ne fixe ni la date de référence pour l'estimation, ni les modalités de procédure devant le juge de l'expropriation (échanges de mémoires, expertise), ni le régime des indemnités accessoires, renvoyant à des articles abrogés."
+    }
+  ]
+}

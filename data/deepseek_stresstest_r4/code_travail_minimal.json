@@ -1,0 +1,3386 @@
+{
+  "slug": "code_travail_minimal",
+  "title": "Code du travail minimal (V4.1 — 106 articles)",
+  "cases_submitted": 469,
+  "cases_evaluated": 469,
+  "cost_usd": 0.04865,
+  "cache_hit_tokens": 1018368,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 227,
+    "HORS_CHAMP": 76,
+    "JUGEABLE": 133,
+    "LACUNE_REELLE": 33
+  },
+  "critical_or_high_gaps_count": 12,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_tra-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 79, 82",
+      "lacune": "Le code ne prévoit aucune présomption de faute inexcusable de l'employeur en cas de défaut de formation renforcée à la sécurité d'un salarié en CDD exposé à un risque particulier, ni le régime de réparation correspondant."
+    },
+    {
+      "id": "R4-code_tra-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75, 83",
+      "lacune": "Aucune disposition ne prévoit la procédure de contestation de l'avis d'inaptitude du médecin du travail (délai, juridiction, effet suspensif), alors que l'article 75 permet la résiliation sur la seule constatation de l'inaptitude."
+    },
+    {
+      "id": "R4-code_tra-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 66, 67",
+      "lacune": "L'article 67, paragraphe 1, ouvre une réparation intégrale sans plancher, sans reprendre le minimum de six mois de salaire exigé par la directive 98/59/CE et la jurisprudence pour le licenciement nul d'un agent mis à disposition."
+    },
+    {
+      "id": "R4-code_tra-241",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 46",
+      "lacune": "Le code ne fixe pas les modalités de calcul de l'indemnité de congé payé pendant les arrêts maladie (assiette, prise en compte des périodes, limitation à 80 %), alors que l'article 45 exige une rémunération normale et que l'article 46 assimile ces périodes à du travail sans préciser les règles de calcul."
+    },
+    {
+      "id": "R4-code_tra-282",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56",
+      "lacune": "Absence de régime de transfert des contrats de travail à une personne publique dans le cadre d'un service public administratif, alors que l'article 56 ne vise que le transfert à un cessionnaire privé."
+    },
+    {
+      "id": "R4-code_tra-309",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 83, 98",
+      "lacune": "Le code ne prévoit aucune procédure de contestation des avis du médecin du travail ni de désignation d'un médecin inspecteur par le juge, alors que l'article 83 renvoie au suivi médical sans organiser le recours."
+    },
+    {
+      "id": "R4-code_tra-361",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 7, 9",
+      "lacune": "Le code abroge toute formule légale de participation et ne prévoit aucune règle d'assimilation des périodes de mi-temps thérapeutique à une présence pour le calcul d'une assiette de participation, laissant le juge sans norme pour trancher le litige."
+    },
+    {
+      "id": "R4-code_tra-392",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 impose un préavis de 48 heures et un service minimal dans les services publics et activités essentielles, mais ne précise ni les organisations habilitées à déposer le préavis ni la négociation préalable, de sorte que la validité d'un préavis dans les transports publics n'est pas déterminable."
+    },
+    {
+      "id": "R4-code_tra-394",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 98",
+      "lacune": "Le code ne prévoit aucune action de groupe ni injonction de communiquer en matière de discrimination collective, l'article 13 ne permettant que l'action individuelle ou pour le compte d'un salarié avec son accord."
+    },
+    {
+      "id": "R4-code_tra-409",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16, 85, 86",
+      "lacune": "Le code ne fixe aucune règle sur la finalité de l'enregistrement des séances de l'instance de représentation ni sur le traitement des données personnelles des représentants, de sorte que le juge ne peut trancher la licéité de l'enregistrement patronal."
+    },
+    {
+      "id": "R4-code_tra-416",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 101, 102",
+      "lacune": "Le code ne prévoit aucune sanction ni présomption de préjudice en cas de non-respect du temps de pause quotidien, et l'article 101, paragraphe 2, n'ouvre la réparation du préjudice moral qu'aux seules discriminations, harcèlements, inégalités de rémunération et représailles."
+    },
+    {
+      "id": "R4-code_tra-460",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 77, 82",
+      "lacune": "L'article 82 §1 renvoie aux directives particulières sans reprendre le protocole de sécurité de l'article R. 4515-1, et l'article 77 ne l'impose pas expressément, de sorte que l'obligation d'établir un protocole de sécurité entre entreprises sur un même lieu de travail n'est pas clairement reprise."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_tra-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-003",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-005",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93, 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-012",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-013",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-014",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 83, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 96, 105",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-018",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-019",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-020",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-024",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 62, 76, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 72, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 81, 96",
+      "lacune": "L'article 81 ne prévoit aucune procédure de saisine du juge en cas de désaccord sur les mesures à prendre face à un danger grave et imminent, ni ne désigne l'autorité compétente (inspecteur du travail ou juge judiciaire) pour trancher ce désaccord."
+    },
+    {
+      "id": "R4-code_tra-029",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 83",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-037",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 57, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-038",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-039",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-040",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72, 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-041",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 79, 82",
+      "lacune": "Le code ne prévoit aucune présomption de faute inexcusable de l'employeur en cas de défaut de formation renforcée à la sécurité d'un salarié en CDD exposé à un risque particulier, ni le régime de réparation correspondant."
+    },
+    {
+      "id": "R4-code_tra-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-045",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-048",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-049",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67, 102",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-050",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-052",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-053",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 105",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-055",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-058",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 99, 105",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-060",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-063",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-065",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-067",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-068",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 92, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 92, 93, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-085",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-086",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-087",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 98",
+      "lacune": "Le code ne prévoit pas l'intervention volontaire d'un syndicat devant la juridiction du travail ni la compétence de celle-ci pour connaître de l'action syndicale en défense de l'intérêt collectif de la profession."
+    },
+    {
+      "id": "R4-code_tra-090",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-094",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-095",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-096",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-097",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-099",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-100",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-102",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-103",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-105",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-106",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 16, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 95, 60, 76",
+      "lacune": "Le code ne fixe aucun délai ni point de départ pour l'action en nullité d'un accord collectif, l'article 95 ne prévoyant que l'entrée en vigueur et la dénonciation, de sorte que le juge ne peut déterminer la recevabilité de l'action."
+    },
+    {
+      "id": "R4-code_tra-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46, 100",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-111",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-112",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 10, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 58",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-114",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 62, 98",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-115",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 61, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-117",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27, 98",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-118",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 88, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 92, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 83",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 36, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 57, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-124",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-125",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-126",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 13, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-127",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-128",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-129",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 72, 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-130",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 83, 98",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 73, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-132",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 61, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-138",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-139",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-140",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-141",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-142",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 92, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-143",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 98",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-145",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 92, 93, 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-146",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 83",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-147",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-148",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 105, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-150",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-151",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-152",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-153",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-154",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-155",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-156",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-157",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-158",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-159",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 92, 93, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-160",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-161",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 101, 102",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-162",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-163",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-164",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-165",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-166",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-167",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 98",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-168",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-169",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-170",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-172",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-173",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-174",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-175",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 92, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-176",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-177",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-178",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-179",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-180",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-181",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 61, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-182",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 92, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-183",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 98",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-185",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72, 73, 74",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 52, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-187",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-188",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-189",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-191",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-192",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-193",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-194",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 90",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-195",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-196",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 40, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-197",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33, 61",
+      "lacune": "L'article 33 impose d'entendre le salarié avant sanction mais ne prévoit pas la notification d'un droit de se taire, question constitutionnelle non tranchée par le code."
+    },
+    {
+      "id": "R4-code_tra-198",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-200",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 33, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-201",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 87, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-202",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-203",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 92, 93, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-204",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-205",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-206",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103, 105",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 75, 83",
+      "lacune": "Aucune disposition ne prévoit la procédure de contestation de l'avis d'inaptitude du médecin du travail (délai, juridiction, effet suspensif), alors que l'article 75 permet la résiliation sur la seule constatation de l'inaptitude."
+    },
+    {
+      "id": "R4-code_tra-208",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-209",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-210",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 105, 102",
+      "lacune": "L'article 105 réprime le travail dissimulé mais ne prévoit aucune indemnité forfaitaire au profit du salarié (l'ancien article L. 8223-1 étant abrogé), et l'article 102 n'ouvre que la réparation du préjudice prouvé."
+    },
+    {
+      "id": "R4-code_tra-211",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-212",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-213",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-214",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 66, 67",
+      "lacune": "L'article 67, paragraphe 1, ouvre une réparation intégrale sans plancher, sans reprendre le minimum de six mois de salaire exigé par la directive 98/59/CE et la jurisprudence pour le licenciement nul d'un agent mis à disposition."
+    },
+    {
+      "id": "R4-code_tra-216",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-217",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 94, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-218",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-219",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 9, 13, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-220",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-221",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 40, 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-222",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 105",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-223",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-224",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-225",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-226",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 105",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-227",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 78, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-228",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-229",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86, 90",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-230",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 66, 67, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-231",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 96",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-232",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 66, 67, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-234",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-235",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 105",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-237",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 88, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-238",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-239",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-240",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 72, 73",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-241",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 45, 46",
+      "lacune": "Le code ne fixe pas les modalités de calcul de l'indemnité de congé payé pendant les arrêts maladie (assiette, prise en compte des périodes, limitation à 80 %), alors que l'article 45 exige une rémunération normale et que l'article 46 assimile ces périodes à du travail sans préciser les règles de calcul."
+    },
+    {
+      "id": "R4-code_tra-242",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 14, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-243",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-244",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 95, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-245",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-246",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 92, 95",
+      "lacune": "Le code ne prévoit aucune règle de validité des accords collectifs (seuils de représentativité, calcul des suffrages, conditions de conclusion) ni de modulation dans le temps des effets de leur annulation par le juge."
+    },
+    {
+      "id": "R4-code_tra-247",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 64, 34",
+      "lacune": "Le code ne précise pas si les périodes de suspension du contrat (arrêt de travail, accident de trajet) sont prises en compte pour le calcul de l'ancienneté ouvrant droit à l'indemnité de résiliation de l'article 64."
+    },
+    {
+      "id": "R4-code_tra-248",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-249",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-250",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-251",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 53, 60",
+      "lacune": "Le code ne fixe pas le régime de prescription applicable aux créances de participation et d'épargne salariale, ni ne précise si elles relèvent de la prescription biennale de l'article 60 ou d'un autre délai."
+    },
+    {
+      "id": "R4-code_tra-252",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-253",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-254",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-255",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 85, 91",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-256",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-257",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-258",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-259",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-260",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-261",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 83",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-263",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-264",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 13, 22, 66, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-265",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-266",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-267",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88, 66, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-268",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-269",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 98",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-270",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-271",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-272",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-273",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 58",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-274",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-275",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-276",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 62, 64, 67",
+      "lacune": "Le code ne fixe aucune assiette de calcul des indemnités de préavis et de résiliation en cas de temps partiel thérapeutique ou d'arrêt maladie antérieur, laissant le juge sans règle de référence."
+    },
+    {
+      "id": "R4-code_tra-277",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 27, 65, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-278",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-279",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-280",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-281",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-282",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 56",
+      "lacune": "Absence de régime de transfert des contrats de travail à une personne publique dans le cadre d'un service public administratif, alors que l'article 56 ne vise que le transfert à un cessionnaire privé."
+    },
+    {
+      "id": "R4-code_tra-283",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-284",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-285",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-286",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-287",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-288",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 76, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-289",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-290",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 80, 33, 65",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-291",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-292",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-293",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-294",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-295",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-296",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-297",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-298",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 19, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-299",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-300",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-301",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-302",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 77, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-303",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-304",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 40, 41, 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-305",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-306",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-307",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 37, 40, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-308",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 30, 77, 83",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-309",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 83, 98",
+      "lacune": "Le code ne prévoit aucune procédure de contestation des avis du médecin du travail ni de désignation d'un médecin inspecteur par le juge, alors que l'article 83 renvoie au suivi médical sans organiser le recours."
+    },
+    {
+      "id": "R4-code_tra-310",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 69",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-311",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 33, 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-312",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 92, 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-313",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-314",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93, 64",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-315",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 66, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-316",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-317",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 96, 105",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-318",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 100",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-319",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 83, 34",
+      "lacune": "Le code ne fixe ni le délai ni la répartition de l'initiative de la visite de reprise après arrêt de travail, de sorte que le juge ne peut déterminer si l'employeur a manqué à une obligation précise."
+    },
+    {
+      "id": "R4-code_tra-320",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 87, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-321",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 99, 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-322",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 77, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-323",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-324",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-325",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 37, 92, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-326",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-327",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-328",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-329",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-330",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-331",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-332",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-333",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-334",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 81",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-335",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-336",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-337",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72, 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-338",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-339",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-340",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 58",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-341",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 82",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-342",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-343",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-344",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-345",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-346",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-347",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-348",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-349",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-350",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 61, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-351",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 71, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-352",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45",
+      "lacune": "L'article 45 fixe le droit à congé et sa rémunération normale mais ne précise pas la méthode de calcul de l'indemnité de congés payés (règle du dixième ou du maintien de salaire), laissant le juge sans base légale pour trancher l'assiette."
+    },
+    {
+      "id": "R4-code_tra-353",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-354",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 61, 62, 67, 102",
+      "lacune": "Le code supprime l'entretien préalable et la procédure conventionnelle de licenciement, mais l'article 102 §2 plafonne à un mois de salaire la réparation d'une irrégularité de forme sans définir ce qui constitue une irrégularité de procédure ni articuler ce plafond avec l'article 67 §2."
+    },
+    {
+      "id": "R4-code_tra-355",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-356",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-357",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 92, 93, 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-358",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 68",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-359",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 33, 65",
+      "lacune": "Le code ne fixe aucune règle sur la distinction entre faute disciplinaire et motif non disciplinaire tiré de la vie personnelle, ni sur le contenu obligatoire de la lettre de licenciement, laissant le juge sans critère pour qualifier le motif."
+    },
+    {
+      "id": "R4-code_tra-360",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 16, 17, 33",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-361",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 53, 7, 9",
+      "lacune": "Le code abroge toute formule légale de participation et ne prévoit aucune règle d'assimilation des périodes de mi-temps thérapeutique à une présence pour le calcul d'une assiette de participation, laissant le juge sans norme pour trancher le litige."
+    },
+    {
+      "id": "R4-code_tra-362",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-363",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 99, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-364",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-365",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 75, 101",
+      "lacune": "Le code ne règle pas le sort du salarié qui refuse la modification de son contrat résultant des préconisations du médecin du travail, ni le maintien de son salaire jusqu'à la rupture, laissant le juge sans texte."
+    },
+    {
+      "id": "R4-code_tra-366",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 75, 102",
+      "lacune": "Le code ne prévoit aucune obligation de verser le salaire antérieur à la suspension en cas d'inaptitude non professionnelle sans reclassement ni licenciement, ni l'imputation ou non des indemnités journalières."
+    },
+    {
+      "id": "R4-code_tra-367",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 69, 76",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-368",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-369",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-370",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 45, 46",
+      "lacune": "Le code ne précise pas si les congés payés reportés d'une période de référence antérieure s'imputent sur les vingt-quatre jours ouvrables acquis pendant une période de maladie non professionnelle, laissant le juge sans règle de calcul."
+    },
+    {
+      "id": "R4-code_tra-371",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 99, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-372",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 44, 100",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-373",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-374",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-375",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-376",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 33, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-377",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-378",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-379",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 34, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-380",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-381",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 63, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-382",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-383",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 92, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-384",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-385",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-386",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-387",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-388",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-389",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 99, 105",
+      "lacune": "Le code ne fixe pas le périmètre de la solidarité financière du donneur d'ordre en cas de travail dissimulé du sous-traitant (cotisations afférentes aux seuls travaux réalisés pour ce donneur d'ordre), laissant le juge sans règle de rattachement."
+    },
+    {
+      "id": "R4-code_tra-390",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 75, 83",
+      "lacune": "Le code ne prévoit aucune voie de contestation de l'avis d'inaptitude du médecin du travail ni de sa mention d'impossibilité de reclassement, alors que l'article 75 en fait la condition de la résiliation."
+    },
+    {
+      "id": "R4-code_tra-391",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-392",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 15",
+      "lacune": "L'article 15 impose un préavis de 48 heures et un service minimal dans les services publics et activités essentielles, mais ne précise ni les organisations habilitées à déposer le préavis ni la négociation préalable, de sorte que la validité d'un préavis dans les transports publics n'est pas déterminable."
+    },
+    {
+      "id": "R4-code_tra-393",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-394",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 98",
+      "lacune": "Le code ne prévoit aucune action de groupe ni injonction de communiquer en matière de discrimination collective, l'article 13 ne permettant que l'action individuelle ou pour le compte d'un salarié avec son accord."
+    },
+    {
+      "id": "R4-code_tra-395",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-396",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 64, 67",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-397",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-398",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-399",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 28, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-400",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 92, 93, 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-401",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-402",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-403",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 62, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-404",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 92, 95",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-405",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 13, 60, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-406",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-407",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 43, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-408",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 92, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-409",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 16, 85, 86",
+      "lacune": "Le code ne fixe aucune règle sur la finalité de l'enregistrement des séances de l'instance de représentation ni sur le traitement des données personnelles des représentants, de sorte que le juge ne peut trancher la licéité de l'enregistrement patronal."
+    },
+    {
+      "id": "R4-code_tra-410",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-411",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 34, 65, 75",
+      "lacune": "Le code ne règle pas la validité d'une rupture du contrat pendant la suspension consécutive à un accident du travail ou une maladie professionnelle, ni les conséquences d'une cessation d'activité réelle rendant la poursuite impossible."
+    },
+    {
+      "id": "R4-code_tra-412",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 45, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-413",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-414",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 83",
+      "lacune": "Le code ne prévoit aucune procédure de contestation des avis du médecin du travail ni les modalités de communication des éléments médicaux au médecin mandaté par l'employeur."
+    },
+    {
+      "id": "R4-code_tra-415",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-416",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 101, 102",
+      "lacune": "Le code ne prévoit aucune sanction ni présomption de préjudice en cas de non-respect du temps de pause quotidien, et l'article 101, paragraphe 2, n'ouvre la réparation du préjudice moral qu'aux seules discriminations, harcèlements, inégalités de rémunération et représailles."
+    },
+    {
+      "id": "R4-code_tra-417",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 58, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-418",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 38, 40",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-419",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 87",
+      "lacune": "Le code ne confère aucune capacité civile ni droit d'agir en justice aux syndicats et unions de syndicats, notamment pour contester une élection professionnelle."
+    },
+    {
+      "id": "R4-code_tra-420",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-421",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 66, 67, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-422",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-423",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-424",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-425",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 71, 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-426",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-427",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-428",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 76, 77, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-429",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 44, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-430",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-431",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 85",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-432",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75, 8, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-433",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-434",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-435",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-436",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-437",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-438",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 87, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-439",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 72",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-440",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-441",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 75",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-442",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-443",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-444",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-445",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93, 94",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-446",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-447",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 86, 103",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-448",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-449",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-450",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-451",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-452",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 85, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-453",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-454",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 89",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-455",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 13, 66",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-456",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 85, 92",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-457",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 92, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-458",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 77",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-459",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 77, 101",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-460",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 77, 82",
+      "lacune": "L'article 82 §1 renvoie aux directives particulières sans reprendre le protocole de sécurité de l'article R. 4515-1, et l'article 77 ne l'impose pas expressément, de sorte que l'obligation d'établir un protocole de sécurité entre entreprises sur un même lieu de travail n'est pas clairement reprise."
+    },
+    {
+      "id": "R4-code_tra-461",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 53, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-462",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 65, 71",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-463",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37, 44, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-464",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 86",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-465",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 51, 93",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-466",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 88",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-467",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 5, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-468",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_tra-469",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 85, 87, 88",
+      "lacune": ""
+    }
+  ]
+}

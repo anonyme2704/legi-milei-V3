@@ -1,0 +1,2350 @@
+{
+  "slug": "code_ceseda_minimal",
+  "title": "CESEDA (Étrangers et Asile) minimal",
+  "cases_submitted": 281,
+  "cases_evaluated": 281,
+  "cost_usd": 0.02167,
+  "cache_hit_tokens": 153088,
+  "status_counts": {
+    "HORS_CHAMP": 4,
+    "CHOIX_POLITIQUE": 13,
+    "LACUNE_REELLE": 60,
+    "JUGEABLE": 204
+  },
+  "critical_or_high_gaps_count": 52,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_ces-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 46",
+      "lacune": "Le code ne prévoit aucune obligation d'informer la personne chargée d'une mesure de protection juridique (curatelle/tutelle) du placement en rétention de l'étranger protégé, ni les modalités d'exercice de ses droits."
+    },
+    {
+      "id": "R4-code_ces-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 incrimine la soustraction à l'exécution d'une OQTF après rétention ou assignation sans préciser que la mesure privative de liberté doit avoir pris fin, ce qui permet une poursuite pénale pendant la rétention en violation du droit de l'Union."
+    },
+    {
+      "id": "R4-code_ces-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36",
+      "lacune": "Le code autorise une prolongation de la rétention jusqu'à dix-huit mois sans encadrer les conditions des troisième et quatrième prolongations (exigence d'un élément nouveau ou de persistance de la menace à l'ordre public)."
+    },
+    {
+      "id": "R4-code_ces-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne délimite pas les pouvoirs du juge judiciaire saisi d'une prolongation de rétention, notamment l'interdiction de requalifier les faits fondant une garde à vue antérieure au placement en rétention."
+    },
+    {
+      "id": "R4-code_ces-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45, 54",
+      "lacune": "Le code minimal abroge le CESEDA sans fixer les règles de procédure d'appel en rétention (délais, forme de la déclaration d'appel, irrecevabilité pour défaut de moyens), laissant le juge sans texte applicable."
+    },
+    {
+      "id": "R4-code_ces-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'appel ni régime d'irrecevabilité des demandes de prolongation de rétention, l'article 38 ne visant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Absence de toute disposition sur l'appel des ordonnances du juge des libertés en matière de rétention, alors que l'article 38 attribue le contentieux de la rétention au juge judiciaire sans en organiser le recours."
+    },
+    {
+      "id": "R4-code_ces-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal ne fixe ni les délais ni les formes de l'appel contre les décisions de prolongation de rétention, ni les cas d'irrecevabilité, rendant le contrôle judiciaire inopérant."
+    },
+    {
+      "id": "R4-code_ces-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 54",
+      "lacune": "Le code minimal prévoit la rétention jusqu'à dix-huit mois sous contrôle du juge judiciaire mais ne fixe aucune procédure de saisine, de prolongation ni de délais pour le juge des libertés."
+    },
+    {
+      "id": "R4-code_ces-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 54",
+      "lacune": "Aucune disposition ne régit la procédure devant le juge des libertés statuant sur la rétention (saisine, délais, voies de recours), l'article 38 renvoyant au code de justice administrative sans texte relais."
+    },
+    {
+      "id": "R4-code_ces-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal ne comporte aucune règle sur l'appel et l'irrecevabilité des recours en rétention, l'article 38 ne couvrant que le contentieux administratif du séjour et de l'éloignement."
+    },
+    {
+      "id": "R4-code_ces-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Absence de texte organisant l'appel des ordonnances de rétention et les fins de non-recevoir, alors que l'abrogation intégrale du CESEDA laisse un vide procédural."
+    },
+    {
+      "id": "R4-code_ces-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal ne prévoit ni la forme de l'appel en matière de rétention ni les délais de jugement, privant le juge de tout cadre procédural."
+    },
+    {
+      "id": "R4-code_ces-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 54",
+      "lacune": "Aucune disposition ne régit la remise préalable à la frontière ou la procédure d'appel en rétention, l'article 38 ne visant que le recours administratif."
+    },
+    {
+      "id": "R4-code_ces-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal omet toute règle de procédure d'appel et d'irrecevabilité en matière de rétention, laissant le juge sans fondement textuel."
+    },
+    {
+      "id": "R4-code_ces-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Absence de disposition sur la forme de l'appel (déclaration, représentation) et sur les irrecevabilités en rétention, vide procédural résultant de l'abrogation du CESEDA."
+    },
+    {
+      "id": "R4-code_ces-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Le code ne fixe aucune règle de recevabilité ni de forme de l'appel contre les ordonnances du juge des libertés en rétention (délai, forme, dépôt), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Absence de toute disposition sur la procédure d'appel des ordonnances de rétention (délai et modalités de déclaration d'appel), le code ne traitant que le recours administratif de l'article 38."
+    },
+    {
+      "id": "R4-code_ces-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code prévoit la prolongation de la rétention par le juge judiciaire (art. 36) mais ne fixe ni la périodicité des contrôles, ni les délais de saisine et de statut du juge des libertés, ni les voies de recours contre ses ordonnances."
+    },
+    {
+      "id": "R4-code_ces-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Aucune disposition ne règle la procédure devant le juge des libertés statuant sur la prolongation de la rétention (saisine, délais, audience, appel), l'article 38 ne visant que le juge administratif."
+    },
+    {
+      "id": "R4-code_ces-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Vide procédural sur les modalités de contrôle judiciaire de la rétention : ni délai de saisine du juge des libertés, ni délai de jugement, ni régime de l'appel des ordonnances de prolongation."
+    },
+    {
+      "id": "R4-code_ces-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code omet de fixer les délais et formes de la saisine et de la décision du juge judiciaire sur la prolongation de la rétention, ainsi que les voies de recours ouvertes contre ses ordonnances."
+    },
+    {
+      "id": "R4-code_ces-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Absence de régime procédural de la rétention devant le juge judiciaire (délais de saisine, de jugement, appel), alors que l'article 36 renvoie au contrôle périodique du juge sans en organiser les modalités."
+    },
+    {
+      "id": "R4-code_ces-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Aucune disposition ne détermine la procédure applicable devant le juge des libertés pour la prolongation de la rétention ni les délais de recours contre ses décisions."
+    },
+    {
+      "id": "R4-code_ces-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Le code ne prévoit pas la procédure d'appel des ordonnances du juge judiciaire en matière de rétention et de zone d'attente (délai, forme, effet), l'article 38 ne régissant que le contentieux administratif."
+    },
+    {
+      "id": "R4-code_ces-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Vide sur les modalités et délais de l'appel contre les ordonnances de rétention, le code ne traitant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Absence de disposition fixant la recevabilité et les formes de l'appel des ordonnances du juge des libertés en rétention, ainsi que le régime de l'aide juridictionnelle en la matière."
+    },
+    {
+      "id": "R4-code_ces-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Le code ne règle ni la procédure d'appel des ordonnances de rétention ni les modalités de contrôle du juge judiciaire sur les mesures privatives de liberté, l'article 38 se limitant au contentieux administratif."
+    },
+    {
+      "id": "R4-code_ces-217",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-218",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-219",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-223",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-224",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-225",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-226",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-227",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-228",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_ces-001",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 46",
+      "lacune": "Le code ne prévoit aucune obligation d'informer la personne chargée d'une mesure de protection juridique (curatelle/tutelle) du placement en rétention de l'étranger protégé, ni les modalités d'exercice de ses droits."
+    },
+    {
+      "id": "R4-code_ces-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne fixe pas les modalités de computation du délai de saisine du juge judiciaire après placement en rétention (point de départ, inclusion du jour de notification, terme à vingt-quatre heures)."
+    },
+    {
+      "id": "R4-code_ces-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-007",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-008",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41",
+      "lacune": "L'article 41 incrimine la soustraction à l'exécution d'une OQTF après rétention ou assignation sans préciser que la mesure privative de liberté doit avoir pris fin, ce qui permet une poursuite pénale pendant la rétention en violation du droit de l'Union."
+    },
+    {
+      "id": "R4-code_ces-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36",
+      "lacune": "Le code autorise une prolongation de la rétention jusqu'à dix-huit mois sans encadrer les conditions des troisième et quatrième prolongations (exigence d'un élément nouveau ou de persistance de la menace à l'ordre public)."
+    },
+    {
+      "id": "R4-code_ces-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7",
+      "lacune": "Le code ne précise pas les pièces justificatives devant accompagner la requête de maintien en zone d'attente ni le régime de recevabilité, notamment la production ultérieure de l'arrêté préfectoral créant la zone."
+    },
+    {
+      "id": "R4-code_ces-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 35, 39",
+      "lacune": "Le code ne règle pas l'articulation entre l'assignation à résidence et l'interdiction de retour lorsque l'OQTF n'a pas été exécutée, ni les conditions de garanties de représentation effectives."
+    },
+    {
+      "id": "R4-code_ces-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne délimite pas les pouvoirs du juge judiciaire saisi d'une prolongation de rétention, notamment l'interdiction de requalifier les faits fondant une garde à vue antérieure au placement en rétention."
+    },
+    {
+      "id": "R4-code_ces-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 35, 36",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne prévoit aucune obligation de tenue et de production d'un registre actualisé du centre de rétention comportant le jour et l'heure des transferts, ni la sanction de son absence."
+    },
+    {
+      "id": "R4-code_ces-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne fixe aucune règle de recevabilité ni de délai pour l'appel formé contre une ordonnance du juge judiciaire statuant sur la rétention ou le maintien en zone d'attente."
+    },
+    {
+      "id": "R4-code_ces-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne prévoit aucune procédure ni délai de saisine du juge judiciaire aux fins de prolongation de la rétention administrative."
+    },
+    {
+      "id": "R4-code_ces-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne fixe aucune règle de recevabilité de l'appel contre les ordonnances de rétention, notamment le délai et les modalités de déclaration au greffe."
+    },
+    {
+      "id": "R4-code_ces-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code ne prévoit aucune procédure d'appel ni de rejet motivé des appels manifestement irrecevables en matière de rétention administrative."
+    },
+    {
+      "id": "R4-code_ces-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-027",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-028",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-029",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-033",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-036",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe aucune procédure ni délai de recours contre les décisions du juge judiciaire statuant sur la rétention (appel, délai, juridiction compétente), alors que l'article 38 ne régit que le contentieux administratif et l'article 36 ne prévoit que le contrôle périodique du juge judiciaire."
+    },
+    {
+      "id": "R4-code_ces-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45, 54",
+      "lacune": "Le code minimal abroge le CESEDA sans fixer les règles de procédure d'appel en rétention (délais, forme de la déclaration d'appel, irrecevabilité pour défaut de moyens), laissant le juge sans texte applicable."
+    },
+    {
+      "id": "R4-code_ces-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal ne prévoit aucune procédure d'appel ni régime d'irrecevabilité des demandes de prolongation de rétention, l'article 38 ne visant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Absence de toute disposition sur l'appel des ordonnances du juge des libertés en matière de rétention, alors que l'article 38 attribue le contentieux de la rétention au juge judiciaire sans en organiser le recours."
+    },
+    {
+      "id": "R4-code_ces-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal ne fixe ni les délais ni les formes de l'appel contre les décisions de prolongation de rétention, ni les cas d'irrecevabilité, rendant le contrôle judiciaire inopérant."
+    },
+    {
+      "id": "R4-code_ces-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 54",
+      "lacune": "Le code minimal prévoit la rétention jusqu'à dix-huit mois sous contrôle du juge judiciaire mais ne fixe aucune procédure de saisine, de prolongation ni de délais pour le juge des libertés."
+    },
+    {
+      "id": "R4-code_ces-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 54",
+      "lacune": "Aucune disposition ne régit la procédure devant le juge des libertés statuant sur la rétention (saisine, délais, voies de recours), l'article 38 renvoyant au code de justice administrative sans texte relais."
+    },
+    {
+      "id": "R4-code_ces-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal ne comporte aucune règle sur l'appel et l'irrecevabilité des recours en rétention, l'article 38 ne couvrant que le contentieux administratif du séjour et de l'éloignement."
+    },
+    {
+      "id": "R4-code_ces-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Absence de texte organisant l'appel des ordonnances de rétention et les fins de non-recevoir, alors que l'abrogation intégrale du CESEDA laisse un vide procédural."
+    },
+    {
+      "id": "R4-code_ces-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal ne prévoit ni la forme de l'appel en matière de rétention ni les délais de jugement, privant le juge de tout cadre procédural."
+    },
+    {
+      "id": "R4-code_ces-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 54",
+      "lacune": "Aucune disposition ne régit la remise préalable à la frontière ou la procédure d'appel en rétention, l'article 38 ne visant que le recours administratif."
+    },
+    {
+      "id": "R4-code_ces-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Le code minimal omet toute règle de procédure d'appel et d'irrecevabilité en matière de rétention, laissant le juge sans fondement textuel."
+    },
+    {
+      "id": "R4-code_ces-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 54",
+      "lacune": "Absence de disposition sur la forme de l'appel (déclaration, représentation) et sur les irrecevabilités en rétention, vide procédural résultant de l'abrogation du CESEDA."
+    },
+    {
+      "id": "R4-code_ces-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-063",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-065",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-068",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-070",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-073",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-074",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-076",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-077",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-078",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-079",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-080",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Le code ne fixe aucune règle de recevabilité ni de forme de l'appel contre les ordonnances du juge des libertés en rétention (délai, forme, dépôt), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Absence de toute disposition sur la procédure d'appel des ordonnances de rétention (délai et modalités de déclaration d'appel), le code ne traitant que le recours administratif de l'article 38."
+    },
+    {
+      "id": "R4-code_ces-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code prévoit la prolongation de la rétention par le juge judiciaire (art. 36) mais ne fixe ni la périodicité des contrôles, ni les délais de saisine et de statut du juge des libertés, ni les voies de recours contre ses ordonnances."
+    },
+    {
+      "id": "R4-code_ces-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Aucune disposition ne règle la procédure devant le juge des libertés statuant sur la prolongation de la rétention (saisine, délais, audience, appel), l'article 38 ne visant que le juge administratif."
+    },
+    {
+      "id": "R4-code_ces-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Vide procédural sur les modalités de contrôle judiciaire de la rétention : ni délai de saisine du juge des libertés, ni délai de jugement, ni régime de l'appel des ordonnances de prolongation."
+    },
+    {
+      "id": "R4-code_ces-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Le code omet de fixer les délais et formes de la saisine et de la décision du juge judiciaire sur la prolongation de la rétention, ainsi que les voies de recours ouvertes contre ses ordonnances."
+    },
+    {
+      "id": "R4-code_ces-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Absence de régime procédural de la rétention devant le juge judiciaire (délais de saisine, de jugement, appel), alors que l'article 36 renvoie au contrôle périodique du juge sans en organiser les modalités."
+    },
+    {
+      "id": "R4-code_ces-092",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38",
+      "lacune": "Aucune disposition ne détermine la procédure applicable devant le juge des libertés pour la prolongation de la rétention ni les délais de recours contre ses décisions."
+    },
+    {
+      "id": "R4-code_ces-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Le code ne prévoit pas la procédure d'appel des ordonnances du juge judiciaire en matière de rétention et de zone d'attente (délai, forme, effet), l'article 38 ne régissant que le contentieux administratif."
+    },
+    {
+      "id": "R4-code_ces-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Vide sur les modalités et délais de l'appel contre les ordonnances de rétention, le code ne traitant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Absence de disposition fixant la recevabilité et les formes de l'appel des ordonnances du juge des libertés en rétention, ainsi que le régime de l'aide juridictionnelle en la matière."
+    },
+    {
+      "id": "R4-code_ces-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 45",
+      "lacune": "Le code ne règle ni la procédure d'appel des ordonnances de rétention ni les modalités de contrôle du juge judiciaire sur les mesures privatives de liberté, l'article 38 se limitant au contentieux administratif."
+    },
+    {
+      "id": "R4-code_ces-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-102",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-118",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-121",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-128",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-132",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-135",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-142",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-148",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-151",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-157",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-158",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-159",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-160",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-161",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-162",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-163",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-164",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-165",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-166",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-167",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-168",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-170",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-172",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-175",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-178",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-181",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-182",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-183",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-185",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-187",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-188",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-189",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-191",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-192",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-193",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-194",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-196",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-197",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-198",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-200",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-201",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-202",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-203",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-204",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-205",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-207",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-208",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-209",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-211",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-212",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-213",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-214",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-215",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-216",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-217",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-218",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-219",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-223",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-224",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-225",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-226",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-227",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-228",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 36, 38, 45",
+      "lacune": "Le code ne fixe pas la procédure d'appel des ordonnances du juge judiciaire statuant sur la rétention (délai, forme, effet suspensif), l'article 38 ne régissant que le recours devant le tribunal administratif."
+    },
+    {
+      "id": "R4-code_ces-229",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-230",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-231",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-232",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-234",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-235",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-237",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-238",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-239",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-240",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-241",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-242",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-243",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-244",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-245",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-246",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-247",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-248",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-249",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-250",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-251",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-252",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-253",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-254",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-255",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-256",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-257",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-258",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-259",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-260",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-261",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-263",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-264",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-265",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-266",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-267",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-269",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-270",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-272",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-273",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-274",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-275",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-276",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-277",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-278",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-279",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-280",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ces-281",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 36, 38, 45",
+      "lacune": ""
+    }
+  ]
+}

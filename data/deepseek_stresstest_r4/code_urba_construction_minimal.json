@@ -1,0 +1,2854 @@
+{
+  "slug": "code_urba_construction_minimal",
+  "title": "Code minimal de la construction et de l'urbanisme (V2.0 — 60 articles)",
+  "cases_submitted": 376,
+  "cases_evaluated": 376,
+  "cost_usd": 0.02595,
+  "cache_hit_tokens": 299008,
+  "status_counts": {
+    "LACUNE_REELLE": 42,
+    "CHOIX_POLITIQUE": 228,
+    "HORS_CHAMP": 22,
+    "JUGEABLE": 84
+  },
+  "critical_or_high_gaps_count": 29,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_urb-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure d'habilitation nominative des agents de constat par ordonnance du JLD pour les visites domiciliaires, ni les garanties d'inviolabilité du domicile exigées par la jurisprudence constitutionnelle."
+    },
+    {
+      "id": "R4-code_urb-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code omet toute procédure de visite domiciliaire autorisée par le JLD et les garanties d'inviolabilité du domicile, rendant impossible le contrôle des infractions dans les locaux d'habitation."
+    },
+    {
+      "id": "R4-code_urb-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code ne prévoit aucune procédure de visite domiciliaire ni de contrôle des constructions achevées depuis moins de six ans, alors que l'article 56 fixe une prescription de deux ans pour les irrégularités formelles, rendant le contrôle des constructions récentes impossible sans base légale."
+    },
+    {
+      "id": "R4-code_urb-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit pas le régime des visites domiciliaires et des saisies de documents par le juge des libertés et de la détention en matière d'infractions d'urbanisme, ni les garanties procédurales associées."
+    },
+    {
+      "id": "R4-code_urb-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "Le code ne fixe pas le régime de l'astreinte administrative (liquidation, révision, dispense) ni les voies de recours contre son prononcé, alors que l'article 55 se borne à prévoir une astreinte de 500 euros par jour sans encadrement procédural."
+    },
+    {
+      "id": "R4-code_urb-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit pas les modalités de constatation des infractions (procès-verbal, compétence des agents) ni les peines complémentaires (confiscation, affichage) applicables aux infractions d'urbanisme, se limitant à des amendes administratives et à trois délits sans échelle de peines."
+    },
+    {
+      "id": "R4-code_urb-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code ne fixe aucun délai de prescription pour les infractions pénales ni ne précise le régime de la visite domiciliaire ou de la mesure conservatoire en matière d'urbanisme."
+    },
+    {
+      "id": "R4-code_urb-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code ne prévoit aucune procédure d'autorisation judiciaire de visite domiciliaire ni de délai de prescription pour les infractions pénales d'urbanisme."
+    },
+    {
+      "id": "R4-code_urb-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne précise pas si l'amende administrative peut être prononcée concurremment avec les peines pénales, créant un risque de double sanction sans base légale claire."
+    },
+    {
+      "id": "R4-code_urb-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne fixe pas de plafond spécifique pour l'amende administrative en cas de construction sans autorisation, se limitant à 1 200 €/m² ou 50 000 €, sans distinguer selon la gravité ou la nature des travaux, ce qui peut conduire à des sanctions disproportionnées."
+    },
+    {
+      "id": "R4-code_urb-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne précise pas les modalités de la procédure contradictoire préalable à l'amende administrative, ni les voies de recours, ce qui méconnaît les exigences de l'article 8 de la DDHC et de la directive 2011/92/UE."
+    },
+    {
+      "id": "R4-code_urb-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne prévoit pas la possibilité pour le juge pénal d'ordonner la remise en état des lieux sous astreinte, contrairement à l'ancien article L. 480-5 du code de l'urbanisme, créant un vide dans l'arsenal répressif."
+    },
+    {
+      "id": "R4-code_urb-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne permet pas au juge civil d'ordonner la démolition d'une construction irrégulière en dehors des zones protégées, alors que l'article 24 ne vise que l'annulation d'autorisation, laissant sans fondement l'action en démolition."
+    },
+    {
+      "id": "R4-code_urb-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne prévoit pas de délai de prescription pour l'action en démolition, alors que l'article 56 ne vise que les irrégularités formelles, créant une incertitude sur la prescription des actions en démolition."
+    },
+    {
+      "id": "R4-code_urb-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne précise pas si l'action en démolition est soumise à un délai de prescription, et l'article 56 ne couvre que les irrégularités formelles, laissant sans réponse la question de la prescription de l'action en démolition."
+    },
+    {
+      "id": "R4-code_urb-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne prévoit pas de disposition permettant au juge civil d'ordonner la démolition ou la mise en conformité d'un ouvrage irrégulier, alors que l'article 24 ne concerne que l'annulation d'autorisation, créant un vide juridique."
+    },
+    {
+      "id": "R4-code_urb-129",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56, 62",
+      "lacune": "Le code ne fixe aucun délai de prescription de l'action publique en matière d'infractions d'urbanisme, ni ne règle la procédure d'audition du maire ou du fonctionnaire compétent prévue par l'ancien article L. 480-7."
+    },
+    {
+      "id": "R4-code_urb-179",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure d'autorisation judiciaire de visite ou de mesure conservatoire des lieux par un agent assermenté en l'absence de consentement du propriétaire."
+    },
+    {
+      "id": "R4-code_urb-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure d'autorisation judiciaire préalable de visite domiciliaire pour les agents assermentés chargés de constater les infractions d'urbanisme."
+    },
+    {
+      "id": "R4-code_urb-197",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure de visite domiciliaire ni de mesure conservatoire sur autorisation du juge des libertés pour constater les infractions d'urbanisme, alors que l'article 55 renvoie à des agents commissionnés et assermentés sans leur conférer de pouvoir d'enquête coercitif."
+    },
+    {
+      "id": "R4-code_urb-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code supprime l'action civile en démolition de l'article L. 480-14 du code de l'urbanisme sans prévoir de voie de droit permettant à la commune ou au voisin de faire ordonner la démolition d'un ouvrage irrégulier, la sanction administrative de l'article 55 n'étant pas ouverte aux particuliers."
+    },
+    {
+      "id": "R4-code_urb-209",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code supprime l'action civile en démolition de l'article L. 480-14 du code de l'urbanisme sans prévoir de voie de droit permettant à la commune ou au voisin de faire ordonner la démolition d'un ouvrage irrégulier, la sanction administrative de l'article 55 n'étant pas ouverte aux particuliers."
+    },
+    {
+      "id": "R4-code_urb-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code supprime l'action civile en démolition de l'article L. 480-14 du code de l'urbanisme sans prévoir de voie de droit permettant à la commune ou au voisin de faire ordonner la démolition d'un ouvrage irrégulier, la sanction administrative de l'article 55 n'étant pas ouverte aux particuliers."
+    },
+    {
+      "id": "R4-code_urb-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 60",
+      "lacune": "Le code abroge le régime des espaces boisés classés (art. L.130-1 ancien) sans prévoir de disposition équivalente dans le plan parcellaire, privant le juge de base légale pour apprécier la légalité du classement."
+    },
+    {
+      "id": "R4-code_urb-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 60",
+      "lacune": "L'article 55 ne prévoit pas de sanction pénale spécifique pour l'inexécution d'une décision de justice ordonnant la démolition, et l'article 60 abroge l'article L.480-9 sans disposition de remplacement."
+    },
+    {
+      "id": "R4-code_urb-224",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 60",
+      "lacune": "L'article 60 abroge l'intégralité du code de l'urbanisme, y compris les articles R.442-13 à R.442-16 relatifs à la garantie d'achèvement des lotissements, sans prévoir de régime de remplacement, créant un vide juridique pour les litiges en cours."
+    },
+    {
+      "id": "R4-code_urb-228",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 60",
+      "lacune": "L'article 55 ne prévoit pas l'action en responsabilité civile pour dommages causés par une construction irrégulière, et l'article 60 abroge l'article L.480-13 sans disposition de remplacement."
+    },
+    {
+      "id": "R4-code_urb-232",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure de constat contradictoire des infractions en présence de l'occupant ni de notification des procès-verbaux, l'article 55 se bornant à renvoyer à une procédure contradictoire non définie."
+    },
+    {
+      "id": "R4-code_urb-301",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit pas la possibilité pour la partie civile de se constituer partie civile en cas d'infraction aux règles d'urbanisme, ni ne renvoie au code de procédure pénale, créant un vide procédural."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_urb-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure d'habilitation nominative des agents de constat par ordonnance du JLD pour les visites domiciliaires, ni les garanties d'inviolabilité du domicile exigées par la jurisprudence constitutionnelle."
+    },
+    {
+      "id": "R4-code_urb-002",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-005",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-006",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-007",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code omet toute procédure de visite domiciliaire autorisée par le JLD et les garanties d'inviolabilité du domicile, rendant impossible le contrôle des infractions dans les locaux d'habitation."
+    },
+    {
+      "id": "R4-code_urb-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-009",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-012",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code ne prévoit aucune procédure de visite domiciliaire ni de contrôle des constructions achevées depuis moins de six ans, alors que l'article 56 fixe une prescription de deux ans pour les irrégularités formelles, rendant le contrôle des constructions récentes impossible sans base légale."
+    },
+    {
+      "id": "R4-code_urb-014",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-015",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-017",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-019",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-020",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-022",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-024",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-027",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-029",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-031",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-032",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 24, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-033",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-034",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 9, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-035",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-036",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-038",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-040",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit pas le régime des visites domiciliaires et des saisies de documents par le juge des libertés et de la détention en matière d'infractions d'urbanisme, ni les garanties procédurales associées."
+    },
+    {
+      "id": "R4-code_urb-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "Le code ne fixe pas le régime de l'astreinte administrative (liquidation, révision, dispense) ni les voies de recours contre son prononcé, alors que l'article 55 se borne à prévoir une astreinte de 500 euros par jour sans encadrement procédural."
+    },
+    {
+      "id": "R4-code_urb-043",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-045",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit pas les modalités de constatation des infractions (procès-verbal, compétence des agents) ni les peines complémentaires (confiscation, affichage) applicables aux infractions d'urbanisme, se limitant à des amendes administratives et à trois délits sans échelle de peines."
+    },
+    {
+      "id": "R4-code_urb-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-048",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-051",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-056",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 22, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-062",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-063",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-065",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-066",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-067",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code ne fixe aucun délai de prescription pour les infractions pénales ni ne précise le régime de la visite domiciliaire ou de la mesure conservatoire en matière d'urbanisme."
+    },
+    {
+      "id": "R4-code_urb-069",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-070",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code ne prévoit aucune procédure d'autorisation judiciaire de visite domiciliaire ni de délai de prescription pour les infractions pénales d'urbanisme."
+    },
+    {
+      "id": "R4-code_urb-072",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 2",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne précise pas si l'amende administrative peut être prononcée concurremment avec les peines pénales, créant un risque de double sanction sans base légale claire."
+    },
+    {
+      "id": "R4-code_urb-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne fixe pas de plafond spécifique pour l'amende administrative en cas de construction sans autorisation, se limitant à 1 200 €/m² ou 50 000 €, sans distinguer selon la gravité ou la nature des travaux, ce qui peut conduire à des sanctions disproportionnées."
+    },
+    {
+      "id": "R4-code_urb-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne prévoit pas de procédure de constatation des infractions par les agents assermentés, renvoyant à une procédure contradictoire non définie, ce qui crée une insécurité juridique pour les justiciables."
+    },
+    {
+      "id": "R4-code_urb-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne précise pas les modalités de la procédure contradictoire préalable à l'amende administrative, ni les voies de recours, ce qui méconnaît les exigences de l'article 8 de la DDHC et de la directive 2011/92/UE."
+    },
+    {
+      "id": "R4-code_urb-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne prévoit pas la possibilité pour le juge pénal d'ordonner la remise en état des lieux sous astreinte, contrairement à l'ancien article L. 480-5 du code de l'urbanisme, créant un vide dans l'arsenal répressif."
+    },
+    {
+      "id": "R4-code_urb-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne permet pas au juge civil d'ordonner la démolition d'une construction irrégulière en dehors des zones protégées, alors que l'article 24 ne vise que l'annulation d'autorisation, laissant sans fondement l'action en démolition."
+    },
+    {
+      "id": "R4-code_urb-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne prévoit pas de délai de prescription pour l'action en démolition, alors que l'article 56 ne vise que les irrégularités formelles, créant une incertitude sur la prescription des actions en démolition."
+    },
+    {
+      "id": "R4-code_urb-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne précise pas si l'action en démolition est soumise à un délai de prescription, et l'article 56 ne couvre que les irrégularités formelles, laissant sans réponse la question de la prescription de l'action en démolition."
+    },
+    {
+      "id": "R4-code_urb-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 ne prévoit pas de disposition permettant au juge civil d'ordonner la démolition ou la mise en conformité d'un ouvrage irrégulier, alors que l'article 24 ne concerne que l'annulation d'autorisation, créant un vide juridique."
+    },
+    {
+      "id": "R4-code_urb-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-089",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-090",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-091",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-093",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-094",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-095",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-096",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-097",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-099",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-101",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-102",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-103",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-104",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-105",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-106",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-107",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-108",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-109",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 7, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-113",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-117",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-118",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-119",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-124",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-125",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-126",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-127",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-128",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-129",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56, 62",
+      "lacune": "Le code ne fixe aucun délai de prescription de l'action publique en matière d'infractions d'urbanisme, ni ne règle la procédure d'audition du maire ou du fonctionnaire compétent prévue par l'ancien article L. 480-7."
+    },
+    {
+      "id": "R4-code_urb-130",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 56, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-132",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-133",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-134",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-136",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-137",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-138",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-139",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-140",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-141",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 16, 17, 60",
+      "lacune": "Le code ne définit pas le régime du permis de démolir (champ, dispenses, délai d'instruction) et l'article 60 abroge le code de l'urbanisme sans reprendre les articles R.421-27 et R.421-28."
+    },
+    {
+      "id": "R4-code_urb-142",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 60",
+      "lacune": "Le code abroge l'article L.332-15 sans fixer la répartition des extensions de réseaux propres au projet entre aménageur et collectivité, ni le régime des participations correspondantes."
+    },
+    {
+      "id": "R4-code_urb-143",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-144",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50, 55, 60",
+      "lacune": "Le code abroge les articles L.461-1 et suivants du code de l'urbanisme sans reprendre le régime de l'intervention préfectorale d'office sur chantier irrégulier (mise en demeure, exécution d'office, consignation)."
+    },
+    {
+      "id": "R4-code_urb-145",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-146",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-147",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 15, 16, 17, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-148",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-149",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-150",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-151",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-152",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-153",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 22, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-154",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-155",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-156",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-157",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-158",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-159",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-160",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-161",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-162",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-163",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-164",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-165",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-166",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-167",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-168",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-169",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-170",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-171",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-172",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-173",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-175",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-176",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-178",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-179",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure d'autorisation judiciaire de visite ou de mesure conservatoire des lieux par un agent assermenté en l'absence de consentement du propriétaire."
+    },
+    {
+      "id": "R4-code_urb-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 23",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-181",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-182",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-183",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-184",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-185",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-186",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-187",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-188",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure d'autorisation judiciaire préalable de visite domiciliaire pour les agents assermentés chargés de constater les infractions d'urbanisme."
+    },
+    {
+      "id": "R4-code_urb-190",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-191",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-192",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-193",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-194",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-195",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-196",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-197",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure de visite domiciliaire ni de mesure conservatoire sur autorisation du juge des libertés pour constater les infractions d'urbanisme, alors que l'article 55 renvoie à des agents commissionnés et assermentés sans leur conférer de pouvoir d'enquête coercitif."
+    },
+    {
+      "id": "R4-code_urb-198",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-199",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 62",
+      "lacune": "L'article 55 ne définit pas les infractions au code du patrimoine ni ne renvoie à un régime répressif pour les travaux sur monuments historiques hors champ de l'article 12, laissant un vide pour les poursuites pénales fondées sur les infractions au patrimoine."
+    },
+    {
+      "id": "R4-code_urb-200",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-201",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-202",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-203",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-204",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55, 62",
+      "lacune": "L'article 55 ne précise pas les règles de responsabilité pénale des personnes morales ni les modalités de poursuite des infractions d'urbanisme commises par des personnes morales, alors que l'article 62 renvoie aux agents commissionnés sans cadre procédural pénal complet."
+    },
+    {
+      "id": "R4-code_urb-205",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-206",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-207",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code supprime l'action civile en démolition de l'article L. 480-14 du code de l'urbanisme sans prévoir de voie de droit permettant à la commune ou au voisin de faire ordonner la démolition d'un ouvrage irrégulier, la sanction administrative de l'article 55 n'étant pas ouverte aux particuliers."
+    },
+    {
+      "id": "R4-code_urb-209",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code supprime l'action civile en démolition de l'article L. 480-14 du code de l'urbanisme sans prévoir de voie de droit permettant à la commune ou au voisin de faire ordonner la démolition d'un ouvrage irrégulier, la sanction administrative de l'article 55 n'étant pas ouverte aux particuliers."
+    },
+    {
+      "id": "R4-code_urb-210",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-211",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-212",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-213",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-214",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 56",
+      "lacune": "Le code supprime l'action civile en démolition de l'article L. 480-14 du code de l'urbanisme sans prévoir de voie de droit permettant à la commune ou au voisin de faire ordonner la démolition d'un ouvrage irrégulier, la sanction administrative de l'article 55 n'étant pas ouverte aux particuliers."
+    },
+    {
+      "id": "R4-code_urb-216",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-217",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-218",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-219",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-220",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 2, 60",
+      "lacune": "Le code abroge le régime des espaces boisés classés (art. L.130-1 ancien) sans prévoir de disposition équivalente dans le plan parcellaire, privant le juge de base légale pour apprécier la légalité du classement."
+    },
+    {
+      "id": "R4-code_urb-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 60",
+      "lacune": "L'article 55 ne prévoit pas de sanction pénale spécifique pour l'inexécution d'une décision de justice ordonnant la démolition, et l'article 60 abroge l'article L.480-9 sans disposition de remplacement."
+    },
+    {
+      "id": "R4-code_urb-223",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-224",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 60",
+      "lacune": "L'article 60 abroge l'intégralité du code de l'urbanisme, y compris les articles R.442-13 à R.442-16 relatifs à la garantie d'achèvement des lotissements, sans prévoir de régime de remplacement, créant un vide juridique pour les litiges en cours."
+    },
+    {
+      "id": "R4-code_urb-225",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 60",
+      "lacune": "L'article 23 ne couvre que les recours abusifs contre les autorisations de construire, tandis que l'article L.600-7 ancien visait tout recours abusif contre une décision d'urbanisme, et l'article 60 l'abroge sans disposition équivalente pour les recours contre les refus ou les plans."
+    },
+    {
+      "id": "R4-code_urb-226",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-227",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 60",
+      "lacune": "L'article 23 ne prévoit pas la nullité des transactions monnayant le désistement d'un recours manifestement infondé, et l'article 60 abroge l'article L.600-8 sans disposition de remplacement."
+    },
+    {
+      "id": "R4-code_urb-228",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 60",
+      "lacune": "L'article 55 ne prévoit pas l'action en responsabilité civile pour dommages causés par une construction irrégulière, et l'article 60 abroge l'article L.480-13 sans disposition de remplacement."
+    },
+    {
+      "id": "R4-code_urb-229",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-230",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-231",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-232",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit aucune procédure de constat contradictoire des infractions en présence de l'occupant ni de notification des procès-verbaux, l'article 55 se bornant à renvoyer à une procédure contradictoire non définie."
+    },
+    {
+      "id": "R4-code_urb-233",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-234",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-235",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-236",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-237",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-238",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-239",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-240",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-241",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-242",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-243",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-244",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-245",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-246",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-247",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-248",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-249",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-250",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-251",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-252",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-253",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-254",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-255",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-256",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-257",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-258",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-259",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-260",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-261",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-263",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-264",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-265",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-266",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-267",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-269",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-270",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-272",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-273",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-274",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 60",
+      "lacune": "Le code ne règle pas le sort des règlements de lotissement et cahiers des charges, qui ne sont ni abrogés ni maintenus, créant un vide sur leur opposabilité."
+    },
+    {
+      "id": "R4-code_urb-275",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 55",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-276",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-277",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-278",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-279",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-280",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-281",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-282",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-283",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-284",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-285",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-286",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-287",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-288",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-289",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-290",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-291",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-292",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-293",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-294",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-295",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-296",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-297",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-298",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 2, 13",
+      "lacune": "Le code ne prévoit aucune règle de fond protégeant les arbres ou espaces boisés en zone urbaine, l'article 2 renvoyant au plan parcellaire sans encadrer leur abattage."
+    },
+    {
+      "id": "R4-code_urb-299",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-300",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-301",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 55, 62",
+      "lacune": "Le code ne prévoit pas la possibilité pour la partie civile de se constituer partie civile en cas d'infraction aux règles d'urbanisme, ni ne renvoie au code de procédure pénale, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_urb-302",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-303",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-304",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-305",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-306",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-307",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-308",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50",
+      "lacune": "L'article 50 ne prévoit pas la procédure d'autorisation de visite des lieux par le juge des libertés et de la détention, ni les modalités de contrôle de la mise en sécurité, créant un vide procédural pour les mesures de police."
+    },
+    {
+      "id": "R4-code_urb-309",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-310",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-311",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-312",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-313",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-314",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 40, 43",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-315",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-316",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-317",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-318",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-319",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-320",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-321",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-322",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-323",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-324",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-325",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-326",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-327",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-328",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-329",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-330",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-331",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-332",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-333",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-334",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-335",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-336",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-337",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-338",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-339",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-340",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-341",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-342",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-343",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 16, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-344",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-345",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-346",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-347",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-348",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-349",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-350",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-351",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-352",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-353",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-354",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 55",
+      "lacune": "L'article 55 prévoit une astreinte de 500 euros par jour au plus mais ne désigne pas l'autorité compétente pour liquider l'astreinte ni la procédure de recouvrement, laissant le juge sans base textuelle pour trancher le litige de saisie."
+    },
+    {
+      "id": "R4-code_urb-355",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-356",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-357",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-358",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-359",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-360",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 38",
+      "lacune": "L'article 14 abroge les participations empilées et taxes annexes d'urbanisme sans préciser le sort des participations contractuelles ou conventionnelles déjà stipulées (art. L.332-15 ancien), laissant le juge sans règle pour statuer sur la demande d'exécution d'une telle obligation."
+    },
+    {
+      "id": "R4-code_urb-361",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-362",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-363",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-364",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-365",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 22",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-366",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-367",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-368",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-369",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-370",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-371",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 17",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-372",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 56",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-373",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-374",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 55, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-375",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 46, 60",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_urb-376",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 60",
+      "lacune": ""
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "slug": "code_urba_construction_minimal",
+  "title": "Code de l'urbanisme & construction minimal",
+  "old_name": "Code de l'urbanisme + CCH (7 937 art. LEGI)",
+  "correspondances": [
+    {
+      "nouvel_article": "Art. 1",
+      "intitule": "Liberté de construire et droit de propriété",
+      "anciens_articles": "L. 421-1 à L. 421-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Consacre la liberté de construire sous réserve des règles publiées."
+    },
+    {
+      "nouvel_article": "Art. 2",
+      "intitule": "Plan parcellaire numérique unique",
+      "anciens_articles": "L. 123-1 à L. 123-20",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne PLU et cartes communales en document parcellaire unique."
+    },
+    {
+      "nouvel_article": "Art. 3",
+      "intitule": "Abrogation des quotas SRU",
+      "anciens_articles": "L. 302-5 à L. 302-9-2",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les quotas obligatoires de logements sociaux et prélèvements."
+    },
+    {
+      "nouvel_article": "Art. 4",
+      "intitule": "Abrogation de l'objectif ZAN",
+      "anciens_articles": "L. 141-1 à L. 141-10",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les plafonds nationaux et régionaux d'artificialisation."
+    },
+    {
+      "nouvel_article": "Art. 5",
+      "intitule": "Évaluation environnementale des plans",
+      "anciens_articles": "L. 104-1 à L. 104-8",
+      "statut": "REPRIS",
+      "observation": "Reprend le plancher de la directive 2001/42/CE."
+    },
+    {
+      "nouvel_article": "Art. 6",
+      "intitule": "Protection des sites Natura 2000",
+      "anciens_articles": "L. 414-4 à L. 414-6",
+      "statut": "REPRIS",
+      "observation": "Reprend l'évaluation appropriée des incidences Natura 2000."
+    },
+    {
+      "nouvel_article": "Art. 7",
+      "intitule": "Prévention des risques majeurs",
+      "anciens_articles": "L. 515-16 à L. 515-26",
+      "statut": "SIMPLIFIE",
+      "observation": "Maintient les distances de sécurité autour des établissements Seveso."
+    },
+    {
+      "nouvel_article": "Art. 8",
+      "intitule": "Cartes de bruit et exposition acoustique",
+      "anciens_articles": "L. 572-1 à L. 572-11",
+      "statut": "REPRIS",
+      "observation": "Reprend les cartes de bruit stratégiques et plans d'action."
+    },
+    {
+      "nouvel_article": "Art. 9",
+      "intitule": "Densification et surélévation de plein droit",
+      "anciens_articles": "L. 152-1 à L. 152-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Autorise surélévation et division en zone urbaine desservie."
+    },
+    {
+      "nouvel_article": "Art. 10",
+      "intitule": "Transformation des bureaux en logements",
+      "anciens_articles": "L. 631-7 à L. 631-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Libéralise la transformation sur déclaration numérique préalable."
+    },
+    {
+      "nouvel_article": "Art. 11",
+      "intitule": "Abrogation des droits de préemption",
+      "anciens_articles": "L. 211-1 à L. 213-8",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les DPU, ZAD et périmètres de préemption commerciale."
+    },
+    {
+      "nouvel_article": "Art. 12",
+      "intitule": "Encadrement des avis patrimoniaux",
+      "anciens_articles": "L. 621-30 à L. 621-32",
+      "statut": "SIMPLIFIE",
+      "observation": "Limite l'avis conforme de l'ABF à un rayon de cent mètres."
+    },
+    {
+      "nouvel_article": "Art. 13",
+      "intitule": "Simplification littoral et montagne",
+      "anciens_articles": "L. 121-1 à L. 121-51",
+      "statut": "SIMPLIFIE",
+      "observation": "Maintient la bande littorale de cent mètres et autorise la densification."
+    },
+    {
+      "nouvel_article": "Art. 14",
+      "intitule": "Fiscalité unique de l'aménagement",
+      "anciens_articles": "L. 331-1 à L. 331-42",
+      "statut": "FUSIONNE",
+      "observation": "Fusionne les taxes d'urbanisme en une taxe unique plafonnée."
+    },
+    {
+      "nouvel_article": "Art. 15",
+      "intitule": "Guichet numérique unique",
+      "anciens_articles": "L. 423-1 à L. 423-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure un dossier numérique unique et limite les pièces demandées."
+    },
+    {
+      "nouvel_article": "Art. 16",
+      "intitule": "Permis tacite de droit sous 30 ou 60 jours",
+      "anciens_articles": "L. 424-1 à L. 424-8, R. 423-23 à R. 423-39",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit les délais et généralise le permis tacite via guichet numérique."
+    },
+    {
+      "nouvel_article": "Art. 17",
+      "intitule": "Travaux dispensés de toute autorisation préalable",
+      "anciens_articles": "L. 421-1 à L. 421-5, R. 421-1 à R. 421-17",
+      "statut": "SIMPLIFIE",
+      "observation": "Élargit les dispenses sous conditions cumulatives et sites protégés."
+    },
+    {
+      "nouvel_article": "Art. 18",
+      "intitule": "Évaluation des incidences sur l'environnement",
+      "anciens_articles": "L. 122-1 à L. 122-3, R. 122-1 à R. 122-15",
+      "statut": "REPRIS",
+      "observation": "Transpose strictement la directive EIA avec examen au cas par cas."
+    },
+    {
+      "nouvel_article": "Art. 19",
+      "intitule": "Participation électronique du public",
+      "anciens_articles": "L. 123-1 à L. 123-19, R. 123-1 à R. 123-46",
+      "statut": "SIMPLIFIE",
+      "observation": "Dématérialise la participation et supprime l'enquête publique papier."
+    },
+    {
+      "nouvel_article": "Art. 20",
+      "intitule": "Permis accélérés pour les énergies renouvelables",
+      "anciens_articles": "L. 422-1 à L. 422-5, R. 422-1 à R. 422-10",
+      "statut": "NOUVEAU",
+      "observation": "Met en œuvre la directive RED III avec délais réduits."
+    },
+    {
+      "nouvel_article": "Art. 21",
+      "intitule": "Intérêt à agir strictement réservé au voisin directement lésé",
+      "anciens_articles": "L. 600-1-2 à L. 600-1-4, R. 600-1 à R. 600-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Restreint l'intérêt à agir aux voisins immédiats et associations anciennes."
+    },
+    {
+      "nouvel_article": "Art. 22",
+      "intitule": "Délai de recours d'un mois et jugement rapide en 6 mois",
+      "anciens_articles": "L. 600-1 à L. 600-5, R. 600-1 à R. 600-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Réduit le délai de recours et impose un jugement sous six mois."
+    },
+    {
+      "nouvel_article": "Art. 23",
+      "intitule": "Sanction des recours abusifs et du chantage au retrait",
+      "anciens_articles": "L. 600-7, R. 600-6 à R. 600-7",
+      "statut": "SIMPLIFIE",
+      "observation": "Étend l'amende civile et sanctionne les transactions sur désistement."
+    },
+    {
+      "nouvel_article": "Art. 24",
+      "intitule": "Régularisation en cours d'instance",
+      "anciens_articles": "L. 600-5 à L. 600-5-2, R. 600-5 à R. 600-5-2",
+      "statut": "REPRIS",
+      "observation": "Encadre la régularisation et limite la démolition aux zones sensibles."
+    },
+    {
+      "nouvel_article": "Art. 25",
+      "intitule": "Déclaration simplifiée d'achèvement et de conformité",
+      "anciens_articles": "L. 462-1 à L. 462-2, R. 462-1 à R. 462-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Instaure une attestation numérique avec conformité tacite sous 30 jours."
+    },
+    {
+      "nouvel_article": "Art. 26",
+      "intitule": "Liberté de recours à l'architecte",
+      "anciens_articles": "L. 431-1 à L. 431-3, R. 431-1 à R. 431-3",
+      "statut": "SIMPLIFIE",
+      "observation": "Relève le seuil à 250 m² et dispense les constructions certifiées."
+    },
+    {
+      "nouvel_article": "Art. 27",
+      "intitule": "Exigences essentielles de solidité, sécurité et salubrité",
+      "anciens_articles": "L. 112-1 à L. 112-2, R. 111-1 à R. 111-15",
+      "statut": "REPRIS",
+      "observation": "Codifie les exigences essentielles de performance des bâtiments."
+    },
+    {
+      "nouvel_article": "Art. 28",
+      "intitule": "Produits de construction : application directe du règlement UE",
+      "anciens_articles": "L. 112-3 à L. 112-5, R. 112-1 à R. 112-8",
+      "statut": "SIMPLIFIE",
+      "observation": "Supprime les certifications nationales au profit du marquage CE."
+    },
+    {
+      "nouvel_article": "Art. 29",
+      "intitule": "Eurocodes et liberté d'innovation constructive",
+      "anciens_articles": "L. 112-6 à L. 112-8, R. 112-9 à R. 112-12",
+      "statut": "NOUVEAU",
+      "observation": "Admet les procédés innovants par équivalence de sécurité démontrée."
+    },
+    {
+      "nouvel_article": "Art. 30",
+      "intitule": "Performance énergétique des bâtiments neufs",
+      "anciens_articles": "L. 171-1 à L. 173-5, R. 171-1 à R. 173-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Applique strictement la directive EPBD et abroge les seuils RE2020."
+    },
+    {
+      "nouvel_article": "Art. 31",
+      "intitule": "Rénovation du parc et abrogation des interdictions de louer par DPE",
+      "anciens_articles": "L. 173-1-1 à L. 173-1-3, L. 173-2-1",
+      "statut": "NOUVEAU",
+      "observation": "Abroge les interdictions de louer fondées sur le DPE et les gels de loyers associés."
+    },
+    {
+      "nouvel_article": "Art. 32",
+      "intitule": "Certificat de performance énergétique (DPE) strictement informatif",
+      "anciens_articles": "L. 126-26 à L. 126-33, L. 271-4 à L. 271-6",
+      "statut": "SIMPLIFIE",
+      "observation": "Le DPE devient purement informatif, sans effet sur la validité du bail ou le loyer."
+    },
+    {
+      "nouvel_article": "Art. 33",
+      "intitule": "Énergie solaire et mobilité électrique (strict plancher EPBD)",
+      "anciens_articles": "L. 171-4, L. 111-3-1, L. 113-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Alignement strict sur les seuils et dérogations des articles 10 et 14 de la directive."
+    },
+    {
+      "nouvel_article": "Art. 34",
+      "intitule": "Ascenseurs (strict plancher directive 2014/33/UE)",
+      "anciens_articles": "L. 125-1 à L. 125-3, R. 125-1 à R. 125-5",
+      "statut": "SIMPLIFIE",
+      "observation": "Régime de mise sur le marché aligné sur la directive 2014/33/UE."
+    },
+    {
+      "nouvel_article": "Art. 35",
+      "intitule": "Accessibilité pragmatique et logements évolutifs",
+      "anciens_articles": "L. 111-7 à L. 111-7-4, L. 162-1 à L. 162-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Accessibilité limitée aux ERP neufs et parties communes, avec logements évolutifs."
+    },
+    {
+      "nouvel_article": "Art. 36",
+      "intitule": "Sécurité incendie fondée sur les normes européennes",
+      "anciens_articles": "L. 141-1 à L. 141-3, L. 123-1 à L. 123-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Recours aux classes européennes EN 13501 et régime déclaratif pour les ERP de 5e catégorie."
+    },
+    {
+      "nouvel_article": "Art. 37",
+      "intitule": "Garantie décennale et liberté d'assurance",
+      "anciens_articles": "L. 111-13 à L. 111-14, L. 241-1 à L. 242-1",
+      "statut": "SIMPLIFIE",
+      "observation": "Suppression de l'assurance dommages-ouvrage pour les particuliers auto-constructeurs."
+    },
+    {
+      "nouvel_article": "Art. 38",
+      "intitule": "Vente en l'état futur d'achèvement (VEFA) simplifiée",
+      "anciens_articles": "L. 261-1 à L. 261-22",
+      "statut": "SIMPLIFIE",
+      "observation": "Garantie financière d'achèvement maintenue, modalités contractuelles librement convenues."
+    },
+    {
+      "nouvel_article": "Art. 39",
+      "intitule": "Dossier de diagnostic numérique réduit au strict nécessaire",
+      "anciens_articles": "L. 271-4 à L. 271-6, L. 133-1 à L. 133-9",
+      "statut": "SIMPLIFIE",
+      "observation": "Diagnostics limités au DPE, amiante, plomb et état des risques majeurs."
+    },
+    {
+      "nouvel_article": "Art. 40",
+      "intitule": "Liberté contractuelle du bail d'habitation",
+      "anciens_articles": "L. 411-1 à L. 411-11, L. 442-1 à L. 442-6",
+      "statut": "NOUVEAU",
+      "observation": "Liberté contractuelle encadrée par les seules dispositions d'ordre public du Livre."
+    },
+    {
+      "nouvel_article": "Art. 41",
+      "intitule": "Liberté des loyers (abrogation de l'encadrement)",
+      "anciens_articles": "L. 411-1 à L. 411-9, L. 442-1 à L. 442-6",
+      "statut": "NOUVEAU",
+      "observation": "Abrogation de tout dispositif national ou local d'encadrement des loyers."
+    },
+    {
+      "nouvel_article": "Art. 42",
+      "intitule": "Exigence minimale de décence et de sécurité du logement",
+      "anciens_articles": "L. 411-1 à L. 411-2, L. 542-1 à L. 542-4",
+      "statut": "SIMPLIFIE",
+      "observation": "Décence indépendante de la classe énergétique du DPE."
+    },
+    {
+      "nouvel_article": "Art. 43",
+      "intitule": "Régime supplétif du bail d'habitation",
+      "anciens_articles": "L. 411-1 à L. 411-11, L. 442-1 à L. 442-6",
+      "statut": "NOUVEAU",
+      "observation": "Régime supplétif : durée d'un an, préavis, état des lieux numérique, révision annuelle."
+    },
+    {
+      "nouvel_article": "Art. 44",
+      "intitule": "Expulsion rapide en cas d'impayé ou de squat",
+      "anciens_articles": "L. 412-1 à L. 412-7, L. 613-1 à L. 613-6",
+      "statut": "NOUVEAU",
+      "observation": "Procédure accélérée d'expulsion et encadrement du sursis hivernal."
+    },
+    {
+      "nouvel_article": "Art. 45",
+      "intitule": "Liberté de la location meublée et saisonnière (plancher UE 2024/1028)",
+      "anciens_articles": "L. 631-1 à L. 631-12, L. 324-1 à L. 324-2",
+      "statut": "NOUVEAU",
+      "observation": "Abrogation des autorisations municipales et plafonds locaux de nuitées."
+    },
+    {
+      "nouvel_article": "Art. 46",
+      "intitule": "Copropriété simplifiée et vote électronique",
+      "anciens_articles": "L. 711-1 à L. 711-3, L. 721-1 à L. 721-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Assemblées électroniques et majorité simple; choix du syndic libre."
+    },
+    {
+      "nouvel_article": "Art. 47",
+      "intitule": "Recentrage du logement social et vente libre aux occupants",
+      "anciens_articles": "L. 441-1 à L. 441-3, L. 443-7 à L. 443-15",
+      "statut": "SIMPLIFIE",
+      "observation": "Réexamen triennal des baux et vente sans autorisation préfectorale."
+    },
+    {
+      "nouvel_article": "Art. 48",
+      "intitule": "Liberté des formes innovantes d'accession et d'habitat",
+      "anciens_articles": "L. 254-1 à L. 254-3, L. 255-1 à L. 255-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Contrats librement conclus sans agrément ni cahier des charges."
+    },
+    {
+      "nouvel_article": "Art. 49",
+      "intitule": "Liberté de l'intermédiation immobilière",
+      "anciens_articles": "L. 512-1 à L. 512-3, L. 513-1 à L. 513-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Assurance et garantie financière suffisent; plafonds d'honoraires abrogés."
+    },
+    {
+      "nouvel_article": "Art. 50",
+      "intitule": "Police ciblée des immeubles menaçant ruine",
+      "anciens_articles": "L. 511-1 à L. 511-3, L. 521-1 à L. 521-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Injonction après expertise contradictoire; travaux d'office aux frais du propriétaire."
+    },
+    {
+      "nouvel_article": "Art. 51",
+      "intitule": "Protection des données immobilières",
+      "anciens_articles": "L. 111-1 à L. 111-2 (CCH)",
+      "statut": "NOUVEAU",
+      "observation": "Renvoi exclusif au RGPD sans liste réglementaire limitative."
+    },
+    {
+      "nouvel_article": "Art. 52",
+      "intitule": "Interprétation stricte des restrictions au droit de propriété",
+      "anciens_articles": "L. 101-1 à L. 101-2, L. 111-1 à L. 111-3",
+      "statut": "NOUVEAU",
+      "observation": "Interprétation conforme au droit UE et stricte des restrictions nationales."
+    },
+    {
+      "nouvel_article": "Art. 53",
+      "intitule": "Interdiction des surcouches techniques locales ou réglementaires",
+      "anciens_articles": "L. 111-4 à L. 111-6, L. 121-1 à L. 121-2",
+      "statut": "NOUVEAU",
+      "observation": "Aucune norme locale plus contraignante; police générale préservée."
+    },
+    {
+      "nouvel_article": "Art. 54",
+      "intitule": "Droit à l'erreur et régularisation amiable",
+      "anciens_articles": "L. 421-1 à L. 421-8, L. 480-1 à L. 480-2",
+      "statut": "NOUVEAU",
+      "observation": "Mise en demeure amiable préalable sauf danger ou fraude en zone protégée."
+    },
+    {
+      "nouvel_article": "Art. 55",
+      "intitule": "Dépénalisation et sanctions proportionnées",
+      "anciens_articles": "L. 480-1 à L. 480-14, L. 610-1 à L. 610-2",
+      "statut": "SIMPLIFIE",
+      "observation": "Amendes administratives plafonnées et délits limités aux cas graves."
+    },
+    {
+      "nouvel_article": "Art. 56",
+      "intitule": "Prescription courte des irrégularités formelles",
+      "anciens_articles": "L. 421-9 à L. 421-10, L. 480-13 à L. 480-14",
+      "statut": "NOUVEAU",
+      "observation": "Prescription biennale des irrégularités formelles, sauf fraude."
+    },
+    {
+      "nouvel_article": "Art. 57",
+      "intitule": "Médiation et arbitrage rapides",
+      "anciens_articles": "L. 111-1 à L. 111-2 (CCH)",
+      "statut": "NOUVEAU",
+      "observation": "Clause libre de médiation ou d'arbitrage pour les litiges immobiliers."
+    },
+    {
+      "nouvel_article": "Art. 58",
+      "intitule": "Transparence publique sur les délais de permis et l'offre de logements",
+      "anciens_articles": "L. 421-1 à L. 421-2, L. 111-1 à L. 111-2",
+      "statut": "NOUVEAU",
+      "observation": "Publication annuelle en open data des permis et délais."
+    },
+    {
+      "nouvel_article": "Art. 59",
+      "intitule": "Clause de sauvegarde européenne",
+      "anciens_articles": "L. 101-1 à L. 101-2, L. 111-1 à L. 111-2",
+      "statut": "NOUVEAU",
+      "observation": "Maintien des transpositions UE jusqu'à recodification par ordonnance."
+    },
+    {
+      "nouvel_article": "Art. 60",
+      "intitule": "Abrogation des anciens codes et entrée en vigueur",
+      "anciens_articles": "L. 101-1 à L. 101-2, L. 111-1 à L. 111-2",
+      "statut": "NOUVEAU",
+      "observation": "Abrogation des anciens codes; entrée en vigueur différée de douze mois."
+    },
+    {
+      "nouvel_article": "Art. 61",
+      "intitule": "Plan national et passeport de rénovation",
+      "anciens_articles": "L. 111-1 à L. 111-3 ; L. 126-1 à L. 126-2",
+      "statut": "NOUVEAU",
+      "observation": "Transposition des articles 3 et 12 de la directive (UE) 2024/1275."
+    },
+    {
+      "nouvel_article": "Art. 62",
+      "intitule": "Agents de constat et sanctions des attestations inexactes",
+      "anciens_articles": "L. 152-1 à L. 152-4 ; L. 126-3",
+      "statut": "FUSIONNE",
+      "observation": "Regroupe constatation des infractions et amende administrative pour attestation inexacte."
+    }
+  ],
+  "abrogations_majeures": [
+    {
+      "anciens_articles": "L. 302-5 à L. 302-9-2",
+      "theme": "Quotas SRU et prélèvements",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des obligations de logements sociaux et sanctions associées."
+    },
+    {
+      "anciens_articles": "L. 141-1 à L. 141-10",
+      "theme": "Objectif ZAN",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Abrogation des plafonds d'artificialisation nationale et régionale."
+    },
+    {
+      "anciens_articles": "L. 211-1 à L. 213-8",
+      "theme": "Droits de préemption urbains",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Suppression des DPU, ZAD et préemptions commerciales."
+    },
+    {
+      "anciens_articles": "L. 123-1 à L. 123-20",
+      "theme": "PLU et cartes communales",
+      "sort": "TRANSFERE_DECRET",
+      "justification": "Règles transférées au plan parcellaire numérique unique."
+    },
+    {
+      "anciens_articles": "L. 121-1 à L. 121-51",
+      "theme": "Loi littoral et montagne",
+      "sort": "SIMPLIFIE",
+      "justification": "Dispositions simplifiées et densification autorisée dans les bourgs."
+    },
+    {
+      "anciens_articles": "L. 331-1 à L. 331-42",
+      "theme": "Taxes et participations d'urbanisme",
+      "sort": "FUSIONNE",
+      "justification": "Fusion en une taxe d'aménagement unique plafonnée."
+    },
+    {
+      "anciens_articles": "L. 621-30 à L. 621-32",
+      "theme": "Avis des ABF",
+      "sort": "SIMPLIFIE",
+      "justification": "Avis conforme limité au champ de visibilité immédiat."
+    },
+    {
+      "anciens_articles": "L. 631-7 à L. 631-9",
+      "theme": "Changement d'usage des locaux",
+      "sort": "ABROGE_LIBERAL",
+      "justification": "Transformation des bureaux en logements libre sur déclaration."
+    },
+    {
+      "anciens_articles": "L. 515-16 à L. 515-26",
+      "theme": "Risques technologiques Seveso",
+      "sort": "REPRIS",
+      "justification": "Distances de sécurité maintenues conformément à la directive Seveso."
+    },
+    {
+      "anciens_articles": "L. 572-1 à L. 572-11",
+      "theme": "Cartes de bruit",
+      "sort": "REPRIS",
+      "justification": "Cartes de bruit et plans d'action maintenus conformément à la directive."
+    },
+    {
+      "anciens_articles": "L. 414-4 à L. 414-6",
+      "theme": "Natura 2000",
+      "sort": "REPRIS",
+      "justification": "Évaluation des incidences maintenue conformément aux directives européennes."
+    },
+    {
+      "anciens_articles": "L. 104-1 à L. 104-8",
+      "theme": "Évaluation environnementale des plans",
+      "sort": "REPRIS",
+      "justification": "Plancher de la directive 2001/42/CE maintenu."
+    }
+  ],
+  "in_tokens": 11277,
+  "out_tokens": 7682,
+  "est_cost_usd": 0.0063
+}

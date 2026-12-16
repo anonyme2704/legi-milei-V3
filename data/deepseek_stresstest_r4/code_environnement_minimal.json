@@ -1,0 +1,2245 @@
+{
+  "slug": "code_environnement_minimal",
+  "title": "Code de l'environnement minimal (V3.0 — 63 articles)",
+  "cases_submitted": 281,
+  "cases_evaluated": 281,
+  "cost_usd": 0.02111,
+  "cache_hit_tokens": 188416,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 154,
+    "JUGEABLE": 44,
+    "HORS_CHAMP": 25,
+    "LACUNE_REELLE": 58
+  },
+  "critical_or_high_gaps_count": 37,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_env-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50, 59, 63",
+      "lacune": "Le code abroge l'article L. 514-16 du code de l'environnement sans reprendre le régime de remboursement des frais engagés par les personnes publiques pour atténuer un dommage d'installation classée, ni la compétence judiciaire correspondante."
+    },
+    {
+      "id": "R4-code_env-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 59, 63",
+      "lacune": "Le code abroge les articles L. 125-5 et L. 562-4 du code de l'environnement sans reprendre l'obligation d'information des acquéreurs sur les risques naturels prévisibles ni la sanction de résolution ou de diminution du prix."
+    },
+    {
+      "id": "R4-code_env-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59, 63",
+      "lacune": "Le code abroge l'article L. 514-20 du code de l'environnement sans reprendre l'obligation d'information du vendeur sur l'exploitation antérieure d'une installation classée, privant de base légale le devoir de vérification du notaire."
+    },
+    {
+      "id": "R4-code_env-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 55, 59",
+      "lacune": "Le code abroge l'article L. 142-2 sans reprendre le régime d'action des associations agréées en matière de préjudice écologique, laissant sans base légale l'action associative pourtant exigée par l'article 9 §2 de la Convention d'Aarhus."
+    },
+    {
+      "id": "R4-code_env-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 50, 59",
+      "lacune": "Le code abroge l'article L. 142-2 sans reprendre le régime d'action des associations agréées en matière de préjudice écologique, laissant sans base légale l'action associative pourtant exigée par l'article 9 §2 de la Convention d'Aarhus."
+    },
+    {
+      "id": "R4-code_env-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 59",
+      "lacune": "Le code abroge le régime de réparation des dégâts causés aux cultures par le gibier (art. L. 426-4 et L. 426-7 anciens) sans prévoir de régime de responsabilité ou d'indemnisation de substitution, laissant les victimes sans fondement juridique."
+    },
+    {
+      "id": "R4-code_env-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 59",
+      "lacune": "Le code abroge le régime de réparation des dégâts causés aux cultures par le gibier (art. L. 426-4 et L. 426-7 anciens) sans prévoir de régime de responsabilité ou d'indemnisation de substitution, laissant les victimes sans fondement juridique."
+    },
+    {
+      "id": "R4-code_env-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 52, 59, 63",
+      "lacune": "L'article 42 transfère la police judiciaire environnementale à la gendarmerie et à la police sans définir les infractions ni les peines applicables, l'article 52 ne visant que les pollutions graves, et l'article 63 ne règle pas les renvois aux articles L. 141-1, L. 141-2 et L. 142-2 abrogés, privant le juge pénal de base légale pour statuer sur la constitution de partie civile."
+    },
+    {
+      "id": "R4-code_env-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59, 63",
+      "lacune": "L'article 17 ne fixe ni le régime de la cessation d'activité ni les obligations de remise en état opposables à l'exploitant, et l'article 59 abroge les articles L. 512-6-1 et R. 512-39-1 sans prévoir de disposition transitoire pour les cessations antérieures, laissant le juge sans texte pour trancher le litige."
+    },
+    {
+      "id": "R4-code_env-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50, 52, 59, 63",
+      "lacune": "L'article 50 renvoie aux articles 1246 à 1252 du Code civil pour la réparation du préjudice écologique mais l'article 59 abroge les articles L. 425-1 et suivants et L. 426-4 du code de l'environnement sans prévoir de régime de responsabilité pour les dommages forestiers, laissant le juge sans base légale pour statuer sur la demande indemnitaire."
+    },
+    {
+      "id": "R4-code_env-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59, 63",
+      "lacune": "L'article 59 abroge l'article L. 514-20 relatif à l'information de l'acquéreur sur l'activité polluante antérieure et l'article 17 ne traite que de la remise en état après cessation, sans organiser l'obligation d'information du vendeur ni la garantie des vices cachés en matière de pollution des sols, privant le juge de fondement pour trancher le litige."
+    },
+    {
+      "id": "R4-code_env-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 renvoie aux sanctions pénales proportionnées sans fixer de plafond d'amende, et l'article 62 ne plafonne pas les sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 14, 59",
+      "lacune": "Le code abroge le livre V sans reprendre le régime des garanties financières des installations de stockage de déchets, pourtant exigé par la directive 2008/98/CE."
+    },
+    {
+      "id": "R4-code_env-195",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59",
+      "lacune": "L'article 17 ne règle que la remise en état en fin d'exploitation IED et l'article 59 abroge le régime de l'information acquéreur/bailleur sur les sols pollués (ex-L.514-20), sans disposition de remplacement sur l'obligation d'information du preneur ou de l'acquéreur."
+    },
+    {
+      "id": "R4-code_env-201",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59",
+      "lacune": "L'article 17 ne vise que la cessation définitive d'une installation IED et l'article 59 abroge le régime déclaratif de cessation d'activité des ICPE (ex-R.512-66-1) sans procédure de remplacement pour les installations hors IED."
+    },
+    {
+      "id": "R4-code_env-203",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 59",
+      "lacune": "L'article 59 abroge le régime de détermination du domaine public fluvial et des cours d'eau (ex-L.215-2, L.215-3, L.215-7-1) sans disposition de remplacement, privant le juge de base légale pour statuer sur la revendication et la démolition."
+    },
+    {
+      "id": "R4-code_env-204",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 14, 50, 59",
+      "lacune": "L'article 59 abroge le régime de l'autorisation et de la déclaration des installations, ouvrages, travaux et activités (IOTA, ex-L.214-3) et l'article 13 ne couvre que les installations industrielles, laissant sans base légale l'action en réparation d'une nuisance liée à une autorisation IOTA."
+    },
+    {
+      "id": "R4-code_env-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-223",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-224",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-230",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 59",
+      "lacune": "L'article 22 abroge les obligations nationales de reporting GES mais ne règle pas le sort de l'article L. 229-68-1 du code de l'environnement sur l'allégation de neutralité carbone, qui disparaît avec l'abrogation intégrale de l'article 59 sans disposition de remplacement ni renvoi au droit de l'Union."
+    },
+    {
+      "id": "R4-code_env-235",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 61, 59",
+      "lacune": "L'article 27 soumet les prélèvements significatifs à déclaration ou autorisation unique et l'article 61 donne au préfet le pouvoir de fermeture, mais aucun article ne prévoit expressément la fermeture d'un puits irrégulier ni la compétence du juge judiciaire pour l'ordonner, l'article L. 214-3-1 étant abrogé par l'article 59."
+    },
+    {
+      "id": "R4-code_env-236",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "L'article 52 recentre les sanctions pénales sur les pollutions graves intentionnelles ou par négligence grave, mais ne définit pas les infractions environnementales en bande organisée ni les peines applicables, les incriminations antérieures étant abrogées par l'article 59 sans texte de remplacement."
+    },
+    {
+      "id": "R4-code_env-237",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "L'article 52 renvoie aux sanctions pénales proportionnées conformément à la directive (UE) 2024/1203 mais ne fixe aucune peine ni incrimination précise, les dispositions du code de l'environnement antérieur étant abrogées par l'article 59, ce qui prive le juge pénal de base légale de condamnation."
+    },
+    {
+      "id": "R4-code_env-238",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 17, 59",
+      "lacune": "L'article 17 ne régit que la remise en état en fin d'exploitation et l'article 13 le régime d'autorisation, mais aucun article ne prévoit l'information de l'acquéreur sur les installations classées ni la garantie ou la consignation en cas de vente d'un terrain pollué, les articles L. 514-20 et R. 512-75-1 étant abrogés par l'article 59."
+    },
+    {
+      "id": "R4-code_env-239",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "L'article 52 ne fixe ni la nature ni le quantum des peines applicables aux infractions environnementales, les incriminations et peines antérieures étant abrogées par l'article 59, de sorte que la condamnation à une amende avec sursis est dépourvue de base légale dans le code minimal."
+    },
+    {
+      "id": "R4-code_env-240",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "L'article 52 ne prévoit pas l'infraction d'entrave à la circulation des véhicules ni le régime de la récidive en matière environnementale, les dispositions antérieures étant abrogées par l'article 59 sans texte de remplacement."
+    },
+    {
+      "id": "R4-code_env-255",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32, 59",
+      "lacune": "Le code abroge les articles R. 571-25 et suivants du Code de l'environnement relatifs aux sons amplifiés sans prévoir de régime de remplacement, laissant un vide juridique pour les nuisances sonores des établissements diffusant de la musique amplifiée."
+    },
+    {
+      "id": "R4-code_env-256",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement relatif à l'état des risques naturels et technologiques dans les transactions immobilières est abrogé sans disposition de remplacement, créant un vide juridique pour l'information des acquéreurs et locataires."
+    },
+    {
+      "id": "R4-code_env-257",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement est abrogé sans reprise, privant de fondement légal l'obligation d'information sur les risques lors des ventes immobilières."
+    },
+    {
+      "id": "R4-code_env-258",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement est abrogé sans disposition équivalente, laissant sans base légale l'obligation de produire un état des risques dans les baux commerciaux."
+    },
+    {
+      "id": "R4-code_env-260",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 59",
+      "lacune": "Les articles L. 422-1 et suivants, L. 425-1 et suivants et L. 426-4 du Code de l'environnement relatifs à la chasse sont abrogés sans reprise, privant de base légale les actions en réparation pour dommages de chasse."
+    },
+    {
+      "id": "R4-code_env-261",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement est abrogé sans disposition de remplacement, supprimant l'obligation d'information sur les risques naturels et technologiques dans les contrats de location."
+    },
+    {
+      "id": "R4-code_env-262",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement est abrogé sans reprise, privant de fondement le dossier de diagnostic technique incluant l'état des risques."
+    },
+    {
+      "id": "R4-code_env-264",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 514-20 du Code de l'environnement relatif à l'information de l'acquéreur d'un fonds de commerce sur l'exploitation d'une installation classée est abrogé sans disposition équivalente, créant un vide juridique."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_env-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 13, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 37, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 14, 37",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-004",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-008",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-009",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-011",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-012",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-013",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50, 59, 63",
+      "lacune": "Le code abroge l'article L. 514-16 du code de l'environnement sans reprendre le régime de remboursement des frais engagés par les personnes publiques pour atténuer un dommage d'installation classée, ni la compétence judiciaire correspondante."
+    },
+    {
+      "id": "R4-code_env-015",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 59, 63",
+      "lacune": "Le code abroge les articles L. 125-5 et L. 562-4 du code de l'environnement sans reprendre l'obligation d'information des acquéreurs sur les risques naturels prévisibles ni la sanction de résolution ou de diminution du prix."
+    },
+    {
+      "id": "R4-code_env-017",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-018",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 59, 61",
+      "lacune": "Le code supprime la police de l'eau et les droits d'usage fondés en titre sans définir le régime de constatation ou de contestation de ces droits ni la répartition de compétence entre juge judiciaire et juge administratif."
+    },
+    {
+      "id": "R4-code_env-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 59, 63",
+      "lacune": "Le code abroge les articles L. 426-1 et R. 426-24 du code de l'environnement sans reprendre le régime d'indemnisation des dégâts de gibier ni l'expertise judiciaire obligatoire en cas de procédure."
+    },
+    {
+      "id": "R4-code_env-021",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59, 63",
+      "lacune": "Le code abroge l'article L. 514-20 du code de l'environnement sans reprendre l'obligation d'information du vendeur sur l'exploitation antérieure d'une installation classée, privant de base légale le devoir de vérification du notaire."
+    },
+    {
+      "id": "R4-code_env-023",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 59, 63",
+      "lacune": "Le code abroge l'article L. 562-4 du code de l'environnement sans reprendre le régime d'opposabilité des plans de prévention des risques naturels prévisibles, nécessaire à la qualification des terrains à bâtir en expropriation."
+    },
+    {
+      "id": "R4-code_env-025",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-026",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-027",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-028",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-029",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 46, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-034",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-038",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-039",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-040",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-042",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 52, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 55, 59",
+      "lacune": "Le code abroge l'article L. 142-2 sans reprendre le régime d'action des associations agréées en matière de préjudice écologique, laissant sans base légale l'action associative pourtant exigée par l'article 9 §2 de la Convention d'Aarhus."
+    },
+    {
+      "id": "R4-code_env-045",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-046",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 10, 50, 59",
+      "lacune": "Le code abroge l'article L. 142-2 sans reprendre le régime d'action des associations agréées en matière de préjudice écologique, laissant sans base légale l'action associative pourtant exigée par l'article 9 §2 de la Convention d'Aarhus."
+    },
+    {
+      "id": "R4-code_env-048",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 27, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-049",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 52, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-050",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 42, 61, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-051",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 37, 38, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-052",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43, 44, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-053",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-054",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-055",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 37, 38, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-056",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 40, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-057",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 43, 44, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 59",
+      "lacune": "Le code abroge le régime de réparation des dégâts causés aux cultures par le gibier (art. L. 426-4 et L. 426-7 anciens) sans prévoir de régime de responsabilité ou d'indemnisation de substitution, laissant les victimes sans fondement juridique."
+    },
+    {
+      "id": "R4-code_env-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 59",
+      "lacune": "Le code abroge le régime de réparation des dégâts causés aux cultures par le gibier (art. L. 426-4 et L. 426-7 anciens) sans prévoir de régime de responsabilité ou d'indemnisation de substitution, laissant les victimes sans fondement juridique."
+    },
+    {
+      "id": "R4-code_env-060",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 52, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-063",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 42, 52, 59, 63",
+      "lacune": "L'article 42 transfère la police judiciaire environnementale à la gendarmerie et à la police sans définir les infractions ni les peines applicables, l'article 52 ne visant que les pollutions graves, et l'article 63 ne règle pas les renvois aux articles L. 141-1, L. 141-2 et L. 142-2 abrogés, privant le juge pénal de base légale pour statuer sur la constitution de partie civile."
+    },
+    {
+      "id": "R4-code_env-066",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59, 63",
+      "lacune": "L'article 17 ne fixe ni le régime de la cessation d'activité ni les obligations de remise en état opposables à l'exploitant, et l'article 59 abroge les articles L. 512-6-1 et R. 512-39-1 sans prévoir de disposition transitoire pour les cessations antérieures, laissant le juge sans texte pour trancher le litige."
+    },
+    {
+      "id": "R4-code_env-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14, 61, 59",
+      "lacune": "L'article 59 abroge les articles R. 512-75-1 et suivants relatifs à la cessation d'activité et à la mise en sécurité des installations, sans que les articles 13, 14 ou 61 organisent la procédure de constatation d'acquisition ou de cessation d'activité, privant le juge des référés de tout fondement pour statuer."
+    },
+    {
+      "id": "R4-code_env-069",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 50, 52, 59, 63",
+      "lacune": "L'article 50 renvoie aux articles 1246 à 1252 du Code civil pour la réparation du préjudice écologique mais l'article 59 abroge les articles L. 425-1 et suivants et L. 426-4 du code de l'environnement sans prévoir de régime de responsabilité pour les dommages forestiers, laissant le juge sans base légale pour statuer sur la demande indemnitaire."
+    },
+    {
+      "id": "R4-code_env-071",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59, 63",
+      "lacune": "L'article 59 abroge l'article L. 514-20 relatif à l'information de l'acquéreur sur l'activité polluante antérieure et l'article 17 ne traite que de la remise en état après cessation, sans organiser l'obligation d'information du vendeur ni la garantie des vices cachés en matière de pollution des sols, privant le juge de fondement pour trancher le litige."
+    },
+    {
+      "id": "R4-code_env-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-081",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 61, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 52, 61, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-088",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 59, 63",
+      "lacune": "Le code abroge l'article R. 554-27 du Code de l'environnement sans prévoir de régime transitoire pour les obligations de travaux à proximité des réseaux, la table de concordance n'étant établie que dans les douze mois."
+    },
+    {
+      "id": "R4-code_env-090",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 27, 59",
+      "lacune": "Le code supprime les SAGE prescriptifs et l'article L. 215-18 sans préciser le régime applicable aux obligations d'entretien des cours d'eau non domaniaux et aux servitudes de passage qui en dépendaient."
+    },
+    {
+      "id": "R4-code_env-091",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 renvoie aux sanctions pénales proportionnées sans fixer de plafond d'amende, et l'article 62 ne plafonne pas les sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 44, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-093",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14, 61, 62",
+      "lacune": "Le code ne prévoit pas le régime de mise en sécurité ou de cessation d'activité des installations classées en cas de défaillance de l'exploitant, l'article L. 514-16 étant abrogé sans disposition équivalente."
+    },
+    {
+      "id": "R4-code_env-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 10, 55, 59",
+      "lacune": "Le code ne fixe plus les conditions d'agrément des associations de protection de l'environnement ni le régime de leur action en justice, l'article L. 142-2 étant abrogé sans reprise."
+    },
+    {
+      "id": "R4-code_env-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 13, 14, 59, 61",
+      "lacune": "Le code abroge l'article L. 514-20 relatif à l'information de l'acquéreur d'un terrain sur l'activité classée antérieure sans prévoir de garantie équivalente pour les ventes immobilières."
+    },
+    {
+      "id": "R4-code_env-097",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-099",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 43, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-100",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 50, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 50, 59, 63",
+      "lacune": "Le code abroge l'article L.142-2 du Code de l'environnement (désignation des tribunaux judiciaires spécialisés) sans prévoir la compétence juridictionnelle et la procédure applicables à l'action en réparation du préjudice écologique."
+    },
+    {
+      "id": "R4-code_env-102",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-103",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 59, 63",
+      "lacune": "Le code abroge l'article R.554-25 du Code de l'environnement relatif aux travaux à proximité d'ouvrages souterrains sans reprendre le régime de déclaration et de responsabilité applicable."
+    },
+    {
+      "id": "R4-code_env-105",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 16, 59, 63",
+      "lacune": "Le code abroge les articles R.181-54 et L.515-41 du Code de l'environnement (information des riverains et plans d'opération interne SEVESO) sans reprendre les obligations d'information et de plan d'urgence exigées par la directive 2012/18/UE."
+    },
+    {
+      "id": "R4-code_env-107",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-108",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 27, 43, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-109",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-110",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-111",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 43, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 14, 59",
+      "lacune": "Le code abroge le livre V sans reprendre le régime des garanties financières des installations de stockage de déchets, pourtant exigé par la directive 2008/98/CE."
+    },
+    {
+      "id": "R4-code_env-114",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-115",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-117",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-118",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-119",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-122",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 10, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-124",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-125",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-126",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-127",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-128",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-129",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-130",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-131",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-132",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-133",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, art. 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-134",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, art. 17, art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, art. 17, art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-137",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, art. 17, art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-138",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, art. 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-140",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-141",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-142",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, art. 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-144",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, art. 12, art. 25",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-145",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-146",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-147",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-148",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-149",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-150",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-151",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-152",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 46, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-153",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-154",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-155",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 42, 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-156",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-157",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-158",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-159",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-160",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-161",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-162",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-163",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 59",
+      "lacune": "L'article 17 ne règle pas le sort des obligations de remise en état nées sous l'ancien code pour les installations non IED ni le régime du silence gardé par l'administration sur la cessation d'activité."
+    },
+    {
+      "id": "R4-code_env-164",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-165",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-166",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 59",
+      "lacune": "L'article 17 ne prévoit pas les garanties financières ni les modalités de restitution du terrain à l'arrêt définitif d'exploitation d'une ICPE, laissant un vide opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_env-168",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-169",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-170",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-171",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-172",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 44, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-173",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-174",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-175",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-176",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 50, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-177",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-178",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-179",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-180",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-181",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-182",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5, 13, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-183",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-184",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-185",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 59, 63",
+      "lacune": "L'abrogation intégrale du Code de l'environnement sans reprise expresse du régime des récépissés de raccordement au réseau (chapitre IV du titre V du livre V) laisse sans base légale l'arrêté du 15 février 2012 et les obligations des exploitants de réseaux."
+    },
+    {
+      "id": "R4-code_env-188",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-189",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-190",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 42, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-191",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-192",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 38, 52, 59",
+      "lacune": "L'article 38 ne définit pas le régime procédural de constatation des infractions aux espèces protégées (compétence des agents, suites) après la dissolution de l'OFB et le transfert de la police judiciaire, laissant un vide pour la chambre criminelle."
+    },
+    {
+      "id": "R4-code_env-193",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-194",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45, 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-195",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59",
+      "lacune": "L'article 17 ne règle que la remise en état en fin d'exploitation IED et l'article 59 abroge le régime de l'information acquéreur/bailleur sur les sols pollués (ex-L.514-20), sans disposition de remplacement sur l'obligation d'information du preneur ou de l'acquéreur."
+    },
+    {
+      "id": "R4-code_env-196",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-197",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-198",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 59",
+      "lacune": "L'article 27 libère l'entretien courant mais l'article 59 abroge sans remplacement le régime des servitudes d'écoulement et de passage des eaux (ex-L.555-27 et suivants), laissant le juge sans base légale pour trancher le litige de servitude."
+    },
+    {
+      "id": "R4-code_env-199",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-200",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 59",
+      "lacune": "L'article 59 abroge le régime de l'expertise judiciaire en matière de dégâts de gibier (ex-L.426-7) sans disposition de remplacement organisant la conciliation ou l'expertise préalable."
+    },
+    {
+      "id": "R4-code_env-201",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 17, 59",
+      "lacune": "L'article 17 ne vise que la cessation définitive d'une installation IED et l'article 59 abroge le régime déclaratif de cessation d'activité des ICPE (ex-R.512-66-1) sans procédure de remplacement pour les installations hors IED."
+    },
+    {
+      "id": "R4-code_env-202",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-203",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 59",
+      "lacune": "L'article 59 abroge le régime de détermination du domaine public fluvial et des cours d'eau (ex-L.215-2, L.215-3, L.215-7-1) sans disposition de remplacement, privant le juge de base légale pour statuer sur la revendication et la démolition."
+    },
+    {
+      "id": "R4-code_env-204",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 14, 50, 59",
+      "lacune": "L'article 59 abroge le régime de l'autorisation et de la déclaration des installations, ouvrages, travaux et activités (IOTA, ex-L.214-3) et l'article 13 ne couvre que les installations industrielles, laissant sans base légale l'action en réparation d'une nuisance liée à une autorisation IOTA."
+    },
+    {
+      "id": "R4-code_env-205",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-206",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-207",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-208",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-209",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-210",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 45, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-211",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-212",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-213",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-214",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-215",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-216",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-217",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-218",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-219",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-223",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-224",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 62",
+      "lacune": "L'article 52 ne définit pas les infractions pénales résiduelles ni leurs peines, et l'article 62 ne fixe aucun plafond aux sanctions administratives, en méconnaissance de l'article 8 de la DDHC."
+    },
+    {
+      "id": "R4-code_env-225",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 40, 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-226",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-227",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-228",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-229",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 53, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-230",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 22, 59",
+      "lacune": "L'article 22 abroge les obligations nationales de reporting GES mais ne règle pas le sort de l'article L. 229-68-1 du code de l'environnement sur l'allégation de neutralité carbone, qui disparaît avec l'abrogation intégrale de l'article 59 sans disposition de remplacement ni renvoi au droit de l'Union."
+    },
+    {
+      "id": "R4-code_env-231",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 40, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-232",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 32, 59",
+      "lacune": "L'article 32 aligne la cartographie du bruit sur la directive 2002/49/CE mais ne prévoit aucune disposition relative aux nuisances sonores de voisinage ou aux articles R. 571-25 à R. 571-28 du code de l'environnement, abrogés par l'article 59 sans texte de remplacement."
+    },
+    {
+      "id": "R4-code_env-233",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 44, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-234",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 41, 59",
+      "lacune": "L'article 41 régit la chasse et la pêche de loisir mais ne prévoit aucune procédure de conciliation ou de règlement des dommages causés par les animaux, les articles R. 426-20 et suivants étant abrogés par l'article 59 sans dispositif de remplacement."
+    },
+    {
+      "id": "R4-code_env-235",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 61, 59",
+      "lacune": "L'article 27 soumet les prélèvements significatifs à déclaration ou autorisation unique et l'article 61 donne au préfet le pouvoir de fermeture, mais aucun article ne prévoit expressément la fermeture d'un puits irrégulier ni la compétence du juge judiciaire pour l'ordonner, l'article L. 214-3-1 étant abrogé par l'article 59."
+    },
+    {
+      "id": "R4-code_env-236",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "L'article 52 recentre les sanctions pénales sur les pollutions graves intentionnelles ou par négligence grave, mais ne définit pas les infractions environnementales en bande organisée ni les peines applicables, les incriminations antérieures étant abrogées par l'article 59 sans texte de remplacement."
+    },
+    {
+      "id": "R4-code_env-237",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "L'article 52 renvoie aux sanctions pénales proportionnées conformément à la directive (UE) 2024/1203 mais ne fixe aucune peine ni incrimination précise, les dispositions du code de l'environnement antérieur étant abrogées par l'article 59, ce qui prive le juge pénal de base légale de condamnation."
+    },
+    {
+      "id": "R4-code_env-238",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13, 17, 59",
+      "lacune": "L'article 17 ne régit que la remise en état en fin d'exploitation et l'article 13 le régime d'autorisation, mais aucun article ne prévoit l'information de l'acquéreur sur les installations classées ni la garantie ou la consignation en cas de vente d'un terrain pollué, les articles L. 514-20 et R. 512-75-1 étant abrogés par l'article 59."
+    },
+    {
+      "id": "R4-code_env-239",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "L'article 52 ne fixe ni la nature ni le quantum des peines applicables aux infractions environnementales, les incriminations et peines antérieures étant abrogées par l'article 59, de sorte que la condamnation à une amende avec sursis est dépourvue de base légale dans le code minimal."
+    },
+    {
+      "id": "R4-code_env-240",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 52, 59",
+      "lacune": "L'article 52 ne prévoit pas l'infraction d'entrave à la circulation des véhicules ni le régime de la récidive en matière environnementale, les dispositions antérieures étant abrogées par l'article 59 sans texte de remplacement."
+    },
+    {
+      "id": "R4-code_env-241",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-242",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-243",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-244",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-245",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-246",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-247",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-248",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-249",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-250",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-251",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-252",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-253",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-254",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 43, 61, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-255",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 32, 59",
+      "lacune": "Le code abroge les articles R. 571-25 et suivants du Code de l'environnement relatifs aux sons amplifiés sans prévoir de régime de remplacement, laissant un vide juridique pour les nuisances sonores des établissements diffusant de la musique amplifiée."
+    },
+    {
+      "id": "R4-code_env-256",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement relatif à l'état des risques naturels et technologiques dans les transactions immobilières est abrogé sans disposition de remplacement, créant un vide juridique pour l'information des acquéreurs et locataires."
+    },
+    {
+      "id": "R4-code_env-257",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement est abrogé sans reprise, privant de fondement légal l'obligation d'information sur les risques lors des ventes immobilières."
+    },
+    {
+      "id": "R4-code_env-258",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement est abrogé sans disposition équivalente, laissant sans base légale l'obligation de produire un état des risques dans les baux commerciaux."
+    },
+    {
+      "id": "R4-code_env-259",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-260",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 59",
+      "lacune": "Les articles L. 422-1 et suivants, L. 425-1 et suivants et L. 426-4 du Code de l'environnement relatifs à la chasse sont abrogés sans reprise, privant de base légale les actions en réparation pour dommages de chasse."
+    },
+    {
+      "id": "R4-code_env-261",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement est abrogé sans disposition de remplacement, supprimant l'obligation d'information sur les risques naturels et technologiques dans les contrats de location."
+    },
+    {
+      "id": "R4-code_env-262",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 125-5 du Code de l'environnement est abrogé sans reprise, privant de fondement le dossier de diagnostic technique incluant l'état des risques."
+    },
+    {
+      "id": "R4-code_env-263",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-264",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 59",
+      "lacune": "L'article L. 514-20 du Code de l'environnement relatif à l'information de l'acquéreur d'un fonds de commerce sur l'exploitation d'une installation classée est abrogé sans disposition équivalente, créant un vide juridique."
+    },
+    {
+      "id": "R4-code_env-265",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-266",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 38",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-267",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 61, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-269",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 62",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-270",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-271",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-272",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-273",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 59",
+      "lacune": "Le code abroge l'article L. 215-2 du Code de l'environnement sans reprendre la règle de propriété du lit des cours d'eau non domaniaux, laissant le juge sans fondement pour trancher le bornage."
+    },
+    {
+      "id": "R4-code_env-274",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 43, 46",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-275",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 50, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-276",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 32",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-277",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 63",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-278",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-279",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-280",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_env-281",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 59",
+      "lacune": ""
+    }
+  ]
+}

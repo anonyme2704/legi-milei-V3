@@ -1,0 +1,2231 @@
+{
+  "slug": "code_sante_minimal",
+  "title": "Code de la santé publique minimal (V2.0 — 60 articles)",
+  "cases_submitted": 313,
+  "cases_evaluated": 313,
+  "cost_usd": 0.02011,
+  "cache_hit_tokens": 221184,
+  "status_counts": {
+    "JUGEABLE": 273,
+    "HORS_CHAMP": 13,
+    "LACUNE_REELLE": 17,
+    "CHOIX_POLITIQUE": 10
+  },
+  "critical_or_high_gaps_count": 3,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_san-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 61",
+      "lacune": "Le code maintient les soins psychiatriques sans consentement (art. 30 et 61) mais ne fixe aucun délai de transfert vers un établissement habilité lorsque la personne est prise en charge dans un établissement n'assurant pas cette mission, laissant le juge sans norme de contrôle."
+    },
+    {
+      "id": "R4-code_san-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 61",
+      "lacune": "L'article 61 maintient le titre III du livre II (prélèvement d'organes) mais omet de maintenir l'article L. 1221-14 relatif à l'indemnisation des victimes d'infections transmises par des produits sanguins, créant un vide de réparation."
+    },
+    {
+      "id": "R4-code_san-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 52",
+      "lacune": "L'article 20 réserve les actes invasifs à risque élevé aux praticiens qualifiés et l'article 52 réprime l'exercice illégal de la médecine à haut risque, mais le code minimal ne définit pas la liste des actes réservés (arrêté du 6 janvier 1962 abrogé), rendant la qualification pénale de la cryolipolyse impossible."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_san-001",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-004",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-006",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-008",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-010",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 17, 20, 61",
+      "lacune": "Le code maintient l'article R. 4311-12 du CSP (art. 61) mais ne fixe pas la règle de présence de l'anesthésiste dans le bloc opératoire lors d'actes réalisés par des infirmiers anesthésistes, laissant le juge sans norme législative de référence."
+    },
+    {
+      "id": "R4-code_san-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-013",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 61",
+      "lacune": "Le code maintient les soins psychiatriques sans consentement (art. 61) mais ne fixe pas l'étendue de la délégation de signature préfectorale pour la saisine du JLD et l'appel, laissant le juge sans règle de compétence."
+    },
+    {
+      "id": "R4-code_san-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 61",
+      "lacune": "Le code renvoie aux dispositions maintenues sur les soins psychiatriques sans consentement sans préciser que le représentant de l'État est partie à la procédure et doit être convoqué par le greffe, vide procédural pour le juge."
+    },
+    {
+      "id": "R4-code_san-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 59, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-027",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-031",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 36, 37, 40, 61",
+      "lacune": "Le code ne fixe pas les conditions de prise en charge hospitalière des spécialités administrées hors AMM en l'absence de recommandation temporaire d'utilisation, laissant le juge sans norme pour apprécier le forfait GHS."
+    },
+    {
+      "id": "R4-code_san-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-033",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 61",
+      "lacune": "Le code maintient les soins psychiatriques sans consentement (art. 30 et 61) mais ne fixe aucun délai de transfert vers un établissement habilité lorsque la personne est prise en charge dans un établissement n'assurant pas cette mission, laissant le juge sans norme de contrôle."
+    },
+    {
+      "id": "R4-code_san-038",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 49, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 61",
+      "lacune": "L'article 23 impose une assurance RC professionnelle mais ne renvoie pas au régime de suspension de garantie en cas de réclamation du tiers lésé (art. L. 251-2 du code des assurances), et l'article 61 ne maintient pas l'article L. 1142-2 du CSP, privant le juge de la règle applicable."
+    },
+    {
+      "id": "R4-code_san-041",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 6, 61",
+      "lacune": "L'article 61 maintient le titre III du livre II (prélèvement d'organes) mais omet de maintenir l'article L. 1221-14 relatif à l'indemnisation des victimes d'infections transmises par des produits sanguins, créant un vide de réparation."
+    },
+    {
+      "id": "R4-code_san-043",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-044",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-045",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 61",
+      "lacune": "L'article 61 maintient l'indemnisation des accidents médicaux (L. 1142-1 à L. 1142-29) mais le code ne prévoit plus la commission de conciliation et d'indemnisation ni la valeur probante de l'expertise diligentée à sa demande, laissant le juge sans cadre pour apprécier ce moyen de preuve."
+    },
+    {
+      "id": "R4-code_san-047",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 11, 59, 61",
+      "lacune": "L'article 11 aligne les normes de qualité de l'eau sur la directive 2020/2184 mais le code abroge sans maintien les articles L. 1321-2 et L. 1321-3 relatifs aux périmètres de protection et à l'indemnisation des servitudes, privant le juge du fondement de la prescription quadriennale."
+    },
+    {
+      "id": "R4-code_san-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 3, 59, 61",
+      "lacune": "Le code minimal abroge l'article R. 1112-7 du code de la santé publique sans fixer de durée de conservation du dossier médical ni de règle de prorogation jusqu'aux 28 ans du patient, laissant le juge sans norme pour trancher le litige."
+    },
+    {
+      "id": "R4-code_san-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-051",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 61",
+      "lacune": "Le code minimal impose une assurance de responsabilité civile professionnelle (art. 23) mais ne renvoie pas aux règles de l'article L. 251-2 du code des assurances sur la garantie des sinistres sériels, laissant le juge sans base pour trancher l'imputation du sinistre."
+    },
+    {
+      "id": "R4-code_san-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 61",
+      "lacune": "L'article 30 renvoie aux dispositions maintenues à l'article 61 pour les soins psychiatriques sans consentement, mais le code minimal ne fixe aucune règle sur la recevabilité et la motivation de la déclaration d'appel de la personne faisant l'objet de la mesure."
+    },
+    {
+      "id": "R4-code_san-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 61",
+      "lacune": "L'article 9 renvoie aux articles L. 1142-1 à L. 1142-29 maintenus, mais le code minimal ne précise pas les modalités de déduction des prestations sociales (APA) de l'indemnisation ONIAM au titre de l'assistance par tierce personne."
+    },
+    {
+      "id": "R4-code_san-054",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 53",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 6, 61",
+      "lacune": "L'article 6 renvoie au règlement SoHO et au titre III du livre II maintenu, mais le code minimal ne règle pas la solidarité des assureurs des établissements de transfusion ni l'application dans le temps de l'article L. 1221-14 aux actions engagées avant le 1er juin 2010."
+    },
+    {
+      "id": "R4-code_san-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 61",
+      "lacune": "L'article 9 rend les établissements responsables des infections nosocomiales sauf cause étrangère, mais le code minimal ne définit pas la notion d'infection nosocomiale (survenue au cours ou au décours de la prise en charge, ni présente ni en incubation), laissant le juge sans critère."
+    },
+    {
+      "id": "R4-code_san-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 20, 52",
+      "lacune": "L'article 20 réserve les actes invasifs à risque élevé aux praticiens qualifiés et l'article 52 réprime l'exercice illégal de la médecine à haut risque, mais le code minimal ne définit pas la liste des actes réservés (arrêté du 6 janvier 1962 abrogé), rendant la qualification pénale de la cryolipolyse impossible."
+    },
+    {
+      "id": "R4-code_san-059",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 59",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 61",
+      "lacune": "L'article 9 renvoie aux articles L. 1142-1 à L. 1142-29 maintenus, mais le code minimal ne précise pas les modalités de déduction de la prestation de compensation du handicap (PCH) de l'indemnisation ONIAM au titre de l'assistance par tierce personne."
+    },
+    {
+      "id": "R4-code_san-061",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 42",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-062",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 2, 9",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-064",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 19",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-068",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-069",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 45",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-072",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-073",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-074",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-075",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-077",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-078",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 5",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-081",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-082",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-083",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-084",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-087",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-090",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-102",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-109",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-110",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-111",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-112",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-113",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-114",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-115",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-116",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-117",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-118",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-119",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-120",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-121",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-128",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-132",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-133",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-134",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-135",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-136",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-137",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-138",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-139",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-140",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-141",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-142",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-143",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-144",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-148",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-151",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-157",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-158",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-159",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-160",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-161",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-162",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-163",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-164",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-165",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-166",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-167",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-168",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-170",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-172",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-175",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-178",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-181",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-182",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-183",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-184",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-185",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-186",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-187",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-188",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-189",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-190",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-191",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-192",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-193",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-194",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-195",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-196",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-197",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-198",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-199",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-200",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-201",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-202",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-203",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-204",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-205",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-206",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-207",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-208",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-209",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-210",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-211",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-212",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-213",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-214",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-215",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-216",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-217",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-218",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-219",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-220",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-221",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-222",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-223",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-224",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-225",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-226",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-227",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-228",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-229",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-230",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-231",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-232",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-233",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-234",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-235",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-236",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-237",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-238",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-239",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-240",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-241",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-242",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-243",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-244",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-245",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-246",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-247",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-248",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-249",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-250",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-251",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-252",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-253",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-254",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-255",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-256",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-257",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-258",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-259",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-260",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-261",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-262",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-263",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-264",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-265",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-266",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-267",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-268",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-269",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-270",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-272",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-273",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-274",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-275",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-276",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-277",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-278",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-279",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-280",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-281",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-282",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-283",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-284",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-285",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-286",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-287",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-288",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-289",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-290",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-291",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-292",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-293",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-294",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-295",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-296",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-297",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-298",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-299",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-300",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-301",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-302",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-303",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-304",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-305",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-306",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-307",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-308",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-309",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-310",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-311",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-312",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_san-313",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 30, 61",
+      "lacune": ""
+    }
+  ]
+}

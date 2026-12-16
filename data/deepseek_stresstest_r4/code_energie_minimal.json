@@ -1,0 +1,992 @@
+{
+  "slug": "code_energie_minimal",
+  "title": "Code de l'énergie minimal (V2.1 — 51 articles)",
+  "cases_submitted": 124,
+  "cases_evaluated": 124,
+  "cost_usd": 0.01049,
+  "cache_hit_tokens": 69120,
+  "status_counts": {
+    "LACUNE_REELLE": 51,
+    "HORS_CHAMP": 16,
+    "CHOIX_POLITIQUE": 46,
+    "JUGEABLE": 11
+  },
+  "critical_or_high_gaps_count": 15,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_ene-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L111-57, L322-1, L322-8 et L341-3 du code de l'énergie, fondement des demandes, ne sont pas repris dans le code minimal et ne survivent que jusqu'au 31 décembre 2028 par renvoi transitoire, sans que le juge sache quel régime appliquer aux faits antérieurs à l'entrée en vigueur."
+    },
+    {
+      "id": "R4-code_ene-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L322-8 du code de l'énergie, relatif aux missions du gestionnaire de réseau de distribution, n'est pas repris dans le code minimal et ne subsiste que par le renvoi transitoire de l'article 49, sans règle de droit transitoire pour les litiges en cours."
+    },
+    {
+      "id": "R4-code_ene-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L134-2 du code de l'énergie et les délibérations de la CRE fondant la condamnation ne sont pas repris dans le code minimal, qui ne règle pas le sort des décisions réglementaires antérieures ni des litiges en cours."
+    },
+    {
+      "id": "R4-code_ene-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L341-1 et R341-1, R341-4 et R341-8 du code de l'énergie, relatifs au déploiement des compteurs communicants, ne sont pas repris dans le code minimal et ne survivent que par le renvoi transitoire de l'article 49, sans régime transitoire pour les contrats en cours."
+    },
+    {
+      "id": "R4-code_ene-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L332-2-1 du code de l'énergie, qui rend applicables aux consommateurs non domestiques les dispositions de l'article L224-3 du code de la consommation, n'est pas repris dans le code minimal, laissant sans fondement le litige."
+    },
+    {
+      "id": "R4-code_ene-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L332-2 du code de l'énergie, relatif aux indemnités de résiliation anticipée, n'est pas repris dans le code minimal et ne subsiste que par le renvoi transitoire de l'article 49, sans règle applicable aux contrats en cours."
+    },
+    {
+      "id": "R4-code_ene-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L322-8 7° et L322-4 du code de l'énergie, relatifs aux missions d'Enedis et au déploiement de Linky, ne sont pas repris dans le code minimal et ne survivent que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L341-1 et R341-4 à R341-8 du code de l'énergie, fixant le calendrier de déploiement des compteurs communicants, ne sont pas repris dans le code minimal et ne subsistent que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles D322-1 et D322-2 du code de l'énergie, fondement de la décision du tribunal, ne sont pas repris dans le code minimal et ne survivent que par le renvoi transitoire de l'article 49, sans règle pour les contrats en cours."
+    },
+    {
+      "id": "R4-code_ene-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L322-8 du code de l'énergie, relatif aux obligations du gestionnaire de réseau de distribution, n'est pas repris dans le code minimal et ne subsiste que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L111-57, L322-1, L322-8 et L341-3 du code de l'énergie, fondement des demandes, ne sont pas repris dans le code minimal et ne survivent que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L321-2 et L321-6 à L321-17 du code de l'énergie, relatifs aux missions de RTE et à la régulation par la CRE, ne sont pas repris dans le code minimal et ne subsistent que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 35, 49",
+      "lacune": "Le code minimal ne reprend pas le régime de contrôle et de sanction des garanties d'origine (anciens art. L. 661-5 à L. 661-7) ni ne précise leur maintien transitoire, privant le juge de base légale pour statuer sur les manquements constatés."
+    },
+    {
+      "id": "R4-code_ene-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 30, 49",
+      "lacune": "Le code minimal ne reprend pas les articles L. 341-4 et R. 341-4 du code de l'énergie imposant aux gestionnaires de réseaux des obligations de raccordement et de qualité, et l'article 49 ne maintient ces dispositions que jusqu'au 31 décembre 2028 sans les identifier précisément, privant le juge du fondement de la responsabilité du gestionnaire."
+    },
+    {
+      "id": "R4-code_ene-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 30, 49",
+      "lacune": "L'article L. 341-4 du code de l'énergie, fondement de la responsabilité des gestionnaires de réseaux pour dommages liés au raccordement, n'est pas repris dans le code minimal et n'est maintenu que jusqu'au 31 décembre 2028 par l'article 49, sans disposition pérenne équivalente."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_ene-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Le code maintient transitoirement les dispositions de l'ancien code sur la police des installations et les servitudes jusqu'au 31 décembre 2028 sans fixer la qualification juridique des compteurs électriques comme dépendances du réseau, laissant le juge sans base textuelle pour trancher la compétence."
+    },
+    {
+      "id": "R4-code_ene-002",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-003",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 1, 28",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-005",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 49",
+      "lacune": "Le code renvoie aux tarifs publiés et à l'accès non discriminatoire sans reprendre le schéma contractuel entre gestionnaire de réseau et fournisseur, laissant le juge sans texte pour apprécier la mauvaise exécution d'un contrat de prestation de services."
+    },
+    {
+      "id": "R4-code_ene-006",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 27, 49",
+      "lacune": "Le code ne fixe pas les conditions d'accès au réseau public de transport ni les modalités de recours contre les décisions de l'autorité de régulation en matière de raccordement, laissant le juge sans cadre pour statuer sur la légalité d'une décision de refus."
+    },
+    {
+      "id": "R4-code_ene-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-009",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 49",
+      "lacune": "Le code abroge les prélèvements parafiscaux énergétiques sans reprendre le régime des sanctions ni les délais de prescription applicables aux manquements relatifs aux véhicules, laissant le juge sans texte pour statuer sur la prescription."
+    },
+    {
+      "id": "R4-code_ene-010",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 49",
+      "lacune": "Le code prévoit une indemnisation forfaitaire pour coupure prolongée imputable au gestionnaire mais ne fixe ni le régime de responsabilité ni les modalités d'évaluation du dommage en cas de dommage corporel ou matériel lié à l'exploitation du réseau."
+    },
+    {
+      "id": "R4-code_ene-011",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 15, 30, 49",
+      "lacune": "Le code ne reprend pas les dispositions relatives au remplacement des compteurs et à la responsabilité du gestionnaire en cas de dommage causé par un compteur défectueux, laissant le juge sans base textuelle pour apprécier la faute."
+    },
+    {
+      "id": "R4-code_ene-012",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 27, 49",
+      "lacune": "Le code ne fixe pas les conditions de raccordement au réseau public de distribution ni les modalités de recours contre les décisions de l'autorité de régulation en matière de raccordement, laissant le juge sans cadre pour statuer sur la légalité d'une décision de refus."
+    },
+    {
+      "id": "R4-code_ene-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Le code minimal renvoie au maintien transitoire des dispositions de l'ancien code (art. 49) sans reprendre les articles R341-6, L322-4 et L2224-31 CGCT, laissant sans base textuelle le régime des compteurs et du raccordement jusqu'au 31 décembre 2028."
+    },
+    {
+      "id": "R4-code_ene-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 47, 49",
+      "lacune": "Le code minimal ne reprend ni la qualification de gaz de récupération (R. 712-1) ni les compétences du CoRDIS (L. 134-19), renvoyés au maintien transitoire de l'art. 49 sans délai ni procédure opérationnels."
+    },
+    {
+      "id": "R4-code_ene-016",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 11, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 26, 49",
+      "lacune": "Les seuils et obligations des gestionnaires de réseaux prévus par L. 322-12 et D. 322-1 ne sont pas repris, seul le renvoi transitoire de l'art. 49 les maintient sans articulation avec les art. 23 et 26."
+    },
+    {
+      "id": "R4-code_ene-018",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 28, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 25, 49",
+      "lacune": "Le régime des articles D. 341-8-1 et suivants (PAGE, gestionnaire de réseau) n'est pas repris et le renvoi transitoire de l'art. 49 ne précise pas son articulation avec le délai de raccordement de l'art. 25."
+    },
+    {
+      "id": "R4-code_ene-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 12, 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 47",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-023",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 15, 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-025",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-026",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 24, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 30, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 24, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-029",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 30, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-030",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 31, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18, 20, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-032",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 12, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-034",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 30, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-035",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L111-57, L322-1, L322-8 et L341-3 du code de l'énergie, fondement des demandes, ne sont pas repris dans le code minimal et ne survivent que jusqu'au 31 décembre 2028 par renvoi transitoire, sans que le juge sache quel régime appliquer aux faits antérieurs à l'entrée en vigueur."
+    },
+    {
+      "id": "R4-code_ene-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L322-8 du code de l'énergie, relatif aux missions du gestionnaire de réseau de distribution, n'est pas repris dans le code minimal et ne subsiste que par le renvoi transitoire de l'article 49, sans règle de droit transitoire pour les litiges en cours."
+    },
+    {
+      "id": "R4-code_ene-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L134-2 du code de l'énergie et les délibérations de la CRE fondant la condamnation ne sont pas repris dans le code minimal, qui ne règle pas le sort des décisions réglementaires antérieures ni des litiges en cours."
+    },
+    {
+      "id": "R4-code_ene-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L341-1 et R341-1, R341-4 et R341-8 du code de l'énergie, relatifs au déploiement des compteurs communicants, ne sont pas repris dans le code minimal et ne survivent que par le renvoi transitoire de l'article 49, sans régime transitoire pour les contrats en cours."
+    },
+    {
+      "id": "R4-code_ene-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L332-2-1 du code de l'énergie, qui rend applicables aux consommateurs non domestiques les dispositions de l'article L224-3 du code de la consommation, n'est pas repris dans le code minimal, laissant sans fondement le litige."
+    },
+    {
+      "id": "R4-code_ene-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L332-2 du code de l'énergie, relatif aux indemnités de résiliation anticipée, n'est pas repris dans le code minimal et ne subsiste que par le renvoi transitoire de l'article 49, sans règle applicable aux contrats en cours."
+    },
+    {
+      "id": "R4-code_ene-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L322-8 7° et L322-4 du code de l'énergie, relatifs aux missions d'Enedis et au déploiement de Linky, ne sont pas repris dans le code minimal et ne survivent que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L341-1 et R341-4 à R341-8 du code de l'énergie, fixant le calendrier de déploiement des compteurs communicants, ne sont pas repris dans le code minimal et ne subsistent que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles D322-1 et D322-2 du code de l'énergie, fondement de la décision du tribunal, ne sont pas repris dans le code minimal et ne survivent que par le renvoi transitoire de l'article 49, sans règle pour les contrats en cours."
+    },
+    {
+      "id": "R4-code_ene-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L322-8 du code de l'énergie, relatif aux obligations du gestionnaire de réseau de distribution, n'est pas repris dans le code minimal et ne subsiste que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L111-57, L322-1, L322-8 et L341-3 du code de l'énergie, fondement des demandes, ne sont pas repris dans le code minimal et ne survivent que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L321-2 et L321-6 à L321-17 du code de l'énergie, relatifs aux missions de RTE et à la régulation par la CRE, ne sont pas repris dans le code minimal et ne subsistent que par le renvoi transitoire de l'article 49."
+    },
+    {
+      "id": "R4-code_ene-049",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-050",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-052",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-053",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-055",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-056",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-057",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-058",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-059",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-060",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-061",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-062",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-063",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-064",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 21, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-068",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-070",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 30",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-072",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 26, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "L'article 49 maintient l'ancien code jusqu'au 31 décembre 2028 sans préciser si les articles R. 221-22 et suivants (comptage individuel de chaleur) sont maintenus ou abrogés, créant un vide sur le régime transitoire applicable aux copropriétés."
+    },
+    {
+      "id": "R4-code_ene-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 49",
+      "lacune": "Les articles L. 322-8 et L. 341-3 anciens (accès aux réseaux et sanctions) ne sont pas repris dans le code minimal et l'article 49 ne les mentionne pas expressément, laissant incertain le fondement des actions en réparation pour dommages aux ouvrages de distribution."
+    },
+    {
+      "id": "R4-code_ene-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 34, 35, 49",
+      "lacune": "Le code minimal ne reprend pas le régime de contrôle et de sanction des garanties d'origine (anciens art. L. 661-5 à L. 661-7) ni ne précise leur maintien transitoire, privant le juge de base légale pour statuer sur les manquements constatés."
+    },
+    {
+      "id": "R4-code_ene-080",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49",
+      "lacune": "Les articles L. 323-4 et suivants anciens relatifs aux servitudes et à l'expropriation pour les ouvrages électriques ne sont pas repris et l'article 49 ne vise pas expressément les servitudes, créant un doute sur le maintien du régime applicable aux indemnités d'expropriation."
+    },
+    {
+      "id": "R4-code_ene-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 49",
+      "lacune": "Les articles L. 341-4 et L. 322-11-1 anciens (agrément et assermentation des agents du gestionnaire de réseau) ne sont pas repris dans le code minimal et ne figurent pas dans la liste de maintien transitoire de l'article 49, privant le juge du fondement de la répression des branchements frauduleux."
+    },
+    {
+      "id": "R4-code_ene-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 49",
+      "lacune": "La combinaison des anciens articles L. 322-4 et L. 2224-31 (compétences des gestionnaires de distribution) n'est pas reprise et l'article 49 ne mentionne pas les obligations de service public, laissant sans base légale la répartition des responsabilités entre gestionnaires."
+    },
+    {
+      "id": "R4-code_ene-084",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 49",
+      "lacune": "Les articles L. 341-4 et L. 322-11-1 anciens relatifs aux agents agréés et assermentés des gestionnaires de réseau ne sont pas repris ni maintenus par l'article 49, privant le juge du fondement des poursuites pour fraude au compteur."
+    },
+    {
+      "id": "R4-code_ene-085",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 26, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-086",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-087",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-088",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-089",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 16",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-090",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 20",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-091",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-093",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 21",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-094",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 23, 26",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-095",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-096",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 12",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-097",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-098",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Le régime transitoire de l'article 49 maintient les dispositions anciennes sans préciser leur articulation avec les articles du code minimal pour les litiges nés avant l'entrée en vigueur, laissant le juge sans règle de conflit de normes dans le temps."
+    },
+    {
+      "id": "R4-code_ene-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles R. 241-12 et R. 241-13 du code de l'énergie (répartition des consommations d'ECS en copropriété) ne sont pas repris dans le code minimal et ne sont maintenus que jusqu'au 31 décembre 2028 par l'article 49, sans règle applicable aux instances en cours au-delà de cette date."
+    },
+    {
+      "id": "R4-code_ene-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 24, 49",
+      "lacune": "Le code minimal ne définit pas les obligations de contrôle de bon fonctionnement des installations dévolues au distributeur (Enedis), ces dispositions n'étant maintenues que transitoirement par l'article 49 sans contenu normatif identifié."
+    },
+    {
+      "id": "R4-code_ene-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 30, 49",
+      "lacune": "Le code minimal ne reprend pas les articles L. 341-4 et R. 341-4 du code de l'énergie imposant aux gestionnaires de réseaux des obligations de raccordement et de qualité, et l'article 49 ne maintient ces dispositions que jusqu'au 31 décembre 2028 sans les identifier précisément, privant le juge du fondement de la responsabilité du gestionnaire."
+    },
+    {
+      "id": "R4-code_ene-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 49",
+      "lacune": "L'article L. 341-3 du code de l'énergie relatif aux obligations des gestionnaires de réseaux n'est pas repris dans le code minimal et n'est maintenu que transitoirement par l'article 49, sans que le juge dispose d'un fondement pérenne pour statuer sur les litiges d'accès au réseau."
+    },
+    {
+      "id": "R4-code_ene-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 27, 49",
+      "lacune": "L'article L. 131-1 du code de l'énergie (obligation de souscription d'un contrat de fourniture et délibération CRE n° 2021-341) n'est pas repris dans le code minimal, et l'article 49 ne maintient les dispositions anciennes que jusqu'au 31 décembre 2028 sans préciser le régime des délibérations de la CRE antérieures."
+    },
+    {
+      "id": "R4-code_ene-105",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Les dispositions de la partie réglementaire du code de l'énergie relatives aux travaux à proximité des réseaux (déclaration préalable de mise sous tension) ne sont pas reprises dans le code minimal et ne sont maintenues que transitoirement par l'article 49, sans fondement pérenne pour les litiges en cours."
+    },
+    {
+      "id": "R4-code_ene-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 23, 30, 49",
+      "lacune": "L'article L. 121-32 du code de l'énergie relatif aux obligations du distributeur de gaz (GrDF) n'est pas repris dans le code minimal et n'est maintenu que transitoirement par l'article 49, privant le juge d'un fondement pérenne pour les litiges de prestation de services gaziers."
+    },
+    {
+      "id": "R4-code_ene-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 23, 30, 49",
+      "lacune": "L'article L. 341-4 du code de l'énergie, fondement de la responsabilité des gestionnaires de réseaux pour dommages liés au raccordement, n'est pas repris dans le code minimal et n'est maintenu que jusqu'au 31 décembre 2028 par l'article 49, sans disposition pérenne équivalente."
+    },
+    {
+      "id": "R4-code_ene-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L.322-8 du code de l'énergie, visé par le litige, n'est pas repris dans le code minimal et ne survit que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028, sans que le juge sache quel régime appliquer après cette date ni si le litige reste régi par l'ancien texte."
+    },
+    {
+      "id": "R4-code_ene-110",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L.322-12 et D.322-2 du code de l'énergie, visés par le litige, ne sont pas repris dans le code minimal et ne subsistent que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028, sans régime de remplacement codifié."
+    },
+    {
+      "id": "R4-code_ene-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L.322-12 du code de l'énergie, fondement de la responsabilité de l'assureur dans le litige, n'est pas repris dans le code minimal et ne survit que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028."
+    },
+    {
+      "id": "R4-code_ene-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L.322-8, 7° et R.341-5 du code de l'énergie, visés par le litige, ne sont pas repris dans le code minimal et ne subsistent que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028, sans régime de remplacement codifié."
+    },
+    {
+      "id": "R4-code_ene-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article R.341-4 du code de l'énergie, visé par le litige, n'est pas repris dans le code minimal et ne survit que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028, sans régime de remplacement codifié."
+    },
+    {
+      "id": "R4-code_ene-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "L'article L.332-2 du code de l'énergie, visé par le litige, n'est pas repris dans le code minimal et ne survit que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028, sans régime de remplacement codifié."
+    },
+    {
+      "id": "R4-code_ene-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Les dispositions du code de l'énergie relatives aux servitudes et à l'emprise irrégulière, visées par le litige, ne sont pas reprises dans le code minimal et ne subsistent que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028."
+    },
+    {
+      "id": "R4-code_ene-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L.322-9 et L.121-1 du code de l'énergie, visés par le litige, ne sont pas repris dans le code minimal et ne survivent que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028, sans régime de remplacement codifié."
+    },
+    {
+      "id": "R4-code_ene-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L.346-1 et suivants du code de l'énergie, visés par le litige, ne sont pas repris dans le code minimal et ne subsistent que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028, sans régime de remplacement codifié."
+    },
+    {
+      "id": "R4-code_ene-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L.111-52, L.341-3, L.322-8, L.322-9 et L.322-12 du code de l'énergie, visés par le litige, ne sont pas repris dans le code minimal et ne survivent que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028."
+    },
+    {
+      "id": "R4-code_ene-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 49, 50",
+      "lacune": "Les articles L.333-3 et R.333-17 et suivants du code de l'énergie, visés par le litige, ne sont pas repris dans le code minimal et ne subsistent que par le maintien transitoire de l'article 49 jusqu'au 31 décembre 2028, sans régime de remplacement codifié."
+    },
+    {
+      "id": "R4-code_ene-121",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-122",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 49",
+      "lacune": "Le code minimal ne fixe ni les obligations procédurales du fournisseur de dernier recours (information du client, support, délais) ni le régime transitoire applicable aux litiges nés sous l'ancien article L. 322-8, renvoyé au seul art. 49 jusqu'au 31 décembre 2028 sans contenu opérationnel."
+    },
+    {
+      "id": "R4-code_ene-123",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_ene-124",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 4, 49",
+      "lacune": ""
+    }
+  ]
+}

@@ -1,0 +1,1461 @@
+{
+  "slug": "code_education_minimal",
+  "title": "Code de l'éducation minimal (V2.0 — 56 articles)",
+  "cases_submitted": 187,
+  "cases_evaluated": 187,
+  "cost_usd": 0.01139,
+  "cache_hit_tokens": 100352,
+  "status_counts": {
+    "CHOIX_POLITIQUE": 60,
+    "JUGEABLE": 105,
+    "HORS_CHAMP": 1,
+    "LACUNE_REELLE": 21
+  },
+  "critical_or_high_gaps_count": 19,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_edu-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 maintient la loi du 5 avril 1937 sur la substitution de responsabilité de l'État mais ne règle pas la responsabilité des établissements publics autonomes pour les dommages causés par leurs personnels contractuels, créant un vide de régime de responsabilité."
+    },
+    {
+      "id": "R4-code_edu-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 39",
+      "lacune": "Le code abroge le régime des conventions de stage (art. L. 124-1 et s. du code de l'éducation) sans définir le statut, les obligations de l'organisme d'accueil, le rôle du tuteur ni la protection du stagiaire, laissant le juge du travail sans norme applicable."
+    },
+    {
+      "id": "R4-code_edu-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 renvoie aux mesures fixées par la CDAPH (art. L. 241-6 CASF) mais ne fixe ni les conditions d'octroi de l'AEEH ni le régime de contestation des décisions de la CDAPH, laissant le juge sans base légale pour trancher le litige d'allocation."
+    },
+    {
+      "id": "R4-code_edu-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le code ne prévoit ni la procédure d'avis motivé des équipes éducatives sur l'aide mutualisée ni les modalités de contestation de la décision de la CDAPH, l'article 8 se bornant à un renvoi global à l'article L. 241-6 du CASF."
+    },
+    {
+      "id": "R4-code_edu-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Aucune disposition ne régit la distinction entre aide individuelle et aide mutualisée, ni la modulation et la durée de l'aide, ni le recours contre la décision d'orientation de la CDAPH, rendant le litige insusceptible d'être tranché sur le seul fondement de l'article 8."
+    },
+    {
+      "id": "R4-code_edu-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le code omet de définir les critères de modulation et de durée de l'aide humaine et la procédure de contestation des décisions de la CDAPH, l'article 8 renvoyant sans plus de précision à l'article L. 241-6 du CASF."
+    },
+    {
+      "id": "R4-code_edu-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le projet personnalisé de scolarisation et les modalités de l'aide individuelle ou mutualisée ne sont pas encadrés par le code, qui ne prévoit ni leur élaboration ni le régime de contestation, privant le juge de tout critère de contrôle."
+    },
+    {
+      "id": "R4-code_edu-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 ne renvoie qu'à l'article L. 241-6 du CASF sans organiser la procédure d'élaboration du projet personnalisé de scolarisation ni le recours contre les décisions relatives à l'aide humaine, laissant un vide procédural."
+    },
+    {
+      "id": "R4-code_edu-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le code ne comporte aucune disposition sur le projet personnalisé de scolarisation, l'aide individuelle ou mutualisée et leur contestation, l'article 8 se limitant à un renvoi à la CDAPH sans cadre opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_edu-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Absence de toute règle sur les modalités d'octroi, de modulation et de contestation de l'aide humaine à la scolarisation, l'article 8 renvoyant à l'article L. 241-6 du CASF sans préciser la compétence juridictionnelle ni la procédure."
+    },
+    {
+      "id": "R4-code_edu-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le principe d'octroi d'une aide humaine à la scolarisation et le rôle du projet personnalisé de scolarisation ne sont pas définis par le code, qui ne prévoit ni les conditions d'attribution ni les voies de recours contre la décision de la CDAPH."
+    },
+    {
+      "id": "R4-code_edu-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le code ne fixe ni les critères de l'aide individuelle ou mutualisée ni la procédure de contestation de la décision de la CDAPH, l'article 8 se bornant à un renvoi à l'article L. 241-6 du CASF."
+    },
+    {
+      "id": "R4-code_edu-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Aucune disposition ne régit la distinction entre aide individuelle et aide mutualisée, leur modulation et leur durée, ni le recours contre la décision de la CDAPH, l'article 8 renvoyant sans cadre procédural à l'article L. 241-6 du CASF."
+    },
+    {
+      "id": "R4-code_edu-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "L'article 8 renvoie aux mesures fixées par la CDAPH sans définir les modalités de contestation de l'aide mutualisée ni le régime procédural applicable, le code abrogeant le code de l'éducation sans reprendre les articles D. 351-16-1 et D. 351-16-2."
+    },
+    {
+      "id": "R4-code_edu-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code ne prévoit aucune procédure ni juridiction compétente pour contester une décision de la CDAPH relative au projet personnalisé de scolarisation, l'article 8 se bornant à renvoyer à l'article L. 241-6 du code de l'action sociale et des familles."
+    },
+    {
+      "id": "R4-code_edu-183",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code abroge les articles D. 351-16-1 et D. 351-16-2 sans définir la distinction entre aide individuelle et aide mutualisée ni les conditions de leur attribution ou contestation."
+    },
+    {
+      "id": "R4-code_edu-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code ne reprend ni l'article L. 112-2 ni l'article D. 351-5 du code de l'éducation, laissant sans base légale le principe de scolarisation en milieu ordinaire et le contenu du projet personnalisé de scolarisation."
+    },
+    {
+      "id": "R4-code_edu-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code ne prévoit aucune disposition relative à l'octroi d'une aide humaine à la scolarisation ni au rôle de la CDAPH dans son attribution, l'article 8 renvoyant seulement aux mesures fixées par cette commission."
+    },
+    {
+      "id": "R4-code_edu-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code abroge les articles D. 351-16-1 et D. 351-16-2 sans définir les conditions d'attribution de l'aide individuelle ou mutualisée ni le régime de contestation des décisions de la CDAPH."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_edu-001",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 39, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-002",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-003",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 36",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-004",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 14, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-007",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 46, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 52, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-009",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 7, 49",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-010",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 52, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-013",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 52, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-014",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-015",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-016",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 52, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-017",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-018",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 3, 10, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-019",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-020",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-021",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-022",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-023",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 9, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-024",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-025",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-026",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 52, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-028",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-029",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-030",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-031",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-032",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-034",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-035",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-036",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-037",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-038",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-039",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-040",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-041",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-042",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-043",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-044",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-045",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-046",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 6, 7",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-047",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 13",
+      "lacune": "L'article 13 maintient la loi du 5 avril 1937 sur la substitution de responsabilité de l'État mais ne règle pas la responsabilité des établissements publics autonomes pour les dommages causés par leurs personnels contractuels, créant un vide de régime de responsabilité."
+    },
+    {
+      "id": "R4-code_edu-049",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-050",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-051",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-052",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-053",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-054",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-055",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-056",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 38, 39",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-057",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-058",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-059",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-060",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-061",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-062",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-063",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-064",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-065",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-066",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-067",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-068",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-069",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-070",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-071",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-072",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-073",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-074",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-075",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-076",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-077",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-078",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-079",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-080",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 13, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-081",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-082",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-083",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-084",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-085",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-086",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-087",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-088",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-089",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-090",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-091",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-092",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-093",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-094",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-095",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-096",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-097",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-098",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-099",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-100",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-101",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 38, 39",
+      "lacune": "Le code abroge le régime des conventions de stage (art. L. 124-1 et s. du code de l'éducation) sans définir le statut, les obligations de l'organisme d'accueil, le rôle du tuteur ni la protection du stagiaire, laissant le juge du travail sans norme applicable."
+    },
+    {
+      "id": "R4-code_edu-103",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-104",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-105",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 50",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-106",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-107",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-108",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 renvoie aux mesures fixées par la CDAPH (art. L. 241-6 CASF) mais ne fixe ni les conditions d'octroi de l'AEEH ni le régime de contestation des décisions de la CDAPH, laissant le juge sans base légale pour trancher le litige d'allocation."
+    },
+    {
+      "id": "R4-code_edu-110",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le code ne prévoit ni la procédure d'avis motivé des équipes éducatives sur l'aide mutualisée ni les modalités de contestation de la décision de la CDAPH, l'article 8 se bornant à un renvoi global à l'article L. 241-6 du CASF."
+    },
+    {
+      "id": "R4-code_edu-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Aucune disposition ne régit la distinction entre aide individuelle et aide mutualisée, ni la modulation et la durée de l'aide, ni le recours contre la décision d'orientation de la CDAPH, rendant le litige insusceptible d'être tranché sur le seul fondement de l'article 8."
+    },
+    {
+      "id": "R4-code_edu-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le code omet de définir les critères de modulation et de durée de l'aide humaine et la procédure de contestation des décisions de la CDAPH, l'article 8 renvoyant sans plus de précision à l'article L. 241-6 du CASF."
+    },
+    {
+      "id": "R4-code_edu-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le projet personnalisé de scolarisation et les modalités de l'aide individuelle ou mutualisée ne sont pas encadrés par le code, qui ne prévoit ni leur élaboration ni le régime de contestation, privant le juge de tout critère de contrôle."
+    },
+    {
+      "id": "R4-code_edu-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "L'article 8 ne renvoie qu'à l'article L. 241-6 du CASF sans organiser la procédure d'élaboration du projet personnalisé de scolarisation ni le recours contre les décisions relatives à l'aide humaine, laissant un vide procédural."
+    },
+    {
+      "id": "R4-code_edu-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le code ne comporte aucune disposition sur le projet personnalisé de scolarisation, l'aide individuelle ou mutualisée et leur contestation, l'article 8 se limitant à un renvoi à la CDAPH sans cadre opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_edu-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Absence de toute règle sur les modalités d'octroi, de modulation et de contestation de l'aide humaine à la scolarisation, l'article 8 renvoyant à l'article L. 241-6 du CASF sans préciser la compétence juridictionnelle ni la procédure."
+    },
+    {
+      "id": "R4-code_edu-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le principe d'octroi d'une aide humaine à la scolarisation et le rôle du projet personnalisé de scolarisation ne sont pas définis par le code, qui ne prévoit ni les conditions d'attribution ni les voies de recours contre la décision de la CDAPH."
+    },
+    {
+      "id": "R4-code_edu-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Le code ne fixe ni les critères de l'aide individuelle ou mutualisée ni la procédure de contestation de la décision de la CDAPH, l'article 8 se bornant à un renvoi à l'article L. 241-6 du CASF."
+    },
+    {
+      "id": "R4-code_edu-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 49",
+      "lacune": "Le code ne prévoit aucune disposition sur l'exécution provisoire ni sur les frais irrépétibles (article 700 du code de procédure civile) devant le juge de la protection sociale, l'article 49 ne garantissant qu'un recours juridictionnel effectif sans en préciser les modalités procédurales."
+    },
+    {
+      "id": "R4-code_edu-120",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8",
+      "lacune": "Aucune disposition ne régit la distinction entre aide individuelle et aide mutualisée, leur modulation et leur durée, ni le recours contre la décision de la CDAPH, l'article 8 renvoyant sans cadre procédural à l'article L. 241-6 du CASF."
+    },
+    {
+      "id": "R4-code_edu-121",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-122",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-123",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-124",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-125",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-126",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-127",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-128",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-129",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-130",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-131",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-132",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-133",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-134",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-136",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-137",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-138",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-139",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-140",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-141",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-142",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-143",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-144",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 25, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-145",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-146",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-147",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-148",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-149",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-150",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-151",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 8, 49",
+      "lacune": "Le code ne prévoit aucune voie de recours ni compétence juridictionnelle pour contester les décisions de la CDAPH relatives aux mesures d'accompagnement scolaire, l'article 8 renvoyant au code de l'action sociale sans organiser le contentieux."
+    },
+    {
+      "id": "R4-code_edu-152",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-153",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-154",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-155",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-156",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-157",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-158",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-159",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-160",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-161",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-162",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-163",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-164",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-165",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-166",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-167",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-168",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-169",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-170",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-171",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 17, 18",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-172",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-173",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-174",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-175",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-176",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-177",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-178",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-179",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-180",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 8",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "L'article 8 renvoie aux mesures fixées par la CDAPH sans définir les modalités de contestation de l'aide mutualisée ni le régime procédural applicable, le code abrogeant le code de l'éducation sans reprendre les articles D. 351-16-1 et D. 351-16-2."
+    },
+    {
+      "id": "R4-code_edu-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code ne prévoit aucune procédure ni juridiction compétente pour contester une décision de la CDAPH relative au projet personnalisé de scolarisation, l'article 8 se bornant à renvoyer à l'article L. 241-6 du code de l'action sociale et des familles."
+    },
+    {
+      "id": "R4-code_edu-183",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code abroge les articles D. 351-16-1 et D. 351-16-2 sans définir la distinction entre aide individuelle et aide mutualisée ni les conditions de leur attribution ou contestation."
+    },
+    {
+      "id": "R4-code_edu-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code ne reprend ni l'article L. 112-2 ni l'article D. 351-5 du code de l'éducation, laissant sans base légale le principe de scolarisation en milieu ordinaire et le contenu du projet personnalisé de scolarisation."
+    },
+    {
+      "id": "R4-code_edu-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code ne prévoit aucune disposition relative à l'octroi d'une aide humaine à la scolarisation ni au rôle de la CDAPH dans son attribution, l'article 8 renvoyant seulement aux mesures fixées par cette commission."
+    },
+    {
+      "id": "R4-code_edu-186",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 52, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_edu-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 8, 54",
+      "lacune": "Le code abroge les articles D. 351-16-1 et D. 351-16-2 sans définir les conditions d'attribution de l'aide individuelle ou mutualisée ni le régime de contestation des décisions de la CDAPH."
+    }
+  ]
+}

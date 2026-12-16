@@ -1,0 +1,2938 @@
+{
+  "slug": "code_cgct_minimal",
+  "title": "Code général des collectivités territoriales minimal (V3.2 — 57 articles)",
+  "cases_submitted": 313,
+  "cases_evaluated": 313,
+  "cost_usd": 0.02703,
+  "cache_hit_tokens": 183040,
+  "status_counts": {
+    "LACUNE_REELLE": 222,
+    "JUGEABLE": 19,
+    "HORS_CHAMP": 23,
+    "CHOIX_POLITIQUE": 49
+  },
+  "critical_or_high_gaps_count": 104,
+  "critical_or_high_gaps": [
+    {
+      "id": "R4-code_cgc-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 27, 57",
+      "lacune": "Le code minimal ne fixe aucun régime de notification des titres de recettes ni de délai de recours contentieux contre ces titres, laissant le juge sans délai applicable."
+    },
+    {
+      "id": "R4-code_cgc-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 27, 57",
+      "lacune": "Le code minimal ne prévoit ni les mentions substantielles de l'ampliation d'un titre de recettes ni la sanction de leur omission, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_cgc-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 51, 57",
+      "lacune": "Le code minimal abroge le régime des délégations de service public (art. L1411-1 CGCT) sans fixer de procédure de mise en concurrence ni de régime transitoire pour les DSP en cours, bloquant le juge saisi d'un litige contractuel."
+    },
+    {
+      "id": "R4-code_cgc-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code attribue les litiges individuels des SPIC au juge judiciaire (art. 27) mais ne fixe ni le régime de la redevance d'assainissement ni les modalités de recouvrement des articles L. 2224-12-1 et L. 2224-12-4, laissant le juge commercial sans texte applicable."
+    },
+    {
+      "id": "R4-code_cgc-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne fixe ni le régime de la redevance d'assainissement collectif ni les modalités de réduction ou d'exonération (art. L. 2224-12-4 III bis et R. 2224-19-9), laissant le juge sans norme pour trancher le litige de facturation."
+    },
+    {
+      "id": "R4-code_cgc-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne prévoit ni le régime de la redevance d'assainissement ni les pénalités de retard applicables (art. R. 2224-19-9 et R. 2224-20-1), laissant le juge commercial sans fondement pour statuer sur la réduction demandée."
+    },
+    {
+      "id": "R4-code_cgc-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code attribue le contentieux individuel des SPIC au juge judiciaire mais ne fixe ni le délai de paiement de trois mois ni les majorations de retard de l'article R. 2224-19-9, privant le juge de toute norme de référence."
+    },
+    {
+      "id": "R4-code_cgc-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 57",
+      "lacune": "Le code supprime les taxes locales affectées hors CGI minimal (art. 44) sans régler le régime des taxes de séjour et du versement mobilité (art. L. 2333-26, L. 2333-41 et R. 2333-44), privant la Cour de cassation de tout texte applicable."
+    },
+    {
+      "id": "R4-code_cgc-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "Le code minimal abroge les articles L. 2333-34-1 et R. 2333-44 du CGCT relatifs à la taxe de séjour sans prévoir de régime transitoire ni de texte équivalent, privant le juge de tout fondement pour trancher le litige en cours."
+    },
+    {
+      "id": "R4-code_cgc-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 57 I",
+      "lacune": "L'article 44 interdit toute taxe locale hors impôts prévus par le CGI minimal et la loi de finances, mais l'article 57 I ne maintient pas expressément les articles L. 2333-7 et L. 1617-5 du CGCT, laissant le juge sans base pour statuer sur la taxe et le recouvrement."
+    },
+    {
+      "id": "R4-code_cgc-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 57 I",
+      "lacune": "L'article 44 supprime les taxes locales affectées redondantes sans maintenir l'article L. 2333-78 ni le régime TEOM/redevance, et l'article 57 I ne vise pas ces dispositions, bloquant le juge sur le fondement du litige."
+    },
+    {
+      "id": "R4-code_cgc-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 27, 57",
+      "lacune": "Le code minimal ne prévoit pas le régime de la contestation des titres exécutoires émis par les collectivités ni le délai de recours applicable."
+    },
+    {
+      "id": "R4-code_cgc-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 27, 57",
+      "lacune": "Le code minimal ne prévoit pas les voies de recours et la prescription applicables à la contestation des titres exécutoires locaux."
+    },
+    {
+      "id": "R4-code_cgc-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie les litiges SPIC au juge judiciaire (art. 27) mais ne fixe aucune procédure de recouvrement des redevances ni de contestation préalable, l'article 57 maintenant les dispositions antérieures sans les identifier précisément."
+    },
+    {
+      "id": "R4-code_cgc-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne prévoit aucune procédure de recouvrement forcé des redevances SPIC ni de contestation devant le juge judiciaire, l'article 57 maintenant l'article L. 1617-5 sans en préciser le contenu."
+    },
+    {
+      "id": "R4-code_cgc-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code minimal ne fixe aucune règle de compétence ou de procédure pour l'organisation des funérailles et la sépulture, renvoyant aux dispositions maintenues sans les identifier ni les articuler."
+    },
+    {
+      "id": "R4-code_cgc-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code maintient le contentieux des redevances d'eau devant le juge judiciaire (art. 27) mais ne fixe aucun délai de contestation ni de prescription, l'article 57 renvoyant aux dispositions antérieures non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne fixe aucun délai de contestation des titres de recettes ni les mentions obligatoires de ces titres, l'article 57 maintenant l'article L. 1617-5 sans le recodifier."
+    },
+    {
+      "id": "R4-code_cgc-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC (art. 27) mais ne fixe aucune procédure ni régime de recouvrement des redevances d'eau/assainissement (art. R.2224-19-9 abrogé), laissant le juge sans texte applicable."
+    },
+    {
+      "id": "R4-code_cgc-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal attribue les litiges de redevance d'assainissement au juge judiciaire (art. 27) sans reprendre les articles R.2224-19-2 et R.2224-19-4 régissant la procédure de recouvrement, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_cgc-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne régit les modalités de recouvrement et les intérêts de retard des redevances d'eau et d'assainissement, l'article R.2224-19-9 étant abrogé sans équivalent."
+    },
+    {
+      "id": "R4-code_cgc-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Les articles L.2224-12 et suivants régissant les redevances d'eau et d'assainissement sont abrogés sans reprise, privant le juge de tout fondement pour trancher les litiges de facturation."
+    },
+    {
+      "id": "R4-code_cgc-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Comme pour les autres litiges de redevance, le code minimal ne prévoit aucune procédure de mise en demeure ni de recouvrement contentieux des redevances SPIC, l'article R.2224-19-9 étant abrogé."
+    },
+    {
+      "id": "R4-code_cgc-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 27, 57",
+      "lacune": "Le code minimal attribue la compétence déchets aux communes (art. 12) et les litiges de redevance au juge judiciaire (art. 27) mais abroge les articles L.2224-13 et L.2333-76 sans reprendre le régime de la redevance d'enlèvement des ordures ménagères."
+    },
+    {
+      "id": "R4-code_cgc-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 27",
+      "lacune": "L'article 57 I maintient les dispositions relatives aux procédures budgétaires et comptables sans préciser le régime de l'ampliation et de la preuve de notification des titres exécutoires (L. 1617-5), laissant le juge sans règle applicable pendant la transition."
+    },
+    {
+      "id": "R4-code_cgc-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 29",
+      "lacune": "L'article 57 I maintient les opérations funéraires sans déterminer les règles de compétence et de procédure applicables aux demandes d'exhumation et d'organisation des funérailles (R. 2213-40 et suivants), créant un vide procédural pour le juge."
+    },
+    {
+      "id": "R4-code_cgc-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 29",
+      "lacune": "Le maintien des opérations funéraires par l'article 57 I ne précise pas le régime des contrats et concessions funéraires (L. 2223-18-2, R. 2213-37 et suivants), laissant sans base légale le contentieux des prestations funéraires."
+    },
+    {
+      "id": "R4-code_cgc-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "L'article 27 renvoie au juge judiciaire les litiges individuels des SPIC mais ne fixe pas le régime de la détection des fuites et de la réduction de facture d'eau (L. 2224-12-4), laissant le juge sans règle de fond applicable."
+    },
+    {
+      "id": "R4-code_cgc-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "L'article 27 attribue au juge judiciaire les litiges de redevance d'eau sans déterminer les conditions de la réduction pour augmentation anormale de consommation (L. 2224-12-4 III bis), vide de fond pour le juge."
+    },
+    {
+      "id": "R4-code_cgc-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 27",
+      "lacune": "L'article 57 I maintient les procédures comptables sans régler la procédure de recouvrement forcé des titres exécutoires et la saisie-attribution entre les mains du comptable (L. 1617-5), blocage réel du juge de l'exécution."
+    },
+    {
+      "id": "R4-code_cgc-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 29",
+      "lacune": "Le maintien des opérations funéraires par l'article 57 I ne fixe pas les conditions de l'exhumation et de la responsabilité des opérateurs funéraires (R. 2213-40 et suivants), laissant le juge civil sans régime applicable."
+    },
+    {
+      "id": "R4-code_cgc-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe ni le taux ni les modalités de la majoration pour retard de paiement des redevances d'eau/assainissement, renvoyant à des dispositions abrogées non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 40, 57",
+      "lacune": "Le code minimal ne prévoit pas le régime de la cession des créances des collectivités (L.2214-12-4) ni les intérêts moratoires applicables aux marchés, laissant un vide procédural pour le juge."
+    },
+    {
+      "id": "R4-code_cgc-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne régit la majoration de la redevance d'assainissement pour retard de paiement, le renvoi à l'article R.2224-19-9 abrogé étant sans équivalent."
+    },
+    {
+      "id": "R4-code_cgc-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas l'action des comptables publics en recouvrement forcé des redevances SPIC ni la compétence du juge de l'exécution, créant un vide opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit pas le régime de dégrèvement de la redevance d'assainissement pour occupants en difficulté (L.2224-12-4 III bis), laissant le juge sans fondement."
+    },
+    {
+      "id": "R4-code_cgc-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit aucune majoration pour retard de paiement des redevances d'eau, le juge ne pouvant statuer sur la demande."
+    },
+    {
+      "id": "R4-code_cgc-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne régit ni la recevabilité de l'action en recouvrement des redevances (L.1617-5) ni le dégrèvement pour occupants en difficulté, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_cgc-121",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 54, 57",
+      "lacune": "Le code minimal abroge la taxe transport (art. 44) sans maintenir de régime transitoire pour les exonérations et contentieux en cours, privant le juge de la règle applicable au litige."
+    },
+    {
+      "id": "R4-code_cgc-122",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, 54",
+      "lacune": "Les articles R2333-14 et R2333-15 (titre exécutoire de la taxe de séjour) ne sont ni maintenus ni recodifiés, laissant sans base légale le contrôle du titre exécutoire."
+    },
+    {
+      "id": "R4-code_cgc-123",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC (art. 27) mais n'énonce aucune règle sur la facturation et le recouvrement de l'eau, les articles L. 2224-12 et R. 2224-19-8 n'étant pas maintenus."
+    },
+    {
+      "id": "R4-code_cgc-126",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 29, 57 I",
+      "lacune": "L'article 29 ouvre la concurrence funéraire mais ne fixe aucune obligation de remise des cendres ni sanction, les articles L. 2223-18-1 et suivants n'étant pas maintenus."
+    },
+    {
+      "id": "R4-code_cgc-127",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Aucune disposition ne régit la facturation de l'assainissement collectif ni les modalités de recouvrement, l'article R. 2224-19-9 n'étant pas maintenu."
+    },
+    {
+      "id": "R4-code_cgc-128",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Le code minimal ne comporte aucune règle sur la facturation des services d'eau et d'assainissement, l'article R. 2224-19-8 n'étant pas maintenu."
+    },
+    {
+      "id": "R4-code_cgc-130",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 57 I",
+      "lacune": "Les articles L. 2333-7, L. 2333-9 et R. 2333-14 sur la taxe de séjour ne sont ni maintenus ni remplacés, laissant le juge sans règle sur le titre exécutoire."
+    },
+    {
+      "id": "R4-code_cgc-132",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Aucune disposition ne prévoit le dégrèvement ou la remise gracieuse de la redevance d'eau pour les occupants en difficulté, les articles L. 2224-12-4 III bis et R. 2224-20-1 n'étant pas maintenus."
+    },
+    {
+      "id": "R4-code_cgc-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 27",
+      "lacune": "Le code maintient provisoirement les procédures de recouvrement des créances locales (art. 57 I) sans fixer la répartition de compétence entre juge judiciaire et juge administratif pour les poursuites de recouvrement forcé, l'article 27 ne visant que les litiges individuels SPIC/usagers."
+    },
+    {
+      "id": "R4-code_cgc-147",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle ni la procédure de contestation des poursuites de recouvrement forcé des créances locales (saisies, avis à tiers détenteur), l'article 27 se limitant aux litiges individuels SPIC/usagers et l'article 57 I renvoyant à une recodification future."
+    },
+    {
+      "id": "R4-code_cgc-150",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, art. 57 I",
+      "lacune": "Le code ne confère au maire aucun pouvoir de police spéciale de péril imminent ni ne fixe la procédure de démolition d'office d'un bâtiment menaçant ruine, l'article 26 ne visant que la police générale et l'article 57 I renvoyant aux dispositions antérieures non identifiées."
+    },
+    {
+      "id": "R4-code_cgc-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "Le code ne fixe ni la compétence juridictionnelle ni la procédure applicable aux contestations de saisies mobilières opérées pour le recouvrement de créances locales, l'article 27 ne couvrant que les litiges individuels SPIC/usagers."
+    },
+    {
+      "id": "R4-code_cgc-156",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "Le code ne règle pas la procédure de contestation des saisies mobilières et des mesures d'exécution forcée engagées par les collectivités pour recouvrer leurs créances, l'article 27 se limitant aux litiges individuels SPIC/usagers."
+    },
+    {
+      "id": "R4-code_cgc-165",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 57",
+      "lacune": "Le code maintient les pouvoirs de police du maire sans reprendre le régime des délégations de signature et des droits de police judiciaire (art. L. 2122-16), privant le juge pénal du fondement textuel opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-171",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 54",
+      "lacune": "Le code minimal ne fixe aucune règle de procédure de contestation des titres exécutoires locaux (ex-L.1617-5), privant le juge de la détermination du recours préalable obligatoire ou non."
+    },
+    {
+      "id": "R4-code_cgc-174",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 54",
+      "lacune": "Le code minimal plafonne les garanties d'emprunt à 30 % des recettes (art. 41) mais ne règle pas le régime des cautionnements et garanties consentis par les collectivités à des tiers, laissant le juge sans texte pour apprécier la validité des engagements antérieurs."
+    },
+    {
+      "id": "R4-code_cgc-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC-usagers (art. 27) mais ne fixe aucune règle de fond sur la redevance d'assainissement, la majoration pour retard de paiement ni la procédure de recouvrement, l'article 57 ne maintenant que les procédures budgétaires et comptables."
+    },
+    {
+      "id": "R4-code_cgc-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "La redevance d'enlèvement des ordures ménagères (REOM) n'est ni maintenue par l'article 57 ni régie par le code minimal, qui interdit toute taxe locale hors CGI minimal (art. 44) sans définir le régime de la REOM ni sa nature juridique."
+    },
+    {
+      "id": "R4-code_cgc-183",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne régit la majoration de la redevance d'assainissement pour défaut de paiement ni le régime de la prescription et des intérêts, l'article 57 ne maintenant pas les articles R. 2224-19-9 et suivants."
+    },
+    {
+      "id": "R4-code_cgc-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit aucune obligation pour le service d'eau potable de signaler une augmentation anormale de consommation ni le droit à remise gracieuse de la facture, l'article 57 ne maintenant pas les articles L. 2224-12-4 et suivants."
+    },
+    {
+      "id": "R4-code_cgc-186",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le régime de la redevance d'assainissement, de sa majoration et de son recouvrement n'est pas maintenu par l'article 57 et n'est pas réglementé par le code minimal, qui se borne à renvoyer les litiges SPIC au juge judiciaire."
+    },
+    {
+      "id": "R4-code_cgc-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "La majoration de la redevance d'assainissement pour retard de paiement n'est régie par aucune disposition du code minimal ni maintenue par l'article 57, privant le juge de tout fondement textuel."
+    },
+    {
+      "id": "R4-code_cgc-188",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne fixe les modalités de recouvrement de la redevance d'assainissement en cas de défaut de paiement, l'article 57 ne maintenant pas l'article R. 2224-19-9."
+    },
+    {
+      "id": "R4-code_cgc-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "Le code minimal abroge les taxes locales affectées (art. 44) sans maintenir le régime de la taxe de séjour ni les poursuites et garanties de recouvrement des titres exécutoires locaux (ancien art. L. 1617-5), laissant le juge sans base légale."
+    },
+    {
+      "id": "R4-code_cgc-191",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne régit ni le recouvrement de la redevance d'assainissement en cas de défaut de paiement ni les majorations applicables, l'article 57 ne maintenant pas l'article R. 2224-19-9."
+    },
+    {
+      "id": "R4-code_cgc-192",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne fixe le régime de la redevance d'assainissement due par les copropriétaires ni les modalités de recouvrement auprès d'eux, l'article 57 ne maintenant pas les articles R. 2224-19-9 et suivants."
+    },
+    {
+      "id": "R4-code_cgc-202",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code ne fixe ni les modalités de recouvrement forcé des créances locales ni le régime de suspension de la force exécutoire d'un titre de recettes, renvoyés à une ordonnance non encore prise."
+    },
+    {
+      "id": "R4-code_cgc-204",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 24, 27, 57",
+      "lacune": "Le code ne règle ni la compétence juridictionnelle ni le régime de substitution de plein droit en matière de gestion des eaux pluviales urbaines, renvoyés à une ordonnance non encore prise."
+    },
+    {
+      "id": "R4-code_cgc-205",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe ni le régime contentieux ni la compétence juridictionnelle des litiges relatifs aux taxes locales affectées (L. 2333-34 et suivants), renvoyés à une recodification par ordonnance sans délai ni juge désigné."
+    },
+    {
+      "id": "R4-code_cgc-206",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas la compétence juridictionnelle ni les exceptions au recouvrement des taxes locales affectées (L. 2333-64 et D. 2333-87), laissant le juge sans norme de référence."
+    },
+    {
+      "id": "R4-code_cgc-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit ni la procédure de mise en demeure ni le régime de la majoration pour non-paiement des factures d'eau (L. 2224-12-4), renvoyés à une ordonnance sans contenu."
+    },
+    {
+      "id": "R4-code_cgc-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe pas le régime de responsabilité et de recouvrement des redevances d'eau et d'assainissement (L. 2224-12-4, R. 2224-19-2, R. 2224-20-1), laissant le juge sans base légale."
+    },
+    {
+      "id": "R4-code_cgc-210",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit ni le titre de recettes individuel ni le recours préalable gracieux obligatoire (L. 1617-5), privant le juge de la procédure applicable aux créances locales."
+    },
+    {
+      "id": "R4-code_cgc-211",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas la contestation des titres de recettes locaux ni l'articulation avec le livre des procédures fiscales (L. 1617-5), laissant la saisie sans cadre procédural."
+    },
+    {
+      "id": "R4-code_cgc-212",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe ni les modalités de facturation de l'eau ni les exceptions au droit à l'eau (L. 2224-12-4, R. 2224-20-1), renvoyés à une ordonnance sans contenu."
+    },
+    {
+      "id": "R4-code_cgc-213",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit pas le régime du III bis de l'article L. 2224-12-4 (plafonnement des factures d'eau), laissant le juge sans norme pour trancher le paiement."
+    },
+    {
+      "id": "R4-code_cgc-214",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle ni l'application du droit de la consommation aux factures d'eau ni les exceptions de R. 2224-20-1, renvoyés à une ordonnance sans délai ni contenu."
+    },
+    {
+      "id": "R4-code_cgc-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe pas le régime du plafonnement et de la contestation des factures d'eau (L. 2224-12-4 III bis), privant le juge de la règle de fond applicable."
+    },
+    {
+      "id": "R4-code_cgc-216",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit ni la majoration pour non-paiement ni les modalités de recouvrement des factures d'eau (R. 2224-19-9, R. 2224-20-1), renvoyés à une ordonnance sans contenu."
+    },
+    {
+      "id": "R4-code_cgc-217",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC-usagers (art. 27) mais ne fixe aucune règle sur la prescription, la contestation des créances d'eau et la procédure de recouvrement, ces dispositions étant maintenues sans contenu par l'art. 57."
+    },
+    {
+      "id": "R4-code_cgc-219",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne régit le plafonnement des créances d'eau, la procédure de contestation ni les délais de prescription applicables aux redevances SPIC, l'art. 57 renvoyant à des textes non recodifiés."
+    },
+    {
+      "id": "R4-code_cgc-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe aucune règle sur l'application de la loi Warsmann aux créances d'eau, ni sur la prescription et la contestation des redevances SPIC, laissant un vide procédural pour le juge judiciaire."
+    },
+    {
+      "id": "R4-code_cgc-223",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe aucune règle sur la contestation des créances d'eau, la procédure de recouvrement ni les délais applicables, l'art. 57 maintenant des dispositions non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-225",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe pas la compétence juridictionnelle ni la procédure de contestation des créances non fiscales des collectivités, l'art. 57 renvoyant à des dispositions non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-226",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas la prescription des créances SPIC ni la contestation du recouvrement des redevances d'eau et d'assainissement, l'art. 57 maintenant les textes antérieurs sans contenu opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-228",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe aucune règle sur l'action en recouvrement des créances non fiscales des communes, la charge des frais ni la procédure de contestation, l'art. 57 maintenant des dispositions non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-233",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 40, 57",
+      "lacune": "Le code minimal abroge l'article L. 1617-5 sans fixer de régime de prescription ni de procédure de recouvrement des créances des collectivités, privant le juge de tout délai de prescription applicable aux redevances et créances locales."
+    },
+    {
+      "id": "R4-code_cgc-238",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 40, 57",
+      "lacune": "Le code minimal ne fixe ni le régime de prescription des créances de redevance d'eau et d'assainissement ni la procédure de réclamation préalable obligatoire, l'article L. 1617-5 étant abrogé sans remplacement opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-240",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 40, 57",
+      "lacune": "Le code minimal abroge l'article L. 2224-12-4 sans fixer de délai de réclamation ni de procédure de contestation des factures d'eau, privant le juge de tout cadre procédural pour statuer sur la recevabilité de la réclamation."
+    },
+    {
+      "id": "R4-code_cgc-243",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 57",
+      "lacune": "L'article 30 autorise la cession du domaine privé sans préciser l'organe compétent ni la procédure de délibération, et l'article 57 maintient les dispositions antérieures sur le domaine sans les identifier, privant le juge de la règle de capacité du conseil municipal."
+    },
+    {
+      "id": "R4-code_cgc-252",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "Le code maintient les dispositions relatives aux procédures budgétaires et comptables sans les énumérer ni fixer le régime de contestation des créances publiques, privant le juge commissaire de la règle applicable."
+    },
+    {
+      "id": "R4-code_cgc-253",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 27",
+      "lacune": "Le code maintient provisoirement les procédures de recouvrement des créances locales (art. 57 I) sans fixer de délai de recodification opposable ni articuler la compétence du juge judiciaire (art. 27) avec la procédure de saisie mobilière, laissant le juge sans règle de transition sur les poursuites en cours."
+    },
+    {
+      "id": "R4-code_cgc-257",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, art. 57 I",
+      "lacune": "Le code abroge l'intercommunalité obligatoire (art. 14) mais maintient provisoirement les dispositions sur les EPCI (art. 57 I) sans régler la compétence du président d'EPCI en matière de police spéciale, laissant un vide de compétence pour les EPCI existants."
+    },
+    {
+      "id": "R4-code_cgc-277",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe aucun régime de constatation et de recouvrement des consommations d'eau excédant un seuil anormal, ni la procédure contradictoire applicable, alors que l'article 57 maintient les dispositions antérieures relatives aux procédures budgétaires et comptables sans préciser le sort des articles L. 2224-12-4 et R. 2224-20-1."
+    },
+    {
+      "id": "R4-code_cgc-279",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit aucune disposition sur la constatation des fuites d'eau, l'information de l'abonné et le plafonnement de la facturation, alors que l'article 57 maintient les procédures comptables sans viser expressément les articles L. 2224-12-4 et R. 2224-20-1."
+    },
+    {
+      "id": "R4-code_cgc-283",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit aucune règle sur le paiement de la première facture d'eau, les modalités de recouvrement et les voies de contestation, l'article 57 ne visant pas expressément les articles L. 2224-12 et L. 2224-12-4."
+    },
+    {
+      "id": "R4-code_cgc-285",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 27, 57",
+      "lacune": "Le code minimal attribue la compétence eau et assainissement à la commune (art. 12) mais ne fixe ni le régime de la redevance, ni les obligations du service, ni la répartition des compétences en cas de transfert, l'article 57 ne précisant pas le maintien des articles L. 2224-7-1, L. 2224-8 et L. 2224-12-1."
+    },
+    {
+      "id": "R4-code_cgc-289",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC (art. 27) mais ne fixe aucune procédure de recouvrement forcé ni de titre exécutoire pour les redevances d'eau, l'article R.2224-19-9 n'étant pas maintenu par l'article 57."
+    },
+    {
+      "id": "R4-code_cgc-290",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le plafonnement légal des factures d'eau en cas de fuite (L.2224-12-4 III bis) n'est ni repris ni maintenu par l'article 57, privant le juge du fondement du dégrèvement."
+    },
+    {
+      "id": "R4-code_cgc-292",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition ne reprend le mécanisme de dégrèvement pour surconsommation d'eau ni la charge de la preuve associée, l'article 57 ne maintenant pas L.2224-12-4."
+    },
+    {
+      "id": "R4-code_cgc-293",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code minimal ne prévoit ni la procédure de saisie administrative à tiers détenteur ni les mentions obligatoires de l'avis des sommes à payer (L.1617-5), l'article 57 ne les maintenant pas expressément."
+    },
+    {
+      "id": "R4-code_cgc-295",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le délai de deux mois de contestation de l'avis des sommes à payer et la procédure de recouvrement des créances locales (L.1617-5) ne sont pas maintenus, bloquant le juge."
+    },
+    {
+      "id": "R4-code_cgc-297",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "La procédure de recouvrement des redevances d'eau en cas de défaut de paiement (R.2224-19-9) n'est pas maintenue, privant le juge du fondement de la condamnation."
+    },
+    {
+      "id": "R4-code_cgc-298",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le plafonnement des factures d'eau pour fuite (L.2224-12-4 III bis) n'est pas repris, le juge ne pouvant statuer sur la demande subsidiaire de dégrèvement."
+    },
+    {
+      "id": "R4-code_cgc-300",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "La saisie administrative à tiers détenteur et les conditions de contestation de l'avis des sommes à payer (L.1617-5, L.281) ne sont pas maintenues, empêchant le juge de statuer sur la mainlevée."
+    },
+    {
+      "id": "R4-code_cgc-313",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 27",
+      "lacune": "Le code minimal ne règle pas la procédure de recouvrement forcé des créances locales (opposition, saisie, titre exécutoire) ni le régime contentieux de l'exécution, renvoyant à des dispositions maintenues sans les identifier, ce qui prive le juge de l'exécution de base textuelle claire."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "R4-code_cgc-001",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 12",
+      "lacune": "Le code minimal ne règle pas la délégation du conseil municipal au maire du droit d'ester en justice, ni les conditions de recevabilité de l'action civile de la commune."
+    },
+    {
+      "id": "R4-code_cgc-002",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 27, 57",
+      "lacune": "Le code minimal ne fixe aucun régime de notification des titres de recettes ni de délai de recours contentieux contre ces titres, laissant le juge sans délai applicable."
+    },
+    {
+      "id": "R4-code_cgc-003",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 10",
+      "lacune": "Le code minimal ne prévoit aucune protection de l'élu local salarié contre le licenciement lié à ses absences pour mandat, ni le régime de nullité et de réparation."
+    },
+    {
+      "id": "R4-code_cgc-004",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 27, 57",
+      "lacune": "Le code minimal ne prévoit ni les mentions substantielles de l'ampliation d'un titre de recettes ni la sanction de leur omission, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_cgc-005",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-006",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "art. 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-007",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 29",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-008",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-009",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-010",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-011",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-012",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 24, 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-013",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 24, 51, 57",
+      "lacune": "Le code minimal abroge le régime des délégations de service public (art. L1411-1 CGCT) sans fixer de procédure de mise en concurrence ni de régime transitoire pour les DSP en cours, bloquant le juge saisi d'un litige contractuel."
+    },
+    {
+      "id": "R4-code_cgc-014",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 57",
+      "lacune": "Le code maintient le délai de paiement de l'article L. 2192-10 du code de la commande publique mais ne règle pas le délai de prescription de l'action en paiement des créances locales, renvoyé au CGCT abrogé."
+    },
+    {
+      "id": "R4-code_cgc-015",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, 57",
+      "lacune": "L'article 29 ouvre les prestations funéraires à la concurrence mais ne fixe ni les conditions d'habilitation des opérateurs ni le régime des contrats de prestation funéraire, renvoyés aux articles R. 2223-3 et suivants maintenus sans contenu substantiel."
+    },
+    {
+      "id": "R4-code_cgc-016",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code attribue les litiges individuels des SPIC au juge judiciaire (art. 27) mais ne fixe ni le régime de la redevance d'assainissement ni les modalités de recouvrement des articles L. 2224-12-1 et L. 2224-12-4, laissant le juge commercial sans texte applicable."
+    },
+    {
+      "id": "R4-code_cgc-017",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 57",
+      "lacune": "Le code supprime les taxes locales affectées hors impôts prévus par le CGI minimal (art. 44) sans régler le sort du versement mobilité et de ses exonérations (art. L. 2531-7 et D. 2531-7 CGCT), privant le juge social de base légale."
+    },
+    {
+      "id": "R4-code_cgc-018",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne fixe ni le régime de la redevance d'assainissement collectif ni les modalités de réduction ou d'exonération (art. L. 2224-12-4 III bis et R. 2224-19-9), laissant le juge sans norme pour trancher le litige de facturation."
+    },
+    {
+      "id": "R4-code_cgc-019",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, 57",
+      "lacune": "Le code ouvre les services funéraires à la concurrence mais ne règle ni la durée d'occupation des sépultures ni les exhumations (art. R. 2223-5 et R. 2213-40), renvoyés au CGCT abrogé sans disposition de substitution."
+    },
+    {
+      "id": "R4-code_cgc-020",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne prévoit ni le régime de la redevance d'assainissement ni les pénalités de retard applicables (art. R. 2224-19-9 et R. 2224-20-1), laissant le juge commercial sans fondement pour statuer sur la réduction demandée."
+    },
+    {
+      "id": "R4-code_cgc-021",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code attribue le contentieux individuel des SPIC au juge judiciaire mais ne fixe ni le délai de paiement de trois mois ni les majorations de retard de l'article R. 2224-19-9, privant le juge de toute norme de référence."
+    },
+    {
+      "id": "R4-code_cgc-022",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 57",
+      "lacune": "Le code abroge les taxes locales affectées hors CGI minimal (art. 44) sans régler le régime du versement transport (art. L. 2333-64 et D. 2333-87 CGCT), laissant le juge social sans base légale pour statuer."
+    },
+    {
+      "id": "R4-code_cgc-023",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 57",
+      "lacune": "Le code ne fixe ni le régime du versement mobilité ni les modalités de recouvrement et de contestation (art. L. 2333-34 et L. 2333-34-1), renvoyés au CGCT abrogé, bloquant le juge des référés saisi d'une demande en paiement."
+    },
+    {
+      "id": "R4-code_cgc-024",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 57",
+      "lacune": "Le code supprime les taxes locales affectées hors CGI minimal (art. 44) sans régler le régime des taxes de séjour et du versement mobilité (art. L. 2333-26, L. 2333-41 et R. 2333-44), privant la Cour de cassation de tout texte applicable."
+    },
+    {
+      "id": "R4-code_cgc-025",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "Le code minimal abroge les articles L. 2333-34-1 et R. 2333-44 du CGCT relatifs à la taxe de séjour sans prévoir de régime transitoire ni de texte équivalent, privant le juge de tout fondement pour trancher le litige en cours."
+    },
+    {
+      "id": "R4-code_cgc-026",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, 29",
+      "lacune": "L'article 57 I maintient les dispositions relatives aux opérations funéraires mais sans préciser si l'article R. 2213-40 (procédure d'exhumation) est inclus dans le maintien, créant une incertitude sur le fondement applicable au juge."
+    },
+    {
+      "id": "R4-code_cgc-027",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 57 I",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-028",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 57 I",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-029",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 57 I",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-030",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 57 I",
+      "lacune": "L'article 44 interdit toute taxe locale hors impôts prévus par le CGI minimal et la loi de finances, mais l'article 57 I ne maintient pas expressément les articles L. 2333-7 et L. 1617-5 du CGCT, laissant le juge sans base pour statuer sur la taxe et le recouvrement."
+    },
+    {
+      "id": "R4-code_cgc-031",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 57 I",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-032",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 57 I",
+      "lacune": "Le code minimal ne prévoit aucun régime des droits relatifs au commerce et à la circulation des boissons ni ne maintient les dispositions correspondantes du CGCT, privant le juge du fondement du recouvrement."
+    },
+    {
+      "id": "R4-code_cgc-033",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 57 I",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-034",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 57 I",
+      "lacune": "L'article 44 supprime les taxes locales affectées redondantes sans maintenir l'article L. 2333-78 ni le régime TEOM/redevance, et l'article 57 I ne vise pas ces dispositions, bloquant le juge sur le fondement du litige."
+    },
+    {
+      "id": "R4-code_cgc-035",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, 9",
+      "lacune": "Le litige porte sur une version antérieure du CGCT relative aux élus locaux ; l'article 57 I ne prévoit pas de maintien exprès des dispositions applicables aux mandats en cours, laissant incertain le droit transitoire."
+    },
+    {
+      "id": "R4-code_cgc-036",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 57 I",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-037",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe ni le régime de la majoration de retard ni le taux applicable aux redevances d'eau et d'assainissement, renvoyant aux dispositions maintenues sans les identifier précisément."
+    },
+    {
+      "id": "R4-code_cgc-038",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 57",
+      "lacune": "Le code minimal ne régit pas les baux emphytéotiques et baux à construction sur le domaine public, dont les conditions de durée et de résiliation ne sont pas reprises."
+    },
+    {
+      "id": "R4-code_cgc-039",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "Le code minimal ne prévoit ni la procédure de recouvrement des taxes locales affectées ni les modalités de contestation devant le juge judiciaire ou administratif."
+    },
+    {
+      "id": "R4-code_cgc-040",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 25, 57",
+      "lacune": "Le code minimal ne fixe pas le régime de responsabilité des collectivités et de leurs cocontractants en matière de travaux de construction et de réseaux."
+    },
+    {
+      "id": "R4-code_cgc-041",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 22, 57",
+      "lacune": "Le code minimal ne règle pas le sort des compétences transférées aux EPCI existants ni les conséquences sociales et fiscales de leur transformation ou retrait."
+    },
+    {
+      "id": "R4-code_cgc-042",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "Le code minimal ne précise pas le régime contentieux des taxes locales perçues par les collectivités et de leurs intermédiaires."
+    },
+    {
+      "id": "R4-code_cgc-043",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe ni le délai de paiement des redevances d'eau et d'assainissement ni le régime de l'indemnité de retard applicable."
+    },
+    {
+      "id": "R4-code_cgc-044",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code minimal ne régit pas les rapports contractuels entre une collectivité et son délégataire de service public de l'eau, notamment la répercussion des redevances."
+    },
+    {
+      "id": "R4-code_cgc-045",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 27, 57",
+      "lacune": "Le code minimal ne prévoit pas le régime de la contestation des titres exécutoires émis par les collectivités ni le délai de recours applicable."
+    },
+    {
+      "id": "R4-code_cgc-046",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "Le code minimal ne fixe pas le régime contentieux de la taxe d'enlèvement des ordures ménagères et de son opposition."
+    },
+    {
+      "id": "R4-code_cgc-047",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code minimal ne régit pas les obligations de raccordement à l'assainissement collectif ni les conséquences de leur méconnaissance."
+    },
+    {
+      "id": "R4-code_cgc-048",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 27, 57",
+      "lacune": "Le code minimal ne prévoit pas les voies de recours et la prescription applicables à la contestation des titres exécutoires locaux."
+    },
+    {
+      "id": "R4-code_cgc-049",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie les litiges SPIC au juge judiciaire (art. 27) mais ne fixe aucune procédure de recouvrement des redevances ni de contestation préalable, l'article 57 maintenant les dispositions antérieures sans les identifier précisément."
+    },
+    {
+      "id": "R4-code_cgc-050",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 57",
+      "lacune": "Le code abroge l'intercommunalité obligatoire sans définir la qualification juridique (EPIC/EPA) des EPCI subsistants ni le régime de leurs personnels, renvoyant à des dispositions maintenues non identifiées."
+    },
+    {
+      "id": "R4-code_cgc-051",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-052",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne règle pas le contentieux de la redevance d'assainissement ni les modalités de contestation devant le juge judiciaire, l'article 57 maintenant des dispositions non précisées."
+    },
+    {
+      "id": "R4-code_cgc-053",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 57",
+      "lacune": "L'article 44 interdit toute taxe locale hors code des impôts minimal et loi de finances, mais ne précise pas le sort du versement mobilité (L. 2531-2) ni les modalités de recouvrement contentieux."
+    },
+    {
+      "id": "R4-code_cgc-054",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-055",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 57",
+      "lacune": "L'article 30 régit la cession du domaine privé mais ne fixe pas le régime des baux emphytéotiques ni des conventions d'occupation du domaine public (L. 1311-2), renvoyés à des dispositions maintenues non identifiées."
+    },
+    {
+      "id": "R4-code_cgc-056",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne prévoit aucune procédure de recouvrement forcé des redevances SPIC ni de contestation devant le juge judiciaire, l'article 57 maintenant l'article L. 1617-5 sans en préciser le contenu."
+    },
+    {
+      "id": "R4-code_cgc-057",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 57",
+      "lacune": "Le code permet la délégation à l'exécutif (art. 7) mais ne fixe pas la liste des matières délégables ni le régime des actes pris par délégation (L. 2122-22), renvoyés à des dispositions maintenues non identifiées."
+    },
+    {
+      "id": "R4-code_cgc-058",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 57",
+      "lacune": "L'article 44 interdit les taxes locales hors code des impôts minimal, mais ne règle pas le sort du versement transport (L. 2333-64) ni son assiette renvoyée au code de la sécurité sociale."
+    },
+    {
+      "id": "R4-code_cgc-059",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne fixe aucune pénalité ni procédure de sanction pour manquement aux obligations d'assainissement (R. 2224-19-8 et -9), renvoyées à des dispositions maintenues non identifiées."
+    },
+    {
+      "id": "R4-code_cgc-060",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 44, 57",
+      "lacune": "L'article 44 interdit les taxes locales hors code des impôts minimal, mais ne règle pas le sort du versement transport en Île-de-France (L. 2531-3) ni son assiette."
+    },
+    {
+      "id": "R4-code_cgc-061",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I",
+      "lacune": "Le code minimal ne fixe aucune règle sur la valeur de mise en demeure d'une assignation en justice pour les créances locales, renvoyant aux dispositions maintenues sans les identifier."
+    },
+    {
+      "id": "R4-code_cgc-062",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Le régime de paiement de la première facture d'eau et les modalités de recouvrement des redevances d'eau ne sont pas organisés par le code minimal, qui renvoie sans précision aux dispositions maintenues."
+    },
+    {
+      "id": "R4-code_cgc-063",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Le code minimal ne prévoit ni le plafonnement de la facture d'eau en cas de fuite ni la procédure de remise gracieuse correspondante, laissant un vide opérationnel pour le juge."
+    },
+    {
+      "id": "R4-code_cgc-064",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I",
+      "lacune": "Le code minimal ne fixe aucune règle de compétence ou de procédure pour l'organisation des funérailles et la sépulture, renvoyant aux dispositions maintenues sans les identifier ni les articuler."
+    },
+    {
+      "id": "R4-code_cgc-065",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I",
+      "lacune": "Le code minimal ne règle pas la restitution des sommes indûment versées par un employeur public local, faute de disposition sur la répétition de l'indu dans la fonction publique territoriale."
+    },
+    {
+      "id": "R4-code_cgc-066",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-067",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-068",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 57 I",
+      "lacune": "Le code minimal ne précise ni les missions du SDIS ni le régime de contestation des titres de recette émis par les services locaux, renvoyant sans cadre aux dispositions maintenues."
+    },
+    {
+      "id": "R4-code_cgc-069",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I",
+      "lacune": "Le code minimal ne fixe pas le régime de responsabilité des collectivités membres d'un syndicat mixte ni les modalités de mise en cause de leur garantie."
+    },
+    {
+      "id": "R4-code_cgc-070",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I",
+      "lacune": "Le code minimal ne détermine pas le champ d'application de la procédure de contestation des titres de recette locaux, laissant le juge sans base pour trancher l'opposabilité invoquée."
+    },
+    {
+      "id": "R4-code_cgc-071",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-072",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I",
+      "lacune": "Le code minimal ne précise pas les conditions de contestation d'une créance locale ni le délai et la procédure applicables devant le juge, renvoyant sans cadre aux dispositions maintenues."
+    },
+    {
+      "id": "R4-code_cgc-073",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code maintient le contentieux des redevances d'eau devant le juge judiciaire (art. 27) mais ne fixe aucun délai de contestation ni de prescription, l'article 57 renvoyant aux dispositions antérieures non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-074",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le régime de la prescription et des modalités de contestation des factures d'eau n'est pas fixé par le code, qui renvoie implicitement aux articles L. 2224-12-3 et suivants maintenus par l'article 57."
+    },
+    {
+      "id": "R4-code_cgc-075",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne règle pas le régime de responsabilité du service de l'eau en cas de consommation anormale ni les modalités de contestation, renvoyant aux dispositions antérieures maintenues."
+    },
+    {
+      "id": "R4-code_cgc-076",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Les modalités de recouvrement et de contestation des redevances d'eau (mise en demeure, délais) ne sont pas organisées par le code, qui renvoie aux articles R. 2224-19-9 et suivants maintenus."
+    },
+    {
+      "id": "R4-code_cgc-077",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne fixe aucun délai de contestation des titres de recettes ni les mentions obligatoires de ces titres, l'article 57 maintenant l'article L. 1617-5 sans le recodifier."
+    },
+    {
+      "id": "R4-code_cgc-078",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne précise pas si les règles de recouvrement des créances des collectivités s'appliquent aux établissements de santé, renvoyant aux dispositions antérieures maintenues."
+    },
+    {
+      "id": "R4-code_cgc-079",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne fixe pas l'obligation d'information de l'usager sur les modalités de facturation de l'eau ni son champ d'application (locaux d'habitation ou professionnels)."
+    },
+    {
+      "id": "R4-code_cgc-080",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-081",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne règle pas les modalités de recouvrement des redevances d'eau auprès des usagers professionnels, renvoyant aux articles R. 2224-19-9 et suivants maintenus."
+    },
+    {
+      "id": "R4-code_cgc-082",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne fixe pas le régime de la prescription des créances de redevance d'eau ni les modalités de contestation, renvoyant aux articles L. 2224-12-4 et R. 2224-20-1 maintenus."
+    },
+    {
+      "id": "R4-code_cgc-083",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code ne précise pas les règles de preuve et de contestation applicables aux redevances d'eau, renvoyant aux dispositions antérieures maintenues."
+    },
+    {
+      "id": "R4-code_cgc-084",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-085",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC (art. 27) mais ne fixe aucune procédure ni régime de recouvrement des redevances d'eau/assainissement (art. R.2224-19-9 abrogé), laissant le juge sans texte applicable."
+    },
+    {
+      "id": "R4-code_cgc-086",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57",
+      "lacune": "La qualification juridique des établissements publics locaux (EPIC/EPA) et le régime des cotisations sociales afférentes ne sont pas repris dans le code minimal, le renvoi transitoire de l'art. 57 ne couvrant pas cette matière."
+    },
+    {
+      "id": "R4-code_cgc-087",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal attribue les litiges de redevance d'assainissement au juge judiciaire (art. 27) sans reprendre les articles R.2224-19-2 et R.2224-19-4 régissant la procédure de recouvrement, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_cgc-088",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne régit les modalités de recouvrement et les intérêts de retard des redevances d'eau et d'assainissement, l'article R.2224-19-9 étant abrogé sans équivalent."
+    },
+    {
+      "id": "R4-code_cgc-089",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57",
+      "lacune": "Le régime de la prescription et de la mise en demeure préalable au recouvrement des créances des collectivités (art. L.1617-5) n'est pas repris, le renvoi transitoire ne visant pas les procédures de recouvrement."
+    },
+    {
+      "id": "R4-code_cgc-090",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-091",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-092",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-093",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Les articles L.2224-12 et suivants régissant les redevances d'eau et d'assainissement sont abrogés sans reprise, privant le juge de tout fondement pour trancher les litiges de facturation."
+    },
+    {
+      "id": "R4-code_cgc-094",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 57",
+      "lacune": "Le code minimal permet la délégation à l'exécutif (art. 7) mais ne fixe ni le régime des subdélégations ni les conditions d'ester en justice du maire (art. L.2122-22/23 abrogés), laissant la capacité juridique des élus sans cadre."
+    },
+    {
+      "id": "R4-code_cgc-095",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Comme pour les autres litiges de redevance, le code minimal ne prévoit aucune procédure de mise en demeure ni de recouvrement contentieux des redevances SPIC, l'article R.2224-19-9 étant abrogé."
+    },
+    {
+      "id": "R4-code_cgc-096",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 27, 57",
+      "lacune": "Le code minimal attribue la compétence déchets aux communes (art. 12) et les litiges de redevance au juge judiciaire (art. 27) mais abroge les articles L.2224-13 et L.2333-76 sans reprendre le régime de la redevance d'enlèvement des ordures ménagères."
+    },
+    {
+      "id": "R4-code_cgc-097",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 27",
+      "lacune": "L'article 57 I maintient les dispositions relatives aux procédures budgétaires et comptables sans préciser le régime de l'ampliation et de la preuve de notification des titres exécutoires (L. 1617-5), laissant le juge sans règle applicable pendant la transition."
+    },
+    {
+      "id": "R4-code_cgc-098",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 29",
+      "lacune": "L'article 57 I maintient les opérations funéraires sans déterminer les règles de compétence et de procédure applicables aux demandes d'exhumation et d'organisation des funérailles (R. 2213-40 et suivants), créant un vide procédural pour le juge."
+    },
+    {
+      "id": "R4-code_cgc-099",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 29",
+      "lacune": "Le maintien des opérations funéraires par l'article 57 I ne précise pas le régime des contrats et concessions funéraires (L. 2223-18-2, R. 2213-37 et suivants), laissant sans base légale le contentieux des prestations funéraires."
+    },
+    {
+      "id": "R4-code_cgc-100",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, art. 12",
+      "lacune": "L'article 57 I maintient les dispositions budgétaires et comptables sans régler le régime de la prise en charge des frais de fonctionnement des services départementaux (L. 2135-2), laissant le juge social sans texte de référence."
+    },
+    {
+      "id": "R4-code_cgc-101",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, art. 12",
+      "lacune": "Le maintien des procédures budgétaires et comptables ne précise pas le régime de restitution des sommes indûment versées par l'employeur au titre des AT/MP (L. 2135-2), créant un vide pour le juge social."
+    },
+    {
+      "id": "R4-code_cgc-102",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "L'article 27 renvoie au juge judiciaire les litiges individuels des SPIC mais ne fixe pas le régime de la détection des fuites et de la réduction de facture d'eau (L. 2224-12-4), laissant le juge sans règle de fond applicable."
+    },
+    {
+      "id": "R4-code_cgc-103",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "L'article 27 attribue au juge judiciaire les litiges de redevance d'eau sans déterminer les conditions de la réduction pour augmentation anormale de consommation (L. 2224-12-4 III bis), vide de fond pour le juge."
+    },
+    {
+      "id": "R4-code_cgc-104",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, art. 57 I",
+      "lacune": "L'article 24 laisse libre le mode de gestion de l'eau mais ne précise pas les obligations de raccordement et de desserte (L. 2224-7-1), laissant le juge des référés sans norme applicable."
+    },
+    {
+      "id": "R4-code_cgc-105",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 27",
+      "lacune": "L'article 57 I maintient les procédures comptables sans régler la procédure de recouvrement forcé des titres exécutoires et la saisie-attribution entre les mains du comptable (L. 1617-5), blocage réel du juge de l'exécution."
+    },
+    {
+      "id": "R4-code_cgc-106",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 29",
+      "lacune": "Le maintien des opérations funéraires par l'article 57 I ne fixe pas les conditions de l'exhumation et de la responsabilité des opérateurs funéraires (R. 2213-40 et suivants), laissant le juge civil sans régime applicable."
+    },
+    {
+      "id": "R4-code_cgc-107",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, art. 12",
+      "lacune": "L'article 57 I maintient les dispositions budgétaires sans préciser le régime de la contribution des communes aux dépenses de fonctionnement des services départementaux (L. 2135-2), vide pour le juge social."
+    },
+    {
+      "id": "R4-code_cgc-108",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, art. 12",
+      "lacune": "Le maintien des procédures budgétaires et comptables ne règle pas la restitution des sommes indûment versées par l'employeur au titre des AT/MP (L. 2135-2), laissant le juge social sans texte."
+    },
+    {
+      "id": "R4-code_cgc-109",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe ni le taux ni les modalités de la majoration pour retard de paiement des redevances d'eau/assainissement, renvoyant à des dispositions abrogées non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-110",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 29, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-111",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 40, 57",
+      "lacune": "Le code minimal ne prévoit pas le régime de la cession des créances des collectivités (L.2214-12-4) ni les intérêts moratoires applicables aux marchés, laissant un vide procédural pour le juge."
+    },
+    {
+      "id": "R4-code_cgc-112",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne régit la majoration de la redevance d'assainissement pour retard de paiement, le renvoi à l'article R.2224-19-9 abrogé étant sans équivalent."
+    },
+    {
+      "id": "R4-code_cgc-113",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, 57",
+      "lacune": "Le code minimal ne fixe pas la procédure de recherche des proches parents pour les opérations funéraires, renvoyant à des dispositions maintenues sans recodification."
+    },
+    {
+      "id": "R4-code_cgc-114",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas l'action des comptables publics en recouvrement forcé des redevances SPIC ni la compétence du juge de l'exécution, créant un vide opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-115",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit pas le régime de dégrèvement de la redevance d'assainissement pour occupants en difficulté (L.2224-12-4 III bis), laissant le juge sans fondement."
+    },
+    {
+      "id": "R4-code_cgc-116",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 40, 57",
+      "lacune": "Le code minimal ne précise pas le régime de paiement et de délais applicable aux redevances de services publics locaux, renvoyant à des dispositions abrogées."
+    },
+    {
+      "id": "R4-code_cgc-117",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 26, 57",
+      "lacune": "Le code minimal ne fixe pas les pouvoirs de police spéciale du maire en matière d'incendie et de secours (L.2212-2-5°) ni l'articulation avec les SDIS, laissant un vide pour le juge des référés."
+    },
+    {
+      "id": "R4-code_cgc-118",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit aucune majoration pour retard de paiement des redevances d'eau, le juge ne pouvant statuer sur la demande."
+    },
+    {
+      "id": "R4-code_cgc-119",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne régit ni la recevabilité de l'action en recouvrement des redevances (L.1617-5) ni le dégrèvement pour occupants en difficulté, privant le juge de base légale."
+    },
+    {
+      "id": "R4-code_cgc-120",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-121",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 54, 57",
+      "lacune": "Le code minimal abroge la taxe transport (art. 44) sans maintenir de régime transitoire pour les exonérations et contentieux en cours, privant le juge de la règle applicable au litige."
+    },
+    {
+      "id": "R4-code_cgc-122",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, 54",
+      "lacune": "Les articles R2333-14 et R2333-15 (titre exécutoire de la taxe de séjour) ne sont ni maintenus ni recodifiés, laissant sans base légale le contrôle du titre exécutoire."
+    },
+    {
+      "id": "R4-code_cgc-123",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC (art. 27) mais n'énonce aucune règle sur la facturation et le recouvrement de l'eau, les articles L. 2224-12 et R. 2224-19-8 n'étant pas maintenus."
+    },
+    {
+      "id": "R4-code_cgc-124",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 57 I",
+      "lacune": "L'article L. 1311-17 sur les libéralités et legs aux collectivités n'est pas maintenu ni remplacé, privant le juge de la règle de révocation d'un legs."
+    },
+    {
+      "id": "R4-code_cgc-125",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-126",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 29, 57 I",
+      "lacune": "L'article 29 ouvre la concurrence funéraire mais ne fixe aucune obligation de remise des cendres ni sanction, les articles L. 2223-18-1 et suivants n'étant pas maintenus."
+    },
+    {
+      "id": "R4-code_cgc-127",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Aucune disposition ne régit la facturation de l'assainissement collectif ni les modalités de recouvrement, l'article R. 2224-19-9 n'étant pas maintenu."
+    },
+    {
+      "id": "R4-code_cgc-128",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Le code minimal ne comporte aucune règle sur la facturation des services d'eau et d'assainissement, l'article R. 2224-19-8 n'étant pas maintenu."
+    },
+    {
+      "id": "R4-code_cgc-129",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-130",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 44, 57 I",
+      "lacune": "Les articles L. 2333-7, L. 2333-9 et R. 2333-14 sur la taxe de séjour ne sont ni maintenus ni remplacés, laissant le juge sans règle sur le titre exécutoire."
+    },
+    {
+      "id": "R4-code_cgc-131",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57 I",
+      "lacune": "Le code minimal ne fixe aucune obligation de service en matière d'eau et d'assainissement (continuité, qualité), les articles L. 2224-7 à L. 2224-11 n'étant pas maintenus."
+    },
+    {
+      "id": "R4-code_cgc-132",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57 I",
+      "lacune": "Aucune disposition ne prévoit le dégrèvement ou la remise gracieuse de la redevance d'eau pour les occupants en difficulté, les articles L. 2224-12-4 III bis et R. 2224-20-1 n'étant pas maintenus."
+    },
+    {
+      "id": "R4-code_cgc-133",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 51, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-134",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-135",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 17, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-136",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-137",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 51, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-138",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 40, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-139",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 51, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-140",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 51, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-141",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-142",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-143",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 51, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-144",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 51, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-145",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 27",
+      "lacune": "Le code maintient provisoirement les procédures de recouvrement des créances locales (art. 57 I) sans fixer la répartition de compétence entre juge judiciaire et juge administratif pour les poursuites de recouvrement forcé, l'article 27 ne visant que les litiges individuels SPIC/usagers."
+    },
+    {
+      "id": "R4-code_cgc-146",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, art. 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-147",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "Le code ne règle pas la compétence juridictionnelle ni la procédure de contestation des poursuites de recouvrement forcé des créances locales (saisies, avis à tiers détenteur), l'article 27 se limitant aux litiges individuels SPIC/usagers et l'article 57 I renvoyant à une recodification future."
+    },
+    {
+      "id": "R4-code_cgc-148",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, art. 57 I",
+      "lacune": "Le code ne prévoit aucune procédure de restitution du mobilier ni de sanction (astreinte) en cas de rétention irrégulière de biens communaux, l'article 30 ne régissant que la gestion et la cession du patrimoine."
+    },
+    {
+      "id": "R4-code_cgc-149",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, art. 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-150",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, art. 57 I",
+      "lacune": "Le code ne confère au maire aucun pouvoir de police spéciale de péril imminent ni ne fixe la procédure de démolition d'office d'un bâtiment menaçant ruine, l'article 26 ne visant que la police générale et l'article 57 I renvoyant aux dispositions antérieures non identifiées."
+    },
+    {
+      "id": "R4-code_cgc-151",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, art. 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-152",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "Le code ne fixe ni la compétence juridictionnelle ni la procédure applicable aux contestations de saisies mobilières opérées pour le recouvrement de créances locales, l'article 27 ne couvrant que les litiges individuels SPIC/usagers."
+    },
+    {
+      "id": "R4-code_cgc-153",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, art. 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-154",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, art. 57 I",
+      "lacune": "L'article 29 ouvre les prestations funéraires à la concurrence mais ne fixe ni les conditions d'habilitation des opérateurs funéraires ni le régime des contrats de concession de services funéraires, renvoyés à une recodification future par l'article 57 I."
+    },
+    {
+      "id": "R4-code_cgc-155",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, art. 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-156",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "Le code ne règle pas la procédure de contestation des saisies mobilières et des mesures d'exécution forcée engagées par les collectivités pour recouvrer leurs créances, l'article 27 se limitant aux litiges individuels SPIC/usagers."
+    },
+    {
+      "id": "R4-code_cgc-157",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 17, 57",
+      "lacune": "Le code abroge l'intercommunalité obligatoire et dissout les syndicats mixtes inactifs, mais ne fixe pas le régime juridique des syndicats mixtes ouverts/fermés encore actifs, renvoyant à des dispositions maintenues sans les identifier précisément."
+    },
+    {
+      "id": "R4-code_cgc-158",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-159",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-160",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code renvoie aux dispositions maintenues relatives aux procédures budgétaires et comptables sans reprendre le régime de la facturation et du recouvrement de l'eau (art. L. 2224-12-4), laissant le juge sans texte opérationnel sur les délais et voies de recours."
+    },
+    {
+      "id": "R4-code_cgc-161",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-162",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne reprend pas le régime contentieux de la redevance d'assainissement et de l'eau (art. L. 2224-12-4 et R. 2224-19-9), renvoyant à des dispositions maintenues sans préciser la compétence juridictionnelle ni les délais de recours."
+    },
+    {
+      "id": "R4-code_cgc-163",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne fixe pas le régime de la redevance d'assainissement collectif et de la facturation aux copropriétaires, laissant un vide sur l'imputation des charges et les recours."
+    },
+    {
+      "id": "R4-code_cgc-164",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-165",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 26, 57",
+      "lacune": "Le code maintient les pouvoirs de police du maire sans reprendre le régime des délégations de signature et des droits de police judiciaire (art. L. 2122-16), privant le juge pénal du fondement textuel opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-166",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code ne reprend pas les dispositions relatives à la mise en demeure et au délai de trois mois pour le paiement de la redevance d'eau, renvoyant à des textes maintenus non identifiés."
+    },
+    {
+      "id": "R4-code_cgc-167",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 57",
+      "lacune": "Le code ne reprend pas le régime de l'assainissement non collectif et des délais de mise en conformité (art. L. 2224-8), laissant le juge sans base opérationnelle pour statuer sur les obligations des usagers."
+    },
+    {
+      "id": "R4-code_cgc-168",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 47, 57",
+      "lacune": "Le code ne précise pas les mentions obligatoires des délais et voies de recours dans les actes locaux, ni le régime de l'indemnisation du préjudice résultant d'un acte irrégulier, renvoyant à des dispositions maintenues sans les identifier."
+    },
+    {
+      "id": "R4-code_cgc-169",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 57",
+      "lacune": "Le code minimal abroge le CGCT sans recodifier le régime de responsabilité des syndicats mixtes (art. L.5721-1), laissant le juge civil sans texte de référence pour trancher la responsabilité."
+    },
+    {
+      "id": "R4-code_cgc-170",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 54, 57",
+      "lacune": "Le code minimal ne prévoit aucune disposition sur la preuve et le paiement des créances contractuelles des collectivités, renvoyant au code civil sans texte local applicable."
+    },
+    {
+      "id": "R4-code_cgc-171",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 54",
+      "lacune": "Le code minimal ne fixe aucune règle de procédure de contestation des titres exécutoires locaux (ex-L.1617-5), privant le juge de la détermination du recours préalable obligatoire ou non."
+    },
+    {
+      "id": "R4-code_cgc-172",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 54",
+      "lacune": "Le code minimal ne régit pas les obligations de raccordement à l'assainissement collectif ni les modalités de mise en demeure, laissant le juge sans base légale pour apprécier la responsabilité de la collectivité."
+    },
+    {
+      "id": "R4-code_cgc-173",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-174",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 41, 54",
+      "lacune": "Le code minimal plafonne les garanties d'emprunt à 30 % des recettes (art. 41) mais ne règle pas le régime des cautionnements et garanties consentis par les collectivités à des tiers, laissant le juge sans texte pour apprécier la validité des engagements antérieurs."
+    },
+    {
+      "id": "R4-code_cgc-175",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 21, 54",
+      "lacune": "Le code minimal mentionne les SDIS (art. 21) sans fixer le régime statutaire de leurs personnels ni les conditions de rupture de leur contrat de travail, renvoyant au droit commun sans texte spécifique."
+    },
+    {
+      "id": "R4-code_cgc-176",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 54",
+      "lacune": "Le code minimal ne régit pas les servitudes de passage des eaux et canalisations sur le domaine public local (ex-L.2411-1), laissant le juge civil sans texte pour apprécier la régularité de l'occupation."
+    },
+    {
+      "id": "R4-code_cgc-177",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 54",
+      "lacune": "Le code minimal ne fixe pas les modalités de recouvrement et de contestation des redevances d'assainissement (ex-R.2224-19-6 et suivants), privant le juge du régime procédural applicable."
+    },
+    {
+      "id": "R4-code_cgc-178",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 54",
+      "lacune": "Le code minimal ne prévoit aucune disposition sur les modalités de facturation et de recouvrement de la redevance d'eau potable (ex-L.2224-12-1), laissant le juge sans texte local pour trancher le litige de paiement."
+    },
+    {
+      "id": "R4-code_cgc-179",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 54",
+      "lacune": "Le code minimal ne régit pas les conséquences de la constatation d'une fuite sur le réseau d'eau potable ni les modalités de mise en demeure de l'usager (ex-L.2224-12), laissant le juge sans base légale."
+    },
+    {
+      "id": "R4-code_cgc-180",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 14, 52, 54",
+      "lacune": "Le code minimal organise le retrait d'un EPCI (art. 14 et 52) mais ne fixe pas le régime des mesures conservatoires et des compétences exercées pendant le préavis de douze mois, laissant le juge sans texte pour statuer sur les mesures urgentes."
+    },
+    {
+      "id": "R4-code_cgc-181",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC-usagers (art. 27) mais ne fixe aucune règle de fond sur la redevance d'assainissement, la majoration pour retard de paiement ni la procédure de recouvrement, l'article 57 ne maintenant que les procédures budgétaires et comptables."
+    },
+    {
+      "id": "R4-code_cgc-182",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "La redevance d'enlèvement des ordures ménagères (REOM) n'est ni maintenue par l'article 57 ni régie par le code minimal, qui interdit toute taxe locale hors CGI minimal (art. 44) sans définir le régime de la REOM ni sa nature juridique."
+    },
+    {
+      "id": "R4-code_cgc-183",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne régit la majoration de la redevance d'assainissement pour défaut de paiement ni le régime de la prescription et des intérêts, l'article 57 ne maintenant pas les articles R. 2224-19-9 et suivants."
+    },
+    {
+      "id": "R4-code_cgc-184",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 57",
+      "lacune": "L'article 30 traite des sections de commune et de leur patrimoine mais ne prévoit aucune procédure de révision des conditions d'attribution ou de gestion des biens de section, ni le régime contentieux de la révision visé par l'ancien article L. 1311-17."
+    },
+    {
+      "id": "R4-code_cgc-185",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit aucune obligation pour le service d'eau potable de signaler une augmentation anormale de consommation ni le droit à remise gracieuse de la facture, l'article 57 ne maintenant pas les articles L. 2224-12-4 et suivants."
+    },
+    {
+      "id": "R4-code_cgc-186",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le régime de la redevance d'assainissement, de sa majoration et de son recouvrement n'est pas maintenu par l'article 57 et n'est pas réglementé par le code minimal, qui se borne à renvoyer les litiges SPIC au juge judiciaire."
+    },
+    {
+      "id": "R4-code_cgc-187",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "La majoration de la redevance d'assainissement pour retard de paiement n'est régie par aucune disposition du code minimal ni maintenue par l'article 57, privant le juge de tout fondement textuel."
+    },
+    {
+      "id": "R4-code_cgc-188",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne fixe les modalités de recouvrement de la redevance d'assainissement en cas de défaut de paiement, l'article 57 ne maintenant pas l'article R. 2224-19-9."
+    },
+    {
+      "id": "R4-code_cgc-189",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "Le code minimal abroge les taxes locales affectées (art. 44) sans maintenir le régime de la taxe de séjour ni les poursuites et garanties de recouvrement des titres exécutoires locaux (ancien art. L. 1617-5), laissant le juge sans base légale."
+    },
+    {
+      "id": "R4-code_cgc-190",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 57",
+      "lacune": "L'article 26 confie au maire la police de la salubrité publique mais le code minimal ne prévoit aucune procédure d'injonction ou d'exécution d'office en matière d'hygiène et de salubrité, l'article 57 ne maintenant pas l'article L. 2212-2 dans ses modalités d'application."
+    },
+    {
+      "id": "R4-code_cgc-191",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne régit ni le recouvrement de la redevance d'assainissement en cas de défaut de paiement ni les majorations applicables, l'article 57 ne maintenant pas l'article R. 2224-19-9."
+    },
+    {
+      "id": "R4-code_cgc-192",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne fixe le régime de la redevance d'assainissement due par les copropriétaires ni les modalités de recouvrement auprès d'eux, l'article 57 ne maintenant pas les articles R. 2224-19-9 et suivants."
+    },
+    {
+      "id": "R4-code_cgc-193",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-194",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-195",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-196",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-197",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-198",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-199",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-200",
+      "statut": "JUGEABLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, 57",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-201",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-202",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code ne fixe ni les modalités de recouvrement forcé des créances locales ni le régime de suspension de la force exécutoire d'un titre de recettes, renvoyés à une ordonnance non encore prise."
+    },
+    {
+      "id": "R4-code_cgc-203",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-204",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 24, 27, 57",
+      "lacune": "Le code ne règle ni la compétence juridictionnelle ni le régime de substitution de plein droit en matière de gestion des eaux pluviales urbaines, renvoyés à une ordonnance non encore prise."
+    },
+    {
+      "id": "R4-code_cgc-205",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe ni le régime contentieux ni la compétence juridictionnelle des litiges relatifs aux taxes locales affectées (L. 2333-34 et suivants), renvoyés à une recodification par ordonnance sans délai ni juge désigné."
+    },
+    {
+      "id": "R4-code_cgc-206",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas la compétence juridictionnelle ni les exceptions au recouvrement des taxes locales affectées (L. 2333-64 et D. 2333-87), laissant le juge sans norme de référence."
+    },
+    {
+      "id": "R4-code_cgc-207",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit ni la procédure de mise en demeure ni le régime de la majoration pour non-paiement des factures d'eau (L. 2224-12-4), renvoyés à une ordonnance sans contenu."
+    },
+    {
+      "id": "R4-code_cgc-208",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe pas le régime de responsabilité et de recouvrement des redevances d'eau et d'assainissement (L. 2224-12-4, R. 2224-19-2, R. 2224-20-1), laissant le juge sans base légale."
+    },
+    {
+      "id": "R4-code_cgc-209",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code minimal ne précise pas le statut des établissements publics industriels et commerciaux locaux ni le régime des indus de cotisations les concernant (L. 5721-2, L. 2224-11), renvoyés à une ordonnance."
+    },
+    {
+      "id": "R4-code_cgc-210",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit ni le titre de recettes individuel ni le recours préalable gracieux obligatoire (L. 1617-5), privant le juge de la procédure applicable aux créances locales."
+    },
+    {
+      "id": "R4-code_cgc-211",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas la contestation des titres de recettes locaux ni l'articulation avec le livre des procédures fiscales (L. 1617-5), laissant la saisie sans cadre procédural."
+    },
+    {
+      "id": "R4-code_cgc-212",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe ni les modalités de facturation de l'eau ni les exceptions au droit à l'eau (L. 2224-12-4, R. 2224-20-1), renvoyés à une ordonnance sans contenu."
+    },
+    {
+      "id": "R4-code_cgc-213",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit pas le régime du III bis de l'article L. 2224-12-4 (plafonnement des factures d'eau), laissant le juge sans norme pour trancher le paiement."
+    },
+    {
+      "id": "R4-code_cgc-214",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle ni l'application du droit de la consommation aux factures d'eau ni les exceptions de R. 2224-20-1, renvoyés à une ordonnance sans délai ni contenu."
+    },
+    {
+      "id": "R4-code_cgc-215",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe pas le régime du plafonnement et de la contestation des factures d'eau (L. 2224-12-4 III bis), privant le juge de la règle de fond applicable."
+    },
+    {
+      "id": "R4-code_cgc-216",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit ni la majoration pour non-paiement ni les modalités de recouvrement des factures d'eau (R. 2224-19-9, R. 2224-20-1), renvoyés à une ordonnance sans contenu."
+    },
+    {
+      "id": "R4-code_cgc-217",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC-usagers (art. 27) mais ne fixe aucune règle sur la prescription, la contestation des créances d'eau et la procédure de recouvrement, ces dispositions étant maintenues sans contenu par l'art. 57."
+    },
+    {
+      "id": "R4-code_cgc-218",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 7, 30, 57",
+      "lacune": "Le code minimal ne précise pas les conditions de délégation au maire des actes de disposition immobilière ni l'articulation avec le droit civil de la promesse de vente, l'art. 57 maintenant les dispositions antérieures sans les recodifier."
+    },
+    {
+      "id": "R4-code_cgc-219",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition du code minimal ne régit le plafonnement des créances d'eau, la procédure de contestation ni les délais de prescription applicables aux redevances SPIC, l'art. 57 renvoyant à des textes non recodifiés."
+    },
+    {
+      "id": "R4-code_cgc-220",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe aucune règle sur l'application de la loi Warsmann aux créances d'eau, ni sur la prescription et la contestation des redevances SPIC, laissant un vide procédural pour le juge judiciaire."
+    },
+    {
+      "id": "R4-code_cgc-221",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 12, 29, 57",
+      "lacune": "Le code minimal ne traite pas du droit à sépulture dans les cimetières communaux ni des concessions funéraires, l'art. 57 maintenant les dispositions antérieures sans contenu opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-222",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 30, 57",
+      "lacune": "Le code minimal ne précise pas les conditions de constitution de servitudes ou d'actes de disposition du domaine public communal ni l'articulation avec la procédure de saisie immobilière, l'art. 57 renvoyant aux textes antérieurs."
+    },
+    {
+      "id": "R4-code_cgc-223",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe aucune règle sur la contestation des créances d'eau, la procédure de recouvrement ni les délais applicables, l'art. 57 maintenant des dispositions non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-224",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, 57",
+      "lacune": "Le code minimal ouvre les services funéraires à la concurrence (art. 29) mais ne règle pas le statut des agents communaux affectés aux opérations funéraires ni les conditions de reprise par les opérateurs privés, l'art. 57 maintenant les dispositions antérieures."
+    },
+    {
+      "id": "R4-code_cgc-225",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe pas la compétence juridictionnelle ni la procédure de contestation des créances non fiscales des collectivités, l'art. 57 renvoyant à des dispositions non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-226",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas la prescription des créances SPIC ni la contestation du recouvrement des redevances d'eau et d'assainissement, l'art. 57 maintenant les textes antérieurs sans contenu opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-227",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne précise pas la répartition des redevances entre part eau et part assainissement ni les règles de calcul des créances SPIC, l'art. 57 renvoyant aux dispositions antérieures."
+    },
+    {
+      "id": "R4-code_cgc-228",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe aucune règle sur l'action en recouvrement des créances non fiscales des communes, la charge des frais ni la procédure de contestation, l'art. 57 maintenant des dispositions non recodifiées."
+    },
+    {
+      "id": "R4-code_cgc-229",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 51, 57",
+      "lacune": "Le code minimal ne règle pas la répartition des compétences juridictionnelles pour les litiges contractuels des services publics industriels et commerciaux ni la survie des contrats antérieurs au-delà de l'article 51, laissant le juge sans norme de rattachement pour l'article L. 2233-76 abrogé."
+    },
+    {
+      "id": "R4-code_cgc-230",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-231",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 7, 57",
+      "lacune": "Le code minimal ne fixe pas le régime de recevabilité des actions des habitants contre les délibérations municipales (intérêt à agir, qualité du maire pour agir en justice), l'article 47 ne visant que le contribuable et l'article 57 renvoyant à une ordonnance future."
+    },
+    {
+      "id": "R4-code_cgc-232",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-233",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 40, 57",
+      "lacune": "Le code minimal abroge l'article L. 1617-5 sans fixer de régime de prescription ni de procédure de recouvrement des créances des collectivités, privant le juge de tout délai de prescription applicable aux redevances et créances locales."
+    },
+    {
+      "id": "R4-code_cgc-234",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 15",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-235",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 24, 27, 57",
+      "lacune": "Le code minimal ne prévoit pas le régime des redevances d'assainissement non collectif ni les pouvoirs de contrainte du maire en la matière, l'article 57 renvoyant à une ordonnance non encore prise."
+    },
+    {
+      "id": "R4-code_cgc-236",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 57",
+      "lacune": "Le code minimal ne définit pas les pouvoirs de police spéciale du maire en cas de danger grave ou imminent (travaux d'office, mise en demeure), l'article 57 renvoyant ces dispositions à une ordonnance future."
+    },
+    {
+      "id": "R4-code_cgc-237",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-238",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 40, 57",
+      "lacune": "Le code minimal ne fixe ni le régime de prescription des créances de redevance d'eau et d'assainissement ni la procédure de réclamation préalable obligatoire, l'article L. 1617-5 étant abrogé sans remplacement opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-239",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 51",
+      "lacune": "Le code minimal ne précise pas le régime des conventions de participation financière des collectivités à des contrats de prestation de services ni les exceptions à la compétence du juge judiciaire pour les SPIC, laissant le juge sans critère de répartition."
+    },
+    {
+      "id": "R4-code_cgc-240",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 40, 57",
+      "lacune": "Le code minimal abroge l'article L. 2224-12-4 sans fixer de délai de réclamation ni de procédure de contestation des factures d'eau, privant le juge de tout cadre procédural pour statuer sur la recevabilité de la réclamation."
+    },
+    {
+      "id": "R4-code_cgc-241",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 14, 52",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-242",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27",
+      "lacune": "Le code ne fixe aucun régime de preuve ni de présomption de fuite pour les litiges de consommation d'eau, laissant le juge sans critère pour apprécier le seuil de « deux fois la consommation »."
+    },
+    {
+      "id": "R4-code_cgc-243",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 30, 57",
+      "lacune": "L'article 30 autorise la cession du domaine privé sans préciser l'organe compétent ni la procédure de délibération, et l'article 57 maintient les dispositions antérieures sur le domaine sans les identifier, privant le juge de la règle de capacité du conseil municipal."
+    },
+    {
+      "id": "R4-code_cgc-244",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, 57",
+      "lacune": "Le code ouvre les prestations funéraires à la concurrence mais ne règle pas la remise conservatoire des urnes, renvoyant aux dispositions maintenues sans les énumérer."
+    },
+    {
+      "id": "R4-code_cgc-245",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-246",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-247",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 40",
+      "lacune": "Le code ne prévoit ni le taux ni les modalités des frais de recouvrement et intérêts moratoires applicables aux redevances d'eau et d'assainissement, renvoyant implicitement à des textes abrogés."
+    },
+    {
+      "id": "R4-code_cgc-248",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 40",
+      "lacune": "Le code ne prévoit ni le taux ni les modalités des frais de recouvrement et intérêts moratoires applicables aux redevances d'eau et d'assainissement, renvoyant implicitement à des textes abrogés."
+    },
+    {
+      "id": "R4-code_cgc-249",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-250",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27",
+      "lacune": "Le code ne fixe aucun régime de preuve ni de présomption de fuite pour les litiges de consommation d'eau, laissant le juge sans critère pour apprécier le seuil de « deux fois la consommation »."
+    },
+    {
+      "id": "R4-code_cgc-251",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-252",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57",
+      "lacune": "Le code maintient les dispositions relatives aux procédures budgétaires et comptables sans les énumérer ni fixer le régime de contestation des créances publiques, privant le juge commissaire de la règle applicable."
+    },
+    {
+      "id": "R4-code_cgc-253",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57 I, art. 27",
+      "lacune": "Le code maintient provisoirement les procédures de recouvrement des créances locales (art. 57 I) sans fixer de délai de recodification opposable ni articuler la compétence du juge judiciaire (art. 27) avec la procédure de saisie mobilière, laissant le juge sans règle de transition sur les poursuites en cours."
+    },
+    {
+      "id": "R4-code_cgc-254",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "Le code renvoie au maintien provisoire des dispositions relatives aux redevances d'assainissement (art. 57 I) sans reprendre la majoration de retard de l'article R. 2224-19-9, créant un vide sur le taux et l'assiette de la pénalité applicable aux impayés."
+    },
+    {
+      "id": "R4-code_cgc-255",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, art. 35",
+      "lacune": "Le code maintient les dispositions relatives aux emprunts locaux (art. 57 I) sans préciser le régime des prêts consentis par les collectivités à des particuliers ni l'articulation avec les règles de la consommation, laissant le juge sans fondement textuel pour statuer sur la validité du contrat."
+    },
+    {
+      "id": "R4-code_cgc-256",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-257",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 14, art. 57 I",
+      "lacune": "Le code abroge l'intercommunalité obligatoire (art. 14) mais maintient provisoirement les dispositions sur les EPCI (art. 57 I) sans régler la compétence du président d'EPCI en matière de police spéciale, laissant un vide de compétence pour les EPCI existants."
+    },
+    {
+      "id": "R4-code_cgc-258",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, art. 29",
+      "lacune": "Le code maintient provisoirement les opérations funéraires (art. 57 I) tout en ouvrant les prestations à la concurrence (art. 29) sans fixer les règles d'habilitation des opérateurs funéraires ni la police des cimetières, créant un vide procédural."
+    },
+    {
+      "id": "R4-code_cgc-259",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "Le code renvoie au maintien provisoire des dispositions sur les redevances d'assainissement (art. 57 I) sans reprendre la majoration de retard de l'article R. 2224-19-9, laissant le juge sans base textuelle pour chiffrer la pénalité."
+    },
+    {
+      "id": "R4-code_cgc-260",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-261",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57 I, art. 29",
+      "lacune": "Le code maintient provisoirement les opérations funéraires (art. 57 I) sans reprendre les règles relatives aux inscriptions sur les monuments funéraires (art. R. 2223-8), laissant le juge sans fondement pour trancher le litige sur le prénom d'usage."
+    },
+    {
+      "id": "R4-code_cgc-262",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-263",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-264",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, art. 57 I",
+      "lacune": "Le code renvoie au maintien provisoire des dispositions sur les redevances d'assainissement (art. 57 I) sans reprendre la majoration de retard de l'article R. 2224-19-9, laissant le juge sans base textuelle pour chiffrer la pénalité."
+    },
+    {
+      "id": "R4-code_cgc-265",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC-usagers (art. 27) mais ne fixe aucune règle de recouvrement des créances non fiscales (titre de recette, R2224-19-9) ni ne maintient expressément ces dispositions à l'art. 57, laissant un vide procédural pour le juge."
+    },
+    {
+      "id": "R4-code_cgc-266",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le contentieux du titre de recette contesté (créance non fiscale d'une collectivité) n'est pas réglé : l'art. 27 attribue compétence au juge judiciaire pour les SPIC mais l'art. 57 ne maintient pas les dispositions relatives aux titres de recette, créant un vide de compétence et de procédure."
+    },
+    {
+      "id": "R4-code_cgc-267",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 44, 57",
+      "lacune": "La contestation d'un titre de recette relatif à une taxe locale affectée (L2333-6 et suivants) n'a plus de régime procédural : l'art. 44 supprime les taxes locales affectées hors CGI minimal et l'art. 57 ne maintient pas les dispositions de recouvrement, laissant le juge sans cadre."
+    },
+    {
+      "id": "R4-code_cgc-268",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57",
+      "lacune": "L'art. 57 maintient les opérations funéraires mais sans préciser le régime de l'exhumation temporaire (R2213-40) ni la compétence du juge judiciaire en la matière, laissant un vide procédural pour trancher la demande."
+    },
+    {
+      "id": "R4-code_cgc-269",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27, 35",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-270",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 27",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-271",
+      "statut": "JUGEABLE",
+      "gravite": "AUCUNE",
+      "articles": "art. 41, 51",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-272",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 26, 57",
+      "lacune": "L'art. 57 maintient les pouvoirs de police du maire mais sans préciser le régime des occupations irrégulières du domaine public (L2212-2-5, L2212-4) ni la compétence du juge des référés pour ordonner l'expulsion, laissant un vide opérationnel."
+    },
+    {
+      "id": "R4-code_cgc-273",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le recouvrement des créances non fiscales des établissements publics locaux et de santé (L1611-5, L1617-5) n'est pas maintenu par l'art. 57 ni réglé par l'art. 27, privant le juge d'opposition à poursuites de tout fondement procédural."
+    },
+    {
+      "id": "R4-code_cgc-274",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-275",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-276",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 29, 57",
+      "lacune": "L'art. 29 ouvre les prestations funéraires à la concurrence mais ne fixe aucune règle sur l'organisation des funérailles et le choix de la sépulture (compétence du maire, police des cimetières), l'art. 57 ne maintenant pas ces dispositions, laissant le juge sans cadre."
+    },
+    {
+      "id": "R4-code_cgc-277",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe aucun régime de constatation et de recouvrement des consommations d'eau excédant un seuil anormal, ni la procédure contradictoire applicable, alors que l'article 57 maintient les dispositions antérieures relatives aux procédures budgétaires et comptables sans préciser le sort des articles L. 2224-12-4 et R. 2224-20-1."
+    },
+    {
+      "id": "R4-code_cgc-278",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 57, 29",
+      "lacune": "Le code minimal renvoie à l'article 57 le maintien des dispositions relatives aux opérations funéraires sans définir la notion de « plus proche parent » ni la procédure de désignation en cas de conflit, laissant le juge sans critère légal."
+    },
+    {
+      "id": "R4-code_cgc-279",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit aucune disposition sur la constatation des fuites d'eau, l'information de l'abonné et le plafonnement de la facturation, alors que l'article 57 maintient les procédures comptables sans viser expressément les articles L. 2224-12-4 et R. 2224-20-1."
+    },
+    {
+      "id": "R4-code_cgc-280",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne fixe ni le délai de mise en demeure ni le régime de la somme due à défaut de paiement dans le délai de trois mois pour les redevances d'eau, l'article 57 ne précisant pas le maintien des articles L. 2224-12-4 et suivants."
+    },
+    {
+      "id": "R4-code_cgc-281",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44, 54",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-282",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas le régime de la redevance d'assainissement ni les modalités de contestation devant le juge judiciaire, l'article 57 maintenant les procédures comptables sans identifier les articles R. 2224-19-9 et suivants."
+    },
+    {
+      "id": "R4-code_cgc-283",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne prévoit aucune règle sur le paiement de la première facture d'eau, les modalités de recouvrement et les voies de contestation, l'article 57 ne visant pas expressément les articles L. 2224-12 et L. 2224-12-4."
+    },
+    {
+      "id": "R4-code_cgc-284",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne comporte aucune disposition sur le contentieux contractuel des services d'eau et d'assainissement, l'article 57 renvoyant aux dispositions maintenues sans en dresser la liste précise."
+    },
+    {
+      "id": "R4-code_cgc-285",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 12, 27, 57",
+      "lacune": "Le code minimal attribue la compétence eau et assainissement à la commune (art. 12) mais ne fixe ni le régime de la redevance, ni les obligations du service, ni la répartition des compétences en cas de transfert, l'article 57 ne précisant pas le maintien des articles L. 2224-7-1, L. 2224-8 et L. 2224-12-1."
+    },
+    {
+      "id": "R4-code_cgc-286",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal ne règle pas les mentions obligatoires des factures d'eau ni le régime de la prescription et de la contestation, l'article 57 ne visant pas expressément l'article L. 2224-12-4 III bis."
+    },
+    {
+      "id": "R4-code_cgc-287",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 9, 57",
+      "lacune": "Le code minimal ne fixe pas le régime fiscal et social des indemnités des conseillers régionaux, l'article 9 ne visant que les indemnités de fonction des élus locaux sans préciser leur imposition."
+    },
+    {
+      "id": "R4-code_cgc-288",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code minimal ne précise pas les mentions obligatoires des actes administratifs locaux permettant d'identifier leur auteur, l'article 57 maintenant les dispositions relatives au contrôle budgétaire sans viser l'article L. 1617-4°."
+    },
+    {
+      "id": "R4-code_cgc-289",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le code minimal renvoie au juge judiciaire les litiges SPIC (art. 27) mais ne fixe aucune procédure de recouvrement forcé ni de titre exécutoire pour les redevances d'eau, l'article R.2224-19-9 n'étant pas maintenu par l'article 57."
+    },
+    {
+      "id": "R4-code_cgc-290",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le plafonnement légal des factures d'eau en cas de fuite (L.2224-12-4 III bis) n'est ni repris ni maintenu par l'article 57, privant le juge du fondement du dégrèvement."
+    },
+    {
+      "id": "R4-code_cgc-291",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le régime de contestation des redevances d'assainissement et la compétence du juge de l'exécution ne sont pas organisés, l'article 27 ne réglant que la répartition administrative/judiciaire."
+    },
+    {
+      "id": "R4-code_cgc-292",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Aucune disposition ne reprend le mécanisme de dégrèvement pour surconsommation d'eau ni la charge de la preuve associée, l'article 57 ne maintenant pas L.2224-12-4."
+    },
+    {
+      "id": "R4-code_cgc-293",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le code minimal ne prévoit ni la procédure de saisie administrative à tiers détenteur ni les mentions obligatoires de l'avis des sommes à payer (L.1617-5), l'article 57 ne les maintenant pas expressément."
+    },
+    {
+      "id": "R4-code_cgc-294",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 20, 57",
+      "lacune": "Le régime des aides locales aux entreprises (L.1511-3) n'est pas repris, l'article 20 se bornant aux plafonds européens sans procédure d'octroi ni de contestation."
+    },
+    {
+      "id": "R4-code_cgc-295",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "Le délai de deux mois de contestation de l'avis des sommes à payer et la procédure de recouvrement des créances locales (L.1617-5) ne sont pas maintenus, bloquant le juge."
+    },
+    {
+      "id": "R4-code_cgc-296",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le régime contentieux du forfait de post-stationnement (D.2333-87) n'est ni repris ni maintenu, laissant sans fondement la contestation devant le juge."
+    },
+    {
+      "id": "R4-code_cgc-297",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "La procédure de recouvrement des redevances d'eau en cas de défaut de paiement (R.2224-19-9) n'est pas maintenue, privant le juge du fondement de la condamnation."
+    },
+    {
+      "id": "R4-code_cgc-298",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 27, 57",
+      "lacune": "Le plafonnement des factures d'eau pour fuite (L.2224-12-4 III bis) n'est pas repris, le juge ne pouvant statuer sur la demande subsidiaire de dégrèvement."
+    },
+    {
+      "id": "R4-code_cgc-299",
+      "statut": "LACUNE_REELLE",
+      "gravite": "MOYENNE",
+      "articles": "art. 27, 57",
+      "lacune": "Le régime du forfait de post-stationnement et ses modalités de contestation (D.2333-87) ne sont pas maintenus, laissant le contentieux sans base textuelle."
+    },
+    {
+      "id": "R4-code_cgc-300",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 5, 57",
+      "lacune": "La saisie administrative à tiers détenteur et les conditions de contestation de l'avis des sommes à payer (L.1617-5, L.281) ne sont pas maintenues, empêchant le juge de statuer sur la mainlevée."
+    },
+    {
+      "id": "R4-code_cgc-301",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-302",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-303",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-304",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-305",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-306",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-307",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-308",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-309",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-310",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-311",
+      "statut": "CHOIX_POLITIQUE",
+      "gravite": "AUCUNE",
+      "articles": "art. 44",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-312",
+      "statut": "HORS_CHAMP",
+      "gravite": "AUCUNE",
+      "articles": "",
+      "lacune": ""
+    },
+    {
+      "id": "R4-code_cgc-313",
+      "statut": "LACUNE_REELLE",
+      "gravite": "HAUTE",
+      "articles": "art. 57, 27",
+      "lacune": "Le code minimal ne règle pas la procédure de recouvrement forcé des créances locales (opposition, saisie, titre exécutoire) ni le régime contentieux de l'exécution, renvoyant à des dispositions maintenues sans les identifier, ce qui prive le juge de l'exécution de base textuelle claire."
+    }
+  ]
+}
