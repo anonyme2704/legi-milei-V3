@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16 12:55:55",
-  "title": "Code des transports minimal (V2.0 — 60 articles)",
+  "generated_at": "2026-12-16 23:10:08",
+  "title": "Code des transports minimal (V2.1 — 63 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 63,
-    "words_count": 3556,
+    "words_count": 3811,
     "broken_internal_refs": [],
-    "internal_edges_count": 13,
+    "internal_edges_count": 15,
     "typos": [],
     "eu_requirements_total": 14,
     "eu_requirements_ok": 14,
     "eu_requirements_anchored": 14,
     "eu_flexibilities_used": 12,
-    "executable_tests_passed": 12,
+    "executable_tests_passed": 13,
     "nature_breakdown": {
       "Constitution + UE": 3,
       "Souplesse libérale": 16,
@@ -32,10 +32,10 @@
     "new_articles": 63,
     "articles_reduction_pct": 99.31,
     "old_words": 1050370,
-    "new_words": 3556,
-    "words_reduction_pct": 99.66,
+    "new_words": 3811,
+    "words_reduction_pct": 99.64,
     "reading_time_old_hours": 79.6,
-    "reading_time_new_minutes": 16.0
+    "reading_time_new_minutes": 17.0
   },
   "eu_conformity_matrix": [
     {
@@ -504,6 +504,11 @@
       "name": "Art.57 & 59: non-rétroactivité & abrogation des 9 178 articles",
       "passed": true,
       "detail": "Art. 4, 16, 17 DDHC"
+    },
+    {
+      "name": "Art.21, 30, 52, 54 & 59 (V2.1): fraude tachygraphe 561/2006 & 165/2014, abordage Bruxelles 1910, litiges marins MLC 2006 & pensions marins",
+      "passed": true,
+      "detail": "Correctifs jurisprudence R4"
     }
   ],
   "articles": [
@@ -763,7 +768,7 @@
       "titre": "Droit commun du travail dans le secteur ferroviaire",
       "nature": "Souplesse libérale",
       "base": "Fin des décrets statutaires ferroviaires dérogatoires ; Renvoi Code du travail minimal",
-      "texte": "Les personnels des entreprises ferroviaires et du gestionnaire d'infrastructure relèvent exclusivement du Code du travail minimal et des contrats librement négociés, sans régime statutaire réglementaire dérogatoire pour les recrutements intervenant après l'entrée en vigueur du présent code.",
+      "texte": "Les personnels des entreprises ferroviaires et du gestionnaire d'infrastructure relèvent exclusivement du Code du travail minimal et des contrats librement négociés, sans régime statutaire réglementaire dérogatoire pour les recrutements intervenant après l'entrée en vigueur du présent code. Les litiges individuels relatifs au contrat d'engagement, à la rémunération et à la rupture du contrat de travail des gens de mer et marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006), devant le conseil de prud'hommes ou le tribunal judiciaire compétent.",
       "titre_section": "Livre II — Transports ferroviaires ouverts à la concurrence",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des décrets statutaires ferroviaires dérogatoires ; Renvoi Code du travail minimal"
@@ -868,7 +873,7 @@
       "titre": "Temps de conduite, repos et tachygraphe (strict socle UE)",
       "nature": "UE",
       "base": "Règlements (CE) n° 561/2006 & (UE) n° 165/2014",
-      "texte": "Les durées maximales de conduite, pauses, temps de repos et règles d'utilisation du tachygraphe dans les transports routiers sont exclusivement régis par les règlements européens en vigueur.",
+      "texte": "Les durées maximales de conduite, pauses, temps de repos et règles d'utilisation du tachygraphe dans les transports routiers sont exclusivement régis par les règlements européens en vigueur. Conformément aux règlements (CE) n° 561/2006 et (UE) n° 165/2014, toute fraude au tachygraphe, détérioration ou manipulation de l'appareil de contrôle, utilisation d'une carte de conducteur irrégulière ou dépassement grave des temps de conduite expose son auteur aux sanctions pénales prévues au II de l'article 52.",
       "titre_section": "Livre III — Transport routier, taxis, VTC et autocars libérés",
       "sources_ue": [
         "Règlements (CE) n° 561/2006 & (UE) n° 165/2014"
@@ -1144,7 +1149,7 @@
       "titre": "Sanctions proportionnées et dépénalisation des manquements formels",
       "nature": "Constitution + Souplesse",
       "base": "Art. 8 DDHC (nécessité et proportionnalité des peines)",
-      "texte": "I. Les manquements aux obligations d'accès non discriminatoire ou de transparence sont passibles d'une sanction administrative proportionnée. Celle-ci est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, et portée à 5 % en cas de réitération. Elle est prononcée après procédure contradictoire.\n\nII. Le fait d'exercer l'activité mentionnée à l'article 25 sans enregistrement, ou au moyen d'un enregistrement obtenu par fraude, est puni d'un an d'emprisonnement et de 15 000 € d'amende.\n\nIII. Les infractions pénales du code abrogé à l'article 59 sont abrogées, à l'exception de celles maintenues par le II de cet article.",
+      "texte": "I. Les manquements aux obligations d'accès non discriminatoire ou de transparence sont passibles d'une sanction administrative proportionnée. Celle-ci est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, et portée à 5 % en cas de réitération. Elle est prononcée après procédure contradictoire.\n\nII. Le fait d'exercer l'activité mentionnée à l'article 25 sans enregistrement, ou au moyen d'un enregistrement obtenu par fraude, est puni d'un an d'emprisonnement et de 15 000 € d'amende. Est puni d'un an d'emprisonnement et de 30 000 € d'amende le fait de falsifier, détériorer ou manipuler un tachygraphe, d'utiliser frauduleusement une carte de conducteur ou de commettre une infraction grave aux temps de conduite et de repos fixés par les règlements (CE) n° 561/2006 et (UE) n° 165/2014.\n\nIII. Les infractions pénales du code abrogé à l'article 59 sont abrogées, à l'exception de celles maintenues par le II de cet article.",
       "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1166,7 +1171,7 @@
       "titre": "Responsabilité des transporteurs alignée sur les conventions internationales",
       "nature": "International",
       "base": "Conventions de Montréal (air), COTIF/CIV-CIM (rail), CMR (route), Athènes/Bruxelles (mer)",
-      "texte": "La responsabilité civile des transporteurs de voyageurs et de marchandises est exclusivement régie par les conventions internationales ratifiées par la France et, à titre supplétif, par le droit commun des contrats du Code civil.",
+      "texte": "La responsabilité civile des transporteurs de voyageurs et de marchandises est exclusivement régie par les conventions internationales ratifiées par la France et, à titre supplétif, par le droit commun des contrats du Code civil. Le régime de l'abordage maritime, y compris pour les abordages purement internes entre navires français ou en eaux territoriales, est intégralement aligné sur la Convention internationale de Bruxelles du 23 septembre 1910 pour l'unification de certaines règles en matière d'abordage, notamment quant au partage de responsabilité proportionnel aux fautes commises et au délai de prescription de deux ans.",
       "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1221,7 +1226,7 @@
       "titre": "Abrogation intégrale du Code des transports antérieur (9 178 articles)",
       "nature": "Codification",
       "base": "Abrogation des 9 178 articles du Code des transports en vigueur",
-      "texte": "I. Le code des transports, dans ses parties législative et réglementaire, soit l'ensemble de ses 9 178 articles, est abrogé à la date d'entrée en vigueur du présent code, ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve du II et de l'article 63.\n\nII. Demeurent en vigueur jusqu'à l'entrée en vigueur de la loi qui les remplace :\n- 1° les dispositions instituant et organisant l'Autorité de régulation des transports, l'Établissement public de sécurité ferroviaire, la société SNCF et ses filiales, Voies navigables de France et Île-de-France Mobilités ;\n- 2° les dispositions relatives à la police des transports, notamment la répression de la fraude et les pouvoirs des agents assermentés, dont ceux de la SUGE et du GPSR ;\n- 3° les délits relatifs à la sécurité des transports, notamment l'alcoolémie des conducteurs de trains et la sûreté aéroportuaire ;\n- 4° les infractions pénales maintenues par le II de l'article 52.",
+      "texte": "I. Le code des transports, dans ses parties législative et réglementaire, soit l'ensemble de ses 9 178 articles, est abrogé à la date d'entrée en vigueur du présent code, ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve du II et de l'article 63.\n\nII. Demeurent en vigueur jusqu'à l'entrée en vigueur de la loi qui les remplace :\n- 1° les dispositions instituant et organisant l'Autorité de régulation des transports, l'Établissement public de sécurité ferroviaire, la société SNCF et ses filiales, Voies navigables de France et Île-de-France Mobilités ;\n- 2° les dispositions relatives à la police des transports, notamment la répression de la fraude et les pouvoirs des agents assermentés, dont ceux de la SUGE et du GPSR ;\n- 3° les délits relatifs à la sécurité des transports, notamment l'alcoolémie des conducteurs de trains et la sûreté aéroportuaire ;\n- 4° les infractions pénales maintenues par le II de l'article 52.\n\nIII. Les pensions de retraite et régimes de protection sociale spécifiques des marins relèvent exclusivement du Code unique des pensions publiques, militaires et marins minimal ; les litiges individuels de travail des marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006) conformément à l'article 21.",
       "titre_section": "Livre V — Régulateur, fiscalité transparente et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": "Abrogation des 9 178 articles du Code des transports en vigueur"

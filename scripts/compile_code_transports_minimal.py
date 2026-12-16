@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code des transports minimal (V2.0 — 60 articles) ».
+Compilateur du « Code des transports minimal (V2.1 — 63 articles) ».
 Remplace les 9 178 articles (1 050 370 mots) du Code des transports en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 14 exigences UE dans les
 5 directives CELLAR téléchargées, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
@@ -77,6 +77,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.50 & 51: ART indépendante, délai 6 semaines & recours effectif", "six semaines" in amap[51] and "article 16" in amap[51], "Art. 55-56 dir. 2012/34 & Art. 16 DDHC")
     check("Art.53: consentement à l'impôt et fin taxes affectées hors LFI", "loi de finances" in amap[53] and "article 34" in amap[53], "Art. 14 DDHC & Art. 34 Const.")
     check("Art.57 & 59: non-rétroactivité & abrogation des 9 178 articles", "stipulations initiales" in amap[57] and "9 178 articles" in amap[59], "Art. 4, 16, 17 DDHC")
+    check("Art.21, 30, 52, 54 & 59 (V2.1): fraude tachygraphe 561/2006 & 165/2014, abordage Bruxelles 1910, litiges marins MLC 2006 & pensions marins", "MLC 2006" in amap[21] and "561/2006" in amap[30] and "165/2014" in amap[30] and "30 000 €" in amap[52] and "1910" in amap[54] and "Code unique des pensions" in amap[59], "Correctifs jurisprudence R4")
     return tests
 
 
@@ -132,7 +133,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code des transports minimal (V2.0 — 60 articles)",
+        "title": "Code des transports minimal (V2.1 — 63 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -168,7 +169,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code des transports minimal (V2.0 — 60 articles)",
+        "# Code des transports minimal (V2.1 — 63 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -184,7 +185,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CODE DES TRANSPORTS MINIMAL (V1.0) ========")
+    print("\n======== COMPILATION CODE DES TRANSPORTS MINIMAL (V2.1) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

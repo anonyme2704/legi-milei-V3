@@ -1,8 +1,8 @@
-# Code général des impôts et des procédures fiscales minimal (V3.1 — 63 articles)
+# Code général des impôts et des procédures fiscales minimal (V3.2 — 63 articles)
 
 > **Avant (LEGI — 6 codes/textes fiscaux)** : `5,176` articles (`CGI 2 030 + Annexes I–IV 2 331 + LPF 815`) · `1,135,691` mots  
-> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,350` mots** (`-99.62 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
+> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,594` mots** (`-99.6 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **loi de finances / loi ordinaire** (Art. 2, 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72-2 Const.)
 
 ## Livre I — Principes constitutionnels et impôt sur le revenu
@@ -350,7 +350,7 @@ Le délai de six ans s'applique en cas d'activité occulte ou lorsque l'administ
 
 ### Article 51 — Contrôle fiscal contradictoire et plafonné à trois mois pour les PME *(`Constitution + Souplesse`)*
 
-Toute vérification de comptabilité ou examen fiscal fait l'objet d'un avis préalable précisant les années contrôlées et le droit de se faire assister d'un conseil. La vérification sur place des entreprises réalisant moins de dix millions d'euros de chiffre d'affaires ne peut excéder trois mois. La charge de la preuve de toute rectification incombe à l'administration fiscale.
+Toute vérification de comptabilité ou examen fiscal fait l'objet d'un avis préalable précisant les années contrôlées et le droit de se faire assister d'un conseil. La vérification sur place des entreprises réalisant moins de dix millions d'euros de chiffre d'affaires ne peut excéder trois mois. La charge de la preuve de toute rectification incombe à l'administration fiscale. Lorsque l'administration demande en cours d'instance une substitution de base légale ou de motif, elle ne peut être admise que si le contribuable n'est privé d'aucune des garanties de procédure attachées à la base ou au motif substitué, et après un débat contradictoire permettant au contribuable de présenter ses observations.
 
 - **Base** : Art. 16 DDHC (droits de la défense)
 
@@ -374,7 +374,7 @@ L'administration fiscale assure l'échange d'informations et la coopération adm
 
 ### Article 55 — Sanctions fiscales proportionnées et fin du cumul disproportionné *(`Constitution`)*
 
-Tout retard de paiement non excusé donne lieu à un intérêt de retard égal au taux légal et à une majoration de 10 %. La majoration de 40 % ne s'applique qu'en cas de manquement délibéré prouvé par l'administration, et de 80 % uniquement pour manœuvres frauduleuses caractérisées. Toute amende fiscale proportionnelle ou forfaitaire est strictement plafonnée et ne peut jamais excéder le montant des droits éludés ou de l'avantage fiscal indûment obtenu ; lorsque plusieurs amendes fiscales sanctionnent un même fait ou une même omission déclarative, seule l'amende la plus élevée est appliquée. Le cumul des sanctions fiscales et pénales ne peut jamais excéder le maximum légal le plus élevé. Est délibéré le manquement commis sciemment, la preuve incombant à l'administration. Une même personne ne peut être poursuivie pénalement pour des faits ayant donné lieu à majoration de 40 % ou de 80 % que si ces faits présentent une particulière gravité, appréciée selon le montant éludé, la nature des agissements ou les circonstances. Les défauts et retards déclaratifs sont sanctionnés conformément à l'article 62.
+Tout retard de paiement non excusé donne lieu à un intérêt de retard égal au taux légal et à une majoration de 10 %. La majoration de 40 % ne s'applique qu'en cas de manquement délibéré prouvé par l'administration, et de 80 % uniquement pour manœuvres frauduleuses caractérisées. Toute amende fiscale proportionnelle ou forfaitaire est strictement plafonnée et ne peut jamais excéder le montant des droits éludés ou de l'avantage fiscal indûment obtenu ; lorsque plusieurs amendes fiscales sanctionnent un même fait ou une même omission déclarative, seule l'amende la plus élevée est appliquée. Le cumul des sanctions fiscales et pénales ne peut jamais excéder le maximum légal le plus élevé. Est délibéré le manquement commis sciemment, la preuve incombant à l'administration. Une même personne ne peut être poursuivie pénalement pour des faits ayant donné lieu à majoration de 40 % ou de 80 % que si ces faits présentent une particulière gravité, appréciée selon le montant éludé, la nature des agissements ou les circonstances. La déclaration rectificative spontanée déposée de bonne foi avant tout contrôle ou mise en demeure entraîne la réduction de moitié des intérêts de retard et exclut toute majoration de 40 % ou de 80 % ainsi que toute poursuite pénale pour fraude fiscale au titre des faits régularisés. En cas de manœuvres frauduleuses caractérisées ayant rendu impossible le recouvrement des impositions et pénalités dues par une personne morale, le dirigeant de droit ou de fait qui en est l'auteur peut être déclaré solidairement responsable de leur paiement par décision du juge judiciaire. Les défauts et retards déclaratifs sont sanctionnés conformément à l'article 62.
 
 - **Base** : Art. 8 DDHC (proportionnalité et plafonnement des amendes fiscales)
 
@@ -402,7 +402,7 @@ Les rescrits, agréments, déficits reportables et engagements pluriannuels vala
 
 ### Article 59 — Abrogation intégrale du CGI, de ses 4 Annexes et du LPF (5 176 articles) *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 5 176 articles du Code général des impôts (2 030 articles), de ses annexes I à IV (2 331 articles) et du Livre des procédures fiscales (815 articles), ainsi que toutes dispositions réglementaires contraires, sous réserve de l'article 63.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 5 176 articles du Code général des impôts (2 030 articles), de ses annexes I à IV (2 331 articles) et du Livre des procédures fiscales (815 articles), ainsi que toutes dispositions réglementaires contraires, sous réserve de l'article 63. Les faits, omissions et manquements fiscaux commis avant la date d'entrée en vigueur du présent code demeurent régis, pour leur constatation, leur liquidation et leur sanction, par les dispositions antérieurement applicables, sous réserve de l'application immédiate des dispositions répressives plus douces prévues aux articles 55 et 62.
 
 - **Base** : Abrogation CGI (2 030) + Annexes I-IV (2 331) + LPF (815) = 5 176 articles
 
@@ -442,6 +442,8 @@ L'omission d'une déclaration exigée par la directive 2011/16/UE est sanctionn�
 Le défaut de déclaration d'un compte bancaire ou d'actifs numériques ouvert, détenu, utilisé ou clos à l'étranger est sanctionné d'une amende proportionnée de 1 500 euros par compte non déclaré et par année, portée à 10 000 euros lorsque le compte est situé dans un État ou territoire n'ayant pas conclu avec la France une convention d'assistance administrative permettant l'accès aux renseignements bancaires. Le montant cumulé de cette amende ne peut excéder ni 50 000 euros par année, ni 5 % du solde créditeur le plus élevé des comptes non déclarés, et ne se cumule pas avec une autre amende déclarative pour le même manquement.
 
 L'amende de 5 000 euros pour refus de communication de documents et l'amende pour défaut de déclaration de comptes à l'étranger sont expressément soumises au plafonnement et à la règle de non-cumul disproportionné prévus à l'article 55 ; elles ne peuvent se cumuler ni avec les majorations de 40 % ou de 80 % ni avec des poursuites pénales pour les mêmes faits.
+
+Dans le cadre d'une procédure de surendettement des particuliers ou de rétablissement personnel, les dettes fiscales — en principal, intérêts de retard et majorations — peuvent faire l'objet de délais de paiement, de remises ou d'un effacement dans les mêmes conditions que les autres dettes, à l'exclusion des pénalités afférentes à des manœuvres frauduleuses caractérisées.
 
 - **Base** : V3.0 — Proportionnalité et plafonnement des amendes déclaratives (comptes étrangers)
 

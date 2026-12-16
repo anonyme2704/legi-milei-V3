@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16 13:12:42",
-  "title": "Code des assurances minimal (V2.0 — 52 articles)",
+  "generated_at": "2026-12-16 23:09:11",
+  "title": "Code des assurances minimal (V2.1 — 52 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 52,
-    "words_count": 2994,
+    "words_count": 3265,
     "broken_internal_refs": [],
-    "internal_edges_count": 17,
+    "internal_edges_count": 19,
     "typos": [],
     "eu_requirements_total": 14,
     "eu_requirements_ok": 14,
@@ -25,10 +25,10 @@
     "new_articles": 52,
     "articles_reduction_pct": 97.81,
     "old_words": 419431,
-    "new_words": 2994,
-    "words_reduction_pct": 99.29,
+    "new_words": 3265,
+    "words_reduction_pct": 99.22,
     "reading_time_old_hours": 31.8,
-    "reading_time_new_minutes": 14.0
+    "reading_time_new_minutes": 15.0
   },
   "eu_conformity_matrix": [
     {
@@ -439,8 +439,10 @@
       "titre_section": "Titre I — Formation, tarification et exécution du contrat",
       "titre": "Déclaration du risque et bonne foi",
       "nature": "SUPPLETIF",
-      "texte": "Le souscripteur répond exactement aux questions posées par l'assureur avant la conclusion du contrat. La fausse déclaration intentionnelle qui change l'objet du risque entraîne la nullité du contrat ; l'omission ou l'inexactitude non intentionnelle donne lieu, à défaut de stipulation contraire, à une réduction proportionnelle de l'indemnité.",
-      "sources_ue": [],
+      "texte": "Le souscripteur répond exactement aux questions posées par l'assureur avant la conclusion du contrat. La fausse déclaration intentionnelle qui change l'objet du risque entraîne la nullité du contrat ; l'omission ou l'inexactitude non intentionnelle donne lieu, à défaut de stipulation contraire, à une réduction proportionnelle de l'indemnité. En assurance responsabilité civile automobile obligatoire (article 16), conformément aux articles 3 et 13 de la directive 2009/103/CE, la nullité du contrat pour fausse déclaration intentionnelle et la réduction proportionnelle d'indemnité sont inopposables aux tiers lésés et à leurs ayants droit, sans préjudice de l'action récursoire de l'assureur contre le souscripteur ou l'assuré fautif.",
+      "sources_ue": [
+        "32009L0103 (Directive 2009/103/CE, art. 3 et 13 : inopposabilité aux tiers lésés)"
+      ],
       "sources_const_juris": [],
       "replaces_old": "Art. L113-2, L113-8 et L113-9",
       "surtranspositions_supprimees": "Règle claire et concise sans formalisme papier piège."
@@ -478,8 +480,10 @@
       "titre_section": "Titre I — Formation, tarification et exécution du contrat",
       "titre": "Paiement de la prime et suspension de garantie",
       "nature": "SUPPLETIF",
-      "texte": "À défaut de paiement d'une prime à son échéance et sauf stipulation contraire du contrat, la garantie est suspendue quinze jours après une mise en demeure adressée par voie électronique ou postale, et le contrat peut être résilié dix jours après l'expiration de ce délai.",
-      "sources_ue": [],
+      "texte": "À défaut de paiement d'une prime à son échéance et sauf stipulation contraire du contrat, la garantie est suspendue quinze jours après une mise en demeure adressée par voie électronique ou postale, et le contrat peut être résilié dix jours après l'expiration de ce délai. En assurance responsabilité civile automobile obligatoire (article 16), conformément aux articles 3 et 13 de la directive 2009/103/CE, la suspension de garantie pour non-paiement de prime est inopposable aux tiers lésés, l'assureur demeurant tenu d'indemniser la victime sauf recours ultérieur contre l'assuré.",
+      "sources_ue": [
+        "32009L0103 (Directive 2009/103/CE, art. 3 et 13 : inopposabilité de la suspension aux tiers lésés)"
+      ],
       "sources_const_juris": [],
       "replaces_old": "Art. L113-3 (délai rigide de 30 + 10 jours par lettre recommandée papier)",
       "surtranspositions_supprimees": "Modernisation électronique et raccourcissement des délais en cas d'impayé."
@@ -488,21 +492,21 @@
       "num": 7,
       "livre": "Livre I — Liberté du contrat d'assurance",
       "titre_section": "Titre I — Formation, tarification et exécution du contrat",
-      "titre": "Déclaration et règlement des sinistres",
+      "titre": "Déclaration, déclenchement de la garantie et règlement des sinistres",
       "nature": "SUPPLETIF",
-      "texte": "Les délais et modalités de déclaration et de règlement des sinistres sont librement fixés au contrat. En assurance de dommages, l'indemnité ne peut excéder le montant du préjudice réel prouvé (principe indemnitaire) et l'assureur qui a payé l'indemnité est subrogé dans les droits et actions de l'assuré contre les tiers responsables.",
+      "texte": "Les délais et modalités de déclaration et de règlement des sinistres sont librement fixés au contrat. En assurance de dommages, l'indemnité ne peut excéder le montant du préjudice réel prouvé (principe indemnitaire) et l'assureur qui a payé l'indemnité est subrogé dans les droits et actions de l'assuré contre les tiers responsables. En assurance de responsabilité, le contrat précise expressément si le déclenchement de la garantie repose sur le fait dommageable ou sur la réclamation ; lorsque la garantie est déclenchée par la réclamation, elle couvre les réclamations formulées pendant la période de validité du contrat ainsi que durant une période subséquente minimale de cinq ans à compter de sa résiliation ou expiration pour les faits dommageables antérieurs, sauf stipulation plus favorable.",
       "sources_ue": [],
       "sources_const_juris": [],
-      "replaces_old": "Art. L113-2, L121-1 et L121-12",
-      "surtranspositions_supprimees": "Codification concise du principe indemnitaire et de la subrogation."
+      "replaces_old": "Art. L113-2, L121-1, L121-12 et L124-5",
+      "surtranspositions_supprimees": "Codification concise du principe indemnitaire, de la subrogation et du déclenchement en RC."
     },
     {
       "num": 8,
       "livre": "Livre I — Liberté du contrat d'assurance",
       "titre_section": "Titre I — Formation, tarification et exécution du contrat",
-      "titre": "Clauses d'exclusion",
+      "titre": "Clauses d'exclusion et faute intentionnelle ou dolosive",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Toute clause d'exclusion de garantie est valable dès lors qu'elle est formulée en termes clairs, précis et lisibles dans le contrat remis au souscripteur. Elle est inopposable à l'assuré si elle est ambiguë ou si elle n'a pas été portée à sa connaissance avant la conclusion du contrat. Elle demeure soumise, dans les contrats conclus avec un consommateur, aux articles L. 212-1 et suivants du code de la consommation.",
+      "texte": "Toute clause d'exclusion de garantie est valable dès lors qu'elle est formulée en termes clairs, précis et lisibles dans le contrat remis au souscripteur. Elle est inopposable à l'assuré si elle est ambiguë ou si elle n'a pas été portée à sa connaissance avant la conclusion du contrat. Elle demeure soumise, dans les contrats conclus avec un consommateur, aux articles L. 212-1 et suivants du code de la consommation. L'assureur ne répond pas, nonobstant toute convention contraire, des pertes et dommages provenant d'une faute intentionnelle ou dolosive de l'assuré, sans préjudice de l'inopposabilité aux tiers lésés prévue en assurance responsabilité civile automobile obligatoire.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Art. L112-4 et L113-1 (jurisprudence tatillonne annulant les exclusions pour absence de caractères « très apparents »)",
@@ -639,7 +643,7 @@
       "titre_section": "Titre I — Réduction au strict socle obligatoire",
       "titre": "Fonds de garantie automobile et insolvabilité (plancher UE 2021/2118)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Un organisme indépendant garantit l'indemnisation des victimes d'accidents de la circulation causés par un véhicule non identifié ou non assuré (article 10 de la directive 2009/103/CE) ainsi que l'indemnisation des personnes lésées en cas d'insolvabilité de l'assureur automobile (articles 10 bis et 25 bis issus de la directive (UE) 2021/2118).",
+      "texte": "Un organisme indépendant garantit l'indemnisation des victimes d'accidents de la circulation causés par un véhicule non identifié ou non assuré (article 10 de la directive 2009/103/CE) ainsi que l'indemnisation des personnes lésées en cas d'insolvabilité de l'assureur automobile (articles 10 bis et 25 bis issus de la directive (UE) 2021/2118). Le fonds de garantie des assurances obligatoires de dommages (FGAO) intervient à titre subsidiaire pour les dommages corporels et, dans les conditions de l'article 10 de la directive 2009/103/CE, pour les dommages matériels résultant d'accidents de la circulation survenus en France. Toute victime ou ses ayants droit peuvent saisir directement le fonds par voie électronique ou postale, celui-ci étant subrogé dans les droits de la victime contre le responsable de l'accident.",
       "sources_ue": [
         "32009L0103 (art. 10)",
         "32021L2118 (art. 10 bis et 25 bis)"

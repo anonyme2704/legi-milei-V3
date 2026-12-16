@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16 21:48:18",
-  "title": "Code de l'environnement minimal (V3.0 — 63 articles)",
+  "generated_at": "2026-12-16 23:09:49",
+  "title": "Code de l'environnement minimal (V3.1 — 63 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 63,
-    "words_count": 3908,
+    "words_count": 4248,
     "broken_internal_refs": [],
-    "internal_edges_count": 18,
+    "internal_edges_count": 19,
     "typos": [],
     "eu_requirements_total": 16,
     "eu_requirements_ok": 16,
     "eu_requirements_anchored": 16,
     "eu_flexibilities_used": 12,
-    "executable_tests_passed": 13,
+    "executable_tests_passed": 14,
     "nature_breakdown": {
       "Constitution + UE": 5,
       "Constitution": 5,
@@ -30,10 +30,10 @@
     "new_articles": 63,
     "articles_reduction_pct": 99.13,
     "old_words": 1094189,
-    "new_words": 3908,
-    "words_reduction_pct": 99.64,
+    "new_words": 4248,
+    "words_reduction_pct": 99.61,
     "reading_time_old_hours": 82.9,
-    "reading_time_new_minutes": 18.0
+    "reading_time_new_minutes": 19.0
   },
   "eu_conformity_matrix": [
     {
@@ -544,6 +544,11 @@
       "name": "Art.37 (V3.0): priorité d'instruction et présomption simple RIIPM soumise à examen concret au cas par cas",
       "passed": true,
       "detail": "Art. 6 § 4 dir. 92/43/CEE & CJUE C-411/17"
+    },
+    {
+      "name": "Art.10, 12, 17, 41, 50 & 55 (V3.1): Aarhus partie civile/préjudice écologique, IAL & ICPE, dégâts de gibier & frais publics ICPE",
+      "passed": true,
+      "detail": "Correctifs jurisprudence R4"
     }
   ],
   "articles": [
@@ -664,7 +669,7 @@
       "titre": "Intérêt à agir objectif et sanction des recours abusifs",
       "nature": "Constitution + Souplesse",
       "base": "Art. 16 DDHC ; CC 2018-772 DC (condition d'ancienneté objective)",
-      "texte": "L'intérêt à agir contre une autorisation environnementale appartient aux personnes directement lésées dans leurs conditions de vie ou de propriété et aux associations de protection de l'environnement régulièrement déclarées depuis au moins un an avant l'affichage de la demande et justifiant d'un objet et d'un ressort territorial en lien direct avec le projet. Lorsque le droit de former un recours est mis en œuvre de manière abusive, dans des conditions qui excèdent la défense d'intérêts légitimes et causent un préjudice excessif au bénéficiaire, le juge peut condamner l'auteur du recours à des dommages et intérêts. Le montant est apprécié en tenant compte de la bonne foi et des capacités contributives de l'auteur, sans rendre la procédure prohibitivement coûteuse au sens de l'article 9 §4 de la Convention d'Aarhus.",
+      "texte": "L'intérêt à agir contre une autorisation environnementale appartient aux personnes directement lésées dans leurs conditions de vie ou de propriété et aux associations de protection de l'environnement régulièrement déclarées depuis au moins un an avant l'affichage de la demande et justifiant d'un objet et d'un ressort territorial en lien direct avec le projet. Lorsque le droit de former un recours est mis en œuvre de manière abusive, dans des conditions qui excèdent la défense d'intérêts légitimes et causent un préjudice excessif au bénéficiaire, le juge peut condamner l'auteur du recours à des dommages et intérêts. Le montant est apprécié en tenant compte de la bonne foi et des capacités contributives de l'auteur, sans rendre la procédure prohibitivement coûteuse au sens de l'article 9 §4 de la Convention d'Aarhus. Conformément à l'article 9 §2 de la Convention d'Aarhus, les associations de protection de l'environnement agréées disposent de la qualité pour agir devant le juge civil en réparation du préjudice écologique ainsi que pour se constituer partie civile devant le juge pénal relativement aux infractions portant un préjudice direct ou indirect aux intérêts collectifs qu'elles défendent.",
       "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -686,7 +691,7 @@
       "titre": "Prévention des risques naturels majeurs par l'information transparente",
       "nature": "UE + Souplesse",
       "base": "Dir. 2007/60/CE (Inondations)",
-      "texte": "L'État publie en données ouvertes la cartographie scientifique des zones inondables (directive 2007/60/CE) et des risques sismiques ou littoraux avérés, sans interdiction de construire dépourvue de justification technique mesurable ni confiscation sans indemnité.",
+      "texte": "L'État publie en données ouvertes la cartographie scientifique des zones inondables (directive 2007/60/CE) et des risques sismiques ou littoraux avérés, sans interdiction de construire dépourvue de justification technique mesurable ni confiscation sans indemnité. Tout vendeur ou bailleur d'un bien immobilier situé dans une zone couverte par un plan de prévention des risques naturels ou technologiques ou en zone de sismicité remet à l'acquéreur ou au locataire un état des risques fondé sur ces données publiques (information des acquéreurs et locataires) ; à défaut, l'acquéreur ou le locataire peut poursuivre la résolution du contrat ou demander au juge une diminution du prix.",
       "titre_section": "Livre I — Charte constitutionnelle, précaution et participation",
       "sources_ue": [
         "Dir. 2007/60/CE (Inondations)"
@@ -749,7 +754,7 @@
       "titre": "Remise en état des friches industrielles proportionnée à l'usage futur",
       "nature": "Souplesse libérale",
       "base": "Art. 22 dir. 2010/75/UE ; Réindustrialisation des friches",
-      "texte": "Lors de la cessation définitive d'une installation IED, la remise en état du site vise uniquement à le rendre compatible avec son usage futur industriel ou commercial convenu et à supprimer les risques graves pour la santé humaine, conformément au rapport de base prévu à l'article 22 de la directive 2010/75/UE. Un tiers aménageur peut librement se substituer à l'exploitant pour réhabiliter une friche industrielle.",
+      "texte": "Lors de la cessation définitive d'une installation IED, la remise en état du site vise uniquement à le rendre compatible avec son usage futur industriel ou commercial convenu et à supprimer les risques graves pour la santé humaine, conformément au rapport de base prévu à l'article 22 de la directive 2010/75/UE. Un tiers aménageur peut librement se substituer à l'exploitant pour réhabiliter une friche industrielle. Lors de la vente d'un terrain sur lequel a été exploitée une installation soumise à autorisation ou à enregistrement au titre des installations classées (ICPE), le vendeur est tenu d'en informer par écrit l'acheteur ainsi que des dangers ou inconvénients importants qui résultent de cette exploitation ; à défaut, l'acheteur a le choix de poursuivre la résolution de la vente ou de se faire restituer une partie du prix, ou d'exiger la réhabilitation du site aux frais du vendeur.",
       "titre_section": "Livre II — Industrie, installations IED et réindustrialisation",
       "sources_ue": [
         "Art. 22 dir. 2010/75/UE ; Réindustrialisation des friches"
@@ -1051,7 +1056,7 @@
       "titre": "Chasse et pêche de loisir : règles scientifiques stables",
       "nature": "UE + Souplesse",
       "base": "Dir. 2009/147/CE (Oiseaux) ; Fin de l'instabilité contentieuse annuelle",
-      "texte": "L'exercice de la chasse et de la pêche de loisir est libre sur les propriétés privées avec l'accord du propriétaire, dans le respect des périodes de reproduction et de migration fixées sur base scientifique conformément à la directive 2009/147/CE.",
+      "texte": "L'exercice de la chasse et de la pêche de loisir est libre sur les propriétés privées avec l'accord du propriétaire, dans le respect des périodes de reproduction et de migration fixées sur base scientifique conformément à la directive 2009/147/CE. Les dégâts causés aux cultures et aux récoltes agricoles par le grand gibier font l'objet d'une indemnisation proportionnée assurée par les fédérations départementales des chasseurs selon une procédure amiable et contradictoire, sans préjudice de l'action en responsabilité de droit commun devant le juge judiciaire en cas de faute ou de prolifération imputable à un fonds voisin.",
       "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
       "sources_ue": [
         "Dir. 2009/147/CE (Oiseaux) ; Fin de l'instabilité contentieuse annuelle"
@@ -1166,7 +1171,7 @@
       "titre": "Responsabilité environnementale (Directive 2004/35/CE)",
       "nature": "UE + Constitution",
       "base": "Art. 1er, 5 & 6 dir. 2004/35/CE ; Art. 4 Charte de l'environnement",
-      "texte": "Conformément à la directive 2004/35/CE et à l'article 4 de la Charte de l'environnement, l'exploitant dont l'activité professionnelle cause un dommage environnemental grave et avéré aux espèces et habitats protégés, aux eaux ou aux sols (risque grave pour la santé humaine), ou une menace imminente d'un tel dommage, prend sans délai les mesures de prévention et de réparation primaires nécessaires et en supporte le coût réel. Le présent article ne fait pas obstacle à la réparation du préjudice écologique prévue aux articles 1246 à 1252 du Code civil, ni à la mise en jeu de la responsabilité pour faute.",
+      "texte": "Conformément à la directive 2004/35/CE et à l'article 4 de la Charte de l'environnement, l'exploitant dont l'activité professionnelle cause un dommage environnemental grave et avéré aux espèces et habitats protégés, aux eaux ou aux sols (risque grave pour la santé humaine), ou une menace imminente d'un tel dommage, prend sans délai les mesures de prévention et de réparation primaires nécessaires et en supporte le coût réel. Le présent article ne fait pas obstacle à la réparation du préjudice écologique prévue aux articles 1246 à 1252 du Code civil, ni à la mise en jeu de la responsabilité pour faute. Les personnes publiques qui engagent des frais pour prévenir ou atténuer un dommage causé par une installation classée ou une activité industrielle polluante obtiennent de l'exploitant responsable le remboursement intégral des dépenses utiles exposées, le cas échéant devant le juge judiciaire.",
       "titre_section": "Livre V — Responsabilité, agences et transition",
       "sources_ue": [
         "Art. 1er, 5 & 6 dir. 2004/35/CE ; Art. 4 Charte de l'environnement"
@@ -1227,7 +1232,7 @@
       "titre": "Droit au recours juridictionnel et médiation",
       "nature": "Constitution",
       "base": "Art. 16 DDHC",
-      "texte": "Toute décision individuelle de refus, de mise en demeure ou de sanction prise en application du présent code est motivée et susceptible d'un recours juridictionnel effectif, les parties pouvant librement recourir à la médiation environnementale.",
+      "texte": "Toute décision individuelle de refus, de mise en demeure ou de sanction prise en application du présent code est motivée et susceptible d'un recours juridictionnel effectif, les parties pouvant librement recourir à la médiation environnementale. Les associations agréées mentionnées à l'article 10 exercent les droits de la partie civile devant les juridictions répressives et l'action en réparation du préjudice écologique devant le juge judiciaire dans les conditions prévues par la loi et la Convention d'Aarhus.",
       "titre_section": "Livre V — Responsabilité, agences et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

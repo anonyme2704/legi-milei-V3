@@ -1,8 +1,8 @@
-# Code monétaire et financier (COMOFI) minimal (V2.1 — 62 articles)
+# Code monétaire et financier (COMOFI) minimal (V2.2 — 62 articles)
 
 > **Avant (LEGI)** : `5,171` articles · `909,380` mots  
-> **Après (Code minimal)** : **`62` articles** (`-98.8 %`) · **`2,989` mots** (`-99.67 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
+> **Après (Code minimal)** : **`62` articles** (`-98.8 %`) · **`3,134` mots** (`-99.66 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
 ## Livre I — Monnaie, liberté des paiements et droit au compte
@@ -231,7 +231,7 @@ Les litiges entre investisseurs professionnels et établissements financiers peu
 
 ### Article 37 — Lutte anti-blanchiment au strict socle européen (Règl. AMLR 2024/1624) *(`UE`)*
 
-Les obligations de vigilance à l'égard de la clientèle fondées sur une approche par les risques, l'identification des bénéficiaires effectifs, la déclaration des opérations suspectes auprès de la cellule de renseignement financier (TRACFIN) et la coopération avec l'Autorité européenne AMLA sont directement régies par le règlement (UE) 2024/1624 (AMLR), sans surcouche administrative nationale.
+Les obligations de vigilance à l'égard de la clientèle fondées sur une approche par les risques, l'identification des bénéficiaires effectifs, la déclaration des opérations suspectes auprès de la cellule de renseignement financier (TRACFIN) et la coopération avec l'Autorité européenne AMLA sont directement régies par le règlement (UE) 2024/1624 (AMLR), sans surcouche administrative nationale. Toute société ou entité tenue de déclarer ses bénéficiaires effectifs au registre national en application du règlement (UE) 2024/1624, y compris les sociétés civiles immobilières, qui omet cette déclaration ou fournit des informations inexactes ou incomplètes peut faire l'objet d'une injonction sous astreinte prononcée par le président du tribunal compétent, ainsi que d'une amende administrative plafonnée à 7 500 euros pour une personne physique et à 37 500 euros pour une personne morale, prononcée après mise en demeure restée sans effet et susceptible de recours de pleine juridiction.
 
 - **Base** : Art. 1er, 20 & 69 règlement (UE) 2024/1624 (AMLR) ; Règl. AMLA (UE) 2024/1620
 
@@ -267,7 +267,7 @@ Les informations accompagnant les transferts de fonds et de crypto-actifs entre 
 
 ### Article 43 — Déclaration d'argent liquide aux frontières extérieures de l'UE *(`UE`)*
 
-Les déclarations douanières d'argent liquide égal ou supérieur à 10 000 euros aux frontières extérieures de l'Union européenne sont directement régies par le règlement (UE) 2018/1672.
+Les déclarations douanières d'argent liquide égal ou supérieur à 10 000 euros aux frontières extérieures de l'Union européenne sont directement régies par le règlement (UE) 2018/1672. La décision de retenue temporaire d'argent liquide prise par l'administration des douanes en application du règlement (UE) 2018/1672 est motivée et notifiée ; elle peut faire l'objet d'un recours devant le premier président de la cour d'appel, ouvert au porteur ainsi qu'au propriétaire des sommes retenues, dans un délai de quinze jours à compter de sa notification.
 
 - **Base** : Règlement (UE) 2018/1672 (10 000 € aux frontières extérieures)
 

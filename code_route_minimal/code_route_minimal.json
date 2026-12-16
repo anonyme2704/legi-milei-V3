@@ -1,18 +1,18 @@
 {
   "title": "Code de la route minimal",
-  "version": "V2.1",
-  "generated_at": "2026-12-16 21:58",
+  "version": "V2.2",
+  "generated_at": "2026-12-16 23:09",
   "before_after": {
     "old_articles": 1141,
     "new_articles": 92,
     "articles_reduction_pct": 91.94,
     "old_words": 182760,
-    "new_words": 4449,
-    "words_reduction_pct": 97.57
+    "new_words": 4684,
+    "words_reduction_pct": 97.44
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 12,
+    "internal_edges": 13,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 10,
@@ -872,10 +872,10 @@
     {
       "num": 42,
       "livre": "Livre III — Permis de conduire libéré au socle UE 2006/126/CE",
-      "titre": "Capital de douze points, zéro retrait sous 10 km/h et récupération en un an",
+      "titre": "Capital de douze points, zéro retrait sous 10 km/h, récupération en un an et restitution de plein droit",
       "nature": "Souplesse libérale",
-      "base": "Proportionnalité du permis à points",
-      "texte": "Le permis de conduire est affecté d'un capital de douze points (six points durant une période probatoire réduite à deux ans). Les excès de vitesse inférieurs à 10 km/h n'entraînent aucun retrait de point. Le capital intégral de douze points est reconstitué automatiquement après un an sans nouvelle infraction entraînant retrait de point.",
+      "base": "Proportionnalité du permis à points et restitution à l'échéance",
+      "texte": "Le permis de conduire est affecté d'un capital de douze points (six points durant une période probatoire réduite à deux ans). Les excès de vitesse inférieurs à 10 km/h n'entraînent aucun retrait de point. Le capital intégral de douze points est reconstitué automatiquement après un an sans nouvelle infraction entraînant retrait de point. À l'expiration de la durée d'une rétention conservatoire ou d'une suspension administrative ou judiciaire du permis de conduire, et hors décision d'annulation ou d'inaptitude médicale constatée, le titre est restitué de plein droit à son titulaire sans formalité dilatoire.",
       "titre_section": "Livre III — Permis de conduire libéré au socle UE 2006/126/CE",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1106,13 +1106,13 @@
     {
       "num": 62,
       "livre": "Livre IV — Véhicules, homologation, poids/dimensions et contrôle technique",
-      "titre": "Encadrement strict des mises en fourrière",
+      "titre": "Encadrement strict des mises en fourrière, contestation et restitution",
       "nature": "Souplesse libérale",
-      "base": "Fin des enlèvements abusifs et tarifs plafonnés",
-      "texte": "La mise en fourrière est strictement limitée aux véhicules présentant un danger immédiat, un blocage avéré ou un stationnement abusif prolongé ; le propriétaire averti par voie numérique peut récupérer son véhicule sans frais abusifs.",
+      "base": "Fin des enlèvements abusifs, recours contradictoire et cession encadrée",
+      "texte": "La mise en fourrière est strictement limitée aux véhicules présentant un danger immédiat, un blocage avéré ou un stationnement abusif prolongé ; le propriétaire averti par voie numérique peut récupérer son véhicule sans frais abusifs. Le propriétaire dispose d'un recours numérique ou écrit auprès du procureur de la République ou du préfet, selon l'autorité ayant prescrit la mesure, pour contester la mise en fourrière, avec restitution sans frais en cas de mainlevée. À défaut de réclamation dans un délai de quinze jours suivant notification par voie numérique ou recommandée, le véhicule est classé en vue de sa cession ou destruction après expertise contradictoire, la restitution demeurant de droit jusqu'à la cession effective moyennant règlement des frais plafonnés.",
       "titre_section": "Livre IV — Véhicules, homologation, poids/dimensions et contrôle technique",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Fin des enlèvements abusifs et tarifs plafonnés"
+      "surtranspositions_supprimees": "Fin des enlèvements abusifs, recours contradictoire et cession encadrée"
     },
     {
       "num": 63,
@@ -1196,8 +1196,8 @@
       "livre": "Livre V — Barème légal des infractions, délits graves et garanties",
       "titre": "Délit de conduite en état d'ivresse (>= 0,8 g/l) ou après usage de stupéfiants",
       "nature": "Ordre public minimal",
-      "base": "Tolérance zéro sur les conduites addictives mortelles",
-      "texte": "La conduite avec une alcoolémie égale ou supérieure à 0,8 g/l de sang ou après usage de stupéfiants constitue un délit puni de deux ans d'emprisonnement, 4 500 euros d'amende, retrait de six points, suspension ou annulation du permis et confiscation du véhicule en cas de récidive.",
+      "base": "Tolérance zéro sur les conduites addictives mortelles ; Dépistage OPJ/APJ et contre-expertise",
+      "texte": "La conduite avec une alcoolémie égale ou supérieure à 0,8 g/l de sang ou après usage de stupéfiants constitue un délit puni de deux ans d'emprisonnement, 4 500 euros d'amende, retrait de six points, suspension ou annulation du permis et confiscation du véhicule en cas de récidive. Les officiers et agents de police judiciaire procèdent aux épreuves de dépistage salivaire ou aux prélèvements salivaires ou sanguins destinés à établir l'usage de stupéfiants ; en cas de dépistage positif ou d'impossibilité d'y procéder, la vérification est effectuée par analyse biologique en laboratoire agréé, et le conducteur bénéficie de plein droit d'un examen technique ou d'une contre-expertise contradictoire sur un second prélèvement conservé, dont il est expressément informé.",
       "titre_section": "Livre V — Barème légal des infractions, délits graves et garanties",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1262,8 +1262,8 @@
       "livre": "Livre V — Barème légal des infractions, délits graves et garanties",
       "titre": "Immobilisation immédiate en cas de danger grave",
       "nature": "Ordre public minimal",
-      "base": "Neutralisation immédiate des conducteurs dangereux",
-      "texte": "Les forces de l'ordre procèdent à l'immobilisation immédiate du véhicule en cas de conduite sous alcool ou stupéfiants, défaut de permis, grand excès de vitesse ou défaillance mécanique dangereuse.",
+      "base": "Neutralisation immédiate des conducteurs dangereux et levée d'immobilisation mécanique",
+      "texte": "Les forces de l'ordre procèdent à l'immobilisation immédiate du véhicule en cas de conduite sous alcool ou stupéfiants, défaut de permis, grand excès de vitesse ou défaillance mécanique dangereuse. En cas d'immobilisation pour défaillance mécanique dangereuse, la fiche d'immobilisation précise les organes défaillants et les réparations exigées ; l'immobilisation est levée dès justification de la remise en conformité ou du contrôle technique favorable, et peut être contestée selon la procédure prévue à l'article 62.",
       "titre_section": "Livre V — Barème légal des infractions, délits graves et garanties",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

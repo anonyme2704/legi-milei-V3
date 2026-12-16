@@ -1,8 +1,8 @@
-# Code des transports minimal (V2.0 — 60 articles)
+# Code des transports minimal (V2.1 — 63 articles)
 
 > **Avant (LEGI)** : `9,178` articles · `1,050,370` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.31 %`) · **`3,556` mots** (`-99.66 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
+> **Après (Code minimal)** : **`63` articles** (`-99.31 %`) · **`3,811` mots** (`-99.64 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 14, 16, 17 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
 ## Livre I — Liberté de circulation, mobilités et continuité
@@ -131,7 +131,7 @@ Les régions peuvent librement reprendre la gestion, concéder à un opérateur 
 
 ### Article 21 — Droit commun du travail dans le secteur ferroviaire *(`Souplesse libérale`)*
 
-Les personnels des entreprises ferroviaires et du gestionnaire d'infrastructure relèvent exclusivement du Code du travail minimal et des contrats librement négociés, sans régime statutaire réglementaire dérogatoire pour les recrutements intervenant après l'entrée en vigueur du présent code.
+Les personnels des entreprises ferroviaires et du gestionnaire d'infrastructure relèvent exclusivement du Code du travail minimal et des contrats librement négociés, sans régime statutaire réglementaire dérogatoire pour les recrutements intervenant après l'entrée en vigueur du présent code. Les litiges individuels relatifs au contrat d'engagement, à la rémunération et à la rupture du contrat de travail des gens de mer et marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006), devant le conseil de prud'hommes ou le tribunal judiciaire compétent.
 
 - **Base** : Fin des décrets statutaires ferroviaires dérogatoires ; Renvoi Code du travail minimal
 
@@ -187,7 +187,7 @@ L'accès à la profession de transporteur routier, la licence communautaire, le 
 
 ### Article 30 — Temps de conduite, repos et tachygraphe (strict socle UE) *(`UE`)*
 
-Les durées maximales de conduite, pauses, temps de repos et règles d'utilisation du tachygraphe dans les transports routiers sont exclusivement régis par les règlements européens en vigueur.
+Les durées maximales de conduite, pauses, temps de repos et règles d'utilisation du tachygraphe dans les transports routiers sont exclusivement régis par les règlements européens en vigueur. Conformément aux règlements (CE) n° 561/2006 et (UE) n° 165/2014, toute fraude au tachygraphe, détérioration ou manipulation de l'appareil de contrôle, utilisation d'une carte de conducteur irrégulière ou dépassement grave des temps de conduite expose son auteur aux sanctions pénales prévues au II de l'article 52.
 
 - **Base** : Règlements (CE) n° 561/2006 & (UE) n° 165/2014
 
@@ -325,7 +325,7 @@ Saisie d'un recours d'un opérateur sur l'accès à une infrastructure, la répa
 
 I. Les manquements aux obligations d'accès non discriminatoire ou de transparence sont passibles d'une sanction administrative proportionnée. Celle-ci est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, et portée à 5 % en cas de réitération. Elle est prononcée après procédure contradictoire.
 
-II. Le fait d'exercer l'activité mentionnée à l'article 25 sans enregistrement, ou au moyen d'un enregistrement obtenu par fraude, est puni d'un an d'emprisonnement et de 15 000 € d'amende.
+II. Le fait d'exercer l'activité mentionnée à l'article 25 sans enregistrement, ou au moyen d'un enregistrement obtenu par fraude, est puni d'un an d'emprisonnement et de 15 000 € d'amende. Est puni d'un an d'emprisonnement et de 30 000 € d'amende le fait de falsifier, détériorer ou manipuler un tachygraphe, d'utiliser frauduleusement une carte de conducteur ou de commettre une infraction grave aux temps de conduite et de repos fixés par les règlements (CE) n° 561/2006 et (UE) n° 165/2014.
 
 III. Les infractions pénales du code abrogé à l'article 59 sont abrogées, à l'exception de celles maintenues par le II de cet article.
 
@@ -339,7 +339,7 @@ Conformément à l'article 14 de la Déclaration des droits de l'homme et du cit
 
 ### Article 54 — Responsabilité des transporteurs alignée sur les conventions internationales *(`International`)*
 
-La responsabilité civile des transporteurs de voyageurs et de marchandises est exclusivement régie par les conventions internationales ratifiées par la France et, à titre supplétif, par le droit commun des contrats du Code civil.
+La responsabilité civile des transporteurs de voyageurs et de marchandises est exclusivement régie par les conventions internationales ratifiées par la France et, à titre supplétif, par le droit commun des contrats du Code civil. Le régime de l'abordage maritime, y compris pour les abordages purement internes entre navires français ou en eaux territoriales, est intégralement aligné sur la Convention internationale de Bruxelles du 23 septembre 1910 pour l'unification de certaines règles en matière d'abordage, notamment quant au partage de responsabilité proportionnel aux fautes commises et au délai de prescription de deux ans.
 
 - **Base** : Conventions de Montréal (air), COTIF/CIV-CIM (rail), CMR (route), Athènes/Bruxelles (mer)
 
@@ -376,6 +376,8 @@ II. Demeurent en vigueur jusqu'à l'entrée en vigueur de la loi qui les remplac
 - 2° les dispositions relatives à la police des transports, notamment la répression de la fraude et les pouvoirs des agents assermentés, dont ceux de la SUGE et du GPSR ;
 - 3° les délits relatifs à la sécurité des transports, notamment l'alcoolémie des conducteurs de trains et la sûreté aéroportuaire ;
 - 4° les infractions pénales maintenues par le II de l'article 52.
+
+III. Les pensions de retraite et régimes de protection sociale spécifiques des marins relèvent exclusivement du Code unique des pensions publiques, militaires et marins minimal ; les litiges individuels de travail des marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006) conformément à l'article 21.
 
 - **Base** : Abrogation des 9 178 articles du Code des transports en vigueur
 

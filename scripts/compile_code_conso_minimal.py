@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de la consommation minimal » (V3.1).
+Compilateur du « Code de la consommation minimal » (V3.2).
 Vérifie : numérotation, renvois internes, coquilles, matrice UE ancrée (exigences_ue.py),
 facultés exploitées, tests chiffrés, contre-épreuve par suppression d'articles.
 100 % local, 0 €.
@@ -108,6 +108,7 @@ def run_tests(art: dict[int, str]) -> list[dict]:
     check("Art.75-76 : fermeture du code", has(75, r"Le juge ne peut en créer aucune autre") and has(76, r"n'entraîne que") and has(74, r"interprétation stricte"), "Pas de devoirs ni de sanctions d'origine prétorienne")
     check("Art.51 : crédit jusqu'à 100 000 €", ccd_applies(100_000) and not ccd_applies(100_001) and has(51, r"100 000"), "Art. 2 dir. 2023/2225")
     check("Art.68-69 & 78 : légalité des sanctions (Art. 8 DDHC) & dispositions transitoires V2.0", has(68, r"75 000 euros") and has(69, r"300 000 euros") and has(78, r"article 73"), "Audit Red Team / Blue Team V2.0")
+    check("Art.33-34, 51 & 61 (V3.2) : prescription restitution clauses abusives CJUE, surendettement suspensif/forclusion, loi 2022-172, fraudes sociales & relevé de forclusion", has(33, r"constatant le caractère abusif") and has(34, r"conséquences restitutives") and has(51, r"suspend le cours du délai de forclusion") and has(61, r"2022-172") and has(61, r"organismes de protection sociale") and has(61, r"relevé de forclusion"), "Correctifs jurisprudence R4")
     return tests
 
 
@@ -242,7 +243,7 @@ def main() -> int:
         conc_md.append(f"| {v['id']} ({cx}) | {v['total']} | {v['repris']} | {v['sans_objet']} | {', '.join(map(str, v['non_couverts'])) or '—'} |")
     conc_fail = {cx: v["non_couverts"] for cx, v in conc.items() if v["non_couverts"]}
     rep = write_outputs(
-        title="Code de la consommation minimal", version="V3.1",
+        title="Code de la consommation minimal", version="V3.2",
         principle="tout le droit de l'Union, rien que le droit de l'Union, plus les garanties constitutionnelles et quelques choix nationaux signalés (annexe C). Chaque faculté d'allègement laissée aux États est exploitée. Le reste relève de la liberté contractuelle et du droit commun.",
         articles=ARTICLES, matrix=matrix, flex=flex, risks=RISQUES, tests=tests, mutation=mutation, inventory=inv, stats=stats,
         out_json=OUT_DIR / "code_conso_minimal.json", out_md=OUT_DIR / "CODE_DE_LA_CONSOMMATION_MINIMAL.md",
@@ -255,7 +256,7 @@ def main() -> int:
         c["status"] = "FAIL"
     print(f"  Concordance           : {sum(v['repris'] for v in conc.values())} articles repris, "
           f"{sum(v['sans_objet'] for v in conc.values())} sans objet, non couverts : {conc_fail or 'aucun'}")
-    print(f"\n========== COMPILATION CODE DE LA CONSOMMATION MINIMAL (V3.1) ==========")
+    print(f"\n========== COMPILATION CODE DE LA CONSOMMATION MINIMAL (V3.2) ==========")
     print(f"  Statut                : {c['status']}")
     print(f"  Articles              : {ba['old_articles']:,} -> {c['articles_count']} (-{ba['articles_reduction_pct']} %)")
     print(f"  Mots                  : {ba['old_words']:,} -> {c['words_count']:,} (-{ba['words_reduction_pct']} %)")

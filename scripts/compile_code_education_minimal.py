@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de l'éducation minimal (V2.0 — 56 articles) ».
+Compilateur du « Code de l'éducation minimal (V2.1 — 56 articles) ».
 Remplace les 5 017 articles (643 566 mots) du Code de l'éducation en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 9 exigences UE dans les
 3 actes CELLAR téléchargés, blindage Préambule 1946 + PFRLR (loi ordinaire) et 12 tests exécutables.
@@ -77,6 +77,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.38 à 40: apprentissage 15 ans, fin Qualiopi & dissolution France Compétences/OPCO", "quinze ans" in amap[38] and "Qualiopi" in amap[39] and "OPCO" in amap[40], "Liberté apprentissage & formation")
     check("Art.46 & 48: fin tutelle 30 rectorats & vote budget en loi de finances", "trente rectorats" in amap[46] and "loi de finances" in amap[48], "Débureaucratisation + Art. 34 Const.")
     check("Art.52, 54 & 56: droits acquis titulaires, abrogation & coordination", "titularisés" in amap[52] and "abrogées" in amap[54] and "article 56" in amap[54], "Art. 4 & 16 DDHC")
+    check("Art.8, 13 & 38 (V2.1): PPS/CDAPH, responsabilité contractuels & socle convention de stage", "projet personnalisé de scolarisation" in amap[8] and "aide humaine individuelle" in amap[8] and "fautes de service" in amap[13] and "convention de stage" in amap[38] and "gratification minimale" in amap[38], "Audit R4")
     return tests
 
 
@@ -132,7 +133,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code de l'éducation minimal (V2.0 — 56 articles)",
+        "title": "Code de l'éducation minimal (V2.1 — 56 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -168,7 +169,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code de l'éducation minimal (V2.0 — 56 articles)",
+        "# Code de l'éducation minimal (V2.1 — 56 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -184,7 +185,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CODE DE L'ÉDUCATION MINIMAL (V2.0) ========")
+    print("\n======== COMPILATION CODE DE L'ÉDUCATION MINIMAL (V2.1) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

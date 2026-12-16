@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code monétaire et financier (COMOFI) minimal (V2.0 — 62 articles, 5 Livres).
+Code monétaire et financier (COMOFI) minimal (V2.2 — 62 articles, 5 Livres).
 Remplace les 5 171 articles (909 380 mots) du COMOFI en vigueur.
 100 % compatible avec le socle UE (2013/36 CRD, 2014/65 MiFID II, 2015/2366 DSP2,
 2014/49 DGSD, Règl. 2023/1114 MiCA, Règl. 2024/1624 AMLR)
@@ -438,7 +438,10 @@ ARTICLES: list[dict] = [
         "texte": (
             "Les obligations de vigilance à l'égard de la clientèle fondées sur une approche par les risques, l'identification des bénéficiaires effectifs, "
             "la déclaration des opérations suspectes auprès de la cellule de renseignement financier (TRACFIN) et la coopération avec l'Autorité européenne AMLA "
-            "sont directement régies par le règlement (UE) 2024/1624 (AMLR), sans surcouche administrative nationale."
+            "sont directement régies par le règlement (UE) 2024/1624 (AMLR), sans surcouche administrative nationale. "
+            "Toute société ou entité tenue de déclarer ses bénéficiaires effectifs au registre national en application du règlement (UE) 2024/1624, y compris les sociétés civiles immobilières, "
+            "qui omet cette déclaration ou fournit des informations inexactes ou incomplètes peut faire l'objet d'une injonction sous astreinte prononcée par le président du tribunal compétent, "
+            "ainsi que d'une amende administrative plafonnée à 7 500 euros pour une personne physique et à 37 500 euros pour une personne morale, prononcée après mise en demeure restée sans effet et susceptible de recours de pleine juridiction."
         ),
     },
     {
@@ -507,7 +510,9 @@ ARTICLES: list[dict] = [
         "nature": "UE",
         "base": "Règlement (UE) 2018/1672 (10 000 € aux frontières extérieures)",
         "texte": (
-            "Les déclarations douanières d'argent liquide égal ou supérieur à 10 000 euros aux frontières extérieures de l'Union européenne sont directement régies par le règlement (UE) 2018/1672."
+            "Les déclarations douanières d'argent liquide égal ou supérieur à 10 000 euros aux frontières extérieures de l'Union européenne sont directement régies par le règlement (UE) 2018/1672. "
+            "La décision de retenue temporaire d'argent liquide prise par l'administration des douanes en application du règlement (UE) 2018/1672 est motivée et notifiée ; "
+            "elle peut faire l'objet d'un recours devant le premier président de la cour d'appel, ouvert au porteur ainsi qu'au propriétaire des sommes retenues, dans un délai de quinze jours à compter de sa notification."
         ),
     },
     {

@@ -1,6 +1,6 @@
-# Code de la mutualité minimal (V2.1 — 42 articles)
+# Code de la mutualité minimal (V2.2 — 42 articles)
 
-- **Remplace** : 532 articles (93,340 mots) → **42 articles (1,640 mots)** (`-92.11 %`).
+- **Remplace** : 532 articles (93,340 mots) → **42 articles (1,787 mots)** (`-92.11 %`).
 
 ## Livre I — Liberté mutualiste, gouvernance et transparence des frais
 
@@ -79,7 +79,7 @@ Les données de santé des adhérents ne peuvent être cédées, louées ni mise
 ### Article 15 — Liberté tarifaire et contractuelle (Dir. 2009/138/CE art. 21 & 181)
 *Plancher UE + Souplesse · Fin du contrôle administratif préalable des tarifs et garanties*
 
-Conformément à la directive 2009/138/CE, les mutuelles fixent librement leurs cotisations et conçoivent librement leurs garanties modulaires sans approbation administrative préalable.
+Conformément à la directive 2009/138/CE, les mutuelles fixent librement leurs cotisations et conçoivent librement leurs garanties modulaires sans approbation administrative préalable. Sous réserve des dispositions propres au présent code, notamment des articles 17, 26 et 41, le régime juridique du contrat mutualiste — incluant l'information précontractuelle, la notification individuelle préalable de toute modification de garanties ou de cotisations assortie d'une faculté de résiliation sans frais, la nullité pour fausse déclaration intentionnelle, la prescription biennale ou quinquennale des actions, ainsi que les droits de rachat et de réduction des engagements d'épargne et de retraite — est régi par les dispositions correspondantes du Code des assurances minimal.
 
 ### Article 16 — Abrogation du carcan des « contrats responsables » et du panier 100 % imposé
 *Souplesse libérale · Permettre aux ménages de choisir des contrats sur-mesure (ex. hospitalisation seule moins chère)*
@@ -201,7 +201,7 @@ Les mutuelles d'entraide bénévoles de proximité bénéficient d'une comptabil
 ### Article 39 — Abrogation intégrale des 532 articles du Code de la mutualité antérieur
 *Souplesse libérale · Simplification radicale : 532 articles (93 340 mots) -> 42 articles*
 
-Sous réserve de l'article 42, les 532 articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-deux articles du présent code.
+Sous réserve de l'article 42, les 532 articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-deux articles du présent code. Les instances contentieuses et litiges contractuels engagés avant la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur règlement définitif.
 
 ### Article 40 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*
@@ -216,4 +216,4 @@ I. En matière de frais de santé, les mutuelles ne peuvent recueillir aucune in
 ### Article 42 — Coordination inter-codes et relais normatif
 *Constitution · Sécurité juridique et continuité des autorisations*
 
-I. Dans tous les textes législatifs et réglementaires, les références au code de la mutualité antérieur s'entendent des dispositions correspondantes du présent code ou, à défaut, du code des assurances. II. Jusqu'à l'entrée en vigueur du code minimal auquel renvoient les articles 2, 11 et 37, les dispositions antérieures correspondantes demeurent applicables. III. Les établissements et services mutualistes conservent leurs autorisations en cours jusqu'à leur terme.
+I. Dans tous les textes législatifs et réglementaires, les références au code de la mutualité antérieur s'entendent des dispositions correspondantes du présent code ou, à défaut, du Code des assurances minimal. II. Jusqu'à l'entrée en vigueur du code minimal auquel renvoient les articles 2, 11, 15 et 37, les dispositions antérieures correspondantes du code de la mutualité ou du code des assurances demeurent applicables. III. Les établissements et services mutualistes conservent leurs autorisations en cours jusqu'à leur terme, et les litiges, médiations et procédures contentieuses en cours à la date d'entrée en vigueur du présent code se poursuivent selon les règles antérieurement applicables.

@@ -93,7 +93,33 @@ def retest_code(slug: str, all_r4_cases: dict, api_key: str) -> dict:
     }
 
 
+TARGET_WAVE2 = [
+    "code_secu_minimal",
+    "code_environnement_minimal",
+    "code_conso_minimal",
+    "code_transports_minimal",
+    "code_proc_civ_exec_minimal",
+    "code_rural_minimal",
+    "code_cpce_minimal",
+    "code_cloture_minimal",
+    "code_assurances_minimal",
+    "code_route_minimal",
+    "code_comofi_minimal",
+    "code_education_minimal",
+    "code_voirie_minimal",
+    "code_mutualite_minimal",
+    "code_cgi_minimal",
+    "code_activites_minimal",
+]
+
+
 def main() -> int:
+    global OUT_JSON, OUT_MD
+    wave2 = "--wave2" in sys.argv
+    targets = TARGET_WAVE2 if wave2 else TARGET_10
+    if wave2:
+        OUT_JSON = PROJECT_ROOT / "data" / "R4_CONTRE_EPREUVE_WAVE2_16CODES.json"
+        OUT_MD = PROJECT_ROOT / "data" / "R4_CONTRE_EPREUVE_WAVE2_16CODES.md"
     api_key = os.getenv("DEEPSEEK_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("DEEPSEEK_API_KEY manquante")
@@ -101,8 +127,8 @@ def main() -> int:
     all_r4_cases = json.loads(R4_CASES_JSON.read_text(encoding="utf-8"))["cases_by_code"]
     t0 = time.time()
     results = []
-    with ThreadPoolExecutor(max_workers=10) as ex:
-        futs = {ex.submit(retest_code, slug, all_r4_cases, api_key): slug for slug in TARGET_10}
+    with ThreadPoolExecutor(max_workers=12) as ex:
+        futs = {ex.submit(retest_code, slug, all_r4_cases, api_key): slug for slug in targets}
         for fut in as_completed(futs):
             r = fut.result()
             results.append(r)

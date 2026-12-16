@@ -1,8 +1,8 @@
-# Code unique des activités réglementées — Artisanat, Tourisme, Sport & Cinéma (V2.1 — 56 articles)
+# Code unique des activités réglementées — Artisanat, Tourisme, Sport & Cinéma (V2.2 — 56 articles)
 
 > **Avant (LEGI — 4 codes)** : `4,995` articles (`Artisanat 392 + Tourisme 641 + Sport 1 905 + Cinéma 2 057`) · `634,973` mots  
-> **Après (Code unique minimal)** : **`56` articles** (`-98.88 %`) · **`3,282` mots** (`-99.48 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
+> **Après (Code unique minimal)** : **`56` articles** (`-98.88 %`) · **`3,374` mots** (`-99.47 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 4, 8, 11, 14, 16, 17 DDHC ; PFRLR association ; Art. 34 & 72 Const.)
 
 ## Livre I — Liberté d'entreprendre, services et artisanat
@@ -157,7 +157,7 @@ Toute personne, association ou société sportive peut librement organiser des c
 
 ### Article 25 — Propriété des droits d'exploitation audiovisuelle et commerciale *(`Constitution + Souplesse`)*
 
-Les clubs et organisateurs de manifestations sportives sont librement propriétaires des droits d'exploitation audiovisuelle, commerciale et numérique de leurs compétitions. Ils peuvent les commercialiser individuellement ou les mutualiser volontairement au sein d'une ligue par contrat librement négocié, sans prélèvement obligatoire ni intervention ministérielle.
+Les clubs et organisateurs de manifestations sportives sont librement propriétaires des droits d'exploitation audiovisuelle, commerciale et numérique de leurs compétitions. Ils peuvent les commercialiser individuellement ou les mutualiser volontairement au sein d'une ligue par contrat librement négocié, sans prélèvement obligatoire ni intervention ministérielle. En cas d'atteinte grave et répétée à ces droits par un service de communication au public en ligne diffusant illicitement une compétition ou manifestation sportive en direct, le titulaire des droits d'exploitation audiovisuelle peut saisir le président du tribunal judiciaire, statuant selon la procédure accélérée au fond ou en référé, afin d'ordonner toutes mesures proportionnées de blocage, de retrait ou de déréférencement, y compris dynamiques pour la durée de la compétition, à l'encontre de toute personne susceptible de contribuer à y remédier, notamment les fournisseurs d'accès à internet et moteurs de recherche.
 
 - **Base** : Art. 2 & 17 DDHC ; Fin de la mutualisation forcée par décret
 

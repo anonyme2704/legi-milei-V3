@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code des postes et des communications électroniques (CPCE) minimal (V3.1 — 51 articles) ».
+Compilateur du « Code des postes et des communications électroniques (CPCE) minimal (V3.2 — 51 articles) ».
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
 4 directives CELLAR téléchargées, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -131,7 +131,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code des postes et des communications électroniques minimal (V3.1 — 51 articles)",
+        "title": "Code des postes et des communications électroniques minimal (V3.2 — 51 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -167,7 +167,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code des postes et des communications électroniques (CPCE) minimal (V3.1 — 51 articles)",
+        "# Code des postes et des communications électroniques (CPCE) minimal (V3.2 — 51 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -183,7 +183,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CPCE MINIMAL (V3.1) ========")
+    print("\n======== COMPILATION CPCE MINIMAL (V3.2) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

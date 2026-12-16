@@ -1,0 +1,240 @@
+{
+  "generated_at": "2026-12-16 23:11",
+  "codes_retested": 16,
+  "before_gaps_total": 357,
+  "after_gaps_total": 41,
+  "gaps_closed_total": 316,
+  "global_drop_pct": 88.5,
+  "cost_usd": 0.0437,
+  "per_code": [
+    {
+      "slug": "code_comofi_minimal",
+      "title": "Code monétaire et financier minimal (V2.2 — 62 articles)",
+      "r4_total_tested": 198,
+      "before_gaps_ch": 19,
+      "after_gaps_ch": 0,
+      "gaps_closed": 19,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 19
+      },
+      "cost_usd": 0.0021
+    },
+    {
+      "slug": "code_cpce_minimal",
+      "title": "Code des postes et des communications électroniques minimal (V3.2 — 51 articles)",
+      "r4_total_tested": 124,
+      "before_gaps_ch": 21,
+      "after_gaps_ch": 0,
+      "gaps_closed": 21,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "CHOIX_POLITIQUE": 16,
+        "JUGEABLE": 5
+      },
+      "cost_usd": 0.00234
+    },
+    {
+      "slug": "code_voirie_minimal",
+      "title": "Code de la voirie routière minimal",
+      "r4_total_tested": 93,
+      "before_gaps_ch": 19,
+      "after_gaps_ch": 0,
+      "gaps_closed": 19,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 19
+      },
+      "cost_usd": 0.00164
+    },
+    {
+      "slug": "code_mutualite_minimal",
+      "title": "Code de la mutualité minimal",
+      "r4_total_tested": 93,
+      "before_gaps_ch": 16,
+      "after_gaps_ch": 0,
+      "gaps_closed": 16,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 16
+      },
+      "cost_usd": 0.00161
+    },
+    {
+      "slug": "code_activites_minimal",
+      "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.2 — 56 articles)",
+      "r4_total_tested": 156,
+      "before_gaps_ch": 14,
+      "after_gaps_ch": 0,
+      "gaps_closed": 14,
+      "drop_pct": 100.0,
+      "after_status_counts": {
+        "JUGEABLE": 13,
+        "HORS_CHAMP": 1
+      },
+      "cost_usd": 0.00185
+    },
+    {
+      "slug": "code_education_minimal",
+      "title": "Code de l'éducation minimal (V2.1 — 56 articles)",
+      "r4_total_tested": 187,
+      "before_gaps_ch": 19,
+      "after_gaps_ch": 1,
+      "gaps_closed": 18,
+      "drop_pct": 94.7,
+      "after_status_counts": {
+        "JUGEABLE": 18,
+        "LACUNE_REELLE": 1
+      },
+      "cost_usd": 0.00209
+    },
+    {
+      "slug": "code_route_minimal",
+      "title": "Code de la route minimal",
+      "r4_total_tested": 218,
+      "before_gaps_ch": 19,
+      "after_gaps_ch": 1,
+      "gaps_closed": 18,
+      "drop_pct": 94.7,
+      "after_status_counts": {
+        "HORS_CHAMP": 9,
+        "JUGEABLE": 8,
+        "LACUNE_REELLE": 2
+      },
+      "cost_usd": 0.00278
+    },
+    {
+      "slug": "code_environnement_minimal",
+      "title": "Code de l'environnement minimal (V3.1 — 63 articles)",
+      "r4_total_tested": 281,
+      "before_gaps_ch": 37,
+      "after_gaps_ch": 2,
+      "gaps_closed": 35,
+      "drop_pct": 94.6,
+      "after_status_counts": {
+        "JUGEABLE": 34,
+        "LACUNE_REELLE": 3
+      },
+      "cost_usd": 0.00366
+    },
+    {
+      "slug": "code_proc_civ_exec_minimal",
+      "title": "Code des procédures civiles d'exécution minimal",
+      "r4_total_tested": 187,
+      "before_gaps_ch": 24,
+      "after_gaps_ch": 3,
+      "gaps_closed": 21,
+      "drop_pct": 87.5,
+      "after_status_counts": {
+        "JUGEABLE": 16,
+        "LACUNE_REELLE": 5,
+        "HORS_CHAMP": 3
+      },
+      "cost_usd": 0.00294
+    },
+    {
+      "slug": "code_conso_minimal",
+      "title": "Code de la consommation minimal (V3.2)",
+      "r4_total_tested": 313,
+      "before_gaps_ch": 24,
+      "after_gaps_ch": 3,
+      "gaps_closed": 21,
+      "drop_pct": 87.5,
+      "after_status_counts": {
+        "JUGEABLE": 19,
+        "LACUNE_REELLE": 5
+      },
+      "cost_usd": 0.00446
+    },
+    {
+      "slug": "code_transports_minimal",
+      "title": "Code des transports minimal (V2.1 — 63 articles)",
+      "r4_total_tested": 187,
+      "before_gaps_ch": 24,
+      "after_gaps_ch": 3,
+      "gaps_closed": 21,
+      "drop_pct": 87.5,
+      "after_status_counts": {
+        "CHOIX_POLITIQUE": 21,
+        "LACUNE_REELLE": 3
+      },
+      "cost_usd": 0.00271
+    },
+    {
+      "slug": "code_cgi_minimal",
+      "title": "Code général des impôts & procédures fiscales minimal (V3.2 — 63 articles)",
+      "r4_total_tested": 407,
+      "before_gaps_ch": 15,
+      "after_gaps_ch": 2,
+      "gaps_closed": 13,
+      "drop_pct": 86.7,
+      "after_status_counts": {
+        "LACUNE_REELLE": 2,
+        "JUGEABLE": 11,
+        "CHOIX_POLITIQUE": 2
+      },
+      "cost_usd": 0.00245
+    },
+    {
+      "slug": "code_assurances_minimal",
+      "title": "Code des assurances minimal (V2.1 — 52 articles)",
+      "r4_total_tested": 218,
+      "before_gaps_ch": 20,
+      "after_gaps_ch": 3,
+      "gaps_closed": 17,
+      "drop_pct": 85.0,
+      "after_status_counts": {
+        "LACUNE_REELLE": 13,
+        "HORS_CHAMP": 1,
+        "CHOIX_POLITIQUE": 1,
+        "JUGEABLE": 5
+      },
+      "cost_usd": 0.00295
+    },
+    {
+      "slug": "code_secu_minimal",
+      "title": "Code de la sécurité sociale minimal (V3.2 — 62 articles)",
+      "r4_total_tested": 407,
+      "before_gaps_ch": 44,
+      "after_gaps_ch": 10,
+      "gaps_closed": 34,
+      "drop_pct": 77.3,
+      "after_status_counts": {
+        "JUGEABLE": 25,
+        "LACUNE_REELLE": 13,
+        "CHOIX_POLITIQUE": 6
+      },
+      "cost_usd": 0.00515
+    },
+    {
+      "slug": "code_cloture_minimal",
+      "title": "Code de clôture Outre-mer, Distinctions & Micro-codes minimal",
+      "r4_total_tested": 93,
+      "before_gaps_ch": 21,
+      "after_gaps_ch": 6,
+      "gaps_closed": 15,
+      "drop_pct": 71.4,
+      "after_status_counts": {
+        "LACUNE_REELLE": 11,
+        "CHOIX_POLITIQUE": 1,
+        "HORS_CHAMP": 9
+      },
+      "cost_usd": 0.00224
+    },
+    {
+      "slug": "code_rural_minimal",
+      "title": "Code rural et de la pêche maritime minimal (V2.2 — 55 articles)",
+      "r4_total_tested": 218,
+      "before_gaps_ch": 21,
+      "after_gaps_ch": 7,
+      "gaps_closed": 14,
+      "drop_pct": 66.7,
+      "after_status_counts": {
+        "CHOIX_POLITIQUE": 12,
+        "LACUNE_REELLE": 7,
+        "JUGEABLE": 2
+      },
+      "cost_usd": 0.00268
+    }
+  ]
+}

@@ -1,13 +1,13 @@
-# Code de la voirie routière minimal (V2.1 — 41 articles)
+# Code de la voirie routière minimal (V2.2 — 41 articles)
 
-- **Remplace** : 444 articles (44,200 mots) → **41 articles (1,454 mots)** (`-90.77 %`).
+- **Remplace** : 444 articles (44,200 mots) → **41 articles (1,561 mots)** (`-90.77 %`).
 
 ## Livre I — Domaines routiers, sécurité UE et libre administration locale
 
 ### Article 1 — Classification claire du réseau routier public
 *Constitution · Art. 72 Const. ; Réseau national/autoroutier, départemental et communal*
 
-Le domaine public routier comprend les autoroutes et routes nationales relevant de l'État, les routes départementales relevant des départements et les voies communales relevant des communes ; chaque collectivité gère et entretient librement sa voirie.
+Le domaine public routier comprend les autoroutes et routes nationales relevant de l'État, les routes départementales relevant des départements et les voies communales relevant des communes ; chaque collectivité gère et entretient librement sa voirie. La police de la conservation du domaine public routier est assurée dans les conditions prévues à l'article 41, en articulation entre la compétence du juge judiciaire et celle du juge administratif.
 
 ### Article 2 — Gestion de la sécurité des infrastructures routières (Dir. 2008/96/CE)
 *Plancher UE · Dir. 2008/96/CE (Gestion de la sécurité des infrastructures routières)*
@@ -211,4 +211,4 @@ Le présent code entre en vigueur six mois après sa promulgation.
 ### Article 41 — Police de la conservation et occupation du domaine public routier
 *Ordre public minimal · Art. 34 Const. ; Contravention de grande voirie et redevance d'occupation*
 
-Toute atteinte à l'intégrité ou à l'usage du domaine public routier, notamment l'occupation sans titre, la dégradation et le dépôt, constitue une contravention de grande voirie, constatée par les agents assermentés du gestionnaire et les officiers de police judiciaire et poursuivie devant le juge administratif. Elle est punie de l'amende prévue pour les contraventions de cinquième classe, sans préjudice de la remise en état aux frais du contrevenant. L'occupation privative du domaine public routier donne lieu à une redevance tenant compte des avantages procurés à l'occupant, sauf exonération légale.
+Toute atteinte à l'intégrité ou à l'usage du domaine public routier, notamment l'occupation sans titre, la dégradation et le dépôt, constitue une contravention de grande voirie, constatée par les agents assermentés du gestionnaire et les officiers de police judiciaire et poursuivie devant le juge administratif. Elle est punie de l'amende prévue pour les contraventions de cinquième classe, sans préjudice de la remise en état aux frais du contrevenant. Sans préjudice des poursuites pour contravention de grande voirie devant le juge administratif, le gestionnaire du domaine public routier peut saisir le juge judiciaire des référés, compétent en matière de police de la conservation routière, afin de faire cesser tout trouble manifestement illicite, d'ordonner l'expulsion d'occupants sans titre et de prescrire, au besoin sous astreinte et aux frais du contrevenant, la démolition ou l'enlèvement de tout ouvrage, dépôt ou empiètement irrégulier sur le domaine public routier. L'occupation privative du domaine public routier donne lieu à une redevance tenant compte des avantages procurés à l'occupant, sauf exonération légale.

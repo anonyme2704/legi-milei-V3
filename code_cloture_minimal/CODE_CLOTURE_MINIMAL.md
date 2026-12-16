@@ -1,6 +1,6 @@
-# Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.1 — 37 articles)
+# Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.2 — 37 articles)
 
-- **Remplace** : 1,108 articles (96,000 mots) → **37 articles (1,769 mots)** (`-96.66 %`).
+- **Remplace** : 1,108 articles (96,000 mots) → **37 articles (1,862 mots)** (`-96.66 %`).
 
 ## Livre I — Communes de Nouvelle-Calédonie (808 art. remplacés)
 
@@ -116,7 +116,7 @@ Au premier alinéa de l'article L. 431-3 du code de l'urbanisme et à l'article 
 ### Article 22 — Sécurité aérienne alignée sur le règlement EASA (Règl. UE 2018/1139)
 *UE · Règl. (UE) 2018/1139, art. 1er, 9 & 14 — Remplace 12 art.*
 
-Conformément au règlement (UE) 2018/1139 établissant des règles communes dans le domaine de la sécurité de l'aviation civile, la certification, la navigabilité des aéronefs, les licences de pilotes et les opérations aériennes — y compris drones — relèvent directement du droit européen et du Code des transports minimal, sans aucune surtransposition nationale. Le ministre chargé de l'aviation civile est l'autorité nationale compétente au sens du règlement (UE) 2018/1139 et de ses actes d'exécution, notamment les règlements (UE) 2019/947 et (UE) n° 376/2014. Les manquements à ces règlements sont punis des sanctions administratives et pénales prévues par la sixième partie du code des transports, qui demeure en vigueur. Les aéronefs d'État relèvent de dispositions réglementaires propres.
+Conformément au règlement (UE) 2018/1139 établissant des règles communes dans le domaine de la sécurité de l'aviation civile, la certification, la navigabilité des aéronefs, les licences de pilotes et les opérations aériennes — y compris drones — relèvent directement du droit européen et du Code des transports minimal, sans aucune surtransposition nationale. Le ministre chargé de l'aviation civile est l'autorité nationale compétente au sens du règlement (UE) 2018/1139 et de ses actes d'exécution, notamment les règlements (UE) 2019/947 et (UE) n° 376/2014. Les manquements à ces règlements sont punis des sanctions administratives et pénales prévues par la sixième partie du code des transports, qui demeure en vigueur. Les dispositions législatives et réglementaires relatives à la sécurité aérienne, aux aérodromes et au personnel navigant reprises dans le Code des transports minimal, ainsi que les textes réglementaires d'application correspondants jusqu'à publication de la table de concordance prévue à l'article 37, demeurent applicables sans discontinuité. Les aéronefs d'État relèvent de dispositions réglementaires propres.
 
 ### Article 23 — Souveraineté de l'espace aérien et aérodromes
 *Souverain · Souveraineté aérienne*
@@ -178,7 +178,7 @@ Les titres de propriété, distinctions déjà décernées, qualifications profe
 ### Article 34 — Abrogation des codes résiduels
 *Souverain · Abrogation (300 articles sur 6 codes ; CCNC maintenu sous réserve)*
 
-Sont abrogés à la date d'entrée en vigueur du présent code : le Code de la Légion d'honneur, de la Médaille militaire et de l'Ordre national du Mérite (230 articles), le Code de déontologie des architectes (48 articles), les dispositions du Code de l'aviation civile non reprises au code des transports (12 articles), le Code des instruments monétaires et des médailles (6 articles), le Code du domaine de l'État à Mayotte (3 articles) et le Code disciplinaire et pénal de la marine marchande (1 article), soit 300 articles au total.
+Sont abrogés à la date d'entrée en vigueur du présent code : le Code de la Légion d'honneur, de la Médaille militaire et de l'Ordre national du Mérite (230 articles), le Code de déontologie des architectes (48 articles), les dispositions du Code de l'aviation civile non reprises au code des transports (12 articles), le Code des instruments monétaires et des médailles (6 articles), le Code du domaine de l'État à Mayotte (3 articles) et le Code disciplinaire et pénal de la marine marchande (1 article), soit 300 articles au total. Cette abrogation n'affecte en rien l'application sans discontinuité des dispositions législatives et réglementaires relatives à la sécurité aérienne, aux aérodromes et au personnel navigant reprises dans le Code des transports minimal, ni celle des textes réglementaires correspondants jusqu'à publication de la table de concordance mentionnée à l'article 37.
 
 ### Article 35 — Entrée en vigueur et décret d'application
 *Souverain · Clôture définitive*

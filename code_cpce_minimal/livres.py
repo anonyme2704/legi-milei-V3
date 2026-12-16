@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code des postes et des communications électroniques (CPCE) minimal (V3.0 — 51 articles, 5 Livres).
+Code des postes et des communications électroniques (CPCE) minimal (V3.2 — 51 articles, 5 Livres).
 Remplace les 733 articles (148 759 mots) du CPCE en vigueur.
 100 % compatible avec le socle UE (2018/1972 CCEE, 2002/58 ePrivacy, 97/67 & 2008/6 Postes,
 règlements 2024/1309 GIA, 2015/2120 Internet ouvert, 2022/612 Roaming)
@@ -118,7 +118,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 17 DDHC ; Art. 43 dir. (UE) 2018/1972",
         "texte": (
             "Les opérateurs bénéficient d'un droit de passage sur le domaine public routier et non routier dans le respect des délais et de la non-discrimination prévus à l'article 43 de la directive (UE) 2018/1972. "
-            "Conformément à l'article 17 de la Déclaration des droits de l'homme et du citoyen, toute servitude établie sur une propriété privée pour le passage ou l'ancrage d'un réseau est instituée par arrêté du représentant de l'État, après information du propriétaire et enquête publique. "
+            "Conformément à l'article 17 de la Déclaration des droits de l'homme et du citoyen, toute servitude établie sur une propriété privée pour le passage ou l'ancrage d'un réseau est instituée par arrêté du représentant de l'État, après notification individuelle préalable au propriétaire, procédure contradictoire lui permettant de présenter ses observations et enquête publique dans les conditions fixées par décret en Conseil d'État. "
             "Elle ouvre droit à une indemnité couvrant le préjudice direct, matériel et certain. À défaut d'accord amiable, l'indemnité est fixée par le juge de l'expropriation."
         ),
     },
@@ -301,7 +301,7 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 11 DDHC ; CC 2009-580 DC (Hadopi) & 2020-801 DC (Avia)",
         "texte": (
-            "Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, le blocage, le déréférencement ou le filtrage d'un service en ligne, ainsi que la suspension de l'accès d'un utilisateur, ne peuvent être ordonnés que par l'autorité judiciaire. "
+            "Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, le blocage, le déréférencement ou le filtrage d'un service ou contenu illicite en ligne, ainsi que la suspension de l'accès d'un utilisateur, ne peuvent être ordonnés que par l'autorité judiciaire, dont les opérateurs exécutent sans délai les décisions et réquisitions. "
             "Par exception, l'autorité administrative désignée par décret peut adresser les injonctions de retrait ou de blocage prévues par le règlement (UE) 2021/784 et par la loi pour les seuls contenus à caractère terroriste ou pédopornographique. "
             "Ces injonctions sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. Celle-ci peut en saisir le juge administratif, qui statue en urgence."
         ),
@@ -375,7 +375,8 @@ ARTICLES: list[dict] = [
             "La conservation généralisée et indifférenciée permanente des données de trafic et de localisation est interdite. "
             "Seules peuvent être imposées : 1° la conservation des données d'identité civile et des adresses IP attribuées à la source d'une connexion ; "
             "2° une injonction temporaire et révisable de conservation généralisée en cas de menace grave, réelle et actuelle pour la sécurité nationale, d'une durée maximale d'un an renouvelable uniquement si la menace persiste, limitée au strict nécessaire et soumise au contrôle effectif et contraignant d'une juridiction ou d'une autorité indépendante ; "
-            "3° la conservation rapide (gel) ou ciblée sur autorisation judiciaire pour la lutte contre la criminalité grave."
+            "3° la conservation rapide (gel) ou ciblée sur autorisation judiciaire pour la lutte contre la criminalité grave. "
+            "Sur réquisition judiciaire prise dans le cadre d'une enquête ou d'une instruction pour la lutte contre la criminalité ou pour l'exécution d'une décision judiciaire de blocage de contenus illicites, les opérateurs communiquent sans délai, et au plus tard dans le délai fixé par l'autorité judiciaire, les données d'identification des abonnés et les données de connexion légalement conservées."
         ),
     },
     {
@@ -566,7 +567,7 @@ ARTICLES: list[dict] = [
             "Après mise en demeure restée infructueuse, la formation restreinte de l'autorité de régulation peut prononcer une sanction pécuniaire, à l'issue d'une procédure contradictoire. "
             "Cette formation est composée de membres n'ayant pris part ni à la mise en demeure ni aux poursuites. La sanction tient compte de la gravité et de la durée du manquement, des avantages qui en ont été tirés et de la situation de l'entreprise. "
             "Elle est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou à 5 % en cas de récidive. Il y a récidive lorsqu'un manquement à la même obligation est commis dans les cinq ans suivant une sanction devenue définitive. "
-            "Les dispositions pénales relatives aux défauts de déclaration ou de notification sont abrogées. Demeurent punis, outre les infractions prévues par le code pénal, le fait de méconnaître les obligations des articles 28, 29 et 30 ou du 3° de l'article 49, dans les conditions prévues par la loi pénale."
+            "Les dispositions pénales relatives aux défauts de déclaration ou de notification sont abrogées. Demeurent punis, outre les infractions prévues par le code pénal, le fait de méconnaître les obligations des articles 24, 28, 29 et 30 — notamment le refus ou le retard injustifié d'exécuter une réquisition judiciaire de communication de données d'identification ou une décision judiciaire de blocage de contenus illicites — ou du 3° de l'article 49, dans les conditions prévues par la loi pénale."
         ),
     },
     {
@@ -618,7 +619,8 @@ ARTICLES: list[dict] = [
             "1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ; "
             "2° aux servitudes radioélectriques et à la protection des câbles sous-marins ; "
             "3° à l'autorisation préalable des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale, ainsi qu'aux obligations des opérateurs relatives à la défense, à la sécurité publique et aux interceptions légales ; "
-            "4° aux sanctions pénales mentionnées à l'article 45. Une table de concordance est publiée au Journal officiel."
+            "4° aux sanctions pénales mentionnées à l'article 45 ; "
+            "5° au régime d'attribution, de gestion, de suppression ou de transfert des noms de domaine des extensions nationales ainsi qu'à l'action en revendication y afférente (anciens articles L. 45-1 et L. 45-2 du présent code) et à la procédure contradictoire d'enquête applicable aux servitudes prévues à l'article 9. Une table de concordance est publiée au Journal officiel."
         ),
     },
     {

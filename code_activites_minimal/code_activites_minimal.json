@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16 21:58:04",
-  "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.1 — 56 articles)",
+  "generated_at": "2026-12-16 23:09:42",
+  "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.2 — 56 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 56,
-    "words_count": 3282,
+    "words_count": 3374,
     "broken_internal_refs": [],
     "internal_edges_count": 16,
     "typos": [],
@@ -12,7 +12,7 @@
     "eu_requirements_ok": 15,
     "eu_requirements_anchored": 15,
     "eu_flexibilities_used": 12,
-    "executable_tests_passed": 13,
+    "executable_tests_passed": 14,
     "nature_breakdown": {
       "Constitution + UE": 3,
       "UE": 14,
@@ -30,8 +30,8 @@
     "new_articles": 56,
     "articles_reduction_pct": 98.88,
     "old_words": 634973,
-    "new_words": 3282,
-    "words_reduction_pct": 99.48,
+    "new_words": 3374,
+    "words_reduction_pct": 99.47,
     "reading_time_old_hours": 48.1,
     "reading_time_new_minutes": 15.0
   },
@@ -531,6 +531,11 @@
       "name": "Art.48 & 56: légalité pénale (Art. 8 DDHC) & continuité transitoire V2.0",
       "passed": true,
       "detail": "Audit Red Team / Blue Team V2.0"
+    },
+    {
+      "name": "Art.25 (V2.2): référé blocage sites de retransmission sportive illicite",
+      "passed": true,
+      "detail": "Audit R4"
     }
   ],
   "articles": [
@@ -832,7 +837,7 @@
       "titre": "Propriété des droits d'exploitation audiovisuelle et commerciale",
       "nature": "Constitution + Souplesse",
       "base": "Art. 2 & 17 DDHC ; Fin de la mutualisation forcée par décret",
-      "texte": "Les clubs et organisateurs de manifestations sportives sont librement propriétaires des droits d'exploitation audiovisuelle, commerciale et numérique de leurs compétitions. Ils peuvent les commercialiser individuellement ou les mutualiser volontairement au sein d'une ligue par contrat librement négocié, sans prélèvement obligatoire ni intervention ministérielle.",
+      "texte": "Les clubs et organisateurs de manifestations sportives sont librement propriétaires des droits d'exploitation audiovisuelle, commerciale et numérique de leurs compétitions. Ils peuvent les commercialiser individuellement ou les mutualiser volontairement au sein d'une ligue par contrat librement négocié, sans prélèvement obligatoire ni intervention ministérielle. En cas d'atteinte grave et répétée à ces droits par un service de communication au public en ligne diffusant illicitement une compétition ou manifestation sportive en direct, le titulaire des droits d'exploitation audiovisuelle peut saisir le président du tribunal judiciaire, statuant selon la procédure accélérée au fond ou en référé, afin d'ordonner toutes mesures proportionnées de blocage, de retrait ou de déréférencement, y compris dynamiques pour la durée de la compétition, à l'encontre de toute personne susceptible de contribuer à y remédier, notamment les fournisseurs d'accès à internet et moteurs de recherche.",
       "titre_section": "Livre III — Sport libre, concurrence des ligues et sécurité",
       "sources_ue": [],
       "surtranspositions_supprimees": "Art. 2 & 17 DDHC ; Fin de la mutualisation forcée par décret"

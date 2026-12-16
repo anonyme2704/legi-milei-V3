@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de l'environnement minimal (V3.0 — 63 articles) ».
+Compilateur du « Code de l'environnement minimal (V3.1 — 63 articles) ».
 Remplace les 7 232 articles (1 094 189 mots) du Code de l'environnement en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 16 exigences UE dans les
 6 directives CELLAR téléchargées, blindage Charte de l'environnement (loi ordinaire) et 12 tests exécutables.
@@ -78,6 +78,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.50 & 51: responsabilité 2004/35/CE & exonération permis/état des connaissances", "2004/35/CE" in amap[50] and "connaissances scientifiques" in amap[51], "Art. 4 Charte + Art. 8 § 4 dir. 2004/35")
     check("Art.53 & 59: fin ADEME/taxes hors LFI & abrogation des 7 232 articles", "ADEME" in amap[53] and "7 232 articles" in amap[59], "Art. 14 DDHC & Art. 34 Const.")
     check("Art.37 (V3.0): priorité d'instruction et présomption simple RIIPM soumise à examen concret au cas par cas", "priorité d'instruction" in amap[37] and "présomption simple" in amap[37] and "examen concret au cas par cas" in amap[37], "Art. 6 § 4 dir. 92/43/CEE & CJUE C-411/17")
+    check("Art.10, 12, 17, 41, 50 & 55 (V3.1): Aarhus partie civile/préjudice écologique, IAL & ICPE, dégâts de gibier & frais publics ICPE", "article 9 §2" in amap[10] and "partie civile" in amap[10] and "information des acquéreurs et locataires" in amap[12] and "installations classées (ICPE)" in amap[17] and "grand gibier" in amap[41] and "remboursement intégral" in amap[50] and "partie civile" in amap[55], "Correctifs jurisprudence R4")
     return tests
 
 
@@ -133,7 +134,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": f"Code de l'environnement minimal (V3.0 — {len(ARTICLES)} articles)",
+        "title": f"Code de l'environnement minimal (V3.1 — {len(ARTICLES)} articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -169,7 +170,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        f"# Code de l'environnement minimal (V3.0 — {len(ARTICLES)} articles)",
+        f"# Code de l'environnement minimal (V3.1 — {len(ARTICLES)} articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -185,7 +186,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CODE DE L'ENVIRONNEMENT MINIMAL (V3.0) ========")
+    print("\n======== COMPILATION CODE DE L'ENVIRONNEMENT MINIMAL (V3.1) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

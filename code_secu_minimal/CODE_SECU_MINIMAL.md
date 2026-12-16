@@ -1,8 +1,8 @@
-# Code de la sécurité sociale minimal (V3.1 — 62 articles)
+# Code de la sécurité sociale minimal (V3.2 — 62 articles)
 
 > **Avant (LEGI)** : `7,338` articles · `1,167,435` mots  
-> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`3,656` mots** (`-99.69 %`)  
-> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
+> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`3,969` mots** (`-99.66 %`)  
+> **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `15/15` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire / LFSS** (Alinéa 11 Préambule 1946 ; Art. 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
 ## Livre I — Socle constitutionnel, universalité et coordination UE
@@ -237,7 +237,7 @@ Chaque actif reçoit chaque année par voie électronique un relevé unique et l
 
 ### Article 37 — Ouverture à la concurrence de l'assurance Accidents du Travail (AT-MP) *(`Souplesse libérale`)*
 
-Tout employeur assure obligatoirement ses salariés contre les accidents du travail et maladies professionnelles auprès de l'assureur agréé Solvabilité II de son choix, mettant fin au monopole public de la branche AT-MP. La tarification reflète la sinistralité réelle de l'entreprise afin d'inciter directement à la prévention. La responsabilité de l'employeur en cas de faute inexcusable, l'indemnisation forfaitaire de la victime et l'action récursoire demeurent régies par la loi. En cas de défaut d'assurance ou d'insolvabilité de l'assureur, la victime est indemnisée par le Fonds de garantie des assurances obligatoires de dommages, qui est subrogé dans ses droits.
+Tout employeur assure obligatoirement ses salariés contre les accidents du travail et maladies professionnelles auprès de l'assureur agréé Solvabilité II de son choix, mettant fin au monopole public de la branche AT-MP. La tarification reflète la sinistralité réelle de l'entreprise afin d'inciter directement à la prévention. La responsabilité de l'employeur en cas de faute inexcusable, l'indemnisation forfaitaire de la victime et l'action récursoire demeurent régies par la loi. En cas de défaut d'assurance ou d'insolvabilité de l'assureur, la victime est indemnisée par le Fonds de garantie des assurances obligatoires de dommages, qui est subrogé dans ses droits. Avant toute décision de prise en charge d'un accident du travail ou d'une maladie professionnelle, l'organisme assureur met le dossier d'instruction à la disposition de l'employeur et de la victime pendant au moins dix jours francs pour leur permettre de formuler leurs observations, à peine d'inopposabilité de la décision à l'employeur. Une maladie non désignée dans un tableau de maladies professionnelles peut être reconnue d'origine professionnelle lorsqu'il est établi qu'elle est essentiellement et directement causée par le travail habituel de la victime et qu'elle entraîne le décès ou une incapacité permanente d'au moins 25 %. La saisine de l'organisme assureur en vue d'une tentative amiable de reconnaissance de la faute inexcusable interrompt la prescription biennale jusqu'à la notification de l'échec de la conciliation.
 
 - **Base** : Tarification réelle incitant à la prévention ; Fin du monopole branche AT-MP
 
@@ -285,7 +285,7 @@ L'indemnisation des accidents médicaux graves non fautifs (aléa thérapeutique
 
 ### Article 45 — Lutte effective contre la fraude aux prestations sociales *(`Souplesse libérale`)*
 
-Toute fraude délibérée aux prestations sociales entraîne la restitution intégrale des sommes indûment perçues, une pénalité de 50 % et la suspension temporaire des aides non vitales.
+Toute fraude délibérée aux prestations sociales entraîne la restitution intégrale des sommes indûment perçues, une pénalité de 50 % et la suspension temporaire des aides non vitales. Les agents chargés du contrôle des prestations et des cotisations sont agréés et assermentés ; tout acte de contrôle ou procès-verbal établi par un agent non habilité est nul. Dans le cadre de leurs missions, ils disposent d'un droit de communication encadré auprès des établissements bancaires, administrations et tiers détenant des informations strictement nécessaires à la vérification des droits et cotisations, exercé dans le respect du secret professionnel et du principe du contradictoire.
 
 - **Base** : Croisement automatisé des fichiers fiscaux, bancaires et d'état civil
 
@@ -317,13 +317,13 @@ Tout employeur ou travailleur indépendant est présumé de bonne foi ; aucune m
 
 ### Article 50 — Contrôle social plafonné à trois mois et prescription unifiée à trois ans *(`Constitution + Souplesse`)*
 
-Le contrôle social sur place des entreprises de moins de cinquante salariés ne peut excéder trois mois ; la prescription des cotisations est unifiée à trois ans. La charge de la preuve de tout redressement incombe à l'organisme de contrôle.
+Le contrôle social sur place des entreprises de moins de cinquante salariés ne peut excéder trois mois ; la prescription des cotisations est unifiée à trois ans. La charge de la preuve de tout redressement incombe à l'organisme de contrôle. À l'issue de tout contrôle, l'organisme adresse au cotisant une lettre d'observations motivée ouvrant un délai contradictoire de trente jours pour formuler ses remarques avant toute mise en recouvrement ; le délai de prescription est suspendu pendant la période contradictoire du contrôle. En cas de redressement consécutif à un procès-verbal de travail dissimulé, l'organisme communique préalablement au cotisant un document d'information précisant les faits constatés, les textes appliqués, les bases de calcul et les voies de recours, à peine de nullité du redressement.
 
 - **Base** : Art. 16 DDHC (droits de la défense)
 
 ### Article 51 — Compétence juridictionnelle, sursis de paiement de plein droit et recours effectif *(`Constitution`)*
 
-Les litiges individuels relatifs aux prestations, aux cotisations et à leur recouvrement, à l'incapacité, à la tarification des accidents du travail et maladies professionnelles ainsi qu'à la responsabilité des organismes de sécurité sociale et assureurs agréés relèvent du pôle social du tribunal judiciaire. Les litiges relatifs aux actes réglementaires et aux autorisations ou agréments publics relèvent du juge administratif. Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'au jugement de première instance, sauf en cas de travail dissimulé, d'abus de droit ou de risque de non-recouvrement constaté par le juge des référés. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.
+Les litiges individuels relatifs aux prestations, aux cotisations et à leur recouvrement, à l'incapacité, à la tarification des accidents du travail et maladies professionnelles ainsi qu'à la responsabilité des organismes de sécurité sociale et assureurs agréés relèvent du pôle social du tribunal judiciaire. Les litiges relatifs aux actes réglementaires et aux autorisations ou agréments publics relèvent du juge administratif. Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'au jugement de première instance, sauf en cas de travail dissimulé, d'abus de droit ou de risque de non-recouvrement constaté par le juge des référés. Lorsque l'organisme entend écarter un acte pour abus de droit, il notifie préalablement ses motifs dans le cadre de la procédure contradictoire prévue à l'article 50, à charge pour lui d'en apporter la preuve. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.
 
 - **Base** : Art. 16 DDHC ; Fin de l'obligation de payer avant de contester ; Pôle social TJ / juge administratif
 

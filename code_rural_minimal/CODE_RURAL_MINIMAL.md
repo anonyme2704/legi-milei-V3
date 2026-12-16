@@ -1,7 +1,7 @@
-# Code rural et de la pêche maritime (CRPM) minimal (V2.1 — 55 articles)
+# Code rural et de la pêche maritime (CRPM) minimal (V2.2 — 55 articles)
 
 > **Avant (LEGI)** : `9,736` articles · `1,230,711` mots  
-> **Après (Code minimal)** : **`55` articles** (`-99.44 %`) · **`3,265` mots** (`-99.73 %`)  
+> **Après (Code minimal)** : **`55` articles** (`-99.44 %`) · **`3,382` mots** (`-99.73 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 14, 16, 17 DDHC ; Art. 34 & 72 Const. ; Charte env. Art. 1–5)
 
@@ -287,9 +287,9 @@ L'établissement FranceAgriMer, l'Agence Bio et les offices agricoles sectoriels
 
 ### Article 46 — Simplification de la protection sociale agricole et fin du monopole complémentaire MSA *(`Constitution + Souplesse`)*
 
-Les taux et assiettes des cotisations sociales de base des exploitants et salariés agricoles relèvent exclusivement des lois de financement de la sécurité sociale. La protection sociale complémentaire (santé, prévoyance, retraite par capitalisation) est entièrement ouverte à la concurrence des assureurs agréés dans l'Union européenne.
+Les taux et assiettes des cotisations sociales de base des exploitants et salariés agricoles relèvent exclusivement des lois de financement de la sécurité sociale. La protection sociale complémentaire (santé, prévoyance, retraite par capitalisation) est entièrement ouverte à la concurrence des assureurs agréés dans l'Union européenne. Le recouvrement, la procédure de contrainte, les assiettes minimales et les plafonds de majorations de retard des cotisations sociales agricoles relèvent du Code de la sécurité sociale minimal ; jusqu'à l'entrée en vigueur du décret d'application assurant leur convergence, les dispositions législatives et réglementaires relatives à la mutualité sociale agricole demeurent applicables à titre transitoire.
 
-- **Base** : Art. 34 Constitution (LFSS) ; Concurrence en prévoyance/santé complémentaire
+- **Base** : Art. 34 Constitution (LFSS) ; Concurrence en prévoyance/santé complémentaire ; Renvoi CSS minimal
 
 ### Article 47 — Consentement à l'impôt et suppression des taxes affectées agricoles *(`Constitution`)*
 
@@ -335,9 +335,9 @@ Les chambres d'agriculture et les comités des pêches maritimes et des élevage
 
 ### Article 54 — Abrogation intégrale du Code rural et de la pêche maritime antérieur (9 736 articles) *(`Codification`)*
 
-Sous réserve des articles 52 et 53, sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 9 736 articles des parties législative et réglementaire du Code rural et de la pêche maritime en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+Sous réserve des articles 52 et 53, sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 9 736 articles des parties législative et réglementaire du Code rural et de la pêche maritime en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. Par exception, demeurent en vigueur le régime du bail emphytéotique rural — conférant à l'emphytéote un droit réel immobilier sur les constructions édifiées et lui transférant le bénéfice des actions en garantie décennale — ainsi que, à titre transitoire dans les conditions prévues à l'article 46, les dispositions relatives au recouvrement des cotisations de mutualité sociale agricole jusqu'à publication du décret d'application.
 
-- **Base** : Abrogation des 9 736 articles du CRPM en vigueur
+- **Base** : Abrogation des 9 736 articles du CRPM en vigueur ; Survie bail emphytéotique rural & MSA transitoire
 
 ### Article 55 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
 

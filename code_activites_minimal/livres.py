@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V2.1 — 56 articles, 5 Livres).
+Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V2.2 — 56 articles, 5 Livres).
 Remplace les 4 995 articles (634 973 mots) des Codes de l'artisanat (392), du tourisme (641),
 du sport (1 905) et du cinéma et de l'image animée (2 057).
 100 % compatible avec le socle UE (2006/123 Services, 2005/36 Qualifications, 2018/958 Proportionnalité,
@@ -315,7 +315,11 @@ ARTICLES: list[dict] = [
         "base": "Art. 2 & 17 DDHC ; Fin de la mutualisation forcée par décret",
         "texte": (
             "Les clubs et organisateurs de manifestations sportives sont librement propriétaires des droits d'exploitation audiovisuelle, commerciale et numérique de leurs compétitions. "
-            "Ils peuvent les commercialiser individuellement ou les mutualiser volontairement au sein d'une ligue par contrat librement négocié, sans prélèvement obligatoire ni intervention ministérielle."
+            "Ils peuvent les commercialiser individuellement ou les mutualiser volontairement au sein d'une ligue par contrat librement négocié, sans prélèvement obligatoire ni intervention ministérielle. "
+            "En cas d'atteinte grave et répétée à ces droits par un service de communication au public en ligne diffusant illicitement une compétition ou manifestation sportive en direct, "
+            "le titulaire des droits d'exploitation audiovisuelle peut saisir le président du tribunal judiciaire, statuant selon la procédure accélérée au fond ou en référé, "
+            "afin d'ordonner toutes mesures proportionnées de blocage, de retrait ou de déréférencement, y compris dynamiques pour la durée de la compétition, "
+            "à l'encontre de toute personne susceptible de contribuer à y remédier, notamment les fournisseurs d'accès à internet et moteurs de recherche."
         ),
     },
     {

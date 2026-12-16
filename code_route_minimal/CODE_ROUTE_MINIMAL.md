@@ -1,6 +1,6 @@
-# Code de la route minimal (V2.1 — 92 articles)
+# Code de la route minimal (V2.2 — 92 articles)
 
-- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (4,449 mots)** (`-91.94 %`).
+- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (4,684 mots)** (`-91.94 %`).
 
 - **Compilation** : `PASS` · `0` renvoi cassé · `0` coquille · `10/10` exigences UE (5 actes CELLAR) · `12/12` tests PASS.
 
@@ -215,10 +215,10 @@ Le renouvellement administratif du titre de permis de conduire de catégorie B t
 
 Le contrôle médical périodique demeure obligatoire pour les conducteurs professionnels de poids lourds et transports en commun (catégories C et D) conformément à la directive 2006/126/CE, ainsi qu'en cas de pathologie grave incompatible signalée.
 
-### Article 42 — Capital de douze points, zéro retrait sous 10 km/h et récupération en un an
-*Souplesse libérale · Proportionnalité du permis à points*
+### Article 42 — Capital de douze points, zéro retrait sous 10 km/h, récupération en un an et restitution de plein droit
+*Souplesse libérale · Proportionnalité du permis à points et restitution à l'échéance*
 
-Le permis de conduire est affecté d'un capital de douze points (six points durant une période probatoire réduite à deux ans). Les excès de vitesse inférieurs à 10 km/h n'entraînent aucun retrait de point. Le capital intégral de douze points est reconstitué automatiquement après un an sans nouvelle infraction entraînant retrait de point.
+Le permis de conduire est affecté d'un capital de douze points (six points durant une période probatoire réduite à deux ans). Les excès de vitesse inférieurs à 10 km/h n'entraînent aucun retrait de point. Le capital intégral de douze points est reconstitué automatiquement après un an sans nouvelle infraction entraînant retrait de point. À l'expiration de la durée d'une rétention conservatoire ou d'une suspension administrative ou judiciaire du permis de conduire, et hors décision d'annulation ou d'inaptitude médicale constatée, le titre est restitué de plein droit à son titulaire sans formalité dilatoire.
 
 ### Article 43 — Stages libres de récupération de quatre points
 *Souplesse libérale · Concurrence libre sur les stages de sensibilisation*
@@ -317,10 +317,10 @@ L'historique des relevés kilométriques et sinistres graves d'un véhicule d'oc
 
 Tout véhicule dont le dispositif d'échappement a été volontairement modifié pour émettre un niveau sonore manifestement excessif au-delà de son homologation d'origine fait l'objet d'une mise en demeure de remise en conformité et d'une amende de 4e classe.
 
-### Article 62 — Encadrement strict des mises en fourrière
-*Souplesse libérale · Fin des enlèvements abusifs et tarifs plafonnés*
+### Article 62 — Encadrement strict des mises en fourrière, contestation et restitution
+*Souplesse libérale · Fin des enlèvements abusifs, recours contradictoire et cession encadrée*
 
-La mise en fourrière est strictement limitée aux véhicules présentant un danger immédiat, un blocage avéré ou un stationnement abusif prolongé ; le propriétaire averti par voie numérique peut récupérer son véhicule sans frais abusifs.
+La mise en fourrière est strictement limitée aux véhicules présentant un danger immédiat, un blocage avéré ou un stationnement abusif prolongé ; le propriétaire averti par voie numérique peut récupérer son véhicule sans frais abusifs. Le propriétaire dispose d'un recours numérique ou écrit auprès du procureur de la République ou du préfet, selon l'autorité ayant prescrit la mesure, pour contester la mise en fourrière, avec restitution sans frais en cas de mainlevée. À défaut de réclamation dans un délai de quinze jours suivant notification par voie numérique ou recommandée, le véhicule est classé en vue de sa cession ou destruction après expertise contradictoire, la restitution demeurant de droit jusqu'à la cession effective moyennant règlement des frais plafonnés.
 
 ## Livre V — Barème légal des infractions, délits graves et garanties
 
@@ -360,9 +360,9 @@ Sont punis d'une amende de 5e classe (plafonnée à 1 500 euros, 6 points et sus
 Lorsque plusieurs contraventions entraînant retrait de points sont commises simultanément, le retrait cumulé ne peut excéder huit points. Ce plafond ne s'applique pas lorsque l'une des infractions est un délit.
 
 ### Article 70 — Délit de conduite en état d'ivresse (>= 0,8 g/l) ou après usage de stupéfiants
-*Ordre public minimal · Tolérance zéro sur les conduites addictives mortelles*
+*Ordre public minimal · Tolérance zéro sur les conduites addictives mortelles ; Dépistage OPJ/APJ et contre-expertise*
 
-La conduite avec une alcoolémie égale ou supérieure à 0,8 g/l de sang ou après usage de stupéfiants constitue un délit puni de deux ans d'emprisonnement, 4 500 euros d'amende, retrait de six points, suspension ou annulation du permis et confiscation du véhicule en cas de récidive.
+La conduite avec une alcoolémie égale ou supérieure à 0,8 g/l de sang ou après usage de stupéfiants constitue un délit puni de deux ans d'emprisonnement, 4 500 euros d'amende, retrait de six points, suspension ou annulation du permis et confiscation du véhicule en cas de récidive. Les officiers et agents de police judiciaire procèdent aux épreuves de dépistage salivaire ou aux prélèvements salivaires ou sanguins destinés à établir l'usage de stupéfiants ; en cas de dépistage positif ou d'impossibilité d'y procéder, la vérification est effectuée par analyse biologique en laboratoire agréé, et le conducteur bénéficie de plein droit d'un examen technique ou d'une contre-expertise contradictoire sur un second prélèvement conservé, dont il est expressément informé.
 
 ### Article 71 — Délit de refus d'obtempérer
 *Ordre public minimal · Fermeté pénale absolue et confiscation du véhicule*
@@ -390,9 +390,9 @@ La conduite d'un véhicule sans permis valide pour la catégorie concernée, ou 
 L'homicide routier et les blessures graves commis sous l'emprise d'alcool, de stupéfiants, sans permis, en grand excès de vitesse ou par violation manifestement délibérée d'une obligation de sécurité sont qualifiés de délits autonomes sévèrement réprimés conformément au Code pénal.
 
 ### Article 76 — Immobilisation immédiate en cas de danger grave
-*Ordre public minimal · Neutralisation immédiate des conducteurs dangereux*
+*Ordre public minimal · Neutralisation immédiate des conducteurs dangereux et levée d'immobilisation mécanique*
 
-Les forces de l'ordre procèdent à l'immobilisation immédiate du véhicule en cas de conduite sous alcool ou stupéfiants, défaut de permis, grand excès de vitesse ou défaillance mécanique dangereuse.
+Les forces de l'ordre procèdent à l'immobilisation immédiate du véhicule en cas de conduite sous alcool ou stupéfiants, défaut de permis, grand excès de vitesse ou défaillance mécanique dangereuse. En cas d'immobilisation pour défaillance mécanique dangereuse, la fiche d'immobilisation précise les organes défaillants et les réparations exigées ; l'immobilisation est levée dès justification de la remise en conformité ou du contrôle technique favorable, et peut être contestée selon la procédure prévue à l'article 62.
 
 ### Article 77 — Échange transfrontalier d'informations sur les infractions graves (Dir. 2015/413)
 *Plancher UE · Dir. (UE) 2015/413 (Échange transfrontalier sécurité routière)*

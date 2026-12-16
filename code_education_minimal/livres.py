@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code de l'éducation minimal (V2.0 — 56 articles, 5 Livres).
+Code de l'éducation minimal (V2.1 — 56 articles, 5 Livres).
 Remplace les 5 017 articles (643 566 mots) du Code de l'éducation en vigueur.
 100 % compatible avec le socle UE (Règl. 2021/817 Erasmus+, Dir. 2016/801 Étudiants/Chercheurs,
 Dir. 2005/36 Qualifications) et 100 % adoptable par simple loi ordinaire
@@ -111,9 +111,12 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Alinéa 13 Préambule 1946 ; Majoration dédiée du chèque éducation",
         "texte": (
-            "Le montant de la majoration du chèque éducation de l'enfant en situation de handicap correspond aux mesures d'accompagnement et d'adaptation fixées "
-            "par la commission des droits et de l'autonomie des personnes handicapées, en application de l'article L. 241-6 du code de l'action sociale et des familles. "
-            "Il est versé à l'établissement, ordinaire ou spécialisé, choisi par la famille, qui est tenu de mettre en œuvre ces mesures."
+            "Tout élève en situation de handicap bénéficie d'un projet personnalisé de scolarisation (PPS) élaboré avec la famille et l'équipe pluridisciplinaire, "
+            "définissant les aménagements pédagogiques, matériels et humains nécessaires à son parcours. "
+            "La commission des droits et de l'autonomie des personnes handicapées (CDAPH) décide, en application de l'article L. 241-6 du code de l'action sociale et des familles, "
+            "l'attribution d'une aide humaine individuelle, lorsque l'élève requiert une attention soutenue et continue, ou d'une aide humaine mutualisée. "
+            "Le montant de la majoration du chèque éducation correspond aux mesures fixées par cette décision ; il est versé à l'établissement, ordinaire ou spécialisé, choisi par la famille, qui est tenu de les mettre en œuvre. "
+            "Les décisions de la CDAPH sont motivées et susceptibles, après recours administratif préalable obligatoire, d'un recours contentieux devant la juridiction compétente."
         ),
     },
     {
@@ -174,8 +177,10 @@ ARTICLES: list[dict] = [
             "Chaque école primaire, collège et lycée public est doté de la personnalité juridique, d'un budget autonome alimenté par les chèques éducation de ses élèves "
             "et dirigé par un directeur ou proviseur pleinement responsable de son projet éducatif, de son budget et de son équipe. "
             "L'établissement public autonome est un établissement public administratif. Il est l'employeur de ses personnels contractuels et assure les risques liés à son activité. "
-            "La collectivité propriétaire répond des dommages imputables à l'ouvrage. La responsabilité de l'État se substitue à celle des membres de l'enseignement public "
-            "pour les dommages causés aux élèves ou par eux, dans les conditions prévues par la loi du 5 avril 1937, qui est maintenue en vigueur."
+            "Il répond devant la juridiction administrative des dommages causés aux tiers par les fautes de service commises par ses personnels contractuels dans l'exercice de leurs fonctions, "
+            "sans préjudice de son action récursoire en cas de faute personnelle détachable du service et de la garantie obligatoire couvrant sa responsabilité civile. "
+            "La collectivité propriétaire répond des dommages imputables à l'ouvrage. Pour les dommages causés aux élèves ou par eux à l'occasion de la surveillance et de l'enseignement, "
+            "la responsabilité de l'État se substitue à celle des membres de l'enseignement public, qu'ils soient titulaires ou contractuels, devant la juridiction judiciaire dans les conditions prévues par la loi du 5 avril 1937, qui est maintenue en vigueur."
         ),
     },
     {
@@ -472,7 +477,11 @@ ARTICLES: list[dict] = [
         "texte": (
             "Tout jeune âgé de quinze ans révolus (ou quatorze ans en pré-apprentissage) peut librement conclure un contrat d'apprentissage ou d'alternance avec toute entreprise, "
             "artisan ou association, les modalités d'organisation pédagogique entre entreprise et centre de formation étant librement convenues. "
-            "Le contrat d'apprentissage d'un mineur reste soumis aux règles du code du travail relatives à la durée du travail, au repos et aux travaux interdits aux jeunes travailleurs."
+            "Le contrat d'apprentissage d'un mineur reste soumis aux règles du code du travail relatives à la durée du travail, au repos et aux travaux interdits aux jeunes travailleurs. "
+            "Les périodes de formation en milieu professionnel et stages intégrés à un cursus pédagogique font l'objet d'une convention de stage tripartite entre l'élève ou l'étudiant, l'établissement d'enseignement et l'organisme d'accueil. "
+            "Le stagiaire conserve son statut d'élève ou d'étudiant, ne peut exécuter une tâche régulière correspondant à un poste permanent et bénéficie d'un tuteur désigné au sein de l'organisme d'accueil ainsi que d'un enseignant référent. "
+            "Lorsque la durée du stage au sein d'un même organisme excède deux mois, consécutifs ou non, au cours d'une même année scolaire ou universitaire, une gratification minimale horaire fixée par décret est due. "
+            "Le stagiaire bénéficie de la protection contre les accidents du travail et maladies professionnelles ainsi que des règles de durée du travail, de repos et de protection contre le harcèlement applicables aux salariés."
         ),
     },
     {

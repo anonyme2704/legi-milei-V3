@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16 22:00:16",
-  "title": "Code de la consommation minimal (V3.1)",
+  "generated_at": "2026-12-16 23:10:10",
+  "title": "Code de la consommation minimal (V3.2)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 78,
-    "words_count": 9579,
+    "words_count": 9842,
     "broken_internal_refs": [],
-    "internal_edges_count": 51,
+    "internal_edges_count": 54,
     "typos": [],
     "eu_requirements_total": 194,
     "eu_requirements_ok": 194,
@@ -40,7 +40,7 @@
       "32024L1788",
       "32024L1799"
     ],
-    "executable_tests_passed": 19,
+    "executable_tests_passed": 20,
     "nature_breakdown": {
       "ORDRE_PUBLIC_MINIMAL": 11,
       "ORDRE_PUBLIC_UE": 66,
@@ -61,10 +61,10 @@
     "new_articles": 78,
     "articles_reduction_pct": 95.95,
     "old_words": 210806,
-    "new_words": 9579,
-    "words_reduction_pct": 95.46,
+    "new_words": 9842,
+    "words_reduction_pct": 95.33,
     "reading_time_old_hours": 16.0,
-    "reading_time_new_minutes": 44
+    "reading_time_new_minutes": 45
   },
   "inventory_old": {
     "code_slug": "code_consommation",
@@ -3198,6 +3198,11 @@
       "name": "Art.68-69 & 78 : légalité des sanctions (Art. 8 DDHC) & dispositions transitoires V2.0",
       "passed": true,
       "detail": "Audit Red Team / Blue Team V2.0"
+    },
+    {
+      "name": "Art.33-34, 51 & 61 (V3.2) : prescription restitution clauses abusives CJUE, surendettement suspensif/forclusion, loi 2022-172, fraudes sociales & relevé de forclusion",
+      "passed": true,
+      "detail": "Correctifs jurisprudence R4"
     }
   ],
   "articles": [
@@ -3683,7 +3688,7 @@
       "titre_section": "Titre II — Règles communes aux contrats",
       "titre": "Clauses abusives",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Est abusive la clause qui n'a pas fait l'objet d'une négociation individuelle et qui, en dépit de l'exigence de bonne foi, crée au détriment du consommateur un déséquilibre significatif entre les droits et obligations des parties. Le caractère abusif s'apprécie au moment de la conclusion, au regard de toutes les circonstances ; il ne porte ni sur l'objet principal du contrat ni sur l'adéquation du prix, pourvu que les clauses soient rédigées de façon claire et compréhensible.\n2. Une clause rédigée préalablement, notamment dans un contrat d'adhésion, est toujours considérée comme n'ayant pas fait l'objet d'une négociation individuelle ; le professionnel qui prétend le contraire en supporte la preuve. Les clauses proposées par écrit sont toujours rédigées de façon claire et compréhensible.\n3. Les clauses abusives ne lient pas le consommateur ; le contrat reste applicable s'il peut subsister sans elles.\n4. En cas de doute sur le sens d'une clause, l'interprétation la plus favorable au consommateur prévaut ; la directive 93/13/CEE comporte une liste indicative de clauses susceptibles d'être abusives, qui ne crée aucune présomption.\n5. N'est pas soumise au présent article la clause qui reflète une disposition législative ou réglementaire, impérative ou supplétive, applicable au contrat.",
+      "texte": "1. Est abusive la clause qui n'a pas fait l'objet d'une négociation individuelle et qui, en dépit de l'exigence de bonne foi, crée au détriment du consommateur un déséquilibre significatif entre les droits et obligations des parties. Le caractère abusif s'apprécie au moment de la conclusion, au regard de toutes les circonstances ; il ne porte ni sur l'objet principal du contrat ni sur l'adéquation du prix, pourvu que les clauses soient rédigées de façon claire et compréhensible.\n2. Une clause rédigée préalablement, notamment dans un contrat d'adhésion, est toujours considérée comme n'ayant pas fait l'objet d'une négociation individuelle ; le professionnel qui prétend le contraire en supporte la preuve. Les clauses proposées par écrit sont toujours rédigées de façon claire et compréhensible.\n3. Les clauses abusives ne lient pas le consommateur ; le contrat reste applicable s'il peut subsister sans elles. L'action en constatation du caractère abusif d'une clause est imprescriptible ; le délai de prescription de l'action en restitution des sommes indûment versées sur le fondement d'une clause abusive ne commence à courir qu'à compter de la décision de justice constatant le caractère abusif de cette clause, conformément à la jurisprudence de la Cour de justice de l'Union européenne.\n4. En cas de doute sur le sens d'une clause, l'interprétation la plus favorable au consommateur prévaut ; la directive 93/13/CEE comporte une liste indicative de clauses susceptibles d'être abusives, qui ne crée aucune présomption.\n5. N'est pas soumise au présent article la clause qui reflète une disposition législative ou réglementaire, impérative ou supplétive, applicable au contrat.",
       "sources_ue": [
         "31993L0013 (Directive 93/13/CEE, art. 1 à 6 et annexe)"
       ],
@@ -3697,7 +3702,7 @@
       "titre_section": "Titre II — Règles communes aux contrats",
       "titre": "Office du juge",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Le juge examine d'office, dès qu'il dispose des éléments de droit et de fait nécessaires et après avoir mis les parties en mesure de présenter leurs observations, le caractère abusif d'une clause et, dans la mesure exigée par le droit de l'Union, le respect des autres dispositions du présent code qui le transposent. Il ne peut relever d'office aucune règle protectrice d'origine purement nationale, sauf disposition expresse du présent code.",
+      "texte": "Le juge examine d'office, dès qu'il dispose des éléments de droit et de fait nécessaires et après avoir mis les parties en mesure de présenter leurs observations, le caractère abusif d'une clause et, dans la mesure exigée par le droit de l'Union, le respect des autres dispositions du présent code qui le transposent. Il ne peut relever d'office aucune règle protectrice d'origine purement nationale, sauf disposition expresse du présent code. Lorsqu'il constate le caractère abusif d'une clause, il tire toutes les conséquences restitutives qui en découlent dans les conditions prévues à l'article 33.",
       "sources_ue": [],
       "sources_const_juris": [
         "CJUE 27 juin 2000, Océano Grupo, C-240/98",
@@ -3942,7 +3947,7 @@
       "titre_section": "Titre I — Crédit à la consommation",
       "titre": "Champ et régime du crédit à la consommation",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Les contrats de crédit conclus avec un consommateur pour un montant n'excédant pas 100 000 euros, y compris le paiement fractionné et les découverts, sont régis par la directive (UE) 2023/2225, dont les dispositions s'appliquent comme dispositions du présent code dans les limites de l'article 2 de cette directive. Les actions en paiement engagées à l'occasion de la défaillance de l'emprunteur doivent être formées dans les deux ans de l'événement qui leur a donné naissance, à peine de forclusion. Ce délai de forclusion biennal est d'ordre public et est relevé d'office par le juge, après avoir mis les parties en mesure de présenter leurs observations.",
+      "texte": "Les contrats de crédit conclus avec un consommateur pour un montant n'excédant pas 100 000 euros, y compris le paiement fractionné et les découverts, sont régis par la directive (UE) 2023/2225, dont les dispositions s'appliquent comme dispositions du présent code dans les limites de l'article 2 de cette directive. Les actions en paiement engagées à l'occasion de la défaillance de l'emprunteur doivent être formées dans les deux ans de l'événement qui leur a donné naissance, à peine de forclusion. Ce délai de forclusion biennal est d'ordre public et est relevé d'office par le juge, après avoir mis les parties en mesure de présenter leurs observations. La décision de recevabilité d'une demande de surendettement ou de rétablissement personnel prévue à l'article 61 suspend le cours du délai de forclusion biennal jusqu'à l'issue de la procédure ; en cas de défaillance de l'emprunteur dans l'exécution d'un plan ou d'un rééchelonnement judiciaire, un nouveau délai biennal court à compter du premier incident non régularisé postérieur à l'adoption de ces mesures.",
       "sources_ue": [
         "32023L2225 (Directive (UE) 2023/2225, art. 2)"
       ],
@@ -4083,7 +4088,7 @@
       "titre_section": "Titre III — Difficultés de remboursement",
       "titre": "Rétablissement personnel judiciaire",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "1. Le consommateur personne physique de bonne foi, manifestement incapable de faire face à l'ensemble de ses dettes non professionnelles exigibles et à échoir, peut saisir le juge des contentieux de la protection. La bonne foi s'apprécie au regard du comportement du débiteur lors de la souscription des dettes et de la demande, indépendamment de l'existence d'un plan antérieur ou de l'évolution de la situation matrimoniale de codébiteurs.\n2. Le juge vérifie la recevabilité de la demande, suspend les procédures d'exécution en cours et, sans pouvoir ordonner la vente forcée d'un bien immobilier au seul stade de l'examen de la recevabilité, peut accorder un rééchelonnement ou un différé de paiement, réduire ou supprimer les intérêts, ou accorder priorité aux créances de logement sur les autres créances chirographaires.\n3. Lorsque la situation du débiteur est irrémédiablement compromise, le juge prononce l'ouverture d'une procédure de rétablissement personnel, qui emporte, selon l'existence d'un actif réalisable, la liquidation de ses biens saisissables ou l'effacement direct de ses dettes non professionnelles, à l'exception des dettes alimentaires et des réparations pécuniaires dues aux victimes d'infractions.",
+      "texte": "1. Le consommateur personne physique de bonne foi, manifestement incapable de faire face à l'ensemble de ses dettes non professionnelles exigibles et à échoir, ainsi qu'à ses dettes professionnelles dans les conditions de la loi n° 2022-172 du 14 février 2022, peut saisir le juge des contentieux de la protection. La bonne foi s'apprécie au regard du comportement du débiteur lors de la souscription des dettes et de la demande, indépendamment de l'existence d'un plan antérieur ou de l'évolution de la situation matrimoniale de codébiteurs.\n2. Le juge vérifie la recevabilité de la demande. La décision de recevabilité emporte de plein droit suspension et interdiction des procédures d'exécution ainsi que des cessions de rémunération en cours, interrompt la prescription et suspend le délai de forclusion biennal prévu à l'article 51 ; sans pouvoir ordonner la vente forcée d'un bien immobilier au seul stade de l'examen de la recevabilité, le juge peut accorder un rééchelonnement ou un différé de paiement, réduire ou supprimer les intérêts, prononcer un effacement partiel des créances ou accorder priorité aux créances de logement sur les autres créances chirographaires.\n3. Lorsque la situation du débiteur est irrémédiablement compromise, le juge prononce l'ouverture d'une procédure de rétablissement personnel, qui emporte, selon l'existence d'un actif réalisable, la liquidation de ses biens saisissables ou l'effacement direct de ses dettes non professionnelles, à l'exception des dettes alimentaires, des réparations pécuniaires dues aux victimes d'infractions et des dettes issues de manœuvres frauduleuses commises au préjudice des organismes de protection sociale. En cas de liquidation judiciaire, les créanciers qui n'ont pas déclaré leur créance dans le délai imparti peuvent demander au juge un relevé de forclusion dans un délai de six mois à compter de la publicité du jugement d'ouverture s'ils établissent que leur défaillance n'est pas due à leur fait.",
       "sources_ue": [],
       "sources_const_juris": [
         "Choix national (aucune exigence du droit de l'UE) ; cohérence avec l'effacement des dettes des entrepreneurs prévu par la directive (UE) 2019/1023, art. 20 et 21"

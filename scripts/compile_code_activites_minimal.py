@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V2.1 — 56 articles) ».
+Compilateur du « Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V2.2 — 56 articles) ».
 Remplace 4 codes complets : Artisanat (392) + Tourisme (641) + Sport (1 905) + Cinéma (2 057) = 4 995 articles.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
 5 directives CELLAR téléchargées, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
@@ -78,6 +78,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.45 & 46: consentement impôt & libre administration locale", "loi de finances" in amap[45] and "article 72 de la Constitution" in amap[46], "Art. 14 DDHC, Art. 34 & 72 Const.")
     check("Art.52 & 54: non-rétroactivité & abrogation des 4 995 articles", "stipulations initiales" in amap[52] and "4 995 articles" in amap[54], "Art. 4, 16, 17 DDHC + 4 codes fusionnés")
     check("Art.48 & 56: légalité pénale (Art. 8 DDHC) & continuité transitoire V2.0", "75 000 euros" in amap[48] and "15 000 euros" in amap[48] and "personnalité morale" in amap[56], "Audit Red Team / Blue Team V2.0")
+    check("Art.25 (V2.2): référé blocage sites de retransmission sportive illicite", "président du tribunal judiciaire" in amap[25] and "procédure accélérée au fond ou en référé" in amap[25] and "blocage" in amap[25], "Audit R4")
     return tests
 
 
@@ -133,7 +134,7 @@ def main() -> int:
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.1 — 56 articles)",
+        "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.2 — 56 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -169,7 +170,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code unique des activités réglementées — Artisanat, Tourisme, Sport & Cinéma (V2.1 — 56 articles)",
+        "# Code unique des activités réglementées — Artisanat, Tourisme, Sport & Cinéma (V2.2 — 56 articles)",
         "",
         f"> **Avant (LEGI — 4 codes)** : `{old_arts:,}` articles (`Artisanat 392 + Tourisme 641 + Sport 1 905 + Cinéma 2 057`) · `{old_words:,}` mots  ",
         f"> **Après (Code unique minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
@@ -185,7 +186,7 @@ def main() -> int:
         md.extend([f"### Article {a['num']} — {a['titre']} *(`{a['nature']}`)*", "", a["texte"], "", f"- **Base** : {a['base']}", ""])
     OUT_MD.write_text("\n".join(md), encoding="utf-8")
 
-    print("\n======== COMPILATION CODE UNIQUE ACTIVITÉS RÉGLEMENTÉES (V2.1) ========")
+    print("\n======== COMPILATION CODE UNIQUE ACTIVITÉS RÉGLEMENTÉES (V2.2) ========")
     print(f"  Statut          : {status}")
     print(f"  Articles        : {old_arts:,} -> {len(ARTICLES)} (-{report['before_after']['articles_reduction_pct']} %)")
     print(f"  Mots            : {old_words:,} -> {words:,} (-{report['before_after']['words_reduction_pct']} %)")

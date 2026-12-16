@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16 22:00:16",
-  "title": "Code des postes et des communications électroniques minimal (V3.1 — 51 articles)",
+  "generated_at": "2026-12-16 23:08:59",
+  "title": "Code des postes et des communications électroniques minimal (V3.2 — 51 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 51,
-    "words_count": 3508,
+    "words_count": 3674,
     "broken_internal_refs": [],
-    "internal_edges_count": 16,
+    "internal_edges_count": 18,
     "typos": [],
     "eu_requirements_total": 15,
     "eu_requirements_ok": 15,
@@ -31,10 +31,10 @@
     "new_articles": 51,
     "articles_reduction_pct": 93.04,
     "old_words": 148759,
-    "new_words": 3508,
-    "words_reduction_pct": 97.64,
+    "new_words": 3674,
+    "words_reduction_pct": 97.53,
     "reading_time_old_hours": 11.3,
-    "reading_time_new_minutes": 16.0
+    "reading_time_new_minutes": 17.0
   },
   "eu_conformity_matrix": [
     {
@@ -603,7 +603,7 @@
       "titre": "Droits de passage et indemnisation équitable des propriétaires",
       "nature": "Constitution + UE",
       "base": "Art. 17 DDHC ; Art. 43 dir. (UE) 2018/1972",
-      "texte": "Les opérateurs bénéficient d'un droit de passage sur le domaine public routier et non routier dans le respect des délais et de la non-discrimination prévus à l'article 43 de la directive (UE) 2018/1972. Conformément à l'article 17 de la Déclaration des droits de l'homme et du citoyen, toute servitude établie sur une propriété privée pour le passage ou l'ancrage d'un réseau est instituée par arrêté du représentant de l'État, après information du propriétaire et enquête publique. Elle ouvre droit à une indemnité couvrant le préjudice direct, matériel et certain. À défaut d'accord amiable, l'indemnité est fixée par le juge de l'expropriation.",
+      "texte": "Les opérateurs bénéficient d'un droit de passage sur le domaine public routier et non routier dans le respect des délais et de la non-discrimination prévus à l'article 43 de la directive (UE) 2018/1972. Conformément à l'article 17 de la Déclaration des droits de l'homme et du citoyen, toute servitude établie sur une propriété privée pour le passage ou l'ancrage d'un réseau est instituée par arrêté du représentant de l'État, après notification individuelle préalable au propriétaire, procédure contradictoire lui permettant de présenter ses observations et enquête publique dans les conditions fixées par décret en Conseil d'État. Elle ouvre droit à une indemnité couvrant le préjudice direct, matériel et certain. À défaut d'accord amiable, l'indemnité est fixée par le juge de l'expropriation.",
       "titre_section": "Livre I — Liberté des réseaux, autorisation générale et spectre",
       "sources_ue": [
         "Art. 17 DDHC ; Art. 43 dir. (UE) 2018/1972"
@@ -796,7 +796,7 @@
       "titre": "Liberté de communication et interdiction de la censure administrative",
       "nature": "Constitution",
       "base": "Art. 11 DDHC ; CC 2009-580 DC (Hadopi) & 2020-801 DC (Avia)",
-      "texte": "Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, le blocage, le déréférencement ou le filtrage d'un service en ligne, ainsi que la suspension de l'accès d'un utilisateur, ne peuvent être ordonnés que par l'autorité judiciaire. Par exception, l'autorité administrative désignée par décret peut adresser les injonctions de retrait ou de blocage prévues par le règlement (UE) 2021/784 et par la loi pour les seuls contenus à caractère terroriste ou pédopornographique. Ces injonctions sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. Celle-ci peut en saisir le juge administratif, qui statue en urgence.",
+      "texte": "Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, le blocage, le déréférencement ou le filtrage d'un service ou contenu illicite en ligne, ainsi que la suspension de l'accès d'un utilisateur, ne peuvent être ordonnés que par l'autorité judiciaire, dont les opérateurs exécutent sans délai les décisions et réquisitions. Par exception, l'autorité administrative désignée par décret peut adresser les injonctions de retrait ou de blocage prévues par le règlement (UE) 2021/784 et par la loi pour les seuls contenus à caractère terroriste ou pédopornographique. Ces injonctions sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. Celle-ci peut en saisir le juge administratif, qui statue en urgence.",
       "titre_section": "Livre III — Droits des utilisateurs, internet ouvert et vie privée",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -872,7 +872,7 @@
       "titre": "Conservation des données de connexion conforme à la Constitution et à la CJUE",
       "nature": "Constitution + UE",
       "base": "Art. 15 dir. 2002/58/CE ; CJUE La Quadrature du Net (2020) ; Art. 2 DDHC",
-      "texte": "La conservation généralisée et indifférenciée permanente des données de trafic et de localisation est interdite. Seules peuvent être imposées : 1° la conservation des données d'identité civile et des adresses IP attribuées à la source d'une connexion ; 2° une injonction temporaire et révisable de conservation généralisée en cas de menace grave, réelle et actuelle pour la sécurité nationale, d'une durée maximale d'un an renouvelable uniquement si la menace persiste, limitée au strict nécessaire et soumise au contrôle effectif et contraignant d'une juridiction ou d'une autorité indépendante ; 3° la conservation rapide (gel) ou ciblée sur autorisation judiciaire pour la lutte contre la criminalité grave.",
+      "texte": "La conservation généralisée et indifférenciée permanente des données de trafic et de localisation est interdite. Seules peuvent être imposées : 1° la conservation des données d'identité civile et des adresses IP attribuées à la source d'une connexion ; 2° une injonction temporaire et révisable de conservation généralisée en cas de menace grave, réelle et actuelle pour la sécurité nationale, d'une durée maximale d'un an renouvelable uniquement si la menace persiste, limitée au strict nécessaire et soumise au contrôle effectif et contraignant d'une juridiction ou d'une autorité indépendante ; 3° la conservation rapide (gel) ou ciblée sur autorisation judiciaire pour la lutte contre la criminalité grave. Sur réquisition judiciaire prise dans le cadre d'une enquête ou d'une instruction pour la lutte contre la criminalité ou pour l'exécution d'une décision judiciaire de blocage de contenus illicites, les opérateurs communiquent sans délai, et au plus tard dans le délai fixé par l'autorité judiciaire, les données d'identification des abonnés et les données de connexion légalement conservées.",
       "titre_section": "Livre III — Droits des utilisateurs, internet ouvert et vie privée",
       "sources_ue": [
         "Art. 15 dir. 2002/58/CE ; CJUE La Quadrature du Net (2020) ; Art. 2 DDHC"
@@ -1063,7 +1063,7 @@
       "titre": "Sanctions proportionnées et dépénalisation formelle",
       "nature": "UE + Souplesse",
       "base": "Art. 29 dir. (UE) 2018/1972 ; Art. 8 DDHC",
-      "texte": "Après mise en demeure restée infructueuse, la formation restreinte de l'autorité de régulation peut prononcer une sanction pécuniaire, à l'issue d'une procédure contradictoire. Cette formation est composée de membres n'ayant pris part ni à la mise en demeure ni aux poursuites. La sanction tient compte de la gravité et de la durée du manquement, des avantages qui en ont été tirés et de la situation de l'entreprise. Elle est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou à 5 % en cas de récidive. Il y a récidive lorsqu'un manquement à la même obligation est commis dans les cinq ans suivant une sanction devenue définitive. Les dispositions pénales relatives aux défauts de déclaration ou de notification sont abrogées. Demeurent punis, outre les infractions prévues par le code pénal, le fait de méconnaître les obligations des articles 28, 29 et 30 ou du 3° de l'article 49, dans les conditions prévues par la loi pénale.",
+      "texte": "Après mise en demeure restée infructueuse, la formation restreinte de l'autorité de régulation peut prononcer une sanction pécuniaire, à l'issue d'une procédure contradictoire. Cette formation est composée de membres n'ayant pris part ni à la mise en demeure ni aux poursuites. La sanction tient compte de la gravité et de la durée du manquement, des avantages qui en ont été tirés et de la situation de l'entreprise. Elle est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou à 5 % en cas de récidive. Il y a récidive lorsqu'un manquement à la même obligation est commis dans les cinq ans suivant une sanction devenue définitive. Les dispositions pénales relatives aux défauts de déclaration ou de notification sont abrogées. Demeurent punis, outre les infractions prévues par le code pénal, le fait de méconnaître les obligations des articles 24, 28, 29 et 30 — notamment le refus ou le retard injustifié d'exécuter une réquisition judiciaire de communication de données d'identification ou une décision judiciaire de blocage de contenus illicites — ou du 3° de l'article 49, dans les conditions prévues par la loi pénale.",
       "titre_section": "Livre V — Régulateur, recours, fiscalité et dispositions transitoires",
       "sources_ue": [
         "Art. 29 dir. (UE) 2018/1972 ; Art. 8 DDHC"
@@ -1111,7 +1111,7 @@
       "titre": "Abrogation du Code des postes et des communications électroniques antérieur et clauses de survie",
       "nature": "Codification",
       "base": "Abrogation des 733 articles du CPCE en vigueur sous réserve de survie ANFR/sécurité",
-      "texte": "Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 733 articles des parties législative et réglementaire du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. Demeurent en vigueur, jusqu'à leur recodification, les dispositions relatives : 1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ; 2° aux servitudes radioélectriques et à la protection des câbles sous-marins ; 3° à l'autorisation préalable des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale, ainsi qu'aux obligations des opérateurs relatives à la défense, à la sécurité publique et aux interceptions légales ; 4° aux sanctions pénales mentionnées à l'article 45. Une table de concordance est publiée au Journal officiel.",
+      "texte": "Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 733 articles des parties législative et réglementaire du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. Demeurent en vigueur, jusqu'à leur recodification, les dispositions relatives : 1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ; 2° aux servitudes radioélectriques et à la protection des câbles sous-marins ; 3° à l'autorisation préalable des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale, ainsi qu'aux obligations des opérateurs relatives à la défense, à la sécurité publique et aux interceptions légales ; 4° aux sanctions pénales mentionnées à l'article 45 ; 5° au régime d'attribution, de gestion, de suppression ou de transfert des noms de domaine des extensions nationales ainsi qu'à l'action en revendication y afférente (anciens articles L. 45-1 et L. 45-2 du présent code) et à la procédure contradictoire d'enquête applicable aux servitudes prévues à l'article 9. Une table de concordance est publiée au Journal officiel.",
       "titre_section": "Livre V — Régulateur, recours, fiscalité et dispositions transitoires",
       "sources_ue": [],
       "surtranspositions_supprimees": "Abrogation des 733 articles du CPCE en vigueur sous réserve de survie ANFR/sécurité"
