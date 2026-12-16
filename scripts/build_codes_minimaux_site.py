@@ -626,7 +626,7 @@ def _slim_code(path: Path, slug: str, label: str, version: str) -> dict:
 
 
 def main() -> int:
-    c_trav = _slim_code(PROJECT_ROOT / "code_travail_minimal" / "code_travail_minimal.json", "travail", "Code du travail minimal", "V3.3")
+    c_trav = _slim_code(PROJECT_ROOT / "code_travail_minimal" / "code_travail_minimal.json", "travail", "Code du travail minimal", "V4.0")
     c_cons = _slim_code(PROJECT_ROOT / "code_conso_minimal" / "code_conso_minimal.json", "conso", "Code de la consommation minimal", "V1.4")
     c_comm = _slim_code(PROJECT_ROOT / "code_commerce_minimal" / "code_commerce_minimal.json", "commerce", "Code de commerce minimal", "V1.0")
     c_urba = _slim_code(PROJECT_ROOT / "code_urba_construction_minimal" / "code_urba_construction_minimal.json", "urba_construction", "Code Construction & Urbanisme minimal", "V1.1")

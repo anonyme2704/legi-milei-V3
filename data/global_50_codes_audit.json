@@ -1,0 +1,1323 @@
+{
+  "generated_at": "2026-12-16 12:28",
+  "global_status": "PASS",
+  "codes_count": 50,
+  "totals": {
+    "old_articles": 159121,
+    "new_articles": 2834,
+    "reduction_pct": 98.22,
+    "old_words": 20344687,
+    "new_words": 185088,
+    "words_reduction_pct": 99.09,
+    "eu_ok": 1463,
+    "eu_tot": 1463,
+    "tests_passed": 502,
+    "residual_risks": 264
+  },
+  "failed_codes": [],
+  "cross_code_edges_count": 58,
+  "broken_cross_code_edges": [],
+  "cross_code_edges": [
+    {
+      "from": "code_activites_minimal",
+      "art": 7,
+      "to": "code_conso_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_activites_minimal",
+      "art": 26,
+      "to": "code_commerce_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cg3p_minimal",
+      "art": 28,
+      "to": "code_commerce_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cgct_minimal",
+      "art": 34,
+      "to": "code_cgi_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cgct_minimal",
+      "art": 44,
+      "to": "code_cgi_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cgfp_minimal",
+      "art": 1,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cgfp_minimal",
+      "art": 16,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cgfp_minimal",
+      "art": 23,
+      "to": "code_secu_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cgfp_minimal",
+      "art": 28,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cgfp_minimal",
+      "art": 31,
+      "to": "code_secu_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cgfp_minimal",
+      "art": 32,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cgfp_minimal",
+      "art": 43,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_civil_minimal",
+      "art": 37,
+      "to": "code_cg3p_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_civil_minimal",
+      "art": 61,
+      "to": "code_conso_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cjpm_minimal",
+      "art": 10,
+      "to": "code_penal_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cjpm_minimal",
+      "art": 10,
+      "to": "code_proc_pen_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cjpm_minimal",
+      "art": 10,
+      "to": "code_penitentiaire_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cloture_minimal",
+      "art": 2,
+      "to": "code_cgct_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cloture_minimal",
+      "art": 22,
+      "to": "code_transports_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cloture_minimal",
+      "art": 24,
+      "to": "code_transports_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cloture_minimal",
+      "art": 25,
+      "to": "code_penal_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cloture_minimal",
+      "art": 28,
+      "to": "code_cg3p_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cloture_minimal",
+      "art": 31,
+      "to": "code_penal_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_cloture_minimal",
+      "art": 31,
+      "to": "code_transports_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_coj_minimal",
+      "art": 16,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_comofi_minimal",
+      "art": 32,
+      "to": "code_cgi_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_douanes_minimal",
+      "art": 12,
+      "to": "code_cgi_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_douanes_minimal",
+      "art": 43,
+      "to": "code_cgi_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_education_minimal",
+      "art": 14,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_justice_mil_sn_minimal",
+      "art": 7,
+      "to": "code_proc_pen_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_justice_mil_sn_minimal",
+      "art": 16,
+      "to": "code_penal_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_justice_mil_sn_minimal",
+      "art": 19,
+      "to": "code_penitentiaire_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_justice_mil_sn_minimal",
+      "art": 26,
+      "to": "code_defense_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_justice_mil_sn_minimal",
+      "art": 36,
+      "to": "code_defense_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_minier_minimal",
+      "art": 18,
+      "to": "code_environnement_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_minier_minimal",
+      "art": 26,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_mutualite_minimal",
+      "art": 37,
+      "to": "code_secu_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_penal_minimal",
+      "art": 76,
+      "to": "code_proc_pen_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_penal_minimal",
+      "art": 76,
+      "to": "code_penitentiaire_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_penitentiaire_minimal",
+      "art": 47,
+      "to": "code_penal_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_penitentiaire_minimal",
+      "art": 47,
+      "to": "code_proc_pen_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_pensions_minimal",
+      "art": 1,
+      "to": "code_secu_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_pensions_minimal",
+      "art": 38,
+      "to": "code_secu_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_pensions_minimal",
+      "art": 43,
+      "to": "code_defense_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_pi_minimal",
+      "art": 42,
+      "to": "code_commerce_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_proc_civ_minimal",
+      "art": 54,
+      "to": "code_proc_civ_exec_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_proc_pen_minimal",
+      "art": 78,
+      "to": "code_penal_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_proc_pen_minimal",
+      "art": 78,
+      "to": "code_penitentiaire_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_recherche_minimal",
+      "art": 29,
+      "to": "code_sante_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_route_minimal",
+      "art": 85,
+      "to": "code_transports_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_rural_minimal",
+      "art": 5,
+      "to": "code_commerce_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_rural_minimal",
+      "art": 20,
+      "to": "code_environnement_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_rural_minimal",
+      "art": 21,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_sante_minimal",
+      "art": 9,
+      "to": "code_secu_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_sante_minimal",
+      "art": 27,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_transports_minimal",
+      "art": 21,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_transports_minimal",
+      "art": 42,
+      "to": "code_travail_minimal",
+      "valid": true
+    },
+    {
+      "from": "code_travail_minimal",
+      "art": 105,
+      "to": "code_penal_minimal",
+      "valid": true
+    }
+  ],
+  "shared_thresholds_counts": {
+    "open_data": 117,
+    "silence_accord_30j": 12,
+    "non_retroactivite": 40,
+    "seuil_10000_euros": 14,
+    "majorite_18_ans": 7
+  },
+  "sympy_formal_proofs": [
+    {
+      "name": "Travail — Faisabilité mathématique 48h/sem + 11h/j + 24h hebdo (Dir. 2003/88)",
+      "passed": true,
+      "detail": "48 + 6×11 + 24 = 138h ≤ 168h (marge 30h, SAT)"
+    },
+    {
+      "name": "Civil — Partition exacte succession (réserve 1/3 + quotité disponible 2/3 = 100 %)",
+      "passed": true,
+      "detail": "1/3 + 2/3 = 1 exact (0 recouvrement, 0 trou)"
+    },
+    {
+      "name": "CJPM — Partition continue et disjointe des âges (0–10 / 10–13 / 13–16 / 16–18 / 18+)",
+      "passed": true,
+      "detail": "Union = [0, +∞) exacte et intersections toutes vides (0 angle mort)"
+    },
+    {
+      "name": "CGI — Continuité stricte de l'IR à 15 000 €/part (0 falaise fiscale)",
+      "passed": true,
+      "detail": "lim(r→15000⁻) = 0 € = lim(r→15000⁺) (taux marginal 20 % sans effet de seuil)"
+    },
+    {
+      "name": "Pénal — Monotonie stricte des peines planchers en récidive (1/2 < 2/3 < maximum)",
+      "passed": true,
+      "detail": "0 < 1/2 < 2/3 < 1 (progressivité strictement croissante, proportionnalité Art. 8 DDHC)"
+    },
+    {
+      "name": "CASF — Garantie mathématique « le travail paie toujours » sur l'ASU (dT/dw > 0)",
+      "passed": true,
+      "detail": "dT/dw = 1/2 (+0,50 € net par euro gagné en zone dégressive, 0 trappe à inactivité)"
+    }
+  ],
+  "top_15_v2_enrichment_priorities": [
+    {
+      "slug": "code_sante_minimal",
+      "title": "Code de la santé publique minimal (V1.0 — 60 articles)",
+      "old_articles": 13551,
+      "new_articles": 60,
+      "compression_x": 225.8,
+      "new_words": 2386,
+      "avg_words_per_art": 39.8,
+      "eu_ok": 14,
+      "eu_tot": 14,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 306.0
+    },
+    {
+      "slug": "code_rural_minimal",
+      "title": "Code rural et de la pêche maritime minimal (V1.0 — 55 articles)",
+      "old_articles": 9736,
+      "new_articles": 55,
+      "compression_x": 177.0,
+      "new_words": 2186,
+      "avg_words_per_art": 39.7,
+      "eu_ok": 14,
+      "eu_tot": 14,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 172.3
+    },
+    {
+      "slug": "code_transports_minimal",
+      "title": "Code des transports minimal (V1.0 — 60 articles)",
+      "old_articles": 9178,
+      "new_articles": 60,
+      "compression_x": 153.0,
+      "new_words": 2565,
+      "avg_words_per_art": 42.8,
+      "eu_ok": 14,
+      "eu_tot": 14,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 140.4
+    },
+    {
+      "slug": "code_travail_minimal",
+      "title": "Code du travail minimal (V4.0 — 106 articles)",
+      "old_articles": 11479,
+      "new_articles": 106,
+      "compression_x": 108.3,
+      "new_words": 14401,
+      "avg_words_per_art": 135.9,
+      "eu_ok": 238,
+      "eu_tot": 238,
+      "risks": 11,
+      "status": "PASS",
+      "v2_priority_score": 124.3
+    },
+    {
+      "slug": "code_secu_minimal",
+      "title": "Code de la sécurité sociale minimal (V1.0 — 60 articles)",
+      "old_articles": 7338,
+      "new_articles": 60,
+      "compression_x": 122.3,
+      "new_words": 2538,
+      "avg_words_per_art": 42.3,
+      "eu_ok": 14,
+      "eu_tot": 14,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 89.7
+    },
+    {
+      "slug": "code_environnement_minimal",
+      "title": "Code de l'environnement minimal (V1.0 — 60 articles)",
+      "old_articles": 7232,
+      "new_articles": 60,
+      "compression_x": 120.5,
+      "new_words": 2858,
+      "avg_words_per_art": 47.6,
+      "eu_ok": 16,
+      "eu_tot": 16,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 87.1
+    },
+    {
+      "slug": "code_cgct_minimal",
+      "title": "Code général des collectivités territoriales minimal (V1.0 — 55 articles)",
+      "old_articles": 6547,
+      "new_articles": 55,
+      "compression_x": 119.0,
+      "new_words": 2089,
+      "avg_words_per_art": 38.0,
+      "eu_ok": 9,
+      "eu_tot": 9,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 77.9
+    },
+    {
+      "slug": "code_urba_construction_minimal",
+      "title": "Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)",
+      "old_articles": 6513,
+      "new_articles": 60,
+      "compression_x": 108.5,
+      "new_words": 3537,
+      "avg_words_per_art": 59.0,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 6,
+      "status": "PASS",
+      "v2_priority_score": 70.7
+    },
+    {
+      "slug": "code_education_minimal",
+      "title": "Code de l'éducation minimal (V1.0 — 55 articles)",
+      "old_articles": 5017,
+      "new_articles": 55,
+      "compression_x": 91.2,
+      "new_words": 2082,
+      "avg_words_per_art": 37.9,
+      "eu_ok": 9,
+      "eu_tot": 9,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 45.8
+    },
+    {
+      "slug": "code_activites_minimal",
+      "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V1.0 — 55 articles)",
+      "old_articles": 4995,
+      "new_articles": 55,
+      "compression_x": 90.8,
+      "new_words": 2683,
+      "avg_words_per_art": 48.8,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 45.4
+    },
+    {
+      "slug": "code_cgi_minimal",
+      "title": "Code général des impôts & procédures fiscales minimal (V1.0 — 60 articles)",
+      "old_articles": 5176,
+      "new_articles": 60,
+      "compression_x": 86.3,
+      "new_words": 2755,
+      "avg_words_per_art": 45.9,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 44.7
+    },
+    {
+      "slug": "code_comofi_minimal",
+      "title": "Code monétaire et financier minimal (V1.0 — 60 articles)",
+      "old_articles": 5171,
+      "new_articles": 60,
+      "compression_x": 86.2,
+      "new_words": 2327,
+      "avg_words_per_art": 38.8,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 44.6
+    },
+    {
+      "slug": "code_cgfp_minimal",
+      "title": "Code général de la fonction publique minimal (V1.0 — 50 articles)",
+      "old_articles": 4239,
+      "new_articles": 50,
+      "compression_x": 84.8,
+      "new_words": 2016,
+      "avg_words_per_art": 40.3,
+      "eu_ok": 12,
+      "eu_tot": 12,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 35.9
+    },
+    {
+      "slug": "code_commerce_minimal",
+      "title": "Code de commerce minimal (V1.0)",
+      "old_articles": 7246,
+      "new_articles": 151,
+      "compression_x": 48.0,
+      "new_words": 69823,
+      "avg_words_per_art": 462.4,
+      "eu_ok": 655,
+      "eu_tot": 655,
+      "risks": 73,
+      "status": "PASS",
+      "v2_priority_score": 34.8
+    },
+    {
+      "slug": "code_casf_minimal",
+      "title": "Code de l'action sociale et des familles minimal",
+      "old_articles": 3660,
+      "new_articles": 55,
+      "compression_x": 66.5,
+      "new_words": 2341,
+      "avg_words_per_art": 42.6,
+      "eu_ok": 8,
+      "eu_tot": 8,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 24.3
+    }
+  ],
+  "all_codes": [
+    {
+      "slug": "code_activites_minimal",
+      "title": "Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V1.0 — 55 articles)",
+      "old_articles": 4995,
+      "new_articles": 55,
+      "compression_x": 90.8,
+      "new_words": 2683,
+      "avg_words_per_art": 48.8,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 45.4
+    },
+    {
+      "slug": "code_assurances_minimal",
+      "title": "Code des assurances minimal (V1.0 — 50 articles)",
+      "old_articles": 2370,
+      "new_articles": 50,
+      "compression_x": 47.4,
+      "new_words": 2384,
+      "avg_words_per_art": 47.7,
+      "eu_ok": 14,
+      "eu_tot": 14,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 11.2
+    },
+    {
+      "slug": "code_casf_minimal",
+      "title": "Code de l'action sociale et des familles minimal",
+      "old_articles": 3660,
+      "new_articles": 55,
+      "compression_x": 66.5,
+      "new_words": 2341,
+      "avg_words_per_art": 42.6,
+      "eu_ok": 8,
+      "eu_tot": 8,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 24.3
+    },
+    {
+      "slug": "code_ceseda_minimal",
+      "title": "CESEDA (Étrangers et Asile) minimal",
+      "old_articles": 2466,
+      "new_articles": 55,
+      "compression_x": 44.8,
+      "new_words": 1710,
+      "avg_words_per_art": 31.1,
+      "eu_ok": 8,
+      "eu_tot": 8,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 11.0
+    },
+    {
+      "slug": "code_cg3p_minimal",
+      "title": "Code général de la propriété des personnes publiques (CG3P) minimal",
+      "old_articles": 1127,
+      "new_articles": 45,
+      "compression_x": 25.0,
+      "new_words": 1293,
+      "avg_words_per_art": 28.7,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 2.8
+    },
+    {
+      "slug": "code_cgct_minimal",
+      "title": "Code général des collectivités territoriales minimal (V1.0 — 55 articles)",
+      "old_articles": 6547,
+      "new_articles": 55,
+      "compression_x": 119.0,
+      "new_words": 2089,
+      "avg_words_per_art": 38.0,
+      "eu_ok": 9,
+      "eu_tot": 9,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 77.9
+    },
+    {
+      "slug": "code_cgfp_minimal",
+      "title": "Code général de la fonction publique minimal (V1.0 — 50 articles)",
+      "old_articles": 4239,
+      "new_articles": 50,
+      "compression_x": 84.8,
+      "new_words": 2016,
+      "avg_words_per_art": 40.3,
+      "eu_ok": 12,
+      "eu_tot": 12,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 35.9
+    },
+    {
+      "slug": "code_cgi_minimal",
+      "title": "Code général des impôts & procédures fiscales minimal (V1.0 — 60 articles)",
+      "old_articles": 5176,
+      "new_articles": 60,
+      "compression_x": 86.3,
+      "new_words": 2755,
+      "avg_words_per_art": 45.9,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 44.7
+    },
+    {
+      "slug": "code_cibs_minimal",
+      "title": "Code des impositions sur les biens et services (CIBS) minimal",
+      "old_articles": 1500,
+      "new_articles": 45,
+      "compression_x": 33.3,
+      "new_words": 1130,
+      "avg_words_per_art": 25.1,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 5.0
+    },
+    {
+      "slug": "code_civil_minimal",
+      "title": "Code civil minimal",
+      "old_articles": 2897,
+      "new_articles": 90,
+      "compression_x": 32.2,
+      "new_words": 3427,
+      "avg_words_per_art": 38.1,
+      "eu_ok": 6,
+      "eu_tot": 6,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 9.3
+    },
+    {
+      "slug": "code_cja_minimal",
+      "title": "Code de justice administrative (CJA) minimal",
+      "old_articles": 1279,
+      "new_articles": 45,
+      "compression_x": 28.4,
+      "new_words": 1161,
+      "avg_words_per_art": 25.8,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 3.6
+    },
+    {
+      "slug": "code_cjf_minimal",
+      "title": "Code des juridictions financières (CJF) minimal",
+      "old_articles": 1303,
+      "new_articles": 45,
+      "compression_x": 29.0,
+      "new_words": 1233,
+      "avg_words_per_art": 27.4,
+      "eu_ok": 3,
+      "eu_tot": 3,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 3.8
+    },
+    {
+      "slug": "code_cjpm_minimal",
+      "title": "Code de la justice pénale des mineurs minimal",
+      "old_articles": 471,
+      "new_articles": 45,
+      "compression_x": 10.5,
+      "new_words": 2166,
+      "avg_words_per_art": 48.1,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 0.5
+    },
+    {
+      "slug": "code_cloture_minimal",
+      "title": "Code de clôture Outre-mer, Distinctions & Micro-codes minimal",
+      "old_articles": 1108,
+      "new_articles": 35,
+      "compression_x": 31.7,
+      "new_words": 1126,
+      "avg_words_per_art": 32.2,
+      "eu_ok": 2,
+      "eu_tot": 2,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 3.5
+    },
+    {
+      "slug": "code_coj_minimal",
+      "title": "Code de l'organisation judiciaire (COJ) minimal",
+      "old_articles": 986,
+      "new_articles": 45,
+      "compression_x": 21.9,
+      "new_words": 1076,
+      "avg_words_per_art": 23.9,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 2.2
+    },
+    {
+      "slug": "code_commande_publique_minimal",
+      "title": "Code de la commande publique minimal (V1.0 — 55 articles)",
+      "old_articles": 1790,
+      "new_articles": 55,
+      "compression_x": 32.5,
+      "new_words": 3821,
+      "avg_words_per_art": 69.5,
+      "eu_ok": 16,
+      "eu_tot": 16,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 5.8
+    },
+    {
+      "slug": "code_commerce_minimal",
+      "title": "Code de commerce minimal (V1.0)",
+      "old_articles": 7246,
+      "new_articles": 151,
+      "compression_x": 48.0,
+      "new_words": 69823,
+      "avg_words_per_art": 462.4,
+      "eu_ok": 655,
+      "eu_tot": 655,
+      "risks": 73,
+      "status": "PASS",
+      "v2_priority_score": 34.8
+    },
+    {
+      "slug": "code_comofi_minimal",
+      "title": "Code monétaire et financier minimal (V1.0 — 60 articles)",
+      "old_articles": 5171,
+      "new_articles": 60,
+      "compression_x": 86.2,
+      "new_words": 2327,
+      "avg_words_per_art": 38.8,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 44.6
+    },
+    {
+      "slug": "code_conso_minimal",
+      "title": "Code de la consommation minimal (V1.4)",
+      "old_articles": 1928,
+      "new_articles": 77,
+      "compression_x": 25.0,
+      "new_words": 8835,
+      "avg_words_per_art": 114.7,
+      "eu_ok": 194,
+      "eu_tot": 194,
+      "risks": 10,
+      "status": "PASS",
+      "v2_priority_score": 4.8
+    },
+    {
+      "slug": "code_cpce_minimal",
+      "title": "Code des postes et des communications électroniques minimal (V1.0 — 50 articles)",
+      "old_articles": 733,
+      "new_articles": 50,
+      "compression_x": 14.7,
+      "new_words": 2728,
+      "avg_words_per_art": 54.6,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 1.1
+    },
+    {
+      "slug": "code_crpa_minimal",
+      "title": "Code des relations entre le public et l'administration (CRPA) minimal",
+      "old_articles": 475,
+      "new_articles": 45,
+      "compression_x": 10.6,
+      "new_words": 1299,
+      "avg_words_per_art": 28.9,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 0.5
+    },
+    {
+      "slug": "code_csi_minimal",
+      "title": "Code de la sécurité intérieure (CSI) minimal",
+      "old_articles": 2888,
+      "new_articles": 55,
+      "compression_x": 52.5,
+      "new_words": 1537,
+      "avg_words_per_art": 27.9,
+      "eu_ok": 6,
+      "eu_tot": 6,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 15.2
+    },
+    {
+      "slug": "code_defense_minimal",
+      "title": "Code de la défense minimal",
+      "old_articles": 3420,
+      "new_articles": 55,
+      "compression_x": 62.2,
+      "new_words": 1508,
+      "avg_words_per_art": 27.4,
+      "eu_ok": 6,
+      "eu_tot": 6,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 21.3
+    },
+    {
+      "slug": "code_douanes_minimal",
+      "title": "Code des douanes minimal",
+      "old_articles": 1354,
+      "new_articles": 45,
+      "compression_x": 30.1,
+      "new_words": 1293,
+      "avg_words_per_art": 28.7,
+      "eu_ok": 6,
+      "eu_tot": 6,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 4.1
+    },
+    {
+      "slug": "code_education_minimal",
+      "title": "Code de l'éducation minimal (V1.0 — 55 articles)",
+      "old_articles": 5017,
+      "new_articles": 55,
+      "compression_x": 91.2,
+      "new_words": 2082,
+      "avg_words_per_art": 37.9,
+      "eu_ok": 9,
+      "eu_tot": 9,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 45.8
+    },
+    {
+      "slug": "code_electoral_minimal",
+      "title": "Code électoral minimal",
+      "old_articles": 1213,
+      "new_articles": 55,
+      "compression_x": 22.1,
+      "new_words": 1411,
+      "avg_words_per_art": 25.7,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 2.7
+    },
+    {
+      "slug": "code_energie_minimal",
+      "title": "Code de l'énergie minimal (V1.0 — 50 articles)",
+      "old_articles": 3219,
+      "new_articles": 50,
+      "compression_x": 64.4,
+      "new_words": 2472,
+      "avg_words_per_art": 49.4,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 20.7
+    },
+    {
+      "slug": "code_environnement_minimal",
+      "title": "Code de l'environnement minimal (V1.0 — 60 articles)",
+      "old_articles": 7232,
+      "new_articles": 60,
+      "compression_x": 120.5,
+      "new_words": 2858,
+      "avg_words_per_art": 47.6,
+      "eu_ok": 16,
+      "eu_tot": 16,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 87.1
+    },
+    {
+      "slug": "code_expropriation_minimal",
+      "title": "Code de l'expropriation minimal",
+      "old_articles": 372,
+      "new_articles": 35,
+      "compression_x": 10.6,
+      "new_words": 909,
+      "avg_words_per_art": 26.0,
+      "eu_ok": 2,
+      "eu_tot": 2,
+      "risks": 2,
+      "status": "PASS",
+      "v2_priority_score": 0.4
+    },
+    {
+      "slug": "code_forestier_minimal",
+      "title": "Code forestier minimal",
+      "old_articles": 1367,
+      "new_articles": 45,
+      "compression_x": 30.4,
+      "new_words": 1107,
+      "avg_words_per_art": 24.6,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 4.2
+    },
+    {
+      "slug": "code_justice_mil_sn_minimal",
+      "title": "Code unique Justice militaire & Service national minimal",
+      "old_articles": 1254,
+      "new_articles": 40,
+      "compression_x": 31.4,
+      "new_words": 1287,
+      "avg_words_per_art": 32.2,
+      "eu_ok": 2,
+      "eu_tot": 2,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 3.9
+    },
+    {
+      "slug": "code_minier_minimal",
+      "title": "Code minier minimal",
+      "old_articles": 569,
+      "new_articles": 45,
+      "compression_x": 12.6,
+      "new_words": 1132,
+      "avg_words_per_art": 25.2,
+      "eu_ok": 6,
+      "eu_tot": 6,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 0.7
+    },
+    {
+      "slug": "code_mutualite_minimal",
+      "title": "Code de la mutualité minimal",
+      "old_articles": 532,
+      "new_articles": 40,
+      "compression_x": 13.3,
+      "new_words": 935,
+      "avg_words_per_art": 23.4,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 2,
+      "status": "PASS",
+      "v2_priority_score": 0.7
+    },
+    {
+      "slug": "code_patrimoine_minimal",
+      "title": "Code du patrimoine minimal",
+      "old_articles": 1634,
+      "new_articles": 50,
+      "compression_x": 32.7,
+      "new_words": 1404,
+      "avg_words_per_art": 28.1,
+      "eu_ok": 6,
+      "eu_tot": 6,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 5.3
+    },
+    {
+      "slug": "code_penal_minimal",
+      "title": "Code pénal minimal",
+      "old_articles": 1213,
+      "new_articles": 80,
+      "compression_x": 15.2,
+      "new_words": 2882,
+      "avg_words_per_art": 36.0,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 1.8
+    },
+    {
+      "slug": "code_penitentiaire_minimal",
+      "title": "Code pénitentiaire minimal",
+      "old_articles": 1786,
+      "new_articles": 50,
+      "compression_x": 35.7,
+      "new_words": 1369,
+      "avg_words_per_art": 27.4,
+      "eu_ok": 2,
+      "eu_tot": 2,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 6.4
+    },
+    {
+      "slug": "code_pensions_minimal",
+      "title": "Code unique des pensions publiques, militaires & marins minimal",
+      "old_articles": 1472,
+      "new_articles": 45,
+      "compression_x": 32.7,
+      "new_words": 1250,
+      "avg_words_per_art": 27.8,
+      "eu_ok": 3,
+      "eu_tot": 3,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 4.8
+    },
+    {
+      "slug": "code_pi_minimal",
+      "title": "Code de la propriété intellectuelle minimal (V1.0 — 55 articles)",
+      "old_articles": 1891,
+      "new_articles": 55,
+      "compression_x": 34.4,
+      "new_words": 3238,
+      "avg_words_per_art": 58.9,
+      "eu_ok": 16,
+      "eu_tot": 16,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 6.5
+    },
+    {
+      "slug": "code_proc_civ_exec_minimal",
+      "title": "Code des procédures civiles d'exécution minimal",
+      "old_articles": 754,
+      "new_articles": 45,
+      "compression_x": 16.8,
+      "new_words": 1662,
+      "avg_words_per_art": 36.9,
+      "eu_ok": 2,
+      "eu_tot": 2,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 1.3
+    },
+    {
+      "slug": "code_proc_civ_minimal",
+      "title": "Code de procédure civile minimal",
+      "old_articles": 2027,
+      "new_articles": 60,
+      "compression_x": 33.8,
+      "new_words": 2004,
+      "avg_words_per_art": 33.4,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 6.9
+    },
+    {
+      "slug": "code_proc_pen_minimal",
+      "title": "Code de procédure pénale minimal",
+      "old_articles": 2033,
+      "new_articles": 80,
+      "compression_x": 25.4,
+      "new_words": 2215,
+      "avg_words_per_art": 27.7,
+      "eu_ok": 6,
+      "eu_tot": 6,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 5.2
+    },
+    {
+      "slug": "code_recherche_minimal",
+      "title": "Code de la recherche minimal",
+      "old_articles": 1027,
+      "new_articles": 45,
+      "compression_x": 22.8,
+      "new_words": 1219,
+      "avg_words_per_art": 27.1,
+      "eu_ok": 6,
+      "eu_tot": 6,
+      "risks": 3,
+      "status": "PASS",
+      "v2_priority_score": 2.3
+    },
+    {
+      "slug": "code_route_minimal",
+      "title": "Code de la route minimal",
+      "old_articles": 1141,
+      "new_articles": 90,
+      "compression_x": 12.7,
+      "new_words": 3368,
+      "avg_words_per_art": 37.4,
+      "eu_ok": 10,
+      "eu_tot": 10,
+      "risks": 4,
+      "status": "PASS",
+      "v2_priority_score": 1.4
+    },
+    {
+      "slug": "code_rural_minimal",
+      "title": "Code rural et de la pêche maritime minimal (V1.0 — 55 articles)",
+      "old_articles": 9736,
+      "new_articles": 55,
+      "compression_x": 177.0,
+      "new_words": 2186,
+      "avg_words_per_art": 39.7,
+      "eu_ok": 14,
+      "eu_tot": 14,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 172.3
+    },
+    {
+      "slug": "code_sante_minimal",
+      "title": "Code de la santé publique minimal (V1.0 — 60 articles)",
+      "old_articles": 13551,
+      "new_articles": 60,
+      "compression_x": 225.8,
+      "new_words": 2386,
+      "avg_words_per_art": 39.8,
+      "eu_ok": 14,
+      "eu_tot": 14,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 306.0
+    },
+    {
+      "slug": "code_secu_minimal",
+      "title": "Code de la sécurité sociale minimal (V1.0 — 60 articles)",
+      "old_articles": 7338,
+      "new_articles": 60,
+      "compression_x": 122.3,
+      "new_words": 2538,
+      "avg_words_per_art": 42.3,
+      "eu_ok": 14,
+      "eu_tot": 14,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 89.7
+    },
+    {
+      "slug": "code_transports_minimal",
+      "title": "Code des transports minimal (V1.0 — 60 articles)",
+      "old_articles": 9178,
+      "new_articles": 60,
+      "compression_x": 153.0,
+      "new_words": 2565,
+      "avg_words_per_art": 42.8,
+      "eu_ok": 14,
+      "eu_tot": 14,
+      "risks": 5,
+      "status": "PASS",
+      "v2_priority_score": 140.4
+    },
+    {
+      "slug": "code_travail_minimal",
+      "title": "Code du travail minimal (V4.0 — 106 articles)",
+      "old_articles": 11479,
+      "new_articles": 106,
+      "compression_x": 108.3,
+      "new_words": 14401,
+      "avg_words_per_art": 135.9,
+      "eu_ok": 238,
+      "eu_tot": 238,
+      "risks": 11,
+      "status": "PASS",
+      "v2_priority_score": 124.3
+    },
+    {
+      "slug": "code_urba_construction_minimal",
+      "title": "Code minimal de la construction et de l'urbanisme (V1.0 — 60 articles)",
+      "old_articles": 6513,
+      "new_articles": 60,
+      "compression_x": 108.5,
+      "new_words": 3537,
+      "avg_words_per_art": 59.0,
+      "eu_ok": 15,
+      "eu_tot": 15,
+      "risks": 6,
+      "status": "PASS",
+      "v2_priority_score": 70.7
+    },
+    {
+      "slug": "code_voirie_minimal",
+      "title": "Code de la voirie routière minimal",
+      "old_articles": 444,
+      "new_articles": 40,
+      "compression_x": 11.1,
+      "new_words": 910,
+      "avg_words_per_art": 22.8,
+      "eu_ok": 4,
+      "eu_tot": 4,
+      "risks": 2,
+      "status": "PASS",
+      "v2_priority_score": 0.5
+    }
+  ]
+}

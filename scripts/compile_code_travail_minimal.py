@@ -32,10 +32,11 @@ from code_travail_minimal.amendements_v3 import AMENDEMENTS_V3
 from code_travail_minimal.amendements_v3_1 import AMENDEMENTS_V31
 from code_travail_minimal.amendements_v3_2 import AMENDEMENTS_V32
 from code_travail_minimal.amendements_v3_3 import AMENDEMENTS_V33
+from code_travail_minimal.amendements_v4 import AMENDEMENTS_V4
 from code_travail_minimal.exigences_ue import EXIGENCES, SOUPLESSES
 from code_travail_minimal.risques_residuels import RISQUES
 
-VERSION = "V3.3"
+VERSION = "V4.0"
 OUT_DIR = PROJECT_ROOT / "code_travail_minimal"
 OUT_JSON = OUT_DIR / "code_travail_minimal.json"
 OUT_MD = OUT_DIR / "CODE_DU_TRAVAIL_MINIMAL.md"
@@ -102,7 +103,7 @@ def merge_v1_v2() -> tuple[list[dict], list[dict]]:
         })
         v1[num] = after
     # V3 : opérations (remplacement de champs, remplacements dans le texte, ajouts, nouveaux articles)
-    for version, num, amd in [("V3", n, x) for n, x in sorted(AMENDEMENTS_V3.items())] + [("V3.1", n, x) for n, x in sorted(AMENDEMENTS_V31.items())] + [("V3.2", n, x) for n, x in sorted(AMENDEMENTS_V32.items())] + [("V3.3", n, x) for n, x in sorted(AMENDEMENTS_V33.items())]:
+    for version, num, amd in [("V3", n, x) for n, x in sorted(AMENDEMENTS_V3.items())] + [("V3.1", n, x) for n, x in sorted(AMENDEMENTS_V31.items())] + [("V3.2", n, x) for n, x in sorted(AMENDEMENTS_V32.items())] + [("V3.3", n, x) for n, x in sorted(AMENDEMENTS_V33.items())] + [("V4.0", n, x) for n, x in sorted(AMENDEMENTS_V4.items())]:
         before = v1.get(num)
         after = dict(before) if before else {"sources_ue": [], "sources_const_juris": [], "replaces_old": "", "surtranspositions_supprimees": ""}
         for k, v in amd.items():

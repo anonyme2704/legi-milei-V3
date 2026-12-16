@@ -1,10 +1,10 @@
-# Code du travail minimal (V3.3 — 103 articles)
+# Code du travail minimal (V4.0 — 106 articles)
 
 > **Avant (LEGI en vigueur)** : `11,479` articles · `1,048,342` mots (~`79.4` heures de lecture)  
-> **Après (Code minimal)** : **`100` articles** (`-99.1 %`) · **`13,615` mots** (`-98.7 %`, ~`62` minutes de lecture)  
+> **Après (Code minimal)** : **`100` articles** (`-99.08 %`) · **`14,401` mots** (`-98.63 %`, ~`65` minutes de lecture)  
 > **Conformité UE** : **`238/238` exigences satisfaites** (dont `228` ancrées mot pour mot dans le texte officiel de `30` actes de l'Union) · `35` facultés de souplesse UE exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `33/33` tests exécutables · statut **PASS**  
-> **Version V3.3** : `135` amendements depuis la V1.0 (113 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 12 corrections, 9 rattachements de concordance) — voir l'annexe A.
+> **Version V4.0** : `143` amendements depuis la V1.0 (120 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 12 corrections, 9 rattachements de concordance) — voir l'annexe A.
 
 **Principe** : le code reprend toutes les obligations du droit de l'Union et les garanties constitutionnelles. Au-delà, il fait le choix national de laisser au contrat et à l'accord d'entreprise tout ce que ni l'Union ni la Constitution n'imposent, en utilisant les facultés d'allègement que les directives laissent aux États membres. Les allègements de la protection antérieure sont des **choix nationaux de politique de l'emploi et de liberté contractuelle** : ils ne sont ni imposés ni justifiés par la transposition des directives, dont plusieurs interdisent d'invoquer leur mise en œuvre pour réduire la protection (article 100, paragraphe 5). Les mentions « Allègement » qui suivent chaque article décrivent ces choix.
 
@@ -38,10 +38,11 @@ d) droit pour la personne concernée d'obtenir sans retard injustifié une expli
 - **Constitution / Jurisprudence / OIT** : Cass. soc. 13 nov. 1996 (Société Générale) ; présomption simple de l'ex-art. L8221-6 maintenue hors plateformes
 - **Allègement (choix national)** : Présomption de non-salariat conservée pour les indépendants immatriculés hors plateformes ; aucune règle française ajoutée aux exigences de la directive plateformes (pas de liste nationale de critères, pas d'ARPE).
 
-#### Article 3 — Hiérarchie des normes et caractère supplétif *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V2.0*
+#### Article 3 — Hiérarchie des normes et caractère supplétif *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V4.0*
 
-1. Les dispositions du présent code expressément qualifiées d'ordre public s'imposent à tout contrat et à tout accord collectif.  
-2. Toutes les autres dispositions du présent code ont un caractère supplétif : elles ne s'appliquent qu'à défaut de stipulation contraire du contrat individuel de travail ou d'un accord d'entreprise.  
+1. Sont d'ordre public et s'imposent à tout contrat et à tout accord collectif les articles 1er à 18, le paragraphe 2 de l'article 19, les articles 20 à 25, 27 à 36, 38 à 46, 48 à 50, 52, 54 à 61, 65 à 67, 70 à 88, 90, 92 à 94, 96 et 98 à 106.  
+2. Les autres dispositions du présent code ont un caractère supplétif : elles ne s'appliquent qu'à défaut de stipulation contraire du contrat individuel de travail ou d'un accord d'entreprise. Lorsqu'un article d'ordre public renvoie lui-même au contrat ou à l'accord la fixation d'un élément, seul cet élément est librement convenu, dans les limites que l'article fixe.  
+2 bis. Les dispositions d'ordre public ne font pas obstacle aux stipulations plus favorables aux salariés. Les intitulés des livres, titres et articles du présent code sont dépourvus de portée normative.  
 3. En cas de concours entre un accord d'entreprise et une convention de branche volontairement applicable au sens de l'article 93, l'accord d'entreprise prévaut en toutes matières.  
 4. Lorsque le présent code permet, conformément au droit de l'Union, de déroger par accord collectif à une disposition d'ordre public (articles 22 à 25, 29, 38 et 50), cet accord est conclu avec des représentants élus du personnel ou avec un ou plusieurs syndicats ; il respecte la protection globale des salariés et, en matière de temps de travail, leur accorde des périodes équivalentes de repos compensateur.
 
@@ -726,9 +727,10 @@ Lorsqu'un médecin constate l'inaptitude définitive d'un salarié à son poste 
 - **Plancher UE** : 32000L0078 art. 5 (aménagement raisonnable si handicap)
 - **Allègement (choix national)** : Suppression de l'obligation de reclassement de groupe et de la consultation CSE sur l'inaptitude individuelle.
 
-#### Article 76 — Prescription courte des litiges de rupture *(`ORDRE_PUBLIC_MINIMAL`)*
+#### Article 76 — Prescription courte des litiges de rupture *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V4.0*
 
-Toute action judiciaire portant sur la rupture du contrat de travail, y compris pour nullité au titre de l'article 66, se prescrit par six mois à compter de la notification écrite de la rupture.
+Toute action judiciaire portant sur la rupture du contrat de travail, y compris pour nullité au titre de l'article 66, se prescrit par six mois à compter de la notification écrite de la rupture.  
+Par exception, l'action en nullité fondée sur l'article 66, a), lorsqu'elle se rattache à l'égalité de rémunération, est soumise aux paragraphes 2 et 3 de l'article 60.
 
 - **Plancher UE** : Délai de 6 mois jugé effectif et conforme au droit UE (comparable au délai allemand KSchG de 3 semaines et suisse de 180 jours)
 - **Constitution / Jurisprudence / OIT** : Sécurité juridique des entreprises et des salariés
@@ -930,11 +932,11 @@ Les litiges individuels du travail sont jugés en première instance par une cha
 - **Constitution / Jurisprudence / OIT** : CEDH art. 6 § 1 (condamnations répétées de la France pour délais excessifs des prud'hommes)
 - **Allègement (choix national)** : Échevinage dès la première instance (comme en Alsace-Moselle et en Allemagne) pour diviser par quatre les délais.
 
-#### Article 99 — Dépénalisation des manquements administratifs et sanctions proportionnées *(`ORDRE_PUBLIC_UE`)* — *modifié en V3.1*
+#### Article 99 — Dépénalisation des manquements administratifs et sanctions proportionnées *(`ORDRE_PUBLIC_UE`)* — *modifié en V4.0*
 
-1. Les infractions aux dispositions d'ordre public du présent code sont sanctionnées par des amendes civiles ou administratives effectives, proportionnées et dissuasives, prononcées, le cas échéant, après la mise en demeure prévue à l'article 96. Les sanctions pénales sont exclusivement réservées au travail forcé (article 6), au travail dissimulé frauduleux, aux manquements délibérés ayant directement exposé un salarié à un danger mortel ou à une atteinte grave à son intégrité physique et à l'emploi intentionnel de ressortissants de pays tiers en séjour irrégulier dans les circonstances énumérées à l'article 9 de la directive 2009/52/CE.  
+1. Les manquements aux dispositions d'ordre public du présent code, y compris en matière d'égalité de rémunération, sont passibles des amendes administratives et civiles prévues à l'article 104, prononcées le cas échéant après la mise en demeure prévue à l'article 96. Seuls les faits énumérés à l'article 105, notamment ceux visés à l'article 9 de la directive 2009/52/CE, constituent des infractions pénales.  
 2. L'employeur d'un ressortissant de pays tiers en séjour irrégulier lui verse les rémunérations dues, la relation de travail étant présumée, sauf preuve contraire, avoir duré au moins trois mois, ainsi que les cotisations sociales afférentes ; le donneur d'ordre dont cet employeur est le sous-traitant direct répond solidairement de ces sommes et des sanctions financières prononcées, sauf s'il a satisfait à son obligation de vigilance ; l'entrepreneur principal et tout sous-traitant intermédiaire en répondent également lorsqu'ils avaient connaissance de cet emploi.  
-3. Sont également passibles d'amendes la personne qui entrave ou tente d'entraver un signalement, exerce des représailles, intente une procédure abusive contre un lanceur d'alerte ou manque à l'obligation de confidentialité de l'article 12, ainsi que l'auteur d'un signalement sciemment faux, qui répare en outre le dommage causé. Les manquements à l'égalité de rémunération sont punis d'amendes dissuasives.  
+3. Est passible de l'amende civile prévue au paragraphe 4 de l'article 104 toute personne qui entrave ou tente d'entraver un signalement, exerce des représailles, intente une procédure abusive contre un lanceur d'alerte ou méconnaît l'obligation de confidentialité de l'article 12. L'est également l'auteur d'un signalement sciemment faux, qui répare en outre le dommage causé.  
 4. L'employeur de ressortissants de pays tiers en séjour irrégulier peut en outre être exclu, pour une durée pouvant aller jusqu'à cinq ans, des aides publiques et des marchés publics, et tenu de rembourser les aides perçues au cours des douze mois précédents ; la personne morale répond des infractions commises pour son compte par ses dirigeants. Le salarié concerné peut porter plainte et agir pour obtenir les sommes dues, directement ou, avec son accord, par un syndicat ou une association.
 
 - **Plancher UE** : Clause standard UE : sanctions effectives, proportionnées et dissuasives ; 32009L0052 (Directive 2009/52/CE, art. 5, 6, 8 et 9) ; 32019L1937 (art. 23) ; 32023L0970 (art. 23) ; 32009L0052 (art. 7, 10, 11, 12 et 13) ; 32002L0014 (art. 8) ; 32008L0104 (art. 10) ; 32019L1152 (art. 19) ; 32019L1158 (art. 13) ; 32000L0043 (art. 15) ; 32006L0054 (art. 25) ; 31994L0033 (art. 14) ; 32014L0067 (art. 20) ; 32022L2041 (art. 13) ; 32009L0052 (art. 8)
@@ -957,7 +959,7 @@ Les litiges individuels du travail sont jugés en première instance par une cha
 #### Article 101 — Articulation avec le droit commun et la jurisprudence *(`ORDRE_PUBLIC_MINIMAL`)* — *ajouté en V3.0*
 
 1. Les obligations de l'employeur envers le salarié sont celles que prévoient la loi, le droit de l'Union, les conventions et accords collectifs applicables et le contrat de travail. Le juge ne peut en créer aucune autre en l'absence de texte, notamment aucune obligation de sécurité de résultat, de reclassement, d'adaptation ou de maintien dans l'emploi, sans préjudice de la responsabilité de l'employeur pour faute et de l'interprétation conforme au droit de l'Union prévue à l'article 100, y compris pour combler une lacune du présent code.  
-2. Le préjudice n'est jamais présumé : sa réparation suppose la preuve d'un dommage certain et de son lien avec le manquement, sous réserve des indemnités forfaitaires prévues par le présent code.  
+2. Le préjudice n'est jamais présumé : sa réparation suppose la preuve d'un dommage certain et de son lien avec le manquement, sous réserve des indemnités forfaitaires prévues par le présent code. Toutefois, la seule constatation d'une discrimination, d'un harcèlement, d'une inégalité de rémunération ou de représailles au sens des articles 7 à 13 ouvre droit à la réparation du préjudice moral ; la réparation de ces atteintes est intégrale et ne peut être limitée par un plafond fixé à l'avance.  
 3. Hors la qualification de la relation de travail prévue à l'article 2, la transformation d'un contrat à durée déterminée ou d'une mission d'intérim en contrat à durée indéterminée, ou la reconnaissance d'un nombre d'heures de travail non convenu, n'est encourue que dans les cas prévus aux articles 24, 27 et 29.
 
 - **Constitution / Jurisprudence / OIT** : Cons. const. 82-144 DC (principe de responsabilité pour faute, réservé) ; Cass. soc. 28 févr. 2002 (obligation de sécurité de résultat, d'origine prétorienne) ; Cass. soc. 13 avr. 2016, n° 14-28.293 (fin du préjudice nécessaire)
@@ -967,7 +969,7 @@ Les litiges individuels du travail sont jugés en première instance par une cha
 
 1. Sauf disposition contraire du présent code ou d'un acte de l'Union, le manquement de l'employeur à une obligation du présent code n'entraîne que : a) l'exécution de l'obligation ou le paiement des sommes dues ; b) les conséquences propres prévues par l'article méconnu, telles que la nullité de l'article 66, la transformation du contrat prévue aux articles 24, 27 et 29 ou les indemnités des articles 24, 64 et 67 ; c) la réparation du préjudice prouvé.  
 2. Une irrégularité de forme ou de procédure n'entraîne ni la nullité de l'acte ni d'autre indemnité que la réparation du préjudice prouvé, dans la limite d'un mois de salaire, sauf lorsqu'elle porte sur une formalité exigée par le droit de l'Union.  
-3. Aucune peine privée ni aucun dommage et intérêt punitif ne peut être prononcé.
+3. Aucune peine privée ni aucun dommage et intérêt punitif ne peut être prononcé, sans préjudice des amendes prévues à l'article 104 et de la réparation intégrale prévue au paragraphe 2 de l'article 101.
 
 - **Constitution / Jurisprudence / OIT** : Art. 8 DDHC ; principe de sécurité juridique
 - **Allègement (choix national)** : Pas de nullité ni d'indemnité sans texte ; irrégularités de procédure plafonnées à un mois de salaire.
@@ -980,6 +982,39 @@ Les litiges individuels du travail sont jugés en première instance par une cha
 
 - **Constitution / Jurisprudence / OIT** : Principe de sécurité juridique (période transitoire d'adaptation de 12 mois)
 - **Allègement (choix national)** : Abrogation des 11 479 articles actuels, avec clause de sauvegarde des transpositions non reprises.
+
+#### Article 104 — Amendes administratives et civiles *(`ORDRE_PUBLIC_CONSTITUTION`)* — *ajouté en V3.0*
+
+1. L'autorité administrative compétente peut, sur le rapport d'un agent de contrôle de l'inspection du travail, prononcer à l'encontre de l'employeur une amende administrative en cas de manquement aux articles 2, 6 à 10, 12, 16, au paragraphe 2 de l'article 19, aux articles 20, 22 à 25, 27 à 32, 35, 36, 38 à 46, 48 à 50, 55 à 59, 72, 73, 77 à 84, 86 et 90.  
+2. Le montant maximal de l'amende est de 4 000 euros par salarié concerné, et de 10 000 euros par salarié concerné pour les manquements aux articles 7, 9, 10 et 12. Il est doublé en cas de nouveau manquement de même nature dans un délai de deux ans. Pour les manquements qui ne concernent pas des salariés déterminés, le maximum est de 50 000 euros.  
+3. Pour fixer le montant, l'autorité tient compte des circonstances et de la gravité du manquement, du comportement de son auteur, notamment sa bonne foi, ainsi que de ses ressources et de ses charges. Elle informe préalablement l'intéressé, par écrit, du manquement retenu et de la sanction envisagée, et l'invite à présenter ses observations dans un délai de quinze jours. L'action se prescrit par deux ans à compter du manquement. La décision, motivée, est susceptible d'un recours de pleine juridiction devant le juge administratif.  
+4. Lorsqu'une disposition du présent code prévoit une amende civile, celle-ci est prononcée par le juge judiciaire saisi du litige, à la demande d'une partie ou du ministère public. Son montant ne peut excéder 60 000 euros pour une personne physique et 300 000 euros pour une personne morale.  
+5. Lorsqu'un même manquement est susceptible de plusieurs sanctions, le montant global prononcé ne peut dépasser le montant le plus élevé de l'une des sanctions encourues.
+
+- **Plancher UE** : Dir. 2000/78/CE art. 17 ; Dir. 2000/43/CE art. 15 ; Dir. 2006/54/CE art. 25 ; Dir. 2023/970 art. 23 ; Dir. 2019/1937 art. 23 ; Dir. 2009/52/CE art. 5 ; Dir. 2014/67 art. 20 ; Dir. 2019/1152 art. 19
+- **Constitution / Jurisprudence / OIT** : Art. 8 DDHC (légalité des sanctions) ; Art. 34 Const. (compétence législative) ; CC 88-248 DC
+- **Allègement (choix national)** : Unification en un seul barème lisible avec contradictoire garanti
+
+#### Article 105 — Infractions pénales strictes *(`ORDRE_PUBLIC_UE`)* — *ajouté en V3.0*
+
+1. Le travail forcé (article 6) est réprimé dans les conditions du code pénal minimal.  
+2. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le travail dissimulé. Constitue un travail dissimulé le fait de se soustraire intentionnellement à la déclaration préalable à l'embauche d'un salarié, à la déclaration des salaires et cotisations aux organismes de recouvrement, ou aux obligations d'immatriculation pour une activité à but lucratif.  
+3. Est puni de cinq ans d'emprisonnement et de 15 000 euros d'amende, appliquée autant de fois qu'il y a d'étrangers concernés, l'emploi intentionnel d'un ressortissant de pays tiers en séjour irrégulier dans l'une des circonstances énumérées à l'article 9 de la directive 2009/52/CE.  
+4. Les manquements délibérés ayant directement exposé un salarié à un danger mortel ou ayant porté gravement atteinte à son intégrité physique sont réprimés conformément au code pénal minimal.  
+5. Les personnes morales encourent la responsabilité pénale prévue par le code pénal minimal ainsi que les peines d'exclusion prévues au paragraphe 4 de l'article 99.
+
+- **Plancher UE** : Dir. 2009/52/CE art. 9 (sanctions pénales emploi irrégulier)
+- **Constitution / Jurisprudence / OIT** : Art. 8 DDHC (légalité des délits et des peines)
+- **Allègement (choix national)** : Dépénalisation des infractions purement administratives
+
+#### Article 106 — Valeurs de référence pour les autres législations *(`ORDRE_PUBLIC_MINIMAL`)* — *ajouté en V3.0*
+
+1. Pour l'application des dispositions législatives et réglementaires autres que celles du présent code qui se réfèrent au salaire minimum de croissance ou à la durée légale du travail, il est substitué : a) au salaire minimum de croissance, une valeur horaire de référence égale à son montant en vigueur à la veille de l'entrée en vigueur du présent code, revalorisée le 1er janvier de chaque année selon l'évolution de l'indice des prix à la consommation hors tabac ; b) à la durée légale du travail, une durée de référence de trente-cinq heures par semaine et de mille six cent sept heures par an.  
+2. Ces valeurs ne servent qu'au calcul des prestations, cotisations, exonérations, aides et seuils prévus par ces autres législations. Elles ne créent aucune obligation de rémunération minimale ni de durée du travail dans les relations entre employeurs et salariés.  
+3. Un décret en Conseil d'État, publié avant l'entrée en vigueur du présent code, établit la table de concordance des dispositions concernées.
+
+- **Constitution / Jurisprudence / OIT** : Sécurité juridique et continuité de la protection sociale
+- **Allègement (choix national)** : Découplage propre entre relation de travail libre et seuils techniques sociaux/fiscaux
 
 ---
 
@@ -1124,6 +1159,14 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 | V3.3 | 2 | Définition du contrat de travail, travailleurs indépendants et plateformes | CONFORMITE_UE | V3.3 — Rédaction in extenso des règles clés de gestion algorithmique et de protection de la directive (UE) 2024/2831 (réduction du renvoi en bloc R-05). |
 | V3.3 | 82 | Renvoi dynamique direct aux normes techniques européennes (abrogation de la Partie IV réglementaire) | CONFORMITE_UE | V3.3 — Explicitation in extenso des obligations opérationnelles clés des directives particulières santé-sécurité (réduction du renvoi en bloc R-05). |
 | V3.3 | 90 | Comité d'entreprise européen et implication des travailleurs dans les sociétés européennes | CONFORMITE_UE | V3.3 — Rédaction in extenso de la procédure du groupe spécial de négociation, du contenu minimal de l'accord et des prescriptions subsidiaires du CEE (directive 2009/38/CE). |
+| V4.0 | 3 | Hiérarchie des normes et caractère supplétif | CONFORMITE_UE, SECURITE_JURIDIQUE | V4.0 (T-01) — Liste textuelle exhaustive des articles d'ordre public, clause d'ordre public partiel, réserve de faveur et neutralisation normative des intitulés (CJUE C-361/88). |
+| V4.0 | 76 | Prescription courte des litiges de rupture | CONFORMITE_UE | V4.0 (R-12) — Réserve de la prescription triennale (art. 60 § 2) pour les nullités rattachées à l'égalité de rémunération (Dir. 2023/970, art. 21). |
+| V4.0 | 99 | Dépénalisation des manquements administratifs et sanctions proportionnées | CONSTITUTIONNEL, CONFORMITE_UE | V4.0 (T-02) — Renvoi explicite aux barèmes légaux d'amendes administratives et civiles (art. 104) et aux incriminations pénales strictes (art. 105) pour satisfaire Art. 8 DDHC, Art. 34 Const. et 8 directives UE. |
+| V4.0 | 101 | Articulation avec le droit commun et la jurisprudence | CONFORMITE_UE | V4.0 (T-02) — Réserve Von Colson / Marshall II / Dir. 2023/970 art. 16 : réparation intégrale du préjudice moral sans plafond a priori en discrimination, harcèlement, inégalité salariale et représailles. |
+| V4.0 | 102 | Conséquences civiles des manquements | CONFORMITE_UE | V4.0 (T-02) — Articulation de la prohibition des peines privées avec les amendes légales de l'article 104 et la réparation intégrale de l'article 101 § 2. |
+| V4.0 | 104 | Amendes administratives et civiles | CONSTITUTIONNEL, CONFORMITE_UE | V4.0 (T-02) — Création de l'article 104 fixant autorité compétente, plafonds, contradictoire, prescription, recours et non-cumul des amendes administratives et civiles (Art. 8 DDHC, Art. 34 Const., 8 directives UE). |
+| V4.0 | 105 | Infractions pénales strictes | CONSTITUTIONNEL, CONFORMITE_UE | V4.0 (T-02) — Incriminations pénales strictes (travail forcé, travail dissimulé, emploi illégal d'étrangers Dir. 2009/52, exposition délibérée à un danger mortel) évitant toute abrogation pénale accidentelle. |
+| V4.0 | 106 | Valeurs de référence pour les autres législations | SECURITE_JURIDIQUE | V4.0 (T-03) — Valeurs techniques de référence pour les législations externes (Sécu, cotisations, trimestres retraite, apprentissage) afin d'éviter tout effet de bord sans rétablir ni SMIC ni 35h dans la relation de travail. |
 
 ## Annexe B — Matrice de conformité au droit de l'Union (238/238)
 
