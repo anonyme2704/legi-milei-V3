@@ -1,7 +1,7 @@
-# Code des postes et des communications électroniques (CPCE) minimal (V2.0 — 51 articles)
+# Code des postes et des communications électroniques (CPCE) minimal (V3.0 — 51 articles)
 
 > **Avant (LEGI)** : `733` articles · `148,759` mots  
-> **Après (Code minimal)** : **`51` articles** (`-93.04 %`) · **`3,333` mots** (`-97.76 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-93.04 %`) · **`3,490` mots** (`-97.65 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `9` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 11, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -69,7 +69,7 @@ Conformément à l'article 72 de la Constitution, les collectivités territorial
 
 ### Article 11 — Liberté des équipements radioélectriques et fin des blocages locaux *(`UE`)*
 
-Les équipements radioélectriques conformes aux exigences essentielles de l'Union européenne circulent et sont mis en service librement. Les valeurs limites d'exposition du public aux champs électromagnétiques sont fixées par décret, sur la base de la recommandation 1999/519/CE et de ses mises à jour. Leur contrôle relève de la police spéciale de l'État ; aucune autorité locale ne peut imposer de moratoire ou de seuil distinct.
+Les équipements radioélectriques conformes aux exigences essentielles de l'Union européenne circulent et sont mis en service librement. Les valeurs limites d'exposition du public aux champs électromagnétiques sont fixées par décret, sur la base de la recommandation 1999/519/CE et de ses mises à jour. Leur contrôle relève de la police spéciale de l'État ; aucune autorité locale ne peut imposer de moratoire ou de seuil distinct. Le contentieux de la police spéciale des fréquences et des implantations radioélectriques, des autorisations publiques et du respect des valeurs limites d'exposition relève exclusivement de la juridiction administrative. La juridiction judiciaire demeure seule compétente pour connaître des actions en responsabilité et en indemnisation fondées sur un trouble anormal de voisinage ou un dommage privé causé par une installation, sans pouvoir ordonner son démontage ou son interruption lorsque l'implantation est régulièrement autorisée.
 
 - **Base** : Dir. 2014/53/UE (RED) ; Recommandation 1999/519/CE
 
@@ -275,7 +275,7 @@ En cas de différend entre entreprises relatif aux obligations découlant du pr�
 
 ### Article 44 — Droit au recours juridictionnel effectif *(`Constitution + UE`)*
 
-Toute entreprise ou utilisateur affecté par une décision de l'autorité de régulation dispose d'un droit de recours effectif devant un organe juridictionnel indépendant statuant en fait et en droit, conformément à l'article 31 de la directive (UE) 2018/1972 et à l'article 16 de la Déclaration des droits de l'homme et du citoyen.
+Toute entreprise ou utilisateur affecté par une décision de l'autorité de régulation dispose d'un droit de recours effectif devant un organe juridictionnel indépendant statuant en fait et en droit, conformément à l'article 31 de la directive (UE) 2018/1972 et à l'article 16 de la Déclaration des droits de l'homme et du citoyen. Les recours contre les actes réglementaires, autorisations d'utilisation de fréquences, sanctions et décisions de police spéciale relèvent de la juridiction administrative ; les litiges relatifs aux contrats d'abonnement, aux dommages privés et aux troubles anormaux de voisinage relèvent de la juridiction judiciaire, les décisions de règlement de différends de l'article 43 relevant de la cour d'appel de Paris. Cette répartition de compétence s'applique dans les départements, régions et collectivités d'outre-mer ainsi qu'en Nouvelle-Calédonie, sous réserve des compétences propres attribuées à leurs institutions par leurs statuts organiques.
 
 - **Base** : Art. 16 DDHC ; Art. 31 dir. (UE) 2018/1972
 

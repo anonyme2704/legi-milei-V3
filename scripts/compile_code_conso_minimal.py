@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de la consommation minimal » (V2.0).
+Compilateur du « Code de la consommation minimal » (V3.0).
 Vérifie : numérotation, renvois internes, coquilles, matrice UE ancrée (exigences_ue.py),
 facultés exploitées, tests chiffrés, contre-épreuve par suppression d'articles.
 100 % local, 0 €.
@@ -242,7 +242,7 @@ def main() -> int:
         conc_md.append(f"| {v['id']} ({cx}) | {v['total']} | {v['repris']} | {v['sans_objet']} | {', '.join(map(str, v['non_couverts'])) or '—'} |")
     conc_fail = {cx: v["non_couverts"] for cx, v in conc.items() if v["non_couverts"]}
     rep = write_outputs(
-        title="Code de la consommation minimal", version="V2.0",
+        title="Code de la consommation minimal", version="V3.0",
         principle="tout le droit de l'Union, rien que le droit de l'Union, plus les garanties constitutionnelles et quelques choix nationaux signalés (annexe C). Chaque faculté d'allègement laissée aux États est exploitée. Le reste relève de la liberté contractuelle et du droit commun.",
         articles=ARTICLES, matrix=matrix, flex=flex, risks=RISQUES, tests=tests, mutation=mutation, inventory=inv, stats=stats,
         out_json=OUT_DIR / "code_conso_minimal.json", out_md=OUT_DIR / "CODE_DE_LA_CONSOMMATION_MINIMAL.md",
@@ -255,7 +255,7 @@ def main() -> int:
         c["status"] = "FAIL"
     print(f"  Concordance           : {sum(v['repris'] for v in conc.values())} articles repris, "
           f"{sum(v['sans_objet'] for v in conc.values())} sans objet, non couverts : {conc_fail or 'aucun'}")
-    print(f"\n========== COMPILATION CODE DE LA CONSOMMATION MINIMAL (V2.0) ==========")
+    print(f"\n========== COMPILATION CODE DE LA CONSOMMATION MINIMAL (V3.0) ==========")
     print(f"  Statut                : {c['status']}")
     print(f"  Articles              : {ba['old_articles']:,} -> {c['articles_count']} (-{ba['articles_reduction_pct']} %)")
     print(f"  Mots                  : {ba['old_words']:,} -> {c['words_count']:,} (-{ba['words_reduction_pct']} %)")

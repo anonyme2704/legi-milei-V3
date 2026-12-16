@@ -1,6 +1,6 @@
-# Code électoral minimal (V2.0 — 55 articles)
+# Code électoral minimal (V3.0 — 55 articles)
 
-- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (2,106 mots)** (`-95.47 %`).
+- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (2,172 mots)** (`-95.47 %`).
 
 ## Livre I — Suffrage universel, listes électorales et droits européens
 
@@ -156,7 +156,7 @@ Le financement public des partis politiques est strictement proportionnel aux su
 ### Article 30 — Simplification radicale du contrôle des comptes (fin du formalisme piège CNCCFP)
 *Souplesse libérale · Proportionnalité du contrôle comptable électoral*
 
-Le contrôle des comptes porte sur la sincérité et le respect du plafond. L'inéligibilité ne peut être prononcée qu'en cas de volonté de fraude ou de manquement d'une particulière gravité aux règles de financement.
+Le contrôle des comptes porte sur la sincérité, le dépôt dans le délai prévu à l'article 27 et le respect du plafond. Le défaut de dépôt du compte de campagne dans ce délai ou son rejet entraîne la perte du droit au remboursement forfaitaire prévu à l'article 28 et la saisine du juge de l'élection. Celui-ci peut prononcer l'inéligibilité du candidat pour une durée maximale de trois ans en cas de volonté de fraude, de mauvaise foi ou de manquement d'une particulière gravité aux règles de financement, sous réserve des dispositions organiques applicables aux élections parlementaires mentionnées à l'article 12.
 
 ### Article 31 — Égalité d'accès au compte de dépôt et au crédit électoral
 *Constitution · Pluralisme politique (Art. 4 Const.) ; Médiateur du crédit électoral*

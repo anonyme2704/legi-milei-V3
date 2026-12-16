@@ -1,5 +1,5 @@
 """
-Code de la consommation minimal (V2.0) — 78 articles.
+Code de la consommation minimal (V3.0) — 78 articles.
 Rédigé APRÈS la matrice exigences_ue.py (124 exigences, 22 facultés), selon la méthode issue du
 Code du travail minimal : tout le droit de l'Union, rien que le droit de l'Union (plus les garanties
 constitutionnelles et quelques choix nationaux signalés), chaque faculté d'allègement exploitée.
@@ -140,7 +140,8 @@ ARTICLES: list[dict] = [
       "1. La prospection directe par automate d'appel, télécopieur ou courrier électronique n'est permise qu'avec le consentement préalable du destinataire. Toutefois, le professionnel qui a obtenu d'un client ses coordonnées de courrier électronique dans le cadre d'une vente peut lui adresser, par courrier électronique, de la prospection pour ses propres produits ou services analogues, si le client peut s'y opposer gratuitement et simplement lors de la collecte et à chaque message.\n"
       "2. La prospection téléphonique par une personne est libre, sous réserve du droit d'opposition du consommateur, qui peut s'inscrire gratuitement sur une liste d'opposition que les professionnels sont tenus de consulter.\n"
       "3. Il est interdit d'émettre des messages électroniques de prospection directe en camouflant ou en dissimulant l'identité de l'émetteur, ou sans indiquer d'adresse valable à laquelle le destinataire peut demander la fin de ces communications.\n"
-      "4. Le présent article s'applique sans préjudice de l'article L. 34-5 du code des postes et des communications électroniques, qui protège aussi les personnes morales.",
+      "4. Le présent article s'applique sans préjudice de l'article L. 34-5 du code des postes et des communications électroniques, qui protège aussi les personnes morales.\n"
+      "5. Lorsque des faits identiques de prospection non sollicitée sont susceptibles de donner lieu à des poursuites ou sanctions cumulées au titre du présent code et d'une autre autorité administrative ou pénale, le principe non bis in idem s'applique et, en cas de cumul légalement admis, le montant global des sanctions prononcées ne peut excéder le plafond légal le plus élevé de l'une des sanctions encourues.",
       ue=["32002L0058 (Directive 2002/58/CE, art. 13)"],
       old="L. 223-1 à L. 223-7 (Bloctel)",
       surt="Droit d'opposition (faculté de l'art. 13 § 3) plutôt que consentement préalable pour les appels par une personne ; suppression des plages horaires et quotas d'appels réglementaires."),
@@ -241,7 +242,7 @@ ARTICLES: list[dict] = [
       old="L. 212-1 à L. 212-3, R. 212-1 et R. 212-2 (listes « noire » et « grise »)",
       surt="Suppression des listes réglementaires « noire » et « grise » : seule la liste indicative de la directive subsiste."),
     A(34, L3, T32, "Office du juge", "ORDRE_PUBLIC_UE",
-      "Le juge examine d'office, dès qu'il dispose des éléments de droit et de fait nécessaires et après avoir mis les parties en mesure de présenter leurs observations, le caractère abusif d'une clause et, dans la mesure exigée par le droit de l'Union, le respect des autres dispositions du présent code qui le transposent. Il ne peut relever d'office aucune règle protectrice d'origine purement nationale.",
+      "Le juge examine d'office, dès qu'il dispose des éléments de droit et de fait nécessaires et après avoir mis les parties en mesure de présenter leurs observations, le caractère abusif d'une clause et, dans la mesure exigée par le droit de l'Union, le respect des autres dispositions du présent code qui le transposent. Il ne peut relever d'office aucune règle protectrice d'origine purement nationale, sauf disposition expresse du présent code.",
       cj=["CJUE 27 juin 2000, Océano Grupo, C-240/98", "CJUE 4 juin 2009, Pannon GSM, C-243/08", "CJUE 4 oct. 2007, Rampion, C-429/05"],
       old="R. 632-1"),
     A(35, L3, T33, "Conformité des biens", "ORDRE_PUBLIC_UE",
@@ -339,7 +340,7 @@ ARTICLES: list[dict] = [
       old="L. 224-1 à L. 224-16"),
     # ============================== LIVRE IV ==============================
     A(51, L4, T41, "Champ et régime du crédit à la consommation", "ORDRE_PUBLIC_UE",
-      "Les contrats de crédit conclus avec un consommateur pour un montant n'excédant pas 100 000 euros, y compris le paiement fractionné et les découverts, sont régis par la directive (UE) 2023/2225, dont les dispositions s'appliquent comme dispositions du présent code dans les limites de l'article 2 de cette directive.",
+      "Les contrats de crédit conclus avec un consommateur pour un montant n'excédant pas 100 000 euros, y compris le paiement fractionné et les découverts, sont régis par la directive (UE) 2023/2225, dont les dispositions s'appliquent comme dispositions du présent code dans les limites de l'article 2 de cette directive. Les actions en paiement engagées à l'occasion de la défaillance de l'emprunteur doivent être formées dans les deux ans de l'événement qui leur a donné naissance, à peine de forclusion. Ce délai de forclusion biennal est d'ordre public et est relevé d'office par le juge, après avoir mis les parties en mesure de présenter leurs observations.",
       ue=["32023L2225 (Directive (UE) 2023/2225, art. 2)"],
       old="L. 311-1 à L. 312-94",
       surt="Renvoi direct à la directive (harmonisation complète pour l'essentiel) au lieu de plus de 200 articles de transposition."),
@@ -390,7 +391,9 @@ ARTICLES: list[dict] = [
       ue=["32023L2225 (art. 33 et 37)", "32014L0017 (art. 9 et 29)"],
       old="L. 314-25 et dispositions éparses"),
     A(61, L4, T43, "Rétablissement personnel judiciaire", "ORDRE_PUBLIC_MINIMAL",
-      "Le consommateur de bonne foi dont la situation est irrémédiablement compromise peut demander au juge des contentieux de la protection l'ouverture d'une procédure de rétablissement personnel, qui emporte la liquidation de ses biens saisissables et l'effacement de ses dettes non professionnelles, à l'exception des dettes alimentaires et des réparations pécuniaires dues aux victimes d'infractions.",
+      "1. Le consommateur personne physique de bonne foi, manifestement incapable de faire face à l'ensemble de ses dettes non professionnelles exigibles et à échoir, peut saisir le juge des contentieux de la protection. La bonne foi s'apprécie au regard du comportement du débiteur lors de la souscription des dettes et de la demande, indépendamment de l'existence d'un plan antérieur ou de l'évolution de la situation matrimoniale de codébiteurs.\n"
+      "2. Le juge vérifie la recevabilité de la demande, suspend les procédures d'exécution en cours et, sans pouvoir ordonner la vente forcée d'un bien immobilier au seul stade de l'examen de la recevabilité, peut accorder un rééchelonnement ou un différé de paiement, réduire ou supprimer les intérêts, ou accorder priorité aux créances de logement sur les autres créances chirographaires.\n"
+      "3. Lorsque la situation du débiteur est irrémédiablement compromise, le juge prononce l'ouverture d'une procédure de rétablissement personnel, qui emporte, selon l'existence d'un actif réalisable, la liquidation de ses biens saisissables ou l'effacement direct de ses dettes non professionnelles, à l'exception des dettes alimentaires et des réparations pécuniaires dues aux victimes d'infractions.",
       cj=["Choix national (aucune exigence du droit de l'UE) ; cohérence avec l'effacement des dettes des entrepreneurs prévu par la directive (UE) 2019/1023, art. 20 et 21"],
       old="Livre VII (L. 711-1 et suivants, R. 711-1 et suivants), soit 302 articles",
       surt="Suppression des commissions administratives de surendettement, des plans conventionnels et des mesures imposées : une seule procédure judiciaire d'effacement (à arbitrer, voir le registre des risques)."),
@@ -429,7 +432,7 @@ ARTICLES: list[dict] = [
       surt="Droit à l'erreur, laissé à l'appréciation de l'autorité pour préserver le caractère dissuasif exigé par le droit de l'UE."),
     A(68, L6, T61, "Amendes administratives", "ORDRE_PUBLIC_UE",
       "1. Les manquements aux dispositions du présent code et aux règlements de l'Union dont l'application est confiée à l'autorité mentionnée à l'article 66 sont punis d'amendes administratives effectives, proportionnées et dissuasives. Hors le cas prévu au paragraphe 3, le montant maximal de l'amende est de 15 000 euros pour une personne physique et de 75 000 euros pour une personne morale ; en cas de manquement grave ou répété, ce plafond peut être porté à 2 % du chiffre d'affaires annuel réalisé en France.\n"
-      "2. L'amende est fixée après une procédure contradictoire garantissant les droits de la défense, en tenant compte notamment de la nature, la gravité, l'ampleur et la durée de l'infraction, des mesures prises pour atténuer ou réparer le dommage, des infractions antérieures et des avantages financiers obtenus. La décision de sanction est motivée et susceptible d'un recours de pleine juridiction devant le juge administratif.\n"
+      "2. L'amende est fixée après une procédure contradictoire garantissant les droits de la défense, en tenant compte notamment de la nature, la gravité, l'ampleur et la durée de l'infraction, des mesures prises pour atténuer ou réparer le dommage, des infractions antérieures et des avantages financiers obtenus. Toute personne faisant l'objet d'une procédure de sanction administrative est préalablement informée de son droit de se taire sur les faits qui lui sont reprochés ; à défaut, les déclarations recueillies ne peuvent fonder la sanction. La décision de sanction est motivée et susceptible d'un recours de pleine juridiction devant le juge administratif.\n"
       "3. Pour une infraction de grande ampleur faisant l'objet d'une action coordonnée au titre du règlement (UE) 2017/2394, le montant maximal de l'amende est de 4 % du chiffre d'affaires annuel réalisé dans les États membres concernés ou, à défaut d'information sur ce chiffre d'affaires, de 2 millions d'euros.",
       ue=["32019L2161 (art. 13 UCPD, 24 CRD, 8 ter UCTD, 8 PID)", "32011L0083 (art. 24)", "32005L0029 (art. 13)", "31993L0013 (art. 8 ter)", "31998L0006 (art. 8)", "32024L1799 (art. 15)", "32013L0011 (art. 21)", "32023R0988 (art. 44)"],
       old="L. 522-1 à L. 522-10 ; sanctions des titres de chaque livre",

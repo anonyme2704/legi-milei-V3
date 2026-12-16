@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code des postes et des communications électroniques (CPCE) minimal (V2.0 — 51 articles, 5 Livres).
+Code des postes et des communications électroniques (CPCE) minimal (V3.0 — 51 articles, 5 Livres).
 Remplace les 733 articles (148 759 mots) du CPCE en vigueur.
 100 % compatible avec le socle UE (2018/1972 CCEE, 2002/58 ePrivacy, 97/67 & 2008/6 Postes,
 règlements 2024/1309 GIA, 2015/2120 Internet ouvert, 2022/612 Roaming)
@@ -143,7 +143,9 @@ ARTICLES: list[dict] = [
         "texte": (
             "Les équipements radioélectriques conformes aux exigences essentielles de l'Union européenne circulent et sont mis en service librement. "
             "Les valeurs limites d'exposition du public aux champs électromagnétiques sont fixées par décret, sur la base de la recommandation 1999/519/CE et de ses mises à jour. "
-            "Leur contrôle relève de la police spéciale de l'État ; aucune autorité locale ne peut imposer de moratoire ou de seuil distinct."
+            "Leur contrôle relève de la police spéciale de l'État ; aucune autorité locale ne peut imposer de moratoire ou de seuil distinct. "
+            "Le contentieux de la police spéciale des fréquences et des implantations radioélectriques, des autorisations publiques et du respect des valeurs limites d'exposition relève exclusivement de la juridiction administrative. "
+            "La juridiction judiciaire demeure seule compétente pour connaître des actions en responsabilité et en indemnisation fondées sur un trouble anormal de voisinage ou un dommage privé causé par une installation, sans pouvoir ordonner son démontage ou son interruption lorsque l'implantation est régulièrement autorisée."
         ),
     },
     {
@@ -548,7 +550,10 @@ ARTICLES: list[dict] = [
         "base": "Art. 16 DDHC ; Art. 31 dir. (UE) 2018/1972",
         "texte": (
             "Toute entreprise ou utilisateur affecté par une décision de l'autorité de régulation dispose d'un droit de recours effectif devant un organe juridictionnel indépendant "
-            "statuant en fait et en droit, conformément à l'article 31 de la directive (UE) 2018/1972 et à l'article 16 de la Déclaration des droits de l'homme et du citoyen."
+            "statuant en fait et en droit, conformément à l'article 31 de la directive (UE) 2018/1972 et à l'article 16 de la Déclaration des droits de l'homme et du citoyen. "
+            "Les recours contre les actes réglementaires, autorisations d'utilisation de fréquences, sanctions et décisions de police spéciale relèvent de la juridiction administrative ; "
+            "les litiges relatifs aux contrats d'abonnement, aux dommages privés et aux troubles anormaux de voisinage relèvent de la juridiction judiciaire, les décisions de règlement de différends de l'article 43 relevant de la cour d'appel de Paris. "
+            "Cette répartition de compétence s'applique dans les départements, régions et collectivités d'outre-mer ainsi qu'en Nouvelle-Calédonie, sous réserve des compétences propres attribuées à leurs institutions par leurs statuts organiques."
         ),
     },
     {

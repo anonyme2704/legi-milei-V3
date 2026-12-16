@@ -1,6 +1,6 @@
-# Code civil minimal (V2.0 — 92 articles)
+# Code civil minimal (V3.0 — 92 articles)
 
-- **Remplace** : 2,897 articles (268,000 mots) → **92 articles (3,954 mots)** (`-96.82 %`).
+- **Remplace** : 2,897 articles (268,000 mots) → **92 articles (4,241 mots)** (`-96.82 %`).
 
 ## Livre I — Personnes, état civil & famille
 
@@ -27,7 +27,7 @@ Le corps humain est inviolable. Il ne peut être porté atteinte à son intégri
 ### Article 5 — Nationalité française
 *Souverain · Socle clair de la nationalité*
 
-Est français l'enfant dont l'un des parents au moins est français. La nationalité peut également s'acquérir par naturalisation fondée sur la résidence régulière continue de cinq ans, la maîtrise de la langue française, l'adhésion aux principes républicains et l'absence de condamnation pénale grave.
+Est français l'enfant dont l'un des parents au moins est français. La nationalité peut également s'acquérir par déclaration à raison du mariage avec un conjoint français après quatre ans de communauté de vie effective et maîtrise suffisante de la langue française, ou par naturalisation fondée sur la résidence régulière continue de cinq ans, la maîtrise de la langue française, l'adhésion aux principes républicains et l'absence de condamnation pénale grave. Le ministère public peut contester l'enregistrement de la déclaration de nationalité par mariage devant le tribunal judiciaire dans un délai de deux ans à compter de son enregistrement, ou à compter de la découverte de la fraude ou de la cessation de la communauté de vie dans les douze mois suivant cet enregistrement, par assignation régulièrement notifiée à l'intéressé. Hors fraude, l'action en négation de la nationalité française se prescrit par dix ans à compter de la délivrance du titre ou de la possession d'état de Français.
 
 ### Article 6 — État civil numérique unique
 *Souverain · Modernisation de l'état civil*
@@ -77,7 +77,7 @@ Lors du divorce, le juge peut accorder une prestation compensatoire en capital d
 ### Article 15 — Filiation par naissance, reconnaissance ou adoption
 *Souverain · Sécurité de la filiation*
 
-La filiation s'établit par l'acte de naissance, la reconnaissance volontaire, la possession d'état ou le jugement. L'adoption plénière ou simple est prononcée par le juge dans l'intérêt exclusif de l'enfant selon une procédure simplifiée de six mois.
+La filiation s'établit par l'acte de naissance, la reconnaissance volontaire, la possession d'état ou le jugement. L'adoption plénière ou simple est prononcée par le juge dans l'intérêt exclusif de l'enfant selon une procédure simplifiée de six mois. En cas d'assistance médicale à la procréation avec tiers donneur, aucun lien de filiation ne peut être établi entre l'auteur du don et l'enfant issu de la procréation, et aucune action en responsabilité ne peut être exercée contre le donneur. À sa majorité, la personne née d'un tel don peut accéder aux données non identifiantes et à l'identité du tiers donneur, sous réserve du consentement de celui-ci pour les dons antérieurs à l'ouverture de ce droit.
 
 ### Article 16 — Autorité parentale conjointe
 *Constitutionnel · Intérêt supérieur de l'enfant*
@@ -117,7 +117,7 @@ Toute personne majeure peut désigner à l'avance, par mandat de protection futu
 ### Article 23 — Habilitation familiale, curatelle et tutelle subsidiaires
 *Constitutionnel · Protection proportionnée des vulnérables*
 
-À défaut de mandat de protection future, le juge prononce la mesure la moins contraignante nécessaire (habilitation familiale, curatelle ou tutelle) sur certificat médical circonstancié, pour une durée limitée et révisable.
+À défaut de mandat de protection future, le juge prononce la mesure la moins contraignante nécessaire (habilitation familiale, curatelle ou tutelle) sur certificat médical circonstancié, pour une durée limitée et révisable. Pour faire un acte valable, il faut être sain d'esprit. Du vivant de l'intéressé, l'action en nullité d'un acte pour insanité d'esprit n'appartient qu'à lui-même ou à son tuteur ou curateur autorisé par le juge. Après son décès, les actes autres que les donations entre vifs et les testaments ne peuvent être attaqués par ses héritiers que si l'acte porte en lui-même la preuve d'un trouble mental, si l'intéressé était placé sous sauvegarde de justice ou si une demande d'ouverture de protection judiciaire ou de prise d'effet d'un mandat de protection future avait été introduite avant le décès.
 
 ### Article 24 — Personnalité morale des associations et fondations
 *Constitutionnel · Liberté d'association (CC 71-44 DC)*

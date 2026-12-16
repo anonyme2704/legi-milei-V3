@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Code général des collectivités territoriales (CGCT) minimal (V2.0 — 57 articles, 5 Livres).
+Code général des collectivités territoriales (CGCT) minimal (V3.0 — 57 articles, 5 Livres).
 Remplace les 6 547 articles (849 996 mots) du CGCT en vigueur.
 100 % compatible avec le socle UE (2011/85 Cadres budgétaires, 2019/1024 Open Data, 94/80 Vote municipal UE)
 et 100 % adoptable par simple loi ordinaire sans révision constitutionnelle
@@ -116,18 +116,22 @@ ARTICLES: list[dict] = [
         "base": "Transparence des indemnités et cumul encadré",
         "texte": (
             "Les indemnités de fonction des élus locaux sont fixées par la loi en pourcentage de l'indice brut terminal de la fonction publique et publiées nominativement en données ouvertes. "
-            "Le cumul des indemnités perçues au titre de mandats locaux et de fonctions dans des EPCI, syndicats mixtes, SEM ou SPL est plafonné à une fois et demie le montant de l'indemnité parlementaire de base."
+            "Le cumul des indemnités perçues au titre de mandats locaux et de fonctions dans des EPCI, syndicats mixtes, SEM ou SPL est plafonné à une fois et demie le montant de l'indemnité parlementaire de base. "
+            "Les fonctions exécutives locales de maire, d'adjoint au maire, de président ou vice-président d'un conseil départemental, d'un conseil régional ou d'un EPCI à fiscalité propre sont incompatibles avec le mandat de représentant au Parlement européen ainsi qu'avec les mandats de député ou de sénateur dans les conditions prévues par le code électoral et la loi organique."
         ),
     },
     {
         "num": 10,
         "livre": "Livre I — Libre administration, subsidiarité et démocratie directe",
-        "titre": "Protection des élus dans l'exercice de leur mandat",
+        "titre": "Protection et régime disciplinaire des élus locaux",
         "nature": "Constitution",
-        "base": "Sécurité des maires et élus locaux",
+        "base": "Sécurité des maires et élus locaux ; Procédure contradictoire suspension/révocation (ex-L. 2122-16)",
         "texte": (
             "La collectivité protège ses élus contre les violences, menaces et outrages subis à raison de leurs fonctions "
-            "et prend en charge leurs frais de défense judiciaire."
+            "et prend en charge leurs frais de défense judiciaire. "
+            "En cas de faute grave commise dans l'exercice de ses fonctions, le maire ou un adjoint, après avoir été entendu ou invité à fournir des explications écrites dans le cadre d'une procédure contradictoire, "
+            "peut être suspendu par arrêté ministériel motivé pour une durée maximale d'un mois, ou révoqué par décret motivé en conseil des ministres, emportant inéligibilité aux fonctions de maire et d'adjoint pendant un an ; "
+            "ces décisions sont soumises au contrôle du juge administratif, y compris en référé."
         ),
     },
     {
@@ -368,7 +372,9 @@ ARTICLES: list[dict] = [
             "Les collectivités gèrent, louent et cèdent librement leur domaine privé immobilier. "
             "Une cession ne peut intervenir à un prix inférieur à la valeur vénale que pour un motif d'intérêt général et moyennant des contreparties suffisantes. "
             "L'avis du service du domaine est requis au-delà d'un million d'euros. "
-            "Le domaine public demeure inaliénable dans les conditions du code général de la propriété des personnes publiques."
+            "Le domaine public demeure inaliénable dans les conditions du code général de la propriété des personnes publiques. "
+            "Les biens des sections de commune existantes sont gérés par le conseil municipal dans l'intérêt des membres de la section, après consultation de la commission syndicale lorsqu'elle est constituée. "
+            "Leur vente, leur changement d'usage ou leur transfert dans le patrimoine de la commune sont décidés par délibération motivée du conseil municipal, approuvée par le représentant de l'État après information publique et, le cas échéant, indemnisation des ayants droit ; aucune nouvelle section de commune ne peut être créée."
         ),
     },
     {

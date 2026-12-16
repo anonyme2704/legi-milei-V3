@@ -1,6 +1,6 @@
-# CG3P minimal (V2.0 — 46 articles)
+# CG3P minimal (V3.0 — 46 articles)
 
-- **Remplace** : 1,127 articles (107,423 mots) → **46 articles (2,096 mots)** (`-95.92 %`).
+- **Remplace** : 1,127 articles (107,423 mots) → **46 articles (2,220 mots)** (`-95.92 %`).
 
 ## Livre I — Inventaire open data, domaine public recentré et cession des biens vacants
 
@@ -121,10 +121,10 @@ La valorisation des actifs immatériels publics s'effectue dans le respect de la
 
 L'exploitation économique d'un bien public est soumise aux mêmes obligations fiscales et concurrentielles que les entreprises privées.
 
-### Article 24 — Protection efficace contre les occupations illicites (squats) du domaine public
-*Ordre public minimal · Expulsion rapide en 48 heures après constatation*
+### Article 24 — Protection efficace contre les occupations illicites (squats) du domaine public et privé
+*Ordre public minimal · Expulsion rapide en 48 heures : juge administratif (domaine public) / juge judiciaire (domaine privé)*
 
-Toute occupation sans droit ni titre d'un bien du domaine public ou privé d'une personne publique fait l'objet d'une évacuation rapide exécutée dans les quarante-huit heures suivant la mise en demeure, sous contrôle du juge des référés.
+Toute occupation sans droit ni titre d'un bien du domaine public ou privé d'une personne publique fait l'objet d'une évacuation rapide exécutée dans les quarante-huit heures suivant la mise en demeure, sous contrôle du juge des référés. Le juge administratif des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine public ; le juge judiciaire des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine privé.
 
 ### Article 25 — Simplification des contraventions de grande voirie
 *Constitution · Art. 8 DDHC ; Réparation du préjudice réel sans amende disproportionnée*
@@ -163,10 +163,10 @@ Dans les départements et régions d'outre-mer, la régularisation et la cession
 
 La concession gratuite de logement de fonction par une personne publique est strictement limitée aux agents soumis à une astreinte physique immédiate de sécurité ; tous les autres logements sont vendus ou loués au prix du marché. La valeur du marché est établie selon les modalités de l'article 6.
 
-### Article 32 — Recours juridictionnel unifié et rapide en quarante-cinq jours
-*Constitution · Art. 16 DDHC*
+### Article 32 — Compétence juridictionnelle domaniale et recours rapide en quarante-cinq jours
+*Constitution · Art. 16 DDHC ; Compétence administrative domaine public (ex-L. 2331-1)*
 
-Le juge s'efforce de statuer dans un délai de quarante-cinq jours sur tout litige relatif à une vente publique, une autorisation d'occupation ou une résiliation domaniale. Les intéressés peuvent saisir le juge des référés dans les conditions de droit commun.
+Relèvent de la juridiction administrative les litiges relatifs aux autorisations ou contrats comportant occupation du domaine public, quelle que soit leur forme ou leur dénomination, accordés ou conclus par les personnes publiques ou leurs concessionnaires et délégataires, ainsi que les litiges relatifs au déclassement, aux redevances domaniales et aux contraventions de grande voirie. Les litiges relatifs à la gestion, à la location et à la cession des biens du domaine privé relèvent de la juridiction judiciaire, sous réserve des recours contre les actes administratifs détachables. Le juge compétent s'efforce de statuer dans un délai de quarante-cinq jours sur tout litige relatif à une vente publique, une autorisation d'occupation ou une résiliation domaniale. Les intéressés peuvent saisir le juge des référés compétent dans les conditions de droit commun.
 
 ### Article 33 — Insaisissabilité des biens publics et exécution des décisions de justice
 *Constitution · Continuité des services publics et exécution des jugements (loi n° 80-539)*

@@ -1,6 +1,6 @@
-# CSI minimal (V2.0 — 57 articles)
+# CSI minimal (V3.0 — 57 articles)
 
-- **Remplace** : 2,888 articles (411,487 mots) → **57 articles (2,971 mots)** (`-98.03 %`).
+- **Remplace** : 2,888 articles (411,487 mots) → **57 articles (3,186 mots)** (`-98.03 %`).
 
 ## Livre I — Force publique régalienne, ordre public et police municipale
 
@@ -52,7 +52,7 @@ Tout agent de la force publique menacé ou poursuivi pour des faits accomplis da
 ### Article 10 — Réserve opérationnelle de la police et de la gendarmerie libérée
 *Souplesse libérale · Engagement citoyen simplifié sans plafond bureaucratique*
 
-Tout citoyen volontaire remplissant les conditions de probité et d'aptitude peut intégrer la réserve opérationnelle de la police ou de la gendarmerie par procédure numérique en trente jours.
+Tout citoyen volontaire remplissant les conditions de probité et d'aptitude peut intégrer la réserve opérationnelle de la police ou de la gendarmerie par procédure numérique en trente jours. La résiliation ou la suspension de l'engagement avant son terme ne peut intervenir qu'en cas d'inaptitude, de manquement grave aux obligations de service ou de perte des conditions de probité, par décision motivée prise après procédure contradictoire permettant au réserviste de présenter ses observations, sauf urgence impérieuse. Cette décision est susceptible de recours dans les conditions de l'article 50.
 
 ### Article 11 — Open data mensuel de la délinquance par commune
 *Souplesse libérale · Art. 15 DDHC ; Transparence locale de la sécurité*
@@ -74,7 +74,7 @@ Les conseils locaux obligatoires de prévention de la délinquance (CLSPD) et pl
 ### Article 14 — Protection des données policières au strict plancher Dir. (UE) 2016/680 et RGPD
 *Plancher UE · Dir. (UE) 2016/680 (Directive Police-Justice) & RGPD*
 
-Les traitements de données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales et d'exécution des sanctions respectent les principes de licéité et de proportionnalité de la directive (UE) 2016/680. Les autres traitements, notamment la vidéoprotection privée, respectent le règlement (UE) 2016/679. La CNIL est l'autorité de contrôle. Les droits d'information, d'accès, de rectification et d'effacement s'exercent dans les conditions de la loi n° 78-17 du 6 janvier 1978. Toute consultation est journalisée.
+Les traitements de données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales et d'exécution des sanctions respectent les principes de licéité et de proportionnalité de la directive (UE) 2016/680. Les autres traitements, notamment la vidéoprotection privée, respectent le règlement (UE) 2016/679. La CNIL est l'autorité de contrôle. Les droits d'information, d'accès, de rectification et d'effacement s'exercent dans les conditions de la loi n° 78-17 du 6 janvier 1978. Pour les traitements intéressant la sûreté de l'État, la défense ou la sécurité publique, ces droits s'exercent de manière indirecte par l'intermédiaire de la CNIL, qui procède aux vérifications utiles et notifie au demandeur qu'il y a été procédé. Les recours contre un refus d'accès, de rectification ou d'effacement sont portés devant la formation spécialisée du Conseil d'État, qui statue au vu des pièces communiquées par l'administration dans le respect des secrets protégés par la loi. Toute consultation est journalisée.
 
 ### Article 15 — Vidéoprotection sur simple déclaration électronique (fin des commissions bloquantes)
 *Souplesse libérale · Abrogation des commissions départementales de vidéoprotection ; respect vie privée*
@@ -260,7 +260,7 @@ Aucun acte réglementaire ne peut ajouter de restriction sur les armes légales 
 ### Article 50 — Recours juridictionnel rapide en trente jours
 *Constitution · Art. 16 DDHC*
 
-Sans préjudice des articles L. 521-1 et L. 521-2 du code de justice administrative, le recours au fond contre un refus ou un retrait de carte professionnelle ou d'autorisation d'arme est jugé dans un délai de trente jours.
+Sans préjudice des articles L. 521-1 et L. 521-2 du code de justice administrative, le recours au fond contre un refus ou un retrait de carte professionnelle ou d'autorisation d'arme est jugé dans un délai de trente jours. Lorsque la décision administrative contestée devant le juge administratif se fonde sur des motifs couverts par le secret de la défense nationale ou intéressant la sûreté de l'État, la juridiction, ou la formation spécialisée du Conseil d'État lorsqu'elle est compétente, met en œuvre une procédure contradictoire asymétrique : les éléments classifiés lui sont communiqués pour vérifier leur exactitude et leur pertinence, sans être divulgués au requérant, qui reçoit les éléments non couverts par le secret et peut présenter ses observations.
 
 ### Article 51 — Dépénalisation des manquements purement formels
 *Constitution · Art. 8 DDHC*

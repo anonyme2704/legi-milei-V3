@@ -1,6 +1,6 @@
-# CJA minimal (V2.0 — 47 articles)
+# CJA minimal (V3.0 — 47 articles)
 
-- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (1,752 mots)** (`-96.33 %`).
+- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (1,848 mots)** (`-96.33 %`).
 
 ## Livre I — Indépendance, organisation et séparation conseil/juge
 
@@ -22,7 +22,7 @@ Les audiences sont publiques et les décisions sont rendues au nom du peuple fra
 ### Article 4 — Gratuité d'accès à la justice administrative et fin des timbres fiscaux
 *Constitution · Art. 16 DDHC ; Accès effectif au juge pour tous*
 
-La saisine des juridictions administratives est gratuite ; l'assistance d'un avocat demeure facultative pour les recours pour excès de pouvoir, les référés d'urgence et les litiges inférieurs à 10 000 euros.
+La saisine des juridictions administratives est gratuite ; l'assistance d'un avocat demeure facultative pour les recours pour excès de pouvoir, les référés d'urgence et les litiges inférieurs à 10 000 euros, sous réserve des règles propres au pourvoi en cassation prévues à l'article 30.
 
 ### Article 5 — Recours au juge unique et spécialisation thématique pour juger vite
 *Souplesse libérale · Accélération des délais de jugement sur les contentieux de masse*
@@ -153,10 +153,10 @@ Toute condamnation pécuniaire définitive d'une personne publique est payée da
 
 Les jugements au fond des tribunaux administratifs sont susceptibles d'appel dans un délai de trente jours devant la cour administrative d'appel, qui statue dans un délai cible de six mois.
 
-### Article 30 — Cassation recentrée sur l'unité du droit au Conseil d'État
-*Constitution · Filtre rapide d'admission des pourvois non sérieux*
+### Article 30 — Cassation recentrée sur l'unité du droit et procédure d'admission au Conseil d'État
+*Constitution · Filtre rapide d'admission des pourvois sérieux, avocat au Conseil d'État et aide juridictionnelle*
 
-Le Conseil d'État statue comme juge de cassation pour assurer l'unité d'interprétation du droit administratif et écarte par décision motivée rapide les pourvois dépourvus de moyen sérieux.
+Le Conseil d'État statue comme juge de cassation pour assurer l'unité d'interprétation du droit administratif. Le pourvoi en cassation est formé dans un délai de deux mois, sauf délai plus court prévu pour les référés, et doit être présenté par un avocat au Conseil d'État et à la Cour de cassation, à peine d'irrecevabilité, sauf dispense expresse prévue par la loi. Une demande d'aide juridictionnelle déposée dans le délai de recours interrompt ce délai jusqu'à la notification de la décision définitive d'admission ou de rejet. Tout pourvoi fait l'objet d'une procédure préalable d'admission : le Conseil d'État écarte par décision motivée rapide les pourvois irrecevables ou dépourvus de moyen sérieux.
 
 ### Article 31 — Remboursement réaliste des frais d'avocat de la partie gagnante
 *Constitution · Art. 16 DDHC ; Le citoyen qui gagne contre l'État est réellement remboursé de sa défense*

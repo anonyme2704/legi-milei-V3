@@ -1,7 +1,7 @@
-# Code général des collectivités territoriales (CGCT) minimal (V2.0 — 57 articles)
+# Code général des collectivités territoriales (CGCT) minimal (V3.0 — 57 articles)
 
 > **Avant (LEGI)** : `6,547` articles · `849,996` mots  
-> **Après (Code minimal)** : **`57` articles** (`-99.13 %`) · **`2,969` mots** (`-99.65 %`)  
+> **Après (Code minimal)** : **`57` articles** (`-99.13 %`) · **`3,183` mots** (`-99.63 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`9/9` exigences UE ancrées** · `11` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 72, 72-1, 72-2, 73, 74, 88-3 Const. ; Art. 4, 14, 15, 16, 17 DDHC)
 
@@ -57,15 +57,15 @@ Les convocations, procès-verbaux, registres des délibérations et démarches a
 
 ### Article 9 — Statut simple et responsable des élus locaux *(`Souplesse libérale`)*
 
-Les indemnités de fonction des élus locaux sont fixées par la loi en pourcentage de l'indice brut terminal de la fonction publique et publiées nominativement en données ouvertes. Le cumul des indemnités perçues au titre de mandats locaux et de fonctions dans des EPCI, syndicats mixtes, SEM ou SPL est plafonné à une fois et demie le montant de l'indemnité parlementaire de base.
+Les indemnités de fonction des élus locaux sont fixées par la loi en pourcentage de l'indice brut terminal de la fonction publique et publiées nominativement en données ouvertes. Le cumul des indemnités perçues au titre de mandats locaux et de fonctions dans des EPCI, syndicats mixtes, SEM ou SPL est plafonné à une fois et demie le montant de l'indemnité parlementaire de base. Les fonctions exécutives locales de maire, d'adjoint au maire, de président ou vice-président d'un conseil départemental, d'un conseil régional ou d'un EPCI à fiscalité propre sont incompatibles avec le mandat de représentant au Parlement européen ainsi qu'avec les mandats de député ou de sénateur dans les conditions prévues par le code électoral et la loi organique.
 
 - **Base** : Transparence des indemnités et cumul encadré
 
-### Article 10 — Protection des élus dans l'exercice de leur mandat *(`Constitution`)*
+### Article 10 — Protection et régime disciplinaire des élus locaux *(`Constitution`)*
 
-La collectivité protège ses élus contre les violences, menaces et outrages subis à raison de leurs fonctions et prend en charge leurs frais de défense judiciaire.
+La collectivité protège ses élus contre les violences, menaces et outrages subis à raison de leurs fonctions et prend en charge leurs frais de défense judiciaire. En cas de faute grave commise dans l'exercice de ses fonctions, le maire ou un adjoint, après avoir été entendu ou invité à fournir des explications écrites dans le cadre d'une procédure contradictoire, peut être suspendu par arrêté ministériel motivé pour une durée maximale d'un mois, ou révoqué par décret motivé en conseil des ministres, emportant inéligibilité aux fonctions de maire et d'adjoint pendant un an ; ces décisions sont soumises au contrôle du juge administratif, y compris en référé.
 
-- **Base** : Sécurité des maires et élus locaux
+- **Base** : Sécurité des maires et élus locaux ; Procédure contradictoire suspension/révocation (ex-L. 2122-16)
 
 ### Article 11 — Neutralité et interdiction de la propagande municipale financée par l'impôt *(`Constitution`)*
 
@@ -187,7 +187,7 @@ Les prestations funéraires, la gestion de chambres funéraires et la création 
 
 ### Article 30 — Valorisation et cession libres du patrimoine immobilier local *(`Constitution + Souplesse`)*
 
-Les collectivités gèrent, louent et cèdent librement leur domaine privé immobilier. Une cession ne peut intervenir à un prix inférieur à la valeur vénale que pour un motif d'intérêt général et moyennant des contreparties suffisantes. L'avis du service du domaine est requis au-delà d'un million d'euros. Le domaine public demeure inaliénable dans les conditions du code général de la propriété des personnes publiques.
+Les collectivités gèrent, louent et cèdent librement leur domaine privé immobilier. Une cession ne peut intervenir à un prix inférieur à la valeur vénale que pour un motif d'intérêt général et moyennant des contreparties suffisantes. L'avis du service du domaine est requis au-delà d'un million d'euros. Le domaine public demeure inaliénable dans les conditions du code général de la propriété des personnes publiques. Les biens des sections de commune existantes sont gérés par le conseil municipal dans l'intérêt des membres de la section, après consultation de la commission syndicale lorsqu'elle est constituée. Leur vente, leur changement d'usage ou leur transfert dans le patrimoine de la commune sont décidés par délibération motivée du conseil municipal, approuvée par le représentant de l'État après information publique et, le cas échéant, indemnisation des ayants droit ; aucune nouvelle section de commune ne peut être créée.
 
 - **Base** : Art. 72 Constitution ; Gestion dynamique du patrimoine communal
 

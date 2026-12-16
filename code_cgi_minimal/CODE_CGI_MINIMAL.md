@@ -1,7 +1,7 @@
-# Code général des impôts et des procédures fiscales minimal (V2.0 — 60 articles)
+# Code général des impôts et des procédures fiscales minimal (V3.0 — 63 articles)
 
 > **Avant (LEGI — 6 codes/textes fiscaux)** : `5,176` articles (`CGI 2 030 + Annexes I–IV 2 331 + LPF 815`) · `1,135,691` mots  
-> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,043` mots** (`-99.64 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,287` mots** (`-99.62 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **loi de finances / loi ordinaire** (Art. 2, 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72-2 Const.)
 
@@ -53,11 +53,11 @@ L'impôt sur la fortune immobilière (IFI) ainsi que toute contribution exceptio
 
 - **Base** : Fin de la double imposition du patrimoine déjà taxé
 
-### Article 8 — Allègement des droits de succession et transmission libre d'entreprise *(`Souplesse libérale`)*
+### Article 8 — Allègement des droits de succession, assurance-vie au décès et transmission libre d'entreprise *(`Souplesse libérale`)*
 
-Les transmissions par succession ou donation entre époux ou partenaires liés par un pacte civil de solidarité sont intégralement exonérées. En ligne directe, chaque enfant bénéficie d'un abattement de 500 000 euros par parent renouvelable tous les dix ans, la fraction excédentaire étant taxée au taux unique de 15 %. La transmission à titre gratuit d'entreprises ou de titres de sociétés opérationnelles est exonérée à 100 % sous la seule condition de poursuite d'une activité économique pendant quatre ans.
+Les transmissions par succession ou donation entre époux ou partenaires liés par un pacte civil de solidarité sont intégralement exonérées. En ligne directe, chaque enfant bénéficie d'un abattement de 500 000 euros par parent renouvelable tous les dix ans, la fraction excédentaire étant taxée au taux unique de 15 %. Les sommes, rentes ou valeurs versées au décès de l'assuré au titre d'un contrat d'assurance-vie suivent ce même régime de droit commun : exonération totale entre époux ou partenaires liés par un pacte civil de solidarité, abattement de 500 000 euros par bénéficiaire en ligne directe ou de 152 500 euros pour les autres bénéficiaires, et taxation de la fraction excédentaire au taux unique de 15 %, les produits capitalisés demeurant soumis en cas de rachat au prélèvement de l'article 5. La transmission à titre gratuit d'entreprises ou de titres de sociétés opérationnelles est exonérée à 100 % sous la seule condition de poursuite d'une activité économique pendant quatre ans.
 
-- **Base** : Protection de l'épargne familiale et des ETI/PME familiales
+- **Base** : Protection de l'épargne familiale, alignement simple assurance-vie et ETI/PME familiales
 
 ### Article 9 — Abrogation des niches fiscales opaques *(`Souplesse libérale`)*
 
@@ -374,9 +374,9 @@ L'administration fiscale assure l'échange d'informations et la coopération adm
 
 ### Article 55 — Sanctions fiscales proportionnées et fin du cumul disproportionné *(`Constitution`)*
 
-Tout retard de paiement non excusé donne lieu à un intérêt de retard égal au taux légal et à une majoration de 10 %. La majoration de 40 % ne s'applique qu'en cas de manquement délibéré prouvé par l'administration, et de 80 % uniquement pour manœuvres frauduleuses caractérisées. Le cumul des sanctions fiscales et pénales ne peut jamais excéder le maximum légal le plus élevé. Est délibéré le manquement commis sciemment, la preuve incombant à l'administration. Une même personne ne peut être poursuivie pénalement pour des faits ayant donné lieu à majoration de 40 % ou de 80 % que si ces faits présentent une particulière gravité, appréciée selon le montant éludé, la nature des agissements ou les circonstances. Les défauts et retards déclaratifs sont sanctionnés conformément à l'article 62.
+Tout retard de paiement non excusé donne lieu à un intérêt de retard égal au taux légal et à une majoration de 10 %. La majoration de 40 % ne s'applique qu'en cas de manquement délibéré prouvé par l'administration, et de 80 % uniquement pour manœuvres frauduleuses caractérisées. Toute amende fiscale proportionnelle ou forfaitaire est strictement plafonnée et ne peut jamais excéder le montant des droits éludés ou de l'avantage fiscal indûment obtenu ; lorsque plusieurs amendes fiscales sanctionnent un même fait ou une même omission déclarative, seule l'amende la plus élevée est appliquée. Le cumul des sanctions fiscales et pénales ne peut jamais excéder le maximum légal le plus élevé. Est délibéré le manquement commis sciemment, la preuve incombant à l'administration. Une même personne ne peut être poursuivie pénalement pour des faits ayant donné lieu à majoration de 40 % ou de 80 % que si ces faits présentent une particulière gravité, appréciée selon le montant éludé, la nature des agissements ou les circonstances. Les défauts et retards déclaratifs sont sanctionnés conformément à l'article 62.
 
-- **Base** : Art. 8 DDHC (proportionnalité des peines)
+- **Base** : Art. 8 DDHC (proportionnalité et plafonnement des amendes fiscales)
 
 ### Article 56 — Unification du juge de l'impôt et délai de jugement *(`Constitution`)*
 
@@ -431,7 +431,7 @@ IV. — S'appliquent, dans les conditions de la directive, les régimes particul
 
 ## Livre V — Procédures fiscales, garanties du contribuable et transition
 
-### Article 62 — Sanctions des obligations déclaratives *(`Souverain`)*
+### Article 62 — Sanctions des obligations déclaratives et comptes détenus à l'étranger *(`Souverain`)*
 
 Le défaut ou retard de déclaration entraîne une majoration de 10 %, portée à 40 % après une mise en demeure restée sans effet pendant trente jours.
 
@@ -439,7 +439,9 @@ Le refus de communication de documents en cours de contrôle est sanctionné d'u
 
 L'omission d'une déclaration exigée par la directive 2011/16/UE est sanctionnée d'une amende de 5 000 euros par manquement, plafonnée à 100 000 euros par an.
 
-- **Base** : V2.0 Red/Blue Team
+Le défaut de déclaration d'un compte bancaire ou d'actifs numériques ouvert, détenu, utilisé ou clos à l'étranger est sanctionné d'une amende proportionnée de 1 500 euros par compte non déclaré et par année, portée à 10 000 euros lorsque le compte est situé dans un État ou territoire n'ayant pas conclu avec la France une convention d'assistance administrative permettant l'accès aux renseignements bancaires. Le montant cumulé de cette amende ne peut excéder ni 50 000 euros par année, ni 5 % du solde créditeur le plus élevé des comptes non déclarés, et ne se cumule pas avec une autre amende déclarative pour le même manquement.
+
+- **Base** : V3.0 — Proportionnalité et plafonnement des amendes déclaratives (comptes étrangers)
 
 ### Article 63 — Maintien transitoire et continuité *(`Souverain`)*
 
@@ -447,7 +449,7 @@ I. — Demeurent applicables, jusqu'à l'entrée en vigueur d'une loi les rempla
 1° aux modalités d'exigibilité, de déclaration et de recouvrement de la TVA, aux taux applicables dans les collectivités régies par les articles 73 et 74 de la Constitution et à la fiscalité de ces collectivités ;
 2° au recouvrement, aux privilèges du Trésor et à la prescription de l'action en recouvrement ;
 3° aux retenues à la source sur les revenus des non-résidents ;
-4° à l'assurance-vie, aux organismes de placement collectif et aux revenus fonciers ;
+4° aux organismes de placement collectif, aux revenus fonciers et aux primes versées sur les contrats d'assurance-vie avant l'entrée en vigueur du présent code ;
 5° à la transposition des directives (UE) 2016/1164, 2017/952 et 2022/2523 ;
 6° à la facturation électronique.
 
