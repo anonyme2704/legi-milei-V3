@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16 23:17:45",
+  "generated_at": "2026-12-17 17:33:30",
   "title": "Partie réglementaire minimale du Code de l'urbanisme et de la construction (R. 1 à R. 40)",
   "legislative_source": "code_urba_construction_minimal.json (62 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 40,
-    "words_count": 4193,
+    "words_count": 4302,
     "min_words_per_article": 90,
-    "max_words_per_article": 117,
-    "avg_words_per_article": 104.8,
-    "leg_refs_count": 94,
+    "max_words_per_article": 140,
+    "avg_words_per_article": 107.5,
+    "leg_refs_count": 99,
     "broken_leg_refs": [],
-    "internal_r_edges_count": 18,
+    "internal_r_edges_count": 17,
     "broken_r_refs": [],
     "typos": [],
     "pii_hits": [],
@@ -22,12 +22,12 @@
     "old_reg_articles": 4064,
     "new_reg_articles": 40,
     "articles_reduction_pct": 99.02,
-    "new_words": 4193,
-    "reading_time_new_minutes": 19.1
+    "new_words": 4302,
+    "reading_time_new_minutes": 19.6
   },
   "operational_tests": [
     {
-      "name": "T1 — Verrou anti-rebureaucratisation, règle « 1 pour 0 », caducité 12 mois et répertoire unique",
+      "name": "T1 — Verrou sur les arrêtés et circulaires d'application, caducité 12 mois et répertoire unique",
       "passed": true,
       "detail": "Art. R. 1 & R. 2 : interdiction des sur-normes locales/CERFA, caducité 12 mois et répertoire unique"
     },
@@ -37,7 +37,7 @@
       "detail": "Art. R. 4 & R. 5 : 3 zones exclusives (urbaine, agricole/naturelle, risques), fin esthétique arbitraire & parkings imposés"
     },
     {
-      "name": "T3 — Permis unique à 4 pièces, complétude 15 jours, SVA impératif (2/3 mois max) et attestation automatique",
+      "name": "T3 — Permis unique à 4 pièces, complétude 15 jours, délais de l'art. 16 (30/60 j sans prorogation), SVA et attestation automatique",
       "passed": true,
       "detail": "Art. R. 11 à R. 13 : guichet unique 4 pièces, complétude 15j (1 demande), SVA impératif et attestation auto"
     },
@@ -72,10 +72,10 @@
       "num": 1,
       "code_num": "R. 1",
       "livre": "Livre I — Dispositions générales et verrou anti-rebureaucratisation",
-      "titre": "Verrou anti-rebureaucratisation, règle « 1 pour 0 » et caducité à douze mois",
-      "art_leg": "Art. 52, Art. 53, Art. 60",
-      "base_ue": "Anti-surtransposition (EPBD 2024/1275, RPC 305/2011 & 2024/3110)",
-      "texte": "En application des articles 52 et 53, aucun décret, arrêté ministériel ou municipal, plan local d'urbanisme ou règlement local ne peut instituer une autorisation préalable, une commission d'architecture, un formulaire CERFA supplémentaire, ni une norme thermique, environnementale ou de matériaux excédant la partie législative du présent code ou les exigences strictes des directives et règlements de l'Union européenne, notamment la directive (UE) 2024/1275 (EPBD) et les règlements (UE) n° 305/2011 et (UE) 2024/3110. Toute disposition réglementaire nouvelle respecte la règle « 1 pour 0 » imposant l'abrogation préalable d'au moins une norme équivalente. Tout arrêté technique non consolidé dans le répertoire de l'article R. 2 devient caduc de plein droit à l'expiration d'un délai de douze mois."
+      "titre": "Verrou anti-rebureaucratisation et sort des textes d'application",
+      "art_leg": "Art. 52, Art. 53, Art. 59, Art. 60",
+      "base_ue": "Dir. (UE) 2024/1275 (EPBD) ; Règl. (UE) n° 305/2011 et (UE) 2024/3110 (RPC)",
+      "texte": "1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, formulaire CERFA, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne. 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation. 3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris avant cette date dans le répertoire mentionné à l'article R. 2 et sous réserve des dispositions de transposition maintenues par l'article 59."
     },
     {
       "num": 2,
@@ -99,19 +99,19 @@
       "num": 4,
       "code_num": "R. 4",
       "livre": "Livre II — Planification simplifiée et foncier",
-      "titre": "Plan parcellaire numérique unique limité à trois zones (INSPIRE)",
-      "art_leg": "Art. 1, Art. 2, Art. 3, Art. 4",
+      "titre": "Plan parcellaire numérique unique à trois zones de base (INSPIRE)",
+      "art_leg": "Art. 1, Art. 2, Art. 3, Art. 4, Art. 53",
       "base_ue": "Dir. 2007/2/CE INSPIRE (art. 5, 7, 11)",
-      "texte": "Le plan parcellaire numérique unique prévu à l'article 2 est publié en format géographique ouvert conforme à la directive 2007/2/CE (INSPIRE) et classe chaque parcelle dans l'une des trois zones exclusives suivantes : zone urbaine constructible, zone agricole ou naturelle, ou zone de risques. Il comporte uniquement les règles objectives de gabarit, d'implantation par rapport aux voies et limites séparatives, de prévention des risques et de protection environnementale requise par le droit de l'Union européenne. Conformément aux articles 2, 3 et 4, aucun schéma régional ou supracommunal, aucun plafond d'artificialisation ZAN ni aucun quota de logements sociaux SRU ne peut être opposé au plan parcellaire ou aux autorisations individuelles."
+      "texte": "Le plan parcellaire numérique unique prévu à l'article 2 est publié en format géographique ouvert conforme à la directive 2007/2/CE (INSPIRE). Il classe chaque parcelle dans l'une des trois zones suivantes : zone urbaine constructible, zone agricole ou naturelle, ou zone de risques ; les secteurs de risques et les sites Natura 2000 peuvent se superposer à la zone urbaine ou à la zone agricole ou naturelle. Il comporte uniquement les règles objectives de gabarit, d'implantation par rapport aux voies et limites séparatives, de prévention des risques et de protection environnementale applicables en vertu du droit de l'Union européenne et du code de l'environnement. Conformément aux articles 2, 3 et 4, aucun schéma régional ou supracommunal, aucun plafond d'artificialisation ZAN ni aucun quota de logements sociaux SRU ne peut être opposé au plan parcellaire ou aux autorisations individuelles."
     },
     {
       "num": 5,
       "code_num": "R. 5",
       "livre": "Livre II — Planification simplifiée et foncier",
       "titre": "Interdiction des règles esthétiques arbitraires et des ratios de stationnement",
-      "art_leg": "Art. 9, Art. 12, Art. 53",
+      "art_leg": "Art. 2, Art. 9, Art. 12, Art. 53",
       "base_ue": "Liberté architecturale et suppression des surcoûts locaux",
-      "texte": "Hors du périmètre d'un monument historique classé défini à l'article 12 et à l'article R. 15, le plan parcellaire ne peut imposer aucune prescription esthétique arbitraire relative à la couleur des enduits, à la pente ou au matériau des toitures, à la forme des ouvertures, aux matériaux de façade ou à l'aspect architectural des constructions. En application de l'article 9, toute obligation minimale de création de places de stationnement automobile ou deux-roues par logement ou par mètre carré de surface de plancher est supprimée dans l'ensemble des documents d'urbanisme. Les constructeurs déterminent librement le nombre de places de stationnement en fonction de la demande du marché et de la configuration du terrain."
+      "texte": "Hors du périmètre d'un monument historique classé défini à l'article 12 et à l'article R. 15, le plan parcellaire ne peut imposer aucune prescription esthétique arbitraire relative à la couleur des enduits, à la pente ou au matériau des toitures, à la forme des ouvertures, aux matériaux de façade ou à l'aspect architectural des constructions. En application des articles 2 et 9, toute obligation minimale de création de places de stationnement automobile ou deux-roues par logement ou par mètre carré de surface de plancher est supprimée dans l'ensemble des documents d'urbanisme. Les constructeurs déterminent librement le nombre de places de stationnement en fonction de la demande du marché et de la configuration du terrain."
     },
     {
       "num": 6,
@@ -120,7 +120,7 @@
       "titre": "Densification, surélévation de plein droit et règles littoral et montagne",
       "art_leg": "Art. 9, Art. 13",
       "base_ue": "Art. 72 Constitution (critères objectifs de réseaux)",
-      "texte": "En zone urbaine constructible, la surélévation d'un bâtiment existant dans la limite d'un niveau supplémentaire ou de la hauteur des constructions mitoyennes et la division d'un bâtiment en plusieurs logements s'exercent de plein droit dans les conditions de l'article 9, sous réserve des servitudes privées, du règlement de copropriété et des zones de risques. Dans les communes littorales et de montagne mentionnées à l'article 13, la bande littorale inconstructible de cent mètres est délimitée par cartographie numérique opposable sur le plan parcellaire ; au sein des bourgs, villages et hameaux existants identifiés, le comblement des dents creuses et la réhabilitation du bâti s'effectuent de plein droit sans exigence de continuité supplémentaire."
+      "texte": "En zone urbaine constructible desservie par les réseaux, la surélévation d'un bâtiment existant dans la limite d'un niveau supplémentaire ou de la hauteur des constructions voisines et la division d'un bâtiment en plusieurs logements s'exercent de plein droit dans les conditions et sous les réserves prévues à l'article 9. Dans les communes littorales et de montagne mentionnées à l'article 13, la bande littorale inconstructible de cent mètres est délimitée par cartographie numérique opposable sur le plan parcellaire ; au sein des bourgs, villages et hameaux existants identifiés, le comblement des dents creuses et la réhabilitation du bâti s'effectuent de plein droit sans exigence de continuité supplémentaire."
     },
     {
       "num": 7,
@@ -129,7 +129,7 @@
       "titre": "Évaluation environnementale des plans (SEA) et sites Natura 2000",
       "art_leg": "Art. 5, Art. 6",
       "base_ue": "Dir. 2001/42/CE (SEA), Dir. 92/43/CEE & Dir. 2009/147/CE",
-      "texte": "L'évaluation environnementale prévue à l'article 5 s'applique exclusivement à l'élaboration et aux révisions substantielles du plan parcellaire répondant aux critères de la directive 2001/42/CE. Les modifications mineures ou de densification en zone déjà urbanisée font l'objet d'un examen simplifié au cas par cas dont l'absence de réponse sous trente jours vaut dispense. Pour les plans ou projets susceptibles d'affecter significativement un site Natura 2000 mentionné à l'article 6, l'évaluation appropriée est strictement limitée aux objectifs de conservation du site au titre des directives 92/43/CEE et 2009/147/CE ; la dérogation pour raisons impératives d'intérêt public majeur est instruite en priorité avec compensation proportionnée."
+      "texte": "L'évaluation environnementale prévue à l'article 5 s'applique à l'élaboration et aux révisions substantielles du plan parcellaire répondant aux critères de la directive 2001/42/CE. Les modifications mineures ou de densification en zone déjà urbanisée font l'objet d'un examen au cas par cas : l'autorité environnementale rend dans un délai de trente jours une décision motivée, publiée, indiquant si une évaluation est requise. Pour les plans ou projets susceptibles d'affecter significativement un site Natura 2000 mentionné à l'article 6, l'évaluation appropriée porte sur les objectifs de conservation du site au titre des directives 92/43/CEE et 2009/147/CE ; la dérogation pour raisons impératives d'intérêt public majeur est instruite en priorité avec compensation proportionnée."
     },
     {
       "num": 8,
@@ -144,28 +144,28 @@
       "num": 9,
       "code_num": "R. 9",
       "livre": "Livre II — Planification simplifiée et foncier",
-      "titre": "Fiscalité unique de l'aménagement plafonnée à cinq pour cent",
+      "titre": "Liquidation automatique de la taxe d'aménagement unique",
       "art_leg": "Art. 14",
-      "base_ue": "Prévisibilité fiscale et suppression des taxes empilées",
-      "texte": "La taxe d'aménagement unique prévue à l'article 14 est liquidée automatiquement par le guichet numérique unique dès le dépôt de la demande d'autorisation, sur la base d'une valeur forfaitaire nationale unique par mètre carré de surface de plancher actualisée chaque année selon l'indice du coût de la construction. Le taux global cumulé, toutes collectivités confondues, ne peut excéder cinq pour cent. Aucune majoration sectorielle, taxe pour création de bureaux, redevance d'archéologie préventive additionnelle ou participation contractuelle d'urbanisme ne peut être exigée. Le paiement intervient par fraction unique douze mois après la délivrance de l'autorisation ou à l'achèvement si celui-ci est antérieur."
+      "base_ue": "—",
+      "texte": "La taxe d'aménagement unique prévue à l'article 14 est liquidée automatiquement par le guichet numérique unique dès le dépôt de la demande d'autorisation, afin que son montant soit connu du demandeur. Son assiette, sa valeur forfaitaire au mètre carré, son fait générateur, son exigibilité et ses modalités de recouvrement sont ceux fixés par la loi. Son montant ne peut excéder cinq pour cent de la valeur forfaitaire au mètre carré. Conformément à l'article 14, aucune participation ni taxe annexe d'urbanisme ne peut être exigée en sus de cette taxe. Le montant liquidé figure dans l'autorisation délivrée et dans l'attestation d'accord tacite."
     },
     {
       "num": 10,
       "code_num": "R. 10",
       "livre": "Livre II — Planification simplifiée et foncier",
-      "titre": "Suppression des déclarations d'intention d'aliéner et expropriation encadrée",
+      "titre": "Suppression des déclarations d'intention d'aliéner au titre des droits abrogés",
       "art_leg": "Art. 11",
       "base_ue": "Art. 17 DDHC (juste et préalable indemnité)",
-      "texte": "Conformément à l'article 11, toute vente ou cession d'un bien immobilier intervient librement sans dépôt préalable d'une déclaration d'intention d'aliéner auprès de la commune ou d'un établissement public. Les notaires et officiers publics ne peuvent subordonner la signature d'un acte de vente à la purge d'un droit de préemption urbain, commercial ou de zone d'aménagement différé. Lorsqu'une personne publique recourt à l'expropriation pour nécessité publique légalement constatée, l'indemnité juste et préalable est évaluée à la valeur vénale libre de marché au jour de la décision, sur la base des transactions comparables publiées en données ouvertes, majorée des frais de remploi."
+      "texte": "Conformément à l'article 11, toute vente ou cession d'un bien immobilier intervient sans dépôt préalable d'une déclaration d'intention d'aliéner au titre des droits de préemption urbains, de zone d'aménagement différé et de préemption commerciale abrogés par cet article. Les notaires et officiers publics ne peuvent subordonner la signature d'un acte de vente à la purge de ces droits. Les droits de préemption non abrogés par l'article 11 continuent de s'exercer selon leurs procédures propres. Lorsqu'une personne publique recourt à l'expropriation pour nécessité publique légalement constatée, l'indemnité juste et préalable est fixée conformément au code de l'expropriation minimal."
     },
     {
       "num": 11,
       "code_num": "R. 11",
       "livre": "Livre III — Permis de construire unique numérique et délais plafonnés",
       "titre": "Guichet numérique unique, dossier réduit à quatre pièces et seuil architecte",
-      "art_leg": "Art. 15, Art. 26",
+      "art_leg": "Art. 6, Art. 15, Art. 18, Art. 26",
       "base_ue": "Principe « dites-le-nous une fois » et simplification",
-      "texte": "En application de l'article 15, toute demande de permis de construire unique est déposée par voie dématérialisée sur un guichet numérique unique national interconnecté avec le plan parcellaire de l'article R. 4. Le dossier est strictement limité à quatre pièces essentielles : un plan de situation généré automatiquement à partir du cadastre, un plan de masse coté, les plans des façades et toitures, et une attestation numérique de conformité aux règles de gabarit et d'implantation du plan parcellaire. Conformément à l'article 26, la signature d'un architecte est facultative pour les personnes physiques jusqu'à deux cent cinquante mètres carrés de surface de plancher ainsi que pour les constructions modulaires certifiées."
+      "texte": "En application de l'article 15, toute demande de permis de construire unique est déposée par voie dématérialisée sur un guichet numérique unique national interconnecté avec le plan parcellaire de l'article R. 4. Le dossier comprend quatre pièces essentielles : un plan de situation généré automatiquement à partir du cadastre, un plan de masse coté, les plans des façades et toitures, et une attestation numérique de conformité aux règles de gabarit et d'implantation du plan parcellaire, ainsi que, le cas échéant, l'étude d'incidences ou l'évaluation appropriée requises par les articles 6 et 18. Conformément à l'article 26, la signature d'un architecte est facultative pour les personnes physiques jusqu'à deux cent cinquante mètres carrés de surface de plancher ainsi que pour les constructions modulaires certifiées."
     },
     {
       "num": 12,
@@ -174,7 +174,7 @@
       "titre": "Complétude du dossier sous quinze jours et demande unique motivée",
       "art_leg": "Art. 15, Art. 16",
       "base_ue": "Sécurité des délais d'instruction",
-      "texte": "Dès l'enregistrement du dossier sur le guichet numérique unique de l'article R. 11, un récépissé horodaté mentionnant la date limite d'instruction et la date d'accord tacite est délivré instantanément au demandeur. L'autorité compétente dispose d'un délai impératif de quinze jours calendaires pour vérifier la complétude du dossier au regard des quatre pièces de l'article R. 11. Elle ne peut adresser qu'une seule demande motivée de pièces manquantes durant ce délai. À défaut de notification dans les quinze jours, le dossier est définitivement réputé complet ; aucune pièce complémentaire ne peut plus être réclamée ni interrompre le délai d'instruction fixé à l'article R. 13."
+      "texte": "Dès l'enregistrement du dossier sur le guichet numérique unique de l'article R. 11, un récépissé horodaté mentionnant la date limite d'instruction et la date d'accord tacite est délivré instantanément au demandeur. L'autorité compétente dispose d'un délai impératif de quinze jours calendaires pour vérifier la complétude du dossier au regard des pièces énumérées à l'article R. 11. Elle ne peut adresser qu'une seule demande motivée de pièces manquantes durant ce délai. À défaut de notification dans les quinze jours, le dossier est définitivement réputé complet ; aucune pièce complémentaire ne peut plus être réclamée ni interrompre le délai d'instruction fixé à l'article R. 13."
     },
     {
       "num": 13,
@@ -183,7 +183,7 @@
       "titre": "Délais plafonnés, silence vaut accord impératif et attestation automatique",
       "art_leg": "Art. 10, Art. 16",
       "base_ue": "Silence vaut accord et prévisibilité",
-      "texte": "Conformément à l'article 16, le délai d'instruction est de trente jours calendaires pour une maison individuelle, une extension ou une transformation de locaux en logements, et de soixante jours calendaires pour un immeuble collectif ou un bâtiment d'activité. Même en cas de consultation obligatoire d'un service de sécurité ou patrimonial, ce délai demeure impérativement plafonné à deux mois pour une maison ou un logement individuel et à trois mois pour un immeuble collectif ou un établissement recevant du public. Hors projets soumis aux articles 6 ou 18, le silence à l'échéance vaut accord impératif : le guichet numérique délivre automatiquement, le lendemain à zéro heure, une attestation d'accord tacite immédiatement exécutoire."
+      "texte": "Conformément à l'article 16, le délai d'instruction est de trente jours calendaires pour une maison individuelle, une extension ou une transformation de locaux en logements, et de soixante jours calendaires pour un immeuble collectif ou un bâtiment d'activité. Les consultations obligatoires, notamment celles des articles R. 15 et R. 18, s'inscrivent dans ces délais, qui ne peuvent être prorogés. Hors projets soumis aux articles 6 ou 18, le silence à l'échéance vaut accord impératif : le guichet numérique délivre automatiquement, le lendemain à zéro heure, une attestation d'accord tacite immédiatement exécutoire."
     },
     {
       "num": 14,
@@ -201,7 +201,7 @@
       "titre": "Encadrement des avis patrimoniaux (ABF) à cent mètres et quinze jours",
       "art_leg": "Art. 12, Art. 15",
       "base_ue": "Proportionnalité de la protection patrimoniale",
-      "texte": "L'avis conforme de l'architecte des Bâtiments de France mentionné à l'article 12 est strictement limité aux travaux portant sur un monument historique classé ou situés dans son champ de visibilité immédiat dans un rayon maximal de cent mètres tracé sur le plan parcellaire numérique de l'article R. 4. La saisine est transmise automatiquement par le guichet unique dès le dépôt. L'architecte dispose d'un délai de quinze jours calendaires pour émettre un avis motivé, fondé sur des critères objectifs de préservation du monument ; son silence vaut avis favorable. Au-delà du rayon de cent mètres, son avis est purement consultatif et ne peut fonder un refus."
+      "texte": "L'avis conforme de l'architecte des Bâtiments de France mentionné à l'article 12 est strictement limité aux travaux portant sur un monument historique classé ou situés dans son champ de visibilité immédiat dans un rayon maximal de cent mètres tracé sur le plan parcellaire numérique de l'article R. 4. La saisine est transmise automatiquement par le guichet unique dès le dépôt. L'architecte dispose d'un délai de quinze jours calendaires pour émettre un avis motivé, fondé sur des critères objectifs de préservation du monument. Au-delà du rayon de cent mètres, son avis est purement consultatif et ne peut fonder un refus."
     },
     {
       "num": 16,
@@ -210,7 +210,7 @@
       "titre": "Évaluation des incidences (EIA), participation électronique et permis ENR",
       "art_leg": "Art. 18, Art. 19, Art. 20",
       "base_ue": "Dir. 2011/92/UE (EIA), Aarhus & Dir. (UE) 2023/2413 (RED III)",
-      "texte": "Les seuils d'évaluation des incidences sur l'environnement mentionnés à l'article 18 reproduisent exclusivement les annexes I et II de la directive 2011/92/UE modifiée sans abaissement national ; l'examen au cas par cas est tranché dans un délai maximal de trente-cinq jours. Conformément à l'article 19, la participation du public s'effectue par voie électronique pendant quinze à trente jours, et trente jours au moins pour les projets soumis à l'article 18, avec poste d'accès gratuit en mairie, sans enquête publique papier. En application de l'article 20 et de la directive (UE) 2023/2413, les permis solaires sur structures artificielles sont délivrés sous un à trois mois, avec silence vaut accord en dessous de cent kilowatts."
+      "texte": "Au titre de l'article 18 et de l'annexe II de la directive 2011/92/UE, sont soumis d'office à évaluation les travaux et constructions créant au moins 40 000 mètres carrés de surface de plancher ou d'emprise au sol et les opérations d'aménagement d'au moins dix hectares ; relèvent du cas par cas, tranché sous trente-cinq jours, ceux créant au moins 10 000 mètres carrés, les opérations de cinq à dix hectares et les aires de stationnement d'au moins cinquante unités. Conformément à l'article 19, la participation du public s'effectue par voie électronique pendant quinze à trente jours, trente jours au moins pour les projets soumis à l'article 18, avec poste d'accès gratuit en mairie. En application de l'article 20, les permis solaires sur structures artificielles sont délivrés sous un à trois mois, le silence valant accord en dessous de cent kilowatts."
     },
     {
       "num": 17,
@@ -219,7 +219,7 @@
       "titre": "Déclaration numérique d'achèvement et conformité acquise sous trente jours",
       "art_leg": "Art. 25, Art. 62",
       "base_ue": "Sécurisation rapide post-travaux",
-      "texte": "À l'achèvement des travaux autorisés, le bénéficiaire ou son maître d'œuvre dépose sur le guichet numérique unique de l'article R. 11 une attestation simplifiée d'achèvement et de conformité accompagnée d'une photographie horodatée des façades. Conformément à l'article 25, la conformité des travaux est définitivement acquise à défaut de contestation motivée et notifiée par l'administration dans un délai de trente jours calendaires, matérialisée par une attestation automatique générée par le guichet. En application de l'article 62, toute déclaration sciemment inexacte ou frauduleuse prive le bénéficiaire de cette acquisition et expose son auteur à l'amende administrative pouvant atteindre cinquante mille euros."
+      "texte": "À l'achèvement des travaux autorisés, le bénéficiaire ou son maître d'œuvre dépose sur le guichet numérique unique de l'article R. 11 une attestation simplifiée d'achèvement et de conformité. Conformément à l'article 25, la conformité des travaux est définitivement acquise à défaut de contestation motivée et notifiée par l'administration dans un délai de trente jours calendaires, matérialisée par une attestation automatique générée par le guichet. En application des articles 25 et 62, toute déclaration sciemment inexacte ou frauduleuse prive le bénéficiaire de cette acquisition et expose son auteur à l'amende administrative pouvant atteindre cinquante mille euros."
     },
     {
       "num": 18,
@@ -237,7 +237,7 @@
       "titre": "Produits de construction et libre circulation du marquage CE (RPC)",
       "art_leg": "Art. 28, Art. 53",
       "base_ue": "Règl. (UE) 2024/3110 & Règl. (UE) n° 305/2011 (RPC)",
-      "texte": "En application de l'article 28, la mise sur le marché, la déclaration des performances et la mise en œuvre des produits de construction relèvent directement du règlement (UE) 2024/3110 et, à titre transitoire, du règlement (UE) n° 305/2011. Tout produit régulièrement revêtu du marquage CE circule et est mis en œuvre librement sur le territoire national. Aucun arrêté, marché public, cahier des charges ou contrôleur technique ne peut exiger une certification nationale redondante, une marque NF, un avis technique ATec ou un essai complémentaire sur les caractéristiques essentielles déjà couvertes par une spécification technique harmonisée européenne, sous peine de nullité de la clause."
+      "texte": "En application de l'article 28, la mise sur le marché, la déclaration des performances et la mise en œuvre des produits de construction relèvent directement du règlement (UE) 2024/3110 et, à titre transitoire, du règlement (UE) n° 305/2011. Tout produit régulièrement revêtu du marquage CE circule et est mis en œuvre librement sur le territoire national. Aucun arrêté, cahier des charges de marché public ou contrôleur technique ne peut exiger une certification nationale redondante, une marque NF, un avis technique ATec ou un essai complémentaire sur les caractéristiques essentielles déjà couvertes par une spécification technique harmonisée européenne, sans préjudice des exigences de conception, de mise en œuvre et de performance des ouvrages fixées au Livre III."
     },
     {
       "num": 20,
@@ -264,7 +264,7 @@
       "titre": "Accessibilité pragmatique par objectifs de résultat et logements évolutifs",
       "art_leg": "Art. 35",
       "base_ue": "Convention ONU art. 9 et équivalence de solution",
-      "texte": "En application de l'article 35, l'accessibilité aux personnes à mobilité réduite des établissements recevant du public neufs et des parties communes d'immeubles collectifs neufs dotés d'un ascenseur s'apprécie par objectifs de résultat, toute solution d'effet équivalent étant admise sans dérogation préfectorale préalable. Dans les bâtiments d'habitation collectifs neufs, vingt pour cent des logements sont accessibles dès la livraison et quatre-vingts pour cent sont conçus comme évolutifs par travaux simples sans atteinte aux éléments porteurs. Dans le bâti existant, l'adaptation n'est exigée que lorsqu'elle est techniquement réalisable et que son coût demeure proportionné à la valeur des travaux."
+      "texte": "En application de l'article 35, l'accessibilité aux personnes à mobilité réduite des établissements recevant du public neufs et des parties communes d'immeubles collectifs neufs dotés d'un ascenseur s'apprécie par objectifs de résultat, toute solution d'effet équivalent étant admise sans dérogation préfectorale préalable. Dans les bâtiments d'habitation neufs, vingt pour cent des logements sont accessibles dès la livraison et quatre-vingts pour cent sont conçus comme évolutifs par travaux simples sans atteinte aux éléments porteurs. Dans le bâti existant, l'adaptation n'est exigée que lorsqu'elle est techniquement réalisable et que son coût demeure proportionné à la valeur des travaux."
     },
     {
       "num": 23,
@@ -291,7 +291,7 @@
       "titre": "DPE simplifié sans interdiction nationale de louer et dossier de diagnostic réduit",
       "art_leg": "Art. 31, Art. 32, Art. 39",
       "base_ue": "Dir. (UE) 2024/1275 (EPBD, art. 19 et 20)",
-      "texte": "Le certificat de performance énergétique (DPE) mentionné à l'article 32 est établi selon une méthode de calcul simplifiée conforme aux articles 19 et 20 de la directive (UE) 2024/1275 et demeure valable dix ans. Strictement informatif, il ne peut fonder aucune interdiction nationale de louer, aucun gel de loyer ni aucune nullité de contrat excédant le droit de l'Union européenne. Conformément à l'article 39, le dossier de diagnostic technique numérique annexé à la vente est limité à quatre documents : le certificat de performance énergétique, le constat amiante avant juillet 1997, le constat plomb avant 1949 et l'état des risques de l'article R. 8."
+      "texte": "Le certificat de performance énergétique (DPE) mentionné à l'article 32 est établi selon une méthode de calcul simplifiée conforme aux articles 19 et 20 de la directive (UE) 2024/1275 et demeure valable dix ans. Strictement informatif, il ne peut fonder aucune interdiction nationale de louer, aucun gel de loyer ni aucune nullité de contrat. Conformément à l'article 39, le dossier de diagnostic technique numérique annexé à la vente est limité à quatre documents : le certificat de performance énergétique, le constat amiante avant juillet 1997, le constat plomb avant 1949 et l'état des risques de l'article R. 8."
     },
     {
       "num": 26,
@@ -318,7 +318,7 @@
       "titre": "Vente en l'état futur d'achèvement (VEFA) simplifiée et formes d'accession",
       "art_leg": "Art. 38, Art. 48",
       "base_ue": "Liberté contractuelle et garantie financière d'achèvement",
-      "texte": "En application de l'article 38, le contrat de vente en l'état futur d'achèvement comporte en annexe l'attestation numérique d'une garantie financière d'achèvement ou de remboursement délivrée par un établissement de crédit ou un assureur agréé. Les parties conviennent librement de l'échéancier des appels de fonds, des tolérances de surface, des modalités de réception et des pénalités de retard, sans plafonds réglementaires impératifs. Conformément à l'article 48, les contrats de location-accession, de bail réel, de démembrement, de coliving ou d'habitat modulaire réversible sont conclus librement par acte écrit ou électronique, sans agrément administratif, plafond de ressources ni cahier des charges imposé."
+      "texte": "En application de l'article 38, le contrat de vente en l'état futur d'achèvement comporte en annexe l'attestation numérique d'une garantie financière d'achèvement ou de remboursement délivrée par un établissement de crédit ou un assureur agréé. Les parties conviennent librement de l'échéancier des appels de fonds, des tolérances de surface, des modalités de réception et des pénalités de retard, sans plafonds réglementaires impératifs. Conformément à l'article 48, les contrats de location-accession, de bail réel, de démembrement, de coliving ou d'habitat modulaire réversible sont conclus librement par acte écrit ou électronique, sans agrément administratif ni cahier des charges imposé."
     },
     {
       "num": 29,
@@ -336,7 +336,7 @@
       "titre": "Procédure d'expulsion rapide en cas de squat ou d'impayé",
       "art_leg": "Art. 44",
       "base_ue": "Art. 16 et 17 DDHC (Cons. const. 2023-853 DC)",
-      "texte": "Pour l'application de l'article 44, la demande d'évacuation forcée en cas de squat est déposée par voie numérique auprès du préfet avec la plainte, la preuve de propriété ou de domicile et le constat d'officier de police judiciaire. Le préfet statue sous quarante-huit heures et notifie une mise en demeure de quitter les lieux d'au moins vingt-quatre heures, suivie d'évacuation forcée sauf référé administratif suspensif jugé sous quarante-huit heures. En cas d'impayé de deux mois, le juge des référés saisi après commandement d'un mois statue sous trente jours. La responsabilité de l'État pour refus de concours de la force publique ouvre droit à indemnisation automatique des loyers échus au-delà de deux mois."
+      "texte": "Pour l'application de l'article 44, la demande d'évacuation d'un squat est déposée en ligne auprès du préfet avec la plainte, la preuve de propriété ou de domicile et le constat d'officier de police judiciaire. Le préfet statue sous quarante-huit heures, peut refuser pour un motif impérieux d'intérêt général et prend en compte la situation personnelle et familiale de l'occupant. La mise en demeure de quitter les lieux, d'au moins vingt-quatre heures, est suivie à défaut d'exécution d'une évacuation forcée, sauf référé suspensif jugé sous quarante-huit heures. En cas d'impayé de deux mois, le juge des référés saisi après commandement d'un mois statue sous trente jours. Le refus ou le retard du concours de la force publique ouvre droit à une indemnité couvrant au minimum les loyers et charges échus après un délai de deux mois suivant la réquisition."
     },
     {
       "num": 31,
@@ -372,7 +372,7 @@
       "titre": "Intérêt à agir du voisin lésé et délai de recours contentieux d'un mois",
       "art_leg": "Art. 21, Art. 22",
       "base_ue": "Art. 16 DDHC & Convention d'Aarhus art. 9",
-      "texte": "En application de l'article 21, le requérant autre que l'État ou la commune joint à sa requête les justificatifs établissant que la construction autorisée affecte directement, personnellement et matériellement les conditions d'occupation ou de jouissance de son bien dans le voisinage immédiat. Hors associations agréées agissant au titre de la convention d'Aarhus contre une autorisation relevant des articles 6 ou 18, toute association produit ses statuts déposés au moins un an avant l'affichage. Conformément à l'article 22, le délai de recours contentieux est d'un mois à compter de l'affichage continu sur le terrain et sur le guichet unique de l'article R. 11, sans prorogation par recours gracieux."
+      "texte": "En application de l'article 21, le requérant autre que l'État ou la commune joint à sa requête les justificatifs établissant que la construction autorisée affecte directement, personnellement et matériellement les conditions d'occupation ou de jouissance de son bien dans le voisinage immédiat. Hors associations agréées agissant au titre de la convention d'Aarhus contre une autorisation relevant des articles 6 ou 18, toute association produit ses statuts déposés au moins un an avant l'affichage. Conformément à l'article 22, le délai de recours contentieux est d'un mois à compter de l'affichage continu sur le terrain et de la publication sur le guichet unique de l'article R. 11."
     },
     {
       "num": 35,
@@ -390,7 +390,7 @@
       "titre": "Amende pour recours abusif, médiation rapide et prescription biennale",
       "art_leg": "Art. 23, Art. 56, Art. 57",
       "base_ue": "Dir. 2008/52/CE (Médiation) et lutte contre les recours dilatoires",
-      "texte": "En application de l'article 23, la juridiction saisie par le bénéficiaire d'un permis d'une demande reconventionnelle pour recours manifestement abusif condamne le requérant à réparer le préjudice direct de retard et peut prononcer une amende civile pouvant atteindre dix mille euros ; à l'égard d'une association agréée mentionnée à l'article R. 34, seule l'intention de nuire justifie cette condamnation. Toute transaction monnayant le désistement d'un recours infondé est nulle et restituable. Conformément aux articles 56 et 57, les parties peuvent recourir à une médiation conforme à la directive 2008/52/CE, et l'action fondée sur une irrégularité formelle se prescrit par deux ans après l'achèvement."
+      "texte": "En application de l'article 23, la juridiction saisie par le bénéficiaire d'un permis d'une demande reconventionnelle pour recours manifestement abusif peut condamner le requérant à réparer le préjudice certain et direct qui en résulte, y compris le surcoût lié au retard, et prononcer une amende civile qui ne peut excéder dix mille euros ; à l'égard d'une association agréée mentionnée à l'article R. 34, cette condamnation suppose une intention de nuire. Toute transaction monnayant le désistement d'un recours manifestement infondé est nulle et restituable. Conformément aux articles 56 et 57, les parties peuvent recourir à une médiation conforme à la directive 2008/52/CE, et l'action fondée sur une irrégularité formelle se prescrit par deux ans après l'achèvement, dans les conditions et sous les exceptions prévues à l'article 56."
     },
     {
       "num": 37,
@@ -399,7 +399,7 @@
       "titre": "Droit à l'erreur, mise en demeure amiable et astreinte contradictoire",
       "art_leg": "Art. 54, Art. 55",
       "base_ue": "Art. 8 DDHC (proportionnalité) et recours de plein contentieux",
-      "texte": "Hors danger grave pour la sécurité publique ou fraude délibérée dans une zone des articles 6 ou 7, l'autorité compétente adresse préalablement une mise en demeure amiable accordant un délai minimal de trente jours pour régulariser toute irrégularité formelle, conformément à l'article 54. À défaut de régularisation, l'amende administrative et l'astreinte journalière prévues à l'article 55, plafonnées respectivement à mille deux cents euros par mètre carré ou cinquante mille euros et à cinq cents euros par jour, sont prononcées au terme d'une procédure contradictoire écrite de quinze jours. L'astreinte est levée ou révisée en cas de régularisation et relève du recours de plein contentieux."
+      "texte": "Hors danger grave et imminent pour la sécurité publique ou fraude délibérée dans une zone des articles 6 ou 7, l'autorité compétente adresse préalablement une mise en demeure amiable accordant un délai minimal de trente jours pour régulariser toute irrégularité formelle, conformément à l'article 54. À défaut de régularisation, l'amende administrative et l'astreinte journalière prévues à l'article 55, plafonnées respectivement à mille deux cents euros par mètre carré ou cinquante mille euros et à cinq cents euros par jour, sont prononcées au terme d'une procédure contradictoire écrite de quinze jours. L'astreinte est levée ou révisée en cas de régularisation et relève du recours de plein contentieux."
     },
     {
       "num": 38,
@@ -414,10 +414,10 @@
       "num": 39,
       "code_num": "R. 39",
       "livre": "Livre VI — Contentieux purgé, contrôles, sanctions et abrogation",
-      "titre": "Abrogation des 4 064 articles réglementaires et extinction des arrêtés à douze mois",
+      "titre": "Abrogation des dispositions réglementaires antérieures et sort des arrêtés",
       "art_leg": "Art. 53, Art. 59, Art. 60",
       "base_ue": "Abrogation intégrale R/D/A (clause de sauvegarde UE art. 59)",
-      "texte": "En application de l'article 60, l'intégralité des 4 064 articles réglementaires (parties R, D et A) de l'ancien code de l'urbanisme et de l'ancien code de la construction et de l'habitation est abrogée à la date d'entrée en vigueur fixée à l'article R. 40, à la seule exception des dispositions strictement nécessaires à la transposition d'un acte de l'Union européenne couvertes par la clause de sauvegarde de l'article 59. L'ensemble des arrêtés techniques ministériels, circulaires, annexes réglementaires et formulaires CERFA non consolidés dans le répertoire unique de l'article R. 2 s'éteint de plein droit à l'expiration d'un délai de douze mois à compter de cette même date."
+      "texte": "Conformément à l'article 60, l'ensemble des dispositions réglementaires (parties R, D et A) de l'ancien code de l'urbanisme et de l'ancien code de la construction et de l'habitation est abrogé à la date d'entrée en vigueur du présent code, sous réserve des dispositions de transposition d'un acte de l'Union européenne que l'article 59 maintient en vigueur jusqu'à leur recodification et des règles des plans locaux d'urbanisme maintenues par l'article 60. Les arrêtés techniques, circulaires, annexes réglementaires et formulaires CERFA non repris dans le répertoire unique de l'article R. 2 sont abrogés à l'expiration d'un délai de douze mois à compter de cette même date, sous la même réserve des dispositions de transposition maintenues par l'article 59."
     },
     {
       "num": 40,
@@ -426,7 +426,7 @@
       "titre": "Entrée en vigueur et régime transitoire des plans et autorisations",
       "art_leg": "Art. 59, Art. 60",
       "base_ue": "Sécurité juridique transitoire",
-      "texte": "La présente partie réglementaire entre en vigueur simultanément avec la partie législative du présent code, douze mois après sa promulgation, conformément à l'article 60. Par exception, les dispositions relatives à la fin des interdictions de location par DPE (article 31 et article R. 25) et à la procédure rapide d'expulsion en cas de squat ou d'impayé (article 44 et article R. 30) s'appliquent dès la publication du présent décret. Les demandes d'autorisation déposées antérieurement demeurent régies par les règles en vigueur à leur dépôt, sauf option du demandeur pour le présent code. Les plans locaux d'urbanisme existants demeurent applicables vingt-quatre mois au plus sur leurs seules règles de gabarit, d'implantation, de risques et de protection européenne."
+      "texte": "La présente partie réglementaire entre en vigueur simultanément avec la partie législative du présent code, douze mois après sa promulgation, conformément à l'article 60. Les baux et autorisations antérieurs demeurent régis par la loi en vigueur lors de leur conclusion ou délivrance, sauf accord des parties ou dispositions immédiatement applicables des articles 31 et 44. Les plans locaux d'urbanisme et documents en tenant lieu demeurent applicables, dans leurs seules dispositions de gabarit, d'implantation, de risques et de protection environnementale, jusqu'à l'approbation du plan parcellaire de la commune et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code."
     }
   ]
 }

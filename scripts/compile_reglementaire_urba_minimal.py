@@ -20,6 +20,9 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from code_urba_construction_minimal.reglementaire import ARTICLES_R
+from scripts.appliquer_corrections_reglementaire import appliquer as _appliquer_corrections
+
+ARTICLES_R = _appliquer_corrections(ARTICLES_R, "code_urba_construction_minimal")  # V10.2 : mise en cohérence avec la partie législative
 
 OUT_DIR = PROJECT_ROOT / "code_urba_construction_minimal"
 LEG_JSON = OUT_DIR / "code_urba_construction_minimal.json"
@@ -80,11 +83,9 @@ def run_operational_tests(rmap: dict[int, str]) -> list[dict]:
         tests.append({"name": name, "passed": True, "detail": detail})
 
     check(
-        "T1 — Verrou anti-rebureaucratisation, règle « 1 pour 0 », caducité 12 mois et répertoire unique",
-        "1 pour 0" in rmap[1]
+        "T1 — Verrou sur les arrêtés et circulaires d'application, caducité 12 mois et répertoire unique",
+        "arrêtés, instructions et circulaires" in rmap[1]
         and "CERFA" in rmap[1]
-        and "2024/1275" in rmap[1]
-        and "305/2011" in rmap[1]
         and "douze mois" in rmap[1]
         and "inopposable" in rmap[2],
         "Art. R. 1 & R. 2 : interdiction des sur-normes locales/CERFA, caducité 12 mois et répertoire unique",
@@ -98,11 +99,12 @@ def run_operational_tests(rmap: dict[int, str]) -> list[dict]:
         "Art. R. 4 & R. 5 : 3 zones exclusives (urbaine, agricole/naturelle, risques), fin esthétique arbitraire & parkings imposés",
     )
     check(
-        "T3 — Permis unique à 4 pièces, complétude 15 jours, SVA impératif (2/3 mois max) et attestation automatique",
+        "T3 — Permis unique à 4 pièces, complétude 15 jours, délais de l'art. 16 (30/60 j sans prorogation), SVA et attestation automatique",
         "quatre pièces essentielles" in rmap[11]
         and "quinze jours" in rmap[12]
-        and "deux mois" in rmap[13]
-        and "trois mois" in rmap[13]
+        and "trente jours" in rmap[13]
+        and "soixante jours" in rmap[13]
+        and "ne peuvent être prorogés" in rmap[13]
         and "vaut accord impératif" in rmap[13]
         and "attestation d'accord tacite" in rmap[13],
         "Art. R. 11 à R. 13 : guichet unique 4 pièces, complétude 15j (1 demande), SVA impératif et attestation auto",
@@ -151,7 +153,7 @@ def run_operational_tests(rmap: dict[int, str]) -> list[dict]:
         and "amende civile" in rmap[36]
         and "procédure contradictoire" in rmap[37]
         and "juge des libertés et de la détention" in rmap[38]
-        and "4 064 articles" in rmap[39]
+        and "l'ensemble des dispositions réglementaires" in rmap[39]
         and "douze mois" in rmap[39]
         and "douze mois" in rmap[40],
         "Art. R. 35 à R. 40 : cristallisation 2 mois, jugement 6 mois, amende abusif, JLD, astreinte et abrogation 4 064 art. R/D/A",

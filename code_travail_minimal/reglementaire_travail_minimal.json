@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16 23:03:46",
+  "generated_at": "2026-12-17 17:33:29",
   "title": "Partie réglementaire minimale du Code du travail (R. 1 à R. 45)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 45,
-    "words_count": 5038,
-    "avg_words_per_article": 112.0,
-    "leg_refs_checked": 107,
+    "words_count": 5092,
+    "avg_words_per_article": 113.2,
+    "leg_refs_checked": 104,
     "broken_leg_refs": 0,
-    "internal_refs_checked": 20,
+    "internal_refs_checked": 16,
     "broken_internal_refs": 0,
     "pii_hits": 0,
     "typos_count": 0,
@@ -31,9 +31,9 @@
     },
     {
       "id": "OP-02",
-      "label": "Bulletin de paie simplifié limité à 6 lignes obligatoires (R. 9)",
+      "label": "Relevé de paie limité aux 6 mentions de l'article 52 (R. 9)",
       "passed": true,
-      "detail": "6 lignes strictes : brut, cotisations, net imposable, net à payer, congés payés, période/date."
+      "detail": "6 mentions fermées (art. 52) : parties, période, brut, cotisations, impôt à la source, net versé."
     },
     {
       "id": "OP-03",
@@ -78,46 +78,49 @@
       "code_num": "R. 1",
       "livre": "Livre I — Verrou anti-rebureaucratisation et portail numérique unique",
       "titre": "Verrou anti-rebureaucratisation sociale",
-      "art_leg": "Art. 1, Art. 3, Art. 100",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. Aucun décret, arrêté, instruction de la direction générale du travail (DGT), circulaire ou document administratif ne peut instituer une obligation déclarative, un registre papier, un affichage obligatoire, un seuil d'effectif supplémentaire, un modèle de formulaire impératif ou un délai qui ne soit expressément exigé par la partie législative du présent code ou par un acte contraignant de l'Union européenne. 2. Toute disposition réglementaire ou infra-réglementaire méconnaissant cette interdiction est inopposable aux employeurs et aux salariés. 3. Toutes les circulaires, instructions administratives et arrêtés techniques antérieurs non expressément consolidés sur le portail numérique unique mentionné à l'article R. 2 sont abrogés de plein droit à l'expiration d'un délai de douze mois.",
-      "words": 111,
+      "art_leg": "Art. 1, Art. 3, Art. 93, Art. 100, Art. 103",
+      "base_ue": "—",
+      "texte": "1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, obligation déclarative, registre papier, affichage obligatoire, seuil d'effectif, délai ou pièce justificative non prévu par la partie législative, par la présente partie ou par un acte contraignant de l'Union européenne. 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation. 3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées sont abrogés douze mois après l'entrée en vigueur de la présente partie, sauf reprise préalable par un arrêté publié au Journal officiel, et sous réserve des dispositions que l'article 103, paragraphe 1, maintient en vigueur et des arrêtés d'extension régis par l'article 93, paragraphe 2.",
+      "words": 133,
       "leg_refs": [
         1,
         3,
-        100
+        93,
+        100,
+        103
       ],
-      "internal_r_refs": [
-        2
-      ]
+      "internal_r_refs": []
     },
     {
       "num": 2,
       "code_num": "R. 2",
       "livre": "Livre I — Verrou anti-rebureaucratisation et portail numérique unique",
       "titre": "Portail numérique unique social et principe « dites-le-nous une fois »",
-      "art_leg": "Art. 1, Art. 18, Art. 95",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. L'ensemble des déclarations, dépôts et notifications prévus par le présent code s'effectue par voie électronique sur un portail numérique unique public, accessible gratuitement aux entreprises et aux salariés. 2. Une information déjà transmise à l'administration sociale ou fiscale ne peut être réclamée une seconde fois à l'employeur. Tout formulaire papier ou envoi postal recommandé imposé par d'anciens textes est remplacé par un horodatage électronique simple délivré instantanément. 3. Les simulateurs officiels, fiches pratiques et réponses écrites publiés sur le portail sont opposables à l'administration : aucun redressement ni aucune amende ne peut être prononcé contre un employeur qui s'y est conformé de bonne foi.",
-      "words": 104,
+      "art_leg": "Art. 1, Art. 95",
+      "base_ue": "—",
+      "texte": "1. Les déclarations, dépôts et notifications prévus par le présent code s'effectuent par voie électronique sur un portail numérique unique public, accessible gratuitement aux employeurs et aux salariés. 2. Une information déjà transmise à l'administration sociale ou fiscale ne peut être réclamée une seconde fois à l'employeur. Toute transmission sur le portail donne lieu à un accusé de réception électronique horodaté, délivré immédiatement ; aucun envoi postal recommandé n'est exigé pour ces formalités. 3. Le portail publie, pour l'information des employeurs et des salariés, des simulateurs, des fiches pratiques et les réponses écrites rendues en application de l'article R. 39.",
+      "words": 99,
       "leg_refs": [
         1,
-        18,
         95
       ],
-      "internal_r_refs": []
+      "internal_r_refs": [
+        39
+      ]
     },
     {
       "num": 3,
       "code_num": "R. 3",
       "livre": "Livre I — Verrou anti-rebureaucratisation et portail numérique unique",
       "titre": "Décompte automatisé des effectifs et calcul des délais",
-      "art_leg": "Art. 18",
+      "art_leg": "Art. 18, Art. 71, Art. 90",
       "base_ue": "Règl. (CEE, Euratom) 1182/71",
-      "texte": "1. L'effectif de l'entreprise, lorsqu'un seuil prévu par la partie législative est applicable, est calculé automatiquement à partir des déclarations sociales nominatives déjà souscrites, en équivalent temps plein en moyenne sur les douze derniers mois civils, sans déclaration spécifique supplémentaire. 2. Le franchissement à la hausse d'un seuil d'effectif ne produit d'effet qu'après avoir été constaté pendant douze mois consécutifs. 3. Sauf règle spéciale prévue par le présent code, les délais exprimés en jours, semaines, mois ou années sont computés conformément au règlement (CEE, Euratom) n° 1182/71 du Conseil, tout délai expirant un samedi, un dimanche ou un jour férié légal étant prorogé au premier jour ouvrable suivant.",
-      "words": 109,
+      "texte": "1. Lorsqu'un seuil d'effectif prévu par la partie législative est applicable, l'effectif est calculé selon les règles de l'article 18, paragraphes 1 et 4, y compris les règles propres aux articles 71 et 90, à partir des déclarations sociales nominatives déjà transmises, sans déclaration spécifique supplémentaire. 2. Les effets du franchissement d'un seuil sont ceux prévus à l'article 18, paragraphe 2. 3. Sauf règle spéciale du présent code, les délais sont calculés conformément au règlement (CEE, Euratom) n° 1182/71 du Conseil ; le délai qui expire un samedi, un dimanche ou un jour férié est prorogé jusqu'à la fin du premier jour ouvrable suivant.",
+      "words": 104,
       "leg_refs": [
-        18
+        18,
+        71,
+        90
       ],
       "internal_r_refs": []
     },
@@ -127,9 +130,9 @@
       "livre": "Livre I — Verrou anti-rebureaucratisation et portail numérique unique",
       "titre": "Canal de signalement interne et usage de l'intelligence artificielle au travail",
       "art_leg": "Art. 12, Art. 16",
-      "base_ue": "Dir. (UE) 2019/1937 ; RGPD (UE) 2016/679",
-      "texte": "1. Dans les entreprises d'au moins cinquante salariés, le canal interne de signalement prévu à l'article 12 peut prendre la forme d'une adresse électronique dédiée ou d'un outil numérique mutualisé garantissant la confidentialité de l'identité de l'auteur et des personnes visées. L'employeur accuse réception du signalement sous sept jours calendaires et informe l'auteur des suites envisagées dans un délai raisonnable n'excédant pas trois mois. 2. Avant la mise en service sur le lieu de travail d'un système d'intelligence artificielle à haut risque au sens du droit de l'Union européenne, l'employeur transmet aux représentants du personnel, s'il en existe, et aux salariés concernés une notice concise précisant la finalité du système et les modalités de contrôle humain.",
-      "words": 116,
+      "base_ue": "Dir. (UE) 2019/1937 ; Règl. (UE) 2024/1689",
+      "texte": "1. Dans les entités tenues de mettre en place un canal interne de signalement en application de l'article 12, ce canal peut prendre la forme d'une adresse électronique dédiée ou d'un outil numérique, le cas échéant mutualisé dans les conditions de cet article, garantissant la confidentialité de l'identité de l'auteur et des personnes visées. L'accusé de réception et l'information de l'auteur sur les suites données interviennent dans les délais fixés à l'article 12. 2. Les autorités compétentes pour recueillir les signalements externes mentionnés à l'article 12 sont celles désignées par l'annexe du décret n° 2022-1284 du 3 octobre 2022 ; à défaut d'autorité désignée, le signalement est adressé au Défenseur des droits, qui l'oriente. 3. L'information prévue à l'article 16 avant la mise en service d'un système d'intelligence artificielle à haut risque est délivrée par tout moyen écrit, y compris électronique.",
+      "words": 140,
       "leg_refs": [
         12,
         16
@@ -140,13 +143,14 @@
       "num": 5,
       "code_num": "R. 5",
       "livre": "Livre II — Embauche, contrat, bulletin de paie et rupture",
-      "titre": "Déclaration préalable numérique unique à l'embauche (DPAE en un clic)",
-      "art_leg": "Art. 19",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. Préalablement à la prise de poste de tout salarié, l'employeur effectue en un clic sur le portail numérique unique prévu à l'article R. 2 une déclaration préalable à l'embauche (DPAE) comprenant exclusivement l'identifiant de l'entreprise, l'identité et le numéro de sécurité sociale du salarié, la date et l'heure d'embauche ainsi que la nature du contrat. 2. Cette déclaration unique vaut immatriculation auprès des organismes de protection sociale et génère un accusé de réception électronique immédiat remis au salarié. 3. Le registre unique du personnel sur support papier est supprimé ; l'historique automatisé des déclarations sur le portail en tient lieu de plein droit.",
-      "words": 103,
+      "titre": "Déclaration d'embauche des ressortissants de pays tiers et absence de registre du personnel",
+      "art_leg": "Art. 19, Art. 105",
+      "base_ue": "Dir. 2009/52/CE",
+      "texte": "1. La déclaration d'embauche d'un ressortissant de pays tiers prévue à l'article 19, paragraphe 2, est adressée avant le début de l'emploi au préfet du département du lieu d'emploi, sur le portail numérique unique mentionné à l'article R. 2. Elle mentionne exclusivement l'identité de l'employeur et du salarié, la nature, le numéro et la durée de validité du titre l'autorisant à séjourner et à travailler en France, la date d'embauche et la nature du contrat. Elle n'est pas requise pour un résident de longue durée. 2. Le dépôt de la déclaration donne lieu à un accusé de réception électronique immédiat. 3. Aucun registre du personnel n'est exigé ; l'historique des déclarations transmises sur le portail est consultable par l'employeur.",
+      "words": 118,
       "leg_refs": [
-        19
+        19,
+        105
       ],
       "internal_r_refs": [
         2
@@ -159,8 +163,8 @@
       "titre": "Informations écrites sur les conditions essentielles de travail",
       "art_leg": "Art. 20, Art. 21",
       "base_ue": "Dir. (UE) 2019/1152",
-      "texte": "1. Conformément à la directive (UE) 2019/1152, l'employeur remet au salarié, par voie électronique ou papier, au plus tard le septième jour calendaire suivant le début du travail : l'identité des parties, le lieu de travail, l'intitulé ou la description sommaire du poste, la date de début, la durée prévisible en cas de contrat à durée déterminée, la durée de la période d'essai, la rémunération initiale et la durée du travail. 2. Les informations complémentaires relatives aux congés payés, à la procédure de rupture, à la formation obligatoire, à la convention collective applicable le cas échéant et aux organismes de sécurité sociale sont communiquées dans un délai d'un mois. Toute modification est notifiée au plus tard le jour de sa prise d'effet.",
-      "words": 122,
+      "texte": "1. L'employeur remet au salarié, sur support papier ou électronique, les informations énumérées à l'article 20, paragraphe 1, au plus tard le septième jour calendaire suivant le début de l'exécution du travail, et celles énumérées au paragraphe 2 du même article au plus tard un mois après ce début. Le salarié envoyé dans un autre État reçoit en outre, avant son départ, les informations prévues au paragraphe 3 de cet article. 2. Un contrat écrit comportant ces mentions vaut remise de l'information. 3. Toute modification de ces éléments est notifiée par écrit au salarié au plus tard le jour de sa prise d'effet, conformément à l'article 21.",
+      "words": 107,
       "leg_refs": [
         20,
         21
@@ -174,8 +178,8 @@
       "titre": "Calcul de la période d'essai et délai de prévenance",
       "art_leg": "Art. 22",
       "base_ue": "Dir. (UE) 2019/1152",
-      "texte": "1. La période d'essai convenue par écrit en contrat à durée indéterminée ne peut excéder six mois, renouvellement éventuel compris, sauf exception expressément admise par l'article 22. 2. Pour un contrat à durée déterminée, la durée de la période d'essai est strictement proportionnée à la durée du contrat : à défaut de stipulation plus courte, elle est calculée à raison d'un jour par semaine dans la limite de deux semaines pour un contrat d'au plus six mois, et d'un mois au-delà. Aucun nouvel essai ne peut être imposé lors du renouvellement d'un contrat pour le même poste. 3. La rupture pendant l'essai est notifiée par tout moyen écrit ou électronique, dans le respect du délai de prévenance convenu ou, à défaut, de quarante-huit heures sous un mois de présence et de sept jours au-delà.",
-      "words": 133,
+      "texte": "1. La période d'essai convenue par écrit en contrat à durée indéterminée ne peut excéder six mois, renouvellement éventuel compris, sauf exception expressément admise par l'article 22. 2. Pour un contrat à durée déterminée, la durée de la période d'essai est strictement proportionnée à la durée du contrat : à défaut de stipulation contraire, elle est calculée à raison d'un jour par semaine dans la limite de deux semaines pour un contrat d'au plus six mois, et d'un mois au-delà. Aucun nouvel essai ne peut être imposé lors du renouvellement d'un contrat pour le même poste. 3. La rupture pendant l'essai est notifiée par tout moyen écrit ou électronique, dans le respect du délai de prévenance convenu ou, à défaut, de quarante-huit heures sous un mois de présence et de sept jours au-delà.",
+      "words": 132,
       "leg_refs": [
         22
       ],
@@ -188,8 +192,8 @@
       "titre": "Horaires imprévisibles, CDD, temps partiel et travail intérimaire",
       "art_leg": "Art. 24, Art. 27, Art. 28, Art. 29",
       "base_ue": "Dir. (UE) 2019/1152 ; Dir. 1999/70/CE ; Dir. 2008/104/CE",
-      "texte": "1. Lorsque le rythme de travail est majoritairement imprévisible, l'employeur indique par écrit les jours et heures de référence ainsi qu'un délai minimal de prévenance qui, à défaut d'accord, est de vingt-quatre heures. Toute mission annulée après ce délai ouvre droit au paiement de la rémunération prévue pour la prestation annulée. 2. Le salarié ayant au moins six mois d'ancienneté peut demander une forme d'emploi plus prévisible et plus sûre ; l'employeur adresse une réponse écrite motivée dans un délai d'un mois, porté à trois mois dans les entreprises de moins de cinquante salariés. 3. Les salariés en contrat à durée déterminée, à temps partiel ou intérimaires sont informés des postes vacants en contrat à durée indéterminée par tout moyen numérique interne.",
-      "words": 121,
+      "texte": "1. Lorsque le rythme de travail est entièrement ou majoritairement imprévisible, le contrat précise les éléments de l'article 24, paragraphe 1 ; à défaut, le délai de prévenance est de vingt-quatre heures. L'employeur qui annule tardivement une mission, dans les conditions du paragraphe 2 du même article, verse l'indemnité égale à la moitié de la rémunération des heures annulées. 2. Le salarié remplissant les conditions de l'article 24, paragraphe 4, peut demander une forme d'emploi plus prévisible et plus sûre ; l'employeur répond par écrit et de façon motivée dans un délai d'un mois, porté à trois mois pour les employeurs de moins de deux cent cinquante salariés. 3. Les salariés en contrat à durée déterminée, à temps partiel ou intérimaires sont informés des postes vacants en contrat à durée indéterminée par tout moyen numérique interne.",
+      "words": 134,
       "leg_refs": [
         24,
         27,
@@ -202,17 +206,15 @@
       "num": 9,
       "code_num": "R. 9",
       "livre": "Livre II — Embauche, contrat, bulletin de paie et rupture",
-      "titre": "Bulletin de paie simplifié limité à six lignes obligatoires",
+      "titre": "Relevé de paie simplifié limité aux six mentions de l'article 52",
       "art_leg": "Art. 52",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. Lors de chaque paiement du salaire, l'employeur met à disposition du salarié, par voie électronique par défaut sauf opposition écrite de celui-ci, un bulletin de paie simplifié mentionnant l'identité des parties et comportant exclusivement six lignes obligatoires : a) le salaire brut total ; b) le montant global des cotisations sociales salariales et patronales ; c) le montant net imposable et l'impôt retenu à la source ; d) le montant net à payer ; e) le solde des droits à congés payés ; f) la période de travail et la date de paiement. 2. En application de l'article R. 1, aucun texte réglementaire ne peut imposer de rubrique, mention sociale ou sous-total supplémentaire sur le bulletin de paie.",
-      "words": 113,
+      "base_ue": "—",
+      "texte": "1. Lors de chaque paiement du salaire, l'employeur met à disposition du salarié, par voie électronique par défaut, le relevé de paie simplifié prévu à l'article 52. Ce relevé comporte exclusivement six mentions : a) l'identité des parties ; b) la période ; c) le salaire brut ; d) le montant global des cotisations sociales ; e) l'impôt retenu à la source ; f) le montant net versé. 2. Aucune autre mention, rubrique ou sous-total n'est exigé sur le relevé de paie.",
+      "words": 76,
       "leg_refs": [
         52
       ],
-      "internal_r_refs": [
-        1
-      ]
+      "internal_r_refs": []
     },
     {
       "num": 10,
@@ -221,8 +223,8 @@
       "titre": "Plafond de l'assurance garantie des salaires (AGS) et quotité saisissable",
       "art_leg": "Art. 54, Art. 55",
       "base_ue": "Dir. 2008/94/CE",
-      "texte": "1. Pour l'application de l'article 55 et de la directive 2008/94/CE, le plafond global des créances salariales garanties par l'institution de garantie des salaires (AGS) est fixé à six fois le plafond mensuel de la sécurité sociale en vigueur à la date d'ouverture de la procédure d'insolvabilité, couvrant au minimum la rémunération des trois derniers mois. 2. Les sommes dues sont versées directement par l'institution de garantie dans un délai maximal de quinze jours suivant la réception du relevé dématérialisé établi par le mandataire judiciaire. 3. La quotité saisissable ou cessible des rémunérations est calculée selon un barème annuel simplifié en tranches, publié sur le portail numérique unique et préservant dans tous les cas un reste à vivre au moins égal au montant forfaitaire du revenu de solidarité active.",
-      "words": 131,
+      "texte": "1. Pour l'application de l'article 55 et de la directive 2008/94/CE, le plafond global des créances salariales garanties par l'institution de garantie des salaires (AGS) est fixé à six fois le plafond mensuel de la sécurité sociale en vigueur à la date d'ouverture de la procédure d'insolvabilité, la garantie couvrant au minimum la rémunération des trois derniers mois de la relation de travail. 2. Les sommes dues sont versées directement par l'institution de garantie dans un délai maximal de quinze jours suivant la réception du relevé dématérialisé établi par le mandataire judiciaire. 3. La fraction saisissable ou cessible des rémunérations est celle fixée en application de l'article 45 du code des procédures civiles d'exécution ; elle s'applique aux retenues sur salaire dans les conditions de l'article 54.",
+      "words": 128,
       "leg_refs": [
         54,
         55
@@ -265,15 +267,18 @@
       "num": 13,
       "code_num": "R. 13",
       "livre": "Livre II — Embauche, contrat, bulletin de paie et rupture",
-      "titre": "Solde de tout compte numérique et documents de fin de contrat",
-      "art_leg": "Art. 70",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. À la date de cessation effective du contrat de travail, l'employeur met à disposition du salarié, par voie électronique par défaut ou via le portail numérique unique, un dossier unique de fin de contrat regroupant : le certificat de travail, l'attestation destinée à l'organisme d'assurance chômage transmise simultanément par flux automatisé, et le solde de tout compte numérique détaillant les sommes versées. 2. Le reçu pour solde de tout compte peut être signé électroniquement par le salarié ; il a un effet libératoire pour les sommes qui y sont mentionnées s'il n'est pas dénoncé par écrit ou voie électronique dans un délai de six mois suivant sa signature.",
+      "titre": "Documents de fin de contrat dématérialisés",
+      "art_leg": "Art. 52, Art. 70",
+      "base_ue": "—",
+      "texte": "1. À la date de cessation effective du contrat de travail, l'employeur met à disposition du salarié, par voie électronique par défaut, notamment sur le portail numérique unique mentionné à l'article R. 2, les documents prévus à l'article 70 : le certificat de travail indiquant les dates d'entrée et de sortie et l'emploi occupé, et l'attestation destinée à l'organisme d'assurance chômage. 2. L'attestation peut être transmise à cet organisme par voie électronique, à partir des déclarations sociales nominatives déjà souscrites. 3. Aucun autre document de fin de contrat n'est exigé ; les sommes versées à l'occasion de la rupture figurent sur le relevé de paie prévu à l'article 52.",
       "words": 107,
       "leg_refs": [
+        52,
         70
       ],
-      "internal_r_refs": []
+      "internal_r_refs": [
+        2
+      ]
     },
     {
       "num": 14,
@@ -331,8 +336,8 @@
       "titre": "Travail de nuit à risques particuliers et temps de travail des jeunes",
       "art_leg": "Art. 43, Art. 48",
       "base_ue": "Dir. 2003/88/CE ; Dir. 94/33/CE",
-      "texte": "1. À défaut de définition par accord collectif, relèvent du plafond absolu de huit heures par période de vingt-quatre heures prévu à l'article 43, paragraphe 2, les travaux de nuit comportant des risques particuliers suivants : exposition à des agents cancérigènes, mutagènes, reprotoxiques ou à l'amiante, travaux en hauteur ou en espace confiné, conduite d'engins lourds ou de transports collectifs et travail isolé présentant un danger grave. 2. Pour les jeunes de quinze à dix-huit ans mentionnés à l'article 48, la durée maximale de huit heures par jour et quarante heures par semaine, la pause de trente minutes au-delà de quatre heures trente et l'interdiction du travail de nuit s'appliquent strictement selon les limites de la directive 94/33/CE.",
-      "words": 119,
+      "texte": "1. À défaut de définition par accord collectif, relèvent du plafond absolu de huit heures par période de vingt-quatre heures prévu à l'article 43, paragraphe 2, les travaux de nuit comportant les risques particuliers suivants : exposition à des agents cancérigènes, mutagènes, reprotoxiques ou à l'amiante, travaux en hauteur ou en espace confiné, conduite d'engins lourds ou de transports collectifs et travail isolé présentant un danger grave. 2. Pour les jeunes de quinze à dix-huit ans, les durées maximales de travail, les repos, la pause de trente minutes au-delà de quatre heures et demie et l'interdiction du travail entre vingt-deux heures et six heures s'appliquent dans les conditions de l'article 48, sous réserve des dérogations sectorielles prévues au paragraphe 1 de cet article.",
+      "words": 122,
       "leg_refs": [
         43,
         48
@@ -346,16 +351,14 @@
       "titre": "Acquisition et report de quinze mois des congés payés en cas d'arrêt maladie",
       "art_leg": "Art. 45, Art. 46, Art. 47",
       "base_ue": "Dir. 2003/88/CE ; CJUE C-214/10 KHS",
-      "texte": "1. Les quatre semaines de congés payés annuels prévues à l'article 45 s'acquièrent pendant les périodes de travail effectif ainsi que pendant les arrêts de travail pour maladie ou accident, dans la stricte limite de ce plancher européen. 2. Les droits à congés payés non pris du fait d'un arrêt maladie bénéficient d'une période de report plafonnée à quinze mois à compter de la fin de la période de référence au titre de laquelle ils ont été acquis. 3. Dans le mois suivant la reprise du travail, l'employeur informe le salarié par voie électronique, notamment sur le bulletin de paie simplifié prévu à l'article R. 9, du nombre de jours reportés et de la date limite d'expiration au-delà de laquelle ces droits s'éteignent de plein droit.",
-      "words": 126,
+      "texte": "1. Les quatre semaines de congés payés annuels prévues à l'article 45 s'acquièrent pendant les périodes de travail effectif ainsi que pendant les arrêts de travail pour maladie ou accident, dans la stricte limite de ce plancher européen. 2. Les droits à congés payés non pris du fait d'un arrêt maladie bénéficient d'une période de report plafonnée à quinze mois à compter de la fin de la période de référence au titre de laquelle ils ont été acquis. 3. Dans le mois suivant la reprise du travail, l'employeur informe le salarié par écrit, notamment par voie électronique, du nombre de jours reportés et de la date limite au-delà de laquelle ces droits s'éteignent de plein droit, conformément à l'article 46, paragraphe 2.",
+      "words": 122,
       "leg_refs": [
         45,
         46,
         47
       ],
-      "internal_r_refs": [
-        9
-      ]
+      "internal_r_refs": []
     },
     {
       "num": 19,
@@ -394,16 +397,19 @@
       "num": 21,
       "code_num": "R. 21",
       "livre": "Livre IV — Santé et sécurité au travail (strict plancher UE)",
-      "titre": "Renvoi direct aux valeurs limites (VLEP) et annexes techniques européennes",
-      "art_leg": "Art. 82",
-      "base_ue": "Dir. 89/391/CEE ; Dir. 98/24/CE ; Dir. 2004/37/CE",
-      "texte": "1. En application de l'article 82, les valeurs limites d'exposition professionnelle (VLEP) contraignantes et indicatives ainsi que les prescriptions techniques figurant aux annexes des directives européennes particulières prises en vertu de la directive 89/391/CEE et de la directive 2013/59/Euratom s'appliquent directement sans recopie en articles réglementaires nationaux. 2. Le portail numérique unique prévu à l'article R. 2 publie un tableau consolidé et actualisé renvoyant directement aux valeurs limites en vigueur au Journal officiel de l'Union européenne. 3. Le respect d'une norme européenne harmonisée (EN) ou d'une norme internationale pertinente emporte présomption simple de conformité aux exigences techniques correspondantes.",
-      "words": 102,
+      "titre": "Valeurs limites d'exposition (VLEP) et choix nationaux",
+      "art_leg": "Art. 82, Art. 100",
+      "base_ue": "Dir. 89/391/CEE ; Dir. 98/24/CE ; Dir. 2004/37/CE ; Dir. 2009/148/CE ; Dir. 2013/59/Euratom",
+      "texte": "1. Pour l'application de l'article 82, paragraphe 1, la valeur limite nationale d'exposition professionnelle (VLEP) de chaque agent chimique, cancérigène, mutagène ou reprotoxique et de l'amiante est égale à la valeur limite contraignante ou indicative fixée pour cet agent par les directives 98/24/CE, 2004/37/CE et 2009/148/CE ou par les directives fixant des listes de valeurs indicatives, dans leur rédaction en vigueur, sans recopie en articles réglementaires nationaux. 2. Les facultés de dérogation ou de mesures plus strictes que ces directives ouvrent aux États membres ne sont pas exercées, conformément à l'article 100, paragraphe 3, à l'exception des mesures prévues par la partie législative et par les articles R. 22 à R. 24. 3. Le portail mentionné à l'article R. 2 publie un tableau consolidé de ces valeurs.",
+      "words": 133,
       "leg_refs": [
-        82
+        82,
+        100
       ],
       "internal_r_refs": [
-        2
+        2,
+        22,
+        24
       ]
     },
     {
@@ -412,9 +418,9 @@
       "livre": "Livre IV — Santé et sécurité au travail (strict plancher UE)",
       "titre": "Agents cancérigènes, mutagènes, reprotoxiques (CMR) et amiante",
       "art_leg": "Art. 78, Art. 82",
-      "base_ue": "Dir. 2004/37/CE ; Dir. 2009/148/CE",
-      "texte": "1. Les travaux exposant à des agents cancérigènes, mutagènes ou reprotoxiques (directive 2004/37/CE) ou à l'amiante (directive 2009/148/CE) respectent strictement les valeurs limites d'exposition et les mesures de substitution ou de confinement en système clos fixées par ces directives dans leur version en vigueur. 2. Les opérations exposant à l'amiante font l'objet d'une notification électronique préalable sur le portail numérique unique avant le début des travaux, dans les cas et conditions strictement prévus par la directive 2009/148/CE. 3. L'employeur tient sous forme numérique la liste des travailleurs exposés aux agents CMR, à l'amiante ou aux agents biologiques des groupes 3 et 4 et la conserve pendant quarante ans après la fin de l'exposition.",
-      "words": 119,
+      "base_ue": "Dir. 2004/37/CE ; Dir. 2009/148/CE ; Dir. 2000/54/CE",
+      "texte": "1. Les travaux exposant à des agents cancérigènes, mutagènes ou reprotoxiques (directive 2004/37/CE) ou à l'amiante (directive 2009/148/CE) respectent les valeurs limites d'exposition et les mesures de substitution ou de confinement en système clos fixées par ces directives. 2. Les opérations exposant à l'amiante font l'objet d'une notification électronique préalable sur le portail numérique unique avant le début des travaux, dans les cas et conditions prévus par la directive 2009/148/CE. 3. L'employeur tient sous forme numérique la liste des travailleurs exposés aux agents cancérigènes, mutagènes ou reprotoxiques et à l'amiante, qu'il conserve pendant quarante ans après la fin de l'exposition, ainsi que la liste des travailleurs exposés aux agents biologiques des groupes 3 et 4, qu'il conserve pendant la durée prescrite par l'article 11 de la directive 2000/54/CE.",
+      "words": 136,
       "leg_refs": [
         78,
         82
@@ -456,11 +462,12 @@
       "code_num": "R. 25",
       "livre": "Livre IV — Santé et sécurité au travail (strict plancher UE)",
       "titre": "Visite médicale d'embauche réservée aux seuls postes à risques",
-      "art_leg": "Art. 83",
+      "art_leg": "Art. 43, Art. 83",
       "base_ue": "Dir. 89/391/CEE (art. 14)",
-      "texte": "1. En application de l'article 83, la visite médicale d'embauche et le suivi médical périodique ne sont obligatoires que pour les salariés affectés à des postes exposés à un risque particulier identifié par le DUERP ou par une directive européenne (agents CMR, amiante, agents biologiques dangereux, rayonnements ionisants, bruit ou vibrations dépassant les seuils d'action, conduite d'engins dangereux et travail de nuit). 2. Ce suivi est assuré, au libre choix de l'employeur, par un médecin du travail, un médecin agréé ou, sous protocole médical, par un infirmier en santé au travail, y compris par téléconsultation lorsque l'examen physique n'est pas requis. 3. Toute visite d'embauche systématique et toute cotisation forfaitaire obligatoire à un service de santé au travail pour les postes sans risque particulier sont supprimées.",
-      "words": 126,
+      "texte": "1. En application de l'article 83, la surveillance de santé n'est obligatoire que pour les salariés, quel que soit leur contrat, affectés à des postes exposés à un risque particulier identifié par l'évaluation des risques ou visé par une directive particulière (agents CMR, amiante, agents biologiques dangereux, rayonnements ionisants, bruit ou vibrations au-delà des seuils d'action), ainsi que pour les travailleurs de nuit dans les conditions de l'article 43, paragraphe 3. Tout salarié qui le souhaite en bénéficie à intervalles réguliers. 2. Ce suivi est assuré par un médecin du travail ou un médecin agréé, qui peut en confier certains examens, sous protocole et sous sa responsabilité, à un infirmier en santé au travail. 3. Aucune visite d'embauche systématique ni aucune cotisation forfaitaire à un service de santé au travail n'est exigée pour les postes sans risque particulier.",
+      "words": 138,
       "leg_refs": [
+        43,
         83
       ],
       "internal_r_refs": []
@@ -472,8 +479,8 @@
       "titre": "Travaux interdits aux jeunes travailleurs et aux femmes enceintes",
       "art_leg": "Art. 6, Art. 35, Art. 84",
       "base_ue": "Dir. 94/33/CE ; Dir. 92/85/CEE",
-      "texte": "1. Les agents, procédés et travaux interdits aux jeunes de moins de dix-huit ans et aux salariées enceintes, accouchées ou allaitantes sont strictement ceux énumérés aux annexes des directives 94/33/CE et 92/85/CEE. 2. Les jeunes en formation professionnelle peuvent être affectés à certains travaux réglementés nécessaires à leur apprentissage sous la surveillance d'une personne compétente, après simple déclaration électronique de l'employeur ou de l'établissement de formation sur le portail numérique unique, sans autorisation administrative préalable. 3. Dès qu'une salariée informe l'employeur de sa grossesse, celui-ci évalue l'exposition du poste et procède aux aménagements ou au reclassement temporaire requis par l'article 35.",
-      "words": 105,
+      "texte": "1. Les travaux interdits aux jeunes de moins de dix-huit ans sont ceux définis à l'article 84, paragraphe 1, notamment les travaux énumérés à l'annexe de la directive 94/33/CE. Les travaux interdits aux salariées enceintes ou allaitantes sont ceux énumérés à l'annexe II de la directive 92/85/CEE. 2. Les jeunes en formation professionnelle peuvent être affectés aux travaux mentionnés au paragraphe 1 lorsque cette dérogation est indispensable à leur formation, sous la surveillance d'une personne compétente, sans déclaration ni autorisation administrative préalable. 3. Dès qu'une salariée informe l'employeur de sa grossesse, celui-ci évalue l'exposition du poste et procède aux aménagements ou au reclassement temporaire requis par l'article 35.",
+      "words": 112,
       "leg_refs": [
         6,
         35,
@@ -557,9 +564,9 @@
       "livre": "Livre V — Représentation (CSE >= 50), négociation et licenciements collectifs",
       "titre": "Dépôt numérique des accords d'entreprise et référendum direct",
       "art_leg": "Art. 92, Art. 93, Art. 94, Art. 95",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. Tout accord d'entreprise signé conformément à l'article 92 est déposé en un fichier numérique unique sur le portail prévu à l'article R. 2. Ce dépôt délivre un récépissé instantané et confère à l'accord une opposabilité immédiate dès la date qu'il fixe, sans contrôle de légalité ni agrément administratif préalable. 2. Lorsque l'employeur soumet un projet d'accord à la consultation directe des salariés par référendum, le texte est communiqué au moins quinze jours avant le scrutin électronique ou secret, organisé dans des conditions garantissant la confidentialité du vote. 3. Les parties peuvent demander lors du dépôt l'occultation des éléments couverts par le secret des affaires.",
-      "words": 105,
+      "base_ue": "—",
+      "texte": "1. Tout accord d'entreprise signé conformément à l'article 92 est déposé en un fichier numérique unique sur le portail prévu à l'article R. 2. Ce dépôt délivre un récépissé instantané. L'accord entre en vigueur dès sa signature et son dépôt, ou à la date ultérieure qu'il fixe, sans contrôle de légalité ni agrément administratif préalable. 2. Lorsque l'employeur soumet un projet d'accord à la consultation directe des salariés par référendum, le texte est communiqué au moins quinze jours avant le scrutin électronique ou secret, organisé dans des conditions garantissant la confidentialité du vote. 3. Les parties peuvent demander lors du dépôt l'occultation des éléments couverts par le secret des affaires.",
+      "words": 110,
       "leg_refs": [
         92,
         93,
@@ -652,16 +659,15 @@
       "num": 37,
       "code_num": "R. 37",
       "livre": "Livre VI — Plateformes, détachement, prud'hommes et inspection du travail",
-      "titre": "Saisine numérique simplifiée de la juridiction du travail et barème indemnitaire",
-      "art_leg": "Art. 67, Art. 76, Art. 97, Art. 98",
-      "base_ue": "Sécurité juridique",
-      "texte": "1. Le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire visée à l'article 98 est saisi par requête électronique simplifiée sur le portail de la justice, accompagnée des pièces numérisées et de l'exposé succinct des demandes. 2. Sauf demande conjointe de conciliation, le dossier est orienté immédiatement vers la mise en état numérique afin de permettre un jugement au fond dans le délai cible de six mois. 3. Hors les cas de nullité impérative de l'article 66 ouvrant droit à réparation intégrale, le juge applique le barème lisible de l'article 67 plafonné à un demi-mois de salaire brut par année d'ancienneté dans la limite absolue de six mois de salaire brut.",
-      "words": 113,
+      "titre": "Saisine numérique de la juridiction du travail et barème indemnitaire",
+      "art_leg": "Art. 66, Art. 67, Art. 83, Art. 98",
+      "base_ue": "—",
+      "texte": "1. La chambre sociale du tribunal judiciaire mentionnée à l'article 98 est saisie par requête électronique sur le portail de la justice. Les contestations des avis, propositions ou conclusions du médecin du travail sont formées dans le délai de quinze jours devant la juridiction mentionnée au second alinéa du même article, selon la procédure accélérée au fond. 2. Sauf demande conjointe de conciliation, le dossier est orienté immédiatement vers la mise en état numérique, en vue d'une décision au fond dans le délai cible de six mois. 3. Pour les litiges mentionnés à l'article 67, paragraphe 2, le juge applique le barème de cet article. En cas de nullité prononcée sur le fondement de l'article 66, la réparation est celle prévue à l'article 67, paragraphe 1.",
+      "words": 126,
       "leg_refs": [
         66,
         67,
-        76,
-        97,
+        83,
         98
       ],
       "internal_r_refs": []
@@ -671,15 +677,12 @@
       "code_num": "R. 38",
       "livre": "Livre VI — Plateformes, détachement, prud'hommes et inspection du travail",
       "titre": "Médiation, arbitrage conventionnel et homologation rapide",
-      "art_leg": "Art. 97, Art. 98",
-      "base_ue": "Sécurité juridique",
-      "texte": "1. L'accord issu d'une médiation conventionnelle ou la sentence arbitrale rendue en application de l'article 97 peut être soumis par voie électronique au président de la juridiction compétente aux fins d'homologation ou d'exequatur. 2. Le juge statue sur pièces dans un délai de quinze jours calendaires, en vérifiant uniquement le respect de l'ordre public impératif du présent code. 3. La saisine d'un médiateur suspend le cours de la prescription des articles 60 et 76 à compter de l'acceptation écrite de la médiation par les deux parties et jusqu'à son terme constaté par écrit.",
-      "words": 93,
+      "art_leg": "Art. 97",
+      "base_ue": "—",
+      "texte": "1. L'accord issu d'une médiation conventionnelle ou la sentence arbitrale rendue en application de l'article 97 peut être soumis par voie électronique au président de la juridiction compétente aux fins d'homologation ou d'exequatur. 2. Le juge statue sur pièces dans un délai de quinze jours calendaires. Il vérifie le respect de l'ordre public du présent code et, pour une sentence arbitrale, que le litige ne relève pas des actions que l'article 97 réserve au juge judiciaire, sauf compromis conclu après la naissance du litige.",
+      "words": 84,
       "leg_refs": [
-        60,
-        76,
-        97,
-        98
+        97
       ],
       "internal_r_refs": []
     },
@@ -687,35 +690,28 @@
       "num": 39,
       "code_num": "R. 39",
       "livre": "Livre VI — Plateformes, détachement, prud'hommes et inspection du travail",
-      "titre": "Contrôle ciblé de l'inspection du travail, rescrit et droit à l'erreur",
+      "titre": "Contrôle ciblé de l'inspection du travail, demande de réponse écrite et droit à l'erreur",
       "art_leg": "Art. 96",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. Les agents de contrôle de l'inspection du travail concentrent leurs contrôles sur la sécurité physique des travailleurs, la lutte contre le travail forcé ou illégal et le respect des planchers impératifs du droit de l'Union européenne. 2. Tout employeur peut solliciter via le portail numérique unique un rescrit social portant sur l'application d'une règle du présent code ; la réponse est rendue sous trente jours et est opposable à l'administration dans les conditions de l'article R. 2. 3. Hors discriminations, harcèlement, représailles, travail dissimulé ou danger grave et imminent, tout premier manquement de faible gravité commis de bonne foi fait l'objet d'une mise en demeure accordant un délai de régularisation de quinze à soixante jours avant toute proposition d'amende.",
-      "words": 119,
+      "base_ue": "—",
+      "texte": "1. Les agents de contrôle de l'inspection du travail exercent leurs missions de conseil et de contrôle dans les conditions de l'article 96. 2. Tout employeur peut demander, sur le portail numérique unique, une réponse écrite de l'administration sur l'application d'une règle du présent code à sa situation ; la réponse est rendue dans un délai de trente jours. 3. Lorsque le manquement est de faible gravité, commis de bonne foi pour la première fois et susceptible de régularisation, l'inspection peut adresser une mise en demeure accordant un délai de régularisation de quinze à soixante jours au lieu de proposer une sanction. Cette faculté ne s'applique ni aux discriminations, au harcèlement et aux représailles, ni aux atteintes à la confidentialité des signalements, ni au travail dissimulé, ni aux situations de danger grave et imminent.",
+      "words": 133,
       "leg_refs": [
         96
       ],
-      "internal_r_refs": [
-        2
-      ]
+      "internal_r_refs": []
     },
     {
       "num": 40,
       "code_num": "R. 40",
       "livre": "Livre VI — Plateformes, détachement, prud'hommes et inspection du travail",
       "titre": "Procédure contradictoire et plafond des amendes administratives",
-      "art_leg": "Art. 99, Art. 104, Art. 105",
-      "base_ue": "Sécurité juridique",
-      "texte": "1. Lorsque l'autorité administrative envisage de prononcer une amende administrative sur le fondement de l'article 104, elle notifie par voie électronique à l'employeur les faits reprochés, la règle violée et le montant envisagé, en lui ouvrant un délai de quinze jours calendaires pour présenter ses observations. 2. Le montant prononcé respecte strictement les plafonds légaux de quatre mille euros par salarié concerné (dix mille euros pour les manquements aux articles 7, 9, 10 et 12) et de cinquante mille euros pour les manquements ne concernant pas des salariés déterminés, avec minoration obligatoire pour les entreprises de moins de cinquante salariés de bonne foi. 3. En cas de concours de sanctions, le montant cumulé ne peut excéder le plafond le plus élevé encouru.",
-      "words": 122,
+      "art_leg": "Art. 99, Art. 104",
+      "base_ue": "—",
+      "texte": "1. Lorsque l'autorité administrative envisage de prononcer une amende administrative sur le fondement de l'article 104, elle notifie par voie électronique à l'employeur le manquement retenu, la règle méconnue et la sanction envisagée, et l'invite à présenter ses observations dans un délai de quinze jours. 2. Le montant est fixé dans les limites prévues à l'article 104, paragraphe 2, en tenant compte des critères énoncés au paragraphe 3 du même article, notamment la bonne foi de l'employeur, ses ressources et ses charges. 3. Lorsqu'un même manquement est susceptible de plusieurs sanctions, le montant global prononcé ne peut dépasser le montant le plus élevé de l'une des sanctions encourues, conformément à l'article 104, paragraphe 5.",
+      "words": 114,
       "leg_refs": [
-        7,
-        9,
-        10,
-        12,
         99,
-        104,
-        105
+        104
       ],
       "internal_r_refs": []
     },
@@ -723,11 +719,11 @@
       "num": 41,
       "code_num": "R. 41",
       "livre": "Livre VI — Plateformes, détachement, prud'hommes et inspection du travail",
-      "titre": "Table de concordance des valeurs de référence hors Code du travail",
+      "titre": "Valeurs de référence hors code du travail",
       "art_leg": "Art. 106",
-      "base_ue": "Sécurité juridique",
-      "texte": "1. Avant l'entrée en vigueur du présent code, la table de concordance prévue à l'article 106 est publiée par décret en Conseil d'État et mise en ligne sur le portail numérique unique. 2. Elle substitue, dans les seuls textes extérieurs au présent code (sécurité sociale, fiscalité, aides publiques et action sociale), la valeur horaire de référence revalorisée chaque 1er janvier selon l'indice des prix à la consommation hors tabac et la durée de référence de trente-cinq heures hebdomadaires et mille six cent sept heures annuelles. 3. Cette table est purement technique et ne crée aucune obligation de salaire minimal ni de durée du travail dans les relations entre employeurs et salariés.",
-      "words": 111,
+      "base_ue": "—",
+      "texte": "1. La table de concordance prévue à l'article 106, paragraphe 3, est établie par un décret en Conseil d'État distinct. À compter de l'entrée en vigueur du présent code, dans tous les textes extérieurs au présent code, toute référence au salaire minimum de croissance s'entend de la valeur horaire de référence, et toute référence à la durée légale du travail s'entend de la durée de référence, définies à l'article 106, paragraphe 1. 2. Relèvent notamment de cette substitution : la réduction générale des cotisations patronales (code de la sécurité sociale, art. L. 241-13), la validation des trimestres d'assurance vieillesse (même code) et le régime social et fiscal des heures supplémentaires (même code, art. L. 241-18 ; code général des impôts, art. 81 quater). 3. Ces valeurs ne créent aucune obligation dans les relations entre employeurs et salariés.",
+      "words": 135,
       "leg_refs": [
         106
       ],
@@ -737,11 +733,11 @@
       "num": 42,
       "code_num": "R. 42",
       "livre": "Livre VII — Dispositions transitoires, abrogations et entrée en vigueur",
-      "titre": "Maintien transitoire limité aux seules transpositions UE sectorielles non reprises",
+      "titre": "Maintien des transpositions de l'Union non reprises",
       "art_leg": "Art. 103",
-      "base_ue": "Sécurité juridique UE",
-      "texte": "1. En application de l'article 103, paragraphe 1, le portail numérique unique publie, avant l'entrée en vigueur du présent code, la liste limitative des dispositions réglementaires sectorielles transposant un acte spécifique de l'Union européenne non repris par le présent code, notamment dans les transports routiers, ferroviaires, aériens et maritimes. 2. Ces dispositions demeurent temporairement applicables dans la stricte mesure requise par le droit de l'Union européenne jusqu'à leur codification dans le code sectoriel correspondant, qui intervient au plus tard dans les vingt-quatre mois suivant l'entrée en vigueur du présent code.",
-      "words": 90,
+      "base_ue": "—",
+      "texte": "1. En application de l'article 103, paragraphe 1, les dispositions de l'ancien code du travail qui transposent un acte de l'Union européenne non repris par le présent code demeurent en vigueur jusqu'à leur reprise. 2. Le portail numérique unique publie, avant l'entrée en vigueur du présent code, une liste indicative de ces dispositions, notamment dans les transports routiers, ferroviaires, aériens et maritimes. Cette liste est sans incidence sur le maintien prévu au paragraphe 1.",
+      "words": 74,
       "leg_refs": [
         103
       ],
@@ -753,51 +749,45 @@
       "livre": "Livre VII — Dispositions transitoires, abrogations et entrée en vigueur",
       "titre": "Transfert des dispositions réglementaires hors droit du travail",
       "art_leg": "Art. 103",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. Les dispositions réglementaires relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, au service public de l'emploi et à la formation professionnelle initiale sont transférées, à droit constant et sans formalité nouvelle pour les employeurs, vers les parties réglementaires du code de la sécurité sociale et du code de l'éducation. 2. Ce transfert ne peut en aucun cas rétablir au sein de ces codes une obligation déclarative, un registre ou un seuil d'effectif supprimé par le présent code, sous peine d'inopposabilité dans les conditions prévues à l'article R. 1.",
-      "words": 90,
+      "base_ue": "—",
+      "texte": "1. Les dispositions réglementaires relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial, qui relèvent des régimes propres mentionnés à l'article 103, paragraphe 2, sont transférées à droit constant vers les parties réglementaires du code de la sécurité sociale et du code de l'éducation. 2. Ce transfert ne rétablit aucune obligation déclarative, aucun registre ni aucun seuil d'effectif supprimé par le présent code.",
+      "words": 73,
       "leg_refs": [
         103
       ],
-      "internal_r_refs": [
-        1
-      ]
+      "internal_r_refs": []
     },
     {
       "num": 44,
       "code_num": "R. 44",
       "livre": "Livre VII — Dispositions transitoires, abrogations et entrée en vigueur",
-      "titre": "Abrogation des 7 085 articles réglementaires antérieurs et extinction des circulaires",
-      "art_leg": "Art. 1, Art. 103",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. À la date d'entrée en vigueur du présent code, l'intégralité des sept mille quatre-vingt-cinq articles réglementaires (R., D. et A.) des huit parties de l'ancien code du travail est abrogée, sous la seule réserve transitoire strictement définie à l'article R. 42. 2. Sont simultanément abrogés tous les arrêtés d'application, décisions techniques, instructions de la DGT, circulaires ministérielles et questions-réponses administratives pris pour l'application de l'ancien code. 3. Tout acte infra-réglementaire résiduel non consolidé sur le portail numérique unique s'éteint automatiquement à l'expiration du délai de douze mois prévu à l'article R. 1.",
-      "words": 93,
+      "titre": "Abrogation des 7 085 articles réglementaires antérieurs et sort des circulaires",
+      "art_leg": "Art. 93, Art. 103",
+      "base_ue": "—",
+      "texte": "1. Sont abrogées les dispositions réglementaires antérieures du code du travail, soit sept mille quatre-vingt-cinq articles (R., D. et A.), sous réserve de celles que l'article 103, paragraphe 1, maintient en vigueur, qui demeurent applicables jusqu'à leur reprise, et des transferts prévus à l'article R. 43. 2. Les arrêtés, instructions et circulaires pris pour l'application de l'ancien code sont abrogés dans les conditions prévues à l'article R. 1, paragraphe 3 ; les arrêtés d'extension demeurent régis par l'article 93, paragraphe 2. 3. Ces abrogations sont sans effet sur les décisions individuelles prises antérieurement.",
+      "words": 92,
       "leg_refs": [
-        1,
+        93,
         103
       ],
       "internal_r_refs": [
         1,
-        42
+        43
       ]
     },
     {
       "num": 45,
       "code_num": "R. 45",
       "livre": "Livre VII — Dispositions transitoires, abrogations et entrée en vigueur",
-      "titre": "Entrée en vigueur et audit annuel anti-inflation normative",
-      "art_leg": "Art. 1, Art. 103",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. La présente partie réglementaire entre en vigueur à la même date que la partie législative du code du travail minimal, soit douze mois après sa promulgation, à l'exception des articles R. 2, R. 41 et R. 42 qui entrent en vigueur dès la publication du présent décret afin d'assurer le déploiement du portail numérique unique et de la table de concordance. 2. Chaque année au 1er mars, un rapport public automatisé publié sur le portail recense le nombre exact d'articles réglementaires, le nombre de mots et toute création de formalité, afin de garantir le respect permanent du verrou anti-rebureaucratisation institué à l'article R. 1.",
-      "words": 105,
+      "titre": "Entrée en vigueur et rapport annuel",
+      "art_leg": "Art. 103",
+      "base_ue": "—",
+      "texte": "1. La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit douze mois après sa promulgation, conformément à l'article 103, paragraphe 3. Par exception, le paragraphe 2 de l'article R. 42 s'applique dès la publication du présent décret. 2. Chaque année, le ministre chargé du travail publie sur le portail numérique unique un rapport recensant le nombre d'articles réglementaires du présent code et les formalités créées au cours de l'année écoulée.",
+      "words": 80,
       "leg_refs": [
-        1,
         103
       ],
       "internal_r_refs": [
-        1,
-        2,
-        41,
         42
       ]
     }

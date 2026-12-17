@@ -27,6 +27,9 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from code_cgi_minimal.reglementaire import ARTICLES_R
+from scripts.appliquer_corrections_reglementaire import appliquer as _appliquer_corrections
+
+ARTICLES_R = _appliquer_corrections(ARTICLES_R, "code_cgi_minimal")  # V10.2 : mise en cohérence avec la partie législative
 
 OUT_DIR = PROJECT_ROOT / "code_cgi_minimal"
 LEG_JSON = OUT_DIR / "code_cgi_minimal.json"
@@ -91,14 +94,14 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
             "obligation déclarative",
             "liasse fiscale supplémentaire",
             "opposabilité asymétrique",
-            "douze mois",
+            "date d'entrée en vigueur",
         )
     )
     add_test(
         "OP-01",
         "Verrou anti-rebureaucratisation fiscale & fin du BOFiP normatif (R. 1)",
         ok1,
-        "Interdiction d'ajouter obligations/liasses/conditions hors loi ou UE + opposabilité asymétrique du BOFiP + abrogation à 12 mois.",
+        "Interdiction d'ajouter obligations/liasses/conditions hors loi ou UE + opposabilité asymétrique du BOFiP + abrogation à l'entrée en vigueur (sauf maintien de l'art. 63).",
     )
 
     # Test 2: Déclaration préremplie unique en 1 page, PAS/acompte & PFU 15 % (R. 5, R. 6)
@@ -108,7 +111,7 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
         "prérempli unique" in t2a
         and "une page" in t2a
         and "prélèvement à la source" in t2a
-        and "trimestriel" in t2a
+        and "acompte mensuel" in t2a
         and "15 %" in t2b
         and "impôt sur la fortune immobilière" in t2b
     )

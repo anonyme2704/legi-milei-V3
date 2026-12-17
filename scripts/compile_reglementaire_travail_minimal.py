@@ -26,6 +26,9 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from code_travail_minimal.reglementaire import ARTICLES_R
+from scripts.appliquer_corrections_reglementaire import appliquer as _appliquer_corrections
+
+ARTICLES_R = _appliquer_corrections(ARTICLES_R, "code_travail_minimal")  # V10.2 : mise en cohérence avec la partie législative
 
 OUT_DIR = PROJECT_ROOT / "code_travail_minimal"
 LEG_JSON = OUT_DIR / "code_travail_minimal.json"
@@ -105,20 +108,19 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
     ok2 = all(
         k in t2
         for k in (
-            "six lignes",
+            "six mentions",
             "salaire brut",
             "cotisations sociales",
-            "net imposable",
-            "net à payer",
-            "congés payés",
-            "date de paiement",
+            "impôt retenu à la source",
+            "montant net versé",
+            "aucune autre mention",
         )
     )
     add_test(
         "OP-02",
-        "Bulletin de paie simplifié limité à 6 lignes obligatoires (R. 9)",
+        "Relevé de paie limité aux 6 mentions de l'article 52 (R. 9)",
         ok2,
-        "6 lignes strictes : brut, cotisations, net imposable, net à payer, congés payés, période/date.",
+        "6 mentions fermées (art. 52) : parties, période, brut, cotisations, impôt à la source, net versé.",
     )
 
     # Test 3: Opt-out individuel écrit 48 h (R. 16)

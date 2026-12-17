@@ -1,0 +1,18 @@
+{"remplacements": [
+ {"article": "R. 21", "champ": "texte", "ancien": "selon un calendrier fixé par arrêté conjoint des ministres intéressés.", "nouveau": "à une date fixée, pour chacun de ces gestionnaires, par décret en Conseil d'État conformément à l'article 12.", "points": ["R. 21 : calendrier du transfert renvoyé à un arrêté"]},
+ {"article": "R. 8", "champ": "texte", "ancien": " Les frais de gestion sont plafonnés par arrêté.", "nouveau": "", "points": ["R. 8 : plafonnement par arrêté des frais de gestion d'organismes privés sans base légale"]},
+ {"article": "R. 1", "champ": "texte", "ancien": "sauf s'ils ont été repris dans le répertoire numérique unique avant cette date et sous réserve", "nouveau": "sous réserve", "points": ["Répertoire numérique unique non institué (règle 4)"]}
+],
+ "non_corriges": [
+  {"point": "M106", "raison": "Table de concordance renvoyée par l'article 46, III, à un décret distinct ; elle n'est pas rédigée ici."},
+  {"point": "R. 8 : modalités d'abondement, de transfert et de sortie du compte de capitalisation renvoyées à un décret en Conseil d'État ultérieur", "raison": "Le taux d'abondement employeur est un choix budgétaire qu'aucun texte ne fixe ; il ne peut être inventé dans la présente correction (voir a_valider)."}
+ ],
+ "ecartes": [],
+ "a_remonter_dans_la_loi": [
+  {"article_R": "R. 5", "regle": "Barème de la pension de réversion (taux, conditions d'âge, de durée de mariage, de ressources).", "pourquoi": "I237 : l'article 9 annonce un « barème unique lisible » sans le fixer ; touchant aux garanties fondamentales des fonctionnaires civils et militaires, il doit être fixé par la loi ou faire l'objet d'une habilitation expresse d'un décret en Conseil d'État. En l'état, le renvoi de R. 5 est vide."},
+  {"article_R": "R. 11", "regle": "Règles de calcul de la pension militaire d'invalidité (taux d'invalidité, valeur du point, grades).", "pourquoi": "I237 : l'article 17 n'en fixe aucune ; le droit à réparation des militaires touche aux garanties fondamentales. En l'état, le renvoi de R. 11 aux « conditions fixées par la loi » est vide."}
+ ],
+ "a_valider": [
+  {"article_R": "R. 21", "valeur": "dates de transfert de l'ENIM et des services de la défense", "question": "Fixer la date de transfert de chaque gestionnaire, dans la limite légale de trente-six mois."},
+  {"article_R": "R. 8", "valeur": "taux d'abondement employeur et règles de transfert du compte de capitalisation", "question": "Arbitrage à rendre pour que le compte ouvert de plein droit par l'article 3 soit opérant."}
+ ]}

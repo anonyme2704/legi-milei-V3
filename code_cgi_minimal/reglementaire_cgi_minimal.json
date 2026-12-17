@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16 23:17:21",
+  "generated_at": "2026-12-17 17:33:29",
   "title": "Partie réglementaire minimale du Code général des impôts & procédures fiscales (R. 1 à R. 35)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 35,
-    "words_count": 3979,
-    "avg_words_per_article": 113.7,
-    "leg_refs_checked": 79,
+    "words_count": 3985,
+    "avg_words_per_article": 113.9,
+    "leg_refs_checked": 78,
     "broken_leg_refs": 0,
     "internal_refs_checked": 34,
     "broken_internal_refs": 0,
@@ -27,7 +27,7 @@
       "id": "OP-01",
       "label": "Verrou anti-rebureaucratisation fiscale & fin du BOFiP normatif (R. 1)",
       "passed": true,
-      "detail": "Interdiction d'ajouter obligations/liasses/conditions hors loi ou UE + opposabilité asymétrique du BOFiP + abrogation à 12 mois."
+      "detail": "Interdiction d'ajouter obligations/liasses/conditions hors loi ou UE + opposabilité asymétrique du BOFiP + abrogation à l'entrée en vigueur (sauf maintien de l'art. 63)."
     },
     {
       "id": "OP-02",
@@ -78,18 +78,17 @@
       "code_num": "R. 1",
       "livre": "Livre I — Verrou anti-rebureaucratisation fiscale et portail unique",
       "titre": "Verrou anti-rebureaucratisation fiscale et fin du BOFiP normatif",
-      "art_leg": "Art. 1, Art. 49, Art. 59",
-      "base_ue": "Anti-bureaucratie ; Art. 34 Constitution",
-      "texte": "1. Aucun décret, arrêté, circulaire ou instruction administrative, notamment publiée au Bulletin officiel des finances publiques (BOFiP), ne peut créer une obligation déclarative, une liasse fiscale supplémentaire, un formulaire impératif ou une condition de fond ou de forme non expressément inscrite dans la partie législative du présent code ou dans une directive ou un règlement de l'Union européenne. 2. Le BOFiP est régi par une opposabilité asymétrique stricte : il protège le contribuable de bonne foi qui s'y conforme au jour de l'opération, mais ne peut jamais fonder une imposition ou un redressement. 3. Toutes les instructions administratives et commentaires doctrinaux non expressément consolidés sur le portail mentionné à l'article R. 2 sont abrogés de plein droit à l'expiration d'un délai de douze mois.",
-      "words": 123,
+      "art_leg": "Art. 1, Art. 49, Art. 59, Art. 63",
+      "base_ue": "—",
+      "texte": "1. Les arrêtés, instructions et circulaires pris pour l'application du présent code, notamment ceux publiés au Bulletin officiel des finances publiques (BOFiP), ne peuvent instituer aucune obligation déclarative, liasse fiscale supplémentaire, formalité, autorisation, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne. 2. Conformément à l'article 49, la doctrine publiée obéit à une opposabilité asymétrique : elle ne peut fonder aucune obligation, imposition ni sanction ; le contribuable de bonne foi peut s'en prévaloir au jour de l'opération. 3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions abrogées par l'article 59 sont abrogés à la date d'entrée en vigueur du présent code, à l'exception de ceux qui assurent l'application des dispositions maintenues par l'article 63.",
+      "words": 132,
       "leg_refs": [
         1,
         49,
-        59
+        59,
+        63
       ],
-      "internal_r_refs": [
-        2
-      ]
+      "internal_r_refs": []
     },
     {
       "num": 2,
@@ -97,9 +96,9 @@
       "livre": "Livre I — Verrou anti-rebureaucratisation fiscale et portail unique",
       "titre": "Portail fiscal numérique unique et principe « dites-le-nous une fois »",
       "art_leg": "Art. 10, Art. 45, Art. 48",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "1. L'ensemble des déclarations fiscales, options, paiements, demandes de rescrit, de remboursement et réclamations prévus par le présent code s'effectue par voie électronique sur un portail fiscal numérique unique public, gratuit et accessible par interface de programmation ouverte. 2. En application du principe « dites-le-nous une fois », aucune donnée déjà détenue par une administration fiscale, sociale ou douanière ne peut être redemandée au contribuable. 3. Chaque dépôt ou notification sur le portail délivre instantanément un récépissé électronique horodaté faisant foi de la date de transmission, en remplacement de tout envoi postal recommandé ou formulaire papier imposé par des textes antérieurs.",
-      "words": 99,
+      "base_ue": "—",
+      "texte": "1. L'ensemble des déclarations fiscales, options, paiements, demandes de rescrit, de remboursement et réclamations prévus par le présent code peut s'effectuer par voie électronique sur un portail fiscal numérique unique public, gratuit et accessible par interface de programmation ouverte. Le contribuable qui n'est pas en mesure de procéder par voie électronique peut effectuer ces démarches par tout autre moyen auprès d'un service des impôts. 2. En application du principe « dites-le-nous une fois », aucune donnée déjà détenue par une administration fiscale, sociale ou douanière ne peut être redemandée au contribuable. 3. Chaque dépôt ou notification sur le portail délivre instantanément un récépissé électronique horodaté faisant foi de la date de transmission, sans envoi postal recommandé ni formulaire papier.",
+      "words": 117,
       "leg_refs": [
         10,
         45,
@@ -112,14 +111,13 @@
       "code_num": "R. 3",
       "livre": "Livre I — Verrou anti-rebureaucratisation fiscale et portail unique",
       "titre": "Computation des délais fiscaux et publication en données ouvertes",
-      "art_leg": "Art. 11, Art. 45, Art. 46",
-      "base_ue": "Règl. (CEE, Euratom) 1182/71 ; Art. 14 & 15 DDHC",
-      "texte": "1. Sauf disposition spéciale du présent code, les délais fiscaux exprimés en jours, mois ou années sont computés conformément au règlement (CEE, Euratom) n° 1182/71 du Conseil ; tout délai expirant un samedi, un dimanche ou un jour férié légal est prorogé au premier jour ouvrable suivant. 2. La domiciliation fiscale mentionnée à l'article 11 s'apprécie au vu des justificatifs usuels de foyer ou de séjour de plus de cent quatre-vingt-trois jours, sans déclaration préalable de départ. 3. Avant le 31 mars de chaque année, le ministère chargé du budget publie en données ouvertes, conformément aux articles 45 et 46, le rendement exact, le coût de collecte et l'affectation budgétaire de chaque impôt.",
-      "words": 113,
+      "art_leg": "Art. 11, Art. 45",
+      "base_ue": "—",
+      "texte": "1. Sauf disposition spéciale du présent code, les délais fiscaux exprimés en jours, mois ou années sont computés selon les règles du règlement (CEE, Euratom) n° 1182/71 du Conseil, auxquelles il est renvoyé ; tout délai expirant un samedi, un dimanche ou un jour férié légal est prorogé au premier jour ouvrable suivant. 2. La domiciliation fiscale mentionnée à l'article 11 s'apprécie au vu des justificatifs usuels de foyer ou de séjour de plus de cent quatre-vingt-trois jours, sans déclaration préalable de départ. 3. Avant le 31 mars de chaque année, le ministère chargé du budget publie en données ouvertes, conformément à l'article 45, la liste des impôts perçus, leur rendement exact, leur coût de collecte et leur affectation budgétaire.",
+      "words": 120,
       "leg_refs": [
         11,
-        45,
-        46
+        45
       ],
       "internal_r_refs": []
     },
@@ -130,8 +128,8 @@
       "titre": "Mise en œuvre du bouclier anti-confiscatoire à 50 %",
       "art_leg": "Art. 2",
       "base_ue": "Art. 13 & 17 DDHC",
-      "texte": "1. Pour l'application du plafonnement à 50 % prévu à l'article 2, le contribuable dépose sur le portail mentionné à l'article R. 2 une demande dématérialisée unique récapitulant ses revenus réalisés ou encaissés et les impositions acquittées au titre de l'année considérée, à l'exclusion des plus-values latentes. 2. L'administration contrôle automatiquement ces éléments à partir des données dont elle dispose déjà sans exiger d'attestation papier redondante. 3. L'excédent constaté est restitué par virement bancaire dans un délai maximal de trente jours suivant la validation de la demande ou imputé, au choix du contribuable, sur les acomptes de l'année en cours, avec intérêts moratoires automatiques en cas de dépassement.",
-      "words": 107,
+      "texte": "1. Pour l'application du plafonnement à 50 % prévu à l'article 2, le contribuable dépose sur le portail mentionné à l'article R. 2 une demande dématérialisée unique récapitulant ses revenus réalisés ou encaissés et les impositions acquittées au titre de l'année considérée, à l'exclusion des plus-values latentes. 2. L'administration contrôle automatiquement ces éléments à partir des données dont elle dispose déjà sans exiger d'attestation papier redondante. 3. L'excédent constaté est restitué par virement bancaire dans un délai maximal de trente jours suivant la validation de la demande.",
+      "words": 86,
       "leg_refs": [
         2
       ],
@@ -146,8 +144,8 @@
       "titre": "Déclaration préremplie unique en une page, prélèvement à la source et acompte",
       "art_leg": "Art. 3, Art. 4, Art. 10",
       "base_ue": "Simplification déclarative",
-      "texte": "1. La déclaration annuelle d'impôt sur le revenu est réduite à un formulaire prérempli unique tenant sur une page, intégrant automatiquement l'abattement universel de 15 000 euros par part prévu à l'article 3 et l'option forfaitaire de 10 % pour frais professionnels mentionnée à l'article 4. 2. Les foyers ne percevant que des revenus transmis par des tiers bénéficient de la déclaration automatique tacite sans aucune formalité. 3. L'impôt est recouvré par prélèvement à la source contemporain ou, pour les revenus non soumis à retenue, par acompte mensuel ou trimestriel librement modulable en ligne sur le portail prévu à l'article R. 2 avec effet immédiat au mois suivant.",
-      "words": 107,
+      "texte": "1. La déclaration annuelle d'impôt sur le revenu est réduite à un formulaire prérempli unique tenant sur une page, intégrant automatiquement l'abattement universel de 15 000 euros par part prévu à l'article 3 et l'option forfaitaire de 10 % pour frais professionnels mentionnée à l'article 4. 2. Les foyers ne percevant que des revenus transmis par des tiers bénéficient de la déclaration automatique tacite sans aucune formalité. 3. L'impôt est recouvré par prélèvement à la source contemporain ou, pour les revenus non soumis à retenue, par acompte mensuel librement modulable en ligne sur le portail prévu à l'article R. 2 avec effet immédiat au mois suivant.",
+      "words": 105,
       "leg_refs": [
         3,
         4,
@@ -164,8 +162,8 @@
       "titre": "Prélèvement forfaitaire unique (15 %) et plus-values mobilières et immobilières",
       "art_leg": "Art. 5, Art. 6, Art. 7",
       "base_ue": "Simplification épargne et patrimoine",
-      "texte": "1. Le prélèvement forfaitaire unique libératoire de 15 % prévu à l'article 5 est prélevé à la source par l'établissement payeur établi en France ou déclaré en une ligne sur le formulaire unique mentionné à l'article R. 5 ; l'option pour le barème de l'article 3 s'exerce par simple case à cocher. 2. L'exonération des plus-values de cession de titres détenus depuis plus de dix ans et celle de la résidence principale ou des immeubles détenus depuis plus de quinze ans prévues aux articles 5 et 6 s'appliquent de plein droit, l'indexation sur l'inflation étant calculée selon l'indice officiel des prix à la consommation publié par l'INSEE. 3. En application de l'article 7, toute déclaration patrimoniale au titre de l'impôt sur la fortune immobilière est définitivement supprimée.",
-      "words": 125,
+      "texte": "1. Le prélèvement forfaitaire unique libératoire de 15 % prévu à l'article 5 est déclaré en une ligne sur le formulaire unique mentionné à l'article R. 5 ; l'option pour le barème de l'article 3 s'exerce par simple case à cocher. 2. L'exonération des plus-values de cession de titres détenus depuis plus de dix ans et celle de la résidence principale ou des immeubles détenus depuis plus de quinze ans prévues aux articles 5 et 6 s'appliquent de plein droit, l'indexation sur l'inflation étant calculée selon l'indice officiel des prix à la consommation publié par l'INSEE. 3. En application de l'article 7, toute déclaration patrimoniale au titre de l'impôt sur la fortune immobilière est définitivement supprimée.",
+      "words": 114,
       "leg_refs": [
         3,
         5,
@@ -182,9 +180,9 @@
       "livre": "Livre II — Impôt sur le revenu, IS et fiscalité du capital",
       "titre": "Successions, assurance-vie, transmission d'entreprises et dons",
       "art_leg": "Art. 8, Art. 44",
-      "base_ue": "Protection de l'épargne familiale",
-      "texte": "1. La déclaration de succession ou de donation et celle afférente aux contrats d'assurance-vie mentionnées à l'article 8 sont déposées par voie dématérialisée sur le portail prévu à l'article R. 2, qui applique automatiquement les exonérations entre époux ou partenaires liés par un pacte civil de solidarité et les abattements de 500 000 euros en ligne directe ou de 152 500 euros pour les autres bénéficiaires. 2. L'exonération intégrale de transmission d'entreprises prévue à l'article 8 est acquise sur dépôt d'un engagement unique de poursuite d'activité pendant quatre ans, sans attestation annuelle intermédiaire. 3. La déduction des dons prévue à l'article 44 est justifiée par le seul reçu électronique standardisé délivré par l'organisme bénéficiaire.",
-      "words": 114,
+      "base_ue": "—",
+      "texte": "1. La déclaration de succession ou de donation et celle afférente aux sommes versées au décès au titre des contrats d'assurance-vie sont déposées en ligne sur le portail prévu à l'article R. 2, qui applique automatiquement les exonérations et abattements prévus à l'article 8 : exonération entre époux ou partenaires liés par un pacte civil de solidarité, abattement de 500 000 euros en ligne directe et, pour les seules sommes versées au titre des contrats d'assurance-vie, abattement de 152 500 euros pour les autres bénéficiaires. 2. L'exonération de la transmission d'entreprises prévue à l'article 8 est acquise de plein droit ; la poursuite de l'activité économique pendant quatre ans est vérifiée à partir des déclarations déjà déposées, sans engagement préalable. 3. La déduction des dons prévue à l'article 44 est justifiée par le seul reçu électronique délivré par l'organisme bénéficiaire.",
+      "words": 138,
       "leg_refs": [
         8,
         44
@@ -217,9 +215,9 @@
       "livre": "Livre II — Impôt sur le revenu, IS et fiscalité du capital",
       "titre": "Amortissement libre immédiat à 100 % et report déficitaire illimité",
       "art_leg": "Art. 14, Art. 16",
-      "base_ue": "Compétitivité industrielle",
-      "texte": "1. L'amortissement libre et immédiat à 100 % des machines, équipements industriels, logiciels, matériels de recherche et investissements productifs neufs prévu à l'article 14 s'exerce directement par inscription en charge au compte de résultat de l'exercice d'acquisition, sans tableau d'amortissement fiscal dérogatoire ni agrément administratif préalable. 2. Le report en avant sans limitation de durée ni de montant des déficits fiscaux prévu à l'article 16 s'opère par simple report automatique de ligne sur le compte de résultat déposé sur le portail prévu à l'article R. 2. 3. L'option pour le report en arrière sur les trois exercices précédents (carry-back) s'exerce sur le portail et génère une créance immédiatement imputable sur l'impôt sur les sociétés ou remboursable sous trente jours en cas de cessation.",
-      "words": 122,
+      "base_ue": "—",
+      "texte": "1. L'amortissement libre et immédiat à 100 % des machines, équipements industriels, logiciels, matériels de recherche et investissements productifs neufs prévu à l'article 14 s'exerce directement par inscription en charge au compte de résultat de l'exercice d'acquisition, sans tableau d'amortissement fiscal dérogatoire ni agrément administratif préalable. 2. Le report en avant sans limitation de durée ni de montant des déficits fiscaux prévu à l'article 16 s'opère par simple report automatique de ligne sur le compte de résultat déposé sur le portail prévu à l'article R. 2. 3. L'option pour le report en arrière des déficits sur les bénéfices des trois exercices précédents (carry-back) prévue à l'article 16 s'exerce par simple mention sur le portail.",
+      "words": 113,
       "leg_refs": [
         14,
         16
@@ -300,8 +298,8 @@
       "titre": "Documentation prix de transfert OCDE et accord préalable en six mois",
       "art_leg": "Art. 23",
       "base_ue": "Principes directeurs OCDE",
-      "texte": "1. Pour l'application de l'article 23, la documentation des prix de transfert suit exclusivement le format standardisé de l'OCDE (fichier principal et fichier local) et n'est exigible que des entreprises dépassant les seuils internationaux applicables aux grands groupes, sans déclaration annuelle papier supplémentaire. 2. Toute entreprise peut solliciter en ligne sur le portail prévu à l'article R. 2 un accord préalable de prix de transfert en déposant une présentation synthétique de sa méthode de valorisation de pleine concurrence. 3. L'administration instruit la demande et notifie sa décision motivée dans le délai maximal de six mois fixé à l'article 23, l'accord conclu étant pleinement opposable pendant cinq exercices.",
-      "words": 107,
+      "texte": "1. Pour l'application de l'article 23, l'entreprise peut justifier du caractère de pleine concurrence de ses transactions au moyen d'une documentation au format standardisé de l'OCDE (fichier principal et fichier local) ; aucune documentation ni déclaration annuelle supplémentaire ne peut être exigée. 2. Toute entreprise peut solliciter en ligne sur le portail prévu à l'article R. 2 un accord préalable de prix de transfert en déposant une présentation synthétique de sa méthode de valorisation de pleine concurrence. 3. L'administration instruit la demande et notifie sa décision motivée dans le délai maximal de six mois fixé à l'article 23, l'accord conclu étant pleinement opposable pendant cinq exercices.",
+      "words": 105,
       "leg_refs": [
         23
       ],
@@ -367,14 +365,15 @@
       "titre": "Exonérations harmonisées, prorata de déduction et régimes particuliers de TVA",
       "art_leg": "Art. 29, Art. 61",
       "base_ue": "Dir. 2006/112/CE, titre IX et titre XII",
-      "texte": "1. Les exonérations de TVA prévues à l'article 29 pour les exportations et livraisons intracommunautaires sont justifiées par tout document commercial ou électronique probant de transport ou de déclaration douanière, sans visa papier préalable. L'option pour la taxation des locations d'immeubles professionnels s'exerce en ligne sur le portail mentionné à l'article R. 2. 2. Le prorata annuel de déduction et les régularisations sur cinq ans pour les biens d'investissement et sur vingt ans pour les immeubles prévus à l'article 61 sont liquidés en une ligne de la déclaration unique de fin d'exercice. 3. Les régimes particuliers des agences de voyages, producteurs agricoles forfaitaires et de l'or d'investissement suivent directement les règles de la directive 2006/112/CE.",
-      "words": 117,
+      "texte": "1. Les exonérations de TVA prévues à l'article 29 pour les exportations et livraisons intracommunautaires sont justifiées par tout document commercial ou électronique probant de transport ou de déclaration douanière, sans visa papier préalable. L'option pour la taxation des locations d'immeubles professionnels s'exerce en ligne sur le portail mentionné à l'article R. 2. 2. Le prorata annuel de déduction et les régularisations sur cinq ans pour les biens d'investissement et sur vingt ans pour les immeubles prévus à l'article 61 sont liquidés en une ligne de la dernière déclaration périodique unique de l'année mentionnée à l'article R. 15. 3. Les régimes particuliers des agences de voyages, producteurs agricoles forfaitaires et de l'or d'investissement suivent directement les règles de la directive 2006/112/CE.",
+      "words": 123,
       "leg_refs": [
         29,
         61
       ],
       "internal_r_refs": [
-        2
+        2,
+        15
       ]
     },
     {
@@ -435,9 +434,9 @@
       "livre": "Livre III — TVA au strict plancher européen et fiscalité locale",
       "titre": "Fiscalité locale autonome, DMTO plafonnés à 2 % et accises harmonisées UE",
       "art_leg": "Art. 37, Art. 38, Art. 39, Art. 40, Art. 41, Art. 42, Art. 43",
-      "base_ue": "Art. 72-2 Constitution ; Dir. (UE) 2020/262 ; Règl. (UE) 952/2013",
-      "texte": "1. La valeur locative simplifiée servant d'assiette à la taxe foncière prévue aux articles 37 et 38 est actualisée automatiquement tous les trois ans à partir des données ouvertes de transactions immobilières observées par secteur. 2. Les délibérations fixant le taux de l'additionnel local optionnel de 0 % à 3 % prévu à l'article 39 sont transmises par voie électronique avant le 15 avril ; l'État reverse mensuellement le produit recouvré aux collectivités. 3. Les droits de mutation immobiliers plafonnés à 2 % (0 % pour les primo-accédants jusqu'à 300 000 euros) prévus à l'article 40 sont liquidés électroniquement par le notaire. Les accises de l'article 41 et les droits douaniers de l'article 43 suivent directement les systèmes électroniques européens EMCS et CDU, toute formalité liée aux taxes abrogées à l'article 42 étant supprimée.",
-      "words": 129,
+      "base_ue": "Dir. (UE) 2020/262 ; Règl. (UE) 952/2013",
+      "texte": "1. La valeur locative simplifiée servant d'assiette à la taxe foncière prévue à l'article 38 est actualisée à partir des prix de marché observés par secteur, établis au moyen des données ouvertes de transactions immobilières. 2. Les délibérations fixant le taux de l'additionnel local optionnel de 0 % à 3 % prévu à l'article 39 sont transmises par voie électronique avant le 15 avril ; l'État reverse mensuellement le produit recouvré aux collectivités. 3. Les droits de mutation immobiliers plafonnés à 2 % (0 % pour la première acquisition de résidence principale jusqu'à 300 000 euros) prévus à l'article 40 sont liquidés électroniquement par le notaire. Les accises de l'article 41 et les droits douaniers de l'article 43 suivent directement les systèmes électroniques européens EMCS et CDU, toute formalité liée aux taxes abrogées à l'article 42 étant supprimée.",
+      "words": 133,
       "leg_refs": [
         37,
         38,
@@ -471,9 +470,9 @@
       "livre": "Livre IV — Contrôle fiscal, rescrit, garanties et contentieux",
       "titre": "Droit à l'erreur et déclaration rectificative spontanée en ligne",
       "art_leg": "Art. 47, Art. 55",
-      "base_ue": "Art. 16 DDHC ; Relation de confiance",
-      "texte": "1. Le contribuable exerce son droit à l'erreur prévu à l'article 47 ou dépose la déclaration rectificative spontanée mentionnée à l'article 55 directement sur le portail prévu à l'article R. 2, en signalant la ligne corrigée sans formulaire papier distinct. 2. La régularisation spontanée avant tout contrôle ou dans les trente jours suivant une demande de l'administration entraîne automatiquement la dispense de pénalité et la réduction de moitié des intérêts de retard, sauf preuve par l'administration d'un manquement délibéré ou de manœuvres frauduleuses. 3. L'avis de mise en recouvrement rectifié précise distinctement le principal et l'intérêt de retard réduit.",
-      "words": 100,
+      "base_ue": "—",
+      "texte": "1. Le contribuable exerce son droit à l'erreur prévu à l'article 47 ou dépose la déclaration rectificative spontanée mentionnée à l'article 55 directement sur le portail prévu à l'article R. 2, en signalant la ligne corrigée sans formulaire papier distinct. 2. La régularisation, spontanée ou intervenue dans les trente jours d'une demande, d'une première erreur déclarative afférente à un même impôt au cours des trois dernières années, commise de bonne foi, produit les effets prévus à l'article 47. La déclaration rectificative déposée de bonne foi avant tout contrôle ou mise en demeure produit les effets prévus à l'article 55. 3. L'avis de mise en recouvrement rectifié distingue le principal et l'intérêt de retard réduit.",
+      "words": 114,
       "leg_refs": [
         47,
         55
@@ -488,9 +487,9 @@
       "livre": "Livre IV — Contrôle fiscal, rescrit, garanties et contentieux",
       "titre": "Vérification de comptabilité PME limitée à trois mois et débat oral et contradictoire",
       "art_leg": "Art. 51",
-      "base_ue": "Art. 16 DDHC (droits de la défense)",
-      "texte": "1. L'avis préalable de vérification prévu à l'article 51 est notifié au moins quinze jours avant la première intervention et mentionne les exercices contrôlés, les impôts visés et la faculté de se faire assister d'un conseil de son choix. 2. La vérification de comptabilité sur place des petites et moyennes entreprises réalisant moins de 10 000 000 euros de chiffre d'affaires est strictement limitée à trois mois entre la première et la dernière intervention, à peine de nullité des rectifications ultérieures. 3. Un débat oral et contradictoire effectif avec le vérificateur est garanti tout au long du contrôle, y compris avant toute proposition de rectification ou toute demande de substitution de base légale ou de motif prévue à l'article 51.",
-      "words": 120,
+      "base_ue": "—",
+      "texte": "1. L'avis préalable de vérification prévu à l'article 51 est notifié au moins quinze jours avant la première intervention et mentionne les exercices contrôlés, les impôts visés et la faculté de se faire assister d'un conseil de son choix. 2. La durée de trois mois de la vérification sur place des entreprises réalisant moins de dix millions d'euros de chiffre d'affaires, prévue à l'article 51, se décompte de la première à la dernière intervention sur place. 3. Un débat oral et contradictoire effectif avec le vérificateur est garanti tout au long du contrôle, y compris avant toute proposition de rectification.",
+      "words": 100,
       "leg_refs": [
         51
       ],
@@ -502,9 +501,9 @@
       "livre": "Livre IV — Contrôle fiscal, rescrit, garanties et contentieux",
       "titre": "Remise dématérialisée du FEC et décompte strict de la prescription de trois ans",
       "art_leg": "Art. 50, Art. 51, Art. 62",
-      "base_ue": "Sécurité juridique et droits de la défense",
-      "texte": "1. En cas de vérification de comptabilité, l'entreprise transmet le fichier des écritures comptables standardisé unique mentionné à l'article R. 8 via le portail sécurisé prévu à l'article R. 2 dans un délai de quinze jours à compter de la réception de l'avis de vérification ; aucune copie papier des livres comptables ne peut être exigée. 2. L'administration notifie au contribuable tout acte interrompant ou suspendant le délai de prescription de trois ans — ou de six ans en cas d'activité occulte ou de plainte pénale — fixé à l'article 50, en précisant le fondement légal et la date d'effet. 3. L'amende de refus de communication prévue à l'article 62 ne peut être prononcée qu'après mise en demeure électronique précise restée sans réponse pendant quinze jours.",
-      "words": 123,
+      "base_ue": "—",
+      "texte": "1. Lorsque, au cours d'une vérification de comptabilité, l'administration demande la communication de la comptabilité, l'entreprise peut la remettre sous la forme du fichier des écritures comptables mentionné à l'article R. 8, par le portail sécurisé prévu à l'article R. 2 ; aucune copie papier des livres comptables ne peut être exigée. 2. L'administration notifie au contribuable tout acte interrompant ou suspendant le délai de prescription de trois ans, ou de six ans en cas d'activité occulte ou de plainte pour fraude fiscale, fixé à l'article 50, en précisant le fondement légal et la date d'effet.",
+      "words": 95,
       "leg_refs": [
         50,
         51,
@@ -521,9 +520,9 @@
       "livre": "Livre IV — Contrôle fiscal, rescrit, garanties et contentieux",
       "titre": "Visites domiciliaires et saisies informatiques sur ordonnance du JLD",
       "art_leg": "Art. 53",
-      "base_ue": "Art. 66 Constitution ; Art. 2 DDHC",
-      "texte": "1. Conformément à l'article 53 et à l'article 66 de la Constitution, toute visite domiciliaire ou saisie informatique fiscale est strictement subordonnée à une ordonnance préalable et motivée du juge des libertés et de la détention (JLD), précisant les lieux visés, les présomptions de fraude et l'officier de police judiciaire chargé d'y assister. 2. Un procès-verbal et un inventaire contradictoire des pièces ou copies numériques saisies sont remis sur-le-champ à l'occupant des lieux, avec mention des voies de recours immédiat devant le premier président de la cour d'appel. 3. En application de l'article 53, tout traitement de collecte automatisée et indifférenciée sur les réseaux sociaux ou sur les relevés bancaires sans indice préalable de fraude est nul et inopposable.",
-      "words": 119,
+      "base_ue": "—",
+      "texte": "1. Conformément à l'article 53 et à l'article 66 de la Constitution, toute visite domiciliaire ou saisie informatique fiscale est subordonnée à une ordonnance préalable et motivée du juge des libertés et de la détention, précisant les lieux visés, les présomptions de fraude et l'officier de police judiciaire chargé d'y assister. 2. Un procès-verbal et un inventaire contradictoire des pièces ou copies numériques saisies sont remis sur-le-champ à l'occupant des lieux, avec mention des voies de recours devant le premier président de la cour d'appel. 3. Conformément à l'article 53, aucun traitement de collecte automatisée et indifférenciée des données publiées sur les réseaux sociaux ou des relevés bancaires de contribuables ne faisant l'objet d'aucun indice de fraude ne peut être mis en œuvre.",
+      "words": 123,
       "leg_refs": [
         53
       ],
@@ -552,8 +551,8 @@
       "titre": "Réclamation numérique unique et remboursement automatique sous trente jours après dégrèvement",
       "art_leg": "Art. 52, Art. 56",
       "base_ue": "Art. 16 DDHC (recours effectif)",
-      "texte": "1. Toute réclamation contentieuse est déposée par voie électronique sur le portail prévu à l'article R. 2 au moyen d'un formulaire unique délivrant un accusé de réception horodaté ; l'administration notifie sa décision motivée dans un délai maximal de quatre mois, le silence valant décision implicite de rejet ouvrant immédiatement le recours devant le juge compétent désigné à l'article 56. 2. Tout dégrèvement prononcé par l'administration ou toute décision juridictionnelle donnant gain de cause au contribuable entraîne le remboursement automatique par virement bancaire dans un délai maximal de trente jours. 3. Au-delà de ce délai de trente jours, des intérêts moratoires au taux légal sont liquidés et versés automatiquement au contribuable sans demande complémentaire.",
-      "words": 113,
+      "texte": "1. Toute réclamation contentieuse est déposée par voie électronique sur le portail prévu à l'article R. 2 au moyen d'un formulaire unique délivrant un accusé de réception horodaté ; l'administration notifie sa décision motivée dans un délai maximal de quatre mois, le silence valant décision implicite de rejet ouvrant immédiatement le recours devant le juge compétent désigné à l'article 56. 2. Tout dégrèvement prononcé par l'administration ou toute décision juridictionnelle donnant gain de cause au contribuable entraîne le remboursement automatique par virement bancaire dans un délai maximal de trente jours.",
+      "words": 89,
       "leg_refs": [
         52,
         56
@@ -568,9 +567,9 @@
       "livre": "Livre IV — Contrôle fiscal, rescrit, garanties et contentieux",
       "titre": "Barème des frais exposés, médiation fiscale indépendante et transaction",
       "art_leg": "Art. 56, Art. 57",
-      "base_ue": "Art. 16 DDHC ; Règlement rapide des litiges",
-      "texte": "1. Pour l'application du dernier alinéa de l'article 56, la somme allouée au contribuable ayant obtenu gain de cause au titre de ses frais exposés est fixée selon un barème public compris entre 1 000 euros et 15 000 euros par instance, modulable par le juge selon la complexité du litige et les justificatifs produits. 2. Le contribuable peut saisir gratuitement en ligne le médiateur fiscal indépendant mentionné à l'article 57, qui rend un avis motivé dans un délai de trente jours ; cette saisine suspend les délais de recours contentieux. 3. Toute demande de transaction sur les pénalités déposée sur le portail prévu à l'article R. 2 reçoit une proposition écrite motivée dans un délai de trente jours.",
-      "words": 118,
+      "base_ue": "—",
+      "texte": "1. Pour l'application du dernier alinéa de l'article 56, la somme allouée au contribuable ayant obtenu gain de cause au titre de ses frais exposés est fixée par le juge selon la complexité du litige et les justificatifs produits, dans la limite d'un plafond de 15 000 euros par instance et sans pouvoir excéder les frais justifiés. 2. Le contribuable peut saisir gratuitement en ligne le médiateur fiscal indépendant mentionné à l'article 57, qui rend un avis motivé dans un délai de trente jours ; cette saisine suspend les délais de recours contentieux. 3. Toute demande de transaction sur les pénalités déposée sur le portail prévu à l'article R. 2 reçoit une proposition écrite motivée dans un délai de trente jours.",
+      "words": 120,
       "leg_refs": [
         56,
         57
@@ -618,10 +617,10 @@
       "code_num": "R. 33",
       "livre": "Livre V — Transition, abrogation des 2 704 articles et entrée en vigueur",
       "titre": "Continuité des rescrits, procédures en cours et table de concordance",
-      "art_leg": "Art. 58, Art. 63",
-      "base_ue": "Sécurité juridique et transition ordonnée",
-      "texte": "1. Conformément à l'article 58, les rescrits, agréments, déficits reportables et engagements pluriannuels valablement souscrits avant l'entrée en vigueur du présent code demeurent automatiquement reconnus sur le portail prévu à l'article R. 2 jusqu'à leur terme, sans nouvelle demande de renouvellement. 2. Les procédures de contrôle, de recouvrement et les instances contentieuses engagées avant la date d'entrée en vigueur se poursuivent selon les règles antérieures, sous réserve de l'application immédiate des dispositions répressives plus douces mentionnées à l'article 59. 3. Dans les trois mois de la promulgation de la loi, un arrêté publié sur le portail diffuse la table de concordance électronique prévue à l'article 63.",
-      "words": 106,
+      "art_leg": "Art. 58, Art. 59, Art. 63",
+      "base_ue": "—",
+      "texte": "1. Conformément à l'article 58, les rescrits, agréments, déficits reportables et engagements pluriannuels valablement souscrits avant l'entrée en vigueur du présent code demeurent reconnus sur le portail prévu à l'article R. 2 jusqu'à leur terme, sans nouvelle demande de renouvellement. 2. Les procédures de contrôle, de recouvrement et les instances contentieuses engagées avant la date d'entrée en vigueur se poursuivent selon les règles antérieures, sous réserve de l'application immédiate des dispositions répressives plus douces mentionnées à l'article 59. 3. La table de concordance prévue au III de l'article 63 est publiée par décret au Journal officiel dans les trois mois de la promulgation de la loi ; le portail en diffuse une version électronique.",
+      "words": 113,
       "leg_refs": [
         58,
         59,
@@ -636,12 +635,11 @@
       "code_num": "R. 34",
       "livre": "Livre V — Transition, abrogation des 2 704 articles et entrée en vigueur",
       "titre": "Abrogation intégrale des Annexes I à IV du CGI et de la partie réglementaire du LPF (2 704 articles)",
-      "art_leg": "Art. 49, Art. 59",
-      "base_ue": "Codification et choc de simplification",
-      "texte": "1. Sont intégralement abrogés les deux mille sept cent quatre articles réglementaires actuels composant les annexes I, II, III et IV du code général des impôts ainsi que l'ensemble de la partie réglementaire (articles R., D. et A.) du livre des procédures fiscales, sous la seule réserve des dispositions transitoires temporaires strictement maintenues par l'article 63. 2. L'ensemble des commentaires, instructions et circulaires du BOFiP antérieurs non expressément consolidés sur le portail mentionné à l'article R. 2 dans le respect du verrou de l'article R. 1 s'éteint de plein droit à l'expiration d'un délai de douze mois. 3. Aucun texte réglementaire abrogé ne peut être invoqué pour fonder une obligation déclarative ou un redressement.",
-      "words": 114,
+      "art_leg": "Art. 59, Art. 63",
+      "base_ue": "—",
+      "texte": "1. Sont abrogés, à la date d'entrée en vigueur du présent code, les deux mille sept cent quatre articles réglementaires composant les annexes I, II, III et IV du code général des impôts et la partie réglementaire du livre des procédures fiscales, sous réserve de ceux que l'article 63 maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article. 2. Les commentaires et instructions publiés au BOFiP suivent le régime du 3 de l'article R. 1 et cessent de s'appliquer douze mois après l'entrée en vigueur de la présente partie, sauf reprise sur le portail mentionné à l'article R. 2. 3. Conformément à l'article 59, les faits et manquements commis avant l'entrée en vigueur du présent code demeurent régis par les dispositions antérieurement applicables, sous réserve des dispositions répressives plus douces.",
+      "words": 137,
       "leg_refs": [
-        49,
         59,
         63
       ],
@@ -656,9 +654,9 @@
       "livre": "Livre V — Transition, abrogation des 2 704 articles et entrée en vigueur",
       "titre": "Entrée en vigueur, revue triennale et garantie de stabilité réglementaire",
       "art_leg": "Art. 60, Art. 63",
-      "base_ue": "Codification ; Art. 14 & 15 DDHC",
-      "texte": "1. La présente partie réglementaire minimale entre en vigueur à la même date que la partie législative fixée à l'article 60, soit au 1er janvier de la deuxième année suivant sa promulgation, les dispositions transitoires visées à l'article 63 s'éteignant au plus tard au 31 décembre de la troisième année suivante. 2. Le portail fiscal numérique unique prévu à l'article R. 2 et les interfaces de facturation électronique mentionnées à l'article R. 17 sont ouverts en préproduction au moins six mois avant l'entrée en vigueur. 3. Tous les trois ans, un audit indépendant public vérifie le strict respect du verrou anti-rebureaucratisation de l'article R. 1 et l'absence de reconstitution d'obligations déclaratives ou de formulaires redondants.",
-      "words": 115,
+      "base_ue": "—",
+      "texte": "1. La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le 1er janvier de la deuxième année suivant sa promulgation conformément à l'article 60. Les dispositions maintenues par l'article 63 demeurent applicables jusqu'à l'entrée en vigueur d'une loi les remplaçant et au plus tard jusqu'au 31 décembre de la troisième année suivant celle de l'entrée en vigueur du présent code. 2. Le portail fiscal numérique unique prévu à l'article R. 2 et les interfaces de facturation électronique mentionnées à l'article R. 17 sont ouverts en préproduction au moins six mois avant l'entrée en vigueur. 3. Tous les trois ans, un audit indépendant public vérifie le respect de l'article R. 1.",
+      "words": 120,
       "leg_refs": [
         60,
         63

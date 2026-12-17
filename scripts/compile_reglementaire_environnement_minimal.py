@@ -3,7 +3,7 @@
 Compilateur du prototype de Partie réglementaire minimale du Code de l'environnement (R. 1 à R. 40).
 Remplace les 5 011 articles réglementaires (R, D et A) du Code de l'environnement LEGI (-99,20 %).
 Vérifie numérotation, renvois législatifs (Art. 1..63), renvois internes (R. 1..40), coquilles,
-longueur (60-140 mots/article), zéro PII et 8 tests opérationnels concrets.
+longueur (60-200 mots/article), zéro PII et 8 tests opérationnels concrets.
 100 % local, 0 €.
 """
 from __future__ import annotations
@@ -20,6 +20,9 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from code_environnement_minimal.reglementaire import ARTICLES_R
+from scripts.appliquer_corrections_reglementaire import appliquer as _appliquer_corrections
+
+ARTICLES_R = _appliquer_corrections(ARTICLES_R, "code_environnement_minimal")  # V10.2 : mise en cohérence avec la partie législative
 
 OUT_DIR = PROJECT_ROOT / "code_environnement_minimal"
 LEG_JSON = OUT_DIR / "code_environnement_minimal.json"
@@ -81,9 +84,8 @@ def run_operational_tests(rmap: dict[int, str]) -> list[dict]:
         tests.append({"name": name, "passed": True, "detail": detail})
 
     check(
-        "T1 — Verrou anti-rebureaucratisation, règle « 1 pour 0 » et répertoire unique",
-        "1 pour 0" in rmap[1]
-        and "CERFA" in rmap[1]
+        "T1 — Verrou sur les arrêtés et circulaires d'application et répertoire unique",
+        "arrêtés, instructions et circulaires" in rmap[1]
         and "douze mois" in rmap[1]
         and "inopposable" in rmap[2],
         "Art. R. 1 & R. 2 : verrou anti-surtransposition, caducité 12 mois, opposabilité du répertoire unique",
@@ -98,15 +100,15 @@ def run_operational_tests(rmap: dict[int, str]) -> list[dict]:
         "Art. R. 3 & R. 4 : dématérialisation intégrale, complétude 15j, SVA 2 mois, autorisation unique 6 mois",
     )
     check(
-        "T3 — EIE annexes I-II UE, cas par cas 35 jours (clause filet), annexe IV et consultation 30 jours",
+        "T3 — EIE annexes I-II UE, cas par cas 30 jours (art. 5, clause filet comprise), annexe IV et consultation 30 jours",
         "annexes I et II" in rmap[5]
         and "2011/92/UE" in rmap[5]
-        and "trente-cinq jours" in rmap[6]
+        and "trente jours" in rmap[6]
         and "clause filet" in rmap[6]
         and "annexe IV" in rmap[7]
         and "trente jours" in rmap[8]
         and "consultation électronique" in rmap[8],
-        "Art. R. 5 à R. 8 : EIE strict UE sans surtransposition, cas par cas <= 35j, consultation électronique 30j",
+        "Art. R. 5 à R. 8 : EIE strict UE sans surtransposition, cas par cas 30 j (art. 5), consultation électronique 30 j",
     )
     check(
         "T4 — Nomenclature ICPE réduite UE (IED/Seveso) et renvoi direct MTD/BREF au JOUE",
@@ -146,13 +148,13 @@ def run_operational_tests(rmap: dict[int, str]) -> list[dict]:
         "Art. R. 10, R. 27, R. 28 & R. 29 : IAL en un clic, Natura 2000 contractuel, dérogation RIIPM et liste UE espèces",
     )
     check(
-        "T8 — Police judiciaire sous procureur, transactions, abrogation 5 011 art. R/D/A et entrée en vigueur",
+        "T8 — Police judiciaire sous procureur, sanctions contradictoires, abrogation 5 011 art. R/D/A sous réserve des maintiens légaux, entrée en vigueur avec la loi",
         "procureur de la République" in rmap[36]
-        and "transaction simplifiée" in rmap[37]
+        and "procédure contradictoire" in rmap[37]
         and "5 011 articles" in rmap[39]
-        and "douze mois" in rmap[39]
+        and "vingt-quatre mois" in rmap[39]
         and "septième mois" in rmap[40],
-        "Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, transactions, abrogation des 5 011 articles R/D/A et caducité 12 mois",
+        "Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, sanctions contradictoires, abrogation des 5 011 articles R/D/A et maintien 24 mois (art. 59)",
     )
     return tests
 
@@ -229,7 +231,7 @@ def main() -> int:
         w = len(a["texte"].split())
         total_words += w
         word_counts.append(w)
-        if w < 60 or w > 140:
+        if w < 60 or w > 200:
             word_count_violations.append({"code_num": a["code_num"], "words": w})
 
         # Vérification des renvois législatifs (champ art_leg + corps texte)
@@ -261,7 +263,7 @@ def main() -> int:
 
     assert not broken_leg_refs, f"Renvois législatifs cassés : {broken_leg_refs}"
     assert not broken_r_refs, f"Renvois internes R. cassés : {broken_r_refs}"
-    assert not word_count_violations, f"Articles hors plage 60-140 mots : {word_count_violations}"
+    assert not word_count_violations, f"Articles hors plage 60-200 mots : {word_count_violations}"
     assert not typos, f"Coquilles détectées : {typos}"
     assert not pii_hits, f"PII détectées : {pii_hits}"
 

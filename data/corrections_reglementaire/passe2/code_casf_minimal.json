@@ -1,0 +1,28 @@
+{"remplacements": [
+ {"article": "R. 11", "champ": "texte", "ancien": "2. Pour l'interconnexion biométrique et documentaire prévue à l'article 19,", "nouveau": "2. Le présent 2 est pris après avis de la Commission nationale de l'informatique et des libertés et après avis du Conseil d'État, conformément à l'article 32 de la loi n° 78-17 du 6 janvier 1978. Pour l'interconnexion biométrique et documentaire prévue à l'article 19,", "points": ["I240"]},
+ {"article": "R. 8", "champ": "base_ue", "ancien": "Directive (UE) 2024/1346", "nouveau": "—", "points": ["M113"]},
+ {"article": "R. 13", "champ": "texte", "ancien": "L'allocation est calculée individuellement selon les paramètres fixés par arrêté.", "nouveau": "L'allocation est calculée individuellement, sans prise en compte des revenus du conjoint, selon un montant de référence et des règles de calcul fixés par décret ; seule leur revalorisation annuelle est fixée par arrêté.", "points": ["R. 13 : subdélégation à l'arrêté des paramètres de l'allocation handicap"]},
+ {"article": "R. 10", "champ": "texte", "ancien": "avec les pièces listées par arrêté, dont l'extrait de casier judiciaire.", "nouveau": "avec les pièces listées par arrêté ; aucun extrait de casier judiciaire n'est demandé, l'autorité administrative consultant directement le bulletin n° 2 du casier judiciaire et le fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes.", "points": ["R. 10 : extrait de casier judiciaire exigé du demandeur (B2/FIJAIS, Dites-le nous une fois)"]},
+ {"article": "R. 4", "champ": "texte", "ancien": "est égal à 50 % du montant applicable en métropole pour un foyer de même composition.", "nouveau": "est égal à 50 % du montant applicable en métropole pour un foyer de même composition, dans la limite du plafond résultant du 3°.", "points": ["R. 4 : double règle mahoraise (montant et plafond)"]},
+ {"article": "R. 1", "champ": "texte", "ancien": "sauf s'ils ont été repris dans le répertoire numérique unique avant cette date et sous réserve", "nouveau": "sous réserve", "points": ["Répertoire numérique unique non institué"]},
+ {"article": "R. 10", "champ": "texte", "ancien": "sont précisées par arrêté consolidé dans le répertoire numérique unique.", "nouveau": "sont précisées par arrêté.", "points": ["Répertoire numérique unique non institué"]},
+ {"article": "R. 13", "champ": "texte", "ancien": "sont précisées par arrêté consolidé dans le répertoire numérique unique.", "nouveau": "sont précisées par arrêté.", "points": ["Répertoire numérique unique non institué"]},
+ {"article": "R. 19", "champ": "texte", "ancien": "sont précisés par arrêté consolidé dans le répertoire numérique unique.", "nouveau": "sont précisés par arrêté.", "points": ["Répertoire numérique unique non institué"]},
+ {"article": "R. 20", "champ": "texte", "ancien": "sont fixés par arrêté consolidé dans le répertoire numérique unique,", "nouveau": "sont fixés par arrêté,", "points": ["Répertoire numérique unique non institué"]},
+ {"article": "R. 24", "champ": "texte", "ancien": "sont précisés par arrêté consolidé dans le répertoire numérique unique.", "nouveau": "sont précisés par arrêté.", "points": ["Répertoire numérique unique non institué"]},
+ {"article": "R. 12", "champ": "texte", "ancien": "selon les modalités fixées par arrêté consolidé.", "nouveau": "selon les modalités fixées par arrêté.", "points": ["Arrêté « consolidé » renvoyant au répertoire non institué"]},
+ {"article": "R. 21", "champ": "texte", "ancien": "sont précisées par arrêté consolidé.", "nouveau": "sont précisées par arrêté.", "points": ["Arrêté « consolidé » renvoyant au répertoire non institué"]}
+],
+ "non_corriges": [
+  {"point": "M112", "raison": "Table de concordance renvoyée par l'article 54 à un décret distinct (R. 25 le rappelle) ; elle n'est pas rédigée ici."}
+ ],
+ "ecartes": [
+  {"point": "I240 (renvoi à un arrêté de la procédure d'évaluation de minorité)", "raison": "Le décret encadre lui-même le traitement biométrique (R. 11, 2) ; l'arrêté ne fixe que la procédure matérielle et les pièces du dossier, mesure d'exécution relevant du pouvoir réglementaire ministériel."}
+ ],
+ "a_remonter_dans_la_loi": [
+  {"article_R": "R. 10, R. 22", "regle": "Agrément des assistants maternels : décision sous trente jours (art. 16) contre régime déclaratif avec opposition sous deux mois et interdiction de commencer (art. 57, qui vise l'article 16).", "pourquoi": "Conflit interne à la partie législative ; le décret applique chacun des deux articles sans trancher. Retirer l'article 16 de la liste de l'article 57."}
+ ],
+ "a_valider": [
+  {"article_R": "R. 11", "valeur": "avis de la CNIL et du Conseil d'État", "question": "Confirmer que le décret est effectivement adopté en Conseil d'État après avis de la CNIL (art. 32 de la loi n° 78-17)."},
+  {"article_R": "R. 13", "valeur": "montant de référence de l'allocation handicap unique", "question": "Le montant de référence et les règles de calcul restent à fixer par décret (choix budgétaire)."}
+ ]}

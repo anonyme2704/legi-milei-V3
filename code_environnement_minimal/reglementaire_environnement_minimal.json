@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16 23:02:41",
+  "generated_at": "2026-12-17 17:33:29",
   "title": "Partie réglementaire minimale du Code de l'environnement (R. 1 à R. 40)",
   "legislative_source": "code_environnement_minimal.json (63 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 40,
-    "words_count": 3904,
-    "min_words_per_article": 88,
-    "max_words_per_article": 114,
-    "avg_words_per_article": 97.6,
-    "leg_refs_count": 93,
+    "words_count": 4252,
+    "min_words_per_article": 81,
+    "max_words_per_article": 180,
+    "avg_words_per_article": 106.3,
+    "leg_refs_count": 98,
     "broken_leg_refs": [],
-    "internal_r_edges_count": 35,
+    "internal_r_edges_count": 33,
     "broken_r_refs": [],
     "typos": [],
     "pii_hits": [],
@@ -22,12 +22,12 @@
     "old_reg_articles": 5011,
     "new_reg_articles": 40,
     "articles_reduction_pct": 99.2,
-    "new_words": 3904,
-    "reading_time_new_minutes": 17.7
+    "new_words": 4252,
+    "reading_time_new_minutes": 19.3
   },
   "operational_tests": [
     {
-      "name": "T1 — Verrou anti-rebureaucratisation, règle « 1 pour 0 » et répertoire unique",
+      "name": "T1 — Verrou sur les arrêtés et circulaires d'application et répertoire unique",
       "passed": true,
       "detail": "Art. R. 1 & R. 2 : verrou anti-surtransposition, caducité 12 mois, opposabilité du répertoire unique"
     },
@@ -37,9 +37,9 @@
       "detail": "Art. R. 3 & R. 4 : dématérialisation intégrale, complétude 15j, SVA 2 mois, autorisation unique 6 mois"
     },
     {
-      "name": "T3 — EIE annexes I-II UE, cas par cas 35 jours (clause filet), annexe IV et consultation 30 jours",
+      "name": "T3 — EIE annexes I-II UE, cas par cas 30 jours (art. 5, clause filet comprise), annexe IV et consultation 30 jours",
       "passed": true,
-      "detail": "Art. R. 5 à R. 8 : EIE strict UE sans surtransposition, cas par cas <= 35j, consultation électronique 30j"
+      "detail": "Art. R. 5 à R. 8 : EIE strict UE sans surtransposition, cas par cas 30 j (art. 5), consultation électronique 30 j"
     },
     {
       "name": "T4 — Nomenclature ICPE réduite UE (IED/Seveso) et renvoi direct MTD/BREF au JOUE",
@@ -62,9 +62,9 @@
       "detail": "Art. R. 10, R. 27, R. 28 & R. 29 : IAL en un clic, Natura 2000 contractuel, dérogation RIIPM et liste UE espèces"
     },
     {
-      "name": "T8 — Police judiciaire sous procureur, transactions, abrogation 5 011 art. R/D/A et entrée en vigueur",
+      "name": "T8 — Police judiciaire sous procureur, sanctions contradictoires, abrogation 5 011 art. R/D/A sous réserve des maintiens légaux, entrée en vigueur avec la loi",
       "passed": true,
-      "detail": "Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, transactions, abrogation des 5 011 articles R/D/A et caducité 12 mois"
+      "detail": "Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, sanctions contradictoires, abrogation des 5 011 articles R/D/A et maintien 24 mois (art. 59)"
     }
   ],
   "articles": [
@@ -72,10 +72,10 @@
       "num": 1,
       "code_num": "R. 1",
       "livre": "Livre I — Verrou anti-rebureaucratisation, guichet unique, EIE et information",
-      "titre": "Verrou anti-rebureaucratisation et règle « 1 pour 0 »",
-      "art_leg": "Art. 1, Art. 4, Art. 56",
-      "base_ue": "Anti-bureaucratie",
-      "texte": "Conformément aux articles 4 et 56 du présent code, aucun décret, arrêté ministériel, arrêté préfectoral, instruction ou circulaire ne peut instituer une autorisation préalable, un comité consultatif, un formulaire CERFA supplémentaire, un seuil technique plus strict ou un délai d'instruction excédant ceux fixés par le code législatif ou le droit de l'Union européenne. Selon la règle « 1 pour 0 », toute prescription nouvelle strictement exigée par un acte européen entraîne l'abrogation d'une disposition nationale équivalente. Les arrêtés techniques non consolidés dans le répertoire numérique unique prévu à l'article R. 2 sont abrogés de plein droit à l'issue d'un délai de douze mois. Les circulaires rappelant l'interdiction de toute surtransposition sont opposables à l'administration."
+      "titre": "Verrou anti-rebureaucratisation",
+      "art_leg": "Art. 4, Art. 19, Art. 56, Art. 59",
+      "base_ue": "—",
+      "texte": "1. Conformément aux articles 4 et 56 du présent code, les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, formulaire, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne. 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation. 3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris dans le répertoire numérique unique prévu à l'article R. 2 avant cette date et sous réserve des dispositions que les articles 19 et 59 maintiennent en vigueur, notamment des mesures nécessaires à l'application du droit de l'Union, qui demeurent applicables jusqu'à leur remplacement et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code."
     },
     {
       "num": 2,
@@ -84,7 +84,7 @@
       "titre": "Répertoire numérique unique des prescriptions techniques et droit à l'erreur",
       "art_leg": "Art. 4, Art. 8, Art. 56",
       "base_ue": "Anti-bureaucratie ; Dir. 2003/4/CE",
-      "texte": "Le ministre chargé de l'environnement publie gratuitement en données ouvertes un répertoire numérique unique consolidant l'intégralité des décrets, prescriptions générales et annexes techniques européennes applicables sur le territoire national. Ce répertoire est mis à jour en temps réel. Toute norme technique, fiche de doctrine, guide méthodologique ou arrêté n'y figurant pas est inopposable aux entreprises, aux collectivités, aux agriculteurs et aux particuliers. En cas de première méconnaissance involontaire d'une règle de forme, l'exploitant de bonne foi bénéficie d'un droit à régularisation sans sanction dans le délai fixé par l'autorité compétente, hors atteinte grave à la santé humaine ou à l'environnement."
+      "texte": "Le ministre chargé de l'environnement publie gratuitement en données ouvertes un répertoire numérique unique consolidant l'intégralité des décrets, prescriptions générales et annexes techniques européennes applicables sur le territoire national. Ce répertoire est mis à jour en temps réel. Toute norme technique, fiche de doctrine, guide méthodologique ou arrêté n'y figurant pas est inopposable aux entreprises, aux collectivités, aux agriculteurs et aux particuliers, sous réserve des dispositions que les articles 19 et 59 maintiennent en vigueur. En cas de première méconnaissance involontaire d'une règle de forme, l'exploitant de bonne foi bénéficie d'un droit à régularisation sans sanction dans le délai fixé par l'autorité compétente, hors atteinte grave à la santé humaine ou à l'environnement."
     },
     {
       "num": 3,
@@ -117,10 +117,10 @@
       "num": 6,
       "code_num": "R. 6",
       "livre": "Livre I — Verrou anti-rebureaucratisation, guichet unique, EIE et information",
-      "titre": "Examen au cas par cas sous trente-cinq jours et clause filet",
+      "titre": "Examen au cas par cas sous trente jours et clause filet",
       "art_leg": "Art. 5, Art. 13",
       "base_ue": "Dir. 2011/92/UE mod. 2014/52/UE, art. 4 & ann. III",
-      "texte": "La demande d'examen au cas par cas est déposée sur le guichet de l'article R. 3 au moyen d'un formulaire électronique unique strictement limité aux informations de l'annexe II bis de la directive 2011/92/UE. L'autorité compétente se prononce au regard des seuls critères de l'annexe III, incluant les effets cumulés avec les projets existants ou approuvés, par décision motivée publiée sous trente jours à compter du dépôt complet. Ce délai est plafonné à trente-cinq jours lorsque la clause filet est activée pour un projet sous seuil présentant des risques notables avérés. Conformément à l'article 5, le silence de l'autorité ne vaut pas dispense d'évaluation."
+      "texte": "La demande d'examen au cas par cas est déposée sur le guichet de l'article R. 3 au moyen d'un formulaire électronique unique strictement limité aux informations de l'annexe II bis de la directive 2011/92/UE. L'autorité compétente se prononce au regard des seuls critères de l'annexe III, incluant les effets cumulés avec les projets existants ou approuvés, par décision motivée et publiée dans un délai de trente jours à compter du dépôt complet. Ce délai s'applique également lorsque l'autorité soumet à l'examen au cas par cas, au titre de la clause filet, un projet situé sous les seuils mais susceptible d'avoir des incidences notables sur l'environnement. Conformément à l'article 5, le silence de l'autorité ne vaut pas dispense d'évaluation."
     },
     {
       "num": 7,
@@ -154,9 +154,9 @@
       "code_num": "R. 10",
       "livre": "Livre I — Verrou anti-rebureaucratisation, guichet unique, EIE et information",
       "titre": "Portail numérique unique des risques majeurs, IAL gratuit et libre affichage",
-      "art_leg": "Art. 11, Art. 12",
+      "art_leg": "Art. 11, Art. 12, Art. 17",
       "base_ue": "Dir. 2007/60/CE (Inondations)",
-      "texte": "L'État maintient un portail numérique unique publiant en données ouvertes les cartes des surfaces inondables établies en application de la directive 2007/60/CE ainsi que les zonages scientifiques des risques sismiques, miniers, technologiques et littoraux avérés. Ce portail délivre gratuitement et instantanément, par référence cadastrale, l'état numérique unique d'information des acquéreurs et locataires (IAL), qui satisfait intégralement aux obligations d'information précontractuelle sans formulaire papier additionnel. Hors abords de monuments historiques et sites patrimoniaux protégés visés à l'article 11, l'installation d'enseignes et dispositifs d'affichage commercial ne requiert aucune autorisation environnementale."
+      "texte": "L'État maintient un portail numérique unique publiant en données ouvertes les cartes des surfaces inondables établies en application de la directive 2007/60/CE ainsi que les zonages scientifiques des risques sismiques, miniers, technologiques et littoraux avérés. Ce portail délivre gratuitement et instantanément, par référence cadastrale, l'état numérique unique d'information des acquéreurs et locataires (IAL), qui tient lieu de l'état des risques prévu à l'article 12 sans formulaire papier additionnel, sans préjudice de l'obligation d'information écrite prévue à l'article 17. Hors les lieux mentionnés à l'article 11, et sous réserve des règles de sécurité routière et des règlements locaux qu'il mentionne, l'installation d'enseignes et de dispositifs d'affichage commercial ne requiert aucune autorisation environnementale."
     },
     {
       "num": 11,
@@ -171,10 +171,10 @@
       "num": 12,
       "code_num": "R. 12",
       "livre": "Livre II — Industrie, installations IED, Seveso III et contrôles",
-      "titre": "Régime déclaratif électronique et prescriptions générales standardisées",
+      "titre": "Régime déclaratif électronique et prescriptions générales",
       "art_leg": "Art. 13, Art. 22",
       "base_ue": "Dir. (UE) 2015/2193 (MCP) ; Dir. 2010/75/UE, chap. V",
-      "texte": "Les installations industrielles, artisanales ou agricoles ne relevant pas de l'article R. 11 font l'objet d'une télédéclaration gratuite sur le guichet de l'article R. 3, délivrant immédiatement un récépissé valant droit d'exploiter et enregistrement au sens de la directive (UE) 2015/2193 ou du chapitre V de la directive 2010/75/UE lorsqu'ils sont applicables. Les prescriptions générales applicables à chaque catégorie sont limitées aux seules exigences techniques du droit de l'Union et publiées au répertoire de l'article R. 2. Conformément à l'article 22, aucune déclaration de bilan d'émissions de gaz à effet de serre (BEGES) ne peut être exigée sous les seuils européens."
+      "texte": "Les installations industrielles, artisanales ou agricoles ne relevant pas de l'article R. 11 font l'objet d'une télédéclaration gratuite sur le guichet de l'article R. 3, délivrant immédiatement un récépissé valant droit d'exploiter et enregistrement au sens de la directive (UE) 2015/2193 ou du chapitre V de la directive 2010/75/UE lorsqu'ils sont applicables. Pour l'application de l'article 13, les prescriptions générales applicables aux installations déclarées sont : 1° pour les installations de combustion moyennes, les valeurs limites d'émission de l'annexe II et les règles de surveillance de l'annexe III de la directive (UE) 2015/2193 ; 2° pour les installations utilisant des solvants organiques, les exigences du chapitre V et de l'annexe VII de la directive 2010/75/UE ; 3° pour toutes les installations, les exigences des actes de l'Union directement applicables à leur activité. Aucune autre prescription générale ne leur est opposable ; le répertoire de l'article R. 2 en assure la publication. Conformément à l'article 22, aucun bilan d'émissions de gaz à effet de serre (BEGES) ne peut être exigé sous les seuils européens."
     },
     {
       "num": 13,
@@ -210,7 +210,7 @@
       "titre": "Remise en état simplifiée des friches industrielles et tiers aménageur",
       "art_leg": "Art. 17",
       "base_ue": "Dir. 2010/75/UE, art. 22 (Rapport de base)",
-      "texte": "Lors de la cessation définitive d'une installation IED, l'exploitant notifie la mise à l'arrêt sur le guichet unique et évalue l'état du sol et des eaux souterraines par rapport au rapport de base prévu à l'article 22 de la directive 2010/75/UE. La remise en état est attestée par un bureau d'études certifié confirmant l'absence de risque grave pour la santé humaine et la compatibilité avec l'usage futur industriel ou commercial convenu. Conformément à l'article 17, un tiers aménageur peut se substituer à l'exploitant par simple convention notifiée au préfet, qui dispose de trente jours pour vérifier ses garanties financières proportionnées ; son silence vaut acceptation."
+      "texte": "Lors de la cessation définitive d'une installation IED, l'exploitant notifie la mise à l'arrêt sur le guichet unique et évalue l'état du sol et des eaux souterraines par rapport au rapport de base prévu à l'article 22 de la directive 2010/75/UE. La remise en état vise uniquement à rendre le site compatible avec l'usage futur industriel ou commercial convenu et à supprimer les risques graves pour la santé humaine ; l'exploitant en justifie sur le guichet unique. Conformément à l'article 17, un tiers aménageur peut librement se substituer à l'exploitant pour réhabiliter une friche industrielle ; l'exploitant mentionne cette substitution dans sa notification de mise à l'arrêt. La vente du terrain demeure soumise à l'obligation d'information écrite prévue à l'article 17."
     },
     {
       "num": 17,
@@ -237,7 +237,7 @@
       "titre": "Maintien des prescriptions réglementaires de sûreté nucléaire",
       "art_leg": "Art. 19, Art. 59",
       "base_ue": "Dir. 2009/71/Euratom mod. 2014/87/Euratom ; Dir. 2011/70/Euratom",
-      "texte": "Par dérogation à l'article R. 39 et conformément à l'article 19 du présent code, demeurent en vigueur les dispositions réglementaires régissant l'Autorité de sûreté nucléaire et de radioprotection, les installations nucléaires de base, le transport de substances radioactives, la radioprotection, le plan national de gestion des matières et déchets radioactifs et la responsabilité civile nucléaire. Les décisions individuelles de sûreté sont rendues sur des critères exclusivement scientifiques et techniques conformes aux directives Euratom en vigueur, sans plafond administratif de capacité de production électrique d'origine nucléaire ni limitation de durée d'exploitation d'un réacteur jugé sûr."
+      "texte": "Par dérogation à l'article R. 39 et conformément à l'article 19 du présent code, demeurent en vigueur les dispositions réglementaires régissant l'Autorité de sûreté nucléaire et de radioprotection, les installations nucléaires de base, le transport de substances radioactives, le plan national de gestion des matières et déchets radioactifs et la responsabilité civile nucléaire. Les décisions individuelles de sûreté sont rendues sur des critères exclusivement scientifiques et techniques conformes aux directives Euratom en vigueur, sans plafond administratif de capacité de production électrique d'origine nucléaire ni limitation de durée d'exploitation d'un réacteur jugé sûr."
     },
     {
       "num": 20,
@@ -270,10 +270,10 @@
       "num": 23,
       "code_num": "R. 23",
       "livre": "Livre III — Eau, air, bruit, littoral et gestion des sécheresses",
-      "titre": "Assainissement urbain, eaux de baignade et réutilisation libre des eaux traitées",
+      "titre": "Assainissement urbain, eaux de baignade et réutilisation des eaux traitées",
       "art_leg": "Art. 28, Art. 29",
       "base_ue": "Dir. 91/271/CEE ; Dir. 2006/7/CE ; Règl. (UE) 2020/741 (REUT)",
-      "texte": "Les normes de collecte et de traitement des eaux résiduaires urbaines et les protocoles de contrôle sanitaire des eaux de baignade sont directement ceux des directives 91/271/CEE et 2006/7/CE publiés au répertoire de l'article R. 2, les résultats de baignade étant mis en ligne en temps réel. La réutilisation des eaux usées traitées pour l'irrigation agricole, l'industrie, le lavage urbain ou l'arrosage s'exerce librement après simple télédéclaration sur le guichet de l'article R. 3 attestant le respect des classes de qualité et du plan de gestion des risques du règlement (UE) 2020/741, sans autorisation préfectorale préalable."
+      "texte": "Les normes de collecte et de traitement des eaux résiduaires urbaines et les protocoles de contrôle sanitaire des eaux de baignade sont directement ceux des directives 91/271/CEE et 2006/7/CE publiés au répertoire de l'article R. 2, les résultats de baignade étant mis en ligne en temps réel. La production et la fourniture d'eaux de récupération destinées à l'irrigation agricole sont soumises au permis prévu à l'article 6 du règlement (UE) 2020/741, délivré par le préfet sur demande déposée au guichet de l'article R. 3 et accompagnée du plan de gestion des risques prévu à l'article 5 de ce règlement ; le préfet statue par décision expresse dans un délai de deux mois à compter du dépôt complet. Conformément à l'article 29, la réutilisation pour l'industrie, le lavage urbain ou l'arrosage est libre, sans autorisation préfectorale, dès lors que les exigences de qualité de l'annexe I du même règlement sont respectées."
     },
     {
       "num": 24,
@@ -281,8 +281,8 @@
       "livre": "Livre III — Eau, air, bruit, littoral et gestion des sécheresses",
       "titre": "Qualité de l'air ambiant (Dir. 2024/2881) et plans préfectoraux en cas de dépassement",
       "art_leg": "Art. 31",
-      "base_ue": "Dir. 2008/50/CE & Dir. (UE) 2024/2881 (Qualité de l'air)",
-      "texte": "Les valeurs limites, valeurs cibles, seuils d'alerte et critères d'implantation des stations de mesure de la qualité de l'air ambiant sont directement ceux des directives 2008/50/CE et (UE) 2024/2881. Les données de mesure sont publiées quotidiennement en données ouvertes. Conformément à l'article 31, les décrets imposant des PCAET ou des zones à faibles émissions (ZFE) aux collectivités sont abrogés. En cas de dépassement avéré d'une valeur limite européenne, le préfet arrête dans un délai maximal de neuf mois, après consultation de l'article R. 8, un plan de qualité de l'air proportionné contenant les mesures nécessaires pour rendre la période de dépassement la plus courte possible."
+      "base_ue": "Dir. (UE) 2024/2881 (Qualité de l'air)",
+      "texte": "Les valeurs limites, valeurs cibles, seuils d'alerte et critères d'implantation des stations de mesure de la qualité de l'air ambiant sont directement ceux de la directive (UE) 2024/2881. Les données de mesure sont publiées quotidiennement en données ouvertes. Conformément à l'article 31, les décrets imposant des PCAET ou des zones à faibles émissions (ZFE) aux collectivités sont abrogés. En cas de dépassement avéré d'une valeur limite européenne, le préfet arrête dans un délai maximal de neuf mois, après consultation de l'article R. 8, un plan de qualité de l'air proportionné contenant les mesures nécessaires pour rendre la période de dépassement la plus courte possible."
     },
     {
       "num": 25,
@@ -317,7 +317,7 @@
       "livre": "Livre IV — Biodiversité, Natura 2000, chasse, pêche et déchets",
       "titre": "Dérogation espèces protégées et Natura 2000 avec instruction prioritaire RIIPM",
       "art_leg": "Art. 37, Art. 38, Art. 14",
-      "base_ue": "Dir. 92/43/CEE, art. 6 § 4 & art. 16 ; Règl. (UE) 2022/2577",
+      "base_ue": "Dir. 92/43/CEE, art. 6 § 4 & art. 16 ; Dir. 2009/147/CE, art. 9 ; Dir. (UE) 2018/2001 mod. par Dir. (UE) 2023/2413 (énergies renouvelables)",
       "texte": "Les demandes de dérogation relatives aux espèces protégées ou aux sites Natura 2000 sont instruites dans le cadre de l'autorisation environnementale unique de l'article R. 4. Les projets d'industrie stratégique, d'énergie décarbonée, de logement en zone tendue et d'infrastructures essentielles bénéficient d'une instruction prioritaire et de la présomption simple de raison impérative d'intérêt public majeur (RIIPM) prévue à l'article 37, soumise à l'examen concret au cas par cas des alternatives raisonnables, des mesures compensatoires proportionnées et du maintien dans un état de conservation favorable. Tout avis scientifique consultatif non émis sous trente jours est réputé favorable."
     },
     {
@@ -336,7 +336,7 @@
       "titre": "Calendriers scientifiques de chasse et de pêche et protection de la propriété",
       "art_leg": "Art. 40, Art. 41",
       "base_ue": "Dir. 2009/147/CE (Oiseaux) ; Art. 17 DDHC",
-      "texte": "Les dates d'ouverture et de fermeture de la chasse et de la pêche de loisir sont arrêtées pour une durée pluriannuelle de cinq ans sur la base exclusive des données scientifiques européennes relatives aux périodes de reproduction et de migration au sens de la directive 2009/147/CE, mettant fin aux révisions contentieuses annuelles. Conformément à l'article 40, toute création ou extension de réserve naturelle ou de parc national restreignant l'usage d'une propriété privée est subordonnée soit à l'accord écrit du propriétaire, soit au versement préalable d'une indemnité fixée amiablement ou par le juge de l'expropriation."
+      "texte": "Les dates d'ouverture et de fermeture de la chasse et de la pêche de loisir sont arrêtées pour une durée pluriannuelle de cinq ans sur la base exclusive des données scientifiques européennes relatives aux périodes de reproduction et de migration au sens de la directive 2009/147/CE, mettant fin aux révisions contentieuses annuelles. Conformément à l'article 40, toute création ou extension de réserve naturelle ou de parc national restreignant l'usage d'une propriété privée est subordonnée soit à l'accord écrit du propriétaire, soit au versement préalable d'une indemnité fixée amiablement ou par le juge compétent."
     },
     {
       "num": 31,
@@ -351,10 +351,10 @@
       "num": 32,
       "code_num": "R. 32",
       "livre": "Livre IV — Biodiversité, Natura 2000, chasse, pêche et déchets",
-      "titre": "Filières REP au strict socle UE, fin du Triman et clôture des filières AGEC",
-      "art_leg": "Art. 45, Art. 47, Art. 57",
+      "titre": "Filières REP au strict socle UE et fin du Triman",
+      "art_leg": "Art. 45, Art. 47",
       "base_ue": "Dir. 2008/98/CE, art. 8 bis ; Dir. (UE) 2019/904 ; Règl. (UE) 2025/40",
-      "texte": "Les cahiers des charges réglementaires de responsabilité élargie du producteur (REP) sont strictement limités aux cinq périmètres exigés par le droit de l'Union européenne visés à l'article 45 (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et plastiques à usage unique). Les décrets relatifs à la signalétique Triman, à l'info-tri nationale et aux interdictions unilatérales d'emballages hors règlement (UE) 2025/40 sont abrogés. Les éco-organismes agréés au titre des filières nationales abrogées disposent d'un délai de douze mois pour clôturer leurs contrats et restituer les provisions excédentaires aux metteurs sur le marché."
+      "texte": "Les cahiers des charges réglementaires de responsabilité élargie du producteur (REP) sont strictement limités aux cinq périmètres exigés par le droit de l'Union européenne visés à l'article 45 (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et produits en plastique à usage unique). Conformément au même article, les décrets relatifs aux filières REP purement nationales, à la signalétique Triman et à l'info-tri nationale sont abrogés, ainsi que les interdictions unilatérales d'emballages non prévues par le règlement (UE) 2025/40."
     },
     {
       "num": 33,
@@ -388,36 +388,36 @@
       "code_num": "R. 36",
       "livre": "Livre V — Responsabilité, police, sanctions, abrogation et entrée en vigueur",
       "titre": "Police judiciaire environnementale exercée sous le procureur de la République",
-      "art_leg": "Art. 42, Art. 52, Art. 61",
+      "art_leg": "Art. 42, Art. 52",
       "base_ue": "Dir. (UE) 2024/1203 ; Recentrage régalien",
-      "texte": "Les infractions pénales graves visées à l'article 52, correspondant aux incriminations de la directive (UE) 2024/1203, sont recherchées et constatées par les officiers et agents de police judiciaire de la gendarmerie nationale et de la police nationale sous la direction exclusive du procureur de la République. Les contrôles dans les exploitations agricoles et entreprises s'effectuent dans le strict respect de l'inviolabilité du domicile, des heures légales et du contradictoire, sans port d'arme ostentatoire hors réquisition judiciaire. Les inspecteurs spécialisés visés à l'article 42 transmettent leurs constats techniques au parquet lorsqu'ils relèvent une infraction intentionnelle grave."
+      "texte": "Les infractions mentionnées à l'article 52, correspondant aux incriminations de la directive (UE) 2024/1203, sont recherchées et constatées par les officiers et agents de police judiciaire de la gendarmerie nationale et de la police nationale sous l'autorité du procureur de la République, sans préjudice des pouvoirs de constatation que l'article 42 conserve aux inspecteurs de l'environnement commissionnés et assermentés jusqu'à leur reprise par des agents habilités. Les visites, contrôles et constatations sont effectués dans les conditions prévues par le code de procédure pénale. Les agents chargés de l'inspection des installations mentionnés à l'article 42 transmettent au procureur de la République les constats relevant d'une infraction mentionnée à l'article 52."
     },
     {
       "num": 37,
       "code_num": "R. 37",
       "livre": "Livre V — Responsabilité, police, sanctions, abrogation et entrée en vigueur",
-      "titre": "Police administrative, sanctions proportionnées et transactions simplifiées",
-      "art_leg": "Art. 52, Art. 55, Art. 61, Art. 62",
+      "titre": "Police administrative et procédure des sanctions proportionnées",
+      "art_leg": "Art. 55, Art. 61, Art. 62",
       "base_ue": "Art. 8 & 16 DDHC ; Proportionnalité des sanctions",
-      "texte": "Hors urgence caractérisée pour la santé ou la sécurité, toute mise en demeure ou sanction administrative prise en application des articles 61 et 62 est précédée d'une procédure contradictoire laissant à l'intéressé un délai minimal de quinze jours pour présenter ses observations. L'amende administrative, plafonnée à quinze mille euros par manquement avéré non régularisé, et l'astreinte journalière, plafonnée à cinq cents euros, tiennent compte de la gravité réelle, de la bonne foi et de la capacité contributive. Pour les manquements sans préjudice grave, le préfet ou le procureur peut proposer une transaction simplifiée éteignant l'action moyennant mise en conformité rapide."
+      "texte": "Hors urgence caractérisée pour la santé ou la sécurité, toute mise en demeure ou sanction administrative prise en application des articles 61 et 62 est précédée d'une procédure contradictoire laissant à l'intéressé un délai minimal de quinze jours pour présenter ses observations. Lorsque la régularisation est possible, la sanction ne peut être prononcée qu'après une mise en demeure restée sans effet à l'expiration du délai fixé par le préfet. Le montant de la sanction tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive, dans les conditions prévues à l'article 62. La décision est motivée conformément à l'article 55 et mentionne les voies et délais de recours."
     },
     {
       "num": 38,
       "code_num": "R. 38",
       "livre": "Livre V — Responsabilité, police, sanctions, abrogation et entrée en vigueur",
-      "titre": "Liquidation des organismes dissous, intégration budgétaire et table de concordance",
-      "art_leg": "Art. 30, Art. 53, Art. 58, Art. 63",
+      "titre": "Transfert des missions et personnels des organismes dissous, budgets et table de concordance",
+      "art_leg": "Art. 30, Art. 42, Art. 53, Art. 58, Art. 63",
       "base_ue": "Transition budgétaire et sécurité juridique",
-      "texte": "Un arrêté conjoint des ministres chargés du budget et de l'environnement fixe dans les trois mois le calendrier de transfert, sur une durée maximale de douze mois, des personnels, crédits et missions régaliennes ou scientifiques de la CNDP, de l'OFB et de l'ADEME vers les ministères, la gendarmerie et les instituts publics de recherche, garantissant intégralement le statut et les droits acquis des agents. Les budgets des agences de l'eau sont intégrés au budget général de l'État dès la prochaine loi de finances. La table de concordance inter-codes prévue à l'article 63 est publiée au répertoire de l'article R. 2 sous douze mois."
+      "texte": "Pour l'application de l'article 58, dans un délai de douze mois à compter de l'entrée en vigueur du présent code : 1° les missions de participation du public de la CNDP sont transférées au ministre chargé de l'environnement ; 2° les missions de police judiciaire de l'OFB sont transférées à la gendarmerie nationale et à la police nationale, ses missions scientifiques au Muséum national d'histoire naturelle et à l'INRAE ; 3° les missions de l'ADEME sont transférées au ministre chargé de l'environnement et de l'énergie. Les agents suivent les missions transférées ; les fonctionnaires sont affectés ou détachés dans les services d'accueil et les contractuels conservent les clauses de leur contrat, avec maintien de leur rémunération et de leur ancienneté. Un arrêté conjoint des ministres chargés du budget et de l'environnement fixe le seul calendrier opérationnel. Les budgets des agences de l'eau sont intégrés au budget général de l'État conformément à l'article 30. La table de concordance prévue à l'article 63 est établie par décret en Conseil d'État, puis reprise au répertoire de l'article R. 2."
     },
     {
       "num": 39,
       "code_num": "R. 39",
       "livre": "Livre V — Responsabilité, police, sanctions, abrogation et entrée en vigueur",
-      "titre": "Abrogation des 5 011 articles réglementaires antérieurs et extinction des arrêtés non consolidés",
-      "art_leg": "Art. 59, Art. 63",
-      "base_ue": "Abrogation des 5 011 articles R/D/A LEGI (-99,20 %)",
-      "texte": "À la date d'entrée en vigueur du présent code, sont intégralement abrogés les 5 011 articles des parties réglementaires (R, D et A) du Code de l'environnement antérieur, sous réserve des seules dispositions relatives à la sûreté nucléaire maintenues par les articles 19 et R. 19. Les mesures réglementaires antérieures strictement nécessaires à la mise en œuvre d'une obligation européenne non encore consolidée demeurent applicables à titre transitoire pour une durée maximale de douze mois. À l'expiration de ce délai, tout arrêté ministériel, arrêté préfectoral type ou circulaire technique non consolidé dans le répertoire numérique unique de l'article R. 2 est caduc et abrogé de plein droit."
+      "titre": "Abrogation des 5 011 articles réglementaires antérieurs",
+      "art_leg": "Art. 19, Art. 57, Art. 59, Art. 61, Art. 63",
+      "base_ue": "—",
+      "texte": "Sont abrogées les dispositions réglementaires antérieures du Code de l'environnement, soit les 5 011 articles de ses parties réglementaires (R, D et A), sous réserve de celles que les articles 19, 59, 61 et 63 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. En particulier, les mesures réglementaires nécessaires à l'application du droit de l'Union demeurent en vigueur jusqu'à l'intervention des décrets qui les remplacent, et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code. Les décisions individuelles prises sur le fondement des dispositions abrogées demeurent valables dans les conditions prévues à l'article 57."
     },
     {
       "num": 40,
