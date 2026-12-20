@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""V10.2 — Mise en cohérence de la partie réglementaire avec la partie législative (50 codes).
+"""V10.3 — Mise en cohérence de la partie réglementaire avec la partie législative (50 codes).
 
 Applique les corrections rédigées code par code (data/corrections_reglementaire/<slug>.json) à la version
 figée V10.1 (data/reglementaire_50_codes_v10_1.json), puis régénère :
@@ -100,14 +100,16 @@ def appliquer(articles: list[dict], slug: str, alertes: list[str] | None = None)
         b["art_leg"] = re.sub(r"[,;\s]+$", "", b.get("art_leg") or "")
         prev_livre = b.get("livre")
         out.append(b)
-    return appliquer_passe2(out, slug, alertes)
+    for passe in ("passe2", "passe3"):
+        out = appliquer_remplacements(out, slug, alertes, passe)
+    return out
 
 
-def appliquer_passe2(out: list[dict], slug: str, alertes: list[str]) -> list[dict]:
-    """Seconde passe (après relecture de la V10.2) : remplacements ciblés,
-    exprimés dans la numérotation V10.2. Chaque « ancien » doit figurer une
-    seule fois dans le champ visé, sinon alerte."""
-    p = CORR_DIR / "passe2" / f"{slug}.json"
+def appliquer_remplacements(out: list[dict], slug: str, alertes: list[str], passe: str) -> list[dict]:
+    """Passes 2 (après relecture de la V10.2) et 3 (arbitrages) : remplacements
+    ciblés, exprimés dans la numérotation V10.2. Chaque « ancien » doit figurer
+    une seule fois dans le champ visé, sinon alerte."""
+    p = CORR_DIR / passe / f"{slug}.json"
     if not p.exists():
         return out
     corr = json.loads(p.read_text(encoding="utf-8"))
@@ -116,11 +118,11 @@ def appliquer_passe2(out: list[dict], slug: str, alertes: list[str]) -> list[dic
         a = by.get(r["article"])
         champ = r.get("champ", "texte")
         if a is None:
-            alertes.append(f"{slug} : passe 2, {r['article']} inexistant")
+            alertes.append(f"{slug} : {passe}, {r['article']} inexistant")
             continue
         n = (a.get(champ) or "").count(r["ancien"])
         if n != 1:
-            alertes.append(f"{slug} : passe 2, {r['article']} {champ} : « {r['ancien'][:60]} » trouvé {n} fois")
+            alertes.append(f"{slug} : {passe}, {r['article']} {champ} : « {r['ancien'][:60]} » trouvé {n} fois")
             continue
         a[champ] = a[champ].replace(r["ancien"], r["nouveau"])
         a[champ] = re.sub(r"\s{2,}", " ", a[champ]).replace(" .", ".").replace(" ,", ",").strip()
@@ -149,7 +151,7 @@ def main() -> int:
             stats["modifies"] += len(corr.get("modifs", []))
             stats["ajoutes"] += len(corr.get("ajouts", []))
             stats["supprimes"] += len(corr.get("suppressions", []))
-            c2["source_mode"] = c["source_mode"].split(" · ")[0] + " · mis en cohérence L/R (V10.2)"
+            c2["source_mode"] = c["source_mode"].split(" · ")[0] + " · mis en cohérence L/R (V10.3)"
         codes.append(c2)
 
     sys.path.insert(0, str(PROJECT_ROOT))
@@ -168,7 +170,7 @@ def main() -> int:
                  "zero_pii": not pii, "coherence_lr_v10_2": stats, "codes": codes})
     OUT_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     md = [
-        "# Partie réglementaire minimale — 50 / 50 Codes de France (V10.2 — Mise en cohérence avec la partie législative)\n",
+        "# Partie réglementaire minimale — 50 / 50 Codes de France (V10.3 — Mise en cohérence avec la partie législative et arbitrages)\n",
         f"- **Date** : {gen_at} · **Couverture** : **50 / 50 codes** · **Mise en cohérence L/R** : "
         f"{stats['codes_corriges']} codes corrigés, {stats['modifies']} articles modifiés, {stats['ajoutes']} ajoutés, "
         f"{stats['supprimes']} supprimés (sources : `data/corrections_reglementaire/`)",
@@ -182,7 +184,7 @@ def main() -> int:
         md.append(f"| **{c['title'].replace('Partie réglementaire minimale — ', '')}** | {c['old_rda']:,} | "
                   f"{len(c['articles'])} | -{r} % | {c['source_mode']} |")
     OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
-    print(f"V10.2 : {stats} | {tot_new} articles R. | {tot_words:,} mots | {'ZERO_PII_OK' if not pii else pii}")
+    print(f"V10.3 : {stats} | {tot_new} articles R. | {tot_words:,} mots | {'ZERO_PII_OK' if not pii else pii}")
     for a in alertes:
         print("ALERTE :", a)
     return 1 if (pii or alertes) else 0

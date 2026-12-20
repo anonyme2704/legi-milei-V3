@@ -69,7 +69,7 @@ ARTICLES: list[dict] = [
         "texte": (
             "Les actes des collectivités territoriales sont exécutoires dès leur publication électronique. "
             "Les actes énumérés par décret en Conseil d'État, notamment les budgets, les actes de police, les marchés et concessions ainsi que les actes d'urbanisme, ne le deviennent qu'après transmission électronique au représentant de l'État. "
-            "Celui-ci assure le contrôle administratif a posteriori prévu au sixième alinéa de l'article 72 de la Constitution par voie de déféré au tribunal administratif, assorti le cas échéant d'une demande de suspension. "
+            "Celui-ci assure le contrôle administratif a posteriori prévu au sixième alinéa de l'article 72 de la Constitution par voie de déféré au tribunal administratif, formé dans un délai de deux mois à compter de la transmission de l'acte ou, pour les actes non transmis, de leur publication, et assorti le cas échéant d'une demande de suspension. "
             "Toute tutelle d'opportunité est interdite. "
             "Les titres exécutoires de recettes émis par les collectivités territoriales et leurs établissements publics sont notifiés au débiteur par voie électronique sécurisée ou postale et comportent, à peine de nullité, les bases de liquidation de la créance, l'identification de l'ordonnateur ainsi que les voies et délais de recours ; "
             "ils peuvent être contestés devant la juridiction compétente dans un délai de deux mois à compter de leur notification, l'action en contestation suspendant le recouvrement forcé."
@@ -117,7 +117,7 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Transparence des indemnités et cumul encadré",
         "texte": (
-            "Les indemnités de fonction des élus locaux sont fixées par la loi en pourcentage de l'indice brut terminal de la fonction publique et publiées nominativement en données ouvertes. "
+            "Les indemnités de fonction des élus locaux sont fixées par la loi en pourcentage de l'indice brut terminal de la fonction publique et publiées nominativement en données ouvertes ; jusqu'à l'intervention d'une loi nouvelle, ces taux sont ceux que fixent les articles L. 2123-23, L. 2123-24, L. 3123-16, L. 4135-16 et L. 5211-12 du code antérieur, qui demeurent en vigueur à cette fin. "
             "Le cumul des indemnités perçues au titre de mandats locaux et de fonctions dans des EPCI, syndicats mixtes, SEM ou SPL est plafonné à une fois et demie le montant de l'indemnité parlementaire de base. "
             "Les fonctions exécutives locales de maire, d'adjoint au maire, de président ou vice-président d'un conseil départemental, d'un conseil régional ou d'un EPCI à fiscalité propre sont incompatibles avec le mandat de représentant au Parlement européen ainsi qu'avec les mandats de député ou de sénateur dans les conditions prévues par le code électoral et la loi organique."
         ),

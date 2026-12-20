@@ -1,6 +1,6 @@
 # CESEDA minimal (V2.2 — 57 articles)
 
-- **Remplace** : 2,466 articles (324,292 mots) → **57 articles (3,106 mots)** (`-97.69 %`).
+- **Remplace** : 2,466 articles (324,292 mots) → **57 articles (3,333 mots)** (`-97.69 %`).
 
 ## Livre I — Frontières Schengen, visas et contrôle souverain
 
@@ -32,7 +32,7 @@ Lorsqu'un État tiers ne coopère pas à la réadmission de ses ressortissants e
 ### Article 6 — Obligations des transporteurs internationaux
 *Plancher UE · Vérification des documents de voyage avant embarquement*
 
-Les transporteurs aériens, maritimes et ferroviaires vérifient avant embarquement la validité des documents de voyage et réacheminent à leurs frais tout passager non admis.
+Les transporteurs aériens, maritimes et ferroviaires vérifient avant embarquement la validité des documents de voyage et réacheminent à leurs frais tout passager non admis. Les transporteurs aériens transmettent aux autorités de contrôle frontalier, à la fin de l'enregistrement, les données relatives aux passagers prévues par la directive 2004/82/CE du Conseil du 29 avril 2004 ; ces données sont effacées dans les vingt-quatre heures suivant leur transmission, sauf si elles sont nécessaires à l'exercice des missions légales de contrôle aux frontières.
 
 ### Article 7 — Zone d'attente aux frontières et contrôle du juge judiciaire
 *Constitution · Art. 66 Const. ; Maintien encadré pour vérification et réacheminement*
@@ -114,7 +114,7 @@ Un titre « Vie familiale », portant la mention « soins », est délivré à l
 ### Article 22 — Respect strict des obligations fiscales et sociales des employeurs
 *Ordre public minimal · Tolérance zéro contre le travail dissimulé de personnes en situation irrégulière*
 
-L'emploi délibéré d'un étranger sans autorisation de travail est sanctionné par une amende administrative dissuasive par salarié concerné et la fermeture temporaire de l'établissement en cas de récidive.
+L'emploi délibéré d'un étranger sans autorisation de travail est sanctionné par une amende administrative d'un montant maximal de 20 000 euros par salarié concerné, porté à 40 000 euros en cas de récidive dans un délai de cinq ans, et, en cas de récidive, par la fermeture temporaire de l'établissement pour une durée qui ne peut excéder trois mois. Ces sanctions sont prononcées par le préfet après une procédure contradictoire.
 
 ### Article 23 — Parcours accéléré d'accès à la nationalité par le mérite et le travail
 *Souplesse libérale · Valorisation de l'assimilation réelle, de la maîtrise du français et de l'emploi*
@@ -146,7 +146,7 @@ L'Office français de protection des réfugiés et apatrides (OFPRA) statue dans
 ### Article 28 — Application stricte du filtrage biométrique et de la responsabilité européenne
 *Plancher UE · Règl. (UE) 2024/1356 (Filtrage) & Règl. (UE) 2024/1351 (Gestion)*
 
-Le filtrage des ressortissants de pays tiers et la détermination de l'État membre responsable sont régis respectivement par le règlement (UE) 2024/1356 et par le règlement (UE) 2024/1351. Un décret en Conseil d'État désigne les autorités compétentes et organise le contrôle indépendant des droits fondamentaux prévu à l'article 10 du règlement (UE) 2024/1356.
+Le filtrage des ressortissants de pays tiers et la détermination de l'État membre responsable sont régis respectivement par le règlement (UE) 2024/1356 et par le règlement (UE) 2024/1351. Un décret en Conseil d'État désigne les autorités compétentes. Le Contrôleur général des lieux de privation de liberté assure le mécanisme de contrôle indépendant des droits fondamentaux prévu à l'article 10 du règlement (UE) 2024/1356 : il peut visiter à tout moment et sans préavis tout lieu où le filtrage est opéré, y compris lorsqu'il ne constitue pas un lieu de privation de liberté, peut être saisi par toute personne et adresse ses recommandations aux autorités compétentes, qui y donnent suite ou motivent leur refus dans un délai d'un mois.
 
 ### Article 29 — Fin de l'abus des demandes de réexamen dilatoires
 *Plancher UE + Souplesse · Règl. 2024/1348 ; Une demande ultérieure sans élément nouveau n'est pas suspensive*
@@ -188,7 +188,7 @@ Conformément à la directive 2008/115/CE, l'étranger en situation irrégulièr
 ### Article 36 — Alignement de la durée de rétention sur le plafond européen (jusqu'à dix-huit mois)
 *Plancher UE + Constitution · Dir. 2008/115/CE art. 15 § 4-6 (6 mois + 12 mois ; CJUE Kadzoev) ; Contrôle juge judiciaire Art. 66 Const.*
 
-Le placement en rétention n'est décidé qu'en cas de risque de fuite ou d'obstruction à l'éloignement, lorsque l'assignation à résidence prévue à l'article 39 est insuffisante ; il est maintenu aussi longtemps qu'une perspective raisonnable d'éloignement subsiste. Conformément à l'article 15 de la directive 2008/115/CE et sous le contrôle périodique du juge judiciaire garant de la liberté individuelle (article 66 de la Constitution), le placement en centre de rétention administrative peut atteindre six mois. Il ne peut être prolongé, dans la limite de douze mois supplémentaires (soit dix-huit mois au total), que sur décision motivée du juge judiciaire constatant qu'en dépit de tous les efforts raisonnables déployés par l'administration, la perspective raisonnable d'éloignement subsiste et que l'opération d'éloignement est susceptible de durer plus longtemps en raison du défaut de coopération de l'étranger ou des retards subis pour obtenir les laissez-passer auprès des pays tiers. Lorsque l'étranger placé en rétention fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est avisé sans délai du placement, de toute audience devant le juge judiciaire et des modalités d'exercice de ses droits.
+Le placement en rétention n'est décidé qu'en cas de risque de fuite ou d'obstruction à l'éloignement, lorsque l'assignation à résidence prévue à l'article 39 est insuffisante ; il est maintenu aussi longtemps qu'une perspective raisonnable d'éloignement subsiste. Conformément à l'article 15 de la directive 2008/115/CE et sous le contrôle périodique du juge judiciaire garant de la liberté individuelle (article 66 de la Constitution), le placement en centre de rétention administrative peut atteindre six mois. Il ne peut être prolongé, dans la limite de douze mois supplémentaires (soit dix-huit mois au total), que sur décision motivée du juge judiciaire constatant qu'en dépit de tous les efforts raisonnables déployés par l'administration, la perspective raisonnable d'éloignement subsiste et que l'opération d'éloignement est susceptible de durer plus longtemps en raison du défaut de coopération de l'étranger ou des retards subis pour obtenir les laissez-passer auprès des pays tiers. Lorsque l'étranger placé en rétention fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est avisé sans délai du placement, de toute audience devant le juge judiciaire et des modalités d'exercice de ses droits. Le juge judiciaire, saisi par le préfet, statue sur le maintien en rétention avant l'expiration d'un délai de quatre jours à compter de la notification du placement ; le maintien en rétention est ensuite soumis à son contrôle au moins tous les trente jours, et l'étranger peut le saisir à tout moment d'une demande de mise en liberté.
 
 ### Article 37 — Levée des protections contre l'expulsion en cas de délinquance grave
 *Constitution + Souplesse · Expulsion effective des délinquants étrangers menaçant l'ordre public*
@@ -280,7 +280,7 @@ Tous les trois ans, la Cour des comptes publie une évaluation chiffrée du taux
 ### Article 54 — Abrogation intégrale des 2 466 articles du CESEDA antérieur
 *Souplesse libérale · Simplification radicale : 2 466 articles (324 292 mots) -> 57 articles*
 
-Les 2 466 articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-sept articles du présent code. Les mesures réglementaires d'application, notamment les seuils et la liste des métiers prévus à l'article 13, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21 et 52, sont fixées par décret en Conseil d'État.
+Les 2 466 articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-sept articles du présent code. Les mesures réglementaires d'application, notamment la liste des métiers prévue à l'article 13, le seuil salarial demeurant fixé en loi de finances, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21 et 52, sont fixées par décret en Conseil d'État.
 
 ### Article 55 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*

@@ -145,7 +145,9 @@ ARTICLES: list[dict] = [
             "uniquement dans la mesure où elle cause un préjudice réel non minime au titulaire de droits. "
             "Sont totalement exonérés de toute rémunération pour copie privée : les matériels et supports acquis à des fins professionnelles, les appareils reconditionnés ou d'occasion, "
             "ainsi que les services de stockage en nuage (cloud) déjà couverts par des licences commerciales. "
-            "L'obligation parafiscale d'affecter 25 % des sommes perçues à des actions culturelles est abrogée ; 100 % de la compensation nette est reversée aux ayants droit."
+            "L'obligation parafiscale d'affecter 25 % des sommes perçues à des actions culturelles est abrogée ; 100 % de la compensation nette est reversée aux ayants droit. "
+            "Cette compensation prend la forme d'une rémunération due par le fabricant, l'importateur ou l'acquéreur intracommunautaire lors de la mise en circulation en France des supports d'enregistrement et des appareils intégrant une mémoire utilisables pour la copie privée, hors cas d'exonération ; elle est perçue par un organisme de gestion collective agréé par le ministre chargé de la culture. "
+            "Son montant par type de support ou d'appareil est fixé par arrêté du ministre chargé de la culture, au vu d'une étude d'usages publiée mesurant le préjudice réel, sans pouvoir excéder 3 % du prix de vente hors taxes ni 15 euros par unité."
         ),
     },
     {
@@ -220,6 +222,7 @@ ARTICLES: list[dict] = [
         "base": "Simplification normative (droit de suite plafonné UE, fin des commissions administratives)",
         "texte": (
             "Le droit de suite sur les reventes d'œuvres graphiques et plastiques s'applique au strict plancher de la directive 2001/84/CE, selon le barème dégressif par tranches et le seuil minimal de prix de vente fixés par décret en Conseil d'État, avec un plafond de 12 500 euros par revente. "
+            "Le droit est à la charge du vendeur ; le professionnel du marché de l'art intervenant dans la revente en assure le versement à l'auteur ou à ses ayants droit. "
             "Les commissions administratives paritaires nationales chargées de fixer par voie réglementaire les barèmes de cession ou d'exploitation sont supprimées."
         ),
     },

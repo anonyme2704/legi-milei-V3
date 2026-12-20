@@ -40,7 +40,7 @@ AMENDEMENTS_V42: dict[int, dict] = {
     75: {
         "type_v3": ["CORRECTION"],
         "motif_v3": "V4.2 (Stress-test R4) — Procédure accélérée de contestation de l'avis d'inaptitude du médecin du travail dans un délai de quinze jours avec désignation possible d'un médecin inspecteur du travail.",
-        "texte_ajout": "L'employeur ou le salarié peut contester l'avis d'inaptitude, les propositions ou les conclusions écrites du médecin du travail ou du médecin agréé dans un délai de quinze jours à compter de leur notification, selon la procédure accélérée au fond devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire mentionnée à l'article 98. Le juge peut désigner un médecin inspecteur du travail pour procéder à toute mesure d'instruction ; sa décision se substitue aux éléments contestés.",
+        "texte_ajout": "L'employeur ou le salarié peut contester l'avis d'inaptitude, les propositions ou les conclusions écrites du médecin du travail ou du médecin agréé dans un délai de quinze jours à compter de leur notification, selon la procédure accélérée au fond devant la chambre sociale du tribunal judiciaire mentionnée à l'article 98. Le juge peut désigner un médecin inspecteur du travail pour procéder à toute mesure d'instruction ; sa décision se substitue aux éléments contestés.",
     },
     83: {
         "type_v3": ["CORRECTION"],
@@ -50,6 +50,6 @@ AMENDEMENTS_V42: dict[int, dict] = {
     98: {
         "type_v3": ["CORRECTION"],
         "motif_v3": "V4.2 (Stress-test R4) — Compétence et procédure accélérée au fond en quinze jours pour la contestation des avis du médecin du travail, avec désignation possible d'un médecin inspecteur du travail.",
-        "texte_ajout": "Les contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.",
+        "texte_ajout": "Les contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.",
     },
 }

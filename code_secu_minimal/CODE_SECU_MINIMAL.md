@@ -1,7 +1,7 @@
 # Code de la sécurité sociale minimal (V3.2 — 62 articles)
 
 > **Avant (LEGI)** : `7,338` articles · `1,167,435` mots  
-> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`3,969` mots** (`-99.66 %`)  
+> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`4,025` mots** (`-99.66 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `15/15` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire / LFSS** (Alinéa 11 Préambule 1946 ; Art. 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -175,7 +175,7 @@ Le socle universel de répartition ouvre droit, à compter d'un âge d'équilibr
 
 ### Article 27 — Compte individuel de retraite par capitalisation (patrimonial et transmissible) *(`Constitution + Souplesse`)*
 
-Chaque actif dispose d'un compte individuel de retraite alimenté par une cotisation obligatoire affectée (part salariale et employeur) ainsi que par des versements volontaires libres déductibles de l'impôt sur le revenu. Les sommes inscrites sur ce compte constituent la propriété privée incessible et insaisissable du titulaire ; en cas de décès avant liquidation totale, le capital accumulé est intégralement transmis aux héritiers ou bénéficiaires désignés. Sauf renonciation expresse, le conjoint ou partenaire lié par un pacte civil de solidarité survivant est bénéficiaire de droit d'au moins la moitié du capital ou, après conversion en rente, d'une réversion au moins égale à 50 %. L'insaisissabilité ne fait pas obstacle au recouvrement des créances alimentaires.
+Chaque actif dispose d'un compte individuel de retraite alimenté par une cotisation obligatoire affectée (part salariale et employeur) ainsi que par des versements volontaires libres déductibles de l'impôt sur le revenu. Les sommes inscrites sur ce compte constituent la propriété privée incessible et insaisissable du titulaire ; en cas de décès avant liquidation totale, le capital accumulé est intégralement transmis aux héritiers ou bénéficiaires désignés. Sauf renonciation expresse, le conjoint ou partenaire lié par un pacte civil de solidarité survivant est bénéficiaire de droit d'au moins la moitié du capital ou, après conversion en rente, d'une réversion au moins égale à 50 %. L'insaisissabilité ne fait pas obstacle au recouvrement des créances alimentaires. L'actif qui n'a pas choisi de gestionnaire dans les trois mois suivant le premier versement de cotisation voit son compte ouvert d'office par le guichet numérique unique auprès d'un gestionnaire agréé désigné par tirage au sort, en gestion pilotée à horizon de retraite ; il peut ensuite transférer son compte à tout moment et sans frais.
 
 - **Base** : Art. 17 DDHC (propriété du capital retraite)
 

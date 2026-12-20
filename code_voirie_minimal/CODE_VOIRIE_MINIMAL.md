@@ -1,6 +1,6 @@
 # Code de la voirie routière minimal (V2.2 — 41 articles)
 
-- **Remplace** : 444 articles (44,200 mots) → **41 articles (1,561 mots)** (`-90.77 %`).
+- **Remplace** : 444 articles (44,200 mots) → **41 articles (1,603 mots)** (`-90.77 %`).
 
 ## Livre I — Domaines routiers, sécurité UE et libre administration locale
 
@@ -171,7 +171,7 @@ Les recours contre les décisions relatives aux projets routiers mentionnés à 
 ### Article 33 — Dépénalisation des contraventions de voirie mineures
 *Constitution · Art. 8 DDHC*
 
-Les manquements formels sans danger pour la circulation relèvent d'une mise en demeure avant sanction administrative. Est un manquement formel le défaut de déclaration, d'affichage ou de pièce administrative sans atteinte à l'intégrité du domaine ni à la sécurité de la circulation.
+Les manquements formels sans danger pour la circulation relèvent d'une mise en demeure avant sanction administrative. Est un manquement formel le défaut de déclaration, d'affichage ou de pièce administrative sans atteinte à l'intégrité du domaine ni à la sécurité de la circulation. À défaut de régularisation dans le délai fixé par la mise en demeure, l'autorité gestionnaire de la voirie peut, après avoir mis l'intéressé à même de présenter ses observations, prononcer par décision motivée une amende administrative d'au plus 750 euros par manquement.
 
 ### Article 34 — Adaptation outre-mer des réseaux routiers
 *Constitution · Art. 73 Const.*

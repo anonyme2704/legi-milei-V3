@@ -1,6 +1,6 @@
 # Code civil minimal (V3.1 — 92 articles)
 
-- **Remplace** : 2,897 articles (268,000 mots) → **92 articles (4,366 mots)** (`-96.82 %`).
+- **Remplace** : 2,897 articles (268,000 mots) → **92 articles (4,545 mots)** (`-96.82 %`).
 
 ## Livre I — Personnes, état civil & famille
 
@@ -117,7 +117,7 @@ Toute personne majeure peut désigner à l'avance, par mandat de protection futu
 ### Article 23 — Habilitation familiale, curatelle et tutelle subsidiaires
 *Constitutionnel · Protection proportionnée des vulnérables*
 
-À défaut de mandat de protection future, le juge prononce la mesure la moins contraignante nécessaire (habilitation familiale, curatelle ou tutelle) sur certificat médical circonstancié, pour une durée limitée et révisable. Pour faire un acte valable, il faut être sain d'esprit. Du vivant de l'intéressé, l'action en nullité d'un acte pour insanité d'esprit n'appartient qu'à lui-même ou à son tuteur ou curateur autorisé par le juge. Après son décès, les actes autres que les donations entre vifs et les testaments ne peuvent être attaqués par ses héritiers que si l'acte porte en lui-même la preuve d'un trouble mental, si l'intéressé était placé sous sauvegarde de justice ou si une demande d'ouverture de protection judiciaire ou de prise d'effet d'un mandat de protection future avait été introduite avant le décès.
+À défaut de mandat de protection future, le juge prononce la mesure la moins contraignante nécessaire (habilitation familiale, curatelle ou tutelle) sur certificat médical circonstancié, pour une durée limitée et révisable, qui ne peut excéder cinq ans ; elle peut être renouvelée pour la même durée par une décision motivée du juge après réexamen. Pour faire un acte valable, il faut être sain d'esprit. Du vivant de l'intéressé, l'action en nullité d'un acte pour insanité d'esprit n'appartient qu'à lui-même ou à son tuteur ou curateur autorisé par le juge. Après son décès, les actes autres que les donations entre vifs et les testaments ne peuvent être attaqués par ses héritiers que si l'acte porte en lui-même la preuve d'un trouble mental, si l'intéressé était placé sous sauvegarde de justice ou si une demande d'ouverture de protection judiciaire ou de prise d'effet d'un mandat de protection future avait été introduite avant le décès.
 
 ### Article 24 — Personnalité morale des associations et fondations
 *Constitutionnel · Liberté d'association (CC 71-44 DC)*
@@ -231,7 +231,7 @@ Toute personne majeure peut conclure un pacte successoral avec ses héritiers pr
 ### Article 45 — Option successorale et protection contre les dettes
 *Souverain · Sécurité des héritiers*
 
-L'héritier peut accepter purement et simplement, accepter à concurrence de l'actif net sans jamais être tenu des dettes au-delà des biens recueillis, ou renoncer par simple déclaration numérique au registre des successions.
+L'héritier peut accepter purement et simplement, accepter à concurrence de l'actif net sans jamais être tenu des dettes au-delà des biens recueillis, ou renoncer par simple déclaration numérique au registre des successions. En cas d'acceptation à concurrence de l'actif net, les créanciers de la succession déclarent leurs créances dans un délai de quinze mois à compter de la publication de la déclaration au registre ; à défaut, les créances non assorties de sûreté sur les biens de la succession sont éteintes à l'égard de celle-ci.
 
 ### Article 46 — Donations simples, graduelles et résiduelles
 *Souverain · Liberté de donner*
@@ -383,7 +383,7 @@ Les associés d'une société civile déterminent librement dans les statuts l'o
 ### Article 75 — Prescription civile unifiée à cinq ans
 *Souverain · Sécurité juridique*
 
-Les actions personnelles ou mobilières se prescrivent par cinq ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer, avec un délai butoir de vingt ans. Les actions réelles immobilières se prescrivent par trente ans et le dommage corporel par dix ans après consolidation.
+Les actions personnelles ou mobilières se prescrivent par cinq ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer, avec un délai butoir de vingt ans. Les actions réelles immobilières se prescrivent par trente ans et le dommage corporel par dix ans après consolidation. La prescription est interrompue par la demande en justice, même en référé, jusqu'à l'extinction de l'instance, par un acte d'exécution forcée et par la reconnaissance que le débiteur fait du droit du créancier ; un nouveau délai de même durée court alors. Elle est suspendue contre celui qui est dans l'impossibilité d'agir par suite d'un empêchement résultant de la loi, de la convention ou de la force majeure, pendant une médiation ou une conciliation convenue après la naissance du litige, entre époux ou partenaires liés par un pacte civil de solidarité, et à l'égard des mineurs non émancipés et des majeurs en tutelle.
 
 ### Article 76 — Aménagement conventionnel de la prescription
 *Souverain · Liberté des affaires*

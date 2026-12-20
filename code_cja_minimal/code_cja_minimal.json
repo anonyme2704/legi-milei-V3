@@ -1,18 +1,18 @@
 {
   "title": "Code de justice administrative (CJA) minimal",
   "version": "V3.1",
-  "generated_at": "2026-12-16 23:16",
+  "generated_at": "2026-12-20 21:20",
   "before_after": {
     "old_articles": 1279,
     "new_articles": 47,
     "articles_reduction_pct": 96.33,
     "old_words": 110350,
-    "new_words": 2041,
-    "words_reduction_pct": 98.15
+    "new_words": 2111,
+    "words_reduction_pct": 98.09
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 4,
+    "internal_edges": 5,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 4,
@@ -334,10 +334,10 @@
     {
       "num": 9,
       "livre": "Livre I — Indépendance, organisation et séparation conseil/juge",
-      "titre": "Déontologie, impartialité et déclaration publique d'intérêts",
+      "titre": "Déontologie, impartialité et déclaration d'intérêts",
       "nature": "Constitution",
       "base": "Art. 16 DDHC ; Prévention stricte des conflits d'intérêts",
-      "texte": "Tout magistrat administratif déclare ses intérêts et s'abstient immédiatement en cas de doute légitime sur son impartialité.",
+      "texte": "Tout magistrat administratif déclare ses intérêts et s'abstient immédiatement en cas de doute légitime sur son impartialité. La déclaration est remise à l'autorité hiérarchique dont il relève ; elle n'est pas rendue publique.",
       "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -348,7 +348,7 @@
       "titre": "Procédure 100 % numérique et visioconférence (Règl. UE 2023/2844)",
       "nature": "Plancher UE + Souplesse",
       "base": "Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire et de l'accès à la justice)",
-      "texte": "Conformément au règlement (UE) 2023/2844, le dépôt des requêtes, l'échange des mémoires, la notification des décisions et la tenue d'audiences par visioconférence sécurisée s'effectuent par voie électronique sur un portail unique accessible aux citoyens et avocats. Le recours à la voie électronique ne peut être imposé aux personnes physiques non représentées par un avocat. Celles-ci peuvent déposer leurs actes sur support papier au greffe. L'audience par visioconférence requiert l'accord de la partie concernée, sauf urgence motivée.",
+      "texte": "Sur le modèle du règlement (UE) 2023/2844, qui ne régit que la coopération judiciaire transfrontière en matière civile, commerciale et pénale, le dépôt des requêtes, l'échange des mémoires, la notification des décisions et la tenue d'audiences par visioconférence sécurisée s'effectuent par voie électronique sur un portail unique accessible aux citoyens et avocats. Le recours à la voie électronique ne peut être imposé aux personnes physiques non représentées par un avocat. Celles-ci peuvent déposer leurs actes sur support papier au greffe. L'audience par visioconférence requiert l'accord de la partie concernée, sauf urgence motivée.",
       "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
       "sources_ue": [
         "Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire et de l'accès à la justice)"
@@ -694,10 +694,10 @@
     {
       "num": 41,
       "livre": "Livre IV — Gouvernance, transition et abrogation",
-      "titre": "Open data trimestriel des délais réels de jugement par juridiction",
+      "titre": "Open data des délais réels de jugement par juridiction",
       "nature": "Souplesse libérale",
       "base": "Responsabilisation publique",
-      "texte": "Chaque juridiction publie trimestriellement ses délais médians de jugement, son taux de confirmation en appel et son taux d'exécution des injonctions.",
+      "texte": "Chaque juridiction publie mensuellement ses délais médians de jugement, conformément à l'article 6, et trimestriellement son taux de confirmation en appel et son taux d'exécution des injonctions.",
       "titre_section": "Livre IV — Gouvernance, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -763,7 +763,7 @@
       "titre": "Mesures d'application, concordance et outre-mer",
       "nature": "Constitution",
       "base": "Sécurité juridique ; Continuité réglementaire et statuts organiques outre-mer",
-      "texte": "Un décret en Conseil d'État, publié avant l'entrée en vigueur du présent code et accompagné d'une table de concordance, fixe les règles de compétence, la composition des formations de jugement, l'instruction, la notification et l'exécution, les contentieux fiscal et électoral, les référés spéciaux et l'expertise. Les dispositions législatives particulières à ces contentieux qui figurent dans d'autres codes sont maintenues. Le présent code s'applique outre-mer, sous réserve des statuts organiques de la Nouvelle-Calédonie, de la Polynésie française et des collectivités régies par l'article 74 de la Constitution.",
+      "texte": "Un décret en Conseil d'État fixe les règles de compétence, la composition des formations de jugement, l'instruction, la notification et l'exécution, les contentieux fiscal et électoral, les référés spéciaux et l'expertise. Les dispositions législatives particulières à ces contentieux qui figurent dans d'autres codes sont maintenues. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet ; le ministre de la justice publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative. Le présent code s'applique outre-mer, sous réserve des statuts organiques de la Nouvelle-Calédonie, de la Polynésie française et des collectivités régies par l'article 74 de la Constitution.",
       "titre_section": "Livre IV — Gouvernance, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

@@ -70,7 +70,8 @@ ARTICLES: list[dict] = [
         "base": "PFRLR Liberté d'enseignement ; Abrogation du régime d'autorisation préalable (2021)",
         "texte": (
             "L'instruction au sein de la famille est libre sur simple déclaration électronique annuelle au maire et à l'autorité académique, "
-            "le régime d'autorisation préalable étant abrogé. L'acquisition progressive du socle des savoirs fondamentaux fait l'objet d'une évaluation annuelle bienveillante et objective."
+            "le régime d'autorisation préalable étant abrogé. L'acquisition progressive du socle des savoirs fondamentaux fait l'objet d'une évaluation annuelle bienveillante et objective. "
+            "Lorsque l'évaluation révèle une insuffisance, une seconde évaluation est organisée au moins trois mois plus tard ; si elle confirme l'insuffisance, l'autorité académique met en demeure les personnes responsables, par décision motivée susceptible de recours, d'inscrire l'enfant dans un établissement d'enseignement public ou privé de leur choix dans un délai de quinze jours."
         ),
     },
     {
@@ -687,7 +688,7 @@ ARTICLES: list[dict] = [
         "base": "Sécurité juridique et table de concordance",
         "texte": (
             "I. Les références au code de l'éducation figurant dans d'autres codes et lois s'entendent des dispositions correspondantes du présent code. "
-            "Un décret en Conseil d'État en établit la table de concordance dans un délai de douze mois. "
+            "Le ministre chargé de l'éducation publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes. "
             "II. Jusqu'à l'achèvement du déploiement prévu à l'article 53, les dispositions abrogées relatives à l'affectation des élèves, "
             "au financement des établissements et à la gestion des personnels demeurent applicables, dans la mesure où elles sont compatibles avec le présent code."
         ),

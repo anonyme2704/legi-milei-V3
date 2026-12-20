@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17 17:33:29",
+  "generated_at": "2026-12-20 21:19:36",
   "title": "Partie réglementaire minimale du Code de l'environnement (R. 1 à R. 40)",
   "legislative_source": "code_environnement_minimal.json (63 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 40,
-    "words_count": 4252,
-    "min_words_per_article": 81,
+    "words_count": 4262,
+    "min_words_per_article": 88,
     "max_words_per_article": 180,
-    "avg_words_per_article": 106.3,
-    "leg_refs_count": 98,
+    "avg_words_per_article": 106.5,
+    "leg_refs_count": 97,
     "broken_leg_refs": [],
     "internal_r_edges_count": 33,
     "broken_r_refs": [],
@@ -22,8 +22,8 @@
     "old_reg_articles": 5011,
     "new_reg_articles": 40,
     "articles_reduction_pct": 99.2,
-    "new_words": 4252,
-    "reading_time_new_minutes": 19.3
+    "new_words": 4262,
+    "reading_time_new_minutes": 19.4
   },
   "operational_tests": [
     {
@@ -174,7 +174,7 @@
       "titre": "Régime déclaratif électronique et prescriptions générales",
       "art_leg": "Art. 13, Art. 22",
       "base_ue": "Dir. (UE) 2015/2193 (MCP) ; Dir. 2010/75/UE, chap. V",
-      "texte": "Les installations industrielles, artisanales ou agricoles ne relevant pas de l'article R. 11 font l'objet d'une télédéclaration gratuite sur le guichet de l'article R. 3, délivrant immédiatement un récépissé valant droit d'exploiter et enregistrement au sens de la directive (UE) 2015/2193 ou du chapitre V de la directive 2010/75/UE lorsqu'ils sont applicables. Pour l'application de l'article 13, les prescriptions générales applicables aux installations déclarées sont : 1° pour les installations de combustion moyennes, les valeurs limites d'émission de l'annexe II et les règles de surveillance de l'annexe III de la directive (UE) 2015/2193 ; 2° pour les installations utilisant des solvants organiques, les exigences du chapitre V et de l'annexe VII de la directive 2010/75/UE ; 3° pour toutes les installations, les exigences des actes de l'Union directement applicables à leur activité. Aucune autre prescription générale ne leur est opposable ; le répertoire de l'article R. 2 en assure la publication. Conformément à l'article 22, aucun bilan d'émissions de gaz à effet de serre (BEGES) ne peut être exigé sous les seuils européens."
+      "texte": "Les installations industrielles, artisanales ou agricoles ne relevant pas de l'article R. 11 font l'objet d'une télédéclaration gratuite sur le guichet de l'article R. 3, délivrant immédiatement un récépissé valant droit d'exploiter et enregistrement au sens de la directive (UE) 2015/2193 ou du chapitre V de la directive 2010/75/UE lorsqu'ils sont applicables. Pour l'application de l'article 13, les prescriptions générales applicables aux installations déclarées sont : 1° pour les installations de combustion moyennes, les valeurs limites d'émission et les règles de surveillance de la directive (UE) 2015/2193 ; 2° pour les installations utilisant des solvants organiques, les exigences du chapitre V et de l'annexe VII de la directive 2010/75/UE ; 3° pour toutes les installations, les exigences des actes de l'Union directement applicables à leur activité. Aucune autre prescription générale ne leur est opposable ; le répertoire de l'article R. 2 en assure la publication. Conformément à l'article 22, aucun bilan d'émissions de gaz à effet de serre (BEGES) ne peut être exigé sous les seuils européens."
     },
     {
       "num": 13,
@@ -273,7 +273,7 @@
       "titre": "Assainissement urbain, eaux de baignade et réutilisation des eaux traitées",
       "art_leg": "Art. 28, Art. 29",
       "base_ue": "Dir. 91/271/CEE ; Dir. 2006/7/CE ; Règl. (UE) 2020/741 (REUT)",
-      "texte": "Les normes de collecte et de traitement des eaux résiduaires urbaines et les protocoles de contrôle sanitaire des eaux de baignade sont directement ceux des directives 91/271/CEE et 2006/7/CE publiés au répertoire de l'article R. 2, les résultats de baignade étant mis en ligne en temps réel. La production et la fourniture d'eaux de récupération destinées à l'irrigation agricole sont soumises au permis prévu à l'article 6 du règlement (UE) 2020/741, délivré par le préfet sur demande déposée au guichet de l'article R. 3 et accompagnée du plan de gestion des risques prévu à l'article 5 de ce règlement ; le préfet statue par décision expresse dans un délai de deux mois à compter du dépôt complet. Conformément à l'article 29, la réutilisation pour l'industrie, le lavage urbain ou l'arrosage est libre, sans autorisation préfectorale, dès lors que les exigences de qualité de l'annexe I du même règlement sont respectées."
+      "texte": "Les normes de collecte et de traitement des eaux résiduaires urbaines et les protocoles de contrôle sanitaire des eaux de baignade sont directement ceux des directives 91/271/CEE et 2006/7/CE publiés au répertoire de l'article R. 2, les résultats de baignade étant mis en ligne en temps réel. La production et la fourniture d'eaux de récupération destinées à l'irrigation agricole sont soumises au permis prévu par le règlement (UE) 2020/741, délivré par le préfet sur demande déposée au guichet de l'article R. 3 et accompagnée du plan de gestion des risques prévu par ce règlement ; le préfet statue par décision expresse dans un délai de deux mois à compter du dépôt complet. Conformément à l'article 29, la réutilisation pour l'industrie, le lavage urbain ou l'arrosage est libre, sans autorisation préfectorale, dès lors que les exigences de qualité minimales du même règlement sont respectées."
     },
     {
       "num": 24,
@@ -336,7 +336,7 @@
       "titre": "Calendriers scientifiques de chasse et de pêche et protection de la propriété",
       "art_leg": "Art. 40, Art. 41",
       "base_ue": "Dir. 2009/147/CE (Oiseaux) ; Art. 17 DDHC",
-      "texte": "Les dates d'ouverture et de fermeture de la chasse et de la pêche de loisir sont arrêtées pour une durée pluriannuelle de cinq ans sur la base exclusive des données scientifiques européennes relatives aux périodes de reproduction et de migration au sens de la directive 2009/147/CE, mettant fin aux révisions contentieuses annuelles. Conformément à l'article 40, toute création ou extension de réserve naturelle ou de parc national restreignant l'usage d'une propriété privée est subordonnée soit à l'accord écrit du propriétaire, soit au versement préalable d'une indemnité fixée amiablement ou par le juge compétent."
+      "texte": "Les dates d'ouverture et de fermeture de la chasse et de la pêche de loisir sont arrêtées pour une durée pluriannuelle de cinq ans sur la base exclusive des données scientifiques européennes relatives aux périodes de reproduction et de migration au sens de la directive 2009/147/CE, mettant fin aux révisions contentieuses annuelles. Conformément à l'article 40, toute création ou extension de réserve naturelle ou de parc national restreignant l'usage d'une propriété privée est subordonnée soit à l'accord écrit du propriétaire, soit au versement préalable d'une indemnité fixée amiablement ou, à défaut, par le juge de l'expropriation."
     },
     {
       "num": 31,
@@ -354,7 +354,7 @@
       "titre": "Filières REP au strict socle UE et fin du Triman",
       "art_leg": "Art. 45, Art. 47",
       "base_ue": "Dir. 2008/98/CE, art. 8 bis ; Dir. (UE) 2019/904 ; Règl. (UE) 2025/40",
-      "texte": "Les cahiers des charges réglementaires de responsabilité élargie du producteur (REP) sont strictement limités aux cinq périmètres exigés par le droit de l'Union européenne visés à l'article 45 (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et produits en plastique à usage unique). Conformément au même article, les décrets relatifs aux filières REP purement nationales, à la signalétique Triman et à l'info-tri nationale sont abrogés, ainsi que les interdictions unilatérales d'emballages non prévues par le règlement (UE) 2025/40."
+      "texte": "Les cahiers des charges réglementaires de responsabilité élargie du producteur (REP) sont strictement limités aux cinq périmètres exigés par le droit de l'Union européenne visés à l'article 45 (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et produits en plastique à usage unique). Conformément au même article, les décrets relatifs aux filières REP purement nationales, à la signalétique Triman et à l'info-tri nationale sont abrogés, ainsi que les interdictions unilatérales d'emballages non prévues par le règlement (UE) 2025/40. Les agréments des éco-organismes de ces filières prennent fin et leurs contrats, contributions et provisions sont liquidés dans les conditions prévues à l'article 45."
     },
     {
       "num": 33,
@@ -399,7 +399,7 @@
       "titre": "Police administrative et procédure des sanctions proportionnées",
       "art_leg": "Art. 55, Art. 61, Art. 62",
       "base_ue": "Art. 8 & 16 DDHC ; Proportionnalité des sanctions",
-      "texte": "Hors urgence caractérisée pour la santé ou la sécurité, toute mise en demeure ou sanction administrative prise en application des articles 61 et 62 est précédée d'une procédure contradictoire laissant à l'intéressé un délai minimal de quinze jours pour présenter ses observations. Lorsque la régularisation est possible, la sanction ne peut être prononcée qu'après une mise en demeure restée sans effet à l'expiration du délai fixé par le préfet. Le montant de la sanction tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive, dans les conditions prévues à l'article 62. La décision est motivée conformément à l'article 55 et mentionne les voies et délais de recours."
+      "texte": "Hors urgence caractérisée pour la santé ou la sécurité, toute mise en demeure ou sanction administrative prise en application des articles 61 et 62 est précédée d'une procédure contradictoire laissant à l'intéressé un délai minimal de quinze jours pour présenter ses observations. Lorsque la régularisation est possible, la sanction ne peut être prononcée qu'après une mise en demeure restée sans effet à l'expiration du délai fixé par le préfet. Le montant de la sanction tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive, dans les plafonds et conditions prévus à l'article 62. La décision est motivée conformément à l'article 55 et mentionne les voies et délais de recours."
     },
     {
       "num": 38,
@@ -408,7 +408,7 @@
       "titre": "Transfert des missions et personnels des organismes dissous, budgets et table de concordance",
       "art_leg": "Art. 30, Art. 42, Art. 53, Art. 58, Art. 63",
       "base_ue": "Transition budgétaire et sécurité juridique",
-      "texte": "Pour l'application de l'article 58, dans un délai de douze mois à compter de l'entrée en vigueur du présent code : 1° les missions de participation du public de la CNDP sont transférées au ministre chargé de l'environnement ; 2° les missions de police judiciaire de l'OFB sont transférées à la gendarmerie nationale et à la police nationale, ses missions scientifiques au Muséum national d'histoire naturelle et à l'INRAE ; 3° les missions de l'ADEME sont transférées au ministre chargé de l'environnement et de l'énergie. Les agents suivent les missions transférées ; les fonctionnaires sont affectés ou détachés dans les services d'accueil et les contractuels conservent les clauses de leur contrat, avec maintien de leur rémunération et de leur ancienneté. Un arrêté conjoint des ministres chargés du budget et de l'environnement fixe le seul calendrier opérationnel. Les budgets des agences de l'eau sont intégrés au budget général de l'État conformément à l'article 30. La table de concordance prévue à l'article 63 est établie par décret en Conseil d'État, puis reprise au répertoire de l'article R. 2."
+      "texte": "Pour l'application de l'article 58, dans un délai de douze mois à compter de l'entrée en vigueur du présent code : 1° les missions de participation du public de la CNDP sont transférées au ministre chargé de l'environnement ; 2° les missions de police judiciaire de l'OFB sont transférées à la gendarmerie nationale et à la police nationale, ses missions scientifiques au Muséum national d'histoire naturelle et à l'INRAE ; 3° les missions de l'ADEME sont transférées au ministre chargé de l'environnement et de l'énergie. Les agents suivent les missions transférées ; les fonctionnaires sont affectés ou détachés dans les services d'accueil et les contractuels conservent les clauses de leur contrat, avec maintien de leur rémunération et de leur ancienneté. Un arrêté conjoint des ministres chargés du budget et de l'environnement fixe le seul calendrier opérationnel. Les budgets des agences de l'eau sont intégrés au budget général de l'État conformément à l'article 30. La table de concordance indicative prévue à l'article 63 est reprise au répertoire de l'article R. 2."
     },
     {
       "num": 39,

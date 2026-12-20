@@ -1,18 +1,18 @@
 {
   "title": "Code électoral minimal",
   "version": "V3.1",
-  "generated_at": "2026-12-16 21:31",
+  "generated_at": "2026-12-20 21:24",
   "before_after": {
     "old_articles": 1213,
     "new_articles": 55,
     "articles_reduction_pct": 95.47,
     "old_words": 135185,
-    "new_words": 2299,
-    "words_reduction_pct": 98.3
+    "new_words": 2588,
+    "words_reduction_pct": 98.09
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 9,
+    "internal_edges": 12,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 4,
@@ -363,7 +363,7 @@
       "titre": "Égalité femmes-hommes paritaire sur les scrutins de liste",
       "nature": "Constitution",
       "base": "Art. 1er Constitution (égal accès des femmes et des hommes aux mandats)",
-      "texte": "Les scrutins de liste respectent l'alternance paritaire entre candidats de chaque sexe.",
+      "texte": "Les scrutins de liste respectent l'alternance paritaire entre candidats de chaque sexe. L'enregistrement d'une liste qui ne la respecte pas est refusé si elle n'est pas rectifiée avant l'expiration du délai de dépôt des candidatures ; le refus peut être contesté par le candidat tête de liste dans les quarante-huit heures devant le tribunal administratif, qui statue dans les trois jours.",
       "titre_section": "Livre I — Suffrage universel, listes électorales et droits européens",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -437,7 +437,7 @@
     {
       "num": 16,
       "livre": "Livre II — Opérations de vote, sincérité et modernisation",
-      "titre": "Vote anticipé sécurisé en mairie ou par correspondance contrôlée",
+      "titre": "Vote anticipé sécurisé en mairie",
       "nature": "Souplesse libérale",
       "base": "Faciliter la participation électorale sans affaiblir la sincérité",
       "texte": "Pour lutter contre l'abstention, les électeurs empêchés le jour du scrutin peuvent voter de manière anticipée en mairie durant les trois jours ouvrés précédents, sous urne scellée. Le vote anticipé donne lieu à émargement sur un registre spécial relié au répertoire électoral unique. L'urne est scellée et conservée sous la garde du maire. Les bulletins sont dépouillés avec ceux du bureau de rattachement, à la clôture du scrutin.",
@@ -541,7 +541,7 @@
       "titre": "Plafonnement clair des dépenses de campagne et interdiction des dons d'entreprises",
       "nature": "Constitution",
       "base": "Égalité des candidats devant le suffrage",
-      "texte": "Les dépenses électorales sont plafonnées par élection ; les dons de personnes morales (entreprises, syndicats) aux candidats et partis demeurent interdits.",
+      "texte": "Les dépenses électorales sont plafonnées par élection. Sous réserve des dispositions organiques mentionnées à l'article 12, le plafond est fixé, pour chaque candidat ou liste, à 38 000 euros majorés de 0,15 euro par habitant de la circonscription pour l'élection des députés et, pour les autres élections, à 1,22 euro par habitant jusqu'à 15 000 habitants et 0,76 euro par habitant au-delà ; il est majoré de 40 % pour les candidats ou listes présents au second tour et actualisé tous les trois ans par décret en fonction de l'indice des prix à la consommation ; les dons de personnes morales (entreprises, syndicats) aux candidats et partis demeurent interdits.",
       "titre_section": "Livre III — Financement transparent des campagnes et partis",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -552,7 +552,7 @@
       "titre": "Liberté des dons des citoyens dans un plafond transparent",
       "nature": "Souplesse libérale",
       "base": "Financement citoyen transparent et traçable",
-      "texte": "Tout citoyen majeur peut financer librement le candidat ou parti de son choix dans la limite du plafond annuel légal, par moyen de paiement traçable.",
+      "texte": "Tout citoyen majeur peut financer librement le candidat ou parti de son choix dans la limite de 4 600 euros par élection pour les dons à des candidats et de 7 500 euros par an pour les dons et cotisations à des partis, par moyen de paiement traçable.",
       "titre_section": "Livre III — Financement transparent des campagnes et partis",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -574,7 +574,7 @@
       "titre": "Remboursement forfaitaire simple à partir de 5 % des suffrages exprimés",
       "nature": "Souplesse libérale",
       "base": "Égalité des chances sans financer les candidatures fantaisistes",
-      "texte": "Les candidats ou listes recueillant au moins cinq pour cent des suffrages exprimés obtiennent le remboursement forfaitaire de leurs dépenses justifiées dans un délai maximal de soixante jours.",
+      "texte": "Les candidats ou listes recueillant au moins cinq pour cent des suffrages exprimés obtiennent le remboursement forfaitaire de leurs dépenses justifiées dans un délai maximal de soixante jours. Le remboursement est égal aux dépenses justifiées prises en charge personnellement par le candidat ou la liste, dans la limite de 47,5 % du plafond prévu à l'article 25.",
       "titre_section": "Livre III — Financement transparent des campagnes et partis",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -640,7 +640,7 @@
       "titre": "Dispositions transitoires et table de concordance",
       "nature": "Constitution",
       "base": "Sécurité juridique ; Continuité des contentieux et renvois inter-codes",
-      "texte": "Les contentieux en cours demeurent régis par les règles en vigueur à leur introduction. Les renvois opérés par d'autres codes et lois vers des dispositions abrogées s'entendent des dispositions correspondantes du présent code. Un décret en Conseil d'État fixe la table de concordance et les modalités d'application dans un délai de six mois.",
+      "texte": "Les contentieux en cours demeurent régis par les règles en vigueur à leur introduction. Les renvois opérés par d'autres codes et lois vers des dispositions abrogées s'entendent des dispositions correspondantes du présent code. Le ministre de l'intérieur publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.",
       "titre_section": "Livre III — Financement transparent des campagnes et partis",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -763,7 +763,7 @@
       "titre": "Découpage transparent des circonscriptions par commission indépendante",
       "nature": "Constitution",
       "base": "Égalité devant le suffrage (CC 2008-573 DC) ; Fin du charcutage électoral",
-      "texte": "La délimitation des circonscriptions repose exclusivement sur des critères démographiques objectifs et publics, sans écart supérieur à vingt pour cent par rapport à la moyenne.",
+      "texte": "La délimitation des circonscriptions repose exclusivement sur des critères démographiques objectifs et publics, sans écart supérieur à vingt pour cent par rapport à la moyenne. Les projets de délimitation sont soumis pour avis public, rendu dans les deux mois, à la commission indépendante prévue au dernier alinéa de l'article 25 de la Constitution, composée d'une personnalité désignée par le Président de la République, d'une personnalité désignée par le président de chaque assemblée et de trois membres élus respectivement par le Conseil d'État, la Cour de cassation et la Cour des comptes, pour un mandat de six ans non renouvelable.",
       "titre_section": "Livre IV — Modes de scrutin et contentieux électoral rapide",
       "sources_ue": [],
       "surtranspositions_supprimees": "Égalité devant le suffrage (CC 2008-573 DC) ; Fin du charcutage électoral"
@@ -875,7 +875,7 @@
       "titre": "Entrée en vigueur",
       "nature": "Souplesse libérale",
       "base": "Application sous 6 mois hors scrutin prévu dans l'année",
-      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Il ne s'applique pas aux scrutins dont le premier tour a lieu dans les douze mois suivant sa promulgation, qui demeurent régis par le droit antérieur.",
+      "texte": "Le présent code entre en vigueur six mois après sa promulgation. Il ne s'applique pas aux scrutins dont le premier tour a lieu dans les douze mois suivant sa promulgation, qui demeurent régis par le droit antérieur. Les mandats en cours à la date de sa promulgation se poursuivent jusqu'à leur terme, sous réserve des dispositions organiques mentionnées à l'article 12.",
       "titre_section": "Livre V — Budget, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

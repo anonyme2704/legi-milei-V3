@@ -472,7 +472,7 @@ ARTICLES: list[dict] = [
         "base": "Suppression des restrictions nationales à l'arbitrage public",
         "texte": (
             "Par dérogation à l'article 2060 du code civil, les parties à un marché public ou à un contrat de concession, y compris les personnes publiques, peuvent recourir à la conciliation, à la médiation, à la transaction ou à l'arbitrage "
-            "pour régler tout différend relatif à l'exécution ou au règlement financier du contrat, sans autorisation préalable. "
+            "pour régler tout différend relatif à l'exécution ou au règlement financier du contrat, sans autorisation préalable ; elles peuvent stipuler à cette fin une clause compromissoire dans le contrat. "
             "La sentence rendue sur un contrat administratif demeure soumise, pour son exécution en France, au contrôle de la juridiction administrative quant au respect des règles impératives du droit public."
         ),
     },

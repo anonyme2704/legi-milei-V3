@@ -1,7 +1,7 @@
 # Code de la propriété intellectuelle (CPI) minimal (V2.1 — 57 articles)
 
 > **Avant (LEGI)** : `1,891` articles · `229,820` mots  
-> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,634` mots** (`-97.98 %`)  
+> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,766` mots** (`-97.93 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -63,7 +63,7 @@ Conformément aux articles 3 et 4 de la directive (UE) 2019/790, sont libres les
 
 ### Article 10 — Copie privée recentrée et abrogation des taxes sur le reconditionné, le pro et le cloud *(`UE + Constitution`)*
 
-La reproduction effectuée par une personne physique pour un usage privé et à des fins non commerciales à partir d'une source licite donne lieu à une compensation équitable uniquement dans la mesure où elle cause un préjudice réel non minime au titulaire de droits. Sont totalement exonérés de toute rémunération pour copie privée : les matériels et supports acquis à des fins professionnelles, les appareils reconditionnés ou d'occasion, ainsi que les services de stockage en nuage (cloud) déjà couverts par des licences commerciales. L'obligation parafiscale d'affecter 25 % des sommes perçues à des actions culturelles est abrogée ; 100 % de la compensation nette est reversée aux ayants droit.
+La reproduction effectuée par une personne physique pour un usage privé et à des fins non commerciales à partir d'une source licite donne lieu à une compensation équitable uniquement dans la mesure où elle cause un préjudice réel non minime au titulaire de droits. Sont totalement exonérés de toute rémunération pour copie privée : les matériels et supports acquis à des fins professionnelles, les appareils reconditionnés ou d'occasion, ainsi que les services de stockage en nuage (cloud) déjà couverts par des licences commerciales. L'obligation parafiscale d'affecter 25 % des sommes perçues à des actions culturelles est abrogée ; 100 % de la compensation nette est reversée aux ayants droit. Cette compensation prend la forme d'une rémunération due par le fabricant, l'importateur ou l'acquéreur intracommunautaire lors de la mise en circulation en France des supports d'enregistrement et des appareils intégrant une mémoire utilisables pour la copie privée, hors cas d'exonération ; elle est perçue par un organisme de gestion collective agréé par le ministre chargé de la culture. Son montant par type de support ou d'appareil est fixé par arrêté du ministre chargé de la culture, au vu d'une étude d'usages publiée mesurant le préjudice réel, sans pouvoir excéder 3 % du prix de vente hors taxes ni 15 euros par unité.
 
 - **Base** : Art. 5 § 2 b) dir. 2001/29/CE (CJUE Padawan) ; Art. 14 DDHC & Art. 34 Const.
 
@@ -99,7 +99,7 @@ Tout titulaire de droits est libre de confier la gestion de tout ou partie de se
 
 ### Article 16 — Suppression des quotas et régimes spéciaux nationaux redondants *(`Souplesse libérale`)*
 
-Le droit de suite sur les reventes d'œuvres graphiques et plastiques s'applique au strict plancher de la directive 2001/84/CE, selon le barème dégressif par tranches et le seuil minimal de prix de vente fixés par décret en Conseil d'État, avec un plafond de 12 500 euros par revente. Les commissions administratives paritaires nationales chargées de fixer par voie réglementaire les barèmes de cession ou d'exploitation sont supprimées.
+Le droit de suite sur les reventes d'œuvres graphiques et plastiques s'applique au strict plancher de la directive 2001/84/CE, selon le barème dégressif par tranches et le seuil minimal de prix de vente fixés par décret en Conseil d'État, avec un plafond de 12 500 euros par revente. Le droit est à la charge du vendeur ; le professionnel du marché de l'art intervenant dans la revente en assure le versement à l'auteur ou à ses ayants droit. Les commissions administratives paritaires nationales chargées de fixer par voie réglementaire les barèmes de cession ou d'exploitation sont supprimées.
 
 - **Base** : Simplification normative (droit de suite plafonné UE, fin des commissions administratives)
 

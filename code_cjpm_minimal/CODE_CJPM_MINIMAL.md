@@ -1,6 +1,6 @@
 # Code de la justice pénale des mineurs minimal (V2.2 — 45 articles)
 
-- **Remplace** : 471 articles (38,310 mots) → **45 articles (3,000 mots)** (`-90.45 %`).
+- **Remplace** : 471 articles (38,310 mots) → **45 articles (3,019 mots)** (`-90.45 %`).
 
 ## Livre I — Principes, responsabilité pénale & juridictions spécialisées
 
@@ -89,7 +89,7 @@ Tout mineur interpellé pour un délit est convoqué devant le juge des enfants 
 ### Article 17 — Audience unique de jugement (fin de la césure obligatoire)
 *Souverain · Suppression de la césure systématique de 6-9 mois*
 
-La juridiction pour mineurs statue en audience unique sur la culpabilité et sur la sanction dès lors que les éléments de personnalité sont suffisants. La césure avec mise à l'épreuve éducative demeure facultative pour les primo-délinquants n'ayant pas commis de violences graves.
+La juridiction pour mineurs statue en audience unique sur la culpabilité et sur la sanction dès lors que les éléments de personnalité sont suffisants. La césure avec mise à l'épreuve éducative demeure facultative pour les primo-délinquants n'ayant pas commis de violences graves ; l'audience sur la sanction se tient alors au plus tard six mois après la décision sur la culpabilité.
 
 ### Article 18 — Comparution rapide des mineurs de seize ans et plus
 *Souverain · Comparution immédiate adaptée aux mineurs*

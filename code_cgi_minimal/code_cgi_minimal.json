@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16 23:09:42",
+  "generated_at": "2026-12-20 21:20:37",
   "title": "Code général des impôts & procédures fiscales minimal (V3.2 — 63 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 63,
-    "words_count": 4594,
+    "words_count": 4753,
     "broken_internal_refs": [],
     "internal_edges_count": 16,
     "typos": [],
@@ -30,10 +30,10 @@
     "new_articles": 63,
     "articles_reduction_pct": 98.78,
     "old_words": 1135691,
-    "new_words": 4594,
-    "words_reduction_pct": 99.6,
+    "new_words": 4753,
+    "words_reduction_pct": 99.58,
     "reading_time_old_hours": 86.0,
-    "reading_time_new_minutes": 21.0
+    "reading_time_new_minutes": 22.0
   },
   "eu_conformity_matrix": [
     {
@@ -561,7 +561,7 @@
       "titre": "Non-rétroactivité fiscale et bouclier anti-confiscatoire",
       "nature": "Constitution",
       "base": "Art. 13, 16 & 17 DDHC (CC 2012-662 DC)",
-      "texte": "I. — Une disposition fiscale plus rigoureuse ne s'applique pas aux revenus perçus ni aux opérations réalisées avant son entrée en vigueur, sauf motif impérieux d'intérêt général expressément énoncé par la loi.\n\nII. — Afin de garantir le caractère non confiscatoire de l'impôt au sens des articles 13 et 17 de la Déclaration des droits de l'homme et du citoyen, le total de l'impôt sur le revenu, de l'additionnel local de l'article 39 et des contributions mentionnées au dernier alinéa de l'article 1er, dus par un foyer au titre d'une année, ne peut excéder 50 % de ses revenus de cette année. Ces revenus s'entendent des revenus nets imposables, des produits soumis au prélèvement de l'article 5 et des revenus exonérés, réalisés ou encaissés, à l'exclusion des plus-values latentes.\n\nIII. — L'excédent est restitué sur réclamation présentée avant le 31 décembre de la deuxième année suivant celle de la perception des revenus.",
+      "texte": "I. — Une disposition fiscale plus rigoureuse ne s'applique pas aux revenus perçus ni aux opérations réalisées avant son entrée en vigueur, sauf motif impérieux d'intérêt général expressément énoncé par la loi.\n\nII. — Afin de garantir le caractère non confiscatoire de l'impôt au sens des articles 13 et 17 de la Déclaration des droits de l'homme et du citoyen, le total de l'impôt sur le revenu, de l'additionnel local de l'article 39 et des contributions mentionnées au dernier alinéa de l'article 1er, dus par un foyer au titre d'une année, ne peut excéder 50 % de ses revenus de cette année. Ces revenus s'entendent des revenus nets imposables, des produits soumis au prélèvement de l'article 5 et des revenus exonérés, réalisés ou encaissés, à l'exclusion des plus-values latentes.\n\nIII. — L'excédent est restitué sur réclamation présentée avant le 31 décembre de la deuxième année suivant celle de la perception des revenus. Il est restitué dans un délai de trente jours, au-delà duquel il porte intérêt au taux légal, ou imputé, au choix du contribuable, sur ses impositions ou acomptes ultérieurs.",
       "titre_section": "Livre I — Principes constitutionnels et impôt sur le revenu",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -717,7 +717,7 @@
       "titre": "Report illimité des déficits fiscaux",
       "nature": "Souplesse libérale",
       "base": "Suppression du plafonnement à 1 M€ + 50 % ; Soutien aux startups et cycles industriels",
-      "texte": "Le déficit constaté au titre d'un exercice constitue une charge déductible sans limitation de durée ni de montant des bénéfices des exercices ultérieurs, ou peut être reporté en arrière sur les bénéfices des trois exercices précédents (carry-back).",
+      "texte": "Le déficit constaté au titre d'un exercice constitue une charge déductible sans limitation de durée ni de montant des bénéfices des exercices ultérieurs, ou peut être reporté en arrière sur les bénéfices des trois exercices précédents (carry-back). Le report en arrière fait naître une créance égale à l'impôt correspondant, imputable sur l'impôt sur les sociétés des exercices suivants ; la fraction non imputée est remboursée à l'expiration de la cinquième année suivant celle de la clôture de l'exercice déficitaire ou, en cas de cessation d'activité, dans les trente jours de la demande.",
       "titre_section": "Livre II — Impôt sur les sociétés et fin des impôts de production",
       "sources_ue": [],
       "surtranspositions_supprimees": "Suppression du plafonnement à 1 M€ + 50 % ; Soutien aux startups et cycles industriels"
@@ -995,7 +995,7 @@
       "titre": "Taxe foncière simplifiée",
       "nature": "Constitution + Souplesse",
       "base": "Fin des valeurs locatives cadastrales de 1970 ; Assiette claire",
-      "texte": "La taxe foncière sur les propriétés bâties et non bâties est assise sur une valeur locative simplifiée actualisée à partir des prix de marché observés par secteur, dont le taux communal est voté librement chaque année dans un plafond fixé par la loi de finances.",
+      "texte": "La taxe foncière sur les propriétés bâties et non bâties est assise sur une valeur locative simplifiée actualisée tous les trois ans à partir des prix de marché observés par secteur, dont le taux communal est voté librement chaque année dans un plafond fixé par la loi de finances.",
       "titre_section": "Livre IV — Fiscalité locale autonome et fin des petites taxes",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin des valeurs locatives cadastrales de 1970 ; Assiette claire"
@@ -1142,7 +1142,7 @@
       "titre": "Contrôle fiscal contradictoire et plafonné à trois mois pour les PME",
       "nature": "Constitution + Souplesse",
       "base": "Art. 16 DDHC (droits de la défense)",
-      "texte": "Toute vérification de comptabilité ou examen fiscal fait l'objet d'un avis préalable précisant les années contrôlées et le droit de se faire assister d'un conseil. La vérification sur place des entreprises réalisant moins de dix millions d'euros de chiffre d'affaires ne peut excéder trois mois. La charge de la preuve de toute rectification incombe à l'administration fiscale. Lorsque l'administration demande en cours d'instance une substitution de base légale ou de motif, elle ne peut être admise que si le contribuable n'est privé d'aucune des garanties de procédure attachées à la base ou au motif substitué, et après un débat contradictoire permettant au contribuable de présenter ses observations.",
+      "texte": "Toute vérification de comptabilité ou examen fiscal fait l'objet d'un avis préalable précisant les années contrôlées et le droit de se faire assister d'un conseil. La vérification sur place des entreprises réalisant moins de dix millions d'euros de chiffre d'affaires ne peut excéder trois mois, à peine de nullité de l'imposition qui en résulte. La charge de la preuve de toute rectification incombe à l'administration fiscale. Lorsque l'administration demande en cours d'instance une substitution de base légale ou de motif, elle ne peut être admise que si le contribuable n'est privé d'aucune des garanties de procédure attachées à la base ou au motif substitué, et après un débat contradictoire permettant au contribuable de présenter ses observations.",
       "titre_section": "Livre V — Procédures fiscales, garanties du contribuable et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1164,7 +1164,7 @@
       "titre": "Protection de la vie privée et interdiction de la surveillance fiscale généralisée",
       "nature": "Constitution",
       "base": "Art. 2 DDHC (vie privée) ; Fin du fichage généralisé des réseaux sociaux",
-      "texte": "Toute visite domiciliaire ou saisie informatique fiscale requiert une autorisation préalable motivée du juge des libertés et de la détention. La collecte automatisée et indifférenciée des données publiées sur les réseaux sociaux ou des relevés bancaires de contribuables ne faisant l'objet d'aucun indice de fraude est interdite.",
+      "texte": "Toute visite domiciliaire ou saisie informatique fiscale requiert une autorisation préalable motivée du juge des libertés et de la détention. La collecte automatisée et indifférenciée des données publiées sur les réseaux sociaux ou des relevés bancaires de contribuables ne faisant l'objet d'aucun indice de fraude est interdite ; les éléments ainsi recueillis ne peuvent fonder aucune imposition ni sanction.",
       "titre_section": "Livre V — Procédures fiscales, garanties du contribuable et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": "Art. 2 DDHC (vie privée) ; Fin du fichage généralisé des réseaux sociaux"
@@ -1199,7 +1199,7 @@
       "titre": "Unification du juge de l'impôt et délai de jugement",
       "nature": "Constitution",
       "base": "Art. 16 DDHC",
-      "texte": "Le contentieux des impôts directs et des taxes sur le chiffre d'affaires relève de la juridiction administrative. Celui des droits d'enregistrement, de la taxe de publicité foncière et des accises relève de la juridiction judiciaire.\n\nLe contribuable dispose d'un recours effectif contre toute décision de rejet de réclamation ou de sanction.\n\nLe contribuable ayant obtenu gain de cause se voit allouer, en application de l'article L. 761-1 du code de justice administrative ou de l'article 700 du code de procédure civile, une somme couvrant ses frais exposés dans la limite d'un barème fixé par décret en Conseil d'État.",
+      "texte": "Le contentieux des impôts directs et des taxes sur le chiffre d'affaires relève de la juridiction administrative. Celui des droits d'enregistrement, de la taxe de publicité foncière et des accises relève de la juridiction judiciaire.\n\nLe contribuable dispose d'un recours effectif contre toute décision de rejet de réclamation ou de sanction.\n\nLe contribuable ayant obtenu gain de cause se voit allouer, en application de l'article L. 761-1 du code de justice administrative ou de l'article 700 du code de procédure civile, une somme couvrant ses frais exposés dans la limite d'un barème fixé par décret en Conseil d'État. Les sommes à restituer à la suite d'un dégrèvement ou d'une décision juridictionnelle portent intérêt au taux légal à l'expiration d'un délai de trente jours.",
       "titre_section": "Livre V — Procédures fiscales, garanties du contribuable et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1267,7 +1267,7 @@
       "titre": "Sanctions des obligations déclaratives et comptes détenus à l'étranger",
       "nature": "Souverain",
       "base": "V3.0 — Proportionnalité et plafonnement des amendes déclaratives (comptes étrangers)",
-      "texte": "Le défaut ou retard de déclaration entraîne une majoration de 10 %, portée à 40 % après une mise en demeure restée sans effet pendant trente jours.\n\nLe refus de communication de documents en cours de contrôle est sanctionné d'une amende de 5 000 euros par exercice contrôlé.\n\nL'omission d'une déclaration exigée par la directive 2011/16/UE est sanctionnée d'une amende de 5 000 euros par manquement, plafonnée à 100 000 euros par an.\n\nLe défaut de déclaration d'un compte bancaire ou d'actifs numériques ouvert, détenu, utilisé ou clos à l'étranger est sanctionné d'une amende proportionnée de 1 500 euros par compte non déclaré et par année, portée à 10 000 euros lorsque le compte est situé dans un État ou territoire n'ayant pas conclu avec la France une convention d'assistance administrative permettant l'accès aux renseignements bancaires. Le montant cumulé de cette amende ne peut excéder ni 50 000 euros par année, ni 5 % du solde créditeur le plus élevé des comptes non déclarés, et ne se cumule pas avec une autre amende déclarative pour le même manquement.\n\nL'amende de 5 000 euros pour refus de communication de documents et l'amende pour défaut de déclaration de comptes à l'étranger sont expressément soumises au plafonnement et à la règle de non-cumul disproportionné prévus à l'article 55 ; elles ne peuvent se cumuler ni avec les majorations de 40 % ou de 80 % ni avec des poursuites pénales pour les mêmes faits.\n\nDans le cadre d'une procédure de surendettement des particuliers ou de rétablissement personnel, les dettes fiscales — en principal, intérêts de retard et majorations — peuvent faire l'objet de délais de paiement, de remises ou d'un effacement dans les mêmes conditions que les autres dettes, à l'exclusion des pénalités afférentes à des manœuvres frauduleuses caractérisées.",
+      "texte": "Le défaut ou retard de déclaration entraîne une majoration de 10 %, portée à 40 % après une mise en demeure restée sans effet pendant trente jours.\n\nLe refus de communication de documents en cours de contrôle est sanctionné d'une amende de 5 000 euros par exercice contrôlé, prononcée après une mise en demeure restée sans réponse pendant quinze jours.\n\nL'omission d'une déclaration exigée par la directive 2011/16/UE est sanctionnée d'une amende de 5 000 euros par manquement, plafonnée à 100 000 euros par an.\n\nLe défaut de déclaration d'un compte bancaire ou d'actifs numériques ouvert, détenu, utilisé ou clos à l'étranger est sanctionné d'une amende proportionnée de 1 500 euros par compte non déclaré et par année, portée à 10 000 euros lorsque le compte est situé dans un État ou territoire n'ayant pas conclu avec la France une convention d'assistance administrative permettant l'accès aux renseignements bancaires. Le montant cumulé de cette amende ne peut excéder ni 50 000 euros par année, ni 5 % du solde créditeur le plus élevé des comptes non déclarés, et ne se cumule pas avec une autre amende déclarative pour le même manquement.\n\nL'amende de 5 000 euros pour refus de communication de documents et l'amende pour défaut de déclaration de comptes à l'étranger sont expressément soumises au plafonnement et à la règle de non-cumul disproportionné prévus à l'article 55 ; elles ne peuvent se cumuler ni avec les majorations de 40 % ou de 80 % ni avec des poursuites pénales pour les mêmes faits.\n\nDans le cadre d'une procédure de surendettement des particuliers ou de rétablissement personnel, les dettes fiscales — en principal, intérêts de retard et majorations — peuvent faire l'objet de délais de paiement, de remises ou d'un effacement dans les mêmes conditions que les autres dettes, à l'exclusion des pénalités afférentes à des manœuvres frauduleuses caractérisées.",
       "titre_section": "Livre V — Procédures fiscales, garanties du contribuable et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1278,7 +1278,7 @@
       "titre": "Maintien transitoire et continuité",
       "nature": "Souverain",
       "base": "V2.0 Red/Blue Team",
-      "texte": "I. — Demeurent applicables, jusqu'à l'entrée en vigueur d'une loi les remplaçant et au plus tard jusqu'au 31 décembre de la troisième année suivant celle de l'entrée en vigueur du présent code, dans leur rédaction antérieure et en tant qu'ils ne sont pas contraires au présent code, les dispositions du code général des impôts et du livre des procédures fiscales relatives :\n1° aux modalités d'exigibilité, de déclaration et de recouvrement de la TVA, aux taux applicables dans les collectivités régies par les articles 73 et 74 de la Constitution et à la fiscalité de ces collectivités ;\n2° au recouvrement, aux privilèges du Trésor et à la prescription de l'action en recouvrement ;\n3° aux retenues à la source sur les revenus des non-résidents ;\n4° aux organismes de placement collectif, aux revenus fonciers et aux primes versées sur les contrats d'assurance-vie avant l'entrée en vigueur du présent code ;\n5° à la transposition des directives (UE) 2016/1164, 2017/952 et 2022/2523 ;\n6° à la facturation électronique.\n\nII. — Les procédures de contrôle, de recouvrement et les instances contentieuses en cours se poursuivent selon les règles applicables à la date de leur engagement. Les créances nées avant l'entrée en vigueur restent dues.\n\nIII. — Les renvois opérés par d'autres codes à des dispositions abrogées s'entendent des dispositions correspondantes du présent code, selon une table de concordance publiée par décret dans les trois mois de la promulgation.",
+      "texte": "I. — Demeurent applicables, jusqu'à l'entrée en vigueur d'une loi les remplaçant et au plus tard jusqu'au 31 décembre de la troisième année suivant celle de l'entrée en vigueur du présent code, dans leur rédaction antérieure et en tant qu'ils ne sont pas contraires au présent code, les dispositions du code général des impôts et du livre des procédures fiscales relatives :\n1° aux modalités d'exigibilité, de déclaration et de recouvrement de la TVA, aux taux applicables dans les collectivités régies par les articles 73 et 74 de la Constitution et à la fiscalité de ces collectivités ;\n2° au recouvrement, aux privilèges du Trésor et à la prescription de l'action en recouvrement ;\n3° aux retenues à la source sur les revenus des non-résidents ;\n4° aux organismes de placement collectif, aux revenus fonciers et aux primes versées sur les contrats d'assurance-vie avant l'entrée en vigueur du présent code ;\n5° à la transposition des directives (UE) 2016/1164, 2017/952 et 2022/2523 ;\n6° à la facturation électronique.\n\nII. — Les procédures de contrôle, de recouvrement et les instances contentieuses en cours se poursuivent selon les règles applicables à la date de leur engagement. Les créances nées avant l'entrée en vigueur restent dues.\n\nIII. — Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé du budget publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.",
       "titre_section": "Livre V — Procédures fiscales, garanties du contribuable et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

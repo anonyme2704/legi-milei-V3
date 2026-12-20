@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16 23:09:49",
+  "generated_at": "2026-12-20 21:24:44",
   "title": "Code de l'environnement minimal (V3.1 — 63 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 63,
-    "words_count": 4248,
+    "words_count": 4385,
     "broken_internal_refs": [],
-    "internal_edges_count": 19,
+    "internal_edges_count": 20,
     "typos": [],
     "eu_requirements_total": 16,
     "eu_requirements_ok": 16,
@@ -30,10 +30,10 @@
     "new_articles": 63,
     "articles_reduction_pct": 99.13,
     "old_words": 1094189,
-    "new_words": 4248,
-    "words_reduction_pct": 99.61,
+    "new_words": 4385,
+    "words_reduction_pct": 99.6,
     "reading_time_old_hours": 82.9,
-    "reading_time_new_minutes": 19.0
+    "reading_time_new_minutes": 20.0
   },
   "eu_conformity_matrix": [
     {
@@ -1045,7 +1045,7 @@
       "titre": "Parcs nationaux, réserves et respect du droit de propriété",
       "nature": "Constitution",
       "base": "Art. 17 DDHC ; Art. 72 Const.",
-      "texte": "Aucune création ou extension de réserve naturelle ou de parc national ne peut restreindre l'usage d'une propriété privée sans l'accord du propriétaire ou une indemnisation juste et préalable. Les droits de préemption environnementaux abusifs sont abrogés. Les classements, servitudes et mesures de protection institués avant l'entrée en vigueur du présent code demeurent applicables.",
+      "texte": "Aucune création ou extension de réserve naturelle ou de parc national ne peut restreindre l'usage d'une propriété privée sans l'accord du propriétaire ou une indemnisation juste et préalable ; à défaut d'accord amiable, l'indemnité est fixée par le juge de l'expropriation. Les droits de préemption environnementaux abusifs sont abrogés. Les classements, servitudes et mesures de protection institués avant l'entrée en vigueur du présent code demeurent applicables.",
       "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1106,7 +1106,7 @@
       "titre": "REP strictement ramenée au plancher UE et abrogation des surcouches AGEC",
       "nature": "UE + Souplesse",
       "base": "Art. 8 & 8 bis dir. 2008/98/CE ; Abrogation des ~15 filières REP purement nationales (loi AGEC)",
-      "texte": "La responsabilité élargie du producteur (REP) est strictement limitée aux seules filières obligatoires en vertu du droit de l'Union européenne (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et produits plastique à usage unique visés par la directive 2019/904). Les filières REP purement nationales issues de la loi AGEC (jouets, articles de sport, bricolage, mobilier, textiles sanitaires, gommes) ainsi que la signalétique nationale obligatoire Triman/info-tri sont abrogées.",
+      "texte": "La responsabilité élargie du producteur (REP) est strictement limitée aux seules filières obligatoires en vertu du droit de l'Union européenne (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et produits plastique à usage unique visés par la directive 2019/904). Les filières REP purement nationales issues de la loi AGEC (jouets, articles de sport, bricolage, mobilier, textiles sanitaires, gommes) ainsi que la signalétique nationale obligatoire Triman/info-tri sont abrogées. Par dérogation à l'article 57, les agréments des éco-organismes de ces filières prennent fin à l'entrée en vigueur du présent code ; leurs contrats en cours sont résiliés de plein droit au plus tard douze mois après cette date, sans autre indemnité que le paiement des prestations exécutées, et les contributions et provisions non employées sont restituées aux metteurs sur le marché au prorata de leurs contributions.",
       "titre_section": "Livre IV — Biodiversité, Natura 2000 et déchets",
       "sources_ue": [
         "Art. 8 & 8 bis dir. 2008/98/CE ; Abrogation des ~15 filières REP purement nationales (loi AGEC)"
@@ -1309,7 +1309,7 @@
       "titre": "Sanctions administratives effectives, proportionnées et dissuasives",
       "nature": "Souverain",
       "base": "V2.0 Red/Blue Team",
-      "texte": "Les manquements aux obligations du présent code et des actes européens directement applicables qui ne relèvent pas des sanctions pénales de l'article 52 sont passibles de sanctions administratives effectives, proportionnées et dissuasives, prononcées par l'autorité compétente mentionnée à l'article 61 après procédure contradictoire et sous le contrôle du juge. Leur montant tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive. Elles sont prononcées après mise en demeure préalable lorsque la régularisation est possible, et les décisions de sanction sont motivées conformément à l'article 55.",
+      "texte": "Les manquements aux obligations du présent code et des actes européens directement applicables qui ne relèvent pas des sanctions pénales de l'article 52 sont passibles de sanctions administratives effectives, proportionnées et dissuasives, prononcées par l'autorité compétente mentionnée à l'article 61 après procédure contradictoire et sous le contrôle du juge. L'amende administrative ne peut excéder 15 000 euros par manquement et l'astreinte journalière 1 500 euros ; pour les installations relevant de l'annexe I de la directive 2010/75/UE, le plafond de l'amende infligée à une personne morale est porté à 3 % de son chiffre d'affaires annuel réalisé dans l'Union, conformément à cette directive telle que modifiée par la directive (UE) 2024/1785. Leur montant tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive. Elles sont prononcées après mise en demeure préalable lorsque la régularisation est possible, et les décisions de sanction sont motivées conformément à l'article 55.",
       "titre_section": "Livre V — Responsabilité, agences et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -1320,7 +1320,7 @@
       "titre": "Coordination avec les autres codes et continuité des renvois",
       "nature": "Souverain",
       "base": "V2.0 Red/Blue Team",
-      "texte": "Les renvois opérés par d'autres codes et lois vers des dispositions du Code de l'environnement antérieur sont maintenus lorsque ces dispositions subsistent en application de l'article 19 et de l'article 59 ; à défaut, ils s'entendent comme renvoyant aux dispositions correspondantes du présent code. Un décret en Conseil d'État établit, dans un délai de douze mois, la table de concordance et procède aux coordinations nécessaires afin qu'aucune référence ne demeure sans objet.",
+      "texte": "Les renvois opérés par d'autres codes et lois vers des dispositions du Code de l'environnement antérieur sont maintenus lorsque ces dispositions subsistent en application de l'article 19 et de l'article 59 ; à défaut, ils s'entendent comme renvoyant aux dispositions correspondantes du présent code. Le ministre chargé de l'environnement publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.",
       "titre_section": "Livre V — Responsabilité, agences et transition",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

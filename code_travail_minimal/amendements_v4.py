@@ -122,7 +122,7 @@ AMENDEMENTS_V4: dict[int, dict] = {
             "a) au salaire minimum de croissance, une valeur horaire de référence égale à son montant en vigueur à la veille de l'entrée en vigueur du présent code, revalorisée le 1er janvier de chaque année selon l'évolution de l'indice des prix à la consommation hors tabac ; "
             "b) à la durée légale du travail, une durée de référence de trente-cinq heures par semaine et de mille six cent sept heures par an.\n"
             "2. Ces valeurs ne servent qu'au calcul des prestations, cotisations, exonérations, aides et seuils prévus par ces autres législations. Elles ne créent aucune obligation de rémunération minimale ni de durée du travail dans les relations entre employeurs et salariés.\n"
-            "3. Un décret en Conseil d'État, publié avant l'entrée en vigueur du présent code, établit la table de concordance des dispositions concernées."
+            "3. Les renvois faits par d'autres textes aux dispositions abrogées de l'ancien code du travail s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé du travail publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes."
         ),
     },
 }

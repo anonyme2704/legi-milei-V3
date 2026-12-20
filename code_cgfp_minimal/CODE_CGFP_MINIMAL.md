@@ -1,7 +1,7 @@
 # Code général de la fonction publique (CGFP) minimal (V2.1 — 51 articles)
 
 > **Avant (LEGI)** : `4,239` articles · `298,423` mots  
-> **Après (Code minimal)** : **`51` articles** (`-98.8 %`) · **`2,785` mots** (`-99.07 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-98.8 %`) · **`2,819` mots** (`-99.06 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`12/12` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 4, 6, 10, 11, 13, 14, 15, 16 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
@@ -201,7 +201,7 @@ Pour les périodes travaillées après l'entrée en vigueur du présent code, le
 
 ### Article 32 — Licenciement effectif pour insuffisance professionnelle ou suppression de poste *(`Constitution + Souplesse`)*
 
-Tout agent contractuel peut être licencié pour insuffisance professionnelle, faute ou suppression de poste selon les règles simples du Code du travail minimal. Tout fonctionnaire titulaire faisant l'objet de deux évaluations annuelles insuffisantes malgré un accompagnement documenté ou dont l'emploi est supprimé sans reclassement sous six mois peut être licencié par décision motivée après procédure contradictoire, moyennant une indemnité de départ et l'ouverture des droits à l'assurance chômage.
+Tout agent contractuel peut être licencié pour insuffisance professionnelle, faute ou suppression de poste selon les règles simples du Code du travail minimal. Tout fonctionnaire titulaire faisant l'objet de deux évaluations annuelles insuffisantes malgré un accompagnement documenté ou dont l'emploi est supprimé sans reclassement sous six mois peut être licencié par décision motivée après procédure contradictoire, moyennant une indemnité de départ et l'ouverture des droits à l'assurance chômage. L'indemnité de départ est égale à l'indemnité légale de licenciement prévue par le code du travail, calculée sur la base du traitement brut des douze derniers mois et de la durée des services effectifs.
 
 - **Base** : Art. 16 DDHC (procédure contradictoire) ; Fin de l'inamovibilité non régalienne
 

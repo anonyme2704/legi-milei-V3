@@ -1,18 +1,18 @@
 {
   "title": "Code unique des pensions publiques, militaires & marins minimal",
   "version": "V2.0",
-  "generated_at": "2026-12-16 13:13",
+  "generated_at": "2026-12-20 21:24",
   "before_after": {
     "old_articles": 1472,
     "new_articles": 46,
     "articles_reduction_pct": 96.88,
     "old_words": 199069,
-    "new_words": 1902,
-    "words_reduction_pct": 99.04
+    "new_words": 2129,
+    "words_reduction_pct": 98.93
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 11,
+    "internal_edges": 19,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 3,
@@ -254,7 +254,7 @@
       "titre": "Ouverture complète de l'épargne retraite par capitalisation aux agents publics",
       "nature": "Souplesse libérale",
       "base": "Cohérence Code de la sécurité sociale minimal (compte individuel PEPP/IORP II ; Dir. 2014/50)",
-      "texte": "Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP). Les droits inscrits au compte sont acquis dès le premier versement et sont transférables. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire.",
+      "texte": "Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP). L'employeur public y verse chaque mois une contribution égale à 5 % des primes et indemnités perçues par l'agent, dans la limite de 20 % de son traitement indiciaire brut ; l'agent peut y effectuer des versements volontaires. Les droits inscrits au compte sont acquis dès le premier versement et sont transférables sans frais, à la demande du titulaire, dans un délai de deux mois. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire.",
       "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
       "sources_ue": [
         "Cohérence Code de la sécurité sociale minimal (compte individuel PEPP/IORP II ; Dir. 2014/50)"
@@ -324,7 +324,7 @@
       "titre": "Pension de réversion simple et transparente au profit du conjoint survivant",
       "nature": "Constitution",
       "base": "Protection familiale (Alinéa 10 & 11 Préambule 1946)",
-      "texte": "Le conjoint survivant bénéficie d'une pension de réversion liquidée automatiquement en trente jours selon un barème unique lisible.",
+      "texte": "Le conjoint survivant bénéficie d'une pension de réversion liquidée automatiquement en trente jours selon un barème unique lisible : elle est égale à 50 % de la pension obtenue par le défunt ou qu'il aurait pu obtenir au jour de son décès, sans condition d'âge ni de ressources. Elle est due lorsque le mariage a duré au moins quatre ans ou lorsqu'un enfant en est issu ou que le décès est imputable au service. Lorsque le défunt laisse plusieurs conjoints ou ex-conjoints non remariés, elle est partagée entre eux au prorata de la durée de chaque mariage.",
       "titre_section": "Livre I — Égalité devant la retraite, convergence universelle et droits acquis",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -412,7 +412,7 @@
       "titre": "Pension militaire d'invalidité (PMI) définitive, exonérée d'impôt et insaisissable",
       "nature": "Constitution",
       "base": "Protection absolue des blessés des armées ; Coordination CGI et CPCE",
-      "texte": "La pension militaire d'invalidité répare intégralement les blessures physiques et psychiques imputables au service ; elle est exonérée d'impôt sur le revenu, insaisissable, cumulable sans plafond avec tout revenu d'activité et attribuée à titre définitif pour les infirmités stabilisées. L'exonération et l'insaisissabilité s'appliquent dans les conditions prévues respectivement par le code général des impôts et par le code des procédures civiles d'exécution.",
+      "texte": "La pension militaire d'invalidité répare intégralement les blessures physiques et psychiques imputables au service ; elle est exonérée d'impôt sur le revenu, insaisissable, cumulable sans plafond avec tout revenu d'activité et attribuée à titre définitif pour les infirmités stabilisées. Elle est due lorsque le taux d'invalidité atteint au moins 10 % ; son montant annuel est égal au produit de dix points d'indice par point de pourcentage d'invalidité, quel que soit le grade, et de la valeur du point d'indice de pension militaire d'invalidité revalorisée conformément à l'article 27. L'exonération et l'insaisissabilité s'appliquent dans les conditions prévues respectivement par le code général des impôts et par le code des procédures civiles d'exécution.",
       "titre_section": "Livre II — Spécificité militaire et réparation des blessés et victimes de guerre",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -720,7 +720,7 @@
       "titre": "Entrée en vigueur",
       "nature": "Souplesse libérale",
       "base": "Convergence au 1er janvier de la deuxième année suivant la promulgation",
-      "texte": "Les mesures d'accélération en faveur des blessés et le cumul emploi-retraite entrent en vigueur sous six mois. La convergence des droits futurs s'applique aux services accomplis à compter du 1er janvier de la deuxième année suivant celle de la promulgation.",
+      "texte": "Les mesures d'accélération en faveur des blessés (articles 17 à 21 et 28) et le cumul emploi-retraite (article 6) entrent en vigueur six mois après la promulgation. La convergence des droits futurs s'applique aux services accomplis à compter du 1er janvier de la deuxième année suivant celle de la promulgation.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -731,7 +731,7 @@
       "titre": "Droit transitoire et survie des textes abrogés pour les droits acquis",
       "nature": "Constitution",
       "base": "Art. 16 DDHC ; Art. 34 Const. ; Sécurité juridique",
-      "texte": "I. Constituent des droits acquis : 1° les pensions liquidées ; 2° les droits correspondant aux services et bonifications accomplis avant la date mentionnée à l'article 45. II. Les dispositions abrogées par l'article 44 restent applicables, dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits mentionnés au I ; elles restent également applicables aux situations régies par les articles 11 et 41. III. Une table de concordance est publiée par décret.",
+      "texte": "I. Constituent des droits acquis : 1° les pensions liquidées ; 2° les droits correspondant aux services et bonifications accomplis avant la date mentionnée à l'article 45. II. Les dispositions abrogées par l'article 44 restent applicables, dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits mentionnés au I ; elles restent également applicables aux situations régies par les articles 11 et 41. III. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé des pensions publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

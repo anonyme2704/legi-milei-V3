@@ -1,7 +1,7 @@
 # Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles)
 
 > **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `6,513` articles · `1,030,567` mots · `413` autorisations préalables  
-> **Après (Code minimal)** : **`60` articles** (`-99.05 %`) · **`4,789` mots** (`-99.54 %`)  
+> **Après (Code minimal)** : **`60` articles** (`-99.05 %`) · **`4,921` mots** (`-99.52 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `10` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté de construire, propriété et planification simplifiée
@@ -87,7 +87,7 @@ Les droits de préemption urbains généralisés (DPU, ZAD et périmètres de pr
 
 #### Article 12 — Encadrement strict des avis patrimoniaux (ABF) *(`ORDRE_PUBLIC_MINIMAL`)*
 
-L'avis conforme de l'architecte des Bâtiments de France n'est requis que pour les travaux portant directement sur un monument historique classé ou situé dans son champ de visibilité immédiat dans un rayon maximal de cent mètres. Au-delà de ce périmètre, son avis est purement consultatif et réputé favorable à défaut de réponse dans un délai de quinze jours.
+L'avis conforme de l'architecte des Bâtiments de France n'est requis que pour les travaux portant directement sur un monument historique classé ou situé dans son champ de visibilité immédiat dans un rayon maximal de cent mètres ; il est rendu dans un délai de quinze jours à compter de la saisine et, à défaut, est réputé favorable. Au-delà de ce périmètre, son avis est purement consultatif et réputé favorable à défaut de réponse dans un délai de quinze jours.
 
 - **Surtranspositions supprimées** : Fin du veto esthétique discrétionnaire sur 500 m autour de chaque monument.
 
@@ -99,7 +99,7 @@ Dans les communes littorales et de montagne, la protection des espaces naturels 
 
 #### Article 14 — Fiscalité unique et plafonnée de l'aménagement *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Les opérations de construction ne peuvent être soumises qu'à une taxe d'aménagement unique, prévisible dès le dépôt du dossier et plafonnée à cinq pour cent de la valeur forfaitaire au mètre carré, destinée au financement des seuls équipements publics directement rendus nécessaires par l'opération. Les participations empilées et taxes annexes d'urbanisme sont abrogées.
+Les opérations de construction ne peuvent être soumises qu'à une taxe d'aménagement unique, prévisible dès le dépôt du dossier et plafonnée à cinq pour cent de la valeur forfaitaire au mètre carré, destinée au financement des seuls équipements publics directement rendus nécessaires par l'opération. La taxe est assise sur la surface de plancher créée, multipliée par une valeur forfaitaire nationale de 900 euros par mètre carré, révisée chaque 1er janvier selon le dernier indice du coût de la construction publié ; son taux est fixé par délibération de la commune ou de l'établissement public de coopération intercommunale compétent, dans la limite de ce plafond. Son fait générateur est la délivrance, expresse ou tacite, de l'autorisation ; elle est exigible en une fraction unique douze mois après cette délivrance ou, s'il intervient plus tôt, à l'achèvement des travaux, et recouvrée comme en matière de contributions directes. Les participations empilées et taxes annexes d'urbanisme sont abrogées.
 
 - **Surtranspositions supprimées** : Plafonnement unique et suppression des taxes empilées sur la construction neuve.
 
@@ -159,7 +159,7 @@ Une personne autre que l'État ou la commune n'est recevable à former un recour
 
 #### Article 22 — Délai de recours d'un mois et jugement rapide en 6 mois *(`ORDRE_PUBLIC_MINIMAL`)*
 
-1. Le délai de recours contentieux contre une autorisation de construire est fixé à un mois à compter de l'affichage continu sur le terrain et de la publication sur le guichet numérique unique.
+1. Le délai de recours contentieux contre une autorisation de construire est fixé à un mois à compter de l'affichage continu sur le terrain et de la publication sur le guichet numérique unique ; il n'est pas prorogé par l'exercice d'un recours administratif.
 2. Aucun moyen nouveau ne peut être invoqué après l'expiration d'un délai de deux mois à compter de la communication aux parties du premier mémoire en défense. La juridiction statue dans un délai de six mois. Pour les opérations de construction de logements en zone tendue, le tribunal administratif statue en premier et dernier ressort, sous réserve du pourvoi en cassation devant le Conseil d'État.
 
 - **Surtranspositions supprimées** : Suppression de l'effet prorogatif du recours gracieux et jugement rapide en 6 mois.

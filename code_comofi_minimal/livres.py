@@ -33,7 +33,8 @@ ARTICLES: list[dict] = [
         "texte": (
             "Conformément au règlement (UE) 2024/1624, les paiements en espèces effectués dans le cadre de transactions commerciales sont libres jusqu'au plafond européen unique de 10 000 euros "
             "(sans limitation entre particuliers agissant hors activité professionnelle). "
-            "Les plafonds nationaux antérieurs de 1 000 euros et 3 000 euros ainsi que les restrictions nationales sur le paiement des salaires en espèces sont abrogés."
+            "Les plafonds nationaux antérieurs de 1 000 euros et 3 000 euros ainsi que les restrictions nationales sur le paiement des salaires en espèces sont abrogés. "
+            "Le professionnel qui effectue ou accepte un paiement en espèces au-delà de ce plafond est passible d'une amende administrative dont le montant ne peut excéder 5 % des sommes payées en méconnaissance du plafond, prononcée, après une procédure contradictoire, par l'administration des douanes ou par l'autorité administrative chargée de la concurrence et de la consommation, dont les agents habilités constatent les manquements."
         ),
     },
     {
@@ -615,7 +616,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 14 DDHC ; Art. 34 Constitution",
         "texte": (
             "Les contributions perçues par l'ACPR et l'AMF couvrent exclusivement leurs coûts administratifs effectifs de supervision, "
-            "publiés annuellement en données ouvertes. Aucune taxe financière ou prélèvement parafiscal ne peut être levé hors d'une loi de finances."
+            "publiés annuellement en données ouvertes. Leur assiette, leurs taux et leurs modalités de recouvrement demeurent ceux des articles L. 612-20 et L. 621-5-3 du code monétaire et financier antérieur, dans leur rédaction en vigueur à la date d'entrée en vigueur du présent code ; ces taux ne peuvent être relevés que par une loi de finances. Aucune taxe financière ou prélèvement parafiscal ne peut être levé hors d'une loi de finances."
         ),
     },
     {

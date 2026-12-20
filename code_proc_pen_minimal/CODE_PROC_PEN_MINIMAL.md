@@ -1,6 +1,6 @@
 # Code de procédure pénale minimal (V3.3 — 81 articles)
 
-- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (4,004 mots)** (`-96.02 %`).
+- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (4,224 mots)** (`-96.02 %`).
 
 ## Livre I — Principes directeurs, action publique et droits des victimes
 
@@ -114,7 +114,7 @@ Conformément à la directive 2013/48/UE, la personne gardée à vue bénéficie
 ### Article 22 — Contrôles et vérifications d'identité efficaces
 *Constitution · Art. 66 Const. ; Contrôles sur réquisition du procureur et zones sensibles*
 
-Les forces de l'ordre peuvent contrôler l'identité de toute personne soupçonnée d'infraction, pour prévenir une atteinte à l'ordre public ou sur réquisition écrite du procureur dans une zone et une plage déterminées. La réquisition précise les infractions recherchées, le lieu et la durée de l'opération, qui ne peut excéder douze heures, renouvelable par décision expresse. Le contrôle se fonde exclusivement sur des critères excluant toute discrimination.
+Les forces de l'ordre peuvent contrôler l'identité de toute personne soupçonnée d'infraction, pour prévenir une atteinte à l'ordre public ou sur réquisition écrite du procureur dans une zone et une plage déterminées. La réquisition précise les infractions recherchées, le lieu et la durée de l'opération, qui ne peut excéder douze heures, renouvelable par décision expresse. Le contrôle se fonde exclusivement sur des critères excluant toute discrimination. La personne qui ne peut ou ne veut justifier de son identité peut être retenue sur place ou dans un local de police aux fins de vérification pendant le temps strictement nécessaire, qui ne peut excéder quatre heures à compter du contrôle ; le procureur de la République en est informé dès le début de la retenue.
 
 ### Article 23 — Perquisitions diurnes et perquisitions nocturnes anti-narcos/anti-gangs
 *Constitution · Art. 66 Const. ; Perquisitions de nuit autorisées par le JLD pour criminalité organisée et terrorisme*
@@ -124,7 +124,7 @@ Les perquisitions ont lieu entre 6 heures et 21 heures ; en matière de terroris
 ### Article 24 — Interceptions de communications et captation de données informatiques
 *Constitution · Art. 66 Const. ; Autorisation JLD pour crimes et délits graves (>= 3 ans)*
 
-Sur autorisation du JLD, les enquêteurs peuvent procéder aux interceptions téléphoniques, à l'usage d'IMSI-catchers et à la captation à distance de données informatiques chiffrées pour les crimes et délits punis d'au moins trois ans d'emprisonnement. Ces mesures sont autorisées par ordonnance écrite et motivée, si les nécessités de l'enquête l'exigent et à défaut d'autre moyen moins attentatoire. Leur durée est d'un mois, renouvelable une fois en enquête et dans la limite d'un an en criminalité organisée. Elles s'exercent sous le contrôle du juge qui peut y mettre fin à tout moment. Les correspondances avec un avocat relevant des droits de la défense et celles d'un journaliste permettant d'identifier une source sont exclues, sous réserve de l'article 32.
+Sur autorisation du JLD, les enquêteurs peuvent procéder aux interceptions téléphoniques, à l'usage d'IMSI-catchers et à la captation à distance de données informatiques chiffrées pour les crimes et délits punis d'au moins trois ans d'emprisonnement. Ces mesures sont autorisées par ordonnance écrite et motivée, si les nécessités de l'enquête l'exigent et à défaut d'autre moyen moins attentatoire. Leur durée est d'un mois, renouvelable une fois en enquête et dans la limite d'un an en criminalité organisée. Elles s'exercent sous le contrôle du juge qui peut y mettre fin à tout moment. Les correspondances avec un avocat relevant des droits de la défense et celles d'un journaliste permettant d'identifier une source sont exclues, sous réserve de l'article 32. Les personnes dont les communications ont été interceptées ou les données captées sans qu'elles aient été mises en cause en sont informées dans les six mois de la clôture de l'enquête ou de l'information, sauf décision motivée du juge lorsque cette information compromettrait une autre procédure ou la sécurité des personnes.
 
 ### Article 25 — Géolocalisation, sonorisation et fixation d'images en criminalité organisée
 *Constitution · Moyens anti-mafia et anti-narcos sous contrôle du JLD*
@@ -216,7 +216,7 @@ Le juge des libertés et de la détention ordonne le placement en détention pro
 ### Article 42 — Durées encadrées de la détention provisoire (Art. 5 § 3 CEDH)
 *Constitution · Contrôle périodique JLD ; 1 à 2 ans en délit, 2 à 4 ans en crime/terrorisme*
 
-La détention provisoire fait l'objet d'un réexamen motivé périodique par le JLD et ne peut excéder un an en matière délictuelle (deux ans en criminalité organisée) et deux à quatre ans en matière criminelle ou terroriste.
+La détention provisoire fait l'objet d'un réexamen motivé périodique par le JLD, au moins tous les quatre mois en matière délictuelle et tous les six mois en matière criminelle, et ne peut excéder un an en matière délictuelle (deux ans en criminalité organisée) et deux à quatre ans en matière criminelle ou terroriste.
 
 ### Article 43 — Indemnisation intégrale en cas de détention provisoire injustifiée
 *Constitution · Réparation rapide en cas de relaxe, acquittement ou non-lieu*
@@ -226,7 +226,7 @@ Toute personne ayant subi une détention provisoire suivie d'un non-lieu, d'une 
 ### Article 44 — Demandes d'actes et expertises rapides (quatre mois max)
 *Souplesse libérale · Fin des expertises psychiatriques ou techniques retardant un procès de 2 ans*
 
-Les experts désignés déposent leur rapport dans un délai maximal de quatre mois ; le juge ne peut rejeter une demande d'acte que par ordonnance motivée constatant qu'elle n'est pas utile à la manifestation de la vérité ou qu'elle est manifestement dilatoire. Cette ordonnance est susceptible d'appel devant la chambre de l'instruction.
+Les experts désignés déposent leur rapport dans un délai maximal de quatre mois ; le juge ne peut rejeter une demande d'acte que par ordonnance motivée constatant qu'elle n'est pas utile à la manifestation de la vérité ou qu'elle est manifestement dilatoire. Cette ordonnance est susceptible d'appel devant la chambre de l'instruction. Le juge statue sur la demande d'acte dans un délai d'un mois ; à défaut, la partie peut saisir directement le président de la chambre de l'instruction, qui statue dans le mois.
 
 ### Article 45 — Chambre de l'instruction rapide (jugement sous vingt jours)
 *Constitution · Appel rapide des ordonnances de détention et nullités*
@@ -288,7 +288,7 @@ Le tribunal correctionnel juge tous les délits dans un délai cible de soixante
 ### Article 56 — Comparution immédiate généralisée en 48 à 72 heures
 *Souplesse libérale · Réponse pénale immédiate pour flagrance, violences, narcotrafic, armes et récidive*
 
-Pour tout délit flagrant ou en état de récidive puni d'emprisonnement jusqu'à dix ans, le procureur défère le prévenu en comparution immédiate devant le tribunal correctionnel qui statue dans les quarante-huit à soixante-douze heures ; si le prévenu demande un délai, qui ne peut lui être refusé, le tribunal statue par décision motivée sur son éventuel placement en détention provisoire selon les critères de l'article 41.
+Pour tout délit flagrant ou en état de récidive puni d'emprisonnement jusqu'à dix ans, le procureur défère le prévenu en comparution immédiate devant le tribunal correctionnel qui statue dans les quarante-huit à soixante-douze heures ; si le prévenu demande un délai, qui ne peut lui être refusé, l'affaire est renvoyée à une audience qui se tient dans un délai de deux à six semaines, et le tribunal statue par décision motivée sur son éventuel placement en détention provisoire selon les critères de l'article 41.
 
 ### Article 57 — Mandat de dépôt à l'audience par défaut pour violences, armes, narcotrafic et récidive
 *Souplesse libérale · Fin des condamnés qui ressortent libres du tribunal et ne purgent jamais leur peine*
@@ -405,7 +405,7 @@ Les incriminations relèvent du Code pénal minimal, la détention du Code péni
 ### Article 79 — Abrogation intégrale des 2 033 articles du CPP antérieur
 *Souplesse libérale · Simplification rigoureuse : 2 033 articles (230 893 mots) -> 80 articles (-96,1 %)*
 
-Les 2 033 articles du Code de procédure pénale antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingts articles du présent code.
+Les 2 033 articles du Code de procédure pénale antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingts articles du présent code. Les dispositions réglementaires antérieures relatives aux contraventions, aux frais de justice, au ressort des juridictions et au casier judiciaire demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement et au plus tard deux ans après son entrée en vigueur.
 
 ### Article 80 — Entrée en vigueur
 *Souplesse libérale · Application sous 6 mois*

@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17 17:33:30",
+  "generated_at": "2026-12-20 21:19:37",
   "title": "Partie réglementaire minimale du Code de l'urbanisme et de la construction (R. 1 à R. 40)",
   "legislative_source": "code_urba_construction_minimal.json (62 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 40,
-    "words_count": 4302,
+    "words_count": 4324,
     "min_words_per_article": 90,
     "max_words_per_article": 140,
-    "avg_words_per_article": 107.5,
+    "avg_words_per_article": 108.1,
     "leg_refs_count": 99,
     "broken_leg_refs": [],
     "internal_r_edges_count": 17,
@@ -22,8 +22,8 @@
     "old_reg_articles": 4064,
     "new_reg_articles": 40,
     "articles_reduction_pct": 99.02,
-    "new_words": 4302,
-    "reading_time_new_minutes": 19.6
+    "new_words": 4324,
+    "reading_time_new_minutes": 19.7
   },
   "operational_tests": [
     {
@@ -147,7 +147,7 @@
       "titre": "Liquidation automatique de la taxe d'aménagement unique",
       "art_leg": "Art. 14",
       "base_ue": "—",
-      "texte": "La taxe d'aménagement unique prévue à l'article 14 est liquidée automatiquement par le guichet numérique unique dès le dépôt de la demande d'autorisation, afin que son montant soit connu du demandeur. Son assiette, sa valeur forfaitaire au mètre carré, son fait générateur, son exigibilité et ses modalités de recouvrement sont ceux fixés par la loi. Son montant ne peut excéder cinq pour cent de la valeur forfaitaire au mètre carré. Conformément à l'article 14, aucune participation ni taxe annexe d'urbanisme ne peut être exigée en sus de cette taxe. Le montant liquidé figure dans l'autorisation délivrée et dans l'attestation d'accord tacite."
+      "texte": "La taxe d'aménagement unique prévue à l'article 14 est liquidée automatiquement par le guichet numérique unique dès le dépôt de la demande d'autorisation, afin que son montant soit connu du demandeur. Son assiette, sa valeur forfaitaire au mètre carré, son fait générateur, son exigibilité et ses modalités de recouvrement sont ceux fixés à l'article 14. Son montant ne peut excéder cinq pour cent de la valeur forfaitaire au mètre carré. Conformément à l'article 14, aucune participation ni taxe annexe d'urbanisme ne peut être exigée en sus de cette taxe. Le montant liquidé figure dans l'autorisation délivrée et dans l'attestation d'accord tacite."
     },
     {
       "num": 10,
@@ -201,7 +201,7 @@
       "titre": "Encadrement des avis patrimoniaux (ABF) à cent mètres et quinze jours",
       "art_leg": "Art. 12, Art. 15",
       "base_ue": "Proportionnalité de la protection patrimoniale",
-      "texte": "L'avis conforme de l'architecte des Bâtiments de France mentionné à l'article 12 est strictement limité aux travaux portant sur un monument historique classé ou situés dans son champ de visibilité immédiat dans un rayon maximal de cent mètres tracé sur le plan parcellaire numérique de l'article R. 4. La saisine est transmise automatiquement par le guichet unique dès le dépôt. L'architecte dispose d'un délai de quinze jours calendaires pour émettre un avis motivé, fondé sur des critères objectifs de préservation du monument. Au-delà du rayon de cent mètres, son avis est purement consultatif et ne peut fonder un refus."
+      "texte": "L'avis conforme de l'architecte des Bâtiments de France mentionné à l'article 12 est strictement limité aux travaux portant sur un monument historique classé ou situés dans son champ de visibilité immédiat dans un rayon maximal de cent mètres tracé sur le plan parcellaire numérique de l'article R. 4. La saisine est transmise automatiquement par le guichet unique dès le dépôt. L'architecte dispose d'un délai de quinze jours calendaires pour émettre un avis motivé, fondé sur des critères objectifs de préservation du monument ; à défaut, son avis est réputé favorable, conformément à l'article 12. Au-delà du rayon de cent mètres, son avis est purement consultatif et ne peut fonder un refus."
     },
     {
       "num": 16,
@@ -372,7 +372,7 @@
       "titre": "Intérêt à agir du voisin lésé et délai de recours contentieux d'un mois",
       "art_leg": "Art. 21, Art. 22",
       "base_ue": "Art. 16 DDHC & Convention d'Aarhus art. 9",
-      "texte": "En application de l'article 21, le requérant autre que l'État ou la commune joint à sa requête les justificatifs établissant que la construction autorisée affecte directement, personnellement et matériellement les conditions d'occupation ou de jouissance de son bien dans le voisinage immédiat. Hors associations agréées agissant au titre de la convention d'Aarhus contre une autorisation relevant des articles 6 ou 18, toute association produit ses statuts déposés au moins un an avant l'affichage. Conformément à l'article 22, le délai de recours contentieux est d'un mois à compter de l'affichage continu sur le terrain et de la publication sur le guichet unique de l'article R. 11."
+      "texte": "En application de l'article 21, le requérant autre que l'État ou la commune joint à sa requête les justificatifs établissant que la construction autorisée affecte directement, personnellement et matériellement les conditions d'occupation ou de jouissance de son bien dans le voisinage immédiat. Hors associations agréées agissant au titre de la convention d'Aarhus contre une autorisation relevant des articles 6 ou 18, toute association produit ses statuts déposés au moins un an avant l'affichage. Conformément à l'article 22, le délai de recours contentieux est d'un mois à compter de l'affichage continu sur le terrain et de la publication sur le guichet unique de l'article R. 11 ; il n'est pas prorogé par l'exercice d'un recours administratif."
     },
     {
       "num": 35,

@@ -1,6 +1,6 @@
 # Code pénal minimal (V3.1 — 84 articles)
 
-- **Remplace** : 1,213 articles (120,180 mots) → **84 articles (4,502 mots)** (`-93.08 %`).
+- **Remplace** : 1,213 articles (120,180 mots) → **84 articles (4,589 mots)** (`-93.08 %`).
 
 ## Livre I — Principes, responsabilité pénale et échelle des peines
 
@@ -102,7 +102,7 @@ Les crimes contre l'humanité sont imprescriptibles. L'action publique se prescr
 ### Article 20 — Droit à la réhabilitation après exécution complète et probité durable
 *Constitution · Réinsertion loyale des personnes ayant payé leur dette à la société*
 
-Toute personne ayant intégralement exécuté sa peine, indemnisé ses victimes et demeuré sans nouvelle condamnation pendant le délai légal recouvre l'effacement de son casier judiciaire hors crimes graves.
+Toute personne ayant intégralement exécuté sa peine, indemnisé ses victimes et demeuré sans nouvelle condamnation pendant le délai légal recouvre l'effacement de son casier judiciaire hors crimes graves. Le délai légal, qui court de l'exécution complète de la dernière peine, est de trois ans pour les peines d'amende, de jours-amendes, de travail d'intérêt général et les peines complémentaires prononcées seules, de cinq ans pour un emprisonnement n'excédant pas un an et de dix ans pour toute autre peine. Sont exclues de l'effacement les condamnations pour crimes graves, à savoir les crimes d'atteinte volontaire à la vie, de nature sexuelle, de terrorisme et contre l'humanité, ainsi que pour délits de nature sexuelle commis sur un mineur.
 
 ## Livre II — Crimes et délits contre les personnes
 

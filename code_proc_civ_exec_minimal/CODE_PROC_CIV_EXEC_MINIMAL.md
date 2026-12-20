@@ -1,6 +1,6 @@
 # Code des procédures civiles d'exécution minimal (V3.1 — 46 articles)
 
-- **Remplace** : 754 articles (72,000 mots) → **46 articles (2,735 mots)** (`-93.9 %`).
+- **Remplace** : 754 articles (72,000 mots) → **46 articles (2,757 mots)** (`-93.9 %`).
 
 ## Livre I — Principes, titres exécutoires & acteurs
 
@@ -89,7 +89,7 @@ Tout créancier muni d'un titre exécutoire peut faire saisir et vendre les bien
 ### Article 17 — Saisie des rémunérations par commissaire de justice
 *Souverain · Déjudiciarisation efficace*
 
-La saisie des rémunérations est mise en œuvre directement par le commissaire de justice après commandement de payer resté infructueux trente jours, selon un barème progressif protégeant la fraction insaisissable du salaire. Toute contestation est portée devant le juge de l'exécution sans suspendre le prélèvement hors motif grave.
+La saisie des rémunérations est mise en œuvre directement par le commissaire de justice après commandement de payer resté infructueux trente jours, selon un barème progressif protégeant la fraction insaisissable du salaire. Toute contestation est portée devant le juge de l'exécution, à peine d'irrecevabilité, dans un délai de quinze jours à compter de la notification de la saisie au débiteur ; elle ne suspend pas le prélèvement hors motif grave.
 
 ### Article 18 — Saisie des véhicules terrestres à moteur
 *Souverain · Efficacité sur les actifs mobiles*

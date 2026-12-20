@@ -1,6 +1,6 @@
 # Code du patrimoine minimal (V2.1 — 52 articles)
 
-- **Remplace** : 1,634 articles (178,752 mots) → **52 articles (2,255 mots)** (`-96.82 %`).
+- **Remplace** : 1,634 articles (178,752 mots) → **52 articles (2,336 mots)** (`-96.82 %`).
 
 ## Livre I — Liberté de propriété, fin du veto ABF et périmètres recentrés
 
@@ -9,10 +9,10 @@
 
 Conformément aux articles 2 et 17 de la Déclaration des droits de l'homme et du citoyen de 1789, la propriété est un droit inviolable et sacré. Les servitudes patrimoniales sont strictement limitées aux monuments historiques classés d'intérêt exceptionnel et proportionnées à leur sauvegarde.
 
-### Article 2 — Transformation de l'avis conforme de l'ABF en avis simple consultatif
+### Article 2 — Avis simple de l'ABF, avis conforme limité aux monuments classés et à leurs abords immédiats
 *Constitution + Souplesse · Art. 72 Const. ; Fin du droit de veto de l'Architecte des Bâtiments de France*
 
-Pour tout projet situé aux abords d'un monument historique ou dans un secteur patrimonial, l'avis de l'Architecte des Bâtiments de France (ABF) est un avis simple purement consultatif. Le maire ou l'autorité compétente en matière d'urbanisme décide librement sous sa responsabilité démocratique.
+L'avis conforme de l'Architecte des Bâtiments de France (ABF) n'est requis que pour les travaux portant directement sur un monument historique classé ou situés dans son champ de visibilité immédiat, dans un rayon maximal de cent mètres. Pour tout autre projet situé aux abords d'un monument historique ou dans un secteur patrimonial, l'avis de l'ABF est un avis simple purement consultatif, et le maire ou l'autorité compétente en matière d'urbanisme décide librement sous sa responsabilité démocratique. Par dérogation à l'article 5, l'avis, conforme ou simple, est rendu dans un délai de quinze jours à compter de la saisine et, à défaut, est réputé favorable.
 
 ### Article 3 — Abrogation du rayon arbitraire de cinq cents mètres
 *Souplesse libérale · Périmètre réduit à la covisibilité directe et immédiate (< 100 m)*
@@ -265,7 +265,7 @@ Le présent code entre en vigueur six mois après sa promulgation.
 ### Article 51 — Coordination inter-codes
 *Constitution · Sécurité juridique ; Cohérence C. urb., C. env., CCH, CGI, C. pén., CG3P*
 
-Les renvois que font le code de l'urbanisme, le code de l'environnement, le code de la construction et de l'habitation, le code général des impôts, le code pénal et le code général de la propriété des personnes publiques à des dispositions abrogées par l'article 49 s'entendent comme faits aux dispositions correspondantes du présent code. Tout accord de l'Architecte des Bâtiments de France requis par ces codes vaut avis simple au sens de l'article 2. Les sites patrimoniaux remarquables, les plans de sauvegarde et de mise en valeur et les périmètres d'abords cessent d'être des servitudes d'utilité publique ; leur mention dans les documents d'urbanisme est réputée non écrite. Les sites classés et inscrits au titre du code de l'environnement ne sont pas affectés. Un décret en Conseil d'État assure la mise en cohérence des dispositions réglementaires dans le délai prévu à l'article 50.
+Les renvois que font le code de l'urbanisme, le code de l'environnement, le code de la construction et de l'habitation, le code général des impôts, le code pénal et le code général de la propriété des personnes publiques à des dispositions abrogées par l'article 49 s'entendent comme faits aux dispositions correspondantes du présent code. Tout accord de l'Architecte des Bâtiments de France requis par ces codes vaut avis conforme dans les cas prévus à la première phrase de l'article 2 et avis simple dans les autres cas, dans les conditions de cet article. Les sites patrimoniaux remarquables, les plans de sauvegarde et de mise en valeur et les périmètres d'abords cessent d'être des servitudes d'utilité publique ; leur mention dans les documents d'urbanisme est réputée non écrite. Les sites classés et inscrits au titre du code de l'environnement ne sont pas affectés. Un décret en Conseil d'État assure la mise en cohérence des dispositions réglementaires dans le délai prévu à l'article 50.
 
 ### Article 52 — Continuité et transition
 *Constitution · Art. 16 DDHC ; Continuité des organismes, classements et demandes pendantes*

@@ -1,7 +1,7 @@
 # Code de la santé publique minimal (V2.0 — 60 articles)
 
 > **Avant (LEGI)** : `13,551` articles · `1,777,037` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.54 %`) · **`3,827` mots** (`-99.78 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-99.54 %`) · **`3,889` mots** (`-99.78 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Alinéa 11 Préambule 1946 ; Art. 2, 4, 8, 14, 16, 17 DDHC ; Art. 34, 66 & 72 Const.)
 
@@ -377,7 +377,7 @@ Le présent code relève intégralement du domaine de la loi ordinaire et entre 
 
 ### Article 61 — Socle législatif maintenu et ordonnance de recodification *(`Souverain`)*
 
-Par dérogation à l'article 59, demeurent en vigueur les dispositions législatives du Code de la santé publique relatives à la bioéthique et au prélèvement d'organes (titre III du livre II de la première partie), à l'interruption de grossesse pour motif médical, aux soins psychiatriques sans consentement, à l'indemnisation des accidents médicaux (articles L. 1142-1 à L. 1142-29), à la protection des personnes participant à des recherches et à leur assurance, ainsi que les mesures de transposition de la directive 2013/59/Euratom. Le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois, les mesures de recodification de ces dispositions. Un projet de loi de ratification est déposé dans les trois mois suivant la publication de l'ordonnance.
+Par dérogation à l'article 59, demeurent en vigueur les dispositions législatives du Code de la santé publique relatives à la bioéthique et au prélèvement d'organes (titre III du livre II de la première partie), aux droits des personnes malades en fin de vie, y compris la sédation profonde et continue jusqu'au décès et la procédure collégiale qui la précède (articles L. 1110-5 à L. 1110-5-3, L. 1111-6 et L. 1111-11 à L. 1111-12), à l'assistance médicale à la procréation et à la recherche sur l'embryon (titres IV et V du livre Ier de la deuxième partie), à l'interruption de grossesse pour motif médical, aux soins psychiatriques sans consentement, à l'indemnisation des accidents médicaux (articles L. 1142-1 à L. 1142-29), à la protection des personnes participant à des recherches et à leur assurance, ainsi que les mesures de transposition de la directive 2013/59/Euratom. Le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois, les mesures de recodification de ces dispositions. Un projet de loi de ratification est déposé dans les trois mois suivant la publication de l'ordonnance.
 
 - **Base** : V2.0 Red/Blue Team
 

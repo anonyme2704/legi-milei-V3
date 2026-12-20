@@ -1,7 +1,7 @@
 # Code général des impôts et des procédures fiscales minimal (V3.2 — 63 articles)
 
 > **Avant (LEGI — 6 codes/textes fiscaux)** : `5,176` articles (`CGI 2 030 + Annexes I–IV 2 331 + LPF 815`) · `1,135,691` mots  
-> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,594` mots** (`-99.6 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,753` mots** (`-99.58 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **loi de finances / loi ordinaire** (Art. 2, 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72-2 Const.)
 
@@ -19,7 +19,7 @@ I. — Une disposition fiscale plus rigoureuse ne s'applique pas aux revenus per
 
 II. — Afin de garantir le caractère non confiscatoire de l'impôt au sens des articles 13 et 17 de la Déclaration des droits de l'homme et du citoyen, le total de l'impôt sur le revenu, de l'additionnel local de l'article 39 et des contributions mentionnées au dernier alinéa de l'article 1er, dus par un foyer au titre d'une année, ne peut excéder 50 % de ses revenus de cette année. Ces revenus s'entendent des revenus nets imposables, des produits soumis au prélèvement de l'article 5 et des revenus exonérés, réalisés ou encaissés, à l'exclusion des plus-values latentes.
 
-III. — L'excédent est restitué sur réclamation présentée avant le 31 décembre de la deuxième année suivant celle de la perception des revenus.
+III. — L'excédent est restitué sur réclamation présentée avant le 31 décembre de la deuxième année suivant celle de la perception des revenus. Il est restitué dans un délai de trente jours, au-delà duquel il porte intérêt au taux légal, ou imputé, au choix du contribuable, sur ses impositions ou acomptes ultérieurs.
 
 - **Base** : Art. 13, 16 & 17 DDHC (CC 2012-662 DC)
 
@@ -105,7 +105,7 @@ Sont intégralement abrogés la contribution sociale de solidarité des sociét�
 
 ### Article 16 — Report illimité des déficits fiscaux *(`Souplesse libérale`)*
 
-Le déficit constaté au titre d'un exercice constitue une charge déductible sans limitation de durée ni de montant des bénéfices des exercices ultérieurs, ou peut être reporté en arrière sur les bénéfices des trois exercices précédents (carry-back).
+Le déficit constaté au titre d'un exercice constitue une charge déductible sans limitation de durée ni de montant des bénéfices des exercices ultérieurs, ou peut être reporté en arrière sur les bénéfices des trois exercices précédents (carry-back). Le report en arrière fait naître une créance égale à l'impôt correspondant, imputable sur l'impôt sur les sociétés des exercices suivants ; la fraction non imputée est remboursée à l'expiration de la cinquième année suivant celle de la clôture de l'exercice déficitaire ou, en cas de cessation d'activité, dans les trente jours de la demande.
 
 - **Base** : Suppression du plafonnement à 1 M€ + 50 % ; Soutien aux startups et cycles industriels
 
@@ -254,7 +254,7 @@ Conformément à l'article 72-2 de la Constitution, les collectivités territori
 
 ### Article 38 — Taxe foncière simplifiée *(`Constitution + Souplesse`)*
 
-La taxe foncière sur les propriétés bâties et non bâties est assise sur une valeur locative simplifiée actualisée à partir des prix de marché observés par secteur, dont le taux communal est voté librement chaque année dans un plafond fixé par la loi de finances.
+La taxe foncière sur les propriétés bâties et non bâties est assise sur une valeur locative simplifiée actualisée tous les trois ans à partir des prix de marché observés par secteur, dont le taux communal est voté librement chaque année dans un plafond fixé par la loi de finances.
 
 - **Base** : Fin des valeurs locatives cadastrales de 1970 ; Assiette claire
 
@@ -350,7 +350,7 @@ Le délai de six ans s'applique en cas d'activité occulte ou lorsque l'administ
 
 ### Article 51 — Contrôle fiscal contradictoire et plafonné à trois mois pour les PME *(`Constitution + Souplesse`)*
 
-Toute vérification de comptabilité ou examen fiscal fait l'objet d'un avis préalable précisant les années contrôlées et le droit de se faire assister d'un conseil. La vérification sur place des entreprises réalisant moins de dix millions d'euros de chiffre d'affaires ne peut excéder trois mois. La charge de la preuve de toute rectification incombe à l'administration fiscale. Lorsque l'administration demande en cours d'instance une substitution de base légale ou de motif, elle ne peut être admise que si le contribuable n'est privé d'aucune des garanties de procédure attachées à la base ou au motif substitué, et après un débat contradictoire permettant au contribuable de présenter ses observations.
+Toute vérification de comptabilité ou examen fiscal fait l'objet d'un avis préalable précisant les années contrôlées et le droit de se faire assister d'un conseil. La vérification sur place des entreprises réalisant moins de dix millions d'euros de chiffre d'affaires ne peut excéder trois mois, à peine de nullité de l'imposition qui en résulte. La charge de la preuve de toute rectification incombe à l'administration fiscale. Lorsque l'administration demande en cours d'instance une substitution de base légale ou de motif, elle ne peut être admise que si le contribuable n'est privé d'aucune des garanties de procédure attachées à la base ou au motif substitué, et après un débat contradictoire permettant au contribuable de présenter ses observations.
 
 - **Base** : Art. 16 DDHC (droits de la défense)
 
@@ -362,7 +362,7 @@ La réclamation contentieuse assortie d'une demande de sursis de paiement suspen
 
 ### Article 53 — Protection de la vie privée et interdiction de la surveillance fiscale généralisée *(`Constitution`)*
 
-Toute visite domiciliaire ou saisie informatique fiscale requiert une autorisation préalable motivée du juge des libertés et de la détention. La collecte automatisée et indifférenciée des données publiées sur les réseaux sociaux ou des relevés bancaires de contribuables ne faisant l'objet d'aucun indice de fraude est interdite.
+Toute visite domiciliaire ou saisie informatique fiscale requiert une autorisation préalable motivée du juge des libertés et de la détention. La collecte automatisée et indifférenciée des données publiées sur les réseaux sociaux ou des relevés bancaires de contribuables ne faisant l'objet d'aucun indice de fraude est interdite ; les éléments ainsi recueillis ne peuvent fonder aucune imposition ni sanction.
 
 - **Base** : Art. 2 DDHC (vie privée) ; Fin du fichage généralisé des réseaux sociaux
 
@@ -384,7 +384,7 @@ Le contentieux des impôts directs et des taxes sur le chiffre d'affaires relèv
 
 Le contribuable dispose d'un recours effectif contre toute décision de rejet de réclamation ou de sanction.
 
-Le contribuable ayant obtenu gain de cause se voit allouer, en application de l'article L. 761-1 du code de justice administrative ou de l'article 700 du code de procédure civile, une somme couvrant ses frais exposés dans la limite d'un barème fixé par décret en Conseil d'État.
+Le contribuable ayant obtenu gain de cause se voit allouer, en application de l'article L. 761-1 du code de justice administrative ou de l'article 700 du code de procédure civile, une somme couvrant ses frais exposés dans la limite d'un barème fixé par décret en Conseil d'État. Les sommes à restituer à la suite d'un dégrèvement ou d'une décision juridictionnelle portent intérêt au taux légal à l'expiration d'un délai de trente jours.
 
 - **Base** : Art. 16 DDHC
 
@@ -435,7 +435,7 @@ IV. — S'appliquent, dans les conditions de la directive, les régimes particul
 
 Le défaut ou retard de déclaration entraîne une majoration de 10 %, portée à 40 % après une mise en demeure restée sans effet pendant trente jours.
 
-Le refus de communication de documents en cours de contrôle est sanctionné d'une amende de 5 000 euros par exercice contrôlé.
+Le refus de communication de documents en cours de contrôle est sanctionné d'une amende de 5 000 euros par exercice contrôlé, prononcée après une mise en demeure restée sans réponse pendant quinze jours.
 
 L'omission d'une déclaration exigée par la directive 2011/16/UE est sanctionnée d'une amende de 5 000 euros par manquement, plafonnée à 100 000 euros par an.
 
@@ -459,6 +459,6 @@ I. — Demeurent applicables, jusqu'à l'entrée en vigueur d'une loi les rempla
 
 II. — Les procédures de contrôle, de recouvrement et les instances contentieuses en cours se poursuivent selon les règles applicables à la date de leur engagement. Les créances nées avant l'entrée en vigueur restent dues.
 
-III. — Les renvois opérés par d'autres codes à des dispositions abrogées s'entendent des dispositions correspondantes du présent code, selon une table de concordance publiée par décret dans les trois mois de la promulgation.
+III. — Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé du budget publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
 
 - **Base** : V2.0 Red/Blue Team

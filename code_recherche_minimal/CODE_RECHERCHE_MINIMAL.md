@@ -1,6 +1,6 @@
 # Code de la recherche minimal (V2.0 — 46 articles)
 
-- **Remplace** : 1,027 articles (123,680 mots) → **46 articles (2,358 mots)** (`-95.52 %`).
+- **Remplace** : 1,027 articles (123,680 mots) → **46 articles (2,391 mots)** (`-95.52 %`).
 
 ## Livre I — Liberté scientifique, autonomie des laboratoires et financement direct
 
@@ -213,7 +213,7 @@ Les recours contre les refus d'autorisation de recherche et les décisions relat
 ### Article 41 — Dépénalisation des manquements purement formels
 *Constitution + Souplesse · Art. 8 DDHC ; Amende administrative plafonnée*
 
-Le défaut, le retard ou l'inexactitude non intentionnelle d'une déclaration prévue aux articles 13, 16, 20, 21 et 24 donne lieu à une mise en demeure de régulariser dans un délai d'un mois. Le défaut de régularisation peut être sanctionné par une amende administrative d'un montant maximal de 15 000 euros, prononcée après procédure contradictoire et susceptible de recours de plein contentieux. Demeurent applicables les sanctions pénales prévues par le code pénal, le code de la santé publique et le code rural et de la pêche maritime pour les atteintes à la sécurité des personnes, la santé publique ou le bien-être animal.
+Le défaut, le retard ou l'inexactitude non intentionnelle d'une déclaration prévue aux articles 13, 16, 20, 21 et 24 donne lieu à une mise en demeure de régulariser dans un délai d'un mois. Le défaut de régularisation peut être sanctionné par une amende administrative d'un montant maximal de 15 000 euros, prononcée, après procédure contradictoire, par l'autorité administrative ou l'établissement public auprès duquel la déclaration devait être faite, et susceptible de recours de plein contentieux. Demeurent applicables les sanctions pénales prévues par le code pénal, le code de la santé publique et le code rural et de la pêche maritime pour les atteintes à la sécurité des personnes, la santé publique ou le bien-être animal.
 
 ### Article 42 — Évaluation triennale mesurable de la compétitivité scientifique
 *Souplesse libérale · Indicateurs : brevets, startups deep-tech, attraction talents, temps administratif*
@@ -238,4 +238,4 @@ Le présent code entre en vigueur six mois après sa promulgation.
 ### Article 46 — Coordination et dispositions transitoires
 *Constitution · Art. 16 DDHC ; Table de concordance et continuité des EPST*
 
-I. Les références au code de la recherche figurant dans d'autres textes sont réputées faites aux dispositions correspondantes du présent code ; une table de concordance est publiée au Journal officiel avant l'entrée en vigueur. II. Les dispositions réglementaires prises pour l'application du code antérieur demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur. III. Les établissements publics à caractère scientifique et technologique conservent leur statut jusqu'à l'intervention du décret prévu à l'article 7 ; les procédures disciplinaires, d'évaluation et d'autorisation en cours sont poursuivies selon les règles antérieures.
+I. Les références au code de la recherche figurant dans d'autres textes sont réputées faites aux dispositions correspondantes du présent code ; une table de concordance est publiée au Journal officiel avant l'entrée en vigueur. II. Les dispositions réglementaires prises pour l'application du code antérieur demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur. III. Les établissements publics à caractère scientifique et technologique conservent leur statut ; leurs statuts particuliers sont mis en conformité avec l'article 7 par décret en Conseil d'État au plus tard deux ans après l'entrée en vigueur du présent code ; les procédures disciplinaires, d'évaluation et d'autorisation en cours sont poursuivies selon les règles antérieures.

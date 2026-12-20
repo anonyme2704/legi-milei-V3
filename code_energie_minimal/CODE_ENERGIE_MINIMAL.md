@@ -1,7 +1,7 @@
 # Code de l'énergie minimal (V2.2 — 51 articles)
 
 > **Avant (LEGI)** : `3,219` articles · `467,086` mots · `31` renvois UE abrogés  
-> **Après (Code minimal)** : **`51` articles** (`-98.42 %`) · **`3,290` mots** (`-99.3 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-98.42 %`) · **`3,444` mots** (`-99.26 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `8` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté énergétique, neutralité technologique et souveraineté
@@ -63,7 +63,7 @@ La sûreté des installations nucléaires civiles, incluant les réacteurs de gr
 
 #### Article 8 — Stocks stratégiques pétroliers (plancher UE) *(`ORDRE_PUBLIC_UE`)*
 
-Conformément à la directive 2009/119/CE, les opérateurs mettent à disposition de l'entité centrale de stockage ou maintiennent un niveau minimal de stocks pétroliers d'urgence correspondant à quatre-vingt-dix jours d'importations journalières nettes moyennes.
+Conformément à la directive 2009/119/CE, les opérateurs mettent à disposition de l'entité centrale de stockage ou maintiennent un niveau minimal de stocks pétroliers d'urgence correspondant à quatre-vingt-dix jours d'importations journalières nettes moyennes. Pour vérifier les stocks déclarés, les agents habilités de l'administration, accompagnés le cas échéant de représentants de l'entité centrale de stockage, peuvent accéder entre 8 heures et 20 heures aux dépôts et locaux professionnels où ils sont détenus, à l'exclusion des locaux affectés au domicile, après en avoir avisé l'exploitant au moins quarante-huit heures à l'avance ; l'exploitant peut assister au contrôle et en reçoit le compte rendu.
 
 - **Plancher UE** : 32009L0119 (Directive 2009/119/CE, art. 3)
 - **Surtranspositions supprimées** : Maintien du seul plancher européen de 90 jours.
@@ -124,7 +124,7 @@ Les clients finals disposant d'un compteur communicant accèdent gratuitement, e
 
 #### Article 16 — Protection ciblée des clients vulnérables *(`ORDRE_PUBLIC_UE`)*
 
-Conformément aux articles 28 et 28 bis de la directive (UE) 2019/944 issus de la directive (UE) 2024/1711, la protection des ménages en situation de précarité énergétique est assurée par une aide financière directe et ciblée (chèque énergie) ainsi que par des garanties encadrées contre les coupures brutales, sans recourir à des tarifs réglementés généralisés.
+Conformément aux articles 28 et 28 bis de la directive (UE) 2019/944 issus de la directive (UE) 2024/1711, la protection des ménages en situation de précarité énergétique est assurée par une aide financière directe et ciblée (chèque énergie) ainsi que par des garanties encadrées contre les coupures brutales, sans recourir à des tarifs réglementés généralisés. Du 1er novembre au 31 mars de l'année suivante, le fournisseur ne peut interrompre, pour non-paiement des factures, la fourniture d'électricité, de gaz ou de chaleur d'une résidence principale ; il peut seulement réduire la puissance électrique, sauf pour les bénéficiaires de l'aide financière mentionnée au présent article.
 
 - **Plancher UE** : 32019L0944 (art. 28) ; 32024L1711 (art. 28 bis)
 - **Surtranspositions supprimées** : Aide directe ciblée plutôt que distorsion des prix pour 100 % des consommateurs.
@@ -372,7 +372,7 @@ Les dispositions de l'ancien code de l'énergie relatives aux définitions, à l
 
 1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'énergie (3 219 articles) est abrogé, sous réserve de l'article 49.
 2. Le présent code entre en vigueur douze mois après sa promulgation. Les contrats d'achat ou de complément de rémunération régulièrement conclus, ainsi que les lauréats désignés d'appels d'offres, demeurent régis par les dispositions antérieures jusqu'à leur terme, sans reconduction. Les clients aux tarifs réglementés de vente sont basculés de plein droit vers une offre de marché de leur fournisseur, résiliable sans frais. Ils sont informés au moins six mois avant l'échéance.
-3. Les contrats de fourniture d'énergie en cours à la date d'entrée en vigueur du présent code, y compris ceux conclus avec des consommateurs non domestiques, demeurent régis jusqu'à leur terme par les stipulations contractuelles et les dispositions légales en vigueur à la date de leur conclusion, notamment en matière d'information précontractuelle, de modification tarifaire et d'indemnités de résiliation anticipée. Les litiges et instances nés de faits, d'actes, de délibérations de la Commission de régulation de l'énergie ou de manquements antérieurs à l'entrée en vigueur du présent code sont instruits et jugés selon les dispositions légales et réglementaires applicables à la date des faits.
+3. Les contrats de fourniture d'énergie en cours à la date d'entrée en vigueur du présent code, y compris ceux conclus avec des consommateurs non domestiques, demeurent régis jusqu'à leur terme par les stipulations contractuelles et les dispositions légales en vigueur à la date de leur conclusion, notamment en matière d'information précontractuelle, de modification tarifaire et d'indemnités de résiliation anticipée. Les litiges et instances nés de faits, d'actes, de délibérations de la Commission de régulation de l'énergie ou de manquements antérieurs à l'entrée en vigueur du présent code sont instruits et jugés selon les dispositions légales et réglementaires applicables à la date des faits. Les demandes d'autorisation, de déclaration ou de raccordement déposées avant l'entrée en vigueur du présent code sont instruites selon les règles applicables à la date de leur dépôt, sauf si le demandeur opte pour celles du présent code.
 
 - **Surtranspositions supprimées** : Abrogation intégrale de 3 219 articles (dont 31 renvois à des textes UE abrogés) au profit d'un code unifié de 51 articles.
 

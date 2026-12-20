@@ -1,6 +1,6 @@
 # Code unique des pensions publiques, militaires & marins minimal (V2.0 — 46 articles)
 
-- **Remplace 3 codes LEGI** : 1,472 articles (199,069 mots) → **46 articles (1,902 mots)** (`-96.88 %`).
+- **Remplace 3 codes LEGI** : 1,472 articles (199,069 mots) → **46 articles (2,129 mots)** (`-96.88 %`).
 
 ## Livre I — Égalité devant la retraite, convergence universelle et droits acquis
 
@@ -17,7 +17,7 @@ Pour les agents publics civils, les droits à retraite acquis au titre des servi
 ### Article 3 — Ouverture complète de l'épargne retraite par capitalisation aux agents publics
 *Souplesse libérale · Cohérence Code de la sécurité sociale minimal (compte individuel PEPP/IORP II ; Dir. 2014/50)*
 
-Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP). Les droits inscrits au compte sont acquis dès le premier versement et sont transférables. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire.
+Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP). L'employeur public y verse chaque mois une contribution égale à 5 % des primes et indemnités perçues par l'agent, dans la limite de 20 % de son traitement indiciaire brut ; l'agent peut y effectuer des versements volontaires. Les droits inscrits au compte sont acquis dès le premier versement et sont transférables sans frais, à la demande du titulaire, dans un délai de deux mois. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire.
 
 ### Article 4 — Vérité budgétaire et fin de la cotisation employeur fictive de l'État
 *Constitution · Art. 14 & 15 DDHC ; Transparence actuarielle en loi de finances*
@@ -47,7 +47,7 @@ La pension est liquidée dans un délai de trente jours à compter de la date de
 ### Article 9 — Pension de réversion simple et transparente au profit du conjoint survivant
 *Constitution · Protection familiale (Alinéa 10 & 11 Préambule 1946)*
 
-Le conjoint survivant bénéficie d'une pension de réversion liquidée automatiquement en trente jours selon un barème unique lisible.
+Le conjoint survivant bénéficie d'une pension de réversion liquidée automatiquement en trente jours selon un barème unique lisible : elle est égale à 50 % de la pension obtenue par le défunt ou qu'il aurait pu obtenir au jour de son décès, sans condition d'âge ni de ressources. Elle est due lorsque le mariage a duré au moins quatre ans ou lorsqu'un enfant en est issu ou que le décès est imputable au service. Lorsque le défunt laisse plusieurs conjoints ou ex-conjoints non remariés, elle est partagée entre eux au prorata de la durée de chaque mariage.
 
 ### Article 10 — Fin des bonifications de pension injustifiées hors sujétions réelles
 *Souplesse libérale · Art. 157 TFUE (CJCE Griesmar) ; Catégorie active encadrée*
@@ -89,7 +89,7 @@ En raison de la spécificité de l'état militaire, des limites d'âge jeunes et
 ### Article 17 — Pension militaire d'invalidité (PMI) définitive, exonérée d'impôt et insaisissable
 *Constitution · Protection absolue des blessés des armées ; Coordination CGI et CPCE*
 
-La pension militaire d'invalidité répare intégralement les blessures physiques et psychiques imputables au service ; elle est exonérée d'impôt sur le revenu, insaisissable, cumulable sans plafond avec tout revenu d'activité et attribuée à titre définitif pour les infirmités stabilisées. L'exonération et l'insaisissabilité s'appliquent dans les conditions prévues respectivement par le code général des impôts et par le code des procédures civiles d'exécution.
+La pension militaire d'invalidité répare intégralement les blessures physiques et psychiques imputables au service ; elle est exonérée d'impôt sur le revenu, insaisissable, cumulable sans plafond avec tout revenu d'activité et attribuée à titre définitif pour les infirmités stabilisées. Elle est due lorsque le taux d'invalidité atteint au moins 10 % ; son montant annuel est égal au produit de dix points d'indice par point de pourcentage d'invalidité, quel que soit le grade, et de la valeur du point d'indice de pension militaire d'invalidité revalorisée conformément à l'article 27. L'exonération et l'insaisissabilité s'appliquent dans les conditions prévues respectivement par le code général des impôts et par le code des procédures civiles d'exécution.
 
 ### Article 18 — Présomption simple d'imputabilité au service en opérations et instruction rapide
 *Souplesse libérale · Présomption simple ; Instruction 30 jours et décision implicite de rejet à 4 mois*
@@ -233,9 +233,9 @@ Les 1 180 articles du Code des pensions militaires d'invalidité et des victimes
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Convergence au 1er janvier de la deuxième année suivant la promulgation*
 
-Les mesures d'accélération en faveur des blessés et le cumul emploi-retraite entrent en vigueur sous six mois. La convergence des droits futurs s'applique aux services accomplis à compter du 1er janvier de la deuxième année suivant celle de la promulgation.
+Les mesures d'accélération en faveur des blessés (articles 17 à 21 et 28) et le cumul emploi-retraite (article 6) entrent en vigueur six mois après la promulgation. La convergence des droits futurs s'applique aux services accomplis à compter du 1er janvier de la deuxième année suivant celle de la promulgation.
 
 ### Article 46 — Droit transitoire et survie des textes abrogés pour les droits acquis
 *Constitution · Art. 16 DDHC ; Art. 34 Const. ; Sécurité juridique*
 
-I. Constituent des droits acquis : 1° les pensions liquidées ; 2° les droits correspondant aux services et bonifications accomplis avant la date mentionnée à l'article 45. II. Les dispositions abrogées par l'article 44 restent applicables, dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits mentionnés au I ; elles restent également applicables aux situations régies par les articles 11 et 41. III. Une table de concordance est publiée par décret.
+I. Constituent des droits acquis : 1° les pensions liquidées ; 2° les droits correspondant aux services et bonifications accomplis avant la date mentionnée à l'article 45. II. Les dispositions abrogées par l'article 44 restent applicables, dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits mentionnés au I ; elles restent également applicables aux situations régies par les articles 11 et 41. III. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé des pensions publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.

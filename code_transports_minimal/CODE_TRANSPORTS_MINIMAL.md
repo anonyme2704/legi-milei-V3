@@ -1,7 +1,7 @@
 # Code des transports minimal (V2.1 — 63 articles)
 
 > **Avant (LEGI)** : `9,178` articles · `1,050,370` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.31 %`) · **`3,811` mots** (`-99.64 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-99.31 %`) · **`3,900` mots** (`-99.63 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 14, 16, 17 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
@@ -323,7 +323,7 @@ Saisie d'un recours d'un opérateur sur l'accès à une infrastructure, la répa
 
 ### Article 52 — Sanctions proportionnées et dépénalisation des manquements formels *(`Constitution + Souplesse`)*
 
-I. Les manquements aux obligations d'accès non discriminatoire ou de transparence sont passibles d'une sanction administrative proportionnée. Celle-ci est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, et portée à 5 % en cas de réitération. Elle est prononcée après procédure contradictoire.
+I. Les manquements aux obligations d'accès non discriminatoire ou de transparence sont passibles d'une sanction administrative proportionnée. Celle-ci est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, et portée à 5 % en cas de réitération. Elle est prononcée après procédure contradictoire, et susceptible d'un recours de pleine juridiction. Lorsque le manquement relève des missions de l'Autorité de régulation des transports définies à l'article 50, les poursuites sont engagées par le collège de cette autorité et la sanction est prononcée par sa commission des sanctions, composée de membres distincts du collège, qui ne participent pas aux poursuites ; dans les autres cas, la sanction est prononcée par le ministre chargé des transports.
 
 II. Le fait d'exercer l'activité mentionnée à l'article 25 sans enregistrement, ou au moyen d'un enregistrement obtenu par fraude, est puni d'un an d'emprisonnement et de 15 000 € d'amende. Est puni d'un an d'emprisonnement et de 30 000 € d'amende le fait de falsifier, détériorer ou manipuler un tachygraphe, d'utiliser frauduleusement une carte de conducteur ou de commettre une infraction grave aux temps de conduite et de repos fixés par les règlements (CE) n° 561/2006 et (UE) n° 165/2014.
 
@@ -421,6 +421,6 @@ II. Les salariés transférés conservent :
 
 I. Les dispositions du code des transports applicables dans les collectivités mentionnées à l'article 74 de la Constitution et en Nouvelle-Calédonie demeurent en vigueur jusqu'à l'intervention des lois organiques et des dispositions statutaires prévues par la Constitution.
 
-II. Les renvois opérés par d'autres textes législatifs ou réglementaires aux articles du code abrogé à l'article 59 s'entendent comme faits aux dispositions correspondantes du présent code, selon une table de concordance annexée par décret.
+II. Les renvois opérés par d'autres textes législatifs ou réglementaires aux articles du code abrogé à l'article 59 s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé des transports publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
 
 - **Base** : V2.0 Red/Blue Team

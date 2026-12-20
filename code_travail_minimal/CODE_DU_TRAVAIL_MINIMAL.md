@@ -1,7 +1,7 @@
 # Code du travail minimal (V4.2 — 106 articles)
 
 > **Avant (LEGI en vigueur)** : `11,479` articles · `1,048,342` mots (~`79.4` heures de lecture)  
-> **Après (Code minimal)** : **`100` articles** (`-99.08 %`) · **`14,798` mots** (`-98.59 %`, ~`67` minutes de lecture)  
+> **Après (Code minimal)** : **`100` articles** (`-99.08 %`) · **`15,082` mots** (`-98.56 %`, ~`69` minutes de lecture)  
 > **Conformité UE** : **`238/238` exigences satisfaites** (dont `228` ancrées mot pour mot dans le texte officiel de `30` actes de l'Union) · `35` facultés de souplesse UE exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `37/37` tests exécutables · statut **PASS**  
 > **Version V4.2** : `150` amendements depuis la V1.0 (121 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 18 corrections, 9 rattachements de concordance) — voir l'annexe A.
@@ -200,7 +200,8 @@ Dans un litige du travail, une preuve obtenue sans respect préalable de l'ensem
 #### Article 19 — Liberté de recrutement et de forme du contrat *(`SUPPLETIF`)* — *modifié en V3*
 
 1. L'employeur choisit librement ses collaborateurs dans le respect de l'article 7. Le contrat de travail est formé par le simple échange des consentements, sur support papier ou électronique, dans la langue convenue par les parties dès lors que le salarié la comprend, sous réserve de l'information écrite prévue à l'article 20.  
-2. Avant d'employer un ressortissant d'un pays tiers, l'employeur vérifie qu'il dispose d'un titre l'autorisant à séjourner et à travailler en France, en conserve une copie pendant toute la durée de l'emploi et déclare l'embauche à l'autorité compétente. La déclaration n'est pas requise pour un résident de longue durée. L'employeur qui a satisfait à ces obligations n'est pas responsable de l'utilisation d'un faux titre dont il ne pouvait connaître la fausseté.
+2. Avant d'employer un ressortissant d'un pays tiers, l'employeur vérifie qu'il dispose d'un titre l'autorisant à séjourner et à travailler en France, en conserve une copie pendant toute la durée de l'emploi et déclare l'embauche à l'autorité compétente. La déclaration n'est pas requise pour un résident de longue durée. L'employeur qui a satisfait à ces obligations n'est pas responsable de l'utilisation d'un faux titre dont il ne pouvait connaître la fausseté.  
+3. L'employeur déclare toute embauche d'un salarié, au plus tard au moment où commence l'exécution du contrat, à l'organisme de recouvrement des cotisations sociales, par voie électronique. La déclaration mentionne l'identité de l'employeur et du salarié, la date d'embauche et la nature du contrat ; elle vaut demande d'immatriculation du salarié auprès des organismes de sécurité sociale.
 
 - **Plancher UE** : 32019L1152 (Directive (UE) 2019/1152, art. 3) ; 32009L0052 (Directive 2009/52/CE, art. 3 et 4) ; CJUE 16 avr. 2013, Las, C-202/11 (langue du contrat et libre circulation) ; 32009L0052 (art. 1 et 2)
 - **Constitution / Jurisprudence / OIT** : Liberté contractuelle
@@ -725,7 +726,7 @@ L'autorité administrative destinataire de la notification prévue à l'article 
 #### Article 75 — Inaptitude médicale constatée *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V4.2*
 
 Lorsqu'un médecin constate l'inaptitude définitive d'un salarié à son poste et qu'aucun poste disponible et compatible n'existe dans l'entreprise — après examen d'un aménagement raisonnable au sens de l'article 8 le cas échéant —, l'employeur peut résilier le contrat selon les modalités simples du Titre I, sans obligation de recherche de reclassement au sein d'un groupe de sociétés ni consultation d'instances.  
-L'employeur ou le salarié peut contester l'avis d'inaptitude, les propositions ou les conclusions écrites du médecin du travail ou du médecin agréé dans un délai de quinze jours à compter de leur notification, selon la procédure accélérée au fond devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire mentionnée à l'article 98. Le juge peut désigner un médecin inspecteur du travail pour procéder à toute mesure d'instruction ; sa décision se substitue aux éléments contestés.
+L'employeur ou le salarié peut contester l'avis d'inaptitude, les propositions ou les conclusions écrites du médecin du travail ou du médecin agréé dans un délai de quinze jours à compter de leur notification, selon la procédure accélérée au fond devant la chambre sociale du tribunal judiciaire mentionnée à l'article 98. Le juge peut désigner un médecin inspecteur du travail pour procéder à toute mesure d'instruction ; sa décision se substitue aux éléments contestés.
 
 - **Plancher UE** : 32000L0078 art. 5 (aménagement raisonnable si handicap)
 - **Allègement (choix national)** : Suppression de l'obligation de reclassement de groupe et de la consultation CSE sur l'inaptitude individuelle.
@@ -916,14 +917,14 @@ Tout accord d'entreprise entre en vigueur dès sa signature et son dépôt numé
 
 #### Article 96 — Inspection du travail : conseil, sécurité et droit à l'erreur *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V3.1*
 
-L'inspection du travail assure une mission prioritaire de conseil et contrôle le respect des seules dispositions d'ordre public du présent code relatives à la sécurité physique, au travail forcé ou dissimulé et aux planchers impératifs du droit de l'Union européenne. Lorsque le manquement est de faible gravité, commis de bonne foi pour la première fois et susceptible de régularisation, l'inspection peut adresser une mise en demeure accordant un délai raisonnable de régularisation au lieu de proposer une sanction (droit à l'erreur). Cette faculté ne s'applique ni aux discriminations, au harcèlement et aux représailles, ni aux atteintes à la confidentialité des signalements, ni au travail dissimulé, ni aux situations de danger grave et imminent.
+L'inspection du travail assure une mission prioritaire de conseil et contrôle le respect des seules dispositions d'ordre public du présent code relatives à la sécurité physique, au travail forcé ou dissimulé et aux planchers impératifs du droit de l'Union européenne. Lorsque le manquement est de faible gravité, commis de bonne foi pour la première fois et susceptible de régularisation, l'inspection peut adresser une mise en demeure accordant un délai raisonnable de régularisation au lieu de proposer une sanction (droit à l'erreur). Cette faculté ne s'applique ni aux discriminations, au harcèlement et aux représailles, ni aux atteintes à la confidentialité des signalements, ni au travail dissimulé, ni aux situations de danger grave et imminent. Tout employeur peut demander à l'administration une réponse écrite sur l'application d'une règle du présent code à sa situation ; la réponse est rendue dans un délai de trente jours. Aucun redressement ni aucune sanction ne peut être prononcé contre l'employeur qui s'est conformé de bonne foi à une telle réponse, ou à une fiche ou un simulateur publié par l'administration sur le portail numérique officiel, lorsque le manquement procède d'une interprétation différente de celle ainsi publiée, tant que la réponse ou la publication n'a pas été rapportée.
 
 - **Plancher UE** : 31989L0391 art. 4 § 2 (contrôle adéquat santé-sécurité)
 - **Allègement (choix national)** : Recentrage sur la sécurité physique et la fraude réelle avec droit à l'erreur impératif.
 
 #### Article 97 — Médiation et arbitrage conventionnels *(`SUPPLETIF`)* — *modifié en V2.0*
 
-Les parties au contrat de travail peuvent convenir, lors de la conclusion du contrat ou après la naissance du différend, de recourir à une médiation ou à un arbitrage indépendant, rapide et confidentiel pour trancher tout litige individuel relatif à l'exécution ou à la rupture du contrat. Toutefois, les actions en nullité fondées sur l'article 66 et les actions fondées sur les articles 7 à 13 restent de la compétence du juge judiciaire, sauf compromis conclu après la naissance du litige.
+Les parties au contrat de travail peuvent convenir, lors de la conclusion du contrat ou après la naissance du différend, de recourir à une médiation ou à un arbitrage indépendant, rapide et confidentiel pour trancher tout litige individuel relatif à l'exécution ou à la rupture du contrat. Toutefois, les actions en nullité fondées sur l'article 66 et les actions fondées sur les articles 7 à 13 restent de la compétence du juge judiciaire, sauf compromis conclu après la naissance du litige. La prescription des actions mentionnées aux articles 60 et 76 est suspendue à compter du jour où, après la survenance du différend, les parties conviennent par écrit de recourir à une médiation, jusqu'au jour où l'une d'elles ou le médiateur déclare par écrit la médiation terminée ; le délai recommence alors à courir pour une durée qui ne peut être inférieure à trois mois.
 
 - **Plancher UE** : Directive 2008/52/CE (médiation) ; 32000L0078 (art. 9) ; 32006L0054 (art. 17) ; 32023L0970 (art. 14) ; 32019L1937 (art. 21) ; Charte DFUE art. 47
 - **Allègement (choix national)** : Ouverture de la médiation et de l'arbitrage rapide pour désengorger la justice du travail.
@@ -931,7 +932,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 #### Article 98 — Juridiction du travail professionnalisée et jugement rapide *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V4.2*
 
 Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.  
-Les contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant le conseil de prud'hommes ou la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.
+Les contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.
 
 - **Plancher UE** : Charte DFUE art. 47 (droit à un tribunal impartial dans un délai raisonnable) ; 32019L1152 (art. 16) ; 32023L0970 (art. 14) ; 31992L0085 (art. 12)
 - **Constitution / Jurisprudence / OIT** : CEDH art. 6 § 1 (condamnations répétées de la France pour délais excessifs des prud'hommes)
@@ -982,7 +983,7 @@ Les contestations portant sur les avis, propositions ou conclusions du médecin 
 #### Article 103 — Abrogation de l'ancien code, transferts hors code et entrée en vigueur *(`ORDRE_PUBLIC_MINIMAL`)* — *ajouté en V3.0*
 
 1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire de l'ancien code du travail est abrogé, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise.  
-2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation.  
+2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation. Par exception au paragraphe 1, les dispositions législatives et réglementaires de l'ancien code relatives à ces matières ne sont pas abrogées : elles sont transférées à droit constant, sous réserve des modifications de forme rendues nécessaires, dans le code de la sécurité sociale pour les trois premières et dans le code de l'éducation pour la dernière.  
 3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs.
 
 - **Constitution / Jurisprudence / OIT** : Principe de sécurité juridique (période transitoire d'adaptation de 12 mois)
@@ -1016,7 +1017,7 @@ Les contestations portant sur les avis, propositions ou conclusions du médecin 
 
 1. Pour l'application des dispositions législatives et réglementaires autres que celles du présent code qui se réfèrent au salaire minimum de croissance ou à la durée légale du travail, il est substitué : a) au salaire minimum de croissance, une valeur horaire de référence égale à son montant en vigueur à la veille de l'entrée en vigueur du présent code, revalorisée le 1er janvier de chaque année selon l'évolution de l'indice des prix à la consommation hors tabac ; b) à la durée légale du travail, une durée de référence de trente-cinq heures par semaine et de mille six cent sept heures par an.  
 2. Ces valeurs ne servent qu'au calcul des prestations, cotisations, exonérations, aides et seuils prévus par ces autres législations. Elles ne créent aucune obligation de rémunération minimale ni de durée du travail dans les relations entre employeurs et salariés.  
-3. Un décret en Conseil d'État, publié avant l'entrée en vigueur du présent code, établit la table de concordance des dispositions concernées.
+3. Les renvois faits par d'autres textes aux dispositions abrogées de l'ancien code du travail s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé du travail publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
 
 - **Constitution / Jurisprudence / OIT** : Sécurité juridique et continuité de la protection sociale
 - **Allègement (choix national)** : Découplage propre entre relation de travail libre et seuils techniques sociaux/fiscaux

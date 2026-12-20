@@ -1,6 +1,6 @@
 # CJF minimal (V2.0 — 47 articles)
 
-- **Remplace** : 1,303 articles (104,121 mots) → **47 articles (2,287 mots)** (`-96.39 %`).
+- **Remplace** : 1,303 articles (104,121 mots) → **47 articles (2,301 mots)** (`-96.39 %`).
 
 ## Livre I — Missions constitutionnelles, audits indépendants et open data
 
@@ -243,4 +243,4 @@ Les dispositions du présent code qui affectent une matière réservée à la lo
 ### Article 47 — Concordance et renvois
 *Constitution · Sécurité juridique ; Continuité ord. 2022-408 et renvois inter-codes*
 
-I. Les références faites, dans les codes et lois en vigueur, aux dispositions abrogées du code des juridictions financières s'entendent comme faites aux dispositions correspondantes du présent code. Une table de concordance est fixée par décret en Conseil d'État. II. Demeurent en vigueur, jusqu'à leur codification dans le présent code dans un délai de dix-huit mois, les dispositions de l'ordonnance n° 2022-408 relatives aux justiciables, à la composition des formations de jugement, à la Cour d'appel financière et à la procédure de sanction.
+I. Les références faites, dans les codes et lois en vigueur, aux dispositions abrogées du code des juridictions financières s'entendent comme faites aux dispositions du présent code qui ont le même objet. Le Premier ministre publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes. II. Demeurent en vigueur, jusqu'à leur codification dans le présent code dans un délai de dix-huit mois, les dispositions de l'ordonnance n° 2022-408 relatives aux justiciables, à la composition des formations de jugement, à la Cour d'appel financière et à la procédure de sanction.

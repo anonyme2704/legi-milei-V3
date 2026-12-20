@@ -222,7 +222,7 @@ AMENDEMENTS_V3: dict[int, dict] = {
         "titre": "Abrogation de l'ancien code, transferts hors code et entrée en vigueur",
         "nature": "ORDRE_PUBLIC_MINIMAL",
         "texte": "1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire de l'ancien code du travail est abrogé, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise.\n"
-                 "2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation.\n"
+                 "2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation. Par exception au paragraphe 1, les dispositions législatives et réglementaires de l'ancien code relatives à ces matières ne sont pas abrogées : elles sont transférées à droit constant, sous réserve des modifications de forme rendues nécessaires, dans le code de la sécurité sociale pour les trois premières et dans le code de l'éducation pour la dernière.\n"
                  "3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs.",
         "sources_ue": [],
         "sources_const_juris": ["Principe de sécurité juridique (période transitoire d'adaptation de 12 mois)"],

@@ -1,13 +1,13 @@
 # Partie réglementaire minimale du Code général des impôts & procédures fiscales (R. 1 à R. 35)
 
-> Généré automatiquement le 2026-12-17 17:33:29 — Statut compilateur : **PASS**
+> Généré automatiquement le 2026-12-20 21:19:36 — Statut compilateur : **PASS**
 
 ## Synthèse comparative
 
 | Indicateur | Ancien CGI Annexes I–IV + LPF (R/D/A) | Partie réglementaire minimale | Variation |
 |---|---:|---:|---:|
 | Nombre d'articles réglementaires | 2 704 | 35 | **-98.71 %** |
-| Nombre de mots (partie réglementaire) | — | 3 985 | **~113.9 mots/art.** |
+| Nombre de mots (partie réglementaire) | — | 4 004 | **~114.4 mots/art.** |
 | Renvois législatifs vérifiés (`Art. 1..63`) | — | 78 (0 cassé) | **100 % valides** |
 | Renvois internes vérifiés (`R. 1..35`) | — | 34 (0 cassé) | **100 % valides** |
 | Tests opérationnels réussis | — | 8/8 | **100 % PASS** |
@@ -47,9 +47,9 @@
 1. Sauf disposition spéciale du présent code, les délais fiscaux exprimés en jours, mois ou années sont computés selon les règles du règlement (CEE, Euratom) n° 1182/71 du Conseil, auxquelles il est renvoyé ; tout délai expirant un samedi, un dimanche ou un jour férié légal est prorogé au premier jour ouvrable suivant. 2. La domiciliation fiscale mentionnée à l'article 11 s'apprécie au vu des justificatifs usuels de foyer ou de séjour de plus de cent quatre-vingt-trois jours, sans déclaration préalable de départ. 3. Avant le 31 mars de chaque année, le ministère chargé du budget publie en données ouvertes, conformément à l'article 45, la liste des impôts perçus, leur rendement exact, leur coût de collecte et leur affectation budgétaire.
 
 #### Article R. 4 — Mise en œuvre du bouclier anti-confiscatoire à 50 %
-*Base législative : Art. 2 · Référence : Art. 13 & 17 DDHC · 86 mots*
+*Base législative : Art. 2 · Référence : Art. 13 & 17 DDHC · 89 mots*
 
-1. Pour l'application du plafonnement à 50 % prévu à l'article 2, le contribuable dépose sur le portail mentionné à l'article R. 2 une demande dématérialisée unique récapitulant ses revenus réalisés ou encaissés et les impositions acquittées au titre de l'année considérée, à l'exclusion des plus-values latentes. 2. L'administration contrôle automatiquement ces éléments à partir des données dont elle dispose déjà sans exiger d'attestation papier redondante. 3. L'excédent constaté est restitué par virement bancaire dans un délai maximal de trente jours suivant la validation de la demande.
+1. Pour l'application du plafonnement à 50 % prévu à l'article 2, le contribuable dépose sur le portail mentionné à l'article R. 2 une demande dématérialisée unique récapitulant ses revenus réalisés ou encaissés et les impositions acquittées au titre de l'année considérée, à l'exclusion des plus-values latentes. 2. L'administration contrôle automatiquement ces éléments à partir des données dont elle dispose déjà sans exiger d'attestation papier redondante. 3. L'excédent constaté est restitué par virement bancaire ou imputé, au choix exprimé dans la demande, dans les conditions du III de l'article 2.
 
 ### Livre II — Impôt sur le revenu, IS et fiscalité du capital
 
@@ -74,9 +74,9 @@
 1. La liasse fiscale des petites et moyennes entreprises est strictement réduite à deux états : un bilan simplifié et un compte de résultat, accompagnés sur demande en cas de contrôle du seul fichier des écritures comptables (FEC) standardisé unique. Tous les tableaux annexes redondants des anciens formulaires sont supprimés. 2. Le taux normal de 20 % et le taux réduit PME de 15 % jusqu'à 100 000 euros prévus à l'article 13 sont liquidés automatiquement sur le portail mentionné à l'article R. 2, sans aucune déclaration au titre des impôts de production abrogés à l'article 15. 3. L'option pour la transparence fiscale des sociétés de moins de cinquante salariés prévue à l'article 24 s'exerce en un clic sur le portail avant la clôture du premier exercice concerné.
 
 #### Article R. 9 — Amortissement libre immédiat à 100 % et report déficitaire illimité
-*Base législative : Art. 14, Art. 16 · Référence : — · 113 mots*
+*Base législative : Art. 14, Art. 16 · Référence : — · 128 mots*
 
-1. L'amortissement libre et immédiat à 100 % des machines, équipements industriels, logiciels, matériels de recherche et investissements productifs neufs prévu à l'article 14 s'exerce directement par inscription en charge au compte de résultat de l'exercice d'acquisition, sans tableau d'amortissement fiscal dérogatoire ni agrément administratif préalable. 2. Le report en avant sans limitation de durée ni de montant des déficits fiscaux prévu à l'article 16 s'opère par simple report automatique de ligne sur le compte de résultat déposé sur le portail prévu à l'article R. 2. 3. L'option pour le report en arrière des déficits sur les bénéfices des trois exercices précédents (carry-back) prévue à l'article 16 s'exerce par simple mention sur le portail.
+1. L'amortissement libre et immédiat à 100 % des machines, équipements industriels, logiciels, matériels de recherche et investissements productifs neufs prévu à l'article 14 s'exerce directement par inscription en charge au compte de résultat de l'exercice d'acquisition, sans tableau d'amortissement fiscal dérogatoire ni agrément administratif préalable. 2. Le report en avant sans limitation de durée ni de montant des déficits fiscaux prévu à l'article 16 s'opère par simple report automatique de ligne sur le compte de résultat déposé sur le portail prévu à l'article R. 2. 3. L'option pour le report en arrière des déficits sur les bénéfices des trois exercices précédents (carry-back) prévue à l'article 16 s'exerce par simple mention sur le portail ; la créance qui en résulte est imputée et remboursée dans les conditions de cet article.
 
 #### Article R. 10 — Application directe des conventions fiscales et directives Mère-Fille et Intérêts-Redevances
 *Base législative : Art. 11, Art. 17, Art. 22 · Référence : Dir. 2011/96/UE (Mère-Fille) ; Dir. 2003/49/CE (Intérêts-Redevances) · 109 mots*
@@ -178,9 +178,9 @@
 1. La demande de sursis de paiement formulée dans la réclamation numérique mentionnée à l'article R. 29 suspend de plein droit et immédiatement le recouvrement des impositions contestées jusqu'à la décision juridictionnelle, sans aucune garantie exigée lorsque le montant en principal contesté n'excède pas 50 000 euros. 2. Entre 50 000 euros et le plafond légal de 100 000 euros fixé à l'article 52, aucune garantie confiscatoire ne peut être exigée, une simple attestation de solvabilité suffisant ; au-delà, le contribuable peut proposer librement une caution, une hypothèque ou un nantissement proportionné. 3. Toute saisie administrative à tiers détenteur (SATD) exige une mise en demeure horodatée restée infructueuse pendant quinze jours ; sa mainlevée est transmise par voie électronique sous vingt-quatre heures.
 
 #### Article R. 29 — Réclamation numérique unique et remboursement automatique sous trente jours après dégrèvement
-*Base législative : Art. 52, Art. 56 · Référence : Art. 16 DDHC (recours effectif) · 89 mots*
+*Base législative : Art. 52, Art. 56 · Référence : Art. 16 DDHC (recours effectif) · 100 mots*
 
-1. Toute réclamation contentieuse est déposée par voie électronique sur le portail prévu à l'article R. 2 au moyen d'un formulaire unique délivrant un accusé de réception horodaté ; l'administration notifie sa décision motivée dans un délai maximal de quatre mois, le silence valant décision implicite de rejet ouvrant immédiatement le recours devant le juge compétent désigné à l'article 56. 2. Tout dégrèvement prononcé par l'administration ou toute décision juridictionnelle donnant gain de cause au contribuable entraîne le remboursement automatique par virement bancaire dans un délai maximal de trente jours.
+1. Toute réclamation contentieuse est déposée par voie électronique sur le portail prévu à l'article R. 2 au moyen d'un formulaire unique délivrant un accusé de réception horodaté ; l'administration notifie sa décision motivée dans un délai maximal de quatre mois, le silence valant décision implicite de rejet ouvrant immédiatement le recours devant le juge compétent désigné à l'article 56. 2. Tout dégrèvement prononcé par l'administration ou toute décision juridictionnelle donnant gain de cause au contribuable entraîne le remboursement automatique par virement bancaire dans un délai maximal de trente jours ; au-delà, les sommes portent intérêt dans les conditions de l'article 56.
 
 #### Article R. 30 — Barème des frais exposés, médiation fiscale indépendante et transaction
 *Base législative : Art. 56, Art. 57 · Référence : — · 120 mots*
@@ -200,9 +200,9 @@
 ### Livre V — Transition, abrogation des 2 704 articles et entrée en vigueur
 
 #### Article R. 33 — Continuité des rescrits, procédures en cours et table de concordance
-*Base législative : Art. 58, Art. 59, Art. 63 · Référence : — · 113 mots*
+*Base législative : Art. 58, Art. 59, Art. 63 · Référence : — · 103 mots*
 
-1. Conformément à l'article 58, les rescrits, agréments, déficits reportables et engagements pluriannuels valablement souscrits avant l'entrée en vigueur du présent code demeurent reconnus sur le portail prévu à l'article R. 2 jusqu'à leur terme, sans nouvelle demande de renouvellement. 2. Les procédures de contrôle, de recouvrement et les instances contentieuses engagées avant la date d'entrée en vigueur se poursuivent selon les règles antérieures, sous réserve de l'application immédiate des dispositions répressives plus douces mentionnées à l'article 59. 3. La table de concordance prévue au III de l'article 63 est publiée par décret au Journal officiel dans les trois mois de la promulgation de la loi ; le portail en diffuse une version électronique.
+1. Conformément à l'article 58, les rescrits, agréments, déficits reportables et engagements pluriannuels valablement souscrits avant l'entrée en vigueur du présent code demeurent reconnus sur le portail prévu à l'article R. 2 jusqu'à leur terme, sans nouvelle demande de renouvellement. 2. Les procédures de contrôle, de recouvrement et les instances contentieuses engagées avant la date d'entrée en vigueur se poursuivent selon les règles antérieures, sous réserve de l'application immédiate des dispositions répressives plus douces mentionnées à l'article 59. 3. La table de concordance indicative prévue au III de l'article 63 est diffusée en données ouvertes sur le portail prévu à l'article R. 2.
 
 #### Article R. 34 — Abrogation intégrale des Annexes I à IV du CGI et de la partie réglementaire du LPF (2 704 articles)
 *Base législative : Art. 59, Art. 63 · Référence : — · 137 mots*

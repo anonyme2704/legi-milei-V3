@@ -1,6 +1,6 @@
 # Code forestier minimal (V2.1 — 46 articles)
 
-- **Remplace** : 1,367 articles (129,117 mots) → **46 articles (1,821 mots)** (`-96.63 %`).
+- **Remplace** : 1,367 articles (129,117 mots) → **46 articles (1,948 mots)** (`-96.63 %`).
 
 ## Livre I — Propriété forestière libérée et gestion sylvicole
 
@@ -17,7 +17,7 @@ L'obligation d'établir un plan simple de gestion (PSG) est réservée aux propr
 ### Article 3 — Silence vaut accord en soixante jours pour les PSG > 100 ha
 *Souplesse libérale · Fin des délais d'agrément CRPF de 12 mois*
 
-Les plans simples de gestion des propriétés supérieures à cent hectares sont déposés par voie numérique. L'absence d'opposition motivée dans un délai de soixante jours vaut approbation. Cette approbation implicite ne peut être retirée que pour illégalité, dans le délai prévu à l'article L. 242-1 du code des relations entre le public et l'administration.
+Les plans simples de gestion des propriétés supérieures à cent hectares sont déposés par voie numérique. L'absence d'opposition motivée dans un délai de soixante jours à compter de la réception du dossier complet vaut approbation ; le dossier est réputé complet si l'administration n'a pas signalé les pièces manquantes dans les quinze jours de son dépôt. Cette approbation implicite ne peut être retirée que pour illégalité, dans le délai prévu à l'article L. 242-1 du code des relations entre le public et l'administration.
 
 ### Article 4 — Liberté des coupes sanitaires, d'éclaircie et d'entretien
 *Souplesse libérale · Réactivité indispensable face aux scolytes, sécheresses et tempêtes*
@@ -32,7 +32,7 @@ Le propriétaire choisit librement les essences forestières de renouvellement a
 ### Article 6 — Défrichement simplifié, examen au cas par cas et Natura 2000
 *Souplesse libérale · Compensations proportionnées limitées aux massifs > 10 ha ; Dir. 2011/92/UE*
 
-I. Constitue un défrichement toute opération volontaire ayant pour effet de détruire l'état boisé d'un terrain et de mettre fin à sa destination forestière. II. Est soumis à autorisation le défrichement portant sur plus de deux hectares dans un massif boisé de plus de dix hectares, ainsi que tout défrichement situé dans un site Natura 2000. Sont exemptés, hors site Natura 2000, les boisements de moins de dix hectares, les accrus naturels de moins de trente ans sur terres agricoles, et les projets de logement ou d'énergie situés en zone constructible ou autorisée. III. Le défrichement soumis à autorisation fait l'objet d'un examen au cas par cas au titre de l'article L. 122-1 du code de l'environnement. Sans préjudice des exemptions d'autorisation prévues au II, tout défrichement susceptible d'avoir des incidences notables sur l'environnement, notamment en raison de sa localisation ou de ses effets cumulés, demeure soumis à l'examen au cas par cas prévu par la directive 2011/92/UE. L'autorisation est délivrée dans un délai de soixante jours et le silence vaut accord, sauf lorsqu'une évaluation environnementale ou une évaluation des incidences Natura 2000 est requise. Dans ce cas, le silence vaut rejet.
+I. Constitue un défrichement toute opération volontaire ayant pour effet de détruire l'état boisé d'un terrain et de mettre fin à sa destination forestière. II. Est soumis à autorisation le défrichement portant sur plus de deux hectares dans un massif boisé de plus de dix hectares, ainsi que tout défrichement situé dans un site Natura 2000. Sont exemptés, hors site Natura 2000, les boisements de moins de dix hectares, les accrus naturels de moins de trente ans sur terres agricoles, et les projets de logement ou d'énergie situés en zone constructible ou autorisée. III. Le défrichement soumis à autorisation fait l'objet d'un examen au cas par cas au titre de l'article L. 122-1 du code de l'environnement. Sans préjudice des exemptions d'autorisation prévues au II, tout défrichement susceptible d'avoir des incidences notables sur l'environnement, notamment en raison de sa localisation ou de ses effets cumulés, demeure soumis à l'examen au cas par cas prévu par la directive 2011/92/UE. L'autorisation est délivrée dans un délai de soixante jours à compter de la réception du dossier complet, apprécié comme à l'article 3, et le silence vaut accord, sauf lorsqu'une évaluation environnementale ou une évaluation des incidences Natura 2000 est requise. Dans ce cas, le silence vaut rejet.
 
 ### Article 7 — Abrogation du droit de préférence et de préemption forestier de l'État et des communes
 *Souplesse libérale · Fluidité du marché foncier forestier et regroupement volontaire des parcelles*
@@ -57,7 +57,7 @@ Les propriétaires forestiers peuvent librement certifier et céder des crédits
 ### Article 11 — Équilibre sylvo-cynégétique et indemnisation des dégâts de gibier
 *Constitution · Art. 17 DDHC ; Protection des jeunes plantations*
 
-Tout propriétaire forestier a le droit de protéger efficacement ses régénérations contre le surpâturage du grand gibier et d'obtenir réparation intégrale des dégâts forestiers avérés.
+Tout propriétaire forestier a le droit de protéger efficacement ses régénérations contre le surpâturage du grand gibier et d'obtenir réparation intégrale des dégâts forestiers avérés. La réparation est due par le titulaire du droit de chasse dont la gestion fautive ou l'insuffisance des prélèvements a causé le dommage ; l'action, régie par le droit commun de la responsabilité civile, relève du tribunal judiciaire.
 
 ### Article 12 — Libre création de pistes forestières et desserte bois
 *Souplesse libérale · Mobilisation économique de la ressource bois*
@@ -228,7 +228,7 @@ Les communes disposent librement des recettes tirées de la gestion de leurs for
 ### Article 44 — Abrogation du Code forestier antérieur et dispositions maintenues
 *Souplesse libérale · Simplification radicale : 1 367 articles (129 117 mots) -> 46 articles*
 
-I. Les articles législatifs et réglementaires du code forestier antérieur sont abrogés, à l'exception : des articles L. 221-1 à L. 221-8 (Office national des forêts) ; des articles L. 321-1 à L. 321-12 (Centre national de la propriété forestière), sous réserve de l'article 17 ; des articles L. 341-6 et L. 341-7 (mesures compensatoires et conditions de l'autorisation de défrichement). II. Une table de concordance est publiée au Journal officiel avec le présent code.
+I. Les articles législatifs et réglementaires du code forestier antérieur sont abrogés, à l'exception : des articles L. 221-1 à L. 221-8 (Office national des forêts) ; des articles L. 321-1 à L. 321-12 (Centre national de la propriété forestière), sous réserve de l'article 17 ; des articles L. 341-6 et L. 341-7 (mesures compensatoires et conditions de l'autorisation de défrichement), ainsi que des dispositions réglementaires prises pour l'application de ces articles, jusqu'à leur remplacement. II. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de la forêt publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
 
 ### Article 45 — Entrée en vigueur et dispositions transitoires
 *Souplesse libérale · Application sous 6 mois et continuité des procédures*

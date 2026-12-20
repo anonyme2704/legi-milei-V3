@@ -91,7 +91,7 @@ ARTICLES: list[dict] = [
       old="Art. L111-6",
       surt="Activation pleine de la dispense européenne grands risques."),
     A(13, L1, "Titre II — Assurance-vie, épargne et grands risques", "Prescription", "ORDRE_PUBLIC_MINIMAL",
-      "Toutes actions dérivant d'un contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance, et par cinq ans pour les contrats d'assurance sur la vie à l'égard du bénéficiaire distinct du souscripteur.",
+      "Toutes actions dérivant d'un contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance, et par cinq ans pour les contrats d'assurance sur la vie à l'égard du bénéficiaire distinct du souscripteur. Outre les causes ordinaires d'interruption, la prescription est interrompue par toute demande d'indemnisation adressée par écrit, y compris par voie électronique, à l'assureur ou à son intermédiaire.",
       old="Art. L114-1 à L114-3 (nullité jurisprudentielle de la prescription si non recopiée mot pour mot dans la police)",
       surt="Fin du piège contentieux de l'inopposabilité de la prescription."),
     A(14, L1, "Titre II — Assurance-vie, épargne et grands risques", "Assurances collectives et de groupe", "SUPPLETIF",
@@ -138,7 +138,7 @@ ARTICLES: list[dict] = [
       old="Art. L241-1 à L243-9 (assurance dommages-ouvrage obligatoire et bureau de tarification lourd)",
       surt="Maintien de la sécurité décennale pro et suppression de la dommages-ouvrage obligatoire particuliers."),
     A(22, L2, "Titre I — Réduction au strict socle obligatoire", "Financement du fonds de garantie automobile", "ORDRE_PUBLIC_CONSTITUTION",
-      "L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. La loi en fixe l'assiette, le taux maximal et les modalités de recouvrement.",
+      "L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. Elle est assise sur le montant des primes ou cotisations d'assurance de responsabilité civile automobile obligatoire émises, nettes d'annulations ; son taux, fixé chaque année par arrêté du ministre chargé de l'économie en fonction des besoins de l'organisme, ne peut excéder 1,5 %. Elle est déclarée et versée trimestriellement à l'organisme par chaque entreprise d'assurance ; les sommes non versées à l'échéance portent intérêt au taux légal et sont recouvrées par l'organisme comme une créance civile.",
       cj=["Art. 34 Constitution (consentement à l'impôt)"],
       old="Empilement de contributions FGTI, FGAO, Fonds Barnier (12 %), taxe attentats",
       surt="Financement dédié au seul fonds de garantie exigé par l'Union."),
@@ -196,7 +196,7 @@ ARTICLES: list[dict] = [
       old="Surcouches nationales cybersécurité ACPR",
       surt="Zéro surcouche au-delà du règlement DORA."),
     A(33, L3, "Titre I — Agrément, Solvabilité II et IRRD", "Redressement et résolution des assureurs (strict plancher IRRD 2025/1)", "ORDRE_PUBLIC_UE",
-      "Conformément à la directive (UE) 2025/1 (IRRD), l'autorité de résolution établit des plans préventifs de redressement et de résolution uniquement pour les entreprises présentant une importance systémique ou atteignant les seuils minimaux de couverture de marché fixés par la directive (60 % pour le redressement, 40 % pour la résolution), en exemptant les petites entreprises et en privilégiant la cession d'activités sans renflouement automatique par le contribuable.",
+      "Conformément à la directive (UE) 2025/1 (IRRD), les entreprises établissent des plans préventifs de redressement, sur demande de l'autorité de contrôle, et l'autorité de résolution établit des plans de résolution, uniquement pour les entreprises présentant une importance systémique ou atteignant les seuils minimaux de couverture de marché fixés par la directive (60 % pour le redressement, 40 % pour la résolution), en exemptant les petites entreprises et en privilégiant la cession d'activités sans renflouement automatique par le contribuable.",
       ue=["32025L0001 (Directive (UE) 2025/1 IRRD, art. 5, 9 et 26)"],
       old="Art. L311-1 à L311-59 (régime national anticipé)",
       surt="Activation des seuils exacts de couverture (60 % / 40 %) exemptant les petits assureurs."),
@@ -293,7 +293,7 @@ ARTICLES: list[dict] = [
       old="Intégralité du Code des assurances actuel (2 370 articles, 419 431 mots, 815 contraintes privées, 72 défauts linter)",
       surt="Abrogation intégrale de 2 370 articles au profit d'un code unifié de 52 articles."),
     A(51, L5, "Titre I — Fermeture, sanctions et abrogation", "Continuité inter-codes et organismes", "ORDRE_PUBLIC_MINIMAL",
-      "1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Un décret en Conseil d'État publie la table de concordance avant l'entrée en vigueur du présent code.\n"
+      "1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.\n"
       "2. Le bureau central de tarification exerce la mission prévue à l'article 19. Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel.\n"
       "3. Les sommes dues au titre des contrats d'assurance sur la vie non réclamées sont, à l'issue d'un délai de dix ans à compter de la connaissance du décès, déposées à la Caisse des dépôts et consignations. Elles y sont tenues à la disposition des bénéficiaires pendant vingt ans.",
       cj=["Principe de continuité des services publics", "Loi Eckert 2014-617"],

@@ -1,13 +1,13 @@
 # Partie réglementaire minimale du Code de l'urbanisme et de la construction (R. 1 à R. 40)
 
-> Généré le 2026-12-17 17:33:30 — Statut compilateur : **PASS**
+> Généré le 2026-12-20 21:19:37 — Statut compilateur : **PASS**
 
 ## Synthèse chiffrée — Réponse au risque de rebureaucratisation
 
 | Indicateur | Anciens Codes (Urbanisme + CCH LEGI R/D/A) | Partie réglementaire minimale | Variation |
 | --- | ---: | ---: | ---: |
 | Nombre d'articles réglementaires | 4 064 | 40 | **-99.02 %** |
-| Volume rédactionnel (partie R minimale) | — | 4 302 mots (moy. 107.5 mots/art.) | Lecture ~19.6 min |
+| Volume rédactionnel (partie R minimale) | — | 4 324 mots (moy. 108.1 mots/art.) | Lecture ~19.7 min |
 | Cohérence renvois législatifs (`Art. 1..62`) | — | 99 renvois vérifiés | **0 cassé** |
 | Cohérence renvois internes (`R. 1..40`) | — | 17 renvois vérifiés | **0 cassé** |
 | Tests opérationnels exécutés | — | 8/8 | **100 % PASS** |
@@ -70,7 +70,7 @@ Les zones de risques reportées au plan parcellaire en application de l'article 
 ### Article R. 9 — Liquidation automatique de la taxe d'aménagement unique
 *Renvoi législatif : Art. 14 | Base / objectif : —*
 
-La taxe d'aménagement unique prévue à l'article 14 est liquidée automatiquement par le guichet numérique unique dès le dépôt de la demande d'autorisation, afin que son montant soit connu du demandeur. Son assiette, sa valeur forfaitaire au mètre carré, son fait générateur, son exigibilité et ses modalités de recouvrement sont ceux fixés par la loi. Son montant ne peut excéder cinq pour cent de la valeur forfaitaire au mètre carré. Conformément à l'article 14, aucune participation ni taxe annexe d'urbanisme ne peut être exigée en sus de cette taxe. Le montant liquidé figure dans l'autorisation délivrée et dans l'attestation d'accord tacite.
+La taxe d'aménagement unique prévue à l'article 14 est liquidée automatiquement par le guichet numérique unique dès le dépôt de la demande d'autorisation, afin que son montant soit connu du demandeur. Son assiette, sa valeur forfaitaire au mètre carré, son fait générateur, son exigibilité et ses modalités de recouvrement sont ceux fixés à l'article 14. Son montant ne peut excéder cinq pour cent de la valeur forfaitaire au mètre carré. Conformément à l'article 14, aucune participation ni taxe annexe d'urbanisme ne peut être exigée en sus de cette taxe. Le montant liquidé figure dans l'autorisation délivrée et dans l'attestation d'accord tacite.
 
 ### Article R. 10 — Suppression des déclarations d'intention d'aliéner au titre des droits abrogés
 *Renvoi législatif : Art. 11 | Base / objectif : Art. 17 DDHC (juste et préalable indemnité)*
@@ -102,7 +102,7 @@ En application de l'article 17, sont dispensés de toute autorisation d'urbanism
 ### Article R. 15 — Encadrement des avis patrimoniaux (ABF) à cent mètres et quinze jours
 *Renvoi législatif : Art. 12, Art. 15 | Base / objectif : Proportionnalité de la protection patrimoniale*
 
-L'avis conforme de l'architecte des Bâtiments de France mentionné à l'article 12 est strictement limité aux travaux portant sur un monument historique classé ou situés dans son champ de visibilité immédiat dans un rayon maximal de cent mètres tracé sur le plan parcellaire numérique de l'article R. 4. La saisine est transmise automatiquement par le guichet unique dès le dépôt. L'architecte dispose d'un délai de quinze jours calendaires pour émettre un avis motivé, fondé sur des critères objectifs de préservation du monument. Au-delà du rayon de cent mètres, son avis est purement consultatif et ne peut fonder un refus.
+L'avis conforme de l'architecte des Bâtiments de France mentionné à l'article 12 est strictement limité aux travaux portant sur un monument historique classé ou situés dans son champ de visibilité immédiat dans un rayon maximal de cent mètres tracé sur le plan parcellaire numérique de l'article R. 4. La saisine est transmise automatiquement par le guichet unique dès le dépôt. L'architecte dispose d'un délai de quinze jours calendaires pour émettre un avis motivé, fondé sur des critères objectifs de préservation du monument ; à défaut, son avis est réputé favorable, conformément à l'article 12. Au-delà du rayon de cent mètres, son avis est purement consultatif et ne peut fonder un refus.
 
 ### Article R. 16 — Évaluation des incidences (EIA), participation électronique et permis ENR
 *Renvoi législatif : Art. 18, Art. 19, Art. 20 | Base / objectif : Dir. 2011/92/UE (EIA), Aarhus & Dir. (UE) 2023/2413 (RED III)*
@@ -203,7 +203,7 @@ Conformément à l'article 49 et à la directive 2006/123/CE, l'activité d'inte
 ### Article R. 34 — Intérêt à agir du voisin lésé et délai de recours contentieux d'un mois
 *Renvoi législatif : Art. 21, Art. 22 | Base / objectif : Art. 16 DDHC & Convention d'Aarhus art. 9*
 
-En application de l'article 21, le requérant autre que l'État ou la commune joint à sa requête les justificatifs établissant que la construction autorisée affecte directement, personnellement et matériellement les conditions d'occupation ou de jouissance de son bien dans le voisinage immédiat. Hors associations agréées agissant au titre de la convention d'Aarhus contre une autorisation relevant des articles 6 ou 18, toute association produit ses statuts déposés au moins un an avant l'affichage. Conformément à l'article 22, le délai de recours contentieux est d'un mois à compter de l'affichage continu sur le terrain et de la publication sur le guichet unique de l'article R. 11.
+En application de l'article 21, le requérant autre que l'État ou la commune joint à sa requête les justificatifs établissant que la construction autorisée affecte directement, personnellement et matériellement les conditions d'occupation ou de jouissance de son bien dans le voisinage immédiat. Hors associations agréées agissant au titre de la convention d'Aarhus contre une autorisation relevant des articles 6 ou 18, toute association produit ses statuts déposés au moins un an avant l'affichage. Conformément à l'article 22, le délai de recours contentieux est d'un mois à compter de l'affichage continu sur le terrain et de la publication sur le guichet unique de l'article R. 11 ; il n'est pas prorogé par l'exercice d'un recours administratif.
 
 ### Article R. 35 — Cristallisation automatique des moyens à deux mois et jugement sous six mois
 *Renvoi législatif : Art. 22, Art. 24 | Base / objectif : Célérité juridictionnelle et sécurisation des chantiers*

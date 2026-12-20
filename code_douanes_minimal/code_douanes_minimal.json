@@ -1,18 +1,18 @@
 {
   "title": "Code des douanes minimal",
   "version": "V2.2",
-  "generated_at": "2026-12-16 23:17",
+  "generated_at": "2026-12-20 21:24",
   "before_after": {
     "old_articles": 1354,
     "new_articles": 47,
     "articles_reduction_pct": 96.53,
     "old_words": 111742,
-    "new_words": 2319,
-    "words_reduction_pct": 97.92
+    "new_words": 2415,
+    "words_reduction_pct": 97.84
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 1,
+    "internal_edges": 2,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 6,
@@ -499,7 +499,7 @@
       "titre": "Contrôle des mouvements d'argent liquide aux frontières externes (Règl. 2018/1672)",
       "nature": "Plancher UE",
       "base": "Règl. (UE) 2018/1672 (Argent liquide >= 10 000 € aux frontières externes UE)",
-      "texte": "Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale redondante de déclaration de capitaux aux frontières intra-européennes est abrogée.",
+      "texte": "Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale redondante de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; la décision est susceptible de recours devant le juge des libertés et de la détention et l'argent est restitué dès que la retenue cesse.",
       "titre_section": "Livre II — Missions régaliennes recentrées : trafics, contrefaçon et argent liquide",
       "sources_ue": [
         "Règl. (UE) 2018/1672 (Argent liquide >= 10 000 € aux frontières externes UE)"
@@ -646,7 +646,7 @@
       "titre": "Droit à l'erreur douanier et fin de la présomption de culpabilité napoléonienne",
       "nature": "Constitution + Souplesse",
       "base": "Art. 9 DDHC ; Fin de la pénalisation automatique (99,1 % d'articles sanctionnateurs)",
-      "texte": "Lorsqu'un opérateur de bonne foi rectifie spontanément, ou à la première demande de l'administration, une erreur de classement, de valeur ou d'origine, aucune amende ni confiscation n'est encourue. Il acquitte alors les droits dus et l'intérêt de retard. Cette règle ne s'applique pas lorsque l'administration établit une intention frauduleuse ou une récidive dans un délai de trois ans.",
+      "texte": "Lorsqu'un opérateur de bonne foi rectifie spontanément, ou à la première demande de l'administration, une erreur de classement, de valeur ou d'origine, aucune amende ni confiscation n'est encourue. Il acquitte alors les droits dus et l'intérêt de retard, calculé pour les droits de douane conformément au règlement (UE) n° 952/2013 et, pour les autres impositions, au taux de l'intérêt légal. Cette règle ne s'applique pas lorsque l'administration établit une intention frauduleuse ou une récidive dans un délai de trois ans.",
       "titre_section": "Livre III — Garanties constitutionnelles, droit à l'erreur et proportionnalité",
       "sources_ue": [],
       "surtranspositions_supprimees": "Art. 9 DDHC ; Fin de la pénalisation automatique (99,1 % d'articles sanctionnateurs)"

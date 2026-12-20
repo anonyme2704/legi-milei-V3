@@ -1,6 +1,6 @@
 # Code électoral minimal (V3.1 — 55 articles)
 
-- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (2,299 mots)** (`-95.47 %`).
+- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (2,588 mots)** (`-95.47 %`).
 
 ## Livre I — Suffrage universel, listes électorales et droits européens
 
@@ -47,7 +47,7 @@ Les déclarations de candidature sont déposées par voie électronique sécuris
 ### Article 9 — Égalité femmes-hommes paritaire sur les scrutins de liste
 *Constitution · Art. 1er Constitution (égal accès des femmes et des hommes aux mandats)*
 
-Les scrutins de liste respectent l'alternance paritaire entre candidats de chaque sexe.
+Les scrutins de liste respectent l'alternance paritaire entre candidats de chaque sexe. L'enregistrement d'une liste qui ne la respecte pas est refusé si elle n'est pas rectifiée avant l'expiration du délai de dépôt des candidatures ; le refus peut être contesté par le candidat tête de liste dans les quarante-huit heures devant le tribunal administratif, qui statue dans les trois jours.
 
 ### Article 10 — Non-cumul strict des mandats exécutifs
 *Souplesse libérale · Disponibilité réelle des élus pour leurs électeurs*
@@ -81,7 +81,7 @@ Les bulletins blancs sont décomptés séparément des bulletins nuls et mention
 
 Tout électeur peut établir sa procuration entièrement en ligne via son identité numérique certifiée (France Identité) jusqu'à la veille du scrutin. Un mandataire ne peut détenir plus d'une procuration établie en France. La procuration est inscrite au répertoire électoral unique et vérifiée sur la liste d'émargement le jour du scrutin.
 
-### Article 16 — Vote anticipé sécurisé en mairie ou par correspondance contrôlée
+### Article 16 — Vote anticipé sécurisé en mairie
 *Souplesse libérale · Faciliter la participation électorale sans affaiblir la sincérité*
 
 Pour lutter contre l'abstention, les électeurs empêchés le jour du scrutin peuvent voter de manière anticipée en mairie durant les trois jours ouvrés précédents, sous urne scellée. Le vote anticipé donne lieu à émargement sur un registre spécial relié au répertoire électoral unique. L'urne est scellée et conservée sous la garde du maire. Les bulletins sont dépouillés avec ceux du bureau de rattachement, à la clôture du scrutin.
@@ -131,12 +131,12 @@ Le président du bureau de vote assure la police et la neutralité absolue du bu
 ### Article 25 — Plafonnement clair des dépenses de campagne et interdiction des dons d'entreprises
 *Constitution · Égalité des candidats devant le suffrage*
 
-Les dépenses électorales sont plafonnées par élection ; les dons de personnes morales (entreprises, syndicats) aux candidats et partis demeurent interdits.
+Les dépenses électorales sont plafonnées par élection. Sous réserve des dispositions organiques mentionnées à l'article 12, le plafond est fixé, pour chaque candidat ou liste, à 38 000 euros majorés de 0,15 euro par habitant de la circonscription pour l'élection des députés et, pour les autres élections, à 1,22 euro par habitant jusqu'à 15 000 habitants et 0,76 euro par habitant au-delà ; il est majoré de 40 % pour les candidats ou listes présents au second tour et actualisé tous les trois ans par décret en fonction de l'indice des prix à la consommation ; les dons de personnes morales (entreprises, syndicats) aux candidats et partis demeurent interdits.
 
 ### Article 26 — Liberté des dons des citoyens dans un plafond transparent
 *Souplesse libérale · Financement citoyen transparent et traçable*
 
-Tout citoyen majeur peut financer librement le candidat ou parti de son choix dans la limite du plafond annuel légal, par moyen de paiement traçable.
+Tout citoyen majeur peut financer librement le candidat ou parti de son choix dans la limite de 4 600 euros par élection pour les dons à des candidats et de 7 500 euros par an pour les dons et cotisations à des partis, par moyen de paiement traçable.
 
 ### Article 27 — Open data intégral des comptes de campagne en temps réel
 *Constitution + Souplesse · Art. 15 DDHC ; Contrôle citoyen direct sans bureaucratie opaque*
@@ -146,7 +146,7 @@ Les recettes et dépenses de campagne supérieures à 1 000 euros sont déposée
 ### Article 28 — Remboursement forfaitaire simple à partir de 5 % des suffrages exprimés
 *Souplesse libérale · Égalité des chances sans financer les candidatures fantaisistes*
 
-Les candidats ou listes recueillant au moins cinq pour cent des suffrages exprimés obtiennent le remboursement forfaitaire de leurs dépenses justifiées dans un délai maximal de soixante jours.
+Les candidats ou listes recueillant au moins cinq pour cent des suffrages exprimés obtiennent le remboursement forfaitaire de leurs dépenses justifiées dans un délai maximal de soixante jours. Le remboursement est égal aux dépenses justifiées prises en charge personnellement par le candidat ou la liste, dans la limite de 47,5 % du plafond prévu à l'article 25.
 
 ### Article 29 — Aide publique transparente aux partis strictement proportionnée aux voix réelles
 *Souplesse libérale · Fin des montages de micro-partis artificiels*
@@ -176,7 +176,7 @@ I. Sont punis de deux ans d'emprisonnement et de 15 000 euros d'amende : l'achat
 ### Article 34 — Dispositions transitoires et table de concordance
 *Constitution · Sécurité juridique ; Continuité des contentieux et renvois inter-codes*
 
-Les contentieux en cours demeurent régis par les règles en vigueur à leur introduction. Les renvois opérés par d'autres codes et lois vers des dispositions abrogées s'entendent des dispositions correspondantes du présent code. Un décret en Conseil d'État fixe la table de concordance et les modalités d'application dans un délai de six mois.
+Les contentieux en cours demeurent régis par les règles en vigueur à leur introduction. Les renvois opérés par d'autres codes et lois vers des dispositions abrogées s'entendent des dispositions correspondantes du présent code. Le ministre de l'intérieur publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
 
 ## Livre IV — Modes de scrutin et contentieux électoral rapide
 
@@ -233,7 +233,7 @@ En cas de vacance de siège non pourvue par un suppléant ou suivant de liste, l
 ### Article 45 — Découpage transparent des circonscriptions par commission indépendante
 *Constitution · Égalité devant le suffrage (CC 2008-573 DC) ; Fin du charcutage électoral*
 
-La délimitation des circonscriptions repose exclusivement sur des critères démographiques objectifs et publics, sans écart supérieur à vingt pour cent par rapport à la moyenne.
+La délimitation des circonscriptions repose exclusivement sur des critères démographiques objectifs et publics, sans écart supérieur à vingt pour cent par rapport à la moyenne. Les projets de délimitation sont soumis pour avis public, rendu dans les deux mois, à la commission indépendante prévue au dernier alinéa de l'article 25 de la Constitution, composée d'une personnalité désignée par le Président de la République, d'une personnalité désignée par le président de chaque assemblée et de trois membres élus respectivement par le Conseil d'État, la Cour de cassation et la Cour des comptes, pour un mandat de six ans non renouvelable.
 
 ### Article 46 — Accessibilité intégrale des bureaux de vote aux personnes handicapées
 *Constitution · Égalité civique effective*
@@ -285,4 +285,4 @@ Les dispositions législatives et réglementaires du code électoral antérieur 
 ### Article 55 — Entrée en vigueur
 *Souplesse libérale · Application sous 6 mois hors scrutin prévu dans l'année*
 
-Le présent code entre en vigueur six mois après sa promulgation. Il ne s'applique pas aux scrutins dont le premier tour a lieu dans les douze mois suivant sa promulgation, qui demeurent régis par le droit antérieur.
+Le présent code entre en vigueur six mois après sa promulgation. Il ne s'applique pas aux scrutins dont le premier tour a lieu dans les douze mois suivant sa promulgation, qui demeurent régis par le droit antérieur. Les mandats en cours à la date de sa promulgation se poursuivent jusqu'à leur terme, sous réserve des dispositions organiques mentionnées à l'article 12.

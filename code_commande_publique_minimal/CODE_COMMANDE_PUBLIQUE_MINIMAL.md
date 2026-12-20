@@ -1,7 +1,7 @@
 # Code de la commande publique minimal (V2.1 — 56 articles)
 
 > **Avant (LEGI)** : `1,790` articles · `148,890` mots  
-> **Après (Code minimal)** : **`56` articles** (`-96.87 %`) · **`4,609` mots** (`-96.9 %`)  
+> **Après (Code minimal)** : **`56` articles** (`-96.87 %`) · **`4,622` mots** (`-96.9 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 6, 14, 16 DDHC ; CC 2003-473 DC & 2020-807 DC ; Art. 34 & 72 Const.)
 
@@ -223,7 +223,7 @@ L'acheteur public peut résilier unilatéralement le contrat pour un motif d'int
 
 ### Article 36 — Règlement amiable et liberté de recourir à l'arbitrage *(`Souplesse libérale`)*
 
-Par dérogation à l'article 2060 du code civil, les parties à un marché public ou à un contrat de concession, y compris les personnes publiques, peuvent recourir à la conciliation, à la médiation, à la transaction ou à l'arbitrage pour régler tout différend relatif à l'exécution ou au règlement financier du contrat, sans autorisation préalable. La sentence rendue sur un contrat administratif demeure soumise, pour son exécution en France, au contrôle de la juridiction administrative quant au respect des règles impératives du droit public.
+Par dérogation à l'article 2060 du code civil, les parties à un marché public ou à un contrat de concession, y compris les personnes publiques, peuvent recourir à la conciliation, à la médiation, à la transaction ou à l'arbitrage pour régler tout différend relatif à l'exécution ou au règlement financier du contrat, sans autorisation préalable ; elles peuvent stipuler à cette fin une clause compromissoire dans le contrat. La sentence rendue sur un contrat administratif demeure soumise, pour son exécution en France, au contrôle de la juridiction administrative quant au respect des règles impératives du droit public.
 
 - **Base** : Suppression des restrictions nationales à l'arbitrage public
 

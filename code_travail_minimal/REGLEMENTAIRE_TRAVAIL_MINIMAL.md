@@ -1,14 +1,14 @@
 # Partie réglementaire minimale du Code du travail (R. 1 à R. 45)
 
-> Généré automatiquement le 2026-12-17 17:33:29 — Statut compilateur : **PASS**
+> Généré automatiquement le 2026-12-20 21:20:28 — Statut compilateur : **PASS**
 
 ## Synthèse comparative
 
 | Indicateur | Ancien Code du travail (LEGI R/D/A) | Partie réglementaire minimale | Variation |
 |---|---:|---:|---:|
 | Nombre d'articles réglementaires | 7 085 | 45 | **-99.36 %** |
-| Nombre de mots (partie réglementaire) | — | 5 092 | **~113.2 mots/art.** |
-| Renvois législatifs vérifiés (`Art. 1..106`) | — | 104 (0 cassé) | **100 % valides** |
+| Nombre de mots (partie réglementaire) | — | 5 073 | **~112.7 mots/art.** |
+| Renvois législatifs vérifiés (`Art. 1..106`) | — | 105 (0 cassé) | **100 % valides** |
 | Renvois internes vérifiés (`R. 1..45`) | — | 16 (0 cassé) | **100 % valides** |
 | Tests opérationnels réussis | — | 8/8 | **100 % PASS** |
 
@@ -37,9 +37,9 @@
 1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, obligation déclarative, registre papier, affichage obligatoire, seuil d'effectif, délai ou pièce justificative non prévu par la partie législative, par la présente partie ou par un acte contraignant de l'Union européenne. 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation. 3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées sont abrogés douze mois après l'entrée en vigueur de la présente partie, sauf reprise préalable par un arrêté publié au Journal officiel, et sous réserve des dispositions que l'article 103, paragraphe 1, maintient en vigueur et des arrêtés d'extension régis par l'article 93, paragraphe 2.
 
 #### Article R. 2 — Portail numérique unique social et principe « dites-le-nous une fois »
-*Base législative : Art. 1, Art. 95 · Référence : — · 99 mots*
+*Base législative : Art. 1, Art. 95 · Référence : — · 113 mots*
 
-1. Les déclarations, dépôts et notifications prévus par le présent code s'effectuent par voie électronique sur un portail numérique unique public, accessible gratuitement aux employeurs et aux salariés. 2. Une information déjà transmise à l'administration sociale ou fiscale ne peut être réclamée une seconde fois à l'employeur. Toute transmission sur le portail donne lieu à un accusé de réception électronique horodaté, délivré immédiatement ; aucun envoi postal recommandé n'est exigé pour ces formalités. 3. Le portail publie, pour l'information des employeurs et des salariés, des simulateurs, des fiches pratiques et les réponses écrites rendues en application de l'article R. 39.
+1. Les déclarations, dépôts et notifications prévus par le présent code s'effectuent par voie électronique sur un portail numérique unique public, accessible gratuitement aux employeurs et aux salariés. 2. Une information déjà transmise à l'administration sociale ou fiscale ne peut être réclamée une seconde fois à l'employeur. Toute transmission sur le portail donne lieu à un accusé de réception électronique horodaté, délivré immédiatement ; aucun envoi postal recommandé n'est exigé pour ces formalités. 3. Le portail publie, pour l'information des employeurs et des salariés, des simulateurs, des fiches pratiques et les réponses écrites rendues en application de l'article 96 ; l'employeur qui s'y conforme de bonne foi bénéficie de la garantie prévue à cet article.
 
 #### Article R. 3 — Décompte automatisé des effectifs et calcul des délais
 *Base législative : Art. 18, Art. 71, Art. 90 · Référence : Règl. (CEE, Euratom) 1182/71 · 104 mots*
@@ -143,9 +143,9 @@
 1. Pour l'application de l'article 82, paragraphe 1, la valeur limite nationale d'exposition professionnelle (VLEP) de chaque agent chimique, cancérigène, mutagène ou reprotoxique et de l'amiante est égale à la valeur limite contraignante ou indicative fixée pour cet agent par les directives 98/24/CE, 2004/37/CE et 2009/148/CE ou par les directives fixant des listes de valeurs indicatives, dans leur rédaction en vigueur, sans recopie en articles réglementaires nationaux. 2. Les facultés de dérogation ou de mesures plus strictes que ces directives ouvrent aux États membres ne sont pas exercées, conformément à l'article 100, paragraphe 3, à l'exception des mesures prévues par la partie législative et par les articles R. 22 à R. 24. 3. Le portail mentionné à l'article R. 2 publie un tableau consolidé de ces valeurs.
 
 #### Article R. 22 — Agents cancérigènes, mutagènes, reprotoxiques (CMR) et amiante
-*Base législative : Art. 78, Art. 82 · Référence : Dir. 2004/37/CE ; Dir. 2009/148/CE ; Dir. 2000/54/CE · 136 mots*
+*Base législative : Art. 78, Art. 82 · Référence : Dir. 2004/37/CE ; Dir. 2009/148/CE ; Dir. 2000/54/CE · 133 mots*
 
-1. Les travaux exposant à des agents cancérigènes, mutagènes ou reprotoxiques (directive 2004/37/CE) ou à l'amiante (directive 2009/148/CE) respectent les valeurs limites d'exposition et les mesures de substitution ou de confinement en système clos fixées par ces directives. 2. Les opérations exposant à l'amiante font l'objet d'une notification électronique préalable sur le portail numérique unique avant le début des travaux, dans les cas et conditions prévus par la directive 2009/148/CE. 3. L'employeur tient sous forme numérique la liste des travailleurs exposés aux agents cancérigènes, mutagènes ou reprotoxiques et à l'amiante, qu'il conserve pendant quarante ans après la fin de l'exposition, ainsi que la liste des travailleurs exposés aux agents biologiques des groupes 3 et 4, qu'il conserve pendant la durée prescrite par l'article 11 de la directive 2000/54/CE.
+1. Les travaux exposant à des agents cancérigènes, mutagènes ou reprotoxiques (directive 2004/37/CE) ou à l'amiante (directive 2009/148/CE) respectent les valeurs limites d'exposition et les mesures de substitution ou de confinement en système clos fixées par ces directives. 2. Les opérations exposant à l'amiante font l'objet d'une notification électronique préalable sur le portail numérique unique avant le début des travaux, dans les cas et conditions prévus par la directive 2009/148/CE. 3. L'employeur tient sous forme numérique la liste des travailleurs exposés aux agents cancérigènes, mutagènes ou reprotoxiques et à l'amiante, qu'il conserve pendant quarante ans après la fin de l'exposition, ainsi que la liste des travailleurs exposés aux agents biologiques des groupes 3 et 4, qu'il conserve pendant la durée prescrite par la directive 2000/54/CE.
 
 #### Article R. 23 — Bruit, vibrations, rayonnements et vérification des équipements de travail
 *Base législative : Art. 79, Art. 82 · Référence : Dir. 2003/10/CE ; Dir. 2002/44/CE ; Dir. 2009/104/CE · 112 mots*
@@ -232,9 +232,9 @@
 1. L'accord issu d'une médiation conventionnelle ou la sentence arbitrale rendue en application de l'article 97 peut être soumis par voie électronique au président de la juridiction compétente aux fins d'homologation ou d'exequatur. 2. Le juge statue sur pièces dans un délai de quinze jours calendaires. Il vérifie le respect de l'ordre public du présent code et, pour une sentence arbitrale, que le litige ne relève pas des actions que l'article 97 réserve au juge judiciaire, sauf compromis conclu après la naissance du litige.
 
 #### Article R. 39 — Contrôle ciblé de l'inspection du travail, demande de réponse écrite et droit à l'erreur
-*Base législative : Art. 96 · Référence : — · 133 mots*
+*Base législative : Art. 96 · Référence : — · 139 mots*
 
-1. Les agents de contrôle de l'inspection du travail exercent leurs missions de conseil et de contrôle dans les conditions de l'article 96. 2. Tout employeur peut demander, sur le portail numérique unique, une réponse écrite de l'administration sur l'application d'une règle du présent code à sa situation ; la réponse est rendue dans un délai de trente jours. 3. Lorsque le manquement est de faible gravité, commis de bonne foi pour la première fois et susceptible de régularisation, l'inspection peut adresser une mise en demeure accordant un délai de régularisation de quinze à soixante jours au lieu de proposer une sanction. Cette faculté ne s'applique ni aux discriminations, au harcèlement et aux représailles, ni aux atteintes à la confidentialité des signalements, ni au travail dissimulé, ni aux situations de danger grave et imminent.
+1. Les agents de contrôle de l'inspection du travail exercent leurs missions de conseil et de contrôle dans les conditions de l'article 96. 2. La demande de réponse écrite prévue à l'article 96 est formée sur le portail numérique unique mentionné à l'article R. 2, qui délivre un accusé de réception ; le délai de trente jours court à compter de cet accusé de réception. 3. Lorsque le manquement est de faible gravité, commis de bonne foi pour la première fois et susceptible de régularisation, l'inspection peut adresser une mise en demeure accordant un délai de régularisation de quinze à soixante jours au lieu de proposer une sanction. Cette faculté ne s'applique ni aux discriminations, au harcèlement et aux représailles, ni aux atteintes à la confidentialité des signalements, ni au travail dissimulé, ni aux situations de danger grave et imminent.
 
 #### Article R. 40 — Procédure contradictoire et plafond des amendes administratives
 *Base législative : Art. 99, Art. 104 · Référence : — · 114 mots*
@@ -242,9 +242,9 @@
 1. Lorsque l'autorité administrative envisage de prononcer une amende administrative sur le fondement de l'article 104, elle notifie par voie électronique à l'employeur le manquement retenu, la règle méconnue et la sanction envisagée, et l'invite à présenter ses observations dans un délai de quinze jours. 2. Le montant est fixé dans les limites prévues à l'article 104, paragraphe 2, en tenant compte des critères énoncés au paragraphe 3 du même article, notamment la bonne foi de l'employeur, ses ressources et ses charges. 3. Lorsqu'un même manquement est susceptible de plusieurs sanctions, le montant global prononcé ne peut dépasser le montant le plus élevé de l'une des sanctions encourues, conformément à l'article 104, paragraphe 5.
 
 #### Article R. 41 — Valeurs de référence hors code du travail
-*Base législative : Art. 106 · Référence : — · 135 mots*
+*Base législative : Art. 106 · Référence : — · 99 mots*
 
-1. La table de concordance prévue à l'article 106, paragraphe 3, est établie par un décret en Conseil d'État distinct. À compter de l'entrée en vigueur du présent code, dans tous les textes extérieurs au présent code, toute référence au salaire minimum de croissance s'entend de la valeur horaire de référence, et toute référence à la durée légale du travail s'entend de la durée de référence, définies à l'article 106, paragraphe 1. 2. Relèvent notamment de cette substitution : la réduction générale des cotisations patronales (code de la sécurité sociale, art. L. 241-13), la validation des trimestres d'assurance vieillesse (même code) et le régime social et fiscal des heures supplémentaires (même code, art. L. 241-18 ; code général des impôts, art. 81 quater). 3. Ces valeurs ne créent aucune obligation dans les relations entre employeurs et salariés.
+1. Les renvois aux dispositions abrogées de l'ancien code s'entendent dans les conditions de l'article 106, paragraphe 3, et la table de concordance indicative mentionnée à ce paragraphe est publiée en données ouvertes. À compter de l'entrée en vigueur du présent code, dans tous les textes extérieurs au présent code, toute référence au salaire minimum de croissance s'entend de la valeur horaire de référence, et toute référence à la durée légale du travail s'entend de la durée de référence, définies à l'article 106, paragraphe 1. 2. Ces valeurs ne créent aucune obligation dans les relations entre employeurs et salariés.
 
 ### Livre VII — Dispositions transitoires, abrogations et entrée en vigueur
 

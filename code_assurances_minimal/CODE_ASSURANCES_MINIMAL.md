@@ -1,7 +1,7 @@
 # Code des assurances minimal (V2.1 — 52 articles)
 
 > **Avant (LEGI)** : `2,370` articles · `419,431` mots · `815` contraintes privées (`77,9 %`)  
-> **Après (Code minimal)** : **`52` articles** (`-97.81 %`) · **`3,265` mots** (`-99.22 %`)  
+> **Après (Code minimal)** : **`52` articles** (`-97.81 %`) · **`3,394` mots** (`-99.19 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `8` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté du contrat d'assurance
@@ -94,7 +94,7 @@ Les contrats portant sur des grands risques au sens de l'article 13, point 27, d
 
 #### Article 13 — Prescription *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Toutes actions dérivant d'un contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance, et par cinq ans pour les contrats d'assurance sur la vie à l'égard du bénéficiaire distinct du souscripteur.
+Toutes actions dérivant d'un contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance, et par cinq ans pour les contrats d'assurance sur la vie à l'égard du bénéficiaire distinct du souscripteur. Outre les causes ordinaires d'interruption, la prescription est interrompue par toute demande d'indemnisation adressée par écrit, y compris par voie électronique, à l'assureur ou à son intermédiaire.
 
 - **Surtranspositions supprimées** : Fin du piège contentieux de l'inopposabilité de la prescription.
 
@@ -159,7 +159,7 @@ Tout constructeur professionnel soumis à la responsabilité décennale prévue 
 
 #### Article 22 — Financement du fonds de garantie automobile *(`ORDRE_PUBLIC_CONSTITUTION`)*
 
-L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. La loi en fixe l'assiette, le taux maximal et les modalités de recouvrement.
+L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. Elle est assise sur le montant des primes ou cotisations d'assurance de responsabilité civile automobile obligatoire émises, nettes d'annulations ; son taux, fixé chaque année par arrêté du ministre chargé de l'économie en fonction des besoins de l'organisme, ne peut excéder 1,5 %. Elle est déclarée et versée trimestriellement à l'organisme par chaque entreprise d'assurance ; les sommes non versées à l'échéance portent intérêt au taux légal et sont recouvrées par l'organisme comme une créance civile.
 
 - **Surtranspositions supprimées** : Financement dédié au seul fonds de garantie exigé par l'Union.
 
@@ -240,7 +240,7 @@ La gestion des risques liés aux technologies de l'information et de la communic
 
 #### Article 33 — Redressement et résolution des assureurs (strict plancher IRRD 2025/1) *(`ORDRE_PUBLIC_UE`)*
 
-Conformément à la directive (UE) 2025/1 (IRRD), l'autorité de résolution établit des plans préventifs de redressement et de résolution uniquement pour les entreprises présentant une importance systémique ou atteignant les seuils minimaux de couverture de marché fixés par la directive (60 % pour le redressement, 40 % pour la résolution), en exemptant les petites entreprises et en privilégiant la cession d'activités sans renflouement automatique par le contribuable.
+Conformément à la directive (UE) 2025/1 (IRRD), les entreprises établissent des plans préventifs de redressement, sur demande de l'autorité de contrôle, et l'autorité de résolution établit des plans de résolution, uniquement pour les entreprises présentant une importance systémique ou atteignant les seuils minimaux de couverture de marché fixés par la directive (60 % pour le redressement, 40 % pour la résolution), en exemptant les petites entreprises et en privilégiant la cession d'activités sans renflouement automatique par le contribuable.
 
 - **Plancher UE** : 32025L0001 (Directive (UE) 2025/1 IRRD, art. 5, 9 et 26)
 - **Surtranspositions supprimées** : Activation des seuils exacts de couverture (60 % / 40 %) exemptant les petits assureurs.
@@ -373,7 +373,7 @@ Aucune disposition transposant un acte de l'Union européenne non reprise au pr�
 
 #### Article 51 — Continuité inter-codes et organismes *(`ORDRE_PUBLIC_MINIMAL`)*
 
-1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Un décret en Conseil d'État publie la table de concordance avant l'entrée en vigueur du présent code.
+1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
 2. Le bureau central de tarification exerce la mission prévue à l'article 19. Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel.
 3. Les sommes dues au titre des contrats d'assurance sur la vie non réclamées sont, à l'issue d'un délai de dix ans à compter de la connaissance du décès, déposées à la Caisse des dépôts et consignations. Elles y sont tenues à la disposition des bénéficiaires pendant vingt ans.
 

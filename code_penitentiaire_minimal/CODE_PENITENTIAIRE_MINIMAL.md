@@ -1,6 +1,6 @@
 # Code pénitentiaire minimal (V2.1 — 50 articles)
 
-- **Remplace** : 1,786 articles (148,109 mots) → **50 articles (2,395 mots)** (`-97.2 %`).
+- **Remplace** : 1,786 articles (148,109 mots) → **50 articles (2,420 mots)** (`-97.2 %`).
 
 ## Livre I — Exécution effective des peines, capacité carcérale et discipline
 
@@ -84,7 +84,7 @@ Conformément à l'article 4, paragraphe 3, a), de la Convention européenne des
 ### Article 16 — Affectation prioritaire des revenus du travail carcéral aux victimes et aux frais
 *Souplesse libérale · Responsabilisation financière du détenu*
 
-La rémunération du travail pénitentiaire est répartie prioritairement vers l'indemnisation des parties civiles (victimes), le pécule de libération et une contribution transparente aux frais d'entretien.
+La rémunération du travail pénitentiaire est répartie prioritairement vers l'indemnisation des parties civiles (victimes), le pécule de libération et une contribution transparente aux frais d'entretien, selon des quotités fixées par décret en Conseil d'État dans la limite, pour cette contribution, de 10 % de la rémunération excédant la part insaisissable.
 
 ### Article 17 — Ouverture des ateliers pénitentiaires aux entreprises privées
 *Souplesse libérale · Dir. 2014/23/UE et 2014/24/UE ; Code de la commande publique*

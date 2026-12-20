@@ -1,6 +1,6 @@
 # CJA minimal (V3.1 — 47 articles)
 
-- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (2,041 mots)** (`-96.33 %`).
+- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (2,111 mots)** (`-96.33 %`).
 
 ## Livre I — Indépendance, organisation et séparation conseil/juge
 
@@ -44,15 +44,15 @@ L'intervention du rapporteur public est réservée aux affaires collégiales sou
 
 Le recrutement des magistrats administratifs est largement ouvert aux avocats, juristes d'entreprise et universitaires justifiant d'une expérience professionnelle qualifiée.
 
-### Article 9 — Déontologie, impartialité et déclaration publique d'intérêts
+### Article 9 — Déontologie, impartialité et déclaration d'intérêts
 *Constitution · Art. 16 DDHC ; Prévention stricte des conflits d'intérêts*
 
-Tout magistrat administratif déclare ses intérêts et s'abstient immédiatement en cas de doute légitime sur son impartialité.
+Tout magistrat administratif déclare ses intérêts et s'abstient immédiatement en cas de doute légitime sur son impartialité. La déclaration est remise à l'autorité hiérarchique dont il relève ; elle n'est pas rendue publique.
 
 ### Article 10 — Procédure 100 % numérique et visioconférence (Règl. UE 2023/2844)
 *Plancher UE + Souplesse · Règl. (UE) 2023/2844 (Numérisation de la coopération judiciaire et de l'accès à la justice)*
 
-Conformément au règlement (UE) 2023/2844, le dépôt des requêtes, l'échange des mémoires, la notification des décisions et la tenue d'audiences par visioconférence sécurisée s'effectuent par voie électronique sur un portail unique accessible aux citoyens et avocats. Le recours à la voie électronique ne peut être imposé aux personnes physiques non représentées par un avocat. Celles-ci peuvent déposer leurs actes sur support papier au greffe. L'audience par visioconférence requiert l'accord de la partie concernée, sauf urgence motivée.
+Sur le modèle du règlement (UE) 2023/2844, qui ne régit que la coopération judiciaire transfrontière en matière civile, commerciale et pénale, le dépôt des requêtes, l'échange des mémoires, la notification des décisions et la tenue d'audiences par visioconférence sécurisée s'effectuent par voie électronique sur un portail unique accessible aux citoyens et avocats. Le recours à la voie électronique ne peut être imposé aux personnes physiques non représentées par un avocat. Celles-ci peuvent déposer leurs actes sur support papier au greffe. L'audience par visioconférence requiert l'accord de la partie concernée, sauf urgence motivée.
 
 ### Article 11 — Open data intégral et anonymisé de toutes les décisions administratives
 *Constitution + Souplesse · Prévisibilité du droit et jurisprudence accessible gratuitement*
@@ -210,10 +210,10 @@ Les procédures engagées avant l'entrée en vigueur du présent code se poursui
 
 Aucun acte réglementaire ne peut alourdir les procédures de recours au-delà des exigences européennes et constitutionnelles.
 
-### Article 41 — Open data trimestriel des délais réels de jugement par juridiction
+### Article 41 — Open data des délais réels de jugement par juridiction
 *Souplesse libérale · Responsabilisation publique*
 
-Chaque juridiction publie trimestriellement ses délais médians de jugement, son taux de confirmation en appel et son taux d'exécution des injonctions.
+Chaque juridiction publie mensuellement ses délais médians de jugement, conformément à l'article 6, et trimestriellement son taux de confirmation en appel et son taux d'exécution des injonctions.
 
 ### Article 42 — Cohérence avec le CRPA et le CESEDA
 *Constitution · Sécurité juridique*
@@ -243,4 +243,4 @@ Le présent code ne déroge pas aux dispositions de l'ordonnance n° 58-1067 du 
 ### Article 47 — Mesures d'application, concordance et outre-mer
 *Constitution · Sécurité juridique ; Continuité réglementaire et statuts organiques outre-mer*
 
-Un décret en Conseil d'État, publié avant l'entrée en vigueur du présent code et accompagné d'une table de concordance, fixe les règles de compétence, la composition des formations de jugement, l'instruction, la notification et l'exécution, les contentieux fiscal et électoral, les référés spéciaux et l'expertise. Les dispositions législatives particulières à ces contentieux qui figurent dans d'autres codes sont maintenues. Le présent code s'applique outre-mer, sous réserve des statuts organiques de la Nouvelle-Calédonie, de la Polynésie française et des collectivités régies par l'article 74 de la Constitution.
+Un décret en Conseil d'État fixe les règles de compétence, la composition des formations de jugement, l'instruction, la notification et l'exécution, les contentieux fiscal et électoral, les référés spéciaux et l'expertise. Les dispositions législatives particulières à ces contentieux qui figurent dans d'autres codes sont maintenues. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet ; le ministre de la justice publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative. Le présent code s'applique outre-mer, sous réserve des statuts organiques de la Nouvelle-Calédonie, de la Polynésie française et des collectivités régies par l'article 74 de la Constitution.

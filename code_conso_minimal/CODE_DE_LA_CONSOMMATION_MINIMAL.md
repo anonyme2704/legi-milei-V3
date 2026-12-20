@@ -1,7 +1,7 @@
 # Code de la consommation minimal (V3.2 — 78 articles)
 
 > **Avant (LEGI en vigueur)** : `1 928` articles · `210 806` mots (~`16,0` heures de lecture)  
-> **Après** : **`78` articles** (`-95,95 %`) · **`9 842` mots** (`-95,33 %`, ~`45` minutes de lecture)  
+> **Après** : **`78` articles** (`-95,95 %`) · **`9 862` mots** (`-95,32 %`, ~`45` minutes de lecture)  
 > **Conformité UE** : **`194/194` exigences** (dont `189` ancrées mot pour mot dans le texte officiel de `26` actes de l'Union) · `26` facultés de souplesse exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `20/20` tests exécutables · statut **PASS**
 
@@ -748,7 +748,7 @@ Les associations de consommateurs se constituent librement. Sont entités qualif
 
 #### Article 77 — Abrogation et entrée en vigueur *(`ORDRE_PUBLIC_MINIMAL`)*
 
-1. Les parties législative et réglementaire de l'ancien code de la consommation sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise ; un décret publié avant l'entrée en vigueur du présent code en établit le tableau de recensement et publie en annexe consolidée les dispositions des directives rendues applicables par le présent code.  
+1. Les parties législative et réglementaire de l'ancien code de la consommation sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes, qui signale les dispositions maintenues en vigueur.  
 2. Le présent code entre en vigueur six mois après sa publication ; les contrats en cours restent soumis à la loi sous l'empire de laquelle ils ont été conclus, sauf pour les dispositions d'ordre public d'origine européenne.
 
 - **Constitution / jurisprudence** : Principe de sécurité juridique

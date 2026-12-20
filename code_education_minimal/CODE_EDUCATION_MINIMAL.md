@@ -1,7 +1,7 @@
 # Code de l'éducation minimal (V2.1 — 56 articles)
 
 > **Avant (LEGI)** : `5,017` articles · `643,566` mots  
-> **Après (Code minimal)** : **`56` articles** (`-98.88 %`) · **`3,041` mots** (`-99.53 %`)  
+> **Après (Code minimal)** : **`56` articles** (`-98.88 %`) · **`3,100` mots** (`-99.52 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`9/9` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Alinéa 13 Préambule 1946 ; PFRLR liberté d'enseignement & enseignants-chercheurs ; CC 2019-809 QPC ; Art. 34 & 72 Const.)
 
@@ -33,7 +33,7 @@ L'instruction est obligatoire pour chaque enfant âgé de six à seize ans révo
 
 ### Article 5 — Liberté de l'instruction en famille sur simple déclaration *(`Constitution + Souplesse`)*
 
-L'instruction au sein de la famille est libre sur simple déclaration électronique annuelle au maire et à l'autorité académique, le régime d'autorisation préalable étant abrogé. L'acquisition progressive du socle des savoirs fondamentaux fait l'objet d'une évaluation annuelle bienveillante et objective.
+L'instruction au sein de la famille est libre sur simple déclaration électronique annuelle au maire et à l'autorité académique, le régime d'autorisation préalable étant abrogé. L'acquisition progressive du socle des savoirs fondamentaux fait l'objet d'une évaluation annuelle bienveillante et objective. Lorsque l'évaluation révèle une insuffisance, une seconde évaluation est organisée au moins trois mois plus tard ; si elle confirme l'insuffisance, l'autorité académique met en demeure les personnes responsables, par décision motivée susceptible de recours, d'inscrire l'enfant dans un établissement d'enseignement public ou privé de leur choix dans un délai de quinze jours.
 
 - **Base** : PFRLR Liberté d'enseignement ; Abrogation du régime d'autorisation préalable (2021)
 
@@ -347,6 +347,6 @@ Le présent code entre en vigueur à la rentrée scolaire suivant le douzième m
 
 ### Article 56 — Coordination inter-codes et dispositions transitoires *(`Codification`)*
 
-I. Les références au code de l'éducation figurant dans d'autres codes et lois s'entendent des dispositions correspondantes du présent code. Un décret en Conseil d'État en établit la table de concordance dans un délai de douze mois. II. Jusqu'à l'achèvement du déploiement prévu à l'article 53, les dispositions abrogées relatives à l'affectation des élèves, au financement des établissements et à la gestion des personnels demeurent applicables, dans la mesure où elles sont compatibles avec le présent code.
+I. Les références au code de l'éducation figurant dans d'autres codes et lois s'entendent des dispositions correspondantes du présent code. Le ministre chargé de l'éducation publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes. II. Jusqu'à l'achèvement du déploiement prévu à l'article 53, les dispositions abrogées relatives à l'affectation des élèves, au financement des établissements et à la gestion des personnels demeurent applicables, dans la mesure où elles sont compatibles avec le présent code.
 
 - **Base** : Sécurité juridique et table de concordance

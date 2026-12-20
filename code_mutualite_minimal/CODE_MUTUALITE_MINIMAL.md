@@ -1,6 +1,6 @@
 # Code de la mutualité minimal (V2.2 — 42 articles)
 
-- **Remplace** : 532 articles (93,340 mots) → **42 articles (1,787 mots)** (`-92.11 %`).
+- **Remplace** : 532 articles (93,340 mots) → **42 articles (1,849 mots)** (`-92.11 %`).
 
 ## Livre I — Liberté mutualiste, gouvernance et transparence des frais
 
@@ -32,7 +32,7 @@ Chaque mutuelle d'assurance publie chaque année en open data et sur chaque avis
 ### Article 6 — Indépendance des dirigeants et prévention des conflits d'intérêts
 *Souplesse libérale · Exigence Solvabilité II de compétence et d'honorabilité*
 
-Les dirigeants effectifs et administrateurs répondent aux exigences de compétence et d'honorabilité de la directive 2009/138/CE et déclarent tout conflit d'intérêts.
+Les dirigeants effectifs et administrateurs répondent aux exigences de compétence et d'honorabilité de la directive 2009/138/CE et déclarent tout conflit d'intérêts. La mutuelle relevant de cette directive notifie à l'ACPR, dans un délai de quinze jours, la nomination ou le renouvellement de ses dirigeants effectifs avec les informations permettant d'apprécier ces exigences ; l'ACPR peut s'y opposer, par décision motivée prise après une procédure contradictoire, dans un délai de deux mois à compter de la notification, lorsque ces exigences ne sont pas satisfaites.
 
 ### Article 7 — Liberté de fusion, de scission et de partenariat européen
 *Souplesse libérale · Consolidation libre pour faire baisser les frais de structure*

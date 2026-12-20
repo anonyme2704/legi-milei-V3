@@ -140,7 +140,7 @@ ARTICLES: list[dict] = [
         "titre": "Audience unique de jugement (fin de la césure obligatoire)",
         "nature": "Souverain",
         "base": "Suppression de la césure systématique de 6-9 mois",
-        "texte": "La juridiction pour mineurs statue en audience unique sur la culpabilité et sur la sanction dès lors que les éléments de personnalité sont suffisants. La césure avec mise à l'épreuve éducative demeure facultative pour les primo-délinquants n'ayant pas commis de violences graves.",
+        "texte": "La juridiction pour mineurs statue en audience unique sur la culpabilité et sur la sanction dès lors que les éléments de personnalité sont suffisants. La césure avec mise à l'épreuve éducative demeure facultative pour les primo-délinquants n'ayant pas commis de violences graves ; l'audience sur la sanction se tient alors au plus tard six mois après la décision sur la culpabilité.",
     },
     {
         "num": 18,

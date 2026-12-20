@@ -500,7 +500,7 @@ ARTICLES: list[dict] = [
       old="L. 241-1 et suivants, L. 341-1 et suivants (sanctions civiles dispersées dans chaque livre)",
       surt="Liste fermée des conséquences civiles : le juge ne peut plus inventer de nullité ou de sanction faute de texte ; déchéance des intérêts graduée et bornée par la loi."),
     A(77, L6, T63, "Abrogation et entrée en vigueur", "ORDRE_PUBLIC_MINIMAL",
-      "1. Les parties législative et réglementaire de l'ancien code de la consommation sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise ; un décret publié avant l'entrée en vigueur du présent code en établit le tableau de recensement et publie en annexe consolidée les dispositions des directives rendues applicables par le présent code.\n"
+      "1. Les parties législative et réglementaire de l'ancien code de la consommation sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes, qui signale les dispositions maintenues en vigueur.\n"
       "2. Le présent code entre en vigueur six mois après sa publication ; les contrats en cours restent soumis à la loi sous l'empire de laquelle ils ont été conclus, sauf pour les dispositions d'ordre public d'origine européenne.",
       cj=["Principe de sécurité juridique"],
       old="Ensemble du code (1 928 articles en vigueur)",

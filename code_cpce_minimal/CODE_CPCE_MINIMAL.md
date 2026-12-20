@@ -1,7 +1,7 @@
 # Code des postes et des communications électroniques (CPCE) minimal (V3.2 — 51 articles)
 
 > **Avant (LEGI)** : `733` articles · `148,759` mots  
-> **Après (Code minimal)** : **`51` articles** (`-93.04 %`) · **`3,674` mots** (`-97.53 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-93.04 %`) · **`3,735` mots** (`-97.49 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `9` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 11, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -151,7 +151,7 @@ Les droits d'accès à un internet ouvert (neutralité du net) prévus par le r�
 
 ### Article 24 — Liberté de communication et interdiction de la censure administrative *(`Constitution`)*
 
-Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, le blocage, le déréférencement ou le filtrage d'un service ou contenu illicite en ligne, ainsi que la suspension de l'accès d'un utilisateur, ne peuvent être ordonnés que par l'autorité judiciaire, dont les opérateurs exécutent sans délai les décisions et réquisitions. Par exception, l'autorité administrative désignée par décret peut adresser les injonctions de retrait ou de blocage prévues par le règlement (UE) 2021/784 et par la loi pour les seuls contenus à caractère terroriste ou pédopornographique. Ces injonctions sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. Celle-ci peut en saisir le juge administratif, qui statue en urgence.
+Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, le blocage, le déréférencement ou le filtrage d'un service ou contenu illicite en ligne, ainsi que la suspension de l'accès d'un utilisateur, ne peuvent être ordonnés que par l'autorité judiciaire, dont les opérateurs exécutent sans délai les décisions et réquisitions. Hors procédure pénale, la mesure est ordonnée, à la demande de toute personne justifiant d'un intérêt ou du ministère public, par le président du tribunal judiciaire statuant selon la procédure accélérée au fond ou, en cas d'urgence, en référé ; elle est proportionnée, limitée à ce qui est strictement nécessaire pour faire cesser le dommage et prononcée pour une durée déterminée. Par exception, l'autorité administrative désignée par décret peut adresser les injonctions de retrait ou de blocage prévues par le règlement (UE) 2021/784 et par la loi pour les seuls contenus à caractère terroriste ou pédopornographique. Ces injonctions sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. Celle-ci peut en saisir le juge administratif, qui statue en urgence.
 
 - **Base** : Art. 11 DDHC ; CC 2009-580 DC (Hadopi) & 2020-801 DC (Avia)
 

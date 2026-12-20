@@ -1,6 +1,6 @@
 # Code de la route minimal (V2.2 — 92 articles)
 
-- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (4,684 mots)** (`-91.94 %`).
+- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (4,726 mots)** (`-91.94 %`).
 
 - **Compilation** : `PASS` · `0` renvoi cassé · `0` coquille · `10/10` exigences UE (5 actes CELLAR) · `12/12` tests PASS.
 
@@ -71,7 +71,7 @@ Tout conducteur maintient derrière le véhicule qui le précède une distance d
 ### Article 13 — Vitesses maximales nationales et retour au 90 km/h sur routes secondaires
 *Constitution + Souplesse · Art. 72 Const. ; Retour au 90 km/h par défaut ; sections autoroutières à 150 km/h encadrées*
 
-I. En l'absence de signalisation contraire, la vitesse maximale autorisée est fixée à 50 km/h en agglomération, 90 km/h sur les routes hors agglomération (80 km/h par temps de pluie), 110 km/h sur les routes à chaussées séparées par un terre-plein central (100 km/h par temps de pluie) et 130 km/h sur autoroute (110 km/h par temps de pluie). II. L'autorité investie du pouvoir de police de la circulation peut, par arrêté motivé et signalé, abaisser ces vitesses sur tout ou partie de la voirie relevant de sa compétence ; elle ne peut les relever au-delà des plafonds fixés au I. III. Un décret en Conseil d'État fixe les critères d'infrastructure, de trafic et d'accidentalité permettant au ministre chargé des transports d'autoriser, par arrêté, une vitesse maximale de 150 km/h sur des sections d'autoroute déterminées, par temps sec et de jour.
+I. En l'absence de signalisation contraire, la vitesse maximale autorisée est fixée à 50 km/h en agglomération, 90 km/h sur les routes hors agglomération (80 km/h par temps de pluie), 110 km/h sur les routes à chaussées séparées par un terre-plein central (100 km/h par temps de pluie) et 130 km/h sur autoroute (110 km/h par temps de pluie). Pour les véhicules et ensembles de véhicules dont le poids total autorisé en charge excède 3,5 tonnes, la vitesse maximale est de 80 km/h hors agglomération et de 110 km/h sur autoroute, ramenée à 90 km/h lorsque ce poids excède 12 tonnes. II. L'autorité investie du pouvoir de police de la circulation peut, par arrêté motivé et signalé, abaisser ces vitesses sur tout ou partie de la voirie relevant de sa compétence ; elle ne peut les relever au-delà des plafonds fixés au I. III. Un décret en Conseil d'État fixe les critères d'infrastructure, de trafic et d'accidentalité permettant au ministre chargé des transports d'autoriser, par arrêté, une vitesse maximale de 150 km/h sur des sections d'autoroute déterminées, par temps sec et de jour.
 
 ### Article 14 — Adaptation obligatoire de la vitesse aux circonstances dangereuses
 *Ordre public minimal · Brouillard < 50 m = 50 km/h max, verglas, abords d'écoles et chantiers*

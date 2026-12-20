@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16 23:09:11",
+  "generated_at": "2026-12-20 21:20:35",
   "title": "Code des assurances minimal (V2.1 — 52 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 52,
-    "words_count": 3265,
+    "words_count": 3394,
     "broken_internal_refs": [],
     "internal_edges_count": 19,
     "typos": [],
@@ -25,8 +25,8 @@
     "new_articles": 52,
     "articles_reduction_pct": 97.81,
     "old_words": 419431,
-    "new_words": 3265,
-    "words_reduction_pct": 99.22,
+    "new_words": 3394,
+    "words_reduction_pct": 99.19,
     "reading_time_old_hours": 31.8,
     "reading_time_new_minutes": 15.0
   },
@@ -575,7 +575,7 @@
       "titre_section": "Titre II — Assurance-vie, épargne et grands risques",
       "titre": "Prescription",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Toutes actions dérivant d'un contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance, et par cinq ans pour les contrats d'assurance sur la vie à l'égard du bénéficiaire distinct du souscripteur.",
+      "texte": "Toutes actions dérivant d'un contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance, et par cinq ans pour les contrats d'assurance sur la vie à l'égard du bénéficiaire distinct du souscripteur. Outre les causes ordinaires d'interruption, la prescription est interrompue par toute demande d'indemnisation adressée par écrit, y compris par voie électronique, à l'assureur ou à son intermédiaire.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Art. L114-1 à L114-3 (nullité jurisprudentielle de la prescription si non recopiée mot pour mot dans la police)",
@@ -696,7 +696,7 @@
       "titre_section": "Titre I — Réduction au strict socle obligatoire",
       "titre": "Financement du fonds de garantie automobile",
       "nature": "ORDRE_PUBLIC_CONSTITUTION",
-      "texte": "L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. La loi en fixe l'assiette, le taux maximal et les modalités de recouvrement.",
+      "texte": "L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. Elle est assise sur le montant des primes ou cotisations d'assurance de responsabilité civile automobile obligatoire émises, nettes d'annulations ; son taux, fixé chaque année par arrêté du ministre chargé de l'économie en fonction des besoins de l'organisme, ne peut excéder 1,5 %. Elle est déclarée et versée trimestriellement à l'organisme par chaque entreprise d'assurance ; les sommes non versées à l'échéance portent intérêt au taux légal et sont recouvrées par l'organisme comme une créance civile.",
       "sources_ue": [],
       "sources_const_juris": [
         "Art. 34 Constitution (consentement à l'impôt)"
@@ -852,7 +852,7 @@
       "titre_section": "Titre I — Agrément, Solvabilité II et IRRD",
       "titre": "Redressement et résolution des assureurs (strict plancher IRRD 2025/1)",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "Conformément à la directive (UE) 2025/1 (IRRD), l'autorité de résolution établit des plans préventifs de redressement et de résolution uniquement pour les entreprises présentant une importance systémique ou atteignant les seuils minimaux de couverture de marché fixés par la directive (60 % pour le redressement, 40 % pour la résolution), en exemptant les petites entreprises et en privilégiant la cession d'activités sans renflouement automatique par le contribuable.",
+      "texte": "Conformément à la directive (UE) 2025/1 (IRRD), les entreprises établissent des plans préventifs de redressement, sur demande de l'autorité de contrôle, et l'autorité de résolution établit des plans de résolution, uniquement pour les entreprises présentant une importance systémique ou atteignant les seuils minimaux de couverture de marché fixés par la directive (60 % pour le redressement, 40 % pour la résolution), en exemptant les petites entreprises et en privilégiant la cession d'activités sans renflouement automatique par le contribuable.",
       "sources_ue": [
         "32025L0001 (Directive (UE) 2025/1 IRRD, art. 5, 9 et 26)"
       ],
@@ -1103,7 +1103,7 @@
       "titre_section": "Titre I — Fermeture, sanctions et abrogation",
       "titre": "Continuité inter-codes et organismes",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Un décret en Conseil d'État publie la table de concordance avant l'entrée en vigueur du présent code.\n2. Le bureau central de tarification exerce la mission prévue à l'article 19. Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel.\n3. Les sommes dues au titre des contrats d'assurance sur la vie non réclamées sont, à l'issue d'un délai de dix ans à compter de la connaissance du décès, déposées à la Caisse des dépôts et consignations. Elles y sont tenues à la disposition des bénéficiaires pendant vingt ans.",
+      "texte": "1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.\n2. Le bureau central de tarification exerce la mission prévue à l'article 19. Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel.\n3. Les sommes dues au titre des contrats d'assurance sur la vie non réclamées sont, à l'issue d'un délai de dix ans à compter de la connaissance du décès, déposées à la Caisse des dépôts et consignations. Elles y sont tenues à la disposition des bénéficiaires pendant vingt ans.",
       "sources_ue": [],
       "sources_const_juris": [
         "Principe de continuité des services publics",

@@ -215,7 +215,11 @@ AMENDEMENTS: dict[int, dict] = {
             "l'autorisant à séjourner et à travailler en France, en conserve une copie pendant toute la durée de l'emploi "
             "et déclare l'embauche à l'autorité compétente. La déclaration n'est pas requise pour un résident de longue "
             "durée. L'employeur qui a satisfait à ces obligations n'est pas responsable de l'utilisation d'un faux titre "
-            "dont il ne pouvait connaître la fausseté."
+            "dont il ne pouvait connaître la fausseté.\n"
+            "3. L'employeur déclare toute embauche d'un salarié, au plus tard au moment où commence l'exécution du "
+            "contrat, à l'organisme de recouvrement des cotisations sociales, par voie électronique. La déclaration "
+            "mentionne l'identité de l'employeur et du salarié, la date d'embauche et la nature du contrat ; elle vaut "
+            "demande d'immatriculation du salarié auprès des organismes de sécurité sociale."
         ),
         "sources_ue": [
             "32019L1152 (Directive (UE) 2019/1152, art. 3)",
@@ -1042,7 +1046,10 @@ AMENDEMENTS: dict[int, dict] = {
             "différend, de recourir à une médiation ou à un arbitrage indépendant, rapide et confidentiel pour trancher tout "
             "litige individuel relatif à l'exécution ou à la rupture du contrat. Toutefois, les actions en nullité fondées "
             "sur l'article 66 et les actions fondées sur les articles 7 à 13 restent de la compétence du juge judiciaire, "
-            "sauf compromis conclu après la naissance du litige."
+            "sauf compromis conclu après la naissance du litige. La prescription des actions mentionnées aux articles 60 "
+            "et 76 est suspendue à compter du jour où, après la survenance du différend, les parties conviennent par écrit "
+            "de recourir à une médiation, jusqu'au jour où l'une d'elles ou le médiateur déclare par écrit la médiation "
+            "terminée ; le délai recommence alors à courir pour une durée qui ne peut être inférieure à trois mois."
         ),
         "sources_ue": [
             "Directive 2008/52/CE (médiation)",

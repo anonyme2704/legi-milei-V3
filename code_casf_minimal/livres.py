@@ -650,7 +650,7 @@ ARTICLES: list[dict] = [
         "base": "Art. 8 DDHC (nécessité et proportionnalité des peines)",
         "texte": (
             "Les manquements purement déclaratifs ou formels sans préjudice pour les personnes accueillies relèvent exclusivement de mises en demeure "
-            "et sanctions administratives proportionnées ; les peines pénales sont réservées aux maltraitances, mises en danger et fraudes organisées. "
+            "et sanctions administratives proportionnées, l'amende administrative ne pouvant être prononcée qu'après une mise en demeure restée sans effet ni excéder 3 000 euros pour une personne physique et 15 000 euros pour une personne morale ; les peines pénales sont réservées aux maltraitances, mises en danger et fraudes organisées. "
             "Est purement formel le manquement à une obligation de déclaration, de publication ou de transmission qui n'affecte ni la sécurité, ni la santé, ni les droits des personnes accueillies."
         ),
     },
@@ -663,7 +663,7 @@ ARTICLES: list[dict] = [
         "texte": (
             "Sous réserve de l'article 56, les 3 660 articles du code de l'action sociale et des familles antérieur sont abrogés. "
             "Les références faites à ces dispositions par d'autres textes s'entendent des dispositions correspondantes du présent code. "
-            "Une table de concordance est publiée par décret dans un délai de six mois."
+            "Le ministre chargé de l'action sociale publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes."
         ),
     },
     {
@@ -703,10 +703,11 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 8 et 16 DDHC ; Légalité des délits et contrôle des locaux",
         "texte": (
-            "Les déclarations prévues aux articles 14, 16, 30 et 34 sont adressées à l'autorité administrative, qui peut s'y opposer par décision motivée dans un délai de deux mois ; l'activité ne peut débuter avant l'expiration de ce délai. "
+            "Les déclarations prévues aux articles 14, 30 et 34 sont adressées à l'autorité administrative, qui peut s'y opposer par décision motivée dans un délai de deux mois ; l'activité ne peut débuter avant l'expiration de ce délai. "
             "Une visite de conformité des locaux est réalisée dans les six mois suivant l'ouverture. "
             "Le fait d'exploiter sans déclaration, malgré une opposition ou en violation d'une suspension est puni de deux ans d'emprisonnement et de 30 000 euros d'amende. "
-            "Le fait de souscrire une déclaration sciemment inexacte est puni d'un an d'emprisonnement et de 15 000 euros d'amende."
+            "Le fait de souscrire une déclaration sciemment inexacte est puni d'un an d'emprisonnement et de 15 000 euros d'amende. "
+            "Le fait d'accueillir habituellement des mineurs à titre onéreux comme assistant maternel sans l'agrément prévu à l'article 16 est puni de 15 000 euros d'amende."
         ),
     },
 ]

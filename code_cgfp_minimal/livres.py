@@ -394,7 +394,7 @@ ARTICLES: list[dict] = [
         "texte": (
             "Tout agent contractuel peut être licencié pour insuffisance professionnelle, faute ou suppression de poste selon les règles simples du Code du travail minimal. "
             "Tout fonctionnaire titulaire faisant l'objet de deux évaluations annuelles insuffisantes malgré un accompagnement documenté ou dont l'emploi est supprimé sans reclassement sous six mois "
-            "peut être licencié par décision motivée après procédure contradictoire, moyennant une indemnité de départ et l'ouverture des droits à l'assurance chômage."
+            "peut être licencié par décision motivée après procédure contradictoire, moyennant une indemnité de départ et l'ouverture des droits à l'assurance chômage. L'indemnité de départ est égale à l'indemnité légale de licenciement prévue par le code du travail, calculée sur la base du traitement brut des douze derniers mois et de la durée des services effectifs."
         ),
     },
     {

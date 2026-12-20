@@ -1,6 +1,6 @@
 # Code de la défense minimal (V2.1 — 56 articles)
 
-- **Remplace** : 3,420 articles (361,045 mots) → **56 articles (2,448 mots)** (`-98.36 %`).
+- **Remplace** : 3,420 articles (361,045 mots) → **56 articles (2,513 mots)** (`-98.36 %`).
 
 ## Livre I — Principes de défense, dissuasion et commandement constitutionnel
 
@@ -156,7 +156,7 @@ L'État garantit aux militaires mutés un accès effectif au logement familial, 
 ### Article 30 — Reconversion libre et rapide vers le secteur privé
 *Souplesse libérale · Reconversion encadrée par la prévention des conflits d'intérêts*
 
-Tout militaire quittant le service bénéficie d'un chèque formation reconversion utilisable librement et peut rejoindre une entreprise privée sans délai de carence abusif, sous réserve du respect du secret de la défense nationale et du contrôle déontologique destiné à prévenir les infractions prévues à l'article 432-13 du code pénal.
+Tout militaire quittant le service bénéficie d'un chèque formation reconversion utilisable librement et peut rejoindre une entreprise privée sans délai de carence abusif, sous réserve du respect du secret de la défense nationale et du contrôle déontologique destiné à prévenir l'infraction prévue à la phrase suivante. Le fait, pour un militaire, dans les trois ans suivant la cessation de ses fonctions, de prendre ou de recevoir une participation par travail, conseil ou capitaux dans une entreprise qu'il a été chargé de surveiller ou de contrôler, ou avec laquelle il a conclu ou proposé de conclure des contrats au cours de ces fonctions, est puni de trois ans d'emprisonnement et de 200 000 euros d'amende.
 
 ### Article 31 — Réserve opérationnelle massive, simple et incitative
 *Souplesse libérale · Engagement numérique en 30j ; crédit d'impôt aux employeurs libérant les réservistes*

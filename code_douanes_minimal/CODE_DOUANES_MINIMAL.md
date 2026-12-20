@@ -1,6 +1,6 @@
 # Code des douanes minimal (V2.2 — 47 articles)
 
-- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,319 mots)** (`-96.53 %`).
+- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,415 mots)** (`-96.53 %`).
 
 ## Livre I — Application directe du Code des douanes de l'Union et fluidité des échanges
 
@@ -79,7 +79,7 @@ L'action opérationnelle de l'administration des douanes est concentrée en prio
 ### Article 15 — Contrôle des mouvements d'argent liquide aux frontières externes (Règl. 2018/1672)
 *Plancher UE · Règl. (UE) 2018/1672 (Argent liquide >= 10 000 € aux frontières externes UE)*
 
-Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale redondante de déclaration de capitaux aux frontières intra-européennes est abrogée.
+Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale redondante de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; la décision est susceptible de recours devant le juge des libertés et de la détention et l'argent est restitué dès que la retenue cesse.
 
 ### Article 16 — Retenue douanière anti-contrefaçon (Règl. 608/2013)
 *Plancher UE · Règl. (UE) 608/2013 (Respect des droits de propriété intellectuelle en douane)*
@@ -146,7 +146,7 @@ En cas de flagrant délit douanier puni d'une peine d'emprisonnement et lorsque 
 ### Article 28 — Droit à l'erreur douanier et fin de la présomption de culpabilité napoléonienne
 *Constitution + Souplesse · Art. 9 DDHC ; Fin de la pénalisation automatique (99,1 % d'articles sanctionnateurs)*
 
-Lorsqu'un opérateur de bonne foi rectifie spontanément, ou à la première demande de l'administration, une erreur de classement, de valeur ou d'origine, aucune amende ni confiscation n'est encourue. Il acquitte alors les droits dus et l'intérêt de retard. Cette règle ne s'applique pas lorsque l'administration établit une intention frauduleuse ou une récidive dans un délai de trois ans.
+Lorsqu'un opérateur de bonne foi rectifie spontanément, ou à la première demande de l'administration, une erreur de classement, de valeur ou d'origine, aucune amende ni confiscation n'est encourue. Il acquitte alors les droits dus et l'intérêt de retard, calculé pour les droits de douane conformément au règlement (UE) n° 952/2013 et, pour les autres impositions, au taux de l'intérêt légal. Cette règle ne s'applique pas lorsque l'administration établit une intention frauduleuse ou une récidive dans un délai de trois ans.
 
 ### Article 29 — Proportionnalité stricte des sanctions douanières (Art. 42 CDU & Art. 8 DDHC)
 *Plancher UE + Constitution · Règl. (UE) 952/2013, art. 42 ; Art. 8 DDHC (Fin des amendes à 200-300 % de la valeur)*

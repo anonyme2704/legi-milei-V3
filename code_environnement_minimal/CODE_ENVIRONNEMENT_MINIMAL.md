@@ -1,7 +1,7 @@
 # Code de l'environnement minimal (V3.1 — 63 articles)
 
 > **Avant (LEGI)** : `7,232` articles · `1,094,189` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.13 %`) · **`4,248` mots** (`-99.61 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-99.13 %`) · **`4,385` mots** (`-99.6 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Charte de l'environnement Art. 1–7 ; CC 2016-737 DC & 2011-183 QPC ; Art. 4, 8, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -249,7 +249,7 @@ La défense des troupeaux et les prélèvements du loup sont autorisés sur déc
 
 ### Article 40 — Parcs nationaux, réserves et respect du droit de propriété *(`Constitution`)*
 
-Aucune création ou extension de réserve naturelle ou de parc national ne peut restreindre l'usage d'une propriété privée sans l'accord du propriétaire ou une indemnisation juste et préalable. Les droits de préemption environnementaux abusifs sont abrogés. Les classements, servitudes et mesures de protection institués avant l'entrée en vigueur du présent code demeurent applicables.
+Aucune création ou extension de réserve naturelle ou de parc national ne peut restreindre l'usage d'une propriété privée sans l'accord du propriétaire ou une indemnisation juste et préalable ; à défaut d'accord amiable, l'indemnité est fixée par le juge de l'expropriation. Les droits de préemption environnementaux abusifs sont abrogés. Les classements, servitudes et mesures de protection institués avant l'entrée en vigueur du présent code demeurent applicables.
 
 - **Base** : Art. 17 DDHC ; Art. 72 Const.
 
@@ -279,7 +279,7 @@ Une substance ou un objet issu d'un processus de production est un sous-produit,
 
 ### Article 45 — REP strictement ramenée au plancher UE et abrogation des surcouches AGEC *(`UE + Souplesse`)*
 
-La responsabilité élargie du producteur (REP) est strictement limitée aux seules filières obligatoires en vertu du droit de l'Union européenne (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et produits plastique à usage unique visés par la directive 2019/904). Les filières REP purement nationales issues de la loi AGEC (jouets, articles de sport, bricolage, mobilier, textiles sanitaires, gommes) ainsi que la signalétique nationale obligatoire Triman/info-tri sont abrogées.
+La responsabilité élargie du producteur (REP) est strictement limitée aux seules filières obligatoires en vertu du droit de l'Union européenne (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et produits plastique à usage unique visés par la directive 2019/904). Les filières REP purement nationales issues de la loi AGEC (jouets, articles de sport, bricolage, mobilier, textiles sanitaires, gommes) ainsi que la signalétique nationale obligatoire Triman/info-tri sont abrogées. Par dérogation à l'article 57, les agréments des éco-organismes de ces filières prennent fin à l'entrée en vigueur du présent code ; leurs contrats en cours sont résiliés de plein droit au plus tard douze mois après cette date, sans autre indemnité que le paiement des prestations exécutées, et les contributions et provisions non employées sont restituées aux metteurs sur le marché au prorata de leurs contributions.
 
 - **Base** : Art. 8 & 8 bis dir. 2008/98/CE ; Abrogation des ~15 filières REP purement nationales (loi AGEC)
 
@@ -383,12 +383,12 @@ Le préfet est l'autorité compétente au sens des actes de l'Union mis en œuvr
 
 ### Article 62 — Sanctions administratives effectives, proportionnées et dissuasives *(`Souverain`)*
 
-Les manquements aux obligations du présent code et des actes européens directement applicables qui ne relèvent pas des sanctions pénales de l'article 52 sont passibles de sanctions administratives effectives, proportionnées et dissuasives, prononcées par l'autorité compétente mentionnée à l'article 61 après procédure contradictoire et sous le contrôle du juge. Leur montant tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive. Elles sont prononcées après mise en demeure préalable lorsque la régularisation est possible, et les décisions de sanction sont motivées conformément à l'article 55.
+Les manquements aux obligations du présent code et des actes européens directement applicables qui ne relèvent pas des sanctions pénales de l'article 52 sont passibles de sanctions administratives effectives, proportionnées et dissuasives, prononcées par l'autorité compétente mentionnée à l'article 61 après procédure contradictoire et sous le contrôle du juge. L'amende administrative ne peut excéder 15 000 euros par manquement et l'astreinte journalière 1 500 euros ; pour les installations relevant de l'annexe I de la directive 2010/75/UE, le plafond de l'amende infligée à une personne morale est porté à 3 % de son chiffre d'affaires annuel réalisé dans l'Union, conformément à cette directive telle que modifiée par la directive (UE) 2024/1785. Leur montant tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive. Elles sont prononcées après mise en demeure préalable lorsque la régularisation est possible, et les décisions de sanction sont motivées conformément à l'article 55.
 
 - **Base** : V2.0 Red/Blue Team
 
 ### Article 63 — Coordination avec les autres codes et continuité des renvois *(`Souverain`)*
 
-Les renvois opérés par d'autres codes et lois vers des dispositions du Code de l'environnement antérieur sont maintenus lorsque ces dispositions subsistent en application de l'article 19 et de l'article 59 ; à défaut, ils s'entendent comme renvoyant aux dispositions correspondantes du présent code. Un décret en Conseil d'État établit, dans un délai de douze mois, la table de concordance et procède aux coordinations nécessaires afin qu'aucune référence ne demeure sans objet.
+Les renvois opérés par d'autres codes et lois vers des dispositions du Code de l'environnement antérieur sont maintenus lorsque ces dispositions subsistent en application de l'article 19 et de l'article 59 ; à défaut, ils s'entendent comme renvoyant aux dispositions correspondantes du présent code. Le ministre chargé de l'environnement publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
 
 - **Base** : V2.0 Red/Blue Team

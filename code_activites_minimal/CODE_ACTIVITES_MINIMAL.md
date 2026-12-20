@@ -1,7 +1,7 @@
 # Code unique des activités réglementées — Artisanat, Tourisme, Sport & Cinéma (V2.2 — 56 articles)
 
 > **Avant (LEGI — 4 codes)** : `4,995` articles (`Artisanat 392 + Tourisme 641 + Sport 1 905 + Cinéma 2 057`) · `634,973` mots  
-> **Après (Code unique minimal)** : **`56` articles** (`-98.88 %`) · **`3,374` mots** (`-99.47 %`)  
+> **Après (Code unique minimal)** : **`56` articles** (`-98.88 %`) · **`3,453` mots** (`-99.46 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 4, 8, 11, 14, 16, 17 DDHC ; PFRLR association ; Art. 34 & 72 Const.)
 
@@ -57,7 +57,7 @@ L'exercice des métiers de l'artisanat — notamment coiffure, soins esthétique
 
 ### Article 9 — Fin de l'adhésion et des cotisations obligatoires aux Chambres de métiers (CMA) *(`Constitution + Souplesse`)*
 
-L'affiliation obligatoire aux Chambres de métiers et de l'artisanat (CMA) ainsi que la taxe additionnelle pour frais de chambre sont abrogées. Les chambres de métiers se transforment en organismes privés de services financés librement par les cotisations volontaires de leurs adhérents et la vente de prestations concurrentielles.
+L'affiliation obligatoire aux Chambres de métiers et de l'artisanat (CMA) ainsi que la taxe additionnelle pour frais de chambre sont abrogées. Les chambres de métiers se transforment en organismes privés de services financés librement par les cotisations volontaires de leurs adhérents et la vente de prestations concurrentielles. Chaque chambre est transformée, à l'entrée en vigueur du présent code, en une association régie par la loi du 1er juillet 1901 relative au contrat d'association, constituée par les artisans qui y adhèrent, qui lui succède dans ses biens, droits et obligations, à l'exception des biens affectés à une mission de service public, transférés à l'État.
 
 - **Base** : Art. 14 DDHC & Art. 34 Const. ; Liberté d'association
 
@@ -169,7 +169,7 @@ Les clubs sportifs professionnels adoptent librement toute forme sociale du Code
 
 ### Article 27 — Libéralisation de l'enseignement sportif et maintien des seules activités à haut risque *(`UE + Souplesse`)*
 
-L'enseignement, l'animation et l'encadrement rémunérés des activités physiques et sportives (notamment remise en forme, coaching, fitness, sports collectifs, tennis, danse, natation surveillée) sont libres sans obligation de diplôme d'État. Seul l'encadrement des activités à environnement spécifique comportant un risque grave pour la vie humaine (alpinisme, plongée subaquatique, parachutisme, spéléologie, ski hors-piste, vol libre) requiert une qualification de sécurité reconnue, les titres délivrés dans tout État membre de l'Union européenne étant admis de plein droit conformément à l'article 5.
+L'enseignement, l'animation et l'encadrement rémunérés des activités physiques et sportives (notamment remise en forme, coaching, fitness, sports collectifs, tennis, danse, natation surveillée) sont libres sans obligation de diplôme d'État. Seul l'encadrement des activités à environnement spécifique comportant un risque grave pour la vie humaine, dont la liste limitative est la suivante : alpinisme, plongée subaquatique, parachutisme, spéléologie, ski hors-piste et vol libre, requiert une qualification de sécurité reconnue, les titres délivrés dans tout État membre de l'Union européenne étant admis de plein droit conformément à l'article 5.
 
 - **Base** : Art. 5 dir. 2005/36/CE ; Dir. 2018/958 ; Fin du monopole BPJEPS/DEJEPS hors haut risque
 
@@ -329,7 +329,7 @@ Les contrats de voyage, contrats sportifs, accords de diffusion, baux, concessio
 
 ### Article 53 — Liquidation ordonnée des organismes dissous *(`Codification`)*
 
-Un décret en Conseil d'État organise dans un délai de douze mois la liquidation, la privatisation ou le transfert au budget général de l'État des actifs, archives patrimoniales et personnels des organismes dissous en application des articles 9, 13, 20, 33 et 43, dans le respect des droits acquis des salariés.
+Un décret en Conseil d'État organise dans un délai de douze mois la liquidation, la privatisation ou le transfert au budget général de l'État des actifs, archives patrimoniales et personnels des organismes dissous en application des articles 13, 20, 33 et 43, ainsi que la transformation des chambres de métiers et de l'artisanat prévue à l'article 9, dans le respect des droits acquis des salariés.
 
 - **Base** : Transition budgétaire transparente
 

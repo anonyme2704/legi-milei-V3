@@ -1,6 +1,6 @@
 # Code de l'expropriation minimal (V2.1 — 35 articles)
 
-- **Remplace** : 372 articles (35,036 mots) → **35 articles (1,737 mots)** (`-90.59 %`).
+- **Remplace** : 372 articles (35,036 mots) → **35 articles (1,827 mots)** (`-90.59 %`).
 
 ## Livre I — Nécessité publique stricte et fin des expropriations abusives
 
@@ -62,7 +62,7 @@ Toutes les déclarations d'utilité publique, études d'incidences et cartes par
 ### Article 12 — Expropriation pour péril imminent, insalubrité avérée ou carence
 *Ordre public minimal · Sauvegarde des vies humaines ; Art. L. 511-1 CCH*
 
-Les immeubles ayant fait l'objet d'un arrêté de mise en sécurité ou de traitement de l'insalubrité pris en application des articles L. 511-1 et suivants du code de la construction et de l'habitation, assorti d'une interdiction définitive d'habiter, ainsi que les copropriétés en état de carence déclarée par le juge, peuvent être expropriés selon une procédure accélérée devant le juge de l'expropriation. L'indemnité tient compte du coût des travaux prescrits et non exécutés.
+Les immeubles ayant fait l'objet d'un arrêté de mise en sécurité ou de traitement de l'insalubrité pris en application des articles L. 511-1 et suivants du code de la construction et de l'habitation, assorti d'une interdiction définitive d'habiter, ainsi que les copropriétés en état de carence déclarée par le juge, peuvent être expropriés selon une procédure accélérée devant le juge de l'expropriation. L'indemnité tient compte du coût des travaux prescrits et non exécutés. Par dérogation à l'article 2, le juge peut être saisi quinze jours après la notification de l'offre d'acquisition amiable.
 
 ## Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée
 
@@ -94,7 +94,7 @@ Les locataires d'habitation, commerçants, artisans et exploitants agricoles év
 ### Article 18 — Exonération fiscale de l'indemnité d'expropriation sous condition de remploi
 *Souplesse libérale · Cohérence CGI ; Remploi sous 24 mois*
 
-L'indemnité d'expropriation est exonérée d'impôt sur la plus-value immobilière et de droits d'enregistrement lorsqu'elle est remployée, dans un délai de vingt-quatre mois, à l'acquisition d'un ou plusieurs biens de même nature.
+L'indemnité d'expropriation est exonérée d'impôt sur la plus-value immobilière et de droits d'enregistrement lorsqu'elle est remployée, dans un délai de vingt-quatre mois à compter de son versement, à l'acquisition d'un ou plusieurs biens de même nature. Le propriétaire justifie du remploi auprès de l'administration fiscale dans les trois mois suivant l'expiration de ce délai ; à défaut de remploi, l'impôt et les droits dont il a été exonéré deviennent exigibles, majorés de l'intérêt de retard.
 
 ### Article 19 — Intérêts moratoires dissuasifs en cas de retard de paiement
 *Souplesse libérale · Paiement effectif sous 30 jours après décision*
@@ -129,7 +129,7 @@ Pour les ouvrages vitaux de défense nationale, d'énergie ou de transport décl
 ### Article 25 — Protection contre les servitudes d'utilité publique équivalentes à une dépossession
 *Constitution · Art. 17 DDHC ; Indemnisation des expropriations déguisées*
 
-Toute servitude publique rendant un bien totalement inconstructible ou inexploitable contre sa destination antérieure ouvre droit à indemnisation ou rachat intégral.
+Toute servitude publique rendant un bien totalement inconstructible ou inexploitable contre sa destination antérieure ouvre droit à indemnisation ou rachat intégral. À défaut d'accord, l'indemnité ou le prix de rachat est fixé par le juge de l'expropriation.
 
 ## Livre III — Sécurité juridique, transition et abrogation
 
@@ -141,7 +141,7 @@ L'ensemble du dossier d'enquête, des offres amiables et des pièces judiciaires
 ### Article 27 — Responsabilité financière en cas d'abandon de procédure
 *Constitution · Réparation du préjudice de gel immobilier*
 
-L'abandon d'une procédure d'expropriation après enquête ouvre droit à indemnisation du préjudice subi par le propriétaire dont le bien a été bloqué.
+L'abandon d'une procédure d'expropriation après enquête ouvre droit à indemnisation du préjudice subi par le propriétaire dont le bien a été bloqué. À défaut d'accord, l'indemnité est fixée par le juge de l'expropriation.
 
 ### Article 28 — Continuité des procédures judiciaires et ordonnances en cours
 *Constitution · Art. 4 & 16 DDHC*
