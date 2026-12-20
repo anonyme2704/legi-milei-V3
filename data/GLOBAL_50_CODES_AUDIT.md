@@ -1,7 +1,7 @@
 # Audit Global Inter-Codes — 50 Codes Minimaux (100 % LEGI)
 
 - **Statut global** : **PASS** (`50/50` codes PASS · `0` lien inter-codes cassé · `6/6` preuves SymPy OK)
-- **Volume** : `159,121` → **`2,902` articles** (`-98.18 %`) · `20,344,687` → **`241,012` mots** (`-98.82 %`)
+- **Volume** : `159,121` → **`2,902` articles** (`-98.18 %`) · `20,344,687` → **`240,944` mots** (`-98.82 %`)
 - **Socle UE CELLAR** : `1,463/1,463` exigences vérifiées (`100 %`) · **`535`** tests unitaires PASS · **`264`** risques résiduels tracés
 - **Renvois inter-codes vérifiés** : `48` liens valides, `0` cassés.
 

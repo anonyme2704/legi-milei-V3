@@ -70,7 +70,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.7: liberté contractuelle cessions et créations salariées", "forfaitaire" in amap[7] and "dévolus à l'employeur" in amap[7], "Art. 4 DDHC + Art. 18 DSM")
     check("Art.8: exceptions (parodie, panorama) et triple test", "liberté de panorama" in amap[8] and "exploitation normale" in amap[8], "Art. 5 dir. 2001/29")
     check("Art.9: fouille de textes/données (TDM / IA) sans taxe nationale", "fouille de textes et de données" in amap[9] and "lisible par machine" in amap[9], "Art. 3 & 4 dir. 2019/790")
-    check("Art.10: copie privée exonérée pro/reconditionné/cloud et fin des 25 %", "reconditionnés" in amap[10] and "25 %" in amap[10], "CJUE Padawan + Art. 34 Const.")
+    check("Art.10: copie privée libre, redevance supprimée (y c. reconditionnés) et fin des 25 %", "reconditionnés" in amap[10] and "25 %" in amap[10] and "est supprimée" in amap[10], "Dir. 2001/29 cons. 35 + Art. 34 Const.")
     check("Art.13: exemption jeunes PME plateformes (< 3 ans / 10 M€)", "dix millions d'euros" in amap[13] and "surveillance" in amap[13], "Art. 17 § 6 dir. 2019/790")
     check("Art.19 & 25: inventions de salariés simplifiées & brevet unitaire", "CNIS" in amap[19] and "1257/2012" in amap[25], "Simplification brevets + JUB")
     check("Art.32 & 38: déchéance marque 5 ans & clause de réparation pièces auto", "cinq ans" in amap[32] and "apparence initiale" in amap[38], "Dir. 2015/2436 & 2024/2823")

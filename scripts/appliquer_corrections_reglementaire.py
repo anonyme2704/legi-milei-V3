@@ -102,7 +102,38 @@ def appliquer(articles: list[dict], slug: str, alertes: list[str] | None = None)
         out.append(b)
     for passe in ("passe2", "passe3"):
         out = appliquer_remplacements(out, slug, alertes, passe)
-    return out
+    return appliquer_suppressions_tardives(out, slug, alertes)
+
+
+def appliquer_suppressions_tardives(out: list[dict], slug: str, alertes: list[str]) -> list[dict]:
+    """Suppressions décidées après la V10.2 (clé « suppressions » des passes 2 et 3,
+    numérotation V10.2), appliquées après tous les remplacements, puis
+    renumérotation et mise à jour des renvois « R. N »."""
+    sup = set()
+    for passe in ("passe2", "passe3"):
+        p = CORR_DIR / passe / f"{slug}.json"
+        if p.exists():
+            sup |= {s["article"] for s in json.loads(p.read_text(encoding="utf-8")).get("suppressions", [])}
+    if not sup:
+        return out
+    nums = {a["code_num"] for a in out}
+    for s in sup - nums:
+        alertes.append(f"{slug} : suppression de {s} inexistant")
+    kept = [a for a in out if a["code_num"] not in sup]
+    mapping = {int(a["num"]): i for i, a in enumerate(kept, start=1)}
+    gone = {int(re.sub(r"\D", "", s)) for s in sup}
+
+    def f(m):
+        n = int(m.group(2))
+        if n in gone:
+            alertes.append(f"{slug} : renvoi à R. {n}, supprimé")
+            return m.group(0)
+        return f"{m.group(1)}{mapping.get(n, n)}"
+
+    for i, a in enumerate(kept, start=1):
+        a["texte"] = RREF.sub(f, a["texte"])
+        a["num"], a["code_num"] = i, f"R. {i}"
+    return kept
 
 
 def appliquer_remplacements(out: list[dict], slug: str, alertes: list[str], passe: str) -> list[dict]:

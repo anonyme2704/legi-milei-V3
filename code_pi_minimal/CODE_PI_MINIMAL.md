@@ -1,7 +1,7 @@
 # Code de la propriété intellectuelle (CPI) minimal (V2.1 — 57 articles)
 
 > **Avant (LEGI)** : `1,891` articles · `229,820` mots  
-> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,766` mots** (`-97.93 %`)  
+> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,698` mots** (`-97.96 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -61,11 +61,11 @@ Conformément aux articles 3 et 4 de la directive (UE) 2019/790, sont libres les
 
 - **Base** : Art. 3 & 4 dir. (UE) 2019/790 (DSM)
 
-### Article 10 — Copie privée recentrée et abrogation des taxes sur le reconditionné, le pro et le cloud *(`UE + Constitution`)*
+### Article 10 — Copie privée libre et suppression de la redevance pour copie privée *(`UE + Constitution`)*
 
-La reproduction effectuée par une personne physique pour un usage privé et à des fins non commerciales à partir d'une source licite donne lieu à une compensation équitable uniquement dans la mesure où elle cause un préjudice réel non minime au titulaire de droits. Sont totalement exonérés de toute rémunération pour copie privée : les matériels et supports acquis à des fins professionnelles, les appareils reconditionnés ou d'occasion, ainsi que les services de stockage en nuage (cloud) déjà couverts par des licences commerciales. L'obligation parafiscale d'affecter 25 % des sommes perçues à des actions culturelles est abrogée ; 100 % de la compensation nette est reversée aux ayants droit. Cette compensation prend la forme d'une rémunération due par le fabricant, l'importateur ou l'acquéreur intracommunautaire lors de la mise en circulation en France des supports d'enregistrement et des appareils intégrant une mémoire utilisables pour la copie privée, hors cas d'exonération ; elle est perçue par un organisme de gestion collective agréé par le ministre chargé de la culture. Son montant par type de support ou d'appareil est fixé par arrêté du ministre chargé de la culture, au vu d'une étude d'usages publiée mesurant le préjudice réel, sans pouvoir excéder 3 % du prix de vente hors taxes ni 15 euros par unité.
+La reproduction effectuée par une personne physique pour un usage privé et à des fins non commerciales à partir d'une source licite est libre. La compensation équitable due aux titulaires de droits au titre de l'article 5, paragraphe 2, point b), de la directive 2001/29/CE est assurée par le prix de l'acquisition licite de l'œuvre ou de la licence d'accès, qui tient compte de l'usage privé ; le préjudice résiduel causé par ces reproductions est minime et ne donne lieu à aucun paiement spécifique. La rémunération pour copie privée perçue sur les supports d'enregistrement, les appareils neufs, reconditionnés ou d'occasion et les services de stockage en nuage est supprimée, de même que l'affectation de 25 % des sommes perçues à des actions culturelles. Aucune taxe, redevance ou contribution ne peut être instituée au titre de la copie privée autrement que par la loi.
 
-- **Base** : Art. 5 § 2 b) dir. 2001/29/CE (CJUE Padawan) ; Art. 14 DDHC & Art. 34 Const.
+- **Base** : Art. 5 § 2 b) et considérant 35 dir. 2001/29/CE ; Art. 14 DDHC & Art. 34 Const.
 
 ### Article 11 — Droits voisins des artistes-interprètes, producteurs et radiodiffuseurs *(`UE`)*
 

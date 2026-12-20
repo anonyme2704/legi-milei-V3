@@ -156,9 +156,9 @@ EXIGENCES: list[dict] = [
 SOUPLESSES: list[dict] = [
     {
         "id": "SP-PI-01",
-        "titre": "Abrogation de la taxe copie privée sur le pro, le reconditionné et le cloud + fin des 25 % parafiscaux",
+        "titre": "Suppression de la redevance pour copie privée (supports, appareils, cloud) + fin des 25 % parafiscaux",
         "articles": [10, 52],
-        "impact": "Baisse immédiate du prix des smartphones/PC reconditionnés et matériels pro ; 100 % de la compensation nette va aux créateurs sans ponction parafiscale.",
+        "impact": "Baisse immédiate du prix des smartphones, ordinateurs, clés et disques (neufs ou reconditionnés) ; la copie privée est rémunérée par le prix d'acquisition ou de licence, sans taxe sur les supports.",
     },
     {
         "id": "SP-PI-02",
@@ -219,13 +219,13 @@ SOUPLESSES: list[dict] = [
 RISQUES: list[dict] = [
     {
         "id": "R-PI-01",
-        "source": "Secteur culturel & OGC (Art. 10 — Copie privée & fin des 25 %)",
+        "source": "Secteur culturel & OGC (Art. 10 — Suppression de la redevance pour copie privée)",
         "articles": [10, 52],
         "risque": (
-            "L'exonération du reconditionné/pro/cloud et la suppression des 25 % dédiés aux aides culturelles réduisent les budgets redistribués par les sociétés de gestion collective."
+            "La suppression de la redevance pour copie privée prive les sociétés de gestion collective de leurs perceptions sur les supports et appareils, et la CJUE exige une compensation équitable lorsque le préjudice n'est pas minime."
         ),
         "option": (
-            "100 % conforme à la CJUE (Padawan) et à l'art. 34 Const. ; toute subvention culturelle souhaitée par le Parlement reste librement votable en loi de finances transparente."
+            "Le considérant 35 de la directive 2001/29/CE admet l'absence de paiement lorsque le préjudice est minime ou déjà rémunéré par le prix de licence ; si une étude d'usage démontrait un préjudice significatif, le Parlement pourrait voter une compensation budgétaire transparente en loi de finances (CJUE EGEDA, C-470/14, sous réserve d'en exclure la charge des personnes morales)."
         ),
     },
     {

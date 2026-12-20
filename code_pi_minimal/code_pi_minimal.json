@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20 21:24:46",
+  "generated_at": "2026-12-20 21:38:57",
   "title": "Code de la propriété intellectuelle minimal (V2.1 — 57 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 57,
-    "words_count": 4766,
+    "words_count": 4698,
     "broken_internal_refs": [],
-    "internal_edges_count": 9,
+    "internal_edges_count": 10,
     "typos": [],
     "eu_requirements_total": 16,
     "eu_requirements_ok": 16,
@@ -31,10 +31,10 @@
     "new_articles": 57,
     "articles_reduction_pct": 96.99,
     "old_words": 229820,
-    "new_words": 4766,
-    "words_reduction_pct": 97.93,
+    "new_words": 4698,
+    "words_reduction_pct": 97.96,
     "reading_time_old_hours": 17.4,
-    "reading_time_new_minutes": 22.0
+    "reading_time_new_minutes": 21.0
   },
   "eu_conformity_matrix": [
     {
@@ -326,12 +326,12 @@
   "eu_flexibilities": [
     {
       "id": "SP-PI-01",
-      "titre": "Abrogation de la taxe copie privée sur le pro, le reconditionné et le cloud + fin des 25 % parafiscaux",
+      "titre": "Suppression de la redevance pour copie privée (supports, appareils, cloud) + fin des 25 % parafiscaux",
       "articles": [
         10,
         52
       ],
-      "impact": "Baisse immédiate du prix des smartphones/PC reconditionnés et matériels pro ; 100 % de la compensation nette va aux créateurs sans ponction parafiscale."
+      "impact": "Baisse immédiate du prix des smartphones, ordinateurs, clés et disques (neufs ou reconditionnés) ; la copie privée est rémunérée par le prix d'acquisition ou de licence, sans taxe sur les supports."
     },
     {
       "id": "SP-PI-02",
@@ -413,13 +413,13 @@
   "residual_risks": [
     {
       "id": "R-PI-01",
-      "source": "Secteur culturel & OGC (Art. 10 — Copie privée & fin des 25 %)",
+      "source": "Secteur culturel & OGC (Art. 10 — Suppression de la redevance pour copie privée)",
       "articles": [
         10,
         52
       ],
-      "risque": "L'exonération du reconditionné/pro/cloud et la suppression des 25 % dédiés aux aides culturelles réduisent les budgets redistribués par les sociétés de gestion collective.",
-      "option": "100 % conforme à la CJUE (Padawan) et à l'art. 34 Const. ; toute subvention culturelle souhaitée par le Parlement reste librement votable en loi de finances transparente."
+      "risque": "La suppression de la redevance pour copie privée prive les sociétés de gestion collective de leurs perceptions sur les supports et appareils, et la CJUE exige une compensation équitable lorsque le préjudice n'est pas minime.",
+      "option": "Le considérant 35 de la directive 2001/29/CE admet l'absence de paiement lorsque le préjudice est minime ou déjà rémunéré par le prix de licence ; si une étude d'usage démontrait un préjudice significatif, le Parlement pourrait voter une compensation budgétaire transparente en loi de finances (CJUE EGEDA, C-470/14, sous réserve d'en exclure la charge des personnes morales)."
     },
     {
       "id": "R-PI-02",
@@ -482,9 +482,9 @@
       "detail": "Art. 3 & 4 dir. 2019/790"
     },
     {
-      "name": "Art.10: copie privée exonérée pro/reconditionné/cloud et fin des 25 %",
+      "name": "Art.10: copie privée libre, redevance supprimée (y c. reconditionnés) et fin des 25 %",
       "passed": true,
-      "detail": "CJUE Padawan + Art. 34 Const."
+      "detail": "Dir. 2001/29 cons. 35 + Art. 34 Const."
     },
     {
       "name": "Art.13: exemption jeunes PME plateformes (< 3 ans / 10 M€)",
@@ -629,13 +629,13 @@
     {
       "num": 10,
       "livre": "Livre I — Droit d'auteur, droits voisins et liberté d'innovation",
-      "titre": "Copie privée recentrée et abrogation des taxes sur le reconditionné, le pro et le cloud",
+      "titre": "Copie privée libre et suppression de la redevance pour copie privée",
       "nature": "UE + Constitution",
-      "base": "Art. 5 § 2 b) dir. 2001/29/CE (CJUE Padawan) ; Art. 14 DDHC & Art. 34 Const.",
-      "texte": "La reproduction effectuée par une personne physique pour un usage privé et à des fins non commerciales à partir d'une source licite donne lieu à une compensation équitable uniquement dans la mesure où elle cause un préjudice réel non minime au titulaire de droits. Sont totalement exonérés de toute rémunération pour copie privée : les matériels et supports acquis à des fins professionnelles, les appareils reconditionnés ou d'occasion, ainsi que les services de stockage en nuage (cloud) déjà couverts par des licences commerciales. L'obligation parafiscale d'affecter 25 % des sommes perçues à des actions culturelles est abrogée ; 100 % de la compensation nette est reversée aux ayants droit. Cette compensation prend la forme d'une rémunération due par le fabricant, l'importateur ou l'acquéreur intracommunautaire lors de la mise en circulation en France des supports d'enregistrement et des appareils intégrant une mémoire utilisables pour la copie privée, hors cas d'exonération ; elle est perçue par un organisme de gestion collective agréé par le ministre chargé de la culture. Son montant par type de support ou d'appareil est fixé par arrêté du ministre chargé de la culture, au vu d'une étude d'usages publiée mesurant le préjudice réel, sans pouvoir excéder 3 % du prix de vente hors taxes ni 15 euros par unité.",
+      "base": "Art. 5 § 2 b) et considérant 35 dir. 2001/29/CE ; Art. 14 DDHC & Art. 34 Const.",
+      "texte": "La reproduction effectuée par une personne physique pour un usage privé et à des fins non commerciales à partir d'une source licite est libre. La compensation équitable due aux titulaires de droits au titre de l'article 5, paragraphe 2, point b), de la directive 2001/29/CE est assurée par le prix de l'acquisition licite de l'œuvre ou de la licence d'accès, qui tient compte de l'usage privé ; le préjudice résiduel causé par ces reproductions est minime et ne donne lieu à aucun paiement spécifique. La rémunération pour copie privée perçue sur les supports d'enregistrement, les appareils neufs, reconditionnés ou d'occasion et les services de stockage en nuage est supprimée, de même que l'affectation de 25 % des sommes perçues à des actions culturelles. Aucune taxe, redevance ou contribution ne peut être instituée au titre de la copie privée autrement que par la loi.",
       "titre_section": "Livre I — Droit d'auteur, droits voisins et liberté d'innovation",
       "sources_ue": [
-        "Art. 5 § 2 b) dir. 2001/29/CE (CJUE Padawan) ; Art. 14 DDHC & Art. 34 Const."
+        "Art. 5 § 2 b) et considérant 35 dir. 2001/29/CE ; Art. 14 DDHC & Art. 34 Const."
       ],
       "surtranspositions_supprimees": ""
     },

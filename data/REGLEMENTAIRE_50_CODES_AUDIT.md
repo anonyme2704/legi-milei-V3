@@ -1,7 +1,7 @@
 # Partie réglementaire minimale — 50 / 50 Codes de France (V10.3 — Mise en cohérence avec la partie législative et arbitrages)
 
-- **Date** : 2026-12-20 21:29 · **Couverture** : **50 / 50 codes** · **Mise en cohérence L/R** : 50 codes corrigés, 861 articles modifiés, 42 ajoutés, 34 supprimés (sources : `data/corrections_reglementaire/`)
-- **Réduction globale** : **`97,476` articles R/D/A (+ Annexes CGI) → `1,244` articles R. (`-98.72 %`)** · `123,178` mots · `ZERO_PII_OK`
+- **Date** : 2026-12-20 21:38 · **Couverture** : **50 / 50 codes** · **Mise en cohérence L/R** : 50 codes corrigés, 861 articles modifiés, 42 ajoutés, 34 supprimés (sources : `data/corrections_reglementaire/`)
+- **Réduction globale** : **`97,476` articles R/D/A (+ Annexes CGI) → `1,243` articles R. (`-98.72 %`)** · `123,060` mots · `ZERO_PII_OK`
 
 | Code | Anciens R/D/A | Nouveaux R. | Réduction | Mode |
 |---|---:|---:|---:|---|
@@ -47,7 +47,7 @@
 | **Code du patrimoine minimal** | 1,177 | 23 | -98.0 % | DeepSeek V4.1-Flash (recentré Art. 37 + vérifié) · mis en cohérence L/R (V10.3) |
 | **Code pénitentiaire minimal** | 1,457 | 26 | -98.2 % | DeepSeek V4.1-Flash (recentré Art. 37 + vérifié) · mis en cohérence L/R (V10.3) |
 | **Code unique des pensions publiques, militaires & marins minimal** | 954 | 21 | -97.8 % | DeepSeek V4.1-Flash (recentré Art. 37 + vérifié) · mis en cohérence L/R (V10.3) |
-| **Code de la propriété intellectuelle minimal** | 1,014 | 25 | -97.5 % | DeepSeek V4.1-Flash (recentré Art. 37 + vérifié) · mis en cohérence L/R (V10.3) |
+| **Code de la propriété intellectuelle minimal** | 1,014 | 24 | -97.6 % | DeepSeek V4.1-Flash (recentré Art. 37 + vérifié) · mis en cohérence L/R (V10.3) |
 | **Code des procédures civiles d'exécution minimal** | 559 | 21 | -96.2 % | DeepSeek V4.1-Flash (recentré Art. 37 + vérifié) · mis en cohérence L/R (V10.3) |
 | **Code de procédure civile minimal** | 60 | 28 | -53.3 % | DeepSeek V4.1-Flash (recentré Art. 37 + vérifié) · mis en cohérence L/R (V10.3) |
 | **Code de la recherche minimal** | 825 | 21 | -97.5 % | DeepSeek V4.1-Flash (recentré Art. 37 + vérifié) · mis en cohérence L/R (V10.3) |
