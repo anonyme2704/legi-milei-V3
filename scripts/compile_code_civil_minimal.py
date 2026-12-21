@@ -37,7 +37,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
         tests.append({"name": name, "passed": True, "detail": detail})
     check("Art.1, 2 & 25: non-rétroactivité, liberté supplétive & propriété Art. 17 DDHC", "rétroactif" in amap[1] and "supplétives" in amap[2] and "inviolable" in amap[4], "Socle constitutionnel")
     check("Art.20, 49 & 65: socle UE Bruxelles II ter, Successions 650/2012 & Rome I", "2019/1111" in amap[20] and "650/2012" in amap[49] and "593/2008" in amap[65], "3 règlements UE ancrés")
-    check("Art.27, 31 & 36: expulsion squat 48h, indivision 2/3 & fiducie particuliers", "quarante-huit heures" in amap[27] and "deux tiers" in amap[31] and "fiduciaire" in amap[36], "Propriété & patrimoine")
+    check("Art.27, 31 & 36: expulsion squat 48h, indivision 2/3 & fiducie particuliers", "article 29 du Code des procédures civiles d'exécution minimal" in amap[27] and "deux tiers" in amap[31] and "fiduciaire" in amap[36], "Propriété & patrimoine")
     check("Art.41 & 42: réserve plancher 1/3 (2/3 libres) & transmission entreprise", "deux tiers" in amap[41] and "chef d'entreprise" in amap[42], "Liberté testamentaire")
     check("Art.53, 56 & 57: liberté contractuelle, force obligatoire & fin imprévision", "libre de contracter" in amap[53] and "tiennent lieu de loi" in amap[56] and "imprévisible" in amap[57], "Sécurité des contrats")
     check("Art.77, 79, 87 & 89: baux libres, résiliation rapide, non-rétroactivité & abrogation 2 897 art.", "encadrement administratif des loyers" in amap[77] and "trente jours" in amap[79] and "2 897 articles" in amap[89], "Baux & abrogation")

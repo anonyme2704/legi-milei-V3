@@ -76,7 +76,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.31 à 33: fin HCERES, fin CNU & valorisation libre brevets (fin SATT)", "HCERES" in amap[31] and "CNU" in amap[32] and "SATT" in amap[33], "Compétitivité universités & recherche")
     check("Art.38 à 40: apprentissage 15 ans, fin Qualiopi & dissolution France Compétences/OPCO", "quinze ans" in amap[38] and "Qualiopi" in amap[39] and "OPCO" in amap[40], "Liberté apprentissage & formation")
     check("Art.46 & 48: fin tutelle 30 rectorats & vote budget en loi de finances", "trente rectorats" in amap[46] and "loi de finances" in amap[48], "Débureaucratisation + Art. 34 Const.")
-    check("Art.52, 54 & 56: droits acquis titulaires, abrogation & coordination", "titularisés" in amap[52] and "abrogées" in amap[54] and "article 56" in amap[54], "Art. 4 & 16 DDHC")
+    check("Art.52, 54 & 56: droits acquis titulaires, abrogation & coordination", "titularisés" in amap[52] and "abrogées" in amap[54] and "articles 13 et 56" in amap[54], "Art. 4 & 16 DDHC")
     check("Art.8, 13 & 38 (V2.1): PPS/CDAPH, responsabilité contractuels & socle convention de stage", "projet personnalisé de scolarisation" in amap[8] and "aide humaine individuelle" in amap[8] and "fautes de service" in amap[13] and "convention de stage" in amap[38] and "gratification minimale" in amap[38], "Audit R4")
     return tests
 

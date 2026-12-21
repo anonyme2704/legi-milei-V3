@@ -1,6 +1,6 @@
 # CJF minimal (V2.0 — 47 articles)
 
-- **Remplace** : 1,303 articles (104,121 mots) → **47 articles (2,301 mots)** (`-96.39 %`).
+- **Remplace** : 1,303 articles (104,121 mots) → **47 articles (2,477 mots)** (`-96.39 %`).
 
 ## Livre I — Missions constitutionnelles, audits indépendants et open data
 
@@ -74,7 +74,7 @@ La Cour des comptes coopère avec la Cour des comptes européenne, l'Office euro
 ### Article 14 — Responsabilité des gestionnaires publics
 *Constitution · Art. 15 DDHC ; Ord. 2022-408 ; Sanction réelle des fautes graves causant un préjudice financier significatif*
 
-I. Engage sa responsabilité devant la chambre du contentieux de la Cour des comptes tout justiciable mentionné à l'article L. 131-1 du code antérieur, tel que repris par l'article 47 du présent code, qui, par une infraction aux règles relatives à l'exécution des recettes et des dépenses ou à la gestion des biens publics, commet une faute grave ayant causé un préjudice financier significatif. II. Le caractère significatif du préjudice est apprécié au regard du montant et du budget de l'entité concernée. Constitue une faute grave la méconnaissance manifeste et délibérée, ou l'omission caractérisée, d'une obligation dont le justiciable avait connaissance. III. Les membres du Gouvernement ne sont pas justiciables de la chambre. Les élus locaux ne le sont que dans les cas prévus par la loi.
+I. Engage sa responsabilité devant la chambre du contentieux de la Cour des comptes tout membre du cabinet d'un ministre ou d'un exécutif local, tout agent public civil ou militaire, tout représentant, administrateur ou agent d'un organisme soumis au contrôle de la Cour des comptes ou d'une chambre régionale ou territoriale des comptes, ainsi que toute personne exerçant en fait ces fonctions, qui, par une infraction aux règles relatives à l'exécution des recettes et des dépenses ou à la gestion des biens publics, commet une faute grave ayant causé un préjudice financier significatif. II. Le caractère significatif du préjudice est apprécié au regard du montant et du budget de l'entité concernée. Constitue une faute grave la méconnaissance manifeste et délibérée, ou l'omission caractérisée, d'une obligation dont le justiciable avait connaissance. III. Les membres du Gouvernement ne sont pas justiciables de la chambre. Les élus locaux ne le sont que dans les cas prévus par la loi.
 
 ### Article 15 — Sanctions financières personnelles proportionnées et publication nominative
 *Constitution + Souplesse · Art. 8 & 9 DDHC ; Amendes personnelles réelles (jusqu'à 6 mois de rémunération) & interdiction de gestion*
@@ -84,7 +84,7 @@ I. L'amende ne peut excéder six mois de la rémunération annuelle brute perçu
 ### Article 16 — Signalement automatique au procureur en cas de soupçon de délit pénal
 *Ordre public minimal · Tolérance zéro contre la corruption, le favoritisme et le détournement de fonds*
 
-Tout fait susceptible de recevoir une qualification pénale (détournement de fonds publics, favoritisme, prise illégale d'intérêts) découvert lors d'un contrôle est transmis sans délai au procureur de la République. Cette transmission vaut accomplissement de l'obligation prévue à l'article 40 du code de procédure pénale. Elle s'effectue dans le respect des secrets protégés par la loi.
+Tout fait susceptible de recevoir une qualification pénale (détournement de fonds publics, favoritisme, prise illégale d'intérêts) découvert lors d'un contrôle est transmis sans délai au procureur de la République. Cette transmission vaut accomplissement de l'obligation de signalement au procureur de la République qui pèse sur tout agent public. Elle s'effectue dans le respect des secrets protégés par la loi.
 
 ### Article 17 — Protection du gestionnaire de bonne foi et droit à l'erreur formelle
 *Constitution + Souplesse · Art. 8 DDHC ; Ne pas paralyser l'initiative publique par peur d'une erreur mineure*
@@ -94,7 +94,7 @@ Aucune sanction financière personnelle ne peut être prononcée en cas d'erreur
 ### Article 18 — Séparation des fonctions juridictionnelles
 *Constitution · Art. 16 DDHC ; Art. 6 § 1 CEDH (Procès équitable)*
 
-Le ministère public, exerçant ses poursuites de manière indépendante, les magistrats chargés de l'instruction et les membres de la formation de jugement sont distincts. Aucun magistrat ne peut siéger dans une affaire qu'il a instruite ou dont il a connu au titre du contrôle. Les débats sont publics et la procédure est contradictoire.
+Le ministère public, exerçant ses poursuites de manière indépendante, les magistrats chargés de l'instruction et les membres de la formation de jugement sont distincts. Aucun magistrat ne peut siéger dans une affaire qu'il a instruite ou dont il a connu au titre du contrôle. Les débats sont publics et la procédure est contradictoire. Le ministère public apprécie les poursuites ; il agit d'office ou sur déféré des présidents des assemblées parlementaires, des membres du Gouvernement, des juridictions financières, des procureurs de la République, du représentant de l'État, des exécutifs locaux, des commissaires aux comptes de l'organisme et, pour l'infraction prévue à l'article 20, du créancier.
 
 ### Article 19 — Voies de recours
 *Constitution · Ord. 2022-408 ; Double degré de juridiction garanti*
@@ -109,12 +109,12 @@ Le refus délibéré d'un ordonnateur d'exécuter dans le délai légal une déc
 ### Article 21 — Sanction de l'octroi d'un avantage injustifié à autrui (copinage budgétaire)
 *Ordre public minimal · Protection des deniers des contribuables*
 
-Le fait pour un gestionnaire public de procurer sciemment à autrui un avantage financier ou matériel injustifié au détriment des finances publiques est sanctionné d'une amende personnelle pouvant atteindre douze mois de rémunération. L'infraction suppose que l'auteur ait agi dans un intérêt personnel, direct ou indirect, et que l'avantage ait causé un préjudice à la personne publique.
+Le fait pour un gestionnaire public de procurer sciemment à autrui un avantage financier ou matériel injustifié au détriment des finances publiques est sanctionné d'une amende personnelle pouvant atteindre douze mois de rémunération. L'infraction suppose que l'auteur ait agi dans un intérêt personnel, direct ou indirect, et que l'avantage ait causé un préjudice à la personne publique. Est passible de l'amende prévue à l'article 15, dans la limite de six mois de rémunération, toute personne, élus locaux compris, qui, sans avoir la qualité de comptable public ni agir sous son contrôle, s'ingère sciemment dans le recouvrement ou le maniement de deniers publics.
 
 ### Article 22 — Prescription claire de cinq ans
 *Constitution · Sécurité juridique et non-rétroactivité in pejus*
 
-L'action se prescrit par cinq années révolues à compter du jour où les faits ont été commis. Lorsqu'ils ont été dissimulés, le délai court du jour où ils sont apparus et ont pu être constatés dans des conditions permettant l'exercice de l'action, sans pouvoir excéder douze années à compter de leur commission. Les dispositions des articles 14 à 22 ne s'appliquent qu'aux faits commis après l'entrée en vigueur du présent code. Les dispositions antérieures plus douces s'appliquent aux faits antérieurs.
+L'action se prescrit par cinq années révolues à compter du jour où les faits ont été commis. Lorsqu'ils ont été dissimulés, le délai court du jour où ils sont apparus et ont pu être constatés dans des conditions permettant l'exercice de l'action, sans pouvoir excéder douze années à compter de leur commission. Les dispositions des articles 14 à 22 ne s'appliquent qu'aux faits commis après l'entrée en vigueur du présent code. Les faits antérieurs demeurent régis par les dispositions en vigueur à la date où ils ont été commis, sauf application immédiate de celles du présent code qui sont plus douces.
 
 ### Article 23 — Protection des lanceurs d'alerte financiers
 *Plancher UE · Dir. (UE) 2019/1937 (Lanceurs d'alerte) ; Loi n° 2016-1691 & n° 2022-401*
@@ -141,7 +141,7 @@ Les chambres régionales des comptes contrôlent exclusivement la régularité c
 ### Article 27 — Contrôle budgétaire rapide en cas de déficit ou violation de la règle d'or
 *Constitution · Cohérence CGCT ; Rétablissement rapide de l'équilibre réel*
 
-Lorsqu'un budget local n'est pas voté en équilibre réel ou viole la règle d'or de fonctionnement, la chambre propose sous trente jours au préfet les mesures strictement nécessaires au rétablissement de l'équilibre. Les chambres sont saisies dans les conditions prévues aux articles L. 1612-1 à L. 1612-20 du code général des collectivités territoriales, le délai de proposition étant ramené à trente jours.
+Lorsqu'un budget local n'est pas voté en équilibre réel ou viole la règle d'or de fonctionnement, la chambre propose sous trente jours au préfet les mesures strictement nécessaires au rétablissement de l'équilibre. Les chambres sont saisies dans les conditions prévues à l'article 39 du Code général des collectivités territoriales minimal et par les dispositions relatives au contrôle budgétaire que ce code maintient en vigueur, le délai de proposition étant de trente jours.
 
 ### Article 28 — Audits ciblés par analyse de risques (fin du harcèlement des petites communes)
 *Souplesse libérale · Priorité aux collectivités les plus endettées ou à fort budget*
@@ -218,7 +218,7 @@ Tous les trois ans, le Parlement évalue le montant cumulé des économies budg�
 ### Article 42 — Articulation avec les lois organiques
 *Constitution · Respect de la LOLF, LOLFSS et LO HCFP*
 
-Le présent code s'applique sans préjudice de la loi organique n° 2001-692 du 1er août 2001 (LOLF), du chapitre Ier du titre III du livre Ier du code de la sécurité sociale relevant de la loi organique, et de la loi organique n° 2012-1403. Les articles 3 et 37 s'appliquent dans la limite des compétences que ces lois organiques confèrent à la Cour des comptes et au Parlement.
+Le présent code s'applique sans préjudice de la loi organique n° 2001-692 du 1er août 2001 (LOLF), des dispositions organiques du code de la sécurité sociale relatives aux lois de financement de la sécurité sociale (articles LO 111-3 et suivants), et de la loi organique n° 2012-1403. Les articles 3 et 37 s'appliquent dans la limite des compétences que ces lois organiques confèrent à la Cour des comptes et au Parlement.
 
 ### Article 43 — Dématérialisation complète des échanges avec les collectivités
 *Souplesse libérale · Zéro papier*
@@ -243,4 +243,4 @@ Les dispositions du présent code qui affectent une matière réservée à la lo
 ### Article 47 — Concordance et renvois
 *Constitution · Sécurité juridique ; Continuité ord. 2022-408 et renvois inter-codes*
 
-I. Les références faites, dans les codes et lois en vigueur, aux dispositions abrogées du code des juridictions financières s'entendent comme faites aux dispositions du présent code qui ont le même objet. Le Premier ministre publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes. II. Demeurent en vigueur, jusqu'à leur codification dans le présent code dans un délai de dix-huit mois, les dispositions de l'ordonnance n° 2022-408 relatives aux justiciables, à la composition des formations de jugement, à la Cour d'appel financière et à la procédure de sanction.
+I. Les références faites, dans les codes et lois en vigueur, aux dispositions abrogées du code des juridictions financières s'entendent comme faites aux dispositions du présent code qui ont le même objet. Le Premier ministre publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes. II. Demeurent en vigueur, jusqu'à leur codification dans le présent code, qui intervient dans un délai de dix-huit mois, et sans que l'expiration de ce délai les prive d'effet, les dispositions de l'ordonnance n° 2022-408 relatives aux justiciables, à la composition des formations de jugement, à la Cour d'appel financière et à la procédure de sanction.

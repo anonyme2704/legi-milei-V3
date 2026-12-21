@@ -46,14 +46,39 @@ ARTICLES: list[dict] = [
       old="L. 420-2, al. 1",
       surt="Choix national : la faculté de l'article 3 § 2, seconde phrase, du règlement 1/2003 (règles nationales plus strictes sur les comportements unilatéraux) n'est pas exercée ; l'abus de dépendance économique, les prix abusivement bas et les autres interdictions unilatérales nationales sont supprimés (article 118)."),
     A(110, L5, T52, "Autorité de la concurrence : indépendance et moyens", "ORDRE_PUBLIC_UE",
-      "1. L'Autorité de la concurrence, autorité administrative indépendante mentionnée à l'article 6, est l'autorité de concurrence désignée au titre de l'article 35 du règlement (CE) n° 1/2003 et l'autorité nationale de concurrence administrative au sens de la directive (UE) 2019/1. Elle applique les articles 108 et 109 ainsi que les articles 101 et 102 du traité sur le fonctionnement de l'Union européenne. Aucune autre autorité administrative n'est compétente pour les appliquer.\n"
-      "2. Le collège de l'Autorité comprend un président et des membres choisis en raison de leur compétence en matière économique ou juridique, nommés pour cinq ans renouvelables une fois, à l'issue d'une procédure d'appel public à candidatures et de sélection claire et transparente fixée par décret en Conseil d'État ; le président est nommé après audition par les commissions compétentes du Parlement. Ne peut être membre du collège la personne condamnée pour crime ou pour délit contraire à la probité, frappée d'une interdiction de gérer, titulaire d'un mandat électif national ou d'une fonction gouvernementale, ou qui exerce une activité ou un mandat social dans une entreprise intéressée par une procédure de l'Autorité. L'instruction est conduite par des services placés sous la direction d'un rapporteur général, qui ne participe pas au délibéré.\n"
-      "3. Les membres du collège, le rapporteur général et les agents de l'Autorité exercent leurs fonctions en toute impartialité et en toute indépendance à l'égard de toute influence extérieure, politique ou autre. Ils ne sollicitent ni n'acceptent aucune instruction du Gouvernement ou de toute autre entité publique ou privée ; le Gouvernement n'adresse à l'Autorité aucune orientation de politique générale. Ils s'abstiennent de toute action incompatible avec leurs fonctions, se déportent dans les affaires où ils ont un intérêt et, pendant deux ans après la cessation de leurs fonctions, ne traitent d'aucune procédure susceptible de faire naître un conflit d'intérêts.\n"
-      "4. Les membres du collège ne peuvent être révoqués pour des raisons liées à la bonne exécution de leurs fonctions. Ils ne peuvent l'être que s'ils ne remplissent plus les conditions requises pour les exercer ou pour faute grave, entendue comme un manquement grave à leurs obligations d'impartialité, d'indépendance, d'abstention ou de secret, constaté par le collège statuant à la majorité des deux tiers de ses autres membres, l'intéressé entendu.\n"
-      "5. L'Autorité fixe ses priorités. Elle peut rejeter une saisine au motif qu'elle ne la considère pas comme prioritaire, ou parce que les faits ne relèvent pas de sa compétence ou ne sont pas appuyés d'éléments suffisamment probants.\n"
-      "6. L'Autorité dispose d'un personnel qualifié en nombre suffisant et des ressources financières, techniques et technologiques nécessaires à l'exécution effective de ses missions ; elle dépense en toute indépendance le budget qui lui est alloué. Elle remet chaque année au Parlement et au Gouvernement un rapport public sur ses activités et ses ressources, qui indique les nominations et révocations des membres du collège et le montant des ressources attribuées et son évolution.\n"
-      "7. L'Autorité n'est obligatoirement consultée sur aucun projet de texte ; elle peut rendre un avis à la demande du Gouvernement ou d'une commission parlementaire.\n"
-      "8. Les décisions de l'Autorité peuvent faire l'objet d'un recours en annulation ou en réformation devant la cour d'appel de Paris dans le délai d'un mois. L'Autorité est partie à l'instance avec les mêmes droits que les autres parties ; elle peut former un pourvoi en cassation contre l'arrêt rendu et un recours contre le refus d'autoriser une inspection prévue à l'article 111.",
+      (
+          "1. "
+          "L'Autorité de la concurrence, autorité administrative indépendante mentionnée à l'article 6, est l'autorité de concurrence désignée au titre de l'article 35 du règlement (CE) n° 1/2003 et l'autorité nationale de concurrence administrative au sens de la directive (UE) 2019/1. "
+          "Elle applique les articles 108 et 109 ainsi que les articles 101 et 102 du traité sur le fonctionnement de l'Union européenne. "
+          "Aucune autre autorité administrative n'est compétente pour les appliquer.\n"
+          "2. "
+          "Le collège de l'Autorité comprend dix-sept membres, dont un président, choisis en raison de leur compétence en matière économique ou juridique, nommés pour cinq ans renouvelables une fois, à l'issue d'une procédure d'appel public à candidatures et de sélection claire et transparente fixée par décret en Conseil d'État ; "
+          "le président est nommé après audition par les commissions compétentes du Parlement. "
+          "Ne peut être membre du collège la personne condamnée pour crime ou pour délit contraire à la probité, frappée d'une interdiction de gérer, titulaire d'un mandat électif national ou d'une fonction gouvernementale, ou qui exerce une activité ou un mandat social dans une entreprise intéressée par une procédure de l'Autorité. "
+          "L'instruction est conduite par des services placés sous la direction d'un rapporteur général, qui ne participe pas au délibéré.\n"
+          "3. "
+          "Les membres du collège, le rapporteur général et les agents de l'Autorité exercent leurs fonctions en toute impartialité et en toute indépendance à l'égard de toute influence extérieure, politique ou autre. "
+          "Ils ne sollicitent ni n'acceptent aucune instruction du Gouvernement ou de toute autre entité publique ou privée ; "
+          "le Gouvernement n'adresse à l'Autorité aucune orientation de politique générale. "
+          "Ils s'abstiennent de toute action incompatible avec leurs fonctions, se déportent dans les affaires où ils ont un intérêt et, pendant deux ans après la cessation de leurs fonctions, ne traitent d'aucune procédure susceptible de faire naître un conflit d'intérêts.\n"
+          "4. "
+          "Les membres du collège ne peuvent être révoqués pour des raisons liées à la bonne exécution de leurs fonctions. "
+          "Ils ne peuvent l'être que s'ils ne remplissent plus les conditions requises pour les exercer ou pour faute grave, entendue comme un manquement grave à leurs obligations d'impartialité, d'indépendance, d'abstention ou de secret, constaté par le collège statuant à la majorité des deux tiers de ses autres membres, l'intéressé entendu.\n"
+          "5. "
+          "L'Autorité fixe ses priorités. "
+          "Elle peut rejeter une saisine au motif qu'elle ne la considère pas comme prioritaire, ou parce que les faits ne relèvent pas de sa compétence ou ne sont pas appuyés d'éléments suffisamment probants.\n"
+          "6. "
+          "L'Autorité dispose d'un personnel qualifié en nombre suffisant et des ressources financières, techniques et technologiques nécessaires à l'exécution effective de ses missions ; "
+          "elle dépense en toute indépendance le budget qui lui est alloué. "
+          "Elle remet chaque année au Parlement et au Gouvernement un rapport public sur ses activités et ses ressources, qui indique les nominations et révocations des membres du collège et le montant des ressources attribuées et son évolution.\n"
+          "7. "
+          "L'Autorité n'est obligatoirement consultée sur aucun projet de texte ; "
+          "elle peut rendre un avis à la demande du Gouvernement ou d'une commission parlementaire.\n"
+          "8. "
+          "Les décisions de l'Autorité peuvent faire l'objet d'un recours en annulation ou en réformation devant la cour d'appel de Paris dans le délai d'un mois. "
+          "L'Autorité est partie à l'instance avec les mêmes droits que les autres parties ; "
+          "elle peut former un pourvoi en cassation contre l'arrêt rendu et un recours contre le refus d'autoriser une inspection prévue à l'article 111."
+      ),
       ue=["32019L0001 (art. 1, 2, 4, 5 et 30)", "32003R0001 (art. 5 et 35)"],
       cj=["Cons. const. 2012-280 QPC (séparation des fonctions de poursuite et de jugement)"],
       old="L. 461-1 à L. 461-5, L. 462-1 à L. 462-4, L. 464-8, L. 464-9 ; R. 461-1 et suivants",
@@ -129,22 +154,70 @@ ARTICLES: list[dict] = [
       old="L. 481-1 à L. 481-3, L. 483-1 à L. 483-11 ; R. 483-1 et suivants",
       surt="Choix national : production de preuves limitée au régime ciblé et proportionné de la directive (faculté de l'art. 5 § 8 non exercée) ; amende civile plafonnée à dix mille euros."),
     A(117, L5, T53, "Actions en dommages et intérêts : effets des décisions, prescription, solidarité, répercussion, règlement consensuel", "ORDRE_PUBLIC_UE",
-      "1. Une infraction au droit de la concurrence constatée par une décision définitive de l'Autorité de la concurrence ou de la juridiction de recours est réputée établie de manière irréfragable dans l'action en dommages et intérêts. La décision définitive d'une autorité de concurrence ou d'une juridiction de recours d'un autre État membre peut être présentée devant le juge comme preuve prima facie de l'infraction, appréciée avec les autres éléments de preuve.\n"
-      "2. L'action en dommages et intérêts se prescrit par cinq ans. Le délai ne court qu'à compter du jour où l'infraction a cessé et où le demandeur a connu ou aurait dû raisonnablement connaître le comportement et le fait qu'il constitue une infraction, le fait que l'infraction lui a causé un préjudice et l'identité de son auteur. Il est suspendu par tout acte d'une autorité de concurrence tendant à l'instruction ou à la poursuite de l'infraction, jusqu'à l'expiration d'un délai d'un an à compter du jour où la décision constatant l'infraction est devenue définitive ou de la clôture de la procédure. Il est aussi suspendu, à l'égard des seules parties qui y participent ou y sont représentées, pendant la durée d'un processus de résolution consensuelle du litige. L'article 2232 du code civil ne s'applique pas.\n"
-      "3. Les entreprises qui ont commis une infraction par un comportement conjoint sont solidairement responsables du préjudice causé ; la personne lésée peut exiger de chacune d'elles la réparation intégrale jusqu'à son complet dédommagement. Par exception, une petite ou moyenne entreprise au sens de la recommandation 2003/361/CE de la Commission n'est responsable qu'à l'égard de ses propres acheteurs directs et indirects lorsque sa part de marché sur le marché concerné est inférieure à cinq pour cent à quelque moment que ce soit de la durée de l'infraction et que l'application des règles habituelles de la responsabilité solidaire compromettrait irrémédiablement sa viabilité économique et ferait perdre toute valeur à ses actifs ; cette exception ne s'applique pas si l'entreprise a été l'instigatrice de l'infraction, a contraint d'autres entreprises à y participer ou a précédemment été convaincue d'infraction au droit de la concurrence. Le bénéficiaire d'une immunité d'amende n'est solidairement responsable qu'envers ses propres acheteurs ou fournisseurs directs ou indirects et, envers les autres personnes lésées, que lorsque celles-ci ne peuvent obtenir une réparation intégrale des autres entreprises impliquées dans la même infraction ; la prescription de cette dernière action ne court que du jour où la personne lésée a connu cette impossibilité.\n"
-      "4. L'auteur de l'infraction peut obtenir de tout coauteur une contribution, dont le montant est déterminé en fonction de leur responsabilité relative dans le préjudice. La contribution du bénéficiaire d'une immunité d'amende n'excède pas le montant du préjudice qu'il a causé à ses propres acheteurs ou fournisseurs directs ou indirects ; pour le préjudice causé à d'autres personnes lésées, elle est déterminée en fonction de sa responsabilité relative.\n"
-      "5. L'action est ouverte à toute personne lésée, qu'elle soit acheteur direct ou indirect ou fournisseur de l'auteur de l'infraction. La réparation du dommage réel à chaque niveau de la chaîne d'approvisionnement ne peut excéder le surcoût subi à ce niveau, sans préjudice de la réparation du manque à gagner résultant de la répercussion totale ou partielle du surcoût. Le défendeur peut opposer que le demandeur a répercuté tout ou partie du surcoût ; la charge de la preuve de la répercussion lui incombe et il peut demander la production de preuves au demandeur ou à des tiers. La charge de la preuve de la répercussion sur l'acheteur indirect demandeur incombe à celui-ci ; il est toutefois réputé l'avoir apportée lorsqu'il établit que le défendeur a commis une infraction, que celle-ci a entraîné un surcoût pour l'acheteur direct et qu'il a acheté les produits ou services concernés par l'infraction, ou des produits ou services qui en dérivent ou les contiennent, sauf si le défendeur démontre de façon crédible que le surcoût ne lui a pas été répercuté, ou ne l'a été qu'en partie. Le juge peut estimer la part du surcoût répercutée. Il tient compte, pour éviter toute réparation excessive ou insuffisante, des actions intentées par des demandeurs situés à d'autres niveaux de la chaîne d'approvisionnement, des décisions rendues sur ces actions et des informations publiques résultant de la mise en œuvre publique du droit de la concurrence.\n"
-      "6. Il est présumé, jusqu'à preuve contraire, qu'une entente entre concurrents visant à coordonner leur comportement concurrentiel ou à influencer les paramètres de la concurrence cause un préjudice. Lorsqu'il est établi qu'un demandeur a subi un préjudice mais qu'il est pratiquement impossible ou excessivement difficile de le quantifier avec précision, le juge en estime le montant. Il peut demander l'aide de l'Autorité de la concurrence pour cette quantification ; l'Autorité la prête si elle l'estime appropriée.\n"
-      "7. Le juge saisi peut surseoir à statuer pendant deux ans au plus lorsque les parties sont engagées dans un processus de résolution consensuelle du litige. Après un règlement consensuel, la demande de la personne lésée qui y est partie est diminuée de la part du préjudice imputable au coauteur qui y est partie ; le solde ne peut être réclamé qu'aux coauteurs non parties, qui ne peuvent obtenir de contribution du coauteur partie au règlement. Toutefois, lorsque ces coauteurs ne peuvent payer le solde, la personne lésée peut le réclamer au coauteur partie au règlement, sauf si le règlement l'a expressément exclu. Pour fixer les contributions, le juge tient compte des dommages et intérêts déjà versés en exécution d'un règlement consensuel.\n"
-      "8. Les règles de fond issues de la transposition de la directive 2014/104/UE ne s'appliquent pas rétroactivement ; les règles de procédure ne s'appliquent pas aux actions introduites avant le 26 décembre 2014.",
+      (
+          "1. "
+          "Une infraction au droit de la concurrence constatée par une décision définitive de l'Autorité de la concurrence ou de la juridiction de recours est réputée établie de manière irréfragable dans l'action en dommages et intérêts. "
+          "La décision définitive d'une autorité de concurrence ou d'une juridiction de recours d'un autre État membre peut être présentée devant le juge comme preuve prima facie de l'infraction, appréciée avec les autres éléments de preuve.\n"
+          "2. "
+          "L'action en dommages et intérêts se prescrit par cinq ans. "
+          "Le délai ne court qu'à compter du jour où l'infraction a cessé et où le demandeur a connu ou aurait dû raisonnablement connaître le comportement et le fait qu'il constitue une infraction, le fait que l'infraction lui a causé un préjudice et l'identité de son auteur. "
+          "Il est suspendu par tout acte d'une autorité de concurrence tendant à l'instruction ou à la poursuite de l'infraction, jusqu'à l'expiration d'un délai d'un an à compter du jour où la décision constatant l'infraction est devenue définitive ou de la clôture de la procédure. "
+          "Il est aussi suspendu, à l'égard des seules parties qui y participent ou y sont représentées, pendant la durée d'un processus de résolution consensuelle du litige. "
+          "Le délai butoir de vingt ans prévu à l'article 75 du Code civil minimal ne s'applique pas.\n"
+          "3. "
+          "Les entreprises qui ont commis une infraction par un comportement conjoint sont solidairement responsables du préjudice causé ; "
+          "la personne lésée peut exiger de chacune d'elles la réparation intégrale jusqu'à son complet dédommagement. "
+          "Par exception, une petite ou moyenne entreprise au sens de la recommandation 2003/361/CE de la Commission n'est responsable qu'à l'égard de ses propres acheteurs directs et indirects lorsque sa part de marché sur le marché concerné est inférieure à cinq pour cent à quelque moment que ce soit de la durée de l'infraction et que l'application des règles habituelles de la responsabilité solidaire compromettrait irrémédiablement sa viabilité économique et ferait perdre toute valeur à ses actifs ; "
+          "cette exception ne s'applique pas si l'entreprise a été l'instigatrice de l'infraction, a contraint d'autres entreprises à y participer ou a précédemment été convaincue d'infraction au droit de la concurrence. "
+          "Le bénéficiaire d'une immunité d'amende n'est solidairement responsable qu'envers ses propres acheteurs ou fournisseurs directs ou indirects et, envers les autres personnes lésées, que lorsque celles-ci ne peuvent obtenir une réparation intégrale des autres entreprises impliquées dans la même infraction ; "
+          "la prescription de cette dernière action ne court que du jour où la personne lésée a connu cette impossibilité.\n"
+          "4. "
+          "L'auteur de l'infraction peut obtenir de tout coauteur une contribution, dont le montant est déterminé en fonction de leur responsabilité relative dans le préjudice. "
+          "La contribution du bénéficiaire d'une immunité d'amende n'excède pas le montant du préjudice qu'il a causé à ses propres acheteurs ou fournisseurs directs ou indirects ; "
+          "pour le préjudice causé à d'autres personnes lésées, elle est déterminée en fonction de sa responsabilité relative.\n"
+          "5. "
+          "L'action est ouverte à toute personne lésée, qu'elle soit acheteur direct ou indirect ou fournisseur de l'auteur de l'infraction. "
+          "La réparation du dommage réel à chaque niveau de la chaîne d'approvisionnement ne peut excéder le surcoût subi à ce niveau, sans préjudice de la réparation du manque à gagner résultant de la répercussion totale ou partielle du surcoût. "
+          "Le défendeur peut opposer que le demandeur a répercuté tout ou partie du surcoût ; "
+          "la charge de la preuve de la répercussion lui incombe et il peut demander la production de preuves au demandeur ou à des tiers. "
+          "La charge de la preuve de la répercussion sur l'acheteur indirect demandeur incombe à celui-ci ; "
+          "il est toutefois réputé l'avoir apportée lorsqu'il établit que le défendeur a commis une infraction, que celle-ci a entraîné un surcoût pour l'acheteur direct et qu'il a acheté les produits ou services concernés par l'infraction, ou des produits ou services qui en dérivent ou les contiennent, sauf si le défendeur démontre de façon crédible que le surcoût ne lui a pas été répercuté, ou ne l'a été qu'en partie. "
+          "Le juge peut estimer la part du surcoût répercutée. "
+          "Il tient compte, pour éviter toute réparation excessive ou insuffisante, des actions intentées par des demandeurs situés à d'autres niveaux de la chaîne d'approvisionnement, des décisions rendues sur ces actions et des informations publiques résultant de la mise en œuvre publique du droit de la concurrence.\n"
+          "6. "
+          "Il est présumé, jusqu'à preuve contraire, qu'une entente entre concurrents visant à coordonner leur comportement concurrentiel ou à influencer les paramètres de la concurrence cause un préjudice. "
+          "Lorsqu'il est établi qu'un demandeur a subi un préjudice mais qu'il est pratiquement impossible ou excessivement difficile de le quantifier avec précision, le juge en estime le montant. "
+          "Il peut demander l'aide de l'Autorité de la concurrence pour cette quantification ; "
+          "l'Autorité la prête si elle l'estime appropriée.\n"
+          "7. "
+          "Le juge saisi peut surseoir à statuer pendant deux ans au plus lorsque les parties sont engagées dans un processus de résolution consensuelle du litige. "
+          "Après un règlement consensuel, la demande de la personne lésée qui y est partie est diminuée de la part du préjudice imputable au coauteur qui y est partie ; "
+          "le solde ne peut être réclamé qu'aux coauteurs non parties, qui ne peuvent obtenir de contribution du coauteur partie au règlement. "
+          "Toutefois, lorsque ces coauteurs ne peuvent payer le solde, la personne lésée peut le réclamer au coauteur partie au règlement, sauf si le règlement l'a expressément exclu. "
+          "Pour fixer les contributions, le juge tient compte des dommages et intérêts déjà versés en exécution d'un règlement consensuel.\n"
+          "8. "
+          "Les règles de fond issues de la transposition de la directive 2014/104/UE ne s'appliquent pas rétroactivement ; "
+          "les règles de procédure ne s'appliquent pas aux actions introduites avant le 26 décembre 2014."
+      ),
       ue=["32014L0104 (art. 9 à 15, 17 à 19 et 22)"],
       cj=["CJUE 22 juin 2022, Volvo et DAF Trucks, C-267/20 (prescription et application dans le temps)", "CJUE 18 avr. 2023, Heureka Group, C-605/21 (point de départ de la prescription)"],
       old="L. 481-4 à L. 481-14, L. 482-1 ; R. 481-1",
       surt="Choix national : prescription de cinq ans exactement, avec suspension plutôt qu'interruption (art. 10 § 3 et 4 dir. 2014/104) ; décisions des autres États membres valant seulement preuve prima facie (art. 9 § 2)."),
     A(118, L5, T54, "Régimes nationaux supprimés", "ORDRE_PUBLIC_MINIMAL",
-      "1. Aucune opération de concentration n'est soumise, au titre du droit national, à notification, à autorisation ni à contrôle de concurrence. Les concentrations de dimension européenne relèvent exclusivement du règlement (CE) n° 139/2004. Les contrôles fondés sur d'autres intérêts légitimes, notamment la sécurité publique, la pluralité des médias et les règles prudentielles, relèvent des législations qui les prévoient.\n"
-      "2. Ne sont pas interdits au titre du présent livre : l'exploitation abusive d'un état de dépendance économique, les offres de prix ou pratiques de prix de vente abusivement bas aux consommateurs, les accords ou pratiques ayant pour objet d'accorder des droits exclusifs d'importation dans les collectivités d'outre-mer, ni aucun autre comportement unilatéral ou accord qui n'est pas interdit par les articles 108 et 109. Le droit commun des contrats et de la responsabilité civile, notamment la violence par abus de dépendance prévue par l'article 1143 du code civil et la concurrence déloyale, demeure applicable.\n"
-      "3. Les opérations de concentration notifiées avant l'entrée en vigueur du présent code demeurent examinées selon les dispositions antérieures. Les engagements et injonctions prononcés en matière de concentration demeurent applicables jusqu'à leur terme ; l'Autorité de la concurrence les lève, à la demande des parties, lorsqu'ils ne sont plus nécessaires.",
+      (
+          "1. "
+          "Aucune opération de concentration n'est soumise, au titre du droit national, à notification, à autorisation ni à contrôle de concurrence. "
+          "Les concentrations de dimension européenne relèvent exclusivement du règlement (CE) n° 139/2004. "
+          "Les contrôles fondés sur d'autres intérêts légitimes, notamment la sécurité publique, la pluralité des médias et les règles prudentielles, relèvent des législations qui les prévoient.\n"
+          "2. "
+          "Ne sont pas interdits au titre du présent livre : "
+          "l'exploitation abusive d'un état de dépendance économique, les offres de prix ou pratiques de prix de vente abusivement bas aux consommateurs, les accords ou pratiques ayant pour objet d'accorder des droits exclusifs d'importation dans les collectivités d'outre-mer, ni aucun autre comportement unilatéral ou accord qui n'est pas interdit par les articles 108 et 109. "
+          "Le droit commun des contrats et de la responsabilité civile, notamment la violence au sens de l'article 54 du Code civil minimal, y compris lorsqu'elle résulte de l'abus d'un état de dépendance procurant un avantage manifestement excessif, et la concurrence déloyale, demeure applicable.\n"
+          "3. "
+          "Les opérations de concentration notifiées avant l'entrée en vigueur du présent code demeurent examinées selon les dispositions antérieures. "
+          "Les engagements et injonctions prononcés en matière de concentration demeurent applicables jusqu'à leur terme ; "
+          "l'Autorité de la concurrence les lève, à la demande des parties, lorsqu'ils ne sont plus nécessaires."
+      ),
       ue=["32003R0001 (art. 3)", "32004R0139 (art. 21 et 22)"],
       cj=["CJUE 3 sept. 2024, Illumina c. Commission, C-611/22 P (renvoi de l'article 22 du règlement 139/2004 subordonné à la compétence nationale)"],
       old="L. 420-2, al. 2, L. 420-2-1, L. 420-2-2, L. 420-5, L. 430-1 à L. 430-10, L. 752-26 et L. 752-27 ; R. 430-1 et suivants",
@@ -152,31 +225,108 @@ ARTICLES: list[dict] = [
 
     # ------------------------------------------------------------------ LIVRE VI
     A(119, L6, T61, "Champ et définitions", "ORDRE_PUBLIC_UE",
-      "1. Le présent livre institue trois procédures collectives, inscrites sous ces dénominations à l'annexe A du règlement (UE) 2015/848 : la sauvegarde, cadre de restructuration préventive au sens de la directive (UE) 2019/1023, ouverte au débiteur dont l'insolvabilité est probable ; le redressement judiciaire, procédure d'insolvabilité qui n'est pas une procédure de restructuration préventive, ouverte au débiteur en cessation des paiements et qui aboutit à un plan, à une cession ou à la liquidation judiciaire ; la liquidation judiciaire. Les praticiens qui y sont désignés portent les titres d'administrateur judiciaire et de liquidateur inscrits à l'annexe B du même règlement.\n"
-      "2. La liquidation judiciaire est ouverte à tout entrepreneur, personne physique exerçant une activité commerciale, industrielle, artisanale ou libérale, et à toute personne morale de droit privé. La sauvegarde et le redressement judiciaire ne sont ouverts qu'aux personnes morales de droit privé ; l'entrepreneur personne physique négocie librement avec ses créanciers et bénéficie de la remise de dettes prévue à l'article 142.\n"
-      "3. Le présent livre ne s'applique pas aux entreprises d'assurance et de réassurance, aux établissements de crédit, aux entreprises d'investissement, aux organismes de placement collectif, aux contreparties centrales, aux dépositaires centraux de titres, aux autres établissements et entités mentionnés à l'article 1er, paragraphe 1, de la directive 2014/59/UE, aux établissements de paiement et de monnaie électronique ni aux autres entités financières soumises à un régime spécial de surveillance ou de résolution prévu par le code monétaire et financier ou le code des assurances, ni aux organismes publics. La situation des personnes physiques qui ne sont pas des entrepreneurs relève du code de la consommation.\n"
-      "4. Pour l'application du présent livre : a) le débiteur est en cessation des paiements, c'est-à-dire insolvable, lorsqu'il est dans l'impossibilité de faire face à son passif exigible avec son actif disponible, compte tenu des réserves de crédit et des moratoires dont il bénéficie ; b) son insolvabilité est probable lorsque, compte tenu de ses ressources et de ses engagements prévisibles, sa cessation des paiements est raisonnablement à craindre dans les douze mois ; c) les micro, petites, moyennes et grandes entreprises sont celles que définit l'article 76 ; d) les dirigeants sont les représentants légaux et les membres des organes d'administration, de direction ou de surveillance de la personne morale ; e) les parties affectées sont les créanciers et les détenteurs de capital dont les créances ou les droits sont directement affectés par un plan, le détenteur de capital étant toute personne qui détient une participation au capital du débiteur, dans la mesure où elle n'est pas créancière ; f) le contrat à exécuter est le contrat en vertu duquel les parties conservent des obligations à exécuter lors de l'ouverture de la procédure ou de la suspension des poursuites ; g) le critère du meilleur intérêt des créanciers est satisfait lorsqu'aucun créancier dissident ne se trouve, du fait du plan ou de la cession, dans une situation moins favorable que celle qu'il connaîtrait en liquidation judiciaire selon l'ordre de l'article 140, par la distribution des actifs ou, pour un plan, par la cession de l'entreprise en activité ; h) le financement nouveau est le concours financier fourni par un créancier existant ou nouveau pour mettre en œuvre un plan et inclus dans celui-ci ; le financement intermédiaire est le concours financier, accordé notamment pendant la suspension des poursuites ou la préparation d'une cession, raisonnable et immédiatement nécessaire à la poursuite de l'activité ou à la préservation de la valeur de l'entreprise.\n"
-      "5. Sont des parties ayant un lien étroit avec le débiteur : a) lorsqu'il est une personne physique, son conjoint ou partenaire, ses ascendants, descendants, frères et sœurs et ceux de son conjoint ou partenaire ainsi que leurs conjoints ou partenaires, les personnes vivant dans son ménage, les personnes ayant accès à des informations non publiques sur ses affaires et la possibilité de contrôler ses activités, y compris ses salariés, ainsi que les personnes morales dont l'une de ces personnes est membre d'un organe d'administration, de direction ou de surveillance ou au sein desquelles elle a accès à des informations non publiques sur les affaires du débiteur ; b) lorsqu'il est une personne morale, les membres de ses organes d'administration, de direction ou de surveillance, les détenteurs d'une participation de contrôle à son capital, les personnes exerçant des fonctions similaires et les personnes ayant un lien étroit avec elles au sens du point a). Pour l'article 136, y sont assimilées toutes les personnes, y compris morales, qui ont un accès privilégié à des informations non publiques sur les affaires du débiteur. Le lien s'apprécie, pour l'article 137, au jour où l'acte est devenu parfait ou dans les trois mois qui précèdent et, pour l'article 136, au jour de l'ouverture de la procédure dans laquelle la cession est autorisée ou dans les six mois qui précèdent.\n"
-      "6. Les procédures du présent livre n'ont pas d'incidence sur les droits à pension acquis au titre d'un régime de retraite professionnelle.",
+      (
+          "1. "
+          "Le présent livre institue trois procédures collectives, inscrites sous ces dénominations à l'annexe A du règlement (UE) 2015/848 : "
+          "la sauvegarde, cadre de restructuration préventive au sens de la directive (UE) 2019/1023, ouverte au débiteur dont l'insolvabilité est probable ; "
+          "le redressement judiciaire, procédure d'insolvabilité qui n'est pas une procédure de restructuration préventive, ouverte au débiteur en cessation des paiements et qui aboutit à un plan, à une cession ou à la liquidation judiciaire ; "
+          "la liquidation judiciaire. "
+          "Les praticiens qui y sont désignés portent les titres d'administrateur judiciaire et de liquidateur inscrits à l'annexe B du même règlement.\n"
+          "2. "
+          "La liquidation judiciaire est ouverte à tout entrepreneur, personne physique exerçant une activité commerciale, industrielle, artisanale, agricole ou libérale, et à toute personne morale de droit privé. "
+          "La sauvegarde et le redressement judiciaire ne sont ouverts qu'aux personnes morales de droit privé ; "
+          "l'entrepreneur personne physique négocie librement avec ses créanciers et bénéficie de la remise de dettes prévue à l'article 142.\n"
+          "3. "
+          "Le présent livre ne s'applique pas aux entreprises d'assurance et de réassurance, aux établissements de crédit, aux entreprises d'investissement, aux organismes de placement collectif, aux contreparties centrales, aux dépositaires centraux de titres, aux autres établissements et entités mentionnés à l'article 1er, paragraphe 1, de la directive 2014/59/UE, aux établissements de paiement et de monnaie électronique ni aux autres entités financières soumises à un régime spécial de surveillance ou de résolution prévu par le code monétaire et financier ou le code des assurances, ni aux organismes publics. "
+          "La situation des personnes physiques qui ne sont pas des entrepreneurs relève du code de la consommation.\n"
+          "4. "
+          "Pour l'application du présent livre : "
+          "a) le débiteur est en cessation des paiements, c'est-à-dire insolvable, lorsqu'il est dans l'impossibilité de faire face à son passif exigible avec son actif disponible, compte tenu des réserves de crédit et des moratoires dont il bénéficie ; "
+          "b) son insolvabilité est probable lorsque, compte tenu de ses ressources et de ses engagements prévisibles, sa cessation des paiements est raisonnablement à craindre dans les douze mois ; "
+          "c) les micro, petites, moyennes et grandes entreprises sont celles que définit l'article 76 ; "
+          "d) les dirigeants sont les représentants légaux et les membres des organes d'administration, de direction ou de surveillance de la personne morale ; "
+          "e) les parties affectées sont les créanciers et les détenteurs de capital dont les créances ou les droits sont directement affectés par un plan, le détenteur de capital étant toute personne qui détient une participation au capital du débiteur, dans la mesure où elle n'est pas créancière ; "
+          "f) le contrat à exécuter est le contrat en vertu duquel les parties conservent des obligations à exécuter lors de l'ouverture de la procédure ou de la suspension des poursuites ; "
+          "g) le critère du meilleur intérêt des créanciers est satisfait lorsqu'aucun créancier dissident ne se trouve, du fait du plan ou de la cession, dans une situation moins favorable que celle qu'il connaîtrait en liquidation judiciaire selon l'ordre de l'article 140, par la distribution des actifs ou, pour un plan, par la cession de l'entreprise en activité ; "
+          "h) le financement nouveau est le concours financier fourni par un créancier existant ou nouveau pour mettre en œuvre un plan et inclus dans celui-ci ; "
+          "le financement intermédiaire est le concours financier, accordé notamment pendant la suspension des poursuites ou la préparation d'une cession, raisonnable et immédiatement nécessaire à la poursuite de l'activité ou à la préservation de la valeur de l'entreprise.\n"
+          "5. "
+          "Sont des parties ayant un lien étroit avec le débiteur : "
+          "a) lorsqu'il est une personne physique, son conjoint ou partenaire, ses ascendants, descendants, frères et sœurs et ceux de son conjoint ou partenaire ainsi que leurs conjoints ou partenaires, les personnes vivant dans son ménage, les personnes ayant accès à des informations non publiques sur ses affaires et la possibilité de contrôler ses activités, y compris ses salariés, ainsi que les personnes morales dont l'une de ces personnes est membre d'un organe d'administration, de direction ou de surveillance ou au sein desquelles elle a accès à des informations non publiques sur les affaires du débiteur ; "
+          "b) lorsqu'il est une personne morale, les membres de ses organes d'administration, de direction ou de surveillance, les détenteurs d'une participation de contrôle à son capital, les personnes exerçant des fonctions similaires et les personnes ayant un lien étroit avec elles au sens du point a). "
+          "Pour l'article 136, y sont assimilées toutes les personnes, y compris morales, qui ont un accès privilégié à des informations non publiques sur les affaires du débiteur. "
+          "Le lien s'apprécie, pour l'article 137, au jour où l'acte est devenu parfait ou dans les trois mois qui précèdent et, pour l'article 136, au jour de l'ouverture de la procédure dans laquelle la cession est autorisée ou dans les six mois qui précèdent.\n"
+          "6. "
+          "Les procédures du présent livre n'ont pas d'incidence sur les droits à pension acquis au titre d'un régime de retraite professionnelle."
+      ),
       ue=["32019L1023 (art. 1 et 2)", "32026L0799 (art. 1, 2 et 3)", "32015R0848 (art. 1 et 2 ; annexes A et B, rédaction 2025/2073)"],
       old="L. 610-1, L. 620-1, L. 620-2, L. 631-1 à L. 631-3, L. 640-1 à L. 640-3 ; L. 611-1 à L. 611-16 (mandat ad hoc et conciliation) ; L. 628-1 à L. 628-10 (sauvegarde accélérée) ; L. 645-1 à L. 645-12 (rétablissement professionnel)",
       surt="Choix national : deux procédures au lieu de six (mandat ad hoc, conciliation, sauvegarde accélérée et rétablissement professionnel supprimés, la négociation amiable étant libre) ; sauvegarde et redressement réservés aux personnes morales (faculté de l'art. 1 § 4, al. 2, dir. 2019/1023 exercée) ; exclusion des entités financières à régime spécial (art. 1 § 2 et 3 dir. 2019/1023 ; art. 1 § 3 et 4 dir. 2026/799) ; extension aux particuliers non exercée (art. 1 § 4, al. 1)."),
     A(120, L6, T61, "Juridictions ; communication électronique ; registre", "ORDRE_PUBLIC_UE",
-      "1. Les procédures du présent livre relèvent du tribunal des activités économiques ou, pour les débiteurs qui n'en relèvent pas, du tribunal judiciaire, dans les conditions fixées par le code de l'organisation judiciaire et sous réserve de la compétence internationale déterminée par le règlement (UE) 2015/848. Les magistrats qui en ont la charge reçoivent une formation appropriée et disposent de l'expertise nécessaire ; les procédures sont traitées de manière efficace en vue d'un déroulement rapide.\n"
-      "2. Dans toutes les procédures du présent livre, y compris dans les situations transfrontières, les parties, le praticien et la juridiction peuvent, par des moyens de communication électronique, déclarer les créances, présenter les plans de restructuration, effectuer les notifications aux créanciers et former les contestations et les recours. Un portail électronique national, gratuit pour ses utilisateurs, est désigné à cette fin par décret.\n"
-      "3. Le teneur du registre tient, au sein du registre mentionné à l'article 7, le registre des procédures d'insolvabilité prévu à l'article 24 du règlement (UE) 2015/848. Il y publie dès que possible après l'ouverture : la date d'ouverture et, le moment venu, celle de la clôture ; la juridiction et la référence de l'affaire ; la dénomination de la procédure ; le fondement de la compétence internationale ; l'identité, le numéro d'immatriculation et le siège ou l'adresse du débiteur ; le nom, l'adresse et l'adresse électronique du praticien ; le délai de déclaration des créances ; la juridiction compétente pour contester la décision d'ouverture et le délai pour le faire. Il n'y inscrit aucune autre information, à l'exception de la mention du dépôt au greffe de la liste des créances et de l'état de répartition prévus aux articles 134 et 140. L'accès est gratuit. Les données à caractère personnel restent accessibles jusqu'à l'expiration d'un délai d'un an après la clôture de la procédure, puis en sont retirées. Le teneur du registre est le responsable du traitement.\n"
-      "4. À la demande du praticien ou du débiteur non dessaisi d'une procédure ouverte dans un autre État membre, le teneur du registre publie le contenu essentiel de la décision d'ouverture et, le cas échéant, de la décision désignant le praticien. L'inscription de la procédure étrangère dans d'autres registres publics n'a lieu qu'à leur demande.\n"
-      "5. Les greffes transmettent chaque année au ministre de la justice les données prévues à l'article 29 de la directive (UE) 2019/1023, qui peuvent être recueillies par échantillonnage représentatif. Le ministre de la justice tient à jour la description du droit de l'insolvabilité prévue à l'article 86 du règlement (UE) 2015/848 et établit, au plus tard le 22 juillet 2029, la fiche d'informations clés prévue à l'article 51 de la directive (UE) 2026/799, qu'il met à jour dans le mois de toute modification du présent livre.",
+      (
+          "1. "
+          "Les procédures du présent livre relèvent du tribunal des activités économiques lorsque le débiteur exerce une activité commerciale ou artisanale et du tribunal judiciaire dans les autres cas, sous réserve de la compétence internationale déterminée par le règlement (UE) 2015/848. "
+          "Les magistrats qui en ont la charge reçoivent une formation appropriée et disposent de l'expertise nécessaire ; "
+          "les procédures sont traitées de manière efficace en vue d'un déroulement rapide.\n"
+          "2. "
+          "Dans toutes les procédures du présent livre, y compris dans les situations transfrontières, les parties, le praticien et la juridiction peuvent, par des moyens de communication électronique, déclarer les créances, présenter les plans de restructuration, effectuer les notifications aux créanciers et former les contestations et les recours. "
+          "Un portail électronique national, gratuit pour ses utilisateurs, est désigné à cette fin par décret.\n"
+          "3. "
+          "Le teneur du registre tient, au sein du registre mentionné à l'article 7, le registre des procédures d'insolvabilité prévu à l'article 24 du règlement (UE) 2015/848. "
+          "Il y publie dès que possible après l'ouverture : "
+          "la date d'ouverture et, le moment venu, celle de la clôture ; "
+          "la juridiction et la référence de l'affaire ; "
+          "la dénomination de la procédure ; "
+          "le fondement de la compétence internationale ; "
+          "l'identité, le numéro d'immatriculation et le siège ou l'adresse du débiteur ; "
+          "le nom, l'adresse et l'adresse électronique du praticien ; "
+          "le délai de déclaration des créances ; "
+          "la juridiction compétente pour contester la décision d'ouverture et le délai pour le faire. "
+          "Il n'y inscrit aucune autre information, à l'exception de la mention du dépôt au greffe de la liste des créances et de l'état de répartition prévus aux articles 134 et 140. "
+          "L'accès est gratuit. "
+          "Les données à caractère personnel restent accessibles jusqu'à l'expiration d'un délai d'un an après la clôture de la procédure, puis en sont retirées. "
+          "Le teneur du registre est le responsable du traitement.\n"
+          "4. "
+          "À la demande du praticien ou du débiteur non dessaisi d'une procédure ouverte dans un autre État membre, le teneur du registre publie le contenu essentiel de la décision d'ouverture et, le cas échéant, de la décision désignant le praticien. "
+          "L'inscription de la procédure étrangère dans d'autres registres publics n'a lieu qu'à leur demande.\n"
+          "5. "
+          "Les greffes transmettent chaque année au ministre de la justice les données prévues à l'article 29 de la directive (UE) 2019/1023, qui peuvent être recueillies par échantillonnage représentatif. "
+          "Le ministre de la justice tient à jour la description du droit de l'insolvabilité prévue à l'article 86 du règlement (UE) 2015/848 et établit, au plus tard le 22 juillet 2029, la fiche d'informations clés prévue à l'article 51 de la directive (UE) 2026/799, qu'il met à jour dans le mois de toute modification du présent livre."
+      ),
       ue=["32019L1023 (art. 25, 28 et 29)", "32015R0848 (art. 24, 27, 28, 29, 79 et 86)", "32026L0799 (art. 51)"],
       cj=["CJUE 9 mars 2017, Manni, C-398/15 (durée de publication des données au registre)"],
       old="L. 662-1 à L. 662-8 ; R. 621-8 (publicités), R. 662-1 et suivants ; publicité au Bulletin officiel des annonces civiles et commerciales",
       surt="Choix national : registre limité aux mentions obligatoires (faculté de l'art. 24 § 3 du règlement 2015/848 non exercée), accès gratuit sans critère supplémentaire (art. 27 § 2 à 4 non exercés), retrait des données un an après la clôture ; inscription des procédures étrangères dans les autres registres seulement sur demande (art. 29 § 1 non exercé) ; données statistiques par échantillonnage (art. 29 § 5 dir. 2019/1023)."),
     A(121, L6, T61, "Praticiens de l'insolvabilité", "ORDRE_PUBLIC_UE",
-      "1. Ne peut être désignée comme praticien de l'insolvabilité, y compris comme moniteur au sens de l'article 136, qu'une personne inscrite sur la liste nationale des praticiens de l'insolvabilité. L'inscription est de droit pour toute personne physique ou morale qui justifie : a) d'une formation appropriée et de l'expertise nécessaire eu égard à ses responsabilités, attestées par un diplôme sanctionnant au moins cinq années d'études juridiques, économiques ou comptables ou par une expérience professionnelle de trois ans dans le traitement des entreprises en difficulté ; b) de l'absence de condamnation pour des faits contraires à l'honneur ou à la probité et de toute interdiction de gérer ; c) d'une assurance couvrant sa responsabilité professionnelle et d'une garantie de représentation des fonds qu'elle détient. Les avocats, experts-comptables et autres professionnels qui remplissent ces conditions peuvent être inscrits ; aucune profession ne dispose d'un monopole.\n"
-      "2. Le ministre de la justice, autorité mentionnée à l'article 6 pour les praticiens de l'insolvabilité, tient la liste et la publie en ligne avec les informations relatives à la surveillance. Il surveille les praticiens afin que leurs services soient fournis avec efficacité et compétence, et de façon impartiale et indépendante à l'égard des parties. Après une procédure contradictoire, il peut prononcer un avertissement, une suspension d'un an au plus ou la radiation du praticien qui manque à ses devoirs ; ses décisions sont susceptibles de recours devant la juridiction administrative.\n"
-      "3. Le tribunal désigne le praticien sur la liste par une décision motivée, en tenant dûment compte de son expérience et de son expertise, de ses moyens et des caractéristiques de l'affaire, y compris de ses éléments transfrontières. Le débiteur et tout créancier peuvent s'opposer à la désignation ou demander le remplacement du praticien, notamment en cas de conflit d'intérêts. Le praticien peut démissionner ; le tribunal le remplace d'office ou sur demande lorsqu'il manque à ses devoirs. Les conditions de la désignation, de la révocation et de la démission sont fixées par décret de manière claire, transparente et équitable.\n"
-      "4. La rémunération du praticien est fixée par le tribunal selon des critères publiés par décret qui tiennent compte des diligences accomplies, des sommes réalisées et réparties et de la durée de la procédure, de manière cohérente avec un aboutissement efficace de celle-ci. Le moniteur est rémunéré selon l'accord conclu avec le débiteur, dans les conditions de l'article 136. Toute contestation relative à la rémunération est tranchée par le président du tribunal, sous recours devant la cour d'appel.\n"
-      "5. Le praticien et le moniteur sont responsables du dommage causé aux créanciers par un manquement à leurs obligations, commis intentionnellement ou par négligence. Ils sont tenus au secret professionnel.",
+      (
+          "1. "
+          "Ne peut être désignée comme praticien de l'insolvabilité, y compris comme moniteur au sens de l'article 136, qu'une personne inscrite sur la liste nationale des praticiens de l'insolvabilité. "
+          "L'inscription est de droit pour toute personne physique ou morale qui justifie : "
+          "a) d'une formation appropriée et de l'expertise nécessaire eu égard à ses responsabilités, attestées par un diplôme sanctionnant au moins cinq années d'études juridiques, économiques ou comptables ou par une expérience professionnelle de trois ans dans le traitement des entreprises en difficulté ; "
+          "b) de l'absence de condamnation pour des faits contraires à l'honneur ou à la probité et de toute interdiction de gérer ; "
+          "c) d'une assurance couvrant sa responsabilité professionnelle et d'une garantie de représentation des fonds qu'elle détient. "
+          "Les avocats, experts-comptables et autres professionnels qui remplissent ces conditions peuvent être inscrits ; "
+          "aucune profession ne dispose d'un monopole.\n"
+          "2. "
+          "Le ministre de la justice, autorité mentionnée à l'article 6 pour les praticiens de l'insolvabilité, tient la liste et la publie en ligne avec les informations relatives à la surveillance. "
+          "Il surveille les praticiens afin que leurs services soient fournis avec efficacité et compétence, et de façon impartiale et indépendante à l'égard des parties. "
+          "Après une procédure contradictoire, il peut prononcer un avertissement, une suspension d'un an au plus ou la radiation du praticien qui manque à ses devoirs ; "
+          "ses décisions sont susceptibles de recours devant la juridiction administrative.\n"
+          "3. "
+          "Le tribunal désigne le praticien sur la liste par une décision motivée, en tenant dûment compte de son expérience et de son expertise, de ses moyens et des caractéristiques de l'affaire, y compris de ses éléments transfrontières. "
+          "Le débiteur et tout créancier peuvent s'opposer à la désignation ou demander le remplacement du praticien, notamment en cas de conflit d'intérêts. "
+          "Le praticien peut démissionner ; "
+          "le tribunal le remplace d'office ou sur demande lorsqu'il manque à ses devoirs. "
+          "Les conditions de la désignation, de la révocation et de la démission sont fixées par décret de manière claire, transparente et équitable.\n"
+          "4. "
+          "La rémunération du praticien est fixée par le tribunal selon des critères publiés par décret qui tiennent compte des diligences accomplies, des sommes réalisées et réparties et de la durée de la procédure, de manière cohérente avec un aboutissement efficace de celle-ci. "
+          "Le moniteur est rémunéré selon l'accord conclu avec le débiteur, dans les conditions de l'article 136. "
+          "La décision du tribunal peut être contestée devant la cour d'appel ; "
+          "la contestation relative à la rémunération du moniteur est tranchée par le président du tribunal, sous recours devant la même cour.\n"
+          "5. "
+          "Le praticien et le moniteur sont responsables du dommage causé aux créanciers par un manquement à leurs obligations, commis intentionnellement ou par négligence. "
+          "Ils sont tenus au secret professionnel."
+      ),
       ue=["32019L1023 (art. 26 et 27)", "32026L0799 (art. 23 et 34)", "32015R0848 (annexe B)"],
       cj=["Cons. const. 2015-715 DC (professions réglementées et liberté d'entreprendre)"],
       old="L. 811-1 à L. 814-16 (administrateurs et mandataires judiciaires) ; R. 811-1 et suivants ; L. 663-2 et L. 663-3 ; A. 663-1 et suivants (tarif)",
@@ -207,12 +357,36 @@ ARTICLES: list[dict] = [
       old="L. 622-13, L. 622-14, L. 641-11-1, L. 641-12 ; R. 622-13 et suivants",
       surt="Choix national : contrainte limitée aux contrats essentiels (faculté de l'art. 7 § 4, al. 3, dir. 2019/1023 non exercée), avec paiement comptant pour le cocontractant (art. 7 § 4, al. 2) ; exclusion des accords de compensation (art. 7 § 6) ; en liquidation, suppression du droit d'option du liquidateur et des règles spéciales du bail."),
     A(125, L6, T62, "Accès et ouverture ; maintien du débiteur ; redressement judiciaire", "ORDRE_PUBLIC_UE",
-      "1. La sauvegarde est ouverte, à sa seule demande, à toute personne morale de droit privé dont l'insolvabilité est probable, sans autre condition, notamment sans test de viabilité ni limite au nombre de procédures. Le débiteur conserve le contrôle total de ses actifs et la gestion courante de son entreprise.\n"
-      "2. Le tribunal statue dans les quinze jours de la demande. Le jugement qui ouvre une sauvegarde ou un redressement judiciaire est publié au registre des procédures d'insolvabilité ; il est susceptible d'appel par le débiteur et, pour des motifs de compétence internationale, par tout créancier, dans les dix jours de cette publication. La négociation avec les créanciers est libre avant et pendant la sauvegarde ; le tribunal n'intervient que pour ouvrir la procédure, ordonner, prolonger ou lever la suspension des poursuites, autoriser les financements et opérations prévus à l'article 132, valider les plans dans les cas prévus à l'article 129 et statuer sur les contestations.\n"
-      "3. En sauvegarde, le tribunal ne désigne un administrateur judiciaire chargé d'assister le débiteur et les créanciers dans la négociation et la rédaction du plan que : a) lorsque la suspension des poursuites concerne tous les créanciers et qu'il estime cette désignation nécessaire pour préserver les intérêts des parties ; b) lorsque le débiteur demande l'application forcée interclasse prévue à l'article 129 ; c) à la demande du débiteur ou de créanciers représentant la majorité du montant des créances, le coût étant alors supporté par ces créanciers.\n"
-      "4. Le redressement judiciaire est ouvert à l'égard d'une personne morale de droit privé en cessation des paiements, à sa demande ou à celle d'un créancier, ou par conversion d'une sauvegarde. Le jugement désigne un administrateur judiciaire, qui surveille la gestion, en rend compte au tribunal et exerce les actions prévues à l'article 137 ; les actes étrangers à la gestion courante requièrent son accord. Le jugement suspend de plein droit, pendant la durée de la procédure, les poursuites individuelles de tous les créanciers autres que les salariés ; l'article 124 et le paragraphe 5 de l'article 126 s'appliquent. Le plan, présenté par le débiteur, obéit aux articles 127 à 132 et est toujours soumis à la validation du tribunal.\n"
-      "5. Le redressement judiciaire prend fin par le jugement qui valide un plan ou qui autorise la cession de l'entreprise en application de l'article 135 ou de l'article 136. À défaut de plan validé ou de cession autorisée dans les six mois de l'ouverture, délai que le tribunal peut prolonger une fois de six mois, ou à tout moment lorsque le redressement est manifestement impossible, le tribunal prononce la liquidation judiciaire.\n"
-      "6. La sauvegarde prend fin par le jugement qui valide le plan, par la constatation qu'aucun plan n'a été adopté à l'expiration de la suspension des poursuites ou, à défaut de suspension, dans les douze mois de l'ouverture, ou par sa conversion en redressement judiciaire ou en liquidation judiciaire. L'expiration de la suspension sans plan adopté n'entraîne pas, à elle seule, l'ouverture d'une liquidation judiciaire, sauf si les conditions de celle-ci sont réunies.",
+      (
+          "1. "
+          "La sauvegarde est ouverte, à sa seule demande, à toute personne morale de droit privé dont l'insolvabilité est probable, sans autre condition, notamment sans test de viabilité ni limite au nombre de procédures. "
+          "Le débiteur conserve le contrôle total de ses actifs et la gestion courante de son entreprise.\n"
+          "2. "
+          "Le tribunal statue dans les quinze jours de la demande. "
+          "Le jugement qui ouvre une sauvegarde ou un redressement judiciaire est publié au registre des procédures d'insolvabilité ; "
+          "il est susceptible d'appel par le débiteur et, pour des motifs de compétence internationale, par tout créancier, dans les dix jours de cette publication. "
+          "La négociation avec les créanciers est libre avant et pendant la sauvegarde ; "
+          "le tribunal n'intervient que pour ouvrir la procédure, ordonner, prolonger ou lever la suspension des poursuites, autoriser les financements et opérations prévus à l'article 132, valider les plans dans les cas prévus à l'article 129 et statuer sur les contestations.\n"
+          "3. "
+          "En sauvegarde, le tribunal ne désigne un administrateur judiciaire chargé d'assister le débiteur et les créanciers dans la négociation et la rédaction du plan que : "
+          "a) lorsque la suspension des poursuites concerne tous les créanciers et qu'il estime cette désignation nécessaire pour préserver les intérêts des parties ; "
+          "b) lorsque le débiteur demande l'application forcée interclasse prévue à l'article 129 ; "
+          "c) à la demande du débiteur ou de créanciers représentant la majorité du montant des créances, le coût étant alors supporté par ces créanciers.\n"
+          "4. "
+          "Le redressement judiciaire est ouvert à l'égard d'une personne morale de droit privé en cessation des paiements, à sa demande ou à celle d'un créancier, ou par conversion d'une sauvegarde. "
+          "Le jugement désigne un administrateur judiciaire, qui surveille la gestion, en rend compte au tribunal et exerce les actions prévues à l'article 137 ; "
+          "les actes étrangers à la gestion courante requièrent son accord. "
+          "Le jugement suspend de plein droit, pendant la durée de la procédure, les poursuites individuelles de tous les créanciers autres que les salariés ; "
+          "l'article 124 et le paragraphe 5 de l'article 126 s'appliquent. "
+          "Le plan, présenté par le débiteur, obéit aux articles 127 à 132 et est toujours soumis à la validation du tribunal.\n"
+          "5. "
+          "Le redressement judiciaire prend fin par le jugement qui valide un plan ou qui autorise la cession de l'entreprise en application de l'article 135 ou de l'article 136. "
+          "Le jugement qui autorise la cession sans valider de plan prononce la liquidation judiciaire, pour l'établissement des créances et la répartition du prix selon les articles 134 et 140. "
+          "À défaut de plan validé ou de cession autorisée dans les six mois de l'ouverture, délai que le tribunal peut prolonger une fois de six mois, ou à tout moment lorsque le redressement est manifestement impossible, le tribunal prononce la liquidation judiciaire.\n"
+          "6. "
+          "La sauvegarde prend fin par le jugement qui valide le plan, par la constatation qu'aucun plan n'a été adopté à l'expiration de la suspension des poursuites ou, à défaut de suspension, dans les douze mois de l'ouverture, ou par sa conversion en redressement judiciaire ou en liquidation judiciaire. "
+          "L'expiration de la suspension sans plan adopté n'entraîne pas, à elle seule, l'ouverture d'une liquidation judiciaire, sauf si les conditions de celle-ci sont réunies."
+      ),
       ue=["32019L1023 (art. 4 et 5)", "32015R0848 (annexe A, rédaction 2025/2073)"],
       old="L. 620-1, L. 620-2, L. 621-1 à L. 621-12, L. 622-1, L. 631-1 à L. 631-9, L. 631-12 ; R. 621-1 et suivants, R. 631-1 et suivants",
       surt="Choix national : accès réservé au débiteur (faculté de l'art. 4 § 8 dir. 2019/1023 non exercée), sans test de viabilité ni limitation du nombre d'accès (art. 4 § 2 à 4 non exercés) ; cadre hybride, le juge n'intervenant que lorsque c'est nécessaire (art. 4 § 5 et 6) ; administrateur judiciaire désigné en sauvegarde dans les seuls cas imposés par l'art. 5 § 3 ; redressement judiciaire limité à six mois prolongeables une fois et converti en liquidation à défaut de plan ou de cession ; suppression du juge-commissaire, du mandataire judiciaire et de la période d'observation."),
@@ -287,10 +461,23 @@ ARTICLES: list[dict] = [
       old="L. 640-1 à L. 641-15, L. 644-1 à L. 644-6, L. 663-1 ; R. 640-1 et suivants",
       surt="Choix national : ouverture sans condition de suffisance d'actif ; suppression de l'ouverture d'office et sur saisine du ministère public et du maintien de l'activité au-delà de trois mois ; liquidation simplifiée réservée aux micro-entreprises (faculté de l'art. 4 § 5 dir. 2026/799 exercée) ; procédure unique pour les dettes de l'entrepreneur (art. 24 § 2 dir. 2019/1023)."),
     A(134, L6, T63, "Créances : déclaration, information des créanciers, vérification", "ORDRE_PUBLIC_UE",
-      "1. Dès l'ouverture d'une liquidation judiciaire, le liquidateur informe individuellement et sans délai les créanciers connus, y compris ceux qui ont leur résidence habituelle, leur domicile ou leur siège dans un autre État membre, au moyen du formulaire type établi en application du règlement (UE) 2015/848 pour ces derniers, en indiquant le délai de déclaration, les conséquences de son inobservation et les modalités de déclaration.\n"
-      "2. Les créanciers dont la créance est née avant le jugement d'ouverture, à l'exception des salariés dont les créances sont établies selon le code du travail, la déclarent au liquidateur dans un délai de deux mois à compter de la publication du jugement au registre des procédures d'insolvabilité. La déclaration indique le montant de la créance, son échéance et les sûretés qui la garantissent ; elle peut être faite par tout moyen, notamment électronique, sans ministère d'avocat, en français ou, pour les créanciers étrangers, au moyen du formulaire type et dans toute langue officielle des institutions de l'Union, le liquidateur pouvant demander une traduction en français ou en anglais, langue que la France déclare accepter au titre de l'article 55, paragraphe 5, du règlement (UE) 2015/848. Le créancier qui n'a pas déclaré dans le délai ne participe qu'aux répartitions faites après sa déclaration.\n"
-      "3. Le liquidateur vérifie les créances et établit, dans les six mois de l'expiration du délai de déclaration, la liste des créances avec ses propositions d'admission ou de rejet ; il informe le créancier dont il conteste la créance, qui peut présenter ses observations. La liste est déposée au greffe et publiée ; le débiteur, les créanciers et le liquidateur peuvent la contester devant le tribunal dans le délai d'un mois à compter de la publication de la mention de son dépôt au registre des procédures d'insolvabilité. Le tribunal statue sur les contestations.\n"
-      "4. Les créances chirographaires ne sont pas vérifiées lorsqu'il apparaît que l'actif ne permettra pas de les payer.",
+      (
+          "1. "
+          "Dès l'ouverture d'une liquidation judiciaire, le liquidateur informe individuellement et sans délai les créanciers connus, y compris ceux qui ont leur résidence habituelle, leur domicile ou leur siège dans un autre État membre, au moyen du formulaire type établi en application du règlement (UE) 2015/848 pour ces derniers, en indiquant le délai de déclaration, les conséquences de son inobservation et les modalités de déclaration.\n"
+          "2. "
+          "Les créanciers dont la créance est née avant le jugement d'ouverture, à l'exception des salariés, dont les créances sont relevées par le liquidateur et peuvent être contestées devant la juridiction du travail, la déclarent au liquidateur dans un délai de deux mois à compter de la publication du jugement au registre des procédures d'insolvabilité. "
+          "La déclaration indique le montant de la créance, son échéance et les sûretés qui la garantissent ; "
+          "elle peut être faite par tout moyen, notamment électronique, sans ministère d'avocat, en français ou, pour les créanciers étrangers, au moyen du formulaire type et dans toute langue officielle des institutions de l'Union, le liquidateur pouvant demander une traduction en français ou en anglais, langue que la France déclare accepter au titre de l'article 55, paragraphe 5, du règlement (UE) 2015/848. "
+          "Le créancier qui n'a pas déclaré dans le délai ne participe qu'aux répartitions faites après sa déclaration.\n"
+          "3. "
+          "Le liquidateur vérifie les créances et établit, dans les six mois de l'expiration du délai de déclaration, la liste des créances avec ses propositions d'admission ou de rejet ; "
+          "il informe le créancier dont il conteste la créance, qui peut présenter ses observations. "
+          "La liste est déposée au greffe et publiée ; "
+          "le débiteur, les créanciers et le liquidateur peuvent la contester devant le tribunal dans le délai d'un mois à compter de la publication de la mention de son dépôt au registre des procédures d'insolvabilité. "
+          "Le tribunal statue sur les contestations.\n"
+          "4. "
+          "Les créances chirographaires ne sont pas vérifiées lorsqu'il apparaît que l'actif ne permettra pas de les payer."
+      ),
       ue=["32015R0848 (art. 53, 54 et 55)", "32019L1023 (art. 28)"],
       old="L. 622-24 à L. 622-27, L. 624-1 à L. 624-3-1, L. 641-3, L. 641-4 ; R. 622-21 et suivants, R. 624-1 et suivants",
       surt="Choix national : délai unique de deux mois, au-delà du plancher de trente jours du règlement 2015/848 (art. 55 § 6) ; la forclusion et le relevé de forclusion sont remplacés par la participation aux seules répartitions ultérieures ; anglais déclaré accepté pour les traductions (art. 55 § 5) ; vérification allégée des créances chirographaires."),
@@ -350,10 +537,29 @@ ARTICLES: list[dict] = [
       old="L. 621-10, L. 621-11, L. 641-1-1 (contrôleurs) ; R. 621-24 et suivants",
       surt="Choix national : comité réservé aux grandes entreprises (art. 1 § 6 dir. 2026/799) et écarté lorsque son coût excède ses avantages (art. 44 § 3) ; rôle consultatif, sans secrétaire ni conseil aux frais de la masse (facultés des art. 48 § 1, al. 2, et § 3 non exercées) ; fonctions non rémunérées et responsabilité limitée à la faute intentionnelle ou à la négligence grave (art. 49 et 50 § 1 a)) ; vote écrit admis (art. 47 § 3) ; suppression des contrôleurs."),
     A(140, L6, T63, "Répartition et ordre des paiements", "ORDRE_PUBLIC_MINIMAL",
-      "1. Le produit de la réalisation des actifs est réparti dans l'ordre suivant, qui constitue le classement normal des priorités en liquidation au sens du présent livre : a) les créanciers titulaires d'une sûreté réelle sont payés, selon le rang de leur sûreté, sur le prix du bien qui en est grevé, déduction faite des frais de sa conservation et de sa réalisation ; pour le surplus, ils sont chirographaires ; b) sont ensuite payés les frais de la procédure, y compris la rémunération du praticien et, en cas de cession prénégociée, celle du moniteur, ainsi que les créances nées régulièrement après le jugement d'ouverture pour les besoins de la procédure ou de la poursuite autorisée de l'activité, y compris les financements intermédiaires autorisés par le tribunal ; c) les créanciers chirographaires sont ensuite payés au marc le franc, à proportion de leurs créances admises ; d) les créances subordonnées par convention ou par la loi ne sont payées qu'après eux.\n"
-      "2. Les créances des salariés, et celles de l'institution de garantie qui les a payées, sont réglées selon le rang et la garantie que leur assure le code du travail en application de la directive 2008/94/CE.\n"
-      "3. Aucun autre privilège ni aucune autre sûreté légale, générale ou spéciale, n'est opposable à la procédure, notamment ceux du Trésor public, des organismes de sécurité sociale et des autres créanciers publics, sauf si un acte de l'Union l'exige, et sous réserve de l'article 150, paragraphe 5. Aucune sûreté ne peut être inscrite après le jugement d'ouverture pour une créance antérieure.\n"
-      "4. Le liquidateur procède à des répartitions provisionnelles dès que les fonds le permettent. Il dépose au greffe un état de répartition, que tout intéressé peut contester devant le tribunal dans le délai d'un mois à compter de la publication de la mention de son dépôt au registre des procédures d'insolvabilité. Les sommes non réclamées sont consignées à la Caisse des dépôts et consignations.",
+      (
+          (
+              "1. "
+              "Le produit de la réalisation des actifs est réparti dans l'ordre suivant, qui constitue le classement normal des priorités en liquidation au sens du présent livre : "
+              "a) les créanciers titulaires d'une sûreté réelle sont payés, selon le rang de leur sûreté, sur le prix du bien qui en est grevé, déduction faite des frais de sa conservation et de sa réalisation ; "
+              "pour le surplus, ils sont chirographaires ; "
+              "b) sont ensuite payés les frais de la procédure, y compris la rémunération du praticien et, en cas de cession prénégociée, celle du moniteur, ainsi que les créances nées régulièrement après le jugement d'ouverture pour les besoins de la procédure ou de la poursuite autorisée de l'activité, y compris les financements intermédiaires autorisés par le tribunal ; "
+              "c) les créanciers chirographaires sont ensuite payés au marc le franc, à proportion de leurs créances admises ; "
+              "d) les créances subordonnées par convention ou par la loi ne sont payées qu'après eux.\n"
+              "2. "
+              "Les créances des salariés, et celles de l'institution de garantie qui les a payées, sont, par dérogation au paragraphe 1, payées avant toute autre créance pour les rémunérations des soixante derniers jours de travail précédant l'ouverture et les indemnités de congés payés, dans la limite mensuelle de deux fois le plafond de la sécurité sociale ; "
+              "le surplus, dans la limite des rémunérations des six mois précédant l'ouverture et des indemnités de rupture, est payé après les créances mentionnées au b) et avant les créances chirographaires ; "
+              "au-delà, ces créances sont chirographaires. "
+              "L'institution de garantie prévue à l'article 55 du Code du travail minimal est subrogée dans les droits des salariés qu'elle a payés.\n"
+              "3. "
+              "Aucun autre privilège ni aucune autre sûreté légale, générale ou spéciale, n'est opposable à la procédure, notamment ceux du Trésor public, des organismes de sécurité sociale et des autres créanciers publics, sauf si un acte de l'Union l'exige, et sous réserve de l'article 150, paragraphe 5. "
+              "Aucune sûreté ne peut être inscrite après le jugement d'ouverture pour une créance antérieure.\n"
+              "4. "
+              "Le liquidateur procède à des répartitions provisionnelles dès que les fonds le permettent. "
+              "Il dépose au greffe un état de répartition, que tout intéressé peut contester devant le tribunal dans le délai d'un mois à compter de la publication de la mention de son dépôt au registre des procédures d'insolvabilité. "
+              "Les sommes non réclamées sont consignées à la Caisse des dépôts et consignations."
+          )
+      ),
       ue=["32015R0848 (art. 7)", "32008L0094 (art. 3 et 4)"],
       cj=["Art. 2 et 17 DDHC (égalité des créanciers et propriété des sûretés constituées)"],
       old="L. 622-17, L. 641-13, L. 643-1 à L. 643-8 ; privilèges du Trésor (code général des impôts) et des organismes sociaux (code de la sécurité sociale) en tant qu'ils s'exercent dans les procédures collectives",
@@ -367,13 +573,27 @@ ARTICLES: list[dict] = [
       old="L. 643-9 à L. 643-13 ; R. 643-16 et suivants",
       surt="Choix national : délai d'examen de la clôture limité à deux ans (un an en liquidation simplifiée) ; reprise des poursuites limitée aux créances exclues de la remise et à la fraude."),
     A(142, L6, T64, "Remise de dettes des entrepreneurs", "ORDRE_PUBLIC_UE",
-      "1. L'entrepreneur en cessation des paiements a accès à la liquidation judiciaire, qui peut conduire à une remise de dettes totale, sans condition de cessation de son activité ni plan de remboursement. Les associés personnes physiques qui répondent indéfiniment des dettes d'une société peuvent obtenir l'ouverture d'une liquidation judiciaire à leur égard et la remise de dettes, même si aucune procédure n'a pu être ouverte contre la société faute d'actifs suffisants.\n"
-      "2. L'entrepreneur est libéré de plein droit de ses dettes restantes à la clôture de la liquidation et, en tout état de cause, à l'expiration d'un délai de trois ans à compter du jugement d'ouverture, sans qu'il soit nécessaire de saisir à nouveau le tribunal. La remise ne fait pas obstacle à la poursuite de la réalisation et de la répartition des actifs qui faisaient partie de la masse à l'expiration de ce délai.\n"
-      "3. Sont exclues de la remise les dettes issues de condamnations pénales, les dettes alimentaires, les dettes nées après le jugement d'ouverture et les frais de la procédure ; les dettes garanties n'en sont exclues qu'à concurrence de la valeur du bien grevé, sur lequel la sûreté subsiste.\n"
-      "4. Lorsque l'entrepreneur a agi de manière malhonnête ou de mauvaise foi à l'égard de ses créanciers ou d'autres parties prenantes lorsqu'il s'est endetté, durant la procédure ou lors du remboursement de ses dettes, notamment en dissimulant ou en détournant des actifs, en augmentant frauduleusement son passif ou en fournissant sciemment des informations fausses, le tribunal, saisi par le liquidateur ou par un créancier avant l'expiration du délai de remise ou dans l'année de la découverte des faits, refuse ou restreint la remise, la révoque ou en reporte l'effet de trois ans au plus. Aucune autre restriction n'est apportée à la remise de dettes.\n"
-      "5. Les dettes professionnelles et les dettes personnelles de l'entrepreneur sont traitées dans la même procédure, dans les conditions du paragraphe 3 de l'article 133.\n"
-      "6. Toute déchéance du droit d'accéder à une activité commerciale, industrielle, artisanale ou libérale ou de l'exercer, prévue par une loi au seul motif de l'insolvabilité de l'entrepreneur, prend fin de plein droit au plus tard à la date de la remise de dettes. L'entrepreneur libéré de ses dettes a accès aux dispositifs existants de soutien professionnel aux entrepreneurs et à l'information prévue à l'article 122.\n"
-      "7. La situation des personnes physiques qui ne sont pas des entrepreneurs relève du code de la consommation.",
+      (
+          "1. "
+          "L'entrepreneur en cessation des paiements a accès à la liquidation judiciaire, qui peut conduire à une remise de dettes totale, sans condition de cessation de son activité ni plan de remboursement. "
+          "Les associés personnes physiques qui répondent indéfiniment des dettes d'une société peuvent obtenir l'ouverture d'une liquidation judiciaire à leur égard et la remise de dettes, même si aucune procédure n'a pu être ouverte contre la société faute d'actifs suffisants.\n"
+          "2. "
+          "L'entrepreneur est libéré de plein droit de ses dettes restantes à la clôture de la liquidation et, en tout état de cause, à l'expiration d'un délai de trois ans à compter du jugement d'ouverture, sans qu'il soit nécessaire de saisir à nouveau le tribunal. "
+          "La remise ne fait pas obstacle à la poursuite de la réalisation et de la répartition des actifs qui faisaient partie de la masse à l'expiration de ce délai.\n"
+          "3. "
+          "Sont exclues de la remise les dettes issues de condamnations pénales, les dettes alimentaires, les dettes nées après le jugement d'ouverture et les frais de la procédure ; "
+          "les dettes garanties n'en sont exclues qu'à concurrence de la valeur du bien grevé, sur lequel la sûreté subsiste.\n"
+          "4. "
+          "Lorsque l'entrepreneur a agi de manière malhonnête ou de mauvaise foi à l'égard de ses créanciers ou d'autres parties prenantes lorsqu'il s'est endetté, durant la procédure ou lors du remboursement de ses dettes, notamment en dissimulant ou en détournant des actifs, en augmentant frauduleusement son passif ou en fournissant sciemment des informations fausses, le tribunal, saisi par le liquidateur ou par un créancier avant l'expiration du délai de remise ou dans l'année de la découverte des faits, refuse ou restreint la remise, la révoque ou en reporte l'effet de trois ans au plus. "
+          "Aucune autre restriction n'est apportée à la remise de dettes.\n"
+          "5. "
+          "Les dettes professionnelles et les dettes personnelles de l'entrepreneur sont traitées dans la même procédure, dans les conditions du paragraphe 3 de l'article 133.\n"
+          "6. "
+          "Toute déchéance du droit d'accéder à une activité commerciale, industrielle, artisanale, agricole ou libérale ou de l'exercer, prévue par une loi au seul motif de l'insolvabilité de l'entrepreneur, prend fin de plein droit au plus tard à la date de la remise de dettes. "
+          "L'entrepreneur libéré de ses dettes a accès aux dispositifs existants de soutien professionnel aux entrepreneurs et à l'information prévue à l'article 122.\n"
+          "7. "
+          "La situation des personnes physiques qui ne sont pas des entrepreneurs relève du code de la consommation."
+      ),
       ue=["32019L1023 (art. 20 à 24)", "32026L0799 (art. 4)"],
       cj=["Art. 4 DDHC (liberté d'entreprendre)"],
       old="L. 643-11 à L. 643-13, L. 645-1 à L. 645-12, L. 681-1 à L. 681-3",

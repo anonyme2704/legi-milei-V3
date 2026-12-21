@@ -1,6 +1,6 @@
 # Code de la mutualité minimal (V2.2 — 42 articles)
 
-- **Remplace** : 532 articles (93,340 mots) → **42 articles (1,849 mots)** (`-92.11 %`).
+- **Remplace** : 532 articles (93,340 mots) → **42 articles (1,885 mots)** (`-92.11 %`).
 
 ## Livre I — Liberté mutualiste, gouvernance et transparence des frais
 
@@ -52,7 +52,7 @@ Le Conseil supérieur de la mutualité est supprimé.
 ### Article 10 — Audit annuel indépendant par commissaire aux comptes
 *Plancher UE · Dir. 2013/34/UE & Dir. 2006/43/CE ; Fiabilité financière*
 
-Les comptes annuels des mutuelles agréées, ainsi que ceux des autres mutuelles dépassant deux des seuils prévus à l'article L612-1 du code de commerce, sont certifiés par un commissaire aux comptes et publiés en open data.
+Les comptes annuels des mutuelles agréées, ainsi que ceux des autres mutuelles dépassant deux des trois seuils qui définissent la petite entreprise à l'article 76 du Code de commerce minimal, sont certifiés par un commissaire aux comptes et publiés en open data.
 
 ### Article 11 — Liberté des activités sociales, de prévention et d'entraide (ex-Livre III)
 *Souplesse libérale · Centres optiques, dentaires et EHPAD mutualistes soumis au droit commun sans privilège ni entrave*
@@ -99,7 +99,7 @@ Les surtaxes fiscales sectorielles affectées sur les contrats complémentaires 
 ### Article 19 — Libre choix individuel de la complémentaire santé (fin du monopole collectif forcé)
 *Souplesse libérale · Dérogation à l'art. L911-7 CSS ; Régime fiscal et social aligné*
 
-Par dérogation au premier alinéa de l'article L911-7 du code de la sécurité sociale, le salarié qui justifie d'une couverture individuelle respectant l'article 41 peut demander à être dispensé de la couverture collective. Dans ce cas, l'employeur lui verse une somme égale à sa contribution à la couverture collective. Cette somme suit le régime fiscal et social applicable à la contribution de l'employeur au financement de la couverture collective.
+Le salarié qui justifie d'une couverture individuelle respectant l'article 41 peut demander à être dispensé de la couverture collective. Dans ce cas, l'employeur lui verse une somme égale à sa contribution à la couverture collective. Cette somme suit le régime fiscal et social applicable à la contribution de l'employeur au financement de la couverture collective.
 
 ### Article 20 — Remboursement rapide des soins sous cinq jours ouvrés
 *Souplesse libérale · Télétransmission fluide et qualité de service*
@@ -144,7 +144,7 @@ Toutes les adhésions, demandes de remboursement et résiliations s'effectuent p
 ### Article 28 — Droit à la portabilité des droits acquis en prévoyance
 *Souplesse libérale · Art. L911-8 CSS ; Mobilité professionnelle sécurisée*
 
-La portabilité des garanties collectives des anciens salariés est régie par l'article L911-8 du code de la sécurité sociale. Les clauses contractuelles ne peuvent qu'améliorer ce régime.
+La portabilité des garanties collectives des anciens salariés est régie par l'article L. 911-8 du code de la sécurité sociale, qui demeure en vigueur par dérogation à l'article 59 du Code de la sécurité sociale minimal. Les clauses contractuelles ne peuvent qu'améliorer ce régime.
 
 ## Livre III — Contrôle prudentiel, transition et abrogation
 
@@ -211,7 +211,7 @@ Le présent code entre en vigueur six mois après sa promulgation.
 ### Article 41 — Principes mutualistes d'ordre public (non-sélection médicale et dévolution)
 *Constitution · Alinéa 11 Préambule 1946 ; Art. 34 Const.*
 
-I. En matière de frais de santé, les mutuelles ne peuvent recueillir aucune information médicale lors de l'adhésion. Elles ne peuvent fixer les cotisations en fonction de l'état de santé de l'adhérent, et ce dans les contrats individuels comme collectifs. II. Les cotisations ne peuvent être modulées qu'en fonction du revenu, de la durée d'appartenance, du régime de sécurité sociale, du lieu de résidence, du nombre d'ayants droit et de l'âge, dans des conditions définies par les statuts. III. Les excédents ne peuvent être distribués aux membres. En cas de dissolution, l'actif net est dévolu à une autre mutuelle, à une union ou au fonds de garantie mentionné à l'article 30.
+I. En matière de frais de santé, les mutuelles ne peuvent recueillir aucune information médicale lors de l'adhésion. Elles ne peuvent fixer les cotisations en fonction de l'état de santé de l'adhérent, et ce dans les contrats individuels comme collectifs. II. Les cotisations ne peuvent être modulées qu'en fonction du revenu, de la durée d'appartenance, du régime de sécurité sociale, du lieu de résidence, du nombre d'ayants droit et de l'âge, dans des conditions définies par les statuts. III. Les excédents ne peuvent être distribués aux membres. En cas de dissolution, l'actif net est dévolu à une autre mutuelle, à une union ou au fonds de garantie mentionné à l'article 30. IV. Pour la couverture du panier de soins essentiels, la prime est fixée selon les seules règles de l'article 13 du Code de la sécurité sociale minimal.
 
 ### Article 42 — Coordination inter-codes et relais normatif
 *Constitution · Sécurité juridique et continuité des autorisations*

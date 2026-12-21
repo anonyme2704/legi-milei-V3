@@ -1,6 +1,6 @@
 # Code des douanes minimal (V2.2 — 47 articles)
 
-- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,415 mots)** (`-96.53 %`).
+- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,663 mots)** (`-96.53 %`).
 
 ## Livre I — Application directe du Code des douanes de l'Union et fluidité des échanges
 
@@ -79,7 +79,7 @@ L'action opérationnelle de l'administration des douanes est concentrée en prio
 ### Article 15 — Contrôle des mouvements d'argent liquide aux frontières externes (Règl. 2018/1672)
 *Plancher UE · Règl. (UE) 2018/1672 (Argent liquide >= 10 000 € aux frontières externes UE)*
 
-Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale redondante de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; la décision est susceptible de recours devant le juge des libertés et de la détention et l'argent est restitué dès que la retenue cesse.
+Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale redondante de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; le porteur et le propriétaire des sommes peuvent contester la décision devant le juge des libertés et de la détention dans un délai de quinze jours à compter de sa notification et l'argent est restitué dès que la retenue cesse. Le manquement intentionnel à l'obligation de déclaration est puni d'une amende au plus égale à 50 % du montant de l'argent liquide non déclaré.
 
 ### Article 16 — Retenue douanière anti-contrefaçon (Règl. 608/2013)
 *Plancher UE · Règl. (UE) 608/2013 (Respect des droits de propriété intellectuelle en douane)*
@@ -119,7 +119,7 @@ Les franchises en valeur et en quantités applicables aux bagages personnels des
 ### Article 23 — Vente ou destruction transparente des marchandises saisies définitivement
 *Souplesse libérale · Affectation budgétaire transparente au budget de l'État*
 
-Les marchandises confisquées par décision judiciaire définitive sont détruites lorsqu'elles sont illicites ou vendues aux enchères publiques au profit du budget général de l'État. La destruction de marchandises saisies avant jugement intervient conformément à l'article 23 du règlement (UE) n° 608/2013 ou à l'article 41-5 du code de procédure pénale, après constat contradictoire et conservation d'échantillons probatoires.
+Les marchandises confisquées par décision judiciaire définitive sont détruites lorsqu'elles sont illicites ou vendues aux enchères publiques au profit du budget général de l'État. La destruction de marchandises saisies avant jugement intervient conformément à l'article 23 du règlement (UE) n° 608/2013 ou sur décision du procureur de la République, après constat contradictoire et conservation d'échantillons probatoires.
 
 ### Article 24 — Protection des agents des douanes dans l'exercice de leurs missions
 *Ordre public minimal · Protection fonctionnelle et sécurité des agents*
@@ -136,12 +136,12 @@ En dehors des points de passage frontaliers externes, ports et aéroports intern
 ### Article 26 — Visites domiciliaires uniquement sur ordonnance du juge judiciaire (Art. 66 Const.)
 *Constitution · Art. 66 Const. ; Inviolabilité du domicile et contrôle du JLD*
 
-Toute visite de locaux d'habitation ou professionnels privés par les douanes requiert une ordonnance préalable motivée du juge des libertés et de la détention, exécutée sous son contrôle effectif avec droit à l'assistance d'un avocat. En cas d'urgence résultant d'un flagrant délit douanier, l'autorisation du juge des libertés et de la détention peut être délivrée par tout moyen et confirmée par écrit dans les vingt-quatre heures, ou la perquisition est conduite exclusivement par un officier de police judiciaire ou un officier de douane judiciaire dans les conditions des articles 28-1 et 56 à 59 du code de procédure pénale.
+Toute visite de locaux d'habitation ou professionnels privés par les douanes requiert une ordonnance préalable motivée du juge des libertés et de la détention, exécutée sous son contrôle effectif avec droit à l'assistance d'un avocat. En cas d'urgence résultant d'un flagrant délit douanier, l'autorisation du juge des libertés et de la détention peut être délivrée par tout moyen et confirmée par écrit dans les vingt-quatre heures, ou la perquisition est conduite exclusivement par un officier de police judiciaire ou un officier de douane judiciaire dans les conditions des articles 17 et 23 du Code de procédure pénale minimal. Est officier de douane judiciaire l'agent des douanes habilité par arrêté conjoint des ministres chargés de la justice et du budget ; il exerce, sous la direction du procureur de la République, les pouvoirs d'un officier de police judiciaire pour les infractions au présent code. L'ordonnance et le déroulement de la visite peuvent être contestés devant le premier président de la cour d'appel dans un délai de quinze jours à compter de la remise du procès-verbal.
 
 ### Article 27 — Retenue douanière alignée sur les garanties de la garde à vue
 *Constitution · Art. 66 Const. ; Art. 9 & 16 DDHC*
 
-En cas de flagrant délit douanier puni d'une peine d'emprisonnement et lorsque la mesure est justifiée par les nécessités de l'enquête, les agents peuvent placer la personne en retenue douanière, après en avoir informé immédiatement le procureur de la République. La durée de la retenue est de vingt-quatre heures au plus. Elle peut être prolongée une fois, pour la même durée, sur autorisation écrite et motivée de ce magistrat. La personne bénéficie dès la première heure des droits prévus aux articles 63-1 à 63-4-3 du code de procédure pénale. La durée de la retenue s'impute sur celle de la garde à vue. Les agents des douanes peuvent recourir à des experts techniques externes qualifiés pour examiner ou analyser les marchandises, supports ou objets saisis. En dehors de toute contrainte, ils peuvent recueillir les déclarations des personnes concernées par un contrôle dans le cadre d'une audition libre, dans le respect des droits de la défense, après notification du droit de quitter les lieux à tout moment, du droit de se taire et, pour un délit puni d'emprisonnement, du droit à l'assistance d'un avocat.
+En cas de flagrant délit douanier puni d'une peine d'emprisonnement et lorsque la mesure est justifiée par les nécessités de l'enquête, les agents peuvent placer la personne en retenue douanière, après en avoir informé immédiatement le procureur de la République. La durée de la retenue est de vingt-quatre heures au plus. Elle peut être prolongée une fois, pour la même durée, sur autorisation écrite et motivée de ce magistrat. La personne bénéficie dès la première heure des droits prévus aux articles 20, 21 et 81 du Code de procédure pénale minimal. La durée de la retenue s'impute sur celle de la garde à vue. Les agents des douanes peuvent recourir à des experts techniques externes qualifiés pour examiner ou analyser les marchandises, supports ou objets saisis. En dehors de toute contrainte, ils peuvent recueillir les déclarations des personnes concernées par un contrôle dans le cadre d'une audition libre, dans le respect des droits de la défense, après notification du droit de quitter les lieux à tout moment, du droit de se taire et, pour un délit puni d'emprisonnement, du droit à l'assistance d'un avocat.
 
 ### Article 28 — Droit à l'erreur douanier et fin de la présomption de culpabilité napoléonienne
 *Constitution + Souplesse · Art. 9 DDHC ; Fin de la pénalisation automatique (99,1 % d'articles sanctionnateurs)*
@@ -151,7 +151,7 @@ Lorsqu'un opérateur de bonne foi rectifie spontanément, ou à la première dem
 ### Article 29 — Proportionnalité stricte des sanctions douanières (Art. 42 CDU & Art. 8 DDHC)
 *Plancher UE + Constitution · Règl. (UE) 952/2013, art. 42 ; Art. 8 DDHC (Fin des amendes à 200-300 % de la valeur)*
 
-Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes confiscatoires multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées. Les manquements non intentionnels aux obligations déclaratives sont punis d'une amende au plus égale au double des droits éludés. Lorsqu'aucun droit n'est éludé, l'amende est comprise entre 150 € et 1 500 € par déclaration.
+Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes confiscatoires multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées. Les manquements non intentionnels aux obligations déclaratives sont punis d'une amende au plus égale au double des droits éludés. Lorsqu'aucun droit n'est éludé, l'amende est comprise entre 150 € et 1 500 € par déclaration. Ces amendes sont prononcées par l'administration des douanes, après la procédure contradictoire de l'article 9, et contestées dans les conditions de l'article 32.
 
 ### Article 30 — Répression pénale ferme réservée à la contrebande et aux trafics graves
 *Constitution · Ciblage pénal sur les trafiquants organisés*
@@ -171,7 +171,7 @@ Conformément à l'article 44 du règlement (UE) n° 952/2013, les décisions do
 ### Article 33 — Prescription uniforme de trois ans
 *Plancher UE · Règl. (UE) 952/2013, art. 103*
 
-L'action en recouvrement de la dette douanière se prescrit par trois ans conformément au CDU, sauf manœuvre pénalement qualifiée. Le même délai de trois ans s'applique, à peine de forclusion, à l'action en recouvrement et en répétition des droits, redevances et taxes annexes recouvrés par l'administration des douanes.
+L'action en recouvrement de la dette douanière se prescrit par trois ans conformément au CDU, ce délai étant porté à cinq ans lorsque la dette est née d'un acte passible de poursuites pénales. Le même délai de trois ans s'applique, à peine de forclusion, à l'action en recouvrement et en répétition des droits, redevances et taxes annexes recouvrés par l'administration des douanes.
 
 ### Article 34 — Droit de communication ciblé et respect du RGPD
 *Constitution · Protection des données des entreprises et particuliers*
@@ -223,7 +223,7 @@ Tous les trois ans, une évaluation indépendante compare la fluidité douanièr
 ### Article 43 — Cohérence avec le Code général des impôts
 *Constitution · Sécurité juridique*
 
-Les règles relatives à la TVA et aux accises relèvent du code général des impôts.
+Les règles relatives à la TVA relèvent du Code général des impôts minimal et celles relatives aux accises du Code des impositions sur les biens et services minimal.
 
 ### Article 44 — Abrogation intégrale des 1 354 articles du Code des douanes antérieur
 *Souplesse libérale · Simplification radicale : 1 354 articles (111 742 mots) -> 47 articles*
@@ -238,7 +238,7 @@ Le présent code entre en vigueur le premier jour du dix-huitième mois suivant 
 ### Article 46 — Délits douaniers, peines et confiscation
 *Constitution · Art. 8 DDHC ; Art. 34 Const. ; Légalité des délits et des peines*
 
-I. Constitue un délit douanier, puni de trois ans d'emprisonnement et d'une amende comprise entre une et deux fois la valeur de l'objet de la fraude : l'importation, l'exportation ou la détention, sans déclaration ou en violation d'une prohibition, de marchandises prohibées ; toute manœuvre intentionnelle ayant pour objet d'éluder des droits ou taxes, ou d'obtenir indûment un avantage attaché à l'importation ou à l'exportation. II. Les peines sont portées à dix ans d'emprisonnement et à une amende pouvant atteindre cinq fois la valeur de l'objet de la fraude lorsque les faits sont commis en bande organisée ou portent sur des stupéfiants, armes, explosifs, espèces protégées ou marchandises contrefaisantes dangereuses pour la santé ou la sécurité. III. Est puni des peines du II le fait d'apporter son concours à une opération de placement, de dissimulation ou de conversion du produit d'un délit prévu au présent article. IV. Le juge peut prononcer la confiscation de l'objet de la fraude, des moyens de transport et des produits de l'infraction, dans les conditions de l'article 131-21 du code pénal.
+I. Constitue un délit douanier, puni de trois ans d'emprisonnement et d'une amende comprise entre une et deux fois la valeur de l'objet de la fraude : l'importation, l'exportation ou la détention, sans déclaration ou en violation d'une prohibition, de marchandises prohibées ; toute manœuvre intentionnelle ayant pour objet d'éluder des droits ou taxes, ou d'obtenir indûment un avantage attaché à l'importation ou à l'exportation. II. Les peines sont portées à dix ans d'emprisonnement et à une amende pouvant atteindre cinq fois la valeur de l'objet de la fraude lorsque les faits sont commis en bande organisée ou portent sur des stupéfiants, armes, explosifs, espèces protégées ou marchandises contrefaisantes dangereuses pour la santé ou la sécurité. III. Est puni des peines du II le fait d'apporter son concours à une opération de placement, de dissimulation ou de conversion du produit d'un délit prévu au présent article. IV. Le juge peut prononcer la confiscation de l'objet de la fraude, des moyens de transport et des produits de l'infraction, dans les conditions de l'article 13 du Code pénal minimal. V. Sont prohibées les marchandises dont l'importation, l'exportation, la circulation ou la détention est interdite, ou soumise à une autorisation ou à une formalité particulière non accomplie, en vertu du droit de l'Union ou de la loi. VI. Les agents des douanes constatent les infractions par procès-verbal et peuvent saisir les objets passibles de confiscation, sous le contrôle du procureur de la République. Celui-ci exerce l'action pour l'application des peines ; l'administration des douanes exerce l'action pour l'application des sanctions fiscales.
 
 ### Article 47 — Dispositions transitoires et continuité des missions
 *Constitution · Art. 8 DDHC ; Continuité des poursuites et procédures en cours*

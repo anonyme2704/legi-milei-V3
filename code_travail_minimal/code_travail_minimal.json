@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20 21:29:00",
+  "generated_at": "2026-12-22 00:33:47",
   "title": "Code du travail minimal (V4.2 — 106 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 106,
-    "words_count": 15082,
+    "words_count": 15107,
     "broken_internal_refs": 0,
     "broken_refs_detail": [],
-    "internal_edges_count": 294,
+    "internal_edges_count": 295,
     "mutual_2cycles": [
       [
         3,
@@ -96,7 +96,7 @@
       "SUPPLETIF": 15
     },
     "ig2_restrictions_new": 15,
-    "v2_amended_articles": 150,
+    "v2_amended_articles": 152,
     "v2_amendment_types": {
       "CONFORMITE_UE": 121,
       "CORRECTION": 18,
@@ -104,7 +104,8 @@
       "CONCORDANCE": 9,
       "FERMETURE": 3,
       "SECURITE_JURIDIQUE": 2,
-      "CONSTITUTIONNEL": 3
+      "CONSTITUTIONNEL": 3,
+      "COHERENCE": 2
     }
   },
   "before_after": {
@@ -112,7 +113,7 @@
     "new_articles": 106,
     "articles_reduction_pct": 99.08,
     "old_words": 1048342,
-    "new_words": 15082,
+    "new_words": 15107,
     "words_reduction_pct": 98.56,
     "old_ig2_restrictions": 1129,
     "new_ig2_restrictions": 15,
@@ -5060,6 +5061,30 @@
       "texte_v1": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.",
       "texte_v2": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.\nLes contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.",
       "texte_modifie": true
+    },
+    {
+      "num": 98,
+      "version": "V10.4",
+      "titre": "Juridiction du travail professionnalisée et jugement rapide",
+      "types": [
+        "COHERENCE"
+      ],
+      "motif": "V10.4 : décision de l'auteur (V-04)",
+      "texte_v1": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.\nLes contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.",
+      "texte_v2": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire composée exclusivement de magistrats professionnels. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.\nLes contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.",
+      "texte_modifie": true
+    },
+    {
+      "num": 103,
+      "version": "V10.4",
+      "titre": "Abrogation de l'ancien code, transferts hors code et entrée en vigueur",
+      "types": [
+        "COHERENCE"
+      ],
+      "motif": "V10.4 : C_travail_social-01",
+      "texte_v1": "1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire de l'ancien code du travail est abrogé, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise.\n2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation. Par exception au paragraphe 1, les dispositions législatives et réglementaires de l'ancien code relatives à ces matières ne sont pas abrogées : elles sont transférées à droit constant, sous réserve des modifications de forme rendues nécessaires, dans le code de la sécurité sociale pour les trois premières et dans le code de l'éducation pour la dernière.\n3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs.",
+      "texte_v2": "1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire de l'ancien code du travail est abrogé, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise.\n2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation. Par exception au paragraphe 1, les dispositions législatives et réglementaires de l'ancien code relatives à ces matières ne sont pas abrogées : elles sont transférées à droit constant, sous réserve des modifications de forme rendues nécessaires, dans le code de la sécurité sociale pour les trois premières et dans le code de l'éducation pour la dernière.\n3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs. 4. À cette date, les conseils de prud'hommes sont supprimés ; les instances en cours devant eux sont transférées en l'état à la chambre sociale du tribunal judiciaire compétent mentionnée à l'article 98.",
+      "texte_modifie": true
     }
   ],
   "executable_tests": [
@@ -5320,7 +5345,7 @@
       "new_articles_range": "Art. 96–103 (et 17–18)",
       "new_articles_count": 4,
       "destination": "Recentrage sécurité/fraude + droit à l'erreur + dépénalisation",
-      "key_eliminations": "Fin des contraventions bureaucratiques et du délit d'entrave pénal ; droit à l'erreur impératif avant sanction ; échevinage judiciaire (cible 6 mois)."
+      "key_eliminations": "Fin des contraventions bureaucratiques et du délit d'entrave pénal ; droit à l'erreur impératif avant sanction ; juges du travail professionnels (cible 6 mois)."
     }
   ],
   "articles": [
@@ -7546,7 +7571,7 @@
       "titre_section": "Titre IV — Contrôle, médiation, justice et dispositions finales",
       "titre": "Juridiction du travail professionnalisée et jugement rapide",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.\nLes contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.",
+      "texte": "Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire composée exclusivement de magistrats professionnels. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.\nLes contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.",
       "sources_ue": [
         "Charte DFUE art. 47 (droit à un tribunal impartial dans un délai raisonnable)",
         "32019L1152 (art. 16)",
@@ -7557,13 +7582,13 @@
         "CEDH art. 6 § 1 (condamnations répétées de la France pour délais excessifs des prud'hommes)"
       ],
       "replaces_old": "Art. L1411-1 à L1458-1 (conseils de prud'hommes paritaires non professionnels, départages lents, taux d'appel > 60 %)",
-      "surtranspositions_supprimees": "Échevinage dès la première instance (comme en Alsace-Moselle et en Allemagne) pour diviser par quatre les délais.",
+      "surtranspositions_supprimees": "Magistrats professionnels dès la première instance ; suppression de la formation paritaire et du départage.",
       "v3": {
         "types": [
-          "CORRECTION"
+          "COHERENCE"
         ],
-        "motif": "V4.2 (Stress-test R4) — Compétence et procédure accélérée au fond en quinze jours pour la contestation des avis du médecin du travail, avec désignation possible d'un médecin inspecteur du travail.",
-        "version": "V4.2"
+        "motif": "V10.4 : décision de l'auteur (V-04)",
+        "version": "V10.4"
       }
     },
     {
@@ -7687,14 +7712,14 @@
       "titre_section": "Titre V — Interprétation, articulation avec le droit commun et dispositions finales",
       "titre": "Abrogation de l'ancien code, transferts hors code et entrée en vigueur",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire de l'ancien code du travail est abrogé, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise.\n2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation. Par exception au paragraphe 1, les dispositions législatives et réglementaires de l'ancien code relatives à ces matières ne sont pas abrogées : elles sont transférées à droit constant, sous réserve des modifications de forme rendues nécessaires, dans le code de la sécurité sociale pour les trois premières et dans le code de l'éducation pour la dernière.\n3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs.",
+      "texte": "1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire de l'ancien code du travail est abrogé, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise.\n2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation. Par exception au paragraphe 1, les dispositions législatives et réglementaires de l'ancien code relatives à ces matières ne sont pas abrogées : elles sont transférées à droit constant, sous réserve des modifications de forme rendues nécessaires, dans le code de la sécurité sociale pour les trois premières et dans le code de l'éducation pour la dernière.\n3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs. 4. À cette date, les conseils de prud'hommes sont supprimés ; les instances en cours devant eux sont transférées en l'état à la chambre sociale du tribunal judiciaire compétent mentionnée à l'article 98.",
       "num": 103,
       "v3": {
         "types": [
-          "CORRECTION"
+          "COHERENCE"
         ],
-        "motif": "Ancien article 100, renuméroté. Ajout d'une clause de sauvegarde : l'abrogation globale ne peut faire disparaître une transposition non reprise (risque R-08).",
-        "version": "V3"
+        "motif": "V10.4 : C_travail_social-01",
+        "version": "V10.4"
       }
     },
     {

@@ -1,0 +1,1867 @@
+[
+ {
+  "id": "A_civil-01",
+  "code": "code_proc_civ_exec_minimal",
+  "partie": "L",
+  "article": 29,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "Squat : quatre textes (exécution 29, civil 27, urbanisme 44, pénal 38) donnent des champs différents (domicile seul, tout immeuble, logement), un juge différent (« juge des référés » non précisé contre juge administratif) et des conditions différentes. L'article 29 omet en outre l'examen par le préfet de la situation personnelle et familiale, exigé par le Conseil constitutionnel. Régime unique proposé : siège à l'article 29 du code d'exécution, renvois ailleurs.",
+  "verifie": true,
+  "preuve": "Civil L27 et R11, exécution L29 et R14, urbanisme L44 et R30, pénal L38 ; Cons. const. n° 2023-1038 QPC, § 12 à 14 (base locale) : réserve sur la situation personnelle et familiale, délai minimal de 24 h, recours devant le juge administratif",
+  "corrections": [
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "I. Lorsque le domicile d'autrui a été occupé par manœuvre, menace, voie de fait ou contrainte, le préfet, saisi par la personne dont le domicile est occupé, met en demeure les occupants de quitter les lieux dans un délai de vingt-quatre heures, après constat de l'occupation illicite par un officier de police judiciaire ; à défaut d'exécution, il procède à l'évacuation forcée dans les quarante-huit heures. Les occupants peuvent saisir le juge des référés pendant le délai de la mise en demeure ; ce recours est suspensif. II. Dans les autres cas d'occupation sans droit ni titre, l'expulsion est ordonnée par le juge selon l'article 28. III. Les occupants entrés par voie de fait ne bénéficient ni de la trêve hivernale ni des délais prévus à l'article 32.",
+    "nouveau": "I. En cas d'introduction et de maintien dans le domicile d'autrui ou dans un local à usage d'habitation à l'aide de manœuvres, menaces, voies de fait ou contrainte, le propriétaire ou le titulaire du droit de jouissance peut, après avoir déposé plainte, justifié de son droit et fait constater l'occupation par un officier de police judiciaire, demander au préfet de mettre l'occupant en demeure de quitter les lieux. Le préfet statue dans les quarante-huit heures, en prenant en compte la situation personnelle et familiale de l'occupant ; il ne peut refuser que si ces conditions ne sont pas réunies ou pour un motif impérieux d'intérêt général. Le délai d'exécution de la mise en demeure ne peut être inférieur à vingt-quatre heures. L'occupant peut, dans ce délai, saisir le juge administratif des référés, qui statue dans les quarante-huit heures ; ce recours est suspensif. À défaut de départ, le préfet fait procéder sans délai à l'évacuation forcée. II. Dans les autres cas d'occupation sans droit ni titre, l'expulsion est ordonnée par le juge judiciaire selon l'article 28 ; lorsque l'occupant est entré par l'un des procédés mentionnés au I, le juge des référés statue dans les quarante-huit heures. III. Les occupants entrés par l'un de ces procédés ne bénéficient ni de la trêve hivernale ni des délais prévus aux articles 28, 30 et 32."
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "R",
+    "article": 14,
+    "ancien": "le préfet est saisi par la personne dont le domicile est occupé. Après constat de l'occupation illicite par un officier de police judiciaire, il met en demeure les occupants de quitter les lieux dans un délai de vingt-quatre heures.",
+    "nouveau": "le préfet est saisi par voie électronique ou sur support papier. La demande est accompagnée de la plainte, de la justification du droit du demandeur et du constat de l'officier de police judiciaire. Le délai fixé par la mise en demeure ne peut être inférieur à vingt-quatre heures."
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "R",
+    "article": 14,
+    "ancien": "saisir le juge des référés pendant ce délai",
+    "nouveau": "saisir le juge administratif des référés pendant ce délai"
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "R",
+    "article": 14,
+    "ancien": "le préfet procède à l'évacuation forcée dans les quarante-huit heures suivant l'expiration",
+    "nouveau": "le préfet fait procéder à l'évacuation forcée sans délai après l'expiration"
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "R",
+    "article": 14,
+    "ancien": "en cas de recours, suivant la décision du juge des référés qui le rejette",
+    "nouveau": "en cas de recours, après la décision du juge administratif des référés qui le rejette"
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "Constitue une voie de fait l'introduction et le maintien dans le domicile ou l'immeuble d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte. Sur justification de son titre, le propriétaire ou le titulaire du droit de jouissance obtient soit du préfet une mise en demeure de quitter les lieux sous vingt-quatre heures, suivie de l'évacuation forcée, cette décision pouvant faire l'objet d'un recours suspensif devant le juge administratif, qui statue sous quarante-huit heures ; soit du juge des référés, après débat contradictoire, l'expulsion sous quarante-huit heures. La trêve hivernale et les délais de grâce ne sont pas applicables. L'occupant entré dans les lieux en vertu d'un titre, même expiré ou résilié, relève de l'article 79.",
+    "nouveau": "L'introduction et le maintien dans l'immeuble d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte constituent une voie de fait. Le propriétaire ou le titulaire du droit de jouissance obtient l'évacuation ou l'expulsion de l'occupant dans les conditions de l'article 29 du Code des procédures civiles d'exécution minimal. L'occupant entré dans les lieux en vertu d'un titre, même expiré ou résilié, relève des articles 28 et 30 à 32 du même code."
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "R",
+    "article": 11,
+    "ancien": "1. La demande d'expulsion prévue à l'article 27 est portée devant le juge des référés, le cas échéant par voie électronique. Le demandeur justifie de son titre de propriété ou de jouissance ; l'occupation peut être établie par tout moyen. Le juge statue dans les délais prévus à l'article 27 ; la décision est notifiée par voie électronique.",
+    "nouveau": "1. Lorsqu'elle est portée devant le juge des référés, la demande d'expulsion mentionnée à l'article 27 est jugée dans le délai prévu au II de l'article 29 du Code des procédures civiles d'exécution minimal. Le demandeur justifie de son titre de propriété ou de jouissance ; l'occupation peut être établie par tout moyen."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 44,
+    "ancien": "1. En cas d'introduction et de maintien dans le domicile d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte, le propriétaire ou l'occupant légitime peut, après dépôt de plainte, preuve que le logement constitue son domicile ou sa propriété et constat de l'occupation illicite par un officier de police judiciaire, demander au préfet de mettre en demeure l'occupant de quitter les lieux. La mise en demeure est assortie d'un délai d'exécution qui ne peut être inférieur à vingt-quatre heures. Le préfet statue dans un délai de quarante-huit heures. Il peut refuser pour un motif impérieux d'intérêt général et prend en compte la situation personnelle et familiale de l'occupant. À défaut d'exécution, il procède sans délai à l'évacuation forcée, sous réserve d'un référé suspensif devant le juge administratif, qui statue dans les quarante-huit heures. Les autres locaux relèvent de la procédure judiciaire de droit commun.\n2. En cas de défaut de paiement du loyer ou des charges pendant deux mois consécutifs, la clause résolutoire produit effet un mois après un commandement demeuré infructueux. Le juge, saisi en référé, statue dans un délai de trente jours. Il peut accorder des délais de paiement au regard de la situation du locataire et de sa capacité de règlement. À défaut, il constate la résiliation et ordonne l'expulsion.\n3. Le sursis hivernal ne s'applique pas aux occupants mentionnés au 1. Il ne s'applique pas davantage au locataire qui, constaté par le juge, n'a effectué aucun paiement ni sollicité aucun délai, aide ou plan d'apurement depuis le commandement. Le refus ou le retard de l'État à prêter le concours de la force publique engage sa responsabilité sans faute ; l'indemnité couvre au minimum les loyers et charges échus à compter de l'expiration d'un délai de deux mois suivant la réquisition.",
+    "nouveau": "1. L'évacuation des occupants entrés dans un logement à l'aide de manœuvres, menaces, voies de fait ou contrainte est régie par l'article 29 du Code des procédures civiles d'exécution minimal.\n2. La résiliation du bail pour impayé est régie par l'article 79 du Code civil minimal ; l'expulsion qui en résulte, les délais et la trêve hivernale, par les articles 28 et 30 à 32 du Code des procédures civiles d'exécution minimal.\n3. Le concours de la force publique et l'indemnisation due par l'État en cas de refus ou de retard sont régis par les articles 4 et 5 du même code."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 30,
+    "ancien": "Pour l'application de l'article 44, la demande d'évacuation d'un squat est déposée en ligne auprès du préfet avec la plainte, la preuve de propriété ou de domicile et le constat d'officier de police judiciaire. Le préfet statue sous quarante-huit heures, peut refuser pour un motif impérieux d'intérêt général et prend en compte la situation personnelle et familiale de l'occupant. La mise en demeure de quitter les lieux, d'au moins vingt-quatre heures, est suivie à défaut d'exécution d'une évacuation forcée, sauf référé suspensif jugé sous quarante-huit heures. En cas d'impayé de deux mois, le juge des référés saisi après commandement d'un mois statue sous trente jours. Le refus ou le retard du concours de la force publique ouvre droit à une indemnité couvrant au minimum les loyers et charges échus après un délai de deux mois suivant la réquisition.",
+    "nouveau": "Pour l'application de l'article 44, les demandes d'évacuation et d'expulsion sont présentées et instruites dans les conditions prévues par les articles R. 2, R. 14 et R. 15 du Code des procédures civiles d'exécution minimal et par l'article R. 22 du Code civil minimal."
+   },
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 38,
+    "ancien": "l'évacuation du domicile ou du local occupé est ordonnée par le préfet sur demande du propriétaire ou de l'occupant légitime, après mise en demeure d'exécuter dans un délai de vingt-quatre heures, sous le contrôle du juge administratif saisi en référé",
+    "nouveau": "l'évacuation des lieux est régie par l'article 29 du Code des procédures civiles d'exécution minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-02",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 79,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "Impayés : civil 79 (deux termes, délai de grâce de trois mois, responsabilité de droit commun de l'État), urbanisme 44 (deux mois, délais sans plafond, responsabilité après deux mois) et exécution 4-5 et 30-32 (quinze jours, responsabilité de plein droit, renvoi aux deux ans de l'article 1343-5) sont incompatibles. Régime unique proposé : résiliation au civil 79, expulsion et concours de la force publique au code d'exécution. L'article 44 étant réécrit au constat 01, seuls restent les textes ci-dessous.",
+  "verifie": true,
+  "preuve": "Civil L79, R22 ; urbanisme L44 ; exécution L4, L5, L28, L30, L32, R15",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 79,
+    "ancien": "À défaut de paiement de deux termes de loyer après commandement resté infructueux pendant trente jours",
+    "nouveau": "À défaut de paiement de sommes représentant deux mois de loyer ou de charges, après commandement resté infructueux pendant trente jours"
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 79,
+    "ancien": "accorder un délai de grâce n'excédant pas trois mois. Le refus de concours de la force publique engage la responsabilité de l'État dans les conditions du droit commun.",
+    "nouveau": "accorder, par dérogation à l'article 63, un délai de paiement n'excédant pas trois mois, qui suspend les effets de la clause. L'expulsion et le concours de la force publique sont régis par les articles 4, 5, 28 et 30 à 32 du Code des procédures civiles d'exécution minimal."
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 28,
+    "ajout_fin": "Sauf dans le cas prévu au III de l'article 29, l'expulsion d'un lieu habité n'a lieu qu'à l'expiration d'un délai de trente jours suivant ce commandement."
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 30,
+    "ajout_fin": "N'est pas de bonne foi le locataire qui, depuis le commandement de payer, n'a effectué aucun paiement ni sollicité aucun délai, aide ou plan d'apurement."
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "délais de paiement prévus par l'article 1343-5 du code civil",
+    "nouveau": "délais de paiement prévus aux articles 63 et 79 du Code civil minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-03",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 63,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le délai de grâce de l'article 1343-5 du code civil est visé par l'article 32 du code d'exécution, mais le Code civil minimal, qui abroge l'ancien code (art. 89), ne le reprend nulle part : la concordance de l'article 89 ne vise rien. Aucun juge n'a donc de base pour échelonner une dette hors loyers et crédit.",
+  "verifie": true,
+  "preuve": "Code civil 1343-5 en vigueur ; exécution L32 ; civil L60 à L63, L89",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 63,
+    "ajout_fin": "Le juge peut, compte tenu de la situation du débiteur et des besoins du créancier, reporter ou échelonner le paiement des sommes dues, autres qu'alimentaires, dans la limite de deux ans. Sa décision suspend les procédures d'exécution engagées et les majorations de retard. Toute clause contraire est réputée non écrite."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-04",
+  "code": "code_proc_civ_exec_minimal",
+  "partie": "L",
+  "article": 34,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 34 interdit au juge de l'exécution de suspendre l'exécution, sans exception, alors que l'article 32 lui permet d'accorder des délais à la personne expulsée et réserve les délais de paiement. Le droit actuel prévoit expressément l'exception.",
+  "verifie": true,
+  "preuve": "Exécution L32, L34 ; R. 121-1 du code des procédures civiles d'exécution en vigueur (« Toutefois, après signification du commandement ou de l'acte de saisie, il a compétence pour accorder un délai de grâce »)",
+  "corrections": [
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 34,
+    "ancien": "ni en suspendre l'exécution.",
+    "nouveau": "ni en suspendre l'exécution ; il peut toutefois, après signification du commandement ou de l'acte de saisie, accorder les délais prévus à l'article 32 du présent code et à l'article 63 du Code civil minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-05",
+  "code": "code_proc_civ_exec_minimal",
+  "partie": "L",
+  "article": 46,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 46 réserve le livre VI et l'article L. 526-1 du code de commerce, le livre VII du code de la consommation et les règles du code de la construction sur la prévention des expulsions, tous abrogés par les codes minimaux. Le 3° maintient en apparence une procédure de prévention qui n'existe plus ; R. 15 reprend la même réserve.",
+  "verifie": true,
+  "preuve": "Commerce L14 § 4, L126, L133, L150 ; consommation L61, L77 ; urbanisme L60 ; exécution L46, R15",
+  "corrections": [
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "par le livre VI du code de commerce et par le livre VII du code de la consommation",
+    "nouveau": "par les articles 125, 126 et 133 du Code de commerce minimal et par l'article 61 du Code de la consommation minimal"
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "notamment l'article L. 526-1 du code de commerce ; 3° des dispositions du code de la construction et de l'habitation relatives à la prévention des expulsions.",
+    "nouveau": "notamment de la séparation des patrimoines de l'entrepreneur prévue à l'article 14 du Code de commerce minimal."
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "R",
+    "article": 15,
+    "ancien": " Le présent article s'applique sous réserve des dispositions du code de la construction et de l'habitation relatives à la prévention des expulsions.",
+    "nouveau": ""
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-06",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 60,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le code de la construction entre en vigueur douze mois après sa promulgation, le code civil et le code d'exécution après six : pendant six mois les baux seraient libres (civil 77) sans régime supplétif (urbanisme 43) ni définition de la décence (42). De plus, il déclare l'article 44 immédiatement applicable aux baux en cours, que les articles 87 et 92 du code civil laissent à la loi ancienne.",
+  "verifie": true,
+  "preuve": "Urbanisme L60, R40 ; civil L77, L87, L90, L92 ; exécution L43, L45",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 60,
+    "ancien": "Le présent code entre en vigueur douze mois après sa promulgation.",
+    "nouveau": "Le présent code entre en vigueur douze mois après sa promulgation, à l'exception des articles 40 à 44, qui entrent en vigueur à la même date que le Code civil minimal."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 60,
+    "ancien": "dispositions immédiatement applicables des articles 31 et 44",
+    "nouveau": "dispositions immédiatement applicables de l'article 31"
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 40,
+    "ancien": "dispositions immédiatement applicables des articles 31 et 44",
+    "nouveau": "dispositions immédiatement applicables de l'article 31"
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 40,
+    "ancien": "douze mois après sa promulgation, conformément à l'article 60",
+    "nouveau": "douze mois après sa promulgation, sous réserve de l'entrée en vigueur anticipée des articles 40 à 44, conformément à l'article 60"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-07",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 77,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Deux régimes du bail d'habitation coexistent sans renvoi : civil 77-78 et urbanisme 40-43. Le premier ne donne aucune règle supplétive et parle de logement « décent et sûr » sans définition ; le second fixe durée, préavis et décence. Régime unique proposé : le code civil pose le principe, l'urbanisme porte le détail.",
+  "verifie": true,
+  "preuve": "Civil L77, L78 ; urbanisme L40 à L43, R29",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 77,
+    "ajout_fin": "À défaut de stipulation, le bail d'habitation est soumis au régime supplétif de l'article 43 du Code de la construction et de l'urbanisme minimal."
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 78,
+    "ancien": "un logement décent et sûr permettant une jouissance paisible",
+    "nouveau": "un logement décent au sens de l'article 42 du Code de la construction et de l'urbanisme minimal et en assure la jouissance paisible"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-08",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 2 rend supplétives toutes les dispositions du code sauf « mention expresse d'ordre public ». Or presque aucun article ne porte cette mention : on pourrait déroger par contrat à la majorité, à la filiation, à l'autorité parentale, aux mesures de protection, à la réserve héréditaire ou aux droits des tiers.",
+  "verifie": true,
+  "preuve": "Civil L2, lu avec L4, L9, L15, L16, L21, L23, L41, L83",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "les dispositions du présent code sont supplétives de la volonté des parties sauf mention expresse d'ordre public.",
+    "nouveau": "les dispositions du présent code relatives aux contrats et aux biens sont supplétives de la volonté des parties, sauf mention contraire. Nul ne peut déroger par convention à celles qui régissent l'état, la capacité et la protection des personnes, le corps humain, la filiation, l'autorité parentale, les obligations alimentaires, la réserve héréditaire ou les droits des tiers."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-09",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 90,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Les articles 6, 35, 47, 81, 82 et 83 n'entrent en vigueur qu'à l'ouverture des registres (jusqu'à 24 mois), alors que l'article 89 abroge tout l'ancien code au bout de six mois. Pendant dix-huit mois, seuls les « registres existants » survivent : plus aucune loi ne régit l'état civil, la publicité foncière, le testament, le gage ni l'hypothèque. En outre, R. 26 diffère des formalités des articles 7 et 15 que la loi ne diffère pas.",
+  "verifie": true,
+  "preuve": "Civil L89, L90, R25, R26 (qui diffère le 2 de R. 4 et le 1 de R. 7)",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 90,
+    "ancien": "Les articles 6, 35, 47, 81, 82 et 83 entrent en vigueur",
+    "nouveau": "Les articles 6, 35, 47, 81, 82 et 83, ainsi que les formalités numériques prévues aux articles 7, 9, 12, 13, 15, 22, 30 et 45, entrent en vigueur"
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 90,
+    "ancien": "Jusqu'à cette date, les registres existants demeurent applicables.",
+    "nouveau": "Jusqu'à cette date, par dérogation à l'article 89, les dispositions antérieures ayant le même objet et les registres existants demeurent applicables."
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "R",
+    "article": 26,
+    "ancien": "le 1 de l'article R. 5, le 1 de l'article R. 7,",
+    "nouveau": "l'article R. 5, le 1 de l'article R. 6, le 1 de l'article R. 7, le 1 de l'article R. 8,"
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "R",
+    "article": 26,
+    "ancien": "le 3 de l'article R. 12 et le 1 de l'article R. 21. Jusqu'à cette date, les registres existants demeurent applicables.",
+    "nouveau": "le 3 de l'article R. 12, le 1 de l'article R. 14 et le 1 de l'article R. 21. Jusqu'à cette date, les dispositions antérieures ayant le même objet et les registres existants demeurent applicables."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-10",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 16,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'assistance éducative (art. 375 à 375-9 du code civil) disparaît : le code de justice pénale des mineurs y renvoie (10 et 31), le COJ confie les mineurs en danger au juge des enfants (19) et le CASF réserve tout placement au juge (18), mais aucun texte n'en fixe les conditions, les mesures ni la durée. Le retrait de l'autorité parentale (378-1) manque aussi.",
+  "verifie": true,
+  "preuve": "Code civil 375, 375-3, 375-5, 378-1 en vigueur ; CJPM L10, L31 ; COJ L19 ; CASF L18, L56 4° (qui ne maintient que la procédure du CASF)",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 16,
+    "ajout_fin": "Si la santé, la sécurité ou la moralité d'un mineur non émancipé sont en danger, ou si les conditions de son éducation ou de son développement sont gravement compromises, le juge des enfants, saisi par l'un des parents, la personne ou le service à qui l'enfant est confié, le tuteur, le mineur ou le ministère public, ordonne une mesure d'assistance éducative : aide à la famille, aide à la gestion du budget familial ou, si le maintien au domicile est impossible, accueil par l'autre parent, un proche, un tiers digne de confiance ou un service habilité. La mesure est motivée, prise après audition de l'enfant capable de discernement et limitée à deux ans renouvelables. En cas d'urgence, le procureur de la République peut ordonner l'accueil, à charge de saisir le juge dans les huit jours. Les parents conservent l'autorité parentale pour tout ce qui n'est pas inconciliable avec la mesure. Le tribunal judiciaire peut retirer tout ou partie de l'autorité parentale au parent qui met manifestement en danger la santé, la sécurité ou la moralité de l'enfant."
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 10,
+    "ancien": "par les articles 375 à 375-9 du code civil",
+    "nouveau": "par l'article 16 du Code civil minimal"
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 31,
+    "ancien": "prévue à l'article 375-9-1 du code civil",
+    "nouveau": "prévue à l'article 16 du Code civil minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-11",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 21,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le code fixe la majorité mais ne dit rien de l'incapacité du mineur, de la gestion de ses biens ni de la tutelle de l'enfant sans parents : l'article 23 ne vise que les majeurs. L'article 388 sur les tests osseux, auquel renvoie le CJPM, n'a pas non plus d'équivalent.",
+  "verifie": true,
+  "preuve": "Code civil 382, 388, 390, 1148 en vigueur ; CJPM L5 ; civil L16, L21, L23, L75 (« mineurs non émancipés »)",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 21,
+    "ajout_fin": "Le mineur ne peut accomplir seul que les actes courants autorisés par la loi ou l'usage, à des conditions normales. Les parents qui exercent l'autorité parentale administrent ses biens ; la vente d'un immeuble, l'emprunt et la renonciation à un droit en son nom sont autorisés par le juge. Lorsque les deux parents sont décédés ou privés de l'autorité parentale, le juge ouvre une tutelle et désigne un tuteur, choisi en priorité parmi les proches ou, à défaut, confie la tutelle au service départemental de l'aide sociale à l'enfance. En l'absence de documents d'identité valables et lorsque l'âge allégué n'est pas vraisemblable, un examen radiologique osseux ne peut être réalisé que sur décision de l'autorité judiciaire et avec l'accord de l'intéressé ; ses conclusions mentionnent la marge d'erreur et ne suffisent pas à établir la majorité ; le doute profite à l'intéressé."
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 5,
+    "ancien": "de l'article 388 du code civil",
+    "nouveau": "de l'article 21 du Code civil minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-12",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 15,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "La filiation est posée sans ses règles de fonctionnement : ni présomption de paternité, ni action en recherche ou en contestation, ni délai, ni mode d'établissement pour la seconde mère en cas de don. L'adoption est prononcée sans exiger le consentement des parents d'origine ni définir qui peut adopter ou être adopté.",
+  "verifie": true,
+  "preuve": "Code civil 312, 321, 327, 333, 342-11, 343, 344, 347, 348-3 en vigueur ; civil L15, R7",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 15,
+    "ajout_fin": "L'enfant conçu ou né pendant le mariage a pour père le mari. En cas d'assistance médicale à la procréation avec tiers donneur, la filiation est établie à l'égard de l'autre membre du couple par la reconnaissance conjointe souscrite lors du consentement au don. La filiation peut être recherchée ou contestée en justice, au besoin par expertise biologique, dans un délai de dix ans, suspendu à l'égard de l'enfant pendant sa minorité ; elle ne peut plus être contestée lorsque la possession d'état conforme au titre a duré cinq ans, sauf par le ministère public. Peuvent adopter une personne seule de plus de vingt-six ans ou un couple justifiant d'un an de vie commune, ayant sauf justes motifs quinze ans de plus que l'adopté. L'adoption d'un mineur suppose le consentement libre de ses parents ou, à défaut, de son tuteur, sauf s'il a été judiciairement déclaré délaissé."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-13",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 3,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'ordonnance de protection des victimes de violences est citée par le code des étrangers (titre de séjour délivré à son bénéficiaire), mais aucun code minimal ne la crée ni ne sanctionne sa violation. Le juge aux affaires familiales perd l'outil d'urgence d'éviction et d'interdiction de contact.",
+  "verifie": true,
+  "preuve": "Code civil 515-11, 515-12 et code pénal 227-4-2 en vigueur ; CESEDA minimal (titre des victimes de violences bénéficiant d'une ordonnance de protection) ; aucune occurrence ailleurs dans le corpus",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 3,
+    "ajout_fin": "Lorsque des violences commises au sein du couple ou par un ancien conjoint, partenaire ou concubin sont vraisemblables et mettent en danger la victime ou un enfant, ou lorsqu'une personne est menacée de mariage forcé, le juge aux affaires familiales délivre, dans les six jours de la fixation de l'audience, une ordonnance de protection. Il peut interdire tout contact, l'accès à certains lieux et la détention d'une arme, attribuer le logement et fixer les modalités d'exercice de l'autorité parentale, pour douze mois au plus, prolongés si une demande en divorce ou relative à l'autorité parentale est formée. La violation de ces mesures est punie par l'article 40 du Code pénal minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-14",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 72,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le préjudice écologique (art. 1246 à 1252 du code civil) est visé par le code de l'environnement (50), le code forestier (25) et le code minier (27), mais n'a aucun équivalent dans le Code civil minimal, qui abroge l'ancien. L'article 72 ne répare que le préjudice de « la victime ».",
+  "verifie": true,
+  "preuve": "Code civil 1246, 1247, 1248, 1249, 1252, 2226-1 en vigueur ; environnement L50 ; forestier L25 ; minier L27",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 72,
+    "ajout_fin": "Le responsable d'un préjudice écologique, consistant en une atteinte non négligeable aux éléments ou aux fonctions des écosystèmes ou aux bénéfices collectifs tirés de l'environnement, est tenu de le réparer, par priorité en nature et, à défaut, par des dommages-intérêts affectés à la réparation de l'environnement. L'action, qui se prescrit par dix ans à compter de la connaissance du préjudice, est ouverte à l'État, à l'Office français de la biodiversité, aux collectivités territoriales concernées et aux associations de protection de l'environnement agréées ou déclarées depuis cinq ans ; le juge peut aussi prescrire les mesures propres à prévenir ou faire cesser le dommage."
+   },
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 50,
+    "ancien": "aux articles 1246 à 1252 du Code civil",
+    "nouveau": "à l'article 72 du Code civil minimal"
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "les articles 1246 à 1252 du code civil",
+    "nouveau": "l'article 72 du Code civil minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-15",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 71,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 71 tient en une phrase et ne transpose ni l'ancienne ni la nouvelle directive sur les produits défectueux : défaut non défini, importateur et plateforme oubliés, délais de trois et dix ans remplacés par le droit commun (5 et 20 ans, art. 75). L'article 91 affirme que le code de la consommation transpose la directive (UE) 2024/2853, ce qui est faux : il n'en contient aucune règle.",
+  "verifie": false,
+  "preuve": "Code civil 1245-15, 1245-16 en vigueur ; consommation L75 § 4 (simple réserve) ; civil L75, L91 ; santé L9. Le texte de la directive (UE) 2024/2853 n'est pas dans la base locale : numéros d'articles, délai de 25 ans et date du 9 décembre 2026 à contrôler",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 71,
+    "ajout_fin": "Cette responsabilité est de plein droit et ne peut être exclue par contrat. Les articles 5 à 17 de la directive (UE) 2024/2853 s'appliquent comme dispositions du présent code, notamment pour la définition du défaut, les opérateurs responsables, la preuve et, par dérogation à l'article 75, la prescription de trois ans et l'extinction de la responsabilité au bout de dix ans, ou de vingt-cinq ans pour les lésions corporelles d'apparition tardive. Les produits mis sur le marché ou en service jusqu'au 9 décembre 2026 demeurent régis par les dispositions antérieures."
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 91,
+    "ancien": "(UE) 2019/770, (UE) 2019/771 et (UE) 2024/2853 et portent",
+    "nouveau": "(UE) 2019/770 et (UE) 2019/771 et portent"
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 91,
+    "ancien": "relevées d'office par le juge, sur la garantie légale de conformité et sur la responsabilité du fait des produits défectueux.",
+    "nouveau": "relevées d'office par le juge, et sur la garantie légale de conformité. La responsabilité du fait des produits défectueux est régie par l'article 71."
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 9,
+    "ancien": "aux articles 1245 et suivants du code civil",
+    "nouveau": "à l'article 71 du Code civil minimal",
+    "motif": "couvert par H-17"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-16",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "renvoi",
+  "gravite": "bloquant",
+  "constat": "La garantie décennale renvoie aux articles 1792 et suivants du code civil, abrogés et sans équivalent dans le Code civil minimal, qui ne parle jamais de construction. Manquent donc la responsabilité de plein droit, le point de départ (réception), les bénéficiaires, l'exonération et le caractère impératif. L'assurance obligatoire (assurances 21) n'a plus d'assiette.",
+  "verifie": true,
+  "preuve": "Code civil 1792, 1792-4-1, 1792-6 en vigueur ; assurances L21 ; civil L67, L69, L89",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "Tout constructeur d'un ouvrage demeure responsable pendant dix ans des dommages compromettant la solidité de l'ouvrage ou le rendant impropre à sa destination, conformément aux articles 1792 et suivants du code civil.",
+    "nouveau": "Tout constructeur d'un ouvrage est responsable de plein droit, envers le maître ou l'acquéreur de l'ouvrage, pendant dix ans à compter de la réception, des dommages, même résultant d'un vice du sol, qui compromettent la solidité de l'ouvrage ou le rendent impropre à sa destination, sauf s'il prouve une cause étrangère. La réception est l'acte, amiable ou à défaut judiciaire, par lequel le maître de l'ouvrage accepte celui-ci avec ou sans réserves. Toute clause contraire est réputée non écrite."
+   },
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "prévue à l'article 1792 du code civil",
+    "nouveau": "prévue à l'article 37 du Code minimal de la construction et de l'urbanisme"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par F-15"
+ },
+ {
+  "id": "A_civil-17",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 87,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 87 protège contrats, baux et successions, mais pas les époux mariés sans contrat avant la réforme. Leur régime légal actuel (communauté) serait remplacé en cours de mariage par la séparation de biens de l'article 11. L'article 87 contredit aussi l'article 92 : loi ancienne sans terme pour les baux, ou seulement jusqu'au renouvellement.",
+  "verifie": true,
+  "preuve": "Civil L11, L87, L89, L92, R25, R26",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 87,
+    "ancien": "Les contrats conclus, les baux signés et les successions ouvertes antérieurement à l'entrée en vigueur du présent code demeurent régis par la loi ancienne",
+    "nouveau": "Les contrats conclus, les régimes matrimoniaux des époux mariés et les successions ouvertes antérieurement à l'entrée en vigueur du présent code et, dans la limite prévue à l'article 92, les baux signés avant cette date demeurent régis par la loi ancienne"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-18",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 9,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucun empêchement à mariage pour parenté n'est prévu : le mariage entre ascendant et descendant ou entre frère et sœur serait valable. L'officier d'état civil doit vérifier le consentement (R. 5) mais n'a aucun pouvoir en cas de soupçon de mariage forcé ou de bigamie.",
+  "verifie": true,
+  "preuve": "Code civil 161, 162, 163, 175-2 en vigueur ; civil L9, L12, R5",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 9,
+    "ajout_fin": "Le mariage est prohibé, sous la même sanction, entre ascendants et descendants, entre frères et sœurs et entre oncle ou tante et neveu ou nièce ; il en va de même du pacte civil de solidarité. En présence d'indices sérieux d'une cause de nullité, l'officier de l'état civil saisit le procureur de la République, qui, dans les quinze jours, laisse célébrer le mariage, s'y oppose ou y fait surseoir pour un mois, renouvelable une fois. Les futurs époux peuvent contester sa décision devant le tribunal judiciaire."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-19",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 5,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article évoque la perte, le retrait et la déchéance de la nationalité sans en fixer ni les cas ni l'autorité, alors que l'article 34 de la Constitution réserve la nationalité à la loi. Il laisse apatride l'enfant né en France de parents inconnus ou apatrides, et ne dit pas qui naturalise. À arbitrer par l'auteur : la suppression du droit du sol (21-7, 19-3) n'est déclarée nulle part.",
+  "verifie": true,
+  "preuve": "Code civil 19, 19-1, 19-3, 21-7, 21-15, 23-4, 25 en vigueur ; civil L5, R4 ; CESEDA minimal L23",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 5,
+    "ancien": "ou par naturalisation fondée sur",
+    "nouveau": "ou par naturalisation accordée par décret et fondée sur"
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 5,
+    "ajout_fin": "Est également français l'enfant né en France de parents inconnus ou apatrides, ou auquel les lois étrangères ne permettent en aucune façon la transmission de la nationalité de l'un de ses parents. La nationalité française se perd par décret, à la demande de l'intéressé qui possède une autre nationalité. La déchéance ne peut être prononcée que par décret pris après avis conforme du Conseil d'État, contre une personne ayant acquis la nationalité française et condamnée pour un acte de terrorisme ou une atteinte aux intérêts fondamentaux de la Nation, et si elle ne la rend pas apatride."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-20",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 6,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La procédure de modification de la mention du sexe à l'état civil (61-5, 61-6) disparaît sans être reprise ni déclarée supprimée. La rectification de R. 3 ne vise que les erreurs. L'absence de toute procédure expose à une violation de l'article 8 de la CEDH.",
+  "verifie": false,
+  "preuve": "Code civil 61-5, 61-6 en vigueur ; civil L6, R3 ; jurisprudence CEDH (A.P., Garçon et Nicot c. France, 2017) citée de mémoire",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 6,
+    "ajout_fin": "Toute personne majeure ou mineure émancipée qui établit par un ensemble de faits que la mention de son sexe ne correspond pas à celui dans lequel elle se présente et est connue en obtient la modification du tribunal judiciaire, sans qu'un traitement médical puisse être exigé."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-21",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 13,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le dépôt de la convention de divorce n'a aucun effet défini. Or le code d'exécution n'admet comme titre que les actes auxquels la loi donne ce caractère (2, 7°) : une pension fixée par divorce amiable ne pourrait être recouvrée.",
+  "verifie": true,
+  "preuve": "Code civil 229-1, al. 3 en vigueur ; civil L13, R6 ; exécution L2, L27",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 13,
+    "ancien": "déposée au registre numérique des notaires.",
+    "nouveau": "déposée au registre numérique des notaires ; ce dépôt lui donne date certaine et force exécutoire."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-22",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 18,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "La médiation familiale préalable n'est écartée que si les violences sont « avérées », alors que l'article 13 retient les violences « alléguées ». Exiger la preuve avant tout juge impose à la victime une médiation avec l'auteur ; le droit actuel retient l'allégation.",
+  "verifie": true,
+  "preuve": "Code civil 373-2-10 en vigueur (« sauf si des violences sont alléguées ») ; civil L13, L18",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 18,
+    "ancien": "violences conjugales ou familiales avérées",
+    "nouveau": "violences conjugales ou familiales alléguées"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-23",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 23,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 23 attache des effets à la sauvegarde de justice sans la créer, et cite curatelle et tutelle sans dire ce que chacune emporte, qui l'exerce ni si la personne est entendue. Le mandat de protection future (22) prime sur tout, mais rien ne fixe sa prise d'effet.",
+  "verifie": true,
+  "preuve": "Code civil 433, 440, 473, 481 en vigueur ; civil L22, L23, R8",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 23,
+    "ancien": "(habilitation familiale, curatelle ou tutelle)",
+    "nouveau": "(sauvegarde de justice, habilitation familiale, curatelle ou tutelle)"
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 23,
+    "ancien": "Pour faire un acte valable, il faut être sain d'esprit.",
+    "nouveau": "La personne est entendue, sauf avis médical contraire. La curatelle emporte assistance pour les actes importants, la tutelle représentation ; l'acte accompli en méconnaissance de la mesure peut être annulé. La personne chargée de la protection est choisie en priorité parmi les proches, à défaut sur une liste de professionnels tenue par le tribunal judiciaire. Pour faire un acte valable, il faut être sain d'esprit."
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 22,
+    "ancien": "Ce mandat prévaut sur toute mesure judiciaire.",
+    "nouveau": "Le mandat prend effet sur présentation d'un certificat médical circonstancié établissant cette impossibilité ; le mandant en est informé. Il prévaut sur toute mesure judiciaire."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-24",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 11,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Les époux choisissent ou changent de régime sans forme, sans publicité et sans protection des créanciers. Un changement occulte en cours de mariage pourrait vider le gage des créanciers sans leur être opposable ni contestable.",
+  "verifie": true,
+  "preuve": "Code civil 1397 en vigueur ; civil L11",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 11,
+    "ajout_fin": "Le contrat de mariage et tout changement de régime sont reçus par acte notarié et opposables aux tiers à compter de leur mention au registre de l'état civil. Les créanciers peuvent s'opposer au changement devant le juge dans les trois mois de cette mention."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-25",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 41,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'action en réduction, à laquelle renoncent les pactes de l'article 44 et que mentionne l'article 48, n'est définie nulle part. Sans titulaire, sans mode de réduction ni délai, la réserve d'un tiers n'a pas de sanction, ou reste contestable pendant vingt ans.",
+  "verifie": true,
+  "preuve": "Code civil 921, 924 en vigueur ; civil L41, L44, L48, L75",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 41,
+    "ajout_fin": "La libéralité qui excède la quotité disponible est réduite en valeur, à la demande d'un héritier réservataire formée dans les cinq ans de l'ouverture de la succession."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-26",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 45,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'option successorale n'a ni délai ni sanction : un héritier silencieux bloque indéfiniment créanciers et cohéritiers. L'article 40 ne dit pas non plus à qui va la succession sans héritier privilégié ni testament ; le droit actuel l'attribue à l'État à défaut d'héritier.",
+  "verifie": true,
+  "preuve": "Code civil 724, 771, 772, 780, 811 en vigueur ; civil L40, L45, R14",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 45,
+    "ajout_fin": "L'héritier ne peut être contraint d'opter avant quatre mois. Passé ce délai, un créancier, un cohéritier ou un héritier de rang subséquent peut le sommer de prendre parti ; à défaut de réponse dans les deux mois, sauf prorogation par le juge, il est réputé acceptant pur et simple. L'héritier qui n'a pas opté dans les dix ans de l'ouverture de la succession est réputé renonçant."
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 40,
+    "ancien": "puis aux père, mère et collatéraux privilégiés.",
+    "nouveau": "puis aux père, mère et collatéraux privilégiés, puis aux autres ascendants et collatéraux jusqu'au sixième degré et, à défaut, à l'État."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-27",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 54,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "« Seuls » les vices du consentement permettraient l'annulation : le contrat d'un incapable ou contraire à l'ordre public ne serait pas annulable, ce qui contredit les articles 4, 23 et 53. L'abus de dépendance, auquel le code de commerce renvoie (118 et 147), n'est pas repris.",
+  "verifie": true,
+  "preuve": "Code civil 1143, 1145, 1148 (renvois du code de commerce minimal L118 et L147) ; civil L4, L23, L53, L54",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 54,
+    "ancien": "Seuls l'erreur sur les qualités essentielles, le dol intentionnel ou la violence vicient le consentement et ouvrent droit à annulation.",
+    "nouveau": "Seuls l'erreur sur les qualités essentielles, le dol intentionnel ou la violence, y compris l'abus d'un état de dépendance en vue d'obtenir un avantage manifestement excessif, vicient le consentement et ouvrent droit à annulation. Est également nul le contrat conclu par une personne incapable ou dont l'objet est contraire à l'ordre public. L'annulation oblige à restitution."
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 118,
+    "ancien": "prévue par l'article 1143 du code civil",
+    "nouveau": "prévue par l'article 54 du Code civil minimal",
+    "motif": "couvert par E-23"
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 147,
+    "ancien": "prévoit l'article 1143 du code civil",
+    "nouveau": "prévoit l'article 54 du Code civil minimal",
+    "motif": "couvert par E-23"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-28",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 63,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 63 permet de céder librement une dette ou un contrat par simple écrit « notifié au débiteur ». Un débiteur pourrait donc se faire remplacer par un insolvable sans l'accord du créancier, ce qui ruine la force obligatoire (56) et l'effet relatif (59).",
+  "verifie": true,
+  "preuve": "Code civil 1216 et 1327 en vigueur ; civil L56, L59, L63",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 63,
+    "ancien": "Toute créance, dette ou contrat peut être librement cédé par simple écrit numérique notifié au débiteur.",
+    "nouveau": "Toute créance peut être librement cédée par simple écrit, opposable au débiteur dès sa notification. La cession d'une dette ou d'un contrat requiert un écrit et l'accord, donné au besoin par avance, du créancier ou du cocontractant."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-29",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 62,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La force majeure est définie sans aucun effet : on ne sait pas si l'obligation est suspendue, éteinte ou le contrat résolu. Le code de commerce (23) renvoie pourtant au code civil sur ce point.",
+  "verifie": true,
+  "preuve": "Code civil 1218, al. 2 en vigueur ; civil L62 ; commerce L23 § 4 (renvoi aux articles 1224 à 1230, abrogés)",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 62,
+    "ajout_fin": "Si l'empêchement est temporaire, l'exécution est suspendue, à moins que le retard ne justifie la résolution ; s'il est définitif, le contrat est résolu de plein droit et les parties sont libérées."
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 23,
+    "ancien": "dans les conditions des articles 1224 à 1230 du code civil",
+    "nouveau": "dans les conditions des articles 60 et 62 du Code civil minimal",
+    "motif": "couvert par E-20"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-30",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 60,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucun texte n'attache l'intérêt légal au retard de paiement d'une somme d'argent, alors que l'intérêt au taux légal est supposé par de nombreux codes. Entre particuliers, le créancier devrait prouver un préjudice pour chaque retard.",
+  "verifie": true,
+  "preuve": "Code civil 1231-6 en vigueur ; civil L60 ; aucune règle générale équivalente dans le corpus",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 60,
+    "ajout_fin": "Le retard dans le paiement d'une somme d'argent ouvre droit, sans preuve d'un préjudice, à l'intérêt au taux légal à compter de la mise en demeure."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-31",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 70,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le Code civil minimal limite la responsabilité des parents à l'enfant « résidant au foyer » ; le CJPM (29) l'étend à tous les parents exerçant l'autorité parentale, en renvoyant à l'article 1242 abrogé. Avec la résidence alternée de principe (16), le critère du foyer est inapplicable, et il a disparu du texte en vigueur.",
+  "verifie": true,
+  "preuve": "Code civil 1242, al. 4 en vigueur ; civil L16, L70 ; CJPM L29, R16 ; code du travail L. 3252-1 cité alors que la saisie relève de l'article 17 du code d'exécution",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 70,
+    "ancien": "ainsi que du dommage causé par ses enfants mineurs résidant au foyer ou ses préposés dans l'exercice de leurs fonctions.",
+    "nouveau": "ainsi que du dommage causé par ses préposés dans l'exercice de leurs fonctions. Les parents qui exercent l'autorité parentale sont solidairement responsables, de plein droit, du dommage causé par leur enfant mineur, sauf s'il a été confié à un tiers par une décision administrative ou judiciaire."
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "dans les conditions de l'article 1242 du code civil",
+    "nouveau": "dans les conditions de l'article 70 du Code civil minimal"
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "R",
+    "article": 16,
+    "ancien": "selon les articles L. 3252-1 et suivants du code du travail",
+    "nouveau": "selon l'article 17 du Code des procédures civiles d'exécution minimal"
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "dans les conditions des articles L. 3252-1 et suivants du code du travail",
+    "nouveau": "dans les conditions de l'article 17 du Code des procédures civiles d'exécution minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-32",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 74,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La société civile est libre, mais rien ne dit si les associés répondent des dettes sociales, donc sur quoi compte le créancier. Le code de commerce (42) réserve les « clauses léonines » du code civil, que le Code civil minimal ne contient pas.",
+  "verifie": true,
+  "preuve": "Code civil 1844-1, 1857 en vigueur ; civil L74 ; commerce L42 § 4",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 74,
+    "ajout_fin": "À l'égard des tiers, les associés répondent indéfiniment des dettes sociales, à proportion de leur part dans le capital, après vaine poursuite de la société. Est réputée non écrite la clause qui attribue à un associé la totalité du profit, l'exonère de toute perte, l'exclut de tout profit ou lui impose toutes les pertes."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-33",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 84,
+  "type": "manque",
+  "gravite": "mineur",
+  "constat": "Ni le gage commun des créanciers ni leur égalité ne sont posés. Les articles 81 à 84 ne traitent que des créanciers munis de sûretés, et l'article 26 du code d'exécution distribue « selon le rang publié », sans règle pour les créanciers sans sûreté.",
+  "verifie": true,
+  "preuve": "Code civil 2285 en vigueur ; civil L81 à L84 ; exécution L11, L26",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 84,
+    "ajout_fin": "Les biens présents et à venir du débiteur sont le gage commun de ses créanciers ; à défaut de cause légitime de préférence, le prix s'en distribue entre eux à proportion de leurs créances."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-34",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 85,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'état et la capacité seraient régis par la loi de la résidence habituelle « ou » de la nationalité, sans critère de choix : la règle de conflit ne désigne aucune loi et ne peut être appliquée. Le droit actuel retient la nationalité.",
+  "verifie": true,
+  "preuve": "Code civil 3 et 202-1 en vigueur ; civil L85",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 85,
+    "ancien": "par la loi de leur résidence habituelle ou de leur nationalité",
+    "nouveau": "par leur loi nationale ou, pour les réfugiés et les apatrides, par la loi de leur domicile"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-35",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le règlement de copropriété fixe librement les majorités (civil 32), mais l'article 46 du code de la construction impose la majorité simple pour l'administration et les travaux. Sans clause, aucune règle ne couvre les actes de disposition, la contestation des décisions ni la personnalité du syndicat, nécessaire pour recouvrer les charges.",
+  "verifie": false,
+  "preuve": "Civil L32, R12 ; urbanisme L46. La loi n° 65-557 du 10 juillet 1965, non codifiée, n'est pas dans l'outil : son sort n'est réglé par aucun code",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 32,
+    "ajout_fin": "Le syndicat des copropriétaires a la personnalité morale. À défaut de clause du règlement, l'article 46 du Code de la construction et de l'urbanisme minimal s'applique et les actes de disposition sur les parties communes sont décidés à la majorité des deux tiers des voix. Aucune majorité ne peut modifier sans son accord la destination ou la jouissance du lot d'un copropriétaire. La contestation d'une décision est portée devant le tribunal judiciaire dans les deux mois de sa notification. Les dispositions contraires de la loi n° 65-557 du 10 juillet 1965 cessent de s'appliquer."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "Les assemblées générales de copropriété peuvent se tenir",
+    "nouveau": "Sauf clause contraire du règlement de copropriété, les assemblées générales de copropriété peuvent se tenir"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-36",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 31,
+  "type": "manque",
+  "gravite": "mineur",
+  "constat": "La vente à la majorité des deux tiers ouvre aux autres indivisaires une préemption sans délai : la vente peut être bloquée sans fin, ou le droit éludé.",
+  "verifie": true,
+  "preuve": "Code civil 815-14 en vigueur (un mois) ; civil L31, R12",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 31,
+    "ancien": "qui disposent d'un droit de préemption au même prix",
+    "nouveau": "qui disposent d'un droit de préemption au même prix pendant un mois à compter de la notification du projet"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-37",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le Code civil minimal donne un an pour s'opposer à l'appropriation d'un bien sans maître ; le CG3P (12) prévoit six mois de publication, une condition de trente ans ou trois ans de taxe impayée, et une restitution au-delà.",
+  "verifie": true,
+  "preuve": "Civil L37 ; CG3P minimal L12, R14",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "après constatation publique et délai d'opposition d'un an",
+    "nouveau": "dans les conditions de l'article 12 du Code général de la propriété des personnes publiques minimal"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par F-45"
+ },
+ {
+  "id": "A_civil-38",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 7,
+  "type": "manque",
+  "gravite": "mineur",
+  "constat": "Les parents choisissent librement le nom, mais rien n'est prévu s'ils sont en désaccord : l'officier d'état civil ne peut établir l'acte.",
+  "verifie": true,
+  "preuve": "Code civil 311-21 en vigueur (noms accolés selon l'ordre alphabétique) ; civil L7",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "parmi leurs propres noms.",
+    "nouveau": "parmi leurs propres noms ; en cas de désaccord, l'enfant prend leurs deux noms accolés dans l'ordre alphabétique."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-39",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 4,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'atteinte au corps n'est permise qu'en cas de nécessité médicale pour l'intéressé : le don d'organe entre vifs, que le code de la santé maintient, devient illicite. Aucune place n'est faite non plus à l'urgence, quand le consentement est impossible.",
+  "verifie": true,
+  "preuve": "Code civil 16-3 en vigueur ; santé minimal L61 (titre sur le prélèvement d'organes maintenu) et article sur le don de sang, tissus et organes ; civil L4",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 4,
+    "ancien": "qu'en cas de nécessité médicale avec le consentement libre et éclairé de l'intéressé.",
+    "nouveau": "qu'en cas de nécessité médicale pour la personne ou, dans les cas prévus par la loi, dans l'intérêt thérapeutique d'autrui ou pour la recherche, et avec son consentement libre et éclairé, sauf urgence la mettant hors d'état de consentir."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-40",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 68,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Le code de la commande publique autorise l'arbitrage « par dérogation à l'article 2060 du code civil », sans équivalent dans le Code civil minimal. L'article 68 ouvre l'arbitrage à tous, sans réserver le cas des personnes publiques, que les codes administratifs traitent comme une exception.",
+  "verifie": true,
+  "preuve": "Code civil 2060 en vigueur ; commande publique L36 ; CJA minimal (arbitrage des personnes publiques)",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 68,
+    "ajout_fin": "Les personnes publiques ne peuvent compromettre que si la loi les y autorise."
+   },
+   {
+    "code": "code_commande_publique_minimal",
+    "partie": "L",
+    "article": 36,
+    "ancien": "Par dérogation à l'article 2060 du code civil",
+    "nouveau": "Par dérogation à l'article 68 du Code civil minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-41",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 75,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Le code des assurances règle les prescriptions en cours par l'article 2222 du code civil, abrogé sans équivalent. Le code de commerce (117) écarte de même l'article 2232, dont l'équivalent est le délai butoir de l'article 75.",
+  "verifie": true,
+  "preuve": "Code civil 2222, 2232 en vigueur ; assurances L45 ; commerce L117 § 2",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 75,
+    "ajout_fin": "La loi qui allonge un délai de prescription est sans effet sur une prescription acquise ; celle qui le réduit fait courir le nouveau délai à compter de son entrée en vigueur, sans que la durée totale excède celle de la loi antérieure."
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 45,
+    "ancien": "par l'article 2222 du code civil",
+    "nouveau": "par l'article 75 du Code civil minimal",
+    "motif": "couvert par C-31"
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 117,
+    "ancien": "L'article 2232 du code civil ne s'applique pas.",
+    "nouveau": "Le délai butoir de l'article 75 du Code civil minimal ne s'applique pas.",
+    "motif": "couvert par E-22"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-42",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 106,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Plusieurs codes minimaux visent encore des articles du code civil abrogé dont l'équivalent existe : 1240 et 1241 (faute, art. 69), 1242 (choses, art. 70), 2367 à 2372 (réserve de propriété, art. 66), livre IV (sûretés, art. 80 à 84), 1194 (usages, à rétablir à l'art. 58).",
+  "verifie": true,
+  "preuve": "Commerce L19, L32, L106, L147 ; forestier L9 ; civil L58, L66, L69, L70, L80 à L84",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 58,
+    "ancien": "Les contrats doivent être exécutés de bonne foi.",
+    "nouveau": "Les contrats doivent être exécutés de bonne foi ; ils obligent aussi aux suites que leur donnent l'usage ou la loi."
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 106,
+    "ancien": "par les articles 1240 et 1241 du code civil",
+    "nouveau": "par l'article 69 du Code civil minimal",
+    "motif": "couvert par E-21"
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 19,
+    "ancien": "des articles 2367 à 2372 du code civil",
+    "nouveau": "de l'article 66 du Code civil minimal",
+    "motif": "couvert par E-19"
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "par le livre IV du code civil",
+    "nouveau": "par les articles 80 à 84 du Code civil minimal",
+    "motif": "couvert par E-25"
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 147,
+    "ancien": "de l'article 1194 du code civil",
+    "nouveau": "de l'article 58 du Code civil minimal",
+    "motif": "couvert par E-24"
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 9,
+    "ancien": "du premier alinéa de l'article 1242 du code civil",
+    "nouveau": "de l'article 70 du Code civil minimal",
+    "motif": "couvert par F-52"
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 9,
+    "ancien": "des articles 1240 et 1241 du code civil",
+    "nouveau": "de l'article 69 du Code civil minimal",
+    "motif": "couvert par F-52"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-43",
+  "code": "code_conso_minimal",
+  "partie": "L",
+  "article": 75,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 75 du code de la consommation et l'article 15 du code de commerce écartent l'article 1171 du code civil (déséquilibre significatif), abrogé et volontairement non repris. La concordance de l'article 89 du code civil pourrait faire croire à un équivalent.",
+  "verifie": true,
+  "preuve": "Consommation L75 § 2 ; commerce L15 § 3 ; civil L53 à L61, L89",
+  "corrections": [
+   {
+    "code": "code_conso_minimal",
+    "partie": "L",
+    "article": 75,
+    "ancien": "l'article 33 exclut l'application de l'article 1171 du code civil.",
+    "nouveau": "le contrôle du déséquilibre entre les droits et obligations des parties résulte exclusivement de l'article 33."
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 15,
+    "ancien": "L'article 1171 du code civil n'est pas applicable aux contrats conclus entre entreprises. Le déséquilibre",
+    "nouveau": "Le déséquilibre",
+    "motif": "couvert par E-18"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-44",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 72,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "La réparation intégrale ne vise que le préjudice « matériel et moral ». Le préjudice corporel, que l'article 75 soumet pourtant à un délai propre, est omis.",
+  "verifie": true,
+  "preuve": "Civil L72, L75",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 72,
+    "ancien": "le préjudice matériel et moral prouvé",
+    "nouveau": "le préjudice corporel, matériel et moral prouvé"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-45",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 46,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "Les donations sont « soumises à un formalisme allégé » que rien ne définit, y compris dans la partie réglementaire. Le notaire et le registre foncier ne savent pas quelle forme exiger.",
+  "verifie": true,
+  "preuve": "Civil L46, L35, R10 (transmission par le notaire)",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "sont pleinement licites et soumises à un formalisme allégé.",
+    "nouveau": "sont pleinement licites. Sauf don manuel, la donation est constatée par écrit à peine de nullité ; celle d'un immeuble l'est par acte authentique."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-46",
+  "code": "code_coj_minimal",
+  "partie": "L",
+  "article": 16,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "Le code du travail (98) supprime les conseils de prud'hommes et confie les litiges à une chambre sociale du tribunal judiciaire. Le COJ (16), la procédure civile (7 et 57), la fonction publique (43) et les transports (21) maintiennent les prud'hommes. Aucune juridiction n'est donc certaine d'être compétente ; le COJ renvoyant au code du travail, c'est ce dernier qu'il faut suivre.",
+  "verifie": true,
+  "preuve": "Travail L98, R38 ; COJ L16 ; procédure civile L7, L57 ; fonction publique L43, R21 ; transports L21",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 16,
+    "ancien": "relèvent des conseils de prud'hommes, juridictions paritaires régies par le code du travail, qui s'efforcent de statuer dans un délai de six mois.",
+    "nouveau": "relèvent de la chambre sociale du tribunal judiciaire prévue à l'article 98 du Code du travail minimal, qui s'efforce de statuer dans un délai de six mois."
+   },
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "au tribunal des activités économiques ou au conseil de prud'hommes.",
+    "nouveau": "au tribunal des activités économiques ou à une autre juridiction."
+   },
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "et le conseil de prud'hommes suivent",
+    "nouveau": "et la chambre sociale du tribunal judiciaire suivent"
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "relèvent du conseil de prud'hommes dans les conditions",
+    "nouveau": "relèvent de la chambre sociale du tribunal judiciaire dans les conditions"
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "R",
+    "article": 21,
+    "ancien": "relèvent du conseil de prud'hommes",
+    "nouveau": "relèvent de la chambre sociale du tribunal judiciaire"
+   },
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "devant le conseil de prud'hommes ou le tribunal judiciaire compétent",
+    "nouveau": "devant le tribunal judiciaire compétent"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par C-01"
+ },
+ {
+  "id": "A_civil-47",
+  "code": "code_coj_minimal",
+  "partie": "L",
+  "article": 13,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le juge des contentieux de la protection (consommation 61, procédure civile 9), le juge aux affaires familiales (procédure civile 57) et le pôle social (sécurité sociale 51) sont saisis par d'autres codes, mais le COJ minimal ne les crée pas et abroge leurs textes. L'article 44 ne maintient que les « juridictions » spécialisées, alors qu'il s'agit de fonctions internes au tribunal judiciaire.",
+  "verifie": true,
+  "preuve": "COJ en vigueur L. 213-3, L. 213-4-2, L. 213-4-3 ; COJ minimal L13 à L20, L44 ; consommation L61, R18 ; sécurité sociale L51 ; CASF minimal",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 13,
+    "ajout_fin": "En son sein, outre les juges mentionnés aux articles 17, 19 et 20 : 1° le juge aux affaires familiales connaît du divorce, des régimes matrimoniaux, de l'autorité parentale, des obligations alimentaires et des ordonnances de protection ; 2° le juge des contentieux de la protection connaît, au fond et en référé, de la protection des majeurs, des baux d'habitation, de l'expulsion des occupants de logements, du crédit à la consommation et du rétablissement personnel ; 3° le pôle social connaît du contentieux de la sécurité sociale et des droits liés au handicap."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-48",
+  "code": "code_coj_minimal",
+  "partie": "L",
+  "article": 43,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le COJ minimal ne crée pas le ministère public près les juridictions judiciaires, alors que les codes civil, pénal et de procédure lui confient des actions. L'article 44 abroge les textes en vigueur et son maintien ne vise que les juridictions, non le parquet.",
+  "verifie": true,
+  "preuve": "COJ en vigueur L. 122-1 ; COJ minimal L11, L43, L44 ; civil L5, L24 ; procédure pénale L1, L9",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 43,
+    "ajout_fin": "Le ministère public est exercé près la Cour de cassation, les cours d'appel et les tribunaux judiciaires par des magistrats du parquet."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-49",
+  "code": "code_coj_minimal",
+  "partie": "L",
+  "article": 6,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "La réidentification et le profilage des magistrats sont punis « des peines prévues aux articles 226-18, 226-24 et 226-31 du code pénal ». Le code pénal minimal abroge ces articles et ne contient pas d'infraction équivalente : l'interdiction est sans peine.",
+  "verifie": true,
+  "preuve": "Code pénal 226-18 en vigueur (cinq ans et 300 000 euros) ; pénal minimal L51, L79 ; COJ L6",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 6,
+    "ancien": "Toute violation est punie des peines prévues aux articles 226-18, 226-24 et 226-31 du code pénal.",
+    "nouveau": "La violation de ces interdictions est punie de cinq ans d'emprisonnement et de 300 000 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-50",
+  "code": "code_civil_minimal",
+  "partie": "L",
+  "article": 88,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Trois régimes de publication des décisions coexistent : COJ 6 (toutes les décisions rendues publiquement, 15 jours après le prononcé, occultation par le greffe), civil 88 et R. 24 (décisions définitives, 15 jours après leur caractère définitif, Cour de cassation), procédure civile 56 (chaque mois). Le COJ est le siège naturel.",
+  "verifie": true,
+  "preuve": "COJ L6, R4 ; civil L88, R24 ; procédure civile L56",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 88,
+    "ancien": "Toutes les décisions civiles définitives rendues par les juridictions judiciaires sont publiées gratuitement en données ouvertes pseudonymisées dans des conditions prévenant tout risque de réidentification des personnes, conformément au règlement (UE) 2016/679, sous quinze jours afin de garantir l'accès égal au droit.",
+    "nouveau": "Les décisions civiles des juridictions judiciaires sont mises gratuitement à la disposition du public dans les conditions prévues à l'article 6 du Code de l'organisation judiciaire minimal."
+   },
+   {
+    "code": "code_civil_minimal",
+    "partie": "R",
+    "article": 24,
+    "ancien": "La Cour de cassation publie les décisions civiles définitives des juridictions judiciaires en données ouvertes, gratuitement, dans un format ouvert et lisible par machine, dans un délai de quinze jours à compter de leur caractère définitif. Les décisions sont pseudonymisées de manière à prévenir tout risque de réidentification des personnes. Les demandes de rectification ou d'effacement sont adressées par voie électronique à la Cour de cassation, dans les conditions du règlement (UE) 2016/679. Aucune redevance n'est perçue.",
+    "nouveau": "Les décisions civiles sont mises à la disposition du public dans les conditions prévues à l'article R. 4 du Code de l'organisation judiciaire minimal. Aucune redevance n'est perçue."
+   },
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 56,
+    "ancien": "Les décisions civiles définitives anonymisées ainsi que les délais réels de jugement",
+    "nouveau": "Les décisions civiles sont mises à la disposition du public dans les conditions prévues à l'article 6 du Code de l'organisation judiciaire minimal. Les délais réels de jugement"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-51",
+  "code": "code_proc_civ_minimal",
+  "partie": "L",
+  "article": 41,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'appel doit être jugé en six mois (procédure civile 41) ou en huit (COJ 21 et R. 10). Or l'article 41 accorde trois mois à l'appelant puis trois à l'intimé : les six mois sont épuisés avant même l'audience.",
+  "verifie": true,
+  "preuve": "Procédure civile L41 ; COJ L21, R10",
+  "corrections": [
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 41,
+    "ancien": "et statue dans un délai cible de six mois.",
+    "nouveau": "et statue dans un délai cible de six mois à compter de la remise des dernières conclusions."
+   },
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "dans un délai cible de huit mois",
+    "nouveau": "dans le délai cible prévu à l'article 41 du Code de procédure civile minimal"
+   },
+   {
+    "code": "code_coj_minimal",
+    "partie": "R",
+    "article": 10,
+    "ancien": "dans le délai cible de huit mois prévu à l'article 21",
+    "nouveau": "dans le délai cible mentionné à l'article 21"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-52",
+  "code": "code_proc_civ_minimal",
+  "partie": "L",
+  "article": 53,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "L'aide juridictionnelle est instruite en quinze jours selon la procédure civile et en dix selon le COJ. Ni l'un ni l'autre ne fixe les conditions de ressources, alors que l'article 32 du COJ renvoie déjà à la loi de 1991.",
+  "verifie": true,
+  "preuve": "Procédure civile L53 ; COJ L30, L32, R16",
+  "corrections": [
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 53,
+    "ancien": "instruite par voie numérique en quinze jours",
+    "nouveau": "dans les conditions de l'article 30 du Code de l'organisation judiciaire minimal"
+   },
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "bénéficient d'une aide juridictionnelle",
+    "nouveau": "bénéficient, dans les conditions de la loi n° 91-647 du 10 juillet 1991, d'une aide juridictionnelle"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-53",
+  "code": "code_coj_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "L'expertise dure quatre mois, prorogeables une seule fois de deux mois (procédure civile 25), ou quatre mois avec prorogation sans limite (COJ 27). Le référé est jugé en quinze jours (27) ou trois mois (COJ 2). Le seuil de proximité est « inférieur ou égal » à 10 000 euros (28) ou « inférieur » (COJ 14).",
+  "verifie": true,
+  "preuve": "Procédure civile L25, L27, L28, R10 ; COJ L2, L14, L27, R13",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "qui ne peut excéder quatre mois sauf prorogation motivée",
+    "nouveau": "qui ne peut excéder quatre mois, renouvelable une seule fois pour deux mois par décision motivée"
+   },
+   {
+    "code": "code_coj_minimal",
+    "partie": "R",
+    "article": 13,
+    "ancien": "qui ne peut excéder quatre mois sauf prorogation motivée",
+    "nouveau": "qui ne peut excéder quatre mois, renouvelable une seule fois pour deux mois par décision motivée"
+   },
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "et de trois mois en référé",
+    "nouveau": "et, en référé, dans les délais prévus à l'article 27 du Code de procédure civile minimal"
+   },
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "Les litiges civils et de consommation inférieurs à 10 000 euros",
+    "nouveau": "Les litiges civils et de consommation n'excédant pas 10 000 euros"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-54",
+  "code": "code_proc_civ_minimal",
+  "partie": "L",
+  "article": 35,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'astreinte est liquidée « intégralement sauf preuve d'une cause étrangère » (procédure civile 35), mais le code d'exécution (33) permet de la modérer en cas de disproportion manifeste. Le juge statue en quinze jours (R. 20) ou en trente (exécution 33 et R. 16).",
+  "verifie": true,
+  "preuve": "Procédure civile L35, R20 ; exécution L33, R16",
+  "corrections": [
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 35,
+    "ancien": "liquidée intégralement sauf preuve d'une cause étrangère",
+    "nouveau": "liquidée par le juge de l'exécution dans les conditions de l'article 33 du Code des procédures civiles d'exécution minimal"
+   },
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "R",
+    "article": 20,
+    "ancien": "qui statue dans les quinze jours par ordonnance",
+    "nouveau": "qui statue dans les trente jours par décision"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-55",
+  "code": "code_proc_civ_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "La rétractation d'une ordonnance rendue sans débat est enfermée dans huit jours sans point de départ. La personne visée, qui ignore l'ordonnance, peut être forclose avant de la connaître, ce qui prive le contradictoire différé d'effet (art. 4 du même code, art. 6 CEDH).",
+  "verifie": true,
+  "preuve": "Procédure civile L4, L30, R9",
+  "corrections": [
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "immédiatement susceptible de référé-rétractation sous huit jours",
+    "nouveau": "immédiatement exécutoire, dont toute personne à laquelle elle fait grief peut demander la rétractation en référé dans les huit jours du jour où elle lui a été notifiée ou lui a été opposée"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-56",
+  "code": "code_proc_civ_minimal",
+  "partie": "R",
+  "article": 9,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "R. 9 organise une « demande de dispense de caution » alors qu'aucun article du code n'exige de caution en référé. Disposition sans objet, qui laisse croire à une condition d'accès au juge.",
+  "verifie": true,
+  "preuve": "Procédure civile L27, L30, R9",
+  "corrections": [
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "R",
+    "article": 9,
+    "ancien": " La demande de dispense de caution est accompagnée des pièces justifiant les ressources du requérant.",
+    "nouveau": ""
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-57",
+  "code": "code_proc_civ_minimal",
+  "partie": "L",
+  "article": 8,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "« Les articles 5 et 8 de la loi n° 71-1130 sont modifiés en conséquence » ne modifie rien : le texte nouveau n'est pas donné. La loi ancienne et la suppression de la postulation coexisteraient.",
+  "verifie": false,
+  "preuve": "Procédure civile L8. Loi non codifiée, absente de l'outil : contenu des articles cités à contrôler",
+  "corrections": [
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "Les articles 5 et 8 de la loi n° 71-1130 du 31 décembre 1971 sont modifiés en conséquence.",
+    "nouveau": "Les dispositions contraires de la loi n° 71-1130 du 31 décembre 1971 cessent de s'appliquer."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-58",
+  "code": "code_proc_civ_minimal",
+  "partie": "L",
+  "article": 60,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La procédure civile entre en vigueur au bout de six mois et désigne déjà le tribunal des activités économiques (7 et 57), alors que le COJ qui le généralise (15) n'entre en vigueur qu'au bout de dix-huit mois. Là où il n'existe pas encore, le renvoi ne désigne aucune juridiction.",
+  "verifie": true,
+  "preuve": "Procédure civile L7, L57, L60 ; COJ L15, L16, L45 ; commerce L150 § 2 et L151",
+  "corrections": [
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 60,
+    "ajout_fin": "Jusqu'à l'entrée en vigueur du Code de l'organisation judiciaire minimal, les références du présent code au tribunal des activités économiques et à la chambre sociale du tribunal judiciaire s'entendent, là où ils ne sont pas institués, du tribunal de commerce et du conseil de prud'hommes."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-59",
+  "code": "code_coj_minimal",
+  "partie": "L",
+  "article": 10,
+  "type": "manque",
+  "gravite": "mineur",
+  "constat": "La demande abusive de récusation est passible d'une amende civile sans montant maximal, ce qui méconnaît la légalité des peines.",
+  "verifie": true,
+  "preuve": "COJ L10 ; procédure civile L6 (plafond de 30 000 euros et contradictoire)",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 10,
+    "ancien": "La demande abusive ou dilatoire est passible d'une amende civile.",
+    "nouveau": "La demande abusive ou dilatoire est passible de l'amende civile prévue à l'article 6 du Code de procédure civile minimal, dans les conditions et la limite de cet article."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-60",
+  "code": "code_proc_civ_exec_minimal",
+  "partie": "L",
+  "article": 14,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Une condamnation publique est payée en trente jours selon le code d'exécution (14), le CJA et le CRPA, mais en deux mois selon le CG3P (33). L'article 14 charge en outre le comptable du mandatement d'office, qui relève du représentant de l'État ou de l'autorité de tutelle.",
+  "verifie": true,
+  "preuve": "Exécution L14 ; CJA minimal L28 ; CRPA minimal L34, R16 ; CG3P minimal L33 ; L. 911-9 du code de justice administrative en vigueur",
+  "corrections": [
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "le comptable public procède au mandatement d'office avec intérêts majorés",
+    "nouveau": "il est procédé au mandatement d'office dans les conditions de l'article 33 du Code général de la propriété des personnes publiques minimal, avec intérêts majorés"
+   },
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "L",
+    "article": 33,
+    "ancien": "celle-ci est ordonnancée dans un délai de deux mois",
+    "nouveau": "celle-ci est payée dans un délai de trente jours"
+   },
+   {
+    "code": "code_crpa_minimal",
+    "partie": "L",
+    "article": 34,
+    "ancien": "prévu à l'article L. 911-9 du code de justice administrative",
+    "nouveau": "prévu à l'article 33 du Code général de la propriété des personnes publiques minimal"
+   },
+   {
+    "code": "code_crpa_minimal",
+    "partie": "R",
+    "article": 16,
+    "ancien": "prévu à l'article L. 911-9 du code de justice administrative",
+    "nouveau": "prévu à l'article 33 du Code général de la propriété des personnes publiques minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-61",
+  "code": "code_proc_civ_exec_minimal",
+  "partie": "R",
+  "article": 4,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Le tarif des commissaires de justice repose sur les articles L. 444-1 et suivants du code de commerce, que le code de commerce minimal abroge sans les reprendre ni les transférer. Le plafond promis par l'article 7 n'a plus de base ni d'auteur.",
+  "verifie": true,
+  "preuve": "Commerce L150 § 1 (liste limitative des articles transférés, sans L. 444-1) ; exécution L7, R4",
+  "corrections": [
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "Les tarifs réglementés des actes de contrainte sont plafonnés et publiés en ligne",
+    "nouveau": "Les tarifs des actes de contrainte sont fixés par arrêté conjoint des ministres chargés de la justice et de l'économie ; ils constituent des plafonds et sont publiés en ligne"
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "R",
+    "article": 4,
+    "ancien": "selon le tarif réglementé fixé en application des articles L. 444-1 et suivants du code de commerce",
+    "nouveau": "selon le tarif fixé par l'arrêté prévu à l'article 7"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par E-13"
+ },
+ {
+  "id": "A_civil-62",
+  "code": "code_proc_civ_exec_minimal",
+  "partie": "R",
+  "article": 6,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Le solde bancaire insaisissable est égal au montant du RSA d'une personne seule, prestation que le CASF minimal (2 et 55) fusionne dans l'allocation sociale unique au plus tard en vingt-quatre mois. Le minimum vital, et par renvoi celui de R. 8, perdrait alors sa référence.",
+  "verifie": true,
+  "preuve": "Exécution L13, R6, R8 ; CASF minimal L2, L55 ; L. 162-2 en vigueur",
+  "corrections": [
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "R",
+    "article": 6,
+    "ancien": "au montant forfaitaire du revenu de solidarité active applicable à un foyer composé d'une seule personne.",
+    "nouveau": "au montant forfaitaire du revenu de solidarité active applicable à un foyer composé d'une seule personne ou, après la suppression de ce revenu, à son dernier montant, revalorisé chaque année selon l'indice des prix à la consommation hors tabac."
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par C-47"
+ },
+ {
+  "id": "A_civil-63",
+  "code": "code_conso_minimal",
+  "partie": "L",
+  "article": 70,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "La directive 2013/11/UE impose de désigner une autorité compétente qui évalue et liste les médiateurs. Le code de la consommation minimal supprime la commission actuelle et se borne à dire que « l'État veille » : personne n'agrée ni ne notifie les entités.",
+  "verifie": true,
+  "preuve": "Directive 2013/11/UE, art. 18 à 20 (texte local 32013L0011) ; code de la consommation L. 615-1 en vigueur ; consommation minimal L66, L70, R2, R23",
+  "corrections": [
+   {
+    "code": "code_conso_minimal",
+    "partie": "L",
+    "article": 70,
+    "ancien": "satisfaisant aux exigences des articles 5 à 12 de la directive 2013/11/UE.",
+    "nouveau": "satisfaisant aux exigences des articles 5 à 12 de la directive 2013/11/UE. L'autorité mentionnée à l'article 66 est l'autorité compétente au sens de l'article 18 de cette directive ; elle évalue ces entités, en établit la liste et la notifie à la Commission européenne."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-64",
+  "code": "code_conso_minimal",
+  "partie": "L",
+  "article": 61,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le juge dispose de six mois pour statuer sur la recevabilité (R. 18), mais les poursuites ne sont suspendues qu'à cette date : le débiteur peut être saisi entre-temps. Le « délai imparti » aux créanciers, sanctionné par une forclusion, n'est fixé nulle part.",
+  "verifie": true,
+  "preuve": "Code de la consommation L. 721-4 et R. 742-11 (deux mois) en vigueur ; consommation minimal L61, R18",
+  "corrections": [
+   {
+    "code": "code_conso_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "2. Le juge vérifie la recevabilité de la demande.",
+    "nouveau": "2. Le juge vérifie la recevabilité de la demande. Dès le dépôt de celle-ci, il peut, à la demande du débiteur, suspendre les procédures d'exécution portant sur des dettes autres qu'alimentaires."
+   },
+   {
+    "code": "code_conso_minimal",
+    "partie": "R",
+    "article": 18,
+    "ajout_fin": "En cas de liquidation, les créanciers déclarent leur créance au greffe dans les deux mois de la publicité du jugement d'ouverture."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "A_civil-65",
+  "code": "code_comofi_minimal",
+  "partie": "L",
+  "article": 17,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "Deux codes règlent l'usure du crédit à la consommation avec le même plafond mais des sanctions différentes : imputation sur les intérêts échus puis le capital (consommation 57) ou sur le capital restant dû (monétaire et financier 17).",
+  "verifie": true,
+  "preuve": "Consommation L57, R17 ; monétaire et financier minimal L17 II, R9",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 17,
+    "ancien": "Les perceptions excessives s'imputent sur le capital restant dû ou sont restituées avec intérêts au taux légal.",
+    "nouveau": "Les perceptions excessives sont imputées ou restituées dans les conditions de l'article 57 du Code de la consommation minimal."
+   }
+  ],
+  "decision": "applique"
+ }
+]

@@ -1,0 +1,1589 @@
+[
+ {
+  "id": "F_territoire-01",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 15,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucun article ne dit quels projets sont soumis à autorisation, qui la délivre (maire, président d'EPCI ou préfet), ni pour quels motifs elle peut être refusée. Les articles 15, 16, 21, 22 et 24 règlent la procédure et le contentieux d'un acte sans auteur ni champ.",
+  "verifie": true,
+  "preuve": "L421-1, L422-1 et L422-2 du code de l'urbanisme ; lecture intégrale des 62 articles L et 40 articles R",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 15,
+    "ajout_fin": "Sont soumises à cette autorisation unique les constructions nouvelles, les extensions et surélévations, les aménagements et les démolitions qui ne relèvent ni de la dispense prévue à l'article 17 ni de la déclaration prévue à l'article 10. Elle ne peut être refusée que pour méconnaissance des règles mentionnées à l'article 1er ou en application des articles 6, 9, 12 et 18. Elle est délivrée par le maire au nom de la commune ou, lorsque celle-ci lui a transféré sa compétence d'urbanisme, par le président de l'établissement public de coopération intercommunale. Elle l'est par le préfet dans les communes dépourvues de plan parcellaire et de document en tenant lieu, ainsi que pour les projets de l'État, de ses établissements publics et de ses concessionnaires et pour les ouvrages de production, de transport et de stockage d'énergie."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-02",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 2 impose un plan parcellaire sans dire qui l'approuve ni comment. L'article 60 § 3 éteint les PLU au plus tard après vingt-quatre mois : une commune sans plan n'a alors plus aucune règle, ni pour autoriser ni pour refuser.",
+  "verifie": true,
+  "preuve": "L153-8, L111-3 et L111-4 du code de l'urbanisme ; article 60 § 3 du code minimal",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 2,
+    "ajout_fin": "4. Le plan parcellaire est élaboré, révisé et approuvé par délibération du conseil municipal ou de l'organe délibérant de l'établissement public de coopération intercommunale compétent, après la participation du public prévue à l'article 19.\n5. En l'absence de plan parcellaire et de document en tenant lieu, seules peuvent être autorisées les constructions situées dans les parties déjà urbanisées de la commune, l'extension des constructions existantes et les constructions nécessaires à l'exploitation agricole, à des équipements collectifs ou à la mise en valeur des ressources naturelles, sans préjudice des articles 6, 7, 12 et 13."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-03",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 16,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 15 soumet au guichet unique les demandes de construire, d'aménager et de démolir, mais l'article 16 et l'article R. 13 ne fixent de délai que pour les maisons, extensions, transformations, immeubles collectifs et bâtiments d'activité. L'aménagement, la démolition et les travaux exclus de la dispense de l'article 17 n'ont ni délai ni autorisation tacite.",
+  "verifie": true,
+  "preuve": "Articles 15, 16, 17 et R. 13 du code minimal",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 16,
+    "ancien": "et de soixante jours calendaires pour un immeuble collectif ou un bâtiment d'activité.",
+    "nouveau": "et de soixante jours calendaires dans tous les autres cas, notamment pour un immeuble collectif, un bâtiment d'activité, un aménagement ou une démolition."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 13,
+    "ancien": "et de soixante jours calendaires pour un immeuble collectif ou un bâtiment d'activité.",
+    "nouveau": "et de soixante jours calendaires dans tous les autres cas."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-04",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 22,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le délai de recours court de l'affichage sur le terrain, mais aucun article n'impose cet affichage ; sans affichage, l'autorisation reste attaquable sans limite de temps. L'autorisation n'a pas non plus de durée de validité.",
+  "verifie": true,
+  "preuve": "R600-3 et R424-17 du code de l'urbanisme ; articles 22, R. 13 et R. 34 du code minimal ; l'article 22 du CJA minimal ne plafonne à un an que les recours contre une décision notifiée",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 22,
+    "ajout_fin": "3. Aucun recours contre une autorisation de construire n'est recevable plus de six mois après l'achèvement des travaux."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 13,
+    "ajout_fin": "Le bénéficiaire affiche l'autorisation, expresse ou tacite, sur le terrain, de manière visible de l'extérieur, pendant toute la durée du chantier. L'autorisation est caduque si les travaux ne sont pas entrepris dans un délai de trois ans ou sont interrompus pendant plus d'un an."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-05",
+  "code": "code_cja_minimal",
+  "partie": "L",
+  "article": 13,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Pour les mêmes autorisations de construire, le code de l'urbanisme minimal prévoit une cristallisation à deux mois, un jugement en six mois et des statuts d'association déposés depuis un an (articles 21, 22, R. 34 et R. 35), alors que le CJA minimal prévoit trente jours, soixante jours et un simple dépôt préalable (articles 16, 13 et 14). Les délais de dix mois des articles 9 (environnement) et 31 (minier) contredisent aussi les soixante jours. L'article 14 du CJA renvoie en outre à l'article L. 142-1 du code de l'environnement abrogé.",
+  "verifie": true,
+  "preuve": "Articles 13, 14 et 16 du CJA minimal ; 21, 22, R. 34, R. 35 urbanisme ; 9 et 10 environnement ; 31 minier",
+  "corrections": [
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 13,
+    "ancien": "Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement.",
+    "nouveau": "Sous réserve des délais propres que fixent d'autres codes, notamment pour les autorisations de construire et les projets industriels, énergétiques et miniers, les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond et dans un délai de soixante jours sur les décisions d'éloignement."
+   },
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "que si ses statuts ont été déposés avant l'affichage ou la publication de la demande.",
+    "nouveau": "que si ses statuts ont été déposés au moins un an avant l'affichage ou la publication de la demande."
+   },
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "les conditions de l'article L. 142-1 du code de l'environnement sont",
+    "nouveau": "les conditions de l'article 10 du Code de l'environnement minimal sont"
+   },
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 16,
+    "ancien": "Les moyens nouveaux sont cristallisés trente jours après le premier mémoire en défense.",
+    "nouveau": "Sauf délai différent fixé par la loi, aucun moyen nouveau ne peut être invoqué plus de trente jours après la communication aux parties du premier mémoire en défense."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-06",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 22,
+  "type": "redaction",
+  "gravite": "important",
+  "constat": "La « zone tendue » supprime l'appel (articles 22 et R. 35) mais aucun code minimal ne la définit ni n'habilite à la délimiter. La compétence en dernier ressort est donc indéterminable.",
+  "verifie": true,
+  "preuve": "Recherche « zone tendue » dans les 50 dossiers : aucune définition",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 22,
+    "ancien": "Pour les opérations de construction de logements en zone tendue,",
+    "nouveau": "Pour les opérations de construction de logements situées en zone tendue, c'est-à-dire dans les communes où existe un déséquilibre marqué entre l'offre et la demande de logements, dont la liste est fixée par décret,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-07",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 31,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "La fin de l'article 31 § 1 (plan national, passeport de rénovation, mesures correctrices sous six mois) est répétée par l'article 61, plus complet.",
+  "verifie": true,
+  "preuve": "Comparaison des articles 31 et 61",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 31,
+    "ancien": "Le Gouvernement établit, publie et transmet à la Commission européenne le plan national de rénovation des bâtiments prévu à l'article 3 de la directive (UE) 2024/1275 et met à disposition, à titre facultatif, de tout propriétaire qui en fait la demande, le passeport de rénovation prévu à l'article 12 de cette directive ; si le rapport d'étape constate un écart à la trajectoire, il soumet au Parlement des mesures correctrices dans un délai de six mois.",
+    "nouveau": "Le plan national de rénovation, le passeport de rénovation et les mesures correctrices sont régis par l'article 61."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-08",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 62,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "L'article 62 répète mot pour mot les articles 55 § 3 (agents de constat) et 25 (amende de 50 000 euros), mais aucun article ne dit qui commissionne les agents ni qui prononce l'amende de l'article 25. Le doublon est remplacé par ces deux règles ; les renvois des articles R. 17 et R. 38 restent exacts.",
+  "verifie": true,
+  "preuve": "Comparaison des articles 25, 55, 62, R. 17 et R. 38",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 62,
+    "ancien": "Les infractions mentionnées à l'article 55 sont constatées par des agents commissionnés et assermentés, selon une procédure contradictoire. L'auteur d'une attestation sciemment inexacte, notamment au titre de l'article 25, encourt une amende administrative pouvant atteindre 50 000 euros, sans préjudice des sanctions pénales de l'article 55 en cas de fraude grave.",
+    "nouveau": "Les agents mentionnés à l'article 55 sont commissionnés par le maire ou par le préfet et assermentés devant le tribunal judiciaire. Leurs procès-verbaux font foi jusqu'à preuve contraire. L'amende prévue à l'article 25 est prononcée par l'autorité compétente pour délivrer l'autorisation, après procédure contradictoire."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-09",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 19,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 19 et l'article R. 16 permettent une participation de quinze jours pour l'évaluation des plans (article 5), alors que l'article 6 du code de l'environnement minimal impose trente jours au moins pour les plans et programmes.",
+  "verifie": true,
+  "preuve": "Articles 6 et R. 8 environnement minimal ; article 6 § 2 de la directive 2001/42/CE (délais suffisants)",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 19,
+    "ancien": "(au moins trente jours pour les projets soumis à évaluation environnementale de l'article 18)",
+    "nouveau": "(au moins trente jours pour les plans et projets soumis à l'évaluation environnementale des articles 5 ou 18)"
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 16,
+    "ancien": "trente jours au moins pour les projets soumis à l'article 18",
+    "nouveau": "trente jours au moins pour les plans et projets soumis aux articles 5 ou 18"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-10",
+  "code": "code_urba_construction_minimal",
+  "partie": "R",
+  "article": 16,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le cas par cas est tranché en trente-cinq jours à l'article R. 16 urbanisme et en trente jours aux articles 5 et R. 6 environnement. De plus, l'article 18 et l'article R. 16 soumettent d'office certains projets de l'annexe II à des seuils nationaux, ce que les articles 5 et R. 5 environnement excluent en renvoyant toute l'annexe II au cas par cas.",
+  "verifie": true,
+  "preuve": "Articles 18 et R. 16 urbanisme ; 5, R. 5 et R. 6 environnement ; directive 2011/92/UE, article 4 § 2 (examen au cas par cas ou seuils)",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 16,
+    "ancien": "tranché sous trente-cinq jours",
+    "nouveau": "tranché sous trente jours"
+   },
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 5,
+    "ancien": "et pour les projets de l'annexe II, après un examen au cas par cas",
+    "nouveau": "et pour les projets de l'annexe II, soit au-delà des seuils fixés par décret, soit après un examen au cas par cas"
+   },
+   {
+    "code": "code_environnement_minimal",
+    "partie": "R",
+    "article": 5,
+    "ancien": "ceux de l'annexe II relèvent de l'examen au cas par cas régi par l'article R. 6.",
+    "nouveau": "ceux de l'annexe II qui atteignent les seuils de soumission d'office fixés à l'article R. 16 du Code de la construction et de l'urbanisme minimal le sont également ; les autres relèvent de l'examen au cas par cas régi par l'article R. 6."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-11",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 20,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "L'accord tacite solaire joue « en dessous de 100 kW » (articles 20 et R. 16), mais pour les installations « inférieures ou égales à 100 kW » à l'article 33 du code de l'énergie minimal, qui suit la directive.",
+  "verifie": true,
+  "preuve": "Directive (UE) 2023/2413, article 16 quinquies : « capacité inférieure ou égale à 100 kW » (texte local lu)",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 20,
+    "ancien": "un mois en dessous de 100 kW avec silence vaut accord",
+    "nouveau": "un mois jusqu'à 100 kW inclus avec silence vaut accord"
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 16,
+    "ancien": "le silence valant accord en dessous de cent kilowatts",
+    "nouveau": "le silence valant accord jusqu'à cent kilowatts inclus"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-12",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 12,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 12 et l'article 2 du code du patrimoine laissent un avis simple de l'ABF « au-delà » des cent mètres ou « aux abords », sans aucune limite extérieure. Or l'article 3 du code du patrimoine supprime le périmètre de cinq cents mètres et borne les recommandations à cent mètres, et son article 10 supprime les secteurs patrimoniaux : nul ne sait quels dossiers transmettre.",
+  "verifie": true,
+  "preuve": "Articles 12 et R. 15 urbanisme ; 2, 3, 10, 51 et R. 3 patrimoine",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 12,
+    "ancien": "Au-delà de ce périmètre, son avis est purement consultatif et réputé favorable à défaut de réponse dans un délai de quinze jours.",
+    "nouveau": "Dans ce même rayon mais hors du champ de visibilité, son avis est purement consultatif et réputé favorable à défaut de réponse dans un délai de quinze jours ; au-delà, son avis n'est pas requis."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 15,
+    "ancien": "Au-delà du rayon de cent mètres, son avis est purement consultatif et ne peut fonder un refus.",
+    "nouveau": "Dans ce rayon mais hors du champ de visibilité, son avis est purement consultatif et ne peut fonder un refus ; au-delà, il n'est pas requis."
+   },
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "Pour tout autre projet situé aux abords d'un monument historique ou dans un secteur patrimonial, l'avis",
+    "nouveau": "Pour tout autre projet situé dans ce même rayon, l'avis"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-13",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 11,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 11 réserve toute acquisition immobilière forcée à l'expropriation, alors que l'article 11 du CG3P minimal et l'article R. 10 maintiennent des droits de préemption. L'article 30 de l'expropriation renvoie pour sa part aux articles L. 210-1 et L. 300-1 du code de l'urbanisme, que l'article 60 abroge.",
+  "verifie": true,
+  "preuve": "Articles 11, 60 et R. 10 urbanisme ; 11 et R. 13 CG3P ; 30 expropriation",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 11,
+    "ancien": "L'acquisition forcée d'un bien immobilier par une personne publique ne peut intervenir que",
+    "nouveau": "Hors les droits de préemption que d'autres lois maintiennent et qui s'exercent dans les conditions de l'article 11 du Code général de la propriété des personnes publiques minimal, l'acquisition forcée d'un bien immobilier par une personne publique ne peut intervenir que"
+   },
+   {
+    "code": "code_expropriation_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "demeurent régis par le code général de la propriété des personnes publiques et par le code de l'urbanisme, notamment ses articles L. 210-1 et suivants et L. 300-1 et suivants.",
+    "nouveau": "sont régis par les articles 10 et 11 du Code général de la propriété des personnes publiques minimal et par l'article 11 du Code de la construction et de l'urbanisme minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-14",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 36,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 36 dispense la cinquième catégorie de commission de sécurité, mais aucun texte ne dit qui autorise l'ouverture des autres établissements recevant du public, ni qui peut fermer un établissement dangereux. La commission de sécurité n'est citée que pour être écartée.",
+  "verifie": true,
+  "preuve": "L122-5, L143-3 et R143-39 du code de la construction et de l'habitation",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 36,
+    "ajout_fin": "L'ouverture des autres établissements recevant du public est autorisée par le maire, après avis de la commission de sécurité. Le maire ou le préfet peut, après mise en demeure sauf urgence, ordonner la fermeture d'un établissement exploité en méconnaissance des règles de sécurité jusqu'à sa mise en conformité."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-15",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "renvoi",
+  "gravite": "bloquant",
+  "constat": "La responsabilité décennale renvoie aux articles 1792 et suivants du code civil, abrogés par l'article 89 du code civil minimal, qui ne contient aucun équivalent. L'obligation d'assurance maintenue (article 37 et article 21 du code des assurances minimal) porte donc sur une responsabilité sans régime : ni point de départ, ni bénéficiaire, ni cause d'exonération. L'article 76 du code civil minimal permettrait en outre de l'abréger par contrat.",
+  "verifie": true,
+  "preuve": "1792, 1792-5 et 1646-1 du code civil ; recherche « constructeur », « ouvrage », « 1792 » dans le code civil minimal : aucun résultat",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "Tout constructeur d'un ouvrage demeure responsable pendant dix ans des dommages compromettant la solidité de l'ouvrage ou le rendant impropre à sa destination, conformément aux articles 1792 et suivants du code civil.",
+    "nouveau": "Tout constructeur d'un ouvrage, ainsi que le vendeur d'un immeuble à construire, est responsable de plein droit envers le maître de l'ouvrage et les acquéreurs successifs, pendant dix ans à compter de la réception, des dommages, même résultant d'un vice du sol, compromettant la solidité de l'ouvrage ou le rendant impropre à sa destination, sauf cause étrangère. La réception est l'acte, amiable ou à défaut judiciaire, par lequel le maître de l'ouvrage accepte celui-ci avec ou sans réserves. Toute clause contraire est réputée non écrite."
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "prévue à l'article 1792 du code civil",
+    "nouveau": "prévue à l'article 37 du Code minimal de la construction et de l'urbanisme",
+    "motif": "couvert par C-31"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-16",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 50,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 50 ne vise que le péril : la police de l'insalubrité disparaît (aucune occurrence dans le code de la santé minimal), de même que l'interdiction d'habiter, la mesure d'urgence et l'état de carence des copropriétés. Or l'article 12 de l'expropriation minimal repose sur ces trois actes et renvoie aux articles L. 511-1 et suivants du CCH, abrogés. Il ne dit pas non plus qui déclare l'utilité publique dans cette procédure.",
+  "verifie": true,
+  "preuve": "L511-2, L511-4, L511-11, L521-2, L615-6 et L615-7 du CCH ; L511-2 du code de l'expropriation ; recherche « insalubr » dans tous les dossiers",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 50,
+    "ajout_fin": "Le préfet exerce les mêmes pouvoirs lorsqu'un immeuble ou un logement présente, par son état ou ses conditions d'occupation, un danger grave et avéré pour la santé des occupants ou des voisins (insalubrité). L'arrêté de mise en sécurité ou de traitement de l'insalubrité peut interdire d'habiter, à titre temporaire ou, si aucun moyen technique raisonnable ne permet d'y remédier, à titre définitif ; le loyer cesse alors d'être dû et le propriétaire assure le relogement des occupants. En cas de danger imminent, les mesures indispensables sont prescrites et exécutées sans expertise contradictoire préalable. Le président du tribunal judiciaire, saisi par le maire, déclare après expertise l'état de carence d'une copropriété que de graves difficultés financières ou de gestion empêchent d'assurer la conservation de l'immeuble ou la sécurité des occupants."
+   },
+   {
+    "code": "code_expropriation_minimal",
+    "partie": "L",
+    "article": 12,
+    "ancien": "en application des articles L. 511-1 et suivants du code de la construction et de l'habitation, assorti",
+    "nouveau": "en application de l'article 50 du Code de la construction et de l'urbanisme minimal, assorti"
+   },
+   {
+    "code": "code_expropriation_minimal",
+    "partie": "L",
+    "article": 12,
+    "ancien": "ainsi que les copropriétés en état de carence déclarée par le juge,",
+    "nouveau": "ainsi que les copropriétés dont le juge a déclaré l'état de carence en application du même article,"
+   },
+   {
+    "code": "code_expropriation_minimal",
+    "partie": "L",
+    "article": 12,
+    "ajout_fin": "Au vu de l'arrêté ou de la décision du juge, le préfet déclare l'utilité publique et la cessibilité sans enquête préalable ; la date de référence mentionnée à l'article 14 est celle de cet arrêté ou de cette décision."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-17",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 55,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 55 permet l'amende, l'astreinte et la remise en état, mais aucun pouvoir n'est donné pour arrêter un chantier illégal en cours, même en zone de risque ou Natura 2000.",
+  "verifie": true,
+  "preuve": "L480-3 du code de l'urbanisme (arrêté d'interruption des travaux) ; articles 54, 55 et R. 37 du code minimal",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 55,
+    "ajout_fin": "4. Le maire ou le préfet peut ordonner, par arrêté motivé, l'interruption de travaux exécutés sans l'autorisation requise ou en méconnaissance de celle-ci, après avoir mis l'intéressé à même de présenter ses observations, sauf urgence."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-18",
+  "code": "code_urba_construction_minimal",
+  "partie": "L",
+  "article": 60,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 60 abroge tout le CCH et tout le code de l'urbanisme, sauf les transpositions. Les organismes de logement social, dont l'article 47 organise les baux et les ventes, perdent leur statut, leurs plafonds de ressources, leur financement et leur contrôle. Les établissements publics créés par ces codes (offices de l'habitat, établissements fonciers et d'aménagement) perdent leur base légale sans dissolution ni transfert.",
+  "verifie": true,
+  "preuve": "L411-2 du CCH, L321-1 du code de l'urbanisme ; recherche HLM / logement social dans les 50 dossiers ; à comparer avec l'article 52 du patrimoine et l'article 44 du code forestier minimaux, qui maintiennent leurs organismes. Les aides au logement sont, elles, reprises par le CASF minimal",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 60,
+    "ancien": "à l'exclusion des dispositions de transposition visées à l'article 59.",
+    "nouveau": "à l'exclusion des dispositions de transposition visées à l'article 59 et de celles mentionnées au 4."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 60,
+    "ajout_fin": "4. Demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code et jusqu'à leur recodification, les dispositions des anciens codes relatives au statut, au financement, aux plafonds de ressources et au contrôle des organismes de logement social, ainsi qu'aux établissements publics et agences qu'ils instituent."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 39,
+    "ancien": "et des règles des plans locaux d'urbanisme maintenues par l'article 60",
+    "nouveau": "et des dispositions et règles maintenues par l'article 60"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-19",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 59,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 59 ne maintient que les « mesures réglementaires » d'application du droit de l'Union. Les dispositions législatives de transposition non reprises (déchets, OGM, produits plastiques à usage unique, inspections, information du public) disparaissent à l'entrée en vigueur, ce qui met la France en manquement. Les codes de l'urbanisme (article 59), minier (article 46) et de l'énergie (article 49) minimaux prévoient, eux, ce maintien. Les articles 40 et 42 conservent aussi des régimes que l'article 59 abroge.",
+  "verifie": true,
+  "preuve": "Articles 40, 42, 47, 59 et R. 39 du code minimal ; articles 59 urbanisme, 46 minier et 49 énergie",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 59,
+    "ancien": "Les mesures réglementaires nécessaires à l'application du droit de l'Union demeurent en vigueur jusqu'à l'intervention des décrets qui les remplacent",
+    "nouveau": "Les dispositions législatives et réglementaires nécessaires à l'application du droit de l'Union et non reprises au présent code demeurent en vigueur jusqu'à l'intervention des textes qui les remplacent"
+   },
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 59,
+    "ancien": "sous réserve des articles 19, 61 et 63.",
+    "nouveau": "sous réserve des articles 19, 40, 42, 61 et 63."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-20",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 52,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 52 annonce des « sanctions pénales proportionnées » sans définir les faits ni fixer de peine, ce que le principe de légalité interdit. Le code pénal minimal (articles 72 et 83) ne couvre que le rejet de substances toxiques : trafic de déchets, atteintes aux espèces et exploitation illicite d'une installation restent sans peine, contrairement à la directive (UE) 2024/1203.",
+  "verifie": true,
+  "preuve": "Directive (UE) 2024/1203, articles 3, 5 et 7 (texte local lu : cinq ans au moins, dix ans en cas de mort, 5 % du chiffre d'affaires mondial) ; articles 1, 5, 7, 72 et 83 du code pénal minimal ; L173-3 et L415-3 du code de l'environnement",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 52,
+    "ancien": "Seules les pollutions graves, les trafics illicites de déchets dangereux ou d'espèces protégées et les atteintes majeures commis intentionnellement ou par négligence grave sont passibles de sanctions pénales proportionnées conformément à la directive (UE) 2024/1203.",
+    "nouveau": "Les atteintes les plus graves à l'environnement sont réprimées, conformément à la directive (UE) 2024/1203, par les articles 72 et 83 du Code pénal minimal et par le présent article. Est puni de cinq ans d'emprisonnement et de 300 000 euros d'amende le fait, commis intentionnellement, en violation du présent code, d'un acte de l'Union ou d'une décision prise pour leur application : 1° de collecter, transporter, traiter, éliminer ou transférer des déchets dangereux, ou d'autres déchets en quantité non négligeable ; 2° d'exploiter une installation mentionnée à l'article 13, lorsque ce fait cause ou est susceptible de causer la mort ou des lésions graves à des personnes, ou des dommages substantiels au milieu ou à un écosystème ; 3° de tuer, détruire, prélever, détenir ou commercialiser des spécimens d'espèces protégées, sauf quantité négligeable, ou de détériorer de manière significative un habitat d'un site Natura 2000. Les mêmes faits commis par négligence grave sont punis de trois ans d'emprisonnement et de 150 000 euros d'amende. La peine d'emprisonnement est portée à dix ans lorsque les faits intentionnels ont causé la mort d'une personne. L'amende encourue par les personnes morales peut atteindre 5 % de leur chiffre d'affaires mondial."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-21",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 36,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 36 ne prévoit que des contrats. L'obligation d'évaluation appropriée et l'interdiction d'autoriser un projet portant atteinte à l'intégrité d'un site n'y figurent pas : l'article R. 27 applique donc une règle absente de la loi, et l'article 37 organise la dérogation d'un principe non posé. L'article 6 urbanisme ne couvre que les plans et projets relevant de ce code.",
+  "verifie": true,
+  "preuve": "Directive 92/43/CEE, article 6 § 3 (texte local lu) ; articles 36, 37 et R. 27 environnement ; 6 urbanisme ; 46 forestier",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 36,
+    "ajout_fin": "Tout plan ou projet non directement lié ou nécessaire à la gestion d'un site, mais susceptible de l'affecter de manière significative, individuellement ou en conjugaison avec d'autres, fait l'objet d'une évaluation appropriée de ses incidences. L'autorité compétente ne l'autorise que s'il ne porte pas atteinte à l'intégrité du site, sous réserve de l'article 37. Le projet qui ne relève d'aucune autre autorisation est, à ce titre, autorisé par le préfet."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-22",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 38,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 38 interdit la capture, la mise à mort et la perturbation, mais omet les végétaux de l'annexe IV b, les œufs et les nids, ainsi que la détention, le transport et le commerce de spécimens. Pris à la lettre, il interdit aussi de chasser tout oiseau, ce que l'article 41 autorise.",
+  "verifie": true,
+  "preuve": "Directive 92/43/CEE, articles 12 et 13 ; directive 2009/147/CE, article 5 (textes locaux lus)",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 38,
+    "ajout_fin": "Sont également interdits la destruction et le ramassage intentionnels des œufs et des nids, la cueillette, la coupe et la destruction intentionnelles des végétaux de l'annexe IV, ainsi que la détention, le transport et le commerce de spécimens prélevés dans la nature. Le présent article s'applique sans préjudice de la chasse des espèces autorisée en application de l'article 41."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-23",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 41,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 41 rend la chasse « libre » et abroge le permis de chasser, alors que l'activité s'exerce avec une arme à feu et que le code électoral minimal cite encore ce permis comme titre d'identité. Il met l'indemnisation des dégâts à la charge de fédérations départementales des chasseurs que plus aucun texte n'institue ni ne finance, et n'habilite personne à fixer les espèces chassables.",
+  "verifie": true,
+  "preuve": "L423-1 et L421-5 du code de l'environnement ; partie réglementaire du code électoral minimal (9° : permis de chasser) ; directive 2009/147/CE",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 41,
+    "ajout_fin": "Nul ne peut chasser sans un permis de chasser, délivré par le préfet après un examen portant sur la sécurité et la connaissance des espèces ; les permis délivrés antérieurement demeurent valables. Un décret fixe la liste des espèces dont la chasse est autorisée, dans les limites de la directive 2009/147/CE. Les fédérations départementales des chasseurs sont des associations ; tout chasseur de grand gibier adhère à l'une d'elles et leurs cotisations financent l'indemnisation prévue au présent article."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-24",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 12,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 12 et l'article 9 du code de l'urbanisme minimal s'appuient sur des plans de prévention des risques, mais aucun article ne dit qui les établit, ce qu'ils peuvent interdire ni ce que deviennent les plans approuvés. Leur base légale est abrogée par l'article 59.",
+  "verifie": true,
+  "preuve": "L562-1 et L562-4 du code de l'environnement ; articles 7, 9 et R. 8 urbanisme ; seul l'article 46 minier maintient ses propres plans",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 12,
+    "ajout_fin": "Le préfet approuve, après la participation du public prévue à l'article 6, les plans de prévention des risques naturels et technologiques, qui délimitent les zones où les constructions et activités sont interdites ou soumises à prescriptions. Ces plans valent servitude d'utilité publique et sont reportés au plan parcellaire. Les plans approuvés avant l'entrée en vigueur du présent code demeurent applicables."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-25",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 10,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Les associations « agréées » disposent d'un droit d'agir propre (articles 10 et 55, article 21 urbanisme, article 14 CJA), mais aucun texte ne dit qui délivre l'agrément ni à quelles conditions. Aucune association nouvelle ne pourrait plus l'obtenir, ce qui viderait la garantie d'Aarhus.",
+  "verifie": true,
+  "preuve": "L141-1 du code de l'environnement ; articles 10, 55 et 57 du code minimal",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 10,
+    "ajout_fin": "L'agrément est délivré par le préfet, pour cinq ans et par décision motivée, aux associations déclarées qui exercent depuis au moins trois ans une activité statutaire de protection de l'environnement."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-26",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 42,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 42 conserve aux inspecteurs de l'environnement leurs pouvoirs, mais l'article 59 abroge les articles L. 172-1 et suivants qui les définissent. L'article 33 du code forestier minimal renvoie à ces mêmes articles abrogés.",
+  "verifie": true,
+  "preuve": "L172-1 à L172-17 du code de l'environnement ; articles 42, 59 et R. 36 environnement ; 33 forestier (la réserve de l'article 42 à l'article 59 est ajoutée par le constat sur l'article 59)",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 42,
+    "ancien": "conservent leurs pouvoirs de constatation jusqu'à leur reprise par des agents habilités.",
+    "nouveau": "conservent leurs pouvoirs de recherche et de constatation, fixés par les articles L. 172-1 à L. 172-17 du code de l'environnement antérieur, maintenus en vigueur à cette fin, jusqu'à leur reprise par des agents habilités."
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 33,
+    "ancien": "par les inspecteurs de l'environnement mentionnés à l'article L. 172-1 du code de l'environnement et",
+    "nouveau": "par les inspecteurs de l'environnement mentionnés à l'article 42 du Code de l'environnement minimal et"
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 33,
+    "ancien": "des pouvoirs prévus aux articles L. 172-4 à L. 172-17 du même code,",
+    "nouveau": "des pouvoirs que maintient le même article,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-27",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 40,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 40 maintient les classements antérieurs (sites, réserves, parcs), et l'article 51 du patrimoine dit les sites classés « non affectés », mais le régime qui leur donne effet (autorisation spéciale de travaux, établissements publics des parcs) est abrogé par l'article 59. Le classement subsiste donc sans aucune conséquence.",
+  "verifie": true,
+  "preuve": "L341-10, L332-9 et L331-2 du code de l'environnement",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 40,
+    "ancien": "Les classements, servitudes et mesures de protection institués avant l'entrée en vigueur du présent code demeurent applicables.",
+    "nouveau": "Les classements, servitudes et mesures de protection institués avant l'entrée en vigueur du présent code, les autorisations de travaux qui s'y attachent et les établissements publics qui en assurent la gestion demeurent régis par les dispositions applicables à cette date."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-28",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 45,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "Les articles 45 et R. 32 limitent la responsabilité élargie du producteur à cinq filières présentées comme les seules obligatoires. La directive (UE) 2025/1892 impose en plus une filière textiles et chaussures, à établir au plus tard le 17 avril 2028.",
+  "verifie": true,
+  "preuve": "Directive (UE) 2025/1892, article 22 bis § 14 inséré dans la directive 2008/98/CE (texte local lu)",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 45,
+    "ancien": "et produits plastique à usage unique visés par la directive 2019/904)",
+    "nouveau": "produits plastique à usage unique visés par la directive 2019/904 et, au plus tard le 17 avril 2028, produits textiles, accessoires textiles et chaussures visés par la directive (UE) 2025/1892)"
+   },
+   {
+    "code": "code_environnement_minimal",
+    "partie": "R",
+    "article": 32,
+    "ancien": "aux cinq périmètres exigés",
+    "nouveau": "aux périmètres exigés"
+   },
+   {
+    "code": "code_environnement_minimal",
+    "partie": "R",
+    "article": 32,
+    "ancien": "véhicules hors d'usage et produits en plastique à usage unique)",
+    "nouveau": "véhicules hors d'usage, produits en plastique à usage unique et, à l'échéance fixée par cet article, textiles et chaussures)"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-29",
+  "code": "code_environnement_minimal",
+  "partie": "L",
+  "article": 50,
+  "type": "renvoi",
+  "gravite": "bloquant",
+  "constat": "Les articles 50 (environnement) et 25 (forestier) renvoient aux articles 1246 à 1252 du code civil pour le préjudice écologique. Le code civil minimal les abroge sans les reprendre : l'action prévue aux articles 10 et 55 n'a plus de fondement.",
+  "verifie": true,
+  "preuve": "1246 à 1249 et 2226-1 du code civil ; recherche « écologique » dans le code civil minimal : aucun résultat",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 50,
+    "ancien": "Le présent article ne fait pas obstacle à la réparation du préjudice écologique prévue aux articles 1246 à 1252 du Code civil, ni à la mise en jeu",
+    "nouveau": "Toute personne responsable d'un préjudice écologique, consistant en une atteinte non négligeable aux éléments ou aux fonctions des écosystèmes ou aux bénéfices collectifs tirés par l'homme de l'environnement, est tenue de le réparer, par priorité en nature. L'action est ouverte à l'État, aux collectivités territoriales, aux établissements publics concernés et aux associations agréées ; elle se prescrit par dix ans à compter du jour où son titulaire a connu ou aurait dû connaître ce préjudice. Le présent article ne fait pas obstacle à la mise en jeu"
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "selon les articles 1246 à 1252 du code civil.",
+    "nouveau": "conformément à l'article 50 du Code de l'environnement minimal."
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par A-14"
+ },
+ {
+  "id": "F_territoire-30",
+  "code": "code_environnement_minimal",
+  "partie": "R",
+  "article": 4,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article R. 4 pose un silence valant accord à deux mois, alors que l'article 2, III du CRPA minimal prévoit que le silence vaut rejet pour les demandes intéressant la protection de l'environnement, sauf règle contraire de la loi. Un décret ne peut y déroger. Les dérogations espèces protégées ne sont en outre pas exclues expressément.",
+  "verifie": true,
+  "preuve": "Article 2, III du CRPA minimal ; articles 14 et R. 4 environnement ; directive 92/43/CEE, article 16",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 14,
+    "ajout_fin": "Pour les autres demandes individuelles prévues par le présent code, le silence gardé pendant deux mois vaut accord, sauf lorsque le droit de l'Union exige une décision expresse, notamment pour les projets soumis à évaluation, les sites Natura 2000 et les dérogations relatives aux espèces protégées."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-31",
+  "code": "code_expropriation_minimal",
+  "partie": "L",
+  "article": 4,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucun article ne désigne l'autorité qui déclare l'utilité publique, ni celle qui arrête la liste des parcelles à exproprier, alors que l'article 13 vise l'annulation de l'« arrêté de cessibilité ». L'article 34 ne maintient pas ces règles. Aucune expropriation ne peut donc être régulièrement engagée.",
+  "verifie": true,
+  "preuve": "L121-1, L132-1 et R121-1 du code de l'expropriation ; articles 4, 13, 34 et R. 19 du code minimal",
+  "corrections": [
+   {
+    "code": "code_expropriation_minimal",
+    "partie": "L",
+    "article": 4,
+    "ajout_fin": "L'utilité publique est déclarée par arrêté du préfet ou, pour les catégories d'opérations désignées par décret en Conseil d'État en raison de leur nature ou de leur importance, par décret en Conseil d'État. Après avoir mis les propriétaires notifiés en application de l'article 6 à même de présenter leurs observations, le préfet arrête la liste des parcelles cessibles."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-32",
+  "code": "code_expropriation_minimal",
+  "partie": "L",
+  "article": 5,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 6 du code de l'environnement minimal supprime l'enquête publique et le commissaire enquêteur, alors que l'article R. 3 de l'expropriation exige le rapport du commissaire enquêteur et que la voirie (articles 5 et 10) impose des enquêtes publiques sans forme définie. En outre, l'article 5 de l'expropriation ne prévoit d'enquête que pour les projets soumis à évaluation : pour les autres, la notification individuelle (article 6) et la date de référence (article 14), qui partent de l'enquête, n'ont aucun point de départ.",
+  "verifie": true,
+  "preuve": "Articles 6 et R. 8 environnement ; 5, 6, 14, R. 3 et R. 4 expropriation ; 5, 10, R. 5 et R. 6 voirie",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 6,
+    "ancien": "L'enquête publique, le commissaire enquêteur et la Commission nationale du débat public (CNDP) sont supprimés.",
+    "nouveau": "Le commissaire enquêteur et la Commission nationale du débat public (CNDP) sont supprimés. Les enquêtes publiques prévues par d'autres codes sont conduites par l'autorité compétente dans les formes du présent article, pour la durée que ces codes fixent."
+   },
+   {
+    "code": "code_expropriation_minimal",
+    "partie": "L",
+    "article": 5,
+    "ancien": "Les projets soumis à une évaluation des incidences sur l'environnement font l'objet d'une enquête publique unique d'une durée minimale de trente jours, ouverte",
+    "nouveau": "Toute déclaration d'utilité publique est précédée d'une enquête publique unique d'une durée minimale de quinze jours, portée à trente jours pour les projets soumis à une évaluation des incidences sur l'environnement, ouverte"
+   },
+   {
+    "code": "code_expropriation_minimal",
+    "partie": "R",
+    "article": 3,
+    "ancien": "pour une durée minimale de trente jours.",
+    "nouveau": "pour la durée fixée par cet article."
+   },
+   {
+    "code": "code_expropriation_minimal",
+    "partie": "R",
+    "article": 3,
+    "ancien": "Le dossier d'enquête comprend l'étude d'incidence environnementale exigée par",
+    "nouveau": "Le dossier d'enquête comprend, lorsqu'elle est requise, l'étude d'incidence environnementale exigée par"
+   },
+   {
+    "code": "code_expropriation_minimal",
+    "partie": "R",
+    "article": 3,
+    "ancien": "Le rapport et les conclusions du commissaire enquêteur sont publiés",
+    "nouveau": "La synthèse des observations et les réponses de l'autorité compétente sont publiées"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-33",
+  "code": "code_patrimoine_minimal",
+  "partie": "L",
+  "article": 6,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le code cite des « autorisations » de travaux sur monument classé (articles 5, 12, 45) et en dépénalise les travaux mineurs (article 41), mais aucun article ne soumet ces travaux à autorisation, ne dit qui la délivre ni ne punit leur absence. Il ne dit pas non plus qui prononce le classement. Or l'article R. 22 précise que le permis ne tient plus lieu d'autorisation patrimoniale : le classement est donc sans effet.",
+  "verifie": true,
+  "preuve": "L621-5, L621-6, L621-9 et L641-1 du code du patrimoine ; montant de l'amende aligné sur l'article 55 § 2 du code de l'urbanisme minimal",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 6,
+    "ajout_fin": "Le classement est prononcé par arrêté du ministre chargé de la culture ou, d'office, par décret en Conseil d'État. L'immeuble classé ne peut être détruit, déplacé, restauré ou modifié sans autorisation du préfet de région, sauf travaux mineurs définis à l'article 41."
+   },
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 47,
+    "ajout_fin": "Le fait d'exécuter sans l'autorisation prévue à l'article 6 des travaux autres que mineurs sur un immeuble classé est puni de 150 000 euros d'amende ; le juge peut ordonner la remise en état."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-34",
+  "code": "code_patrimoine_minimal",
+  "partie": "L",
+  "article": 14,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Les articles 13 à 16 encadrent des diagnostics et fouilles « prescrits » sans dire par qui ni dans quel délai, et le financement n'est réglé que pour la découverte exceptionnelle alors que la redevance est abrogée. Sans délai pour prescrire, les délais couperets ne protègent pas l'aménageur.",
+  "verifie": true,
+  "preuve": "L522-2 et L523-9 du code du patrimoine ; articles 13 à 16, R. 7 et R. 8 du code minimal",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 14,
+    "ajout_fin": "Le diagnostic est prescrit par décision motivée du préfet de région dans le délai d'instruction de l'autorisation de travaux, et la fouille dans les trente jours de la remise du rapport de diagnostic ; à défaut, l'État est réputé y avoir renoncé. Ils sont exécutés aux frais du maître d'ouvrage, sous réserve de l'article 16."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-35",
+  "code": "code_patrimoine_minimal",
+  "partie": "L",
+  "article": 25,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 25 range les collections publiques parmi les trésors nationaux, puis prévoit qu'après douze mois sans offre d'achat de l'État « le bien circule librement ». Appliquée aux collections publiques, la règle contredit leur inaliénabilité (article 29 et article 3 du CG3P minimal) et n'a pas de sens : l'État ferait une offre sur ses propres biens.",
+  "verifie": true,
+  "preuve": "Articles 25 et 29 patrimoine ; 3 CG3P minimal",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "Le refus de sortie d'un trésor national majeur ne peut excéder douze mois.",
+    "nouveau": "Pour un bien n'appartenant pas à une personne publique, le refus de sortie ne peut excéder douze mois."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-36",
+  "code": "code_patrimoine_minimal",
+  "partie": "L",
+  "article": 10,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 10 abroge les plans de sauvegarde et de mise en valeur, qui tiennent lieu de PLU dans leur périmètre, alors que l'article 60 § 3 urbanisme maintient les « documents en tenant lieu » jusqu'au plan parcellaire. Le patrimoine entrant en vigueur six mois plus tôt, ces centres anciens n'auraient plus aucune règle d'urbanisme.",
+  "verifie": true,
+  "preuve": "L313-1 du code de l'urbanisme ; articles 10, 50 et 51 patrimoine ; 60 urbanisme",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 10,
+    "ajout_fin": "Les dispositions de gabarit et d'implantation des plans de sauvegarde et de mise en valeur tenant lieu de plan local d'urbanisme demeurent toutefois applicables jusqu'à l'approbation du plan parcellaire, dans les conditions de l'article 60 du Code de la construction et de l'urbanisme minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-37",
+  "code": "code_patrimoine_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 32 réserve les secrets protégés sans fixer de terme : les documents touchant à la vie privée ou à la défense deviendraient incommunicables pour toujours, ou au contraire selon la libre appréciation du service. Les archives publiques ne sont ni définies, ni protégées contre la destruction.",
+  "verifie": true,
+  "preuve": "L211-4, L212-1, L213-2 et L214-3 du code du patrimoine (délais de vingt-cinq, cinquante, soixante-quinze et cent ans lus)",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 32,
+    "ajout_fin": "Sont des archives publiques les documents, quel que soit leur support, qui procèdent de l'activité des personnes publiques ou d'une mission de service public, ainsi que les minutes des officiers publics. Elles sont imprescriptibles et ne peuvent être détruites sans l'accord de l'administration des archives. Les documents couverts par un secret deviennent communicables après vingt-cinq ans ; ce délai est de cinquante ans pour la défense nationale, la sûreté de l'État et la vie privée, de soixante-quinze ans pour les enquêtes judiciaires et de cent ans lorsque celles-ci concernent un mineur, et, pour le secret médical, de vingt-cinq ans après le décès."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-38",
+  "code": "code_patrimoine_minimal",
+  "partie": "L",
+  "article": 33,
+  "type": "manque",
+  "gravite": "mineur",
+  "constat": "L'article 33 règle la forme du dépôt légal sans dire qui y est tenu ni auprès de quel organisme.",
+  "verifie": true,
+  "preuve": "L132-2 et L132-3 du code du patrimoine",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 33,
+    "ajout_fin": "Il incombe aux éditeurs, producteurs et importateurs de documents mis à la disposition du public en France et s'effectue, selon la nature du document, auprès de la Bibliothèque nationale de France, du Centre national du cinéma et de l'image animée ou de l'Institut national de l'audiovisuel."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-39",
+  "code": "code_patrimoine_minimal",
+  "partie": "L",
+  "article": 47,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 24 et 47 renvoient, pour les peines, aux articles 38 et 414 du code des douanes et 322-3-1, 311-4-2, 321-1 et 324-1 du code pénal. Ces articles sont abrogés par les codes minimaux, dont les numéros équivalents existent.",
+  "verifie": true,
+  "preuve": "Code des douanes minimal, article 46 ; code pénal minimal, articles 43 (vol), 48 (recel), 49 (blanchiment) et 50 (destructions)",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 24,
+    "ancien": "sont des marchandises prohibées au sens de l'article 38 du code des douanes, et les infractions sont punies par l'article 414 du code des douanes.",
+    "nouveau": "sont des marchandises prohibées au sens de l'article 46 du Code des douanes minimal, qui punit les infractions."
+   },
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 47,
+    "ancien": "est réprimée par l'article 322-3-1 du code pénal ; le vol de biens culturels par l'article 311-4-2 du code pénal ; le recel et le blanchiment de biens culturels par les articles 321-1 et 324-1 du code pénal ;",
+    "nouveau": "est réprimée par l'article 50 du Code pénal minimal ; le vol de biens culturels par l'article 43 du même code ; le recel et le blanchiment de biens culturels par ses articles 48 et 49 ;"
+   },
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 47,
+    "ancien": "en méconnaissance des articles 23 à 25 par l'article 414 du code des douanes.",
+    "nouveau": "en méconnaissance des articles 23 à 25 par l'article 46 du Code des douanes minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-40",
+  "code": "code_cg3p_minimal",
+  "partie": "L",
+  "article": 19,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Les articles 19, 20 et R. 8 du CG3P et l'article 11 de l'environnement font dépendre le silence ou la liberté d'affichage des « sites patrimoniaux remarquables » et des « abords », que les articles 3, 10 et 51 du patrimoine suppriment. L'article 11 de l'environnement ne dit pas non plus quel régime s'applique dans les lieux exclus de la liberté d'affichage.",
+  "verifie": true,
+  "preuve": "Articles 2, 3, 10 et 51 patrimoine ; 19, 20 et R. 8 CG3P ; 11 et R. 10 environnement",
+  "corrections": [
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "L",
+    "article": 19,
+    "ancien": "dans les sites patrimoniaux remarquables, les abords des monuments historiques et les espaces protégés",
+    "nouveau": "dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits"
+   },
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "L",
+    "article": 20,
+    "ancien": "dans les sites patrimoniaux remarquables, les abords des monuments historiques et les espaces protégés",
+    "nouveau": "dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits"
+   },
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "R",
+    "article": 8,
+    "ancien": "dans les sites patrimoniaux remarquables, aux abords des monuments historiques et dans les espaces protégés",
+    "nouveau": "dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits"
+   },
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 11,
+    "ancien": "sont libres hors monuments historiques classés et sites naturels inscrits, sites classés, abords des monuments historiques et sites patrimoniaux remarquables, dans le respect",
+    "nouveau": "sont libres, sauf sur les monuments historiques classés, dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits, où ils sont soumis à l'autorisation du maire, dans le respect"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-41",
+  "code": "code_voirie_minimal",
+  "partie": "L",
+  "article": 7,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Les mêmes permissions de voirie sont régies par l'article 7 de la voirie et l'article 20 du CG3P, avec des exceptions différentes au silence valant accord : canalisations dangereuses et projets soumis à évaluation d'un côté, espaces protégés et sécurité de la circulation de l'autre.",
+  "verifie": true,
+  "preuve": "Articles 7 et R. 7 voirie ; 20 et R. 8 CG3P",
+  "corrections": [
+   {
+    "code": "code_voirie_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": " et pour les projets soumis à évaluation environnementale.",
+    "nouveau": ", pour les projets soumis à évaluation environnementale et dans les cas prévus à l'article 20 du Code général de la propriété des personnes publiques minimal."
+   },
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "L",
+    "article": 20,
+    "ajout_fin": "Sur le domaine public routier, le silence vaut également rejet dans les cas prévus à l'article 7 du Code de la voirie routière minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-42",
+  "code": "code_cg3p_minimal",
+  "partie": "L",
+  "article": 24,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 24 donne au seul juge administratif des référés l'expulsion des occupants du domaine public, alors que l'article 41 de la voirie permet de saisir le juge judiciaire des référés pour expulser un occupant du domaine public routier.",
+  "verifie": true,
+  "preuve": "Articles 24 et 32 CG3P ; 1 et 41 voirie ; L116-1 du code de la voirie routière",
+  "corrections": [
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "L",
+    "article": 24,
+    "ancien": "pour ordonner l'expulsion d'un occupant sans titre du domaine public ;",
+    "nouveau": "pour ordonner l'expulsion d'un occupant sans titre du domaine public, sous réserve de l'article 41 du Code de la voirie routière minimal pour le domaine public routier ;"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-43",
+  "code": "code_cg3p_minimal",
+  "partie": "L",
+  "article": 25,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 25 punit les atteintes au domaine public d'une « sanction proportionnée », sans montant, sans agent de constat ni autorité de poursuite. Une répression sans peine déterminée est inapplicable et contraire au principe de légalité.",
+  "verifie": true,
+  "preuve": "L2132-2, L2132-21 et L2132-26 du CG3P ; L774-2 du code de justice administrative ; article 41 voirie minimal (amende de cinquième classe)",
+  "corrections": [
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "donnent lieu à réparation intégrale du coût des travaux et à une sanction proportionnée.",
+    "nouveau": "constituent des contraventions de grande voirie, constatées par les officiers et agents de police judiciaire et les agents assermentés du gestionnaire et poursuivies devant le tribunal administratif par le préfet ou l'autorité gestionnaire. Elles donnent lieu à réparation intégrale du coût des travaux et à une amende proportionnée, dont le montant ne peut excéder celui prévu pour les contraventions de la cinquième classe."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-44",
+  "code": "code_cg3p_minimal",
+  "partie": "L",
+  "article": 33,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "La condamnation d'une personne publique est ordonnancée en deux mois selon l'article 33 et l'article R. 17, mais payée en trente jours selon l'article 28 du CJA minimal, avec intérêts majorés au-delà.",
+  "verifie": true,
+  "preuve": "Articles 33 et R. 17 CG3P ; 28 et R. 15 CJA minimal",
+  "corrections": [
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "R",
+    "article": 17,
+    "ancien": "toute condamnation pécuniaire est ordonnancée dans un délai de deux mois.",
+    "nouveau": "toute condamnation pécuniaire est payée dans un délai de trente jours."
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "L",
+    "article": 33,
+    "ancien": "celle-ci est ordonnancée dans un délai de deux mois.",
+    "nouveau": "celle-ci est payée dans un délai de trente jours.",
+    "motif": "couvert par A-60"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-45",
+  "code": "code_cg3p_minimal",
+  "partie": "L",
+  "article": 12,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 12 n'indique pas à qui revient un bien sans maître et prévoit six mois de publicité, tandis que l'article 37 du code civil minimal l'attribue « à la commune ou à l'État » après un délai d'opposition d'un an.",
+  "verifie": true,
+  "preuve": "713 du code civil ; L1123-1 et L1123-3 du CG3P ; article 37 du code civil minimal",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "Les biens sans maître reviennent à la commune ou à l'État après constatation publique et délai d'opposition d'un an.",
+    "nouveau": "Les biens sans maître reviennent à la commune de leur situation ou, si elle y renonce, à l'État, dans les conditions prévues à l'article 12 du Code général de la propriété des personnes publiques minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-46",
+  "code": "code_voirie_minimal",
+  "partie": "L",
+  "article": 6,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 6 garantit à tout riverain un accès à la voie publique, sans exception. Il ouvre donc un droit d'accès direct aux autoroutes, routes express et déviations, incompatible avec leur sécurité.",
+  "verifie": true,
+  "preuve": "L122-2, L151-3 et L152-1 du code de la voirie routière",
+  "corrections": [
+   {
+    "code": "code_voirie_minimal",
+    "partie": "L",
+    "article": 6,
+    "ajout_fin": "Il n'existe aucun droit d'accès direct aux autoroutes, aux routes express ni aux déviations d'agglomération."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-47",
+  "code": "code_minier_minimal",
+  "partie": "L",
+  "article": 1,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le code punit la recherche et l'exploitation « sans titre » (article 32) mais ne dit nulle part quelles substances relèvent des mines, ni qu'un titre est nécessaire, ni ce qui distingue mines et carrières. L'infraction n'a pas d'élément légal et le partage entre concession de l'État et droit du propriétaire du sol est indéterminé. L'autorité qui accorde les titres n'est pas non plus désignée.",
+  "verifie": true,
+  "preuve": "L111-1, L112-1, L100-2, L311-1 et L132-2 du code minier ; articles 3, 10, 18, 30, 32, 44 et 46 du code minimal",
+  "corrections": [
+   {
+    "code": "code_minier_minimal",
+    "partie": "L",
+    "article": 1,
+    "ajout_fin": "Relèvent du régime des mines les substances énumérées à l'article L. 111-1 du code minier antérieur, dont la liste demeure en vigueur, et les gîtes géothermiques ; nul ne peut les rechercher ou les exploiter sans le titre, l'autorisation ou la déclaration prévus par le présent code, même le propriétaire du sol. Les autres substances relèvent du régime des carrières et sont à la disposition du propriétaire du sol."
+   },
+   {
+    "code": "code_minier_minimal",
+    "partie": "L",
+    "article": 3,
+    "ajout_fin": "Le permis exclusif de recherches est accordé par arrêté du ministre chargé des mines et la concession par décret ; les autres autorisations prévues par le présent code sont délivrées par le préfet."
+   },
+   {
+    "code": "code_minier_minimal",
+    "partie": "L",
+    "article": 44,
+    "ancien": "sous réserve de l'article 46.",
+    "nouveau": "sous réserve des articles 1er et 46."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-48",
+  "code": "code_minier_minimal",
+  "partie": "L",
+  "article": 7,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 7 indemnise l'occupation temporaire et les servitudes, mais aucun article ne permet de les établir sans l'accord du propriétaire. Un seul refus bloque donc toute concession, et l'indemnité fixée par le juge n'a pas d'objet.",
+  "verifie": true,
+  "preuve": "L153-1, L153-3 et L153-8 du code minier",
+  "corrections": [
+   {
+    "code": "code_minier_minimal",
+    "partie": "L",
+    "article": 7,
+    "ajout_fin": "À défaut d'accord, le préfet peut autoriser le titulaire, dans le périmètre de son titre, à occuper les terrains et à établir les servitudes strictement nécessaires aux travaux, à l'exclusion des habitations, de leurs cours et jardins et des enclos murés ; l'occupation ne commence qu'après paiement ou consignation de l'indemnité."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-49",
+  "code": "code_minier_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "L'article 30 désigne l'« Autorité de sûreté nucléaire », alors que l'article 19 de l'environnement minimal et le droit en vigueur connaissent l'Autorité de sûreté nucléaire et de radioprotection.",
+  "verifie": true,
+  "preuve": "R593-15 du code de l'environnement ; article 19 environnement minimal",
+  "corrections": [
+   {
+    "code": "code_minier_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "Les compétences de l'Autorité de sûreté nucléaire en matière de radioprotection",
+    "nouveau": "Les compétences de l'Autorité de sûreté nucléaire et de radioprotection"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-50",
+  "code": "code_forestier_minimal",
+  "partie": "L",
+  "article": 6,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 6 soumet le défrichement à autorisation sans désigner l'autorité compétente ni les motifs de refus. L'article 44 maintient les articles L. 341-6 et L. 341-7 (conditions), mais pas l'article L. 341-5, qui énumère ces motifs : le refus serait arbitraire ou impossible.",
+  "verifie": true,
+  "preuve": "L341-5, L341-6 et L341-7 du code forestier",
+  "corrections": [
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 6,
+    "ajout_fin": "L'autorisation est délivrée par le préfet ; elle ne peut être refusée que pour un motif énuméré à l'article L. 341-5 du code forestier antérieur, maintenu en vigueur par l'article 44."
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 44,
+    "ancien": "des articles L. 341-6 et L. 341-7 (mesures compensatoires et conditions de l'autorisation de défrichement)",
+    "nouveau": "des articles L. 341-5 à L. 341-7 (motifs de refus, mesures compensatoires et conditions de l'autorisation de défrichement)"
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "R",
+    "article": 19,
+    "ancien": "ainsi que L. 341-6 et L. 341-7 du code forestier antérieur",
+    "nouveau": "ainsi que L. 341-5 à L. 341-7 du code forestier antérieur"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-51",
+  "code": "code_forestier_minimal",
+  "partie": "L",
+  "article": 24,
+  "type": "redaction",
+  "gravite": "important",
+  "constat": "L'article 24 oblige « tout propriétaire d'une construction » d'une commune classée à débroussailler sur cinquante mètres, y compris chez ses voisins. Faute de condition de proximité avec un bois, l'obligation et l'amende de 30 euros par mètre carré visent aussi les immeubles de centre-ville.",
+  "verifie": true,
+  "preuve": "L134-6 du code forestier (terrains situés à moins de 200 mètres des bois et forêts)",
+  "corrections": [
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 24,
+    "ancien": "tout propriétaire d'une construction débroussaille",
+    "nouveau": "tout propriétaire d'une construction située à moins de deux cents mètres de bois ou de forêts débroussaille"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-52",
+  "code": "code_forestier_minimal",
+  "partie": "L",
+  "article": 9,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Le code forestier renvoie à des articles abrogés par les autres codes minimaux : 1240, 1241 et 1242 du code civil, 121-3, 322-6 et 311-1 du code pénal, L. 122-1 et L. 414-4 du code de l'environnement, L. 242-1 du CRPA.",
+  "verifie": true,
+  "preuve": "Articles 69 et 70 du code civil minimal ; 5, 43 et 50 du code pénal minimal ; 5 et 36 environnement minimal ; 13 du CRPA minimal",
+  "corrections": [
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 3,
+    "ancien": "à l'article L. 242-1 du code des relations entre le public et l'administration.",
+    "nouveau": "à l'article 13 du Code des relations entre le public et l'administration minimal."
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 6,
+    "ancien": "au titre de l'article L. 122-1 du code de l'environnement.",
+    "nouveau": "au titre de l'article 5 du Code de l'environnement minimal."
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 9,
+    "ancien": "du premier alinéa de l'article 1242 du code civil",
+    "nouveau": "de l'article 70 du Code civil minimal"
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 9,
+    "ancien": "des articles 1240 et 1241 du code civil et de l'article 121-3 du code pénal.",
+    "nouveau": "de l'article 69 du Code civil minimal et de l'article 5 du Code pénal minimal."
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "des peines prévues au deuxième alinéa de l'article 322-6 du code pénal.",
+    "nouveau": "des peines prévues en cas d'incendie à l'article 50 du Code pénal minimal."
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "par les articles 311-1 et suivants du code pénal.",
+    "nouveau": "par l'article 43 du Code pénal minimal."
+   },
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "prévue à l'article L. 414-4 du code de l'environnement.",
+    "nouveau": "prévue à l'article 36 du Code de l'environnement minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-53",
+  "code": "code_forestier_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "droit",
+  "gravite": "mineur",
+  "constat": "L'article 27 applique le règlement (UE) n° 995/2010 sans limite, alors que ce règlement est abrogé par l'article 37 du règlement (UE) 2023/1115 et ne survit qu'à titre transitoire, comme le dit déjà l'article R. 15.",
+  "verifie": true,
+  "preuve": "Règlement (UE) 2023/1115, article 37 (texte local lu)",
+  "corrections": [
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "Conformément au règlement (UE) n° 995/2010, la mise",
+    "nouveau": "Conformément au règlement (UE) n° 995/2010, tant qu'il demeure applicable en vertu de l'article 37 du règlement (UE) 2023/1115, la mise"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-54",
+  "code": "code_energie_minimal",
+  "partie": "L",
+  "article": 51,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'obligation d'incorporation d'énergie renouvelable dans les carburants est renvoyée au code des douanes, dont la version minimale ne contient rien à ce sujet et abroge les impositions de l'ancien code (article 12). La France n'a donc plus d'instrument pour l'objectif transports de la directive.",
+  "verifie": true,
+  "preuve": "Articles 12 et 44 du code des douanes minimal ; recherche « incorporation » dans les 50 dossiers ; directive (UE) 2018/2001, article 25",
+  "corrections": [
+   {
+    "code": "code_energie_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "2. L'obligation d'incorporation pesant sur les fournisseurs de carburants est régie par le code des douanes.",
+    "nouveau": "2. Les fournisseurs de carburants incorporent la part d'énergie renouvelable, fixée par décret, strictement nécessaire au respect de l'article 25 de la directive (UE) 2018/2001 modifiée. Le ministre chargé de l'énergie peut sanctionner tout manquement, après procédure contradictoire, dans la limite du plafond prévu à l'article 46."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-55",
+  "code": "code_energie_minimal",
+  "partie": "L",
+  "article": 46,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 46 fixe la procédure et le plafond des sanctions sans dire quels manquements sont punis. Ni les sanctions ni les décisions de règlement des différends (article 47) n'ont de juge désigné, alors que la répartition actuelle entre Conseil d'État et cour d'appel de Paris disparaît.",
+  "verifie": true,
+  "preuve": "L134-24, L134-25, L134-26 et L134-34 du code de l'énergie",
+  "corrections": [
+   {
+    "code": "code_energie_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "1. Les sanctions sont prononcées par un comité des sanctions",
+    "nouveau": "1. Tout manquement aux obligations résultant du présent code, des actes de l'Union européenne qu'il met en œuvre ou des décisions de l'autorité de régulation est passible d'une amende. Les sanctions sont prononcées, sous réserve d'un recours de pleine juridiction devant le Conseil d'État, par un comité des sanctions"
+   },
+   {
+    "code": "code_energie_minimal",
+    "partie": "L",
+    "article": 47,
+    "ajout_fin": "Sa décision peut faire l'objet d'un recours devant la cour d'appel de Paris."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-56",
+  "code": "code_energie_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 27 soumet tous les membres du collège à la procédure de l'article 13, cinquième alinéa, de la Constitution. La liste des emplois concernés relève d'une loi organique, qui ne vise que le président : la loi ordinaire ne peut l'étendre. Le nombre de membres et les autorités de nomination manquent.",
+  "verifie": false,
+  "preuve": "Constitution, article 13, alinéa 5 ; L132-2 du code de l'énergie (cinq membres) lu ; loi organique n° 2010-837 citée de mémoire, non vérifiable avec l'outil",
+  "corrections": [
+   {
+    "code": "code_energie_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "Les membres du collège sont nommés pour un mandat de six ans non renouvelable, selon la procédure de l'article 13, cinquième alinéa, de la Constitution.",
+    "nouveau": "Le collège comprend cinq membres nommés pour un mandat de six ans non renouvelable : le président, nommé par décret du Président de la République selon la procédure de l'article 13, cinquième alinéa, de la Constitution, deux membres nommés par décret, un membre nommé par le président de l'Assemblée nationale et un membre nommé par le président du Sénat."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-57",
+  "code": "code_energie_minimal",
+  "partie": "L",
+  "article": 17,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 17 garantit un mécanisme de médiation sans désigner d'organisme, et l'article 49 ne maintient pas le médiateur national de l'énergie. L'article R. 8 lui impose pourtant des délais.",
+  "verifie": true,
+  "preuve": "L122-1 à L122-5 du code de l'énergie ; directive (UE) 2019/944, article 26 (texte local lu) ; articles 49, 50 et R. 8 du code minimal",
+  "corrections": [
+   {
+    "code": "code_energie_minimal",
+    "partie": "L",
+    "article": 17,
+    "ajout_fin": "Cette mission est exercée par le médiateur national de l'énergie, régi par les articles L. 122-1 à L. 122-5 du code de l'énergie antérieur, maintenus en vigueur à cette fin."
+   },
+   {
+    "code": "code_energie_minimal",
+    "partie": "L",
+    "article": 50,
+    "ancien": "sous réserve de l'article 49.",
+    "nouveau": "sous réserve des articles 17 et 49."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-58",
+  "code": "code_energie_minimal",
+  "partie": "R",
+  "article": 18,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article R. 18 fait déposer et instruire la demande d'autorisation nucléaire par l'autorité de sûreté. Or les articles 19 et R. 19 de l'environnement minimal maintiennent le régime des installations nucléaires de base, dans lequel la demande est déposée auprès du ministre et l'autorisation délivrée après avis de l'Autorité.",
+  "verifie": true,
+  "preuve": "R593-15, L593-7 et L593-8 du code de l'environnement ; articles 19 et R. 19 environnement minimal",
+  "corrections": [
+   {
+    "code": "code_energie_minimal",
+    "partie": "R",
+    "article": 18,
+    "ancien": "est adressée à l'autorité de sûreté nucléaire, accompagnée",
+    "nouveau": "est adressée au ministre chargé de la sûreté nucléaire, avec copie à l'Autorité de sûreté nucléaire et de radioprotection, accompagnée"
+   },
+   {
+    "code": "code_energie_minimal",
+    "partie": "R",
+    "article": 18,
+    "ancien": "L'autorité accuse réception du dossier complet dans un délai de quinze jours et instruit la demande dans un délai maximal de douze mois.",
+    "nouveau": "Le ministre accuse réception du dossier complet dans un délai de quinze jours et la demande est instruite, avec l'avis de cette autorité, dans un délai maximal de douze mois."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "F_territoire-59",
+  "code": "code_energie_minimal",
+  "partie": "L",
+  "article": 29,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 29 et l'article R. 12 visent la dérogation de l'article L. 411-2 du code de l'environnement, et les articles 17 et R. 11 de la voirie l'article L. 311-6 du CRPA, tous abrogés. Les codes minimaux ont l'équivalent.",
+  "verifie": true,
+  "preuve": "Articles 37 de l'environnement minimal et 22 du CRPA minimal",
+  "corrections": [
+   {
+    "code": "code_energie_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "prévue à l'article L. 411-2 du code de l'environnement",
+    "nouveau": "prévue à l'article 37 du Code de l'environnement minimal"
+   },
+   {
+    "code": "code_energie_minimal",
+    "partie": "R",
+    "article": 12,
+    "ancien": "prévue à l'article L. 411-2 du code de l'environnement",
+    "nouveau": "prévue à l'article 37 du Code de l'environnement minimal"
+   },
+   {
+    "code": "code_voirie_minimal",
+    "partie": "L",
+    "article": 17,
+    "ancien": "apprécié dans les conditions de l'article L. 311-6 du code des relations entre le public et l'administration",
+    "nouveau": "protégé par l'article 22 du Code des relations entre le public et l'administration minimal"
+   },
+   {
+    "code": "code_voirie_minimal",
+    "partie": "R",
+    "article": 11,
+    "ancien": "apprécié dans les conditions de l'article L. 311-6 du code des relations entre le public et l'administration",
+    "nouveau": "protégé par l'article 22 du Code des relations entre le public et l'administration minimal"
+   },
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "L",
+    "article": 41,
+    "ancien": "au sens de l'article 132-71 du code pénal",
+    "nouveau": "au sens de l'article 81 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ }
+]

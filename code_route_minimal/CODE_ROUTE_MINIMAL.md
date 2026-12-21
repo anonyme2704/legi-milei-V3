@@ -1,6 +1,6 @@
 # Code de la route minimal (V2.2 — 92 articles)
 
-- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (4,726 mots)** (`-91.94 %`).
+- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (5,030 mots)** (`-91.94 %`).
 
 - **Compilation** : `PASS` · `0` renvoi cassé · `0` coquille · `10/10` exigences UE (5 actes CELLAR) · `12/12` tests PASS.
 
@@ -186,14 +186,14 @@ Sont interdits l'arrêt ou le stationnement dangereux (virage, sommet de côte, 
 ### Article 36 — Stationnement payant local et forfait de post-stationnement plafonné
 *Constitution + Souplesse · Art. 72 Const. ; Proportionnalité du FPS*
 
-Les communes organisent librement le stationnement payant sur leur voirie ; le forfait de post-stationnement ne peut excéder le tarif journalier normal et fait l'objet d'un recours numérique gratuit sans paiement préalable.
+Les communes organisent librement le stationnement payant sur leur voirie ; le forfait de post-stationnement ne peut excéder le tarif journalier normal et fait l'objet d'un recours numérique gratuit, sans paiement préalable, devant la commune puis devant le tribunal du stationnement payant, qui demeure régi par les dispositions antérieures.
 
 ## Livre III — Permis de conduire libéré au socle UE 2006/126/CE
 
 ### Article 37 — Catégories et reconnaissance mutuelle du permis de conduire (Dir. 2006/126/CE)
 *Plancher UE · Dir. 2006/126/CE (Permis de conduire ; âge minimal 18 ans / dérogation 17 ans)*
 
-Conformément à la directive 2006/126/CE, le permis de conduire est délivré selon le modèle communautaire harmonisé pour les catégories AM, A1, A2, A, B, BE, C et D, et bénéficie de la reconnaissance mutuelle intégrale dans tous les États membres de l'Union européenne. L'âge minimal de délivrance du permis de la catégorie B est de dix-huit ans ; par dérogation, il peut être délivré dès dix-sept ans, son titulaire ne conduisant jusqu'à dix-huit ans qu'accompagné ou sur le seul territoire national, dans les limites prévues par le droit de l'Union.
+Conformément à la directive 2006/126/CE, le permis de conduire est délivré selon le modèle communautaire harmonisé pour les catégories AM, A1, A2, A, B, BE, C1, C1E, C, CE, D1, D1E, D et DE, et bénéficie de la reconnaissance mutuelle intégrale dans tous les États membres de l'Union européenne. L'âge minimal de délivrance du permis de la catégorie B est de dix-huit ans ; par dérogation, il peut être délivré dès dix-sept ans, son titulaire ne conduisant jusqu'à dix-huit ans qu'accompagné ou sur le seul territoire national, dans les limites prévues par le droit de l'Union.
 
 ### Article 38 — Fin du monopole des auto-écoles et du plancher obligatoire de vingt heures
 *Souplesse libérale · Baisse de 40 à 50 % du coût du permis de conduire*
@@ -213,12 +213,12 @@ Le renouvellement administratif du titre de permis de conduire de catégorie B t
 ### Article 41 — Aptitude médicale ciblée pour les poids lourds et pathologies graves
 *Plancher UE · Dir. 2006/126/CE annexe III (catégories C et D)*
 
-Le contrôle médical périodique demeure obligatoire pour les conducteurs professionnels de poids lourds et transports en commun (catégories C et D) conformément à la directive 2006/126/CE, ainsi qu'en cas de pathologie grave incompatible signalée.
+Le contrôle médical périodique demeure obligatoire pour les conducteurs professionnels de poids lourds et transports en commun (catégories C1, C1E, C, CE, D1, D1E, D et DE), tous les cinq ans au moins, conformément à la directive 2006/126/CE, ainsi qu'en cas de pathologie grave incompatible signalée.
 
 ### Article 42 — Capital de douze points, zéro retrait sous 10 km/h, récupération en un an et restitution de plein droit
 *Souplesse libérale · Proportionnalité du permis à points et restitution à l'échéance*
 
-Le permis de conduire est affecté d'un capital de douze points (six points durant une période probatoire réduite à deux ans). Les excès de vitesse inférieurs à 10 km/h n'entraînent aucun retrait de point. Le capital intégral de douze points est reconstitué automatiquement après un an sans nouvelle infraction entraînant retrait de point. À l'expiration de la durée d'une rétention conservatoire ou d'une suspension administrative ou judiciaire du permis de conduire, et hors décision d'annulation ou d'inaptitude médicale constatée, le titre est restitué de plein droit à son titulaire sans formalité dilatoire.
+Le permis de conduire est affecté d'un capital de douze points (six points durant une période probatoire réduite à deux ans). Les excès de vitesse inférieurs à 10 km/h n'entraînent aucun retrait de point. Le capital intégral de douze points est reconstitué automatiquement après un an sans nouvelle infraction entraînant retrait de point. À l'expiration de la durée d'une rétention conservatoire ou d'une suspension administrative ou judiciaire du permis de conduire, et hors décision d'annulation ou d'inaptitude médicale constatée, le titre est restitué de plein droit à son titulaire sans formalité dilatoire. Le retrait de points intervient de plein droit lorsque l'infraction est établie par le paiement de l'amende forfaitaire, l'émission du titre exécutoire de l'amende majorée ou une condamnation définitive ; il est notifié au titulaire. Lorsque le nombre de points est nul, le permis perd sa validité : l'intéressé ne peut obtenir un nouveau permis qu'après six mois et un examen médical d'aptitude. La conduite malgré la perte de validité, la rétention, la suspension ou l'annulation du permis est punie de deux ans d'emprisonnement et de 4 500 euros d'amende.
 
 ### Article 43 — Stages libres de récupération de quatre points
 *Souplesse libérale · Concurrence libre sur les stages de sensibilisation*
@@ -248,7 +248,7 @@ Le permis de conduire, le certificat d'immatriculation et l'assurance sont véri
 ### Article 48 — Autorisation accélérée des véhicules à délégation de conduite (autonomes)
 *Plancher UE + Souplesse · Compétitivité industrielle sur la conduite autonome ; Art. 121-2 C. pén.*
 
-Les véhicules à délégation de conduite homologués selon les règlements européens et internationaux circulent librement sur le réseau public français ; la responsabilité pénale incombe au constructeur lorsque le système autonome est activé conformément à son domaine d'emploi. La responsabilité pénale de la personne morale constructeur ou responsable du système est engagée dans les conditions de l'article 121-2 du code pénal ; le conducteur demeure responsable dès la demande de reprise en main émise par le système ou en cas d'usage hors du domaine d'emploi.
+Les véhicules à délégation de conduite homologués selon les règlements européens et internationaux circulent librement sur le réseau public français ; la responsabilité pénale incombe au constructeur lorsque le système autonome est activé conformément à son domaine d'emploi. La responsabilité pénale de la personne morale constructeur ou responsable du système est engagée dans les conditions de l'article 7 du Code pénal minimal ; le conducteur demeure responsable dès la demande de reprise en main émise par le système ou en cas d'usage hors du domaine d'emploi.
 
 ## Livre IV — Véhicules, homologation, poids/dimensions et contrôle technique
 
@@ -310,7 +310,7 @@ Tout véhicule terrestre à moteur en circulation est couvert par une assurance 
 ### Article 60 — Open data kilométrique gratuit et répression de la fraude au compteur
 *Souplesse libérale · Transparence du marché du véhicule d'occasion*
 
-L'historique des relevés kilométriques et sinistres graves d'un véhicule d'occasion est accessible gratuitement en ligne ; la falsification de compteur kilométrique constitue un délit pénal.
+L'historique des relevés kilométriques et sinistres graves d'un véhicule d'occasion est accessible gratuitement en ligne ; la falsification d'un compteur kilométrique, ou la vente d'un véhicule en connaissance de cette falsification, est punie de deux ans d'emprisonnement et de 30 000 euros d'amende.
 
 ### Article 61 — Interdiction des nuisances sonores manifestement excessives
 *Ordre public minimal · Sanction des échappements débridés illégalement*
@@ -327,7 +327,7 @@ La mise en fourrière est strictement limitée aux véhicules présentant un dan
 ### Article 63 — Principe constitutionnel de légalité des infractions routières (Art. 8 DDHC)
 *Constitution · Art. 8 DDHC ; Nullum crimen, nulla poena sine lege ; Récidive et peines complémentaires*
 
-Nulle amende, nul retrait de point et nulle peine pénale ne peuvent être prononcés en dehors des incriminations précisément définies par le présent livre et proportionnées à la gravité du danger créé. La récidive des délits prévus au présent livre est régie par les articles 132-8 à 132-16-7 du code pénal ; les peines complémentaires de suspension, d'annulation avec interdiction de solliciter un nouveau permis pendant trois ans au plus et de confiscation sont prononcées par la juridiction dans les conditions des articles 131-6 et 131-21 du code pénal.
+Nulle amende, nul retrait de point et nulle peine pénale ne peuvent être prononcés en dehors des incriminations précisément définies par le présent livre et proportionnées à la gravité du danger créé. La récidive des délits prévus au présent livre est régie par l'article 81 du Code pénal minimal ; les peines complémentaires de suspension, d'annulation avec interdiction de solliciter un nouveau permis pendant trois ans au plus et de confiscation sont prononcées par la juridiction dans les conditions des articles 12 et 13 du Code pénal minimal.
 
 ### Article 64 — Contraventions de 1re classe (jusqu'à 38 euros, 0 point)
 *Ordre public minimal · Barème légal précis Art. 8 DDHC*
@@ -342,12 +342,12 @@ Sont punis d'une amende de 2e classe (plafonnée à 150 euros) : les excès de v
 ### Article 66 — Contraventions de 3e classe (jusqu'à 450 euros, 1 point)
 *Ordre public minimal · Excès >= 10 et < 20 km/h ; défaut d'éclairage de nuit ; défaut d'équipement essentiel*
 
-Sont punis d'une amende de 3e classe (plafonnée à 450 euros) : les excès de vitesse égaux ou supérieurs à 10 km/h et inférieurs à 20 km/h (1 point), le défaut d'éclairage de nuit ou par mauvaise visibilité (1 point) et la circulation avec pneumatiques ou équipements essentiels non conformes (1 point).
+Sont punis d'une amende de 3e classe (plafonnée à 450 euros) : les excès de vitesse égaux ou supérieurs à 10 km/h et inférieurs à 20 km/h (1 point), le défaut d'éclairage de nuit ou par mauvaise visibilité (1 point) et la circulation avec pneumatiques ou équipements essentiels non conformes, en surcharge ou avec un chargement mal arrimé (1 point).
 
 ### Article 67 — Contraventions de 4e classe (jusqu'à 750 euros, 2 à 6 points)
 *Ordre public minimal · Feu rouge, STOP, priorité, ligne continue, téléphone, ceinture, casque, excès gradués 20–50 km/h, alcool 0,5–0,8 g/l*
 
-Sont punis d'une amende de 4e classe (plafonnée à 750 euros) : le franchissement d'un feu rouge, d'un STOP ou un refus de priorité (4 points) ; le franchissement d'une ligne continue, un dépassement dangereux ou le non-respect du couloir de sécurité (3 points) ; l'usage du téléphone tenu en main ou le non-port de la ceinture ou du casque (3 points) ; le stationnement dangereux ou sur passage piéton/emplacement PMR (3 points) ; l'excès de vitesse égal ou supérieur à 20 km/h et inférieur à 30 km/h (2 points), égal ou supérieur à 30 km/h et inférieur à 40 km/h (3 points), égal ou supérieur à 40 km/h et inférieur à 50 km/h (4 points) ; la conduite avec une alcoolémie comprise entre 0,5 et 0,8 g/l de sang (6 points).
+Sont punis d'une amende de 4e classe (plafonnée à 750 euros) : le franchissement d'un feu rouge, d'un STOP ou un refus de priorité, la circulation en sens interdit ou à gauche et la méconnaissance des articles 25 à 27 (4 points) ; le franchissement d'une ligne continue, un dépassement dangereux ou le non-respect du couloir ou des distances de sécurité (3 points) ; l'usage du téléphone tenu en main ou le non-port de la ceinture ou du casque (3 points) ; le stationnement dangereux ou sur passage piéton/emplacement PMR (3 points) ; l'excès de vitesse égal ou supérieur à 20 km/h et inférieur à 30 km/h (2 points), égal ou supérieur à 30 km/h et inférieur à 40 km/h (3 points), égal ou supérieur à 40 km/h et inférieur à 50 km/h (4 points) ; la conduite avec une alcoolémie comprise entre 0,5 et 0,8 g/l de sang (6 points).
 
 ### Article 68 — Contraventions de 5e classe (jusqu'à 1 500 euros, 6 points) et récidive de grand excès
 *Ordre public minimal · Grand excès de vitesse >= 50 km/h (délit en récidive) ; brouilleur de radar*
@@ -362,12 +362,12 @@ Lorsque plusieurs contraventions entraînant retrait de points sont commises sim
 ### Article 70 — Délit de conduite en état d'ivresse (>= 0,8 g/l) ou après usage de stupéfiants
 *Ordre public minimal · Tolérance zéro sur les conduites addictives mortelles ; Dépistage OPJ/APJ et contre-expertise*
 
-La conduite avec une alcoolémie égale ou supérieure à 0,8 g/l de sang ou après usage de stupéfiants constitue un délit puni de deux ans d'emprisonnement, 4 500 euros d'amende, retrait de six points, suspension ou annulation du permis et confiscation du véhicule en cas de récidive. Les officiers et agents de police judiciaire procèdent aux épreuves de dépistage salivaire ou aux prélèvements salivaires ou sanguins destinés à établir l'usage de stupéfiants ; en cas de dépistage positif ou d'impossibilité d'y procéder, la vérification est effectuée par analyse biologique en laboratoire agréé, et le conducteur bénéficie de plein droit d'un examen technique ou d'une contre-expertise contradictoire sur un second prélèvement conservé, dont il est expressément informé.
+La conduite avec une alcoolémie égale ou supérieure à 0,8 g/l de sang ou après usage de stupéfiants constitue un délit puni de deux ans d'emprisonnement, 4 500 euros d'amende, retrait de six points, suspension ou annulation du permis et confiscation du véhicule en cas de récidive. Les officiers et agents de police judiciaire procèdent aux épreuves de dépistage salivaire ou aux prélèvements salivaires ou sanguins destinés à établir l'usage de stupéfiants ; en cas de dépistage positif ou d'impossibilité d'y procéder, la vérification est effectuée par analyse biologique en laboratoire agréé, et le conducteur bénéficie de plein droit d'un examen technique ou d'une contre-expertise contradictoire sur un second prélèvement conservé, dont il est expressément informé. Les mêmes agents soumettent tout conducteur au dépistage de l'imprégnation alcoolique et, si celui-ci est positif, refusé ou impossible, à une vérification par éthylomètre homologué ou analyse de sang ; une concentration de 0,25 ou 0,40 milligramme par litre d'air expiré équivaut respectivement à 0,5 ou 0,8 gramme par litre de sang. Le refus de se soumettre aux vérifications prévues au présent article est puni des mêmes peines que la conduite en état d'ivresse.
 
 ### Article 71 — Délit de refus d'obtempérer
 *Ordre public minimal · Fermeté pénale absolue et confiscation du véhicule*
 
-Le refus délibéré d'obtempérer à une sommation de s'arrêter émanant des forces de l'ordre est puni de deux ans d'emprisonnement, 15 000 euros d'amende, retrait de six points et confiscation de plein droit du véhicule ; les peines sont portées à cinq ans d'emprisonnement lorsque les faits exposent autrui à un risque de mort ou de blessure grave.
+Le refus délibéré d'obtempérer à une sommation de s'arrêter émanant des forces de l'ordre est puni de deux ans d'emprisonnement, 15 000 euros d'amende, retrait de six points et confiscation du véhicule, sauf décision spécialement motivée ; les peines sont portées à cinq ans d'emprisonnement lorsque les faits exposent autrui à un risque de mort ou de blessure grave.
 
 ### Article 72 — Délit de fuite après accident
 *Ordre public minimal · Protection des victimes d'accidents*
@@ -377,12 +377,12 @@ Le fait pour tout conducteur sachant qu'il vient de causer un accident de ne pas
 ### Article 73 — Délit de rodéo motorisé sur la voie publique
 *Ordre public minimal · Confiscation immédiate et destruction ou vente du véhicule*
 
-Le fait d'adopter au moyen d'un véhicule terrestre à moteur une conduite répétitive compromettant délibérément la sécurité des usagers ou troublant gravement la tranquillité publique (rodéo motorisé) est puni d'un an d'emprisonnement, 15 000 euros d'amende et confiscation obligatoire du véhicule.
+Le fait d'adopter au moyen d'un véhicule terrestre à moteur une conduite répétitive compromettant délibérément la sécurité des usagers ou troublant gravement la tranquillité publique (rodéo motorisé) est puni d'un an d'emprisonnement, 15 000 euros d'amende et confiscation du véhicule, sauf décision spécialement motivée.
 
 ### Article 74 — Délit de conduite sans permis ou sans assurance et défaut de contrôle technique
 *Ordre public minimal · Exécution effective des peines*
 
-La conduite d'un véhicule sans permis valide pour la catégorie concernée, ou sans l'assurance obligatoire, est punie de 3 750 euros d'amende ; la récidive est punie d'un an d'emprisonnement, de 15 000 euros d'amende et de la confiscation de plein droit du véhicule. La circulation d'un véhicule sans contrôle technique valide ou sans immatriculation est punie de l'amende prévue pour les contraventions de 4e classe.
+Hors les cas prévus à l'article 42, la conduite d'un véhicule sans permis valide pour la catégorie concernée, ou sans l'assurance obligatoire, est punie de 3 750 euros d'amende ; la récidive est punie d'un an d'emprisonnement, de 15 000 euros d'amende et de la confiscation du véhicule, sauf décision spécialement motivée. La circulation d'un véhicule sans contrôle technique valide ou sans immatriculation est punie de l'amende prévue pour les contraventions de 4e classe. Le fait de circuler sous une fausse plaque ou sous une plaque portant le numéro attribué à un autre véhicule est puni de cinq ans d'emprisonnement et de 30 000 euros d'amende.
 
 ### Article 75 — Homicide routier et blessures routières aggravées
 *Ordre public minimal · Qualification pénale autonome protégeant les victimes*
@@ -407,7 +407,7 @@ Les manquements purement administratifs sans danger immédiat pour la sécurité
 ### Article 79 — Contestation numérique gratuite sans consignation confiscatoire
 *Constitution · Art. 16 DDHC ; Art. 537 CPP ; Droit au recours effectif*
 
-Tout conducteur peut contester gratuitement une amende forfaitaire par voie numérique, sans consignation, par requête motivée accompagnée de l'avis de contravention. Les procès-verbaux font foi jusqu'à preuve contraire, conformément à l'article 537 du code de procédure pénale. La requête manifestement dilatoire peut donner lieu à une amende civile de 450 euros au plus.
+Tout conducteur peut contester gratuitement une amende forfaitaire par voie numérique, sans consignation, par requête motivée accompagnée de l'avis de contravention. Les procès-verbaux font foi jusqu'à preuve contraire. La requête manifestement dilatoire peut donner lieu à une amende civile de 450 euros au plus.
 
 ### Article 80 — Présomption d'innocence et responsabilité pécuniaire en contrôle automatisé
 *Constitution · Art. 9 DDHC ; CC 99-411 DC ; Dir. 2015/413*
@@ -464,14 +464,14 @@ Les 1 141 articles du Code de la route antérieurement en vigueur sont intégral
 ### Article 90 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois ; SI sous 18 mois*
 
-Le présent code entre en vigueur six mois après sa promulgation. Les articles 39, 42, 47, 57, 60 et 91 entrent en vigueur à une date fixée par décret, au plus tard dix-huit mois après la promulgation.
+Le présent code entre en vigueur six mois après sa promulgation. Les articles 39, 42, 47, 57, 60 et 91 entrent en vigueur à une date fixée par décret, au plus tard dix-huit mois après la promulgation. Jusqu'à cette date, les dispositions législatives antérieures ayant le même objet demeurent applicables.
 
 ### Article 91 — Fichier national des permis, mesures administratives et constatation
 *Ordre public minimal · SNPC ; Rétention 72h ; Suspension préfectorale ; AFD ; Police municipale*
 
-I. Le système national des permis de conduire enregistre les titres, les points, les suspensions, annulations et restrictions ; il est accessible au titulaire, aux autorités judiciaires et aux agents de contrôle. II. En cas de délit prévu aux articles 68, 70, 72 ou 74, ou d'excès de vitesse égal ou supérieur à 40 km/h, les officiers et agents de police judiciaire retiennent le permis à titre conservatoire pour soixante-douze heures au plus ; le préfet peut prononcer une suspension administrative de six mois au plus, imputée sur la durée de la suspension judiciaire. III. Les délits des articles 70 et 74 peuvent donner lieu à amende forfaitaire délictuelle selon les articles 495-17 à 495-25 du code de procédure pénale. IV. Les agents de police municipale constatent les contraventions du présent code dans les conditions de l'article 21 du code de procédure pénale.
+I. Le système national des permis de conduire enregistre les titres, les points, les suspensions, annulations et restrictions ; il est accessible au titulaire, aux autorités judiciaires et aux agents de contrôle. II. En cas de délit prévu aux articles 68 et 70 à 75, ou d'excès de vitesse égal ou supérieur à 40 km/h, les officiers et agents de police judiciaire retiennent le permis à titre conservatoire pour soixante-douze heures au plus ; le préfet peut prononcer une suspension administrative de six mois au plus, imputée sur la durée de la suspension judiciaire. III. Les délits de l'article 70 et ceux de conduite sans permis ou sans assurance prévus à l'article 74 peuvent donner lieu à amende forfaitaire délictuelle selon l'article 14 du Code de procédure pénale minimal, d'un montant de 800 euros. IV. Les agents de police municipale constatent par procès-verbal les contraventions du présent code sur le territoire de leur commune.
 
 ### Article 92 — Dispositions transitoires et coordination inter-codes
 *Constitution · Art. 112-1 C. pén. ; Sécurité juridique*
 
-I. Les procédures engagées et les infractions commises avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures, sous réserve de l'article 112-1 du code pénal ; les retraits et reconstitutions de points acquis restent valables. II. Les dispositions réglementaires prises en application du code abrogé demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles ne sont pas contraires au présent code. III. Les renvois au Code des transports minimal et au Code des assurances minimal s'entendent, jusqu'à l'entrée en vigueur de ces codes, des dispositions en vigueur du code des transports et du code des assurances.
+I. Les procédures engagées et les infractions commises avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures, sous réserve de l'article 2 du Code pénal minimal ; les retraits et reconstitutions de points acquis restent valables. II. Les dispositions réglementaires prises en application du code abrogé demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles ne sont pas contraires au présent code. III. Les renvois au Code des transports minimal et au Code des assurances minimal s'entendent, jusqu'à l'entrée en vigueur de ces codes, des dispositions en vigueur du code des transports et du code des assurances.

@@ -1,0 +1,1358 @@
+[
+ {
+  "id": "C_travail_social-01",
+  "code": "code_travail_minimal",
+  "partie": "L",
+  "article": 98,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 98 du Code du travail minimal confie les litiges individuels du travail à la chambre sociale du tribunal judiciaire et l'article 103 abroge les dispositions sur les conseils de prud'hommes. Le COJ (art. 16), le Code de procédure civile (art. 7 et 57), le CGFP (art. 43 et R. 21) et le Code des transports (art. 21) continuent pourtant de donner compétence aux conseils de prud'hommes « régis par le code du travail ». Aucune règle ne fixe le sort des instances prud'homales en cours.",
+  "verifie": true,
+  "preuve": "travail L98, L103, R37 ; coj L16 ; proc_civ L7, L57 ; cgfp L43, R21 ; transports L21 ; ancien code du travail L1411-4 et L1421-1",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 16,
+    "ancien": "relèvent des conseils de prud'hommes, juridictions paritaires régies par le code du travail, qui s'efforcent",
+    "nouveau": "relèvent de la chambre sociale du tribunal judiciaire mentionnée à l'article 98 du Code du travail minimal, qui s'efforce"
+   },
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": " ou au conseil de prud'hommes",
+    "nouveau": " ou, jusqu'à sa suppression par le Code du travail minimal, au conseil de prud'hommes"
+   },
+   {
+    "code": "code_proc_civ_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "et le conseil de prud'hommes suivent",
+    "nouveau": "et la juridiction du travail suivent"
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "relèvent du conseil de prud'hommes dans les conditions du Code du travail minimal",
+    "nouveau": "relèvent de la juridiction du travail compétente en application du Code du travail minimal"
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "R",
+    "article": 21,
+    "ancien": "relèvent du conseil de prud'hommes et ceux",
+    "nouveau": "relèvent de la juridiction du travail et ceux"
+   },
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "devant le conseil de prud'hommes ou le tribunal judiciaire compétent",
+    "nouveau": "devant la juridiction du travail compétente"
+   },
+   {
+    "code": "code_travail_minimal",
+    "partie": "L",
+    "article": 103,
+    "ajout_fin": "4. À cette date, les conseils de prud'hommes sont supprimés ; les instances en cours devant eux sont transférées en l'état à la chambre sociale du tribunal judiciaire compétent mentionnée à l'article 98."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-02",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 59,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 103, paragraphe 2, du Code du travail minimal transfère à droit constant l'assurance chômage, l'indemnisation des demandeurs d'emploi et le service public de l'emploi « dans le code de la sécurité sociale », et l'enseignement professionnel initial dans le code de l'éducation. Or l'article 59 du Code de la sécurité sociale minimal et l'article 54 du Code de l'éducation minimal abrogent l'intégralité des codes d'accueil sans réserver ces dispositions. L'assurance chômage, à laquelle renvoient les articles 70 du Code du travail et 32 du CGFP, disparaîtrait sans avoir été reprise.",
+  "verifie": true,
+  "preuve": "travail L103 §2, R43, L70 ; secu L59, R29 ; education L54 ; cgfp L32",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 59,
+    "ajout_fin": "Ne sont pas abrogées les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi et aux services publics de l'emploi transférées par l'article 103 du Code du travail minimal, à l'exception de celles relatives à l'allocation de solidarité spécifique une fois achevée sa fusion dans l'Allocation sociale unique."
+   },
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 54,
+    "ajout_fin": "Ne sont pas abrogées les dispositions relatives à l'enseignement professionnel initial transférées par l'article 103 du Code du travail minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-03",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 20,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 20 fixe le délai de carence mais aucun article ne dit qui verse les indemnités journalières, leur montant ni leur financement : le panier des articles 13 et R. 6 ne couvre que les soins, et l'article 12 interdit à la caisse publique toute ressource autre que les primes, la péréquation et des « compensations prévues à l'article 61 » que cet article ne prévoit pas. La pension d'invalidité et le capital décès disparaissent sans mention. Les articles 34 à 36 du Code du travail minimal renvoient à ces prestations, exigées pour la maternité, la paternité et le congé parental par les directives 92/85/CEE et (UE) 2019/1158 ; l'article 21 omet le congé parental.",
+  "verifie": true,
+  "preuve": "secu L12, L13, L20, L21, L59, L61, R6, R8 ; travail L34, L35, L36 §2 ; CSS actuel L323-4, R323-4, R323-5, L341-1 ; dir. 2019/1158 art. 8",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 12,
+    "ancien": "et les compensations prévues à l'article 61",
+    "nouveau": "et, pour le service des prestations en espèces mentionnées aux articles 20 et 21, une cotisation dont l'assiette et le taux sont fixés par la loi de financement de la sécurité sociale"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 20,
+    "ajout_fin": "Les indemnités journalières et la pension d'invalidité sont servies par la caisse publique à tout assuré, quel que soit l'assureur qui couvre son panier de soins essentiels."
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": " et du congé de paternité (dix jours ouvrables) est garantie",
+    "nouveau": ", du congé de paternité (dix jours ouvrables) et des deux mois non transférables du congé parental est garantie, à un niveau au moins égal à celui de l'indemnité de maladie pour les deux premiers,"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 59,
+    "ajout_fin": "Demeurent en vigueur, jusqu'à leur codification dans le présent code et en tant qu'elles ne lui sont pas contraires, les dispositions antérieures relatives aux conditions d'attribution, au montant et à la durée des indemnités journalières de maladie, de maternité et de paternité, de la pension d'invalidité et du capital décès."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-04",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 37 énonce que la faute inexcusable, l'indemnisation forfaitaire et l'action récursoire « demeurent régies par la loi », mais l'article 59 abroge le livre IV qui constitue cette loi et ne fait survivre que les droits déjà acquis. La définition de l'accident du travail, les tableaux de maladies professionnelles, les rentes et la majoration pour faute inexcusable n'ont plus de base ; l'assurance obligatoire n'a donc plus d'objet défini.",
+  "verifie": true,
+  "preuve": "secu L37, L59, R14 ; CSS actuel L411-1, L452-3",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "demeurent régies par la loi.",
+    "nouveau": "demeurent régies par les dispositions maintenues en vigueur par l'article 59."
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 59,
+    "ajout_fin": "Demeurent en vigueur, dans les mêmes conditions, les dispositions du livre IV du code antérieur relatives à la définition des accidents du travail, des accidents de trajet et des maladies professionnelles, aux prestations et rentes dues aux victimes et à leurs ayants droit, à la faute inexcusable et aux recours ; les obligations qu'elles mettent à la charge des caisses incombent à l'assureur mentionné à l'article 37."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-05",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 8,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucun article ne fixe ni ne permet de fixer l'assiette des cotisations, le « plafond » dont dépendent le socle (art. 25 et 26) et l'AGS (travail R. 10), le montant de la pension forfaitaire, ni le taux et l'assiette de la cotisation obligatoire au compte individuel (art. 27) : l'article 8 ne vise que les taux affectés aux « régimes obligatoires de base subsistants ». L'article 59 abroge les articles L. 241-3 et suivants qui définissent aujourd'hui l'assiette et le plafond. Le calendrier de la bascule par génération sur quinze ans (art. 31) n'est renvoyé à aucun texte.",
+  "verifie": true,
+  "preuve": "secu L8, L25, L26, L27, L31, L59 ; travail R10 ; CSS actuel L241-3 ; Constitution art. 34",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 8,
+    "ajout_fin": "La loi fixe également l'assiette des cotisations, l'assiette et le taux de la cotisation obligatoire au compte individuel prévue à l'article 27 et le calendrier par génération de la bascule prévue à l'article 31. Jusqu'à leur modification par la loi, les règles d'assiette des cotisations et de fixation du plafond de la sécurité sociale issues du code antérieur demeurent en vigueur, par dérogation à l'article 59."
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 26,
+    "ajout_fin": "Le montant de la pension forfaitaire, la durée de cotisation requise pour l'obtenir entière et les coefficients prévus au présent article sont fixés par décret."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-06",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 47,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 1er du CGI minimal renvoie au code de la sécurité sociale pour l'assiette et les taux de la CSG, y compris, à titre exclusif, pour les prélèvements sur les revenus du patrimoine et de placement. Le Code de la sécurité sociale minimal ne fixe que le taux plafond de 6,6 % sur les revenus d'activité ; il ne dit rien de l'assiette, des pensions, des revenus de remplacement ni du capital, et l'article 59 abroge les articles L. 136-1 et suivants. La CSG perdrait sa base légale (article 34 de la Constitution).",
+  "verifie": true,
+  "preuve": "secu L47, L59 ; cgi L1 ; CSS actuel L136-8",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 47,
+    "ajout_fin": "Les autres règles d'assiette et de recouvrement de la CSG, ainsi que ses taux applicables aux revenus de remplacement, du patrimoine et de placement, demeurent ceux issus du code antérieur, qui restent en vigueur jusqu'à leur modification par la loi, par dérogation à l'article 59."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-07",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 48,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le Code rural minimal (art. 46 et R. 24) renvoie au Code de la sécurité sociale minimal pour « la procédure de contrainte » et « les plafonds de majorations de retard », mais ce code n'en contient aucune : aucun titre exécutoire, aucun délai d'opposition, aucune majoration. Après l'abrogation de l'article L. 244-9, une cotisation impayée ne pourrait plus être recouvrée de force.",
+  "verifie": true,
+  "preuve": "rural L46, R24 ; secu L48 à L51 ; CSS actuel L244-2, L244-9, R133-3 ; cgi L55 (majoration de 10 %)",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 48,
+    "ajout_fin": "À défaut de paiement un mois après une mise en demeure, l'organisme de recouvrement peut décerner une contrainte qui, à défaut d'opposition formée devant le tribunal judiciaire dans les quinze jours de sa notification, produit les effets d'un jugement. Les cotisations impayées à l'échéance supportent, sous réserve de l'article 49, l'intérêt au taux légal et la majoration de 10 % prévus à l'article 55 du Code général des impôts minimal, à l'exclusion de toute autre majoration de retard."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-08",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "La même prestation est créée deux fois avec des règles différentes. Le Code de la sécurité sociale minimal (art. 39) fusionne RSA, prime d'activité, APL et ASPA dans une « allocation unique de solidarité » soumise à deux ans de résidence (art. 7) ; le CASF minimal (art. 2 et 6) fusionne RSA, ASS, APL et prime d'activité dans l'« Allocation sociale unique » soumise à trois ans de résidence ou douze mois d'activité. L'ASPA est supprimée d'un côté et ignorée de l'autre, alors que l'article 30 conditionne la sortie en capital au « minimum vieillesse ». Enfin, aucun texte ne fixe ni n'habilite à fixer le montant de base de l'ASU.",
+  "verifie": true,
+  "preuve": "secu L7, L30, L39, L42 ; casf L2, L3, L6, L55, R3, R25 ; CSS actuel L815-1",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 39,
+    "ancien": "les aides personnelles au logement (APL) et l'allocation de solidarité aux personnes âgées (ASPA) sont fusionnés en une allocation unique de solidarité différentielle, calculée",
+    "nouveau": "l'allocation de solidarité spécifique (ASS), les aides personnelles au logement (APL) et l'allocation de solidarité aux personnes âgées (ASPA) sont fusionnés en une allocation unique de solidarité différentielle, qui est l'Allocation sociale unique régie par les articles 2 à 8, 12 et 13 du Code de l'action sociale et des familles minimal, calculée"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 7,
+    "ajout_fin": "L'allocation mentionnée à l'article 39 est soumise aux seules conditions de résidence prévues à l'article 6 du Code de l'action sociale et des familles minimal."
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "couvre le minimum vieillesse",
+    "nouveau": "atteigne le montant de l'Allocation sociale unique garanti aux personnes âgées par l'article 3 du Code de l'action sociale et des familles minimal"
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "(RSA, allocation de solidarité spécifique, aides personnelles au logement et prime d'activité)",
+    "nouveau": "(RSA, allocation de solidarité spécifique, allocation de solidarité aux personnes âgées, aides personnelles au logement et prime d'activité)"
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 3,
+    "ajout_fin": "Le montant de base de l'ASU, selon la composition du foyer, est fixé par la loi de finances. Pour les personnes ayant atteint l'âge d'équilibre prévu à l'article 26 du Code de la sécurité sociale minimal ou reconnues inaptes au travail, il ne peut être inférieur au montant de l'allocation de solidarité aux personnes âgées en vigueur à la veille de la fusion, revalorisé chaque année selon l'inflation, et le plafonnement prévu au présent article ne s'applique pas."
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 55,
+    "ancien": "à l'allocation de solidarité spécifique, aux aides personnelles au logement",
+    "nouveau": "à l'allocation de solidarité spécifique, à l'allocation de solidarité aux personnes âgées, aux aides personnelles au logement"
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "R",
+    "article": 25,
+    "ancien": "à l'allocation de solidarité spécifique, aux aides personnelles au logement",
+    "nouveau": "à l'allocation de solidarité spécifique, à l'allocation de solidarité aux personnes âgées, aux aides personnelles au logement"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-09",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 6,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article affirme que l'ASU est « inscrite à l'annexe X du règlement (CE) n° 883/2004 ». Une loi nationale ne peut inscrire une prestation à cette annexe, arrêtée par le législateur de l'Union : l'ASU, prestation nouvelle, n'y figure pas. Le caractère non exportable doit donc reposer sur l'exclusion de l'assistance sociale du champ du règlement (art. 3, paragraphe 5), l'inscription n'étant nécessaire que pour la part remplaçant l'ASPA.",
+  "verifie": true,
+  "preuve": "règlement (CE) 883/2004, art. 3 §5, art. 70 et annexe X (extracted/opendata/eu_secu) ; casf L6",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 6,
+    "ancien": "L'ASU est une prestation spéciale en espèces à caractère non contributif inscrite à l'annexe X du règlement (CE) n° 883/2004 ; elle n'est pas exportable.",
+    "nouveau": "L'ASU relève de l'assistance sociale exclue du champ du règlement (CE) n° 883/2004 par son article 3, paragraphe 5 ; elle n'est pas exportable. La France demande l'inscription à l'annexe X de ce règlement de la fraction servie aux personnes âgées en remplacement de l'allocation de solidarité aux personnes âgées."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-10",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 51,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 51 (et R. 21) attribue au pôle social du tribunal judiciaire tous les litiges individuels relatifs aux prestations, donc à l'allocation unique de l'article 39, alors que l'article 45 du CASF minimal attribue les litiges de l'ASU et du chèque autonomie à la juridiction administrative. Inversement, ce même article 45 envoie le handicap au pôle social par renvoi à l'article L. 142-1 du code de la sécurité sociale, abrogé, et l'article 51 ne mentionne pas le handicap.",
+  "verifie": true,
+  "preuve": "secu L51, R21 ; casf L45 ; CSS actuel L142-1 (8°)",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "Les litiges individuels relatifs aux prestations, aux cotisations et à leur recouvrement, à l'incapacité,",
+    "nouveau": "À l'exception de ceux relatifs à l'Allocation sociale unique et au chèque autonomie, qui relèvent de la juridiction administrative, les litiges individuels relatifs aux prestations, aux cotisations et à leur recouvrement, à l'incapacité, au handicap,"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "R",
+    "article": 21,
+    "ancien": "est porté devant le pôle social du tribunal judiciaire",
+    "nouveau": "est porté devant la juridiction désignée par l'article 51"
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 45,
+    "ancien": "conformément à l'article L. 142-1 du code de la sécurité sociale",
+    "nouveau": "conformément à l'article 51 du Code de la sécurité sociale minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-11",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 40,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Handicap et perte d'autonomie sont régis deux fois. L'article 40 réserve l'allocation au « handicap lourd » et R. 16 donne deux mois pour instruire ; le CASF minimal ouvre l'allocation à tout handicap reconnu (art. 25), impose trente jours et la reconduction tacite au renouvellement (art. 28 et R. 13), et crée un chèque autonomie distinct (art. 29).",
+  "verifie": true,
+  "preuve": "secu L40, R16 ; casf L25, L28, L29, R13, R16",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 40,
+    "ancien": "Les personnes en situation de handicap lourd ou de perte d'autonomie avérée bénéficient d'une allocation dédiée financée",
+    "nouveau": "Les personnes en situation de handicap ou de perte d'autonomie bénéficient, dans les conditions prévues aux articles 25, 28 et 29 du Code de l'action sociale et des familles minimal, d'une allocation dédiée ou d'un chèque autonomie financés"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 40,
+    "ancien": "libre d'utilisation pour financer",
+    "nouveau": "utilisables pour financer"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "R",
+    "article": 16,
+    "ancien": "qui délivre un accusé de réception sous vingt-quatre heures et instruit le dossier dans un délai de deux mois à compter de sa réception complète.",
+    "nouveau": "qui délivre un accusé de réception sous vingt-quatre heures et la transmet à l'autorité compétente en application du Code de l'action sociale et des familles minimal, laquelle statue dans les délais prévus par ce code."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-12",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 29,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le chèque autonomie remplace l'APA sans que ni la loi ni R. 16 ne fixent l'âge, le degré de perte d'autonomie, le montant, l'évaluation ou le délai de décision, renvoyant seulement les « modalités de versement » à un arrêté. L'APA étant abrogée à la bascule (art. 55), aucun droit ne serait liquidable.",
+  "verifie": true,
+  "preuve": "casf L29, L55, R16 ; CASF actuel L232-1, L232-2, R232-1",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 29,
+    "ajout_fin": "Le chèque autonomie est attribué à toute personne résidant en France de manière stable et régulière, dans les conditions d'âge, d'évaluation de la perte d'autonomie et de montant applicables à l'allocation personnalisée d'autonomie, qui demeurent en vigueur jusqu'à leur modification par décret. L'autorité administrative statue dans un délai de deux mois à compter de la réception de la demande complète."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-13",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 12,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 12 du CGCT minimal donne au département le RSA, l'APA et la prestation de compensation du handicap. Le CASF minimal supprime ces trois prestations, fait financer l'ASU par l'État (art. 7) et vote en loi de finances les crédits du handicap et du grand âge (art. 47), l'article 48 ne laissant aux départements que la protection de l'enfance et l'action sociale de proximité.",
+  "verifie": true,
+  "preuve": "cgct L12 ; casf L2, L7, L25, L29, L47, L48, L55, L56 (3°)",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 12,
+    "ancien": "notamment le revenu de solidarité active, l'allocation personnalisée d'autonomie, la prestation de compensation du handicap et l'aide sociale à l'enfance",
+    "nouveau": "notamment l'aide sociale à l'enfance et l'aide sociale à l'hébergement ainsi que, jusqu'à leur remplacement dans les conditions de l'article 55 du Code de l'action sociale et des familles minimal, le revenu de solidarité active, l'allocation personnalisée d'autonomie et la prestation de compensation du handicap"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-14",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 57,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Déclarations de crèches, d'EHPAD et d'aide à domicile, agrément des assistants maternels, agrément d'adoption, reconnaissance du handicap et amendes de l'article 53 relèvent tous d'une « autorité administrative » que ni la loi ni la partie réglementaire ne désignent. Aucun usager ne sait à qui adresser sa demande et l'incompétence de l'auteur vicierait tout acte.",
+  "verifie": true,
+  "preuve": "casf L14, L16, L21, L28, L53, L57, R9, R10, R12, R13, R16, R23",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 57,
+    "ajout_fin": "L'autorité administrative mentionnée au présent code est le président du conseil départemental pour l'application des articles 14, 16 et 21, et le préfet de département pour l'application des autres articles."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-15",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 8,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 8 du Code de l'éducation minimal fait décider l'aide humaine par la CDAPH « en application de l'article L. 241-6 du code de l'action sociale et des familles ». Le CASF minimal abroge cet article (art. 54) et ne reprend ni la CDAPH ni la maison départementale. Le recours administratif préalable exigé n'existe pas davantage dans l'article 45 du CASF minimal.",
+  "verifie": true,
+  "preuve": "education L8, R7 ; casf L28, L45, L54 ; CASF actuel L241-6",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "La commission des droits et de l'autonomie des personnes handicapées (CDAPH) décide, en application de l'article L. 241-6 du code de l'action sociale et des familles, l'attribution",
+    "nouveau": "L'autorité compétente pour la reconnaissance du handicap en application de l'article 28 du Code de l'action sociale et des familles minimal décide l'attribution"
+   },
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "Les décisions de la CDAPH sont motivées et susceptibles, après recours administratif préalable obligatoire, d'un recours contentieux devant la juridiction compétente.",
+    "nouveau": "Ces décisions sont motivées et susceptibles du recours prévu à l'article 45 du même code."
+   },
+   {
+    "code": "code_education_minimal",
+    "partie": "R",
+    "article": 7,
+    "ancien": "La commission des droits et de l'autonomie des personnes handicapées instruit",
+    "nouveau": "L'autorité mentionnée à l'article 8 instruit"
+   },
+   {
+    "code": "code_education_minimal",
+    "partie": "R",
+    "article": 7,
+    "ancien": "La commission statue",
+    "nouveau": "Elle statue"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par H-60 (maintien de la CDAPH)"
+ },
+ {
+  "id": "C_travail_social-16",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 55,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 55 ne fixe de date que pour les libertés d'ouverture, l'ASU et le chèque autonomie. Rien n'est dit pour l'abrogation générale (art. 54), le handicap (art. 25 et 28), l'enfance (art. 18 à 24), les recours (art. 45) ou les sanctions (art. 57), alors que les articles 49, 50 et 54 et R. 1 comptent des délais depuis « la date d'entrée en vigueur du présent code ».",
+  "verifie": true,
+  "preuve": "casf L49, L50, L54, L55, R1, R26",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 55,
+    "ajout_fin": "Les autres dispositions du présent code, y compris l'article 54, entrent en vigueur six mois après la promulgation ; cette date est la date d'entrée en vigueur du présent code."
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "R",
+    "article": 26,
+    "ancien": "Les contrats de séjour, agréments",
+    "nouveau": "Ses autres dispositions entrent en vigueur six mois après la promulgation. Les contrats de séjour, agréments"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-17",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Deux règles de l'ASU reposent sur des articles du code de la sécurité sociale que le code minimal abroge : l'enfant à charge « au sens de l'article L. 512-3 » (art. 2) et la couverture accidents du travail des missions d'intérêt général « prévue à l'article L. 412-8 » (art. 4), devenue une assurance privée de l'employeur (secu art. 37). L'article 38 du Code de la sécurité sociale minimal verse lui-même une allocation « par enfant à charge » sans définir cette notion.",
+  "verifie": true,
+  "preuve": "casf L2, L4 ; secu L37, L38, L59 ; CSS actuel L512-3, R512-2",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "au sens de l'article L. 512-3 du code de la sécurité sociale",
+    "nouveau": "au sens de l'article 38 du Code de la sécurité sociale minimal"
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 4,
+    "ancien": "prévue à l'article L. 412-8 du code de la sécurité sociale",
+    "nouveau": "prévue à l'article 37 du Code de la sécurité sociale minimal, souscrite par l'organisme d'accueil"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 38,
+    "ajout_fin": "Est à charge l'enfant dont le foyer assume la charge effective et permanente, jusqu'à la fin de l'obligation scolaire puis, tant que sa rémunération n'excède pas un plafond fixé par décret, jusqu'à l'âge de vingt ans."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-18",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 8,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 8 punit la fraude à l'ASU d'une « pénalité financière » sans montant ni plafond, alors que l'article 45 du Code de la sécurité sociale minimal fixe à 50 % la pénalité pour fraude aux prestations sociales. Une sanction sans maximum légal méconnaît le principe de légalité des peines.",
+  "verifie": true,
+  "preuve": "casf L8, R6 ; secu L45, R15 ; DDHC art. 8",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "majorée d'une pénalité financière",
+    "nouveau": "majorée de la pénalité de 50 % prévue à l'article 45 du Code de la sécurité sociale minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-19",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 56,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'aide sociale à l'enfance est citée (art. 19, 23, 48 ; cgct art. 12) mais n'est plus créée ni dotée de missions, et le statut des pupilles de l'État disparaît, si bien que l'enfant sans filiation ou remis à l'adoption n'a plus de tuteur. Il en va de même des mandataires judiciaires à la protection des majeurs, dont l'article 29 suppose l'existence. L'article 56 ne maintient aucune de ces dispositions et rien n'indique une suppression voulue.",
+  "verifie": true,
+  "preuve": "casf L18 à L23, L29, L48, L54, L56 ; CASF actuel L221-1, L224-4, L471-1 ; cgct L12",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 56,
+    "ajout_fin": "Demeurent en vigueur dans les mêmes conditions les dispositions relatives : 9° aux missions du service de l'aide sociale à l'enfance, à l'admission des mineurs dans ce service et aux pupilles de l'État ; 10° aux mandataires judiciaires à la protection des majeurs."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-20",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 3,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Le plafond de l'ASU est fixé à 70 % du « salaire minimum net mensuel », alors que l'article 51 du Code du travail minimal supprime tout salaire minimum légal. Seule subsiste la valeur horaire de référence de l'article 106 de ce code, qui vise le « salaire minimum de croissance ».",
+  "verifie": true,
+  "preuve": "casf L3, R4 (3°) ; travail L51, L106",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 3,
+    "ancien": "70 % du salaire minimum net mensuel,",
+    "nouveau": "70 % du montant mensuel net correspondant à la valeur de référence prévue à l'article 106 du Code du travail minimal,"
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "R",
+    "article": 4,
+    "ancien": "le salaire minimum net mensuel servant au plafonnement prévu à l'article 3 est celui applicable dans la collectivité",
+    "nouveau": "la valeur de référence servant au plafonnement prévu à l'article 3 est celle applicable dans la collectivité"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-21",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 52,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le bulletin de paie est défini deux fois de façon incompatible. Le Code de la sécurité sociale minimal (art. 52 et R. 18) impose cinq lignes, dont le super-brut, la cotisation au socle et l'épargne retraite ; le Code du travail minimal (art. 52 et R. 9) impose « exclusivement » six mentions, dont le brut et le total des cotisations, et interdit toute autre rubrique. Aucun employeur ne peut respecter les deux.",
+  "verifie": true,
+  "preuve": "secu L52, R18 ; travail L52 §2, R9",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 52,
+    "ancien": "Le bulletin de paie mentionne de manière claire et synthétique en cinq lignes maximum le salaire super-brut total versé par l'employeur, la cotisation au socle universel, l'épargne retraite capitalisée sur le compte individuel du salarié, la CSG/impôt sur le revenu et le salaire net versé.",
+    "nouveau": "Le bulletin de paie comporte les seules mentions prévues à l'article 52 du Code du travail minimal. Le coût total supporté par l'employeur, la cotisation au socle universel et l'épargne retraite versée sur le compte individuel sont consultables par le salarié auprès du guichet numérique unique."
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "R",
+    "article": 18,
+    "ancien": "Le bulletin de paie mentionne en cinq lignes maximum le salaire super-brut total versé par l'employeur, la cotisation au socle universel, l'épargne retraite capitalisée sur le compte individuel du salarié, la CSG et l'impôt sur le revenu prélevé à la source, ainsi que le salaire net versé.",
+    "nouveau": "Le bulletin de paie comporte les seules mentions prévues à l'article 52 du Code du travail minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-22",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 9,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 9 du CGI minimal abroge tout crédit d'impôt ou abattement « non expressément prévu par le présent code ». Il supprime donc le crédit d'impôt santé que l'article 14 du Code de la sécurité sociale minimal qualifie de droit et qui garantit l'accès aux soins des ménages modestes, ainsi que les déductions de l'épargne retraite (art. 27) et de l'assurance dépendance (art. 41). L'article 34 du CASF minimal annonce de même une avance immédiate fiscale qui n'existe plus.",
+  "verifie": true,
+  "preuve": "cgi L9 ; secu L14, L27, L41, R7 ; casf L34",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 34,
+    "ancien": "ouvrant directement droit aux dispositifs fiscaux d'avance immédiate prévus en loi de finances",
+    "nouveau": "ouvrant droit, le cas échéant, aux aides prévues par la loi de finances"
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 9,
+    "ajout_fin": "Le présent article ne s'applique ni au crédit d'impôt prévu à l'article 14 du Code de la sécurité sociale minimal, ni aux déductions prévues aux articles 27 et 41 du même code.",
+    "motif": "couvert par D-12"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-23",
+  "code": "code_pensions_minimal",
+  "partie": "L",
+  "article": 17,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'exonération fiscale de la pension militaire d'invalidité s'applique « dans les conditions prévues par le code général des impôts », et l'article 22 exonère la retraite du combattant. Le CGI minimal ne prévoit aucune de ces exonérations, impose toutes les « pensions » (art. 4) et abroge les abattements catégoriels non repris (art. 9). Les blessés de guerre deviendraient imposables.",
+  "verifie": true,
+  "preuve": "pensions L17, L22 ; cgi L4, L9",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 4,
+    "ajout_fin": "Ne sont pas imposables les pensions et la retraite mentionnées aux articles 17, 20, 21 et 22 du Code des pensions minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-24",
+  "code": "code_assurances_minimal",
+  "partie": "L",
+  "article": 22,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 1er du CGI minimal interdit toute contribution affectée qu'il n'énumère pas et l'article 46 interdit l'affectation de taxes à des fonds. Cela prive de base la contribution qui finance le fonds de garantie automobile (assurances art. 22), exigé par la directive 2009/103/CE, et contredit l'affectation de la CSG à la sécurité sociale que l'article 1er maintient lui-même.",
+  "verifie": true,
+  "preuve": "cgi L1, L42, L46 ; assurances L18, L22 ; dir. 2009/103/CE art. 10",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 1,
+    "ancien": "Les prélèvements assis sur les revenus du patrimoine et de placement y sont régis exclusivement.",
+    "nouveau": "Les prélèvements assis sur les revenus du patrimoine et de placement y sont régis exclusivement. Sont également maintenues les contributions affectées aux fonds de garantie mentionnés aux articles 22 et 51 du Code des assurances minimal."
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 46,
+    "ajout_fin": "Le présent article ne s'applique pas aux contributions maintenues par l'article 1er.",
+    "motif": "couvert par D-17"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-25",
+  "code": "code_assurances_minimal",
+  "partie": "L",
+  "article": 51,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le Code de la sécurité sociale minimal (art. 37) charge le FGAO d'indemniser les victimes d'accidents du travail en cas de défaut d'assurance ou d'insolvabilité de l'assureur, mais le Code des assurances minimal limite ce fonds à la circulation et ne le finance que par les primes automobiles (art. 18 et 22). Le fonds de garantie des assurances de personnes (mutualité art. 30) et le fonds des victimes du terrorisme (pensions R. 13, procédure pénale art. 67) sont cités sans être maintenus, l'article 51 ne visant que trois organismes.",
+  "verifie": true,
+  "preuve": "secu L37 ; assurances L18, L22, L51 §2 ; mutualite L30, L41 ; pensions R13 ; proc_pen L67 ; C. assur. actuel L421-1, L423-1",
+  "corrections": [
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 18,
+    "ajout_fin": "Le fonds indemnise en outre les victimes d'accidents du travail et de maladies professionnelles dans les cas prévus à l'article 37 du Code de la sécurité sociale minimal."
+   },
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 22,
+    "ajout_fin": "La mission prévue au dernier alinéa de l'article 18 est financée par une contribution distincte assise, dans les mêmes conditions et limites de taux, sur les primes d'assurance contre les accidents du travail et les maladies professionnelles."
+   },
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "sont maintenus dans leur statut actuel.",
+    "nouveau": "sont maintenus dans leur statut actuel. Il en va de même du fonds de garantie des assurances de personnes et du fonds de garantie des victimes des actes de terrorisme et d'autres infractions, qui demeurent régis, y compris pour leurs ressources, par les dispositions antérieures."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-26",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 13,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'assurance maladie de base devient un contrat obligatoire, mais rien n'est prévu en cas d'impayé. Le droit commun s'applique donc : suspension quinze jours après mise en demeure puis résiliation (assurances art. 6), ce qui laisse sans soins une personne que l'article 12 oblige à être assurée et dont l'article 1er garantit l'accès à la santé.",
+  "verifie": true,
+  "preuve": "secu L1, L12, L13, R5 ; assurances L6 ; mutualite L15 ; Préambule de 1946, al. 11",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 13,
+    "ajout_fin": "Par dérogation à l'article 6 du Code des assurances minimal, le défaut de paiement de la prime ne suspend pas la couverture du panier de soins essentiels. L'assureur recouvre la prime impayée et ne peut résilier le contrat qu'à l'échéance annuelle, l'assuré étant alors affilié d'office auprès de la caisse publique sans interruption de couverture."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-27",
+  "code": "code_mutualite_minimal",
+  "partie": "L",
+  "article": 41,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Pour toute mutuelle offrant l'assurance maladie de base, l'article 41 autorise des cotisations variant selon le revenu, l'âge, la résidence ou l'ancienneté, et interdit tout autre critère. L'article 13 du Code de la sécurité sociale minimal impose au contraire une prime identique, variant seulement selon la franchise et la qualité de mineur.",
+  "verifie": true,
+  "preuve": "mutualite L41 (II) ; secu L12, L13, L15",
+  "corrections": [
+   {
+    "code": "code_mutualite_minimal",
+    "partie": "L",
+    "article": 41,
+    "ajout_fin": "IV. Pour la couverture du panier de soins essentiels, la prime est fixée selon les seules règles de l'article 13 du Code de la sécurité sociale minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-28",
+  "code": "code_mutualite_minimal",
+  "partie": "L",
+  "article": 28,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 19 et 28 reposent sur les articles L. 911-7 et L. 911-8 du code de la sécurité sociale. Le Code de la sécurité sociale minimal abroge l'obligation de complémentaire d'entreprise (art. 15) et l'ensemble du code antérieur (art. 59) sans reprendre la portabilité. La dérogation de l'article 19 devient sans objet et la portabilité des garanties des anciens salariés disparaît.",
+  "verifie": true,
+  "preuve": "mutualite L19, L28 ; secu L15, L59 ; CSS actuel L911-7, L911-8",
+  "corrections": [
+   {
+    "code": "code_mutualite_minimal",
+    "partie": "L",
+    "article": 19,
+    "ancien": "Par dérogation au premier alinéa de l'article L911-7 du code de la sécurité sociale, le salarié",
+    "nouveau": "Le salarié"
+   },
+   {
+    "code": "code_mutualite_minimal",
+    "partie": "L",
+    "article": 28,
+    "ancien": "est régie par l'article L911-8 du code de la sécurité sociale.",
+    "nouveau": "est régie par l'article L. 911-8 du code de la sécurité sociale, qui demeure en vigueur par dérogation à l'article 59 du Code de la sécurité sociale minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-29",
+  "code": "code_assurances_minimal",
+  "partie": "L",
+  "article": 10,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 15 du Code de la mutualité minimal renvoie au Code des assurances minimal pour les droits de rachat et de réduction des contrats d'épargne et de retraite ; ce dernier n'en dit rien. Il ne dit pas non plus que le capital décès est hors succession, ce que suppose l'article 8 du CGI minimal. L'épargnant n'aurait plus de droit légal à récupérer son épargne avant terme.",
+  "verifie": true,
+  "preuve": "mutualite L15 ; assurances L10 ; cgi L8 ; C. assur. actuel L132-12, L132-21, L132-23",
+  "corrections": [
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 10,
+    "ajout_fin": "3. Le preneur d'un contrat comportant une valeur de rachat peut en demander à tout moment le rachat total ou partiel ; la somme lui est versée dans un délai de deux mois, au-delà duquel elle porte intérêt au taux légal. Les assurances temporaires en cas de décès, les rentes en cours de service et les contrats dont les prestations sont liées à la cessation d'activité professionnelle ne sont pas rachetables, sauf stipulation contraire pour ces derniers. Si le preneur cesse de payer les primes, les garanties sont réduites selon les modalités prévues au contrat.\n4. Le capital ou la rente payable au décès de l'assuré à un bénéficiaire déterminé ne fait pas partie de sa succession."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-30",
+  "code": "code_mutualite_minimal",
+  "partie": "L",
+  "article": 10,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'obligation de certification des mutuelles non agréées dépend des « seuils prévus à l'article L612-1 du code de commerce », abrogé et non repris par le Code de commerce minimal. Celui-ci définit la petite entreprise par trois seuils à son article 76.",
+  "verifie": true,
+  "preuve": "mutualite L10, R9 ; commerce (définition de la petite entreprise) ; C. com. actuel L612-1, R612-1",
+  "corrections": [
+   {
+    "code": "code_mutualite_minimal",
+    "partie": "L",
+    "article": 10,
+    "ancien": "dépassant deux des seuils prévus à l'article L612-1 du code de commerce",
+    "nouveau": "dépassant deux des trois seuils qui définissent la petite entreprise à l'article 76 du Code de commerce minimal"
+   },
+   {
+    "code": "code_mutualite_minimal",
+    "partie": "R",
+    "article": 9,
+    "ancien": "dépassant deux des seuils prévus à l'article L. 612-1 du code de commerce",
+    "nouveau": "mentionnées à l'article 10 de la partie législative"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-31",
+  "code": "code_assurances_minimal",
+  "partie": "L",
+  "article": 21,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Trois articles renvoient à d'anciens codes abrogés par le corpus : l'article 8 (clauses abusives, L. 212-1 du code de la consommation), l'article 21 (décennale, article 1792 du code civil, que le Code civil minimal ne reprend pas) et l'article 45 (article 2222 du code civil, non repris). Les règles équivalentes sont à l'article 33 du Code de la consommation minimal et à l'article 37 du Code de la construction et de l'urbanisme minimal ; la troisième doit être énoncée.",
+  "verifie": true,
+  "preuve": "assurances L8, L21, L45 ; conso L33 ; urba_construction L37 ; C. civ. actuel 2222",
+  "corrections": [
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "aux articles L. 212-1 et suivants du code de la consommation",
+    "nouveau": "à l'article 33 du Code de la consommation minimal"
+   },
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "prévue à l'article 1792 du code civil",
+    "nouveau": "prévue à l'article 37 du Code de la construction et de l'urbanisme minimal"
+   },
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 45,
+    "ancien": "Les prescriptions en cours sont régies par l'article 2222 du code civil.",
+    "nouveau": "Lorsque le présent code réduit un délai de prescription en cours, le nouveau délai court à compter de son entrée en vigueur, sans que la durée totale puisse excéder celle prévue par la loi antérieure."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-32",
+  "code": "code_cgfp_minimal",
+  "partie": "L",
+  "article": 1,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 1er réserve « exclusivement » le statut à une liste d'emplois qui cite la magistrature judiciaire mais omet les membres du Conseil d'État, des tribunaux et cours administratives d'appel, de la Cour des comptes et des chambres régionales. Tout nouveau magistrat administratif ou financier serait recruté par contrat de travail et licenciable selon l'article 32, ce qui méconnaît l'indépendance des juridictions (article 16 de la Déclaration de 1789, article 64 et principe reconnu pour la juridiction administrative) et contredit le CJF minimal (inamovibilité, art. 7) et le CJA minimal.",
+  "verifie": true,
+  "preuve": "cgfp L1, L32 ; cjf L7 et suivants ; cja (réserve des garanties statutaires) ; CJA actuel L231-1",
+  "corrections": [
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 1,
+    "ancien": "magistrature et greffes judiciaires, diplomatie,",
+    "nouveau": "magistrature et greffes judiciaires, juridictions administratives et financières, diplomatie,"
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 1,
+    "ajout_fin": "Les membres des juridictions administratives et financières demeurent régis par leurs statuts particuliers et conservent leurs garanties d'indépendance et d'inamovibilité."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-33",
+  "code": "code_cgfp_minimal",
+  "partie": "L",
+  "article": 1,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'inspection du travail, maintenue avec pouvoirs de contrôle et de sanction (travail art. 96 et 104), ne figure pas dans la liste des emplois sous statut. La convention n° 81 de l'OIT (article 6), ratifiée par la France, exige que son personnel soit composé de fonctionnaires publics dont le statut assure la stabilité de l'emploi et l'indépendance.",
+  "verifie": false,
+  "preuve": "cgfp L1 ; travail L96, L104 ; convention OIT n° 81, art. 6 (texte non présent dans le corpus local)",
+  "corrections": [
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 1,
+    "ancien": "contrôle fiscal régalien et administration préfectorale",
+    "nouveau": "contrôle fiscal régalien, inspection du travail et administration préfectorale"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-34",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 14,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 14 du Code de l'éducation minimal recrute enseignants et personnels comme « agents contractuels de droit public régis par le code général de la fonction publique ». L'article 1er du CGFP minimal soumet au contraire tout nouvel emploi non régalien au contrat de travail du Code du travail minimal et l'article 43 confie ces litiges au juge du travail. Le juge compétent et le régime de rupture seraient indéterminés pour les recrutements d'enseignants.",
+  "verifie": true,
+  "preuve": "education L14 ; cgfp L1, L32, L43",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "Ces personnels sont des agents contractuels de droit public régis par le code général de la fonction publique.",
+    "nouveau": "Ces personnels sont recrutés par contrat de travail dans les conditions prévues à l'article 1er du Code général de la fonction publique minimal."
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par H-56"
+ },
+ {
+  "id": "C_travail_social-35",
+  "code": "code_cgfp_minimal",
+  "partie": "L",
+  "article": 42,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 42 fixe pour « tout manquement » d'un « agent », y compris le licenciement d'un contractuel, un délai de poursuite de trois ans et des sanctions statutaires. Les contractuels relèvent pourtant du Code du travail minimal (art. 1er et 32), dont l'article 33, d'ordre public, impose un délai de deux mois.",
+  "verifie": true,
+  "preuve": "cgfp L1, L32, L42, R21 ; travail L3 §1, L33",
+  "corrections": [
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 42,
+    "ajout_fin": "Pour les agents soumis au Code du travail minimal, les sanctions, la procédure et le délai sont ceux de l'article 33 de ce code."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-36",
+  "code": "code_cgfp_minimal",
+  "partie": "L",
+  "article": 31,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le CGFP minimal entre en vigueur le septième mois après la promulgation et bascule aussitôt les agents dans le système de retraite universel (art. 31, 51 II, R. 19). Ce système n'existe qu'au 1er janvier de la deuxième année (secu art. 60), date que l'article 45 du Code des pensions minimal retient aussi pour la convergence. Entre les deux, les agents n'acquerraient de droits dans aucun régime.",
+  "verifie": true,
+  "preuve": "cgfp L31, L50, L51 (II), R19 ; secu L60 ; pensions L45, L46",
+  "corrections": [
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 31,
+    "ancien": "Pour les périodes travaillées après l'entrée en vigueur du présent code,",
+    "nouveau": "Pour les services accomplis à compter de la date de convergence prévue à l'article 45 du Code des pensions minimal,"
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "Les droits à pension acquis avant cette date restent liquidés",
+    "nouveau": "Les droits à pension acquis avant la date de convergence mentionnée à l'article 31 restent liquidés"
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "R",
+    "article": 19,
+    "ancien": "Pour les périodes travaillées après l'entrée en vigueur du présent code, les droits à retraite",
+    "nouveau": "À compter de la date de convergence mentionnée à l'article 31, les droits à retraite"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-37",
+  "code": "code_cgfp_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 30 et R. 18 accordent aux agents le « compte personnel de formation de droit commun ». Ce compte disparaît : le Code du travail minimal abroge la sixième partie de l'ancien code (art. 103), exclut toute autre obligation de formation (art. 25), et le Code de l'éducation minimal supprime France Compétences et les contributions qui le financent (art. 40).",
+  "verifie": true,
+  "preuve": "cgfp L30, R18 ; travail L25, L103 ; education L40 ; C. trav. actuel L6323-1",
+  "corrections": [
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "Les agents publics bénéficient du compte personnel de formation (CPF) de droit commun utilisable auprès de tout organisme de formation public ou privé.",
+    "nouveau": "Les agents publics accèdent à la formation professionnelle dans les mêmes conditions que les salariés, auprès de tout organisme de formation public ou privé."
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "R",
+    "article": 18,
+    "ancien": "L'agent bénéficie du compte personnel de formation de droit commun, utilisable auprès de tout organisme de formation public ou privé.",
+    "nouveau": "L'agent peut suivre une formation auprès de tout organisme de formation public ou privé."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-38",
+  "code": "code_cgfp_minimal",
+  "partie": "L",
+  "article": 21,
+  "type": "redaction",
+  "gravite": "important",
+  "constat": "L'article 21 impose à tous les agents onze heures de repos quotidien et le repos hebdomadaire sans aucune dérogation. La police, l'administration pénitentiaire et les hôpitaux ne peuvent fonctionner ainsi, alors que la directive 2003/88/CE (art. 17 et 18) permet des dérogations avec repos compensateur, que l'article 50 du Code du travail minimal utilise déjà.",
+  "verifie": true,
+  "preuve": "cgfp L21, L46 ; travail L50 ; dir. 2003/88/CE art. 17 et 18",
+  "corrections": [
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 21,
+    "ajout_fin": "Dans les activités de garde, de surveillance, de soins et de continuité du service, l'employeur public peut déroger au repos quotidien et hebdomadaire sous réserve d'accorder des périodes équivalentes de repos compensateur, conformément à l'article 17 de la directive 2003/88/CE."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-39",
+  "code": "code_pensions_minimal",
+  "partie": "L",
+  "article": 3,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'employeur public verse au compte individuel 5 % des primes, plafonnés à 20 % du traitement. Après la convergence, les agents civils et marins relèvent du système universel, dont la cotisation obligatoire au compte individuel porte sur toute la rémunération (secu art. 27, cgfp art. 31) et dont la pension intègre déjà les primes (pensions art. 2). Les deux contributions se cumuleraient sur la même assiette.",
+  "verifie": true,
+  "preuve": "pensions L2, L3, L45, R8 ; secu L27 ; cgfp L31",
+  "corrections": [
+   {
+    "code": "code_pensions_minimal",
+    "partie": "L",
+    "article": 3,
+    "ajout_fin": "Pour les agents civils et les marins relevant du régime universel, cette contribution est remplacée, à compter de la date de convergence prévue à l'article 45, par la cotisation prévue à l'article 27 du Code de la sécurité sociale minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-40",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 2 soumet tous les agents publics à la règle unique et ferme tous les régimes spéciaux aux nouvelles affiliations ; l'article 25 applique le système universel à toute période future. Le Code des pensions minimal maintient au contraire le régime des militaires, y compris pour les recrues (art. 16), et conserve pour toute leur carrière les règles des marins déjà affiliés (art. 11) et l'âge de la catégorie active (art. 41).",
+  "verifie": true,
+  "preuve": "secu L2, L25 ; pensions L1, L11, L16, L41, L46",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 2,
+    "ajout_fin": "Le présent article et l'article 25 s'appliquent sous réserve du régime de retraite des militaires et des situations régies par les articles 11, 16 et 41 du Code des pensions minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-41",
+  "code": "code_pensions_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 30 et R. 19 parlent du « juge » et d'une procédure prioritaire sans désigner la juridiction ni le délai de recours. L'article 51 du Code de la sécurité sociale minimal attribue tous les litiges de prestations au pôle social du tribunal judiciaire, alors que pensions civiles et militaires relèvent aujourd'hui du juge administratif.",
+  "verifie": true,
+  "preuve": "pensions L30, R10, R11, R17, R19 ; secu L51 ; cgfp L43 (délai de deux mois) ; CPMIVG actuel L711-2",
+  "corrections": [
+   {
+    "code": "code_pensions_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "Les litiges relatifs aux pensions de retraite et d'invalidité sont jugés selon une procédure prioritaire.",
+    "nouveau": "Les litiges relatifs aux pensions de retraite et d'invalidité régies par le présent code relèvent de la juridiction administrative, saisie dans un délai de deux mois, et sont jugés selon une procédure prioritaire."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-42",
+  "code": "code_pensions_minimal",
+  "partie": "L",
+  "article": 45,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 45 ne date que l'accélération pour les blessés, le cumul et la convergence. Ni l'abrogation des trois codes (art. 44), ni la réversion (art. 9), la liquidation (art. 8) ou les recours (art. 30) n'ont de date, alors que les articles 1er, 40 et 46 et R. 20 raisonnent sur « l'entrée en vigueur du présent code » et la « veille de l'abrogation ». Une abrogation dès la publication priverait de règles les pensions d'invalidité pendant six mois.",
+  "verifie": true,
+  "preuve": "pensions L1, L40, L44, L45, L46, R20, R21 (II)",
+  "corrections": [
+   {
+    "code": "code_pensions_minimal",
+    "partie": "L",
+    "article": 45,
+    "ajout_fin": "Les autres dispositions du présent code, y compris l'article 44, entrent en vigueur six mois après la promulgation ; cette date est la date d'entrée en vigueur du présent code."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-43",
+  "code": "code_pensions_minimal",
+  "partie": "R",
+  "article": 9,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "R. 9 définit les emplois exposés « au-delà des seuils fixés pour le compte professionnel de prévention par le code du travail ». Le Code du travail minimal abroge ce compte sans le reprendre. Le dispositif du régime universel est désormais celui des articles 34 et R. 13 du Code de la sécurité sociale minimal, qui liste les facteurs sans seuil.",
+  "verifie": true,
+  "preuve": "pensions L41, R9 ; travail L103 ; secu L34, R13 ; C. trav. actuel L4161-1, L4163-1",
+  "corrections": [
+   {
+    "code": "code_pensions_minimal",
+    "partie": "R",
+    "article": 9,
+    "ancien": "sont exposés, au-delà des seuils fixés pour le compte professionnel de prévention par le code du travail, à au moins un des facteurs de risques professionnels pris en compte par ce compte : activités exercées en milieu hyperbare, températures extrêmes, bruit, travail de nuit, travail en équipes successives alternantes, travail répétitif.",
+    "nouveau": "sont exposés à au moins un des facteurs de risques professionnels énumérés à l'article R. 13 du Code de la sécurité sociale minimal."
+   },
+   {
+    "code": "code_pensions_minimal",
+    "partie": "L",
+    "article": 41,
+    "ancien": "par le dispositif de prévention de l'usure professionnelle du régime universel.",
+    "nouveau": "par le dispositif de prévention de l'usure professionnelle du régime universel prévu à l'article 34 du Code de la sécurité sociale minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-44",
+  "code": "code_pensions_minimal",
+  "partie": "L",
+  "article": 35,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Les retenues sur pension sont limitées à « la quotité saisissable prévue par le code du travail ». Le Code du travail minimal (art. 54 et R. 10) ne fixe aucune quotité et renvoie au Code des procédures civiles d'exécution, dont l'article R. 8 contient le barème.",
+  "verifie": true,
+  "preuve": "pensions L35, R17 ; travail L54, R10 ; proc_civ_exec L45, R8",
+  "corrections": [
+   {
+    "code": "code_pensions_minimal",
+    "partie": "L",
+    "article": 35,
+    "ancien": "prévue par le code du travail",
+    "nouveau": "prévue par le Code des procédures civiles d'exécution minimal"
+   },
+   {
+    "code": "code_pensions_minimal",
+    "partie": "R",
+    "article": 17,
+    "ancien": "prévue par le code du travail",
+    "nouveau": "prévue par le Code des procédures civiles d'exécution minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-45",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 62,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Le II déroge à l'article L. 103 du livre des procédures fiscales, que l'article 59 du CGI minimal abroge à la même date. Ni le CGI minimal ni un autre code ne reprend le secret fiscal : la dérogation est vide et, surtout, les agents détenant les revenus de tous les foyers ne sont plus tenus par un texte propre, alors que le Code pénal minimal ne réprime que la violation d'un secret « légal ».",
+  "verifie": true,
+  "preuve": "secu L60, L62 ; cgi L53, L59, L60 ; penal L39 ; LPF actuel L103",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 62,
+    "ancien": "Par dérogation à l'article L. 103 du livre des procédures fiscales,",
+    "nouveau": "Par dérogation au secret professionnel prévu à l'article 53 du Code général des impôts minimal,"
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 53,
+    "ajout_fin": "Toute personne intervenant, à l'occasion de ses fonctions, dans l'assiette, le contrôle, le recouvrement ou le contentieux des impôts est tenue au secret professionnel sur les informations ainsi recueillies."
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par D-06"
+ },
+ {
+  "id": "C_travail_social-46",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 58,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Quatre articles renvoient aux articles L. 1224-1 et L. 1224-3 de l'ancien code du travail pour les transferts de personnel. Ces règles figurent désormais à l'article 56 du Code du travail minimal. Le CGFP (art. 32) cite aussi une « indemnité légale de licenciement » devenue l'indemnité supplétive de l'article 64.",
+  "verifie": true,
+  "preuve": "secu L58, R24 ; cgfp L32, L34 ; travail L56, L64, L103",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 58,
+    "ancien": "à l'article L. 1224-1 du code du travail",
+    "nouveau": "à l'article 56 du Code du travail minimal"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "R",
+    "article": 24,
+    "ancien": "dans les conditions de l'article L. 1224-1 du code du travail",
+    "nouveau": "dans les conditions de l'article 56 du Code du travail minimal"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "R",
+    "article": 24,
+    "ancien": "dans les conditions de l'article L. 1224-3 du même code",
+    "nouveau": "dans les conditions du second alinéa du même article"
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 34,
+    "ancien": "de l'article L. 1224-1 du code du travail transposant",
+    "nouveau": "de l'article 56 du Code du travail minimal transposant"
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "à l'indemnité légale de licenciement prévue par le code du travail",
+    "nouveau": "à l'indemnité prévue, à défaut de stipulation contractuelle, par l'article 64 du Code du travail minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-47",
+  "code": "code_proc_civ_exec_minimal",
+  "partie": "R",
+  "article": 6,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Le solde bancaire insaisissable et le minimum insaisissable des salaires (R. 6 et R. 8) sont égaux au montant du RSA, que l'ASU remplace (casf art. 2). Le Code des postes (R. 16) réserve de même l'aide internet aux bénéficiaires du RSA, de l'ASS, de l'AAH et de la complémentaire santé solidaire, toutes supprimées. Après la bascule, ces garanties n'auront plus de référence.",
+  "verifie": true,
+  "preuve": "proc_civ_exec L13, R6, R8 ; cpce R16 ; casf L2, L3, L25, L55",
+  "corrections": [
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "R",
+    "article": 6,
+    "ancien": "est égal au montant forfaitaire du revenu de solidarité active applicable à un foyer composé d'une seule personne.",
+    "nouveau": "est égal au montant de base, hors composante logement, de l'Allocation sociale unique applicable à un foyer composé d'une seule personne ou, jusqu'au déploiement de celle-ci, au montant forfaitaire du revenu de solidarité active applicable au même foyer."
+   },
+   {
+    "code": "code_cpce_minimal",
+    "partie": "R",
+    "article": 16,
+    "ancien": "bénéficie du revenu de solidarité active, de l'allocation de solidarité spécifique, de l'allocation aux adultes handicapés ou de la complémentaire santé solidaire sans participation financière.",
+    "nouveau": "bénéficie de l'Allocation sociale unique sans revenu d'activité ou de l'allocation prévue à l'article 25 du Code de l'action sociale et des familles minimal ou, jusqu'à leur remplacement, du revenu de solidarité active, de l'allocation de solidarité spécifique, de l'allocation aux adultes handicapés ou de la complémentaire santé solidaire sans participation financière."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-48",
+  "code": "code_travail_minimal",
+  "partie": "R",
+  "article": 27,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "R. 27 alimente la liste des accidents par « les déclarations d'accident transmises à l'assurance maladie ». Depuis l'ouverture à la concurrence de la branche AT-MP, l'employeur déclare l'accident à son assureur (secu art. 37 et R. 14).",
+  "verifie": true,
+  "preuve": "travail R27 ; secu L37, R14",
+  "corrections": [
+   {
+    "code": "code_travail_minimal",
+    "partie": "R",
+    "article": 27,
+    "ancien": "transmises à l'assurance maladie en application",
+    "nouveau": "transmises à l'assureur mentionné à l'article 37 du Code de la sécurité sociale minimal en application"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "C_travail_social-49",
+  "code": "code_travail_minimal",
+  "partie": "R",
+  "article": 15,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "R. 15 apprécie la moyenne de quarante-huit heures « sur quatre mois, ou douze mois par accord collectif » et omet la période de six mois que l'article 38, paragraphe 2, ouvre de plein droit aux activités de l'article 50. Le décret restreint ainsi la loi.",
+  "verifie": true,
+  "preuve": "travail L38 §2, L50 §1, R15",
+  "corrections": [
+   {
+    "code": "code_travail_minimal",
+    "partie": "R",
+    "article": 15,
+    "ancien": "en moyenne sur quatre mois, ou douze mois par accord collectif",
+    "nouveau": "en moyenne sur quatre mois, portés à six mois dans les activités mentionnées à l'article 50, paragraphe 1, ou à douze mois au plus par accord collectif"
+   }
+  ],
+  "decision": "applique"
+ }
+]

@@ -1,6 +1,6 @@
 # COJ minimal (V3.1 — 45 articles)
 
-- **Remplace** : 986 articles (120,932 mots) → **45 articles (2,392 mots)** (`-95.44 %`).
+- **Remplace** : 986 articles (120,932 mots) → **45 articles (2,633 mots)** (`-95.44 %`).
 
 ## Livre I — Principes constitutionnels, indépendance et accessibilité
 
@@ -12,7 +12,7 @@ La justice judiciaire est rendue au nom du peuple français par des juridictions
 ### Article 2 — Délai raisonnable et responsabilité de l'État
 *Constitution · Art. 16 DDHC ; Art. 6 § 1 CEDH ; Responsabilité de l'État pour fonctionnement défectueux*
 
-L'État est tenu de réparer le dommage causé par le fonctionnement défectueux du service public de la justice. Sauf dispositions particulières, cette responsabilité est engagée par une faute lourde ou un déni de justice. Constitue un déni de justice le dépassement du délai raisonnable, apprécié au regard de la complexité de l'affaire, du comportement des parties et de l'enjeu du litige. L'action est portée devant le tribunal judiciaire. Une indemnité forfaitaire minimale par mois de dépassement, fixée par décret en Conseil d'État, est allouée sans préjudice de la réparation intégrale du préjudice. Les juridictions s'efforcent de statuer dans un délai de six mois en matière civile et commerciale courante, et de trois mois en référé. Ces délais sont indicatifs.
+L'État est tenu de réparer le dommage causé par le fonctionnement défectueux du service public de la justice. Sauf dispositions particulières, cette responsabilité est engagée par une faute lourde ou un déni de justice. Constitue un déni de justice le dépassement du délai raisonnable, apprécié au regard de la complexité de l'affaire, du comportement des parties et de l'enjeu du litige. L'action est portée devant le tribunal judiciaire. Une indemnité forfaitaire minimale par mois de dépassement, fixée par décret en Conseil d'État, est allouée sans préjudice de la réparation intégrale du préjudice. Les juridictions s'efforcent de statuer dans un délai de six mois en matière civile et commerciale courante, et, en référé, dans les délais prévus à l'article 27 du Code de procédure civile minimal. Ces délais sont indicatifs.
 
 ### Article 3 — Gratuité du service public de la justice et publicité des audiences
 *Constitution · Art. 16 DDHC*
@@ -32,7 +32,7 @@ Conformément au règlement (UE) n° 1215/2012, les décisions rendues dans un a
 ### Article 6 — Open data intégral et gratuit des décisions judiciaires
 *Constitution + Souplesse · Prévisibilité du droit et égalité d'accès à la jurisprudence*
 
-Les décisions rendues publiquement par les juridictions judiciaires sont mises à la disposition du public, à titre gratuit et sous forme électronique, dans un délai de quinze jours suivant leur prononcé. Les nom et prénoms des personnes physiques parties ou tiers sont occultés. Est également occulté tout élément permettant d'identifier ces personnes ou les magistrats et membres du greffe, lorsque sa divulgation porte atteinte à leur sécurité ou au respect de leur vie privée. Les données relatives aux condamnations pénales et aux infractions ne sont traitées que dans les limites de l'article 10 du règlement (UE) 2016/679 ; toute réutilisation des décisions mises à la disposition du public ayant pour objet ou pour effet de réidentifier les personnes physiques parties ou tiers, notamment en matière pénale, est interdite. Les données d'identité des magistrats et des membres du greffe ne peuvent faire l'objet d'aucune réutilisation ayant pour objet ou pour effet d'évaluer, d'analyser, de comparer ou de prédire leurs pratiques professionnelles réelles ou supposées. Toute violation est punie des peines prévues aux articles 226-18, 226-24 et 226-31 du code pénal. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés, précise les modalités d'occultation.
+Les décisions rendues publiquement par les juridictions judiciaires sont mises à la disposition du public, à titre gratuit et sous forme électronique, dans un délai de quinze jours suivant leur prononcé. Les nom et prénoms des personnes physiques parties ou tiers sont occultés. Est également occulté tout élément permettant d'identifier ces personnes ou les magistrats et membres du greffe, lorsque sa divulgation porte atteinte à leur sécurité ou au respect de leur vie privée. Les données relatives aux condamnations pénales et aux infractions ne sont traitées que dans les limites de l'article 10 du règlement (UE) 2016/679 ; toute réutilisation des décisions mises à la disposition du public ayant pour objet ou pour effet de réidentifier les personnes physiques parties ou tiers, notamment en matière pénale, est interdite. Les données d'identité des magistrats et des membres du greffe ne peuvent faire l'objet d'aucune réutilisation ayant pour objet ou pour effet d'évaluer, d'analyser, de comparer ou de prédire leurs pratiques professionnelles réelles ou supposées. La violation de ces interdictions est punie de cinq ans d'emprisonnement et de 300 000 euros d'amende. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés, précise les modalités d'occultation.
 
 ### Article 7 — Langage clair et motivation structurée
 *Souplesse libérale · Décisions compréhensibles par les citoyens et chefs d'entreprise*
@@ -52,7 +52,7 @@ Dans la limite des crédits votés et selon les règles de la loi organique rela
 ### Article 10 — Abstention et récusation des magistrats
 *Constitution · Art. 16 DDHC*
 
-Le magistrat qui suppose en sa personne une cause de récusation, ou estime en conscience devoir s'abstenir, se fait remplacer sans délai. La récusation peut être demandée pour les causes prévues par la loi, notamment un intérêt personnel à la contestation, un lien de parenté, d'alliance, de subordination ou de conseil avec une partie, une amitié ou une inimitié notoire, ou une connaissance antérieure de l'affaire en une autre qualité. Au titre de l'impartialité objective, aucun magistrat ayant participé à une décision cassée ne peut, à peine de nullité, siéger à nouveau dans la formation statuant sur renvoi après cassation. La demande est jugée dans un délai de quinze jours. Elle ne suspend pas l'instance, sauf décision contraire de la juridiction saisie. La décision est susceptible de recours dans les conditions prévues par le code de procédure civile ou le code de procédure pénale. La demande abusive ou dilatoire est passible d'une amende civile.
+Le magistrat qui suppose en sa personne une cause de récusation, ou estime en conscience devoir s'abstenir, se fait remplacer sans délai. La récusation peut être demandée pour les causes prévues par la loi, notamment un intérêt personnel à la contestation, un lien de parenté, d'alliance, de subordination ou de conseil avec une partie, une amitié ou une inimitié notoire, ou une connaissance antérieure de l'affaire en une autre qualité. Au titre de l'impartialité objective, aucun magistrat ayant participé à une décision cassée ne peut, à peine de nullité, siéger à nouveau dans la formation statuant sur renvoi après cassation. La demande est jugée dans un délai de quinze jours. Elle ne suspend pas l'instance, sauf décision contraire de la juridiction saisie. La décision est susceptible de recours dans les conditions prévues par le code de procédure civile ou le code de procédure pénale. La demande abusive ou dilatoire est passible de l'amende civile prévue à l'article 6 du Code de procédure civile minimal, dans les conditions et la limite de cet article.
 
 ### Article 11 — Responsabilité et discipline des magistrats
 *Constitution · Art. 15 DDHC ; Procédure disciplinaire indépendante devant le CSM*
@@ -69,22 +69,22 @@ Chaque tribunal publie mensuellement en open data ses stocks d'affaires, ses dé
 ### Article 13 — Tribunal judiciaire : juridiction unique de droit commun de première instance
 *Souplesse libérale · Fin de l'émiettement des juridictions d'exception redondantes*
 
-Le tribunal judiciaire connaît en première instance de l'ensemble des litiges civils, immobiliers, familiaux, de propriété intellectuelle et pénaux correctionnels ou de police qui ne sont pas attribués par la loi à une juridiction spécialisée.
+Le tribunal judiciaire connaît en première instance de l'ensemble des litiges civils, immobiliers, familiaux, de propriété intellectuelle et pénaux correctionnels ou de police qui ne sont pas attribués par la loi à une juridiction spécialisée. En son sein, outre les juges mentionnés aux articles 17, 19 et 20 : 1° le juge aux affaires familiales connaît du divorce, des régimes matrimoniaux, de l'autorité parentale, des obligations alimentaires et des ordonnances de protection ; 2° le juge des contentieux de la protection connaît, au fond et en référé, de la protection des majeurs, des baux d'habitation, de l'expulsion des occupants de logements, du crédit à la consommation et du rétablissement personnel ; 3° le pôle social connaît du contentieux de la sécurité sociale et des droits liés au handicap.
 
 ### Article 14 — Justice de proximité rapide pour les litiges inférieurs à 10 000 euros
 *Souplesse libérale · Procédure orale ou numérique simple, jugement en 60 jours*
 
-Les litiges civils et de consommation inférieurs à 10 000 euros sont jugés à juge unique par une procédure simplifiée sans avocat obligatoire, dans un délai maximal de soixante jours.
+Les litiges civils et de consommation n'excédant pas 10 000 euros sont jugés à juge unique par une procédure simplifiée sans avocat obligatoire, dans un délai maximal de soixante jours.
 
 ### Article 15 — Tribunaux des activités économiques (TAE) spécialisés et compétitifs
 *Souplesse libérale · Attractivité économique de la place judiciaire française*
 
-Les litiges commerciaux, financiers, de concurrence et de procédures collectives relèvent de tribunaux des activités économiques réunissant des juges consulaires élus et des magistrats spécialisés, avec chambres internationales pouvant conduire les débats en anglais. La composition, l'élection des juges consulaires et la compétence des tribunaux des activités économiques sont régies par le code de commerce. Devant les chambres internationales, les parties peuvent, avec l'accord du juge, produire des pièces non traduites et s'exprimer en anglais. Les actes de procédure et les décisions sont établis en langue française et accompagnés, à la demande d'une partie, d'une traduction.
+Les litiges commerciaux, financiers, de concurrence et de procédures collectives relèvent de tribunaux des activités économiques réunissant des juges consulaires élus et des magistrats spécialisés, avec chambres internationales pouvant conduire les débats en anglais. La composition, l'élection des juges consulaires et la compétence des tribunaux des activités économiques sont régies par les dispositions que l'article 150 du Code de commerce minimal transfère au présent code, sous réserve, pour les procédures collectives, de l'article 120 du Code de commerce minimal. Devant les chambres internationales, les parties peuvent, avec l'accord du juge, produire des pièces non traduites et s'exprimer en anglais. Les actes de procédure et les décisions sont établis en langue française et accompagnés, à la demande d'une partie, d'une traduction.
 
 ### Article 16 — Contentieux du travail
 *Souplesse libérale · Articulation avec le code du travail*
 
-Les litiges individuels nés du contrat de travail relèvent des conseils de prud'hommes, juridictions paritaires régies par le code du travail, qui s'efforcent de statuer dans un délai de six mois.
+Les litiges individuels nés du contrat de travail relèvent de la chambre sociale du tribunal judiciaire mentionnée à l'article 98 du Code du travail minimal, qui s'efforce de statuer dans un délai de six mois.
 
 ### Article 17 — Juge des libertés et de la détention (JLD) indépendant
 *Constitution · Art. 66 Const.*
@@ -109,7 +109,7 @@ Le juge de l'exécution tranche sous trente jours toutes les difficultés relati
 ### Article 21 — Cours d'appel : réexamen rapide en fait et en droit
 *Constitution · Double degré de juridiction efficace*
 
-Les cours d'appel connaissent des appels formés contre les décisions de première instance dans un délai cible de huit mois, avec spécialisation des chambres (commerciale, sociale, familiale, pénale). À peine de nullité, leurs arrêts sont rendus en formation collégiale composée en nombre impair de trois magistrats au moins, sauf disposition légale particulière prévoyant le juge unique.
+Les cours d'appel connaissent des appels formés contre les décisions de première instance dans le délai cible prévu à l'article 41 du Code de procédure civile minimal, avec spécialisation des chambres (commerciale, sociale, familiale, pénale). À peine de nullité, leurs arrêts sont rendus en formation collégiale composée en nombre impair de trois magistrats au moins, sauf disposition légale particulière prévoyant le juge unique.
 
 ### Article 22 — Cour de cassation : unité d'interprétation du droit
 *Constitution · Filtre rapide des pourvois non sérieux*
@@ -141,7 +141,7 @@ En première instance civile, le juge unique statue par défaut, la formation co
 ### Article 27 — Encadrement des expertises judiciaires (délai max quatre mois)
 *Souplesse libérale · Fin des expertises de 3 ans bloquant les entreprises et familles*
 
-Le juge désigne l'expert parmi les personnes inscrites sur les listes dressées par les cours d'appel et par la Cour de cassation, selon des critères de compétence, d'indépendance et de probité fixés par la loi n° 71-498 du 29 juin 1971. Il peut, par décision motivée, désigner toute autre personne. Le rapport est déposé dans le délai fixé par le juge, qui ne peut excéder quatre mois sauf prorogation motivée. Tout retard injustifié entraîne une réduction de la rémunération par le juge qui la fixe, et peut justifier le remplacement de l'expert.
+Le juge désigne l'expert parmi les personnes inscrites sur les listes dressées par les cours d'appel et par la Cour de cassation, selon des critères de compétence, d'indépendance et de probité fixés par la loi n° 71-498 du 29 juin 1971. Il peut, par décision motivée, désigner toute autre personne. Le rapport est déposé dans le délai fixé par le juge, qui ne peut excéder quatre mois, renouvelable une seule fois pour deux mois par décision motivée. Tout retard injustifié entraîne une réduction de la rémunération par le juge qui la fixe, et peut justifier le remplacement de l'expert.
 
 ### Article 28 — Exécution provisoire et sanction des appels dilatoires
 *Souplesse libérale · Ne plus utiliser l'appel pour retarder le paiement d'une dette reconnue*
@@ -151,12 +151,12 @@ Les décisions de première instance en matière civile et commerciale sont exé
 ### Article 29 — Greffes numérisés et open data des registres publics
 *Souplesse libérale · Fin des rentes opaques sur les extraits Kbis et actes judiciaires*
 
-Les greffes judiciaires et commerciaux délivrent gratuitement par API ouverte les informations publiques légales (entreprises, sûretés, procédures collectives).
+Les greffes judiciaires et commerciaux délivrent gratuitement par API ouverte les informations publiques légales qu'ils détiennent, sans préjudice des registres prévus aux articles 7 et 120 du Code de commerce minimal et à l'article 83 du Code civil minimal.
 
 ### Article 30 — Aide juridictionnelle ciblée et numérisée
 *Constitution · Art. 16 DDHC ; Accès effectif au juge pour les justiciables modestes*
 
-Les justiciables aux ressources modestes bénéficient d'une aide juridictionnelle instruite automatiquement en dix jours sur justificatif fiscal.
+Les justiciables aux ressources modestes bénéficient, dans les conditions de la loi n° 91-647 du 10 juillet 1991, d'une aide juridictionnelle instruite automatiquement en dix jours sur justificatif fiscal.
 
 ### Article 31 — Ouverture du recrutement des magistrats aux professionnels expérimentés
 *Souplesse libérale · Enrichissement par des avocats, juristes d'entreprise et universitaires*
@@ -223,12 +223,12 @@ Les règles de procédure civile et pénale s'articulent directement avec l'orga
 ### Article 43 — Respect du statut constitutionnel de la magistrature
 *Constitution · Art. 64 Const. (Loi organique distincte respectée)*
 
-Les dispositions statutaires des magistrats relevant de la loi organique en vertu de l'article 64 de la Constitution demeurent régies par celle-ci.
+Les dispositions statutaires des magistrats relevant de la loi organique en vertu de l'article 64 de la Constitution demeurent régies par celle-ci. Le ministère public est exercé près la Cour de cassation, les cours d'appel et les tribunaux judiciaires par des magistrats du parquet.
 
 ### Article 44 — Abrogation ciblée du COJ antérieur et maintien des règles législatives de compétence
 *Souplesse libérale · Simplification radicale : 986 articles (120 932 mots) -> 45 articles*
 
-Sous réserve du maintien en vigueur des dispositions législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception non reprises au présent code, les 986 articles du Code de l'organisation judiciaire antérieurement en vigueur sont abrogés et remplacés par les quarante-cinq articles du présent code.
+Sous réserve du maintien en vigueur des dispositions législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception non reprises au présent code, ainsi que des dispositions relatives aux juridictions commerciales et à leurs greffes transférées par l'article 150 du Code de commerce minimal, les 986 articles du Code de l'organisation judiciaire antérieurement en vigueur sont abrogés et remplacés par les quarante-cinq articles du présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Transition sécurisée sous 18 mois*

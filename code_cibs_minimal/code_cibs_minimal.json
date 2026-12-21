@@ -1,18 +1,18 @@
 {
   "title": "Code des impositions sur les biens et services (CIBS) minimal",
   "version": "V2.1",
-  "generated_at": "2026-12-16 21:58",
+  "generated_at": "2026-12-22 00:33",
   "before_after": {
     "old_articles": 1500,
     "new_articles": 47,
     "articles_reduction_pct": 96.87,
     "old_words": 97897,
-    "new_words": 2137,
-    "words_reduction_pct": 97.82
+    "new_words": 2239,
+    "words_reduction_pct": 97.71
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 14,
+    "internal_edges": 18,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 4,
@@ -599,7 +599,7 @@
       "titre": "Fin des taxes affectées à la Sécurité sociale hors budget transparent",
       "nature": "Constitution",
       "base": "Art. 14 DDHC ; Clarté fiscale totale et compensation Sécurité sociale",
-      "texte": "Les cotisations comportementales additionnelles empilées sur les alcools et tabacs sont fusionnées dans le tarif unique voté en loi de finances. La perte de recettes en résultant pour les régimes obligatoires de sécurité sociale est compensée intégralement par l'État, dans les conditions de l'article L. 131-7 du code de la sécurité sociale.",
+      "texte": "Les cotisations comportementales additionnelles empilées sur les alcools et tabacs sont fusionnées dans le tarif unique voté en loi de finances. La perte de recettes en résultant pour les régimes obligatoires de sécurité sociale est compensée intégralement par l'État, dans les conditions fixées par la loi de financement de la sécurité sociale.",
       "titre_section": "Livre III — Alcools, tabacs et lutte contre la contrebande",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -621,7 +621,7 @@
       "titre": "Répression proportionnée de la contrebande organisée d'alcools et tabacs",
       "nature": "Ordre public minimal",
       "base": "Répression pénale proportionnée des trafics organisés (Charte UE art. 49)",
-      "texte": "La fabrication clandestine, la détention et le transport en bande organisée de tabacs ou d'alcools de contrebande sont punis des peines prévues par le code des douanes pour la contrebande de marchandises fortement taxées. Le juge peut prononcer la confiscation des avoirs, dans les conditions de l'article 131-21 du code pénal, de façon proportionnée à la gravité des faits.",
+      "texte": "La fabrication clandestine, la détention et le transport en bande organisée de tabacs ou d'alcools de contrebande sont punis des peines prévues au II de l'article 46 du Code des douanes minimal. Le juge peut prononcer la confiscation des avoirs, dans les conditions de l'article 13 du Code pénal minimal, de façon proportionnée à la gravité des faits.",
       "titre_section": "Livre III — Alcools, tabacs et lutte contre la contrebande",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -723,10 +723,10 @@
     {
       "num": 41,
       "livre": "Livre IV — Outre-mer, transition et abrogation",
-      "titre": "Recours juridictionnel unifié en soixante jours",
+      "titre": "Juridiction compétente et délai de recours",
       "nature": "Constitution",
       "base": "Art. 16 DDHC",
-      "texte": "Tout litige relatif aux accises est tranché selon la procédure unifiée et rapide du CGI minimal.",
+      "texte": "Tout litige relatif aux accises relève de la juridiction judiciaire, conformément à l'article 56 du Code général des impôts minimal. Elle est saisie dans les deux mois de la notification du rejet de la réclamation.",
       "titre_section": "Livre IV — Outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -759,7 +759,7 @@
       "titre": "Abrogation intégrale des 1 500 articles du CIBS antérieur",
       "nature": "Souplesse libérale",
       "base": "Simplification radicale : 1 500 articles (97 897 mots) -> 47 articles",
-      "texte": "Les 1 500 articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. Une table de concordance est publiée au Journal officiel en même temps que le présent code.",
+      "texte": "Les 1 500 articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. Une table de concordance est publiée au Journal officiel en même temps que le présent code. Par exception, les dispositions de ce code relatives à la taxe sur la valeur ajoutée demeurent en vigueur jusqu'à l'entrée en vigueur du Code général des impôts minimal, qui les abroge sous réserve des dispositions transitoires qu'il prévoit.",
       "titre_section": "Livre IV — Outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -781,7 +781,7 @@
       "titre": "Dispositions transitoires",
       "nature": "Constitution",
       "base": "Sécurité juridique ; Continuité tarifaire et transfert DGDDI vers DGFiP",
-      "texte": "I. Jusqu'au premier tableau tarifaire annexé à une loi de finances en application de l'article 15, les tarifs applicables sont les minima de l'Union en vigueur au 1er janvier de l'année d'imposition ; toute modification de ces minima s'applique au 1er janvier suivant son entrée en vigueur, en cohérence avec l'article 15. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.",
+      "texte": "I. Jusqu'au premier tableau tarifaire annexé à une loi de finances en application de l'article 15, les tarifs applicables sont les minima de l'Union en vigueur au 1er janvier de l'année d'imposition ; toute modification de ces minima s'applique au 1er janvier suivant son entrée en vigueur, en cohérence avec l'article 15. Jusqu'à ce qu'une loi de finances fixe les tarifs et prélèvements prévus aux articles 20, 27, 28 et 35, ceux en vigueur à la veille de l'entrée en vigueur du présent code demeurent applicables, sous réserve du tarif nul prévu pour les vins à l'article 27. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.",
       "titre_section": "Livre IV — Outre-mer, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

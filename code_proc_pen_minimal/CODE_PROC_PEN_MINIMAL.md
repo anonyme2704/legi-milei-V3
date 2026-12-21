@@ -1,6 +1,6 @@
 # Code de procédure pénale minimal (V3.3 — 81 articles)
 
-- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (4,224 mots)** (`-96.02 %`).
+- **Remplace** : 2,033 articles (230,893 mots) → **81 articles (5,199 mots)** (`-96.02 %`).
 
 ## Livre I — Principes directeurs, action publique et droits des victimes
 
@@ -12,7 +12,7 @@ La procédure pénale garantit à la fois la protection efficace de la société
 ### Article 2 — Action publique et principe de poursuite ferme
 *Constitution · Fin du classement sans suite massif des délits élucidés*
 
-L'action publique est exercée par le procureur de la République. Toute infraction élucidée portant atteinte aux personnes, aux biens ou à la paix publique donne lieu à une réponse pénale rapide, que le procureur de la République apprécie au regard des circonstances de l'infraction et de la personnalité de son auteur.
+L'action publique est exercée par le procureur de la République. Toute infraction élucidée portant atteinte aux personnes, aux biens ou à la paix publique donne lieu à une réponse pénale rapide, que le procureur de la République apprécie au regard des circonstances de l'infraction et de la personnalité de son auteur. Toute autorité ou tout agent public qui, dans l'exercice de ses fonctions, acquiert la connaissance d'un crime ou d'un délit en avise sans délai le procureur de la République et lui transmet les pièces utiles.
 
 ### Article 3 — Action civile et droits fondamentaux des victimes (Dir. 2012/29/UE)
 *Plancher UE · Dir. 2012/29/UE (Droits, soutien et protection des victimes de la criminalité)*
@@ -67,12 +67,12 @@ Les enquêtes préliminaires sont conduites avec célérité dans un délai maxi
 ### Article 13 — Saisie conservatoire immédiate des avoirs criminels (AGRASC)
 *Ordre public minimal · Saisie dès l'enquête des véhicules, cash, biens immobiliers et crypto-actifs*
 
-Dès le stade de l'enquête, le procureur ou le JLD peut ordonner le gel et la saisie immédiate des comptes bancaires, crypto-actifs, véhicules de luxe et biens immobiliers susceptibles de confiscation. Tout créancier muni d'un titre exécutoire constatant une créance liquide et exigible peut solliciter du juge ayant ordonné la saisie pénale l'autorisation d'engager ou de reprendre une procédure civile d'exécution sur le bien saisi, sous réserve des droits des tiers de bonne foi et des victimes.
+Dès le stade de l'enquête, le procureur ou le JLD peut ordonner le gel et la saisie immédiate des comptes bancaires, crypto-actifs, véhicules de luxe et biens immobiliers susceptibles de confiscation. Tout créancier muni d'un titre exécutoire constatant une créance liquide et exigible peut solliciter du juge ayant ordonné la saisie pénale l'autorisation d'engager ou de reprendre une procédure civile d'exécution sur le bien saisi, sous réserve des droits des tiers de bonne foi et des victimes. La saisie ordonnée par le procureur de la République cesse de produire effet si elle n'est pas confirmée par le juge des libertés et de la détention dans un délai de dix jours. Les décisions de saisie et les refus de restitution sont motivés et notifiés au propriétaire et aux tiers connus titulaires de droits, qui peuvent en faire appel devant la chambre de l'instruction dans un délai de dix jours.
 
 ### Article 14 — Ordonnance pénale et amende forfaitaire délictuelle pour délits simples
 *Souplesse libérale · Réponse immédiate et désengorgement des tribunaux*
 
-Les délits simples et reconnus sans victime physique peuvent faire l'objet d'une amende forfaitaire délictuelle immédiate ou d'une ordonnance pénale numérique.
+Les délits simples et reconnus sans victime physique peuvent faire l'objet d'une amende forfaitaire délictuelle immédiate ou d'une ordonnance pénale numérique. L'amende forfaitaire n'est applicable qu'aux délits punis de trois ans d'emprisonnement au plus pour lesquels la loi en fixe le montant, qui ne peut excéder 3 000 euros ; elle est exclue pour les mineurs et en cas de récidive. Son paiement éteint l'action publique. La personne peut la contester dans les quarante-cinq jours. L'ordonnance pénale est rendue par un juge ; elle peut être frappée d'opposition dans le même délai par le prévenu et dans les dix jours par le procureur de la République. La contestation ou l'opposition entraîne la comparution devant le tribunal correctionnel.
 
 ### Article 15 — Coopération judiciaire européenne directe (Mandat d'arrêt européen)
 *Plancher UE · Exécution rapide des mandats d'arrêt européens et décisions d'enquête UE*
@@ -89,7 +89,7 @@ Tout suspect ou victime ne comprenant pas le français bénéficie gratuitement 
 ### Article 17 — Enquête de flagrance et pouvoirs immédiats de la police
 *Ordre public minimal · Réactivité maximale pendant 16 jours en cas de crime ou délit flagrant*
 
-En cas de crime ou délit flagrant, les officiers de police judiciaire procèdent immédiatement aux constatations, saisies, auditions et perquisitions nécessaires pendant une durée pouvant atteindre seize jours.
+En cas de crime ou délit flagrant, les officiers de police judiciaire procèdent immédiatement aux constatations, saisies, auditions et perquisitions nécessaires pendant une durée pouvant atteindre seize jours. Est flagrant le crime ou le délit qui se commet ou vient de se commettre, ou dont l'auteur supposé est, dans un temps très voisin de l'action, poursuivi par la clameur publique ou trouvé porteur d'objets, de traces ou d'indices laissant penser qu'il y a participé. Toute personne peut appréhender l'auteur d'un crime ou d'un délit flagrant puni d'emprisonnement et le conduire sans délai devant l'officier de police judiciaire le plus proche.
 
 ### Article 18 — Enquête préliminaire unifiée et efficace
 *Ordre public minimal · Pouvoirs clairs d'investigation sous contrôle du procureur et du JLD*
@@ -99,7 +99,7 @@ Hors flagrance, la police judiciaire conduit l'enquête préliminaire sous la di
 ### Article 19 — Garde à vue : durées fermes (48h, 96h criminalité organisée, 144h terrorisme)
 *Constitution · Art. 66 Const. ; Contrôle du procureur puis du JLD au-delà de 48h*
 
-La garde à vue ne peut être décidée par un officier de police judiciaire, sous le contrôle du procureur de la République, que si elle constitue l'unique moyen de parvenir à l'un des objectifs suivants : exécuter les investigations impliquant la présence de la personne, garantir sa présentation devant un magistrat, empêcher la modification des preuves, prévenir une pression sur les témoins ou victimes ou une concertation avec des complices, faire cesser l'infraction. Elle dure vingt-quatre heures. Elle peut être prolongée une fois de vingt-quatre heures par décision écrite et motivée du procureur, après présentation de la personne, pour un crime ou un délit puni d'au moins un an d'emprisonnement. En criminalité organisée et en terrorisme, toute prolongation au-delà de quarante-huit heures est décidée par le juge des libertés et de la détention, après présentation de la personne. Ces prolongations interviennent par tranches de vingt-quatre heures, dans la limite de quatre-vingt-seize heures, ou de cent quarante-quatre heures en cas de risque sérieux d'action terroriste imminente. L'avocat peut présenter des observations à chaque prolongation.
+La garde à vue ne peut être décidée par un officier de police judiciaire, sous le contrôle du procureur de la République, qu'à l'encontre d'une personne qu'une ou plusieurs raisons plausibles font soupçonner d'avoir commis ou tenté de commettre un crime ou un délit puni d'emprisonnement, et que si elle constitue l'unique moyen de parvenir à l'un des objectifs suivants : exécuter les investigations impliquant la présence de la personne, garantir sa présentation devant un magistrat, empêcher la modification des preuves, prévenir une pression sur les témoins ou victimes ou une concertation avec des complices, faire cesser l'infraction. Le procureur de la République est informé dès le début de la mesure et peut y mettre fin à tout moment. Elle dure vingt-quatre heures. Elle peut être prolongée une fois de vingt-quatre heures par décision écrite et motivée du procureur, après présentation de la personne, pour un crime ou un délit puni d'au moins un an d'emprisonnement. En criminalité organisée et en terrorisme, toute prolongation au-delà de quarante-huit heures est décidée par le juge des libertés et de la détention, après présentation de la personne. Ces prolongations interviennent par tranches de vingt-quatre heures, dans la limite de quatre-vingt-seize heures, ou de cent quarante-quatre heures en cas de risque sérieux d'action terroriste imminente. L'avocat peut présenter des observations à chaque prolongation.
 
 ### Article 20 — Droit à l'information du suspect (Dir. 2012/13/UE)
 *Plancher UE · Dir. 2012/13/UE (Droit à l'information dans le cadre des procédures pénales)*
@@ -124,7 +124,7 @@ Les perquisitions ont lieu entre 6 heures et 21 heures ; en matière de terroris
 ### Article 24 — Interceptions de communications et captation de données informatiques
 *Constitution · Art. 66 Const. ; Autorisation JLD pour crimes et délits graves (>= 3 ans)*
 
-Sur autorisation du JLD, les enquêteurs peuvent procéder aux interceptions téléphoniques, à l'usage d'IMSI-catchers et à la captation à distance de données informatiques chiffrées pour les crimes et délits punis d'au moins trois ans d'emprisonnement. Ces mesures sont autorisées par ordonnance écrite et motivée, si les nécessités de l'enquête l'exigent et à défaut d'autre moyen moins attentatoire. Leur durée est d'un mois, renouvelable une fois en enquête et dans la limite d'un an en criminalité organisée. Elles s'exercent sous le contrôle du juge qui peut y mettre fin à tout moment. Les correspondances avec un avocat relevant des droits de la défense et celles d'un journaliste permettant d'identifier une source sont exclues, sous réserve de l'article 32. Les personnes dont les communications ont été interceptées ou les données captées sans qu'elles aient été mises en cause en sont informées dans les six mois de la clôture de l'enquête ou de l'information, sauf décision motivée du juge lorsque cette information compromettrait une autre procédure ou la sécurité des personnes.
+Sur autorisation du JLD, les enquêteurs peuvent procéder aux interceptions téléphoniques, à l'usage d'IMSI-catchers et à la captation à distance de données informatiques chiffrées pour les infractions relevant de la criminalité organisée ou du terrorisme. Au cours d'une information judiciaire, le juge d'instruction peut en outre autoriser les interceptions pour les crimes et les délits punis d'au moins trois ans d'emprisonnement. Ces mesures sont autorisées par ordonnance écrite et motivée, si les nécessités de l'enquête l'exigent et à défaut d'autre moyen moins attentatoire. Leur durée est d'un mois, renouvelable une fois en enquête et dans la limite d'un an en criminalité organisée. Elles s'exercent sous le contrôle du juge qui peut y mettre fin à tout moment. Les correspondances avec un avocat relevant des droits de la défense et celles d'un journaliste permettant d'identifier une source sont exclues, sous réserve de l'article 32. Les personnes dont les communications ont été interceptées ou les données captées sans qu'elles aient été mises en cause en sont informées dans les six mois de la clôture de l'enquête ou de l'information, sauf décision motivée du juge lorsque cette information compromettrait une autre procédure ou la sécurité des personnes.
 
 ### Article 25 — Géolocalisation, sonorisation et fixation d'images en criminalité organisée
 *Constitution · Moyens anti-mafia et anti-narcos sous contrôle du JLD*
@@ -134,7 +134,7 @@ Pour les enquêtes de criminalité organisée, narcotrafic, gangs et terrorisme,
 ### Article 26 — Enquêtes sous pseudonyme et opérations d'infiltration
 *Ordre public minimal · Coup d'achat, infiltration physique et numérique des réseaux criminels*
 
-Pour les infractions relevant de la criminalité organisée ou du terrorisme, le procureur de la République ou le juge d'instruction peut autoriser une opération d'infiltration ou d'enquête sous pseudonyme, par décision écrite et motivée, pour quatre mois renouvelables. Les agents habilités ne sont pas pénalement responsables des actes strictement nécessaires à l'opération qui sont limitativement énumérés par la loi. À peine de nullité, ces actes ne peuvent constituer une incitation à commettre une infraction.
+Pour les infractions relevant de la criminalité organisée ou du terrorisme, le procureur de la République ou le juge d'instruction peut autoriser une opération d'infiltration ou d'enquête sous pseudonyme, par décision écrite et motivée, pour quatre mois renouvelables. Les agents habilités ne sont pas pénalement responsables des actes suivants, strictement nécessaires à l'opération : acquérir, détenir, transporter, livrer ou délivrer des substances, biens, documents ou informations tirés de l'infraction ou servant à la commettre ; utiliser ou fournir des moyens juridiques, financiers, de transport, de dépôt, d'hébergement, de conservation ou de télécommunication. À peine de nullité, ces actes ne peuvent constituer une incitation à commettre une infraction.
 
 ### Article 27 — Statut renforcé des repentis (collaborateurs de justice) anti-mafia
 *Souplesse libérale · Inspiration anti-mafia italienne : réduction de peine + nouvelle identité protégée pour faire tomber les chefs de gangs*
@@ -164,7 +164,7 @@ Une personne soupçonnée peut être entendue librement sans placement en garde 
 ### Article 32 — Protection absolue du secret professionnel de l'avocat et des sources journalistiques
 *Constitution · Art. 11 & 16 DDHC*
 
-Les échanges relevant strictement des droits de la défense entre un avocat et son client ne peuvent jamais être saisis ni interceptés, hors participation de l'avocat à l'infraction.
+Les échanges relevant strictement des droits de la défense entre un avocat et son client ne peuvent jamais être saisis ni interceptés, hors participation de l'avocat à l'infraction. Il ne peut être porté atteinte au secret des sources d'un journaliste que si un impératif prépondérant d'intérêt public le justifie et par des mesures strictement nécessaires et proportionnées, autorisées par un juge. La perquisition au cabinet ou au domicile d'un avocat, ou dans une entreprise de presse, est effectuée par un magistrat sur décision écrite et motivée du juge des libertés et de la détention ; chez un avocat, elle a lieu en présence du bâtonnier ou de son délégué, qui peut s'opposer à une saisie, le juge des libertés et de la détention statuant alors dans les cinq jours.
 
 ### Article 33 — Gel immédiat des crypto-actifs et coffres-forts
 *Ordre public minimal · Saisie directe sur plateformes et portefeuilles numériques*
@@ -201,7 +201,7 @@ Le juge d'instruction instruit à charge et à décharge et clôture son dossier
 ### Article 39 — Mise en examen et accès numérique complet au dossier
 *Constitution · Droits de la défense effectifs*
 
-Toute personne mise en examen dispose dès son premier interrogatoire d'un accès numérique complet au dossier pénal pour elle et son avocat.
+Toute personne mise en examen dispose dès son premier interrogatoire d'un accès numérique complet au dossier pénal pour elle et son avocat. Le juge d'instruction ne peut mettre en examen, après l'avoir entendue ou mise en mesure de l'être avec son avocat, qu'une personne contre laquelle existent des indices graves ou concordants rendant vraisemblable sa participation à l'infraction.
 
 ### Article 40 — Contrôle judiciaire strict et assignation électronique (ARSE)
 *Constitution · Interdiction de paraître, pointage, cautionnement, bracelet électronique*
@@ -211,12 +211,12 @@ Le juge peut astreindre tout mis en examen ou prévenu à un contrôle judiciair
 ### Article 41 — Détention provisoire ferme pour protéger l'ordre public et prévenir la récidive
 *Constitution · Art. 66 Const. ; Ordonnée par le JLD pour crimes, violences graves, narcotrafic, risque de fuite ou réitération*
 
-Le juge des libertés et de la détention ordonne le placement en détention provisoire lorsqu'elle constitue l'unique moyen de prévenir le renouvellement de l'infraction, protéger les victimes ou témoins, empêcher la fuite ou mettre fin à un trouble exceptionnel à l'ordre public. Lorsque la personne concernée fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est obligatoirement avisé de la date et de l'heure de tout débat contradictoire préalable au placement en détention provisoire ou à sa prolongation.
+Le juge des libertés et de la détention ordonne le placement en détention provisoire lorsqu'elle constitue l'unique moyen de prévenir le renouvellement de l'infraction, protéger les victimes ou témoins, empêcher la fuite ou mettre fin à un trouble exceptionnel à l'ordre public. Lorsque la personne concernée fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est obligatoirement avisé de la date et de l'heure de tout débat contradictoire préalable au placement en détention provisoire ou à sa prolongation. Sous réserve de l'article 49, la détention provisoire n'est possible qu'en cas de crime ou de délit puni d'au moins trois ans d'emprisonnement, à l'issue d'un débat contradictoire en présence de l'avocat. La personne détenue peut demander sa mise en liberté à tout moment ; il est statué dans un délai de dix jours, à défaut de quoi la chambre de l'instruction peut être saisie directement.
 
 ### Article 42 — Durées encadrées de la détention provisoire (Art. 5 § 3 CEDH)
 *Constitution · Contrôle périodique JLD ; 1 à 2 ans en délit, 2 à 4 ans en crime/terrorisme*
 
-La détention provisoire fait l'objet d'un réexamen motivé périodique par le JLD, au moins tous les quatre mois en matière délictuelle et tous les six mois en matière criminelle, et ne peut excéder un an en matière délictuelle (deux ans en criminalité organisée) et deux à quatre ans en matière criminelle ou terroriste.
+La détention provisoire fait l'objet d'un réexamen motivé périodique par le JLD, au moins tous les quatre mois en matière délictuelle et tous les six mois en matière criminelle, et ne peut excéder un an en matière délictuelle (deux ans en criminalité organisée), deux ans en matière criminelle, trois ans lorsque la peine encourue est d'au moins vingt ans de réclusion et quatre ans pour les crimes de terrorisme ou commis en bande organisée.
 
 ### Article 43 — Indemnisation intégrale en cas de détention provisoire injustifiée
 *Constitution · Réparation rapide en cas de relaxe, acquittement ou non-lieu*
@@ -231,7 +231,7 @@ Les experts désignés déposent leur rapport dans un délai maximal de quatre m
 ### Article 45 — Chambre de l'instruction rapide (jugement sous vingt jours)
 *Constitution · Appel rapide des ordonnances de détention et nullités*
 
-La chambre de l'instruction statue dans un délai maximal de vingt jours sur les appels en matière de détention provisoire.
+La chambre de l'instruction statue dans un délai maximal de vingt jours sur les appels en matière de détention provisoire. L'appel est formé dans les dix jours de la notification de la décision et n'est pas suspensif. Si la chambre n'a pas statué dans le délai prévu au présent article, la personne détenue est mise d'office en liberté, sauf circonstances imprévisibles et insurmontables.
 
 ### Article 46 — Clôture rapide et renvoi devant la juridiction de jugement
 *Souplesse libérale · Délai unique de trente jours d'observations avant renvoi*
@@ -273,12 +273,12 @@ Dès que les charges sont réunies en matière délictuelle, le procureur cite d
 ### Article 53 — Publicité, oralité et contradiction des débats
 *Constitution · Art. 16 DDHC ; Art. 6 § 1 CEDH*
 
-Les débats devant toute juridiction pénale sont publics, oraux et contradictoires ; le prévenu ou accusé et son avocat ont toujours la parole en dernier.
+Les débats devant toute juridiction pénale sont publics, oraux et contradictoires ; le prévenu ou accusé et son avocat ont toujours la parole en dernier. La publicité est restreinte devant les juridictions pour mineurs. La juridiction peut ordonner le huis clos, par décision rendue publiquement, si la publicité est dangereuse pour l'ordre, la sécurité ou la dignité d'une personne ; il est de droit lorsque la victime d'un viol, de tortures accompagnées d'agressions sexuelles ou de traite le demande.
 
 ### Article 54 — Tribunal de police pour les contraventions
 *Ordre public minimal · Juge unique rapide*
 
-Les contraventions contestées sont jugées rapidement à juge unique par le tribunal de police.
+Les contraventions contestées sont jugées rapidement à juge unique par le tribunal de police. Pour les contraventions dont la liste est fixée par décret en Conseil d'État, le paiement d'une amende forfaitaire éteint l'action publique ; à défaut de paiement ou de contestation dans les quarante-cinq jours, l'amende est majorée et recouvrée sur titre exécutoire du ministère public. Les procès-verbaux constatant les contraventions font foi jusqu'à preuve contraire.
 
 ### Article 55 — Tribunal correctionnel pour les délits
 *Constitution · Jugement en 60 jours maximum pour les délits courants*
@@ -303,7 +303,7 @@ Lorsque l'auteur reconnaît les faits en présence de son avocat, le procureur p
 ### Article 59 — Cour d'assises et cour criminelle départementale pour les crimes
 *Constitution · Jugement criminel en moins de douze mois après clôture de l'instruction*
 
-Les crimes punis de quinze à vingt ans sont jugés par la cour criminelle départementale ; les crimes punis de trente ans ou de la perpétuité sont jugés par la cour d'assises avec jury populaire, sauf cours d'assises spéciales en matière de terrorisme et de narcotrafic en bande organisée.
+Sous réserve de l'article 60, les crimes punis de quinze à vingt ans sont jugés par la cour criminelle départementale ; les crimes punis de trente ans ou de la perpétuité sont jugés par la cour d'assises avec jury populaire. La cour d'assises comprend un président, deux assesseurs et six jurés, ou neuf en appel ; toute décision défavorable à l'accusé est prise par sept voix au moins, ou huit en appel. La cour criminelle départementale comprend un président et quatre assesseurs ; la cour d'assises spéciale, un président et quatre assesseurs, ou six en appel ; elles statuent à la majorité.
 
 ### Article 60 — Cour d'assises spéciale anti-narcos et anti-gangs
 *Ordre public minimal · Protection des jurés contre les intimidations des cartels et gangs*
@@ -318,7 +318,7 @@ Toute décision pénale énonce clairement les preuves retenues à l'appui de la
 ### Article 62 — Appel pénal dans un délai de dix jours et jugement rapide
 *Constitution · Double degré de juridiction en 4 mois pour les détenus*
 
-Tout jugement correctionnel ou arrêt criminel est susceptible d'appel dans un délai de dix jours ; la cour d'appel statue dans un délai maximal de quatre mois lorsque le condamné est détenu.
+Tout jugement correctionnel ou arrêt criminel est susceptible d'appel dans un délai de dix jours. L'appel d'un arrêt criminel est porté devant une cour d'assises autre que celle qui a statué. La cour d'appel statue dans un délai maximal de quatre mois lorsque le condamné est détenu.
 
 ### Article 63 — Pourvoi en cassation et exécution immédiate après appel
 *Constitution · Fin des pourvois purement dilatoires suspendant l'incarcération*
@@ -402,10 +402,10 @@ Les juridictions d'outre-mer recourent librement à la visioconférence et aux a
 
 Les incriminations relèvent du Code pénal minimal, la détention du Code pénitentiaire minimal et les mineurs du CJPM minimal. Quelle que soit la nature de la peine ou la durée restant à subir, la juridiction de l'application des peines peut ordonner la suspension de peine pour raison médicale grave, après expertise médicale, lorsque le pronostic vital du condamné est engagé ou que son état de santé physique ou mentale est durablement incompatible avec le maintien en détention ; le juge vérifie en toute hypothèse que le maintien en détention ne constitue pas un traitement contraire à l'article 3 de la Convention européenne des droits de l'homme.
 
-### Article 79 — Abrogation intégrale des 2 033 articles du CPP antérieur
+### Article 79 — Abrogation du Code de procédure pénale antérieur et dispositions maintenues
 *Souplesse libérale · Simplification rigoureuse : 2 033 articles (230 893 mots) -> 80 articles (-96,1 %)*
 
-Les 2 033 articles du Code de procédure pénale antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingts articles du présent code. Les dispositions réglementaires antérieures relatives aux contraventions, aux frais de justice, au ressort des juridictions et au casier judiciaire demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement et au plus tard deux ans après son entrée en vigueur.
+Le Code de procédure pénale antérieurement en vigueur est abrogé et remplacé par le présent code. Demeurent toutefois en vigueur, jusqu'à leur remplacement par la loi et en tant qu'elles ne sont pas contraires au présent code, ses dispositions législatives relatives : 1° aux officiers, agents et agents adjoints de police judiciaire et aux agents habilités (articles 15 à 29-1) ; 2° à la formation du jury (articles 254 à 267) ; 3° à l'entraide, au mandat d'arrêt européen et à l'extradition (articles 694 à 696-47) ; 4° aux infractions militaires (articles 697 à 698-9) ; 5° à l'indemnisation des victimes (articles 706-3 à 706-15) ; 6° aux fichiers judiciaires des auteurs d'infractions terroristes, sexuelles ou violentes (articles 706-25-3 à 706-25-14 et 706-53-1 à 706-53-12) ; 7° à la rétention de sûreté (articles 706-53-13 à 706-53-22) ; 8° à l'irresponsabilité pénale pour trouble mental (articles 706-119 à 706-140) ; 9° aux juridictions de l'application des peines et au suivi socio-judiciaire (articles 712-1 à 712-23 et 763-1 à 763-9) ; 10° au casier judiciaire (articles 768 à 781). Les dispositions réglementaires antérieures relatives aux contraventions, aux frais de justice, au ressort des juridictions et au casier judiciaire demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement et au plus tard deux ans après son entrée en vigueur.
 
 ### Article 80 — Entrée en vigueur
 *Souplesse libérale · Application sous 6 mois*

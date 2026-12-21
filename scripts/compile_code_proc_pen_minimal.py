@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.23 à 28: perquisitions nocturnes JLD, IMSI, infiltration, repentis & témoins anonymes", "toute heure de la nuit" in amap[23] and "IMSI-catchers" in amap[24] and "changement d'identité" in amap[27] and "identité protégée" in amap[28], "Arsenal anti-gangs")
     check("Art.41, 50 & 51: détention provisoire JLD & fin des vices de forme sans grief", "détention provisoire" in amap[41] and "substantielle et prouvée" in amap[50], "Anti-impunité")
     check("Art.56 à 60: comparution immédiate 48-72h, mandat de dépôt par défaut & assises spéciales anti-narcos", "comparution immédiate" in amap[56] and "mandat de dépôt" in amap[57] and "spécialement composée" in amap[60], "Fermeté jugement")
-    check("Art.68, 71 & 79: visio haut risque, dossier 100 % numérique & abrogation 2 033 art.", "visioconférence" in amap[68] and "plateforme numérique unique" in amap[71] and "2 033 articles" in amap[79], "Modernisation")
+    check("Art.68, 71 & 79: visio haut risque, dossier 100 % numérique & abrogation 2 033 art.", "visioconférence" in amap[68] and "plateforme numérique unique" in amap[71] and "est abrogé et remplacé" in amap[79] and "officiers" in amap[79] and "casier judiciaire" in amap[79], "Modernisation")
     check("Art.3, 43 & 64 (V3.1): prescription action civile, appel CNID 10j & réexamen post-CEDH 1 an", "Code civil minimal" in amap[3] and "dix jours" in amap[43] and "commission nationale d'indemnisation des détentions" in amap[43] and "Cour de révision et de réexamen" in amap[64] and "délai d'un an" in amap[64], "Correctifs jurisprudence R2")
     check("Art.21 (V3.2): report initial avocat 12h confié au JLD indépendant sur circonstances impérieuses in concreto", "juge des libertés et de la détention, autorité judiciaire indépendante" in amap[21] and "circonstances exceptionnelles impérieuses" in amap[21] and "procureur" not in amap[21].lower(), "Dir. 2013/48/UE & CEDH Salduz")
     check("Art.13, 40, 41, 65 & 78 (V3.3): suspension médicale art. 3 CEDH, avis tuteur/curateur DP, appel mesures sûreté irresponsable & créancier sur bien saisi", "titre exécutoire" in amap[13] and "pénalement irresponsable" in amap[40] and "tuteur ou son curateur" in amap[41] and "titre exécutoire" in amap[65] and "suspension de peine pour raison médicale grave" in amap[78] and "article 3 de la Convention européenne" in amap[78], "Correctifs R4")
@@ -53,7 +53,7 @@ def main() -> int:
     broken, typos, edges, words, natures, enriched = [], [], 0, 0, Counter(), []
     for a in ARTICLES:
         words += len(a["texte"].split()); natures[a["nature"]] += 1
-        for r in extract_refs(a["texte"]):
+        for r in extract_refs(re.sub(r"\(articles [^)]*\)", "", a["texte"]) if a["num"] == 79 else a["texte"]):  # 79 : articles de l'ancien code maintenus
             if r != a["num"]: edges += 1
             if r < 1 or r > n_expected: broken.append({"from": a["num"], "to": r})
         for dm in _DUP_RE.finditer(a["texte"]):

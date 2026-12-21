@@ -1,6 +1,6 @@
 # Code pénitentiaire minimal (V2.1 — 50 articles)
 
-- **Remplace** : 1,786 articles (148,109 mots) → **50 articles (2,420 mots)** (`-97.2 %`).
+- **Remplace** : 1,786 articles (148,109 mots) → **50 articles (2,591 mots)** (`-97.2 %`).
 
 ## Livre I — Exécution effective des peines, capacité carcérale et discipline
 
@@ -109,7 +109,7 @@ Les peines de travail d'intérêt général sont exécutées dans les soixante j
 ### Article 21 — Santé en détention et soins psychiatriques sécurisés
 *Constitution · Unité sanitaire indépendante ; Contrôle du JLD (Art. 66 Const.)*
 
-Les détenus bénéficient de soins médicaux et psychiatriques assurés par des professionnels de santé indépendants ; les détenus dont les troubles mentaux rendent impossible leur consentement et compromettent la sûreté des personnes sont hospitalisés en unité sécurisée dans les conditions du code de la santé publique, sous le contrôle du juge des libertés et de la détention. L'admission en soins psychiatriques sans consentement est décidée par le représentant de l'État sur certificat médical circonstancié et soumise au contrôle de plein droit du juge des libertés et de la détention dans un délai de douze jours à compter de l'admission, puis tous les six mois, conformément aux articles L. 3211-12-1 et suivants du code de la santé publique.
+Les détenus bénéficient de soins médicaux et psychiatriques assurés par des professionnels de santé indépendants ; les détenus dont les troubles mentaux rendent impossible leur consentement et compromettent la sûreté des personnes sont hospitalisés en unité sécurisée dans les conditions du code de la santé publique, sous le contrôle du juge des libertés et de la détention. L'admission en soins psychiatriques sans consentement est décidée par le représentant de l'État sur certificat médical circonstancié et soumise au contrôle de plein droit du juge des libertés et de la détention dans le délai de huit jours prévu à l'article 30 du Code de la santé publique minimal, puis tous les six mois.
 
 ### Article 22 — Maintien des liens familiaux encadré pour les détenus respectant la discipline
 *Constitution · Art. 8 CEDH ; Parloirs contrôlés hors haute sécurité*
@@ -129,7 +129,7 @@ Les détenus exercent librement leur culte dans le respect de la sécurité ; to
 ### Article 25 — Interdiction absolue de tout avantage ou passe-droit en détention
 *Ordre public minimal · Égalité et probité en prison*
 
-Toute corruption d'agent pénitentiaire ou introduction illicite d'objets est punie de cinq ans d'emprisonnement.
+La corruption d'un agent pénitentiaire est punie des peines de l'article 63 du Code pénal minimal. L'introduction illicite d'objets en détention est punie de cinq ans d'emprisonnement.
 
 ### Article 26 — Préparation encadrée de la sortie et suivi post-carcéral
 *Souplesse libérale · Emploi, logement et suivi strict pour prévenir la récidive*
@@ -156,7 +156,7 @@ La détention à domicile sous surveillance électronique (bracelet GPS) est ré
 ### Article 30 — Suivi socio-judiciaire et rétention de sûreté pour criminels extrêmement dangereux
 *Constitution · Validé CC 2008-562 DC ; Protection absolue contre la récidive criminelle*
 
-À l'issue de leur peine, les auteurs de crimes sexuels ou violents présentant une dangerosité avérée et un risque élevé de récidive font l'objet d'un suivi socio-judiciaire strict (bracelet mobile GPS, soins obligatoires) ou, en cas de dangerosité exceptionnelle, d'une rétention de sûreté contrôlée annuellement par la juridiction spécialisée.
+À l'issue de leur peine, les auteurs de crimes sexuels ou violents présentant une dangerosité avérée et un risque élevé de récidive font l'objet d'un suivi socio-judiciaire strict (bracelet mobile GPS, soins obligatoires) ou, en cas de dangerosité exceptionnelle, d'une rétention de sûreté. Celle-ci n'est possible qu'à l'égard d'une personne condamnée à une peine d'au moins quinze ans de réclusion criminelle par une décision ayant expressément prévu le réexamen de sa situation ; elle est prononcée pour un an, renouvelable, par la juridiction et selon la procédure des articles 706-53-13 à 706-53-22 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal.
 
 ### Article 31 — Information obligatoire des victimes avant toute libération
 *Plancher UE · Dir. 2012/29/UE ; Sécurité des victimes*
@@ -166,7 +166,7 @@ Toute victime d'un crime ou d'un délit violent qui le souhaite est informée au
 ### Article 32 — Suspension médicale de peine strictement réservée au pronostic vital engagé
 *Constitution · Art. 3 CEDH ; Expertise médicale collégiale indépendante*
 
-La suspension de peine pour motif médical est strictement limitée aux détenus dont le pronostic vital est engagé à court terme ou dont l'état est durablement incompatible avec la détention, sur double expertise indépendante.
+La suspension de peine pour motif médical est strictement limitée aux détenus dont le pronostic vital est engagé ou dont l'état est durablement incompatible avec la détention, après expertise médicale et dans les conditions de l'article 78 du Code de procédure pénale minimal.
 
 ### Article 33 — Recours rapide du parquet à effet suspensif contre toute libération anticipée
 *Ordre public minimal · Appel du procureur suspensif sous 24 heures ; décision sous 15 jours (Art. 66 Const.)*
@@ -181,7 +181,7 @@ Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou 
 ### Article 35 — Recours juridictionnel rapide en cas de sanction disciplinaire ou conditions indignes
 *Constitution · Art. 13 CEDH & Art. 16 DDHC (CC 2020-858/859 QPC)*
 
-Tout détenu dispose d'un recours juridictionnel effectif devant le juge judiciaire ou le juge administratif des référés, qui statue dans un délai de quinze jours, pour faire cesser des conditions matérielles contraires à la dignité humaine. Lorsque le requérant présente des allégations circonstanciées, personnelles et actuelles de conditions indignes, le juge vérifie leur bien-fondé, enjoint à l'administration pénitentiaire d'y mettre fin dans un délai qu'il fixe — au besoin par transfèrement ou sous astreinte — et, en cas d'inexécution ou de persistance de l'atteinte, ordonne la mise en liberté ou l'aménagement de peine pour les détenus relevant de sa compétence.
+Tout détenu dispose d'un recours juridictionnel effectif devant le juge judiciaire ou le juge administratif des référés, qui statue dans un délai de quinze jours, pour faire cesser des conditions matérielles contraires à la dignité humaine. Lorsque le requérant présente des allégations circonstanciées, personnelles et actuelles de conditions indignes, le juge vérifie leur bien-fondé, enjoint à l'administration pénitentiaire d'y mettre fin dans un délai qu'il fixe — au besoin par transfèrement ou sous astreinte — et, en cas d'inexécution ou de persistance de l'atteinte, ordonne la mise en liberté ou l'aménagement de peine pour les détenus relevant de sa compétence. Le juge judiciaire compétent est le juge des libertés et de la détention pour les personnes en détention provisoire et le juge de l'application des peines pour les personnes condamnées.
 
 ### Article 36 — Dossier pénitentiaire 100 % numérique
 *Souplesse libérale · Dir. (UE) 2016/680 ; Loi n° 78-17 titre III ; Avis CNIL*
@@ -223,7 +223,7 @@ Les crédits de construction de nouvelles places de prison, de modernisation sé
 ### Article 43 — Continuité des mesures d'exécution en cours et non-rétroactivité
 *Constitution · Art. 8 DDHC (Non-rétroactivité des règles plus sévères sur peines antérieures)*
 
-Les dispositions des articles 11, 27 et 28, ainsi que toute disposition aggravant le régime des réductions de peine, des permissions de sortir, de la libération conditionnelle ou des périodes de sûreté, ne s'appliquent qu'aux condamnations pour des infractions commises après l'entrée en vigueur du présent code. Les mesures de sécurité et d'organisation s'appliquent immédiatement.
+Les dispositions des articles 11, 27 et 28, la rétention de sûreté prévue à l'article 30, ainsi que toute disposition aggravant le régime des réductions de peine, des permissions de sortir, de la libération conditionnelle ou des périodes de sûreté, ne s'appliquent qu'aux condamnations pour des infractions commises après l'entrée en vigueur du présent code. Les mesures de sécurité et d'organisation s'appliquent immédiatement.
 
 ### Article 44 — Procédure disciplinaire contradictoire
 *Constitution · Art. 8 & 16 DDHC ; Droits de la défense et recours administratif*
@@ -243,7 +243,7 @@ Tous les trois ans, la Cour des comptes évalue la baisse du taux de récidive, 
 ### Article 47 — Cohérence avec le code pénal et le code de procédure pénale
 *Constitution · Sécurité juridique*
 
-Le présent code s'applique sans préjudice des dispositions du code pénal et du code de procédure pénale relatives à l'exécution et à l'application des peines.
+Le présent code s'applique sans préjudice des dispositions du Code pénal minimal et du Code de procédure pénale minimal relatives à l'exécution et à l'application des peines. Le juge, le tribunal et la chambre de l'application des peines statuent dans les conditions des articles 712-1 à 712-23 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal ; le condamné peut faire appel dans les mêmes conditions que le procureur de la République et, pour les jugements, dans un délai de dix jours.
 
 ### Article 48 — Dignité et protection des femmes détenues et détenus vulnérables
 *Constitution · Quartiers strictement séparés*
@@ -253,7 +253,7 @@ Les femmes détenues sont hébergées dans des quartiers ou établissements stri
 ### Article 49 — Abrogation ciblée et table de concordance du Code pénitentiaire antérieur
 *Souplesse libérale · Simplification radicale : 1 786 articles (148 109 mots) -> 50 articles (-97,2 %)*
 
-Les dispositions contraires des 1 786 articles de la partie législative du code pénitentiaire antérieurement en vigueur sont abrogées et remplacées par les cinquante articles du présent code ; leur liste figure dans une table de concordance annexée. Les dispositions non abrogées relatives au statut des personnels, à l'écrou, aux droits des personnes détenues, aux voies de recours et à l'outre-mer demeurent en vigueur. Les dispositions réglementaires restent applicables jusqu'à leur modification, en tant qu'elles ne sont pas contraires au présent code.
+Les dispositions contraires de la partie législative du code pénitentiaire antérieurement en vigueur sont abrogées et remplacées par les cinquante articles du présent code ; leur liste figure dans une table de concordance annexée. Les dispositions non abrogées relatives au statut des personnels, à l'écrou, aux droits des personnes détenues, aux voies de recours et à l'outre-mer demeurent en vigueur. Les dispositions réglementaires restent applicables jusqu'à leur modification, en tant qu'elles ne sont pas contraires au présent code.
 
 ### Article 50 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois avec décrets préalables*

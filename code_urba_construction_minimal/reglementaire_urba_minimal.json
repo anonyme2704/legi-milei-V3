@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20 21:19:37",
+  "generated_at": "2026-12-22 00:36:26",
   "title": "Partie réglementaire minimale du Code de l'urbanisme et de la construction (R. 1 à R. 40)",
   "legislative_source": "code_urba_construction_minimal.json (62 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 40,
-    "words_count": 4324,
-    "min_words_per_article": 90,
+    "words_count": 4294,
+    "min_words_per_article": 44,
     "max_words_per_article": 140,
-    "avg_words_per_article": 108.1,
-    "leg_refs_count": 99,
+    "avg_words_per_article": 107.3,
+    "leg_refs_count": 104,
     "broken_leg_refs": [],
-    "internal_r_edges_count": 17,
+    "internal_r_edges_count": 21,
     "broken_r_refs": [],
     "typos": [],
     "pii_hits": [],
@@ -22,8 +22,8 @@
     "old_reg_articles": 4064,
     "new_reg_articles": 40,
     "articles_reduction_pct": 99.02,
-    "new_words": 4324,
-    "reading_time_new_minutes": 19.7
+    "new_words": 4294,
+    "reading_time_new_minutes": 19.5
   },
   "operational_tests": [
     {
@@ -183,7 +183,7 @@
       "titre": "Délais plafonnés, silence vaut accord impératif et attestation automatique",
       "art_leg": "Art. 10, Art. 16",
       "base_ue": "Silence vaut accord et prévisibilité",
-      "texte": "Conformément à l'article 16, le délai d'instruction est de trente jours calendaires pour une maison individuelle, une extension ou une transformation de locaux en logements, et de soixante jours calendaires pour un immeuble collectif ou un bâtiment d'activité. Les consultations obligatoires, notamment celles des articles R. 15 et R. 18, s'inscrivent dans ces délais, qui ne peuvent être prorogés. Hors projets soumis aux articles 6 ou 18, le silence à l'échéance vaut accord impératif : le guichet numérique délivre automatiquement, le lendemain à zéro heure, une attestation d'accord tacite immédiatement exécutoire."
+      "texte": "Conformément à l'article 16, le délai d'instruction est de trente jours calendaires pour une maison individuelle, une extension ou une transformation de locaux en logements, et de soixante jours calendaires dans tous les autres cas. Les consultations obligatoires, notamment celles des articles R. 15 et R. 18, s'inscrivent dans ces délais, qui ne peuvent être prorogés. Hors projets soumis aux articles 6 ou 18, le silence à l'échéance vaut accord impératif : le guichet numérique délivre automatiquement, le lendemain à zéro heure, une attestation d'accord tacite immédiatement exécutoire. Le bénéficiaire affiche l'autorisation, expresse ou tacite, sur le terrain, de manière visible de l'extérieur, pendant toute la durée du chantier. L'autorisation est caduque si les travaux ne sont pas entrepris dans un délai de trois ans ou sont interrompus pendant plus d'un an."
     },
     {
       "num": 14,
@@ -201,7 +201,7 @@
       "titre": "Encadrement des avis patrimoniaux (ABF) à cent mètres et quinze jours",
       "art_leg": "Art. 12, Art. 15",
       "base_ue": "Proportionnalité de la protection patrimoniale",
-      "texte": "L'avis conforme de l'architecte des Bâtiments de France mentionné à l'article 12 est strictement limité aux travaux portant sur un monument historique classé ou situés dans son champ de visibilité immédiat dans un rayon maximal de cent mètres tracé sur le plan parcellaire numérique de l'article R. 4. La saisine est transmise automatiquement par le guichet unique dès le dépôt. L'architecte dispose d'un délai de quinze jours calendaires pour émettre un avis motivé, fondé sur des critères objectifs de préservation du monument ; à défaut, son avis est réputé favorable, conformément à l'article 12. Au-delà du rayon de cent mètres, son avis est purement consultatif et ne peut fonder un refus."
+      "texte": "L'avis conforme de l'architecte des Bâtiments de France mentionné à l'article 12 est strictement limité aux travaux portant sur un monument historique classé ou situés dans son champ de visibilité immédiat dans un rayon maximal de cent mètres tracé sur le plan parcellaire numérique de l'article R. 4. La saisine est transmise automatiquement par le guichet unique dès le dépôt. L'architecte dispose d'un délai de quinze jours calendaires pour émettre un avis motivé, fondé sur des critères objectifs de préservation du monument ; à défaut, son avis est réputé favorable, conformément à l'article 12. Dans ce rayon mais hors du champ de visibilité, son avis est purement consultatif et ne peut fonder un refus ; au-delà, il n'est pas requis."
     },
     {
       "num": 16,
@@ -210,7 +210,7 @@
       "titre": "Évaluation des incidences (EIA), participation électronique et permis ENR",
       "art_leg": "Art. 18, Art. 19, Art. 20",
       "base_ue": "Dir. 2011/92/UE (EIA), Aarhus & Dir. (UE) 2023/2413 (RED III)",
-      "texte": "Au titre de l'article 18 et de l'annexe II de la directive 2011/92/UE, sont soumis d'office à évaluation les travaux et constructions créant au moins 40 000 mètres carrés de surface de plancher ou d'emprise au sol et les opérations d'aménagement d'au moins dix hectares ; relèvent du cas par cas, tranché sous trente-cinq jours, ceux créant au moins 10 000 mètres carrés, les opérations de cinq à dix hectares et les aires de stationnement d'au moins cinquante unités. Conformément à l'article 19, la participation du public s'effectue par voie électronique pendant quinze à trente jours, trente jours au moins pour les projets soumis à l'article 18, avec poste d'accès gratuit en mairie. En application de l'article 20, les permis solaires sur structures artificielles sont délivrés sous un à trois mois, le silence valant accord en dessous de cent kilowatts."
+      "texte": "Au titre de l'article 18 et de l'annexe II de la directive 2011/92/UE, sont soumis d'office à évaluation les travaux et constructions créant au moins 40 000 mètres carrés de surface de plancher ou d'emprise au sol et les opérations d'aménagement d'au moins dix hectares ; relèvent du cas par cas, tranché sous trente jours, ceux créant au moins 10 000 mètres carrés, les opérations de cinq à dix hectares et les aires de stationnement d'au moins cinquante unités. Conformément à l'article 19, la participation du public s'effectue par voie électronique pendant quinze à trente jours, au moins trente pour les plans et projets des articles 5 ou 18, avec accès gratuit en mairie. En application de l'article 20, les permis solaires sur structures artificielles sont délivrés sous un à trois mois, le silence valant accord jusqu'à cent kilowatts inclus."
     },
     {
       "num": 17,
@@ -336,7 +336,7 @@
       "titre": "Procédure d'expulsion rapide en cas de squat ou d'impayé",
       "art_leg": "Art. 44",
       "base_ue": "Art. 16 et 17 DDHC (Cons. const. 2023-853 DC)",
-      "texte": "Pour l'application de l'article 44, la demande d'évacuation d'un squat est déposée en ligne auprès du préfet avec la plainte, la preuve de propriété ou de domicile et le constat d'officier de police judiciaire. Le préfet statue sous quarante-huit heures, peut refuser pour un motif impérieux d'intérêt général et prend en compte la situation personnelle et familiale de l'occupant. La mise en demeure de quitter les lieux, d'au moins vingt-quatre heures, est suivie à défaut d'exécution d'une évacuation forcée, sauf référé suspensif jugé sous quarante-huit heures. En cas d'impayé de deux mois, le juge des référés saisi après commandement d'un mois statue sous trente jours. Le refus ou le retard du concours de la force publique ouvre droit à une indemnité couvrant au minimum les loyers et charges échus après un délai de deux mois suivant la réquisition."
+      "texte": "Pour l'application de l'article 44, les demandes d'évacuation et d'expulsion sont présentées et instruites dans les conditions prévues par les articles R. 2, R. 14 et R. 15 du Code des procédures civiles d'exécution minimal et par l'article R. 22 du Code civil minimal."
     },
     {
       "num": 31,
@@ -363,7 +363,7 @@
       "titre": "Intermédiation immobilière libre, logement social recentré et police du péril",
       "art_leg": "Art. 47, Art. 49, Art. 50",
       "base_ue": "Dir. 2006/123/CE (Services) et sécurité publique",
-      "texte": "Conformément à l'article 49 et à la directive 2006/123/CE, l'activité d'intermédiation et de gestion immobilière s'exerce librement sans carte professionnelle ni plafond d'honoraires, sur simple justification d'une assurance de responsabilité civile professionnelle et, en cas de maniement de fonds tiers, d'une garantie financière. En application de l'article 47, les organismes de logement social procèdent tous les trois ans à la vérification numérique des ressources pour les baux nouveaux et vendent librement leurs logements aux occupants sans autorisation préfectorale. Au titre de l'article 50, l'arrêté municipal de mise en sécurité d'un immeuble menaçant ruine intervient après expertise contradictoire strictement ciblée sur le danger physique."
+      "texte": "Conformément à l'article 49 et à la directive 2006/123/CE, l'activité d'intermédiation et de gestion immobilière s'exerce librement sans carte professionnelle ni plafond d'honoraires, sur simple justification d'une assurance de responsabilité civile professionnelle et, en cas de maniement de fonds tiers, d'une garantie financière. En application de l'article 47, les organismes de logement social procèdent tous les trois ans à la vérification numérique des ressources pour les baux nouveaux et vendent librement leurs logements aux occupants sans autorisation préfectorale. Au titre de l'article 50, l'arrêté municipal de mise en sécurité d'un immeuble menaçant ruine intervient après expertise contradictoire strictement ciblée sur le danger physique, sauf en cas de danger imminent."
     },
     {
       "num": 34,
@@ -417,7 +417,7 @@
       "titre": "Abrogation des dispositions réglementaires antérieures et sort des arrêtés",
       "art_leg": "Art. 53, Art. 59, Art. 60",
       "base_ue": "Abrogation intégrale R/D/A (clause de sauvegarde UE art. 59)",
-      "texte": "Conformément à l'article 60, l'ensemble des dispositions réglementaires (parties R, D et A) de l'ancien code de l'urbanisme et de l'ancien code de la construction et de l'habitation est abrogé à la date d'entrée en vigueur du présent code, sous réserve des dispositions de transposition d'un acte de l'Union européenne que l'article 59 maintient en vigueur jusqu'à leur recodification et des règles des plans locaux d'urbanisme maintenues par l'article 60. Les arrêtés techniques, circulaires, annexes réglementaires et formulaires CERFA non repris dans le répertoire unique de l'article R. 2 sont abrogés à l'expiration d'un délai de douze mois à compter de cette même date, sous la même réserve des dispositions de transposition maintenues par l'article 59."
+      "texte": "Conformément à l'article 60, l'ensemble des dispositions réglementaires (parties R, D et A) de l'ancien code de l'urbanisme et de l'ancien code de la construction et de l'habitation est abrogé à la date d'entrée en vigueur du présent code, sous réserve des dispositions de transposition d'un acte de l'Union européenne que l'article 59 maintient en vigueur jusqu'à leur recodification et des dispositions et règles maintenues par l'article 60. Les arrêtés techniques, circulaires, annexes réglementaires et formulaires CERFA non repris dans le répertoire unique de l'article R. 2 sont abrogés à l'expiration d'un délai de douze mois à compter de cette même date, sous la même réserve des dispositions de transposition maintenues par l'article 59."
     },
     {
       "num": 40,
@@ -426,7 +426,7 @@
       "titre": "Entrée en vigueur et régime transitoire des plans et autorisations",
       "art_leg": "Art. 59, Art. 60",
       "base_ue": "Sécurité juridique transitoire",
-      "texte": "La présente partie réglementaire entre en vigueur simultanément avec la partie législative du présent code, douze mois après sa promulgation, conformément à l'article 60. Les baux et autorisations antérieurs demeurent régis par la loi en vigueur lors de leur conclusion ou délivrance, sauf accord des parties ou dispositions immédiatement applicables des articles 31 et 44. Les plans locaux d'urbanisme et documents en tenant lieu demeurent applicables, dans leurs seules dispositions de gabarit, d'implantation, de risques et de protection environnementale, jusqu'à l'approbation du plan parcellaire de la commune et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code."
+      "texte": "La présente partie réglementaire entre en vigueur simultanément avec la partie législative du présent code, douze mois après sa promulgation, sous réserve de l'entrée en vigueur anticipée des articles 40 à 44, conformément à l'article 60. Les baux et autorisations antérieurs demeurent régis par la loi en vigueur lors de leur conclusion ou délivrance, sauf accord des parties ou dispositions immédiatement applicables de l'article 31. Les plans locaux d'urbanisme et documents en tenant lieu demeurent applicables, dans leurs seules dispositions de gabarit, d'implantation, de risques et de protection environnementale, jusqu'à l'approbation du plan parcellaire de la commune et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code."
     }
   ]
 }

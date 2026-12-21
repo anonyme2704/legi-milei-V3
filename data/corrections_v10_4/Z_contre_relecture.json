@@ -1,0 +1,929 @@
+[
+ {
+  "id": "K1-01",
+  "gravite": "important",
+  "constat": "L'article 69 du code pénal punit toute violation d'une peine de 2 ans et 30 000 €, alors que l'article 42 du code de la route punit la conduite malgré suspension ou annulation de 2 ans et 4 500 €. Deux peines pour le même fait lorsque la suspension est judiciaire.",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 69,
+    "ancien": "La violation, par le condamné, des obligations",
+    "nouveau": "Sous réserve des peines prévues par des dispositions spéciales, notamment l'article 42 du Code de la route minimal, la violation, par le condamné, des obligations"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-02",
+  "gravite": "important",
+  "constat": "La conduite « sans permis valide » (article 74, 3 750 €) recouvre la conduite malgré perte de validité, suspension ou annulation, punie de 2 ans par l'article 42 du même code.",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 74,
+    "ancien": "La conduite d'un véhicule sans permis valide",
+    "nouveau": "Hors les cas prévus à l'article 42, la conduite d'un véhicule sans permis valide"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-03",
+  "gravite": "important",
+  "constat": "L'article 91 ouvre l'amende forfaitaire à tous les délits de l'article 74, qui comprend désormais la fausse plaque punie de cinq ans. L'article 14 du code de procédure pénale la réserve aux délits punis de trois ans au plus.",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 91,
+    "ancien": "Les délits des articles 70 et 74 peuvent",
+    "nouveau": "Les délits de l'article 70 et ceux de conduite sans permis ou sans assurance prévus à l'article 74 peuvent"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-04",
+  "gravite": "important",
+  "constat": "La « participation armée » est punie de trois ans, puis de sept ans « en cas de port d'une arme » : deux peines pour le même fait dans la même phrase.",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "La participation armée ou masquée à un attroupement violent",
+    "nouveau": "La participation masquée à un attroupement violent"
+   },
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "portés à sept ans en cas de port d'une arme ou de pillage",
+    "nouveau": "portés à sept ans, même à visage découvert, en cas de port d'une arme ou de pillage"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-05",
+  "gravite": "important",
+  "constat": "Le port d'une arme en manifestation est puni de trois ans, alors que le port d'une arme de catégorie A ou B l'est de sept ans (article 29) et la participation armée à une émeute de sept ans (article 61 du code pénal).",
+  "corrections": [
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 4,
+    "ancien": "puni de trois ans d'emprisonnement et de 45 000 euros d'amende,",
+    "nouveau": "puni de trois ans d'emprisonnement et de 45 000 euros d'amende, sans préjudice des peines plus fortes prévues à l'article 29 du présent code et à l'article 61 du Code pénal minimal,"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-06",
+  "gravite": "important",
+  "constat": "L'article L 27 maintient les règles du service civique et du volontariat international, mais les articles R 1 et R 19 ne réservent que l'article 39. Leurs textes d'application seraient donc abrogés.",
+  "corrections": [
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "R",
+    "article": 19,
+    "ancien": "dans les conditions et jusqu'à la date que fixe cet article.",
+    "nouveau": "dans les conditions et jusqu'à la date que fixe cet article, et de celles prises pour l'application des dispositions que l'article 27 de la partie législative maintient en vigueur, qui demeurent applicables jusqu'au remplacement de ces dispositions."
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "R",
+    "article": 1,
+    "ancien": "dont l'article 39 de la partie législative prévoit le maintien",
+    "nouveau": "dont les articles 27 et 39 de la partie législative prévoient le maintien"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-07",
+  "gravite": "important",
+  "constat": "L'article L 54 maintient désormais l'OFII, l'OFPRA, la CNDA et le droit applicable outre-mer, mais les articles R 1 et R 27 ne réservent que l'article 57. Leur réglementation serait donc abrogée.",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "R",
+    "article": 27,
+    "ancien": "dans les conditions et jusqu'aux dates que fixe cet article.",
+    "nouveau": "dans les conditions et jusqu'aux dates que fixe cet article, et de celles prises pour l'application des dispositions que l'article 54 de la partie législative maintient en vigueur, qui demeurent applicables aussi longtemps que ces dispositions."
+   },
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "R",
+    "article": 1,
+    "ancien": "dont l'article 57 de la partie législative prévoit le maintien",
+    "nouveau": "dont les articles 54 et 57 de la partie législative prévoient le maintien"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-08",
+  "gravite": "mineur",
+  "constat": "Le titre et la première phrase de l'article 54 annoncent une abrogation intégrale, démentie par les dispositions maintenues ajoutées en fin d'article.",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 54,
+    "ancien": "sont intégralement abrogés et remplacés",
+    "nouveau": "sont, sous réserve des dispositions maintenues par le présent article, abrogés et remplacés"
+   },
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 54,
+    "titre": "Abrogation du CESEDA antérieur et dispositions maintenues"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-09",
+  "gravite": "important",
+  "constat": "L'article L 44 réserve désormais les dispositions sur les juridictions commerciales et leurs greffes, transférées avec leurs textes réglementaires par l'article 150 du code de commerce. L'article R 19 ne les excepte pas de l'abrogation.",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "R",
+    "article": 19,
+    "ancien": "qui demeurent applicables aussi longtemps que ces règles.",
+    "nouveau": "qui demeurent applicables aussi longtemps que ces règles ; 3° des dispositions réglementaires relatives aux juridictions commerciales et à leurs greffes, transférées par l'article 150 du Code de commerce minimal."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-10",
+  "gravite": "important",
+  "constat": "La cour d'assises des mineurs n'est composée que de six jurés, sans règle d'appel. L'article 59 du code de procédure pénale prévoit neuf jurés et une majorité de huit voix en appel.",
+  "corrections": [
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "et six jurés, ou statue sans jurés,",
+    "nouveau": "et six jurés, ou neuf en appel ; elle statue sans jurés"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-11",
+  "gravite": "mineur",
+  "constat": "L'article 37 renvoie « l'effacement sur décision de la juridiction » à l'article 20 du code pénal, qui ne prévoit que l'effacement de droit après un délai.",
+  "corrections": [
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "La réhabilitation et l'effacement sur décision de la juridiction demeurent régis par l'article 20 du Code pénal minimal.",
+    "nouveau": "La réhabilitation demeure régie par l'article 20 du Code pénal minimal."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-12",
+  "gravite": "mineur",
+  "constat": "Dans la dernière phrase, « elle » renvoie grammaticalement à la peine et non à l'auteur ou au complice repenti.",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 6,
+    "ancien": "est réduite de moitié lorsqu'elle a permis de faire cesser",
+    "nouveau": "est réduite de moitié lorsque l'auteur ou le complice, en avertissant l'autorité administrative ou judiciaire, a permis de faire cesser"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-13",
+  "gravite": "important",
+  "constat": "Le plafond de 5 % du chiffre d'affaires vise l'article 83 mais pas l'article 72, qui punit le rejet intentionnel de base. L'infraction intentionnelle relève pourtant de la même directive (UE) 2024/1203 (article 7).",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "des articles 51, 57, 58 et 83",
+    "nouveau": "des articles 51, 57, 58, 72 et 83"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-14",
+  "gravite": "mineur",
+  "constat": "Après l'insertion de la phrase sur le tuteur, « Elle n'est possible » ne renvoie plus à la détention provisoire. Le seuil de trois ans contredit aussi l'article 49, qui permet la détention quelle que soit la peine encourue.",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 41,
+    "ancien": "Elle n'est possible qu'en cas de crime",
+    "nouveau": "Sous réserve de l'article 49, la détention provisoire n'est possible qu'en cas de crime"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-15",
+  "gravite": "important",
+  "constat": "La direction d'un gang est punie de vingt ans : l'article 59 l'attribue à la cour criminelle départementale, l'article 60 à la cour d'assises spéciale. L'exception de l'article 59 ne porte que sur les crimes punis de trente ans ou plus et omet les gangs.",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 59,
+    "ancien": "Les crimes punis de quinze à vingt ans sont jugés",
+    "nouveau": "Sous réserve de l'article 60, les crimes punis de quinze à vingt ans sont jugés"
+   },
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 59,
+    "ancien": ", sauf cours d'assises spéciales en matière de terrorisme et de narcotrafic en bande organisée.",
+    "nouveau": "."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K1-16",
+  "gravite": "mineur",
+  "constat": "L'article R 22 parle de « délai de grâce », alors que l'article L 79 qu'il applique prévoit un « délai de paiement ».",
+  "corrections": [
+   {
+    "code": "code_civil_minimal",
+    "partie": "R",
+    "article": 22,
+    "ancien": "accordant un délai de grâce",
+    "nouveau": "accordant un délai de paiement"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-01",
+  "gravite": "important",
+  "constat": "L'article 38, VII, s'applique dès le lendemain de la publication, mais l'article 35 du même code fait entrer tout le code en vigueur six mois après la promulgation, sans exception. Les règles communes (renvois, maintien) risquent donc de ne pas exister quand les premiers codes entrent en vigueur.",
+  "corrections": [
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 35,
+    "ancien": "Le présent code entre en vigueur six mois après sa promulgation.",
+    "nouveau": "Le présent code entre en vigueur six mois après sa promulgation, à l'exception de l'article 38, qui s'applique dès le lendemain de sa publication."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-02",
+  "gravite": "important",
+  "constat": "L'article 38, I, fait revivre toute disposition abrogée sans équivalent dès qu'un texte quelconque s'y réfère, « y compris une peine » : il ranime ainsi ce que les codes suppriment volontairement (préemption des SAFER, ZFE, cotisations obligatoires, délits dépénalisés). Cela contredit ces suppressions et fragilise la clarté de la loi pénale (article 8 de la Déclaration de 1789).",
+  "corrections": [
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 38,
+    "ancien": "y compris lorsqu'elle définit une notion, une procédure ou une peine.",
+    "nouveau": "y compris lorsqu'elle définit une notion, une procédure ou une peine. Il n'en va pas ainsi lorsqu'un code minimal supprime, par une disposition autre que son article d'abrogation générale, la règle, l'autorisation, le prélèvement, l'organisme ou l'infraction en cause : la référence est alors sans effet."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-03",
+  "gravite": "important",
+  "constat": "L'article 38, V, fait prévaloir la règle propre à une matière sur la règle générale, alors que l'article 43 du code des relations entre le public et l'administration fait prévaloir ses garanties (délais, silence, droit à l'erreur) sur les codes sectoriels, sauf dérogation expresse. Les deux clauses de conflit donnent des solutions opposées.",
+  "corrections": [
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 38,
+    "ancien": "la disposition propre à une matière prévaut sur la disposition générale.",
+    "nouveau": "la disposition propre à une matière prévaut sur la disposition générale, sous réserve de l'article 43 du Code des relations entre le public et l'administration minimal."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-04",
+  "gravite": "important",
+  "constat": "L'article 38, IV, maintient les textes de transposition jusqu'à leur remplacement, mais l'article 59 du code de l'environnement les éteint après vingt-quatre mois et l'article 49 du code de l'énergie au 31 décembre 2028 ; par le V du même article 38, ces termes spéciaux l'emporteraient. Une directive resterait alors sans transposition si le texte de remplacement tarde.",
+  "corrections": [
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 38,
+    "ancien": "demeurent en vigueur jusqu'à l'intervention des textes qui les remplacent.",
+    "nouveau": "demeurent en vigueur jusqu'à l'intervention des textes qui les remplacent, même au-delà du terme fixé par un code minimal et nonobstant le V."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-05",
+  "gravite": "mineur",
+  "constat": "L'article 32 limite l'objet du livre IV aux codes abrogés par l'article 34, alors que l'article 38 y a été ajouté pour l'ensemble des codes minimaux.",
+  "corrections": [
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 32,
+    "ajout_fin": "Il fixe en outre, à l'article 38, les dispositions communes à l'ensemble des codes minimaux."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-06",
+  "gravite": "important",
+  "constat": "Les « seuls cas » prévus aux articles 20 et 21 (ce dernier après réquisition) excluent la gestion de fait, que le dernier alinéa de l'article 21 du code des juridictions financières punit pourtant « élus locaux compris », sans réquisition. Les deux codes se contredisent.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "à l'article 21 du même code.",
+    "nouveau": "à l'article 21 du même code. Ils le sont également, comme toute personne, lorsqu'ils s'ingèrent sciemment dans le recouvrement ou le maniement de deniers publics, dans les conditions prévues à ce dernier article."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-07",
+  "gravite": "important",
+  "constat": "L'article 52 ne prévoit aucune aggravation lorsque la négligence grave cause la mort (cinq ans au moins selon la directive 2024/1203, comme à l'article 83 du code pénal) ni en cas de destruction d'un écosystème, et ses peines sont inférieures à celles des articles 72 et 83 pour des faits qui peuvent se recouper. Son titre ne vise en outre que les pollutions intentionnelles, alors que l'article punit la négligence, les déchets et les espèces protégées.",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 52,
+    "ancien": "Les mêmes faits commis par négligence grave sont punis de trois ans d'emprisonnement et de 150 000 euros d'amende.",
+    "nouveau": "Les mêmes faits commis par négligence grave sont punis de trois ans d'emprisonnement et de 150 000 euros d'amende, portés à cinq ans d'emprisonnement lorsqu'ils ont causé la mort d'une personne. Les faits intentionnels qui causent les dommages décrits au 2° de l'article 83 du Code pénal minimal sont punis des peines prévues à ce 2°."
+   },
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 52,
+    "ancien": "lorsque les faits intentionnels ont causé la mort d'une personne.",
+    "nouveau": "lorsque les faits intentionnels ont causé la mort d'une personne. Lorsque les faits sont aussi réprimés par les articles 72 et 83 du Code pénal minimal, seules les peines de ces articles sont applicables."
+   },
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 52,
+    "titre": "Sanctions pénales des atteintes graves à l'environnement"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-08",
+  "gravite": "mineur",
+  "constat": "Énumération cassée : il manque une virgule et « en » entre « véhicules hors d'usage » et « produits plastique ».",
+  "corrections": [
+   {
+    "code": "code_environnement_minimal",
+    "partie": "L",
+    "article": 45,
+    "ancien": "véhicules hors d'usage produits plastique à usage unique",
+    "nouveau": "véhicules hors d'usage, produits en plastique à usage unique"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-09",
+  "gravite": "important",
+  "constat": "L'article 10 modifié maintient les règles de gabarit et d'implantation des plans de sauvegarde jusqu'au plan parcellaire, alors que l'article 51 répute non écrite toute mention de ces plans et que l'article R. 22 les retire des servitudes, sans réserve.",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "leur mention dans les documents d'urbanisme est réputée non écrite.",
+    "nouveau": "leur mention dans les documents d'urbanisme est réputée non écrite, sous réserve des dispositions que l'article 10 maintient jusqu'à l'approbation du plan parcellaire."
+   },
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "R",
+    "article": 22,
+    "ancien": "sont retirés de la liste des servitudes d'utilité publique annexées aux documents d'urbanisme ;",
+    "nouveau": "sont retirés de la liste des servitudes d'utilité publique annexées aux documents d'urbanisme, sous réserve des dispositions maintenues par l'article 10 ;"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-10",
+  "gravite": "important",
+  "constat": "L'article 11 du code du patrimoine laisse poser les enseignes en centre ancien sur simple déclaration, alors que l'article 11 du code de l'environnement les soumet à l'autorisation du maire autour des monuments classés et dans les sites classés ou inscrits. Même enseigne, deux régimes.",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 11,
+    "ancien": "sur simple déclaration en mairie, dans le respect",
+    "nouveau": "sur simple déclaration en mairie, sous réserve de l'autorisation prévue pour les enseignes à l'article 11 du Code de l'environnement minimal, dans le respect"
+   },
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "R",
+    "article": 6,
+    "ancien": "Les travaux peuvent être entrepris dès le dépôt de la déclaration,",
+    "nouveau": "Sauf lorsque l'enseigne est soumise à l'autorisation mentionnée à l'article 11, les travaux peuvent être entrepris dès le dépôt de la déclaration,"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-11",
+  "gravite": "mineur",
+  "constat": "L'article R. 33 exige toujours une expertise contradictoire avant tout arrêté de mise en sécurité, alors que l'article 50 modifié en dispense le danger imminent. Le titre de l'article 50 n'annonce ni l'insalubrité ni la carence des copropriétés, désormais réglées par lui.",
+  "corrections": [
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "R",
+    "article": 33,
+    "ancien": "strictement ciblée sur le danger physique.",
+    "nouveau": "strictement ciblée sur le danger physique, sauf en cas de danger imminent."
+   },
+   {
+    "code": "code_urba_construction_minimal",
+    "partie": "L",
+    "article": 50,
+    "titre": "Police des immeubles menaçant ruine ou insalubres et copropriétés en carence"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-12",
+  "gravite": "mineur",
+  "constat": "La destruction volontaire d'un bien public est punie deux fois : par l'article 50 du code pénal (deux ans, cinq en réunion, dix en cas d'incendie) et par l'article 41, à deux ans sans aggravation. Un renvoi suffit.",
+  "corrections": [
+   {
+    "code": "code_cg3p_minimal",
+    "partie": "L",
+    "article": 41,
+    "ancien": "Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait de détruire volontairement un bien du domaine public. Encourt les mêmes peines le fait,",
+    "nouveau": "La destruction volontaire d'un bien du domaine public est punie des peines prévues à l'article 50 du Code pénal minimal. Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait,"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-13",
+  "gravite": "mineur",
+  "constat": "La première phrase impose le contradictoire préalable à tout « refus », la deuxième l'exclut désormais lorsqu'il est statué sur une demande, et l'article R. 6 a retiré le refus de la liste.",
+  "corrections": [
+   {
+    "code": "code_crpa_minimal",
+    "partie": "L",
+    "article": 10,
+    "ancien": "Toute décision individuelle défavorable, sanction, refus ou retrait de droit est précédée d'une procédure contradictoire d'au moins quinze jours et motivée de manière précise en fait et en droit, à peine de nullité.",
+    "nouveau": "Toute décision individuelle défavorable, y compris un refus, une sanction ou un retrait de droit, est motivée de manière précise en fait et en droit et, sous les réserves qui suivent, précédée d'une procédure contradictoire d'au moins quinze jours, à peine de nullité."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-14",
+  "gravite": "mineur",
+  "constat": "Titre devenu faux : le délai de soixante jours ne concerne plus les projets stratégiques mais les seules décisions d'éloignement, et le texte parle d'un délai cible.",
+  "corrections": [
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 13,
+    "titre": "Délai cible de jugement : six mois au fond, soixante jours en matière d'éloignement"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-15",
+  "gravite": "mineur",
+  "constat": "L'article 46 modifié confie au comité des sanctions du régulateur tout manquement au code, tandis que l'article 51 modifié confie au ministre la sanction de l'obligation d'incorporation des carburants. Deux autorités sont compétentes pour le même manquement.",
+  "corrections": [
+   {
+    "code": "code_energie_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "Le ministre chargé de l'énergie peut sanctionner tout manquement,",
+    "nouveau": "Par dérogation au 1 de l'article 46, le ministre chargé de l'énergie est seul compétent pour sanctionner tout manquement à cette obligation,"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-16",
+  "gravite": "mineur",
+  "constat": "L'article R. 2 fait courir le délai du plan simple de gestion dès le dépôt « conformément à l'article 3 », alors que cet article le fait courir de la réception du dossier complet.",
+  "corrections": [
+   {
+    "code": "code_forestier_minimal",
+    "partie": "R",
+    "article": 2,
+    "ancien": "à compter du dépôt du dossier complet ou, pour le plan simple de gestion, à compter du dépôt, conformément à l'article 3.",
+    "nouveau": "à compter de la réception du dossier complet, apprécié conformément à l'article 3."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-17",
+  "gravite": "important",
+  "constat": "L'article 38 décrit le premier tour départemental mais ne dit pas quels binômes accèdent au second, et l'abrogation de l'ancien code ne maintient pas cette règle ; la dernière phrase ne vise que les listes régionales.",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 38,
+    "ancien": "la majorité absolue des suffrages exprimés et le quart des électeurs inscrits.",
+    "nouveau": "la majorité absolue des suffrages exprimés et le quart des électeurs inscrits. Les conditions d'accès au second tour prévues à l'article 35 sont applicables aux binômes."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-18",
+  "gravite": "mineur",
+  "constat": "Les articles 54 modifiés du code électoral et du code rural maintiennent de nouvelles dispositions antérieures, mais les articles R. 23 et R. 25 abrogent leur partie réglementaire en n'énumérant que les anciens maintiens. Il manque aussi au code rural les articles relatifs à la profession vétérinaire (article 28).",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "R",
+    "article": 23,
+    "ancien": "sous réserve des dispositions prises pour l'application des dispositions organiques que les articles 12 et 54 maintiennent en vigueur,",
+    "nouveau": "sous réserve de celles qui portent sur les matières que l'article 54 maintient en vigueur ou qui sont prises pour l'application des dispositions organiques mentionnées aux articles 12 et 54,"
+   },
+   {
+    "code": "code_electoral_minimal",
+    "partie": "R",
+    "article": 1,
+    "ancien": "sous réserve de ceux qui appliquent les dispositions organiques maintenues par les articles 12 et 54 ;",
+    "nouveau": "sous réserve de ceux qui appliquent les dispositions maintenues par les articles 12 et 54 ;"
+   },
+   {
+    "code": "code_rural_minimal",
+    "partie": "R",
+    "article": 25,
+    "ancien": "sous réserve de celles que les articles 46, 52, 53 et 54",
+    "nouveau": "sous réserve de celles que les articles 28, 46, 52, 53 et 54"
+   },
+   {
+    "code": "code_rural_minimal",
+    "partie": "R",
+    "article": 25,
+    "ancien": "dans les conditions et jusqu'à la date de convergence prévues à l'article 46.",
+    "nouveau": "dans les conditions et jusqu'à la date de convergence prévues à l'article 46 ; 5° les dispositions réglementaires prises pour l'application des articles que les articles 28 et 54 maintiennent en vigueur, relatifs à l'ordre et aux actes des vétérinaires, à l'Agence de services et de paiement, à l'Institut national de l'origine et de la qualité et aux animaux dangereux et errants."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-19",
+  "gravite": "mineur",
+  "constat": "Titre devenu faux : l'article ne traite plus du compte personnel de formation.",
+  "corrections": [
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 30,
+    "titre": "Formation professionnelle dans les conditions du droit commun"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K2-20",
+  "gravite": "mineur",
+  "constat": "Les articles 20 et 24 renvoient au « second alinéa de l'article 8 », qui n'a qu'un seul alinéa : le motif d'exclusion et le rejet de l'offre anormalement basse visent un texte introuvable.",
+  "corrections": [
+   {
+    "code": "code_commande_publique_minimal",
+    "partie": "L",
+    "article": 20,
+    "ancien": "aux obligations mentionnées au second alinéa de l'article 8.",
+    "nouveau": "aux obligations environnementales, sociales et de droit du travail mentionnées à l'article 8."
+   },
+   {
+    "code": "code_commande_publique_minimal",
+    "partie": "L",
+    "article": 24,
+    "ancien": "aux obligations mentionnées au second alinéa de l'article 8.",
+    "nouveau": "aux obligations environnementales, sociales et de droit du travail mentionnées à l'article 8."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-01",
+  "gravite": "important",
+  "constat": "L'ajout à l'article 57 fait du préfet l'autorité compétente pour tous les autres articles, donc pour la reconnaissance du handicap et l'allocation des articles 25 et 28 (R. 13). L'article 8 du Code de l'éducation minimal confie ces décisions à la CDAPH, dont le maintien n'est pas repris par le CASF minimal, qui abroge ses articles.",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "pour l'application des articles 14, 16 et 21, et le préfet",
+    "nouveau": "pour l'application des articles 14, 16 et 21, la commission des droits et de l'autonomie des personnes handicapées pour l'application des articles 25 et 28, et le préfet"
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 56,
+    "ancien": "10° aux mandataires judiciaires à la protection des majeurs.",
+    "nouveau": "10° aux mandataires judiciaires à la protection des majeurs ; 11° à la commission des droits et de l'autonomie des personnes handicapées (anciens articles L. 146-9 et L. 241-5 à L. 241-11)."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-02",
+  "gravite": "important",
+  "constat": "La réécriture du I rend justiciable « tout membre […] d'un exécutif local », alors que le III n'admet les élus locaux que dans les cas prévus par la loi. Le droit repris (L. 131-1, 1°, et L. 131-2 CJF) vise les membres du cabinet, non les élus eux-mêmes.",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "tout membre d'un cabinet ministériel ou d'un exécutif local",
+    "nouveau": "tout membre du cabinet d'un ministre ou d'un exécutif local"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-03",
+  "gravite": "mineur",
+  "constat": "La gestion de fait, greffée à l'article 21, renvoie à l'amende de l'article 15, dont le plafond passe de six à douze mois « dans le seul cas de l'article 21 » : deux plafonds sont possibles pour le même fait. Le droit actuel (L. 131-18 CJF) retient six mois.",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "Est passible de l'amende prévue à l'article 15 toute personne",
+    "nouveau": "Est passible de l'amende prévue à l'article 15, dans la limite de six mois de rémunération, toute personne"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-04",
+  "gravite": "important",
+  "constat": "La liste des exceptions au secret bancaire ne cite que le CGI et le Code des douanes minimaux. Elle contredit l'article 45 du Code de la sécurité sociale minimal (droit de communication auprès des banques) et l'article 10 du Code des procédures civiles d'exécution minimal (fichier des comptes).",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 38,
+    "ancien": "prévues par le Code général des impôts minimal et le Code des douanes minimal",
+    "nouveau": "prévues par le Code général des impôts minimal ou par un autre code minimal"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-05",
+  "gravite": "mineur",
+  "constat": "Le renvoi corrigé affirme que l'article 31 du CPCE minimal protège aussi les personnes morales. Cet article ne vise que « l'abonné personne physique ».",
+  "corrections": [
+   {
+    "code": "code_conso_minimal",
+    "partie": "L",
+    "article": 18,
+    "ancien": "du Code des postes et des communications électroniques minimal, qui protège aussi les personnes morales.",
+    "nouveau": "du Code des postes et des communications électroniques minimal."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-06",
+  "gravite": "important",
+  "constat": "L'article énonce que « seuls » la mise en danger, la fraude aux examens et l'escroquerie restent pénalement sanctionnés, puis l'ajout final crée une amende de 7 500 euros pour manquement à l'obligation d'instruction. La peine nouvelle contredit la liste limitative.",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 50,
+    "ancien": "seuls demeurant pénalement sanctionnés la mise en danger",
+    "nouveau": "seuls demeurant pénalement sanctionnés, outre le manquement à l'obligation d'instruction puni au présent article, la mise en danger"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-07",
+  "gravite": "mineur",
+  "constat": "L'article 27 n'a qu'un alinéa : « la méconnaissance du présent alinéa » punit donc aussi le défaut de qualification, même bénévole, déjà puni par l'article 48, 2°, pour le seul exercice rémunéré. Le champ de l'infraction est incertain.",
+  "corrections": [
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "La méconnaissance du présent alinéa est punie",
+    "nouveau": "Le fait d'exercer malgré cette incapacité ou cette interdiction, ou de ne pas faire procéder à cette vérification, est puni"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-08",
+  "gravite": "important",
+  "constat": "L'article 59 n'excepte de l'abrogation que les dispositions maintenues par l'article 61. Or les corrections maintiennent aussi des articles de l'ancien code aux articles 5 (vaccination), 49 (ANSES) et 55 (comités de protection des personnes, CCNE).",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 59,
+    "ancien": "à l'exception des dispositions maintenues par l'article 61.",
+    "nouveau": "à l'exception des dispositions maintenues par les articles 5, 49, 55 et 61."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-09",
+  "gravite": "mineur",
+  "constat": "L'article 54 n'excepte que l'article 56, alors que l'article 13 corrigé maintient désormais l'article L. 911-4 du code antérieur (responsabilité de l'État substituée à celle des enseignants).",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 54,
+    "ancien": "Sous réserve de l'article 56,",
+    "nouveau": "Sous réserve des articles 13 et 56,"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-10",
+  "gravite": "important",
+  "constat": "L'article 44 abroge « intégralement » le Code de la recherche, alors que l'article 46 corrigé maintient ses dispositions instituant le CEA, le CNES et l'ANR. Aucune réserve ne raccorde les deux textes.",
+  "corrections": [
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 44,
+    "ancien": "Les 1 027 articles du Code de la recherche",
+    "nouveau": "Sous réserve de l'article 46, les 1 027 articles du Code de la recherche"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-11",
+  "gravite": "mineur",
+  "constat": "L'article 54 n'excepte de l'abrogation intégrale que les articles antidopage du code du sport. L'article 23 corrigé maintient pourtant les articles L. 342-20 et suivants du code du tourisme (servitudes de pistes).",
+  "corrections": [
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 54,
+    "ancien": "aux contrôles et à la procédure disciplinaire.",
+    "nouveau": "aux contrôles et à la procédure disciplinaire, ainsi que les articles L. 342-20 et suivants du code du tourisme, dans les conditions de l'article 23."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-12",
+  "gravite": "mineur",
+  "constat": "L'abrogation du paragraphe 1 ne réserve que l'article 149 et le présent paragraphe. Les corrections maintiennent aussi des articles de l'ancien code à l'article 101 (Haute autorité de l'audit) et à l'article 151, paragraphe 3 (L. 631-8 et L. 632-1 à L. 632-4).",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 150,
+    "ancien": "sous réserve de l'article 149, paragraphe 2, et du présent paragraphe.",
+    "nouveau": "sous réserve de l'article 101, paragraphe 2, de l'article 149, paragraphe 2, de l'article 151, paragraphe 3, et du présent paragraphe."
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-13",
+  "gravite": "mineur",
+  "constat": "L'ajout maintient les articles L. 130 à L. 136 comme relatifs à l'Autorité de régulation. L'article L. 136 en vigueur porte sur la réserve citoyenne du numérique ; la série relative à l'Autorité s'arrête à L. 135.",
+  "corrections": [
+   {
+    "code": "code_cpce_minimal",
+    "partie": "L",
+    "article": 49,
+    "ancien": "les articles L. 130 à L. 136 du code antérieur",
+    "nouveau": "les articles L. 130 à L. 135 du code antérieur"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-14",
+  "gravite": "mineur",
+  "constat": "Le titre annonce un sursis sans garantie jusqu'à 50 000 €, alors que le texte corrigé et l'article 52 fixent le seuil à 100 000 €.",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "R",
+    "article": 28,
+    "titre": "Sursis de paiement de plein droit sans garantie en dessous de 100 000 € et encadrement des SATD"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-15",
+  "gravite": "mineur",
+  "constat": "Le titre annonce un barème des frais exposés, que les corrections ont supprimé des articles 56 et R. 30.",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "R",
+    "article": 30,
+    "titre": "Remboursement des frais exposés, médiation fiscale indépendante et transaction"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-16",
+  "gravite": "mineur",
+  "constat": "Le titre promet un recours « en soixante jours ». Le texte corrigé ne fixe plus aucun délai de jugement, seulement un délai de saisine de deux mois.",
+  "corrections": [
+   {
+    "code": "code_cibs_minimal",
+    "partie": "L",
+    "article": 41,
+    "titre": "Juridiction compétente et délai de recours"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-17",
+  "gravite": "mineur",
+  "constat": "Le titre annonce « cinq lignes lisibles ». Le texte renvoie désormais aux mentions de l'article 52 du Code du travail minimal, qui en compte six.",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 52,
+    "titre": "Simplification radicale du bulletin de paie"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-18",
+  "gravite": "mineur",
+  "constat": "Le renvoi vise le « dernier alinéa de l'article 18 », qui ne comporte qu'un alinéa. L'indemnisation des accidents du travail en est la dernière phrase.",
+  "corrections": [
+   {
+    "code": "code_assurances_minimal",
+    "partie": "L",
+    "article": 22,
+    "ancien": "La mission prévue au dernier alinéa de l'article 18",
+    "nouveau": "La mission prévue à la dernière phrase de l'article 18"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ },
+ {
+  "id": "K3-19",
+  "gravite": "mineur",
+  "constat": "La Haute Autorité de santé est fusionnée dans l'Autorité nationale de sécurité sanitaire, et l'article 49 corrigé du Code de la santé publique minimal ne transpose les références que « dans les dispositions maintenues en vigueur ». Le panier de soins continue donc de dépendre de l'avis d'un organisme disparu.",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 13,
+    "ancien": "après avis de la Haute Autorité de santé",
+    "nouveau": "après avis de l'autorité mentionnée à l'article 49 du Code de la santé publique minimal"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "R",
+    "article": 6,
+    "ancien": "après avis de la Haute Autorité de santé",
+    "nouveau": "après avis de l'autorité mentionnée à l'article 49 du Code de la santé publique minimal"
+   }
+  ],
+  "decision": "contre_relecture_appliquee"
+ }
+]

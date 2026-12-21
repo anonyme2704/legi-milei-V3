@@ -35,6 +35,7 @@ from code_travail_minimal.amendements_v3_3 import AMENDEMENTS_V33
 from code_travail_minimal.amendements_v4 import AMENDEMENTS_V4
 from code_travail_minimal.amendements_v4_1 import AMENDEMENTS_V41
 from code_travail_minimal.amendements_v4_2 import AMENDEMENTS_V42
+from code_travail_minimal.amendements_v10_4 import AMENDEMENTS_V104
 from code_travail_minimal.exigences_ue import EXIGENCES, SOUPLESSES
 from code_travail_minimal.risques_residuels import RISQUES
 
@@ -105,7 +106,7 @@ def merge_v1_v2() -> tuple[list[dict], list[dict]]:
         })
         v1[num] = after
     # V3 : opérations (remplacement de champs, remplacements dans le texte, ajouts, nouveaux articles)
-    for version, num, amd in [("V3", n, x) for n, x in sorted(AMENDEMENTS_V3.items())] + [("V3.1", n, x) for n, x in sorted(AMENDEMENTS_V31.items())] + [("V3.2", n, x) for n, x in sorted(AMENDEMENTS_V32.items())] + [("V3.3", n, x) for n, x in sorted(AMENDEMENTS_V33.items())] + [("V4.0", n, x) for n, x in sorted(AMENDEMENTS_V4.items())] + [("V4.1", n, x) for n, x in sorted(AMENDEMENTS_V41.items())] + [("V4.2", n, x) for n, x in sorted(AMENDEMENTS_V42.items())]:
+    for version, num, amd in [("V3", n, x) for n, x in sorted(AMENDEMENTS_V3.items())] + [("V3.1", n, x) for n, x in sorted(AMENDEMENTS_V31.items())] + [("V3.2", n, x) for n, x in sorted(AMENDEMENTS_V32.items())] + [("V3.3", n, x) for n, x in sorted(AMENDEMENTS_V33.items())] + [("V4.0", n, x) for n, x in sorted(AMENDEMENTS_V4.items())] + [("V4.1", n, x) for n, x in sorted(AMENDEMENTS_V41.items())] + [("V4.2", n, x) for n, x in sorted(AMENDEMENTS_V42.items())] + [("V10.4", n, x) for n, x in sorted(AMENDEMENTS_V104.items())]:
         before = v1.get(num)
         after = dict(before) if before else {"sources_ue": [], "sources_const_juris": [], "replaces_old": "", "surtranspositions_supprimees": ""}
         for k, v in amd.items():
@@ -385,7 +386,7 @@ def build_concordance_table(inv: dict) -> list[dict]:
             "new_articles_range": "Art. 96–103 (et 17–18)",
             "new_articles_count": 4,
             "destination": "Recentrage sécurité/fraude + droit à l'erreur + dépénalisation",
-            "key_eliminations": "Fin des contraventions bureaucratiques et du délit d'entrave pénal ; droit à l'erreur impératif avant sanction ; échevinage judiciaire (cible 6 mois).",
+            "key_eliminations": "Fin des contraventions bureaucratiques et du délit d'entrave pénal ; droit à l'erreur impératif avant sanction ; juges du travail professionnels (cible 6 mois).",
         },
     ]
     return rows

@@ -26,7 +26,11 @@ ARTICLES: list[dict] = [
         "titre": "Mesures éducatives applicables de dix à treize ans",
         "nature": "Souverain",
         "base": "Fin de l'angle mort judiciaire 10-13 ans",
-        "texte": "Le mineur âgé de dix à treize ans dont le discernement a été établi conformément à l'article 2 et qui a commis un crime, des violences ayant entraîné une incapacité totale de travail supérieure à huit jours, un trafic de stupéfiants ou des dégradations réitérées ne peut faire l'objet que de mesures éducatives. Le juge des enfants peut ordonner, par décision motivée au regard de la nécessité et de la proportionnalité, une mesure éducative judiciaire comportant réparation, interdiction de paraître ou interdiction d'aller et venir entre vingt-deux heures et six heures, pour une durée maximale d'un an, ou un placement en établissement éducatif non fermé pour une durée maximale de six mois renouvelable une fois. Aucune mesure privative de liberté ni placement en centre éducatif fermé ne peut être prononcé avant treize ans.",
+        "texte": (
+            "Le mineur âgé de dix à treize ans dont le discernement a été établi conformément à l'article 2 et qui a commis un crime, des violences ayant entraîné une incapacité totale de travail supérieure à huit jours, un trafic de stupéfiants ou des dégradations réitérées ne peut faire l'objet que de mesures éducatives. "
+            "Le juge des enfants peut ordonner, par décision motivée au regard de la nécessité et de la proportionnalité, une mesure éducative judiciaire comportant réparation, interdiction de paraître ou interdiction d'aller et venir entre vingt-deux heures et six heures, pour une durée maximale d'un an, ou un placement en établissement éducatif non fermé pour une durée maximale de six mois renouvelable une fois. "
+            "Hors la retenue prévue à l'article 13, aucune mesure privative de liberté ni placement en centre éducatif fermé ne peut être prononcé avant treize ans."
+        ),
     },
     {
         "num": 4,
@@ -34,7 +38,13 @@ ARTICLES: list[dict] = [
         "titre": "Principe d'atténuation de la peine et exceptions dès seize ans",
         "nature": "Constitutionnel",
         "base": "PFRLR CC 2002-461 DC — Fermeté encadrée",
-        "texte": "La responsabilité pénale des mineurs fait l'objet d'une atténuation en fonction de l'âge : la peine privative de liberté encourue est réduite de moitié pour les mineurs de treize à seize ans. Pour les mineurs de plus de seize ans, cette atténuation est susceptible d'être écartée dans les conditions de l'article 21.",
+        "texte": (
+            "La responsabilité pénale des mineurs fait l'objet d'une atténuation en fonction de l'âge : "
+            "la peine privative de liberté encourue est réduite de moitié pour les mineurs de treize à dix-huit ans ; "
+            "la réclusion criminelle à perpétuité est ramenée à vingt ans. "
+            "L'amende ne peut excéder la moitié de l'amende encourue ni 7 500 euros. "
+            "Pour les mineurs de plus de seize ans, cette atténuation est susceptible d'être écartée dans les conditions de l'article 21."
+        ),
     },
     {
         "num": 5,
@@ -42,7 +52,14 @@ ARTICLES: list[dict] = [
         "titre": "Détermination de l'âge et fraude à la minorité",
         "nature": "Souverain",
         "base": "Lutte contre la fraude à la minorité",
-        "texte": "La minorité s'apprécie au jour des faits. En cas de doute sérieux sur l'âge d'une personne se déclarant mineure, le procureur ou le juge peut ordonner tout examen d'état civil et vérification biométrique européenne ; les examens radiologiques osseux ne peuvent être ordonnés qu'en l'absence de documents d'identité valables et lorsque l'âge allégué n'est pas vraisemblable, sur décision de l'autorité judiciaire et avec le consentement de l'intéressé, dans les conditions de l'article 388 du code civil. Leurs conclusions précisent la marge d'erreur et ne peuvent à elles seules établir la majorité ; le doute profite à l'intéressé. Le refus de s'y soumettre ne peut à lui seul fonder la majorité.",
+        "texte": (
+            "La minorité s'apprécie au jour des faits. "
+            "En cas de doute sérieux sur l'âge d'une personne se déclarant mineure, le procureur ou le juge peut ordonner tout examen d'état civil et vérification biométrique européenne ; "
+            "les examens radiologiques osseux ne peuvent être ordonnés qu'en l'absence de documents d'identité valables et lorsque l'âge allégué n'est pas vraisemblable, sur décision de l'autorité judiciaire et avec le consentement de l'intéressé, dans les conditions de l'article 21 du Code civil minimal. "
+            "Leurs conclusions précisent la marge d'erreur et ne peuvent à elles seules établir la majorité ; "
+            "le doute profite à l'intéressé. "
+            "Le refus de s'y soumettre ne peut à lui seul fonder la majorité."
+        ),
     },
     {
         "num": 6,
@@ -66,7 +83,13 @@ ARTICLES: list[dict] = [
         "titre": "Composition du tribunal pour enfants et de la cour d'assises",
         "nature": "Souverain",
         "base": "Simplification organique",
-        "texte": "Le tribunal pour enfants est présidé par un juge des enfants assisté de deux assesseurs désignés dans les conditions des articles L. 251-3 et L. 251-4 du code de l'organisation judiciaire et récusables dans les conditions de l'article 668 du code de procédure pénale. La cour d'assises des mineurs comprend trois magistrats professionnels dont au moins deux juges des enfants et six jurés, ou statue sans jurés, dans les conditions de l'article 706-25 du code de procédure pénale, pour les crimes mentionnés aux articles 706-16 et 706-27 du code de procédure pénale.",
+        "texte": (
+            (
+                "Le tribunal pour enfants est présidé par un juge des enfants assisté de deux assesseurs désignés dans les conditions législatives maintenues par l'article 44 du Code de l'organisation judiciaire minimal et récusables dans les conditions de l'article 10 du même code. "
+                "La cour d'assises des mineurs comprend trois magistrats professionnels dont au moins deux juges des enfants et six jurés, ou neuf en appel ; "
+                "elle statue sans jurés pour les crimes mentionnés à l'article 60 du Code de procédure pénale minimal."
+            )
+        ),
     },
     {
         "num": 9,
@@ -82,7 +105,10 @@ ARTICLES: list[dict] = [
         "titre": "Articulation avec le Code pénal et la procédure pénale",
         "nature": "Souverain",
         "base": "Unité du bloc pénal",
-        "texte": "Sous réserve des règles propres au présent code, le code pénal, le code de procédure pénale et le code pénitentiaire, dans leur rédaction en vigueur, s'appliquent aux mineurs. Les mesures d'assistance éducative demeurent régies par les articles 375 à 375-9 du code civil.",
+        "texte": (
+            "Sous réserve des règles propres au présent code, le code pénal, le code de procédure pénale et le code pénitentiaire, dans leur rédaction en vigueur, s'appliquent aux mineurs. "
+            "Les mesures d'assistance éducative demeurent régies par l'article 16 du Code civil minimal."
+        ),
     },
 
     # === LIVRE II : ENQUETE, GARANTIES UE 2016/800 & JUGEMENT RAPIDE (Art. 11 à 19) ===
@@ -92,7 +118,12 @@ ARTICLES: list[dict] = [
         "titre": "Droit à l'information du mineur et des parents",
         "nature": "UE",
         "base": "Dir. (UE) 2016/800, art. 4 & 5",
-        "texte": "Conformément à la directive (UE) 2016/800, tout mineur suspecté ou poursuivi ainsi que le titulaire de la responsabilité parentale sont immédiatement informés, dans un langage simple et accessible, des faits reprochés, du droit au silence, du droit à l'assistance d'un avocat et des garanties procédurales applicables. Le mineur a le droit d'être accompagné du titulaire de la responsabilité parentale, ou à défaut d'un adulte approprié désigné par le juge, durant les audiences et, sauf intérêt contraire de l'enfant ou atteinte à la procédure, lors des auditions. Il comparaît en personne à son procès ; en cas d'absence, il bénéficie d'un nouveau procès conformément à l'article 379-4 du code de procédure pénale.",
+        "texte": (
+            "Conformément à la directive (UE) 2016/800, tout mineur suspecté ou poursuivi ainsi que le titulaire de la responsabilité parentale sont immédiatement informés, dans un langage simple et accessible, des faits reprochés, du droit au silence, du droit à l'assistance d'un avocat et des garanties procédurales applicables. "
+            "Le mineur a le droit d'être accompagné du titulaire de la responsabilité parentale, ou à défaut d'un adulte approprié désigné par le juge, durant les audiences et, sauf intérêt contraire de l'enfant ou atteinte à la procédure, lors des auditions. "
+            "Il comparaît en personne à son procès ; "
+            "en cas d'absence, il bénéficie d'un nouveau procès dans les conditions de l'article 70 du Code de procédure pénale minimal."
+        ),
     },
     {
         "num": 12,
@@ -108,7 +139,13 @@ ARTICLES: list[dict] = [
         "titre": "Retenue et garde à vue du mineur",
         "nature": "UE",
         "base": "Dir. (UE) 2016/800, art. 4 à 9",
-        "texte": "Le mineur de treize ans et plus peut être placé en garde à vue pour vingt-quatre heures, renouvelable une fois sur autorisation du parquet pour les infractions punies d'au moins cinq ans d'emprisonnement. Conformément à la directive (UE) 2016/800, les auditions de tout mineur suspect, y compris hors garde à vue lorsque l'infraction est punie d'emprisonnement, font l'objet d'un enregistrement audiovisuel. Un examen médical est de droit et le titulaire de la responsabilité parentale ainsi que l'avocat sont avisés sans délai.",
+        "texte": (
+            "Le mineur de treize ans et plus peut être placé en garde à vue pour vingt-quatre heures, renouvelable une fois sur autorisation du parquet pour les infractions punies d'au moins cinq ans d'emprisonnement. "
+            "Conformément à la directive (UE) 2016/800, les auditions de tout mineur suspect, y compris hors garde à vue lorsque l'infraction est punie d'emprisonnement, font l'objet d'un enregistrement audiovisuel. "
+            "Un examen médical est de droit et le titulaire de la responsabilité parentale ainsi que l'avocat sont avisés sans délai. "
+            "Le mineur de dix à treize ans soupçonné, sur indices graves ou concordants, d'un crime ou d'un délit puni d'au moins cinq ans d'emprisonnement peut, à titre exceptionnel, être retenu par un officier de police judiciaire avec l'accord préalable et sous le contrôle d'un magistrat, pour le temps strictement nécessaire à son audition et à sa remise à ses représentants légaux, sans excéder douze heures ; "
+            "les droits prévus au présent article et à l'article 12 lui sont applicables."
+        ),
     },
     {
         "num": 14,
@@ -174,7 +211,10 @@ ARTICLES: list[dict] = [
         "titre": "Écartement de l'excuse de minorité dès seize ans",
         "nature": "Constitutionnel",
         "base": "Fermeté constitutionnelle (CC 2002-461 DC)",
-        "texte": "Pour le mineur âgé de seize ans révolus au moment des faits, la juridiction peut, par décision spécialement motivée au regard des circonstances de l'infraction, de la personnalité du mineur et de sa situation, écarter l'atténuation de peine lorsqu'il est déclaré coupable d'un crime, d'une atteinte volontaire à l'intégrité physique punie d'au moins cinq ans d'emprisonnement, d'un délit commis en bande organisée ou relevant des articles 222-34 à 222-39 du code pénal, d'un port d'arme de catégorie A ou B, ou d'un délit commis en état de récidive légale. Le tribunal pour enfants statue en formation collégiale.",
+        "texte": (
+            "Pour le mineur âgé de seize ans révolus au moment des faits, la juridiction peut, par décision spécialement motivée au regard des circonstances de l'infraction, de la personnalité du mineur et de sa situation, écarter l'atténuation de peine lorsqu'il est déclaré coupable d'un crime, d'une atteinte volontaire à l'intégrité physique punie d'au moins cinq ans d'emprisonnement, d'un délit commis en bande organisée ou prévu à l'article 33 du Code pénal minimal, d'un port d'arme de catégorie A ou B, ou d'un délit commis en état de récidive légale. "
+            "Le tribunal pour enfants statue en formation collégiale."
+        ),
     },
     {
         "num": 22,
@@ -190,7 +230,10 @@ ARTICLES: list[dict] = [
         "titre": "Interdictions de paraître, confiscation et réparation",
         "nature": "Souverain",
         "base": "Frapper les réseaux et réparer",
-        "texte": "Toute condamnation pour trafic, violences urbaines ou dégradations s'accompagne de la confiscation systématique des téléphones, véhicules, espèces et avoirs utilisés ou tirés de l'infraction, ainsi que d'une interdiction de paraître dans la commune ou le quartier des faits pour une durée pouvant atteindre trois ans.",
+        "texte": (
+            "Toute condamnation pour trafic, violences urbaines ou dégradations s'accompagne, sauf décision spécialement motivée au regard des circonstances et de la situation du mineur, de la confiscation des téléphones, véhicules, espèces et avoirs utilisés ou tirés de l'infraction, ainsi que d'une interdiction de paraître dans la commune ou le quartier des faits pour une durée pouvant atteindre trois ans. "
+            "L'interdiction de paraître ne peut faire obstacle à l'accès du mineur à son domicile, à sa scolarité ou à ses soins."
+        ),
     },
     {
         "num": 24,
@@ -238,7 +281,10 @@ ARTICLES: list[dict] = [
         "titre": "Responsabilité civile solidaire et recouvrement contre les parents",
         "nature": "Souverain",
         "base": "Indemnisation effective des victimes",
-        "texte": "Les père et mère exerçant l'autorité parentale sont tenus in solidum, dans les conditions de l'article 1242 du code civil, à la réparation intégrale du dommage causé par leur enfant mineur. Le recouvrement s'effectue sur titre exécutoire, y compris par saisie des rémunérations dans les conditions des articles L. 3252-1 et suivants du code du travail.",
+        "texte": (
+            "Les père et mère exerçant l'autorité parentale sont tenus in solidum, dans les conditions de l'article 70 du Code civil minimal, à la réparation intégrale du dommage causé par leur enfant mineur. "
+            "Le recouvrement s'effectue sur titre exécutoire, y compris par saisie des rémunérations dans les conditions de l'article 17 du Code des procédures civiles d'exécution minimal."
+        ),
     },
     {
         "num": 30,
@@ -254,7 +300,11 @@ ARTICLES: list[dict] = [
         "titre": "Mise sous tutelle ou suspension ciblée des allocations familiales",
         "nature": "Souverain",
         "base": "Responsabilisation financière encadrée",
-        "texte": "En cas de carence constatée conformément à l'article 30, le juge des enfants peut ordonner la mesure judiciaire d'aide à la gestion du budget familial prévue à l'article 375-9-1 du code civil et à l'article L. 552-6 du code de la sécurité sociale. La suspension ciblée de la part des prestations familiales afférente à l'enfant ne peut être ordonnée qu'après mise en demeure restée sans effet, pour une durée de six mois au plus, par décision motivée au regard de l'intérêt de l'enfant et des ressources du foyer.",
+        "texte": (
+            "En cas de carence constatée conformément à l'article 30, le juge des enfants peut ordonner la mesure judiciaire d'aide à la gestion du budget familial prévue à l'article 16 du Code civil minimal et à l'article L. "
+            "552-6 du code de la sécurité sociale. "
+            "La suspension ciblée de la part des prestations familiales afférente à l'enfant ne peut être ordonnée qu'après mise en demeure restée sans effet, pour une durée de six mois au plus, par décision motivée au regard de l'intérêt de l'enfant et des ressources du foyer."
+        ),
     },
     {
         "num": 32,
@@ -262,7 +312,9 @@ ARTICLES: list[dict] = [
         "titre": "Sanction pénale des commanditaires majeurs utilisant des mineurs",
         "nature": "Souverain",
         "base": "Protection des mineurs contre les gangs",
-        "texte": "Tout majeur qui recrute, contraint ou utilise un mineur pour commettre un crime, un trafic de stupéfiants, un guet ou une violence encourt le doublement de la peine privative de liberté applicable, portée à vingt ans de réclusion criminelle en matière de narcotrafic, sans possibilité de sursis.",
+        "texte": (
+            "Tout majeur qui recrute, contraint ou utilise un mineur pour commettre un crime, un trafic de stupéfiants, un guet ou une violence encourt la peine privative de liberté immédiatement supérieure dans l'échelle fixée au 5° de l'article 81 du Code pénal minimal, sans que le maximum encouru en matière de trafic de stupéfiants puisse être inférieur à vingt ans de réclusion criminelle, et sans possibilité de sursis."
+        ),
     },
     {
         "num": 33,
@@ -304,7 +356,14 @@ ARTICLES: list[dict] = [
         "titre": "Casier judiciaire des mineurs et prise en compte de la récidive",
         "nature": "Souverain",
         "base": "Fin de l'effacement automatique des crimes",
-        "texte": "Les condamnations prononcées contre un mineur sont inscrites au bulletin n° 1. Celles prononcées pour un crime ou l'un des délits mentionnés à l'article 21, commis après seize ans révolus, demeurent prises en compte pour la récidive pendant le délai de droit commun. Toute autre condamnation est effacée à l'expiration d'un délai de trois ans sans nouvelle condamnation. La réhabilitation et l'effacement sur décision de la juridiction demeurent régis par le code de procédure pénale.",
+        "texte": (
+            (
+                "Les condamnations prononcées contre un mineur sont inscrites au bulletin n° 1. "
+                "Celles prononcées pour un crime ou l'un des délits mentionnés à l'article 21, commis après seize ans révolus, demeurent prises en compte pour la récidive pendant le délai de droit commun. "
+                "Toute autre condamnation est effacée à l'expiration d'un délai de trois ans sans nouvelle condamnation. "
+                "La réhabilitation demeure régie par l'article 20 du Code pénal minimal."
+            )
+        ),
     },
     {
         "num": 38,
@@ -368,6 +427,11 @@ ARTICLES: list[dict] = [
         "titre": "Entrée en vigueur et décret unique d'application",
         "nature": "Souverain",
         "base": "Simplicité réglementaire",
-        "texte": "Le présent code entre en vigueur six mois après sa promulgation. Ses modalités d'application sont fixées par décret en Conseil d'État. Une ordonnance prise sur le fondement de l'article 38 de la Constitution dans un délai de quatre mois assure la coordination des dispositions législatives et la table de concordance.",
+        "texte": (
+            "Le présent code entre en vigueur six mois après sa promulgation. "
+            "Ses modalités d'application sont fixées par décret en Conseil d'État. "
+            "Dans les conditions de l'article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de quatre mois à compter de la promulgation, les mesures de coordination des dispositions législatives avec le présent code. "
+            "Un projet de loi de ratification est déposé dans les trois mois suivant la publication de l'ordonnance."
+        ),
     },
 ]

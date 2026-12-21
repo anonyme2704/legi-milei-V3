@@ -1,7 +1,7 @@
 # Code de l'énergie minimal (V2.2 — 51 articles)
 
 > **Avant (LEGI)** : `3,219` articles · `467,086` mots · `31` renvois UE abrogés  
-> **Après (Code minimal)** : **`51` articles** (`-98.42 %`) · **`3,444` mots** (`-99.26 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-98.42 %`) · **`3,606` mots** (`-99.23 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `8` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté énergétique, neutralité technologique et souveraineté
@@ -131,7 +131,7 @@ Conformément aux articles 28 et 28 bis de la directive (UE) 2019/944 issus de l
 
 #### Article 17 — Médiation indépendante de l'énergie *(`ORDRE_PUBLIC_UE`)*
 
-Les clients résidentiels ont accès à un mécanisme extrajudiciaire indépendant, rapide et gratuit de règlement des litiges avec les fournisseurs et gestionnaires de réseaux, conformément à l'article 26 de la directive (UE) 2019/944 et à l'article 25 de la directive (UE) 2024/1788.
+Les clients résidentiels ont accès à un mécanisme extrajudiciaire indépendant, rapide et gratuit de règlement des litiges avec les fournisseurs et gestionnaires de réseaux, conformément à l'article 26 de la directive (UE) 2019/944 et à l'article 25 de la directive (UE) 2024/1788. Cette mission est exercée par le médiateur national de l'énergie, régi par les articles L. 122-1 à L. 122-5 du code de l'énergie antérieur, maintenus en vigueur à cette fin.
 
 - **Plancher UE** : 32019L0944 (art. 26) ; 32024L1788 (art. 25)
 - **Surtranspositions supprimées** : Maintien du seul socle européen de médiation résidentielle.
@@ -206,7 +206,7 @@ Les tarifs d'utilisation des réseaux publics sont fixés par l'autorité de ré
 
 #### Article 27 — Autorité nationale de régulation indépendante (CRE) *(`ORDRE_PUBLIC_UE`)*
 
-Une autorité nationale de régulation unique, juridiquement distincte et fonctionnellement indépendante de toute entité publique ou privée, exerce les missions de régulation des marchés de l'électricité, du gaz et de l'hydrogène, fixe les tarifs de réseau et coopère avec l'Agence de coopération des régulateurs de l'énergie (ACER), conformément aux articles 57 à 60 de la directive (UE) 2019/944 et aux articles 76 à 79 de la directive (UE) 2024/1788. Les membres du collège sont nommés pour un mandat de six ans non renouvelable, selon la procédure de l'article 13, cinquième alinéa, de la Constitution. Ils ne peuvent être révoqués qu'en cas de manquement grave constaté par le collège. L'autorité dispose de dotations budgétaires annuelles distinctes, qu'elle exécute de manière autonome.
+Une autorité nationale de régulation unique, juridiquement distincte et fonctionnellement indépendante de toute entité publique ou privée, exerce les missions de régulation des marchés de l'électricité, du gaz et de l'hydrogène, fixe les tarifs de réseau et coopère avec l'Agence de coopération des régulateurs de l'énergie (ACER), conformément aux articles 57 à 60 de la directive (UE) 2019/944 et aux articles 76 à 79 de la directive (UE) 2024/1788. Le collège comprend cinq membres nommés pour un mandat de six ans non renouvelable : le président, nommé par décret du Président de la République selon la procédure de l'article 13, cinquième alinéa, de la Constitution, deux membres nommés par décret, un membre nommé par le président de l'Assemblée nationale et un membre nommé par le président du Sénat. Ils ne peuvent être révoqués qu'en cas de manquement grave constaté par le collège. L'autorité dispose de dotations budgétaires annuelles distinctes, qu'elle exécute de manière autonome.
 
 - **Plancher UE** : 32019L0944 (art. 57 à 60) ; 32024L1788 (art. 76 à 79)
 - **Surtranspositions supprimées** : Maintien de la CRE indépendante dans son strict périmètre UE.
@@ -220,7 +220,7 @@ Conformément aux articles 7 et 38 de la directive (UE) 2019/944, tout producteu
 
 #### Article 29 — Déploiement accéléré des ouvrages de réseau *(`ORDRE_PUBLIC_MINIMAL`)*
 
-Les travaux de renforcement et de création d'ouvrages de transport d'électricité nécessaires à la sécurité d'approvisionnement et au raccordement des moyens de production décarbonés bénéficient d'une procédure unique d'autorisation qui intègre la déclaration d'utilité publique, l'autorisation environnementale et, le cas échéant, la dérogation prévue à l'article L. 411-2 du code de l'environnement. Cette procédure est instruite dans un délai maximal de douze mois, évaluation environnementale incluse.
+Les travaux de renforcement et de création d'ouvrages de transport d'électricité nécessaires à la sécurité d'approvisionnement et au raccordement des moyens de production décarbonés bénéficient d'une procédure unique d'autorisation qui intègre la déclaration d'utilité publique, l'autorisation environnementale et, le cas échéant, la dérogation prévue à l'article 37 du Code de l'environnement minimal. Cette procédure est instruite dans un délai maximal de douze mois, évaluation environnementale incluse.
 
 - **Surtranspositions supprimées** : Accélération du raccordement industriel et nucléaire.
 
@@ -342,7 +342,7 @@ Toute sanction prononcée par l'autorité de régulation ou l'administration est
 
 #### Article 46 — Sanctions proportionnées, comité des sanctions et plafonds *(`ORDRE_PUBLIC_UE`)*
 
-1. Les sanctions sont prononcées par un comité des sanctions de l'autorité de régulation, distinct des services d'instruction, après une procédure contradictoire.
+1. Tout manquement aux obligations résultant du présent code, des actes de l'Union européenne qu'il met en œuvre ou des décisions de l'autorité de régulation est passible d'une amende. Les sanctions sont prononcées, sous réserve d'un recours de pleine juridiction devant le Conseil d'État, par un comité des sanctions de l'autorité de régulation, distinct des services d'instruction, après une procédure contradictoire.
 2. L'amende ne peut excéder 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou 5 % en cas de récidive. Pour les manquements au règlement (UE) n° 1227/2011, les plafonds applicables sont ceux de l'article 18 du règlement (UE) n° 1227/2011.
 3. Les infractions pénales relatives à la sûreté nucléaire et aux infrastructures critiques demeurent régies par le code de l'environnement, le code de la défense et le code pénal.
 
@@ -351,7 +351,7 @@ Toute sanction prononcée par l'autorité de régulation ou l'administration est
 
 #### Article 47 — Règlement rapide des différends d'accès aux réseaux (2 mois) *(`ORDRE_PUBLIC_UE`)*
 
-En cas de différend relatif à l'accès ou au raccordement aux réseaux publics, le comité indépendant de règlement des différends de l'autorité de régulation statue dans un délai maximal de deux mois à compter de sa saisine, conformément à l'article 60 de la directive (UE) 2019/944.
+En cas de différend relatif à l'accès ou au raccordement aux réseaux publics, le comité indépendant de règlement des différends de l'autorité de régulation statue dans un délai maximal de deux mois à compter de sa saisine, conformément à l'article 60 de la directive (UE) 2019/944. Sa décision peut faire l'objet d'un recours devant la cour d'appel de Paris.
 
 - **Plancher UE** : 32019L0944 (art. 60 § 2 : délai de deux mois)
 - **Surtranspositions supprimées** : Délai garanti de 2 mois conforme au droit UE.
@@ -370,7 +370,7 @@ Les dispositions de l'ancien code de l'énergie relatives aux définitions, à l
 
 #### Article 50 — Abrogation de l'ancien code de l'énergie et entrée en vigueur *(`ORDRE_PUBLIC_MINIMAL`)*
 
-1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'énergie (3 219 articles) est abrogé, sous réserve de l'article 49.
+1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'énergie (3 219 articles) est abrogé, sous réserve des articles 17 et 49.
 2. Le présent code entre en vigueur douze mois après sa promulgation. Les contrats d'achat ou de complément de rémunération régulièrement conclus, ainsi que les lauréats désignés d'appels d'offres, demeurent régis par les dispositions antérieures jusqu'à leur terme, sans reconduction. Les clients aux tarifs réglementés de vente sont basculés de plein droit vers une offre de marché de leur fournisseur, résiliable sans frais. Ils sont informés au moins six mois avant l'échéance.
 3. Les contrats de fourniture d'énergie en cours à la date d'entrée en vigueur du présent code, y compris ceux conclus avec des consommateurs non domestiques, demeurent régis jusqu'à leur terme par les stipulations contractuelles et les dispositions légales en vigueur à la date de leur conclusion, notamment en matière d'information précontractuelle, de modification tarifaire et d'indemnités de résiliation anticipée. Les litiges et instances nés de faits, d'actes, de délibérations de la Commission de régulation de l'énergie ou de manquements antérieurs à l'entrée en vigueur du présent code sont instruits et jugés selon les dispositions légales et réglementaires applicables à la date des faits. Les demandes d'autorisation, de déclaration ou de raccordement déposées avant l'entrée en vigueur du présent code sont instruites selon les règles applicables à la date de leur dépôt, sauf si le demandeur opte pour celles du présent code.
 
@@ -379,7 +379,7 @@ Les dispositions de l'ancien code de l'énergie relatives aux définitions, à l
 #### Article 51 — Obligations de résultat européennes (RED III et EED) *(`ORDRE_PUBLIC_UE`)*
 
 1. L'État prend les mesures nécessaires pour atteindre la contribution nationale à l'objectif contraignant de l'Union en matière d'énergie renouvelable, ainsi que les objectifs sectoriels de la directive (UE) 2018/2001 modifiée (art. 15 bis, 22 bis, 23 et 25) et les objectifs d'efficacité énergétique prévus aux articles 4 et 8 de la directive (UE) 2023/1791.
-2. L'obligation d'incorporation pesant sur les fournisseurs de carburants est régie par le code des douanes.
+2. Les fournisseurs de carburants incorporent la part d'énergie renouvelable, fixée par décret, strictement nécessaire au respect de l'article 25 de la directive (UE) 2018/2001 modifiée. Par dérogation au 1 de l'article 46, le ministre chargé de l'énergie est seul compétent pour sanctionner tout manquement à cette obligation, après procédure contradictoire, dans la limite du plafond prévu à l'article 46.
 3. Les mesures alternatives prévues à l'article 10 de la directive (UE) 2023/1791 sont notifiées à la Commission européenne.
 
 - **Plancher UE** : 32018L2001 (RED III) ; 32023L1791 (EED, art. 4, 8 et 10)

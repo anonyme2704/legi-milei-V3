@@ -1,0 +1,1367 @@
+[
+ {
+  "id": "G_administration-01",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 7,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucun article ne fixe le quorum, la majorité, l'élection du président du département ou de la région, ni le partage des attributions entre l'assemblée et l'exécutif. L'article 53 du Code électoral minimal renvoie pourtant l'organisation des conseils au CGCT minimal, et l'article 57 du CGCT ne maintient rien sur ce point. Aucune délibération ne pourrait être prise régulièrement.",
+  "verifie": true,
+  "preuve": "CGCT actuel L2121-17 (quorum, seconde convocation à trois jours), L2121-20 (majorité, voix prépondérante), L2121-29, L2122-4 et L2122-7 (élection du maire), L2122-18, L2122-21, L3122-1 et L4133-1 (présidents) ; abrogés par l'article 54.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 7,
+    "ajout_fin": "L'assemblée délibérante règle par ses délibérations les affaires de la collectivité. Elle élit en son sein, au scrutin secret, le maire ou le président, à la majorité absolue aux deux premiers tours et à la majorité relative au troisième, le plus âgé l'emportant en cas d'égalité. Elle ne délibère valablement que si la majorité de ses membres en exercice est présente ; à défaut, elle est convoquée de nouveau à trois jours au moins d'intervalle et délibère sans condition de quorum. Ses délibérations sont prises à la majorité absolue des suffrages exprimés, la voix du président de séance étant prépondérante en cas de partage. Le maire ou le président prépare et exécute les délibérations, ordonne les dépenses, dirige les services, représente la collectivité, notamment en justice, et peut déléguer une partie de ses fonctions, sous sa surveillance et sa responsabilité, aux adjoints, vice-présidents et membres de l'assemblée."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-02",
+  "code": "code_electoral_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 37 dit que les conseillers municipaux sont élus au suffrage universel direct, sans fixer aucun mode de scrutin. Les règles antérieures sont abrogées par l'article 54. L'élection municipale est donc impossible à organiser, et cette règle relève de la loi (article 34 de la Constitution).",
+  "verifie": true,
+  "preuve": "Code électoral actuel L252, L260, L262 (prime de moitié, proportionnelle à la plus forte moyenne, seuil de 5 %) et L264 (10 % pour le second tour, 5 % pour la fusion).",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "Les conseillers municipaux sont élus pour six ans au suffrage universel direct ;",
+    "nouveau": "Les conseillers municipaux sont élus pour six ans au suffrage universel direct, au scrutin de liste à deux tours. La liste qui obtient la majorité absolue des suffrages exprimés au premier tour ou, à défaut, le plus de voix au second reçoit la moitié des sièges ; les autres sont répartis à la représentation proportionnelle à la plus forte moyenne entre toutes les listes ayant obtenu au moins cinq pour cent des suffrages exprimés. Seules se présentent au second tour les listes ayant obtenu au moins dix pour cent des suffrages exprimés ; elles peuvent accueillir des candidats des listes en ayant obtenu au moins cinq pour cent. Les règles propres à Paris, Lyon et Marseille demeurent applicables, sous réserve de l'article 46 du Code général des collectivités territoriales minimal ;"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-03",
+  "code": "code_electoral_minimal",
+  "partie": "L",
+  "article": 38,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 38 ne fixe ni le mode de scrutin départemental ni le mode de scrutin régional. Il ne dit pas non plus comment appliquer la réduction de 30 % des effectifs prévue à l'article 18 du CGCT minimal. Les règles antérieures sont abrogées par l'article 54.",
+  "verifie": true,
+  "preuve": "Code électoral actuel L191 et L191-1 (binôme, nombre impair de cantons), L193 (majorité absolue et quart des inscrits), L336, L338, L338-1 (liste régionale, prime du quart, seuil de 5 %), L346 (10 % et 5 %).",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 38,
+    "ajout_fin": "Les conseillers départementaux sont élus par canton, en binôme composé d'une femme et d'un homme, au scrutin majoritaire à deux tours ; est élu au premier tour le binôme qui réunit la majorité absolue des suffrages exprimés et le quart des électeurs inscrits. La réduction de l'effectif s'opère sur le nombre de cantons, arrondi à l'entier impair supérieur ; les cantons sont délimités par décret en Conseil d'État dans les conditions de l'article 45. Les conseillers régionaux sont élus au scrutin de liste à deux tours, chaque liste comportant des sections départementales ; la liste qui obtient la majorité absolue au premier tour ou, à défaut, le plus de voix au second reçoit le quart des sièges, arrondi à l'entier supérieur, les autres étant répartis à la représentation proportionnelle à la plus forte moyenne entre les listes ayant obtenu au moins cinq pour cent des suffrages exprimés. Les conditions d'accès au second tour et de fusion des listes prévues à l'article 37 leur sont applicables."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-04",
+  "code": "code_electoral_minimal",
+  "partie": "L",
+  "article": 35,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Les articles 35 et 36 ne donnent ni la condition d'élection des députés au premier tour, ni le seuil d'accès au second tour, ni le mode de scrutin des sénateurs. Ces règles sont de niveau législatif ordinaire et sont donc abrogées par l'article 54, qui ne sauve que les dispositions organiques.",
+  "verifie": true,
+  "preuve": "Code électoral actuel L126 (majorité absolue et quart des inscrits), L162 (12,5 % des inscrits), L294 (deux sièges au plus : majoritaire), L295 (trois sièges et plus : proportionnelle).",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 35,
+    "ajout_fin": "Est élu au premier tour le candidat qui réunit la majorité absolue des suffrages exprimés et un nombre de voix égal au quart des électeurs inscrits ; au second tour, la majorité relative suffit. Seuls se présentent au second tour les candidats ayant obtenu un nombre de voix au moins égal à 12,5 % des électeurs inscrits ; si un seul candidat ou aucun ne remplit cette condition, les deux candidats arrivés en tête peuvent se maintenir."
+   },
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 36,
+    "ajout_fin": "L'élection a lieu au scrutin majoritaire à deux tours dans les départements élisant un ou deux sénateurs, et à la représentation proportionnelle à la plus forte moyenne, sur des listes composées alternativement d'un candidat de chaque sexe, dans les autres."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-05",
+  "code": "code_electoral_minimal",
+  "partie": "L",
+  "article": 54,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 54 abroge toute la partie non organique du code antérieur. Disparaissent sans remplacement la convocation des électeurs, les délais de dépôt des candidatures (pourtant visés à l'article 9), les inéligibilités et incompatibilités locales, l'élection des conseillers communautaires, le remplacement des élus et l'application outre-mer. Aucun scrutin ne peut être tenu sans ces règles.",
+  "verifie": true,
+  "preuve": "Code électoral actuel L157, L210-1, L227, L228, L231, L195, L273-6, L273-11, L385 ; aucune occurrence équivalente dans les parties L et R du code minimal.",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 54,
+    "ajout_fin": "Demeurent également en vigueur, en tant qu'elles ne sont pas contraires au présent code et jusqu'à leur recodification, les dispositions relatives à la convocation des électeurs, au dépôt et à l'enregistrement des candidatures, aux circonscriptions, à l'effectif et à l'attribution des sièges, au remplacement des élus, à la composition des collèges électoraux, aux inéligibilités et incompatibilités applicables aux mandats locaux, à l'élection des conseillers communautaires, à la Commission nationale des comptes de campagne et des financements politiques et à l'application outre-mer."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-06",
+  "code": "code_electoral_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 30 organise le contrôle et le rejet des comptes de campagne sans désigner l'autorité qui les prononce : la Commission nationale des comptes de campagne n'apparaît qu'à l'article R. 9, sans base légale. Le délai de soixante jours de remboursement de l'article 28 n'a pas de point de départ.",
+  "verifie": true,
+  "preuve": "Code électoral actuel L52-14 (autorité administrative indépendante) et L52-15 (approuve, rejette ou réforme après procédure contradictoire dans les six mois, à défaut compte réputé approuvé).",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 30,
+    "ajout_fin": "La Commission nationale des comptes de campagne et des financements politiques, autorité administrative indépendante, approuve, rejette ou réforme les comptes, après procédure contradictoire, dans les six mois de leur dépôt ; à défaut, le compte est réputé approuvé."
+   },
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 28,
+    "ancien": "dans un délai maximal de soixante jours.",
+    "nouveau": "dans un délai maximal de soixante jours à compter de l'approbation de leur compte de campagne."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-07",
+  "code": "code_electoral_minimal",
+  "partie": "L",
+  "article": 23,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 23 interdit à toute personne morale, sans exception, de consentir un prêt ou un avantage à un candidat ou à un parti, sous peine de trois ans d'emprisonnement (article 33). Il interdit donc le crédit bancaire, alors que l'article 31 organise un médiateur du crédit aux candidats, et empêche un parti de financer ses propres candidats.",
+  "verifie": true,
+  "preuve": "Code électoral actuel L52-8 : exceptions pour les partis et groupements politiques et, pour les prêts, les établissements de crédit et sociétés de financement de l'Union ou de l'Espace économique européen.",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 23,
+    "ancien": "un don, un prêt ou un avantage, direct ou indirect.",
+    "nouveau": "un don, un prêt ou un avantage, direct ou indirect. Cette interdiction ne s'applique ni aux partis et groupements politiques français, ni, pour les prêts et garanties, aux établissements de crédit et sociétés de financement ayant leur siège dans un État membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen."
+   },
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "les dons de personnes morales (entreprises, syndicats) aux candidats et partis demeurent interdits",
+    "nouveau": "les dons de personnes morales (entreprises, syndicats) aux candidats et partis demeurent interdits, sous réserve de l'article 23"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-08",
+  "code": "code_electoral_minimal",
+  "partie": "L",
+  "article": 33,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 33, V, permet une inéligibilité de dix ans pour des délits, alors que l'article 12 du Code pénal minimal la limite à cinq ans en matière délictuelle. Les articles 7 et 33 renvoient en outre à des articles 131-26 et 131-26-2 de l'ancien code pénal.",
+  "verifie": true,
+  "preuve": "Code pénal minimal, article 12 ; Code pénal actuel 131-26 (mêmes plafonds : dix ans pour crime, cinq ans pour délit).",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 33,
+    "ancien": "pour une durée maximale de dix ans, en application de l'article 131-26 du code pénal",
+    "nouveau": "pour une durée maximale de cinq ans, en application de l'article 12 du Code pénal minimal"
+   },
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "prononcée en application des articles 131-26 et 131-26-2 du code pénal",
+    "nouveau": "prononcée en application de l'article 12 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-09",
+  "code": "code_electoral_minimal",
+  "partie": "L",
+  "article": 12,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'incompatibilité parlementaire de l'article 10 relève de la loi organique (article 25 de la Constitution), de même que le vote municipal des citoyens de l'Union prévu à l'article 3 (article 88-3 de la Constitution). L'article 12 ne rattache pas ces deux articles à la loi organique, à la différence de l'article 7.",
+  "verifie": true,
+  "preuve": "Code électoral actuel LO141-1 (incompatibilités du député) et LO227-1 (vote municipal des citoyens de l'Union), tous deux organiques.",
+  "corrections": [
+   {
+    "code": "code_electoral_minimal",
+    "partie": "L",
+    "article": 12,
+    "ajout_fin": "Les articles 3 et 10 s'appliquent dans les conditions fixées par la loi organique."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-10",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 54,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "Le titre de l'article 54 annonce une abrogation intégrale, alors que son texte n'abroge que « les dispositions contraires ». On ne peut donc pas savoir lesquelles des 6 547 dispositions survivent, et la liste de maintien de l'article 57 perd son sens. L'abrogation doit aussi réserver les dispositions organiques, qu'une loi ordinaire ne peut abroger.",
+  "verifie": true,
+  "preuve": "CGCT minimal, articles 54, 55 et 57 ; CGCT actuel, dispositions organiques LO1112-3, LO1114-2, LO1114-3, LO3445-1.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 54,
+    "ancien": "Sous réserve de l'article 57, sont abrogées les dispositions contraires au présent code issues des 6 547 articles du code général des collectivités territoriales antérieur.",
+    "nouveau": "Les 6 547 articles du code général des collectivités territoriales antérieur sont abrogés, à l'exception des dispositions maintenues par l'article 57 et des dispositions de nature organique, qui demeurent en vigueur jusqu'à leur modification par la loi organique."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-11",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 57,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "La liste des dispositions maintenues omet des pans sans équivalent dans le code minimal : effectif et dissolution des organes, fonctionnement des EPCI et syndicats, sociétés d'économie mixte et sociétés publiques locales, statut de la métropole de Lyon, de la Corse et des collectivités d'outre-mer, dotations avant la réforme. Elle omet aussi les pouvoirs de police du préfet, que l'article 28 du Code de la santé minimal utilise (réquisition, L. 2215-1).",
+  "verifie": true,
+  "preuve": "CGCT actuel L5211-6, L1521-1, L3631-1, L2334-1, L2122-2, L2215-1 ; renvoi exprès à L. 2215-1, 4° dans l'article 28 du Code de la santé minimal.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "aux pouvoirs de police du maire,",
+    "nouveau": "aux pouvoirs de police du maire et du représentant de l'État, à l'effectif, à la suppléance et à la dissolution des organes des collectivités, aux établissements publics de coopération intercommunale, syndicats et communes nouvelles, aux sociétés d'économie mixte et sociétés publiques locales, aux collectivités et communes d'outre-mer, aux dotations de l'État jusqu'à leur remplacement par la loi de finances,"
+   },
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "au statut de Paris, Lyon et Marseille sous réserve de l'article 46, et au Conseil national d'évaluation des normes.",
+    "nouveau": "au statut de Paris, Lyon et Marseille, de la métropole de Lyon et de la collectivité de Corse sous réserve de l'article 46, et au Conseil national d'évaluation des normes, en tant qu'elles ne sont pas contraires au présent code."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-12",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 57,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 57 prévoit une recodification par ordonnance sans autoriser expressément le Gouvernement à la prendre, sans en limiter l'objet et sans fixer de délai de dépôt du projet de loi de ratification. L'article 38 de la Constitution exige ces éléments, à peine de caducité pour le dernier.",
+  "verifie": true,
+  "preuve": "Article 38 de la Constitution, premier et deuxième alinéas (le délai de dix-huit mois existe, mais sans habilitation ni délai de ratification).",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "jusqu'à leur recodification par ordonnance prise sur le fondement de l'article 38 de la Constitution dans un délai de dix-huit mois,",
+    "nouveau": "jusqu'à leur recodification à droit constant, que le Gouvernement est autorisé à opérer par ordonnance, dans les conditions de l'article 38 de la Constitution, dans un délai de dix-huit mois à compter de la promulgation de la présente loi, le projet de loi de ratification étant déposé dans les trois mois de la publication de l'ordonnance,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-13",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 55,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 55 classe comme organique la deuxième phrase de l'article 34. Or c'est la première phrase, qui définit la part déterminante des ressources propres, qui relève de la loi organique ; la suite, sur la compensation, relève de la loi ordinaire.",
+  "verifie": true,
+  "preuve": "Article 72-2, troisième alinéa, de la Constitution ; CGCT actuel LO1114-2 et LO1114-3.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 55,
+    "ancien": "34, deuxième phrase,",
+    "nouveau": "34, première phrase,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-14",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 42,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 42 permet aux collectivités de placer librement leur trésorerie auprès de banques. L'obligation de dépôt au Trésor est posée par la loi organique relative aux lois de finances, qui ne permet d'y déroger que par une loi de finances. Une loi ordinaire ne peut donc pas y déroger seule.",
+  "verifie": false,
+  "preuve": "Article 26, 3°, de la loi organique n° 2001-692 du 1er août 2001 (texte non disponible dans la base locale) ; CGCT actuel L1618-2 pour les dérogations existantes.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 42,
+    "ancien": "Les collectivités territoriales peuvent librement placer",
+    "nouveau": "Dans les conditions fixées par une loi de finances, conformément au 3° de l'article 26 de la loi organique n° 2001-692 du 1er août 2001, les collectivités territoriales peuvent librement placer"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-15",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 45,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 45 donne « de plein droit » aux départements et régions d'outre-mer un pouvoir d'adaptation des normes. L'article 73 de la Constitution exige une habilitation, selon le cas par la loi ou par le règlement, dans les conditions d'une loi organique.",
+  "verifie": true,
+  "preuve": "Article 73 de la Constitution ; CGCT actuel LO3445-1 et LO3445-2 (habilitation demandée par délibération motivée).",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 45,
+    "ancien": "bénéficient de plein droit du pouvoir d'adaptation locale des normes réglementaires pour tenir compte",
+    "nouveau": "peuvent être habilités, dans les conditions fixées par cet article et par la loi organique, à adapter localement les lois et règlements pour tenir compte"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-16",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 12,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 12 confie aux départements le RSA, l'APA et la prestation de compensation du handicap. Le Code de l'action sociale minimal supprime ces prestations ou les fait financer par l'État (articles 7, 25 et 29) et ne laisse aux départements que la protection de l'enfance et l'action sociale de proximité (article 48).",
+  "verifie": true,
+  "preuve": "Code de l'action sociale et des familles minimal, articles 7, 25, 29 et 48.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 12,
+    "ancien": "aide sociale et action sociale, notamment le revenu de solidarité active, l'allocation personnalisée d'autonomie, la prestation de compensation du handicap et l'aide sociale à l'enfance ;",
+    "nouveau": "protection de l'enfance et action sociale de proximité ;"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par C-13"
+ },
+ {
+  "id": "G_administration-17",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 26,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 26 définit les pouvoirs des policiers municipaux par l'article 21 de l'ancien code de procédure pénale, abrogé et sans équivalent minimal : leur qualité pour dresser procès-verbal n'est plus fondée. Il laisse aussi le maire décider librement de l'armement, alors que l'article 3 du Code de la sécurité intérieure minimal le soumet à l'autorisation du préfet.",
+  "verifie": true,
+  "preuve": "Code de procédure pénale minimal, article 79 (abrogation) ; Code de la sécurité intérieure minimal, article 3.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 26,
+    "ancien": "d'en fixer les effectifs, l'armement après formation certifiée et le déploiement",
+    "nouveau": "d'en fixer les effectifs, l'armement dans les conditions prévues à l'article 3 du Code de la sécurité intérieure minimal et le déploiement"
+   },
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 26,
+    "ancien": "les agents ayant la qualité d'agents de police judiciaire adjoints au sens de l'article 21 du code de procédure pénale pouvant constater par procès-verbal les contraventions de proximité sous l'autorité du procureur de la République.",
+    "nouveau": "les agents, qui ont la qualité d'agents de police judiciaire adjoints, secondant les officiers de police judiciaire, leur rendant compte des infractions dont ils ont connaissance et pouvant constater par procès-verbal les contraventions de proximité sous l'autorité du procureur de la République."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-18",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 40,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 40 renvoie à l'article L. 2192-10 de l'ancien code de la commande publique. La règle figure désormais à l'article 32 du Code de la commande publique minimal.",
+  "verifie": true,
+  "preuve": "Code de la commande publique minimal, article 32 (délai de paiement de trente jours).",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 40,
+    "ancien": "à l'article L. 2192-10 du code de la commande publique",
+    "nouveau": "à l'article 32 du Code de la commande publique minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-19",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 43,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 43 définit les infractions des ordonnateurs locaux par les articles L. 131-9 à L. 131-15 de l'ancien code des juridictions financières, abrogés. L'article 14, III, du code minimal n'admet la poursuite des élus locaux que « dans les cas prévus par la loi » : le renvoi doit donc être exact.",
+  "verifie": true,
+  "preuve": "Code des juridictions financières minimal, articles 14, 20, 21, 44 et 47 (le II de l'article 47 ne maintient pas la définition des infractions).",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "aux articles L. 131-9 à L. 131-15 du code des juridictions financières,",
+    "nouveau": "aux articles 14, 20 et 21 du Code des juridictions financières minimal,"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par D-49"
+ },
+ {
+  "id": "G_administration-20",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 30 exige l'avis du service du domaine au-delà d'un million d'euros, l'article 6 du Code général de la propriété des personnes publiques minimal au-delà de 500 000 euros. Une même cession serait soumise à deux seuils.",
+  "verifie": true,
+  "preuve": "Code général de la propriété des personnes publiques minimal, article 6 (500 000 euros, trente jours, silence valant accord).",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "L'avis du service du domaine est requis au-delà d'un million d'euros.",
+    "nouveau": "L'avis du service du domaine est requis dans les conditions de l'article 6 du Code général de la propriété des personnes publiques minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-21",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 17,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "La dernière phrase de l'article 17 interdit aux sociétés d'économie mixte et sociétés publiques locales toute activité déjà assurée par le privé. L'article 25 l'autorise au contraire sous condition d'intérêt public local.",
+  "verifie": true,
+  "preuve": "CGCT minimal, articles 17 et 25.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 17,
+    "ancien": "ne peuvent exercer d'activité concurrentielle déjà assurée par le secteur privé.",
+    "nouveau": "ne peuvent exercer une activité concurrentielle déjà assurée par le secteur privé que dans les conditions prévues à l'article 25."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-22",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 5,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le déféré préfectoral est assorti d'une demande de suspension dont l'article 5 ne fixe pas les conditions : l'article 18 du CJA minimal, qui exige l'urgence, s'appliquerait et affaiblirait le seul contrôle de légalité. Les décisions individuelles deviennent en outre exécutoires dès leur publication, sans être notifiées à l'intéressé.",
+  "verifie": true,
+  "preuve": "CGCT actuel L2131-6 (doute sérieux suffisant, un mois, quarante-huit heures si une liberté est compromise) et L2131-1 (notification des décisions individuelles).",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 5,
+    "ancien": "exécutoires dès leur publication électronique.",
+    "nouveau": "exécutoires dès leur publication électronique ou, pour les décisions individuelles, dès leur notification à l'intéressé."
+   },
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 5,
+    "ancien": "et assorti le cas échéant d'une demande de suspension.",
+    "nouveau": "et assorti le cas échéant d'une demande de suspension. Il est fait droit à cette demande, dans un délai d'un mois, si l'un des moyens invoqués fait naître un doute sérieux sur la légalité de l'acte ; ce délai est de quarante-huit heures lorsque l'acte est de nature à compromettre l'exercice d'une liberté publique ou individuelle."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-23",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 44,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 44 du CGCT n'admet que les impôts du Code général des impôts, dont l'article 39 abroge la taxe d'aménagement. L'article 14 du Code de la construction et de l'urbanisme minimal institue pourtant une taxe d'aménagement communale unique. Celle-ci serait à la fois créée, interdite et abrogée.",
+  "verifie": true,
+  "preuve": "Code général des impôts minimal, article 39 ; Code de la construction et de l'urbanisme minimal, article 14.",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 44,
+    "ancien": "prévus par le Code général des impôts minimal et la loi de finances.",
+    "nouveau": "prévus par le Code général des impôts minimal, l'article 14 du Code de la construction et de l'urbanisme minimal et la loi de finances."
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 39,
+    "ancien": "La cotisation foncière des entreprises (CFE), la taxe sur les bureaux et la taxe d'aménagement sont abrogées.",
+    "nouveau": "La cotisation foncière des entreprises (CFE) et la taxe sur les bureaux sont abrogées ; la taxe d'aménagement est remplacée par celle prévue à l'article 14 du Code de la construction et de l'urbanisme minimal."
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par D-01 et D-02"
+ },
+ {
+  "id": "G_administration-24",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 15,
+  "type": "droit",
+  "gravite": "mineur",
+  "constat": "L'article 15 prévoit que la loi ne peut s'écarter du résultat de la consultation « que par une décision motivée ». Une loi ne peut imposer une obligation de motivation au législateur futur ; la phrase est sans portée.",
+  "verifie": true,
+  "preuve": "Principe constitutionnel : le législateur peut toujours modifier une loi antérieure (articles 34 et 72-1 de la Constitution).",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 15,
+    "ancien": "est prononcée par la loi, qui ne peut s'en écarter que par une décision motivée.",
+    "nouveau": "est prononcée par la loi."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-25",
+  "code": "code_crpa_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 2 fixe un délai unique de trente jours et dix jours pour réclamer les pièces ; un délai légal différent n'est admis que pour les matières du III. Or plusieurs codes minimaux en fixent d'autres hors de ces matières : quinze jours pour les pièces en urbanisme (article 15), soixante jours pour les forêts (article 3), deux mois pour le contrôle technique (article 56 du Code de la route). L'article 43 admet pourtant la dérogation législative expresse.",
+  "verifie": true,
+  "preuve": "CRPA minimal, articles 2 et 43 ; Code de la construction et de l'urbanisme minimal, articles 15 et R. 12 ; Code forestier minimal, article 3 ; Code de la route minimal, article 56.",
+  "corrections": [
+   {
+    "code": "code_crpa_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "I. — Le silence gardé pendant trente jours",
+    "nouveau": "I. — Sauf délai ou effet différent fixé par la loi, le silence gardé pendant trente jours"
+   },
+   {
+    "code": "code_crpa_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "dans les dix jours de sa réception et en une seule fois",
+    "nouveau": "dans les dix jours de sa réception, ou dans le délai différent fixé par la loi, et en une seule fois"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-26",
+  "code": "code_crpa_minimal",
+  "partie": "L",
+  "article": 10,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 10 impose, à peine de nullité, une procédure contradictoire de quinze jours avant tout refus, y compris en réponse à une demande. C'est impossible à concilier avec les dix jours ouvrés de l'article 16, et, combiné aux trente jours de l'article 2, cela expose l'administration à une acceptation tacite avant la fin du contradictoire.",
+  "verifie": true,
+  "preuve": "CRPA actuel L121-1 : le contradictoire préalable ne s'applique pas lorsqu'il est statué sur une demande.",
+  "corrections": [
+   {
+    "code": "code_crpa_minimal",
+    "partie": "L",
+    "article": 10,
+    "ancien": "La procédure contradictoire préalable de quinze jours ne s'applique pas en cas d'urgence",
+    "nouveau": "La procédure contradictoire préalable de quinze jours ne s'applique pas lorsqu'il est statué sur une demande, en cas d'urgence"
+   },
+   {
+    "code": "code_crpa_minimal",
+    "partie": "R",
+    "article": 6,
+    "ancien": ", un refus ou un retrait de droit comporte",
+    "nouveau": " ou un retrait de droit, hors les cas où il est statué sur une demande, comporte"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-27",
+  "code": "code_crpa_minimal",
+  "partie": "L",
+  "article": 16,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 16 limite les secrets opposables à quatre cas énumérés de façon fermée. Seraient communicables les pièces d'une enquête judiciaire, celles d'une procédure juridictionnelle en cours, les documents touchant aux relations extérieures ou à la sécurité des personnes, et le secret médical ne serait couvert qu'indirectement.",
+  "verifie": true,
+  "preuve": "CRPA actuel L311-5 et L311-6.",
+  "corrections": [
+   {
+    "code": "code_crpa_minimal",
+    "partie": "L",
+    "article": 16,
+    "ancien": "(défense nationale, sûreté de l'État, vie privée et secret des affaires)",
+    "nouveau": "(défense nationale, sûreté de l'État, sécurité publique et sécurité des personnes, relations extérieures, délibérations du Gouvernement, avis du Conseil d'État, procédures juridictionnelles et recherche des infractions, vie privée, secret médical, secret des affaires et autres secrets protégés par la loi)"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-28",
+  "code": "code_crpa_minimal",
+  "partie": "L",
+  "article": 18,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 18 et 34 et l'article R. 16 renvoient aux articles L. 521-3 et L. 911-9 de l'ancien code de justice administrative. Le premier correspond à l'article 20 du CJA minimal. Le second n'a pas d'équivalent complet : l'article 28 du CJA minimal impose le paiement sous trente jours sans mécanisme de paiement forcé.",
+  "verifie": true,
+  "preuve": "CJA minimal, articles 20 et 28 ; CJA actuel L911-9 (paiement par le comptable sur présentation de la décision, mandatement d'office par le représentant de l'État).",
+  "corrections": [
+   {
+    "code": "code_crpa_minimal",
+    "partie": "L",
+    "article": 18,
+    "ancien": "saisi sur le fondement de l'article L. 521-3 du code de justice administrative sans que la condition d'urgence soit exigée,",
+    "nouveau": "saisi sur le fondement de l'article 20 du Code de justice administrative minimal,"
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_crpa_minimal",
+    "partie": "L",
+    "article": 34,
+    "ancien": "à l'article L. 911-9 du code de justice administrative",
+    "nouveau": "à l'article 28 du Code de justice administrative minimal",
+    "motif": "couvert par A-60"
+   },
+   {
+    "code": "code_crpa_minimal",
+    "partie": "R",
+    "article": 16,
+    "ancien": "à l'article L. 911-9 du code de justice administrative",
+    "nouveau": "à l'article 28 du Code de justice administrative minimal",
+    "motif": "couvert par A-60"
+   },
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 28,
+    "ajout_fin": "À défaut de paiement dans ce délai, le comptable public de l'État paie sur présentation de la décision de justice ; pour les collectivités territoriales et les établissements publics, le représentant de l'État ou l'autorité de tutelle procède au mandatement d'office et, en cas d'insuffisance de crédits, met l'organe délibérant en demeure de créer les ressources nécessaires, puis y pourvoit.",
+    "motif": "couvert par A-60 (mécanisme au CG3P 33)"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-29",
+  "code": "code_crpa_minimal",
+  "partie": "L",
+  "article": 11,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 11 punit la fausse attestation par renvoi à l'article 441-7 de l'ancien code pénal, abrogé. L'incrimination correspondante est l'article 52 du Code pénal minimal ; un renvoi pénal caduc rendrait la sanction inapplicable, alors que l'attestation sur l'honneur remplace les justificatifs.",
+  "verifie": true,
+  "preuve": "Code pénal minimal, article 52 (altération frauduleuse de la vérité et usage).",
+  "corrections": [
+   {
+    "code": "code_crpa_minimal",
+    "partie": "L",
+    "article": 11,
+    "ancien": "conformément à l'article 441-7 du code pénal",
+    "nouveau": "des peines prévues à l'article 52 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-30",
+  "code": "code_forestier_minimal",
+  "partie": "L",
+  "article": 3,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 3 du Code forestier minimal et les articles 17 et R. 11 du Code de la voirie minimal renvoient aux articles L. 242-1 et L. 311-6 de l'ancien code des relations entre le public et l'administration. Les règles figurent aux articles 13 et 16 du code minimal.",
+  "verifie": true,
+  "preuve": "CRPA minimal, articles 13 (retrait) et 16 (secrets).",
+  "corrections": [
+   {
+    "code": "code_forestier_minimal",
+    "partie": "L",
+    "article": 3,
+    "ancien": "à l'article L. 242-1 du code des relations entre le public et l'administration",
+    "nouveau": "à l'article 13 du Code des relations entre le public et l'administration minimal"
+   },
+   {
+    "code": "code_voirie_minimal",
+    "partie": "L",
+    "article": 17,
+    "ancien": "de l'article L. 311-6 du code des relations entre le public et l'administration",
+    "nouveau": "de l'article 16 du Code des relations entre le public et l'administration minimal"
+   },
+   {
+    "code": "code_voirie_minimal",
+    "partie": "R",
+    "article": 11,
+    "ancien": "de l'article L. 311-6 du code des relations entre le public et l'administration",
+    "nouveau": "de l'article 16 du Code des relations entre le public et l'administration minimal"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par F-52 et F-59"
+ },
+ {
+  "id": "G_administration-31",
+  "code": "code_cja_minimal",
+  "partie": "L",
+  "article": 18,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Six articles d'autres codes citent encore les articles L. 521-1, L. 521-2 et L. 761-1 de l'ancien code de justice administrative. L'article 47 du CJA minimal les sauve par une clause générale, mais les équivalents existent et sont certains : L. 521-1 devient 18, L. 521-2 devient 17, L. 761-1 devient 31.",
+  "verifie": true,
+  "preuve": "CJA minimal, articles 17, 18, 31 et 47 ; recherche par script dans les 50 codes (parties L et R).",
+  "corrections": [
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "Les recours des articles L. 521-1 et L. 521-2 du code de justice administrative",
+    "nouveau": "Les recours des articles 17 et 18 du Code de justice administrative minimal"
+   },
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 50,
+    "ancien": "des articles L. 521-1 et L. 521-2 du code de justice administrative",
+    "nouveau": "des articles 17 et 18 du Code de justice administrative minimal"
+   },
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "à l'article L. 521-1 du code de justice administrative",
+    "nouveau": "à l'article 18 du Code de justice administrative minimal"
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 4,
+    "ancien": "aux articles L. 521-1 et L. 521-2 du code de justice administrative",
+    "nouveau": "aux articles 17 et 18 du Code de justice administrative minimal",
+    "motif": "couvert par H-17"
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "R",
+    "article": 25,
+    "ancien": "aux articles L. 521-1 et L. 521-2 du code de justice administrative",
+    "nouveau": "aux articles 17 et 18 du Code de justice administrative minimal",
+    "motif": "couvert par H-17"
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 56,
+    "ancien": "de l'article L. 761-1 du code de justice administrative ou de l'article 700 du code de procédure civile",
+    "nouveau": "de l'article 31 du Code de justice administrative minimal ou de l'article 37 du Code de procédure civile minimal",
+    "motif": "couvert par D-22"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-32",
+  "code": "code_cja_minimal",
+  "partie": "L",
+  "article": 17,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucun article n'ouvre d'appel contre les ordonnances de référé-liberté, et l'article 18 ne dit pas que la suspension suppose un recours au fond ni quand elle prend fin. Le référé « mesures utiles » (ancien L. 521-3), employé notamment pour libérer le domaine public, n'a pas d'équivalent : l'article 20 ne vise que la communication de documents.",
+  "verifie": true,
+  "preuve": "CJA actuel L521-1, L521-3, L523-1 (appel devant le Conseil d'État dans les quinze jours, jugé en quarante-huit heures ; dernier ressort dans les autres cas).",
+  "corrections": [
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 17,
+    "ajout_fin": "Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures."
+   },
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 18,
+    "ajout_fin": "La demande n'est recevable que si la décision fait l'objet d'un recours en annulation ou en réformation ; la suspension prend fin au plus tard lorsqu'il est statué sur ce recours. En cas d'urgence, le juge des référés peut aussi ordonner toutes autres mesures utiles, sans faire obstacle à l'exécution d'une décision administrative. Ces ordonnances, comme celles prévues à l'article 20, sont provisoires et rendues en dernier ressort."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-33",
+  "code": "code_cja_minimal",
+  "partie": "L",
+  "article": 33,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucun article ne dit que les jugements administratifs sont exécutoires ni quel est l'effet de l'appel. L'article 33 ne règle que l'effet des recours contre les décisions administratives. Les injonctions et le paiement sous trente jours (articles 27 et 28) n'ont donc pas de fondement certain en cas d'appel. Le secret du délibéré est également absent.",
+  "verifie": true,
+  "preuve": "CJA actuel L8 (secret du délibéré) et L11 (jugements exécutoires).",
+  "corrections": [
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 33,
+    "ajout_fin": "Les jugements sont exécutoires ; sauf disposition contraire de la loi ou sursis ordonné par le juge d'appel ou de cassation, l'appel et le pourvoi n'ont pas d'effet suspensif."
+   },
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 3,
+    "ajout_fin": "Le délibéré des juges est secret."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-34",
+  "code": "code_cja_minimal",
+  "partie": "L",
+  "article": 22,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 22 n'admet qu'un délai plus court « pour les contentieux urgents » et prévoit que tout recours administratif proroge le délai. L'article 22 du Code de la construction et de l'urbanisme minimal fixe un mois, sans prorogation, pour des autorisations qui ne sont pas des contentieux urgents.",
+  "verifie": true,
+  "preuve": "Code de la construction et de l'urbanisme minimal, article 22 ; CESEDA minimal, article 38 (quinze jours, quarante-huit heures).",
+  "corrections": [
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 22,
+    "ancien": "Sauf délai plus court prévu par la loi pour les contentieux urgents,",
+    "nouveau": "Sauf délai différent prévu par la loi,"
+   },
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 22,
+    "ancien": "Un recours administratif formé dans le délai de recours contentieux proroge ce dernier.",
+    "nouveau": "Sauf disposition contraire de la loi, un recours administratif formé dans le délai de recours contentieux proroge ce dernier."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-35",
+  "code": "code_cja_minimal",
+  "partie": "L",
+  "article": 13,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Les délais généraux du CJA contredisent ceux des codes spéciaux. Permis : soixante jours (article 13) contre six mois en urbanisme. Moyens nouveaux : trente jours (article 16) contre deux mois. Éloignement : soixante jours contre trente. Projets industriels : soixante jours contre dix mois en environnement. L'article 29 ouvre enfin l'appel sans réserver le premier et dernier ressort prévu en zone tendue.",
+  "verifie": true,
+  "preuve": "Code de la construction et de l'urbanisme minimal, article 22 ; Code de l'environnement minimal, article 9 ; CESEDA minimal, article 38.",
+  "corrections": [
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "Les jugements au fond des tribunaux administratifs sont susceptibles d'appel",
+    "nouveau": "Sauf lorsqu'ils statuent en premier et dernier ressort, les jugements au fond des tribunaux administratifs sont susceptibles d'appel"
+   }
+  ],
+  "corrections_ecartees": [
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 13,
+    "ancien": "Les tribunaux administratifs statuent dans un délai cible de six mois",
+    "nouveau": "Sauf délai différent fixé par la loi, les tribunaux administratifs statuent dans un délai cible de six mois",
+    "motif": "couvert par F-05"
+   },
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 16,
+    "ancien": "Les moyens nouveaux sont cristallisés trente jours après le premier mémoire en défense.",
+    "nouveau": "Sauf délai différent fixé par la loi, les moyens nouveaux sont cristallisés trente jours après le premier mémoire en défense.",
+    "motif": "couvert par F-05"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-36",
+  "code": "code_cja_minimal",
+  "partie": "L",
+  "article": 14,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 14 admet une association dont les statuts sont déposés avant l'affichage, quand les articles 21 du Code de la construction et de l'urbanisme et 10 du Code de l'environnement minimaux exigent un an d'antériorité. Il renvoie aussi à l'article L. 142-1 de l'ancien code de l'environnement, dont la règle figure à l'article 10 du code minimal.",
+  "verifie": true,
+  "preuve": "Code de la construction et de l'urbanisme minimal, article 21 ; Code de l'environnement minimal, articles 10 et 59.",
+  "corrections": [
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "que si ses statuts ont été déposés avant l'affichage",
+    "nouveau": "que si ses statuts ont été déposés au moins un an avant l'affichage"
+   },
+   {
+    "code": "code_cja_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "de l'article L. 142-1 du code de l'environnement",
+    "nouveau": "de l'article 10 du Code de l'environnement minimal"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par F-05"
+ },
+ {
+  "id": "G_administration-37",
+  "code": "code_commande_publique_minimal",
+  "partie": "L",
+  "article": 20,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "Les articles 20 et 21 excluent les opérateurs sans limite de durée. L'article 57, paragraphe 7, de la directive 2014/24/UE oblige l'État à fixer une durée maximale : cinq ans pour les condamnations, trois ans pour les motifs facultatifs. L'exclusion pour travail des enfants (paragraphe 1, f) n'est pas nommée.",
+  "verifie": true,
+  "preuve": "Directive 2014/24/UE, article 57, paragraphes 1, f, et 7 (texte local 32014L0024).",
+  "corrections": [
+   {
+    "code": "code_commande_publique_minimal",
+    "partie": "L",
+    "article": 20,
+    "ancien": "blanchiment de capitaux ou traite des êtres humains,",
+    "nouveau": "blanchiment de capitaux, financement du terrorisme, travail des enfants ou traite des êtres humains,"
+   },
+   {
+    "code": "code_commande_publique_minimal",
+    "partie": "L",
+    "article": 20,
+    "ajout_fin": "Lorsque sa durée n'est pas fixée par un jugement définitif, l'exclusion ne peut excéder cinq ans à compter de la condamnation définitive ni, dans les cas prévus à la deuxième phrase, trois ans à compter de l'événement qui la motive."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-38",
+  "code": "code_commande_publique_minimal",
+  "partie": "L",
+  "article": 15,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Les articles 12 et 15 soumettent les services sociaux et autres services spécifiques aux procédures formalisées ordinaires au-dessus de leur seuil. La directive prévoit pour eux un régime allégé : simple avis de marché ou de préinformation, avis d'attribution et procédure libre. Le texte surtranspose donc sans le dire.",
+  "verifie": true,
+  "preuve": "Directive 2014/24/UE, articles 74 à 76 (texte local 32014L0024) ; aucune autre mention de ces services dans les parties L et R du code minimal.",
+  "corrections": [
+   {
+    "code": "code_commande_publique_minimal",
+    "partie": "L",
+    "article": 15,
+    "ajout_fin": "Par exception, les marchés de services sociaux et d'autres services spécifiques énumérés à l'annexe XIV de la directive 2014/24/UE sont passés, au-dessus du seuil qui leur est propre, selon une procédure librement définie par l'acheteur dans le respect de la transparence et de l'égalité de traitement, après publication d'un avis de marché ou de préinformation et suivie d'un avis d'attribution."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-39",
+  "code": "code_commande_publique_minimal",
+  "partie": "L",
+  "article": 36,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 36 déroge à l'article 2060 de l'ancien code civil, qui n'existe plus. L'interdiction de compromettre faite aux personnes publiques n'est pas reprise à l'article 68 du Code civil minimal : l'autorisation donnée par l'article 36 se suffit à elle-même.",
+  "verifie": true,
+  "preuve": "Code civil minimal, article 68 ; Code de procédure civile minimal, article 48.",
+  "corrections": [
+   {
+    "code": "code_commande_publique_minimal",
+    "partie": "L",
+    "article": 36,
+    "ancien": "Par dérogation à l'article 2060 du code civil, les parties",
+    "nouveau": "Les parties"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par A-40"
+ },
+ {
+  "id": "G_administration-40",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 11,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 11 crée un titre « Vie familiale » dont les conditions ne sont fixées que pour le regroupement familial (article 16) et les soins (article 21). Rien ne prévoit le droit au séjour du conjoint ou du parent d'un Français, du jeune arrivé avant treize ans, ni la protection de la vie privée et familiale (article 8 de la CEDH). L'article 56 interdit pourtant d'éloigner certains d'entre eux, qui resteraient sans titre. La durée des titres n'est pas fixée non plus.",
+  "verifie": true,
+  "preuve": "CESEDA actuel L423-1, L423-7, L423-21, L423-22, L423-23 et L433-4.",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 11,
+    "ajout_fin": "Le titre Vie familiale est délivré de plein droit, sauf menace pour l'ordre public : 1° au conjoint d'un Français, entré régulièrement et dont la communauté de vie n'a pas cessé ; 2° au parent d'un enfant français mineur, qui contribue à son entretien et à son éducation ; 3° à l'étranger qui réside habituellement en France depuis l'âge de treize ans au plus ; 4° au jeune majeur confié à l'aide sociale à l'enfance au plus tard à seize ans, au regard du caractère réel et sérieux de sa formation ; 5° à l'étranger dont le refus de séjour porterait une atteinte disproportionnée à la vie privée et familiale. Sauf disposition contraire, le premier titre est valable un an ; il est ensuite renouvelé pour quatre ans au plus."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-41",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 54,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 54 abroge intégralement le code antérieur, y compris les articles qui instituent l'OFPRA, l'OFII et la Cour nationale du droit d'asile. Les articles 27, 56 et R. 11 leur confient pourtant des missions. Une juridiction ne peut exister sans base législative (article 34 de la Constitution) : le contentieux de l'asile n'aurait plus de juge.",
+  "verifie": true,
+  "preuve": "CESEDA actuel L121-1 (OFII), L121-7 (OFPRA), L131-1 à L131-7 (Cour nationale du droit d'asile).",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 54,
+    "ajout_fin": "Demeurent toutefois en vigueur, en tant qu'elles ne sont pas contraires au présent code, les dispositions qui instituent et organisent l'Office français de l'immigration et de l'intégration, l'Office français de protection des réfugiés et apatrides et la Cour nationale du droit d'asile."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-42",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 54,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'abrogation intégrale supprime aussi les règles d'entrée et de séjour propres à la Nouvelle-Calédonie et aux collectivités de l'article 74 de la Constitution. L'article 49 ne traite que de Mayotte et de la Guyane. Ces territoires, hors de l'espace Schengen, resteraient sans droit applicable.",
+  "verifie": true,
+  "preuve": "CESEDA actuel, dispositions d'application outre-mer (par exemple R366-4 pour la Nouvelle-Calédonie) ; CESEDA minimal, articles 49 et 54.",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 54,
+    "ajout_fin": "Demeurent également en vigueur les dispositions du code antérieur applicables à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-43",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 7,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 7 organise une privation de liberté en zone d'attente sans désigner d'autorité, exiger une décision motivée ni énoncer les droits de la personne. Aucune durée maximale n'est fixée pour l'étranger qui ne demande pas l'asile. Ces garanties relèvent de la loi (articles 34 et 66 de la Constitution).",
+  "verifie": true,
+  "preuve": "CESEDA actuel L341-2 (décision écrite et motivée, quatre jours), L342-1 et L342-4 (deux prolongations de huit jours), L343-1 (droits).",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 7,
+    "ajout_fin": "Le maintien est prononcé par une décision écrite et motivée de l'autorité administrative, portée sans délai à la connaissance du procureur de la République. L'étranger est informé, dans une langue qu'il comprend, qu'il peut demander l'assistance d'un interprète et d'un médecin, communiquer avec un conseil ou toute personne de son choix, demander l'asile et quitter à tout moment la zone d'attente pour une destination hors de France. En l'absence de demande d'asile, le maintien ne peut excéder vingt jours au total."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-44",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 37 dit ce qui ne fait pas obstacle à l'expulsion, mais aucun article ne définit cette mesure : ni son motif, ni l'autorité compétente, ni l'audition préalable. Il écarte aussi toute protection sans réserver le droit de l'Union, qui protège les citoyens de l'Union et les résidents de longue durée.",
+  "verifie": true,
+  "preuve": "CESEDA actuel L631-1 (menace grave pour l'ordre public) et L632-1 (audition, sauf urgence absolue) ; directive 2004/38/CE, article 28, et directive 2003/109/CE, article 12 (textes locaux).",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 37,
+    "ajout_fin": "L'expulsion est prononcée par décision motivée de l'autorité administrative à l'encontre de l'étranger dont la présence en France constitue une menace grave pour l'ordre public, après qu'il a été mis à même d'être entendu, sauf urgence absolue. Elle s'applique aux citoyens de l'Union européenne, aux membres de leur famille et aux résidents de longue durée dans les limites fixées par l'article 28 de la directive 2004/38/CE et l'article 12 de la directive 2003/109/CE."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-45",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 39,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 39 permet l'assignation à résidence avec pointage quotidien ou localisation électronique sans fixer de durée maximale. Une restriction de liberté sans terme légal encourt la censure.",
+  "verifie": true,
+  "preuve": "CESEDA actuel L732-3 (quarante-cinq jours, renouvelable deux fois) et L732-4 (un an, renouvelable deux fois, lorsque l'éloignement est impossible à bref délai).",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 39,
+    "ajout_fin": "L'assignation, prononcée par décision motivée, ne peut excéder quarante-cinq jours, renouvelables deux fois, ou, lorsque l'éloignement ne peut être exécuté à bref délai, un an, renouvelable deux fois."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-46",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 26,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 26 attache automatiquement une obligation de quitter le territoire à tout rejet définitif d'asile, sans réserver le cas de l'étranger qui a un autre droit au séjour ni l'examen individuel exigé par l'article 35. L'article 56, II, interdit même l'éloignement de certains d'entre eux.",
+  "verifie": true,
+  "preuve": "Règlement (UE) 2024/1348, article 37 (décision de retour conforme à la directive 2008/115/CE) ; directive 2008/115/CE, articles 5 et 6 ; CESEDA actuel L611-1, 4°.",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 26,
+    "ancien": "Tout rejet définitif d'une demande d'asile vaut",
+    "nouveau": "Sauf si l'étranger est autorisé à séjourner en France à un autre titre ou relève du II de l'article 56, et après examen de sa situation au regard de l'article 35, tout rejet définitif d'une demande d'asile vaut"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-47",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 34,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 34 ne donne un titre qu'au réfugié reconnu et oublie le bénéficiaire de la protection subsidiaire. Aucune règle n'écarte pour leur famille les conditions de séjour de vingt-quatre mois et de ressources de l'article 16, alors que le droit actuel les en dispense.",
+  "verifie": true,
+  "preuve": "CESEDA actuel L424-9 (titre du bénéficiaire de la protection subsidiaire), L561-2 et L561-3 (réunification familiale sans condition de durée, de ressources ni de logement).",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 34,
+    "ajout_fin": "Le bénéficiaire de la protection subsidiaire a les mêmes droits. Le conjoint ou partenaire dont l'union est antérieure à la demande d'asile et les enfants non mariés de l'étranger protégé le rejoignent sans que les conditions de l'article 16 leur soient opposables, sauf menace pour l'ordre public ; si l'étranger protégé est un mineur non marié, ses parents bénéficient du même droit."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-48",
+  "code": "code_ceseda_minimal",
+  "partie": "R",
+  "article": 11,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le collège médical dispose de trois mois pour rendre son avis (article R. 11), alors que le silence de trois mois sur la demande vaut rejet (article R. 12). La demande de titre pour soins peut donc être rejetée tacitement avant que l'avis médical soit rendu.",
+  "verifie": true,
+  "preuve": "CESEDA minimal, articles R. 11, 4, et R. 12, 1.",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "R",
+    "article": 11,
+    "ancien": "dans un délai de trois mois à compter de la transmission du certificat médical",
+    "nouveau": "dans un délai de deux mois à compter de la transmission du certificat médical"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-49",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 17,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 17 dit que l'étranger remplissant les conditions « peut obtenir » le statut de résident de longue durée. La directive 2003/109/CE en fait un droit : l'État « accorde » le statut si les conditions sont remplies et en l'absence de menace.",
+  "verifie": true,
+  "preuve": "Directive 2003/109/CE, article 7, paragraphe 3 (texte local 32003L0109).",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 17,
+    "ancien": "l'étranger peut obtenir le statut de résident de longue durée (valable dix ans)",
+    "nouveau": "l'étranger obtient, sauf menace pour l'ordre public ou la sécurité publique, le statut de résident de longue durée (valable dix ans)"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-50",
+  "code": "code_ceseda_minimal",
+  "partie": "L",
+  "article": 9,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 9 renvoie, pour la confiscation, à l'article 131-21 de l'ancien code pénal, dont la règle figure à l'article 13 du Code pénal minimal.",
+  "verifie": true,
+  "preuve": "Code pénal minimal, article 13.",
+  "corrections": [
+   {
+    "code": "code_ceseda_minimal",
+    "partie": "L",
+    "article": 9,
+    "ancien": "de l'article 131-21 du code pénal",
+    "nouveau": "de l'article 13 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-51",
+  "code": "code_cloture_minimal",
+  "partie": "L",
+  "article": 21,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 21 modifie, et l'article R. 12 applique, l'article L. 431-3 du code de l'urbanisme, abrogé par ailleurs. La règle des 250 mètres carrés figure déjà à l'article 26 du Code de la construction et de l'urbanisme minimal, avec un champ plus large (extensions, constructions modulaires certifiées). Seul l'article 4 de la loi de 1977 reste à aligner.",
+  "verifie": true,
+  "preuve": "Code de la construction et de l'urbanisme minimal, articles 26 et 60 ; Code de l'urbanisme actuel L431-3.",
+  "corrections": [
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "Au premier alinéa de l'article L. 431-3 du code de l'urbanisme et à l'article 4 de la loi n° 77-2 du 3 janvier 1977,",
+    "nouveau": "À l'article 4 de la loi n° 77-2 du 3 janvier 1977,"
+   },
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "Cette modification vaut pour les personnes physiques construisant pour elles-mêmes une maison individuelle.",
+    "nouveau": "Cette dispense s'applique dans les conditions de l'article 26 du Code de la construction et de l'urbanisme minimal."
+   },
+   {
+    "code": "code_cloture_minimal",
+    "partie": "R",
+    "article": 12,
+    "ancien": "par le code de l'urbanisme, dont, dans les cas où le recours à l'architecte est obligatoire en application de l'article L. 431-3 de ce code modifié par l'article 21,",
+    "nouveau": "par le Code de la construction et de l'urbanisme minimal, dont, dans les cas où le recours à l'architecte est obligatoire en application de l'article 26 de ce code,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-52",
+  "code": "code_cloture_minimal",
+  "partie": "L",
+  "article": 22,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 22 et 31 maintiennent des parties de l'ancien code des transports (sanctions aériennes ; discipline à bord, autorité du capitaine et tribunaux maritimes). L'article 59 du Code des transports minimal les abroge toutes, et sa liste de maintien ne les cite pas. Ces règles seraient à la fois maintenues et abrogées.",
+  "verifie": true,
+  "preuve": "Code des transports minimal, articles 52, II, et 59, II ; Code des transports actuel L5531-1 (autorité du capitaine) et L6232-4 (délits aériens).",
+  "corrections": [
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 59,
+    "ancien": "- 4° les infractions pénales maintenues par le II de l'article 52.",
+    "nouveau": "- 4° les infractions pénales maintenues par le II de l'article 52 ;\n- 5° les sanctions administratives et pénales de la sixième partie relatives à l'aviation civile et le titre III du livre V de la cinquième partie, relatif à la discipline à bord, à l'autorité du capitaine, aux infractions maritimes et aux tribunaux maritimes."
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par H-26 (texte fusionné)"
+ },
+ {
+  "id": "G_administration-53",
+  "code": "code_cloture_minimal",
+  "partie": "L",
+  "article": 26,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 25 et 26 renvoient aux articles 442-1 à 442-7, 433-14 et 433-15 de l'ancien code pénal. La contrefaçon figure à l'article 53 du Code pénal minimal. En revanche, l'imitation de monnaie et le port illégal d'une décoration ou d'un uniforme n'y sont plus incriminés : la limite posée par l'article 26 est sans sanction.",
+  "verifie": true,
+  "preuve": "Code pénal minimal, article 53 ; Code pénal actuel 433-14 et 442-6 (un an d'emprisonnement et 15 000 euros d'amende) ; recherche sans résultat pertinent de « décoration », « uniforme » et « imitation » dans les 50 codes minimaux.",
+  "corrections": [
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "par les articles 442-1 à 442-7 du code pénal",
+    "nouveau": "par l'article 53 du Code pénal minimal"
+   },
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 26,
+    "ancien": "Les infractions aux articles 442-6, 433-14 et 433-15 du code pénal demeurent applicables.",
+    "nouveau": "L'usage sans droit d'une décoration ou d'un uniforme et la fabrication d'objets de nature à être acceptés à la place d'une monnaie sont punis par les articles 52 et 53 du Code pénal minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-54",
+  "code": "code_cloture_minimal",
+  "partie": "L",
+  "article": 36,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 36 transfère les contrats de travail de l'Ordre des architectes selon l'article L. 1224-3 de l'ancien code du travail, abrogé. La reprise par une personne publique figure à l'article 56, second alinéa, du Code du travail minimal.",
+  "verifie": true,
+  "preuve": "Code du travail minimal, articles 56 et 103.",
+  "corrections": [
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 36,
+    "ancien": "selon l'article L. 1224-3 du code du travail",
+    "nouveau": "dans les conditions de l'article 56 du Code du travail minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "G_administration-55",
+  "code": "code_cloture_minimal",
+  "partie": "L",
+  "article": 29,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 29 renvoie, pour le déclassement, à l'article L. 2141-1 de l'ancien code général de la propriété des personnes publiques. La règle figure à l'article 5 du code minimal.",
+  "verifie": true,
+  "preuve": "Code général de la propriété des personnes publiques minimal, article 5.",
+  "corrections": [
+   {
+    "code": "code_cloture_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "de l'article L. 2141-1 du code général de la propriété des personnes publiques",
+    "nouveau": "de l'article 5 du Code général de la propriété des personnes publiques minimal"
+   }
+  ],
+  "decision": "applique"
+ }
+]

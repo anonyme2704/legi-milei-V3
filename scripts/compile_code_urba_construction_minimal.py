@@ -70,7 +70,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.26: seuil architecte relevé à 250 m²", "deux cent cinquante mètres carrés" in amap[26], "Allègement maisons individuelles et modulaire")
     check("Art.30: EPBD neuf 2028 public / 2030 privé", "2028" in amap[30] and "2030" in amap[30], "Calendrier exact art. 7 dir. 2024/1275")
     check("Art.31: fin interdiction de louer par DPE", "G, F et E" in amap[31] and "sans aucune obligation individuelle" in amap[31], "Conforme art. 9 § 2 dir. 2024/1275")
-    check("Art.44: expulsion squat 48h / référé impayé 30j", "quarante-huit heures" in amap[44] and "trente jours" in amap[44], "Protection effective de la propriété")
+    check("Art.44: expulsion squat 48h / référé impayé 30j", "article 29 du Code des procédures civiles d'exécution minimal" in amap[44] and "article 79 du Code civil minimal" in amap[44], "Protection effective de la propriété")
     check("Art.56: prescription formelle 2 ans", "deux ans" in amap[56], "Sécurité patrimoniale rapide")
     return tests
 
@@ -91,7 +91,7 @@ def main() -> int:
         for r in extract_refs(a["texte"]):
             if r != a["num"]:
                 edges += 1
-            if r < 1 or r > 60:
+            if r < 1 or r > len(ARTICLES):
                 broken.append({"from": a["num"], "to": r})
         for dm in _DUP_RE.finditer(a["texte"]):
             if dm.group(1).lower() not in ("nous", "vous"):
@@ -164,7 +164,7 @@ def main() -> int:
         "# Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles)",
         "",
         f"> **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `{old_arts:,}` articles · `{old_words:,}` mots · `413` autorisations préalables  ",
-        f"> **Après (Code minimal)** : **`60` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
+        f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",
         f"> **Compilateur** : `{status}` · `0` lien cassé · `0` coquille · **`{eu_ok}/{len(EXIGENCES)}` exigences UE ancrées** · `{len(SOUPLESSES)}` facultés UE · `{len(tests)}/{len(tests)}` tests PASS",
         "",
     ]

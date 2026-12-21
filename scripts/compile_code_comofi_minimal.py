@@ -77,7 +77,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.37 à 39: AMLR 2024/1624, secret bancaire & référé-liberté gel", "2024/1624" in amap[37] and "TRACFIN" in amap[37] and "référé-liberté" in amap[39], "AMLR + Art. 2, 16, 17 DDHC")
     check("Art.48, 49 & 52: ACPR/AMF recentrées, rescrit 30j & contributions aux coûts réels", "ACPR" in amap[48] and "trente jours" in amap[49] and "loi de finances" in amap[52], "Art. 14 DDHC & Art. 34 Const.")
     check("Art.56 & 59: non-rétroactivité & abrogation coordonnée du COMOFI", "stipulations initiales" in amap[56] and "article 62" in amap[59], "Art. 4, 16, 17 DDHC")
-    check("Art.37 & 43 (V2.2): sanction RBE (y compris SCI) & recours retenue douanière argent liquide", "injonction sous astreinte" in amap[37] and "sociétés civiles immobilières" in amap[37] and "premier président de la cour d'appel" in amap[43] and "propriétaire" in amap[43], "Règl. AMLR & Règl. 2018/1672")
+    check("Art.37 & 43 (V2.2): sanction RBE (y compris SCI) & recours retenue douanière argent liquide", "injonction sous astreinte" in amap[37] and "sociétés civiles immobilières" in amap[37] and "article 15 du Code des douanes minimal" in amap[43], "Règl. AMLR & Règl. 2018/1672")
     return tests
 
 

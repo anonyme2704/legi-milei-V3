@@ -1,18 +1,18 @@
 {
   "title": "Code de justice administrative (CJA) minimal",
   "version": "V3.1",
-  "generated_at": "2026-12-20 21:20",
+  "generated_at": "2026-12-22 00:33",
   "before_after": {
     "old_articles": 1279,
     "new_articles": 47,
     "articles_reduction_pct": 96.33,
     "old_words": 110350,
-    "new_words": 2111,
-    "words_reduction_pct": 98.09
+    "new_words": 2282,
+    "words_reduction_pct": 97.93
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 5,
+    "internal_edges": 6,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 4,
@@ -271,7 +271,7 @@
       "titre": "Publicité des audiences, motivation claire et langage intelligible",
       "nature": "Constitution",
       "base": "Art. 16 DDHC ; Décisions rédigées en français clair",
-      "texte": "Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit.",
+      "texte": "Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret.",
       "titre_section": "Livre I — Indépendance, organisation et séparation conseil/juge",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -380,10 +380,10 @@
     {
       "num": 13,
       "livre": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
-      "titre": "Délai maximal de jugement de six mois au fond et soixante jours sur projets stratégiques",
+      "titre": "Délai cible de jugement : six mois au fond, soixante jours en matière d'éloignement",
       "nature": "Constitution + Souplesse",
       "base": "Art. 16 DDHC ; Art. 6 § 1 CEDH (Délai raisonnable effectif)",
-      "texte": "Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile. Lorsque l'étranger est placé en rétention administrative ou maintenu en zone d'attente, le juge administratif statue à juge unique dans les délais brefs fixés par le code de l'entrée et du séjour des étrangers et du droit d'asile, qui ne peuvent excéder quatre-vingt-seize heures en rétention et soixante-douze heures en zone d'attente.",
+      "texte": "Sous réserve des délais propres que fixent d'autres codes, notamment pour les autorisations de construire et les projets industriels, énergétiques et miniers, les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond et dans un délai de soixante jours sur les décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile. Lorsque l'étranger est placé en rétention administrative ou maintenu en zone d'attente, le juge administratif statue à juge unique dans les délais brefs fixés par le code de l'entrée et du séjour des étrangers et du droit d'asile, qui ne peuvent excéder quatre-vingt-seize heures en rétention et soixante-douze heures en zone d'attente.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -394,7 +394,7 @@
       "titre": "Intérêt à agir strict, personnel et direct (conforme Aarhus)",
       "nature": "Plancher UE + Souplesse",
       "base": "Conv. Aarhus art. 9 ; Dir. 2011/92/UE art. 11 ; Fin du blocage systématique par des tiers sans préjudice direct",
-      "texte": "Nul ne peut contester une autorisation individuelle d'urbanisme, industrielle ou minière s'il ne justifie d'un intérêt suffisamment direct et certain, apprécié au regard de l'atteinte portée à ses conditions d'occupation, d'utilisation ou de jouissance. Une association n'est recevable que si ses statuts ont été déposés avant l'affichage ou la publication de la demande. Toutefois, pour les projets soumis à évaluation environnementale ou à autorisation environnementale, les associations agréées de protection de l'environnement et celles qui remplissent les conditions de l'article L. 142-1 du code de l'environnement sont réputées justifier d'un intérêt à agir, conformément à l'article 9 de la convention d'Aarhus et à l'article 11 de la directive 2011/92/UE.",
+      "texte": "Nul ne peut contester une autorisation individuelle d'urbanisme, industrielle ou minière s'il ne justifie d'un intérêt suffisamment direct et certain, apprécié au regard de l'atteinte portée à ses conditions d'occupation, d'utilisation ou de jouissance. Une association n'est recevable que si ses statuts ont été déposés au moins un an avant l'affichage ou la publication de la demande. Toutefois, pour les projets soumis à évaluation environnementale ou à autorisation environnementale, les associations agréées de protection de l'environnement et celles qui remplissent les conditions de l'article 10 du Code de l'environnement minimal sont réputées justifier d'un intérêt à agir, conformément à l'article 9 de la convention d'Aarhus et à l'article 11 de la directive 2011/92/UE.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [
         "Conv. Aarhus art. 9 ; Dir. 2011/92/UE art. 11 ; Fin du blocage systématique par des tiers sans préjudice direct"
@@ -418,7 +418,7 @@
       "titre": "Cristallisation rapide des moyens et régularisation en cours d'instance",
       "nature": "Souplesse libérale",
       "base": "Éviter l'annulation totale d'un projet pour un vice de forme corrigeable",
-      "texte": "Les moyens nouveaux sont cristallisés trente jours après le premier mémoire en défense. Lorsque un vice purement formel ou partiel affecte une autorisation, le juge sursoit à statuer pour permettre sa régularisation rapide au lieu d'annuler intégralement le projet.",
+      "texte": "Sauf délai différent fixé par la loi, aucun moyen nouveau ne peut être invoqué plus de trente jours après la communication aux parties du premier mémoire en défense. Lorsque un vice purement formel ou partiel affecte une autorisation, le juge sursoit à statuer pour permettre sa régularisation rapide au lieu d'annuler intégralement le projet.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -429,7 +429,7 @@
       "titre": "Référé-liberté en quarante-huit heures contre toute atteinte grave de l'État",
       "nature": "Constitution",
       "base": "Art. 16 DDHC ; Protection immédiate des libertés fondamentales",
-      "texte": "Le juge des référés ordonne dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique porte une atteinte grave et manifestement illégale.",
+      "texte": "Le juge des référés ordonne dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -440,7 +440,7 @@
       "titre": "Référé-suspension rapide en quinze jours",
       "nature": "Constitution",
       "base": "Suspension urgente en cas de doute sérieux sur la légalité",
-      "texte": "En cas d'urgence et de doute sérieux quant à la légalité d'une décision administrative, le juge des référés en suspend l'exécution dans un délai maximal de quinze jours.",
+      "texte": "En cas d'urgence et de doute sérieux quant à la légalité d'une décision administrative, le juge des référés en suspend l'exécution dans un délai maximal de quinze jours. La demande n'est recevable que si la décision fait l'objet d'un recours en annulation ou en réformation ; la suspension prend fin au plus tard lorsqu'il est statué sur ce recours. En cas d'urgence, le juge des référés peut aussi ordonner toutes autres mesures utiles, sans faire obstacle à l'exécution d'une décision administrative. Ces ordonnances, comme celles prévues à l'article 20, sont provisoires et rendues en dernier ressort.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -486,7 +486,7 @@
       "titre": "Délai de recours uniforme de deux mois",
       "nature": "Constitution",
       "base": "Sécurité juridique et lisibilité",
-      "texte": "Sauf délai plus court prévu par la loi pour les contentieux urgents, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable n'excédant pas un an, sauf circonstances particulières. Un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Lorsqu'un recours administratif préalable obligatoire est prévu par la loi, le délai de recours contentieux de deux mois ne court qu'à compter de la notification de la décision expresse rendue sur ce recours ou, à défaut de réponse dans un délai de deux mois valant décision implicite de rejet, à compter de la naissance de cette décision implicite, sous réserve de l'accusé de réception mentionnant les voies et délais de recours. Les délais se computent conformément aux règles du code de procédure civile.",
+      "texte": "Sauf délai différent prévu par la loi, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable n'excédant pas un an, sauf circonstances particulières. Sauf disposition contraire de la loi, un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Lorsqu'un recours administratif préalable obligatoire est prévu par la loi, le délai de recours contentieux de deux mois ne court qu'à compter de la notification de la décision expresse rendue sur ce recours ou, à défaut de réponse dans un délai de deux mois valant décision implicite de rejet, à compter de la naissance de cette décision implicite, sous réserve de l'accusé de réception mentionnant les voies et délais de recours. Les délais se computent conformément aux règles du code de procédure civile.",
       "titre_section": "Livre II — Procédure rapide, lutte contre les recours abusifs et référés",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -563,7 +563,7 @@
       "titre": "Appel filtré et rapide devant les cours administratives d'appel",
       "nature": "Constitution",
       "base": "Double degré de juridiction efficace sans engorgement",
-      "texte": "Les jugements au fond des tribunaux administratifs sont susceptibles d'appel dans un délai de trente jours devant la cour administrative d'appel, qui statue dans un délai cible de six mois.",
+      "texte": "Sauf lorsqu'ils statuent en premier et dernier ressort, les jugements au fond des tribunaux administratifs sont susceptibles d'appel dans un délai de trente jours devant la cour administrative d'appel, qui statue dans un délai cible de six mois.",
       "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -607,7 +607,7 @@
       "titre": "Caractère non suspensif par défaut des recours",
       "nature": "Souplesse libérale",
       "base": "Principe du caractère non suspensif des recours administratifs",
-      "texte": "Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension ordonnée par le juge des référés, le recours dirigé contre une décision administrative n'a pas d'effet suspensif.",
+      "texte": "Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension ordonnée par le juge des référés, le recours dirigé contre une décision administrative n'a pas d'effet suspensif. Les jugements sont exécutoires ; sauf disposition contraire de la loi ou sursis ordonné par le juge d'appel ou de cassation, l'appel et le pourvoi n'ont pas d'effet suspensif.",
       "titre_section": "Livre III — Exécution effective des jugements contre l'État, appel et cassation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

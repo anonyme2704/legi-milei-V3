@@ -1,0 +1,1811 @@
+[
+ {
+  "id": "H_secteurs-01",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 52,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 52 dresse une liste limitative d'infractions punies « dans les conditions fixées par la loi pour chacune », mais les peines figuraient dans le code abrogé par l'article 59 : exercice illégal et falsification de médicaments n'ont ni définition ni peine. L'usurpation de titre (articles 20 et 52) renvoie à l'article 433-17 d'un Code pénal abrogé et sans équivalent dans le Code pénal minimal. La liste, limitative, oublie aussi l'amende pénale de l'article 46 et les infractions des dispositions maintenues par l'article 61.",
+  "verifie": true,
+  "preuve": "CSP L. 4161-5 (2 ans, 30 000 €), L. 5421-2, L. 5421-13 (5 ans, 375 000 €), L. 2223-2 ; CP 433-17 (1 an, 15 000 €) ; Code pénal minimal art. 29, 33, 79 (aucune usurpation de titre)",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 52,
+    "ancien": "dans les conditions fixées par la loi pour chacun d'eux : l'usurpation de titre prévue à l'article 433-17 du code pénal, l'exercice illégal de la médecine à haut risque, la mise en danger délibérée des patients prévue à l'article 223-1 du code pénal, la falsification de médicaments et le trafic de stupéfiants, ainsi que les infractions expressément prévues aux articles 3, 10 et 23.",
+    "nouveau": "outre la mise en danger délibérée d'autrui et le trafic de stupéfiants prévus aux articles 29 et 33 du Code pénal minimal : 1° l'usage, sans droit, du titre d'une profession de santé, puni d'un an d'emprisonnement et de 15 000 € d'amende ; 2° l'accomplissement habituel d'un acte réservé par l'article 20 sans remplir les conditions qu'il fixe, puni de deux ans d'emprisonnement et de 30 000 € d'amende ; 3° la fabrication, l'importation, l'exportation, la distribution ou la vente de médicaments falsifiés ou, hors les cas prévus à l'article 37, dépourvus d'autorisation de mise sur le marché, punie de cinq ans d'emprisonnement et de 375 000 € d'amende ; 4° les infractions prévues aux articles 3, 10, 23 et 46 et par les dispositions maintenues à l'article 61."
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 20,
+    "ancien": "toute usurpation de titre étant punie par l'article 433-17 du code pénal.",
+    "nouveau": "toute usurpation de titre étant punie par l'article 52."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-02",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 62,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Les articles 19 et 62 confient la discipline des soignants à des juridictions « instituées par la loi », mais aucune disposition ne les crée : ni ressort, ni saisine, ni manquements, ni échelle de sanctions. Les chambres disciplinaires ordinales étant abrogées par l'article 59, plus aucun praticien ne peut être sanctionné ni suspendu en urgence.",
+  "verifie": true,
+  "preuve": "CSP L. 4124-6 (sanctions), L. 4113-14 (suspension d'urgence de cinq mois) ; aucune juridiction disciplinaire de santé dans les codes COJ et CJA minimaux",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 62,
+    "ancien": "La discipline professionnelle relève de juridictions disciplinaires indépendantes et impartiales instituées par la loi, présidées par un magistrat, devant lesquelles les droits de la défense sont garantis et dont les décisions sont susceptibles de recours devant le Conseil d'État.",
+    "nouveau": "La discipline professionnelle relève, dans le ressort de chaque cour administrative d'appel, d'une chambre disciplinaire des professions de santé, présidée par un magistrat administratif et composée de deux assesseurs de la profession poursuivie tirés au sort. Elle est saisie par le patient, le procureur de la République, le préfet ou l'Autorité, et statue après débat contradictoire sur tout manquement à la probité, au secret, au consentement ou à la sécurité des soins. Elle prononce l'avertissement, le blâme, l'interdiction d'exercer pour trois ans au plus ou la radiation. Ses décisions sont susceptibles de cassation devant le Conseil d'État. Lorsque la poursuite de l'exercice expose les patients à un danger grave, le préfet suspend le praticien pour cinq mois au plus, l'entend dans les trois jours et saisit sans délai la chambre."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-03",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 61,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article L. 1111-12 du code actuel est suivi des articles L. 1111-12-1 à L. 1111-12-13 relatifs à l'aide à mourir, que la liste limitative de l'article 61 (« L. 1111-11 à L. 1111-12 ») ne maintient pas. Leur abrogation supprimerait sans le dire ce droit, ses conditions, la clause de conscience, le contrôle et surtout l'exonération pénale, l'acte redevenant un empoisonnement (article 24 du Code pénal minimal).",
+  "verifie": true,
+  "preuve": "CSP L. 1111-12-1 à L. 1111-12-13 en vigueur dans la base LEGI ; Code pénal minimal art. 24. S'il s'agit d'une abrogation voulue, elle doit être expresse.",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "(articles L. 1110-5 à L. 1110-5-3, L. 1111-6 et L. 1111-11 à L. 1111-12)",
+    "nouveau": "(articles L. 1110-5 à L. 1110-5-3, L. 1111-6, L. 1111-11 et L. 1111-12), à l'aide à mourir (articles L. 1111-12-1 et suivants)"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-04",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 61,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 7 garantit l'IVG mais l'article 61 ne maintient que l'interruption pour motif médical. Disparaissent donc sans remplacement : qui peut pratiquer l'acte et où, la règle propre à la mineure qui garde le secret, et le délit d'entrave, alors que l'article 34 de la Constitution impose à la loi de déterminer les conditions d'exercice de cette liberté garantie.",
+  "verifie": true,
+  "preuve": "CSP L. 2212-2, L. 2212-7, L. 2223-2 ; article minimal 7 ; aucun délit d'entrave dans le Code pénal minimal",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "à l'interruption de grossesse pour motif médical,",
+    "nouveau": "à l'interruption volontaire de grossesse et à l'interruption pour motif médical (livre II de la deuxième partie), en tant qu'elles ne sont pas contraires à l'article 7,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-05",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 61,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 61 ne maintient, au titre du corps humain, que le titre III (organes) du livre II. Sont abrogés les principes généraux auxquels ce titre se rattache (consentement, gratuité, anonymat : L. 1211-1 et s.), le régime du sang et l'Établissement français du sang, les tissus et cellules, les sanctions pénales, ainsi que l'examen des caractéristiques génétiques. L'article 6 ne renvoie qu'au règlement SoHO, qui ne crée ni opérateur national ni sanctions.",
+  "verifie": true,
+  "preuve": "CSP L. 1211-1, L. 1222-1 (EFS), L. 1131-1, titre VII du livre II ; articles minimaux 6 et 61",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "à la bioéthique et au prélèvement d'organes (titre III du livre II de la première partie)",
+    "nouveau": "à la bioéthique, à l'examen des caractéristiques génétiques (titre III du livre Ier de la première partie), au don et à l'utilisation des éléments et produits du corps humain et à l'Établissement français du sang (livre II de la première partie)"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-06",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 30 impose au juge de statuer au plus tard le huitième jour, tandis que l'article 61 maintient en bloc le régime actuel des soins sans consentement, sans réserver l'article 30, et que l'article 21 du Code pénitentiaire minimal fixe douze jours en renvoyant à l'article L. 3211-12-1. En matière de liberté individuelle (article 66 de la Constitution), deux délais de mainlevée de plein droit ne peuvent coexister.",
+  "verifie": true,
+  "preuve": "Santé minimal art. 30 II et 61 ; Code pénitentiaire minimal art. 21 (douze jours) ; CSP L. 3222-5-1. Le texte de L. 3211-12-1 est absent de la base locale.",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "aux soins psychiatriques sans consentement,",
+    "nouveau": "aux soins psychiatriques sans consentement sous réserve des délais fixés à l'article 30,"
+   },
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "dans un délai de douze jours à compter de l'admission",
+    "nouveau": "dans le délai de huit jours prévu à l'article 30 du Code de la santé publique minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-07",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 2 interdit tout acte sans consentement, sans exception : l'urgence vitale, la personne hors d'état de s'exprimer, le mineur et le majeur protégé ne sont pas traités. L'exception d'urgence n'apparaît que dans l'article R. 3, qui déroge ainsi à la loi, et l'article 2 contredit l'article 30.",
+  "verifie": true,
+  "preuve": "CSP L. 1111-4 (urgence, personne de confiance, mineur, majeur protégé) ; articles minimaux 2, 30 et R. 3",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 2,
+    "ajout_fin": "Lorsque la personne est hors d'état d'exprimer sa volonté, la personne de confiance ou, à défaut, un proche est consulté, sauf urgence ou impossibilité. Pour le mineur et le majeur protégé inapte à exprimer sa volonté, le consentement est donné par le titulaire de l'autorité parentale ou le représentant légal, l'avis de l'intéressé étant recherché ; si leur refus risque d'entraîner des conséquences graves pour sa santé, le médecin délivre les soins indispensables. Le présent article s'applique sous réserve de l'article 30."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-08",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 59,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 60 fait entrer le code en vigueur le septième mois, alors que l'article 59 n'abroge l'ancien code qu'au terme de la transition de dix-huit mois : pendant ce temps numerus clausus, autorisations d'équipements, monopoles ordinaux et leur suppression (articles 13, 16, 19, 26, 38) s'appliquent simultanément. L'article 58 ne dit pas non plus d'où courent les dix-huit mois.",
+  "verifie": true,
+  "preuve": "Santé minimal art. 13, 19, 26, 38, 58, 59, 60 et R. 29",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 59,
+    "ajout_fin": "Dès l'entrée en vigueur du présent code, les dispositions antérieures qui lui sont contraires cessent de s'appliquer, à l'exception de celles qui organisent les agences mentionnées aux articles 25 et 49."
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 58,
+    "ancien": "organise sur dix-huit mois la dissolution",
+    "nouveau": "organise, dans les dix-huit mois suivant l'entrée en vigueur du présent code, la dissolution"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-09",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 49,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'ANSES n'est citée dans aucun des cinquante codes : elle n'est ni fusionnée (article 49) ni maintenue, alors que l'article 59 abroge les articles qui l'instituent. Or elle délivre les autorisations de produits phytopharmaceutiques et de médicaments vétérinaires, et les articles 14 et 28 du Code rural minimal supposent une « autorité nationale compétente » que personne ne désigne.",
+  "verifie": true,
+  "preuve": "CSP L. 1313-1 ; règlement (CE) 1107/2009 art. 75 (désignation obligatoire de l'autorité) ; recherche « ANSES » dans les 50 dossiers : zéro occurrence",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 49,
+    "ajout_fin": "L'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail conserve son statut et ses missions, régis par les articles L. 1313-1 et suivants, maintenus en vigueur."
+   },
+   {
+    "code": "code_rural_minimal",
+    "partie": "L",
+    "article": 14,
+    "ajout_fin": "L'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail est l'autorité compétente au sens de l'article 75 du règlement (CE) n° 1107/2009 et, pour les médicaments vétérinaires, au sens du règlement (UE) 2019/6."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-10",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 63,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucune autorité n'est désignée pour les dispositifs médicaux et diagnostics (article 42), les cosmétiques (44), les essais cliniques (43) ni les AMM nationales (36 : « l'autorité nationale »). Aucun pouvoir de retrait, de suspension ou de sanction n'existe sur ces produits, et l'article 49 limite l'Autorité à l'évaluation et à la veille alors que les articles 26, 34 et 62 lui confient des décisions.",
+  "verifie": true,
+  "preuve": "Règlement (UE) 2017/745 art. 101 et 113 ; directive 2001/83/CE art. 40, 77 et 117 ; CSP L. 5312-1",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 63,
+    "ajout_fin": "L'Autorité nationale de sécurité sanitaire est également l'autorité compétente pour l'application de la directive 2001/83/CE, y compris pour les autorisations de mise sur le marché, de fabrication, d'importation et de distribution en gros qu'elle prévoit, et des règlements (CE) n° 1223/2009, (UE) n° 536/2014, (UE) 2017/745 et (UE) 2017/746. Elle peut suspendre, retirer ou rappeler un produit présentant un risque et prononcer, après procédure contradictoire, une amende administrative de 150 000 € au plus, portée à 5 % du chiffre d'affaires réalisé en France si ce montant est supérieur, en cas de manquement à ces actes."
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 49,
+    "ancien": "et exerce les compétences que lui attribuent les articles 6 et 63.",
+    "nouveau": "et exerce les autres compétences que lui attribue le présent code."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-11",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 49,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Les dispositions maintenues par l'article 61 continuent d'attribuer des compétences aux ARS, à l'Agence de la biomédecine ou à l'ANSM (nomination des comités de protection des personnes, autorisations de prélèvement et de recherche sur l'embryon), organismes supprimés par les articles 25 et 49. Aucune clause de substitution n'existe, et la nature juridique de l'Autorité n'est pas dite.",
+  "verifie": true,
+  "preuve": "CSP L. 1123-1 (comités nommés par le directeur général de l'ARS), L. 1418-1 (Agence de la biomédecine) ; articles minimaux 25, 49, 61",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 49,
+    "ancien": "sont fusionnés au sein d'une Autorité nationale de sécurité sanitaire unique,",
+    "nouveau": "sont fusionnés au sein d'une Autorité nationale de sécurité sanitaire unique, établissement public de l'État indépendant dans ses avis et décisions scientifiques, à laquelle s'entendent faites les références à ces organismes et aux agences régionales de santé dans les dispositions maintenues en vigueur,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-12",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 55,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 55 dissout tous les comités et conseils créés par le code abrogé. Les comités de protection des personnes, que l'article 43 charge de l'évaluation éthique des essais, et le Comité consultatif national d'éthique sont pourtant créés par ce code ; la partie II des essais n'aurait plus d'évaluateur.",
+  "verifie": true,
+  "preuve": "CSP L. 1123-1 et L. 1412-1 ; articles minimaux 43 et 55 ; recherche minimal art. 30 (« comité français »)",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 55,
+    "ancien": "L'ensemble des comités consultatifs,",
+    "nouveau": "À l'exception des comités de protection des personnes et du Comité consultatif national d'éthique, qui demeurent régis par les dispositions antérieures, l'ensemble des comités consultatifs,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-13",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 5,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 5 réserve à la loi les obligations vaccinales pédiatriques et leur attache une indemnisation, mais les articles L. 3111-2 et L. 3111-9 sont abrogés sans maintien : aucune vaccination n'est plus obligatoire et aucun organisme n'est chargé d'indemniser, y compris les victimes passées. Le texte raisonne pourtant comme si ces obligations subsistaient.",
+  "verifie": true,
+  "preuve": "CSP L. 3111-2 et L. 3111-9 ; l'article 61 ne maintient que L. 1142-1 à L. 1142-29. Si la fin de toute obligation est voulue, il suffit de ne garder que L. 3111-9.",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 5,
+    "ajout_fin": "Les articles L. 3111-2 et L. 3111-9 du code antérieur demeurent en vigueur jusqu'à l'intervention de cette loi."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-14",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 4,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 3 évoque les « déclarations obligatoires de maladies » et l'article 4 une surveillance épidémiologique, mais plus aucun texte n'oblige à déclarer. L'article 4 III encadre par le juge la quarantaine individuelle sans dire qui peut la décider ni sur quel motif.",
+  "verifie": true,
+  "preuve": "CSP L. 3113-1 et L. 3131-1 ; règlement (UE) 2022/2371 ; articles minimaux 3 et 4",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 4,
+    "ajout_fin": "Cette mesure est prononcée par le préfet, sur avis médical motivé, à l'égard de la seule personne contaminée ou exposée à une maladie transmissible grave ; l'intéressé peut à tout moment en demander la mainlevée au même juge. IV. Les médecins et les laboratoires de biologie médicale déclarent sans délai à l'Autorité nationale de sécurité sanitaire les cas des maladies dont la liste est fixée par décret."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-15",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 11,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 11 se borne à « aligner » les normes de l'eau potable sur la directive : aucun débiteur de l'obligation, aucune autorité, aucune mesure en cas d'eau impropre, aucune sanction. L'article R. 9 renvoie à une « autorité compétente » jamais désignée.",
+  "verifie": false,
+  "preuve": "CSP L. 1324-3 (peine actuelle) ; directive (UE) 2020/2184 (texte absent des fichiers locaux) ; articles minimaux 11, 52 et R. 9",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 11,
+    "ajout_fin": "La personne responsable de la production ou de la distribution d'eau s'assure de sa conformité et informe sans délai le préfet, autorité compétente, et les usagers de tout dépassement. Le préfet peut restreindre ou interdire l'usage de l'eau et prononcer, après procédure contradictoire, une amende administrative de 75 000 € au plus."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-16",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'hôpital public est dit « autonome » mais n'a plus de statut : ni catégorie juridique, ni autorité de nomination du directeur, ni contrôle, le titre IV du livre Ier de la sixième partie étant abrogé et l'ARS dissoute. L'article vise en outre la loi du 9 janvier 1986, dont les dispositions figurent au Code général de la fonction publique.",
+  "verifie": true,
+  "preuve": "CSP L. 6141-1 et L. 6143-7-2 ; CGFP actuel L. 5 ; CGFP minimal art. 51",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "Chaque hôpital public est un établissement autonome doté d'un conseil de surveillance associant élus locaux, médecins et représentants des patients.",
+    "nouveau": "Chaque hôpital public est un établissement public de santé autonome, doté de la personnalité morale et d'un conseil de surveillance associant élus locaux, médecins et représentants des patients, qui nomme et révoque le directeur et approuve le budget et les comptes. Ses actes sont soumis au contrôle de légalité du préfet."
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "Les fonctionnaires régis par la loi n° 86-33 du 9 janvier 1986 conservent leur statut.",
+    "nouveau": "Les fonctionnaires hospitaliers titulaires conservent leur statut dans les conditions de l'article 51 du Code général de la fonction publique minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-17",
+  "code": "code_sante_minimal",
+  "partie": "L",
+  "article": 28,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Plusieurs renvois visent des articles abrogés par le corpus et disposant d'un équivalent minimal : 1245 du code civil (article 9), L. 511-3 du code de la consommation (10), 226-13 et 441-6 du code pénal (3 et 26), L. 521-1 et L. 521-2 du CJA (4 et R. 25). Le pouvoir de réquisition de l'article L. 2215-1 du CGCT, sur lequel repose la permanence des soins (28), n'est pas repris par le CGCT minimal, qui ne maintient que la police du maire.",
+  "verifie": true,
+  "preuve": "Code civil minimal art. 71 ; consommation minimal art. 66 ; pénal minimal art. 39 et 52 ; CJA minimal art. 17 et 18 ; CGCT minimal art. 57",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 28,
+    "ancien": "il fait usage du pouvoir de réquisition prévu au 4° de l'article L. 2215-1 du code général des collectivités territoriales.",
+    "nouveau": "il réquisitionne, par arrêté motivé, pour la durée strictement nécessaire et contre juste rétribution, les professionnels et établissements indispensables."
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 9,
+    "ancien": "conformément aux articles 1245 et suivants du code civil",
+    "nouveau": "conformément à l'article 71 du Code civil minimal"
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 10,
+    "ancien": "par les agents mentionnés à l'article L. 511-3 du code de la consommation",
+    "nouveau": "par les agents de l'autorité mentionnée à l'article 66 du Code de la consommation minimal"
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 3,
+    "ancien": "l'article 226-13 du code pénal",
+    "nouveau": "l'article 39 du Code pénal minimal"
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 26,
+    "ancien": "l'article 441-6 du code pénal",
+    "nouveau": "l'article 52 du Code pénal minimal"
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 4,
+    "ancien": "référés prévus aux articles L. 521-1 et L. 521-2 du code de justice administrative",
+    "nouveau": "référés prévus aux articles 17 et 18 du Code de justice administrative minimal"
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "R",
+    "article": 25,
+    "ancien": "aux articles L. 521-1 et L. 521-2 du code de justice administrative",
+    "nouveau": "aux articles 17 et 18 du Code de justice administrative minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-18",
+  "code": "code_sante_minimal",
+  "partie": "R",
+  "article": 15,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "L'article 48 permet à l'opticien de renouveler et d'adapter une ordonnance de moins de cinq ans, l'article R. 28 aussi, mais l'article R. 15 exige une ordonnance « en cours de validité », notion que le code ne définit pas.",
+  "verifie": true,
+  "preuve": "Santé minimal art. 48, R. 15 (5°) et R. 28",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "R",
+    "article": 15,
+    "ancien": "d'une ordonnance en cours de validité ;",
+    "nouveau": "d'une ordonnance de moins de cinq ans ;"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-19",
+  "code": "code_rural_minimal",
+  "partie": "L",
+  "article": 54,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 45 transfère FranceAgriMer à l'Agence de services et de paiement et l'article 31 confie les appellations à l'INAO, mais ces deux établissements sont institués par le code rural que l'article 54 abroge en entier. L'organisme payeur de la PAC et l'autorité compétente des indications géographiques perdent leur existence légale le jour où ils reçoivent leurs missions ; l'ASP verse aussi l'aide de l'article R. 16 du Code des postes minimal.",
+  "verifie": true,
+  "preuve": "C. rural L. 313-1 (ASP) et L. 642-5 (INAO) ; rural minimal art. 31, 45, 54",
+  "corrections": [
+   {
+    "code": "code_rural_minimal",
+    "partie": "L",
+    "article": 54,
+    "ajout_fin": "Demeurent également en vigueur, jusqu'à leur recodification, les dispositions instituant et organisant l'Agence de services et de paiement (articles L. 313-1 à L. 313-7) et l'Institut national de l'origine et de la qualité (articles L. 642-5 et suivants)."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-20",
+  "code": "code_rural_minimal",
+  "partie": "L",
+  "article": 54,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 46 maintient transitoirement toutes les dispositions relatives à la mutualité sociale agricole, mais l'article 54 ne sauve que celles relatives au « recouvrement ». Les prestations (maladie, retraite, accidents du travail des exploitants et salariés agricoles) et l'existence même des caisses seraient abrogées, alors que le Code de la sécurité sociale minimal n'entre en vigueur que plus tard.",
+  "verifie": true,
+  "preuve": "C. rural L. 722-1, L. 723-1, L. 732-18, L. 751-1 ; rural minimal art. 46, 54, R. 24 et R. 25 (4°) ; sécurité sociale minimal art. 59 et 60",
+  "corrections": [
+   {
+    "code": "code_rural_minimal",
+    "partie": "L",
+    "article": 54,
+    "ancien": "les dispositions relatives au recouvrement des cotisations de mutualité sociale agricole jusqu'à publication du décret d'application.",
+    "nouveau": "l'ensemble des dispositions relatives à la protection sociale agricole, aux caisses de mutualité sociale agricole, à leurs prestations et à leurs cotisations, jusqu'à la date de convergence fixée par le décret d'application."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-21",
+  "code": "code_rural_minimal",
+  "partie": "L",
+  "article": 49,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucune sanction ne vise l'usage ou la vente de produits phytopharmaceutiques interdits ou hors des conditions de l'autorisation, ni la violation des règles de protection des animaux d'élevage : seule subsiste l'amende de 1 500 € pour manquements « purement déclaratifs ». Le droit de l'Union exige des sanctions dissuasives.",
+  "verifie": true,
+  "preuve": "Règlement (CE) 1107/2009 art. 72 ; C. rural L. 253-17 (6 mois, 150 000 €) et L. 215-11 (1 an, 15 000 €) ; rural minimal art. 14, 16, 33, 49",
+  "corrections": [
+   {
+    "code": "code_rural_minimal",
+    "partie": "L",
+    "article": 49,
+    "ancien": "et les infractions graves de pêche définies à l'article 90 du règlement (CE) n° 1224/2009.",
+    "nouveau": "et les infractions graves de pêche définies à l'article 90 du règlement (CE) n° 1224/2009 ; 5° la vente, la détention en vue de l'application ou l'utilisation d'un produit phytopharmaceutique non autorisé, ou en méconnaissance délibérée des conditions de son autorisation. Est puni d'un an d'emprisonnement et de 15 000 € d'amende le professionnel qui exerce sans nécessité des mauvais traitements envers les animaux dont il a la garde, notamment en méconnaissance délibérée des règles prises pour l'application de l'article 33."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-22",
+  "code": "code_rural_minimal",
+  "partie": "L",
+  "article": 26,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La santé des végétaux est entièrement absente : le règlement (UE) 2016/2031 (organismes de quarantaine, passeport phytosanitaire) n'est cité dans aucun code. Pour les animaux comme pour les contrôles officiels, aucune autorité n'est désignée par la loi pour ordonner abattage, destruction ou confinement, alors que l'article 48 suppose de telles décisions.",
+  "verifie": true,
+  "preuve": "C. rural L. 251-3 et L. 251-20 (qui citent le règlement 2016/2031) ; règlement (UE) 2016/429 art. 268 ; zéro occurrence de « 2016/2031 » dans les dossiers",
+  "corrections": [
+   {
+    "code": "code_rural_minimal",
+    "partie": "L",
+    "article": 26,
+    "ajout_fin": "La protection de la santé des végétaux est directement régie par le règlement (UE) 2016/2031. Le ministre chargé de l'agriculture et, sous son autorité, le préfet sont les autorités compétentes au sens de ces règlements et du règlement (UE) 2017/625 ; ils ordonnent, par décision motivée, les mesures de confinement, d'abattage ou de destruction qu'ils prévoient."
+   },
+   {
+    "code": "code_rural_minimal",
+    "partie": "L",
+    "article": 49,
+    "ancien": "ordonnée en application du règlement (UE) 2016/429,",
+    "nouveau": "ordonnée en application des règlements (UE) 2016/429 et (UE) 2016/2031,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-23",
+  "code": "code_rural_minimal",
+  "partie": "L",
+  "article": 28,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 28 suppose un ordre des vétérinaires et des « vétérinaires qualifiés », mais l'ordre, la définition des actes réservés et le délit d'exercice illégal sont dans le code abrogé. N'importe qui pourrait donc pratiquer chirurgie et prescription animales, et l'ordre cité n'a plus d'existence.",
+  "verifie": true,
+  "preuve": "C. rural L. 242-1, L. 243-1 et L. 243-4 (2 ans, 30 000 €) ; rural minimal art. 28 et 54",
+  "corrections": [
+   {
+    "code": "code_rural_minimal",
+    "partie": "L",
+    "article": 28,
+    "ancien": "et l'adhésion ordinale ne peut restreindre la liberté d'installation ou de forme sociétaire.",
+    "nouveau": "sans que l'ordre des vétérinaires puisse restreindre la liberté d'installation ou de forme sociétaire. L'ordre, la définition des actes de médecine et de chirurgie des animaux et la répression de leur exercice illégal demeurent régis par les articles L. 242-1 à L. 243-5 du code antérieur."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-24",
+  "code": "code_rural_minimal",
+  "partie": "L",
+  "article": 52,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 4 supprime les tribunaux paritaires des baux ruraux et l'article 52 ne leur laisse que les instances déjà introduites, tout en maintenant tout le livre IV pour les baux en cours, y compris l'article qui donne à ces tribunaux compétence exclusive. Le juge des litiges futurs sur les baux anciens est donc incertain.",
+  "verifie": true,
+  "preuve": "C. rural L. 491-1 (compétence exclusive) ; rural minimal art. 4 et 52 ; COJ minimal art. 44",
+  "corrections": [
+   {
+    "code": "code_rural_minimal",
+    "partie": "L",
+    "article": 52,
+    "ajout_fin": "Les litiges relatifs aux baux mentionnés au premier alinéa introduits après cette date sont portés devant le tribunal judiciaire, qui applique le statut antérieur."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-25",
+  "code": "code_rural_minimal",
+  "partie": "L",
+  "article": 11,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La police des animaux dangereux (mesures imposées au détenteur, placement, chiens dangereux) figure dans le code rural et disparaît sans être reprise ni par le Code de la sécurité intérieure minimal ni par le CGCT minimal, qui ne maintient que les pouvoirs de police issus de l'ancien CGCT.",
+  "verifie": true,
+  "preuve": "C. rural L. 211-11 ; CGCT minimal art. 57 ; aucune occurrence dans les dossiers CSI et CGCT",
+  "corrections": [
+   {
+    "code": "code_rural_minimal",
+    "partie": "L",
+    "article": 54,
+    "ajout_fin": "Demeurent en vigueur les articles L. 211-11 à L. 211-28 du code antérieur relatifs aux animaux dangereux et errants."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-26",
+  "code": "code_transports_minimal",
+  "partie": "L",
+  "article": 52,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "Le III de l'article 52 abroge toutes les infractions pénales de l'ancien code sauf celles « maintenues par le II de cet article ». Or ce II crée deux délits et n'en maintient aucun ; c'est le II de l'article 59 qui maintient la répression de la fraude et les délits de sécurité (alcoolémie des conducteurs de trains, sûreté aéroportuaire). Lu littéralement, l'article 52 abroge ce que l'article 59 conserve.",
+  "verifie": true,
+  "preuve": "Transports minimal art. 52 II et III, 59 II (2° à 4°)",
+  "corrections": [
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 52,
+    "ancien": "à l'exception de celles maintenues par le II de cet article.",
+    "nouveau": "à l'exception de celles que maintient le II de l'article 59."
+   },
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 59,
+    "ancien": "- 4° les infractions pénales maintenues par le II de l'article 52.",
+    "nouveau": "- 4° les dispositions pénales nécessaires à l'application des 1° à 3° ;\n- 5° les sanctions administratives et pénales de la sixième partie relatives à l'aviation civile et le titre III du livre V de la cinquième partie, relatif à la discipline à bord, à l'autorité du capitaine, aux infractions maritimes et aux tribunaux maritimes."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-27",
+  "code": "code_transports_minimal",
+  "partie": "L",
+  "article": 59,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "La liste des établissements maintenus oublie la RATP, les grands ports maritimes et Aéroports de Paris, tous institués ou régis par le code abrogé, ainsi que la police portuaire. Ces personnes morales n'auraient plus de base légale, alors que l'article 46 se borne à autoriser leur évolution.",
+  "verifie": true,
+  "preuve": "C. transports L. 2142-1, L. 5312-1, L. 5331-5, L. 6323-1 ; transports minimal art. 46 et 59",
+  "corrections": [
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 59,
+    "ancien": "Voies navigables de France et Île-de-France Mobilités ;",
+    "nouveau": "Voies navigables de France, Île-de-France Mobilités, la Régie autonome des transports parisiens, les grands ports maritimes et la société Aéroports de Paris, ainsi que la police des ports maritimes ;"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-28",
+  "code": "code_transports_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 27 suspend l'entrée en vigueur de l'article 25 à une loi de finances future, tandis que l'article 59 abroge immédiatement le régime des taxis et VTC. Entre les deux, l'activité n'aurait ni ancien ni nouveau régime : ni carte professionnelle, ni enregistrement, ni assurance ou probité exigées.",
+  "verifie": true,
+  "preuve": "C. transports L. 3120-1 à L. 3124-13 ; transports minimal art. 25, 27, 59, 60 et R. 29",
+  "corrections": [
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 27,
+    "ajout_fin": "Jusqu'à cette entrée en vigueur, les dispositions antérieures relatives aux taxis, aux voitures de transport avec chauffeur et au transport public particulier de personnes demeurent applicables."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-29",
+  "code": "code_transports_minimal",
+  "partie": "L",
+  "article": 61,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucune autorité n'est désignée pour l'aviation civile (navigabilité, licences, sûreté, drones) ni pour le maritime (contrôle par l'État du port, titres des gens de mer, effectifs, certificats des navires) : les articles 38, 43, 44 et 49 renvoient à des actes qui exigent une autorité nationale. L'aptitude, la qualification et l'effectif minimal des équipages ne sont plus exigés par aucun texte.",
+  "verifie": false,
+  "preuve": "C. transports L. 5521-1 et L. 5522-2 ; directive 2009/16/CE ; transports minimal art. 38, 43, 44, 61. Les règlements (UE) 2018/1139 et (CE) 300/2008 ne figurent pas dans les fichiers locaux.",
+  "corrections": [
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "La communication d'éléments à l'autorité judiciaire n'intervient que dans les conditions qu'ils fixent.",
+    "nouveau": "La communication d'éléments à l'autorité judiciaire n'intervient que dans les conditions qu'ils fixent ;\n- 5° le ministre chargé des transports, par la direction générale de l'aviation civile, est l'autorité compétente au sens des règlements (UE) 2018/1139, (CE) n° 1008/2008 et (CE) n° 300/2008 ;\n- 6° le ministre chargé de la mer est l'autorité compétente au sens de la directive 2009/16/CE et l'administration de l'État du pavillon au sens des conventions internationales. Nul ne peut servir comme marin ni armer un navire sans les titres, l'aptitude médicale, l'effectif et les certificats exigés par ces conventions et le droit de l'Union."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-30",
+  "code": "code_transports_minimal",
+  "partie": "L",
+  "article": 5,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 5 permet des réquisitions sans nommer l'autorité qui les prononce, et l'article R. 4 renvoie à « l'autorité compétente dans les conditions de l'article 5 ». Une atteinte au droit de grève sans auteur désigné par la loi est inapplicable et constitutionnellement fragile.",
+  "verifie": true,
+  "preuve": "Transports minimal art. 5, 41 et R. 4 ; septième alinéa du Préambule de 1946",
+  "corrections": [
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 5,
+    "ancien": "peuvent être prononcées sous contrôle du juge des référés.",
+    "nouveau": "peuvent être prononcées, par arrêté motivé, par le préfet de département ou, pour la navigation aérienne et les services excédant le département, par le ministre chargé des transports, sous le contrôle du juge des référés."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-31",
+  "code": "code_transports_minimal",
+  "partie": "L",
+  "article": 25,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'enregistrement des conducteurs n'a pas d'autorité, la liste des condamnations « incompatibles » n'est pas définie, et rien ne permet de retirer l'enregistrement à un conducteur condamné ensuite. L'article R. 12 ne traite que de l'affichage et de l'indemnité.",
+  "verifie": true,
+  "preuve": "C. transports L. 3120-2-2 ; transports minimal art. 25, 52 II et R. 12",
+  "corrections": [
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 25,
+    "ajout_fin": "L'enregistrement est effectué auprès du préfet de département. Sont incompatibles les condamnations à une peine d'emprisonnement pour crime, atteinte aux personnes, trafic de stupéfiants, vol, escroquerie ou délit routier. Le préfet retire l'enregistrement, après procédure contradictoire, lorsque l'une des conditions cesse d'être remplie ; en cas de danger pour les passagers, il peut le suspendre immédiatement pour trois mois au plus."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-32",
+  "code": "code_transports_minimal",
+  "partie": "R",
+  "article": 24,
+  "type": "manque",
+  "gravite": "mineur",
+  "constat": "L'article 6 couvre les droits des personnes à mobilité réduite, mais l'article R. 24 ne désigne l'organisme aérien qu'au titre du règlement (CE) 261/2004 et omet le règlement (CE) 1107/2006, qui impose aussi une telle désignation.",
+  "verifie": false,
+  "preuve": "Transports minimal art. 6, 61 II et R. 24 ; règlement (CE) 1107/2006 absent des fichiers locaux",
+  "corrections": [
+   {
+    "code": "code_transports_minimal",
+    "partie": "R",
+    "article": 24,
+    "ancien": "au titre du règlement (CE) n° 261/2004,",
+    "nouveau": "au titre des règlements (CE) n° 261/2004 et (CE) n° 1107/2006,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-33",
+  "code": "code_transports_minimal",
+  "partie": "L",
+  "article": 35,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Le renvoi à l'article L. 211-1 du code des assurances vise un article abrogé par le corpus ; l'obligation d'assurance automobile figure à l'article 16 du Code des assurances minimal.",
+  "verifie": true,
+  "preuve": "Assurances minimal art. 16",
+  "corrections": [
+   {
+    "code": "code_transports_minimal",
+    "partie": "L",
+    "article": 35,
+    "ancien": "à l'article L. 211-1 du code des assurances",
+    "nouveau": "à l'article 16 du Code des assurances minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-34",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 90,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le code entre en vigueur à six mois et abroge tout l'ancien code (article 89), mais les articles 42 (points) et 91 (fichier des permis, rétention, suspension administrative) sont différés jusqu'à dix-huit mois. L'article 92 II ne maintient que le réglementaire : pendant un an il n'y aurait ni permis à points, ni rétention après alcool, ni suspension préfectorale.",
+  "verifie": true,
+  "preuve": "Route minimal art. 42, 89, 90, 91, 92 II et R. 28 ; C. route L. 223-1, L. 224-2, L. 225-1",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 90,
+    "ajout_fin": "Jusqu'à cette date, les dispositions législatives antérieures ayant le même objet demeurent applicables."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-35",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 42,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucun article ne dit ce qui se passe quand le capital de points est épuisé : ni invalidation, ni délai avant un nouveau permis, ni événement déclenchant le retrait. Le permis à points est donc sans effet, et l'article 74 (conduite sans permis valide) ne peut s'appliquer au conducteur à zéro point.",
+  "verifie": true,
+  "preuve": "C. route L. 223-1 et L. 223-5 ; route minimal art. 42, 69, 74 et R. 12",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 42,
+    "ajout_fin": "Le retrait de points intervient de plein droit lorsque l'infraction est établie par le paiement de l'amende forfaitaire, l'émission du titre exécutoire de l'amende majorée ou une condamnation définitive ; il est notifié au titulaire. Lorsque le nombre de points est nul, le permis perd sa validité : l'intéressé ne peut obtenir un nouveau permis qu'après six mois et un examen médical d'aptitude. La conduite malgré la perte de validité, la rétention, la suspension ou l'annulation du permis est punie de deux ans d'emprisonnement et de 4 500 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-36",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 70,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le code réprime l'alcool au volant mais n'autorise aucun dépistage ni aucune vérification de l'alcoolémie (seuls les stupéfiants sont traités), ne donne pas l'équivalence en air expiré, et n'incrimine pas le refus de se soumettre aux vérifications. Refuser le test suffirait à échapper à toute poursuite.",
+  "verifie": true,
+  "preuve": "C. route L. 234-1 (0,80 g/l = 0,40 mg/l), L. 234-8 et L. 235-3 (refus : 3 ans, 9 000 €) ; route minimal art. 67 et 70",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 70,
+    "ajout_fin": "Les mêmes agents soumettent tout conducteur au dépistage de l'imprégnation alcoolique et, si celui-ci est positif, refusé ou impossible, à une vérification par éthylomètre homologué ou analyse de sang ; une concentration de 0,25 ou 0,40 milligramme par litre d'air expiré équivaut respectivement à 0,5 ou 0,8 gramme par litre de sang. Le refus de se soumettre aux vérifications prévues au présent article est puni des mêmes peines que la conduite en état d'ivresse."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-37",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 60,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 60 déclare que la falsification d'un compteur « constitue un délit pénal » sans fixer de peine : l'incrimination est inapplicable (article 8 de la Déclaration de 1789). L'article 69 du Code de la consommation minimal ne la couvre pas, car il ne punit que la tromperie rendant le produit dangereux.",
+  "verifie": true,
+  "preuve": "Route minimal art. 60 et 63 ; consommation minimal art. 69 ; pénal minimal art. 1er et 3",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 60,
+    "ancien": "la falsification de compteur kilométrique constitue un délit pénal.",
+    "nouveau": "la falsification d'un compteur kilométrique, ou la vente d'un véhicule en connaissance de cette falsification, est punie de deux ans d'emprisonnement et de 30 000 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-38",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 67,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 63 limite toute sanction aux incriminations du livre V, mais ce livre ne réprime ni le défaut de distance de sécurité (12), ni la circulation à gauche ou en sens interdit, ni les manœuvres sur autoroute (25), en tunnel (26) ou au passage à niveau (27), ni la surcharge (50) et le défaut d'arrimage (52). Ces obligations essentielles sont sans sanction.",
+  "verifie": true,
+  "preuve": "C. route R. 412-12, R. 412-28 (sens interdit : 4e classe, 4 points), R. 312-2, R. 312-19 ; route minimal art. 63 à 68 et R. 16",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 67,
+    "ancien": "un refus de priorité (4 points) ;",
+    "nouveau": "un refus de priorité, la circulation en sens interdit ou à gauche et la méconnaissance des articles 25 à 27 (4 points) ;"
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 67,
+    "ancien": "un dépassement dangereux ou le non-respect du couloir de sécurité (3 points) ;",
+    "nouveau": "un dépassement dangereux ou le non-respect du couloir ou des distances de sécurité (3 points) ;"
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 66,
+    "ancien": "pneumatiques ou équipements essentiels non conformes (1 point).",
+    "nouveau": "pneumatiques ou équipements essentiels non conformes, en surcharge ou avec un chargement mal arrimé (1 point)."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-39",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "La liste des catégories de permis (AM, A1, A2, A, B, BE, C et D) omet C1, C1E, CE, D1, D1E et DE, obligatoires dans la directive. Aucun permis ne permettrait plus de conduire un ensemble tracteur et semi-remorque.",
+  "verifie": true,
+  "preuve": "Directive 2006/126/CE art. 4 (catégorie CE et suivantes) et art. 7 (validité de cinq ans des catégories C et D)",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "pour les catégories AM, A1, A2, A, B, BE, C et D,",
+    "nouveau": "pour les catégories AM, A1, A2, A, B, BE, C1, C1E, C, CE, D1, D1E, D et DE,"
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 41,
+    "ancien": "(catégories C et D) conformément à la directive 2006/126/CE",
+    "nouveau": "(catégories C1, C1E, C, CE, D1, D1E, D et DE), tous les cinq ans au moins, conformément à la directive 2006/126/CE"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-40",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 71,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "Les articles 71 et 74 prévoient une confiscation « de plein droit » du véhicule. Une peine qui s'applique sans être prononcée par le juge méconnaît l'individualisation des peines (article 8 de la Déclaration de 1789) et contredit l'article 13 du Code pénal minimal, qui réserve la décision spécialement motivée et les droits du propriétaire de bonne foi.",
+  "verifie": true,
+  "preuve": "Pénal minimal art. 13 ; route minimal art. 63, 71, 73, 74",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 71,
+    "ancien": "et confiscation de plein droit du véhicule ;",
+    "nouveau": "et confiscation du véhicule, sauf décision spécialement motivée ;"
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 74,
+    "ancien": "et de la confiscation de plein droit du véhicule.",
+    "nouveau": "et de la confiscation du véhicule, sauf décision spécialement motivée."
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 73,
+    "ancien": "et confiscation obligatoire du véhicule.",
+    "nouveau": "et confiscation du véhicule, sauf décision spécialement motivée."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-41",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 91,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La rétention et la suspension administrative ne sont ouvertes que pour les délits des articles 68, 70, 72 et 74. Le refus d'obtempérer (71), le rodéo (73) et l'homicide ou les blessures routières (75) en sont exclus, alors que ce sont les cas les plus graves.",
+  "verifie": true,
+  "preuve": "Route minimal art. 71, 73, 75 et 91 II ; C. route L. 224-2",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 91,
+    "ancien": "En cas de délit prévu aux articles 68, 70, 72 ou 74,",
+    "nouveau": "En cas de délit prévu aux articles 68 et 70 à 75,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-42",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 80,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 80 rend le titulaire redevable « sauf usurpation de plaque », mais aucun code ne réprime la fausse plaque ni l'usage du numéro d'un autre véhicule, infractions prévues par le seul code de la route abrogé.",
+  "verifie": true,
+  "preuve": "C. route L. 317-2 (5 ans, 3 750 €) et L. 317-4-1 (7 ans, 30 000 €) ; aucune occurrence au Code pénal minimal",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 74,
+    "ajout_fin": "Le fait de circuler sous une fausse plaque ou sous une plaque portant le numéro attribué à un autre véhicule est puni de cinq ans d'emprisonnement et de 30 000 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-43",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 36,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le recours contre le forfait de post-stationnement n'a pas de juge désigné, ce que les articles R. 9 et 36 ne comblent pas ; aucun autre code minimal ne mentionne ce contentieux.",
+  "verifie": true,
+  "preuve": "CGCT L. 2333-87 et L. 2333-87-2 (tribunal du stationnement payant) ; recherche « post-stationnement » dans les autres dossiers : néant",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 36,
+    "ancien": "et fait l'objet d'un recours numérique gratuit sans paiement préalable.",
+    "nouveau": "et fait l'objet d'un recours numérique gratuit, sans paiement préalable, devant la commune puis devant le tribunal du stationnement payant, qui demeure régi par les dispositions antérieures."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-44",
+  "code": "code_route_minimal",
+  "partie": "L",
+  "article": 63,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 48, 63, 79, 91 et 92 renvoient à l'ancien Code pénal et à l'ancien Code de procédure pénale, tous deux intégralement abrogés : récidive, peines complémentaires, force probante des procès-verbaux, amende forfaitaire délictuelle et police municipale perdent leur base.",
+  "verifie": true,
+  "preuve": "Pénal minimal art. 2, 7, 12, 13, 79, 81 (6°) ; procédure pénale minimal art. 14 et 79",
+  "corrections": [
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 63,
+    "ancien": "par les articles 132-8 à 132-16-7 du code pénal",
+    "nouveau": "par l'article 81 du Code pénal minimal"
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 63,
+    "ancien": "dans les conditions des articles 131-6 et 131-21 du code pénal.",
+    "nouveau": "dans les conditions des articles 12 et 13 du Code pénal minimal."
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 48,
+    "ancien": "l'article 121-2 du code pénal",
+    "nouveau": "l'article 7 du Code pénal minimal"
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 79,
+    "ancien": "font foi jusqu'à preuve contraire, conformément à l'article 537 du code de procédure pénale.",
+    "nouveau": "font foi jusqu'à preuve contraire."
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 91,
+    "ancien": "selon les articles 495-17 à 495-25 du code de procédure pénale.",
+    "nouveau": "selon l'article 14 du Code de procédure pénale minimal, d'un montant de 800 euros."
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 91,
+    "ancien": "constatent les contraventions du présent code dans les conditions de l'article 21 du code de procédure pénale.",
+    "nouveau": "constatent par procès-verbal les contraventions du présent code sur le territoire de leur commune."
+   },
+   {
+    "code": "code_route_minimal",
+    "partie": "L",
+    "article": 92,
+    "ancien": "sous réserve de l'article 112-1 du code pénal",
+    "nouveau": "sous réserve de l'article 2 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-45",
+  "code": "code_cpce_minimal",
+  "partie": "L",
+  "article": 42,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'ARCEP est qualifiée d'autorité administrative indépendante, mais son collège, la nomination et le mandat de ses membres et leurs incompatibilités disparaissent avec les articles abrogés par l'article 49. La loi doit fixer la composition d'une telle autorité, et l'article 45 suppose une formation restreinte que rien ne constitue.",
+  "verifie": true,
+  "preuve": "CPCE L. 130 à L. 136 ; cpce minimal art. 42, 45 et 49 (liste limitative des maintiens) ; loi n° 2017-55 (exigence de composition fixée par la loi)",
+  "corrections": [
+   {
+    "code": "code_cpce_minimal",
+    "partie": "L",
+    "article": 49,
+    "ajout_fin": "Demeurent également en vigueur les articles L. 130 à L. 136 du code antérieur relatifs à la composition, à la formation restreinte, aux garanties d'indépendance et au fonctionnement de l'Autorité de régulation."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-46",
+  "code": "code_cpce_minimal",
+  "partie": "L",
+  "article": 45,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'émission sans autorisation, le brouillage et la commercialisation de brouilleurs ne sont plus punis : l'article 45 n'énumère comme infractions maintenues que la violation des articles 24, 28, 29, 30 et 49 (3°), et la sanction administrative ne vise en pratique que les entreprises. La gestion du spectre (articles 3 à 5) est sans protection, tout comme les câbles sous-marins dont l'article 49 maintient le régime.",
+  "verifie": true,
+  "preuve": "CPCE L. 39-1 (6 mois, 30 000 €), L. 33-3-1, L. 81 ; cpce minimal art. 3, 45, 49",
+  "corrections": [
+   {
+    "code": "code_cpce_minimal",
+    "partie": "L",
+    "article": 45,
+    "ancien": "ou du 3° de l'article 49, dans les conditions prévues par la loi pénale.",
+    "nouveau": "ou des 2° et 3° de l'article 49, dans les conditions prévues par les dispositions pénales que maintient le 4° de cet article. Est puni de six mois d'emprisonnement et de 30 000 € d'amende le fait d'utiliser une fréquence sans l'autorisation requise, de brouiller un service autorisé, ou de céder ou d'utiliser un dispositif conçu à cette fin, hors les besoins de l'ordre public, de la défense et de la sécurité nationales et du service public de la justice."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-47",
+  "code": "code_cpce_minimal",
+  "partie": "L",
+  "article": 36,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 36 abroge la désignation de La Poste et laisse le choix entre marché et appel d'offres, sans dire qui assure le service universel entre l'entrée en vigueur et la première attribution. Or l'État doit veiller en permanence à cette prestation et notifier l'identité du prestataire.",
+  "verifie": true,
+  "preuve": "Directive 97/67/CE art. 4 ; CPCE L. 2 ; cpce minimal art. 35, 36 et 51",
+  "corrections": [
+   {
+    "code": "code_cpce_minimal",
+    "partie": "L",
+    "article": 36,
+    "ajout_fin": "La Poste continue d'assurer le service universel, dans les conditions des articles 35 à 41, jusqu'à la prise de fonctions du prestataire désigné ou jusqu'à la décision constatant que le marché y pourvoit, et au plus tard trois ans après l'entrée en vigueur du présent code."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-48",
+  "code": "code_cpce_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'injonction de conservation généralisée des données pour menace nationale n'a pas d'auteur désigné et son contrôle est laissé à « une juridiction ou une autorité indépendante » non identifiée. Une telle ingérence exige que la loi fixe la compétence.",
+  "verifie": true,
+  "preuve": "CPCE L. 34-1 III (décret du Premier ministre) ; cpce minimal art. 30 (2°)",
+  "corrections": [
+   {
+    "code": "code_cpce_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "2° une injonction temporaire et révisable de conservation généralisée",
+    "nouveau": "2° par décret du Premier ministre, une injonction temporaire et révisable de conservation généralisée"
+   },
+   {
+    "code": "code_cpce_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "au contrôle effectif et contraignant d'une juridiction ou d'une autorité indépendante ;",
+    "nouveau": "au contrôle effectif et contraignant du Conseil d'État, saisi par tout intéressé ;"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-49",
+  "code": "code_cpce_minimal",
+  "partie": "L",
+  "article": 28,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 28 n'admet d'exception au secret des communications que celle de l'article 30, qui ne porte que sur les données de connexion. Il rend illégales les écoutes judiciaires et les techniques de renseignement que prévoient les codes minimaux de procédure pénale et de la sécurité intérieure, ainsi que les interceptions légales maintenues par l'article 49.",
+  "verifie": true,
+  "preuve": "Procédure pénale minimal art. 10 (écoutes) ; sécurité intérieure minimal (techniques de renseignement autorisées par le Premier ministre) ; cpce minimal art. 49 (3°)",
+  "corrections": [
+   {
+    "code": "code_cpce_minimal",
+    "partie": "L",
+    "article": 28,
+    "ancien": "sauf autorisation légale strictement nécessaire et proportionnée prévue à l'article 30.",
+    "nouveau": "sauf autorisation légale strictement nécessaire et proportionnée prévue à l'article 30, par le Code de procédure pénale minimal ou par le Code de la sécurité intérieure minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-50",
+  "code": "code_cpce_minimal",
+  "partie": "L",
+  "article": 24,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 24 réserve au juge tout blocage ou filtrage, hors terrorisme et pédopornographie. L'article 66 du Code de la consommation minimal confie pourtant à l'administration le retrait de contenus et la restriction d'accès à une interface en ligne, exigés par le règlement (UE) 2017/2394.",
+  "verifie": true,
+  "preuve": "Consommation minimal art. 66, § 3 et 4 ; règlement (UE) 2017/2394 art. 9 ; cpce minimal art. 24",
+  "corrections": [
+   {
+    "code": "code_cpce_minimal",
+    "partie": "L",
+    "article": 24,
+    "ancien": "Celle-ci peut en saisir le juge administratif, qui statue en urgence.",
+    "nouveau": "Celle-ci peut en saisir le juge administratif, qui statue en urgence. Le présent article s'applique sans préjudice des mesures prévues à l'article 66 du Code de la consommation minimal en application du règlement (UE) 2017/2394."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-51",
+  "code": "code_cpce_minimal",
+  "partie": "L",
+  "article": 31,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 31 abroge la liste nationale d'opposition au démarchage téléphonique (choix assumé), alors que l'article 18 du Code de la consommation minimal oblige les professionnels à consulter une liste d'opposition sur laquelle le consommateur s'inscrit.",
+  "verifie": true,
+  "preuve": "Cpce minimal art. 31 ; consommation minimal art. 18, § 2",
+  "corrections": [
+   {
+    "code": "code_conso_minimal",
+    "partie": "L",
+    "article": 18,
+    "ancien": "sous réserve du droit d'opposition du consommateur, qui peut s'inscrire gratuitement sur une liste d'opposition que les professionnels sont tenus de consulter.",
+    "nouveau": "sous réserve du droit d'opposition du consommateur, exercé gratuitement et à tout moment auprès du professionnel, qui ne peut plus l'appeler."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-52",
+  "code": "code_cpce_minimal",
+  "partie": "L",
+  "article": 49,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Le 5° cite les « anciens articles L. 45-1 et L. 45-2 du présent code » : il s'agit du code abrogé. Il omet l'article L. 45 (désignation de l'office d'enregistrement) et l'article L. 45-6 (procédure de suppression ou de transfert) que son texte entend pourtant maintenir. L'article R. 20 situe par ailleurs l'autorité administrative à la « deuxième phrase » de l'article 24 alors qu'elle figure à la troisième.",
+  "verifie": true,
+  "preuve": "CPCE L. 45, L. 45-1, L. 45-2, L. 45-6 ; cpce minimal art. 24, 49 et R. 20",
+  "corrections": [
+   {
+    "code": "code_cpce_minimal",
+    "partie": "L",
+    "article": 49,
+    "ancien": "(anciens articles L. 45-1 et L. 45-2 du présent code)",
+    "nouveau": "(articles L. 45 à L. 45-8 du code abrogé)"
+   },
+   {
+    "code": "code_cpce_minimal",
+    "partie": "R",
+    "article": 20,
+    "ancien": "à la deuxième phrase de l'article 24",
+    "nouveau": "à la troisième phrase de l'article 24"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-53",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "Le chèque n'est dû que pour les élèves soumis à l'obligation d'instruction, soit six à seize ans (article 4). Les lycéens de plus de seize ans n'ont donc pas de financement alors que le budget des lycées est « alimenté par les chèques » (article 13), et les enfants de trois à six ans que l'article 4 fait bénéficier du chèque en sont exclus par l'article 2.",
+  "verifie": true,
+  "preuve": "Éducation minimal art. 2, 4, 13 et R. 27",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "Pour tout élève soumis à l'obligation d'instruction,",
+    "nouveau": "Pour tout élève scolarisé, de trois ans révolus à la fin de l'enseignement secondaire,"
+   },
+   {
+    "code": "code_education_minimal",
+    "partie": "R",
+    "article": 27,
+    "ancien": "pour l'ensemble des élèves soumis à l'obligation d'instruction.",
+    "nouveau": "pour l'ensemble des élèves mentionnés à l'article 2 de la partie législative."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-54",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 46,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "« L'autorité académique » reçoit des compétences décisives (articles 5, 6, 7, 18, 50, 52) mais n'est définie nulle part. L'article 46 supprime la gestion par les rectorats et limite le ministère à trois missions qui n'incluent ni le contrôle des écoles privées ni celui de l'instruction en famille ; l'article R. 21 vise, lui, un « recteur de région académique ».",
+  "verifie": true,
+  "preuve": "Éducation minimal art. 5, 6, 7, 18, 46, 50, 52 et R. 21 ; C. éducation L. 222-1 et L. 222-2 abrogés",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 46,
+    "ajout_fin": "L'autorité académique est le recteur, nommé par décret du Président de la République, qui représente l'État et exerce, avec les inspecteurs placés sous son autorité, les seules compétences que lui attribue le présent code."
+   },
+   {
+    "code": "code_education_minimal",
+    "partie": "R",
+    "article": 21,
+    "ancien": "adressée au recteur de région académique,",
+    "nouveau": "adressée à l'autorité académique,"
+   },
+   {
+    "code": "code_education_minimal",
+    "partie": "R",
+    "article": 21,
+    "ancien": "Le recteur délivre récépissé",
+    "nouveau": "Elle délivre récépissé"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-55",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 4,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'obligation d'instruction n'a pas de sanction : l'article 50 supprime les peines déclaratives et ne prévoit, en cas de défaut, que « l'obligation d'inscrire l'enfant », sans suite si les parents ne s'exécutent pas. Le délit de l'article 227-17-1 du code pénal n'est pas repris par le Code pénal minimal, et l'assiduité n'est imposée par aucun texte.",
+  "verifie": true,
+  "preuve": "C. éducation L. 131-1 et L. 131-8 ; aucune occurrence au Code pénal minimal (l'ancien article 227-17-1 est absent de la base locale)",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 50,
+    "ajout_fin": "Le fait, pour les responsables d'un enfant soumis à l'obligation d'instruction, de ne pas l'inscrire malgré la mise en demeure prévue à l'article 5 ou au présent article, ou de le laisser manquer gravement et sans motif légitime la classe malgré un avertissement de l'autorité académique, est puni de 7 500 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-56",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 14,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 14 fait des enseignants recrutés des agents contractuels de droit public régis par le Code général de la fonction publique. L'article 1er de ce code minimal prévoit au contraire que tout nouveau recrutement hors missions régaliennes se fait par contrat de travail régi par le Code du travail minimal.",
+  "verifie": true,
+  "preuve": "CGFP minimal art. 1er et 6 ; éducation minimal art. 13, 14 et 52",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "Ces personnels sont des agents contractuels de droit public régis par le code général de la fonction publique.",
+    "nouveau": "Ces personnels sont recrutés par contrat de travail dans les conditions prévues à l'article 1er du Code général de la fonction publique minimal ; ils sont soumis à l'obligation de neutralité prévue à l'article 9."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-57",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 13,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 13 maintient « la loi du 5 avril 1937 » pour substituer la responsabilité de l'État à celle des enseignants. Ce régime est aujourd'hui codifié à l'article L. 911-4 du code de l'éducation, que l'article 54 abroge : la protection des enseignants et des élèves reposerait sur un texte qui n'est plus le siège de la règle.",
+  "verifie": true,
+  "preuve": "C. éducation L. 911-4 ; le sort de la loi de 1937 lors de la codification n'a pas pu être vérifié localement",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 13,
+    "ancien": "dans les conditions prévues par la loi du 5 avril 1937, qui est maintenue en vigueur.",
+    "nouveau": "dans les conditions prévues à l'article L. 911-4 du code antérieur, maintenu en vigueur."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-58",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 25,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 54 abroge tout le statut des universités (catégorie juridique, président, conseils) sans maintien, et l'article 25 se borne à proclamer leur autonomie « en matière de gouvernance ». Aucun organe n'a plus qualité pour délibérer, signer ou adopter de nouveaux statuts. Il en va de même du réseau des œuvres universitaires, dont l'article 35 supprime le « monopole » sans régler le sort des résidences et du personnel.",
+  "verifie": true,
+  "preuve": "C. éducation L. 711-1, L. 712-1, L. 822-1 ; éducation minimal art. 25, 35, 54, 56 II",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 25,
+    "ajout_fin": "Les universités publiques sont des établissements publics nationaux administrés par un président et un conseil d'administration où siègent des représentants élus des enseignants-chercheurs ; elles adoptent leurs statuts à la majorité absolue de ce conseil. Jusqu'à cette adoption, leurs instances et règles statutaires antérieures demeurent en vigueur."
+   },
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 35,
+    "ajout_fin": "Les organismes du réseau des œuvres universitaires conservent leur statut, leur patrimoine et leurs personnels jusqu'à leur transfert, par convention, aux universités ou aux collectivités qui le demandent."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-59",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 31,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 31 dissout le HCERES, tandis que l'article 8 du Code de la recherche minimal organise sa succession par l'Autorité d'évaluation de la recherche « dans ses droits et obligations ». Selon le texte appliqué en premier, il n'y a plus rien à transmettre.",
+  "verifie": true,
+  "preuve": "Recherche minimal art. 8 et R. 9 ; éducation minimal art. 31",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 31,
+    "ancien": "Le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) est dissous.",
+    "nouveau": "L'Autorité d'évaluation de la recherche succède au Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) dans les conditions de l'article 8 du Code de la recherche minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-60",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 8,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La CDAPH décide des aides humaines et de la majoration du chèque, mais le Code de l'action sociale minimal, qui abroge l'article L. 241-6 cité, ne la reprend pas : elle n'existe plus. Les délais divergent aussi : trente jours pour la compensation (article 28 de ce code) contre quatre mois à l'article R. 7.",
+  "verifie": true,
+  "preuve": "CASF L. 241-5 et L. 241-6 ; CASF minimal art. 28, 54 et 56 (aucune mention de la commission) ; éducation minimal art. 8 et R. 7",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "en application de l'article L. 241-6 du code de l'action sociale et des familles,",
+    "nouveau": "régie par les articles L. 241-5 à L. 241-11 du code de l'action sociale et des familles antérieur, maintenus en vigueur à cette fin,"
+   },
+   {
+    "code": "code_education_minimal",
+    "partie": "R",
+    "article": 7,
+    "ancien": "dans un délai maximal de quatre mois.",
+    "nouveau": "dans le délai de trente jours prévu à l'article 28 du Code de l'action sociale et des familles minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-61",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 52,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le sort des maîtres des établissements privés sous contrat, agents rémunérés par l'État, n'est pas réglé : l'article 52 ne protège que les personnels « titularisés » et les contrats d'association disparaissent à la fin du déploiement (article 56 II).",
+  "verifie": true,
+  "preuve": "C. éducation L. 442-5 et L. 914-1 ; éducation minimal art. 7, 52, 56",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 52,
+    "ajout_fin": "Les maîtres contractuels ou agréés des établissements privés sous contrat conservent leur rémunération, leur ancienneté et leurs droits à retraite ; leur contrat est repris, à l'achèvement du déploiement prévu à l'article 53, par l'établissement accrédité où ils exercent."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-62",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 12,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "L'article 12 permet un changement d'établissement « sans délai », sans contradictoire, alors que l'article 18 impose griefs écrits, cinq jours et réaffectation par l'autorité académique pour l'exclusion définitive, et que l'article R. 9 exige un échange contradictoire. Un chef d'établissement autonome ne peut pas non plus imposer un élève à un autre établissement.",
+  "verifie": true,
+  "preuve": "Éducation minimal art. 12, 18, R. 9 et R. 12",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 12,
+    "ancien": "et peut prononcer sans délai le changement d'établissement de tout élève auteur de harcèlement grave ou de violence.",
+    "nouveau": "et peut écarter immédiatement, à titre conservatoire, tout élève auteur de harcèlement grave ou de violence, dont le changement d'établissement est prononcé dans les conditions de l'article 18."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-63",
+  "code": "code_education_minimal",
+  "partie": "R",
+  "article": 17,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article R. 17 fixe soixante jours pour l'instruction des demandes de séjour des étudiants et des chercheurs, alors que l'article 5 et l'article R. 7 du Code de la recherche minimal garantissent trente jours aux chercheurs.",
+  "verifie": true,
+  "preuve": "Recherche minimal art. 5 et R. 7 ; éducation minimal art. 29 et R. 17",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "R",
+    "article": 17,
+    "ancien": "dans un délai maximal de soixante jours.",
+    "nouveau": "dans un délai maximal de soixante jours, ramené à trente jours pour les chercheurs dans les conditions de l'article 5 du Code de la recherche minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-64",
+  "code": "code_education_minimal",
+  "partie": "L",
+  "article": 50,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Le renvoi à l'article 441-1 vise l'ancien Code pénal, abrogé ; le faux est réprimé par l'article 52 du Code pénal minimal.",
+  "verifie": true,
+  "preuve": "Pénal minimal art. 52 et 79",
+  "corrections": [
+   {
+    "code": "code_education_minimal",
+    "partie": "L",
+    "article": 50,
+    "ancien": "l'article 441-1 du code pénal",
+    "nouveau": "l'article 52 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-65",
+  "code": "code_recherche_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les manquements en expérimentation animale sont punis « des sanctions prévues aux articles L. 215-10 et suivants du code rural », abrogés par l'article 54 du Code rural minimal sans équivalent. L'article L. 215-10 vise au surplus les refuges, élevages et animaux de compagnie, non la recherche : aucune sanction n'existe alors que la directive en exige.",
+  "verifie": true,
+  "preuve": "C. rural L. 215-10 et R. 215-10 ; rural minimal art. 49 et 54 ; directive 2010/63/UE",
+  "corrections": [
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "et les manquements sont punis des sanctions prévues aux articles L. 215-10 et suivants du code rural et de la pêche maritime.",
+    "nouveau": "et le ministre peut, après mise en demeure, suspendre ou retirer l'autorisation ou l'agrément. Le fait de pratiquer une expérience sur un animal sans autorisation de projet, ou en méconnaissance délibérée de celle-ci, est puni de six mois d'emprisonnement et de 7 500 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-66",
+  "code": "code_recherche_minimal",
+  "partie": "L",
+  "article": 46,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 46 III ne préserve que les établissements publics à caractère scientifique et technologique. Le CEA, le CNES et l'Agence nationale de la recherche, institués par le code abrogé, perdent leur base légale, de même que la police spéciale du Centre spatial guyanais.",
+  "verifie": true,
+  "preuve": "C. recherche L. 332-1 (CEA), L. 331-1 et L. 331-6 (CNES), L. 329-1 (ANR) ; recherche minimal art. 44 et 46",
+  "corrections": [
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "Les établissements publics à caractère scientifique et technologique conservent leur statut ;",
+    "nouveau": "Les établissements publics à caractère scientifique et technologique conservent leur statut, et les dispositions législatives instituant le Commissariat à l'énergie atomique et aux énergies alternatives, le Centre national d'études spatiales et l'Agence nationale de la recherche demeurent en vigueur ;"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-67",
+  "code": "code_recherche_minimal",
+  "partie": "L",
+  "article": 22,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 12 et 22 renvoient à l'ancien Code pénal abrogé. Si le faux, l'escroquerie et la livraison de secrets ont un équivalent, l'intrusion dans une zone à régime restrictif (ancien article 413-7) n'en a aucun : la protection des unités sensibles serait sans sanction.",
+  "verifie": true,
+  "preuve": "CP 413-7 (6 mois, 7 500 €) ; pénal minimal art. 45, 52, 58 et 79",
+  "corrections": [
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 22,
+    "ancien": "dans les conditions de l'article 413-7 du code pénal ;",
+    "nouveau": "dont l'accès est subordonné à une autorisation ; le fait de s'y introduire sans autorisation est puni de six mois d'emprisonnement et de 7 500 euros d'amende ;"
+   },
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 22,
+    "ancien": "des articles 413-9 à 413-12 du code pénal,",
+    "nouveau": "de l'article 58 du Code pénal minimal,"
+   },
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 12,
+    "ancien": "des articles 441-1 et 313-1 du code pénal.",
+    "nouveau": "des articles 45 et 52 du Code pénal minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-68",
+  "code": "code_recherche_minimal",
+  "partie": "L",
+  "article": 18,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 15 et 18 reposent sur les articles L. 611-7 et L. 615-21 du code de la propriété intellectuelle, dont la commission de conciliation est supprimée par l'article 19 du Code de la propriété intellectuelle minimal au profit de la médiation et du juge judiciaire. La redevance de la licence de reprise n'aurait plus d'autorité pour la fixer.",
+  "verifie": true,
+  "preuve": "Propriété intellectuelle minimal art. 19 ; recherche minimal art. 15, 18, 43",
+  "corrections": [
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 18,
+    "ancien": "par la commission prévue à l'article L. 615-21 du code de la propriété intellectuelle ;",
+    "nouveau": "par le tribunal judiciaire de Paris ;"
+   },
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 15,
+    "ancien": "Sous réserve de l'article L. 611-7 du code de la propriété intellectuelle,",
+    "nouveau": "Par dérogation à l'article 19 du Code de la propriété intellectuelle minimal,"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par E-52"
+ },
+ {
+  "id": "H_secteurs-69",
+  "code": "code_recherche_minimal",
+  "partie": "L",
+  "article": 43,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 43 renvoie aux codes de l'éducation, de la propriété intellectuelle et de la santé publique « dans leur rédaction en vigueur », alors que l'article 29 vise le Code de la santé publique minimal. Les recherches sur la personne seraient régies par deux codes différents.",
+  "verifie": true,
+  "preuve": "Recherche minimal art. 29 et 43",
+  "corrections": [
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "par le code de l'éducation, le code de la propriété intellectuelle et le code de la santé publique, dans leur rédaction en vigueur.",
+    "nouveau": "par le Code de l'éducation minimal, le Code de la propriété intellectuelle minimal et le Code de la santé publique minimal et, jusqu'à leur entrée en vigueur, par les codes qu'ils remplacent."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-70",
+  "code": "code_activites_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'AFLD est chargée du contrôle et des sanctions, mais son statut, son collège, sa commission des sanctions, les pouvoirs de prélèvement, la liste des substances et la procédure sont abrogés avec le Code du sport (article 54). L'article 30 ne suffit pas à fonder des contrôles sur la personne ni des sanctions respectant l'indépendance exigée.",
+  "verifie": true,
+  "preuve": "C. sport L. 232-5 et L. 232-6 (statut, collège), L. 232-1 à L. 232-31 ; activités minimal art. 30, 54 et 56",
+  "corrections": [
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 54,
+    "ajout_fin": "Demeurent toutefois en vigueur, jusqu'à leur recodification, les articles L. 232-1 à L. 232-31 du code du sport relatifs à l'Agence française de lutte contre le dopage, aux contrôles et à la procédure disciplinaire."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-71",
+  "code": "code_activites_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "La liberté d'encadrer le sport sans diplôme supprime aussi l'incapacité d'exercer des personnes condamnées et l'interdiction administrative des encadrants dangereux. Une personne condamnée pour agression sexuelle sur mineur pourrait entraîner des enfants, alors que le Code de l'action sociale minimal exige un contrôle du casier et du FIJAIS pour les crèches et les assistants maternels.",
+  "verifie": true,
+  "preuve": "C. sport L. 212-10 (qui sanctionne L. 212-9) et L. 212-13 ; CASF minimal (contrôle B2 et FIJAIS). Le texte de L. 212-9 est absent de la base locale.",
+  "corrections": [
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 27,
+    "ajout_fin": "Nul ne peut, à titre rémunéré ou bénévole, enseigner, animer ou encadrer une activité physique ou sportive s'il a été condamné pour crime ou pour un délit sexuel, de violences ou de trafic de stupéfiants. Pour l'encadrement de mineurs, l'employeur ou l'association obtient de l'administration la vérification du bulletin n° 2 du casier judiciaire et du FIJAIS. Le préfet interdit d'exercer, après procédure contradictoire sauf urgence, toute personne dont l'activité met en danger les pratiquants. La méconnaissance du présent alinéa est punie d'un an d'emprisonnement et de 15 000 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-72",
+  "code": "code_activites_minimal",
+  "partie": "L",
+  "article": 53,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 53, l'article 56 et l'article R. 20 liquident les « organismes dissous en application des articles 13, 20, 33 et 43 ». Seul l'article 43 (CNC) prononce une dissolution : les articles 13, 20 et 33 n'évoquent la suppression d'Atout France et de l'Agence nationale du sport que dans leur titre, et l'article 20 ne supprime que le monopole de l'ANCV.",
+  "verifie": true,
+  "preuve": "C. tourisme L. 141-2 et L. 411-13, C. sport L. 112-10 ; activités minimal art. 13, 20, 33, 43, 53, 56 et R. 20",
+  "corrections": [
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 13,
+    "ajout_fin": "Atout France est dissous."
+   },
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 20,
+    "ajout_fin": "L'Agence nationale pour les chèques-vacances est dissoute ; les titres qu'elle a émis demeurent valables et remboursables jusqu'à leur échéance."
+   },
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 33,
+    "ajout_fin": "L'Agence nationale du sport est dissoute."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-73",
+  "code": "code_activites_minimal",
+  "partie": "L",
+  "article": 16,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La garantie contre l'insolvabilité et les obligations d'information des voyages à forfait n'ont ni autorité de contrôle ni sanction, l'immatriculation qui permettait de les vérifier étant supprimée. La directive exige des moyens d'exécution et des sanctions dissuasives ; le Code de la consommation minimal ne couvre que ses propres dispositions.",
+  "verifie": true,
+  "preuve": "Directive (UE) 2015/2302 art. 24 et 25 ; consommation minimal art. 66 et 68 ; activités minimal art. 13 à 16 et 48",
+  "corrections": [
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 16,
+    "ajout_fin": "L'autorité mentionnée à l'article 66 du Code de la consommation minimal contrôle l'application des articles 14 à 16, dont les manquements sont punis des amendes prévues à l'article 68 du Code de la consommation minimal. Le fait d'organiser des voyages à forfait sans la garantie prévue au présent article est puni d'un an d'emprisonnement et de 15 000 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-74",
+  "code": "code_activites_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'interdiction administrative de stade est prévue sans désigner l'autorité qui la prononce ni punir sa violation, non plus que celle de l'interdiction judiciaire.",
+  "verifie": true,
+  "preuve": "C. sport L. 332-16 ; activités minimal art. 32 et 48",
+  "corrections": [
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "toute mesure administrative conservatoire d'urgence prise pour prévenir",
+    "nouveau": "toute mesure administrative conservatoire d'urgence prise par le préfet, par arrêté motivé, pour prévenir"
+   },
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 32,
+    "ajout_fin": "La violation de ces interdictions est punie d'un an d'emprisonnement et de 3 750 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "H_secteurs-75",
+  "code": "code_activites_minimal",
+  "partie": "L",
+  "article": 23,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'abrogation du Code du tourisme supprime la base légale des servitudes de passage des pistes de ski sur les terrains privés. Les domaines skiables « gérés librement » (article 23) perdraient l'accès à leur emprise, y compris là où les servitudes sont déjà instituées.",
+  "verifie": true,
+  "preuve": "C. tourisme L. 342-20 ; activités minimal art. 23, 52 et 54",
+  "corrections": [
+   {
+    "code": "code_activites_minimal",
+    "partie": "L",
+    "article": 23,
+    "ajout_fin": "Les servitudes instituées en application des articles L. 342-20 et suivants du code du tourisme antérieur demeurent régies par ces dispositions, qui restent applicables à l'institution de nouvelles servitudes, contre juste indemnité."
+   }
+  ],
+  "decision": "applique"
+ }
+]

@@ -1,13 +1,13 @@
 # Code minier minimal (V2.1 — 46 articles)
 
-- **Remplace** : 569 articles (42,641 mots) → **46 articles (1,870 mots)** (`-91.92 %`).
+- **Remplace** : 569 articles (42,641 mots) → **46 articles (2,024 mots)** (`-91.92 %`).
 
 ## Livre I — Souveraineté minière, matières critiques et permis unique
 
 ### Article 1 — Valorisation souveraine du sous-sol et sécurité d'approvisionnement
 *Constitution · Souveraineté industrielle ; Charte de l'environnement Art. 1–6*
 
-L'exploration et l'exploitation responsables des ressources du sous-sol national (métaux critiques, lithium, hydrogène naturel, géothermie et substances stratégiques) concourent à la souveraineté industrielle et énergétique de la Nation.
+L'exploration et l'exploitation responsables des ressources du sous-sol national (métaux critiques, lithium, hydrogène naturel, géothermie et substances stratégiques) concourent à la souveraineté industrielle et énergétique de la Nation. Relèvent du régime des mines les substances énumérées à l'article L. 111-1 du code minier antérieur, dont la liste demeure en vigueur, et les gîtes géothermiques ; nul ne peut les rechercher ou les exploiter sans le titre, l'autorisation ou la déclaration prévus par le présent code, même le propriétaire du sol. Les autres substances relèvent du régime des carrières et sont à la disposition du propriétaire du sol.
 
 ### Article 2 — Application directe du règlement européen sur les matières premières critiques (CRMA 2024/1252)
 *Plancher UE · Règl. (UE) 2024/1252 (CRMA — matières premières critiques)*
@@ -17,7 +17,7 @@ Conformément au règlement (UE) 2024/1252, les projets stratégiques d'extracti
 ### Article 3 — Permis unique minier accéléré (exploration 6 mois, exploitation 18 mois)
 *Souplesse libérale · Guichet unique fusionnant titre minier et autorisation environnementale*
 
-Un permis unique fusionnant titre minier et autorisation environnementale est instruit par un guichet numérique unique dans un délai maximal de six mois pour un permis exclusif de recherches (PER) et de dix-huit mois pour une concession d'exploitation, courant à compter de la complétude du dossier. Ces délais, comme ceux des articles 13, 15, 16, 17 et 18, s'entendent sans préjudice de l'évaluation environnementale prévue par la directive 2011/92/UE, de l'évaluation appropriée des incidences Natura 2000 prévue par l'article 6 de la directive 92/43/CEE et du respect des objectifs de la directive 2000/60/CE. Aucune autorisation n'est réputée acquise du seul fait de leur expiration.
+Un permis unique fusionnant titre minier et autorisation environnementale est instruit par un guichet numérique unique dans un délai maximal de six mois pour un permis exclusif de recherches (PER) et de dix-huit mois pour une concession d'exploitation, courant à compter de la complétude du dossier. Ces délais, comme ceux des articles 13, 15, 16, 17 et 18, s'entendent sans préjudice de l'évaluation environnementale prévue par la directive 2011/92/UE, de l'évaluation appropriée des incidences Natura 2000 prévue par l'article 6 de la directive 92/43/CEE et du respect des objectifs de la directive 2000/60/CE. Aucune autorisation n'est réputée acquise du seul fait de leur expiration. Le permis exclusif de recherches est accordé par arrêté du ministre chargé des mines et la concession par décret ; les autres autorisations prévues par le présent code sont délivrées par le préfet.
 
 ### Article 4 — Fin des interdictions idéologiques d'exploration scientifique du sous-sol
 *Souplesse libérale · Connaissance objective des ressources françaises (lithium, terres rares, hydrogène)*
@@ -37,7 +37,7 @@ Les concessions minières sont accordées pour une durée initiale pouvant attei
 ### Article 7 — Propriété du sol et indemnisation juste et préalable du propriétaire de surface
 *Constitution · Art. 17 DDHC*
 
-Le titulaire d'un titre minier indemnise intégralement et préalablement le propriétaire de surface pour toute occupation temporaire ou servitude, et lui verse une redevance contractuelle librement négociée. À défaut d'accord amiable, l'indemnité est fixée par le juge judiciaire, saisi par la partie la plus diligente.
+Le titulaire d'un titre minier indemnise intégralement et préalablement le propriétaire de surface pour toute occupation temporaire ou servitude, et lui verse une redevance contractuelle librement négociée. À défaut d'accord amiable, l'indemnité est fixée par le juge judiciaire, saisi par la partie la plus diligente. À défaut d'accord, le préfet peut autoriser le titulaire, dans le périmètre de son titre, à occuper les terrains et à établir les servitudes strictement nécessaires aux travaux, à l'exclusion des habitations, de leurs cours et jardins et des enclos murés ; l'occupation ne commence qu'après paiement ou consignation de l'indemnité.
 
 ### Article 8 — Partage direct de la redevance minière avec les communes d'accueil
 *Constitution + Souplesse · Art. 72-2 Const. ; Art. 36 LOLF ; Acceptabilité locale par retour fiscal direct*
@@ -156,7 +156,7 @@ Les servitudes d'après-mine sont strictement limitées aux zones présentant un
 ### Article 30 — Autorité de contrôle unifiée (préfet et services déconcentrés)
 *Souplesse libérale · Fin des contrôles contradictoires entre administrations*
 
-La police des mines et la surveillance environnementale des sites extractifs sont exercées par le préfet, assisté des services déconcentrés chargés de l'environnement et de l'industrie. Les compétences de l'Autorité de sûreté nucléaire en matière de radioprotection sont réservées.
+La police des mines et la surveillance environnementale des sites extractifs sont exercées par le préfet, assisté des services déconcentrés chargés de l'environnement et de l'industrie. Les compétences de l'Autorité de sûreté nucléaire et de radioprotection sont réservées.
 
 ### Article 31 — Contentieux devant la cour administrative d'appel
 *Constitution + Souplesse · Art. 16 DDHC ; Délai indicatif de 10 mois et régularisation*
@@ -228,7 +228,7 @@ Toutes les demandes de titres, déclarations géothermiques et suivis s'effectue
 ### Article 44 — Abrogation intégrale des 569 articles du Code minier antérieur
 *Souplesse libérale · Simplification radicale : 569 articles (42 641 mots) -> 46 articles*
 
-Les 569 articles du Code minier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code, sous réserve de l'article 46.
+Les 569 articles du Code minier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code, sous réserve des articles 1er et 46.
 
 ### Article 45 — Entrée en vigueur et décret d'application
 *Souplesse libérale · Application rapide sous 6 mois*

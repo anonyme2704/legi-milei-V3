@@ -1,18 +1,18 @@
 {
   "title": "CESEDA (Étrangers et Asile) minimal",
   "version": "V2.2",
-  "generated_at": "2026-12-20 21:20",
+  "generated_at": "2026-12-22 00:33",
   "before_after": {
     "old_articles": 2466,
     "new_articles": 57,
     "articles_reduction_pct": 97.69,
     "old_words": 324292,
-    "new_words": 3333,
-    "words_reduction_pct": 98.97
+    "new_words": 3821,
+    "words_reduction_pct": 98.82
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 13,
+    "internal_edges": 16,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 8,
@@ -422,7 +422,7 @@
       "titre": "Zone d'attente aux frontières et contrôle du juge judiciaire",
       "nature": "Constitution",
       "base": "Art. 66 Const. ; Maintien encadré pour vérification et réacheminement",
-      "texte": "L'étranger non admis à entrer peut être maintenu en zone d'attente le temps strictement nécessaire à son départ ou à l'examen de sa demande d'asile à la frontière, sous contrôle du juge judiciaire au-delà de quatre jours. Le maintien en zone d'attente s'articule avec le filtrage prévu par le règlement (UE) 2024/1356 et avec la procédure à la frontière, sans que la durée totale de privation de liberté excède celle autorisée par ces règlements.",
+      "texte": "L'étranger non admis à entrer peut être maintenu en zone d'attente le temps strictement nécessaire à son départ ou à l'examen de sa demande d'asile à la frontière, sous contrôle du juge judiciaire au-delà de quatre jours. Le maintien en zone d'attente s'articule avec le filtrage prévu par le règlement (UE) 2024/1356 et avec la procédure à la frontière, sans que la durée totale de privation de liberté excède celle autorisée par ces règlements. Le maintien est prononcé par une décision écrite et motivée de l'autorité administrative, portée sans délai à la connaissance du procureur de la République. L'étranger est informé, dans une langue qu'il comprend, qu'il peut demander l'assistance d'un interprète et d'un médecin, communiquer avec un conseil ou toute personne de son choix, demander l'asile et quitter à tout moment la zone d'attente pour une destination hors de France. En l'absence de demande d'asile, le maintien ne peut excéder vingt jours au total.",
       "titre_section": "Livre I — Frontières Schengen, visas et contrôle souverain",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -444,7 +444,7 @@
       "titre": "Lutte pénale impitoyable contre les réseaux de passeurs",
       "nature": "Ordre public minimal",
       "base": "Sanctions criminelles et confiscation des avoirs des passeurs",
-      "texte": "L'aide organisée à l'entrée ou au séjour irrégulier à but lucratif ou en bande organisée est punie de dix ans d'emprisonnement et de 750 000 euros d'amende ; l'aide strictement humanitaire et désintéressée demeure non pénalisée. La peine complémentaire de confiscation de tout ou partie des biens du condamné peut être prononcée dans les conditions de l'article 131-21 du code pénal.",
+      "texte": "L'aide organisée à l'entrée ou au séjour irrégulier à but lucratif ou en bande organisée est punie de dix ans d'emprisonnement et de 750 000 euros d'amende ; l'aide strictement humanitaire et désintéressée demeure non pénalisée. La peine complémentaire de confiscation de tout ou partie des biens du condamné peut être prononcée dans les conditions de l'article 13 du Code pénal minimal.",
       "titre_section": "Livre I — Frontières Schengen, visas et contrôle souverain",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -466,7 +466,7 @@
       "titre": "Remplacement des ~120 titres de séjour par quatre catégories lisibles",
       "nature": "Souplesse libérale",
       "base": "Fin du maquis bureaucratique des préfectures",
-      "texte": "Les quelque cent vingt catégories de titres de séjour du code antérieur sont remplacées par quatre titres lisibles : Travail & Talents, Études & Recherche, Vie familiale et Résident de longue durée.",
+      "texte": "Les quelque cent vingt catégories de titres de séjour du code antérieur sont remplacées par quatre titres lisibles : Travail & Talents, Études & Recherche, Vie familiale et Résident de longue durée. Le titre Vie familiale est délivré de plein droit, sauf menace pour l'ordre public : 1° au conjoint d'un Français, entré régulièrement et dont la communauté de vie n'a pas cessé ; 2° au parent d'un enfant français mineur, qui contribue à son entretien et à son éducation ; 3° à l'étranger qui réside habituellement en France depuis l'âge de treize ans au plus ; 4° au jeune majeur confié à l'aide sociale à l'enfance au plus tard à seize ans, au regard du caractère réel et sérieux de sa formation ; 5° à l'étranger dont le refus de séjour porterait une atteinte disproportionnée à la vie privée et familiale. Sauf disposition contraire, le premier titre est valable un an ; il est ensuite renouvelé pour quatre ans au plus.",
       "titre_section": "Livre II — Quatre titres de séjour simples : travail, talents, études et famille",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin du maquis bureaucratique des préfectures"
@@ -536,7 +536,7 @@
       "titre": "Résident de longue durée (Dir. 2003/109/CE)",
       "nature": "Plancher UE",
       "base": "Dir. 2003/109/CE ; Titre 10 ans après 5 ans de résidence régulière et intégration",
-      "texte": "Après cinq années de résidence régulière ininterrompue, d'autonomie financière, de connaissance de la langue française d'un niveau fixé par décret dans le respect de l'article 5 de la directive 2003/109/CE et d'absence de condamnation pénale grave, l'étranger peut obtenir le statut de résident de longue durée (valable dix ans) conformément à la directive 2003/109/CE.",
+      "texte": "Après cinq années de résidence régulière ininterrompue, d'autonomie financière, de connaissance de la langue française d'un niveau fixé par décret dans le respect de l'article 5 de la directive 2003/109/CE et d'absence de condamnation pénale grave, l'étranger obtient, sauf menace pour l'ordre public ou la sécurité publique, le statut de résident de longue durée (valable dix ans) conformément à la directive 2003/109/CE.",
       "titre_section": "Livre II — Quatre titres de séjour simples : travail, talents, études et famille",
       "sources_ue": [
         "Dir. 2003/109/CE ; Titre 10 ans après 5 ans de résidence régulière et intégration"
@@ -639,7 +639,7 @@
       "titre": "Décision unique rejet d'asile + obligation de quitter le territoire (OQTF)",
       "nature": "Souplesse libérale",
       "base": "Fin du découplage absurde entre rejet OFPRA et OQTF tardive",
-      "texte": "Tout rejet définitif d'une demande d'asile vaut simultanément obligation exécutoire de quitter le territoire français (OQTF) notifiée dans le même acte.",
+      "texte": "Sauf si l'étranger est autorisé à séjourner en France à un autre titre ou relève du II de l'article 56, et après examen de sa situation au regard de l'article 35, tout rejet définitif d'une demande d'asile vaut simultanément obligation exécutoire de quitter le territoire français (OQTF) notifiée dans le même acte.",
       "titre_section": "Livre III — Droit d'asile rapide et procédure à la frontière (Pacte UE 2024)",
       "sources_ue": [],
       "surtranspositions_supprimees": "Fin du découplage absurde entre rejet OFPRA et OQTF tardive"
@@ -737,7 +737,7 @@
       "titre": "Intégration rapide des réfugiés reconnus (langue et emploi)",
       "nature": "Souplesse libérale",
       "base": "Insertion professionnelle dès l'octroi du statut",
-      "texte": "Tout réfugié reconnu reçoit un titre pluriannuel immédiat, un accès prioritaire aux cours intensifs de français et l'autorisation de travailler sans restriction.",
+      "texte": "Tout réfugié reconnu reçoit un titre pluriannuel immédiat, un accès prioritaire aux cours intensifs de français et l'autorisation de travailler sans restriction. Le bénéficiaire de la protection subsidiaire a les mêmes droits. Le conjoint ou partenaire dont l'union est antérieure à la demande d'asile et les enfants non mariés de l'étranger protégé le rejoignent sans que les conditions de l'article 16 leur soient opposables, sauf menace pour l'ordre public ; si l'étranger protégé est un mineur non marié, ses parents bénéficient du même droit.",
       "titre_section": "Livre III — Droit d'asile rapide et procédure à la frontière (Pacte UE 2024)",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -774,7 +774,7 @@
       "titre": "Levée des protections contre l'expulsion en cas de délinquance grave",
       "nature": "Constitution + Souplesse",
       "base": "Expulsion effective des délinquants étrangers menaçant l'ordre public",
-      "texte": "Aucune ancienneté de séjour ni attache familiale ne fait obstacle à l'expulsion d'un étranger condamné définitivement pour crime, terrorisme, trafic de stupéfiants, violences graves ou délits réitérés, sous contrôle de proportionnalité du juge.",
+      "texte": "Aucune ancienneté de séjour ni attache familiale ne fait obstacle à l'expulsion d'un étranger condamné définitivement pour crime, terrorisme, trafic de stupéfiants, violences graves ou délits réitérés, sous contrôle de proportionnalité du juge. L'expulsion est prononcée par décision motivée de l'autorité administrative à l'encontre de l'étranger dont la présence en France constitue une menace grave pour l'ordre public, après qu'il a été mis à même d'être entendu, sauf urgence absolue. Elle s'applique aux citoyens de l'Union européenne, aux membres de leur famille et aux résidents de longue durée dans les limites fixées par l'article 28 de la directive 2004/38/CE et l'article 12 de la directive 2003/109/CE.",
       "titre_section": "Livre IV — Éloignement effectif, rétention UE et recours unifié",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -796,7 +796,7 @@
       "titre": "Assignation à résidence sécurisée avec contrôle électronique",
       "nature": "Constitution",
       "base": "Alternative efficace à la rétention sous contrôle judiciaire",
-      "texte": "Lorsqu'un étranger soumis à éloignement présente des garanties partielles ou attend son vol, il peut être assigné à résidence avec pointage quotidien ou dispositif électronique de localisation.",
+      "texte": "Lorsqu'un étranger soumis à éloignement présente des garanties partielles ou attend son vol, il peut être assigné à résidence avec pointage quotidien ou dispositif électronique de localisation. L'assignation, prononcée par décision motivée, ne peut excéder quarante-cinq jours, renouvelables deux fois, ou, lorsque l'éloignement ne peut être exécuté à bref délai, un an, renouvelable deux fois.",
       "titre_section": "Livre IV — Éloignement effectif, rétention UE et recours unifié",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -960,10 +960,10 @@
     {
       "num": 54,
       "livre": "Livre V — Budget, débureaucratisation, transition et abrogation",
-      "titre": "Abrogation intégrale des 2 466 articles du CESEDA antérieur",
+      "titre": "Abrogation du CESEDA antérieur et dispositions maintenues",
       "nature": "Souplesse libérale",
       "base": "Simplification radicale : 2 466 articles (324 292 mots) -> 57 articles",
-      "texte": "Les 2 466 articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-sept articles du présent code. Les mesures réglementaires d'application, notamment la liste des métiers prévue à l'article 13, le seuil salarial demeurant fixé en loi de finances, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21 et 52, sont fixées par décret en Conseil d'État.",
+      "texte": "Les 2 466 articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont, sous réserve des dispositions maintenues par le présent article, abrogés et remplacés par les cinquante-sept articles du présent code. Les mesures réglementaires d'application, notamment la liste des métiers prévue à l'article 13, le seuil salarial demeurant fixé en loi de finances, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21 et 52, sont fixées par décret en Conseil d'État. Demeurent toutefois en vigueur, en tant qu'elles ne sont pas contraires au présent code, les dispositions qui instituent et organisent l'Office français de l'immigration et de l'intégration, l'Office français de protection des réfugiés et apatrides et la Cour nationale du droit d'asile. Demeurent également en vigueur les dispositions du code antérieur applicables à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie.",
       "titre_section": "Livre V — Budget, débureaucratisation, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

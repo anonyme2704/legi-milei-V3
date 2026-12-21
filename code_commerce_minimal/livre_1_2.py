@@ -170,11 +170,19 @@ ARTICLES: list[dict] = [
 
     # ---------------- Titre II : contrats entre entreprises ----------------
     A(15, L2, T22, "Liberté contractuelle entre entreprises", "ORDRE_PUBLIC_MINIMAL",
-      "1. Les entreprises négocient et concluent librement leurs contrats. Elles déterminent librement le prix, les conditions de vente et de paiement, les services rendus et leur rémunération, la durée de leurs relations et les modalités de leur rupture, sous réserve des articles 16 à 30, des articles 108 et 109 et des règles d'ordre public du droit commun.\n"
-      "2. Aucune entreprise n'est tenue, au titre du présent code, de communiquer ses conditions générales, de conclure une convention écrite annuelle ou un contrat écrit, de justifier la contrepartie des avantages qu'elle obtient ou de maintenir une relation commerciale, sous réserve des articles 23, 28 et 30.\n"
-      "3. L'article 1171 du code civil n'est pas applicable aux contrats conclus entre entreprises. Le déséquilibre entre les droits et obligations des parties, le niveau du prix ou la rupture d'une relation commerciale entre entreprises ne sont sanctionnés que dans les cas prévus aux articles 18, 23, 24, 28 et 30, sans préjudice des vices du consentement, de la responsabilité pour faute et des règles de concurrence du livre V.\n"
-      "4. Entre entreprises, les actes juridiques peuvent être prouvés par tout moyen.\n"
-      "5. Les facultés que le droit de l'Union laisse aux États membres d'adopter des règles plus strictes que les siennes contre les pratiques commerciales entre entreprises ne sont pas exercées.",
+      (
+          "1. "
+          "Les entreprises négocient et concluent librement leurs contrats. "
+          "Elles déterminent librement le prix, les conditions de vente et de paiement, les services rendus et leur rémunération, la durée de leurs relations et les modalités de leur rupture, sous réserve des articles 16 à 30, des articles 108 et 109 et des règles d'ordre public du droit commun.\n"
+          "2. "
+          "Aucune entreprise n'est tenue, au titre du présent code, de communiquer ses conditions générales, de conclure une convention écrite annuelle ou un contrat écrit, de justifier la contrepartie des avantages qu'elle obtient ou de maintenir une relation commerciale, sous réserve des articles 23, 28 et 30.\n"
+          "3. "
+          "Le déséquilibre entre les droits et obligations des parties, le niveau du prix ou la rupture d'une relation commerciale entre entreprises ne sont sanctionnés que dans les cas prévus aux articles 18, 23, 24, 28 et 30, sans préjudice des vices du consentement, de la responsabilité pour faute et des règles de concurrence du livre V.\n"
+          "4. "
+          "Entre entreprises, les actes juridiques peuvent être prouvés par tout moyen.\n"
+          "5. "
+          "Les facultés que le droit de l'Union laisse aux États membres d'adopter des règles plus strictes que les siennes contre les pratiques commerciales entre entreprises ne sont pas exercées."
+      ),
       ue=["32011L0007 (art. 12 § 3 : faculté non exercée)", "32019L0633 (art. 9 : facultés non exercées)", "32019R1150 (art. 1 § 4 : faculté non exercée)"],
       cj=["Cons. const. 2010-85 QPC du 13 janv. 2011 (déséquilibre significatif : constitutionnalité, non exigence)"],
       old="L. 441-1 à L. 441-8 (conditions générales, conventions écrites, renégociation) ; L. 441-17 à L. 441-19 (pénalités logistiques) ; L. 442-1 à L. 442-12 (pratiques restrictives, revente à perte) ; L. 440-1 ; L. 330-1 à L. 330-3 (information précontractuelle des réseaux) ; L. 341-1 et L. 341-2 (réseaux de distribution) ; L. 110-3 (preuve) ; L. 131-1 à L. 133-9 (courtiers, commissionnaires, transporteurs : droit commun du mandat et du louage d'ouvrage, code des transports) ; L. 146-1 à L. 146-4 (gérants-mandataires)",
@@ -207,8 +215,15 @@ ARTICLES: list[dict] = [
       old="L. 441-16 (amendes administratives) ; L. 442-1 et L. 442-4 (en tant qu'ils visaient les délais de paiement)",
       surt="Choix national : sanction civile par l'inapplicabilité de la clause (choix de l'art. 7 § 1) et action en cessation, sans amende administrative ni civile."),
     A(19, L2, T22, "Réserve de propriété ; recouvrement des créances non contestées", "ORDRE_PUBLIC_UE",
-      "1. Lorsqu'une clause de réserve de propriété a été explicitement convenue entre l'acheteur et le vendeur avant la livraison des biens, le vendeur conserve la propriété des biens jusqu'au paiement intégral, dans les conditions des articles 2367 à 2372 du code civil et sous réserve des règles de droit international privé. Le sort des acomptes versés est réglé par le contrat et le droit commun.\n"
-      "2. Le créancier d'une somme d'argent non contestée peut obtenir un titre exécutoire, quel que soit le montant de la créance, par la procédure d'injonction de payer du code de procédure civile ou par la procédure européenne d'injonction de payer. Le titre est délivré normalement dans les quatre-vingt-dix jours civils suivant la demande lorsque ni la dette ni la procédure ne sont contestées, sans compter les délais de signification ou de notification ni les retards imputables au créancier. Ces procédures sont ouvertes dans les mêmes conditions à tous les créanciers établis dans l'Union.",
+      (
+          "1. "
+          "Lorsqu'une clause de réserve de propriété a été explicitement convenue entre l'acheteur et le vendeur avant la livraison des biens, le vendeur conserve la propriété des biens jusqu'au paiement intégral, dans les conditions de l'article 66 du Code civil minimal et sous réserve des règles de droit international privé. "
+          "Le sort des acomptes versés est réglé par le contrat et le droit commun.\n"
+          "2. "
+          "Le créancier d'une somme d'argent non contestée peut obtenir un titre exécutoire, quel que soit le montant de la créance, par la procédure d'injonction de payer du code de procédure civile ou par la procédure européenne d'injonction de payer. "
+          "Le titre est délivré normalement dans les quatre-vingt-dix jours civils suivant la demande lorsque ni la dette ni la procédure ne sont contestées, sans compter les délais de signification ou de notification ni les retards imputables au créancier. "
+          "Ces procédures sont ouvertes dans les mêmes conditions à tous les créanciers établis dans l'Union."
+      ),
       ue=["32011L0007 (art. 9 et 10)"],
       cj=["Code de procédure civile, art. 1405 à 1425 (injonction de payer) ; règlement (CE) n° 1896/2006"],
       old="— (renvoi au code civil et au code de procédure civile)",
@@ -240,10 +255,22 @@ ARTICLES: list[dict] = [
       old="L. 134-5 à L. 134-10 ; R. 134-3 et R. 134-4",
       surt="Choix national : commission sur le secteur réservée à l'agent titulaire d'une exclusivité (second tiret de l'art. 7 § 2), règle supplétive ; aucune rémunération minimale légale (art. 6 § 1) ni droit de regard direct sur les livres (art. 12 § 4)."),
     A(23, L2, T22, "Agents commerciaux — écrit, durée et préavis", "ORDRE_PUBLIC_UE",
-      "1. Chaque partie a le droit d'obtenir de l'autre, sur demande, un écrit signé mentionnant le contenu du contrat d'agence, y compris celui de ses avenants. Il ne peut être renoncé à ce droit. Le contrat est valable sans écrit.\n"
-      "2. Le contrat à durée déterminée qui continue d'être exécuté par les deux parties après son terme est réputé transformé en contrat à durée indéterminée.\n"
-      "3. Chaque partie peut mettre fin au contrat à durée indéterminée moyennant un préavis d'un mois pour la première année du contrat, de deux mois pour la deuxième année commencée et de trois mois pour la troisième année commencée et les années suivantes. Les parties ne peuvent convenir de préavis plus courts. Si elles conviennent de préavis plus longs, celui que doit respecter le commettant n'est pas plus court que celui de l'agent. Sauf stipulation contraire, la fin du préavis coïncide avec la fin d'un mois civil. Pour le contrat transformé en application du paragraphe 2, la durée du préavis tient compte de la durée déterminée qui précède.\n"
-      "4. Chaque partie peut mettre fin au contrat sans préavis en cas de manquement grave de l'autre partie à tout ou partie de ses obligations ou lorsque surviennent des circonstances exceptionnelles, notamment de force majeure, dans les conditions des articles 1224 à 1230 du code civil.",
+      (
+          "1. "
+          "Chaque partie a le droit d'obtenir de l'autre, sur demande, un écrit signé mentionnant le contenu du contrat d'agence, y compris celui de ses avenants. "
+          "Il ne peut être renoncé à ce droit. "
+          "Le contrat est valable sans écrit.\n"
+          "2. "
+          "Le contrat à durée déterminée qui continue d'être exécuté par les deux parties après son terme est réputé transformé en contrat à durée indéterminée.\n"
+          "3. "
+          "Chaque partie peut mettre fin au contrat à durée indéterminée moyennant un préavis d'un mois pour la première année du contrat, de deux mois pour la deuxième année commencée et de trois mois pour la troisième année commencée et les années suivantes. "
+          "Les parties ne peuvent convenir de préavis plus courts. "
+          "Si elles conviennent de préavis plus longs, celui que doit respecter le commettant n'est pas plus court que celui de l'agent. "
+          "Sauf stipulation contraire, la fin du préavis coïncide avec la fin d'un mois civil. "
+          "Pour le contrat transformé en application du paragraphe 2, la durée du préavis tient compte de la durée déterminée qui précède.\n"
+          "4. "
+          "Chaque partie peut mettre fin au contrat sans préavis en cas de manquement grave de l'autre partie à tout ou partie de ses obligations ou lorsque surviennent des circonstances exceptionnelles, notamment de force majeure, dans les conditions des articles 60 et 62 du Code civil minimal, sans mise en demeure préalable."
+      ),
       ue=["31986L0653 (art. 13 à 16)"],
       old="L. 134-2, L. 134-3 et L. 134-11",
       surt="Choix national : contrat consensuel (faculté de l'art. 13 § 2 non exercée) ; préavis légaux limités à un, deux et trois mois (faculté de l'art. 15 § 3 non exercée) ; rupture sans préavis pour manquement grave ou circonstances exceptionnelles (art. 16)."),
@@ -333,9 +360,16 @@ ARTICLES: list[dict] = [
       old="L. 511-1 à L. 511-81 ; L. 512-1 à L. 512-8 ; R. 511-1 et suivants",
       surt="Choix national : la loi uniforme est appliquée par renvoi au lieu d'être recopiée en près de quatre-vingt-dix articles ; les facultés nationales de l'annexe II ne sont pas mises en œuvre par des règles propres, les matières qu'elle laisse à la loi nationale relevant du droit commun."),
     A(32, L2, T23, "Sûretés", "ORDRE_PUBLIC_MINIMAL",
-      "1. Les sûretés qui garantissent les créances des entreprises sont régies par le livre IV du code civil et, pour les contrats de garantie financière, par le code monétaire et financier. Le présent code ne prévoit aucune sûreté, aucun privilège ni aucun gage propre aux entreprises ou au commerce.\n"
-      "2. Le fonds de commerce, les créances professionnelles, les stocks, l'outillage, le matériel et les marchandises, y compris celles déposées dans un entrepôt, peuvent être donnés en gage ou en nantissement selon le droit commun ; la publicité des sûretés sans dépossession est faite au registre prévu par le code civil.\n"
-      "3. Les sûretés constituées et les inscriptions prises avant l'entrée en vigueur du présent code conservent leurs effets et leur rang dans les conditions prévues à l'article 150.",
+      (
+          "1. "
+          "Les sûretés qui garantissent les créances des entreprises sont régies par les articles 80 à 84 du Code civil minimal et, pour les contrats de garantie financière, par le code monétaire et financier. "
+          "Le présent code ne prévoit aucune sûreté, aucun privilège ni aucun gage propre aux entreprises ou au commerce.\n"
+          "2. "
+          "Le fonds de commerce, les créances professionnelles, les stocks, l'outillage, le matériel et les marchandises, y compris celles déposées dans un entrepôt, peuvent être donnés en gage ou en nantissement selon le droit commun ; "
+          "la publicité des sûretés sans dépossession est faite au registre prévu à l'article 83 du Code civil minimal.\n"
+          "3. "
+          "Les sûretés constituées et les inscriptions prises avant l'entrée en vigueur du présent code conservent leurs effets et leur rang dans les conditions prévues à l'article 150."
+      ),
       cj=["Ordonnance n° 2021-1192 du 15 septembre 2021 portant réforme du droit des sûretés"],
       old="L. 141-5 à L. 141-22 (privilège du vendeur de fonds) ; L. 142-1 à L. 143-23 (nantissement du fonds de commerce et réalisation) ; L. 522-1 à L. 522-40 (magasins généraux, récépissés et warrants) ; L. 126-1 (sociétés de caution mutuelle)",
       surt="Choix national : suppression des sûretés commerciales spéciales (privilège du vendeur de fonds, nantissement spécial du fonds de commerce, warrants des magasins généraux) au profit du droit commun du code civil ; situations en cours régies par la clause de sauvegarde de l'article 150."),

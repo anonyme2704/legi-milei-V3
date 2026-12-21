@@ -1,0 +1,17 @@
+[
+ {
+  "id": "V-05",
+  "gravite": "decision",
+  "constat": "Décision de l'auteur (22/12/2026) : les blessures graves causées par un conducteur, sans autre circonstance, sont punies de trois ans et 45 000 euros comme aujourd'hui (article 222-19-1 du code pénal).",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "portés à trois ans et 45 000 euros en cas de violation manifestement délibérée d'une obligation particulière de sécurité",
+    "nouveau": "portés à trois ans et 45 000 euros lorsque l'auteur conduit un véhicule terrestre à moteur ou en cas de violation manifestement délibérée d'une obligation particulière de sécurité"
+   }
+  ],
+  "decision": "decision_auteur_appliquee"
+ }
+]

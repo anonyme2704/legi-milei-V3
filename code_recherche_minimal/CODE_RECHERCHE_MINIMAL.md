@@ -1,6 +1,6 @@
 # Code de la recherche minimal (V2.0 — 46 articles)
 
-- **Remplace** : 1,027 articles (123,680 mots) → **46 articles (2,391 mots)** (`-95.52 %`).
+- **Remplace** : 1,027 articles (123,680 mots) → **46 articles (2,463 mots)** (`-95.52 %`).
 
 ## Livre I — Liberté scientifique, autonomie des laboratoires et financement direct
 
@@ -62,7 +62,7 @@ Les grandes infrastructures publiques de recherche (calculateurs, synchrotrons, 
 ### Article 12 — Intégrité scientifique et discipline contradictoire
 *Constitution · Art. 8 DDHC ; Référent intégrité et régime disciplinaire*
 
-Les chercheurs respectent les principes d'intégrité scientifique. La fabrication, la falsification ou le plagiat de données ou de résultats constituent une faute disciplinaire. Les signalements sont instruits par un référent intégrité désigné dans chaque établissement, dans le respect du contradictoire ; les sanctions sont prononcées par l'autorité investie du pouvoir disciplinaire, selon l'échelle et les garanties du statut ou du contrat de l'agent, sous le contrôle du juge compétent. La décision de sanction est publiée sous forme anonymisée, sans préjudice des articles 441-1 et 313-1 du code pénal.
+Les chercheurs respectent les principes d'intégrité scientifique. La fabrication, la falsification ou le plagiat de données ou de résultats constituent une faute disciplinaire. Les signalements sont instruits par un référent intégrité désigné dans chaque établissement, dans le respect du contradictoire ; les sanctions sont prononcées par l'autorité investie du pouvoir disciplinaire, selon l'échelle et les garanties du statut ou du contrat de l'agent, sous le contrôle du juge compétent. La décision de sanction est publiée sous forme anonymisée, sans préjudice des articles 45 et 52 du Code pénal minimal.
 
 ### Article 13 — Mobilité libre entre recherche publique et industrie
 *Souplesse libérale · Allers-retours fluides sans perte de droits*
@@ -79,7 +79,7 @@ Le monopole des sociétés d'accélération du transfert de technologies (SATT) 
 ### Article 15 — Part majoritaire des chercheurs-inventeurs sur les redevances
 *Souplesse libérale · Art. L. 611-7 CPI ; >= 50 % des revenus nets après déductions*
 
-Sous réserve de l'article L. 611-7 du code de la propriété intellectuelle, l'agent public auteur d'une invention de service brevetée et exploitée perçoit au moins cinquante pour cent des revenus nets de licence ou de cession revenant à son établissement, après déduction des frais de protection et de valorisation et de la part due aux copropriétaires et cofinanceurs. Le présent article s'applique aux revenus perçus après l'entrée en vigueur du présent code.
+Sous réserve de l'article 19 du Code de la propriété intellectuelle minimal, l'agent public auteur d'une invention de service brevetée et exploitée perçoit au moins cinquante pour cent des revenus nets de licence ou de cession revenant à son établissement, après déduction des frais de protection et de valorisation et de la part due aux copropriétaires et cofinanceurs. Le présent article s'applique aux revenus perçus après l'entrée en vigueur du présent code.
 
 ### Article 16 — Création libre de startups deep-tech par les chercheurs
 *Souplesse libérale · Fin des autorisations hiérarchiques et commissions de déontologie bloquantes*
@@ -94,12 +94,12 @@ Lorsqu'une entreprise finance un projet de recherche en laboratoire public, la r
 ### Article 18 — Droit de reprise du brevet par le chercheur en cas d'inaction (douze mois)
 *Souplesse libérale · Art. 17 DDHC ; Art. 107 TFUE ; Licence exclusive au prix du marché*
 
-Si l'établissement propriétaire n'a ni déposé de demande de brevet, ni engagé de démarche de valorisation, ni conclu de licence dans les douze mois suivant la déclaration de l'invention, l'inventeur peut obtenir de droit une licence exclusive d'exploitation. Cette licence est consentie en contrepartie d'une redevance sur le chiffre d'affaires réalisé, fixée par référence aux conditions du marché ou, à défaut d'accord, par la commission prévue à l'article L. 615-21 du code de la propriété intellectuelle ; elle est résiliée de plein droit en cas d'absence d'exploitation pendant trois ans et ne peut porter atteinte aux droits des copropriétaires et cofinanceurs ni aux obligations résultant de l'article 22.
+Si l'établissement propriétaire n'a ni déposé de demande de brevet, ni engagé de démarche de valorisation, ni conclu de licence dans les douze mois suivant la déclaration de l'invention, l'inventeur peut obtenir de droit une licence exclusive d'exploitation. Cette licence est consentie en contrepartie d'une redevance sur le chiffre d'affaires réalisé, fixée par référence aux conditions du marché ou, à défaut d'accord, par le tribunal judiciaire ; elle est résiliée de plein droit en cas d'absence d'exploitation pendant trois ans et ne peut porter atteinte aux droits des copropriétaires et cofinanceurs ni aux obligations résultant de l'article 22.
 
 ### Article 19 — Sécurité juridique du Crédit d'impôt recherche (CIR) et rescrit 30 jours
 *Souplesse libérale · Art. L. 80 B LPF ; Fin des redressements fiscaux arbitraires sur la R&D*
 
-L'éligibilité d'un projet aux dispositifs fiscaux de soutien à la recherche fait l'objet, sur demande, d'une prise de position formelle dans un délai de trente jours. Le silence gardé vaut accord sur l'éligibilité du projet décrit, dans les conditions de l'article L. 80 B du livre des procédures fiscales. L'accord ne vaut pas sur le montant des dépenses, et il est inopposable en cas de présentation inexacte ou incomplète de la situation par le contribuable.
+L'éligibilité d'un projet aux dispositifs fiscaux de soutien à la recherche fait l'objet, sur demande, d'une prise de position formelle dans un délai de trente jours. Le silence gardé vaut accord sur l'éligibilité du projet décrit, dans les conditions de l'article 48 du Code général des impôts minimal. L'accord ne vaut pas sur le montant des dépenses, et il est inopposable en cas de présentation inexacte ou incomplète de la situation par le contribuable.
 
 ### Article 20 — Liberté de la recherche privée et des essais en bac à sable réglementaire
 *Souplesse libérale · Droit à l'expérimentation technologique rapide*
@@ -114,7 +114,7 @@ Les conventions industrielles de formation par la recherche (CIFRE) sont conclue
 ### Article 22 — Protection du secret des affaires et de la souveraineté technologique
 *Ordre public minimal · Art. 413-7 à 413-12 C. pén. ; Règl. (UE) 2021/821*
 
-Les travaux de recherche portant sur la défense nationale ou les technologies duales critiques font l'objet de mesures proportionnées de protection du secret et de la sécurité nationale. Les unités détenant des savoirs ou technologies sensibles peuvent être qualifiées de zones à régime restrictif dans les conditions de l'article 413-7 du code pénal ; les travaux couverts par le secret de la défense nationale relèvent des articles 413-9 à 413-12 du code pénal, et les exportations de biens et technologies à double usage sont régies par le règlement (UE) 2021/821.
+Les travaux de recherche portant sur la défense nationale ou les technologies duales critiques font l'objet de mesures proportionnées de protection du secret et de la sécurité nationale. Les unités détenant des savoirs ou technologies sensibles peuvent être qualifiées de zones à régime restrictif dont l'accès est subordonné à une autorisation ; le fait de s'y introduire sans autorisation est puni de six mois d'emprisonnement et de 7 500 euros d'amende ; les travaux couverts par le secret de la défense nationale relèvent de l'article 58 du Code pénal minimal, et les exportations de biens et technologies à double usage sont régies par le règlement (UE) 2021/821.
 
 ### Article 23 — Liberté des logiciels open source issus de la recherche
 *Souplesse libérale · Diffusion libre des codes sources financés sur fonds publics*
@@ -141,7 +141,7 @@ Conformément au règlement (UE) 2022/868 sur la gouvernance européenne des don
 ### Article 27 — Protection des animaux utilisés à des fins scientifiques au strict socle Dir. 2010/63/UE
 *Plancher UE · Dir. 2010/63/UE (3R, comités d'éthique, inspections, délai 40 jours ouvrables)*
 
-L'utilisation d'animaux à des fins scientifiques respecte les principes de remplacement, de réduction et de raffinement de la directive 2010/63/UE. Le ministre chargé de la recherche est l'autorité compétente au sens de l'article 59 de la directive ; les projets sont évalués par des comités d'éthique en expérimentation animale, et chaque éleveur, fournisseur ou utilisateur dispose d'une structure chargée du bien-être des animaux. L'autorisation de projet est délivrée dans un délai de quarante jours ouvrables à compter de la réception du dossier complet, prolongeable une fois de quinze jours ouvrables par décision motivée, conformément à l'article 41 de la directive. Les établissements font l'objet d'inspections régulières selon l'article 34 de la directive, et les manquements sont punis des sanctions prévues aux articles L. 215-10 et suivants du code rural et de la pêche maritime. Aucune exigence nationale n'excède celles de la directive, sous réserve du maintien des mesures plus protectrices en vigueur au 9 novembre 2010 permis par l'article 2 de la directive.
+L'utilisation d'animaux à des fins scientifiques respecte les principes de remplacement, de réduction et de raffinement de la directive 2010/63/UE. Le ministre chargé de la recherche est l'autorité compétente au sens de l'article 59 de la directive ; les projets sont évalués par des comités d'éthique en expérimentation animale, et chaque éleveur, fournisseur ou utilisateur dispose d'une structure chargée du bien-être des animaux. L'autorisation de projet est délivrée dans un délai de quarante jours ouvrables à compter de la réception du dossier complet, prolongeable une fois de quinze jours ouvrables par décision motivée, conformément à l'article 41 de la directive. Les établissements font l'objet d'inspections régulières selon l'article 34 de la directive, et le ministre peut, après mise en demeure, suspendre ou retirer l'autorisation ou l'agrément. Le fait de pratiquer une expérience sur un animal sans autorisation de projet, ou en méconnaissance délibérée de celle-ci, est puni de six mois d'emprisonnement et de 7 500 euros d'amende. Aucune exigence nationale n'excède celles de la directive, sous réserve du maintien des mesures plus protectrices en vigueur au 9 novembre 2010 permis par l'article 2 de la directive.
 
 ### Article 28 — Liberté de la fouille de textes et de données (TDM) pour la recherche
 *Plancher UE · Art. 3 & 4 Dir. (UE) 2019/790*
@@ -223,12 +223,12 @@ Tous les trois ans, un bilan public open data mesure le nombre de brevets exploi
 ### Article 43 — Cohérence inter-codes
 *Constitution · Sécurité juridique*
 
-Les règles relatives aux diplômes, aux inventions et aux recherches impliquant la personne humaine demeurent régies respectivement par le code de l'éducation, le code de la propriété intellectuelle et le code de la santé publique, dans leur rédaction en vigueur.
+Les règles relatives aux diplômes, aux inventions et aux recherches impliquant la personne humaine demeurent régies respectivement par le Code de l'éducation minimal, le Code de la propriété intellectuelle minimal et le Code de la santé publique minimal et, jusqu'à leur entrée en vigueur, par les codes qu'ils remplacent.
 
 ### Article 44 — Abrogation intégrale des 1 027 articles du Code de la recherche antérieur
 *Souplesse libérale · Simplification radicale : 1 027 articles (123 680 mots) -> 46 articles*
 
-Les 1 027 articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
+Sous réserve de l'article 46, les 1 027 articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*
@@ -238,4 +238,4 @@ Le présent code entre en vigueur six mois après sa promulgation.
 ### Article 46 — Coordination et dispositions transitoires
 *Constitution · Art. 16 DDHC ; Table de concordance et continuité des EPST*
 
-I. Les références au code de la recherche figurant dans d'autres textes sont réputées faites aux dispositions correspondantes du présent code ; une table de concordance est publiée au Journal officiel avant l'entrée en vigueur. II. Les dispositions réglementaires prises pour l'application du code antérieur demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur. III. Les établissements publics à caractère scientifique et technologique conservent leur statut ; leurs statuts particuliers sont mis en conformité avec l'article 7 par décret en Conseil d'État au plus tard deux ans après l'entrée en vigueur du présent code ; les procédures disciplinaires, d'évaluation et d'autorisation en cours sont poursuivies selon les règles antérieures.
+I. Les références au code de la recherche figurant dans d'autres textes sont réputées faites aux dispositions correspondantes du présent code ; une table de concordance est publiée au Journal officiel avant l'entrée en vigueur. II. Les dispositions réglementaires prises pour l'application du code antérieur demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur. III. Les établissements publics à caractère scientifique et technologique conservent leur statut, et les dispositions législatives instituant le Commissariat à l'énergie atomique et aux énergies alternatives, le Centre national d'études spatiales et l'Agence nationale de la recherche demeurent en vigueur ; leurs statuts particuliers sont mis en conformité avec l'article 7 par décret en Conseil d'État au plus tard deux ans après l'entrée en vigueur du présent code ; les procédures disciplinaires, d'évaluation et d'autorisation en cours sont poursuivies selon les règles antérieures.

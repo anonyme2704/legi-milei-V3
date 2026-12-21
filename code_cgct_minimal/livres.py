@@ -67,12 +67,16 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 72 al. 6 Constitution ; Suppression de toute tutelle d'opportunité",
         "texte": (
-            "Les actes des collectivités territoriales sont exécutoires dès leur publication électronique. "
-            "Les actes énumérés par décret en Conseil d'État, notamment les budgets, les actes de police, les marchés et concessions ainsi que les actes d'urbanisme, ne le deviennent qu'après transmission électronique au représentant de l'État. "
-            "Celui-ci assure le contrôle administratif a posteriori prévu au sixième alinéa de l'article 72 de la Constitution par voie de déféré au tribunal administratif, formé dans un délai de deux mois à compter de la transmission de l'acte ou, pour les actes non transmis, de leur publication, et assorti le cas échéant d'une demande de suspension. "
-            "Toute tutelle d'opportunité est interdite. "
-            "Les titres exécutoires de recettes émis par les collectivités territoriales et leurs établissements publics sont notifiés au débiteur par voie électronique sécurisée ou postale et comportent, à peine de nullité, les bases de liquidation de la créance, l'identification de l'ordonnateur ainsi que les voies et délais de recours ; "
-            "ils peuvent être contestés devant la juridiction compétente dans un délai de deux mois à compter de leur notification, l'action en contestation suspendant le recouvrement forcé."
+            (
+                "Les actes des collectivités territoriales sont exécutoires dès leur publication électronique ou, pour les décisions individuelles, dès leur notification à l'intéressé. "
+                "Les actes énumérés par décret en Conseil d'État, notamment les budgets, les actes de police, les marchés et concessions ainsi que les actes d'urbanisme, ne le deviennent qu'après transmission électronique au représentant de l'État. "
+                "Celui-ci assure le contrôle administratif a posteriori prévu au sixième alinéa de l'article 72 de la Constitution par voie de déféré au tribunal administratif, formé dans un délai de deux mois à compter de la transmission de l'acte ou, pour les actes non transmis, de leur publication, et assorti le cas échéant d'une demande de suspension. "
+                "Il est fait droit à cette demande, dans un délai d'un mois, si l'un des moyens invoqués fait naître un doute sérieux sur la légalité de l'acte ; "
+                "ce délai est de quarante-huit heures lorsque l'acte est de nature à compromettre l'exercice d'une liberté publique ou individuelle. "
+                "Toute tutelle d'opportunité est interdite. "
+                "Les titres exécutoires de recettes émis par les collectivités territoriales et leurs établissements publics sont notifiés au débiteur par voie électronique sécurisée ou postale et comportent, à peine de nullité, les bases de liquidation de la créance, l'identification de l'ordonnateur ainsi que les voies et délais de recours ; "
+                "ils peuvent être contestés devant la juridiction compétente dans un délai de deux mois à compter de leur notification, l'action en contestation suspendant le recouvrement forcé."
+            )
         ),
     },
     {
@@ -95,8 +99,15 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Liberté d'organisation interne des conseils élus",
         "texte": (
-            "Les conseils municipaux, départementaux et régionaux fixent librement leur règlement intérieur, peuvent se réunir en visioconférence "
-            "et délèguent librement à leur exécutif la gestion courante dans la limite des crédits budgétaires votés."
+            (
+                "Les conseils municipaux, départementaux et régionaux fixent librement leur règlement intérieur, peuvent se réunir en visioconférence et délèguent librement à leur exécutif la gestion courante dans la limite des crédits budgétaires votés. "
+                "L'assemblée délibérante règle par ses délibérations les affaires de la collectivité. "
+                "Elle élit en son sein, au scrutin secret, le maire ou le président, à la majorité absolue aux deux premiers tours et à la majorité relative au troisième, le plus âgé l'emportant en cas d'égalité. "
+                "Elle ne délibère valablement que si la majorité de ses membres en exercice est présente ; "
+                "à défaut, elle est convoquée de nouveau à trois jours au moins d'intervalle et délibère sans condition de quorum. "
+                "Ses délibérations sont prises à la majorité absolue des suffrages exprimés, la voix du président de séance étant prépondérante en cas de partage. "
+                "Le maire ou le président prépare et exécute les délibérations, ordonne les dépenses, dirige les services, représente la collectivité, notamment en justice, et peut déléguer une partie de ses fonctions, sous sa surveillance et sa responsabilité, aux adjoints, vice-présidents et membres de l'assemblée."
+            )
         ),
     },
     {
@@ -158,11 +169,13 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Abrogation de la clause de compétence générale redondante et des cofinancements croisés",
         "texte": (
-            "Chaque niveau de collectivité exerce des compétences exclusives clairement identifiées afin d'éliminer tout doublon administratif : "
-            "1° la commune exerce les compétences de proximité (état civil, police municipale, voirie communale, écoles primaires, urbanisme local, cimetière) ; "
-            "2° le département exerce les compétences de voirie départementale, collèges, services d'incendie et de secours (SDIS), solidarité territoriale, aide sociale et action sociale, notamment le revenu de solidarité active, l'allocation personnalisée d'autonomie, la prestation de compensation du handicap et l'aide sociale à l'enfance ; "
-            "3° la région exerce les compétences de lycées, transports ferroviaires et interurbains régionaux (par appel d'offres) et infrastructures stratégiques régionales. "
-            "La culture, le sport, le tourisme, la promotion des langues régionales et l'éducation populaire demeurent des compétences partagées."
+            (
+                "Chaque niveau de collectivité exerce des compétences exclusives clairement identifiées afin d'éliminer tout doublon administratif : "
+                "1° la commune exerce les compétences de proximité (état civil, police municipale, voirie communale, écoles primaires, urbanisme local, cimetière) ; "
+                "2° le département exerce les compétences de voirie départementale, collèges, services d'incendie et de secours (SDIS), solidarité territoriale, aide sociale et action sociale, notamment l'aide sociale à l'enfance et l'aide sociale à l'hébergement ainsi que, jusqu'à leur remplacement dans les conditions de l'article 55 du Code de l'action sociale et des familles minimal, le revenu de solidarité active, l'allocation personnalisée d'autonomie et la prestation de compensation du handicap ; "
+                "3° la région exerce les compétences de lycées, transports ferroviaires et interurbains régionaux (par appel d'offres) et infrastructures stratégiques régionales. "
+                "La culture, le sport, le tourisme, la promotion des langues régionales et l'éducation populaire demeurent des compétences partagées."
+            )
         ),
     },
     {
@@ -196,9 +209,12 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 72 Constitution ; Modèle Collectivité européenne d'Alsace",
         "texte": (
-            "Des communes limitrophes peuvent fusionner en commune nouvelle par délibérations concordantes de leurs conseils municipaux ; à défaut d'unanimité, la fusion est soumise à la consultation des électeurs. "
-            "La fusion de départements entre eux ou avec leur région en une collectivité à statut particulier, décidée par délibérations concordantes suivies d'une consultation des électeurs concernés, est prononcée par la loi, qui ne peut s'en écarter que par une décision motivée. "
-            "Dans les collectivités régies par l'article 73 de la Constitution, le septième alinéa de l'article 73 de la Constitution est applicable."
+            (
+                "Des communes limitrophes peuvent fusionner en commune nouvelle par délibérations concordantes de leurs conseils municipaux ; "
+                "à défaut d'unanimité, la fusion est soumise à la consultation des électeurs. "
+                "La fusion de départements entre eux ou avec leur région en une collectivité à statut particulier, décidée par délibérations concordantes suivies d'une consultation des électeurs concernés, est prononcée par la loi. "
+                "Dans les collectivités régies par l'article 73 de la Constitution, le septième alinéa de l'article 73 de la Constitution est applicable."
+            )
         ),
     },
     {
@@ -219,9 +235,12 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Rationalisation de la carte des ~10 000 syndicats locaux",
         "texte": (
-            "Le représentant de l'État constate, après procédure contradictoire et avis de la chambre régionale des comptes, l'absence de toute dépense d'exploitation ou d'investissement et de toute délibération d'un syndicat intercommunal ou mixte au cours des deux derniers exercices. "
-            "Il en prononce alors la dissolution par arrêté. Cet arrêté règle la dévolution de l'actif, du passif, des contrats et des agents aux membres, au prorata de leurs contributions, sous réserve de l'article 51. "
-            "Les sociétés d'économie mixte (SEM) et sociétés publiques locales (SPL) ne peuvent exercer d'activité concurrentielle déjà assurée par le secteur privé."
+            (
+                "Le représentant de l'État constate, après procédure contradictoire et avis de la chambre régionale des comptes, l'absence de toute dépense d'exploitation ou d'investissement et de toute délibération d'un syndicat intercommunal ou mixte au cours des deux derniers exercices. "
+                "Il en prononce alors la dissolution par arrêté. "
+                "Cet arrêté règle la dévolution de l'actif, du passif, des contrats et des agents aux membres, au prorata de leurs contributions, sous réserve de l'article 51. "
+                "Les sociétés d'économie mixte (SEM) et sociétés publiques locales (SPL) ne peuvent exercer une activité concurrentielle déjà assurée par le secteur privé que dans les conditions prévues à l'article 25."
+            )
         ),
     },
     {
@@ -328,9 +347,10 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 72 Const. ; Sécurité de proximité",
         "texte": (
-            "Le maire assure la tranquillité, la sécurité et la salubrité publiques sur le territoire de sa commune. "
-            "Il décide librement de créer une police municipale, d'en fixer les effectifs, l'armement après formation certifiée et le déploiement de systèmes de vidéoprotection "
-            "dans le respect des libertés publiques, les agents ayant la qualité d'agents de police judiciaire adjoints au sens de l'article 21 du code de procédure pénale pouvant constater par procès-verbal les contraventions de proximité sous l'autorité du procureur de la République."
+            (
+                "Le maire assure la tranquillité, la sécurité et la salubrité publiques sur le territoire de sa commune. "
+                "Il décide librement de créer une police municipale, d'en fixer les effectifs, l'armement dans les conditions prévues à l'article 3 du Code de la sécurité intérieure minimal et le déploiement de systèmes de vidéoprotection dans le respect des libertés publiques, les agents, qui ont la qualité d'agents de police judiciaire adjoints, secondant les officiers de police judiciaire, leur rendant compte des infractions dont ils ont connaissance et pouvant constater par procès-verbal les contraventions de proximité sous l'autorité du procureur de la République."
+            )
         ),
     },
     {
@@ -377,12 +397,15 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 72 Constitution ; Gestion dynamique du patrimoine communal",
         "texte": (
-            "Les collectivités gèrent, louent et cèdent librement leur domaine privé immobilier. "
-            "Une cession ne peut intervenir à un prix inférieur à la valeur vénale que pour un motif d'intérêt général et moyennant des contreparties suffisantes. "
-            "L'avis du service du domaine est requis au-delà d'un million d'euros. "
-            "Le domaine public demeure inaliénable dans les conditions du code général de la propriété des personnes publiques. "
-            "Les biens des sections de commune existantes sont gérés par le conseil municipal dans l'intérêt des membres de la section, après consultation de la commission syndicale lorsqu'elle est constituée. "
-            "Leur vente, leur changement d'usage ou leur transfert dans le patrimoine de la commune sont décidés par délibération motivée du conseil municipal, approuvée par le représentant de l'État après information publique et, le cas échéant, indemnisation des ayants droit ; aucune nouvelle section de commune ne peut être créée."
+            (
+                "Les collectivités gèrent, louent et cèdent librement leur domaine privé immobilier. "
+                "Une cession ne peut intervenir à un prix inférieur à la valeur vénale que pour un motif d'intérêt général et moyennant des contreparties suffisantes. "
+                "L'avis du service du domaine est requis dans les conditions de l'article 6 du Code général de la propriété des personnes publiques minimal. "
+                "Le domaine public demeure inaliénable dans les conditions du code général de la propriété des personnes publiques. "
+                "Les biens des sections de commune existantes sont gérés par le conseil municipal dans l'intérêt des membres de la section, après consultation de la commission syndicale lorsqu'elle est constituée. "
+                "Leur vente, leur changement d'usage ou leur transfert dans le patrimoine de la commune sont décidés par délibération motivée du conseil municipal, approuvée par le représentant de l'État après information publique et, le cas échéant, indemnisation des ayants droit ; "
+                "aucune nouvelle section de commune ne peut être créée."
+            )
         ),
     },
     {
@@ -500,8 +523,10 @@ ARTICLES: list[dict] = [
         "nature": "UE",
         "base": "Dir. 2011/7/UE ; Cohérence Code de la commande publique",
         "texte": (
-            "Les collectivités territoriales règlent leurs fournisseurs dans le délai prévu à l'article L. 2192-10 du code de la commande publique. "
-            "Les intérêts moratoires, au taux fixé par décret, et l'indemnité forfaitaire pour frais de recouvrement prévue par la directive 2011/7/UE sont dus de plein droit."
+            (
+                "Les collectivités territoriales règlent leurs fournisseurs dans le délai prévu à l'article 32 du Code de la commande publique minimal. "
+                "Les intérêts moratoires, au taux fixé par décret, et l'indemnité forfaitaire pour frais de recouvrement prévue par la directive 2011/7/UE sont dus de plein droit."
+            )
         ),
     },
     {
@@ -522,8 +547,9 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Fin de la centralisation forcée de la trésorerie locale au Trésor",
         "texte": (
-            "Les collectivités territoriales peuvent librement placer leurs excédents de trésorerie en titres souverains sûrs ou comptes rémunérés "
-            "auprès d'établissements de crédit agréés dans l'Union européenne."
+            (
+                "Dans les conditions fixées par une loi de finances, conformément au 3° de l'article 26 de la loi organique n° 2001-692 du 1er août 2001, les collectivités territoriales peuvent librement placer leurs excédents de trésorerie en titres souverains sûrs ou comptes rémunérés auprès d'établissements de crédit agréés dans l'Union européenne."
+            )
         ),
     },
     {
@@ -533,8 +559,14 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 15 DDHC",
         "texte": (
-            "Les ordonnateurs locaux sont justiciables, pour les infractions définies aux articles L. 131-9 à L. 131-15 du code des juridictions financières, de la chambre du contentieux de la Cour des comptes. "
-            "Celle-ci prononce les amendes prévues par ce code. L'inéligibilité ne peut être prononcée qu'à titre de peine complémentaire par le juge pénal."
+            (
+                (
+                    "Les ordonnateurs locaux élus sont justiciables de la chambre du contentieux de la Cour des comptes dans les seuls cas prévus à l'article 20 du Code des juridictions financières minimal et, lorsqu'ils ont engagé leur responsabilité propre par un ordre de réquisition, à l'article 21 du même code. "
+                    "Ils le sont également, comme toute personne, lorsqu'ils s'ingèrent sciemment dans le recouvrement ou le maniement de deniers publics, dans les conditions prévues à ce dernier article. "
+                    "La chambre prononce les amendes prévues par ce code. "
+                    "L'inéligibilité ne peut être prononcée qu'à titre de peine complémentaire par le juge pénal."
+                )
+            )
         ),
     },
     {
@@ -544,7 +576,7 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 14 DDHC ; Art. 34 Constitution",
         "texte": (
-            "Aucune taxe locale ne peut être levée en dehors des impôts prévus par le Code général des impôts minimal et la loi de finances."
+            "Aucune taxe locale ne peut être levée en dehors des impôts prévus par le Code général des impôts minimal, un autre code minimal ou la loi de finances."
         ),
     },
 
@@ -558,9 +590,10 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 73 & 74 Constitution ; Respect des lois organiques COM",
         "texte": (
-            "Les départements et régions d'outre-mer (article 73 de la Constitution) bénéficient de plein droit du pouvoir d'adaptation locale des normes réglementaires "
-            "pour tenir compte de leurs contraintes géographiques, économiques et insulaires. "
-            "Les collectivités d'outre-mer et la Nouvelle-Calédonie demeurent régies par leurs lois organiques statutaires."
+            (
+                "Les départements et régions d'outre-mer (article 73 de la Constitution) peuvent être habilités, dans les conditions fixées par cet article et par la loi organique, à adapter localement les lois et règlements pour tenir compte de leurs contraintes géographiques, économiques et insulaires. "
+                "Les collectivités d'outre-mer et la Nouvelle-Calédonie demeurent régies par leurs lois organiques statutaires."
+            )
         ),
     },
     {
@@ -657,7 +690,9 @@ ARTICLES: list[dict] = [
         "nature": "Codification",
         "base": "Abrogation des 6 547 articles du CGCT en vigueur",
         "texte": (
-            "Sous réserve de l'article 57, sont abrogées les dispositions contraires au présent code issues des 6 547 articles du code général des collectivités territoriales antérieur."
+            (
+                "Les 6 547 articles du code général des collectivités territoriales antérieur sont abrogés, à l'exception des dispositions maintenues par l'article 57 et des dispositions de nature organique, qui demeurent en vigueur jusqu'à leur modification par la loi organique."
+            )
         ),
     },
     {
@@ -667,9 +702,11 @@ ARTICLES: list[dict] = [
         "nature": "Codification",
         "base": "Art. 34, 46 & 72 Constitution",
         "texte": (
-            "Les dispositions relevant de la loi organique, figurant aux articles 2, 4, 34, deuxième phrase, et 56, font l'objet d'un projet de loi organique distinct, "
-            "adopté selon la procédure de l'article 46 de la Constitution et soumis au Conseil constitutionnel avant sa promulgation. "
-            "Les autres dispositions ont valeur de loi ordinaire. Le présent code entre en vigueur dans les conditions prévues à l'article 57."
+            (
+                "Les dispositions relevant de la loi organique, figurant aux articles 2, 4, 34, première phrase, et 56, font l'objet d'un projet de loi organique distinct, adopté selon la procédure de l'article 46 de la Constitution et soumis au Conseil constitutionnel avant sa promulgation. "
+                "Les autres dispositions ont valeur de loi ordinaire. "
+                "Le présent code entre en vigueur dans les conditions prévues à l'article 57."
+            )
         ),
     },
     {
@@ -694,12 +731,15 @@ ARTICLES: list[dict] = [
         "nature": "Codification",
         "base": "Art. 38 Constitution ; Continuité juridique et entrée en vigueur",
         "texte": (
-            "I. Demeurent en vigueur, jusqu'à leur recodification par ordonnance prise sur le fondement de l'article 38 de la Constitution dans un délai de dix-huit mois, "
-            "les dispositions du code antérieur relatives aux pouvoirs de police du maire, au domaine et aux biens, aux procédures budgétaires et comptables, "
-            "au contrôle budgétaire, aux opérations funéraires, aux SDIS, au statut de Paris, Lyon et Marseille sous réserve de l'article 46, et au Conseil national d'évaluation des normes. "
-            "II. Les renvois d'autres codes ou textes au code général des collectivités territoriales s'entendent des dispositions maintenues ou de leurs équivalents dans le présent code. "
-            "III. Le présent code entre en vigueur le 1er janvier de l'année suivant l'expiration d'un délai de douze mois après sa promulgation. "
-            "Les mandats, budgets et préavis en cours sont poursuivis selon les règles antérieures jusqu'à leur terme."
+            (
+                "I. "
+                "Demeurent en vigueur, jusqu'à leur recodification à droit constant, que le Gouvernement est autorisé à opérer par ordonnance, dans les conditions de l'article 38 de la Constitution, dans un délai de dix-huit mois à compter de la promulgation de la présente loi, le projet de loi de ratification étant déposé dans les trois mois de la publication de l'ordonnance, les dispositions du code antérieur relatives aux pouvoirs de police du maire et du représentant de l'État, à l'effectif, à la suppléance et à la dissolution des organes des collectivités, aux établissements publics de coopération intercommunale, syndicats et communes nouvelles, aux sociétés d'économie mixte et sociétés publiques locales, aux collectivités et communes d'outre-mer, aux dotations de l'État jusqu'à leur remplacement par la loi de finances, au domaine et aux biens, aux procédures budgétaires et comptables, au contrôle budgétaire, aux opérations funéraires, aux SDIS, au statut de Paris, Lyon et Marseille, de la métropole de Lyon et de la collectivité de Corse sous réserve de l'article 46, et au Conseil national d'évaluation des normes, en tant qu'elles ne sont pas contraires au présent code. "
+                "II. "
+                "Les renvois d'autres codes ou textes au code général des collectivités territoriales s'entendent des dispositions maintenues ou de leurs équivalents dans le présent code. "
+                "III. "
+                "Le présent code entre en vigueur le 1er janvier de l'année suivant l'expiration d'un délai de douze mois après sa promulgation. "
+                "Les mandats, budgets et préavis en cours sont poursuivis selon les règles antérieures jusqu'à leur terme."
+            )
         ),
     },
 ]

@@ -1,7 +1,7 @@
 # Code de la propriété intellectuelle (CPI) minimal (V2.1 — 57 articles)
 
 > **Avant (LEGI)** : `1,891` articles · `229,820` mots  
-> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`4,698` mots** (`-97.96 %`)  
+> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`5,796` mots** (`-97.48 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -15,13 +15,13 @@ Les droits de propriété intellectuelle constituent des droits de propriété p
 
 ### Article 2 — Objet et naissance du droit d'auteur *(`UE`)*
 
-L'auteur d'une œuvre de l'esprit originale — constituant la création intellectuelle propre à son auteur — jouit sur cette œuvre, du seul fait de sa création et sans formalité, d'un droit de propriété incorporelle exclusif et opposable à tous. Les idées, méthodes, faits, données brutes et algorithmes en tant que tels ne sont pas protégeables et demeurent librement utilisables.
+L'auteur d'une œuvre de l'esprit originale — constituant la création intellectuelle propre à son auteur — jouit sur cette œuvre, du seul fait de sa création et sans formalité, d'un droit de propriété incorporelle exclusif et opposable à tous. Les idées, méthodes, faits, données brutes et algorithmes en tant que tels ne sont pas protégeables et demeurent librement utilisables. La qualité d'auteur ou de titulaire d'un droit voisin appartient, sauf preuve contraire, à celui sous le nom duquel l'œuvre ou l'objet protégé est divulgué. L'œuvre de collaboration est la propriété commune de ses coauteurs, qui exercent leurs droits d'un commun accord ; l'œuvre collective, créée à l'initiative et sous la direction d'une personne qui la divulgue sous son nom, appartient à cette personne.
 
 - **Base** : Art. 2 dir. 2001/29/CE ; Convention de Berne
 
 ### Article 3 — Droits patrimoniaux exclusifs et épuisement européen *(`UE`)*
 
-L'auteur jouit du droit exclusif d'autoriser ou d'interdire, conformément aux articles 2 à 4 de la directive 2001/29/CE : 1° la reproduction directe ou indirecte, provisoire ou permanente, par quelque moyen et sous quelque forme que ce soit ; 2° la communication au public, y compris la mise à disposition interactive ; 3° la distribution au public de l'original ou de copies. Le droit de distribution est épuisé dans l'Union européenne dès la première vente de l'exemplaire réalisée par le titulaire ou avec son consentement. L'auteur jouit en outre du droit exclusif d'autoriser ou d'interdire la location et le prêt public de l'original ou de copies, dans les conditions de la directive 2006/115/CE — le prêt public par les bibliothèques étant libre moyennant une rémunération équitable fixée par décret en Conseil d'État — ainsi que des droits de communication par satellite, de retransmission par câble et de retransmission directe, dans les conditions des directives 93/83/CEE et (UE) 2019/789.
+L'auteur jouit du droit exclusif d'autoriser ou d'interdire, conformément aux articles 2 à 4 de la directive 2001/29/CE : 1° la reproduction directe ou indirecte, provisoire ou permanente, par quelque moyen et sous quelque forme que ce soit ; 2° la communication au public, y compris la mise à disposition interactive ; 3° la distribution au public de l'original ou de copies ; 4° la traduction, l'adaptation, l'arrangement ou toute autre transformation de l'œuvre. Le droit de distribution est épuisé dans l'Union européenne dès la première vente de l'exemplaire réalisée par le titulaire ou avec son consentement. L'auteur jouit en outre du droit exclusif d'autoriser ou d'interdire la location et le prêt public de l'original ou de copies, dans les conditions de la directive 2006/115/CE — le prêt public par les bibliothèques étant libre moyennant une rémunération équitable fixée par décret en Conseil d'État — ainsi que des droits de communication par satellite, de retransmission par câble et de retransmission directe, dans les conditions des directives 93/83/CEE et (UE) 2019/789.
 
 - **Base** : Art. 2, 3 & 4 dir. 2001/29/CE
 
@@ -39,7 +39,7 @@ L'auteur jouit du droit au respect de son nom et de sa qualité, ainsi que du dr
 
 ### Article 6 — Programmes d'ordinateur : titularité employeur et interopérabilité *(`UE`)*
 
-Conformément à la directive 2009/24/CE, lorsqu'un programme d'ordinateur est créé par un salarié dans l'exercice de ses fonctions ou d'après les instructions de son employeur, seul l'employeur est habilité à exercer tous les droits patrimoniaux afférents au programme ainsi créé, sauf stipulation contraire. L'utilisateur légitime peut réaliser une copie de sauvegarde, observer et tester le fonctionnement du programme, et procéder à sa décompilation lorsque celle-ci est indispensable pour obtenir les informations nécessaires à l'interopérabilité avec d'autres programmes.
+Conformément à la directive 2009/24/CE, lorsqu'un programme d'ordinateur est créé par un salarié dans l'exercice de ses fonctions ou d'après les instructions de son employeur, seul l'employeur est habilité à exercer tous les droits patrimoniaux afférents au programme ainsi créé, sauf stipulation contraire. L'utilisateur légitime peut, sauf stipulation contraire, accomplir les actes nécessaires à l'utilisation du programme conformément à sa destination, y compris pour corriger des erreurs. Il peut, nonobstant toute clause contraire, qui est nulle, réaliser une copie de sauvegarde, observer et tester le fonctionnement du programme, et procéder à sa décompilation lorsque celle-ci est indispensable pour obtenir les informations nécessaires à l'interopérabilité avec d'autres programmes.
 
 - **Base** : Art. 2, 5 & 6 dir. 2009/24/CE (Logiciels)
 
@@ -69,7 +69,7 @@ La reproduction effectuée par une personne physique pour un usage privé et à 
 
 ### Article 11 — Droits voisins des artistes-interprètes, producteurs et radiodiffuseurs *(`UE`)*
 
-Les artistes-interprètes, les producteurs de phonogrammes et de vidéogrammes ainsi que les organismes de radiodiffusion bénéficient des droits exclusifs prévus par le droit de l'Union européenne, pour les durées fixées à l'article 3 de la directive 2006/116/CE : cinquante ans, portés à soixante-dix ans à compter de la première publication ou communication au public pour les interprétations fixées sur phonogramme et pour les phonogrammes. Lorsque, au-delà de cinquante ans après sa publication, le producteur ne met pas le phonogramme à disposition du public en quantité suffisante, l'artiste-interprète peut, après mise en demeure restée sans effet pendant un an, résilier le contrat de cession. Pendant la prolongation de la durée de protection, l'artiste-interprète rémunéré forfaitairement a droit à une rémunération annuelle supplémentaire égale à 20 % des recettes du producteur, gérée collectivement. Les exceptions prévues aux articles 8 à 10 et 56 s'appliquent aux droits voisins.
+Les artistes-interprètes, les producteurs de phonogrammes et de vidéogrammes ainsi que les organismes de radiodiffusion bénéficient des droits exclusifs prévus par le droit de l'Union européenne, pour les durées fixées à l'article 3 de la directive 2006/116/CE : cinquante ans, portés à soixante-dix ans à compter de la première publication ou communication au public pour les interprétations fixées sur phonogramme et pour les phonogrammes. Lorsque, au-delà de cinquante ans après sa publication, le producteur ne met pas le phonogramme à disposition du public en quantité suffisante, l'artiste-interprète peut, après mise en demeure restée sans effet pendant un an, résilier le contrat de cession. Pendant la prolongation de la durée de protection, l'artiste-interprète rémunéré forfaitairement a droit à une rémunération annuelle supplémentaire égale à 20 % des recettes du producteur, gérée collectivement. Les exceptions prévues aux articles 8 à 10 et 56 s'appliquent aux droits voisins. Lorsqu'un phonogramme publié à des fins de commerce est radiodiffusé ou communiqué au public dans un lieu public, les artistes-interprètes et les producteurs ne peuvent s'y opposer mais ont droit à une rémunération équitable, versée par l'utilisateur, gérée collectivement et partagée par moitié. L'artiste-interprète a droit au respect de son nom, de sa qualité et de son interprétation ; ce droit est inaliénable, imprescriptible et transmissible à ses héritiers.
 
 - **Base** : Art. 2 & 3 dir. 2001/29/CE ; Dir. 2006/115/CE
 
@@ -87,13 +87,13 @@ Les fournisseurs de services de partage de contenus en ligne obtiennent une auto
 
 ### Article 14 — Bases de données (droit sui generis UE) *(`UE`)*
 
-Le producteur d'une base de données qui justifie d'un investissement financièrement, matériellement ou humainement substantiel bénéficie pendant quinze ans du droit d'interdire l'extraction ou la réutilisation de la totalité ou d'une partie substantielle du contenu de la base, sans préjudice de l'exception de fouille de textes et de données de l'article 9.
+Le producteur d'une base de données qui justifie d'un investissement financièrement, matériellement ou humainement substantiel bénéficie pendant quinze ans du droit d'interdire l'extraction ou la réutilisation de la totalité ou d'une partie substantielle du contenu de la base, sans préjudice de l'exception de fouille de textes et de données de l'article 9. Ce délai court du 1er janvier de l'année civile suivant l'achèvement de la base ou, si elle est mise à la disposition du public avant son expiration, suivant cette première mise à disposition. Un nouvel investissement substantiel ouvre un nouveau délai.
 
 - **Base** : Dir. 96/9/CE (Bases de données)
 
 ### Article 15 — Concurrence libre des organismes de gestion collective (OGC) *(`UE + Souplesse`)*
 
-Tout titulaire de droits est libre de confier la gestion de tout ou partie de ses droits à l'organisme de gestion collective de son choix établi dans l'Union européenne, ou de les gérer individuellement, et d'accorder librement des licences non commerciales (notamment licences libres). Les organismes de gestion collective respectent les obligations de transparence, de gouvernance et de reversement sous neuf mois prévues par la directive 2014/26/UE. Toute extension réglementaire obligatoire d'un accord collectif à des non-signataires est abrogée.
+Tout titulaire de droits est libre de confier la gestion de tout ou partie de ses droits à l'organisme de gestion collective de son choix établi dans l'Union européenne, ou de les gérer individuellement, et d'accorder librement des licences non commerciales (notamment licences libres). Les organismes de gestion collective respectent les obligations de transparence, de gouvernance et de reversement sous neuf mois prévues par la directive 2014/26/UE. Toute extension réglementaire obligatoire d'un accord collectif à des non-signataires est abrogée. Le ministre chargé de la culture contrôle le respect de ces obligations et reçoit les signalements des intéressés ; après une procédure contradictoire, il peut prononcer un avertissement, une injonction ou une sanction pécuniaire d'au plus 3 % des recettes annuelles, dans la limite de 300 000 euros, sous recours de pleine juridiction. Il agrée l'organisme chargé de percevoir la rémunération du prêt public prévue à l'article 3.
 
 - **Base** : Dir. 2014/26/UE (Gestion collective)
 
@@ -107,13 +107,13 @@ Le droit de suite sur les reventes d'œuvres graphiques et plastiques s'applique
 
 ### Article 17 — Conditions de brevetabilité alignées sur la Convention sur le brevet européen *(`UE + International`)*
 
-Est brevetable, dans tous les domaines technologiques, toute invention nouvelle, impliquant une activité inventive et susceptible d'application industrielle. Ne sont pas considérés comme des inventions les découvertes, théories scientifiques, méthodes mathématiques, créations esthétiques, plans ou méthodes dans l'exercice d'activités intellectuelles ou économiques, ainsi que les programmes d'ordinateur pris en tant que tels. Les méthodes de traitement chirurgical ou thérapeutique du corps humain ou animal ne sont pas brevetables.
+Est brevetable, dans tous les domaines technologiques, toute invention nouvelle, impliquant une activité inventive et susceptible d'application industrielle. Ne sont pas considérés comme des inventions les découvertes, théories scientifiques, méthodes mathématiques, créations esthétiques, plans ou méthodes dans l'exercice d'activités intellectuelles ou économiques, ainsi que les programmes d'ordinateur pris en tant que tels. Ne sont pas brevetables : 1° les méthodes de traitement chirurgical ou thérapeutique et de diagnostic appliquées au corps humain ou animal ; 2° le corps humain, aux différents stades de sa constitution et de son développement, et la simple découverte d'un de ses éléments, y compris la séquence d'un gène, seule l'application technique d'une fonction d'un tel élément pouvant être protégée ; 3° les inventions dont l'exploitation serait contraire à la dignité humaine, à l'ordre public ou aux bonnes mœurs, notamment le clonage humain, la modification de l'identité génétique germinale de l'être humain, l'utilisation d'embryons humains à des fins industrielles ou commerciales et la modification de l'identité génétique des animaux leur causant des souffrances sans utilité médicale substantielle ; 4° les variétés végétales, les races animales, les procédés essentiellement biologiques d'obtention de végétaux ou d'animaux et les produits exclusivement obtenus par ces procédés.
 
 - **Base** : Art. 52 à 57 CBE ; Dir. 98/44/CE (Biotechnologies)
 
 ### Article 18 — Dépôt électronique simplifié, examen et durée de 20 ans *(`Souplesse libérale`)*
 
-La demande de brevet est déposée par voie électronique auprès de l'Institut national de la propriété industrielle (INPI), donne lieu à un rapport de recherche d'antériorité et à un examen de nouveauté et d'activité inventive, et confère une protection de vingt ans à compter de la date de dépôt sous réserve du paiement des annuités. Un certificat d'utilité d'une durée de dix ans peut être délivré selon une procédure allégée.
+La demande de brevet est déposée par voie électronique auprès de l'Institut national de la propriété industrielle (INPI), donne lieu à un rapport de recherche d'antériorité et à un examen de nouveauté et d'activité inventive, et confère une protection de vingt ans à compter de la date de dépôt sous réserve du paiement des annuités. Un certificat d'utilité d'une durée de dix ans peut être délivré selon une procédure allégée. La demande expose l'invention de façon suffisamment claire et complète pour qu'un homme du métier puisse l'exécuter ; les revendications, fondées sur la description, déterminent l'étendue de la protection. La demande est publiée dix-huit mois après son dépôt ou la date de priorité, ou plus tôt à la requête du demandeur.
 
 - **Base** : Simplification INPI ; Durée standard ADPIC/CBE
 
@@ -137,25 +137,25 @@ Les droits conférés par le brevet ne s'étendent pas aux actes concernant le p
 
 ### Article 22 — Liberté des cessions, licences et copropriété de brevets *(`Souplesse libérale`)*
 
-Les droits attachés à un brevet ou à une demande de brevet sont librement transmissibles, cessibles, licenciables et nantissables en tout ou partie. Les actes sont opposables aux tiers dès leur inscription électronique au registre national des brevets.
+Les droits attachés à un brevet ou à une demande de brevet sont librement transmissibles, cessibles, licenciables et nantissables en tout ou partie. Les actes sont opposables aux tiers dès leur inscription électronique au registre national des brevets. Le présent article s'applique aux marques et aux dessins ou modèles, dont les actes sont inscrits au registre correspondant ; la transmission de l'entreprise entière emporte, sauf convention contraire, celle de ses marques. Sauf convention contraire, chaque copropriétaire d'un brevet peut l'exploiter, agir en contrefaçon à son profit en informant les autres et concéder une licence non exclusive, à charge d'indemniser équitablement les copropriétaires qui n'exploitent pas ; la licence exclusive requiert l'accord de tous ou l'autorisation du juge.
 
 - **Base** : Art. 4 DDHC ; Liberté contractuelle
 
 ### Article 23 — Licences obligatoires strictement encadrées et indemnisées *(`Constitution + International`)*
 
-Une licence obligatoire non exclusive ne peut être accordée par décision judiciaire — ou par décret en cas d'urgence sanitaire ou de défense nationale avérée — qu'à défaut d'exploitation sérieuse pendant trois ans sans excuse légitime ou pour permettre l'exploitation d'un brevet dépendant constituant un progrès technique important, et toujours moyennant une indemnité juste et équitable tenant compte de la valeur économique de l'autorisation.
+Une licence obligatoire non exclusive ne peut être accordée par décision judiciaire qu'à défaut d'exploitation sérieuse sans excuse légitime, trois ans après la délivrance du brevet et quatre ans après le dépôt de la demande, ou pour permettre l'exploitation d'un brevet dépendant constituant un progrès technique important, et toujours moyennant une indemnité juste et équitable tenant compte de la valeur économique de l'autorisation. Une telle licence peut aussi être accordée par décret, moyennant la même indemnité et sans ces conditions, en cas d'urgence sanitaire ou de défense nationale avérée.
 
 - **Base** : Art. 17 DDHC ; Art. 31 Accord ADPIC
 
 ### Article 24 — Opposition et nullité administrative devant l'INPI *(`Souplesse libérale`)*
 
-Tout tiers peut former opposition à un brevet français devant l'INPI dans un délai de neuf mois suivant sa délivrance. La nullité d'un brevet est prononcée par le tribunal judiciaire ou, à titre principal sur demande administrative, par l'INPI lorsque les conditions de l'article 17 ne sont pas remplies.
+Tout tiers peut former opposition à un brevet français devant l'INPI dans un délai de neuf mois suivant sa délivrance. La nullité d'un brevet est prononcée par le tribunal judiciaire ou, à titre principal sur demande administrative, par l'INPI lorsque les conditions de l'article 17 ne sont pas remplies, que l'invention n'est pas suffisamment exposée ou que l'objet du brevet s'étend au-delà du contenu de la demande initiale.
 
 - **Base** : Procédure rapide inspirée de l'OEB
 
 ### Article 25 — Brevet européen à effet unitaire et Juridiction unifiée du brevet *(`UE`)*
 
-Le brevet européen à effet unitaire régi par le règlement (UE) n° 1257/2012 produit ses effets de plein droit sur le territoire français et relève de la compétence de la Juridiction unifiée du brevet conformément à l'accord international en vigueur. Le brevet européen délivré par l'Office européen des brevets désignant la France y produit les mêmes effets qu'un brevet national dans les conditions de la Convention sur le brevet européen, sous réserve de l'interdiction du cumul de protection (art. 139 CBE) et du régime transitoire de dérogation de compétence prévu par l'accord relatif à la Juridiction unifiée du brevet (art. 83).
+Le brevet européen à effet unitaire régi par le règlement (UE) n° 1257/2012 produit ses effets de plein droit sur le territoire français et relève de la compétence de la Juridiction unifiée du brevet conformément à l'accord international en vigueur. Le brevet européen délivré par l'Office européen des brevets désignant la France y produit les mêmes effets qu'un brevet national dans les conditions de la Convention sur le brevet européen, le brevet français couvrant la même invention cessant de produire ses effets lorsque le brevet européen, devenu définitif après le délai ou la procédure d'opposition, a fait l'objet d'une dérogation à la compétence de la Juridiction unifiée du brevet, et sous réserve du régime transitoire de dérogation de compétence prévu par l'accord relatif à la Juridiction unifiée du brevet (art. 83).
 
 - **Base** : Règlement (UE) n° 1257/2012 ; Accord JUB
 
@@ -175,7 +175,7 @@ Peuvent constituer une marque tous les signes — notamment les mots, dessins, l
 
 ### Article 28 — Motifs absolus et relatifs de refus *(`UE`)*
 
-Ne peut être enregistré comme marque un signe dépourvu de caractère distinctif, exclusivement descriptif ou usuel, contraire à l'ordre public, de nature à tromper le public, ou portant atteinte à un droit antérieur (marque antérieure identique ou générant un risque de confusion, marque renommée, dénomination sociale, indication géographique ou droit d'auteur).
+Ne peut être enregistré comme marque un signe dépourvu de caractère distinctif, exclusivement descriptif ou usuel, contraire à l'ordre public, de nature à tromper le public, constitué exclusivement par une forme ou une autre caractéristique imposée par la nature du produit, nécessaire à l'obtention d'un résultat technique ou lui donnant une valeur substantielle, exclu par le droit de l'Union ou l'article 6 ter de la convention de Paris, déposé de mauvaise foi, ou portant atteinte à un droit antérieur (marque antérieure identique ou générant un risque de confusion, marque renommée, dénomination sociale, indication géographique ou droit d'auteur). Une marque enregistrée en méconnaissance du présent article est nulle. Le défaut de caractère distinctif et le caractère descriptif ou usuel ne sont pas opposables au signe qui a acquis un caractère distinctif par l'usage.
 
 - **Base** : Art. 4 & 5 dir. (UE) 2015/2436
 
@@ -199,7 +199,7 @@ Le droit conféré par la marque ne permet pas à son titulaire d'interdire l'us
 
 ### Article 32 — Déchéance pour défaut d'usage sérieux (5 ans) et nullité administrative *(`UE`)*
 
-Encourt la déchéance de ses droits le titulaire d'une marque qui, sans justes motifs, n'en a pas fait un usage sérieux pour les produits ou services visés pendant une période ininterrompue de cinq ans, ou lorsque la marque est devenue la désignation usuelle du produit dans le commerce. Les demandes en déchéance ou en nullité sont traitées par procédure administrative rapide devant l'INPI, conformément à l'article 45 de la directive (UE) 2015/2436.
+Encourt la déchéance de ses droits le titulaire d'une marque qui, sans justes motifs, n'en a pas fait un usage sérieux pour les produits ou services visés pendant une période ininterrompue de cinq ans, ou lorsque la marque est devenue, de son fait, la désignation usuelle du produit dans le commerce ou propre à induire le public en erreur. Les demandes en déchéance ou en nullité sont traitées par procédure administrative rapide devant l'INPI, conformément à l'article 45 de la directive (UE) 2015/2436. Le tribunal judiciaire en connaît lorsqu'elles sont formées à titre reconventionnel ou de façon connexe à une action relevant de sa compétence. Le titulaire d'une marque antérieure enregistrée depuis plus de cinq ans qui s'en prévaut dans une opposition, une demande en nullité ou une action en contrefaçon prouve, si le défendeur le demande, son usage sérieux au cours des cinq années précédentes ou de justes motifs de non-usage. Celui qui a toléré en connaissance de cause pendant cinq années consécutives l'usage d'une marque postérieure enregistrée ne peut plus agir contre elle, sauf dépôt de mauvaise foi.
 
 - **Base** : Art. 16, 19 & 45 dir. (UE) 2015/2436
 
@@ -217,7 +217,7 @@ La marque de l'Union européenne régie par le règlement (UE) 2017/1001 produit
 
 ### Article 35 — Indications géographiques européennes (application directe) *(`UE`)*
 
-La protection des indications géographiques agricoles, viticoles, spiritueuses, artisanales et industrielles est directement régie par les règlements (UE) 2024/1143 et (UE) 2023/2411, les procédures nationales redondantes d'homologation étant supprimées.
+La protection des indications géographiques agricoles, viticoles, spiritueuses, artisanales et industrielles est directement régie par les règlements (UE) 2024/1143 et (UE) 2023/2411, sans autre homologation nationale. La phase nationale prévue par ces règlements est conduite par l'Institut national de l'origine et de la qualité, dans les conditions de l'article 31 du Code rural minimal, pour les produits agricoles, les vins et les boissons spiritueuses, et par l'Institut national de la propriété industrielle pour les produits artisanaux et industriels.
 
 - **Base** : Règlements (UE) 2024/1143 (agricoles) & 2023/2411 (artisanales et industrielles)
 
@@ -225,7 +225,7 @@ La protection des indications géographiques agricoles, viticoles, spiritueuses,
 
 ### Article 36 — Protection des dessins et modèles (nouveauté et caractère individuel) *(`UE`)*
 
-Peut être protégée à titre de dessin ou modèle l'apparence d'un produit ou d'une partie de produit, y compris numérique ou animée, à condition qu'elle soit nouvelle et présente un caractère individuel produisant sur l'utilisateur averti une impression globale différente de tout dessin ou modèle antérieur, conformément à la directive (UE) 2024/2823.
+Peut être protégée à titre de dessin ou modèle l'apparence d'un produit ou d'une partie de produit, y compris numérique ou animée, à condition qu'elle soit nouvelle et présente un caractère individuel produisant sur l'utilisateur averti une impression globale différente de tout dessin ou modèle antérieur, conformément à la directive (UE) 2024/2823. L'enregistrement confère à son titulaire le droit exclusif d'utiliser le dessin ou modèle et d'interdire à tout tiers, sans son consentement, la fabrication, l'offre, la mise sur le marché, l'importation, l'exportation, l'utilisation ou le stockage à ces fins d'un produit qui l'incorpore, ainsi que la création, la copie et le partage de fichiers permettant de le fabriquer, dans les conditions et limites des articles 16 et 18 de cette directive. Il est annulé par le tribunal judiciaire pour l'un des motifs énumérés à l'article 14 de la même directive.
 
 - **Base** : Art. 3 à 6 dir. (UE) 2024/2823
 
@@ -237,7 +237,7 @@ Les caractéristiques de l'apparence exclusivement imposées par la fonction tec
 
 ### Article 38 — Clause de réparation : libéralisation des pièces détachées visibles *(`UE + Souplesse`)*
 
-Conformément à l'article 19 de la directive (UE) 2024/2823, aucune protection au titre d'un dessin ou modèle enregistré n'est conférée à une pièce composant un produit complexe dont l'apparence conditionne celle du produit complexe, lorsque cette pièce est utilisée aux seules fins de permettre la réparation dudit produit complexe de manière à lui rendre son apparence initiale, sous réserve d'informer clairement les consommateurs de l'origine commerciale de la pièce.
+Conformément à l'article 19 de la directive (UE) 2024/2823, aucune protection au titre d'un dessin ou modèle enregistré n'est conférée à une pièce composant un produit complexe dont l'apparence conditionne celle du produit complexe, lorsque cette pièce est utilisée aux seules fins de permettre la réparation dudit produit complexe de manière à lui rendre son apparence initiale, sous réserve d'informer clairement les consommateurs de l'origine commerciale de la pièce. Par dérogation à l'article 53, la protection reconnue à ces pièces par le droit antérieur est maintenue, dans les mêmes limites et jusqu'au 9 décembre 2032 au plus tard, pour les dessins ou modèles dont l'enregistrement a été demandé avant le 8 décembre 2024.
 
 - **Base** : Art. 19 dir. (UE) 2024/2823
 
@@ -261,7 +261,7 @@ Les topographies originales de produits semi-conducteurs bénéficient d'une pro
 
 ### Article 42 — Protection des secrets d'affaires *(`UE`)*
 
-La protection des savoir-faire et informations commerciales non divulgués (secrets d'affaires) contre l'obtention, l'utilisation et la divulgation illicites s'exerce conformément à la directive (UE) 2016/943 telle que transposée au livre Ier du code de commerce.
+La protection des savoir-faire et informations commerciales non divulgués (secrets d'affaires) contre l'obtention, l'utilisation et la divulgation illicites s'exerce conformément à la directive (UE) 2016/943 telle que transposée aux articles 25 à 27 du Code de commerce minimal.
 
 - **Base** : Dir. (UE) 2016/943 (renvoi au code de commerce)
 
@@ -269,7 +269,7 @@ La protection des savoir-faire et informations commerciales non divulgués (secr
 
 ### Article 43 — Action en contrefaçon et compétence judiciaire *(`UE + Constitution`)*
 
-Toute atteinte portée aux droits exclusifs définis par le présent code constitue une contrefaçon engageant la responsabilité civile de son auteur. Les procédures et mesures de respect des droits sont loyales, équitables, proportionnées et évitent de créer des obstacles au commerce légitime, conformément à l'article 3 de la directive 2004/48/CE. Les actions civiles en contrefaçon relèvent de la compétence exclusive des tribunaux judiciaires spécialisés désignés par voie réglementaire ; elles peuvent être exercées par le titulaire du droit, par le licencié exclusif après mise en demeure restée sans effet ou par un organisme de gestion collective habilité. L'action civile se prescrit par cinq ans.
+Toute atteinte portée aux droits exclusifs définis par le présent code constitue une contrefaçon engageant la responsabilité civile de son auteur. Les procédures et mesures de respect des droits sont loyales, équitables, proportionnées et évitent de créer des obstacles au commerce légitime, conformément à l'article 3 de la directive 2004/48/CE. Les actions civiles en contrefaçon relèvent de la compétence exclusive des tribunaux judiciaires spécialisés désignés par voie réglementaire ; elles peuvent être exercées par le titulaire du droit, par le licencié exclusif après mise en demeure restée sans effet ou par un organisme de gestion collective habilité. L'action civile se prescrit par cinq ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître le dernier fait lui permettant de l'exercer. Donnent lieu aux mêmes actions, conformément aux articles 6 et 7 de la directive 2001/29/CE, le contournement en connaissance de cause d'une mesure technique efficace protégeant une œuvre autre qu'un logiciel, un objet de droit voisin ou une base de données, la fabrication, la distribution ou la fourniture de moyens principalement destinés à ce contournement, ainsi que la suppression ou la modification non autorisée, en connaissance de cause, des informations électroniques sur le régime des droits. Le juge peut ordonner au titulaire de permettre l'exercice effectif des exceptions prévues aux articles 8, 9 et 56.
 
 - **Base** : Art. 3 dir. 2004/48/CE ; Art. 16 DDHC
 
@@ -299,7 +299,7 @@ Conformément aux articles 11 et 16 de la Déclaration des droits de l'homme et 
 
 ### Article 48 — Sanctions pénales recentrées sur la contrefaçon commerciale délibérée *(`Souplesse libérale`)*
 
-Est puni de trois ans d'emprisonnement et de 300 000 euros d'amende le fait de reproduire, représenter, fabriquer, importer, détenir en vue de la vente ou mettre en vente, de manière volontaire et à une échelle commerciale, tout bien, œuvre ou service portant atteinte à un droit exclusif protégé par le présent code. Ces peines sont portées à cinq ans d'emprisonnement et 500 000 euros d'amende lorsque l'infraction est commise en bande organisée au sens du code pénal (art. 132-71), sans préjudice de la responsabilité pénale des personnes morales. Les infractions pénales attachées aux manquements purement formels, contractuels ou non commerciaux sont abrogées.
+Est puni de trois ans d'emprisonnement et de 300 000 euros d'amende le fait de reproduire, représenter, fabriquer, importer, détenir en vue de la vente ou mettre en vente, de manière volontaire et à une échelle commerciale, tout bien, œuvre ou service portant atteinte à un droit exclusif protégé par le présent code. Lorsque l'infraction est commise en bande organisée ou porte sur des marchandises dangereuses pour la santé ou la sécurité, les peines sont celles de l'article 54 du Code pénal minimal, sans préjudice de la responsabilité pénale des personnes morales. Les infractions pénales attachées aux manquements purement formels, contractuels ou non commerciaux sont abrogées.
 
 - **Base** : Art. 8 DDHC (proportionnalité des peines) ; Art. 61 ADPIC
 
@@ -335,7 +335,7 @@ Les brevets, marques, dessins et modèles, droits d'auteur et contrats de cessio
 
 ### Article 54 — Abrogation du Code de la propriété intellectuelle antérieur *(`Codification`)*
 
-Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 1 891 articles des parties législative et réglementaire du Code de la propriété intellectuelle en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+Sont abrogés, à la date d'entrée en vigueur du présent code et sous réserve de l'article 57, l'ensemble des 1 891 articles des parties législative et réglementaire du Code de la propriété intellectuelle en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
 
 - **Base** : Abrogation des 1 891 articles du CPI en vigueur
 
@@ -353,6 +353,6 @@ Ne peuvent être interdits, dans les conditions prévues par le droit de l'Union
 
 ### Article 57 — Dispositions transitoires et coordination inter-codes *(`Constitution`)*
 
-Les instances judiciaires, procédures d'opposition, de nullité et de déchéance ainsi que les délais de prescription en cours à la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur terme. Les dispositions réglementaires antérieures non contraires au présent code demeurent applicables jusqu'à l'entrée en vigueur des décrets prévus à l'article 55. Les renvois faits par le code de commerce, le code des douanes, le code de la santé publique et le code de procédure civile à des dispositions abrogées par l'article 54 s'entendent comme faits aux dispositions correspondantes du présent code.
+Les instances judiciaires, procédures d'opposition, de nullité et de déchéance ainsi que les délais de prescription en cours à la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur terme. Les dispositions réglementaires antérieures non contraires au présent code demeurent applicables jusqu'à l'entrée en vigueur des décrets prévus à l'article 55. Les renvois faits par tout texte à des dispositions abrogées par l'article 54 s'entendent comme faits aux dispositions correspondantes du présent code.
 
 - **Base** : Art. 16 DDHC ; Sécurité juridique et continuité des instances

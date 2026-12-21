@@ -1,6 +1,6 @@
 # CRPA minimal (V2.2 — 45 articles)
 
-- **Remplace** : 475 articles (44,211 mots) → **45 articles (2,128 mots)** (`-90.53 %`).
+- **Remplace** : 475 articles (44,211 mots) → **45 articles (2,191 mots)** (`-90.53 %`).
 
 ## Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois
 
@@ -12,7 +12,7 @@ Conformément à l'article 15 de la Déclaration des droits de l'homme et du cit
 ### Article 2 — Silence vaut accord généralisé en trente jours (fin des exceptions réglementaires)
 *Souplesse libérale · Règle générale : silence de 30 jours = acceptation ; exclusions légales précises*
 
-I. — Le silence gardé pendant trente jours par l'administration sur une demande complète vaut décision d'acceptation. II. — La demande est réputée complète si l'administration n'a pas, dans les dix jours de sa réception et en une seule fois, notifié la liste exhaustive des pièces manquantes exigées par un texte publié ; le délai court à compter de la réception de ces pièces. III. — Le silence vaut rejet, ou un délai différent fixé par la loi s'applique : lorsque la demande ne tend pas à l'adoption d'une décision individuelle ; lorsque l'acceptation implicite serait incompatible avec le respect des engagements internationaux et européens de la France, notamment lorsqu'une évaluation environnementale, une évaluation des incidences Natura 2000 ou une participation du public est requise ; lorsque la demande intéresse la défense nationale, la sûreté de l'État, l'ordre public, la protection de la santé ou de l'environnement, l'entrée et le séjour des étrangers, la commande publique ou présente un caractère financier. En matière d'entrée, de séjour, d'éloignement et de rétention des étrangers, les procédures, délais et voies de recours sont exclusivement régis par le code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). IV. — Les décrets listant des exceptions qui ne relèvent pas du III sont abrogés.
+I. — Sauf délai ou effet différent fixé par la loi, le silence gardé pendant trente jours par l'administration sur une demande complète vaut décision d'acceptation. II. — La demande est réputée complète si l'administration n'a pas, dans les dix jours de sa réception, ou dans le délai différent fixé par la loi, et en une seule fois, notifié la liste exhaustive des pièces manquantes exigées par un texte publié ; le délai court à compter de la réception de ces pièces. III. — Le silence vaut rejet, ou un délai différent fixé par la loi s'applique : lorsque la demande ne tend pas à l'adoption d'une décision individuelle ; lorsque l'acceptation implicite serait incompatible avec le respect des engagements internationaux et européens de la France, notamment lorsqu'une évaluation environnementale, une évaluation des incidences Natura 2000 ou une participation du public est requise ; lorsque la demande intéresse la défense nationale, la sûreté de l'État, l'ordre public, la protection de la santé ou de l'environnement, l'entrée et le séjour des étrangers, la commande publique ou présente un caractère financier. En matière d'entrée, de séjour, d'éloignement et de rétention des étrangers, les procédures, délais et voies de recours sont exclusivement régis par le code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). IV. — Les décrets listant des exceptions qui ne relèvent pas du III sont abrogés.
 
 ### Article 3 — Principe « une fois pour toutes » opposable (Règl. UE 2018/1724)
 *Plancher UE + Souplesse · Règl. (UE) 2018/1724 (Portail numérique unique & principe une fois pour toutes)*
@@ -52,12 +52,12 @@ Toute décision, notification et démarche administrative est rédigée en langa
 ### Article 10 — Motivation obligatoire, mentions substantielles et contradictoire préalable
 *Constitution · Art. 16 DDHC ; Droits de la défense ; Ancien art. L. 212-1 CRPA*
 
-I. — Toute décision individuelle défavorable, sanction, refus ou retrait de droit est précédée d'une procédure contradictoire d'au moins quinze jours et motivée de manière précise en fait et en droit, à peine de nullité. La procédure contradictoire préalable de quinze jours ne s'applique pas en cas d'urgence ou de circonstances exceptionnelles, ni aux mesures d'éloignement ou de placement en rétention régies par le code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). II. — Toute décision administrative comporte, outre la signature de son auteur, les mentions substantielles de l'identité de son signataire, à savoir son prénom, son nom et sa qualité en caractères lisibles, à peine d'illégalité. III. — La notification d'une décision individuelle mentionne les voies et délais de recours ainsi que la désignation et l'adresse de la juridiction compétente ; à défaut, les délais de recours ne sont pas opposables à son destinataire.
+I. — Toute décision individuelle défavorable, y compris un refus, une sanction ou un retrait de droit, est motivée de manière précise en fait et en droit et, sous les réserves qui suivent, précédée d'une procédure contradictoire d'au moins quinze jours, à peine de nullité. La procédure contradictoire préalable de quinze jours ne s'applique pas lorsqu'il est statué sur une demande, en cas d'urgence ou de circonstances exceptionnelles, ni aux mesures d'éloignement ou de placement en rétention régies par le code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). II. — Toute décision administrative comporte, outre la signature de son auteur, les mentions substantielles de l'identité de son signataire, à savoir son prénom, son nom et sa qualité en caractères lisibles, à peine d'illégalité. III. — La notification d'une décision individuelle mentionne les voies et délais de recours ainsi que la désignation et l'adresse de la juridiction compétente ; à défaut, les délais de recours ne sont pas opposables à son destinataire.
 
 ### Article 11 — Interdiction des demandes de justificatifs légalisés ou timbres fiscaux archaïques
 *Souplesse libérale · Fin de la paperasse inutile*
 
-L'attestation sur l'honneur numérique remplace les justificatifs de domicile, copies certifiées conformes et formalités papier redondantes, sauf lorsque le droit de l'Union européenne ou la lutte contre le blanchiment et le financement du terrorisme exige un justificatif ou une identification électronique de niveau substantiel ou élevé au sens du règlement (UE) n° 910/2014. Toute fausse attestation est punie conformément à l'article 441-7 du code pénal.
+L'attestation sur l'honneur numérique remplace les justificatifs de domicile, copies certifiées conformes et formalités papier redondantes, sauf lorsque le droit de l'Union européenne ou la lutte contre le blanchiment et le financement du terrorisme exige un justificatif ou une identification électronique de niveau substantiel ou élevé au sens du règlement (UE) n° 910/2014. Toute fausse attestation est punie des peines prévues à l'article 52 du Code pénal minimal.
 
 ### Article 12 — Sécurité juridique et non-rétroactivité des actes administratifs
 *Constitution · Art. 16 DDHC*
@@ -84,7 +84,7 @@ Conformément à la directive (UE) 2019/1024, toutes les données, bases de donn
 ### Article 16 — Droit d'accès immédiat aux documents administratifs (délai dix jours)
 *Constitution · Art. 15 DDHC ; Transparence radicale de la dépense et de l'action publique*
 
-Tout document administratif non encore publié en ligne est communiqué gratuitement par voie électronique dans un délai maximal de dix jours ouvrés, sous la seule réserve des secrets strictement protégés par la loi (défense nationale, sûreté de l'État, vie privée et secret des affaires).
+Tout document administratif non encore publié en ligne est communiqué gratuitement par voie électronique dans un délai maximal de dix jours ouvrés, sous la seule réserve des secrets strictement protégés par la loi (défense nationale, sûreté de l'État, sécurité publique et sécurité des personnes, relations extérieures, délibérations du Gouvernement, avis du Conseil d'État, procédures juridictionnelles et recherche des infractions, vie privée, secret médical, secret des affaires et autres secrets protégés par la loi).
 
 ### Article 17 — Transparence intégrale des algorithmes et codes sources publics
 *Constitution + Souplesse · Fin des boîtes noires administratives ; code source libre par défaut*
@@ -94,7 +94,7 @@ I. — Les codes sources des logiciels développés sur fonds publics et les rè
 ### Article 18 — Suppression du filtre lent de la CADA et injonction judiciaire en quinze jours
 *Souplesse libérale · Fin des 6 à 18 mois d'attente pour obtenir un document public*
 
-Le recours préalable obligatoire devant la Commission d'accès aux documents administratifs (CADA) est abrogé. En cas de refus ou de silence au terme de dix jours, le juge des référés, saisi sur le fondement de l'article L. 521-3 du code de justice administrative sans que la condition d'urgence soit exigée, statue dans un délai de quinze jours et peut prononcer une injonction sous astreinte.
+Le recours préalable obligatoire devant la Commission d'accès aux documents administratifs (CADA) est abrogé. En cas de refus ou de silence au terme de dix jours, le juge des référés, saisi sur le fondement de l'article 20 du Code de justice administrative minimal, statue dans un délai de quinze jours et peut prononcer une injonction sous astreinte.
 
 ### Article 19 — Inopposabilité absolue des circulaires et instructions non publiées
 *Constitution + Souplesse · Fin du droit caché et des doctrines internes secrètes*
@@ -176,7 +176,7 @@ Les personnes publiques peuvent librement transiger ou recourir à la médiation
 ### Article 34 — Paiement automatique des condamnations pécuniaires sous trente jours
 *Constitution · Art. 16 DDHC ; Exécution effective des décisions de justice par l'État*
 
-Toute somme due en exécution d'une décision de justice est versée dans un délai de trente jours. Au-delà, le taux de l'intérêt légal est majoré de cinq points, et le mandatement ou l'ordonnancement d'office prévu à l'article L. 911-9 du code de justice administrative est de droit.
+Toute somme due en exécution d'une décision de justice est versée dans un délai de trente jours. Au-delà, le taux de l'intérêt légal est majoré de cinq points, et le mandatement ou l'ordonnancement d'office prévu à l'article 33 du Code général de la propriété des personnes publiques minimal est de droit.
 
 ### Article 35 — Abrogation obligatoire des règlements illégaux ou obsolètes
 *Constitution · Droit de tout citoyen à obtenir l'abrogation d'un texte illégal*

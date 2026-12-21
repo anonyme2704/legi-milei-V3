@@ -1,6 +1,6 @@
 # Code de la défense minimal (V2.1 — 56 articles)
 
-- **Remplace** : 3,420 articles (361,045 mots) → **56 articles (2,513 mots)** (`-98.36 %`).
+- **Remplace** : 3,420 articles (361,045 mots) → **56 articles (2,574 mots)** (`-98.36 %`).
 
 ## Livre I — Principes de défense, dissuasion et commandement constitutionnel
 
@@ -37,7 +37,7 @@ Les armées assurent la surveillance et la défense des capacités spatiales, de
 ### Article 7 — Secret de la défense nationale strictement ciblé
 *Constitution · Protection de la sécurité nationale sans opacité administrative injustifiée*
 
-La classification au titre du secret de la défense nationale protège exclusivement les procédés, objets, documents, informations, réseaux informatiques, données informatisées ou fichiers dont la divulgation nuirait gravement à la défense ou à la sécurité nationale. Elle est décidée, revue et levée selon la procédure et sous le contrôle de la commission du secret de la défense nationale prévus au titre Ier du livre III de la deuxième partie du code antérieur, maintenus par l'article 56. Elle est levée dès que la sensibilité cesse. La compromission est réprimée par les articles 413-9 à 413-12 du code pénal.
+La classification au titre du secret de la défense nationale protège exclusivement les procédés, objets, documents, informations, réseaux informatiques, données informatisées ou fichiers dont la divulgation nuirait gravement à la défense ou à la sécurité nationale. Elle est décidée, revue et levée selon la procédure et sous le contrôle de la commission du secret de la défense nationale prévus au titre Ier du livre III de la deuxième partie du code antérieur, maintenus par l'article 56. Elle est levée dès que la sensibilité cesse. La compromission est réprimée par l'article 58 du Code pénal minimal.
 
 ### Article 8 — Renseignement militaire et extérieur sous contrôle démocratique
 *Constitution · Cohérence CSI minimal ; Délégation parlementaire au renseignement*
@@ -52,7 +52,7 @@ En cas de menace grave et actuelle pour la sécurité nationale, le Premier mini
 ### Article 10 — Protection des bases militaires et zones de défense
 *Ordre public minimal · Sécurité physique et anti-drones des enceintes militaires*
 
-Les enceintes militaires, bases aériennes, arsenaux et sites de dissuasion sont des zones protégées au sens de l'article 413-7 du code pénal. Afin de faire cesser le survol ou l'intrusion menaçant ces sites, les militaires spécialement habilités peuvent, en cas d'absolue nécessité et de manière strictement proportionnée, mettre en œuvre tout moyen de brouillage, de détection, de prise de contrôle ou de neutralisation d'un aéronef sans équipage à bord ou d'un intrus. Ce pouvoir s'exerce sans préjudice du règlement (UE) 2019/947 et des règles d'usage des armes prévues par la loi. Un décret en Conseil d'État fixe les conditions d'habilitation et de traçabilité de ces mesures.
+Les enceintes militaires, bases aériennes, arsenaux et sites de dissuasion sont des zones protégées au sens de l'article 58 du Code pénal minimal. Afin de faire cesser le survol ou l'intrusion menaçant ces sites, les militaires spécialement habilités peuvent, en cas d'absolue nécessité et de manière strictement proportionnée, mettre en œuvre tout moyen de brouillage, de détection, de prise de contrôle ou de neutralisation d'un aéronef sans équipage à bord ou d'un intrus. Ce pouvoir s'exerce sans préjudice du règlement (UE) 2019/947 et des règles d'usage des armes prévues par la loi. Un décret en Conseil d'État fixe les conditions d'habilitation et de traçabilité de ces mesures.
 
 ### Article 11 — Suppression des conseils consultatifs militaires redondants
 *Souplesse libérale · Abrogation des instances redondantes en préservant CSFM et HCECM*
@@ -104,7 +104,7 @@ Le maintien en condition opérationnelle des matériels militaires peut être co
 ### Article 20 — Protection des brevets de défense et juste rémunération des inventeurs
 *Constitution · Art. 17 DDHC ; Indemnisation immédiate en cas de mise au secret d'un brevet privé*
 
-Toute mise au secret d'un brevet privé pour motif de défense nationale ouvre droit à une indemnisation intégrale et rapide au profit de l'inventeur ou de l'entreprise, selon la procédure prévue aux articles L. 612-9 et L. 612-10 du code de la propriété intellectuelle.
+Toute mise au secret d'un brevet privé pour motif de défense nationale ouvre droit à une indemnisation intégrale et rapide au profit de l'inventeur ou de l'entreprise, fixée à défaut d'accord amiable par le tribunal judiciaire. Une invention faisant l'objet d'une demande de brevet ne peut être divulguée ni librement exploitée avant l'autorisation du directeur général de l'Institut national de la propriété industrielle, acquise de plein droit cinq mois après le dépôt ; sur réquisition du ministre de la défense, cette interdiction est prorogée par périodes d'un an renouvelables.
 
 ### Article 21 — Coopération industrielle européenne et alliée simplifiée
 *Souplesse libérale · Programmes conjoints d'armement sans doublons administratifs*
@@ -119,7 +119,7 @@ Les armées constituent des stocks souverains minimaux de munitions, pièces de 
 ### Article 23 — Contrôle ciblé des investissements étrangers dans la BITD
 *Plancher UE · Filtrage rapide (30j) limité aux entreprises réellement sensibles*
 
-Les prises de contrôle étrangères portant sur des entreprises critiques de la défense sont soumises à un filtrage rapide tranché en trente jours, sans préjudice du mécanisme de coopération prévu par le règlement (UE) 2019/452.
+Les prises de contrôle étrangères portant sur des entreprises critiques de la défense sont soumises à un filtrage rapide tranché en trente jours, sans préjudice du mécanisme de coopération prévu par le règlement (UE) 2019/452. Par dérogation à l'article 41 du Code monétaire et financier minimal, le silence gardé à l'expiration de ce délai vaut rejet.
 
 ### Article 24 — Suppression des surcouches normatives sur les essais et tirs d'équipements
 *Souplesse libérale · Accélération des cycles de qualification DGA*
@@ -186,7 +186,7 @@ Le recensement citoyen et l'information défense s'effectuent par voie numériqu
 ### Article 36 — Protection pénale des militaires en opérations extérieures
 *Constitution · Art. 122-4 C. pén. ; Statut de Rome ; Règles d'engagement OPEX*
 
-Outre les cas prévus à l'article 122-4 du code pénal, n'est pas pénalement responsable le militaire qui, dans le respect des règles du droit international et dans le cadre d'une opération mobilisant des capacités militaires se déroulant à l'extérieur du territoire français, exerce des mesures de coercition ou fait un usage de la force armée, ou en donne l'ordre, lorsque cela est nécessaire à l'exercice de sa mission. Cette cause d'irresponsabilité ne s'applique jamais à l'exécution d'un ordre manifestement illégal, ni aux crimes contre l'humanité ou aux crimes de guerre.
+Outre les cas prévus à l'article 10 du Code pénal minimal, n'est pas pénalement responsable le militaire qui, dans le respect des règles du droit international et dans le cadre d'une opération mobilisant des capacités militaires se déroulant à l'extérieur du territoire français, exerce des mesures de coercition ou fait un usage de la force armée, ou en donne l'ordre, lorsque cela est nécessaire à l'exercice de sa mission. Cette cause d'irresponsabilité ne s'applique jamais à l'exécution d'un ordre manifestement illégal, ni aux crimes contre l'humanité ou aux crimes de guerre.
 
 ### Article 37 — Santé militaire autonome et hôpitaux d'instruction des armées
 *Ordre public minimal · Capacité médicale projetable en haute intensité*
@@ -260,7 +260,7 @@ Aucun décret ni arrêté ne peut ajouter de contrainte administrative sur les m
 ### Article 50 — Justice militaire spécialisée dans le respect de l'État de droit
 *Constitution · Art. 16 DDHC & Art. 66 Const.*
 
-Les infractions commises par des militaires en service ou en opération relèvent des juridictions de droit commun spécialisées en matière militaire, dans les conditions définies par le code de justice militaire, qui n'est pas affecté par le présent code.
+Les infractions commises par des militaires en service ou en opération relèvent des juridictions de droit commun spécialisées en matière militaire, dans les conditions définies par le Code Justice militaire & Service national minimal.
 
 ### Article 51 — Évaluation triennale de la disponibilité réelle des forces
 *Souplesse libérale · Indicateurs : taux de disponibilité matériels, délais d'acquisition, effectifs réserve*

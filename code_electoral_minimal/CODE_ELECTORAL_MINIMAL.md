@@ -1,6 +1,6 @@
 # Code électoral minimal (V3.1 — 55 articles)
 
-- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (2,588 mots)** (`-95.47 %`).
+- **Remplace** : 1,213 articles (135,185 mots) → **55 articles (3,192 mots)** (`-95.47 %`).
 
 ## Livre I — Suffrage universel, listes électorales et droits européens
 
@@ -37,7 +37,7 @@ Tout électeur peut consulter la liste électorale de sa commune. L'électeur co
 ### Article 7 — Probité des candidats et peine d'inéligibilité
 *Constitution + Souplesse · Art. 6 DDHC ; Art. 131-26 et 131-26-2 Code pénal*
 
-Nul ne peut être candidat à un mandat électif s'il est privé du droit d'éligibilité par une décision juridictionnelle définitive prononcée en application des articles 131-26 et 131-26-2 du code pénal. Le présent article s'applique aux mandats parlementaires dans les conditions fixées par la loi organique.
+Nul ne peut être candidat à un mandat électif s'il est privé du droit d'éligibilité par une décision juridictionnelle définitive prononcée en application de l'article 12 du Code pénal minimal. Le présent article s'applique aux mandats parlementaires dans les conditions fixées par la loi organique.
 
 ### Article 8 — Déclaration numérique simplifiée de candidature
 *Souplesse libérale · Guichet numérique unique préfectoral (zéro file d'attente papier)*
@@ -62,7 +62,7 @@ Les Français établis hors de France votent à l'urne, par procuration ou par v
 ### Article 12 — Respect du domaine de la loi organique (Art. 6, 24 & 25 Constitution)
 *Constitution · Frontière loi ordinaire / loi organique strictement respectée*
 
-L'élection du Président de la République, le nombre des députés et des sénateurs, la durée de leurs pouvoirs, leurs conditions d'éligibilité, leurs inéligibilités et leurs incompatibilités sont régis par la loi organique, conformément aux articles 6, 24 et 25 de la Constitution. Les dispositions organiques du code antérieur demeurent en vigueur jusqu'à leur modification par loi organique.
+L'élection du Président de la République, le nombre des députés et des sénateurs, la durée de leurs pouvoirs, leurs conditions d'éligibilité, leurs inéligibilités et leurs incompatibilités sont régis par la loi organique, conformément aux articles 6, 24 et 25 de la Constitution. Les dispositions organiques du code antérieur demeurent en vigueur jusqu'à leur modification par loi organique. Les articles 3 et 10 s'appliquent dans les conditions fixées par la loi organique.
 
 ## Livre II — Opérations de vote, sincérité et modernisation
 
@@ -119,7 +119,7 @@ Tout sondage électoral publié est accompagné en open data de sa taille d'éch
 ### Article 23 — Protection contre les ingérences étrangères et dons de personnes morales
 *Ordre public minimal · Souveraineté démocratique et interdiction des financements étrangers*
 
-Il est interdit à tout État étranger et à toute personne morale, quelle que soit sa nationalité, de consentir à un candidat ou à un parti politique un don, un prêt ou un avantage, direct ou indirect. Les infractions sont punies dans les conditions prévues à l'article 33.
+Il est interdit à tout État étranger et à toute personne morale, quelle que soit sa nationalité, de consentir à un candidat ou à un parti politique un don, un prêt ou un avantage, direct ou indirect. Cette interdiction ne s'applique ni aux partis et groupements politiques français, ni, pour les prêts et garanties, aux établissements de crédit et sociétés de financement ayant leur siège dans un État membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen. Les infractions sont punies dans les conditions prévues à l'article 33.
 
 ### Article 24 — Sécurité des bureaux de vote et neutralité absolue
 *Constitution · Sérénité du vote*
@@ -131,7 +131,7 @@ Le président du bureau de vote assure la police et la neutralité absolue du bu
 ### Article 25 — Plafonnement clair des dépenses de campagne et interdiction des dons d'entreprises
 *Constitution · Égalité des candidats devant le suffrage*
 
-Les dépenses électorales sont plafonnées par élection. Sous réserve des dispositions organiques mentionnées à l'article 12, le plafond est fixé, pour chaque candidat ou liste, à 38 000 euros majorés de 0,15 euro par habitant de la circonscription pour l'élection des députés et, pour les autres élections, à 1,22 euro par habitant jusqu'à 15 000 habitants et 0,76 euro par habitant au-delà ; il est majoré de 40 % pour les candidats ou listes présents au second tour et actualisé tous les trois ans par décret en fonction de l'indice des prix à la consommation ; les dons de personnes morales (entreprises, syndicats) aux candidats et partis demeurent interdits.
+Les dépenses électorales sont plafonnées par élection. Sous réserve des dispositions organiques mentionnées à l'article 12, le plafond est fixé, pour chaque candidat ou liste, à 38 000 euros majorés de 0,15 euro par habitant de la circonscription pour l'élection des députés et, pour les autres élections, à 1,22 euro par habitant jusqu'à 15 000 habitants et 0,76 euro par habitant au-delà ; il est majoré de 40 % pour les candidats ou listes présents au second tour et actualisé tous les trois ans par décret en fonction de l'indice des prix à la consommation ; les dons de personnes morales (entreprises, syndicats) aux candidats et partis demeurent interdits, sous réserve de l'article 23.
 
 ### Article 26 — Liberté des dons des citoyens dans un plafond transparent
 *Souplesse libérale · Financement citoyen transparent et traçable*
@@ -146,7 +146,7 @@ Les recettes et dépenses de campagne supérieures à 1 000 euros sont déposée
 ### Article 28 — Remboursement forfaitaire simple à partir de 5 % des suffrages exprimés
 *Souplesse libérale · Égalité des chances sans financer les candidatures fantaisistes*
 
-Les candidats ou listes recueillant au moins cinq pour cent des suffrages exprimés obtiennent le remboursement forfaitaire de leurs dépenses justifiées dans un délai maximal de soixante jours. Le remboursement est égal aux dépenses justifiées prises en charge personnellement par le candidat ou la liste, dans la limite de 47,5 % du plafond prévu à l'article 25.
+Les candidats ou listes recueillant au moins cinq pour cent des suffrages exprimés obtiennent le remboursement forfaitaire de leurs dépenses justifiées dans un délai maximal de soixante jours à compter de l'approbation de leur compte de campagne. Le remboursement est égal aux dépenses justifiées prises en charge personnellement par le candidat ou la liste, dans la limite de 47,5 % du plafond prévu à l'article 25.
 
 ### Article 29 — Aide publique transparente aux partis strictement proportionnée aux voix réelles
 *Souplesse libérale · Fin des montages de micro-partis artificiels*
@@ -156,7 +156,7 @@ Le financement public des partis politiques est strictement proportionnel aux su
 ### Article 30 — Simplification radicale du contrôle des comptes (fin du formalisme piège CNCCFP)
 *Souplesse libérale · Proportionnalité du contrôle comptable électoral*
 
-Le contrôle des comptes porte sur la sincérité, le dépôt dans le délai prévu à l'article 27 et le respect du plafond. Le défaut de dépôt du compte de campagne dans ce délai ou son rejet entraîne la perte du droit au remboursement forfaitaire prévu à l'article 28 et la saisine du juge de l'élection. Celui-ci peut prononcer l'inéligibilité du candidat pour une durée maximale de trois ans en cas de volonté de fraude, de mauvaise foi ou de manquement d'une particulière gravité aux règles de financement, sous réserve des dispositions organiques applicables aux élections parlementaires mentionnées à l'article 12.
+Le contrôle des comptes porte sur la sincérité, le dépôt dans le délai prévu à l'article 27 et le respect du plafond. Le défaut de dépôt du compte de campagne dans ce délai ou son rejet entraîne la perte du droit au remboursement forfaitaire prévu à l'article 28 et la saisine du juge de l'élection. Celui-ci peut prononcer l'inéligibilité du candidat pour une durée maximale de trois ans en cas de volonté de fraude, de mauvaise foi ou de manquement d'une particulière gravité aux règles de financement, sous réserve des dispositions organiques applicables aux élections parlementaires mentionnées à l'article 12. La Commission nationale des comptes de campagne et des financements politiques, autorité administrative indépendante, approuve, rejette ou réforme les comptes, après procédure contradictoire, dans les six mois de leur dépôt ; à défaut, le compte est réputé approuvé.
 
 ### Article 31 — Égalité d'accès au compte de dépôt et au crédit électoral
 *Constitution · Pluralisme politique (Art. 4 Const.) ; Médiateur du crédit électoral*
@@ -171,7 +171,7 @@ L'utilisation de fonds, locaux, personnels ou publications d'une personne publiq
 ### Article 33 — Sanctions pénales graduées contre la fraude électorale
 *Ordre public minimal · Art. 8 DDHC ; Gradation pénale de la fraude électorale*
 
-I. Sont punis de deux ans d'emprisonnement et de 15 000 euros d'amende : l'achat ou la vente de suffrage, le vote multiple, l'usurpation d'identité électorale et les pressions ou troubles dans un bureau de vote. II. Sont punis de cinq ans d'emprisonnement et de 75 000 euros d'amende : la falsification de procès-verbal, l'introduction frauduleuse de bulletins, et toute infraction du I commise par un membre du bureau ou un agent public. III. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le fait de méconnaître l'article 23. IV. Est punie de 75 000 euros d'amende la diffusion d'un sondage en méconnaissance de l'article 22, ou de résultats en méconnaissance de l'article 47. V. La juridiction peut prononcer la peine complémentaire d'inéligibilité, pour une durée maximale de dix ans, en application de l'article 131-26 du code pénal.
+I. Sont punis de deux ans d'emprisonnement et de 15 000 euros d'amende : l'achat ou la vente de suffrage, le vote multiple, l'usurpation d'identité électorale et les pressions ou troubles dans un bureau de vote. II. Sont punis de cinq ans d'emprisonnement et de 75 000 euros d'amende : la falsification de procès-verbal, l'introduction frauduleuse de bulletins, et toute infraction du I commise par un membre du bureau ou un agent public. III. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le fait de méconnaître l'article 23. IV. Est punie de 75 000 euros d'amende la diffusion d'un sondage en méconnaissance de l'article 22, ou de résultats en méconnaissance de l'article 47. V. La juridiction peut prononcer la peine complémentaire d'inéligibilité, pour une durée maximale de cinq ans, en application de l'article 12 du Code pénal minimal.
 
 ### Article 34 — Dispositions transitoires et table de concordance
 *Constitution · Sécurité juridique ; Continuité des contentieux et renvois inter-codes*
@@ -183,22 +183,22 @@ Les contentieux en cours demeurent régis par les règles en vigueur à leur int
 ### Article 35 — Élections législatives (Assemblée nationale)
 *Constitution · Art. 24 Const. ; Scrutin uninominal majoritaire à deux tours (seuil 12,5 % inscrits)*
 
-Les députés sont élus au scrutin uninominal majoritaire à deux tours dans le cadre de circonscriptions révisées de manière transparente sur base démographique objective après chaque recensement, dans la limite du nombre de sièges fixé par la loi organique.
+Les députés sont élus au scrutin uninominal majoritaire à deux tours dans le cadre de circonscriptions révisées de manière transparente sur base démographique objective après chaque recensement, dans la limite du nombre de sièges fixé par la loi organique. Est élu au premier tour le candidat qui réunit la majorité absolue des suffrages exprimés et un nombre de voix égal au quart des électeurs inscrits ; au second tour, la majorité relative suffit. Seuls se présentent au second tour les candidats ayant obtenu un nombre de voix au moins égal à 12,5 % des électeurs inscrits ; si un seul candidat ou aucun ne remplit cette condition, les deux candidats arrivés en tête peuvent se maintenir.
 
 ### Article 36 — Élections sénatoriales
 *Constitution · Art. 24 Const. ; Représentation des collectivités territoriales*
 
-Les sénateurs sont élus au suffrage universel indirect par le collège des élus territoriaux du département, conformément à la Constitution, dans la limite du nombre de sièges fixé par la loi organique.
+Les sénateurs sont élus au suffrage universel indirect par le collège des élus territoriaux du département, conformément à la Constitution, dans la limite du nombre de sièges fixé par la loi organique. L'élection a lieu au scrutin majoritaire à deux tours dans les départements élisant un ou deux sénateurs, et à la représentation proportionnelle à la plus forte moyenne, sur des listes composées alternativement d'un candidat de chaque sexe, dans les autres.
 
 ### Article 37 — Élections municipales (communes)
 *Constitution · Art. 72 Const. ; Scrutin de liste majoritaire avec prime 50 % et représentation proportionnelle*
 
-Les conseillers municipaux sont élus pour six ans au suffrage universel direct ; le conseil municipal élit en son sein le maire et les adjoints.
+Les conseillers municipaux sont élus pour six ans au suffrage universel direct, au scrutin de liste à deux tours. La liste qui obtient la majorité absolue des suffrages exprimés au premier tour ou, à défaut, le plus de voix au second reçoit la moitié des sièges ; les autres sont répartis à la représentation proportionnelle à la plus forte moyenne entre toutes les listes ayant obtenu au moins cinq pour cent des suffrages exprimés. Seules se présentent au second tour les listes ayant obtenu au moins dix pour cent des suffrages exprimés ; elles peuvent accueillir des candidats des listes en ayant obtenu au moins cinq pour cent. Les règles propres à Paris, Lyon et Marseille demeurent applicables, sous réserve de l'article 46 du Code général des collectivités territoriales minimal ; le conseil municipal élit en son sein le maire et les adjoints.
 
 ### Article 38 — Élections départementales et régionales simplifiées (alignées sur la sobriété -30 %)
 *Constitution + Souplesse · Cohérence CGCT minimal ; Réduction de 30 % du nombre d'élus régionaux et départementaux*
 
-Les conseillers départementaux et régionaux sont élus pour six ans au suffrage universel direct selon des effectifs réduits de trente pour cent conformément au CGCT minimal.
+Les conseillers départementaux et régionaux sont élus pour six ans au suffrage universel direct selon des effectifs réduits de trente pour cent conformément au CGCT minimal. Les conseillers départementaux sont élus par canton, en binôme composé d'une femme et d'un homme, au scrutin majoritaire à deux tours ; est élu au premier tour le binôme qui réunit la majorité absolue des suffrages exprimés et le quart des électeurs inscrits. Les conditions d'accès au second tour prévues à l'article 35 sont applicables aux binômes. La réduction de l'effectif s'opère sur le nombre de cantons, arrondi à l'entier impair supérieur ; les cantons sont délimités par décret en Conseil d'État dans les conditions de l'article 45. Les conseillers régionaux sont élus au scrutin de liste à deux tours, chaque liste comportant des sections départementales ; la liste qui obtient la majorité absolue au premier tour ou, à défaut, le plus de voix au second reçoit le quart des sièges, arrondi à l'entier supérieur, les autres étant répartis à la représentation proportionnelle à la plus forte moyenne entre les listes ayant obtenu au moins cinq pour cent des suffrages exprimés. Les conditions d'accès au second tour et de fusion des listes prévues à l'article 37 leur sont applicables.
 
 ### Article 39 — Élections au Parlement européen
 *Plancher UE · Dir. 93/109/CE ; Représentation proportionnelle seuil 5 %*
@@ -280,7 +280,7 @@ Les règles d'organisation des conseils locaux relèvent du CGCT minimal et le c
 ### Article 54 — Abrogation du Code électoral antérieur (hors dispositions organiques)
 *Souplesse libérale · Simplification radicale : 1 213 articles (135 185 mots) -> 55 articles*
 
-Les dispositions législatives et réglementaires du code électoral antérieur sont abrogées, à l'exception des dispositions de nature organique, qui demeurent en vigueur dans les conditions de l'article 12.
+Les dispositions législatives et réglementaires du code électoral antérieur sont abrogées, à l'exception des dispositions de nature organique, qui demeurent en vigueur dans les conditions de l'article 12. Demeurent également en vigueur, en tant qu'elles ne sont pas contraires au présent code et jusqu'à leur recodification, les dispositions relatives à la convocation des électeurs, au dépôt et à l'enregistrement des candidatures, aux circonscriptions, à l'effectif et à l'attribution des sièges, au remplacement des élus, à la composition des collèges électoraux, aux inéligibilités et incompatibilités applicables aux mandats locaux, à l'élection des conseillers communautaires, à la Commission nationale des comptes de campagne et des financements politiques et à l'application outre-mer.
 
 ### Article 55 — Entrée en vigueur
 *Souplesse libérale · Application sous 6 mois hors scrutin prévu dans l'année*

@@ -1,0 +1,1332 @@
+[
+ {
+  "id": "D_fiscal_finance-01",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 1,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 1er interdit tout impôt non énuméré par le CGI minimal et ne réserve que la CSG et la CRDS. Or d'autres codes minimaux maintiennent les accises, le prélèvement sur les jeux et l'octroi de mer (CIBS 1, 35, 37), la taxe de séjour (activités 21), la redevance minière (minier 8 et 36), les contributions ACPR/AMF (comofi 52), les redevances de l'eau (environnement 30) et la taxe d'immatriculation (route 57) : ces prélèvements seraient tous sans base légale. L'article 2 doit alors viser nommément la CSG et la CRDS, pour ne pas étendre le bouclier.",
+  "verifie": true,
+  "preuve": "cibs L1, L35, L37 ; activites L21 ; minier L8, L36 ; comofi L52 ; environnement L30 ; route L57 ; cgct L44",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 1,
+    "ajout_fin": "Sont également perçues, dans les limites fixées par la loi, les impositions prévues par un autre code minimal, notamment les accises et le prélèvement sur les jeux, les droits de douane, l'octroi de mer, la taxe d'aménagement, la taxe de séjour, la redevance minière, les redevances de l'eau, la taxe sur les certificats d'immatriculation et les contributions de supervision financière."
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "des contributions mentionnées au dernier alinéa de l'article 1er",
+    "nouveau": "de la contribution sociale généralisée et de la contribution au remboursement de la dette sociale"
+   },
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 44,
+    "ancien": "prévus par le Code général des impôts minimal et la loi de finances",
+    "nouveau": "prévus par le Code général des impôts minimal, un autre code minimal ou la loi de finances"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-02",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 39,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 39 abroge la taxe d'aménagement, alors que l'article 14 du Code de la construction et de l'urbanisme minimal institue une taxe d'aménagement unique plafonnée à 5 % et que son article R. 9 en organise la liquidation. L'article 37 limite en outre les ressources fiscales locales « exclusivement » à la taxe foncière et à l'additionnel, ce qui exclut cette taxe et les droits de mutation.",
+  "verifie": true,
+  "preuve": "urba_construction L14 et R9 ; cgi L37, L39, L40",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 39,
+    "ancien": "La cotisation foncière des entreprises (CFE), la taxe sur les bureaux et la taxe d'aménagement sont abrogées.",
+    "nouveau": "La cotisation foncière des entreprises (CFE) et la taxe sur les bureaux sont abrogées. La taxe d'aménagement est régie par le seul article 14 du Code de la construction et de l'urbanisme minimal."
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "exclusivement constituées par la taxe foncière simplifiée et la fraction additionnelle locale définies aux articles 38 et 39",
+    "nouveau": "principalement constituées par la taxe foncière simplifiée et la fraction additionnelle locale définies aux articles 38 et 39, ainsi que par les droits de mutation de l'article 40 et les impositions locales prévues par un autre code minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-03",
+  "code": "code_cibs_minimal",
+  "partie": "L",
+  "article": 44,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 44 abroge tout le CIBS au 1er janvier suivant la promulgation (article 45), alors que la TVA y est désormais codifiée (livre II) et que le CGI minimal, qui la reprend, n'entre en vigueur qu'un an plus tard (CGI 60). La France n'aurait plus de TVA pendant un an, en violation de la directive 2006/112/CE. De même, les articles 59 et 63 du CGI minimal n'abrogent et ne maintiennent que des dispositions du CGI et du LPF, pas celles du CIBS relatives à la TVA.",
+  "verifie": false,
+  "preuve": "Base locale : les articles 256, 278, 287, 289 et 293 B du CGI n'y figurent plus ; l'article L. 317-10 du code de la route renvoie à l'article L. 211-80 du CIBS. Le livre II du CIBS manque dans la base locale, limitée à 1 500 articles : son contenu n'a donc pas été lu.",
+  "corrections": [
+   {
+    "code": "code_cibs_minimal",
+    "partie": "L",
+    "article": 44,
+    "ajout_fin": "Par exception, les dispositions de ce code relatives à la taxe sur la valeur ajoutée demeurent en vigueur jusqu'à l'entrée en vigueur du Code général des impôts minimal, qui les abroge sous réserve des dispositions transitoires qu'il prévoit."
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 63,
+    "ancien": "les dispositions du code général des impôts et du livre des procédures fiscales relatives :",
+    "nouveau": "les dispositions du code général des impôts, du code des impositions sur les biens et services et du livre des procédures fiscales relatives :"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-04",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 55,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Les articles 50, 55 et 58 supposent des poursuites pour fraude fiscale, mais l'article 59 abroge le CGI, donc le délit de fraude fiscale, et ni le CGI minimal ni le Code pénal minimal ne le recréent. L'article 45 du Code pénal minimal (escroquerie) ne couvre que la remise obtenue par tromperie, pas la dissimulation de revenus ni l'omission de déclarer. Le vide touche aussi les accises et la fraude grave à la TVA, que le droit de l'Union impose de punir pénalement (directive (UE) 2017/1371).",
+  "verifie": false,
+  "preuve": "cgi L50, L55, L59 ; penal L45 (aucune occurrence de « fraude fiscale » dans penal ni proc_pen). Articles 1742 et 1745 du CGI actuel, qui renvoient au délit de l'article 1741. Texte de l'article 1741 absent de la base locale : quantum de cinq ans et 500 000 euros, et de sept ans et 3 000 000 euros, à confirmer.",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 55,
+    "ajout_fin": "Le fait de se soustraire ou de tenter de se soustraire frauduleusement à l'établissement ou au paiement total ou partiel des impositions régies par le présent code ou par le Code des impositions sur les biens et services minimal, par omission volontaire de déclaration, dissimulation de sommes sujettes à l'impôt, organisation de son insolvabilité ou toute autre manœuvre, est puni de cinq ans d'emprisonnement et de 500 000 euros d'amende, portés à sept ans et 3 000 000 euros lorsque les faits sont commis en bande organisée ou au moyen de comptes ou d'entités interposés établis à l'étranger. L'action publique est exercée par le procureur de la République, d'office ou sur plainte de l'administration."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-05",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 51,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le livre des procédures fiscales est abrogé (article 59) sans que la procédure de rectification soit reprise : ni proposition motivée, ni délai de réponse, ni taxation d'office. L'article 50 fait pourtant de la proposition de rectification un acte interruptif, et l'article 51 met toute la preuve à la charge de l'administration, même quand le contribuable n'a rien déclaré. L'établissement contradictoire de l'impôt n'a plus de règle.",
+  "verifie": true,
+  "preuve": "LPF actuel, articles L. 11 (trente jours), L. 57 (proposition motivée, prorogation de trente jours), L. 67 (mise en demeure de trente jours) et L. 193 (charge de la preuve en cas d'imposition d'office)",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "La charge de la preuve de toute rectification incombe à l'administration fiscale.",
+    "nouveau": "Toute rectification est précédée d'une proposition motivée en droit et en fait. Le contribuable dispose de trente jours, prorogés de trente jours à sa demande, pour présenter ses observations ; leur rejet est motivé. À défaut de déclaration dans les trente jours d'une mise en demeure, ou en cas d'opposition au contrôle, l'imposition est établie d'office, sur des bases notifiées trente jours au moins avant la mise en recouvrement. La charge de la preuve de toute rectification incombe à l'administration fiscale ; en cas d'imposition d'office, elle incombe au contribuable."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-06",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 53,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'abrogation du LPF supprime le droit de communication et le secret professionnel des agents. L'administration ne peut plus demander de renseignements à une banque ou à un tiers sur un contribuable identifié, et rien ne protège les données fiscales, alors que l'article 40 du CJF minimal invoque le « secret fiscal » et que l'article 62 du Code de la sécurité sociale minimal déroge à l'article L. 103 du LPF.",
+  "verifie": true,
+  "preuve": "LPF actuel, articles L. 81 et L. 103 ; cjf L40 ; secu L62",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 53,
+    "ajout_fin": "L'administration peut demander à tout tiers, par écrit, les renseignements et documents relatifs à un contribuable ou à une opération identifiés, nécessaires à l'assiette, au contrôle ou au recouvrement de l'impôt, sous réserve du secret professionnel de l'avocat et du secret médical. Les agents sont tenus au secret professionnel sur toute information recueillie dans leurs fonctions ; seule la loi peut y déroger."
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 62,
+    "ancien": "à l'article L. 103 du livre des procédures fiscales",
+    "nouveau": "au secret professionnel prévu à l'article 53 du Code général des impôts minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-07",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 53,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 53 soumet la visite domiciliaire à l'autorisation du juge des libertés, sans prévoir de recours. Seul l'article R. 27 mentionne le premier président de la cour d'appel, sans délai et sans base légale. L'article 13 de la Convention européenne exige un recours effectif et la garantie de la liberté individuelle relève de la loi (article 34 de la Constitution).",
+  "verifie": true,
+  "preuve": "cgi L53 et R27 ; code des douanes actuel, articles L. 422-27, L. 423-19 et L. 423-31, qui prévoient ce recours pour les visites douanières",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 53,
+    "ancien": "requiert une autorisation préalable motivée du juge des libertés et de la détention.",
+    "nouveau": "requiert une autorisation préalable motivée du juge des libertés et de la détention. L'ordonnance et le déroulement des opérations peuvent être contestés devant le premier président de la cour d'appel dans un délai de quinze jours à compter de la remise du procès-verbal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-08",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 8,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 8 ne fixe un régime qu'entre époux ou partenaires et pour les enfants. Il ne dit rien des successions et donations entre frères et sœurs, neveux, ascendants, petits-enfants ou personnes non parentes, ni des legs aux œuvres. Faute de taux et d'assiette fixés par la loi (article 34 de la Constitution), ces transmissions ne peuvent être taxées, alors que l'assurance-vie prévoit un régime pour les « autres bénéficiaires ». L'abattement proposé reprend le montant actuel applicable entre frères et sœurs : ce choix revient au rédacteur.",
+  "verifie": true,
+  "preuve": "CGI actuel, articles 777 et 779 (tarifs par lien de parenté) et 795 (exonération des dons et legs aux œuvres) ; cgi L8 et R7",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 8,
+    "ajout_fin": "L'abattement de 500 000 euros bénéficie dans les mêmes conditions aux ascendants ; les descendants d'un enfant prédécédé se partagent le sien. Les autres transmissions à titre gratuit sont taxées au même taux unique de 15 % après un abattement de 15 932 euros par bénéficiaire. Les dons et legs consentis à l'État, aux collectivités territoriales et aux organismes mentionnés à l'article 44 sont exonérés."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-09",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 3,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'impôt est calculé par parts de quotient familial et par « foyer », mais aucun article ne définit le foyer, l'imposition commune des époux et partenaires ni l'enfant à charge. Ces éléments d'assiette relèvent de la loi (article 34 de la Constitution) et conditionnent le nombre de parts, le bouclier de l'article 2 et la déclaration.",
+  "verifie": true,
+  "preuve": "CGI actuel, article 6 ; cgi L2, L3, L10 et R5",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 3,
+    "ajout_fin": "Le foyer fiscal comprend le contribuable, son conjoint ou son partenaire lié par un pacte civil de solidarité, soumis à une imposition commune, et leurs enfants à charge. Est à charge l'enfant mineur ou celui qui, quel que soit son âge, est hors d'état de subvenir à ses besoins en raison d'un handicap ; en cas de résidence alternée, l'avantage est partagé par moitié."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-10",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 11,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'impôt sur le revenu ne vise que les personnes domiciliées en France (articles 3 et 11). Les revenus de source française des non-résidents ne sont donc pas imposables, sinon par la retenue à la source que l'article 63, I, 3° ne maintient que trois ans. Après ce terme, loyers, salaires et pensions versés à des non-résidents échappent à tout impôt.",
+  "verifie": true,
+  "preuve": "CGI actuel, articles 4 A et 197 A ; cgi L3, L11, L63",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 11,
+    "ajout_fin": "Les personnes domiciliées fiscalement en France sont imposables sur l'ensemble de leurs revenus ; les autres le sont, au taux de l'article 3 et sans abattement à la base, sur leurs seuls revenus de source française, sauf à justifier que le taux effectif qui résulterait de l'ensemble de leurs revenus de sources française et étrangère serait inférieur, auquel cas ce taux s'applique."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-11",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 4,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 4 fixe la détermination des salaires, pensions et bénéfices professionnels, mais pas des revenus fonciers, dont le régime n'est maintenu que trois ans (article 63, I, 4°). De même, l'article 13 taxe les « bénéfices nets » des sociétés sans dire comment les établir. L'assiette de ces impôts relève de la loi (article 34 de la Constitution).",
+  "verifie": true,
+  "preuve": "CGI actuel, articles 38 et 209 ; cgi L4, L13, L63",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 4,
+    "ajout_fin": "Les revenus fonciers sont déterminés selon la même règle de recettes encaissées diminuées des dépenses justifiées."
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 13,
+    "ajout_fin": "Le bénéfice net est le résultat comptable de l'exercice, corrigé des seules règles prévues par le présent code."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-12",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 9,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 9 abroge tout avantage fiscal non prévu par le CGI minimal. Or d'autres codes minimaux en instituent : crédit d'impôt santé et déductions (sécurité sociale 14, 27 et 41), solde de réserve (défense 32), pensions d'invalidité et retraite du combattant (pensions 17 et 22), remploi de l'indemnité d'expropriation (expropriation 18), sapeurs-pompiers volontaires (CSI 38). Selon le texte appliqué, ces avantages existent ou non.",
+  "verifie": true,
+  "preuve": "secu L14, L27, L41 ; defense L32 ; pensions L17, L22 ; expropriation L18 ; csi L38 ; forestier L13",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 9,
+    "ancien": "non expressément prévus par le présent code sont abrogés",
+    "nouveau": "non expressément prévus par le présent code ou par un autre code minimal sont abrogés"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-13",
+  "code": "code_recherche_minimal",
+  "partie": "L",
+  "article": 19,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 19 du Code de la recherche organise un rescrit « dans les conditions de l'article L. 80 B du livre des procédures fiscales », abrogé par l'article 59 du CGI minimal, alors que l'article 48 de ce code a le même objet et le même délai. Reste une question de fond, à trancher par l'auteur : le crédit d'impôt recherche visé par le titre n'a plus ni assiette ni taux, puisque l'article 9 du CGI minimal supprime les crédits d'impôt.",
+  "verifie": true,
+  "preuve": "recherche L19 ; cgi L9, L48, L59",
+  "corrections": [
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 19,
+    "ancien": "de l'article L. 80 B du livre des procédures fiscales",
+    "nouveau": "de l'article 48 du Code général des impôts minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-14",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 38,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 38 ne désigne ni le redevable de la taxe foncière, ni la date d'appréciation, ni les exonérations, et ne définit pas la « valeur locative simplifiée ». Tel quel, l'État et les communes seraient taxés sur leurs propres bâtiments publics. Ces règles d'assiette relèvent de la loi (article 34 de la Constitution) ; l'article R. 22 ne peut y suppléer.",
+  "verifie": true,
+  "preuve": "CGI actuel, articles 1382 (exonérations), 1400 (redevable) et 1415 (1er janvier) ; cgi L38 et R22",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 38,
+    "ajout_fin": "La valeur locative est le produit de la surface du bien par la valeur locative annuelle moyenne constatée au mètre carré dans le secteur pour la même catégorie de biens. La taxe est due pour l'année entière par le propriétaire ou l'usufruitier au 1er janvier. En sont exonérés les immeubles publics affectés à un service public et non productifs de revenus, ainsi que les édifices affectés à l'exercice du culte."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-15",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 40,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 40 plafonne les droits de mutation à 2 % sans fixer ni taux applicable, ni autorité compétente pour le voter, ni collectivité bénéficiaire. Le notaire ne peut donc pas liquider l'impôt (article R. 22, 3) et la recette des départements disparaît sans que le texte le dise.",
+  "verifie": true,
+  "preuve": "CGI actuel, articles 1594 A (produit départemental) et 1594 D (taux voté par le département) ; cgi L40 et R22",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 40,
+    "ajout_fin": "Leur taux est voté par le conseil départemental dans cette limite ; à défaut de délibération, il est de 2 %. Leur produit revient au département du lieu de situation de l'immeuble."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-16",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 41,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 41 rattache les taux minimaux d'accise à la directive (UE) 2020/262, qui ne fixe que le régime général et la circulation. Les minima figurent dans les directives 2003/96/CE, 92/84/CEE et 2011/64/UE, exactement citées par le CIBS minimal, seul code compétent pour les accises (CIBS 1). L'article 43 du Code des douanes minimal renvoie lui aussi à tort les accises au CGI.",
+  "verifie": true,
+  "preuve": "cibs L1, L12, L15, L27, L28 ; douanes L43 ; directive (UE) 2020/262 et directive 2003/96/CE (textes locaux eu_cibs)",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 41,
+    "ancien": "respectent les taux minimaux et règles de circulation de la directive (UE) 2020/262",
+    "nouveau": "sont régis par le Code des impositions sur les biens et services minimal, dans le respect des taux minimaux et des règles de circulation fixés par le droit de l'Union européenne"
+   },
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "Les règles relatives à la TVA et aux accises relèvent du code général des impôts.",
+    "nouveau": "Les règles relatives à la TVA relèvent du Code général des impôts minimal et celles relatives aux accises du Code des impositions sur les biens et services minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-17",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 46,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 46 interdit toute affectation d'impôt à un organisme tiers. Cela contredit la CSG et la CRDS maintenues par l'article 1er, les contributions perçues par l'ACPR et l'AMF (comofi 52), l'article 5 du CIBS minimal et l'article 45 du code activités, qui admettent une affectation décidée en loi de finances. L'affectation des impositions relève de la loi organique relative aux lois de finances, qu'une loi ordinaire ne peut restreindre.",
+  "verifie": true,
+  "preuve": "cgi L1, L46 ; cibs L5 ; comofi L52 ; activites L45 ; transports L53",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 46,
+    "ajout_fin": "Il n'est dérogé à cette règle que par une loi de finances ou de financement de la sécurité sociale, dans les conditions des lois organiques qui les régissent. Le présent article ne s'applique ni aux contributions maintenues par l'article 1er, ni aux contributions de supervision prévues par le Code monétaire et financier minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-18",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 29,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "La liste des exonérations de TVA est limitative et omet des opérations que la directive oblige à exonérer : hospitalisation, aide sociale, protection de l'enfance, services postaux, sport et culture sans but lucratif, jeux. Elle limite aussi l'exonération des locations aux logements, alors que l'article 135, paragraphe 1, l) vise toute location d'immeubles. L'option du II pour les immeubles professionnels est alors sans objet, puisqu'ils seraient déjà taxés.",
+  "verifie": true,
+  "preuve": "Directive 2006/112/CE, article 132, paragraphe 1, a), b), g), h), l), m), n) et article 135, paragraphe 1, i), l), et paragraphe 2 (texte local eu_cgi)",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "- la location d'immeubles d'habitation, à l'exclusion des prestations d'hébergement hôtelier ou para-hôtelier.",
+    "nouveau": "- l'affermage et la location d'immeubles, à l'exclusion des opérations énumérées à l'article 135, paragraphe 2, de la directive, notamment l'hébergement hôtelier ou para-hôtelier ;\n- les autres opérations que les articles 132 et 135 de la directive obligent à exonérer, notamment l'hospitalisation, l'aide sociale, la protection de l'enfance, les services postaux universels, les services sportifs, culturels et associatifs sans but lucratif et les jeux."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-19",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 25,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "Le CGI minimal ne fixe ni la base d'imposition de la TVA, ni son fait générateur, ni le lieu des livraisons, ni celui des prestations aux particuliers. Il se borne à dire que la TVA est due « conformément à » la directive. Or une directive non transposée ne peut être opposée à un redevable, et l'article 34 de la Constitution impose que la loi fixe l'assiette. L'article 63, I, 1° ne maintient que l'exigibilité, la déclaration et le recouvrement.",
+  "verifie": true,
+  "preuve": "cgi L25, L30, L63 ; articles de la directive 2006/112/CE dans le texte local eu_cgi",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 25,
+    "ajout_fin": "Les dispositions de cette directive relatives aux opérations imposables, à leur lieu, au fait générateur, à l'exigibilité, à la base d'imposition et aux redevables s'appliquent comme dispositions du présent code."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-20",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 50,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "Les alinéas 1 et 3 énoncent deux fois le délai de six ans avec des conditions différentes : « fraude pénale caractérisée », puis dépôt de plainte. L'article R. 26 retient la seconde version. En outre, la prescription de l'action en recouvrement n'est maintenue que transitoirement (article 63, I, 2°), puis disparaît.",
+  "verifie": true,
+  "preuve": "LPF actuel, articles L. 169 et L. 274 (recouvrement : quatre ans) ; cgi L50, L63, R26",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 50,
+    "ancien": ", sauf en cas d'activité occulte ou de fraude pénale caractérisée où le délai est porté à six ans.",
+    "nouveau": "."
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 50,
+    "ajout_fin": "L'action en recouvrement se prescrit par quatre ans à compter de la mise en recouvrement."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-21",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 55,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 55 plafonne toute amende fiscale au montant des droits éludés. Appliquée aux obligations de tiers déclarants (plateformes, banques, intermédiaires, déclaration GloBE), cette règle ramène l'amende à zéro, puisque le déclarant n'élude rien. Les 5 000 euros par manquement prévus à l'article 62 sont alors inapplicables et la France n'a plus de sanction effective pour ces directives.",
+  "verifie": true,
+  "preuve": "cgi L55, L62, R32 ; directive (UE) 2022/2523, article 46 (texte local eu_cgi)",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 55,
+    "ancien": "ne peut jamais excéder le montant des droits éludés ou de l'avantage fiscal indûment obtenu ;",
+    "nouveau": "ne peut jamais excéder le montant des droits éludés ou de l'avantage fiscal indûment obtenu, sauf lorsqu'elle sanctionne une obligation déclarative imposée par le droit de l'Union européenne, dans les limites de l'article 62 ;"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-22",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 56,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 56 renvoie à l'article L. 761-1 du CJA et à l'article 700 du CPC, remplacés par l'article 31 du CJA minimal et l'article 37 du Code de procédure civile minimal. Ces articles garantissent les frais réels et raisonnables. Le barème de l'article 56 et le plafond de 15 000 euros de l'article R. 30 traitent donc le contribuable moins bien que tout autre justiciable.",
+  "verifie": true,
+  "preuve": "cja L31 et R4 ; proc_civ L37 ; cgi L56 et R30",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 56,
+    "ancien": "en application de l'article L. 761-1 du code de justice administrative ou de l'article 700 du code de procédure civile, une somme couvrant ses frais exposés dans la limite d'un barème fixé par décret en Conseil d'État.",
+    "nouveau": "dans les conditions de l'article 31 du Code de justice administrative minimal ou de l'article 37 du Code de procédure civile minimal, le remboursement de ses frais réels et raisonnables."
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "R",
+    "article": 30,
+    "ancien": ", dans la limite d'un plafond de 15 000 euros par instance et sans pouvoir excéder les frais justifiés",
+    "nouveau": ", sans pouvoir excéder les frais justifiés"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-23",
+  "code": "code_cgi_minimal",
+  "partie": "R",
+  "article": 28,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 52 dispense de toute garantie en dessous de 100 000 euros. L'article R. 28 ramène ce seuil à 50 000 euros et exige une attestation de solvabilité entre les deux : le décret ajoute une condition que la loi exclut.",
+  "verifie": true,
+  "preuve": "cgi L52 et R28",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "R",
+    "article": 28,
+    "ancien": "lorsque le montant en principal contesté n'excède pas 50 000 euros",
+    "nouveau": "lorsque le montant en principal contesté est inférieur à 100 000 euros"
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "R",
+    "article": 28,
+    "ancien": "2. Entre 50 000 euros et le plafond légal de 100 000 euros fixé à l'article 52, aucune garantie confiscatoire ne peut être exigée, une simple attestation de solvabilité suffisant ; au-delà, le contribuable peut proposer",
+    "nouveau": "2. À partir du seuil de 100 000 euros fixé à l'article 52, le contribuable peut proposer"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-24",
+  "code": "code_cgi_minimal",
+  "partie": "R",
+  "article": 29,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucun article ne fixe le délai pour présenter une réclamation ni celui pour saisir le juge après son rejet. L'abrogation du LPF rend les impositions soit contestables sans limite, soit exposées à des solutions divergentes selon l'ordre de juridiction.",
+  "verifie": true,
+  "preuve": "LPF actuel, articles R. 196-1 (31 décembre de la deuxième année) et R. 199-1 (deux mois) ; cja L22",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "R",
+    "article": 29,
+    "ancien": "1. Toute réclamation contentieuse est déposée",
+    "nouveau": "1. La réclamation est présentée au plus tard le 31 décembre de la deuxième année suivant celle de la mise en recouvrement, du versement spontané de l'impôt ou de l'événement qui la motive ; le juge est saisi dans les deux mois de la notification de la décision de rejet. Toute réclamation contentieuse est déposée"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-25",
+  "code": "code_cgi_minimal",
+  "partie": "L",
+  "article": 63,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "Le maintien transitoire cesse de plein droit au 31 décembre de la troisième année, même sans loi de remplacement. À cette date tomberaient la transposition des directives ATAD et Pilier 2 (5°), les règles de déclaration et de recouvrement de la TVA (1°) et tout le recouvrement forcé (2°). Le maintien omet aussi l'assistance au recouvrement et le règlement des différends fiscaux dans l'Union, qui transposent des directives.",
+  "verifie": true,
+  "preuve": "cgi L20, L21, L59, L63, R35 ; LPF actuel, articles L. 251 B et suivants, L. 283 A et suivants",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "L",
+    "article": 63,
+    "ancien": "6° à la facturation électronique.",
+    "nouveau": "6° à la facturation électronique ;\n7° à l'assistance au recouvrement et au règlement des différends fiscaux au sein de l'Union européenne.\n\nLe terme du 31 décembre ne s'applique pas aux 1°, 2°, 5° et 7°."
+   },
+   {
+    "code": "code_cgi_minimal",
+    "partie": "R",
+    "article": 35,
+    "ancien": "demeurent applicables jusqu'à l'entrée en vigueur d'une loi les remplaçant et au plus tard jusqu'au 31 décembre de la troisième année suivant celle de l'entrée en vigueur du présent code",
+    "nouveau": "demeurent applicables dans les conditions et limites de durée fixées par cet article"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-26",
+  "code": "code_cgi_minimal",
+  "partie": "R",
+  "article": 34,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "L'article R. 1, 3 abroge la doctrine antérieure à la date d'entrée en vigueur du code. L'article R. 34, 2 déclare suivre ce régime, mais la fait cesser douze mois après. Le contribuable ne sait pas si l'ancienne doctrine lui est encore opposable pendant cette année.",
+  "verifie": true,
+  "preuve": "cgi R1 et R34",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "R",
+    "article": 34,
+    "ancien": " et cessent de s'appliquer douze mois après l'entrée en vigueur de la présente partie, sauf reprise sur le portail mentionné à l'article R. 2",
+    "nouveau": ""
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-27",
+  "code": "code_cgi_minimal",
+  "partie": "R",
+  "article": 7,
+  "type": "manque",
+  "gravite": "mineur",
+  "constat": "Aucun texte ne fixe le délai de dépôt de la déclaration de succession. La majoration pour retard de l'article 62 et le point de départ de la prescription sont donc inapplicables à ces droits.",
+  "verifie": true,
+  "preuve": "CGI actuel, article 641 (six mois, un an hors de France métropolitaine) ; cgi L62 et R7",
+  "corrections": [
+   {
+    "code": "code_cgi_minimal",
+    "partie": "R",
+    "article": 7,
+    "ajout_fin": "4. La déclaration de succession est déposée dans les six mois du décès, ou dans l'année lorsqu'il est survenu hors de France métropolitaine."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-28",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 47,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 1er du CGI minimal renvoie au code de la sécurité sociale pour l'assiette et les taux de la CSG, y compris sur le patrimoine et les placements. Or l'article 47 du Code de la sécurité sociale minimal ne traite que des revenus d'activité, et son article 59 abroge tout l'ancien code au bout de vingt-quatre mois. La CSG sur les pensions, le patrimoine et les jeux n'aurait plus ni assiette ni taux.",
+  "verifie": true,
+  "preuve": "cgi L1 ; secu L47, L59",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 47,
+    "ancien": "est abaissée et plafonnée à 6,6 %.",
+    "nouveau": "est abaissée et plafonnée à 6,6 %. Sur les autres revenus, elle conserve l'assiette et les taux en vigueur à la date d'entrée en vigueur du présent code, sauf modification par la loi."
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par C-06"
+ },
+ {
+  "id": "D_fiscal_finance-29",
+  "code": "code_cibs_minimal",
+  "partie": "L",
+  "article": 46,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 44 abroge les tarifs actuels et les articles 20, 27, 28 et 35 renvoient à une loi de finances pour ceux des alcools, des tabacs, des biocarburants et des jeux. L'article 46, I ne prévoit de tarif transitoire que pour l'énergie. Jusqu'à la première loi de finances, aucun droit n'est donc exigible sur l'alcool et le tabac, sous les minima des directives 92/84/CEE et 2011/64/UE.",
+  "verifie": true,
+  "preuve": "cibs L15, L20, L27, L28, L35, L44, L46, R20",
+  "corrections": [
+   {
+    "code": "code_cibs_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "en cohérence avec l'article 15. II.",
+    "nouveau": "en cohérence avec l'article 15. Jusqu'à ce qu'une loi de finances fixe les tarifs et prélèvements prévus aux articles 20, 27, 28 et 35, ceux en vigueur à la veille de l'entrée en vigueur du présent code demeurent applicables, sous réserve du tarif nul prévu pour les vins à l'article 27. II."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-30",
+  "code": "code_cibs_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 32 punit la contrebande d'alcools et tabacs « des peines prévues par le code des douanes pour la contrebande de marchandises fortement taxées ». Cette catégorie n'existe pas dans le Code des douanes minimal, dont l'article 46 réprime les délits douaniers et aggrave la peine en bande organisée. L'infraction est donc sans peine déterminée. Le renvoi à l'article 131-21 du code pénal vise aussi un code abrogé, remplacé par l'article 13 du Code pénal minimal.",
+  "verifie": true,
+  "preuve": "cibs L32 ; douanes L46 ; penal L13 et L79",
+  "corrections": [
+   {
+    "code": "code_cibs_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "des peines prévues par le code des douanes pour la contrebande de marchandises fortement taxées",
+    "nouveau": "des peines prévues au II de l'article 46 du Code des douanes minimal"
+   },
+   {
+    "code": "code_cibs_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "de l'article 131-21 du code pénal",
+    "nouveau": "de l'article 13 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-31",
+  "code": "code_cibs_minimal",
+  "partie": "L",
+  "article": 41,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "Le titre annonce un recours en soixante jours, mais le texte n'indique ni juge ni délai. Il renvoie à une « procédure unifiée et rapide » du CGI minimal qui n'existe pas : l'article 56 de ce code attribue le contentieux des accises au juge judiciaire.",
+  "verifie": true,
+  "preuve": "cibs L41 ; cgi L56 et R29",
+  "corrections": [
+   {
+    "code": "code_cibs_minimal",
+    "partie": "L",
+    "article": 41,
+    "ancien": "est tranché selon la procédure unifiée et rapide du CGI minimal.",
+    "nouveau": "relève de la juridiction judiciaire, conformément à l'article 56 du Code général des impôts minimal. Elle est saisie dans les deux mois de la notification du rejet de la réclamation."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-32",
+  "code": "code_comofi_minimal",
+  "partie": "L",
+  "article": 43,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Deux codes règlent différemment la même retenue d'argent liquide. Le Code des douanes minimal (article 15) prévoit trente jours, prolongeables par le procureur jusqu'à quatre-vingt-dix, avec recours devant le juge des libertés. Le Code monétaire minimal prévoit un recours devant le premier président de la cour d'appel dans les quinze jours (article 43) et un seul renouvellement par décision judiciaire (article R. 20). Le porteur ne sait pas quel juge saisir.",
+  "verifie": true,
+  "preuve": "douanes L15 et R12 ; comofi L43 et R20 ; règlement (UE) 2018/1672, article 7 (texte local eu_douanes)",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "La décision de retenue temporaire d'argent liquide prise par l'administration des douanes en application du règlement (UE) 2018/1672 est motivée et notifiée ; elle peut faire l'objet d'un recours devant le premier président de la cour d'appel, ouvert au porteur ainsi qu'au propriétaire des sommes retenues, dans un délai de quinze jours à compter de sa notification.",
+    "nouveau": "La retenue temporaire d'argent liquide et les recours contre celle-ci sont régis par l'article 15 du Code des douanes minimal."
+   },
+   {
+    "code": "code_comofi_minimal",
+    "partie": "R",
+    "article": 20,
+    "ancien": "La retenue temporaire décidée par l'administration des douanes est notifiée par écrit et motivée dans un délai de deux jours ouvrables ; sa durée ne peut excéder trente jours, renouvelable une fois par décision judiciaire.",
+    "nouveau": "La retenue temporaire est régie par l'article 15 et par l'article R. 12 du Code des douanes minimal."
+   },
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 15,
+    "ancien": "la décision est susceptible de recours devant le juge des libertés et de la détention et",
+    "nouveau": "le porteur et le propriétaire des sommes peuvent contester la décision devant le juge des libertés et de la détention dans un délai de quinze jours à compter de sa notification et"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-33",
+  "code": "code_douanes_minimal",
+  "partie": "L",
+  "article": 15,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucune sanction n'est prévue pour le défaut volontaire de déclaration d'argent liquide. L'article 29 ne vise que les manquements non intentionnels, et l'article 46 que les marchandises prohibées et l'éludement de droits. Le règlement (UE) 2018/1672 impose des sanctions effectives, proportionnées et dissuasives.",
+  "verifie": true,
+  "preuve": "Règlement (UE) 2018/1672, article 14 (texte local eu_douanes) ; article L. 152-4 du CMF actuel (amende de 50 %) ; douanes L15, L29, L46",
+  "corrections": [
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 15,
+    "ajout_fin": "Le manquement intentionnel à l'obligation de déclaration est puni d'une amende au plus égale à 50 % du montant de l'argent liquide non déclaré."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-34",
+  "code": "code_douanes_minimal",
+  "partie": "L",
+  "article": 33,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 33 écarte le délai de trois ans en cas de « manœuvre pénalement qualifiée » sans fixer le délai applicable. L'action en recouvrement serait alors sans terme, alors que le code des douanes de l'Union impose à la loi nationale de choisir un délai entre cinq et dix ans.",
+  "verifie": true,
+  "preuve": "Règlement (UE) n° 952/2013, article 103, paragraphe 2 (texte local eu_douanes) ; code des douanes actuel, article L. 322-2 (cinq ans)",
+  "corrections": [
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 33,
+    "ancien": "sauf manœuvre pénalement qualifiée.",
+    "nouveau": "ce délai étant porté à cinq ans lorsque la dette est née d'un acte passible de poursuites pénales."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-35",
+  "code": "code_douanes_minimal",
+  "partie": "L",
+  "article": 46,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le code fait reposer la répression sur des notions et pouvoirs qu'il n'institue pas. Les « marchandises prohibées » ne sont définies nulle part, alors qu'elles sont un élément du délit. Aucun article n'habilite les agents à constater les infractions et à saisir, bien que les articles 23, 27 et 36 supposent des saisies. Enfin, l'article 31 parle de l'action pour les sanctions fiscales sans dire qui l'exerce.",
+  "verifie": true,
+  "preuve": "Code des douanes actuel, articles L. 231-1 (prohibition), L. 442-1 (saisie), L. 443-1 (procès-verbaux) et L. 611-1 (actions)",
+  "corrections": [
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 46,
+    "ajout_fin": "V. Sont prohibées les marchandises dont l'importation, l'exportation, la circulation ou la détention est interdite, ou soumise à une autorisation ou à une formalité particulière non accomplie, en vertu du droit de l'Union ou de la loi. VI. Les agents des douanes constatent les infractions par procès-verbal et peuvent saisir les objets passibles de confiscation, sous le contrôle du procureur de la République. Celui-ci exerce l'action pour l'application des peines ; l'administration des douanes exerce l'action pour l'application des sanctions fiscales."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-36",
+  "code": "code_douanes_minimal",
+  "partie": "L",
+  "article": 29,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 29 fixe les amendes pour manquement non intentionnel sans désigner l'autorité qui les prononce. L'article R. 17 suppose une décision administrative notifiée avec voies de recours. La compétence pour sanctionner doit résulter de la loi.",
+  "verifie": true,
+  "preuve": "douanes L9, L29, L32, R17",
+  "corrections": [
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 29,
+    "ajout_fin": "Ces amendes sont prononcées par l'administration des douanes, après la procédure contradictoire de l'article 9, et contestées dans les conditions de l'article 32."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-37",
+  "code": "code_douanes_minimal",
+  "partie": "L",
+  "article": 26,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 23, 26, 27 et 46 renvoient aux articles 28-1, 41-5, 56 à 59 et 63-1 à 63-4-3 du code de procédure pénale et à l'article 131-21 du code pénal, tous abrogés par les codes minimaux. Le Code de procédure pénale minimal ne contient pas de clause de report des renvois. L'officier de douane judiciaire n'y existe pas : il faut l'instituer ici, sinon la perquisition en flagrance n'a pas d'auteur compétent.",
+  "verifie": true,
+  "preuve": "proc_pen L13, L17, L20, L21, L23, L79, L81 ; penal L13, L79",
+  "corrections": [
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 26,
+    "ancien": "dans les conditions des articles 28-1 et 56 à 59 du code de procédure pénale.",
+    "nouveau": "dans les conditions des articles 17 et 23 du Code de procédure pénale minimal. Est officier de douane judiciaire l'agent des douanes habilité par arrêté conjoint des ministres chargés de la justice et du budget ; il exerce, sous la direction du procureur de la République, les pouvoirs d'un officier de police judiciaire pour les infractions au présent code."
+   },
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "aux articles 63-1 à 63-4-3 du code de procédure pénale",
+    "nouveau": "aux articles 20, 21 et 81 du Code de procédure pénale minimal"
+   },
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 23,
+    "ancien": "ou à l'article 41-5 du code de procédure pénale",
+    "nouveau": "ou sur décision du procureur de la République"
+   },
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "de l'article 131-21 du code pénal",
+    "nouveau": "de l'article 13 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-38",
+  "code": "code_douanes_minimal",
+  "partie": "L",
+  "article": 26,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 26 soumet la visite domiciliaire à une ordonnance, mais n'ouvre aucun recours contre l'ordonnance ni contre le déroulement de la visite. Cette garantie existe aujourd'hui et découle du droit à un recours effectif.",
+  "verifie": true,
+  "preuve": "Code des douanes actuel, articles L. 422-27, L. 423-19 et L. 423-31 (recours devant le premier président de la cour d'appel)",
+  "corrections": [
+   {
+    "code": "code_douanes_minimal",
+    "partie": "L",
+    "article": 26,
+    "ajout_fin": "L'ordonnance et le déroulement de la visite peuvent être contestés devant le premier président de la cour d'appel dans un délai de quinze jours à compter de la remise du procès-verbal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-39",
+  "code": "code_douanes_minimal",
+  "partie": "R",
+  "article": 18,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Ni la loi ni le décret ne fixent le délai du recours administratif en matière douanière, l'effet du silence après les soixante jours d'instruction ou le délai pour saisir le tribunal judiciaire. Le redevable dont la demande reste sans réponse n'a pas d'accès certain au juge.",
+  "verifie": true,
+  "preuve": "Code des douanes actuel, articles L. 331-1 (trois ans) et L. 332-2 (deux mois) ; douanes L32, L33, R18",
+  "corrections": [
+   {
+    "code": "code_douanes_minimal",
+    "partie": "R",
+    "article": 18,
+    "ancien": "l'administration en accuse réception et l'instruit dans un délai de soixante jours.",
+    "nouveau": "il est présenté dans les trois ans de la notification de la créance ou, pour les autres décisions, dans les deux mois de leur notification. L'administration en accuse réception et statue dans un délai de soixante jours ; son silence vaut rejet. Le tribunal judiciaire est saisi dans les deux mois de la décision ou de l'expiration de ce délai."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-40",
+  "code": "code_patrimoine_minimal",
+  "partie": "L",
+  "article": 24,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 24 et 47 du Code du patrimoine minimal renvoient aux articles 38 et 414 du code des douanes. Ces numéros n'existent plus dans le code en vigueur, déjà recodifié, ni dans le Code des douanes minimal, dont l'article 46 porte à la fois la prohibition et les peines. Le trafic de biens culturels n'a plus de peine identifiable.",
+  "verifie": true,
+  "preuve": "patrimoine L24, L47 ; code des douanes actuel, articles L. 231-1 et L. 513-1 ; douanes L46 (complété par le constat sur l'article 46)",
+  "corrections": [
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 24,
+    "ancien": "des marchandises prohibées au sens de l'article 38 du code des douanes, et les infractions sont punies par l'article 414 du code des douanes.",
+    "nouveau": "des marchandises prohibées au sens de l'article 46 du Code des douanes minimal, et les infractions sont punies par ce même article."
+   },
+   {
+    "code": "code_patrimoine_minimal",
+    "partie": "L",
+    "article": 47,
+    "ancien": "par l'article 414 du code des douanes",
+    "nouveau": "par l'article 46 du Code des douanes minimal"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par F-39"
+ },
+ {
+  "id": "D_fiscal_finance-41",
+  "code": "code_energie_minimal",
+  "partie": "L",
+  "article": 51,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 51 du Code de l'énergie minimal confie au code des douanes l'obligation d'incorporer des énergies renouvelables dans les carburants. Ni le Code des douanes minimal ni le CIBS minimal n'en parlent, et l'article 12 du premier abroge les impositions de l'ancien code. L'obligation issue de l'article 25 de la directive (UE) 2018/2001 n'a plus de support.",
+  "verifie": true,
+  "preuve": "energie L44, L51 ; douanes L12, L44 ; cibs L4, L44",
+  "corrections": [
+   {
+    "code": "code_energie_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "est régie par le code des douanes.",
+    "nouveau": "consiste à atteindre la part d'énergie renouvelable ou la réduction d'intensité d'émissions exigée par l'article 25 de la directive (UE) 2018/2001. Son niveau, ses modalités de preuve et la pénalité due en cas de manquement sont fixés par la loi de finances."
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par F-54"
+ },
+ {
+  "id": "D_fiscal_finance-42",
+  "code": "code_comofi_minimal",
+  "partie": "L",
+  "article": 38,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 38 interdit toute communication de données bancaires sans réquisition judiciaire, hors AMLR et conventions fiscales. Il bloque ainsi l'échange automatique d'informations sur les comptes imposé par la directive 2011/16/UE (CGI 54), le droit de communication douanier auprès des banques (douanes 34), le contrôle de l'ACPR et de l'AMF et le recouvrement par saisie à tiers détenteur (CGI 52).",
+  "verifie": true,
+  "preuve": "cgi L52, L54 ; douanes L34 ; comofi L48 ; directive 2011/16/UE (texte local eu_cgi)",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 38,
+    "ancien": "Hors le strict périmètre du règlement (UE) 2024/1624 et des conventions fiscales internationales,",
+    "nouveau": "Hors le strict périmètre du règlement (UE) 2024/1624, de la directive 2011/16/UE et des conventions fiscales internationales, les contrôles de l'ACPR et de l'AMF, et les demandes portant sur une personne ou une opération identifiée prévues par le Code général des impôts minimal et le Code des douanes minimal,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-43",
+  "code": "code_comofi_minimal",
+  "partie": "L",
+  "article": 48,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 48 limite l'ACPR et l'AMF aux « seules missions » requises par le droit de l'Union. D'autres codes minimaux leur confient des missions purement nationales : l'ACPR agrée les assureurs maladie de base et les gestionnaires de comptes de retraite (sécurité sociale 61), et l'AMF sanctionne les règles de parité et de franchissement de seuils (commerce 65 et 68). Ces compétences seraient contestables.",
+  "verifie": true,
+  "preuve": "secu L61 ; commerce L65, L68, L105 ; mutualite L29 ; comofi L48",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 48,
+    "ancien": "requises par le droit de l'Union européenne, en coopération",
+    "nouveau": "requises par le droit de l'Union européenne ou expressément confiées par la loi, en coopération"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-44",
+  "code": "code_comofi_minimal",
+  "partie": "L",
+  "article": 51,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 51 rend « applicables de plein droit » les maxima de sanction du droit de l'Union. Or, dans les directives (CRD, MiFID II), ces montants s'adressent aux États et ne peuvent fonder une peine contre un particulier. La légalité des peines (article 8 de la Déclaration de 1789) exige un plafond fixé par la loi nationale, que l'article 62, I, 2° maintient précisément.",
+  "verifie": true,
+  "preuve": "comofi L51, L62 ; textes locaux eu_comofi (directives 2013/36/UE et 2014/65/UE)",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "dans la limite des maxima prévus par le droit de l'Union, qui sont applicables de plein droit,",
+    "nouveau": "dans la limite des maxima fixés par les règlements de l'Union et par les dispositions nationales que l'article 62 maintient en vigueur,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-45",
+  "code": "code_comofi_minimal",
+  "partie": "L",
+  "article": 11,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 11 soumet chèques et effets de commerce au seul droit contractuel. L'article 31 du Code de commerce minimal soumet au contraire la lettre de change et le billet à ordre à la loi uniforme de Genève du 7 juin 1930. La France est aussi liée, pour le chèque, par la convention de Genève du 19 mars 1931, dont la transposition serait abrogée comme contraire (article 59).",
+  "verifie": false,
+  "preuve": "commerce L31 ; comofi L11, L59. Convention de 1931 sur le chèque citée de mémoire, texte non consulté localement.",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 11,
+    "ancien": "L'émission et l'acceptation des chèques et effets de commerce relèvent du droit contractuel.",
+    "nouveau": "Nul n'est tenu d'émettre ou d'accepter un chèque ou un effet de commerce. La lettre de change et le billet à ordre sont régis par l'article 31 du Code de commerce minimal ; le chèque demeure régi par les dispositions prises pour l'application de la convention de Genève du 19 mars 1931."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-46",
+  "code": "code_comofi_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 37 crée une amende administrative pour défaut de déclaration des bénéficiaires effectifs sans désigner l'autorité qui la prononce. Aucun article réglementaire ne le fait non plus. La sanction est inapplicable.",
+  "verifie": true,
+  "preuve": "comofi L37, R18 ; aucune autorité désignée dans civil L36 ni dans commerce",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "prononcée après mise en demeure restée sans effet et susceptible",
+    "nouveau": "prononcée par le représentant de l'État dans le département après mise en demeure restée sans effet et susceptible"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-47",
+  "code": "code_comofi_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "Les articles 2 et 37 appliquent immédiatement le règlement (UE) 2024/1624, alors qu'il n'est applicable qu'à partir du 10 juillet 2027. Si le code entre en vigueur avant cette date, le plafond d'espèces et les obligations de vigilance n'ont pas de base européenne, tandis que les plafonds nationaux sont déjà abrogés par l'article 2.",
+  "verifie": true,
+  "preuve": "Règlement (UE) 2024/1624, articles 80 et 90 (texte local eu_comofi) ; comofi L2, L37, L60",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 2,
+    "ajout_fin": "Jusqu'à la date d'application du règlement (UE) 2024/1624, le plafond de 10 000 euros s'applique en vertu du présent article."
+   },
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 37,
+    "ajout_fin": "Jusqu'à la date d'application du règlement (UE) 2024/1624, les dispositions antérieures de lutte contre le blanchiment et le financement du terrorisme demeurent applicables."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-48",
+  "code": "code_comofi_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "redaction",
+  "gravite": "mineur",
+  "constat": "L'article 32 porte le titre du plan d'épargne en actions mais n'institue aucun plan et renvoie à un « cadre fiscal » du CGI minimal qui ne le mentionne pas. Le sort des plans ouverts, dont l'avantage fiscal est supprimé par l'article 9 du CGI minimal, reste incertain.",
+  "verifie": true,
+  "preuve": "comofi L32, L56 ; cgi L5, L9, L58",
+  "corrections": [
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 32,
+    "ajout_fin": "Les plans d'épargne en actions ouverts avant l'entrée en vigueur du présent code conservent leur régime jusqu'à leur clôture."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-49",
+  "code": "code_cgct_minimal",
+  "partie": "L",
+  "article": 43,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 43 du CGCT minimal rend les ordonnateurs locaux justiciables de toutes les infractions des articles L. 131-9 à L. 131-15 de l'ancien CJF, abrogés par l'article 44 du CJF minimal. L'article 14, III de ce dernier pose la règle inverse : les élus locaux ne sont justiciables que dans les cas prévus par la loi. Aujourd'hui, ils ne le sont que pour l'inexécution d'une décision de justice et, en cas de réquisition, pour l'octroi d'un avantage injustifié, ce que visent les articles 20 et 21 du CJF minimal.",
+  "verifie": true,
+  "preuve": "CJF actuel, articles L. 131-2, L. 131-4, L. 131-12, L. 131-14 ; cjf L14, L20, L21, L44",
+  "corrections": [
+   {
+    "code": "code_cgct_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "Les ordonnateurs locaux sont justiciables, pour les infractions définies aux articles L. 131-9 à L. 131-15 du code des juridictions financières, de la chambre du contentieux de la Cour des comptes. Celle-ci prononce les amendes prévues par ce code.",
+    "nouveau": "Les ordonnateurs locaux élus sont justiciables de la chambre du contentieux de la Cour des comptes dans les seuls cas prévus à l'article 20 du Code des juridictions financières minimal et, lorsqu'ils ont engagé leur responsabilité propre par un ordre de réquisition, à l'article 21 du même code. La chambre prononce les amendes prévues par ce code."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-50",
+  "code": "code_cjf_minimal",
+  "partie": "L",
+  "article": 14,
+  "type": "renvoi",
+  "gravite": "bloquant",
+  "constat": "L'article 14 définit ses justiciables par renvoi à l'article L. 131-1 de l'ancien code, « tel que repris par l'article 47 ». Mais l'article 47 ne reprend rien : il maintient pour dix-huit mois seulement des dispositions de l'ordonnance n° 2022-408, et l'article 44 abroge l'ancien code. Passé ce délai, l'infraction n'a plus d'auteur défini, contrairement à la légalité des délits et des peines.",
+  "verifie": true,
+  "preuve": "CJF actuel, article L. 131-1 ; cjf L14, L44, L47",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "tout justiciable mentionné à l'article L. 131-1 du code antérieur, tel que repris par l'article 47 du présent code, qui,",
+    "nouveau": "tout membre d'un cabinet ministériel ou d'un exécutif local, tout agent public civil ou militaire, tout représentant, administrateur ou agent d'un organisme soumis au contrôle de la Cour des comptes ou d'une chambre régionale ou territoriale des comptes, ainsi que toute personne exerçant en fait ces fonctions, qui,"
+   },
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 47,
+    "ancien": "jusqu'à leur codification dans le présent code dans un délai de dix-huit mois, les dispositions",
+    "nouveau": "jusqu'à leur codification dans le présent code, qui intervient dans un délai de dix-huit mois, et sans que l'expiration de ce délai les prive d'effet, les dispositions"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-51",
+  "code": "code_cjf_minimal",
+  "partie": "L",
+  "article": 22,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 22 réserve les articles 14 à 22 aux faits postérieurs et n'applique aux faits antérieurs que les dispositions « antérieures plus douces ». Il exclut ainsi l'application immédiate des règles nouvelles plus favorables (exigence de faute délibérée, sanctions non cumulables). C'est contraire à la rétroactivité de la loi répressive plus douce, qui découle de l'article 8 de la Déclaration de 1789 et vaut pour toute sanction ayant le caractère d'une punition.",
+  "verifie": true,
+  "preuve": "cjf L14, L15, L22 ; comparer cgi L59 et douanes L47, qui respectent ce principe",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 22,
+    "ancien": "Les dispositions antérieures plus douces s'appliquent aux faits antérieurs.",
+    "nouveau": "Les faits antérieurs demeurent régis par les dispositions en vigueur à la date où ils ont été commis, sauf application immédiate de celles du présent code qui sont plus douces."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-52",
+  "code": "code_cjf_minimal",
+  "partie": "L",
+  "article": 18,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucun article ne dit qui saisit le ministère public près la Cour des comptes ni qui décide des poursuites. L'article 24 et l'article R. 10 ne règlent que la suite de la saisine. La procédure n'est maintenue que provisoirement par l'article 47.",
+  "verifie": true,
+  "preuve": "CJF actuel, articles L. 142-1-1 (autorités de déféré, autosaisine) et L. 142-1-2 (opportunité des poursuites) ; cjf L18, L24, L47",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 18,
+    "ajout_fin": "Le ministère public apprécie les poursuites ; il agit d'office ou sur déféré des présidents des assemblées parlementaires, des membres du Gouvernement, des juridictions financières, des procureurs de la République, du représentant de l'État, des exécutifs locaux, des commissaires aux comptes de l'organisme et, pour l'infraction prévue à l'article 20, du créancier."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-53",
+  "code": "code_cjf_minimal",
+  "partie": "L",
+  "article": 21,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La gestion de fait, c'est-à-dire le maniement de fonds publics par une personne sans qualité de comptable, disparaît sans être reprise ni déclarée abrogée. Son auteur n'est en général ni agent public ni gestionnaire et échappe donc à l'article 14.",
+  "verifie": true,
+  "preuve": "CJF actuel, articles L. 131-3 et L. 131-15 ; cjf L14, L21, L44",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 21,
+    "ajout_fin": "Est passible de l'amende prévue à l'article 15 toute personne, élus locaux compris, qui, sans avoir la qualité de comptable public ni agir sous son contrôle, s'ingère sciemment dans le recouvrement ou le maniement de deniers publics."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-54",
+  "code": "code_cjf_minimal",
+  "partie": "L",
+  "article": 16,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 16 renvoie à l'article 40 du code de procédure pénale, abrogé par l'article 79 du Code de procédure pénale minimal, qui ne contient ni équivalent ni clause de report des renvois.",
+  "verifie": true,
+  "preuve": "proc_pen L79 ; cjf L16",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 16,
+    "ancien": "de l'obligation prévue à l'article 40 du code de procédure pénale",
+    "nouveau": "de l'obligation de signalement au procureur de la République qui pèse sur tout agent public"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-55",
+  "code": "code_cjf_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Les articles 27 et R. 14 renvoient aux articles L. 1612-1 à L. 1612-20 du CGCT, maintenus seulement jusqu'à leur recodification par l'article 57 du CGCT minimal. L'article 39 de ce code fixe déjà la même procédure et le même délai de trente jours.",
+  "verifie": true,
+  "preuve": "cgct L39, L54, L57 ; cjf L27 et R14",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 27,
+    "ancien": "dans les conditions prévues aux articles L. 1612-1 à L. 1612-20 du code général des collectivités territoriales, le délai de proposition étant ramené à trente jours",
+    "nouveau": "dans les conditions prévues à l'article 39 du Code général des collectivités territoriales minimal et par les dispositions relatives au contrôle budgétaire que ce code maintient en vigueur, le délai de proposition étant de trente jours"
+   },
+   {
+    "code": "code_cjf_minimal",
+    "partie": "R",
+    "article": 14,
+    "ancien": "dans les conditions prévues aux articles L. 1612-1 à L. 1612-20 du code général des collectivités territoriales,",
+    "nouveau": "dans les conditions prévues à l'article 27 de la partie législative,"
+   },
+   {
+    "code": "code_cjf_minimal",
+    "partie": "R",
+    "article": 14,
+    "ancien": "dans les conditions et délais prévus par ces articles",
+    "nouveau": "dans les conditions et délais prévus par les dispositions auxquelles cet article renvoie"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-56",
+  "code": "code_cjf_minimal",
+  "partie": "L",
+  "article": 42,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 42 vise comme organique le « chapitre Ier du titre III du livre Ier » du code de la sécurité sociale, qui porte sur les ressources (articles L. 131-1 et suivants). Les dispositions organiques relatives aux lois de financement sont aux articles LO 111-3 et suivants. L'erreur prive d'effet la réserve de compétence organique.",
+  "verifie": true,
+  "preuve": "Code de la sécurité sociale actuel, article LO 111-3 (« Ont le caractère de loi de financement ») et article L. 131-8",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "L",
+    "article": 42,
+    "ancien": "du chapitre Ier du titre III du livre Ier du code de la sécurité sociale relevant de la loi organique",
+    "nouveau": "des dispositions organiques du code de la sécurité sociale relatives aux lois de financement de la sécurité sociale (articles LO 111-3 et suivants)"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "D_fiscal_finance-57",
+  "code": "code_cjf_minimal",
+  "partie": "R",
+  "article": 7,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "L'article R. 7 accorde à l'organisme contrôlé trente jours pour répondre, sans prorogation. L'article 30 organise une phase contradictoire unique de soixante jours au plus, que l'article R. 16 découpe en trente jours prorogeables une fois. Deux délais régissent la même réponse.",
+  "verifie": true,
+  "preuve": "cjf L30, R7, R16",
+  "corrections": [
+   {
+    "code": "code_cjf_minimal",
+    "partie": "R",
+    "article": 7,
+    "ancien": ", qui dispose d'un délai de trente jours pour présenter ses observations",
+    "nouveau": ", qui présente ses observations dans les conditions et délais de l'article R. 16"
+   }
+  ],
+  "decision": "applique"
+ }
+]

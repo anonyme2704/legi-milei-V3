@@ -1,13 +1,13 @@
 # Partie réglementaire minimale du Code du travail (R. 1 à R. 45)
 
-> Généré automatiquement le 2026-12-20 21:20:28 — Statut compilateur : **PASS**
+> Généré automatiquement le 2026-12-22 00:36:26 — Statut compilateur : **PASS**
 
 ## Synthèse comparative
 
 | Indicateur | Ancien Code du travail (LEGI R/D/A) | Partie réglementaire minimale | Variation |
 |---|---:|---:|---:|
 | Nombre d'articles réglementaires | 7 085 | 45 | **-99.36 %** |
-| Nombre de mots (partie réglementaire) | — | 5 073 | **~112.7 mots/art.** |
+| Nombre de mots (partie réglementaire) | — | 5 102 | **~113.4 mots/art.** |
 | Renvois législatifs vérifiés (`Art. 1..106`) | — | 105 (0 cassé) | **100 % valides** |
 | Renvois internes vérifiés (`R. 1..45`) | — | 16 (0 cassé) | **100 % valides** |
 | Tests opérationnels réussis | — | 8/8 | **100 % PASS** |
@@ -79,9 +79,9 @@
 1. Lors de chaque paiement du salaire, l'employeur met à disposition du salarié, par voie électronique par défaut, le relevé de paie simplifié prévu à l'article 52. Ce relevé comporte exclusivement six mentions : a) l'identité des parties ; b) la période ; c) le salaire brut ; d) le montant global des cotisations sociales ; e) l'impôt retenu à la source ; f) le montant net versé. 2. Aucune autre mention, rubrique ou sous-total n'est exigé sur le relevé de paie.
 
 #### Article R. 10 — Plafond de l'assurance garantie des salaires (AGS) et quotité saisissable
-*Base législative : Art. 54, Art. 55 · Référence : Dir. 2008/94/CE · 128 mots*
+*Base législative : Art. 54, Art. 55 · Référence : Dir. 2008/94/CE · 131 mots*
 
-1. Pour l'application de l'article 55 et de la directive 2008/94/CE, le plafond global des créances salariales garanties par l'institution de garantie des salaires (AGS) est fixé à six fois le plafond mensuel de la sécurité sociale en vigueur à la date d'ouverture de la procédure d'insolvabilité, la garantie couvrant au minimum la rémunération des trois derniers mois de la relation de travail. 2. Les sommes dues sont versées directement par l'institution de garantie dans un délai maximal de quinze jours suivant la réception du relevé dématérialisé établi par le mandataire judiciaire. 3. La fraction saisissable ou cessible des rémunérations est celle fixée en application de l'article 45 du code des procédures civiles d'exécution ; elle s'applique aux retenues sur salaire dans les conditions de l'article 54.
+1. Pour l'application de l'article 55 et de la directive 2008/94/CE, le plafond global des créances salariales garanties par l'institution de garantie des salaires (AGS) est fixé à six fois le plafond mensuel de la sécurité sociale en vigueur à la date d'ouverture de la procédure d'insolvabilité, la garantie couvrant au minimum la rémunération des trois derniers mois de la relation de travail. 2. Les sommes dues sont versées directement par l'institution de garantie dans un délai maximal de quinze jours suivant la réception du relevé dématérialisé établi par le liquidateur ou l'administrateur judiciaire. 3. La fraction saisissable ou cessible des rémunérations est celle fixée en application de l'article 17 du Code des procédures civiles d'exécution minimal ; elle s'applique aux retenues sur salaire dans les conditions de l'article 54.
 
 #### Article R. 11 — Calcul de l'indemnité de résiliation et du préavis supplétif
 *Base législative : Art. 61, Art. 62, Art. 64 · Référence : Sécurité juridique · 117 mots*
@@ -106,9 +106,9 @@
 1. Pour satisfaire à l'obligation de suivi du temps de travail prévue à l'article 44, l'employeur recourt librement à un dispositif numérique ou déclaratif adapté à l'activité : auto-déclaration périodique par le salarié, badgeage électronique, relevé horaire intégré au logiciel métier ou tableau numérique partagé. 2. Le dispositif doit permettre de consulter de manière objective et fiable la durée journalière et hebdomadaire de travail effectuée par chaque salarié concerné. 3. Les relevés sont conservés sous forme numérique pendant trois ans et mis à disposition du salarié et de l'inspection du travail sur demande. Toute obligation d'affichage papier des horaires collectifs dans les locaux est supprimée.
 
 #### Article R. 15 — Respect des repos quotidien et hebdomadaire et du plafond moyen de 48 heures
-*Base législative : Art. 38, Art. 41, Art. 42, Art. 50 · Référence : Dir. 2003/88/CE · 114 mots*
+*Base législative : Art. 38, Art. 41, Art. 42, Art. 50 · Référence : Dir. 2003/88/CE · 130 mots*
 
-1. Le suivi prévu à l'article R. 14 vérifie le respect des planchers européens impératifs : onze heures consécutives de repos quotidien, une pause d'au moins vingt minutes lorsque le temps de travail quotidien dépasse six heures, trente-cinq heures consécutives de repos hebdomadaire (vingt-quatre heures auxquelles s'ajoutent onze heures de repos quotidien, sur une période de référence maximale de quatorze jours) et quarante-huit heures hebdomadaires en moyenne sur quatre mois, ou douze mois par accord collectif. 2. En cas de dérogation sectorielle ou d'activité continue fondée sur l'article 50, le repos compensateur équivalent est attribué au plus tard dans les quatorze jours suivant la période concernée, sauf impossibilité objective donnant lieu à une protection appropriée.
+1. Le suivi prévu à l'article R. 14 vérifie le respect des planchers européens impératifs : onze heures consécutives de repos quotidien, une pause d'au moins vingt minutes lorsque le temps de travail quotidien dépasse six heures, trente-cinq heures consécutives de repos hebdomadaire (vingt-quatre heures auxquelles s'ajoutent onze heures de repos quotidien, sur une période de référence maximale de quatorze jours) et quarante-huit heures hebdomadaires en moyenne sur quatre mois, portés à six mois dans les activités mentionnées à l'article 50, paragraphe 1, ou à douze mois au plus par accord collectif. 2. En cas de dérogation sectorielle ou d'activité continue fondée sur l'article 50, le repos compensateur équivalent est attribué au plus tard dans les quatorze jours suivant la période concernée, sauf impossibilité objective donnant lieu à une protection appropriée.
 
 #### Article R. 16 — Opt-out individuel écrit au plafond de 48 heures hebdomadaires
 *Base législative : Art. 39 · Référence : Dir. 2003/88/CE (art. 22) · 123 mots*
@@ -168,9 +168,9 @@
 1. Les travaux interdits aux jeunes de moins de dix-huit ans sont ceux définis à l'article 84, paragraphe 1, notamment les travaux énumérés à l'annexe de la directive 94/33/CE. Les travaux interdits aux salariées enceintes ou allaitantes sont ceux énumérés à l'annexe II de la directive 92/85/CEE. 2. Les jeunes en formation professionnelle peuvent être affectés aux travaux mentionnés au paragraphe 1 lorsque cette dérogation est indispensable à leur formation, sous la surveillance d'une personne compétente, sans déclaration ni autorisation administrative préalable. 3. Dès qu'une salariée informe l'employeur de sa grossesse, celui-ci évalue l'exposition du poste et procède aux aménagements ou au reclassement temporaire requis par l'article 35.
 
 #### Article R. 27 — Danger grave et imminent et liste simplifiée des accidents du travail
-*Base législative : Art. 78, Art. 80, Art. 81 · Référence : Dir. 89/391/CEE · 103 mots*
+*Base législative : Art. 78, Art. 80, Art. 81 · Référence : Dir. 89/391/CEE · 113 mots*
 
-1. Le salarié qui exerce son droit de retrait face à un danger grave et imminent au sens de l'article 81 en informe l'employeur ou son responsable par tout moyen verbal ou écrit sans formalisme particulier ; aucun registre spécial papier de danger grave et imminent n'est exigé. 2. Conformément à l'article 78, paragraphe 2, et à la directive 89/391/CEE, l'employeur tient sous forme numérique la seule liste des accidents du travail ayant entraîné une incapacité de travail de plus de trois jours, alimentée automatiquement par les déclarations d'accident transmises à l'assurance maladie en application du principe posé à l'article R. 2.
+1. Le salarié qui exerce son droit de retrait face à un danger grave et imminent au sens de l'article 81 en informe l'employeur ou son responsable par tout moyen verbal ou écrit sans formalisme particulier ; aucun registre spécial papier de danger grave et imminent n'est exigé. 2. Conformément à l'article 78, paragraphe 2, et à la directive 89/391/CEE, l'employeur tient sous forme numérique la seule liste des accidents du travail ayant entraîné une incapacité de travail de plus de trois jours, alimentée automatiquement par les déclarations d'accident transmises à l'assureur mentionné à l'article 37 du Code de la sécurité sociale minimal en application du principe posé à l'article R. 2.
 
 ### Livre V — Représentation (CSE >= 50), négociation et licenciements collectifs
 

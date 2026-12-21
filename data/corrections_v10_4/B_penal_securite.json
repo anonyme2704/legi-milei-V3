@@ -1,0 +1,1650 @@
+[
+ {
+  "id": "B_penal_securite-01",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 4,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 4 ne connaît que la territorialité et la nationalité. L'étranger présent en France auteur d'un génocide, de tortures ou de crimes de guerre commis à l'étranger contre des étrangers ne peut être poursuivi, alors que les conventions citées par les articles 21 et 71 et le droit actuel le prévoient.",
+  "verifie": true,
+  "preuve": "Anciens art. 689, 689-1 et 689-11 CPP ; articles 4, 21, 26 et 71 du Code pénal minimal",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 4,
+    "ajout_fin": "Elle s'applique également, lorsque l'auteur se trouve en France et n'est ni extradé ni remis, aux infractions pour lesquelles une convention internationale ou un acte de l'Union européenne donne compétence aux juridictions françaises, ainsi qu'à celles des articles 21, 26 et 71."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-02",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 6,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La tentative est punie sans être définie, ce qui contrevient à la légalité (article 8 DDHC). Par ailleurs l'article 27 du Code de procédure pénale minimal renvoie aux « exemptions et réductions de peine prévues par le Code pénal minimal » pour les repentis : elles n'y figurent nulle part.",
+  "verifie": true,
+  "preuve": "Anciens art. 121-5, 132-78 et 450-2 du code pénal ; CPP minimal L27",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 6,
+    "ajout_fin": "La tentative est constituée dès lors que, manifestée par un commencement d'exécution, elle n'a été suspendue ou n'a manqué son effet qu'en raison de circonstances indépendantes de la volonté de son auteur. Est exempte de peine la personne qui, ayant averti l'autorité administrative ou judiciaire, a permis d'éviter la réalisation de l'infraction tentée ou préparée. La peine privative de liberté encourue est réduite de moitié lorsqu'elle a permis de faire cesser l'infraction, d'en éviter les dommages ou d'en identifier les autres auteurs ou complices."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-03",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 7,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "Le plafond d'amende de 5 % du chiffre d'affaires vise les articles 51, 57 et 83 mais omet l'article 58, qui réprime la violation des mesures restrictives de l'Union. La directive (UE) 2024/1226 impose pour ces infractions un maximum d'au moins 5 % du chiffre d'affaires mondial ou 40 millions d'euros.",
+  "verifie": true,
+  "preuve": "Directive (UE) 2024/1226, art. 7 (texte local) ; Code pénal minimal L58",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "Pour les infractions des articles 51, 57 et 83",
+    "nouveau": "Pour les infractions des articles 51, 57, 58 et 83"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-04",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 10,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucun article ne reprend l'irresponsabilité pour ordre de la loi ou commandement de l'autorité légitime : une arrestation, une perquisition ou un tir réglementaire redeviennent des infractions. L'article 36 du Code de la défense minimal renvoie d'ailleurs à l'ancien article 122-4, abrogé.",
+  "verifie": true,
+  "preuve": "Ancien art. 122-4 du code pénal ; Code de la défense minimal L36",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 10,
+    "ajout_fin": "N'est pas non plus pénalement responsable la personne qui accomplit un acte prescrit ou autorisé par la loi ou le règlement, ou commandé par l'autorité légitime, sauf si cet acte est manifestement illégal."
+   },
+   {
+    "code": "code_defense_minimal",
+    "partie": "L",
+    "article": 36,
+    "ancien": "à l'article 122-4 du code pénal",
+    "nouveau": "à l'article 10 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-05",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 12,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Les jours-amendes et le travail d'intérêt général sont cités sans quantum, et les peines complémentaires évoquées aux articles 11, 12 et 20 ne sont créées nulle part : aucune ne peut être prononcée (article 8 DDHC). L'interdiction d'activité au contact des mineurs, exigée par la directive 2011/93/UE, manque aussi, ainsi que la base des interdictions de paraître et des peines relatives au permis.",
+  "verifie": true,
+  "preuve": "Anciens art. 131-5, 131-6, 131-8, 131-26, 131-27, 222-45 du code pénal ; directive 2011/93/UE, art. 10 (texte local)",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 12,
+    "ajout_fin": "Les jours-amendes sont prononcés pour trois cent soixante jours au plus et 1 000 euros par jour au plus, selon les ressources du condamné ; le travail d'intérêt général pour vingt à quatre cents heures, sauf refus du prévenu. Pour tout crime ou délit puni d'emprisonnement, la juridiction peut prononcer, à titre principal ou complémentaire et en rapport avec l'infraction, pour cinq ans au plus en matière délictuelle et dix ans au plus en matière criminelle : la privation des droits civiques, civils et de famille ; l'interdiction d'exercer une fonction publique ou l'activité à l'occasion de laquelle l'infraction a été commise ; l'interdiction de détenir une arme ; l'interdiction de paraître en certains lieux ou de rencontrer certaines personnes ; la suspension ou l'annulation du permis de conduire. En cas d'infraction sexuelle commise sur un mineur, elle prononce, sauf décision spécialement motivée, l'interdiction, définitive ou pour dix ans au plus, d'exercer une activité impliquant un contact habituel avec des mineurs."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-06",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 15,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 15 autorise trois mois de réduction de peine par année d'incarcération ; l'article 27 du Code pénitentiaire minimal plafonne la même mesure à dix pour cent, soit environ trente-six jours. Le juge de l'application des peines dispose de deux règles inconciliables.",
+  "verifie": true,
+  "preuve": "Code pénal minimal L15 ; Code pénitentiaire minimal L27",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 15,
+    "ancien": "des réductions de peine dans la limite de trois mois par année d'incarcération, au regard de la conduite du condamné et de ses efforts d'indemnisation des victimes, appréciés selon ses ressources.",
+    "nouveau": "des réductions de peine dans les conditions et limites de l'article 27 du Code pénitentiaire minimal ; les efforts d'indemnisation des victimes sont appréciés selon les ressources du condamné."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-07",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 16,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 16 révoque le « sursis antérieur » pour une infraction commise pendant le « délai d'épreuve », mais aucun article n'autorise le juge à prononcer un sursis ni ne fixe ce délai. L'article 32 du Code de la justice pénale des mineurs minimal l'exclut même expressément.",
+  "verifie": true,
+  "preuve": "Anciens art. 132-30, 132-31, 132-35 et 132-42 du code pénal",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 16,
+    "ajout_fin": "La juridiction peut assortir du sursis toute peine d'emprisonnement de cinq ans au plus prononcée contre une personne non condamnée à une peine privative de liberté dans les cinq années précédant les faits ; le délai d'épreuve est de cinq ans. Elle peut aussi prononcer, sans cette condition d'antécédents, un sursis probatoire comportant des obligations et interdictions déterminées, pendant un à trois ans, ou cinq ans au plus en cas de récidive. La condamnation est réputée non avenue si le sursis n'a pas été révoqué au terme du délai."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-08",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 19,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "Les délits sexuels commis sur un mineur se prescrivent par six ans dès la commission (articles 19 et 82) : la prescription peut être acquise avant la majorité, ce que la directive 2011/93/UE interdit. En outre l'article 20 du Code de la justice militaire minimal déclare les crimes de guerre imprescriptibles, alors que l'article 19 réserve l'imprescriptibilité aux crimes contre l'humanité.",
+  "verifie": true,
+  "preuve": "Directive 2011/93/UE, art. 15 § 2 (texte local) ; ancien art. 8 CPP ; Code Justice militaire & Service national minimal L20",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 19,
+    "ancien": "Les crimes contre l'humanité sont imprescriptibles.",
+    "nouveau": "Les crimes contre l'humanité et les crimes de guerre sont imprescriptibles."
+   },
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 19,
+    "ajout_fin": "Par dérogation à l'article 82, les délits de nature sexuelle commis sur un mineur se prescrivent par dix ans à compter de la majorité de la victime."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-09",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 25,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucune disposition n'incrimine les blessures involontaires : accident du travail, faute médicale ou accident de la route laissant la victime handicapée restent impunis. Les articles 75 du Code de la route minimal et 105 du Code du travail minimal renvoient pourtant au Code pénal minimal sur ce point.",
+  "verifie": true,
+  "preuve": "Anciens art. 222-19, 222-20 et 221-19 du code pénal ; Code de la route minimal L75 ; Code du travail minimal L105",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 25,
+    "ajout_fin": "Le fait de causer dans les mêmes conditions une incapacité totale de travail de plus de trois mois est puni de deux ans d'emprisonnement et de 30 000 euros d'amende, portés à trois ans et 45 000 euros en cas de violation manifestement délibérée d'une obligation particulière de sécurité, et à cinq ans et 75 000 euros en cas de blessures routières commises sous alcool, stupéfiants ou par violation délibérée. La violation manifestement délibérée d'une telle obligation causant une incapacité de trois mois au plus est punie d'un an d'emprisonnement et de 15 000 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-10",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Les violences ayant entraîné une incapacité de huit jours au plus, ou aucune, ne sont pas incriminées, même contre un conjoint, un enfant ou une personne vulnérable. C'est la majorité des violences conjugales ; l'abrogation de l'ancien code les ferait sortir du champ délictuel.",
+  "verifie": true,
+  "preuve": "Ancien art. 222-13 du code pénal (3 ans et 45 000 euros) ; Code pénal minimal L17 et L62",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 27,
+    "ajout_fin": "Lorsqu'elles sont commises avec l'une des circonstances de l'article 17 et n'ont entraîné aucune incapacité de travail, ou une incapacité de huit jours au plus, elles sont punies de trois ans d'emprisonnement et de 45 000 euros d'amende, sans préjudice de l'article 62."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-11",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "Deux incriminations exigées par la directive 2011/93/UE font défaut : le fait de faire assister un enfant à des activités sexuelles (article 3, § 2 et 3) et l'acte sexuel sur un mineur de plus de quinze ans par une personne abusant de son autorité (article 3, § 5).",
+  "verifie": true,
+  "preuve": "Directive 2011/93/UE, art. 3 (texte local) ; ancien art. 227-27 du code pénal",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 32,
+    "ajout_fin": "Est puni de cinq ans d'emprisonnement et de 75 000 euros d'amende le fait de faire assister un mineur de quinze ans à des activités ou à des abus sexuels, même sans participation de celui-ci, ainsi que l'atteinte sexuelle commise sur un mineur de plus de quinze ans par un majeur ayant sur lui une autorité de droit ou de fait ou abusant d'une position de confiance ou de l'autorité que lui confèrent ses fonctions."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-12",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 37,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le titre annonce le « délaissement de vulnérable », mais le texte n'incrimine que la non-assistance. L'abandon d'un nourrisson ou d'une personne dépendante n'est donc pas réprimé en tant que tel.",
+  "verifie": true,
+  "preuve": "Ancien art. 223-3 du code pénal",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 37,
+    "ajout_fin": "Est puni des mêmes peines le délaissement, en un lieu quelconque, d'une personne hors d'état de se protéger en raison de son âge ou de son état physique ou psychique."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-13",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 39,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La violation du secret professionnel est punie sans aucune exception, y compris pour le médecin qui signale une maltraitance, contrairement à l'article 16 de la directive 2011/93/UE. L'interception de correspondances et la collecte frauduleuse de données personnelles ne sont incriminées nulle part.",
+  "verifie": true,
+  "preuve": "Anciens art. 226-14, 226-15 et 226-18 du code pénal ; directive 2011/93/UE, art. 16 (texte local)",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 39,
+    "ajout_fin": "Il n'y a pas violation du secret lorsque la loi en impose ou en autorise la révélation, ni lorsque des maltraitances, privations ou violences infligées à un mineur ou à une personne vulnérable sont signalées de bonne foi à l'autorité judiciaire, médicale ou administrative. Est puni d'un an d'emprisonnement et de 45 000 euros d'amende le fait, de mauvaise foi, d'ouvrir, de détourner ou d'intercepter des correspondances adressées à autrui, y compris électroniques. Est punie de cinq ans d'emprisonnement et de 300 000 euros d'amende la collecte de données à caractère personnel par un moyen frauduleux, déloyal ou illicite."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-14",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 40,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 30 du Code de la justice pénale des mineurs minimal prévoit la saisine du parquet pour « délit de soustraction aux obligations parentales », délit qui n'existe plus. La violation d'une ordonnance de protection contre les violences conjugales n'est pas davantage sanctionnée.",
+  "verifie": true,
+  "preuve": "Anciens art. 227-17 et 227-4-2 du code pénal ; Code de la justice pénale des mineurs minimal L30",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 40,
+    "ajout_fin": "Le fait, pour un parent, de se soustraire sans motif légitime à ses obligations légales au point de compromettre la santé, la sécurité ou l'éducation de son enfant mineur est puni de deux ans d'emprisonnement et de 30 000 euros d'amende. La violation d'une obligation ou interdiction imposée par une ordonnance de protection est punie de trois ans d'emprisonnement et de 45 000 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-15",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 57,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 57 punit « jusqu'à la réclusion criminelle à perpétuité » des faits allant de la provocation au crime de masse, sans peine propre à chacun : la peine est indéterminée. L'article 42 punit de cinq ans la provocation directe au terrorisme, que l'article 57 rend passible de la perpétuité.",
+  "verifie": true,
+  "preuve": "Anciens art. 421-3 et 421-5 du code pénal ; directive (UE) 2017/541, art. 15 (texte local) ; Code pénal minimal L42",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "les infractions graves commises intentionnellement",
+    "nouveau": "les crimes et les délits graves commis intentionnellement"
+   },
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": ", punis jusqu'à la réclusion criminelle à perpétuité.",
+    "nouveau": ". Les crimes et délits graves ainsi commis sont punis de la peine immédiatement supérieure dans l'échelle du 5° de l'article 81, et de la réclusion criminelle à perpétuité lorsqu'ils ont entraîné la mort. Le financement, le recrutement, l'entraînement donné ou reçu, le déplacement à des fins terroristes et la participation à l'association de malfaiteurs terroriste sont punis de dix ans d'emprisonnement et de 225 000 euros d'amende ; la direction d'un tel groupement est punie de trente ans de réclusion criminelle et de 500 000 euros d'amende."
+   },
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "et l'apologie publique du terrorisme (cinq ans ; sept ans en ligne)",
+    "nouveau": "ainsi que la provocation publique directe au terrorisme et son apologie publique (cinq ans d'emprisonnement ; sept ans en ligne)"
+   },
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 42,
+    "ancien": "la commission d'un crime, d'un acte de terrorisme ou de violences contre des personnes",
+    "nouveau": "la commission d'un crime ou de violences contre des personnes"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-16",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 51,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'extraction, la copie et l'interception frauduleuses de données ne sont pas visées, seulement leur « altération ». Le vol d'une base de données par une personne ayant un accès régulier au système échappe donc à la loi pénale.",
+  "verifie": false,
+  "preuve": "Ancien art. 323-3 du code pénal ; directive 2013/40/UE, art. 6 (texte non disponible localement)",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 51,
+    "ancien": "cinq ans (altération ou entrave)",
+    "nouveau": "cinq ans (altération, entrave, ou extraction, détention, reproduction, transmission ou interception frauduleuses de données)"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-17",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 52,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'obtention indue d'un document ou d'une prestation, l'usage sans droit d'un titre, d'un diplôme, d'un uniforme ou d'une décoration et l'usurpation de fonctions publiques ne sont plus incriminés. Plusieurs codes minimaux (santé L26, clôture L26) les supposent punis.",
+  "verifie": true,
+  "preuve": "Anciens art. 433-12, 433-14, 433-17 et 441-6 du code pénal",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 52,
+    "ajout_fin": "Le fait de se faire délivrer indûment, par fraude ou fausse déclaration, un document administratif, une allocation, une prestation ou un avantage par une personne publique ou un organisme chargé d'une mission de service public est puni de deux ans d'emprisonnement et de 30 000 euros d'amende. L'usage public et sans droit d'un titre ou diplôme réglementé, d'un uniforme, d'un insigne ou d'une décoration réglementés par l'autorité publique est puni d'un an d'emprisonnement et de 15 000 euros d'amende. L'accomplissement, sans titre, d'un acte réservé au titulaire d'une fonction publique est puni de trois ans d'emprisonnement et de 45 000 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-18",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 53,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Seule la contrefaçon de monnaie est punie. Celui qui transporte, détient ou écoule sciemment de faux billets, ou fabrique le matériel nécessaire, n'est visé par aucun texte.",
+  "verifie": false,
+  "preuve": "Anciens art. 442-2, 442-5 et 442-6 du code pénal ; directive 2014/62/UE (texte non disponible localement)",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 53,
+    "ajout_fin": "Le transport, la mise en circulation ou la détention en vue de la mise en circulation de monnaie contrefaite ou falsifiée sont punis de dix ans d'emprisonnement et de 150 000 euros d'amende, portés à trente ans de réclusion criminelle en bande organisée ; la fabrication ou la détention sans autorisation d'instruments ou de matières spécialement destinés à la contrefaçon, de deux ans d'emprisonnement et de 30 000 euros d'amende ; la fabrication ou la vente d'objets ou d'imprimés de nature à être acceptés à la place d'une monnaie, d'un an d'emprisonnement et de 15 000 euros d'amende."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-19",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 58,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "La divulgation d'un secret de la défense nationale n'est punie que si elle profite à une puissance étrangère, et l'intrusion en zone protégée n'est pas punie. Les articles 7 et 10 du Code de la défense minimal et 14 du Code de la justice militaire minimal renvoient pour cela à des articles abrogés. La fourchette « de quinze ans à la perpétuité » ne dit pas quel fait encourt quelle peine.",
+  "verifie": true,
+  "preuve": "Anciens art. 411-2, 413-7, 413-9 à 413-11 du code pénal ; Code de la défense minimal L7 et L10",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 58,
+    "ancien": "sont punis de quinze ans à la réclusion criminelle à perpétuité.",
+    "nouveau": "sont punis de quinze ans de réclusion criminelle, portés à trente ans pour la livraison de matériels ou de secrets et à la perpétuité pour la livraison de troupes ou d'une partie du territoire."
+   },
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 58,
+    "ajout_fin": "Hors ces cas, le fait, pour la personne dépositaire d'un secret de la défense nationale, de le détruire, détourner, reproduire ou divulguer sans autorisation, ou d'en laisser l'accès à une personne non qualifiée, est puni de sept ans d'emprisonnement et de 100 000 euros d'amende ; commis par toute autre personne, y compris par la prise de connaissance ou la possession de ce secret, il est puni de cinq ans d'emprisonnement et de 75 000 euros d'amende. L'introduction sans autorisation dans une zone protégée intéressant la défense nationale est punie de six mois d'emprisonnement et de 7 500 euros d'amende."
+   },
+   {
+    "code": "code_defense_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "par les articles 413-9 à 413-12 du code pénal",
+    "nouveau": "par l'article 58 du Code pénal minimal"
+   },
+   {
+    "code": "code_defense_minimal",
+    "partie": "L",
+    "article": 10,
+    "ancien": "au sens de l'article 413-7 du code pénal",
+    "nouveau": "au sens de l'article 58 du Code pénal minimal"
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "au sens de l'article 413-9 du code pénal",
+    "nouveau": "au sens de l'article 7 du Code de la défense minimal"
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 14,
+    "ancien": "Les articles 411-1 à 411-11 du code pénal demeurent applicables.",
+    "nouveau": "L'article 58 du Code pénal minimal demeure applicable."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-20",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 62,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Les articles 61, 62 et 71 fixent des fourchettes (« de deux à sept ans ») sans dire quel fait encourt quel maximum, alors que la peine encourue commande la garde à vue, la détention provisoire et la prescription. L'article 62 punit en outre de sept ans au plus des violences que l'article 27 punit de dix à quinze ans.",
+  "verifie": true,
+  "preuve": "Code pénal minimal L27, L61, L62, L71 ; anciens art. 431-5, 433-3 et 433-6 du code pénal ; article 8 DDHC",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "est punie de trois à sept ans d'emprisonnement, assortie",
+    "nouveau": "est punie de trois ans d'emprisonnement, portés à sept ans en cas de port d'une arme ou de pillage, et assortie"
+   },
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 62,
+    "ancien": "sont punies de deux à sept ans d'emprisonnement.",
+    "nouveau": "sont punies de deux ans d'emprisonnement pour la rébellion, de trois ans pour les menaces et de sept ans pour les violences, sans préjudice des peines plus fortes de l'article 27."
+   },
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 71,
+    "ancien": "sont punies de quinze ans à la réclusion criminelle à perpétuité.",
+    "nouveau": "sont punies de quinze ans de réclusion criminelle, portés à la réclusion criminelle à perpétuité lorsqu'elles ont entraîné la mort, une mutilation ou une infirmité permanente ou consistent en des tortures, un viol ou une réduction en esclavage."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-21",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 63,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 63 ne vise que la « fonction publique ou judiciaire » : la corruption d'un agent étranger ou international et la corruption entre entreprises privées disparaissent. L'article 25 du Code pénitentiaire minimal punit par ailleurs de cinq ans la corruption d'un agent pénitentiaire, que l'article 63 punit de dix ans.",
+  "verifie": false,
+  "preuve": "Anciens art. 435-1 et 445-1 du code pénal ; Code pénitentiaire minimal L25 ; convention OCDE et décision-cadre 2003/568/JAI non disponibles localement",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 63,
+    "ajout_fin": "Le présent article s'applique aux agents et élus d'un État étranger ou d'une organisation internationale. Les mêmes faits commis à l'égard ou par une personne exerçant une fonction dans une entreprise privée, pour qu'elle manque à ses obligations, sont punis de cinq ans d'emprisonnement et de 500 000 euros d'amende."
+   },
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "Toute corruption d'agent pénitentiaire ou introduction illicite d'objets est punie de cinq ans d'emprisonnement.",
+    "nouveau": "La corruption d'un agent pénitentiaire est punie des peines de l'article 63 du Code pénal minimal. L'introduction illicite d'objets en détention est punie de cinq ans d'emprisonnement."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-22",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 65,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 20 du Code général de la fonction publique minimal « aligne » le délai de carence des agents rejoignant le privé sur l'ancien article 432-13. Ce délit de prise illégale d'intérêts après cessation des fonctions a disparu du Code pénal minimal.",
+  "verifie": true,
+  "preuve": "Ancien art. 432-13 du code pénal ; Code général de la fonction publique minimal L20",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 65,
+    "ajout_fin": "Le fait, pour la personne soumise au délai de carence de l'article 20 du Code général de la fonction publique minimal, de prendre avant son terme un intérêt ou un emploi dans l'entreprise qu'elle a contrôlée ou avec laquelle elle a contracté est puni de trois ans d'emprisonnement et de 200 000 euros d'amende."
+   },
+   {
+    "code": "code_cgfp_minimal",
+    "partie": "L",
+    "article": 20,
+    "ancien": ", aligné sur l'article 432-13 du code pénal,",
+    "nouveau": ", sous les peines de l'article 65 du Code pénal minimal,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-23",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 69,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le titre annonce la « violation des obligations de contrôle judiciaire » mais le texte ne punit que l'évasion. La violation d'une interdiction de paraître, de conduire ou de détenir une arme prononcée par un tribunal reste sans sanction.",
+  "verifie": true,
+  "preuve": "Ancien art. 434-41 du code pénal",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 69,
+    "ajout_fin": "La violation, par le condamné, des obligations ou interdictions résultant d'une peine prononcée par une juridiction pénale est punie de deux ans d'emprisonnement et de 30 000 euros d'amende. La violation des obligations du contrôle judiciaire est sanctionnée dans les conditions du Code de procédure pénale minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-24",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 70,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "La détention et le port d'armes de guerre sont punis de « cinq à dix ans et 150 000 euros » ici, de sept ans et 100 000 euros à l'article 29 du Code de la sécurité intérieure minimal. Deux peines pour le même fait : la plus douce s'imposera au gré des débats.",
+  "verifie": true,
+  "preuve": "Code pénal minimal L70 ; Code de la sécurité intérieure minimal L29",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 70,
+    "ancien": "sont punis de cinq à dix ans d'emprisonnement et 150 000 euros d'amende.",
+    "nouveau": "sont punis des peines prévues à l'article 29 du Code de la sécurité intérieure minimal pour les armes de catégorie A, auxquelles les explosifs sont assimilés pour l'application du présent article."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-25",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 71,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La responsabilité du chef militaire ou du supérieur qui laisse commettre des crimes de guerre n'est pas reprise, alors que l'article 17 du Code de la justice militaire minimal renvoie à l'ancien article 462-7, abrogé.",
+  "verifie": true,
+  "preuve": "Ancien art. 462-7 du code pénal ; Code Justice militaire & Service national minimal L17 et L36 du Code de la défense minimal",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 71,
+    "ajout_fin": "Est complice des infractions du présent article ou de l'article 21 le chef militaire ou le supérieur hiérarchique qui savait, ou, pour le chef militaire, aurait dû savoir, que des subordonnés placés sous son contrôle effectif les commettaient ou allaient les commettre et n'a pas pris les mesures nécessaires et raisonnables en son pouvoir pour les empêcher ou en saisir les autorités compétentes."
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 17,
+    "ancien": "aux articles 461-1 à 461-31 et 212-1 à 212-3 du code pénal",
+    "nouveau": "aux articles 21 et 71 du Code pénal minimal"
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 17,
+    "ancien": "L'article 462-7 du code pénal est applicable.",
+    "nouveau": "La responsabilité du supérieur hiérarchique est régie par l'article 71 du Code pénal minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-26",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 83,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "L'article 72 punit de cinq ans le rejet volontaire causant une atteinte grave et durable ; l'article 83 punit de dix ans « les infractions prévues à l'article 72 » lorsqu'elles sont intentionnelles, donc les mêmes faits. L'article 83 applique aussi à la négligence la même peine qu'à l'intention, alors que la directive (UE) 2024/1203 distingue les deux.",
+  "verifie": true,
+  "preuve": "Code pénal minimal L72 et L83 ; directive (UE) 2024/1203, art. 3 et 5 (texte local)",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 83,
+    "ancien": "les infractions d'atteinte grave à l'environnement prévues à l'article 72, lorsqu'elles sont commises intentionnellement ou par négligence grave, sont punies de dix ans d'emprisonnement et 1 000 000 euros d'amende, portés à vingt ans de réclusion criminelle en cas de mort ou d'atteinte irréversible à un écosystème.",
+    "nouveau": "les faits prévus à l'article 72 sont punis : 1° de trois ans d'emprisonnement et 500 000 euros d'amende lorsqu'ils sont commis par négligence grave, portés à cinq ans en cas de mort ; 2° de dix ans d'emprisonnement et 1 000 000 euros d'amende lorsque, commis intentionnellement, ils causent la destruction d'un écosystème ou des dommages étendus et substantiels, irréversibles ou durables, à celui-ci, à l'air, au sol ou à l'eau ; 3° de vingt ans de réclusion criminelle lorsque, commis intentionnellement, ils ont entraîné la mort."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-27",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 81,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'« arme » est une circonstance aggravante générale (article 17) et le « délit assimilé » conditionne la récidive et les peines planchers (articles 14 et 81, 6°) ; ni l'une ni l'autre notion n'est définie. L'article 4 du Code de la sécurité intérieure minimal renvoie à l'ancienne définition de l'arme.",
+  "verifie": true,
+  "preuve": "Anciens art. 132-16, 132-16-1, 132-16-4 et 132-75 du code pénal",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 81,
+    "ajout_fin": "7° L'arme est tout objet conçu pour tuer ou blesser, ainsi que tout autre objet utilisé ou destiné par son porteur à tuer, blesser ou menacer. 8° Sont assimilés entre eux, au regard de la récidive : le vol, l'extorsion, le chantage, l'escroquerie et l'abus de confiance ; les délits de nature sexuelle ; les délits de violences volontaires et tout délit commis avec violences."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-28",
+  "code": "code_penal_minimal",
+  "partie": "L",
+  "article": 79,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'abrogation intégrale supprime des incriminations que le code ne reprend ni ne déclare abandonner : eugénisme et clonage reproductif, trafic d'éléments du corps humain, atteintes au respect dû aux morts. L'article 84 ne protège que les faits antérieurs. Le chiffre de 1 213 articles mêle en outre partie législative et partie réglementaire.",
+  "verifie": true,
+  "preuve": "Anciens art. 214-1 et s., 225-17, 511-1 à 511-28 du code pénal ; décompte LEGI",
+  "corrections": [
+   {
+    "code": "code_penal_minimal",
+    "partie": "L",
+    "article": 79,
+    "ancien": "Les 1 213 articles du Code pénal antérieurement en vigueur sont abrogés et remplacés par les articles du présent code, sous réserve des dispositions transitoires de l'article 84.",
+    "nouveau": "Le Code pénal antérieurement en vigueur est abrogé et remplacé par les articles du présent code, sous réserve des dispositions transitoires de l'article 84. Demeurent toutefois en vigueur, jusqu'à leur reprise par la loi, les dispositions de ce code réprimant les crimes contre l'espèce humaine, les atteintes au respect dû aux morts et les infractions en matière d'éthique biomédicale (articles 214-1 à 215-3, 225-17 à 225-18-1 et 511-1 à 511-28)."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-29",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 79,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'abrogation intégrale fait disparaître, sans reprise, des dispositions sans lesquelles les codes minimaux ne fonctionnent pas : qualité d'officier et d'agent de police judiciaire, juridictions de l'application des peines, FIJAIS, juridictions militaires, extradition, indemnisation des victimes, casier judiciaire, rétention de sûreté. Le chiffre de 2 033 articles correspond pour l'essentiel à la partie réglementaire, et le code compte quatre-vingt-un articles et non quatre-vingts.",
+  "verifie": true,
+  "preuve": "Anciens art. 15 à 29-1, 254 à 267, 694 à 696-47, 697 à 698-9, 706-3 à 706-15, 706-25-3, 706-53-1 à 706-53-22, 706-119 et s., 712-1 à 712-23, 763-1 à 763-9, 768 à 781 CPP ; renvois de pénal L32, justice militaire L2, casf L14, pénitentiaire L28 à L33",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 79,
+    "ancien": "Les 2 033 articles du Code de procédure pénale antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingts articles du présent code.",
+    "nouveau": "Le Code de procédure pénale antérieurement en vigueur est abrogé et remplacé par le présent code. Demeurent toutefois en vigueur, jusqu'à leur remplacement par la loi et en tant qu'elles ne sont pas contraires au présent code, ses dispositions législatives relatives : 1° aux officiers, agents et agents adjoints de police judiciaire et aux agents habilités (articles 15 à 29-1) ; 2° à la formation du jury (articles 254 à 267) ; 3° à l'entraide, au mandat d'arrêt européen et à l'extradition (articles 694 à 696-47) ; 4° aux infractions militaires (articles 697 à 698-9) ; 5° à l'indemnisation des victimes (articles 706-3 à 706-15) ; 6° aux fichiers judiciaires des auteurs d'infractions terroristes, sexuelles ou violentes (articles 706-25-3 à 706-25-14 et 706-53-1 à 706-53-12) ; 7° à la rétention de sûreté (articles 706-53-13 à 706-53-22) ; 8° à l'irresponsabilité pénale pour trouble mental (articles 706-119 à 706-140) ; 9° aux juridictions de l'application des peines et au suivi socio-judiciaire (articles 712-1 à 712-23 et 763-1 à 763-9) ; 10° au casier judiciaire (articles 768 à 781)."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-30",
+  "code": "code_penitentiaire_minimal",
+  "partie": "L",
+  "article": 47,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le juge de l'application des peines, le tribunal et la chambre de l'application des peines sont cités aux articles 27, 28 et 33 sans être créés ni dotés de compétence, de procédure ou de recours pour le condamné : seul l'appel du parquet est prévu. L'article 47 renvoie au code de procédure pénale, qui renvoie lui-même au Code pénitentiaire minimal (article 78).",
+  "verifie": true,
+  "preuve": "Anciens art. 712-1 à 712-13 et 730 CPP ; Code de procédure pénale minimal L78",
+  "corrections": [
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 47,
+    "ancien": "du code pénal et du code de procédure pénale relatives",
+    "nouveau": "du Code pénal minimal et du Code de procédure pénale minimal relatives"
+   },
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 47,
+    "ajout_fin": "Le juge, le tribunal et la chambre de l'application des peines statuent dans les conditions des articles 712-1 à 712-23 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal ; le condamné peut faire appel dans les mêmes conditions que le procureur de la République et, pour les jugements, dans un délai de dix jours."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-31",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 59,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Ni le nombre de magistrats et de jurés, ni la majorité requise pour condamner ne sont fixés, alors que l'article 18 du Code de l'organisation judiciaire minimal renvoie ces points au code de procédure pénale. L'article 62 porte de plus l'appel criminel devant « la cour d'appel », et non devant une autre cour d'assises.",
+  "verifie": true,
+  "preuve": "Anciens art. 296, 359, 380-1, 380-17 et 698-6 CPP ; Code de l'organisation judiciaire minimal L18",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 59,
+    "ajout_fin": "La cour d'assises comprend un président, deux assesseurs et six jurés, ou neuf en appel ; toute décision défavorable à l'accusé est prise par sept voix au moins, ou huit en appel. La cour criminelle départementale comprend un président et quatre assesseurs ; la cour d'assises spéciale, un président et quatre assesseurs, ou six en appel ; elles statuent à la majorité."
+   },
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 62,
+    "ancien": "susceptible d'appel dans un délai de dix jours ; la cour d'appel statue",
+    "nouveau": "susceptible d'appel dans un délai de dix jours. L'appel d'un arrêt criminel est porté devant une cour d'assises autre que celle qui a statué. La cour d'appel statue"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-32",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 19,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "La garde à vue n'est pas subordonnée à l'existence de raisons plausibles de soupçonner la personne, ni à une infraction punie d'emprisonnement ; l'article 5 § 1 c de la Convention européenne des droits de l'homme l'exige. L'information immédiate du procureur, garantie du contrôle judiciaire de la mesure, n'est pas prévue non plus.",
+  "verifie": true,
+  "preuve": "Anciens art. 62-2 et 63 CPP ; article 5 CEDH ; Code de procédure pénale minimal L19",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 19,
+    "ancien": "sous le contrôle du procureur de la République, que si elle constitue l'unique moyen",
+    "nouveau": "sous le contrôle du procureur de la République, qu'à l'encontre d'une personne qu'une ou plusieurs raisons plausibles font soupçonner d'avoir commis ou tenté de commettre un crime ou un délit puni d'emprisonnement, et que si elle constitue l'unique moyen"
+   },
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 19,
+    "ancien": "Elle dure vingt-quatre heures.",
+    "nouveau": "Le procureur de la République est informé dès le début de la mesure et peut y mettre fin à tout moment. Elle dure vingt-quatre heures."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-33",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 41,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucun seuil de peine ne limite la détention provisoire, et le détenu ne peut demander sa mise en liberté qu'au rythme des réexamens périodiques, contrairement à l'article 5 § 4 de la Convention. L'article 42 fixe un plafond de « deux à quatre ans » sans critère, et l'article 45 un délai de vingt jours sans conséquence en cas de dépassement.",
+  "verifie": true,
+  "preuve": "Anciens art. 143-1, 145-2, 148, 148-1, 186 et 194 CPP ; article 5 CEDH",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 41,
+    "ajout_fin": "Elle n'est possible qu'en cas de crime ou de délit puni d'au moins trois ans d'emprisonnement, à l'issue d'un débat contradictoire en présence de l'avocat. La personne détenue peut demander sa mise en liberté à tout moment ; il est statué dans un délai de dix jours, à défaut de quoi la chambre de l'instruction peut être saisie directement."
+   },
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 42,
+    "ancien": " et deux à quatre ans en matière criminelle ou terroriste.",
+    "nouveau": ", deux ans en matière criminelle, trois ans lorsque la peine encourue est d'au moins vingt ans de réclusion et quatre ans pour les crimes de terrorisme ou commis en bande organisée."
+   },
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 45,
+    "ajout_fin": "L'appel est formé dans les dix jours de la notification de la décision et n'est pas suspensif. Si la chambre n'a pas statué dans le délai prévu au présent article, la personne détenue est mise d'office en liberté, sauf circonstances imprévisibles et insurmontables."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-34",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 24,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'article 24 ouvre en enquête les interceptions, les IMSI-catchers et la captation de données pour tout délit puni de trois ans. Le Conseil constitutionnel a censuré l'interception en enquête à ce même seuil, faute d'infractions présentant nécessairement une particulière gravité et complexité.",
+  "verifie": true,
+  "preuve": "CC, décision n° 2019-778 DC du 21 mars 2019, § 143 à 147 et 165 (texte local) ; anciens art. 100 et 706-95 CPP",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 24,
+    "ancien": "pour les crimes et délits punis d'au moins trois ans d'emprisonnement.",
+    "nouveau": "pour les infractions relevant de la criminalité organisée ou du terrorisme. Au cours d'une information judiciaire, le juge d'instruction peut en outre autoriser les interceptions pour les crimes et les délits punis d'au moins trois ans d'emprisonnement."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-35",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 14,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "L'amende forfaitaire délictuelle et l'ordonnance pénale sont prévues sans montant, sans plafond et sans voie de contestation. Le Conseil constitutionnel n'admet l'amende forfaitaire que pour des délits punis de trois ans au plus et d'un montant limité. Rien n'exclut les mineurs ni les récidivistes.",
+  "verifie": true,
+  "preuve": "CC, décision n° 2019-778 DC, § 252 (texte local) ; anciens art. 495-3, 495-17 et 495-18 CPP",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 14,
+    "ajout_fin": "L'amende forfaitaire n'est applicable qu'aux délits punis de trois ans d'emprisonnement au plus pour lesquels la loi en fixe le montant, qui ne peut excéder 3 000 euros ; elle est exclue pour les mineurs et en cas de récidive. Son paiement éteint l'action publique. La personne peut la contester dans les quarante-cinq jours. L'ordonnance pénale est rendue par un juge ; elle peut être frappée d'opposition dans le même délai par le prévenu et dans les dix jours par le procureur de la République. La contestation ou l'opposition entraîne la comparution devant le tribunal correctionnel."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-36",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 13,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le procureur peut saisir seul comptes, véhicules et immeubles, sans contrôle d'un juge ni recours du propriétaire : seul le créancier dispose d'une action. Le droit actuel réserve ces saisies au juge des libertés et de la détention ; l'atteinte à la propriété sans recours est inconstitutionnelle.",
+  "verifie": true,
+  "preuve": "Anciens art. 706-148, 706-150, 706-153 et 706-154 CPP ; article 16 DDHC",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 13,
+    "ajout_fin": "La saisie ordonnée par le procureur de la République cesse de produire effet si elle n'est pas confirmée par le juge des libertés et de la détention dans un délai de dix jours. Les décisions de saisie et les refus de restitution sont motivés et notifiés au propriétaire et aux tiers connus titulaires de droits, qui peuvent en faire appel devant la chambre de l'instruction dans un délai de dix jours."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-37",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 17,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La flagrance, qui ouvre perquisitions et saisies sans juge, n'est pas définie. Le pouvoir de toute personne d'appréhender l'auteur d'une infraction flagrante n'est pas repris, alors que l'article 8 du Code de la sécurité intérieure minimal fonde sur lui l'action des agents de la SNCF et de la RATP.",
+  "verifie": true,
+  "preuve": "Anciens art. 53 et 73 CPP ; Code de la sécurité intérieure minimal L8",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 17,
+    "ajout_fin": "Est flagrant le crime ou le délit qui se commet ou vient de se commettre, ou dont l'auteur supposé est, dans un temps très voisin de l'action, poursuivi par la clameur publique ou trouvé porteur d'objets, de traces ou d'indices laissant penser qu'il y a participé. Toute personne peut appréhender l'auteur d'un crime ou d'un délit flagrant puni d'emprisonnement et le conduire sans délai devant l'officier de police judiciaire le plus proche."
+   },
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "dans les conditions de l'article 73 du code de procédure pénale",
+    "nouveau": "dans les conditions de l'article 17 du Code de procédure pénale minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-38",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 26,
+  "type": "redaction",
+  "gravite": "important",
+  "constat": "Les agents infiltrés sont exonérés pour les actes « limitativement énumérés par la loi », mais aucune loi ne les énumère plus une fois l'ancien code abrogé. Ils agiraient donc sans protection pénale.",
+  "verifie": true,
+  "preuve": "Ancien art. 706-82 CPP",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 26,
+    "ancien": "des actes strictement nécessaires à l'opération qui sont limitativement énumérés par la loi.",
+    "nouveau": "des actes suivants, strictement nécessaires à l'opération : acquérir, détenir, transporter, livrer ou délivrer des substances, biens, documents ou informations tirés de l'infraction ou servant à la commettre ; utiliser ou fournir des moyens juridiques, financiers, de transport, de dépôt, d'hébergement, de conservation ou de télécommunication."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-39",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le titre annonce la protection des sources journalistiques, dont le texte ne dit rien, alors que l'article 24 y renvoie pour les exceptions. Les garanties entourant la perquisition d'un cabinet d'avocat (magistrat, bâtonnier, décision du juge) ne sont pas reprises.",
+  "verifie": true,
+  "preuve": "Anciens art. 56-1 et 56-2 CPP ; Code de procédure pénale minimal L24",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 32,
+    "ajout_fin": "Il ne peut être porté atteinte au secret des sources d'un journaliste que si un impératif prépondérant d'intérêt public le justifie et par des mesures strictement nécessaires et proportionnées, autorisées par un juge. La perquisition au cabinet ou au domicile d'un avocat, ou dans une entreprise de presse, est effectuée par un magistrat sur décision écrite et motivée du juge des libertés et de la détention ; chez un avocat, elle a lieu en présence du bâtonnier ou de son délégué, qui peut s'opposer à une saisie, le juge des libertés et de la détention statuant alors dans les cinq jours."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-40",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 39,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Les effets de la mise en examen sont décrits, mais pas sa condition : aucun texte n'exige d'indices contre la personne, alors que la mise en examen permet la détention provisoire.",
+  "verifie": true,
+  "preuve": "Ancien art. 80-1 CPP",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 39,
+    "ajout_fin": "Le juge d'instruction ne peut mettre en examen, après l'avoir entendue ou mise en mesure de l'être avec son avocat, qu'une personne contre laquelle existent des indices graves ou concordants rendant vraisemblable sa participation à l'infraction."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-41",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 53,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 53 impose la publicité « devant toute juridiction pénale » sans exception. Il contredit la publicité restreinte de l'article 9 du Code de la justice pénale des mineurs minimal et interdit le huis clos demandé par la victime d'un viol.",
+  "verifie": true,
+  "preuve": "Ancien art. 306 CPP ; Code de la justice pénale des mineurs minimal L9",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 53,
+    "ajout_fin": "La publicité est restreinte devant les juridictions pour mineurs. La juridiction peut ordonner le huis clos, par décision rendue publiquement, si la publicité est dangereuse pour l'ordre, la sécurité ou la dignité d'une personne ; il est de droit lorsque la victime d'un viol, de tortures accompagnées d'agressions sexuelles ou de traite le demande."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-42",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 54,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'amende forfaitaire contraventionnelle, qui traite presque tout le contentieux routier, n'a plus de base légale : seule la forme délictuelle figure à l'article 14. La force probante des procès-verbaux, invoquée par l'article 79 du Code de la route minimal, n'est pas davantage prévue.",
+  "verifie": true,
+  "preuve": "Anciens art. 529 et 537 CPP ; Code de la route minimal L79",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 54,
+    "ajout_fin": "Pour les contraventions dont la liste est fixée par décret en Conseil d'État, le paiement d'une amende forfaitaire éteint l'action publique ; à défaut de paiement ou de contestation dans les quarante-cinq jours, l'amende est majorée et recouvrée sur titre exécutoire du ministère public. Les procès-verbaux constatant les contraventions font foi jusqu'à preuve contraire."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-43",
+  "code": "code_proc_pen_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'obligation pour les agents publics de signaler au procureur les crimes et délits dont ils ont connaissance n'est reprise nulle part. L'article 16 du Code des juridictions financières minimal la suppose existante.",
+  "verifie": true,
+  "preuve": "Ancien art. 40 CPP ; Code des juridictions financières minimal L16",
+  "corrections": [
+   {
+    "code": "code_proc_pen_minimal",
+    "partie": "L",
+    "article": 2,
+    "ajout_fin": "Toute autorité ou tout agent public qui, dans l'exercice de ses fonctions, acquiert la connaissance d'un crime ou d'un délit en avise sans délai le procureur de la République et lui transmet les pièces utiles."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-44",
+  "code": "code_penitentiaire_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "La rétention de sûreté peut frapper tout auteur de crime violent, sans seuil de peine et sans avoir été envisagée par la condamnation, devant une « juridiction spécialisée » qui n'existe pas. L'article 30 est de plus absent de la liste des mesures non rétroactives de l'article 43 : la rétention s'appliquerait aux condamnations passées, ce que le Conseil constitutionnel a exclu.",
+  "verifie": true,
+  "preuve": "Anciens art. 706-53-13 et 706-53-15 CPP ; CC, décision n° 2008-562 DC du 21 février 2008",
+  "corrections": [
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "d'une rétention de sûreté contrôlée annuellement par la juridiction spécialisée.",
+    "nouveau": "d'une rétention de sûreté. Celle-ci n'est possible qu'à l'égard d'une personne condamnée à une peine d'au moins quinze ans de réclusion criminelle par une décision ayant expressément prévu le réexamen de sa situation ; elle est prononcée pour un an, renouvelable, par la juridiction et selon la procédure des articles 706-53-13 à 706-53-22 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal."
+   },
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "Les dispositions des articles 11, 27 et 28, ainsi que",
+    "nouveau": "Les dispositions des articles 11, 27 et 28, la rétention de sûreté prévue à l'article 30, ainsi que"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-45",
+  "code": "code_penitentiaire_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 32 exige un pronostic vital engagé « à court terme » et une double expertise ; l'article 78 du Code de procédure pénale minimal se contente d'un pronostic vital engagé et d'une expertise. Le juge ne sait quelle règle appliquer à un détenu mourant.",
+  "verifie": true,
+  "preuve": "Code pénitentiaire minimal L32 et R15 ; Code de procédure pénale minimal L78 ; article 3 CEDH",
+  "corrections": [
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "dont le pronostic vital est engagé à court terme ou dont l'état est durablement incompatible avec la détention, sur double expertise indépendante.",
+    "nouveau": "dont le pronostic vital est engagé ou dont l'état est durablement incompatible avec la détention, après expertise médicale et dans les conditions de l'article 78 du Code de procédure pénale minimal."
+   },
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "R",
+    "article": 15,
+    "ancien": "La double expertise indépendante prévue pour la suspension de peine est réalisée",
+    "nouveau": "L'expertise médicale prévue pour la suspension de peine est réalisée"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-46",
+  "code": "code_penitentiaire_minimal",
+  "partie": "L",
+  "article": 21,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 21 renvoie aux articles L. 3211-12-1 et suivants du code de la santé publique, abrogés, et prévoit un contrôle du juge en douze jours quand l'article 30 du Code de la santé publique minimal impose une décision au plus tard le huitième jour.",
+  "verifie": true,
+  "preuve": "Code de la santé publique minimal L30 ; le délai de douze jours est déjà corrigé par H_secteurs-06, la présente correction ne porte que sur le renvoi",
+  "corrections": [
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": ", puis tous les six mois, conformément aux articles L. 3211-12-1 et suivants du code de la santé publique.",
+    "nouveau": ", puis tous les six mois."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-47",
+  "code": "code_penitentiaire_minimal",
+  "partie": "L",
+  "article": 35,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le détenu saisit « le juge judiciaire ou le juge administratif des référés » sans que le texte dise lequel des juges judiciaires est compétent, alors que la mise en liberté dépend de ce choix.",
+  "verifie": true,
+  "preuve": "Ancien art. 803-8 CPP",
+  "corrections": [
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 35,
+    "ajout_fin": "Le juge judiciaire compétent est le juge des libertés et de la détention pour les personnes en détention provisoire et le juge de l'application des peines pour les personnes condamnées."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-48",
+  "code": "code_penitentiaire_minimal",
+  "partie": "L",
+  "article": 49,
+  "type": "droit",
+  "gravite": "mineur",
+  "constat": "L'article 49 abroge des dispositions parmi « les 1 786 articles de la partie législative ». La partie législative en vigueur n'en compte que 329, le reste étant réglementaire : le périmètre de l'abrogation est faussé.",
+  "verifie": true,
+  "preuve": "Décompte de la base LEGI, code pénitentiaire",
+  "corrections": [
+   {
+    "code": "code_penitentiaire_minimal",
+    "partie": "L",
+    "article": 49,
+    "ancien": "Les dispositions contraires des 1 786 articles de la partie législative",
+    "nouveau": "Les dispositions contraires de la partie législative"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-49",
+  "code": "code_cjpm_minimal",
+  "partie": "L",
+  "article": 4,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "La réduction de moitié ne vise que les treize à seize ans, bien que l'article 21 suppose qu'elle bénéficie aussi aux plus de seize ans et puisse être « écartée ». La réclusion à perpétuité ne peut être divisée par deux et l'amende encourue par un mineur n'est pas plafonnée.",
+  "verifie": true,
+  "preuve": "Anciens art. L121-5 et L121-6 du code de la justice pénale des mineurs ; article 21 du code minimal",
+  "corrections": [
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 4,
+    "ancien": "est réduite de moitié pour les mineurs de treize à seize ans.",
+    "nouveau": "est réduite de moitié pour les mineurs de treize à dix-huit ans ; la réclusion criminelle à perpétuité est ramenée à vingt ans. L'amende ne peut excéder la moitié de l'amende encourue ni 7 500 euros."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-50",
+  "code": "code_cjpm_minimal",
+  "partie": "L",
+  "article": 8,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Quatre articles renvoient à des dispositions abrogées : récusation (668), cour d'assises sans jury (706-25, 706-16, 706-27), nouveau procès (379-4), stupéfiants (222-34 à 222-39). La réhabilitation est de même renvoyée au code de procédure pénale alors qu'elle figure à l'article 20 du Code pénal minimal.",
+  "verifie": true,
+  "preuve": "Code de l'organisation judiciaire minimal L10 et L44 ; Code de procédure pénale minimal L60 et L70 ; Code pénal minimal L20 et L33",
+  "corrections": [
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "désignés dans les conditions des articles L. 251-3 et L. 251-4 du code de l'organisation judiciaire et récusables dans les conditions de l'article 668 du code de procédure pénale.",
+    "nouveau": "désignés dans les conditions législatives maintenues par l'article 44 du Code de l'organisation judiciaire minimal et récusables dans les conditions de l'article 10 du même code."
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "dans les conditions de l'article 706-25 du code de procédure pénale, pour les crimes mentionnés aux articles 706-16 et 706-27 du code de procédure pénale.",
+    "nouveau": "pour les crimes mentionnés à l'article 60 du Code de procédure pénale minimal."
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 11,
+    "ancien": "conformément à l'article 379-4 du code de procédure pénale",
+    "nouveau": "dans les conditions de l'article 70 du Code de procédure pénale minimal"
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 21,
+    "ancien": "relevant des articles 222-34 à 222-39 du code pénal",
+    "nouveau": "prévu à l'article 33 du Code pénal minimal"
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 37,
+    "ancien": "demeurent régis par le code de procédure pénale.",
+    "nouveau": "demeurent régis par l'article 20 du Code pénal minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-51",
+  "code": "code_cjpm_minimal",
+  "partie": "L",
+  "article": 23,
+  "type": "droit",
+  "gravite": "bloquant",
+  "constat": "La confiscation est « systématique » et l'interdiction de paraître accompagne « toute condamnation » d'un mineur, sans pouvoir d'appréciation du juge. Une peine automatique méconnaît l'individualisation des peines (article 8 DDHC) et la spécialisation de la justice des mineurs ; elle peut priver l'enfant de son domicile.",
+  "verifie": true,
+  "preuve": "Article 8 DDHC ; Code pénal minimal L13, qui réserve la décision spécialement motivée",
+  "corrections": [
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 23,
+    "ancien": "s'accompagne de la confiscation systématique des",
+    "nouveau": "s'accompagne, sauf décision spécialement motivée au regard des circonstances et de la situation du mineur, de la confiscation des"
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 23,
+    "ajout_fin": "L'interdiction de paraître ne peut faire obstacle à l'accès du mineur à son domicile, à sa scolarité ou à ses soins."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-52",
+  "code": "code_cjpm_minimal",
+  "partie": "L",
+  "article": 13,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La « retenue » figure au titre de l'article 13 et à l'article 12, mais aucun texte ne la crée ; l'article 3 interdit même toute privation de liberté avant treize ans. Les policiers n'ont donc aucun cadre pour retenir un mineur de dix à treize ans pris sur le fait d'un crime.",
+  "verifie": true,
+  "preuve": "Anciens art. L413-1 et s. du code de la justice pénale des mineurs ; articles 3 et 12 du code minimal",
+  "corrections": [
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 13,
+    "ajout_fin": "Le mineur de dix à treize ans soupçonné, sur indices graves ou concordants, d'un crime ou d'un délit puni d'au moins cinq ans d'emprisonnement peut, à titre exceptionnel, être retenu par un officier de police judiciaire avec l'accord préalable et sous le contrôle d'un magistrat, pour le temps strictement nécessaire à son audition et à sa remise à ses représentants légaux, sans excéder douze heures ; les droits prévus au présent article et à l'article 12 lui sont applicables."
+   },
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 3,
+    "ancien": "Aucune mesure privative de liberté ni placement",
+    "nouveau": "Hors la retenue prévue à l'article 13, aucune mesure privative de liberté ni placement"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-53",
+  "code": "code_cjpm_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le majeur qui utilise un mineur encourt le « doublement » de la peine, « portée à vingt ans » en matière de narcotrafic. Cette peine est inférieure aux trente ans et à la perpétuité de l'article 33 du Code pénal minimal, et le doublement d'une peine de quinze ou trente ans ne correspond à aucun degré de l'échelle des peines.",
+  "verifie": true,
+  "preuve": "Code pénal minimal L11, L33 et L81 (5°)",
+  "corrections": [
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "encourt le doublement de la peine privative de liberté applicable, portée à vingt ans de réclusion criminelle en matière de narcotrafic, sans possibilité de sursis.",
+    "nouveau": "encourt la peine privative de liberté immédiatement supérieure dans l'échelle fixée au 5° de l'article 81 du Code pénal minimal, sans que le maximum encouru en matière de trafic de stupéfiants puisse être inférieur à vingt ans de réclusion criminelle, et sans possibilité de sursis."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-54",
+  "code": "code_cjpm_minimal",
+  "partie": "L",
+  "article": 45,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "L'article 45 annonce une ordonnance de l'article 38 sans habiliter le Gouvernement ni fixer la date de dépôt du projet de loi de ratification, mentions exigées à peine d'inconstitutionnalité ou de caducité.",
+  "verifie": true,
+  "preuve": "Article 38 de la Constitution ; formule correcte à l'article 57 du Code de la sécurité intérieure minimal",
+  "corrections": [
+   {
+    "code": "code_cjpm_minimal",
+    "partie": "L",
+    "article": 45,
+    "ancien": "Une ordonnance prise sur le fondement de l'article 38 de la Constitution dans un délai de quatre mois assure la coordination des dispositions législatives et la table de concordance.",
+    "nouveau": "Dans les conditions de l'article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans un délai de quatre mois à compter de la promulgation, les mesures de coordination des dispositions législatives avec le présent code. Un projet de loi de ratification est déposé dans les trois mois suivant la publication de l'ordonnance."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-55",
+  "code": "code_csi_minimal",
+  "partie": "L",
+  "article": 4,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 4 fonde trois infractions ou peines sur les articles 132-75, 431-9-1 et 131-32-1 du code pénal, abrogés. La dissimulation du visage n'a plus ni définition ni peine, et l'interdiction de manifester plus de régime.",
+  "verifie": true,
+  "preuve": "Anciens art. 132-75, 131-32-1 et 431-9-1 du code pénal",
+  "corrections": [
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 4,
+    "ancien": "au sens de l'article 132-75 du code pénal",
+    "nouveau": "au sens de l'article 81 du Code pénal minimal, puni de trois ans d'emprisonnement et de 45 000 euros d'amende"
+   },
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 4,
+    "ancien": "au sens de l'article 431-9-1 du code pénal",
+    "nouveau": "lorsque des troubles à l'ordre public sont commis ou risquent de l'être, punie d'un an d'emprisonnement et de 15 000 euros d'amende"
+   },
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 4,
+    "ancien": ", dans les conditions de l'article 131-32-1 du code pénal.",
+    "nouveau": ", dans les lieux qu'elle fixe."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-56",
+  "code": "code_csi_minimal",
+  "partie": "L",
+  "article": 5,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La dispersion des attroupements par la force après sommations n'a plus de base légale : l'article 5 ne traite que de l'usage des armes en cas d'atteinte à la vie, et l'article 61 du Code pénal minimal punit la participation sans organiser la dispersion.",
+  "verifie": true,
+  "preuve": "Anciens art. 431-3 du code pénal et L211-9 du code de la sécurité intérieure",
+  "corrections": [
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 5,
+    "ajout_fin": "Un attroupement susceptible de troubler l'ordre public peut être dissipé par la force publique, de manière nécessaire et proportionnée, après deux sommations de se disperser demeurées sans effet, adressées par le préfet, le maire ou un officier de police judiciaire porteur des insignes de sa fonction. Les sommations ne sont pas requises si des violences sont exercées contre les forces de l'ordre ou si elles ne peuvent défendre autrement le terrain qu'elles occupent."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-57",
+  "code": "code_csi_minimal",
+  "partie": "L",
+  "article": 7,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 7 et 22 définissent la fermeture administrative et le retrait de contenus par renvoi aux articles 324-1, 421-2-5 et 227-23 du code pénal, abrogés : ces pouvoirs perdent leur critère légal.",
+  "verifie": true,
+  "preuve": "Code pénal minimal L32, L49 et L57",
+  "corrections": [
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "au sens de l'article 324-1 du code pénal",
+    "nouveau": "au sens de l'article 49 du Code pénal minimal"
+   },
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 22,
+    "ancien": "des articles 421-2-5 et 227-23 du code pénal",
+    "nouveau": "de la provocation au terrorisme ou de son apologie prévues à l'article 57 du Code pénal minimal, ou des images pédopornographiques prévues à son article 32"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-58",
+  "code": "code_csi_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "droit",
+  "gravite": "important",
+  "constat": "La directive (UE) 2021/555 impose, pour toute autorisation, un âge minimal de dix-huit ans sauf dérogation, un motif valable, l'absence de danger et des règles de conservation séparée des armes et munitions. L'article 27 n'en prévoit aucune.",
+  "verifie": true,
+  "preuve": "Directive (UE) 2021/555, art. 6 et 7 (texte local)",
+  "corrections": [
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 27,
+    "ajout_fin": "L'autorisation est subordonnée à la majorité, sauf dérogation légale pour la chasse et le tir sportif sous la responsabilité d'un adulte, à un motif valable et à l'absence de danger pour soi-même, l'ordre public ou la sécurité publique. Le détenteur conserve les armes et les munitions sous son contrôle, dans des conditions sûres et de façon qu'elles ne soient pas aisément accessibles ensemble."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-59",
+  "code": "code_csi_minimal",
+  "partie": "L",
+  "article": 44,
+  "type": "redaction",
+  "gravite": "important",
+  "constat": "La suppression des organismes consultatifs renvoie à une liste « fixée à l'annexe du présent code » qui n'existe pas : on ne sait pas quels organismes sont supprimés.",
+  "verifie": true,
+  "preuve": "Code de la sécurité intérieure minimal, parties L et R : aucune annexe",
+  "corrections": [
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 44,
+    "ancien": "dont la liste est fixée à l'annexe du présent code.",
+    "nouveau": "dont la liste est fixée par décret en Conseil d'État."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-60",
+  "code": "code_csi_minimal",
+  "partie": "L",
+  "article": 57,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 54 abroge toute la partie législative, y compris la sécurité civile (plans Orsec, direction des secours), le statut de la police nationale et la régulation des jeux d'argent ; l'article 57 ne les maintient pas et aucun autre code ne les reprend. L'article 46 proclame la protection des mineurs face aux jeux sans autorité ni sanction pour l'assurer.",
+  "verifie": true,
+  "preuve": "Anciens art. L320-1 et s., L411-1 et s., L741-1 et L742-1 du code de la sécurité intérieure ; recherche dans les cinquante codes minimaux",
+  "corrections": [
+   {
+    "code": "code_csi_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "les dispositions relatives au renseignement,",
+    "nouveau": "dans la mesure où elles ne sont pas contraires au présent code, les dispositions relatives à la sécurité civile, à l'organisation et aux personnels de la police nationale, à la régulation des jeux d'argent et de hasard, au renseignement,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-61",
+  "code": "code_defense_minimal",
+  "partie": "L",
+  "article": 50,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 50 déclare que le code de justice militaire « n'est pas affecté par le présent code », alors que ce code est abrogé par l'article 39 du Code Justice militaire & Service national minimal.",
+  "verifie": true,
+  "preuve": "Code Justice militaire & Service national minimal L2 et L39",
+  "corrections": [
+   {
+    "code": "code_defense_minimal",
+    "partie": "L",
+    "article": 50,
+    "ancien": "par le code de justice militaire, qui n'est pas affecté par le présent code.",
+    "nouveau": "par le Code Justice militaire & Service national minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-62",
+  "code": "code_defense_minimal",
+  "partie": "L",
+  "article": 23,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Le silence de l'administration sur un investissement étranger vaut rejet selon l'article R. 2 du Code de la défense minimal et accord selon l'article 41 du Code monétaire et financier minimal. Un même dossier d'acquisition d'une entreprise de défense reçoit deux réponses opposées.",
+  "verifie": true,
+  "preuve": "Code de la défense minimal R2 ; Code monétaire et financier minimal L41 et R19",
+  "corrections": [
+   {
+    "code": "code_defense_minimal",
+    "partie": "L",
+    "article": 23,
+    "ajout_fin": "Par dérogation à l'article 41 du Code monétaire et financier minimal, le silence gardé à l'expiration de ce délai vaut rejet."
+   },
+   {
+    "code": "code_comofi_minimal",
+    "partie": "L",
+    "article": 41,
+    "ancien": "À l'expiration de ce délai, le silence vaut accord.",
+    "nouveau": "À l'expiration de ce délai, le silence vaut accord, sauf pour les entreprises relevant de l'article 23 du Code de la défense minimal."
+   },
+   {
+    "code": "code_comofi_minimal",
+    "partie": "R",
+    "article": 19,
+    "ancien": "le silence gardé à l'expiration de ce délai vaut accord.",
+    "nouveau": "le silence gardé à l'expiration de ce délai vaut accord, sauf dans le cas prévu à l'article 23 du Code de la défense minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-63",
+  "code": "code_justice_mil_sn_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "renvoi",
+  "gravite": "bloquant",
+  "constat": "Les juridictions militaires du temps de paix ne sont désignées que par renvoi aux articles 697 à 698-9 du code de procédure pénale, que l'article 79 du Code de procédure pénale minimal abroge. Plus aucune juridiction ne serait compétente ; les droits du militaire gardé à vue renvoient de même aux anciens articles 63-1 à 63-4-5.",
+  "verifie": true,
+  "preuve": "Anciens art. 697 à 698-9 CPP ; Code de procédure pénale minimal L19 à L21, L79 et L81",
+  "corrections": [
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 2,
+    "ancien": "aux articles 697 à 698-9 du code de procédure pénale",
+    "nouveau": "aux articles 697 à 698-9 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal,"
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 7,
+    "ancien": "aux articles 698 à 698-9 du code de procédure pénale, le code de procédure pénale s'applique",
+    "nouveau": "aux articles 698 à 698-9 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal, celui-ci s'applique"
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 8,
+    "ancien": "aux articles 63-1 à 63-4-5 du code de procédure pénale",
+    "nouveau": "aux articles 20, 21 et 81 du Code de procédure pénale minimal"
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "R",
+    "article": 3,
+    "ancien": "l'article 697 du code de procédure pénale et ses textes d'application",
+    "nouveau": "l'article 697 du code de procédure pénale, maintenu par l'article 79 du Code de procédure pénale minimal, et ses textes d'application"
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "R",
+    "article": 4,
+    "ancien": "sous réserve des adaptations prévues à ses articles 698 à 698-9.",
+    "nouveau": "sous réserve des adaptations prévues aux articles 698 à 698-9 de l'ancien code, maintenus par l'article 79 du Code de procédure pénale minimal."
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "R",
+    "article": 5,
+    "ancien": "mentionnées à l'article 63-4-1 du code de procédure pénale",
+    "nouveau": "mentionnées au III de l'article 81 du Code de procédure pénale minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-64",
+  "code": "code_justice_mil_sn_minimal",
+  "partie": "L",
+  "article": 3,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 3 maintient pour le temps de guerre le « livre Ier, titre II » de l'ancien code. L'organisation des juridictions figure au livre Ier et la procédure au livre II : le renvoi ne maintient pas la procédure, que l'article 39 entend pourtant conserver.",
+  "verifie": true,
+  "preuve": "Plan de l'ancien code de justice militaire (LEGI) ; article 39 du code minimal",
+  "corrections": [
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 3,
+    "ancien": "par les dispositions du livre Ier, titre II, de l'ancien code",
+    "nouveau": "par les dispositions des livres Ier et II de l'ancien code"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-65",
+  "code": "code_justice_mil_sn_minimal",
+  "partie": "L",
+  "article": 13,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 13 déclare applicable l'article 225-16-1 du code pénal (bizutage), qui est abrogé et ne vise que les milieux scolaire, sportif et socio-éducatif. La phrase qui précède réprime déjà l'acte attentatoire à la dignité.",
+  "verifie": true,
+  "preuve": "Ancien art. 225-16-1 du code pénal",
+  "corrections": [
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 13,
+    "ancien": " L'article 225-16-1 du code pénal est applicable.",
+    "nouveau": ""
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-66",
+  "code": "code_justice_mil_sn_minimal",
+  "partie": "L",
+  "article": 27,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le service civique est créé sans indemnité, sans protection sociale et sans statut : l'engagé risque la requalification en salarié et n'est pas couvert en cas d'accident. L'article 39 abroge l'ancien code du service national qui réglait ces points.",
+  "verifie": true,
+  "preuve": "Anciens art. L120-18, L120-25 et L122-1 et s. du code du service national ; article 39 du code minimal",
+  "corrections": [
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 27,
+    "ajout_fin": "L'engagement n'est pas un contrat de travail. Les dispositions législatives de l'ancien code du service national relatives à l'indemnité, à la protection sociale et à la couverture des accidents des personnes engagées, ainsi qu'au volontariat international, demeurent en vigueur jusqu'à leur remplacement, par dérogation à l'article 39."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "B_penal_securite-67",
+  "code": "code_casf_minimal",
+  "partie": "L",
+  "article": 29,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 29 vise l'article 223-15-2 du code pénal (abus de faiblesse), abrogé et repris à l'article 47 du Code pénal minimal.",
+  "verifie": true,
+  "preuve": "Code pénal minimal L47",
+  "corrections": [
+   {
+    "code": "code_casf_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "de l'article 223-15-2 du code pénal",
+    "nouveau": "de l'article 47 du Code pénal minimal"
+   }
+  ],
+  "decision": "applique"
+ }
+]

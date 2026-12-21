@@ -1,6 +1,6 @@
 # Code des procédures civiles d'exécution minimal (V3.1 — 46 articles)
 
-- **Remplace** : 754 articles (72,000 mots) → **46 articles (2,757 mots)** (`-93.9 %`).
+- **Remplace** : 754 articles (72,000 mots) → **46 articles (2,947 mots)** (`-93.9 %`).
 
 ## Livre I — Principes, titres exécutoires & acteurs
 
@@ -72,7 +72,7 @@ Lors de toute saisie sur compte bancaire d'une personne physique, l'établisseme
 ### Article 14 — Exécution contre les personnes publiques
 *Souverain · Égalité devant la dette*
 
-Toute condamnation pécuniaire définitive prononcée contre l'État, une collectivité territoriale ou un établissement public est mandatée et payée sous trente jours, à défaut de quoi le comptable public procède au mandatement d'office avec intérêts majorés.
+Toute condamnation pécuniaire définitive prononcée contre l'État, une collectivité territoriale ou un établissement public est mandatée et payée sous trente jours, à défaut de quoi il est procédé au mandatement d'office dans les conditions de l'article 33 du Code général de la propriété des personnes publiques minimal, avec intérêts majorés.
 
 ## Livre II — Saisies mobilières, immobilières & conservatoires
 
@@ -146,17 +146,17 @@ Dès le premier mois d'impayé d'une pension alimentaire fixée par titre exécu
 ### Article 28 — Conditions de l'expulsion d'un local
 *Souverain · Sécurité juridique*
 
-Hors les cas d'occupation illicite sans droit ni titre de l'article 29, l'expulsion d'un immeuble ou d'un lieu habité ne peut être poursuivie qu'en vertu d'une décision de justice ou d'un procès-verbal de conciliation exécutoire et après signification d'un commandement de quitter les lieux.
+Hors les cas d'occupation illicite sans droit ni titre de l'article 29, l'expulsion d'un immeuble ou d'un lieu habité ne peut être poursuivie qu'en vertu d'une décision de justice ou d'un procès-verbal de conciliation exécutoire et après signification d'un commandement de quitter les lieux. Sauf dans le cas prévu au III de l'article 29, l'expulsion d'un lieu habité n'a lieu qu'à l'expiration d'un délai de trente jours suivant ce commandement.
 
 ### Article 29 — Expulsion en quarante-huit heures des occupants sans droit ni titre (squat)
 *Constitutionnel · Art. 17 DDHC ; CC 2023-853 DC — Zéro trêve pour les squatteurs*
 
-I. Lorsque le domicile d'autrui a été occupé par manœuvre, menace, voie de fait ou contrainte, le préfet, saisi par la personne dont le domicile est occupé, met en demeure les occupants de quitter les lieux dans un délai de vingt-quatre heures, après constat de l'occupation illicite par un officier de police judiciaire ; à défaut d'exécution, il procède à l'évacuation forcée dans les quarante-huit heures. Les occupants peuvent saisir le juge des référés pendant le délai de la mise en demeure ; ce recours est suspensif. II. Dans les autres cas d'occupation sans droit ni titre, l'expulsion est ordonnée par le juge selon l'article 28. III. Les occupants entrés par voie de fait ne bénéficient ni de la trêve hivernale ni des délais prévus à l'article 32.
+I. En cas d'introduction et de maintien dans le domicile d'autrui ou dans un local à usage d'habitation à l'aide de manœuvres, menaces, voies de fait ou contrainte, le propriétaire ou le titulaire du droit de jouissance peut, après avoir déposé plainte, justifié de son droit et fait constater l'occupation par un officier de police judiciaire, demander au préfet de mettre l'occupant en demeure de quitter les lieux. Le préfet statue dans les quarante-huit heures, en prenant en compte la situation personnelle et familiale de l'occupant ; il ne peut refuser que si ces conditions ne sont pas réunies ou pour un motif impérieux d'intérêt général. Le délai d'exécution de la mise en demeure ne peut être inférieur à vingt-quatre heures. L'occupant peut, dans ce délai, saisir le juge administratif des référés, qui statue dans les quarante-huit heures ; ce recours est suspensif. À défaut de départ, le préfet fait procéder sans délai à l'évacuation forcée. II. Dans les autres cas d'occupation sans droit ni titre, l'expulsion est ordonnée par le juge judiciaire selon l'article 28 ; lorsque l'occupant est entré par l'un des procédés mentionnés au I, le juge des référés statue dans les quarante-huit heures. III. Les occupants entrés par l'un de ces procédés ne bénéficient ni de la trêve hivernale ni des délais prévus aux articles 28, 30 et 32.
 
 ### Article 30 — Expulsion pour impayés locatifs et trêve hivernale strictement ciblée
 *Souverain · Équilibre propriété / urgence sociale*
 
-Pour un locataire titulaire d'un bail régulier résilié pour impayé, le commandement de quitter les lieux ouvre un délai de trente jours. La trêve hivernale du 1er décembre au 1er mars bénéficie exclusivement aux locataires de bonne foi dépourvus de solution de relogement, l'État indemnisant intégralement le propriétaire pendant toute sa durée.
+Pour un locataire titulaire d'un bail régulier résilié pour impayé, le commandement de quitter les lieux ouvre un délai de trente jours. La trêve hivernale du 1er décembre au 1er mars bénéficie exclusivement aux locataires de bonne foi dépourvus de solution de relogement, l'État indemnisant intégralement le propriétaire pendant toute sa durée. N'est pas de bonne foi le locataire qui, depuis le commandement de payer, n'a effectué aucun paiement ni sollicité aucun délai, aide ou plan d'apurement.
 
 ### Article 31 — Sort des meubles laissés sur place
 *Souverain · Fin du stockage ruineux*
@@ -166,7 +166,7 @@ Les meubles laissés dans les lieux expulsés sont inventoriés et mis à dispos
 ### Article 32 — Suppression des délais de grâce abusifs
 *Souverain · Crédibilité des contrats*
 
-Le juge de l'exécution ne peut accorder de délai supplémentaire à une personne expulsée que pour une durée maximale de trois mois et à la double condition qu'elle règle l'indemnité d'occupation courante et justifie de démarches actives de relogement. Le présent article ne fait pas obstacle à l'octroi des délais de paiement prévus par l'article 1343-5 du code civil.
+Le juge de l'exécution ne peut accorder de délai supplémentaire à une personne expulsée que pour une durée maximale de trois mois et à la double condition qu'elle règle l'indemnité d'occupation courante et justifie de démarches actives de relogement. Le présent article ne fait pas obstacle à l'octroi des délais de paiement prévus aux articles 63 et 79 du Code civil minimal.
 
 ### Article 33 — Astreinte et liquidation rapide
 *Souverain · Exécution des obligations de faire ; Contrôle de proportionnalité*
@@ -176,7 +176,7 @@ Le juge de l'exécution connaît de la liquidation des astreintes et statue sous
 ### Article 34 — Compétence exclusive du juge de l'exécution (JEX)
 *Souverain · Guichet judiciaire unique*
 
-Le juge de l'exécution connaît de manière exclusive des difficultés relatives aux titres exécutoires et des contestations qui s'élèvent à l'occasion de l'exécution forcée. Il ne peut ni modifier le dispositif de la décision servant de fondement aux poursuites ni en suspendre l'exécution. Lorsqu'il statue sur une mesure d'exécution fondée sur un contrat conclu entre un professionnel et un consommateur et que ce caractère n'a pas déjà été examiné par une décision revêtue de l'autorité de la chose jugée, le juge de l'exécution relève d'office le caractère abusif des clauses contractuelles, après avoir invité les parties à présenter leurs observations, et fixe le montant de la créance dans la limite des demandes.
+Le juge de l'exécution connaît de manière exclusive des difficultés relatives aux titres exécutoires et des contestations qui s'élèvent à l'occasion de l'exécution forcée. Il ne peut ni modifier le dispositif de la décision servant de fondement aux poursuites ni en suspendre l'exécution ; il peut toutefois, après signification du commandement ou de l'acte de saisie, accorder les délais prévus à l'article 32 du présent code et à l'article 63 du Code civil minimal. Lorsqu'il statue sur une mesure d'exécution fondée sur un contrat conclu entre un professionnel et un consommateur et que ce caractère n'a pas déjà été examiné par une décision revêtue de l'autorité de la chose jugée, le juge de l'exécution relève d'office le caractère abusif des clauses contractuelles, après avoir invité les parties à présenter leurs observations, et fixe le montant de la créance dans la limite des demandes.
 
 ### Article 35 — Procédure rapide devant le JEX (30 jours) sans effet suspensif dilatoire
 *Souverain · Anti-blocage ; Art. 16 DDHC*
@@ -238,4 +238,4 @@ Le présent code entre en vigueur six mois après sa promulgation. Ses modalité
 ### Article 46 — Articulation avec les autres codes
 *Constitutionnel · Sécurité juridique ; Cohérence C. com., C. conso., CCH*
 
-Le présent code s'applique sous réserve : 1° de l'arrêt ou de la suspension des poursuites individuelles prévus par le livre VI du code de commerce et par le livre VII du code de la consommation ; 2° des insaisissabilités prévues par d'autres textes, notamment l'article L. 526-1 du code de commerce ; 3° des dispositions du code de la construction et de l'habitation relatives à la prévention des expulsions. Les mesures d'exécution non régies par le présent code, notamment la saisie-revendication, la saisie des comptes joints et la distribution du prix, sont régies par voie réglementaire.
+Le présent code s'applique sous réserve : 1° de l'arrêt ou de la suspension des poursuites individuelles prévus par les articles 125, 126 et 133 du Code de commerce minimal et par l'article 61 du Code de la consommation minimal ; 2° des insaisissabilités prévues par d'autres textes, notamment de la séparation des patrimoines de l'entrepreneur prévue à l'article 14 du Code de commerce minimal. Les mesures d'exécution non régies par le présent code, notamment la saisie-revendication, la saisie des comptes joints et la distribution du prix, sont régies par voie réglementaire.

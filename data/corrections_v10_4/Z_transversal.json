@@ -1,0 +1,130 @@
+[
+ {
+  "id": "Z_transversal-04",
+  "code": "code_cibs_minimal",
+  "partie": "L",
+  "article": 30,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "La compensation renvoie à un article abrogé du code de la sécurité sociale.",
+  "verifie": true,
+  "decision": "applique",
+  "corrections": [
+   {
+    "code": "code_cibs_minimal",
+    "partie": "L",
+    "article": 30,
+    "ancien": "dans les conditions de l'article L. 131-7 du code de la sécurité sociale",
+    "nouveau": "dans les conditions fixées par la loi de financement de la sécurité sociale"
+   }
+  ]
+ },
+ {
+  "id": "Z_transversal-05",
+  "code": "code_conso_minimal",
+  "partie": "L",
+  "article": 18,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "La prospection électronique figure à l'article 31 du Code des postes minimal.",
+  "verifie": true,
+  "decision": "applique",
+  "corrections": [
+   {
+    "code": "code_conso_minimal",
+    "partie": "L",
+    "article": 18,
+    "ancien": "de l'article L. 34-5 du code des postes et des communications électroniques, qui",
+    "nouveau": "de l'article 31 du Code des postes et des communications électroniques minimal, qui"
+   }
+  ]
+ },
+ {
+  "id": "Z_transversal-06",
+  "code": "code_secu_minimal",
+  "partie": "L",
+  "article": 61,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Les sanctions de l'ACPR sont prononcées selon l'article 50 du Code monétaire et financier minimal ; l'échelle, non reprise, reste celle du texte antérieur.",
+  "verifie": true,
+  "decision": "applique",
+  "corrections": [
+   {
+    "code": "code_secu_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "les sanctions prévues à l'article L. 612-39 du code monétaire et financier",
+    "nouveau": "selon la procédure de l'article 50 du Code monétaire et financier minimal, les sanctions prévues à l'article L. 612-39 du code monétaire et financier antérieur, maintenu en vigueur à cette fin"
+   },
+   {
+    "code": "code_secu_minimal",
+    "partie": "R",
+    "article": 23,
+    "ancien": "à l'article L. 612-39 du code monétaire et financier",
+    "nouveau": "à l'article L. 612-39 du code monétaire et financier antérieur, maintenu en vigueur par l'article 61"
+   }
+  ]
+ },
+ {
+  "id": "Z_transversal-07",
+  "code": "code_travail_minimal",
+  "partie": "R",
+  "article": 10,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 45 du code des procédures civiles d'exécution minimal ne fixe pas la fraction saisissable : c'est l'objet de l'article 17 et de l'article R. 8.",
+  "verifie": true,
+  "decision": "applique",
+  "corrections": [
+   {
+    "code": "code_travail_minimal",
+    "partie": "R",
+    "article": 10,
+    "ancien": "en application de l'article 45 du code des procédures civiles d'exécution",
+    "nouveau": "en application de l'article 17 du Code des procédures civiles d'exécution minimal"
+   }
+  ]
+ },
+ {
+  "id": "Z_transversal-08",
+  "code": "code_justice_mil_sn_minimal",
+  "partie": "L",
+  "article": 6,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "Renvois aux anciens codes de la défense et du travail ; équivalents aux articles 7 et 9 du Code de la défense minimal.",
+  "verifie": true,
+  "decision": "applique",
+  "corrections": [
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 6,
+    "ancien": "aux articles L. 2312-1 et suivants du code de la défense",
+    "nouveau": "à l'article 7 du Code de la défense minimal"
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "des articles L. 2211-1 et suivants du code de la défense",
+    "nouveau": "de l'article 9 du Code de la défense minimal"
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "Le salarié a droit à sa réintégration, et l'article L. 1132-4 du code du travail est applicable.",
+    "nouveau": "Le salarié a droit à sa réintégration."
+   },
+   {
+    "code": "code_justice_mil_sn_minimal",
+    "partie": "R",
+    "article": 15,
+    "ancien": "les articles L. 2211-1 et suivants du code de la défense et par leurs textes d'application",
+    "nouveau": "l'article 9 du Code de la défense minimal et par ses textes d'application"
+   }
+  ]
+ }
+]

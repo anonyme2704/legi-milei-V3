@@ -66,7 +66,12 @@ ARTICLES: list[dict] = [
       old="Art. L113-2, L121-1, L121-12 et L124-5",
       surt="Codification concise du principe indemnitaire, de la subrogation et du déclenchement en RC."),
     A(8, L1, "Titre I — Formation, tarification et exécution du contrat", "Clauses d'exclusion et faute intentionnelle ou dolosive", "ORDRE_PUBLIC_MINIMAL",
-      "Toute clause d'exclusion de garantie est valable dès lors qu'elle est formulée en termes clairs, précis et lisibles dans le contrat remis au souscripteur. Elle est inopposable à l'assuré si elle est ambiguë ou si elle n'a pas été portée à sa connaissance avant la conclusion du contrat. Elle demeure soumise, dans les contrats conclus avec un consommateur, aux articles L. 212-1 et suivants du code de la consommation. L'assureur ne répond pas, nonobstant toute convention contraire, des pertes et dommages provenant d'une faute intentionnelle ou dolosive de l'assuré, sans préjudice de l'inopposabilité aux tiers lésés prévue en assurance responsabilité civile automobile obligatoire.",
+      (
+          "Toute clause d'exclusion de garantie est valable dès lors qu'elle est formulée en termes clairs, précis et lisibles dans le contrat remis au souscripteur. "
+          "Elle est inopposable à l'assuré si elle est ambiguë ou si elle n'a pas été portée à sa connaissance avant la conclusion du contrat. "
+          "Elle demeure soumise, dans les contrats conclus avec un consommateur, à l'article 33 du Code de la consommation minimal. "
+          "L'assureur ne répond pas, nonobstant toute convention contraire, des pertes et dommages provenant d'une faute intentionnelle ou dolosive de l'assuré, sans préjudice de l'inopposabilité aux tiers lésés prévue en assurance responsabilité civile automobile obligatoire."
+      ),
       old="Art. L112-4 et L113-1 (jurisprudence tatillonne annulant les exclusions pour absence de caractères « très apparents »)",
       surt="Fin du contentieux formaliste sur la police d'écriture des exclusions."),
     A(9, L1, "Titre I — Formation, tarification et exécution du contrat", "Assurance de responsabilité et action directe", "ORDRE_PUBLIC_MINIMAL",
@@ -75,8 +80,19 @@ ARTICLES: list[dict] = [
       old="Art. L124-3",
       surt="Action directe garantie au plancher UE."),
     A(10, L1, "Titre II — Assurance-vie, épargne et grands risques", "Assurance-vie, capitalisation et épargne retraite libres", "ORDRE_PUBLIC_UE",
-      "1. Les contrats d'assurance sur la vie, de capitalisation et d'épargne retraite sont librement structurés (fonds en euros, unités de compte, actifs cotés ou non cotés), sans quota étatique d'allocation ni obligation de fléchage vers des fonds publics ou sectoriels.\n"
-      "2. Conformément à l'article 186 de la directive 2009/138/CE, le preneur d'un contrat individuel d'assurance sur la vie dispose d'un délai de renonciation de trente jours calendaires à compter du moment où il est informé que le contrat est conclu.",
+      (
+          "1. "
+          "Les contrats d'assurance sur la vie, de capitalisation et d'épargne retraite sont librement structurés (fonds en euros, unités de compte, actifs cotés ou non cotés), sans quota étatique d'allocation ni obligation de fléchage vers des fonds publics ou sectoriels.\n"
+          "2. "
+          "Conformément à l'article 186 de la directive 2009/138/CE, le preneur d'un contrat individuel d'assurance sur la vie dispose d'un délai de renonciation de trente jours calendaires à compter du moment où il est informé que le contrat est conclu. "
+          "3. "
+          "Le preneur d'un contrat comportant une valeur de rachat peut en demander à tout moment le rachat total ou partiel ; "
+          "la somme lui est versée dans un délai de deux mois, au-delà duquel elle porte intérêt au taux légal. "
+          "Les assurances temporaires en cas de décès, les rentes en cours de service et les contrats dont les prestations sont liées à la cessation d'activité professionnelle ne sont pas rachetables, sauf stipulation contraire pour ces derniers. "
+          "Si le preneur cesse de payer les primes, les garanties sont réduites selon les modalités prévues au contrat.\n"
+          "4. "
+          "Le capital ou la rente payable au décès de l'assuré à un bénéficiaire déterminé ne fait pas partie de sa succession."
+      ),
       ue=["32009L0138 (Directive 2009/138/CE, art. 186 : délai de renonciation)"],
       old="Art. L132-1 à L132-31, loi Industrie verte (quotas obligatoires de non-coté)",
       surt="Suppression des quotas étatiques d'investissement sur l'épargne des Français."),
@@ -120,7 +136,12 @@ ARTICLES: list[dict] = [
       old="Art. L211-9 à L211-13 et A121-1",
       surt="Format unique européen sans surcouche nationale."),
     A(18, L2, "Titre I — Réduction au strict socle obligatoire", "Fonds de garantie automobile et insolvabilité (plancher UE 2021/2118)", "ORDRE_PUBLIC_UE",
-      "Un organisme indépendant garantit l'indemnisation des victimes d'accidents de la circulation causés par un véhicule non identifié ou non assuré (article 10 de la directive 2009/103/CE) ainsi que l'indemnisation des personnes lésées en cas d'insolvabilité de l'assureur automobile (articles 10 bis et 25 bis issus de la directive (UE) 2021/2118). Le fonds de garantie des assurances obligatoires de dommages (FGAO) intervient à titre subsidiaire pour les dommages corporels et, dans les conditions de l'article 10 de la directive 2009/103/CE, pour les dommages matériels résultant d'accidents de la circulation survenus en France. Toute victime ou ses ayants droit peuvent saisir directement le fonds par voie électronique ou postale, celui-ci étant subrogé dans les droits de la victime contre le responsable de l'accident.",
+      (
+          "Un organisme indépendant garantit l'indemnisation des victimes d'accidents de la circulation causés par un véhicule non identifié ou non assuré (article 10 de la directive 2009/103/CE) ainsi que l'indemnisation des personnes lésées en cas d'insolvabilité de l'assureur automobile (articles 10 bis et 25 bis issus de la directive (UE) 2021/2118). "
+          "Le fonds de garantie des assurances obligatoires de dommages (FGAO) intervient à titre subsidiaire pour les dommages corporels et, dans les conditions de l'article 10 de la directive 2009/103/CE, pour les dommages matériels résultant d'accidents de la circulation survenus en France. "
+          "Toute victime ou ses ayants droit peuvent saisir directement le fonds par voie électronique ou postale, celui-ci étant subrogé dans les droits de la victime contre le responsable de l'accident. "
+          "Le fonds indemnise en outre les victimes d'accidents du travail et de maladies professionnelles dans les cas prévus à l'article 37 du Code de la sécurité sociale minimal."
+      ),
       ue=["32009L0103 (art. 10)", "32021L2118 (art. 10 bis et 25 bis)"],
       old="Art. L421-1 à L421-17 (FGAO)",
       surt="Recentré sur le strict mandat européen d'indemnisation."),
@@ -133,12 +154,24 @@ ARTICLES: list[dict] = [
       old="Art. L125-1 à L125-6 (surprime uniforme 20 % pénalisant les zones peu exposées et subventionnant les constructions en zone inondable)",
       surt="Fin de la taxe CatNat uniforme : vérité des prix et incitation réelle à la prévention."),
     A(21, L2, "Titre I — Réduction au strict socle obligatoire", "Assurance responsabilité décennale des constructeurs professionnels", "ORDRE_PUBLIC_MINIMAL",
-      "Tout constructeur professionnel soumis à la responsabilité décennale prévue à l'article 1792 du code civil justifie, à l'ouverture du chantier, d'une assurance couvrant cette responsabilité. L'assurance dommages-ouvrage est strictement facultative pour les particuliers.",
+      (
+          "Tout constructeur professionnel soumis à la responsabilité décennale prévue à l'article 37 du Code de la construction et de l'urbanisme minimal justifie, à l'ouverture du chantier, d'une assurance couvrant cette responsabilité. "
+          "L'assurance dommages-ouvrage est strictement facultative pour les particuliers."
+      ),
       cj=["Art. 1792 Code civil"],
       old="Art. L241-1 à L243-9 (assurance dommages-ouvrage obligatoire et bureau de tarification lourd)",
       surt="Maintien de la sécurité décennale pro et suppression de la dommages-ouvrage obligatoire particuliers."),
     A(22, L2, "Titre I — Réduction au strict socle obligatoire", "Financement du fonds de garantie automobile", "ORDRE_PUBLIC_CONSTITUTION",
-      "L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. Elle est assise sur le montant des primes ou cotisations d'assurance de responsabilité civile automobile obligatoire émises, nettes d'annulations ; son taux, fixé chaque année par arrêté du ministre chargé de l'économie en fonction des besoins de l'organisme, ne peut excéder 1,5 %. Elle est déclarée et versée trimestriellement à l'organisme par chaque entreprise d'assurance ; les sommes non versées à l'échéance portent intérêt au taux légal et sont recouvrées par l'organisme comme une créance civile.",
+      (
+          (
+              "L'organisme mentionné à l'article 18 est financé par une contribution assise sur les primes d'assurance automobile obligatoire, à la charge des entreprises d'assurance. "
+              "Elle est assise sur le montant des primes ou cotisations d'assurance de responsabilité civile automobile obligatoire émises, nettes d'annulations ; "
+              "son taux, fixé chaque année par arrêté du ministre chargé de l'économie en fonction des besoins de l'organisme, ne peut excéder 1,5 %. "
+              "Elle est déclarée et versée trimestriellement à l'organisme par chaque entreprise d'assurance ; "
+              "les sommes non versées à l'échéance portent intérêt au taux légal et sont recouvrées par l'organisme comme une créance civile. "
+              "La mission prévue à la dernière phrase de l'article 18 est financée par une contribution distincte assise, dans les mêmes conditions et limites de taux, sur les primes d'assurance contre les accidents du travail et les maladies professionnelles."
+          )
+      ),
       cj=["Art. 34 Constitution (consentement à l'impôt)"],
       old="Empilement de contributions FGTI, FGAO, Fonds Barnier (12 %), taxe attentats",
       surt="Financement dédié au seul fonds de garantie exigé par l'Union."),
@@ -261,7 +294,12 @@ ARTICLES: list[dict] = [
       old="—",
       surt="Clause de fermeture empêchant la recréation prétorienne ou réglementaire de surtranspositions."),
     A(45, L5, "Titre I — Fermeture, sanctions et abrogation", "Sécurité juridique et non-rétroactivité des contrats en cours", "ORDRE_PUBLIC_CONSTITUTION",
-      "Les contrats en cours à la date d'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales et par les dispositions législatives et réglementaires antérieures, qui leur restent applicables jusqu'à leur première échéance annuelle suivant cette date. Au-delà de cette échéance, la loi nouvelle s'applique. Les sinistres survenus avant l'échéance restent régis par la loi antérieure jusqu'à leur règlement définitif. Les prescriptions en cours sont régies par l'article 2222 du code civil.",
+      (
+          "Les contrats en cours à la date d'entrée en vigueur du présent code demeurent régis par leurs stipulations initiales et par les dispositions législatives et réglementaires antérieures, qui leur restent applicables jusqu'à leur première échéance annuelle suivant cette date. "
+          "Au-delà de cette échéance, la loi nouvelle s'applique. "
+          "Les sinistres survenus avant l'échéance restent régis par la loi antérieure jusqu'à leur règlement définitif. "
+          "Lorsque le présent code réduit un délai de prescription en cours, le nouveau délai court à compter de son entrée en vigueur, sans que la durée totale puisse excéder celle prévue par la loi antérieure."
+      ),
       cj=["Art. 4 et 16 DDHC (Cons. const. : respect des situations légalement acquises et de l'économie des contrats légalement conclus)"],
       old="—",
       surt="Blindage constitutionnel contre toute atteinte rétroactive aux contrats en cours."),
@@ -293,9 +331,21 @@ ARTICLES: list[dict] = [
       old="Intégralité du Code des assurances actuel (2 370 articles, 419 431 mots, 815 contraintes privées, 72 défauts linter)",
       surt="Abrogation intégrale de 2 370 articles au profit d'un code unifié de 52 articles."),
     A(51, L5, "Titre I — Fermeture, sanctions et abrogation", "Continuité inter-codes et organismes", "ORDRE_PUBLIC_MINIMAL",
-      "1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.\n"
-      "2. Le bureau central de tarification exerce la mission prévue à l'article 19. Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel.\n"
-      "3. Les sommes dues au titre des contrats d'assurance sur la vie non réclamées sont, à l'issue d'un délai de dix ans à compter de la connaissance du décès, déposées à la Caisse des dépôts et consignations. Elles y sont tenues à la disposition des bénéficiaires pendant vingt ans.",
+      (
+          "1. "
+          "Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. "
+          "À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. "
+          "Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. "
+          "Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.\n"
+          "2. "
+          "Le bureau central de tarification exerce la mission prévue à l'article 19. "
+          "Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. "
+          "Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel. "
+          "Il en va de même du fonds de garantie des assurances de personnes et du fonds de garantie des victimes des actes de terrorisme et d'autres infractions, qui demeurent régis, y compris pour leurs ressources, par les dispositions antérieures.\n"
+          "3. "
+          "Les sommes dues au titre des contrats d'assurance sur la vie non réclamées sont, à l'issue d'un délai de dix ans à compter de la connaissance du décès, déposées à la Caisse des dépôts et consignations. "
+          "Elles y sont tenues à la disposition des bénéficiaires pendant vingt ans."
+      ),
       cj=["Principe de continuité des services publics", "Loi Eckert 2014-617"],
       old="Renvois inter-codes, BCT, ORIAS, FGAO, contrats en déshérence",
       surt="Continuité opérationnelle sans rupture inter-codes."),

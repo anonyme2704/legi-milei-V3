@@ -524,5 +524,5 @@ SOUPLESSES: list[tuple] = [
     ("S4-83", "32024L1760", r"un intérêt légitime en la matière, puissent engager une procédure de recours",
      "Intérêt légitime : intérêt direct et personnel (2024/1760, art. 26 § 5 et 6)", [105], [r"int[ée]r[êe]t direct et personnel"]),
     ("S4-84", "32026L0470", r"Lorsqu'une société est tenue pour responsable, en vertu du droit national, des dommages causés",
-     "Responsabilité civile de droit commun (2024/1760, art. 29, rédaction 2026/470)", [106], [r"articles 1240 et 1241 du code civil", r"sans pr[ée]somption"]),
+     "Responsabilité civile de droit commun (2024/1760, art. 29, rédaction 2026/470)", [106], [r"article 69 du Code civil minimal", r"sans pr[ée]somption"]),
 ]

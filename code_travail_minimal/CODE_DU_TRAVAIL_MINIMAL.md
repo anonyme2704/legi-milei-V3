@@ -1,10 +1,10 @@
 # Code du travail minimal (V4.2 — 106 articles)
 
 > **Avant (LEGI en vigueur)** : `11,479` articles · `1,048,342` mots (~`79.4` heures de lecture)  
-> **Après (Code minimal)** : **`100` articles** (`-99.08 %`) · **`15,082` mots** (`-98.56 %`, ~`69` minutes de lecture)  
+> **Après (Code minimal)** : **`100` articles** (`-99.08 %`) · **`15,107` mots** (`-98.56 %`, ~`69` minutes de lecture)  
 > **Conformité UE** : **`238/238` exigences satisfaites** (dont `228` ancrées mot pour mot dans le texte officiel de `30` actes de l'Union) · `35` facultés de souplesse UE exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `37/37` tests exécutables · statut **PASS**  
-> **Version V4.2** : `150` amendements depuis la V1.0 (121 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 18 corrections, 9 rattachements de concordance) — voir l'annexe A.
+> **Version V4.2** : `152` amendements depuis la V1.0 (121 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 18 corrections, 9 rattachements de concordance) — voir l'annexe A.
 
 **Principe** : le code reprend toutes les obligations du droit de l'Union et les garanties constitutionnelles. Au-delà, il fait le choix national de laisser au contrat et à l'accord d'entreprise tout ce que ni l'Union ni la Constitution n'imposent, en utilisant les facultés d'allègement que les directives laissent aux États membres. Les allègements de la protection antérieure sont des **choix nationaux de politique de l'emploi et de liberté contractuelle** : ils ne sont ni imposés ni justifiés par la transposition des directives, dont plusieurs interdisent d'invoquer leur mise en œuvre pour réduire la protection (article 100, paragraphe 5). Les mentions « Allègement » qui suivent chaque article décrivent ces choix.
 
@@ -929,14 +929,14 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 - **Plancher UE** : Directive 2008/52/CE (médiation) ; 32000L0078 (art. 9) ; 32006L0054 (art. 17) ; 32023L0970 (art. 14) ; 32019L1937 (art. 21) ; Charte DFUE art. 47
 - **Allègement (choix national)** : Ouverture de la médiation et de l'arbitrage rapide pour désengorger la justice du travail.
 
-#### Article 98 — Juridiction du travail professionnalisée et jugement rapide *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V4.2*
+#### Article 98 — Juridiction du travail professionnalisée et jugement rapide *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V10.4*
 
-Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire présidée dès l'origine par un magistrat professionnel, le cas échéant assisté d'assesseurs échevins. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.  
+Les litiges individuels du travail sont jugés en première instance par une chambre sociale du tribunal judiciaire composée exclusivement de magistrats professionnels. La procédure est écrite, dématérialisée et orientée vers une décision au fond dans un délai cible de six mois.  
 Les contestations portant sur les avis, propositions ou conclusions du médecin du travail, notamment en matière d'inaptitude, sont jugées selon la procédure accélérée au fond sur saisine formée dans un délai de quinze jours devant la chambre sociale du tribunal judiciaire ; le juge peut désigner un médecin inspecteur du travail.
 
 - **Plancher UE** : Charte DFUE art. 47 (droit à un tribunal impartial dans un délai raisonnable) ; 32019L1152 (art. 16) ; 32023L0970 (art. 14) ; 31992L0085 (art. 12)
 - **Constitution / Jurisprudence / OIT** : CEDH art. 6 § 1 (condamnations répétées de la France pour délais excessifs des prud'hommes)
-- **Allègement (choix national)** : Échevinage dès la première instance (comme en Alsace-Moselle et en Allemagne) pour diviser par quatre les délais.
+- **Allègement (choix national)** : Magistrats professionnels dès la première instance ; suppression de la formation paritaire et du départage.
 
 #### Article 99 — Dépénalisation des manquements administratifs et sanctions proportionnées *(`ORDRE_PUBLIC_UE`)* — *modifié en V4.0*
 
@@ -984,7 +984,7 @@ Les contestations portant sur les avis, propositions ou conclusions du médecin 
 
 1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire de l'ancien code du travail est abrogé, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise.  
 2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation. Par exception au paragraphe 1, les dispositions législatives et réglementaires de l'ancien code relatives à ces matières ne sont pas abrogées : elles sont transférées à droit constant, sous réserve des modifications de forme rendues nécessaires, dans le code de la sécurité sociale pour les trois premières et dans le code de l'éducation pour la dernière.  
-3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs.
+3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs. 4. À cette date, les conseils de prud'hommes sont supprimés ; les instances en cours devant eux sont transférées en l'état à la chambre sociale du tribunal judiciaire compétent mentionnée à l'article 98.
 
 - **Constitution / Jurisprudence / OIT** : Principe de sécurité juridique (période transitoire d'adaptation de 12 mois)
 - **Allègement (choix national)** : Abrogation des 11 479 articles actuels, avec clause de sauvegarde des transpositions non reprises.
@@ -1180,6 +1180,8 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 | V4.2 | 75 | Inaptitude médicale constatée | CORRECTION | V4.2 (Stress-test R4) — Procédure accélérée de contestation de l'avis d'inaptitude du médecin du travail dans un délai de quinze jours avec désignation possible d'un médecin inspecteur du travail. |
 | V4.2 | 83 | Suivi médical ciblé sur les seuls postes à risques | CORRECTION | V4.2 (Stress-test R4) — Articulation du suivi médical avec la contestation accélérée des avis du médecin du travail (délai de quinze jours, médecin inspecteur du travail). |
 | V4.2 | 98 | Juridiction du travail professionnalisée et jugement rapide | CORRECTION | V4.2 (Stress-test R4) — Compétence et procédure accélérée au fond en quinze jours pour la contestation des avis du médecin du travail, avec désignation possible d'un médecin inspecteur du travail. |
+| V10.4 | 98 | Juridiction du travail professionnalisée et jugement rapide | COHERENCE | V10.4 : décision de l'auteur (V-04) |
+| V10.4 | 103 | Abrogation de l'ancien code, transferts hors code et entrée en vigueur | COHERENCE | V10.4 : C_travail_social-01 |
 
 ## Annexe B — Matrice de conformité au droit de l'Union (238/238)
 

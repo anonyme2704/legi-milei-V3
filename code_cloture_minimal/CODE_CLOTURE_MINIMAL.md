@@ -1,6 +1,6 @@
-# Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.2 — 37 articles)
+# Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.3 — 38 articles)
 
-- **Remplace** : 1,108 articles (96,000 mots) → **37 articles (1,892 mots)** (`-96.66 %`).
+- **Remplace** : 1,108 articles (96,000 mots) → **38 articles (2,224 mots)** (`-96.57 %`).
 
 ## Livre I — Communes de Nouvelle-Calédonie (808 art. remplacés)
 
@@ -111,7 +111,7 @@ L'inscription au registre national numérique des architectes, tenu par le minis
 ### Article 21 — Recentrage du recours obligatoire à l'architecte
 *Souverain · Allègement construction individuelle*
 
-Au premier alinéa de l'article L. 431-3 du code de l'urbanisme et à l'article 4 de la loi n° 77-2 du 3 janvier 1977, le seuil de cent cinquante mètres carrés est remplacé par celui de deux cent cinquante mètres carrés de surface de plancher. Cette modification vaut pour les personnes physiques construisant pour elles-mêmes une maison individuelle.
+À l'article 4 de la loi n° 77-2 du 3 janvier 1977, le seuil de cent cinquante mètres carrés est remplacé par celui de deux cent cinquante mètres carrés de surface de plancher. Cette dispense s'applique dans les conditions de l'article 26 du Code de la construction et de l'urbanisme minimal.
 
 ### Article 22 — Sécurité aérienne alignée sur le règlement EASA (Règl. UE 2018/1139)
 *UE · Règl. (UE) 2018/1139, art. 1er, 9 & 14 — Remplace 12 art.*
@@ -131,12 +131,12 @@ Les règles économiques, de droits des passagers et d'exploitation aéroportuai
 ### Article 25 — Monopole régalien strict sur la monnaie ayant cours légal
 *UE · Art. 128 TFUE — Remplace 6 art.*
 
-La frappe des pièces en euros ayant cours légal est réalisée pour le compte de l'État par l'établissement public Monnaie de Paris, dans les limites du volume approuvé par la Banque centrale européenne (art. 128 §2 TFUE). L'authentification des pièces est assurée conformément au règlement (UE) n° 1210/2010. La contrefaçon est réprimée par les articles 442-1 à 442-7 du code pénal.
+La frappe des pièces en euros ayant cours légal est réalisée pour le compte de l'État par l'établissement public Monnaie de Paris, dans les limites du volume approuvé par la Banque centrale européenne (art. 128 §2 TFUE). L'authentification des pièces est assurée conformément au règlement (UE) n° 1210/2010. La contrefaçon est réprimée par l'article 53 du Code pénal minimal.
 
 ### Article 26 — Liberté totale de frappe des médailles et jetons privés
 *Souverain · Fin du monopole historique de la Monnaie de Paris*
 
-La fabrication, la vente et l'importation de médailles commémoratives, jetons et objets numismatiques n'ayant pas cours légal sont entièrement libres, dès lors qu'aucune confusion n'est possible avec une monnaie légale ou une décoration officielle. Les infractions aux articles 442-6, 433-14 et 433-15 du code pénal demeurent applicables.
+La fabrication, la vente et l'importation de médailles commémoratives, jetons et objets numismatiques n'ayant pas cours légal sont entièrement libres, dès lors qu'aucune confusion n'est possible avec une monnaie légale ou une décoration officielle. L'usage sans droit d'une décoration ou d'un uniforme et la fabrication d'objets de nature à être acceptés à la place d'une monnaie sont punis par les articles 52 et 53 du Code pénal minimal.
 
 ### Article 27 — Gestion concurrentielle de la Monnaie de Paris
 *Souverain · Neutralité concurrentielle*
@@ -151,7 +151,7 @@ Le domaine public et privé de l'État et des collectivités à Mayotte est rég
 ### Article 29 — Accélération de la sécurisation foncière à Mayotte
 *Souverain · Sortie de l'indivision foncière*
 
-Les parcelles du domaine privé de l'État et des collectivités à Mayotte, ou celles préalablement déclassées dans les conditions de l'article L. 2141-1 du code général de la propriété des personnes publiques, peuvent être cédées à leur valeur vénale à leurs occupants. Ces occupants doivent justifier d'une occupation paisible et d'une construction régulière. L'évacuation des constructions illicites s'opère selon les procédures légales en vigueur.
+Les parcelles du domaine privé de l'État et des collectivités à Mayotte, ou celles préalablement déclassées dans les conditions de l'article 5 du Code général de la propriété des personnes publiques minimal, peuvent être cédées à leur valeur vénale à leurs occupants. Ces occupants doivent justifier d'une occupation paisible et d'une construction régulière. L'évacuation des constructions illicites s'opère selon les procédures légales en vigueur.
 
 ### Article 30 — Zone des cinquante pas géométriques simplifiée
 *Souverain · Clarté littorale outre-mer*
@@ -168,7 +168,7 @@ L'unique article du code disciplinaire et pénal de la marine marchande est abro
 ### Article 32 — Objet du livre IV
 *Souverain · 100 % des 68 codes français modernisés*
 
-Le présent livre organise l'abrogation des codes mentionnés à l'article 34 et la continuité des situations juridiques nées sous leur empire.
+Le présent livre organise l'abrogation des codes mentionnés à l'article 34 et la continuité des situations juridiques nées sous leur empire. Il fixe en outre, à l'article 38, les dispositions communes à l'ensemble des codes minimaux.
 
 ### Article 33 — Protection des droits acquis et situations en cours
 *Constitutionnel · Art. 2 & 16 DDHC*
@@ -183,14 +183,19 @@ Sont abrogés à la date d'entrée en vigueur du présent code : le Code de la L
 ### Article 35 — Entrée en vigueur et décret d'application
 *Souverain · Clôture définitive*
 
-Le présent code entre en vigueur six mois après sa promulgation. Les mesures d'application sont fixées par décret en Conseil d'État.
+Le présent code entre en vigueur six mois après sa promulgation, à l'exception de l'article 38, qui s'applique dès le lendemain de sa publication. Les mesures d'application sont fixées par décret en Conseil d'État.
 
 ### Article 36 — Dévolution de l'Ordre des architectes
 *Souverain · Continuité institutionnelle et sociale*
 
-L'Ordre des architectes et ses conseils régionaux sont dissous six mois après l'entrée en vigueur du présent code. Leurs biens, droits, obligations, archives et procédures disciplinaires en cours sont transférés à l'État. Les contrats de travail sont transférés selon l'article L. 1224-3 du code du travail.
+L'Ordre des architectes et ses conseils régionaux sont dissous six mois après l'entrée en vigueur du présent code. Leurs biens, droits, obligations, archives et procédures disciplinaires en cours sont transférés à l'État. Les contrats de travail sont transférés dans les conditions de l'article 56 du Code du travail minimal.
 
 ### Article 37 — Dispositions transitoires
 *Constitutionnel · Sécurité juridique — Continuité des actes et procédures*
 
 Les actes réglementaires et individuels pris sur le fondement des codes abrogés demeurent en vigueur, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur abrogation expresse. Les procédures administratives, disciplinaires et juridictionnelles engagées avant l'entrée en vigueur du présent code sont poursuivies selon les règles antérieures. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code ou du Code des transports minimal qui ont le même objet. Les ministres intéressés publient, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
+
+### Article 38 — Dispositions communes à l'ensemble des codes minimaux
+*Constitutionnel · Sécurité juridique — Cohérence des renvois, du droit transitoire et des transpositions entre les 50 codes*
+
+I. Dans tout texte législatif ou réglementaire, y compris les codes minimaux, la référence à une disposition abrogée par un code minimal s'entend comme faite à la disposition d'un code minimal qui a le même objet. À défaut de disposition ayant le même objet, la disposition abrogée demeure en vigueur pour les seuls besoins du texte qui s'y réfère, y compris lorsqu'elle définit une notion, une procédure ou une peine. Il n'en va pas ainsi lorsqu'un code minimal supprime, par une disposition autre que son article d'abrogation générale, la règle, l'autorisation, le prélèvement, l'organisme ou l'infraction en cause : la référence est alors sans effet. II. Tant qu'un code minimal n'est pas entré en vigueur, les renvois que lui font les autres codes minimaux s'entendent comme faits aux dispositions en vigueur qu'il remplace. III. Les dispositions antérieures qu'un code minimal maintient expressément en vigueur le demeurent nonobstant l'abrogation prononcée par un autre article ou par un autre code minimal. IV. Les dispositions antérieures nécessaires à l'application d'un acte contraignant de l'Union européenne ou d'un engagement international de la France, et non reprises par un code minimal, demeurent en vigueur jusqu'à l'intervention des textes qui les remplacent, même au-delà du terme fixé par un code minimal et nonobstant le V. V. En cas de contrariété entre deux codes minimaux, la disposition propre à une matière prévaut sur la disposition générale, sous réserve de l'article 43 du Code des relations entre le public et l'administration minimal. VI. Les dispositions d'un code minimal dont aucune date d'entrée en vigueur n'est fixée entrent en vigueur six mois après sa promulgation. VII. Le présent article s'applique dès le lendemain de la publication du présent code. Il ne déroge pas aux dispositions de nature organique.

@@ -1,6 +1,6 @@
 # Code unique des pensions publiques, militaires & marins minimal (V2.0 — 46 articles)
 
-- **Remplace 3 codes LEGI** : 1,472 articles (199,069 mots) → **46 articles (2,129 mots)** (`-96.88 %`).
+- **Remplace 3 codes LEGI** : 1,472 articles (199,069 mots) → **46 articles (2,231 mots)** (`-96.88 %`).
 
 ## Livre I — Égalité devant la retraite, convergence universelle et droits acquis
 
@@ -17,7 +17,7 @@ Pour les agents publics civils, les droits à retraite acquis au titre des servi
 ### Article 3 — Ouverture complète de l'épargne retraite par capitalisation aux agents publics
 *Souplesse libérale · Cohérence Code de la sécurité sociale minimal (compte individuel PEPP/IORP II ; Dir. 2014/50)*
 
-Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP). L'employeur public y verse chaque mois une contribution égale à 5 % des primes et indemnités perçues par l'agent, dans la limite de 20 % de son traitement indiciaire brut ; l'agent peut y effectuer des versements volontaires. Les droits inscrits au compte sont acquis dès le premier versement et sont transférables sans frais, à la demande du titulaire, dans un délai de deux mois. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire.
+Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP). L'employeur public y verse chaque mois une contribution égale à 5 % des primes et indemnités perçues par l'agent, dans la limite de 20 % de son traitement indiciaire brut ; l'agent peut y effectuer des versements volontaires. Les droits inscrits au compte sont acquis dès le premier versement et sont transférables sans frais, à la demande du titulaire, dans un délai de deux mois. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire. Pour les agents civils et les marins relevant du régime universel, cette contribution est remplacée, à compter de la date de convergence prévue à l'article 45, par la cotisation prévue à l'article 27 du Code de la sécurité sociale minimal.
 
 ### Article 4 — Vérité budgétaire et fin de la cotisation employeur fictive de l'État
 *Constitution · Art. 14 & 15 DDHC ; Transparence actuarielle en loi de finances*
@@ -154,7 +154,7 @@ Les allocations attachées aux décorations militaires attribuées pour faits de
 ### Article 30 — Recours juridictionnel prioritaire pour tout litige de pension
 *Constitution · Art. 16 DDHC ; Art. 64 Const.*
 
-Les litiges relatifs aux pensions de retraite et d'invalidité sont jugés selon une procédure prioritaire. Le juge peut ordonner une expertise médicale, dont les frais sont avancés par l'État.
+Les litiges relatifs aux pensions de retraite et d'invalidité régies par le présent code relèvent de la juridiction administrative, saisie dans un délai de deux mois, et sont jugés selon une procédure prioritaire. Le juge peut ordonner une expertise médicale, dont les frais sont avancés par l'État.
 
 ## Livre III — Gouvernance, transparence et lutte anti-fraude
 
@@ -181,7 +181,7 @@ Sont supprimées les commissions consultatives dont la liste est fixée par déc
 ### Article 35 — Recouvrement loyal et proportionné des trop-perçus
 *Constitution · Droit à l'erreur de bonne foi ; Prescription biennale*
 
-L'action en répétition des sommes indûment versées se prescrit par deux ans à compter du premier versement indu, et par cinq ans en cas de fraude. Hors fraude, les retenues ne peuvent excéder la quotité saisissable prévue par le code du travail.
+L'action en répétition des sommes indûment versées se prescrit par deux ans à compter du premier versement indu, et par cinq ans en cas de fraude. Hors fraude, les retenues ne peuvent excéder la quotité saisissable prévue par le Code des procédures civiles d'exécution minimal.
 
 ### Article 36 — Déchéance du droit à pension publique limitée aux crimes de trahison ou terrorisme
 *Constitution · Art. 8 DDHC ; Protection des ayants droit*
@@ -213,7 +213,7 @@ Aucune disposition du présent code ne réduit le montant des pensions liquidée
 ### Article 41 — Catégorie active et prévention de l'usure professionnelle
 *Constitution · Art. 6 DDHC ; Maintien des droits de la catégorie active et critères objectifs futurs*
 
-I. Les agents titulaires d'un emploi classé en catégorie active à la date d'entrée en vigueur de la convergence prévue à l'article 45 conservent, pour l'ensemble de leur carrière, l'âge d'ouverture des droits et les conditions de durée de services qui lui sont attachés. II. Pour les agents recrutés après cette date, les risques particuliers et les fatigues exceptionnelles sont pris en compte par le dispositif de prévention de l'usure professionnelle du régime universel. La liste des emplois concernés est fixée par décret en Conseil d'État au vu de critères d'exposition objectivement mesurables.
+I. Les agents titulaires d'un emploi classé en catégorie active à la date d'entrée en vigueur de la convergence prévue à l'article 45 conservent, pour l'ensemble de leur carrière, l'âge d'ouverture des droits et les conditions de durée de services qui lui sont attachés. II. Pour les agents recrutés après cette date, les risques particuliers et les fatigues exceptionnelles sont pris en compte par le dispositif de prévention de l'usure professionnelle du régime universel prévu à l'article 34 du Code de la sécurité sociale minimal. La liste des emplois concernés est fixée par décret en Conseil d'État au vu de critères d'exposition objectivement mesurables.
 
 ### Article 42 — Évaluation triennale de la convergence et des délais de prise en charge des blessés
 *Souplesse libérale · Pilotage par la rapidité et l'équilibre financier*
@@ -233,7 +233,7 @@ Les 1 180 articles du Code des pensions militaires d'invalidité et des victimes
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Convergence au 1er janvier de la deuxième année suivant la promulgation*
 
-Les mesures d'accélération en faveur des blessés (articles 17 à 21 et 28) et le cumul emploi-retraite (article 6) entrent en vigueur six mois après la promulgation. La convergence des droits futurs s'applique aux services accomplis à compter du 1er janvier de la deuxième année suivant celle de la promulgation.
+Les mesures d'accélération en faveur des blessés (articles 17 à 21 et 28) et le cumul emploi-retraite (article 6) entrent en vigueur six mois après la promulgation. La convergence des droits futurs s'applique aux services accomplis à compter du 1er janvier de la deuxième année suivant celle de la promulgation. Les autres dispositions du présent code, y compris l'article 44, entrent en vigueur six mois après la promulgation ; cette date est la date d'entrée en vigueur du présent code.
 
 ### Article 46 — Droit transitoire et survie des textes abrogés pour les droits acquis
 *Constitution · Art. 16 DDHC ; Art. 34 Const. ; Sécurité juridique*

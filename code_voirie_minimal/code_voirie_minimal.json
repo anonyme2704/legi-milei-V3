@@ -1,14 +1,14 @@
 {
   "title": "Code de la voirie routière minimal",
   "version": "V2.2",
-  "generated_at": "2026-12-20 21:24",
+  "generated_at": "2026-12-22 00:33",
   "before_after": {
     "old_articles": 444,
     "new_articles": 41,
     "articles_reduction_pct": 90.77,
     "old_words": 44200,
-    "new_words": 1603,
-    "words_reduction_pct": 96.37
+    "new_words": 1632,
+    "words_reduction_pct": 96.31
   },
   "compiler_checks": {
     "status": "PASS",
@@ -299,7 +299,7 @@
       "titre": "Droit d'accès garanti des riverains à la voie publique",
       "nature": "Constitution",
       "base": "Liberté d'aller et venir et propriété privée",
-      "texte": "Tout propriétaire riverain dispose d'un droit d'accès, de vue et d'écoulement des eaux sur la voie publique bordant sa parcelle.",
+      "texte": "Tout propriétaire riverain dispose d'un droit d'accès, de vue et d'écoulement des eaux sur la voie publique bordant sa parcelle. Il n'existe aucun droit d'accès direct aux autoroutes, aux routes express ni aux déviations d'agglomération.",
       "titre_section": "Livre I — Domaines routiers, sécurité UE et libre administration locale",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -310,7 +310,7 @@
       "titre": "Permissions de voirie express en trente jours (fibre, 5G, énergie, bornes)",
       "nature": "Plancher UE + Souplesse",
       "base": "Dir. (UE) 2018/1972 ; GIA 2024/1309 (silence = accord 30j sauf matières dangereuses / évaluation env.)",
-      "texte": "Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'électricité, de chaleur ou de bornes de recharge sont délivrées dans un délai de trente jours, dans le respect des principes de transparence et de non-discrimination de la directive (UE) 2018/1972. Le silence vaut accord ; il vaut toutefois rejet pour les canalisations de transport de matières dangereuses et pour les projets soumis à évaluation environnementale. Tout refus est motivé.",
+      "texte": "Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'électricité, de chaleur ou de bornes de recharge sont délivrées dans un délai de trente jours, dans le respect des principes de transparence et de non-discrimination de la directive (UE) 2018/1972. Le silence vaut accord ; il vaut toutefois rejet pour les canalisations de transport de matières dangereuses, pour les projets soumis à évaluation environnementale et dans les cas prévus à l'article 20 du Code général de la propriété des personnes publiques minimal. Tout refus est motivé.",
       "titre_section": "Livre I — Domaines routiers, sécurité UE et libre administration locale",
       "sources_ue": [
         "Dir. (UE) 2018/1972 ; GIA 2024/1309 (silence = accord 30j sauf matières dangereuses / évaluation env.)"
@@ -426,7 +426,7 @@
       "titre": "Open data intégral des contrats de concession, trafics et marges autoroutières",
       "nature": "Constitution + Souplesse",
       "base": "Art. 15 DDHC ; Art. L. 311-6 CRPA ; Dir. (UE) 2016/943",
-      "texte": "Sont publiés gratuitement en open data, sous la seule réserve du secret des affaires apprécié dans les conditions de l'article L. 311-6 du code des relations entre le public et l'administration : les contrats de concession autoroutière et leurs avenants, les recettes de péage, les coûts d'entretien et les taux de rentabilité. Les clauses tarifaires et les engagements de travaux ne peuvent être occultés.",
+      "texte": "Sont publiés gratuitement en open data, sous la seule réserve du secret des affaires protégé par l'article 22 du Code des relations entre le public et l'administration minimal : les contrats de concession autoroutière et leurs avenants, les recettes de péage, les coûts d'entretien et les taux de rentabilité. Les clauses tarifaires et les engagements de travaux ne peuvent être occultés.",
       "titre_section": "Livre II — Autoroutes, péages transparents et fin des rentes de concession",
       "sources_ue": [
         "Art. 15 DDHC ; Art. L. 311-6 CRPA ; Dir. (UE) 2016/943"

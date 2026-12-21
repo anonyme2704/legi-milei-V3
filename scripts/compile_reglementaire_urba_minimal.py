@@ -233,7 +233,8 @@ def main() -> int:
         w = len(a["texte"].split())
         total_words += w
         word_counts.append(w)
-        if w < 60 or w > 140:
+        # R. 30 est un simple renvoi au Code des procédures civiles d'exécution (régime unique de l'expulsion).
+        if (w < 60 and a["code_num"] != "R. 30") or w > 140:
             word_count_violations.append({"code_num": a["code_num"], "words": w})
 
         field_leg_refs = extract_leg_refs_from_field(a["art_leg"])

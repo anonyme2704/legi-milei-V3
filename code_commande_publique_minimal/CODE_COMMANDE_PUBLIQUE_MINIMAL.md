@@ -1,7 +1,7 @@
 # Code de la commande publique minimal (V2.1 — 56 articles)
 
 > **Avant (LEGI)** : `1,790` articles · `148,890` mots  
-> **Après (Code minimal)** : **`56` articles** (`-96.87 %`) · **`4,622` mots** (`-96.9 %`)  
+> **Après (Code minimal)** : **`56` articles** (`-96.87 %`) · **`4,737` mots** (`-96.82 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 6, 14, 16 DDHC ; CC 2003-473 DC & 2020-807 DC ; Art. 34 & 72 Const.)
 
@@ -95,7 +95,7 @@ En dessous des seuils européens mentionnés à l'article 12, l'acheteur défini
 
 ### Article 15 — Procédures formalisées européennes *(`UE`)*
 
-Au-dessus des seuils européens, l'acheteur attribue le marché selon l'une des procédures suivantes, publiée au Journal officiel de l'Union européenne : 1° la procédure ouverte, dans laquelle tout opérateur économique intéressé peut soumettre une offre ; 2° la procédure restreinte, dans laquelle seuls les candidats sélectionnés après avis d'appel à la concurrence sont invités à soumettre une offre ; 3° la procédure concurrentielle avec négociation ou le dialogue compétitif, lorsque le besoin comporte des solutions d'adaptation, de conception, d'innovation ou une complexité technique, juridique ou financière ; 4° le partenariat d'innovation pour le développement et l'acquisition de produits, services ou travaux innovants.
+Au-dessus des seuils européens, l'acheteur attribue le marché selon l'une des procédures suivantes, publiée au Journal officiel de l'Union européenne : 1° la procédure ouverte, dans laquelle tout opérateur économique intéressé peut soumettre une offre ; 2° la procédure restreinte, dans laquelle seuls les candidats sélectionnés après avis d'appel à la concurrence sont invités à soumettre une offre ; 3° la procédure concurrentielle avec négociation ou le dialogue compétitif, lorsque le besoin comporte des solutions d'adaptation, de conception, d'innovation ou une complexité technique, juridique ou financière ; 4° le partenariat d'innovation pour le développement et l'acquisition de produits, services ou travaux innovants. Par exception, les marchés de services sociaux et d'autres services spécifiques énumérés à l'annexe XIV de la directive 2014/24/UE sont passés, au-dessus du seuil qui leur est propre, selon une procédure librement définie par l'acheteur dans le respect de la transparence et de l'égalité de traitement, après publication d'un avis de marché ou de préinformation et suivie d'un avis d'attribution.
 
 - **Base** : Art. 26 à 31 dir. 2014/24/UE
 
@@ -125,7 +125,7 @@ Au stade de la candidature, l'acheteur accepte le document unique de marché eur
 
 ### Article 20 — Motifs d'exclusion obligatoires et facultatifs *(`UE`)*
 
-Est exclu de la participation à un marché public tout opérateur ayant fait l'objet d'une condamnation définitive pour participation à une organisation criminelle, corruption, fraude portant atteinte aux intérêts financiers de l'Union, infraction terroriste, blanchiment de capitaux ou traite des êtres humains, ou manquant à ses obligations définitivement constatées de paiement d'impôts ou de cotisations sociales, conformément aux motifs d'exclusion de l'article 57 de la directive 2014/24/UE. L'acheteur peut en outre exclure un opérateur en état d'insolvabilité non autorisé à poursuivre son activité, coupable de faute professionnelle grave, d'entente anticoncurrentielle, de conflit d'intérêts non remédiable, de défaillance majeure et persistante dans l'exécution d'un marché antérieur, ou de manquement, démontré par tout moyen approprié, aux obligations mentionnées au second alinéa de l'article 8.
+Est exclu de la participation à un marché public tout opérateur ayant fait l'objet d'une condamnation définitive pour participation à une organisation criminelle, corruption, fraude portant atteinte aux intérêts financiers de l'Union, infraction terroriste, blanchiment de capitaux, financement du terrorisme, travail des enfants ou traite des êtres humains, ou manquant à ses obligations définitivement constatées de paiement d'impôts ou de cotisations sociales, conformément aux motifs d'exclusion de l'article 57 de la directive 2014/24/UE. L'acheteur peut en outre exclure un opérateur en état d'insolvabilité non autorisé à poursuivre son activité, coupable de faute professionnelle grave, d'entente anticoncurrentielle, de conflit d'intérêts non remédiable, de défaillance majeure et persistante dans l'exécution d'un marché antérieur, ou de manquement, démontré par tout moyen approprié, aux obligations environnementales, sociales et de droit du travail mentionnées à l'article 8. Lorsque sa durée n'est pas fixée par un jugement définitif, l'exclusion ne peut excéder cinq ans à compter de la condamnation définitive ni, dans les cas prévus à la deuxième phrase, trois ans à compter de l'événement qui la motive.
 
 - **Base** : Art. 57 dir. 2014/24/UE (renvoi corrigé de la coquille art. 55 JOUE FR)
 
@@ -149,7 +149,7 @@ Le marché est attribué sur la base de l'offre économiquement la plus avantage
 
 ### Article 24 — Offres anormalement basses *(`UE`)*
 
-Lorsque des offres apparaissent anormalement basses par rapport aux prestations, l'acheteur exige de l'opérateur économique qu'il explique le prix ou les coûts proposés. Il ne peut rejeter l'offre que si les éléments fournis n'expliquent pas de manière satisfaisante le bas niveau du prix ou des coûts, ou s'il établit qu'elle résulte d'une aide d'État illégale. Il la rejette lorsqu'il établit que le prix anormalement bas résulte d'un manquement aux obligations mentionnées au second alinéa de l'article 8.
+Lorsque des offres apparaissent anormalement basses par rapport aux prestations, l'acheteur exige de l'opérateur économique qu'il explique le prix ou les coûts proposés. Il ne peut rejeter l'offre que si les éléments fournis n'expliquent pas de manière satisfaisante le bas niveau du prix ou des coûts, ou s'il établit qu'elle résulte d'une aide d'État illégale. Il la rejette lorsqu'il établit que le prix anormalement bas résulte d'un manquement aux obligations environnementales, sociales et de droit du travail mentionnées à l'article 8.
 
 - **Base** : Art. 69 dir. 2014/24/UE
 
@@ -223,7 +223,7 @@ L'acheteur public peut résilier unilatéralement le contrat pour un motif d'int
 
 ### Article 36 — Règlement amiable et liberté de recourir à l'arbitrage *(`Souplesse libérale`)*
 
-Par dérogation à l'article 2060 du code civil, les parties à un marché public ou à un contrat de concession, y compris les personnes publiques, peuvent recourir à la conciliation, à la médiation, à la transaction ou à l'arbitrage pour régler tout différend relatif à l'exécution ou au règlement financier du contrat, sans autorisation préalable ; elles peuvent stipuler à cette fin une clause compromissoire dans le contrat. La sentence rendue sur un contrat administratif demeure soumise, pour son exécution en France, au contrôle de la juridiction administrative quant au respect des règles impératives du droit public.
+Par dérogation à l'article 68 du Code civil minimal, les parties à un marché public ou à un contrat de concession, y compris les personnes publiques, peuvent recourir à la conciliation, à la médiation, à la transaction ou à l'arbitrage pour régler tout différend relatif à l'exécution ou au règlement financier du contrat, sans autorisation préalable ; elles peuvent stipuler à cette fin une clause compromissoire dans le contrat. La sentence rendue sur un contrat administratif demeure soumise, pour son exécution en France, au contrôle de la juridiction administrative quant au respect des règles impératives du droit public.
 
 - **Base** : Suppression des restrictions nationales à l'arbitrage public
 

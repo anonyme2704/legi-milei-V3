@@ -94,10 +94,19 @@ ARTICLES: list[dict] = [
       surt="Choix national : liberté statutaire des décisions collectives ; règles supplétives simples ; participation à distance et assemblée dématérialisée de droit ; suppression des formalités légales de convocation (lettre recommandée, annonce légale) et des quorums légaux."),
 
     A(42, L3, T31, "Résultat et distributions (sociétés fermées)", "ORDRE_PUBLIC_MINIMAL",
-      "1. Le présent article s'applique aux sociétés autres que la SA et la SE.\n"
-      "2. Les associés décident l'affectation du résultat et des réserves ainsi que la distribution de dividendes, d'acomptes sur dividendes et de réserves, dans les conditions prévues par les statuts. Aucune réserve légale n'est obligatoire.\n"
-      "3. Une distribution n'est soumise qu'au respect des statuts et à l'interdiction de la fraude aux droits des créanciers, sanctionnée selon le droit commun ; l'associé qui a reçu une distribution en connaissance de la fraude la restitue.\n"
-      "4. Les statuts peuvent stipuler un dividende prioritaire, un intérêt fixe ou une répartition non proportionnelle aux apports, sous réserve des règles du code civil relatives aux clauses léonines.",
+      (
+          "1. "
+          "Le présent article s'applique aux sociétés autres que la SA et la SE.\n"
+          "2. "
+          "Les associés décident l'affectation du résultat et des réserves ainsi que la distribution de dividendes, d'acomptes sur dividendes et de réserves, dans les conditions prévues par les statuts. "
+          "Aucune réserve légale n'est obligatoire.\n"
+          "3. "
+          "Une distribution n'est soumise qu'au respect des statuts et à l'interdiction de la fraude aux droits des créanciers, sanctionnée selon le droit commun ; "
+          "l'associé qui a reçu une distribution en connaissance de la fraude la restitue.\n"
+          "4. "
+          "Les statuts peuvent stipuler un dividende prioritaire, un intérêt fixe ou une répartition non proportionnelle aux apports, mais non attribuer à un associé la totalité du profit ou des pertes, ni l'exclure totalement du profit ou des pertes ; "
+          "la stipulation contraire est réputée non écrite."
+      ),
       old="L. 232-10 à L. 232-20, en tant qu'ils s'appliquent à ces sociétés ; R. 232-17",
       surt="Choix national : pour la SARL, la SAS, la SCA, la SNC et la SCS, plus de réserve légale, de règle d'actif net ni de notion de dividende fictif ; les distributions ne sont limitées que par la fraude (l'article 56 de la directive 2017/1132 ne vise que la SA)."),
 

@@ -1,6 +1,6 @@
 # Code forestier minimal (V2.1 — 46 articles)
 
-- **Remplace** : 1,367 articles (129,117 mots) → **46 articles (1,948 mots)** (`-96.63 %`).
+- **Remplace** : 1,367 articles (129,117 mots) → **46 articles (1,996 mots)** (`-96.63 %`).
 
 ## Livre I — Propriété forestière libérée et gestion sylvicole
 
@@ -17,7 +17,7 @@ L'obligation d'établir un plan simple de gestion (PSG) est réservée aux propr
 ### Article 3 — Silence vaut accord en soixante jours pour les PSG > 100 ha
 *Souplesse libérale · Fin des délais d'agrément CRPF de 12 mois*
 
-Les plans simples de gestion des propriétés supérieures à cent hectares sont déposés par voie numérique. L'absence d'opposition motivée dans un délai de soixante jours à compter de la réception du dossier complet vaut approbation ; le dossier est réputé complet si l'administration n'a pas signalé les pièces manquantes dans les quinze jours de son dépôt. Cette approbation implicite ne peut être retirée que pour illégalité, dans le délai prévu à l'article L. 242-1 du code des relations entre le public et l'administration.
+Les plans simples de gestion des propriétés supérieures à cent hectares sont déposés par voie numérique. L'absence d'opposition motivée dans un délai de soixante jours à compter de la réception du dossier complet vaut approbation ; le dossier est réputé complet si l'administration n'a pas signalé les pièces manquantes dans les quinze jours de son dépôt. Cette approbation implicite ne peut être retirée que pour illégalité, dans le délai prévu à l'article 13 du Code des relations entre le public et l'administration minimal.
 
 ### Article 4 — Liberté des coupes sanitaires, d'éclaircie et d'entretien
 *Souplesse libérale · Réactivité indispensable face aux scolytes, sécheresses et tempêtes*
@@ -32,7 +32,7 @@ Le propriétaire choisit librement les essences forestières de renouvellement a
 ### Article 6 — Défrichement simplifié, examen au cas par cas et Natura 2000
 *Souplesse libérale · Compensations proportionnées limitées aux massifs > 10 ha ; Dir. 2011/92/UE*
 
-I. Constitue un défrichement toute opération volontaire ayant pour effet de détruire l'état boisé d'un terrain et de mettre fin à sa destination forestière. II. Est soumis à autorisation le défrichement portant sur plus de deux hectares dans un massif boisé de plus de dix hectares, ainsi que tout défrichement situé dans un site Natura 2000. Sont exemptés, hors site Natura 2000, les boisements de moins de dix hectares, les accrus naturels de moins de trente ans sur terres agricoles, et les projets de logement ou d'énergie situés en zone constructible ou autorisée. III. Le défrichement soumis à autorisation fait l'objet d'un examen au cas par cas au titre de l'article L. 122-1 du code de l'environnement. Sans préjudice des exemptions d'autorisation prévues au II, tout défrichement susceptible d'avoir des incidences notables sur l'environnement, notamment en raison de sa localisation ou de ses effets cumulés, demeure soumis à l'examen au cas par cas prévu par la directive 2011/92/UE. L'autorisation est délivrée dans un délai de soixante jours à compter de la réception du dossier complet, apprécié comme à l'article 3, et le silence vaut accord, sauf lorsqu'une évaluation environnementale ou une évaluation des incidences Natura 2000 est requise. Dans ce cas, le silence vaut rejet.
+I. Constitue un défrichement toute opération volontaire ayant pour effet de détruire l'état boisé d'un terrain et de mettre fin à sa destination forestière. II. Est soumis à autorisation le défrichement portant sur plus de deux hectares dans un massif boisé de plus de dix hectares, ainsi que tout défrichement situé dans un site Natura 2000. Sont exemptés, hors site Natura 2000, les boisements de moins de dix hectares, les accrus naturels de moins de trente ans sur terres agricoles, et les projets de logement ou d'énergie situés en zone constructible ou autorisée. III. Le défrichement soumis à autorisation fait l'objet d'un examen au cas par cas au titre de l'article 5 du Code de l'environnement minimal. Sans préjudice des exemptions d'autorisation prévues au II, tout défrichement susceptible d'avoir des incidences notables sur l'environnement, notamment en raison de sa localisation ou de ses effets cumulés, demeure soumis à l'examen au cas par cas prévu par la directive 2011/92/UE. L'autorisation est délivrée dans un délai de soixante jours à compter de la réception du dossier complet, apprécié comme à l'article 3, et le silence vaut accord, sauf lorsqu'une évaluation environnementale ou une évaluation des incidences Natura 2000 est requise. Dans ce cas, le silence vaut rejet. L'autorisation est délivrée par le préfet ; elle ne peut être refusée que pour un motif énuméré à l'article L. 341-5 du code forestier antérieur, maintenu en vigueur par l'article 44.
 
 ### Article 7 — Abrogation du droit de préférence et de préemption forestier de l'État et des communes
 *Souplesse libérale · Fluidité du marché foncier forestier et regroupement volontaire des parcelles*
@@ -47,7 +47,7 @@ Les propriétaires privés et publics vendent leurs coupes de bois de gré à gr
 ### Article 9 — Respect de la propriété privée face à la fréquentation du public
 *Constitution · Art. 17 DDHC ; Art. 4 DDHC ; Responsabilité pour faute*
 
-L'accès du public en forêt privée s'effectue aux risques et périls du promeneur. La responsabilité du propriétaire ne peut être engagée sur le fondement du premier alinéa de l'article 1242 du code civil pour la chute naturelle d'un arbre ou d'une branche. Elle demeure engagée pour faute, dans les conditions des articles 1240 et 1241 du code civil et de l'article 121-3 du code pénal.
+L'accès du public en forêt privée s'effectue aux risques et périls du promeneur. La responsabilité du propriétaire ne peut être engagée sur le fondement de l'article 70 du Code civil minimal pour la chute naturelle d'un arbre ou d'une branche. Elle demeure engagée pour faute, dans les conditions de l'article 69 du Code civil minimal et de l'article 5 du Code pénal minimal.
 
 ### Article 10 — Valorisation libre des crédits carbone forestiers volontaires
 *Souplesse libérale · Rémunération privée de la séquestration carbone par le marché*
@@ -126,12 +126,12 @@ La création et l'entretien des pistes de défense des forêts contre l'incendie
 ### Article 24 — Obligations légales de débroussaillement (OLD) ciblées et claires
 *Ordre public minimal · Protection des habitations en zones à risque feu avéré (50 m)*
 
-I. Dans les communes classées à risque d'incendie par arrêté préfectoral, tout propriétaire d'une construction débroussaille sur un rayon de cinquante mètres autour de celle-ci, y compris sur les fonds voisins. Le propriétaire voisin ne peut s'opposer à l'accès. Il conserve la propriété des bois coupés. II. En cas d'inexécution, le maire met en demeure l'obligé. Faute d'exécution dans un délai d'un mois, le maire fait procéder d'office aux travaux aux frais de l'obligé et peut prononcer une amende administrative proportionnée à la gravité du manquement, dans la limite de 30 € par mètre carré non débroussaillé. III. Les travaux sont dispensés de formalité préalable, sous réserve de l'article 46.
+I. Dans les communes classées à risque d'incendie par arrêté préfectoral, tout propriétaire d'une construction située à moins de deux cents mètres de bois ou de forêts débroussaille sur un rayon de cinquante mètres autour de celle-ci, y compris sur les fonds voisins. Le propriétaire voisin ne peut s'opposer à l'accès. Il conserve la propriété des bois coupés. II. En cas d'inexécution, le maire met en demeure l'obligé. Faute d'exécution dans un délai d'un mois, le maire fait procéder d'office aux travaux aux frais de l'obligé et peut prononcer une amende administrative proportionnée à la gravité du manquement, dans la limite de 30 € par mètre carré non débroussaillé. III. Les travaux sont dispensés de formalité préalable, sous réserve de l'article 46.
 
 ### Article 25 — Répression pénale exemplaire des incendiaires
 *Ordre public minimal · Art. 322-6 Code pénal ; Réparation du préjudice écologique*
 
-L'incendie volontaire de bois et forêts est puni des peines prévues au deuxième alinéa de l'article 322-6 du code pénal. Le fait de porter ou d'allumer du feu en forêt pendant une période de risque extrême déclarée par le préfet est puni de deux ans d'emprisonnement et de 30 000 € d'amende. Le juge ordonne la réparation du préjudice écologique selon les articles 1246 à 1252 du code civil.
+L'incendie volontaire de bois et forêts est puni des peines prévues en cas d'incendie à l'article 50 du Code pénal minimal. Le fait de porter ou d'allumer du feu en forêt pendant une période de risque extrême déclarée par le préfet est puni de deux ans d'emprisonnement et de 30 000 € d'amende. Le juge ordonne la réparation du préjudice écologique selon l'article 72 du Code civil minimal.
 
 ### Article 26 — Application stricte du règlement UE déforestation (EUDR 2023/1115) sans surcouche
 *Plancher UE · Règl. (UE) 2023/1115 (EUDR — zéro déforestation)*
@@ -141,7 +141,7 @@ Conformément au règlement (UE) 2023/1115, les opérateurs mettant du bois sur 
 ### Article 27 — Traçabilité du bois légal (Règl. UE 995/2010 — RBUE)
 *Plancher UE · Règl. (UE) 995/2010 (Bois récolté illégalement)*
 
-Conformément au règlement (UE) n° 995/2010, la mise sur le marché de bois issu d'une récolte illégale est interdite et les contrôles portent strictement sur les obligations prévues par le droit européen.
+Conformément au règlement (UE) n° 995/2010, tant qu'il demeure applicable en vertu de l'article 37 du règlement (UE) 2023/1115, la mise sur le marché de bois issu d'une récolte illégale est interdite et les contrôles portent strictement sur les obligations prévues par le droit européen.
 
 ### Article 28 — Liberté de valorisation de la biomasse bois et des résidus sylvicoles
 *Souplesse libérale · Chauffage bois et énergies renouvelables locales ; Art. 29 Dir. 2018/2001*
@@ -166,12 +166,12 @@ Les cartes d'inventaire forestier, d'aléa incendie et de desserte sont publiée
 ### Article 32 — Sanctions graduées et dépénalisation des infractions mineures
 *Constitution + Souplesse · Art. 8 DDHC ; Légalité des délits et des peines*
 
-Les manquements aux obligations déclaratives du présent code font l'objet d'une mise en demeure. En cas de persistance, ils sont punis de l'amende prévue pour les contraventions de la 5e classe. Le défrichement sans autorisation requise est puni d'une amende de 150 € par mètre carré défriché. Le juge peut ordonner le rétablissement des lieux en état boisé, sous astreinte. Le vol de bois est réprimé par les articles 311-1 et suivants du code pénal.
+Les manquements aux obligations déclaratives du présent code font l'objet d'une mise en demeure. En cas de persistance, ils sont punis de l'amende prévue pour les contraventions de la 5e classe. Le défrichement sans autorisation requise est puni d'une amende de 150 € par mètre carré défriché. Le juge peut ordonner le rétablissement des lieux en état boisé, sous astreinte. Le vol de bois est réprimé par l'article 43 du Code pénal minimal.
 
 ### Article 33 — Police forestière et agents habilités
 *Ordre public minimal · OPJ, inspecteurs de l'environnement et agents ONF assermentés*
 
-Les infractions au présent code sont recherchées et constatées par les officiers et agents de police judiciaire, par les inspecteurs de l'environnement mentionnés à l'article L. 172-1 du code de l'environnement et par les agents de l'Office national des forêts commissionnés et assermentés. Ces agents disposent des pouvoirs prévus aux articles L. 172-4 à L. 172-17 du même code, sous l'autorité du procureur de la République.
+Les infractions au présent code sont recherchées et constatées par les officiers et agents de police judiciaire, par les inspecteurs de l'environnement mentionnés à l'article 42 du Code de l'environnement minimal et par les agents de l'Office national des forêts commissionnés et assermentés. Ces agents disposent des pouvoirs que maintient le même article, sous l'autorité du procureur de la République.
 
 ### Article 34 — Guichet numérique unique forestier
 *Souplesse libérale · Règle Dites-le nous une fois*
@@ -228,7 +228,7 @@ Les communes disposent librement des recettes tirées de la gestion de leurs for
 ### Article 44 — Abrogation du Code forestier antérieur et dispositions maintenues
 *Souplesse libérale · Simplification radicale : 1 367 articles (129 117 mots) -> 46 articles*
 
-I. Les articles législatifs et réglementaires du code forestier antérieur sont abrogés, à l'exception : des articles L. 221-1 à L. 221-8 (Office national des forêts) ; des articles L. 321-1 à L. 321-12 (Centre national de la propriété forestière), sous réserve de l'article 17 ; des articles L. 341-6 et L. 341-7 (mesures compensatoires et conditions de l'autorisation de défrichement), ainsi que des dispositions réglementaires prises pour l'application de ces articles, jusqu'à leur remplacement. II. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de la forêt publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
+I. Les articles législatifs et réglementaires du code forestier antérieur sont abrogés, à l'exception : des articles L. 221-1 à L. 221-8 (Office national des forêts) ; des articles L. 321-1 à L. 321-12 (Centre national de la propriété forestière), sous réserve de l'article 17 ; des articles L. 341-5 à L. 341-7 (motifs de refus, mesures compensatoires et conditions de l'autorisation de défrichement), ainsi que des dispositions réglementaires prises pour l'application de ces articles, jusqu'à leur remplacement. II. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de la forêt publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
 
 ### Article 45 — Entrée en vigueur et dispositions transitoires
 *Souplesse libérale · Application sous 6 mois et continuité des procédures*
@@ -238,4 +238,4 @@ Le présent code entre en vigueur six mois après sa promulgation. Les demandes 
 ### Article 46 — Sites Natura 2000 et évaluation des incidences
 *Plancher UE · Dir. 92/43/CEE (Habitats), art. 6 § 3 ; Art. L. 414-4 Code de l'environnement*
 
-Les défrichements, pistes, travaux DFCI et débroussaillements prévus aux articles 6, 12, 23 et 24, lorsqu'ils sont situés dans un site Natura 2000 ou susceptibles de l'affecter de manière significative, font l'objet de l'évaluation des incidences prévue à l'article L. 414-4 du code de l'environnement. Ils peuvent également être conformes à une charte ou à un document d'objectifs valant évaluation.
+Les défrichements, pistes, travaux DFCI et débroussaillements prévus aux articles 6, 12, 23 et 24, lorsqu'ils sont situés dans un site Natura 2000 ou susceptibles de l'affecter de manière significative, font l'objet de l'évaluation des incidences prévue à l'article 36 du Code de l'environnement minimal. Ils peuvent également être conformes à une charte ou à un document d'objectifs valant évaluation.

@@ -1,15 +1,15 @@
 # Partie réglementaire minimale du Code général des impôts & procédures fiscales (R. 1 à R. 35)
 
-> Généré automatiquement le 2026-12-20 21:19:36 — Statut compilateur : **PASS**
+> Généré automatiquement le 2026-12-22 00:36:26 — Statut compilateur : **PASS**
 
 ## Synthèse comparative
 
 | Indicateur | Ancien CGI Annexes I–IV + LPF (R/D/A) | Partie réglementaire minimale | Variation |
 |---|---:|---:|---:|
 | Nombre d'articles réglementaires | 2 704 | 35 | **-98.71 %** |
-| Nombre de mots (partie réglementaire) | — | 4 004 | **~114.4 mots/art.** |
+| Nombre de mots (partie réglementaire) | — | 3 975 | **~113.6 mots/art.** |
 | Renvois législatifs vérifiés (`Art. 1..63`) | — | 78 (0 cassé) | **100 % valides** |
-| Renvois internes vérifiés (`R. 1..35`) | — | 34 (0 cassé) | **100 % valides** |
+| Renvois internes vérifiés (`R. 1..35`) | — | 33 (0 cassé) | **100 % valides** |
 | Tests opérationnels réussis | — | 8/8 | **100 % PASS** |
 
 ## Tests opérationnels vérifiés
@@ -22,8 +22,8 @@
 | `OP-04` | Application directe Mère-Fille, Intérêts-Redevances, Fusions, ATAD & Pilier 2 (R. 10–R. 13) | **PASS** | Application directe des 5 directives UE fiscales et conventions bilatérales sans formulaires papier redondants. |
 | `OP-05` | TVA : déclaration unique, franchise PME 85 k€ et remboursement 30 j (R. 15, R. 16) | **PASS** | Déclaration périodique unique mensuelle/trimestrielle, franchise PME Dir. 2020/285 (85 k€) et remboursement automatique sous 30 j avec intérêts moratoires. |
 | `OP-06` | Facturation électronique interopérable EN 16931 / ViDA sans monopole (R. 17) | **PASS** | Norme européenne EN 16931 / ViDA, libre choix de plateforme interopérable ou portail public gratuit sans plateforme privée monopolistique. |
-| `OP-07` | Rescrit 30 j, contrôle PME 3 mois, JLD, sursis 50 k€ et dégrèvement 30 j (R. 23, R. 25, R. 27–R. 29) | **PASS** | Garanties complètes : rescrit tacite 30 j, vérification PME <= 3 mois, débat oral et contradictoire, ordonnance JLD (art. 66 C.), sursis sans garantie <= 50 k€, remboursement 30 j. |
-| `OP-08` | Abrogation des 2 704 articles CGI Annexes I-IV + LPF R/D/A & extinction BOFiP (R. 34, R. 35) | **PASS** | Abrogation intégrale des 2 704 articles réglementaires, extinction à 12 mois du BOFiP non consolidé et entrée en vigueur. |
+| `OP-07` | Rescrit 30 j, contrôle PME 3 mois, JLD, sursis 100 k€ et dégrèvement 30 j (R. 23, R. 25, R. 27–R. 29) | **PASS** | Garanties complètes : rescrit tacite 30 j, vérification PME <= 3 mois, débat oral et contradictoire, ordonnance JLD (art. 66 C.), sursis sans garantie < 100 k€ (seuil de l'article 52), remboursement 30 j. |
+| `OP-08` | Abrogation des 2 704 articles CGI Annexes I-IV + LPF R/D/A & extinction BOFiP (R. 34, R. 35) | **PASS** | Abrogation intégrale des 2 704 articles réglementaires, extinction du BOFiP (R. 1, 3) et entrée en vigueur. |
 
 ---
 
@@ -64,9 +64,9 @@
 1. Le prélèvement forfaitaire unique libératoire de 15 % prévu à l'article 5 est déclaré en une ligne sur le formulaire unique mentionné à l'article R. 5 ; l'option pour le barème de l'article 3 s'exerce par simple case à cocher. 2. L'exonération des plus-values de cession de titres détenus depuis plus de dix ans et celle de la résidence principale ou des immeubles détenus depuis plus de quinze ans prévues aux articles 5 et 6 s'appliquent de plein droit, l'indexation sur l'inflation étant calculée selon l'indice officiel des prix à la consommation publié par l'INSEE. 3. En application de l'article 7, toute déclaration patrimoniale au titre de l'impôt sur la fortune immobilière est définitivement supprimée.
 
 #### Article R. 7 — Successions, assurance-vie, transmission d'entreprises et dons
-*Base législative : Art. 8, Art. 44 · Référence : — · 138 mots*
+*Base législative : Art. 8, Art. 44 · Référence : — · 140 mots*
 
-1. La déclaration de succession ou de donation et celle afférente aux sommes versées au décès au titre des contrats d'assurance-vie sont déposées en ligne sur le portail prévu à l'article R. 2, qui applique automatiquement les exonérations et abattements prévus à l'article 8 : exonération entre époux ou partenaires liés par un pacte civil de solidarité, abattement de 500 000 euros en ligne directe et, pour les seules sommes versées au titre des contrats d'assurance-vie, abattement de 152 500 euros pour les autres bénéficiaires. 2. L'exonération de la transmission d'entreprises prévue à l'article 8 est acquise de plein droit ; la poursuite de l'activité économique pendant quatre ans est vérifiée à partir des déclarations déjà déposées, sans engagement préalable. 3. La déduction des dons prévue à l'article 44 est justifiée par le seul reçu électronique délivré par l'organisme bénéficiaire.
+1. Les déclarations de succession, de donation et de sommes versées au décès au titre d'une assurance-vie sont déposées en ligne sur le portail prévu à l'article R. 2, qui applique d'office l'article 8 : exonération entre époux ou partenaires liés par un pacte civil de solidarité, abattement de 500 000 euros en ligne directe et, pour l'assurance-vie seulement, abattement de 152 500 euros pour les autres bénéficiaires. 2. L'exonération de la transmission d'entreprises prévue à l'article 8 est acquise de plein droit ; la poursuite de l'activité économique pendant quatre ans est vérifiée sur les déclarations déposées, sans engagement. 3. La déduction des dons prévue à l'article 44 est justifiée par le seul reçu électronique de l'organisme bénéficiaire. 4. La déclaration de succession est déposée dans les six mois du décès, ou dans l'année lorsqu'il est survenu hors de France métropolitaine.
 
 #### Article R. 8 — Liasse fiscale PME réduite à un bilan, un compte de résultat et un FEC unique
 *Base législative : Art. 13, Art. 15, Art. 24 · Référence : Anti-bureaucratie PME · 125 mots*
@@ -172,20 +172,20 @@
 
 1. Conformément à l'article 53 et à l'article 66 de la Constitution, toute visite domiciliaire ou saisie informatique fiscale est subordonnée à une ordonnance préalable et motivée du juge des libertés et de la détention, précisant les lieux visés, les présomptions de fraude et l'officier de police judiciaire chargé d'y assister. 2. Un procès-verbal et un inventaire contradictoire des pièces ou copies numériques saisies sont remis sur-le-champ à l'occupant des lieux, avec mention des voies de recours devant le premier président de la cour d'appel. 3. Conformément à l'article 53, aucun traitement de collecte automatisée et indifférenciée des données publiées sur les réseaux sociaux ou des relevés bancaires de contribuables ne faisant l'objet d'aucun indice de fraude ne peut être mis en œuvre.
 
-#### Article R. 28 — Sursis de paiement de plein droit jusqu'à 50 000 € sans garantie et encadrement des SATD
-*Base législative : Art. 52 · Référence : Art. 16 & 17 DDHC · 120 mots*
+#### Article R. 28 — Sursis de paiement de plein droit sans garantie en dessous de 100 000 € et encadrement des SATD
+*Base législative : Art. 52 · Référence : Art. 16 & 17 DDHC · 103 mots*
 
-1. La demande de sursis de paiement formulée dans la réclamation numérique mentionnée à l'article R. 29 suspend de plein droit et immédiatement le recouvrement des impositions contestées jusqu'à la décision juridictionnelle, sans aucune garantie exigée lorsque le montant en principal contesté n'excède pas 50 000 euros. 2. Entre 50 000 euros et le plafond légal de 100 000 euros fixé à l'article 52, aucune garantie confiscatoire ne peut être exigée, une simple attestation de solvabilité suffisant ; au-delà, le contribuable peut proposer librement une caution, une hypothèque ou un nantissement proportionné. 3. Toute saisie administrative à tiers détenteur (SATD) exige une mise en demeure horodatée restée infructueuse pendant quinze jours ; sa mainlevée est transmise par voie électronique sous vingt-quatre heures.
+1. La demande de sursis de paiement formulée dans la réclamation numérique mentionnée à l'article R. 29 suspend de plein droit et immédiatement le recouvrement des impositions contestées jusqu'à la décision juridictionnelle, sans aucune garantie exigée lorsque le montant en principal contesté est inférieur à 100 000 euros. 2. À partir du seuil de 100 000 euros fixé à l'article 52, le contribuable peut proposer librement une caution, une hypothèque ou un nantissement proportionné. 3. Toute saisie administrative à tiers détenteur (SATD) exige une mise en demeure horodatée restée infructueuse pendant quinze jours ; sa mainlevée est transmise par voie électronique sous vingt-quatre heures.
 
 #### Article R. 29 — Réclamation numérique unique et remboursement automatique sous trente jours après dégrèvement
-*Base législative : Art. 52, Art. 56 · Référence : Art. 16 DDHC (recours effectif) · 100 mots*
+*Base législative : Art. 52, Art. 56 · Référence : Art. 16 DDHC (recours effectif) · 139 mots*
 
-1. Toute réclamation contentieuse est déposée par voie électronique sur le portail prévu à l'article R. 2 au moyen d'un formulaire unique délivrant un accusé de réception horodaté ; l'administration notifie sa décision motivée dans un délai maximal de quatre mois, le silence valant décision implicite de rejet ouvrant immédiatement le recours devant le juge compétent désigné à l'article 56. 2. Tout dégrèvement prononcé par l'administration ou toute décision juridictionnelle donnant gain de cause au contribuable entraîne le remboursement automatique par virement bancaire dans un délai maximal de trente jours ; au-delà, les sommes portent intérêt dans les conditions de l'article 56.
+1. La réclamation est présentée au plus tard le 31 décembre de la deuxième année suivant celle de la mise en recouvrement, du versement spontané de l'impôt ou de l'événement qui la motive ; le juge est saisi dans les deux mois de la notification de la décision de rejet. Elle est déposée sur le portail prévu à l'article R. 2, qui délivre un accusé de réception horodaté ; l'administration notifie sa décision motivée dans un délai maximal de quatre mois, le silence valant décision implicite de rejet ouvrant immédiatement le recours devant le juge compétent désigné à l'article 56. 2. Tout dégrèvement prononcé par l'administration ou toute décision juridictionnelle donnant gain de cause au contribuable entraîne le remboursement automatique par virement bancaire dans un délai maximal de trente jours ; au-delà, les sommes portent intérêt dans les conditions de l'article 56.
 
-#### Article R. 30 — Barème des frais exposés, médiation fiscale indépendante et transaction
-*Base législative : Art. 56, Art. 57 · Référence : — · 120 mots*
+#### Article R. 30 — Remboursement des frais exposés, médiation fiscale indépendante et transaction
+*Base législative : Art. 56, Art. 57 · Référence : — · 108 mots*
 
-1. Pour l'application du dernier alinéa de l'article 56, la somme allouée au contribuable ayant obtenu gain de cause au titre de ses frais exposés est fixée par le juge selon la complexité du litige et les justificatifs produits, dans la limite d'un plafond de 15 000 euros par instance et sans pouvoir excéder les frais justifiés. 2. Le contribuable peut saisir gratuitement en ligne le médiateur fiscal indépendant mentionné à l'article 57, qui rend un avis motivé dans un délai de trente jours ; cette saisine suspend les délais de recours contentieux. 3. Toute demande de transaction sur les pénalités déposée sur le portail prévu à l'article R. 2 reçoit une proposition écrite motivée dans un délai de trente jours.
+1. Pour l'application du dernier alinéa de l'article 56, la somme allouée au contribuable ayant obtenu gain de cause au titre de ses frais exposés est fixée par le juge selon la complexité du litige et les justificatifs produits, sans pouvoir excéder les frais justifiés. 2. Le contribuable peut saisir gratuitement en ligne le médiateur fiscal indépendant mentionné à l'article 57, qui rend un avis motivé dans un délai de trente jours ; cette saisine suspend les délais de recours contentieux. 3. Toute demande de transaction sur les pénalités déposée sur le portail prévu à l'article R. 2 reçoit une proposition écrite motivée dans un délai de trente jours.
 
 #### Article R. 31 — Proportionnalité des sanctions, comptes étrangers et surendettement
 *Base législative : Art. 55, Art. 62 · Référence : Art. 8 DDHC (proportionnalité et non bis in idem) · 115 mots*
@@ -205,11 +205,11 @@
 1. Conformément à l'article 58, les rescrits, agréments, déficits reportables et engagements pluriannuels valablement souscrits avant l'entrée en vigueur du présent code demeurent reconnus sur le portail prévu à l'article R. 2 jusqu'à leur terme, sans nouvelle demande de renouvellement. 2. Les procédures de contrôle, de recouvrement et les instances contentieuses engagées avant la date d'entrée en vigueur se poursuivent selon les règles antérieures, sous réserve de l'application immédiate des dispositions répressives plus douces mentionnées à l'article 59. 3. La table de concordance indicative prévue au III de l'article 63 est diffusée en données ouvertes sur le portail prévu à l'article R. 2.
 
 #### Article R. 34 — Abrogation intégrale des Annexes I à IV du CGI et de la partie réglementaire du LPF (2 704 articles)
-*Base législative : Art. 59, Art. 63 · Référence : — · 137 mots*
+*Base législative : Art. 59, Art. 63 · Référence : — · 113 mots*
 
-1. Sont abrogés, à la date d'entrée en vigueur du présent code, les deux mille sept cent quatre articles réglementaires composant les annexes I, II, III et IV du code général des impôts et la partie réglementaire du livre des procédures fiscales, sous réserve de ceux que l'article 63 maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article. 2. Les commentaires et instructions publiés au BOFiP suivent le régime du 3 de l'article R. 1 et cessent de s'appliquer douze mois après l'entrée en vigueur de la présente partie, sauf reprise sur le portail mentionné à l'article R. 2. 3. Conformément à l'article 59, les faits et manquements commis avant l'entrée en vigueur du présent code demeurent régis par les dispositions antérieurement applicables, sous réserve des dispositions répressives plus douces.
+1. Sont abrogés, à la date d'entrée en vigueur du présent code, les deux mille sept cent quatre articles réglementaires composant les annexes I, II, III et IV du code général des impôts et la partie réglementaire du livre des procédures fiscales, sous réserve de ceux que l'article 63 maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article. 2. Les commentaires et instructions publiés au BOFiP suivent le régime du 3 de l'article R. 1. 3. Conformément à l'article 59, les faits et manquements commis avant l'entrée en vigueur du présent code demeurent régis par les dispositions antérieurement applicables, sous réserve des dispositions répressives plus douces.
 
 #### Article R. 35 — Entrée en vigueur, revue triennale et garantie de stabilité réglementaire
-*Base législative : Art. 60, Art. 63 · Référence : — · 120 mots*
+*Base législative : Art. 60, Art. 63 · Référence : — · 103 mots*
 
-1. La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le 1er janvier de la deuxième année suivant sa promulgation conformément à l'article 60. Les dispositions maintenues par l'article 63 demeurent applicables jusqu'à l'entrée en vigueur d'une loi les remplaçant et au plus tard jusqu'au 31 décembre de la troisième année suivant celle de l'entrée en vigueur du présent code. 2. Le portail fiscal numérique unique prévu à l'article R. 2 et les interfaces de facturation électronique mentionnées à l'article R. 17 sont ouverts en préproduction au moins six mois avant l'entrée en vigueur. 3. Tous les trois ans, un audit indépendant public vérifie le respect de l'article R. 1.
+1. La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le 1er janvier de la deuxième année suivant sa promulgation conformément à l'article 60. Les dispositions maintenues par l'article 63 demeurent applicables dans les conditions et limites de durée fixées par cet article. 2. Le portail fiscal numérique unique prévu à l'article R. 2 et les interfaces de facturation électronique mentionnées à l'article R. 17 sont ouverts en préproduction au moins six mois avant l'entrée en vigueur. 3. Tous les trois ans, un audit indépendant public vérifie le respect de l'article R. 1.

@@ -1,6 +1,6 @@
 # Code de procédure civile minimal (V3.2 — 60 articles)
 
-- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (3,112 mots)** (`-97.04 %`).
+- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (3,230 mots)** (`-97.04 %`).
 
 ## Livre I — Principes directeurs, action & compétence
 
@@ -37,12 +37,12 @@ Celui qui agit en justice de manière dilatoire ou abusive est condamné à une 
 ### Article 7 — Compétence matérielle lisible
 *Souverain · Unification judiciaire*
 
-Le tribunal judiciaire connaît de toutes les affaires civiles qui ne sont pas expressément attribuées par la loi au tribunal des activités économiques ou au conseil de prud'hommes. Les incidents d'incompétence sont tranchés sans renvoi dilatoire par transfert numérique direct du dossier.
+Le tribunal judiciaire connaît de toutes les affaires civiles qui ne sont pas expressément attribuées par la loi au tribunal des activités économiques ou, jusqu'à sa suppression par le Code du travail minimal, au conseil de prud'hommes. Les incidents d'incompétence sont tranchés sans renvoi dilatoire par transfert numérique direct du dossier.
 
 ### Article 8 — Compétence territoriale et liberté de représentation
 *Souverain · Suppression de la postulation territoriale*
 
-La juridiction territorialement compétente est celle du domicile du défendeur, du lieu d'exécution du contrat ou du lieu du dommage, sauf clause attributive licite. La postulation territoriale des avocats est supprimée : tout avocat inscrit à un barreau français représente librement ses clients devant toute juridiction civile du territoire. Les articles 5 et 8 de la loi n° 71-1130 du 31 décembre 1971 sont modifiés en conséquence.
+La juridiction territorialement compétente est celle du domicile du défendeur, du lieu d'exécution du contrat ou du lieu du dommage, sauf clause attributive licite. La postulation territoriale des avocats est supprimée : tout avocat inscrit à un barreau français représente librement ses clients devant toute juridiction civile du territoire. Les dispositions contraires de la loi n° 71-1130 du 31 décembre 1971 cessent de s'appliquer.
 
 ### Article 9 — Dispense d'avocat obligatoire sous dix mille euros
 *Souverain · Accès direct à la justice*
@@ -154,7 +154,7 @@ Conformément au règlement (CE) n° 861/2007 modifié par le règlement (UE) 20
 ### Article 30 — Ordonnance sur requête non contradictoire
 *Souverain · Effet de surprise encadré*
 
-Lorsque les circonstances exigent qu'une mesure urgente ne soit pas prise contradictoirement (notamment pour prévenir la dissimulation de preuves ou d'actifs), le juge rend une ordonnance sur requête immédiatement susceptible de référé-rétractation sous huit jours.
+Lorsque les circonstances exigent qu'une mesure urgente ne soit pas prise contradictoirement (notamment pour prévenir la dissimulation de preuves ou d'actifs), le juge rend une ordonnance sur requête immédiatement exécutoire, dont toute personne à laquelle elle fait grief peut demander la rétractation en référé dans les huit jours du jour où elle lui a été notifiée ou lui a été opposée.
 
 ### Article 31 — Injonction de payer 100 % numérique en quinze jours
 *Souverain · Recouvrement express des PME*
@@ -179,7 +179,7 @@ Le jugement a, dès son prononcé, l'autorité de la chose jugée relativement �
 ### Article 35 — Astreinte judiciaire efficace
 *Souverain · Force des décisions civiles*
 
-Tout juge peut assortir sa décision d'une astreinte financière journalière destinée à en assurer l'exécution, liquidée intégralement sauf preuve d'une cause étrangère.
+Tout juge peut assortir sa décision d'une astreinte financière journalière destinée à en assurer l'exécution, liquidée par le juge de l'exécution dans les conditions de l'article 33 du Code des procédures civiles d'exécution minimal.
 
 ### Article 36 — Exécution provisoire de plein droit
 *Souverain · Fin des appels purement suspensifs ; Sauvegarde décisions irréversibles*
@@ -211,7 +211,7 @@ Les appels manifestement irrecevables ou dépourvus de moyen sérieux sont rejet
 ### Article 41 — Délai cible de six mois et délais impératifs d'échange en appel
 *Souverain · Célérité de la cour d'appel ; Caducité et irrecevabilité*
 
-La cour d'appel instruit le dossier selon un calendrier numérique strict avec un unique échange d'écritures par partie et statue dans un délai cible de six mois. Sauf procédure à bref délai ou à jour fixe, l'appelant dispose d'un délai impératif de trois mois à compter de la déclaration d'appel pour remettre ses conclusions au greffe, à peine de caducité de la déclaration d'appel relevée d'office. L'intimé dispose d'un délai impératif de trois mois à compter de la notification des conclusions de l'appelant pour remettre ses conclusions et former, le cas échéant, appel incident, à peine d'irrecevabilité relevée d'office. Devant la cour d'appel de renvoi après cassation, ces délais sont réduits à deux mois à compter de la déclaration de saisine, les parties ne pouvant reprendre des conclusions déjà déclarées irrecevables avant l'arrêt de cassation.
+La cour d'appel instruit le dossier selon un calendrier numérique strict avec un unique échange d'écritures par partie et statue dans un délai cible de six mois à compter de la remise des dernières conclusions. Sauf procédure à bref délai ou à jour fixe, l'appelant dispose d'un délai impératif de trois mois à compter de la déclaration d'appel pour remettre ses conclusions au greffe, à peine de caducité de la déclaration d'appel relevée d'office. L'intimé dispose d'un délai impératif de trois mois à compter de la notification des conclusions de l'appelant pour remettre ses conclusions et former, le cas échéant, appel incident, à peine d'irrecevabilité relevée d'office. Devant la cour d'appel de renvoi après cassation, ces délais sont réduits à deux mois à compter de la déclaration de saisine, les parties ne pouvant reprendre des conclusions déjà déclarées irrecevables avant l'arrêt de cassation.
 
 ### Article 42 — Opposition et tierce opposition
 *Souverain · Protection des absents et tiers*
@@ -271,7 +271,7 @@ Un jugement étranger hors Union européenne reçoit l'exequatur en France dès 
 ### Article 53 — Aide juridictionnelle ciblée
 *Constitutionnel · Accès effectif au juge*
 
-Les personnes physiques disposant de ressources modestes bénéficient d'une prise en charge totale ou partielle de leurs frais de défense et d'expertise, instruite par voie numérique en quinze jours.
+Les personnes physiques disposant de ressources modestes bénéficient d'une prise en charge totale ou partielle de leurs frais de défense et d'expertise, dans les conditions de l'article 30 du Code de l'organisation judiciaire minimal.
 
 ## Livre IV — Transparence, exécution & dispositions finales
 
@@ -288,12 +288,12 @@ Tout dépassement manifestement déraisonnable des délais de jugement civils im
 ### Article 56 — Open data intégral des décisions et délais civils
 *Souverain · Transparence judiciaire*
 
-Les décisions civiles définitives anonymisées ainsi que les délais réels de jugement, taux d'appel et taux d'infirmation par juridiction sont publiés mensuellement en données ouvertes gratuites.
+Les décisions civiles sont mises à la disposition du public dans les conditions prévues à l'article 6 du Code de l'organisation judiciaire minimal. Les délais réels de jugement, taux d'appel et taux d'infirmation par juridiction sont publiés mensuellement en données ouvertes gratuites.
 
 ### Article 57 — Simplification des procédures familiales, commerciales et prud'homales
 *Souverain · Unité procédurale ; Réserve C. civ., C. com., C. trav.*
 
-Les procédures devant le juge aux affaires familiales, le tribunal des activités économiques et le conseil de prud'hommes suivent le tronc commun du présent code, sous réserve des règles particulières prévues par le code civil, le code de commerce et le code du travail.
+Les procédures devant le juge aux affaires familiales, le tribunal des activités économiques et la juridiction du travail suivent le tronc commun du présent code, sous réserve des règles particulières prévues par le code civil, le code de commerce et le code du travail.
 
 ### Article 58 — Application aux instances nouvelles et transition des instances en cours
 *Souverain · Art. 16 DDHC ; Continuité des instances et recours*
@@ -308,4 +308,4 @@ Les dispositions législatives contraires au présent code, issues des 2 027 art
 ### Article 60 — Entrée en vigueur et décrets d'application
 *Souverain · Art. 37 Const.*
 
-Le présent code entre en vigueur six mois après sa promulgation. Des décrets en Conseil d'État fixent ses modalités d'application, notamment la procédure d'appel et de cassation et les téléprocédures.
+Le présent code entre en vigueur six mois après sa promulgation. Des décrets en Conseil d'État fixent ses modalités d'application, notamment la procédure d'appel et de cassation et les téléprocédures. Jusqu'à l'entrée en vigueur du Code de l'organisation judiciaire minimal, les références du présent code au tribunal des activités économiques et à la chambre sociale du tribunal judiciaire s'entendent, là où ils ne sont pas institués, du tribunal de commerce et du conseil de prud'hommes.

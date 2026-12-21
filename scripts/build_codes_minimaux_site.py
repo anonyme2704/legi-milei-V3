@@ -576,7 +576,15 @@ def _safe_json(obj: object) -> str:
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
+def _regl(path: Path) -> tuple[int, int]:
+    """Articles et mots de la partie réglementaire minimale du code (le droit actuel comparé, LEGI, compte loi + règlement)."""
+    data = json.loads((PROJECT_ROOT / "data" / "reglementaire_50_codes.json").read_text(encoding="utf-8"))
+    arts = next(c["articles"] for c in data["codes"] if c["slug"] == path.stem)
+    return len(arts), sum(len(a["texte"].split()) for a in arts)
+
+
 def _slim_code(path: Path, slug: str, label: str, version: str) -> dict:
+    n_r, w_r = _regl(path)
     d = json.loads(path.read_text(encoding="utf-8"))
     ba = d.get("before_after", {})
     cc = d.get("compiler_checks", {})
@@ -613,8 +621,10 @@ def _slim_code(path: Path, slug: str, label: str, version: str) -> dict:
         "new_articles": ba.get("new_articles", len(arts)),
         "old_words": ba.get("old_words", 0),
         "new_words": ba.get("new_words", 0),
-        "art_red": ba.get("articles_reduction_pct", 0),
-        "word_red": ba.get("words_reduction_pct", 0),
+        "new_r": n_r,
+        "new_words_r": w_r,
+        "art_red": round((1 - (ba.get("new_articles", len(arts)) + n_r) / max(1, ba.get("old_articles", 0))) * 100, 1),
+        "word_red": round((1 - (ba.get("new_words", 0) + w_r) / max(1, ba.get("old_words", 0))) * 100, 1),
         "eu_ok": cc.get("eu_requirements_ok", 0),
         "eu_tot": cc.get("eu_requirements_total", 0),
         "flex": cc.get("eu_flexibilities_used", 0),
@@ -679,9 +689,11 @@ def main() -> int:
     codes = [c_san, c_trav, c_civ, c_cgi, c_cibs, c_secu, c_pen, c_cgct, c_edu, c_casf, c_def, c_jmil, c_csi, c_ces, c_penal, c_cpp, c_penit, c_cjpm, c_cpc, c_exec, c_cmf, c_cgfp, c_rur, c_trp, c_env, c_urba, c_act, c_ener, c_assu, c_mut, c_cmdp, c_cpce, c_pi, c_pat, c_rou, c_voi, c_rec, c_dou, c_min, c_for, c_cg3p, c_crpa, c_exp, c_cja, c_coj, c_cjf, c_ele, c_cons, c_comm, c_clot]
 
     tot_old_a = sum(c["old_articles"] for c in codes)
-    tot_new_a = sum(c["new_articles"] for c in codes)
+    tot_l = sum(c["new_articles"] for c in codes)
+    tot_r = sum(c["new_r"] for c in codes)
+    tot_new_a = tot_l + tot_r
     tot_old_w = sum(c["old_words"] for c in codes)
-    tot_new_w = sum(c["new_words"] for c in codes)
+    tot_new_w = sum(c["new_words"] + c["new_words_r"] for c in codes)
     tot_eu_ok = sum(c["eu_ok"] for c in codes)
     tot_eu_tot = sum(c["eu_tot"] for c in codes)
     tot_flex = sum(c["flex"] for c in codes)
@@ -694,8 +706,8 @@ def main() -> int:
     bars_html = "\n".join(
         f'<div class="bar-row">'
         f'<span class="bar-lbl">{c["label"]} ({c["version"]})</span>'
-        f'<div class="bar-track"><div class="bar-fill" style="width:{max(2.0, c["new_articles"]*100/max(1,c["old_articles"])):.1f}%"></div></div>'
-        f'<span class="bar-val">{c["old_articles"]:,} → <b>{c["new_articles"]}</b> art. (-{c["art_red"]} %)</span></div>'
+        f'<div class="bar-track"><div class="bar-fill" style="width:{max(2.0, (c["new_articles"]+c["new_r"])*100/max(1,c["old_articles"])):.1f}%"></div></div>'
+        f'<span class="bar-val">{c["old_articles"]:,} → <b>{c["new_articles"]+c["new_r"]}</b> art. (-{c["art_red"]} %)</span></div>'
         for c in codes
     )
 
@@ -703,7 +715,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>50 Codes minimaux français (100 % des 68 codes LEGI remplacés) — 159 121 → 2 902 articles (-98,2 %)</title>
+<title>50 Codes minimaux français (100 % des 68 codes LEGI remplacés) — 159 121 → 4 146 articles, loi et règlement (-97,4 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -763,11 +775,11 @@ def main() -> int:
 <header>
   <div>
     <h1><span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#059669;color:#ecfdf5;vertical-align:middle;margin-right:8px">100 % DU DROIT CODIFIÉ · 50 Codes complets</span>Codes minimaux français — Plancher UE strict &amp; bloc constitutionnel</h1>
-    <p>Généré le {today} · 50 codes minimaux remplaçant 100 % des 68 codes/textes français de LEGI · {tot_old_a:,} → {tot_new_a} articles (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
+    <p>Généré le {today} · 50 codes minimaux remplaçant 100 % des 68 codes/textes français de LEGI · {tot_old_a:,} → {tot_new_a:,} articles, loi et règlement (-{red_a} %) · {tot_eu_ok:,}/{tot_eu_tot:,} exigences UE ancrées</p>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Analyse V3</a>
-    <a class="nav-btn" style="background:#f59e0b;border-color:#fbbf24;color:#451a03;font-weight:800" href="50_CODES_MINIMAUX_FRANCE.pdf" target="_blank" rel="noopener">📄 PDF intégral (133 p. · 1,28 Mo)</a>
+    <a class="nav-btn" style="background:#f59e0b;border-color:#fbbf24;color:#451a03;font-weight:800" href="50_CODES_MINIMAUX_FRANCE.pdf" target="_blank" rel="noopener">📄 PDF de la partie législative (139 p. · 1,35 Mo)</a>
     <a class="nav-btn" style="background:#7c3aed;border-color:#a78bfa;color:#f5f3ff;font-weight:700" href="concordance-50-codes.html">📑 Tables de concordance (50/50 codes · 2 902 art.)</a>
     <a class="nav-btn" style="background:#0f766e;border-color:#2dd4bf;color:#f0fdfa;font-weight:700" href="reglementaire-minimal.html">⚖️ Partie réglementaire (50/50 codes · 1 243 art. R.)</a>
     <a class="nav-btn" style="background:#059669;border-color:#34d399;color:#ecfdf5;font-weight:700" href="https://github.com/anonyme2704/legi-milei-V3/issues/new" target="_blank" rel="noopener">🤝 Contribuer / Enrichir un code</a>
@@ -783,7 +795,7 @@ def main() -> int:
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Articles (68 codes → 50 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a}</div><div class="sub">réduction de <b>-{red_a} %</b> (<b>100 % LEGI</b>)</div></div>
+    <div class="kpi"><div class="lbl">Articles (68 codes → 50 minimaux)</div><div class="val" style="color:#059669">{tot_old_a:,} → {tot_new_a:,}</div><div class="sub"><b>-{red_a} %</b> · {tot_l:,} de loi + {tot_r:,} de décret</div></div>
     <div class="kpi"><div class="lbl">Volume total (mots)</div><div class="val" style="color:var(--blue)">{tot_new_w:,}</div><div class="sub">contre {tot_old_w:,} mots (-{red_w} %)</div></div>
     <div class="kpi"><div class="lbl">Exigences UE ancrées</div><div class="val" style="color:var(--teal)">{tot_eu_ok:,} / {tot_eu_tot:,}</div><div class="sub">100 % vérifiées sur CELLAR</div></div>
     <div class="kpi"><div class="lbl">Facultés d'allègement UE</div><div class="val" style="color:var(--amber)">{tot_flex}</div><div class="sub">options de souplesse activées</div></div>
@@ -982,7 +994,7 @@ function renderArticles() {{
     (!fn || a.nature === fn) &&
     (!q || (`article ${{a.num}} ${{a.titre}} ${{a.texte}} ${{a.livre}} ${{a.sec}} ${{(a.ue||[]).join(' ')}} ${{a.surt}} ${{a.old}}`).toLowerCase().includes(q))
   );
-  document.getElementById('artStats').textContent = `${{c.label}} (${{c.version}}) : ${{rows.length}} / ${{c.articles.length}} articles affichés · ${{c.new_words.toLocaleString('fr-FR')}} mots (vs ${{c.old_words.toLocaleString('fr-FR')}} mots actuels, -${{c.word_red}} %) · ${{c.eu_ok}}/${{c.eu_tot}} exigences UE · ${{c.flex}} facultés d'allègement`;
+  document.getElementById('artStats').textContent = `${{c.label}} (${{c.version}}) : ${{rows.length}} / ${{c.articles.length}} articles affichés · ${{(c.new_words+c.new_words_r).toLocaleString('fr-FR')}} mots avec le règlement (vs ${{c.old_words.toLocaleString('fr-FR')}} mots actuels, -${{c.word_red}} %) · ${{c.eu_ok}}/${{c.eu_tot}} exigences UE · ${{c.flex}} facultés d'allègement`;
   document.getElementById('artList').innerHTML = rows.map(a => `
     <div class="card">
       <div class="card-head">

@@ -1,15 +1,15 @@
 # Partie réglementaire minimale du Code de l'environnement (R. 1 à R. 40)
 
-> Généré le 2026-12-20 21:19:36 — Statut compilateur : **PASS**
+> Généré le 2026-12-22 00:36:26 — Statut compilateur : **PASS**
 
 ## Synthèse chiffrée — Réponse au risque de rebureaucratisation
 
 | Indicateur | Ancien Code (LEGI R/D/A) | Partie réglementaire minimale | Variation |
 | --- | ---: | ---: | ---: |
 | Nombre d'articles réglementaires | 5 011 | 40 | **-99.20 %** |
-| Volume rédactionnel (partie R minimale) | — | 4 262 mots (moy. 106.5 mots/art.) | Lecture ~19.4 min |
+| Volume rédactionnel (partie R minimale) | — | 4 297 mots (moy. 107.4 mots/art.) | Lecture ~19.5 min |
 | Cohérence renvois législatifs (`Art. 1..63`) | — | 97 renvois vérifiés | **0 cassé** |
-| Cohérence renvois internes (`R. 1..40`) | — | 33 renvois vérifiés | **0 cassé** |
+| Cohérence renvois internes (`R. 1..40`) | — | 34 renvois vérifiés | **0 cassé** |
 | Tests opérationnels exécutés | — | 8/8 | **100 % PASS** |
 
 ## Vérifications opérationnelles
@@ -48,7 +48,7 @@ Pour toute demande individuelle prévue par le présent code ne relevant pas d'u
 ### Article R. 5 — Champ de l'évaluation environnementale par renvoi direct aux annexes I et II UE
 *Renvoi législatif : Art. 4, Art. 5 | Base / objectif : Dir. 2011/92/UE mod. 2014/52/UE, ann. I-II*
 
-L'évaluation des incidences sur l'environnement prévue à l'article 5 s'applique par renvoi direct et exclusif aux catégories et seuils des annexes I et II de la directive 2011/92/UE modifiée par la directive 2014/52/UE, publiées au répertoire de l'article R. 2. Les projets de l'annexe I sont soumis de plein droit à évaluation ; ceux de l'annexe II relèvent de l'examen au cas par cas régi par l'article R. 6. Toute nomenclature nationale abaissant ces seuils ou ajoutant des catégories de projets est abrogée. Les modifications mineures d'installations existantes sans accroissement notable des incidences sont dispensées d'évaluation environnementale.
+L'évaluation des incidences sur l'environnement prévue à l'article 5 s'applique par renvoi direct et exclusif aux catégories et seuils des annexes I et II de la directive 2011/92/UE modifiée par la directive 2014/52/UE, publiées au répertoire de l'article R. 2. Les projets de l'annexe I sont soumis de plein droit à évaluation ; ceux de l'annexe II qui atteignent les seuils de soumission d'office fixés à l'article R. 16 du Code de la construction et de l'urbanisme minimal le sont également ; les autres relèvent de l'examen au cas par cas régi par l'article R. 6. Toute nomenclature nationale abaissant ces seuils ou ajoutant des catégories de projets est abrogée. Les modifications mineures d'installations existantes sans accroissement notable des incidences sont dispensées d'évaluation environnementale.
 
 ### Article R. 6 — Examen au cas par cas sous trente jours et clause filet
 *Renvoi législatif : Art. 5, Art. 13 | Base / objectif : Dir. 2011/92/UE mod. 2014/52/UE, art. 4 & ann. III*
@@ -189,7 +189,7 @@ Les producteurs et opérateurs de déchets dangereux tiennent un registre chrono
 ### Article R. 32 — Filières REP au strict socle UE et fin du Triman
 *Renvoi législatif : Art. 45, Art. 47 | Base / objectif : Dir. 2008/98/CE, art. 8 bis ; Dir. (UE) 2019/904 ; Règl. (UE) 2025/40*
 
-Les cahiers des charges réglementaires de responsabilité élargie du producteur (REP) sont strictement limités aux cinq périmètres exigés par le droit de l'Union européenne visés à l'article 45 (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage et produits en plastique à usage unique). Conformément au même article, les décrets relatifs aux filières REP purement nationales, à la signalétique Triman et à l'info-tri nationale sont abrogés, ainsi que les interdictions unilatérales d'emballages non prévues par le règlement (UE) 2025/40. Les agréments des éco-organismes de ces filières prennent fin et leurs contrats, contributions et provisions sont liquidés dans les conditions prévues à l'article 45.
+Les cahiers des charges réglementaires de responsabilité élargie du producteur (REP) sont strictement limités aux périmètres exigés par le droit de l'Union européenne visés à l'article 45 (emballages, équipements électriques et électroniques, piles et batteries, véhicules hors d'usage, produits en plastique à usage unique et, à l'échéance fixée par cet article, textiles et chaussures). Conformément au même article, les décrets relatifs aux filières REP purement nationales, à la signalétique Triman et à l'info-tri nationale sont abrogés, ainsi que les interdictions unilatérales d'emballages non prévues par le règlement (UE) 2025/40. Les agréments des éco-organismes de ces filières prennent fin et leurs contrats, contributions et provisions sont liquidés dans les conditions prévues à l'article 45.
 
 ### Article R. 33 — Transferts de déchets, biodéchets incitatifs et bien-être animal UE
 *Renvoi législatif : Art. 46, Art. 48, Art. 49 | Base / objectif : Règl. (UE) 2024/1157 ; Dir. 2008/98/CE, art. 22 ; Dir. 98/58/CE*

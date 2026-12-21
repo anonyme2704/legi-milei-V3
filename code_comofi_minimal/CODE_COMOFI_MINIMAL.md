@@ -1,7 +1,7 @@
 # Code monétaire et financier (COMOFI) minimal (V2.2 — 62 articles)
 
 > **Avant (LEGI)** : `5,171` articles · `909,380` mots  
-> **Après (Code minimal)** : **`62` articles** (`-98.8 %`) · **`3,247` mots** (`-99.64 %`)  
+> **Après (Code minimal)** : **`62` articles** (`-98.8 %`) · **`3,382` mots** (`-99.63 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -15,7 +15,7 @@ La monnaie de la France est l'euro, conformément aux traités de l'Union europ�
 
 ### Article 2 — Liberté des paiements en espèces jusqu'au plafond européen de 10 000 € *(`UE + Souplesse`)*
 
-Conformément au règlement (UE) 2024/1624, les paiements en espèces effectués dans le cadre de transactions commerciales sont libres jusqu'au plafond européen unique de 10 000 euros (sans limitation entre particuliers agissant hors activité professionnelle). Les plafonds nationaux antérieurs de 1 000 euros et 3 000 euros ainsi que les restrictions nationales sur le paiement des salaires en espèces sont abrogés. Le professionnel qui effectue ou accepte un paiement en espèces au-delà de ce plafond est passible d'une amende administrative dont le montant ne peut excéder 5 % des sommes payées en méconnaissance du plafond, prononcée, après une procédure contradictoire, par l'administration des douanes ou par l'autorité administrative chargée de la concurrence et de la consommation, dont les agents habilités constatent les manquements.
+Conformément au règlement (UE) 2024/1624, les paiements en espèces effectués dans le cadre de transactions commerciales sont libres jusqu'au plafond européen unique de 10 000 euros (sans limitation entre particuliers agissant hors activité professionnelle). Les plafonds nationaux antérieurs de 1 000 euros et 3 000 euros ainsi que les restrictions nationales sur le paiement des salaires en espèces sont abrogés. Le professionnel qui effectue ou accepte un paiement en espèces au-delà de ce plafond est passible d'une amende administrative dont le montant ne peut excéder 5 % des sommes payées en méconnaissance du plafond, prononcée, après une procédure contradictoire, par l'administration des douanes ou par l'autorité administrative chargée de la concurrence et de la consommation, dont les agents habilités constatent les manquements. Jusqu'à la date d'application du règlement (UE) 2024/1624, le plafond de 10 000 euros s'applique en vertu du présent article.
 
 - **Base** : Art. 80 règlement (UE) 2024/1624 (AMLR) ; Abrogation du plafond national de 1 000 €
 
@@ -69,7 +69,7 @@ Les tarifs des services bancaires sont librement fixés par chaque établissemen
 
 ### Article 11 — Instruments de paiement contractuels et chèques simplifiés *(`Souplesse libérale`)*
 
-L'émission et l'acceptation des chèques et effets de commerce relèvent du droit contractuel. Les sanctions pénales automatiques et fichiers administratifs punitifs d'interdiction bancaire pour incident involontaire régularisé sont abrogés.
+Nul n'est tenu d'émettre ou d'accepter un chèque ou un effet de commerce. La lettre de change et le billet à ordre sont régis par l'article 31 du Code de commerce minimal ; le chèque demeure régi par les dispositions prises pour l'application de la convention de Genève du 19 mars 1931. Les sanctions pénales automatiques et fichiers administratifs punitifs d'interdiction bancaire pour incident involontaire régularisé sont abrogés.
 
 - **Base** : Dépénalisation des incidents de paiement de bonne foi
 
@@ -107,7 +107,7 @@ Le monopole bancaire porte exclusivement sur la réception de dépôts remboursa
 
 ### Article 17 — Liberté des taux d'intérêt et encadrement du crédit à la consommation (CCD2) *(`UE + Souplesse`)*
 
-I. — Les taux d'intérêt sont librement convenus, sous réserve de l'indication du TAEG et du contrôle judiciaire de l'abus de faiblesse et du taux manifestement abusif. II. — Pour les contrats relevant de la directive (UE) 2023/2225, le TAEG ne peut excéder de plus d'un tiers le taux effectif moyen pratiqué au trimestre précédent pour la même catégorie de crédit, publié par la Banque de France. Les perceptions excessives s'imputent sur le capital restant dû ou sont restituées avec intérêts au taux légal. III. — Le plafonnement prévu au II ne s'applique ni aux crédits aux personnes morales ou aux professionnels, ni aux crédits immobiliers.
+I. — Les taux d'intérêt sont librement convenus, sous réserve de l'indication du TAEG et du contrôle judiciaire de l'abus de faiblesse et du taux manifestement abusif. II. — Pour les contrats relevant de la directive (UE) 2023/2225, le TAEG ne peut excéder de plus d'un tiers le taux effectif moyen pratiqué au trimestre précédent pour la même catégorie de crédit, publié par la Banque de France. Les perceptions excessives sont imputées ou restituées dans les conditions de l'article 57 du Code de la consommation minimal. III. — Le plafonnement prévu au II ne s'applique ni aux crédits aux personnes morales ou aux professionnels, ni aux crédits immobiliers.
 
 - **Base** : Dir. (UE) 2023/2225 (CCD2) ; Art. 4 DDHC
 
@@ -199,7 +199,7 @@ La taxe nationale sur les acquisitions de titres de capital (taxe sur les transa
 
 ### Article 32 — Plan d'épargne en actions (PEA) sans plafond rigide et ouvert au monde *(`Souplesse libérale`)*
 
-Les particuliers peuvent investir librement en actions, ETF et obligations d'entreprises dans le cadre fiscal simplifié du Code général des impôts minimal, sans limitation géographique artificielle au seul territoire national.
+Les particuliers peuvent investir librement en actions, ETF et obligations d'entreprises dans le cadre fiscal simplifié du Code général des impôts minimal, sans limitation géographique artificielle au seul territoire national. Les plans d'épargne en actions ouverts avant l'entrée en vigueur du présent code conservent leur régime jusqu'à leur clôture.
 
 - **Base** : Démocratisation de l'actionnariat individuel
 
@@ -231,13 +231,13 @@ Les litiges entre investisseurs professionnels et établissements financiers peu
 
 ### Article 37 — Lutte anti-blanchiment au strict socle européen (Règl. AMLR 2024/1624) *(`UE`)*
 
-Les obligations de vigilance à l'égard de la clientèle fondées sur une approche par les risques, l'identification des bénéficiaires effectifs, la déclaration des opérations suspectes auprès de la cellule de renseignement financier (TRACFIN) et la coopération avec l'Autorité européenne AMLA sont directement régies par le règlement (UE) 2024/1624 (AMLR), sans surcouche administrative nationale. Toute société ou entité tenue de déclarer ses bénéficiaires effectifs au registre national en application du règlement (UE) 2024/1624, y compris les sociétés civiles immobilières, qui omet cette déclaration ou fournit des informations inexactes ou incomplètes peut faire l'objet d'une injonction sous astreinte prononcée par le président du tribunal compétent, ainsi que d'une amende administrative plafonnée à 7 500 euros pour une personne physique et à 37 500 euros pour une personne morale, prononcée après mise en demeure restée sans effet et susceptible de recours de pleine juridiction.
+Les obligations de vigilance à l'égard de la clientèle fondées sur une approche par les risques, l'identification des bénéficiaires effectifs, la déclaration des opérations suspectes auprès de la cellule de renseignement financier (TRACFIN) et la coopération avec l'Autorité européenne AMLA sont directement régies par le règlement (UE) 2024/1624 (AMLR), sans surcouche administrative nationale. Toute société ou entité tenue de déclarer ses bénéficiaires effectifs au registre national en application du règlement (UE) 2024/1624, y compris les sociétés civiles immobilières, qui omet cette déclaration ou fournit des informations inexactes ou incomplètes peut faire l'objet d'une injonction sous astreinte prononcée par le président du tribunal compétent, ainsi que d'une amende administrative plafonnée à 7 500 euros pour une personne physique et à 37 500 euros pour une personne morale, prononcée par le représentant de l'État dans le département après mise en demeure restée sans effet et susceptible de recours de pleine juridiction. Jusqu'à la date d'application du règlement (UE) 2024/1624, les dispositions antérieures de lutte contre le blanchiment et le financement du terrorisme demeurent applicables.
 
 - **Base** : Art. 1er, 20 & 69 règlement (UE) 2024/1624 (AMLR) ; Règl. AMLA (UE) 2024/1620
 
 ### Article 38 — Protection du secret bancaire et de la vie privée financière *(`Constitution`)*
 
-Les données bancaires et patrimoniales sont couvertes par le secret professionnel. Hors le strict périmètre du règlement (UE) 2024/1624 et des conventions fiscales internationales, aucune communication de données bancaires ne peut être exigée sans réquisition motivée de l'autorité judiciaire. L'accès au registre des bénéficiaires effectifs est limité aux autorités compétentes et aux personnes justifiant d'un intérêt légitime conformément à la jurisprudence de la CJUE.
+Les données bancaires et patrimoniales sont couvertes par le secret professionnel. Hors le strict périmètre du règlement (UE) 2024/1624, de la directive 2011/16/UE et des conventions fiscales internationales, les contrôles de l'ACPR et de l'AMF, et les demandes portant sur une personne ou une opération identifiée prévues par le Code général des impôts minimal ou par un autre code minimal, aucune communication de données bancaires ne peut être exigée sans réquisition motivée de l'autorité judiciaire. L'accès au registre des bénéficiaires effectifs est limité aux autorités compétentes et aux personnes justifiant d'un intérêt légitime conformément à la jurisprudence de la CJUE.
 
 - **Base** : Art. 2 & 16 DDHC ; CJUE registre bénéficiaires effectifs (C-37/20)
 
@@ -255,7 +255,7 @@ Hors suspension décidée par TRACFIN en application du droit de l'Union, mesure
 
 ### Article 41 — Liberté des investissements étrangers hors défense et sécurité nationale *(`UE + Souplesse`)*
 
-Les relations financières entre la France et l'étranger sont libres. Le filtrage préalable porte sur les secteurs et facteurs mentionnés à l'article 4 du règlement (UE) 2019/452. L'instruction s'achève dans un délai de trente jours, suspendu pendant la mise en œuvre du mécanisme de coopération prévu aux articles 6 et 7 dudit règlement. À l'expiration de ce délai, le silence vaut accord.
+Les relations financières entre la France et l'étranger sont libres. Le filtrage préalable porte sur les secteurs et facteurs mentionnés à l'article 4 du règlement (UE) 2019/452. L'instruction s'achève dans un délai de trente jours, suspendu pendant la mise en œuvre du mécanisme de coopération prévu aux articles 6 et 7 dudit règlement. À l'expiration de ce délai, le silence vaut accord, sauf pour les entreprises relevant de l'article 23 du Code de la défense minimal.
 
 - **Base** : Règlement (UE) 2019/452 (Filtrage IDE) ; Art. 63 TFUE
 
@@ -267,7 +267,7 @@ Les informations accompagnant les transferts de fonds et de crypto-actifs entre 
 
 ### Article 43 — Déclaration d'argent liquide aux frontières extérieures de l'UE *(`UE`)*
 
-Les déclarations douanières d'argent liquide égal ou supérieur à 10 000 euros aux frontières extérieures de l'Union européenne sont directement régies par le règlement (UE) 2018/1672. La décision de retenue temporaire d'argent liquide prise par l'administration des douanes en application du règlement (UE) 2018/1672 est motivée et notifiée ; elle peut faire l'objet d'un recours devant le premier président de la cour d'appel, ouvert au porteur ainsi qu'au propriétaire des sommes retenues, dans un délai de quinze jours à compter de sa notification.
+Les déclarations douanières d'argent liquide égal ou supérieur à 10 000 euros aux frontières extérieures de l'Union européenne sont directement régies par le règlement (UE) 2018/1672. La retenue temporaire d'argent liquide et les recours contre celle-ci sont régis par l'article 15 du Code des douanes minimal.
 
 - **Base** : Règlement (UE) 2018/1672 (10 000 € aux frontières extérieures)
 
@@ -299,7 +299,7 @@ La Banque de France participe à l'accomplissement des missions du Système euro
 
 ### Article 48 — ACPR et AMF recentrées sur leurs seules missions européennes *(`UE + Souplesse`)*
 
-L'Autorité de contrôle prudentiel et de résolution (ACPR) et l'Autorité des marchés financiers (AMF) exercent de manière indépendante les seules missions d'agrément, de supervision prudentielle et de surveillance des marchés requises par le droit de l'Union européenne, en coopération avec la BCE (MSU), l'ABE et l'AEMF (ESMA). Les comités consultatifs redondants (CCSF, CCLR) sont supprimés.
+L'Autorité de contrôle prudentiel et de résolution (ACPR) et l'Autorité des marchés financiers (AMF) exercent de manière indépendante les seules missions d'agrément, de supervision prudentielle et de surveillance des marchés requises par le droit de l'Union européenne ou expressément confiées par la loi, en coopération avec la BCE (MSU), l'ABE et l'AEMF (ESMA). Les comités consultatifs redondants (CCSF, CCLR) sont supprimés.
 
 - **Base** : Dir. 2013/36/UE (CRD) ; Dir. 2014/65/UE (MiFID II) ; Règl. MiCA
 
@@ -317,7 +317,7 @@ Toute procédure de sanction devant l'ACPR ou l'AMF respecte la séparation stri
 
 ### Article 51 — Sanctions proportionnées et dépénalisation des manquements formels *(`Constitution + Souplesse`)*
 
-Les sanctions de l'ACPR et de l'AMF sont proportionnées à la gravité du manquement, au profit tiré et au préjudice causé, dans la limite des maxima prévus par le droit de l'Union, qui sont applicables de plein droit, le cumul de poursuites pénales et administratives pour les mêmes faits étant exclu conformément au principe ne bis in idem. Les délits pénaux attachés aux manquements purement formels ou déclaratifs sont abrogés.
+Les sanctions de l'ACPR et de l'AMF sont proportionnées à la gravité du manquement, au profit tiré et au préjudice causé, dans la limite des maxima fixés par les règlements de l'Union et par les dispositions nationales que l'article 62 maintient en vigueur, le cumul de poursuites pénales et administratives pour les mêmes faits étant exclu conformément au principe ne bis in idem. Les délits pénaux attachés aux manquements purement formels ou déclaratifs sont abrogés.
 
 - **Base** : Art. 8 DDHC ; Fin du cumul pénal/administratif disproportionné
 

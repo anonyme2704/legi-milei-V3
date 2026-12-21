@@ -167,9 +167,11 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Fin de l'immatriculation obligatoire et du classement hôtelier étatique",
         "texte": (
-            "L'exploitation d'hôtels, campings, résidences de tourisme, agences de voyages, plateformes de réservation et activités de guidage est libre. "
-            "L'immatriculation administrative obligatoire auprès d'Atout France, le classement officiel par étoiles géré par l'État et la carte professionnelle obligatoire de guide-conférencier sont abrogés "
-            "au profit des labels privés volontaires et de la transparence des avis clients."
+            (
+                "L'exploitation d'hôtels, campings, résidences de tourisme, agences de voyages, plateformes de réservation et activités de guidage est libre. "
+                "L'immatriculation administrative obligatoire auprès d'Atout France, le classement officiel par étoiles géré par l'État et la carte professionnelle obligatoire de guide-conférencier sont abrogés au profit des labels privés volontaires et de la transparence des avis clients. "
+                "Atout France est dissous."
+            )
         ),
     },
     {
@@ -205,11 +207,13 @@ ARTICLES: list[dict] = [
         "nature": "UE + Souplesse",
         "base": "Art. 17, 18 & 19 dir. (UE) 2015/2302 ; Fin du monopole de fait APST",
         "texte": (
-            "Tout organisateur de voyages à forfait et tout professionnel facilitant des prestations de voyage liées souscrit une garantie financière effective contre l'insolvabilité "
-            "couvrant le remboursement des paiements effectués et, si le transport est inclus, le rapatriement des voyageurs, conformément à l'article 17 de la directive (UE) 2015/2302. "
-            "Cette garantie est librement souscrite auprès de tout assureur, établissement de crédit ou fonds de garantie agréé dans l'Union européenne. "
-            "Toute protection contre l'insolvabilité constituée par un organisateur conformément au droit de son État membre d'établissement est reconnue de plein droit en France. "
-            "Un point de contact central, désigné par décret, assure la coopération administrative transfrontalière et répond aux demandes des autres États membres dans les délais fixés à l'article 18 de la directive (UE) 2015/2302."
+            (
+                "Tout organisateur de voyages à forfait et tout professionnel facilitant des prestations de voyage liées souscrit une garantie financière effective contre l'insolvabilité couvrant le remboursement des paiements effectués et, si le transport est inclus, le rapatriement des voyageurs, conformément à l'article 17 de la directive (UE) 2015/2302. "
+                "Cette garantie est librement souscrite auprès de tout assureur, établissement de crédit ou fonds de garantie agréé dans l'Union européenne. "
+                "Toute protection contre l'insolvabilité constituée par un organisateur conformément au droit de son État membre d'établissement est reconnue de plein droit en France. "
+                "Un point de contact central, désigné par décret, assure la coopération administrative transfrontalière et répond aux demandes des autres États membres dans les délais fixés à l'article 18 de la directive (UE) 2015/2302. "
+                "L'autorité mentionnée à l'article 66 du Code de la consommation minimal contrôle l'application des articles 14 à 16, dont les manquements sont punis des amendes prévues à l'article 68 du Code de la consommation minimal. Le fait d'organiser des voyages à forfait sans la garantie prévue au présent article est puni d'un an d'emprisonnement et de 15 000 euros d'amende."
+            )
         ),
     },
     {
@@ -254,8 +258,12 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Ouverture à la concurrence des titres-vacances",
         "texte": (
-            "Le monopole légal de l'Agence nationale pour les chèques-vacances (ANCV) est abrogé. "
-            "Tout émetteur privé ou établissement de paiement agréé peut émettre des titres-vacances dématérialisés librement négociés avec les employeurs et les prestataires."
+            (
+                "Le monopole légal de l'Agence nationale pour les chèques-vacances (ANCV) est abrogé. "
+                "Tout émetteur privé ou établissement de paiement agréé peut émettre des titres-vacances dématérialisés librement négociés avec les employeurs et les prestataires. "
+                "L'Agence nationale pour les chèques-vacances est dissoute ; "
+                "les titres qu'elle a émis demeurent valables et remboursables jusqu'à leur échéance."
+            )
         ),
     },
     {
@@ -287,8 +295,11 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 72 Constitution ; Fin du régime dérogatoire loi Montagne",
         "texte": (
-            "Les collectivités territoriales gèrent librement les remontées mécaniques et domaines skiables en régie, par concession ou en propriété privée, "
-            "selon le seul droit commun du Code de la commande publique et des règles de sécurité des équipements."
+            (
+                "Les collectivités territoriales gèrent librement les remontées mécaniques et domaines skiables en régie, par concession ou en propriété privée, selon le seul droit commun du Code de la commande publique et des règles de sécurité des équipements. "
+                "Les servitudes instituées en application des articles L. "
+                "342-20 et suivants du code du tourisme antérieur demeurent régies par ces dispositions, qui restent applicables à l'institution de nouvelles servitudes, contre juste indemnité."
+            )
         ),
     },
 
@@ -340,10 +351,17 @@ ARTICLES: list[dict] = [
         "nature": "UE + Souplesse",
         "base": "Art. 5 dir. 2005/36/CE ; Dir. 2018/958 ; Fin du monopole BPJEPS/DEJEPS hors haut risque",
         "texte": (
-            "L'enseignement, l'animation et l'encadrement rémunérés des activités physiques et sportives (notamment remise en forme, coaching, fitness, sports collectifs, tennis, danse, natation surveillée) "
-            "sont libres sans obligation de diplôme d'État. "
-            "Seul l'encadrement des activités à environnement spécifique comportant un risque grave pour la vie humaine, dont la liste limitative est la suivante : alpinisme, plongée subaquatique, parachutisme, spéléologie, ski hors-piste et vol libre, "
-            "requiert une qualification de sécurité reconnue, les titres délivrés dans tout État membre de l'Union européenne étant admis de plein droit conformément à l'article 5."
+            (
+                (
+                    "L'enseignement, l'animation et l'encadrement rémunérés des activités physiques et sportives (notamment remise en forme, coaching, fitness, sports collectifs, tennis, danse, natation surveillée) sont libres sans obligation de diplôme d'État. "
+                    "Seul l'encadrement des activités à environnement spécifique comportant un risque grave pour la vie humaine, dont la liste limitative est la suivante : "
+                    "alpinisme, plongée subaquatique, parachutisme, spéléologie, ski hors-piste et vol libre, requiert une qualification de sécurité reconnue, les titres délivrés dans tout État membre de l'Union européenne étant admis de plein droit conformément à l'article 5. "
+                    "Nul ne peut, à titre rémunéré ou bénévole, enseigner, animer ou encadrer une activité physique ou sportive s'il a été condamné pour crime ou pour un délit sexuel, de violences ou de trafic de stupéfiants. "
+                    "Pour l'encadrement de mineurs, l'employeur ou l'association obtient de l'administration la vérification du bulletin n° 2 du casier judiciaire et du FIJAIS. "
+                    "Le préfet interdit d'exercer, après procédure contradictoire sauf urgence, toute personne dont l'activité met en danger les pratiquants. "
+                    "Le fait d'exercer malgré cette incapacité ou cette interdiction, ou de ne pas faire procéder à cette vérification, est puni d'un an d'emprisonnement et de 15 000 euros d'amende."
+                )
+            )
         ),
     },
     {
@@ -399,10 +417,12 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 12 & 16 DDHC ; Ordre public",
         "texte": (
-            "Les organisateurs de manifestations sportives assurent le service d'ordre privé à l'intérieur des enceintes. "
-            "Seule l'autorité judiciaire peut prononcer, à titre de peine complémentaire pour une infraction commise dans une enceinte sportive ou à ses abords, "
-            "une interdiction de stade d'une durée maximale de cinq ans ; toute mesure administrative conservatoire d'urgence prise pour prévenir un trouble grave à l'ordre public "
-            "ne peut excéder la durée de la manifestation ou un mois et est soumise au contrôle immédiat du juge des référés."
+            (
+                "Les organisateurs de manifestations sportives assurent le service d'ordre privé à l'intérieur des enceintes. "
+                "Seule l'autorité judiciaire peut prononcer, à titre de peine complémentaire pour une infraction commise dans une enceinte sportive ou à ses abords, une interdiction de stade d'une durée maximale de cinq ans ; "
+                "toute mesure administrative conservatoire d'urgence prise par le préfet, par arrêté motivé, pour prévenir un trouble grave à l'ordre public ne peut excéder la durée de la manifestation ou un mois et est soumise au contrôle immédiat du juge des référés. "
+                "La violation de ces interdictions est punie d'un an d'emprisonnement et de 3 750 euros d'amende."
+            )
         ),
     },
     {
@@ -412,8 +432,11 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 14 DDHC & Art. 34 Const.",
         "texte": (
-            "La taxe affectée sur la cession des droits de diffusion audiovisuelle des manifestations sportives (taxe Buffet) est abrogée. "
-            "Tout soutien public au sport de haut niveau ou aux équipements relève exclusivement de crédits transparents votés en loi de finances ou par les collectivités locales."
+            (
+                "La taxe affectée sur la cession des droits de diffusion audiovisuelle des manifestations sportives (taxe Buffet) est abrogée. "
+                "Tout soutien public au sport de haut niveau ou aux équipements relève exclusivement de crédits transparents votés en loi de finances ou par les collectivités locales. "
+                "L'Agence nationale du sport est dissoute."
+            )
         ),
     },
     {
@@ -670,9 +693,15 @@ ARTICLES: list[dict] = [
         "nature": "Codification",
         "base": "Abrogation Code artisanat (392) + Tourisme (641) + Sport (1 905) + Cinéma (2 057)",
         "texte": (
-            "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 995 articles des parties législative et réglementaire "
-            "du Code de l'artisanat (392 articles), du Code du tourisme (641 articles), du Code du sport (1 905 articles) et du Code du cinéma et de l'image animée (2 057 articles), "
-            "ainsi que toutes dispositions réglementaires contraires."
+            (
+                (
+                    "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 995 articles des parties législative et réglementaire du Code de l'artisanat (392 articles), du Code du tourisme (641 articles), du Code du sport (1 905 articles) et du Code du cinéma et de l'image animée (2 057 articles), ainsi que toutes dispositions réglementaires contraires. "
+                    "Demeurent toutefois en vigueur, jusqu'à leur recodification, les articles L. "
+                    "232-1 à L. "
+                    "232-31 du code du sport relatifs à l'Agence française de lutte contre le dopage, aux contrôles et à la procédure disciplinaire, ainsi que les articles L. "
+                    "342-20 et suivants du code du tourisme, dans les conditions de l'article 23."
+                )
+            )
         ),
     },
     {

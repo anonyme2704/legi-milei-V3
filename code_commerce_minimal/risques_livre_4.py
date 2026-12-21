@@ -72,8 +72,8 @@ RISQUES: list[dict] = [
         "id": "R4-07",
         "source": "Directive (UE) 2024/1760, art. 29 (rédaction 2026/470), considérant 49 ; règlement (CE) n° 864/2007",
         "articles": [106],
-        "risque": "L'Omnibus a supprimé le régime harmonisé de responsabilité. Le code renvoie aux articles 1240 et 1241 du code "
-                  "civil, exclut la responsabilité pour le dommage causé par les seuls partenaires, refuse de qualifier ces règles "
+        "risque": "L'Omnibus a supprimé le régime harmonisé de responsabilité. Le code renvoie à l'article 69 du Code "
+                  "civil minimal, exclut la responsabilité pour le dommage causé par les seuls partenaires, refuse de qualifier ces règles "
                   "de lois de police et n'institue pas d'action représentative. La Commission pourrait soutenir que l'ensemble "
                   "méconnaît le principe d'effectivité, notamment pour les victimes situées hors de l'Union.",
         "option": "Choix retenu (plan). En cas de contestation, ajouter une règle de conflit unilatérale limitée à l'article 106, "

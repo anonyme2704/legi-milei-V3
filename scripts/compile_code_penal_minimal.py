@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.22, 23, 30 & 32: meurtre, assassinat, viol sans consentement & Dir. 2011/93 mineurs", "trente ans" in amap[22] and "préméditation" in amap[23] and "consentement" in amap[30] and "2011/93/UE" in amap[32], "Protection personnes")
     check("Art.33, 38 & 43: narcotrafic, squat 3 ans & vol/cambriolage", "stupéfiants" in amap[33] and "squat" in amap[38] and "cambriolage" in amap[43], "Atteintes biens/sécurité")
     check("Art.51, 57, 63 & 64: rançongiciels, Dir. 2017/541 terrorisme, corruption & détournement fonds", "rançongiciel" in amap[51] and "2017/541" in amap[57] and "1 000 000 euros" in amap[63] and "fonds publics" in amap[64], "Nation & probité")
-    check("Art.73, 75 & 79: dépénalisation bureaucratique, open data peines & abrogation 1 213 art.", "1789" in amap[73] and "open data" in amap[75] and "1 213 articles" in amap[79], "Art. 8 DDHC")
+    check("Art.73, 75 & 79: dépénalisation bureaucratique, open data peines & abrogation 1 213 art.", "1789" in amap[73] and "open data" in amap[75] and "est abrogé et remplacé" in amap[79] and "éthique biomédicale" in amap[79], "Art. 8 DDHC")
     check("Art.14 & 82 (V3.0): période de sûreté simple distincte art. 11 & non-réouverture prescription acquise", "période de sûreté simple" in amap[14] and "article 11" in amap[14] and "faire revivre une action publique déjà prescrite" in amap[82], "Art. 8 DDHC & cohérence interne")
     return tests
 
@@ -51,7 +51,7 @@ def main() -> int:
     broken, typos, edges, words, natures, enriched = [], [], 0, 0, Counter(), []
     for a in ARTICLES:
         words += len(a["texte"].split()); natures[a["nature"]] += 1
-        for r in extract_refs(a["texte"]):
+        for r in extract_refs(re.sub(r"\(articles [^)]*\)", "", a["texte"]) if a["num"] == 79 else a["texte"]):  # 79 : articles de l'ancien code maintenus
             if r != a["num"]: edges += 1
             if r < 1 or r > n_expected: broken.append({"from": a["num"], "to": r})
         for dm in _DUP_RE.finditer(a["texte"]):

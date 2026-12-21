@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.13 & 34: transfert détenus étrangers 2008/909/JAI & reconduite directe", "2008/909/JAI" in amap[13] and "levée d'écrou" in amap[34], "Socle UE transfert")
     check("Art.15, 16 & 23: travail systématique Art. 4 CEDH, victimes prioritaires & secret avocat", "travailler" in amap[15] and "parties civiles" in amap[16] and "confidentiels" in amap[23], "Travail & droits")
     check("Art.27, 28 & 30: fin crédits auto, fin sortie 2/3 & rétention de sûreté", "dix pour cent" in amap[27] and "automatique" in amap[28] and "rétention de sûreté" in amap[30], "Exécution réelle")
-    check("Art.35, 42, 43 & 49: recours dignité, location UE, non-rétroactivité & abrogation 1 786 art.", "dignité humaine" in amap[35] and "États membres" in amap[42] and "1 786 articles" in amap[49], "Art. 3 CEDH & Art. 8 DDHC")
+    check("Art.35, 42, 43 & 49: recours dignité, location UE, non-rétroactivité & abrogation 1 786 art.", "dignité humaine" in amap[35] and "États membres" in amap[42] and "partie législative" in amap[49], "Art. 3 CEDH & Art. 8 DDHC")
     return tests
 
 def main() -> int:

@@ -1,0 +1,60 @@
+[
+ {
+  "id": "V-01",
+  "gravite": "decision",
+  "constat": "Décision de l'auteur (22/12/2026) : les conditions de l'aide à mourir de la loi n° 2026-794 sont élargies. Suppression de l'exigence d'un pronostic vital engagé, admission de la souffrance psychique liée à l'affection, choix du mode d'administration ; maintien de la majorité, de la résidence, de la volonté libre et éclairée et du contrôle collégial. La couverture par l'assurance décès (ancien L. 132-7) est reprise.",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 8,
+    "ajout_fin": "Par dérogation aux articles L. 1111-12-1, L. 1111-12-2 et L. 1111-12-7 du code antérieur, maintenus par l'article 61, a accès à l'aide à mourir toute personne majeure, de nationalité française ou résidant de façon stable et régulière en France, apte à manifester sa volonté de façon libre et éclairée, atteinte d'une affection grave et incurable, que celle-ci engage ou non le pronostic vital, et qui éprouve une souffrance physique ou psychique liée à cette affection qu'elle juge insupportable. Un trouble psychique ne constitue pas à lui seul une telle affection. La personne choisit de s'administrer la substance létale ou de la faire administrer par un médecin ou un infirmier. Les conditions fixées au présent article sont vérifiées selon la procédure collégiale maintenue par l'article 61 ; les délais, la clause de conscience et le contrôle a posteriori demeurent applicables. L'assurance en cas de décès, quel que soit l'organisme qui la garantit, couvre le décès résultant de l'aide à mourir ; toute clause contraire est réputée non écrite."
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 61,
+    "ancien": "à l'aide à mourir (articles L. 1111-12-1 et suivants)",
+    "nouveau": "à l'aide à mourir (articles L. 1111-12-1 à L. 1111-12-13), sous réserve de l'article 8"
+   }
+  ],
+  "decision": "decision_auteur_appliquee"
+ },
+ {
+  "id": "V-02",
+  "gravite": "decision",
+  "constat": "Décision de l'auteur (22/12/2026) : les vaccinations obligatoires actuelles sont conservées. L'article 5 ne maintenait que celles des enfants ; il perdait celles des soignants, de la fièvre jaune en Guyane et du BCG.",
+  "corrections": [
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 5,
+    "ancien": "les obligations vaccinales pédiatriques strictement nécessaires relèvent",
+    "nouveau": "les obligations vaccinales strictement nécessaires des enfants et des personnes que leur activité ou leur lieu de séjour expose particulièrement relèvent"
+   },
+   {
+    "code": "code_sante_minimal",
+    "partie": "L",
+    "article": 5,
+    "ancien": "Les articles L. 3111-2 et L. 3111-9 du code antérieur demeurent en vigueur jusqu'à l'intervention de cette loi.",
+    "nouveau": "Les articles L. 3111-1 à L. 3111-6, L. 3111-9 et L. 3112-1 du code antérieur demeurent en vigueur jusqu'à l'intervention de cette loi."
+   }
+  ],
+  "decision": "decision_auteur_appliquee"
+ },
+ {
+  "id": "V-03",
+  "gravite": "decision",
+  "constat": "L'auteur s'en remet au conseil donné sur le rang des salaires : le rang préférentiel du surplus est conservé mais borné aux six derniers mois et aux indemnités de rupture, comme le privilège actuel (Code civil, article 2331, 3°) et comme la première classe de l'article 219 de la loi suisse sur la poursuite.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 140,
+    "ancien": "le surplus est payé après les créances mentionnées au b) et avant les créances chirographaires.",
+    "nouveau": "le surplus, dans la limite des rémunérations des six mois précédant l'ouverture et des indemnités de rupture, est payé après les créances mentionnées au b) et avant les créances chirographaires ; au-delà, ces créances sont chirographaires."
+   }
+  ],
+  "decision": "decision_auteur_appliquee"
+ }
+]

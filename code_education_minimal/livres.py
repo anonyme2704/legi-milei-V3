@@ -33,9 +33,10 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Alinéa 13 Préambule 1946 ; Libre choix effectif pour toutes les familles",
         "texte": (
-            "Pour tout élève soumis à l'obligation d'instruction, l'État finance un chèque éducation universel d'un montant égal au coût moyen de scolarisation dans l'enseignement public, "
-            "majoré pour les élèves en situation de handicap ou issus de familles modestes. "
-            "Ce financement suit directement l'élève dans l'établissement public autonome ou l'établissement privé accrédité librement choisi par sa famille."
+            (
+                "Pour tout élève scolarisé, de trois ans révolus à la fin de l'enseignement secondaire, l'État finance un chèque éducation universel d'un montant égal au coût moyen de scolarisation dans l'enseignement public, majoré pour les élèves en situation de handicap ou issus de familles modestes. "
+                "Ce financement suit directement l'élève dans l'établissement public autonome ou l'établissement privé accrédité librement choisi par sa famille."
+            )
         ),
     },
     {
@@ -112,12 +113,15 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Alinéa 13 Préambule 1946 ; Majoration dédiée du chèque éducation",
         "texte": (
-            "Tout élève en situation de handicap bénéficie d'un projet personnalisé de scolarisation (PPS) élaboré avec la famille et l'équipe pluridisciplinaire, "
-            "définissant les aménagements pédagogiques, matériels et humains nécessaires à son parcours. "
-            "La commission des droits et de l'autonomie des personnes handicapées (CDAPH) décide, en application de l'article L. 241-6 du code de l'action sociale et des familles, "
-            "l'attribution d'une aide humaine individuelle, lorsque l'élève requiert une attention soutenue et continue, ou d'une aide humaine mutualisée. "
-            "Le montant de la majoration du chèque éducation correspond aux mesures fixées par cette décision ; il est versé à l'établissement, ordinaire ou spécialisé, choisi par la famille, qui est tenu de les mettre en œuvre. "
-            "Les décisions de la CDAPH sont motivées et susceptibles, après recours administratif préalable obligatoire, d'un recours contentieux devant la juridiction compétente."
+            (
+                "Tout élève en situation de handicap bénéficie d'un projet personnalisé de scolarisation (PPS) élaboré avec la famille et l'équipe pluridisciplinaire, définissant les aménagements pédagogiques, matériels et humains nécessaires à son parcours. "
+                "La commission des droits et de l'autonomie des personnes handicapées (CDAPH) décide, régie par les articles L. "
+                "241-5 à L. "
+                "241-11 du code de l'action sociale et des familles antérieur, maintenus en vigueur à cette fin, l'attribution d'une aide humaine individuelle, lorsque l'élève requiert une attention soutenue et continue, ou d'une aide humaine mutualisée. "
+                "Le montant de la majoration du chèque éducation correspond aux mesures fixées par cette décision ; "
+                "il est versé à l'établissement, ordinaire ou spécialisé, choisi par la famille, qui est tenu de les mettre en œuvre. "
+                "Les décisions de la CDAPH sont motivées et susceptibles, après recours administratif préalable obligatoire, d'un recours contentieux devant la juridiction compétente."
+            )
         ),
     },
     {
@@ -161,7 +165,9 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Sécurité des élèves",
         "texte": (
-            "Chaque chef d'établissement garantit la sécurité physique et morale des élèves et peut prononcer sans délai le changement d'établissement de tout élève auteur de harcèlement grave ou de violence."
+            (
+                "Chaque chef d'établissement garantit la sécurité physique et morale des élèves et peut écarter immédiatement, à titre conservatoire, tout élève auteur de harcèlement grave ou de violence, dont le changement d'établissement est prononcé dans les conditions de l'article 18."
+            )
         ),
     },
 
@@ -175,13 +181,15 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Personnalité juridique de l'école ; Fin de la gestion centralisée",
         "texte": (
-            "Chaque école primaire, collège et lycée public est doté de la personnalité juridique, d'un budget autonome alimenté par les chèques éducation de ses élèves "
-            "et dirigé par un directeur ou proviseur pleinement responsable de son projet éducatif, de son budget et de son équipe. "
-            "L'établissement public autonome est un établissement public administratif. Il est l'employeur de ses personnels contractuels et assure les risques liés à son activité. "
-            "Il répond devant la juridiction administrative des dommages causés aux tiers par les fautes de service commises par ses personnels contractuels dans l'exercice de leurs fonctions, "
-            "sans préjudice de son action récursoire en cas de faute personnelle détachable du service et de la garantie obligatoire couvrant sa responsabilité civile. "
-            "La collectivité propriétaire répond des dommages imputables à l'ouvrage. Pour les dommages causés aux élèves ou par eux à l'occasion de la surveillance et de l'enseignement, "
-            "la responsabilité de l'État se substitue à celle des membres de l'enseignement public, qu'ils soient titulaires ou contractuels, devant la juridiction judiciaire dans les conditions prévues par la loi du 5 avril 1937, qui est maintenue en vigueur."
+            (
+                "Chaque école primaire, collège et lycée public est doté de la personnalité juridique, d'un budget autonome alimenté par les chèques éducation de ses élèves et dirigé par un directeur ou proviseur pleinement responsable de son projet éducatif, de son budget et de son équipe. "
+                "L'établissement public autonome est un établissement public administratif. "
+                "Il est l'employeur de ses personnels contractuels et assure les risques liés à son activité. "
+                "Il répond devant la juridiction administrative des dommages causés aux tiers par les fautes de service commises par ses personnels contractuels dans l'exercice de leurs fonctions, sans préjudice de son action récursoire en cas de faute personnelle détachable du service et de la garantie obligatoire couvrant sa responsabilité civile. "
+                "La collectivité propriétaire répond des dommages imputables à l'ouvrage. "
+                "Pour les dommages causés aux élèves ou par eux à l'occasion de la surveillance et de l'enseignement, la responsabilité de l'État se substitue à celle des membres de l'enseignement public, qu'ils soient titulaires ou contractuels, devant la juridiction judiciaire dans les conditions prévues à l'article L. "
+                "911-4 du code antérieur, maintenu en vigueur."
+            )
         ),
     },
     {
@@ -191,10 +199,12 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Abrogation de l'algorithme national de mutations ; Fin des affectations aveugles",
         "texte": (
-            "Les chefs d'établissement publics recrutent directement leurs enseignants et personnels, sur la base de leurs capacités appréciées au vu d'un diplôme de niveau master "
-            "ou d'une expérience professionnelle pertinente, à l'issue d'une procédure de sélection publique. "
-            "Ces personnels sont des agents contractuels de droit public régis par le code général de la fonction publique. "
-            "L'algorithme national d'affectation et de mutation à points est abrogé."
+            (
+                "Les chefs d'établissement publics recrutent directement leurs enseignants et personnels, sur la base de leurs capacités appréciées au vu d'un diplôme de niveau master ou d'une expérience professionnelle pertinente, à l'issue d'une procédure de sélection publique. "
+                "Ces personnels sont recrutés par contrat de travail dans les conditions prévues à l'article 1er du Code général de la fonction publique minimal ; "
+                "ils sont soumis à l'obligation de neutralité prévue à l'article 9. "
+                "L'algorithme national d'affectation et de mutation à points est abrogé."
+            )
         ),
     },
     {
@@ -320,9 +330,13 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "PFRLR Indépendance des enseignants-chercheurs (CC 83-165 DC)",
         "texte": (
-            "Les universités et établissements d'enseignement supérieur sont des personnes morales pleinement autonomes en matière de gouvernance, de budget, de patrimoine, "
-            "de recrutement, de rémunération et d'offre de formation. "
-            "Conformément au principe constitutionnel d'indépendance des enseignants-chercheurs, la liberté académique d'enseignement et de recherche est garantie dans le respect des principes de tolérance et d'objectivité."
+            (
+                "Les universités et établissements d'enseignement supérieur sont des personnes morales pleinement autonomes en matière de gouvernance, de budget, de patrimoine, de recrutement, de rémunération et d'offre de formation. "
+                "Conformément au principe constitutionnel d'indépendance des enseignants-chercheurs, la liberté académique d'enseignement et de recherche est garantie dans le respect des principes de tolérance et d'objectivité. "
+                "Les universités publiques sont des établissements publics nationaux administrés par un président et un conseil d'administration où siègent des représentants élus des enseignants-chercheurs ; "
+                "elles adoptent leurs statuts à la majorité absolue de ce conseil. "
+                "Jusqu'à cette adoption, leurs instances et règles statutaires antérieures demeurent en vigueur."
+            )
         ),
     },
     {
@@ -390,9 +404,10 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "PFRLR Liberté d'enseignement supérieur ; Suppression de l'accréditation lourde HCERES",
         "texte": (
-            "Toute fondation, association ou entreprise peut librement créer une université ou une grande école privée et délivrer des diplômes reconnus "
-            "dès lors qu'elle est accréditée, au regard des références et lignes directrices européennes (ESG), par une agence d'assurance qualité inscrite au registre européen EQAR. "
-            "Le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) est dissous."
+            (
+                "Toute fondation, association ou entreprise peut librement créer une université ou une grande école privée et délivrer des diplômes reconnus dès lors qu'elle est accréditée, au regard des références et lignes directrices européennes (ESG), par une agence d'assurance qualité inscrite au registre européen EQAR. "
+                "L'Autorité d'évaluation de la recherche succède au Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) dans les conditions de l'article 8 du Code de la recherche minimal."
+            )
         ),
     },
     {
@@ -437,8 +452,11 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 14 DDHC & Art. 34 Const. ; Ouverture du logement et de la restauration étudiante",
         "texte": (
-            "La contribution de vie étudiante et de campus (CVEC) est abrogée. "
-            "Les aides directes au logement et à la restauration étudiante sont versées directement aux étudiants boursiers, utilisables librement auprès des résidences et restaurants publics ou privés."
+            (
+                "La contribution de vie étudiante et de campus (CVEC) est abrogée. "
+                "Les aides directes au logement et à la restauration étudiante sont versées directement aux étudiants boursiers, utilisables librement auprès des résidences et restaurants publics ou privés. "
+                "Les organismes du réseau des œuvres universitaires conservent leur statut, leur patrimoine et leurs personnels jusqu'à leur transfert, par convention, aux universités ou aux collectivités qui le demandent."
+            )
         ),
     },
     {
@@ -572,9 +590,12 @@ ARTICLES: list[dict] = [
         "nature": "Souplesse libérale",
         "base": "Choc de débureaucratisation éducative : les moyens dans les classes",
         "texte": (
-            "Les trente rectorats d'académie et inspections académiques départementales cessent toute gestion quotidienne des établissements et des carrières. "
-            "Le ministère de l'Éducation est recentré sur trois missions nationales uniques : la définition du socle des savoirs fondamentaux, "
-            "l'organisation des examens nationaux anonymes et le versement automatisé du chèque éducation."
+            (
+                "Les trente rectorats d'académie et inspections académiques départementales cessent toute gestion quotidienne des établissements et des carrières. "
+                "Le ministère de l'Éducation est recentré sur trois missions nationales uniques : "
+                "la définition du socle des savoirs fondamentaux, l'organisation des examens nationaux anonymes et le versement automatisé du chèque éducation. "
+                "L'autorité académique est le recteur, nommé par décret du Président de la République, qui représente l'État et exerce, avec les inspecteurs placés sous son autorité, les seules compétences que lui attribue le présent code."
+            )
         ),
     },
     {
@@ -616,12 +637,15 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + Souplesse",
         "base": "Art. 8 DDHC (proportionnalité des peines)",
         "texte": (
-            "Les sanctions pénales attachées à des manquements purement déclaratifs en matière d'enseignement privé ou d'instruction en famille sont abrogées, "
-            "seuls demeurant pénalement sanctionnés la mise en danger des mineurs, la fraude aux examens et l'escroquerie. "
-            "Le fait d'ouvrir ou de diriger un établissement sans déclaration, ou après opposition ou fermeture, est puni d'une amende administrative de 15 000 euros au plus, "
-            "prononcée par l'autorité académique après procédure contradictoire et susceptible de recours de plein contentieux. "
-            "La production d'une fausse attestation demeure réprimée par l'article 441-1 du code pénal. "
-            "Le défaut de déclaration d'instruction en famille, après mise en demeure restée sans effet, entraîne l'obligation d'inscrire l'enfant dans un établissement."
+            (
+                (
+                    "Les sanctions pénales attachées à des manquements purement déclaratifs en matière d'enseignement privé ou d'instruction en famille sont abrogées, seuls demeurant pénalement sanctionnés, outre le manquement à l'obligation d'instruction puni au présent article, la mise en danger des mineurs, la fraude aux examens et l'escroquerie. "
+                    "Le fait d'ouvrir ou de diriger un établissement sans déclaration, ou après opposition ou fermeture, est puni d'une amende administrative de 15 000 euros au plus, prononcée par l'autorité académique après procédure contradictoire et susceptible de recours de plein contentieux. "
+                    "La production d'une fausse attestation demeure réprimée par l'article 52 du Code pénal minimal. "
+                    "Le défaut de déclaration d'instruction en famille, après mise en demeure restée sans effet, entraîne l'obligation d'inscrire l'enfant dans un établissement. "
+                    "Le fait, pour les responsables d'un enfant soumis à l'obligation d'instruction, de ne pas l'inscrire malgré la mise en demeure prévue à l'article 5 ou au présent article, ou de le laisser manquer gravement et sans motif légitime la classe malgré un avertissement de l'autorité académique, est puni de 7 500 euros d'amende."
+                )
+            )
         ),
     },
     {
@@ -642,10 +666,13 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 4 & 16 DDHC",
         "texte": (
-            "Les enseignants et personnels déjà titularisés avant l'entrée en vigueur du présent code conservent leur statut et leurs droits acquis, "
-            "et peuvent librement candidater auprès des établissements autonomes ou opter pour le contrat de droit commun revalorisé. "
-            "Ils conservent leur grade, leur rémunération et leur déroulement de carrière. À défaut de recrutement par un établissement, "
-            "l'autorité académique les affecte d'office dans un établissement public autonome, qui ne peut les refuser."
+            (
+                "Les enseignants et personnels déjà titularisés avant l'entrée en vigueur du présent code conservent leur statut et leurs droits acquis, et peuvent librement candidater auprès des établissements autonomes ou opter pour le contrat de droit commun revalorisé. "
+                "Ils conservent leur grade, leur rémunération et leur déroulement de carrière. "
+                "À défaut de recrutement par un établissement, l'autorité académique les affecte d'office dans un établissement public autonome, qui ne peut les refuser. "
+                "Les maîtres contractuels ou agréés des établissements privés sous contrat conservent leur rémunération, leur ancienneté et leurs droits à retraite ; "
+                "leur contrat est repris, à l'achèvement du déploiement prévu à l'article 53, par l'établissement accrédité où ils exercent."
+            )
         ),
     },
     {
@@ -666,7 +693,12 @@ ARTICLES: list[dict] = [
         "nature": "Codification",
         "base": "Abrogation des 5 017 articles du Code de l'éducation en vigueur",
         "texte": (
-            "Sous réserve de l'article 56, sont abrogées la partie législative du code de l'éducation et les dispositions réglementaires prises pour son application."
+            (
+                (
+                    "Sous réserve des articles 13 et 56, sont abrogées la partie législative du code de l'éducation et les dispositions réglementaires prises pour son application. "
+                    "Ne sont pas abrogées les dispositions relatives à l'enseignement professionnel initial transférées par l'article 103 du Code du travail minimal."
+                )
+            )
         ),
     },
     {

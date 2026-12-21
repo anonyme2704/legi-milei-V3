@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import pathlib
 import sys
+from pathlib import Path
 from datetime import datetime
 from xml.sax.saxutils import escape
 
@@ -126,8 +127,12 @@ def main() -> int:
         tot_eu_tot += cc["eu_requirements_total"]
         datasets.append((label, d))
 
-    red_a = round((1 - tot_new_a / max(1, tot_old_a)) * 100, 1)
-    red_w = round((1 - tot_new_w / max(1, tot_old_w)) * 100, 1)
+    regl = {c["slug"]: c["articles"] for c in json.loads((PROJECT_ROOT / "data" / "reglementaire_50_codes.json").read_text(encoding="utf-8"))["codes"]}
+    tot_r = sum(len(v) for v in regl.values())
+    tot_all = tot_new_a + tot_r  # LEGI compte loi + règlement : on compare à périmètre égal
+    tot_all_w = tot_new_w + sum(len(a["texte"].split()) for v in regl.values() for a in v)
+    red_a = round((1 - tot_all / max(1, tot_old_a)) * 100, 1)
+    red_w = round((1 - tot_all_w / max(1, tot_old_w)) * 100, 1)
     today = datetime.now().strftime("%d/%m/%Y")
 
     W, H = A4
@@ -152,7 +157,7 @@ def main() -> int:
         canvas.setFillColor(colors.HexColor("#334155"))
         canvas.drawString(mx, H - 7.8 * mm, "50 CODES MINIMAUX FRANÇAIS — 100 % DU DROIT CODIFIÉ (LEGI)")
         canvas.setFont(f_reg, 6.8)
-        canvas.drawRightString(W - mx, H - 7.8 * mm, f"{tot_old_a:,} → {tot_new_a:,} articles (-{red_a} %) · Plancher UE & Constitution".replace(",", " "))
+        canvas.drawRightString(W - mx, H - 7.8 * mm, f"{tot_old_a:,} → {tot_all:,} articles, loi et règlement (-{red_a} %) · Plancher UE & Constitution".replace(",", " "))
         canvas.drawString(mx, 6.5 * mm, "https://anonyme2704.github.io/legi-milei-V3/codes-minimaux.html · Licence CC-BY-4.0")
         canvas.setFont(f_bold, 7.2)
         canvas.drawRightString(W - mx, 6.5 * mm, f"Page {doc.page}")
@@ -201,8 +206,8 @@ def main() -> int:
     story.append(Paragraph("LES 50 CODES MINIMAUX FRANÇAIS", st_title))
     story.append(Paragraph(
         f"<b>100 % des 68 codes officiels (LEGI) réécrits « feuille blanche »</b> · "
-        f"{tot_old_a:,} → <b>{tot_new_a:,} articles (-{red_a} %)</b> · "
-        f"{tot_old_w:,} → <b>{tot_new_w:,} mots (-{red_w} %)</b><br/>"
+        f"{tot_old_a:,} → <b>{tot_all:,} articles (-{red_a} %)</b>, dont {tot_new_a:,} de loi reproduits ici et {tot_r:,} de décret · "
+        f"{tot_old_w:,} → <b>{tot_all_w:,} mots (-{red_w} %)</b><br/>"
         f"Strict plancher UE ({tot_eu_ok}/{tot_eu_tot} exigences ancrées sur EUR-Lex CELLAR) · "
         f"100 % compatible bloc de constitutionnalité (0 révision constitutionnelle) · Édition compacte {today}".replace(",", " "),
         st_sub,
@@ -221,10 +226,10 @@ def main() -> int:
         toc_rows.append([
             Paragraph(f"<b>{i+1}</b>", st_toc_cell),
             Paragraph(escape(l1), st_toc_cell),
-            Paragraph(f"{b1['old_articles']:,}→<b>{b1['new_articles']}</b>".replace(",", " "), st_toc_cell),
+            Paragraph(f"{b1['old_articles']:,}→<b>{b1['new_articles'] + len(regl[Path(CODE_ORDER[i][0]).stem])}</b>".replace(",", " "), st_toc_cell),
             Paragraph(f"<b>{i+half+1}</b>", st_toc_cell),
             Paragraph(escape(l2), st_toc_cell),
-            Paragraph(f"{b2['old_articles']:,}→<b>{b2['new_articles']}</b>".replace(",", " "), st_toc_cell),
+            Paragraph(f"{b2['old_articles']:,}→<b>{b2['new_articles'] + len(regl[Path(CODE_ORDER[i + half][0]).stem])}</b>".replace(",", " "), st_toc_cell),
         ])
     t = Table(toc_rows, colWidths=[6.5 * mm, 68 * mm, 19.5 * mm, 7.5 * mm, 68 * mm, 20.5 * mm])
     t.setStyle(TableStyle([
@@ -240,7 +245,7 @@ def main() -> int:
     story.append(t)
     story.append(Spacer(1, 4 * mm))
     story.append(Paragraph(
-        "<b>Note éditoriale & appel à contributions :</b> cette édition intégrale rassemble l'ensemble des 2 831 articles des 50 codes minimaux "
+        "<b>Note éditoriale & appel à contributions :</b> cette édition intégrale rassemble les 2 903 articles de loi des 50 codes minimaux "
         "dans une mise en page juridique compacte A4 sur deux colonnes. L'approche étant volontairement très minimaliste, toute suggestion d'ajout, "
         "de garde-fou ou d'amendement peut être soumise sur <b>https://github.com/anonyme2704/legi-milei-V3</b>.",
         ParagraphStyle("Note", fontName=f_reg, fontSize=7.4, leading=9.2, textColor=colors.HexColor("#334155"), alignment=TA_JUSTIFY),
@@ -252,9 +257,10 @@ def main() -> int:
     for idx, (label, d) in enumerate(datasets, 1):
         ba = d["before_after"]
         cc = d["compiler_checks"]
+        d_slug = Path(CODE_ORDER[idx - 1][0]).stem
         story.append(Paragraph(f"{idx}. {escape(label)}", st_code))
         story.append(Paragraph(
-            f"Remplace {ba['old_articles']:,} art. → <b>{ba['new_articles']} art.</b> (-{ba['articles_reduction_pct']} %) · "
+            f"Remplace {ba['old_articles']:,} art. (loi et règlement) → <b>{ba['new_articles']} art. de loi</b> et {len(regl[d_slug])} de décret · "
             f"{ba['new_words']:,} mots · Socle UE : {cc['eu_requirements_ok']}/{cc['eu_requirements_total']} CELLAR".replace(",", " "),
             st_code_meta,
         ))

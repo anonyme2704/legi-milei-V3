@@ -1,7 +1,7 @@
 # Code de la sécurité sociale minimal (V3.2 — 62 articles)
 
 > **Avant (LEGI)** : `7,338` articles · `1,167,435` mots  
-> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`4,025` mots** (`-99.66 %`)  
+> **Après (Code minimal)** : **`62` articles** (`-99.16 %`) · **`4,754` mots** (`-99.59 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `15/15` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire / LFSS** (Alinéa 11 Préambule 1946 ; Art. 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -15,7 +15,7 @@ Conformément au onzième alinéa du Préambule de la Constitution de 1946, la N
 
 ### Article 2 — Universalité et abrogation des 42 régimes spéciaux pour l'avenir *(`Constitution + Souplesse`)*
 
-Le présent code s'applique uniformément à l'ensemble des actifs — salariés du secteur privé, travailleurs indépendants, professions libérales, exploitants agricoles et agents publics — selon une règle unique où un euro cotisé ouvre les mêmes droits pour tous. Les 42 régimes spéciaux et autonomes de retraite et de sécurité sociale sont fermés à toute nouvelle affiliation à la date d'entrée en vigueur du présent code.
+Le présent code s'applique uniformément à l'ensemble des actifs — salariés du secteur privé, travailleurs indépendants, professions libérales, exploitants agricoles et agents publics — selon une règle unique où un euro cotisé ouvre les mêmes droits pour tous. Les 42 régimes spéciaux et autonomes de retraite et de sécurité sociale sont fermés à toute nouvelle affiliation à la date d'entrée en vigueur du présent code. Le présent article et l'article 25 s'appliquent sous réserve du régime de retraite des militaires et des situations régies par les articles 11, 16 et 41 du Code des pensions minimal.
 
 - **Base** : Art. 13 DDHC (égalité devant les charges publiques) ; Fin des régimes spéciaux
 
@@ -45,13 +45,13 @@ Tout assuré affilié auprès d'un organisme agréé en application du présent 
 
 ### Article 7 — Condition de résidence régulière et effective *(`Souplesse libérale`)*
 
-Sous réserve des droits conférés par le droit de l'Union européenne et les engagements internationaux de la France, notamment le règlement (CE) n° 883/2004, la directive 2004/38/CE et le règlement (UE) n° 492/2011, le bénéfice des prestations non contributives de solidarité nationale est subordonné à une résidence régulière, stable et effective en France d'au moins deux ans. Cette durée n'est pas opposable aux prestations mentionnées à l'annexe X du règlement (CE) n° 883/2004, qui sont servies selon le critère de la résidence habituelle. Elle ne l'est pas davantage aux mineurs, aux réfugiés, aux bénéficiaires de la protection subsidiaire et aux apatrides.
+Sous réserve des droits conférés par le droit de l'Union européenne et les engagements internationaux de la France, notamment le règlement (CE) n° 883/2004, la directive 2004/38/CE et le règlement (UE) n° 492/2011, le bénéfice des prestations non contributives de solidarité nationale est subordonné à une résidence régulière, stable et effective en France d'au moins deux ans. Cette durée n'est pas opposable aux prestations mentionnées à l'annexe X du règlement (CE) n° 883/2004, qui sont servies selon le critère de la résidence habituelle. Elle ne l'est pas davantage aux mineurs, aux réfugiés, aux bénéficiaires de la protection subsidiaire et aux apatrides. L'allocation mentionnée à l'article 39 est soumise aux seules conditions de résidence prévues à l'article 6 du Code de l'action sociale et des familles minimal.
 
 - **Base** : Lutte contre la fraude sociale ; Clarté des critères d'ouverture
 
 ### Article 8 — Compétence exclusive du Parlement en loi de financement (LFSS) *(`Constitution`)*
 
-Dans les conditions et limites prévues par l'article 47-1 de la Constitution et par la loi organique relative aux lois de financement de la sécurité sociale, la loi de financement de la sécurité sociale fixe chaque année les conditions générales de l'équilibre financier des régimes obligatoires de base subsistants et les taux des cotisations et contributions qui leur sont affectées.
+Dans les conditions et limites prévues par l'article 47-1 de la Constitution et par la loi organique relative aux lois de financement de la sécurité sociale, la loi de financement de la sécurité sociale fixe chaque année les conditions générales de l'équilibre financier des régimes obligatoires de base subsistants et les taux des cotisations et contributions qui leur sont affectées. La loi fixe également l'assiette des cotisations, l'assiette et le taux de la cotisation obligatoire au compte individuel prévue à l'article 27 et le calendrier par génération de la bascule prévue à l'article 31. Jusqu'à leur modification par la loi, les règles d'assiette des cotisations et de fixation du plafond de la sécurité sociale issues du code antérieur demeurent en vigueur, par dérogation à l'article 59.
 
 - **Base** : Art. 34 Constitution (LFSS)
 
@@ -79,17 +79,17 @@ Les comptes détaillés, frais de gestion, délais de traitement et taux de rend
 
 Le monopole légal de l'assurance maladie obligatoire est abrogé. Toute personne résidant régulièrement en France souscrit librement un contrat d'assurance maladie couvrant le panier de soins essentiels défini à l'article 13 auprès de tout assureur, mutuelle ou institution de prévoyance agréé dans l'Union européenne, ou auprès de la caisse publique mise en concurrence sans subvention cachée.
 
-Toute personne résidant en France est tenue d'être assurée pour le panier de soins essentiels. À défaut de souscription dans un délai de trois mois, elle est affiliée d'office auprès de la caisse publique, sans préjudice de son droit de changer d'assureur à l'échéance suivante. La caisse publique tient une comptabilité séparée de ses activités et ne reçoit aucune ressource autre que les primes, la péréquation prévue à l'article 13 et les compensations prévues à l'article 61.
+Toute personne résidant en France est tenue d'être assurée pour le panier de soins essentiels. À défaut de souscription dans un délai de trois mois, elle est affiliée d'office auprès de la caisse publique, sans préjudice de son droit de changer d'assureur à l'échéance suivante. La caisse publique tient une comptabilité séparée de ses activités et ne reçoit aucune ressource autre que les primes, la péréquation prévue à l'article 13 et, pour le service des prestations en espèces mentionnées aux articles 20 et 21, une cotisation dont l'assiette et le taux sont fixés par la loi de financement de la sécurité sociale.
 
 - **Base** : Concurrence Solvabilité II (Code des assurances minimal) ; Modèle suisse/néerlandais
 
 ### Article 13 — Panier de soins essentiels universel et zéro sélection médicale *(`Constitution`)*
 
-Tout assureur proposant l'assurance maladie de base est tenu d'accepter, sans sélection médicale, sans questionnaire de santé et sans délai de carence, toute personne qui en fait la demande pour la couverture du panier de soins essentiels. Le contenu de ce panier est fixé par décret en Conseil d'État après avis de la Haute Autorité de santé.
+Tout assureur proposant l'assurance maladie de base est tenu d'accepter, sans sélection médicale, sans questionnaire de santé et sans délai de carence, toute personne qui en fait la demande pour la couverture du panier de soins essentiels. Le contenu de ce panier est fixé par décret en Conseil d'État après avis de l'autorité mentionnée à l'article 49 du Code de la santé publique minimal.
 
 Pour un même contrat, la prime est identique pour tous les assurés et ne peut varier qu'en fonction de la franchise choisie et de la qualité de mineur.
 
-La couverture du panier de soins essentiels constitue un service d'intérêt économique général. Un fonds de péréquation des risques compense entre assureurs les écarts objectifs de morbidité liés à l'âge, au sexe et aux affections de longue durée, selon des paramètres définis à l'avance, transparents et excluant toute surcompensation, conformément à la décision 2012/21/UE de la Commission. Les conditions générales des contrats sont notifiées à l'autorité mentionnée à l'article 61, conformément à l'article 206 de la directive 2009/138/CE.
+La couverture du panier de soins essentiels constitue un service d'intérêt économique général. Un fonds de péréquation des risques compense entre assureurs les écarts objectifs de morbidité liés à l'âge, au sexe et aux affections de longue durée, selon des paramètres définis à l'avance, transparents et excluant toute surcompensation, conformément à la décision 2012/21/UE de la Commission. Les conditions générales des contrats sont notifiées à l'autorité mentionnée à l'article 61, conformément à l'article 206 de la directive 2009/138/CE. Par dérogation à l'article 6 du Code des assurances minimal, le défaut de paiement de la prime ne suspend pas la couverture du panier de soins essentiels. L'assureur recouvre la prime impayée et ne peut résilier le contrat qu'à l'échéance annuelle, l'assuré étant alors affilié d'office auprès de la caisse publique sans interruption de couverture.
 
 - **Base** : Alinéa 11 Préambule 1946 (garantie effective de protection de la santé)
 
@@ -131,13 +131,13 @@ Tout médicament disposant d'une autorisation de mise sur le marché délivrée 
 
 ### Article 20 — Indemnités journalières : délai de carence unifié à trois jours *(`Constitution + Souplesse`)*
 
-L'indemnisation des arrêts de travail pour maladie non professionnelle comporte un délai de carence unifié de trois jours pour tous les salariés du secteur privé et les agents publics. Les employeurs et salariés assurent librement le maintien de salaire complémentaire auprès de l'assureur de leur choix.
+L'indemnisation des arrêts de travail pour maladie non professionnelle comporte un délai de carence unifié de trois jours pour tous les salariés du secteur privé et les agents publics. Les employeurs et salariés assurent librement le maintien de salaire complémentaire auprès de l'assureur de leur choix. Les indemnités journalières et la pension d'invalidité sont servies par la caisse publique à tout assuré, quel que soit l'assureur qui couvre son panier de soins essentiels.
 
 - **Base** : Art. 13 DDHC (égalité public / privé)
 
 ### Article 21 — Congé de maternité et de paternité (socle UE) *(`UE`)*
 
-L'indemnisation du congé de maternité (quatorze semaines minimum) et du congé de paternité (dix jours ouvrables) est garantie au titre du socle universel conformément aux directives européennes en vigueur.
+L'indemnisation du congé de maternité (quatorze semaines minimum), du congé de paternité (dix jours ouvrables) et des deux mois non transférables du congé parental est garantie, à un niveau au moins égal à celui de l'indemnité de maladie pour les deux premiers, au titre du socle universel conformément aux directives européennes en vigueur.
 
 - **Base** : Dir. 92/85/CEE (Maternité) & Dir. (UE) 2019/1158 (Paternité)
 
@@ -169,7 +169,7 @@ Pour les périodes cotisées à compter de l'entrée en vigueur du présent code
 
 ### Article 26 — Socle universel de répartition plafonnée et âge libre à la carte *(`Constitution + Souplesse`)*
 
-Le socle universel de répartition ouvre droit, à compter d'un âge d'équilibre de référence de soixante-cinq ans indexé sur l'espérance de vie, à une pension forfaitaire uniforme financée par une cotisation plafonnée. Chaque actif choisit librement son âge de départ dès soixante-deux ans moyennant un coefficient de neutralité actuarielle (décote en cas de départ anticipé, surcote en cas de départ différé). Les coefficients de décote et de surcote ainsi que tout calcul de rente viagère sont établis sur des tables de mortalité unisexes.
+Le socle universel de répartition ouvre droit, à compter d'un âge d'équilibre de référence de soixante-cinq ans indexé sur l'espérance de vie, à une pension forfaitaire uniforme financée par une cotisation plafonnée. Chaque actif choisit librement son âge de départ dès soixante-deux ans moyennant un coefficient de neutralité actuarielle (décote en cas de départ anticipé, surcote en cas de départ différé). Les coefficients de décote et de surcote ainsi que tout calcul de rente viagère sont établis sur des tables de mortalité unisexes. Le montant de la pension forfaitaire, la durée de cotisation requise pour l'obtenir entière et les coefficients prévus au présent article sont fixés par décret.
 
 - **Base** : Équilibre actuariel automatique ; Liberté de choix de l'âge de départ
 
@@ -193,7 +193,7 @@ Tout actif peut librement loger son épargne retraite dans un produit paneuropé
 
 ### Article 30 — Portabilité totale et liberté de sortie en capital ou en rente *(`Souplesse libérale`)*
 
-L'épargnant peut transférer gratuitement son compte individuel de retraite d'un gestionnaire à un autre à tout moment. Lors de son départ en retraite, il choisit librement une sortie en rente viagère, en retraits programmés ou en capital (sous réserve que sa pension totale couvre le minimum vieillesse).
+L'épargnant peut transférer gratuitement son compte individuel de retraite d'un gestionnaire à un autre à tout moment. Lors de son départ en retraite, il choisit librement une sortie en rente viagère, en retraits programmés ou en capital (sous réserve que sa pension totale atteigne le montant de l'Allocation sociale unique garanti aux personnes âgées par l'article 3 du Code de l'action sociale et des familles minimal).
 
 - **Base** : Liberté patrimoniale des retraités
 
@@ -237,25 +237,25 @@ Chaque actif reçoit chaque année par voie électronique un relevé unique et l
 
 ### Article 37 — Ouverture à la concurrence de l'assurance Accidents du Travail (AT-MP) *(`Souplesse libérale`)*
 
-Tout employeur assure obligatoirement ses salariés contre les accidents du travail et maladies professionnelles auprès de l'assureur agréé Solvabilité II de son choix, mettant fin au monopole public de la branche AT-MP. La tarification reflète la sinistralité réelle de l'entreprise afin d'inciter directement à la prévention. La responsabilité de l'employeur en cas de faute inexcusable, l'indemnisation forfaitaire de la victime et l'action récursoire demeurent régies par la loi. En cas de défaut d'assurance ou d'insolvabilité de l'assureur, la victime est indemnisée par le Fonds de garantie des assurances obligatoires de dommages, qui est subrogé dans ses droits. Avant toute décision de prise en charge d'un accident du travail ou d'une maladie professionnelle, l'organisme assureur met le dossier d'instruction à la disposition de l'employeur et de la victime pendant au moins dix jours francs pour leur permettre de formuler leurs observations, à peine d'inopposabilité de la décision à l'employeur. Une maladie non désignée dans un tableau de maladies professionnelles peut être reconnue d'origine professionnelle lorsqu'il est établi qu'elle est essentiellement et directement causée par le travail habituel de la victime et qu'elle entraîne le décès ou une incapacité permanente d'au moins 25 %. La saisine de l'organisme assureur en vue d'une tentative amiable de reconnaissance de la faute inexcusable interrompt la prescription biennale jusqu'à la notification de l'échec de la conciliation.
+Tout employeur assure obligatoirement ses salariés contre les accidents du travail et maladies professionnelles auprès de l'assureur agréé Solvabilité II de son choix, mettant fin au monopole public de la branche AT-MP. La tarification reflète la sinistralité réelle de l'entreprise afin d'inciter directement à la prévention. La responsabilité de l'employeur en cas de faute inexcusable, l'indemnisation forfaitaire de la victime et l'action récursoire demeurent régies par les dispositions maintenues en vigueur par l'article 59. En cas de défaut d'assurance ou d'insolvabilité de l'assureur, la victime est indemnisée par le Fonds de garantie des assurances obligatoires de dommages, qui est subrogé dans ses droits. Avant toute décision de prise en charge d'un accident du travail ou d'une maladie professionnelle, l'organisme assureur met le dossier d'instruction à la disposition de l'employeur et de la victime pendant au moins dix jours francs pour leur permettre de formuler leurs observations, à peine d'inopposabilité de la décision à l'employeur. Une maladie non désignée dans un tableau de maladies professionnelles peut être reconnue d'origine professionnelle lorsqu'il est établi qu'elle est essentiellement et directement causée par le travail habituel de la victime et qu'elle entraîne le décès ou une incapacité permanente d'au moins 25 %. La saisine de l'organisme assureur en vue d'une tentative amiable de reconnaissance de la faute inexcusable interrompt la prescription biennale jusqu'à la notification de l'échec de la conciliation.
 
 - **Base** : Tarification réelle incitant à la prévention ; Fin du monopole branche AT-MP
 
 ### Article 38 — Allocation familiale universelle unique *(`Constitution + Souplesse`)*
 
-Les aides familiales dispersées sont fusionnées en une allocation familiale universelle mensuelle simple par enfant à charge, versée automatiquement par l'administration fiscale sans démarche bureaucratique ni condition de ressources confiscatoire.
+Les aides familiales dispersées sont fusionnées en une allocation familiale universelle mensuelle simple par enfant à charge, versée automatiquement par l'administration fiscale sans démarche bureaucratique ni condition de ressources confiscatoire. Est à charge l'enfant dont le foyer assume la charge effective et permanente, jusqu'à la fin de l'obligation scolaire puis, tant que sa rémunération n'excède pas un plafond fixé par décret, jusqu'à l'âge de vingt ans.
 
 - **Base** : Alinéa 10 & 11 Préambule 1946 ; Fusion des aides familiales complexes
 
 ### Article 39 — Allocation unique de solidarité (travailler paie toujours plus) *(`Constitution + Souplesse`)*
 
-Le revenu de solidarité active (RSA), la prime d'activité, les aides personnelles au logement (APL) et l'allocation de solidarité aux personnes âgées (ASPA) sont fusionnés en une allocation unique de solidarité différentielle, calculée automatiquement sur les revenus réels du foyer. Son montant est strictement plafonné afin que tout revenu d'activité procure toujours un gain net supérieur à l'inactivité.
+Le revenu de solidarité active (RSA), la prime d'activité, l'allocation de solidarité spécifique (ASS), les aides personnelles au logement (APL) et l'allocation de solidarité aux personnes âgées (ASPA) sont fusionnés en une allocation unique de solidarité différentielle, qui est l'Allocation sociale unique régie par les articles 2 à 8, 12 et 13 du Code de l'action sociale et des familles minimal, calculée automatiquement sur les revenus réels du foyer. Son montant est strictement plafonné afin que tout revenu d'activité procure toujours un gain net supérieur à l'inactivité.
 
 - **Base** : Alinéa 11 Préambule 1946 ; Fusion RSA + Prime d'activité + APL + ASPA
 
 ### Article 40 — Protection du handicap et de la perte d'autonomie *(`Constitution`)*
 
-Les personnes en situation de handicap lourd ou de perte d'autonomie avérée bénéficient d'une allocation dédiée financée par l'impôt en loi de finances, libre d'utilisation pour financer leurs aides techniques, humaines ou leur accueil, sans récupération confiscatoire sur la résidence principale.
+Les personnes en situation de handicap ou de perte d'autonomie bénéficient, dans les conditions prévues aux articles 25, 28 et 29 du Code de l'action sociale et des familles minimal, d'une allocation dédiée ou d'un chèque autonomie financés par l'impôt en loi de finances, utilisables pour financer leurs aides techniques, humaines ou leur accueil, sans récupération confiscatoire sur la résidence principale.
 
 - **Base** : Alinéa 11 Préambule 1946
 
@@ -299,13 +299,13 @@ Conformément à l'article 72 de la Constitution, les départements et communes 
 
 ### Article 47 — Allègement de la fiche de paie et plafonnement de la CSG salariale à 6,6 % *(`Constitution + Souplesse`)*
 
-La contribution sociale généralisée (CSG) applicable aux revenus d'activité salariée et indépendante est abaissée et plafonnée à 6,6 %. La contribution pour le remboursement de la dette sociale (CRDS) s'éteint de plein droit dès l'amortissement complet de la dette transférée à la CADES. L'ensemble des taxes comportementales et contributions sociales sectorielles affectées à la Sécurité sociale est abrogé.
+La contribution sociale généralisée (CSG) applicable aux revenus d'activité salariée et indépendante est abaissée et plafonnée à 6,6 %. La contribution pour le remboursement de la dette sociale (CRDS) s'éteint de plein droit dès l'amortissement complet de la dette transférée à la CADES. L'ensemble des taxes comportementales et contributions sociales sectorielles affectées à la Sécurité sociale est abrogé. Les autres règles d'assiette et de recouvrement de la CSG, ainsi que ses taux applicables aux revenus de remplacement, du patrimoine et de placement, demeurent ceux issus du code antérieur, qui restent en vigueur jusqu'à leur modification par la loi, par dérogation à l'article 59.
 
 - **Base** : Art. 14 DDHC & Art. 34 Const. ; Travailler doit payer
 
 ### Article 48 — Fusion du recouvrement URSSAF avec l'administration fiscale *(`Souplesse libérale`)*
 
-Le recouvrement des cotisations obligatoires résiduelles est unifié au sein du guichet unique fiscal et social (DGFiP), mettant fin à la dualité administrative entre l'impôt et les URSSAF.
+Le recouvrement des cotisations obligatoires résiduelles est unifié au sein du guichet unique fiscal et social (DGFiP), mettant fin à la dualité administrative entre l'impôt et les URSSAF. À défaut de paiement un mois après une mise en demeure, l'organisme de recouvrement peut décerner une contrainte qui, à défaut d'opposition formée devant le tribunal judiciaire dans les quinze jours de sa notification, produit les effets d'un jugement. Les cotisations impayées à l'échéance supportent, sous réserve de l'article 49, l'intérêt au taux légal et la majoration de 10 % prévus à l'article 55 du Code général des impôts minimal, à l'exclusion de toute autre majoration de retard.
 
 - **Base** : Guichet unique fiscal et social (fin du double contrôle DGFiP + URSSAF)
 
@@ -323,13 +323,13 @@ Le contrôle social sur place des entreprises de moins de cinquante salariés ne
 
 ### Article 51 — Compétence juridictionnelle, sursis de paiement de plein droit et recours effectif *(`Constitution`)*
 
-Les litiges individuels relatifs aux prestations, aux cotisations et à leur recouvrement, à l'incapacité, à la tarification des accidents du travail et maladies professionnelles ainsi qu'à la responsabilité des organismes de sécurité sociale et assureurs agréés relèvent du pôle social du tribunal judiciaire. Les litiges relatifs aux actes réglementaires et aux autorisations ou agréments publics relèvent du juge administratif. Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'au jugement de première instance, sauf en cas de travail dissimulé, d'abus de droit ou de risque de non-recouvrement constaté par le juge des référés. Lorsque l'organisme entend écarter un acte pour abus de droit, il notifie préalablement ses motifs dans le cadre de la procédure contradictoire prévue à l'article 50, à charge pour lui d'en apporter la preuve. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.
+À l'exception de ceux relatifs à l'Allocation sociale unique et au chèque autonomie, qui relèvent de la juridiction administrative, les litiges individuels relatifs aux prestations, aux cotisations et à leur recouvrement, à l'incapacité, au handicap, à la tarification des accidents du travail et maladies professionnelles ainsi qu'à la responsabilité des organismes de sécurité sociale et assureurs agréés relèvent du pôle social du tribunal judiciaire. Les litiges relatifs aux actes réglementaires et aux autorisations ou agréments publics relèvent du juge administratif. Tout recours contentieux contre un redressement de cotisations suspend de plein droit le recouvrement forcé des sommes contestées jusqu'au jugement de première instance, sauf en cas de travail dissimulé, d'abus de droit ou de risque de non-recouvrement constaté par le juge des référés. Lorsque l'organisme entend écarter un acte pour abus de droit, il notifie préalablement ses motifs dans le cadre de la procédure contradictoire prévue à l'article 50, à charge pour lui d'en apporter la preuve. Les commissions de recours amiable (CRA) internes et obligatoires sont supprimées.
 
 - **Base** : Art. 16 DDHC ; Fin de l'obligation de payer avant de contester ; Pôle social TJ / juge administratif
 
-### Article 52 — Simplification radicale du bulletin de paie (cinq lignes lisibles) *(`Souplesse libérale`)*
+### Article 52 — Simplification radicale du bulletin de paie *(`Souplesse libérale`)*
 
-Le bulletin de paie mentionne de manière claire et synthétique en cinq lignes maximum le salaire super-brut total versé par l'employeur, la cotisation au socle universel, l'épargne retraite capitalisée sur le compte individuel du salarié, la CSG/impôt sur le revenu et le salaire net versé.
+Le bulletin de paie comporte les seules mentions prévues à l'article 52 du Code du travail minimal. Le coût total supporté par l'employeur, la cotisation au socle universel et l'épargne retraite versée sur le compte individuel sont consultables par le salarié auprès du guichet numérique unique.
 
 - **Base** : Transparence du salaire complet (coût employeur → net payé)
 
@@ -365,13 +365,13 @@ Les pensions liquidées, rentes d'incapacité, prestations en cours et droits à
 
 ### Article 58 — Transition ordonnée des organismes sociaux sur vingt-quatre mois *(`Codification`)*
 
-Un décret en Conseil d'État organise sur vingt-quatre mois la bascule informatique des comptes individuels de retraite, la mise en concurrence des assureurs maladie et le reclassement ou transfert des personnels des caisses réformées dans le respect de leurs droits acquis. Ce décret fixe notamment le calendrier d'agrément des assureurs, les modalités d'affiliation d'office, les règles de transfert des contrats de travail, conformément à l'article L. 1224-1 du code du travail, et les conditions de reprise des droits des assurés en cours d'indemnisation.
+Un décret en Conseil d'État organise sur vingt-quatre mois la bascule informatique des comptes individuels de retraite, la mise en concurrence des assureurs maladie et le reclassement ou transfert des personnels des caisses réformées dans le respect de leurs droits acquis. Ce décret fixe notamment le calendrier d'agrément des assureurs, les modalités d'affiliation d'office, les règles de transfert des contrats de travail, conformément à l'article 56 du Code du travail minimal, et les conditions de reprise des droits des assurés en cours d'indemnisation.
 
 - **Base** : Sécurité opérationnelle de la transition santé & retraite
 
 ### Article 59 — Abrogation intégrale du Code de la sécurité sociale antérieur (7 338 articles) *(`Codification`)*
 
-Les dispositions législatives et réglementaires du code de la sécurité sociale antérieur, soit l'ensemble de ses 7 338 articles, sont abrogées à l'expiration du délai de vingt-quatre mois prévu à l'article 58. Jusqu'à cette date, elles demeurent applicables à toute situation et à tout organisme non encore régis par le présent code. Les prestations en cours sont servies sans interruption jusqu'à leur reprise effective par l'organisme compétent. Par dérogation à l'abrogation prévue au présent article, les règles de calcul et de revalorisation issues du code antérieur demeurent en vigueur à titre de survie législative pour les seules pensions et droits définitivement liquidés ou acquis avant l'entrée en vigueur du présent code, conformément aux articles 24 et 57.
+Les dispositions législatives et réglementaires du code de la sécurité sociale antérieur, soit l'ensemble de ses 7 338 articles, sont abrogées à l'expiration du délai de vingt-quatre mois prévu à l'article 58. Jusqu'à cette date, elles demeurent applicables à toute situation et à tout organisme non encore régis par le présent code. Les prestations en cours sont servies sans interruption jusqu'à leur reprise effective par l'organisme compétent. Par dérogation à l'abrogation prévue au présent article, les règles de calcul et de revalorisation issues du code antérieur demeurent en vigueur à titre de survie législative pour les seules pensions et droits définitivement liquidés ou acquis avant l'entrée en vigueur du présent code, conformément aux articles 24 et 57. Ne sont pas abrogées les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi et aux services publics de l'emploi transférées par l'article 103 du Code du travail minimal, à l'exception de celles relatives à l'allocation de solidarité spécifique une fois achevée sa fusion dans l'Allocation sociale unique. Demeurent en vigueur, jusqu'à leur codification dans le présent code et en tant qu'elles ne lui sont pas contraires, les dispositions antérieures relatives aux conditions d'attribution, au montant et à la durée des indemnités journalières de maladie, de maternité et de paternité, de la pension d'invalidité et du capital décès. Demeurent en vigueur, dans les mêmes conditions, les dispositions du livre IV du code antérieur relatives à la définition des accidents du travail, des accidents de trajet et des maladies professionnelles, aux prestations et rentes dues aux victimes et à leurs ayants droit, à la faute inexcusable et aux recours ; les obligations qu'elles mettent à la charge des caisses incombent à l'assureur mentionné à l'article 37.
 
 - **Base** : Abrogation des 7 338 articles du Code de la sécurité sociale en vigueur
 
@@ -383,7 +383,7 @@ Le présent code relève de la loi ordinaire. Les mesures relatives aux ressourc
 
 ### Article 61 — Autorité de contrôle et sanctions *(`Souverain`)*
 
-L'Autorité de contrôle prudentiel et de résolution agrée et contrôle les assureurs maladie de base, les assureurs accidents du travail et les gestionnaires de comptes de retraite. Elle veille au respect des articles 13, 28 et 37 et gère le fonds de péréquation. En cas de manquement, notamment un refus d'adhésion, une sélection des risques ou une méconnaissance du principe de la personne prudente, elle peut prononcer les sanctions prévues à l'article L. 612-39 du code monétaire et financier, jusqu'au retrait d'agrément.
+L'Autorité de contrôle prudentiel et de résolution agrée et contrôle les assureurs maladie de base, les assureurs accidents du travail et les gestionnaires de comptes de retraite. Elle veille au respect des articles 13, 28 et 37 et gère le fonds de péréquation. En cas de manquement, notamment un refus d'adhésion, une sélection des risques ou une méconnaissance du principe de la personne prudente, elle peut prononcer selon la procédure de l'article 50 du Code monétaire et financier minimal, les sanctions prévues à l'article L. 612-39 du code monétaire et financier antérieur, maintenu en vigueur à cette fin, jusqu'au retrait d'agrément.
 
 - **Base** : V2.0 Red/Blue Team
 
@@ -391,6 +391,6 @@ L'Autorité de contrôle prudentiel et de résolution agrée et contrôle les as
 
 I. — Les références aux dispositions abrogées par l'article 59 qui figurent dans d'autres codes et textes sont remplacées de plein droit par les références aux dispositions correspondantes du présent code. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à procéder par ordonnance, dans un délai de dix-huit mois, aux coordinations nécessaires dans le code du travail, le code rural et de la pêche maritime, le code général des impôts, le code de l'action sociale et des familles, le code de la mutualité et le code des pensions civiles et militaires de retraite.
 
-II. — Par dérogation à l'article L. 103 du livre des procédures fiscales, les agents du guichet unique fiscal et social sont autorisés à échanger les seules données strictement nécessaires au calcul, au versement et au contrôle des prestations. Les traitements correspondants, y compris l'identification numérique mentionnée à l'article 10 conforme au règlement (UE) n° 910/2014 modifié, sont autorisés par décret en Conseil d'État pris après analyse d'impact et avis de la Commission nationale de l'informatique et des libertés. Les données de santé n'y figurent pas.
+II. — Par dérogation au secret professionnel prévu à l'article 53 du Code général des impôts minimal, les agents du guichet unique fiscal et social sont autorisés à échanger les seules données strictement nécessaires au calcul, au versement et au contrôle des prestations. Les traitements correspondants, y compris l'identification numérique mentionnée à l'article 10 conforme au règlement (UE) n° 910/2014 modifié, sont autorisés par décret en Conseil d'État pris après analyse d'impact et avis de la Commission nationale de l'informatique et des libertés. Les données de santé n'y figurent pas.
 
 - **Base** : V2.0 Red/Blue Team

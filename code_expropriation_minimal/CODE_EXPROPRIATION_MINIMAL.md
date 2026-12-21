@@ -1,6 +1,6 @@
 # Code de l'expropriation minimal (V2.1 — 35 articles)
 
-- **Remplace** : 372 articles (35,036 mots) → **35 articles (1,827 mots)** (`-90.59 %`).
+- **Remplace** : 372 articles (35,036 mots) → **35 articles (1,937 mots)** (`-90.59 %`).
 
 ## Livre I — Nécessité publique stricte et fin des expropriations abusives
 
@@ -22,12 +22,12 @@ L'expropriation ne peut être prononcée qu'au profit d'une personne publique, o
 ### Article 4 — Bilan coût-avantages strict contrôlé par le juge
 *Constitution · Contrôle renforcé de proportionnalité sur la nécessité publique*
 
-La déclaration d'utilité publique (DUP) démontre qu'aucune alternative foncière publique ou amiable n'existe et que l'atteinte à la propriété privée est strictement proportionnée aux avantages mesurables du projet.
+La déclaration d'utilité publique (DUP) démontre qu'aucune alternative foncière publique ou amiable n'existe et que l'atteinte à la propriété privée est strictement proportionnée aux avantages mesurables du projet. L'utilité publique est déclarée par arrêté du préfet ou, pour les catégories d'opérations désignées par décret en Conseil d'État en raison de leur nature ou de leur importance, par décret en Conseil d'État. Après avoir mis les propriétaires notifiés en application de l'article 6 à même de présenter leurs observations, le préfet arrête la liste des parcelles cessibles.
 
 ### Article 5 — Enquête publique unique numérique (Dir. 2011/92/UE & Art. 7 Charte env.)
 *Plancher UE + Constitution · Dir. 2011/92/UE (Évaluation des incidences des projets) ; Art. 7 Charte env.*
 
-Les projets soumis à une évaluation des incidences sur l'environnement font l'objet d'une enquête publique unique d'une durée minimale de trente jours, ouverte par voie électronique et sur support papier en mairie, assurant l'information et la participation effectives du public prévues à l'article 6 de la directive 2011/92/UE et à l'article 7 de la Charte de l'environnement. Cette enquête regroupe les procédures de participation requises pour le projet, sans préjudice des évaluations exigées par les directives 2001/42/CE, 92/43/CEE et 2000/60/CE.
+Toute déclaration d'utilité publique est précédée d'une enquête publique unique d'une durée minimale de quinze jours, portée à trente jours pour les projets soumis à une évaluation des incidences sur l'environnement, ouverte par voie électronique et sur support papier en mairie, assurant l'information et la participation effectives du public prévues à l'article 6 de la directive 2011/92/UE et à l'article 7 de la Charte de l'environnement. Cette enquête regroupe les procédures de participation requises pour le projet, sans préjudice des évaluations exigées par les directives 2001/42/CE, 92/43/CEE et 2000/60/CE.
 
 ### Article 6 — Notification individuelle obligatoire à chaque propriétaire concerné
 *Constitution · Art. 16 DDHC ; Fin des enquêtes parcellaires cachées*
@@ -62,7 +62,7 @@ Toutes les déclarations d'utilité publique, études d'incidences et cartes par
 ### Article 12 — Expropriation pour péril imminent, insalubrité avérée ou carence
 *Ordre public minimal · Sauvegarde des vies humaines ; Art. L. 511-1 CCH*
 
-Les immeubles ayant fait l'objet d'un arrêté de mise en sécurité ou de traitement de l'insalubrité pris en application des articles L. 511-1 et suivants du code de la construction et de l'habitation, assorti d'une interdiction définitive d'habiter, ainsi que les copropriétés en état de carence déclarée par le juge, peuvent être expropriés selon une procédure accélérée devant le juge de l'expropriation. L'indemnité tient compte du coût des travaux prescrits et non exécutés. Par dérogation à l'article 2, le juge peut être saisi quinze jours après la notification de l'offre d'acquisition amiable.
+Les immeubles ayant fait l'objet d'un arrêté de mise en sécurité ou de traitement de l'insalubrité pris en application de l'article 50 du Code de la construction et de l'urbanisme minimal, assorti d'une interdiction définitive d'habiter, ainsi que les copropriétés dont le juge a déclaré l'état de carence en application du même article, peuvent être expropriés selon une procédure accélérée devant le juge de l'expropriation. L'indemnité tient compte du coût des travaux prescrits et non exécutés. Par dérogation à l'article 2, le juge peut être saisi quinze jours après la notification de l'offre d'acquisition amiable. Au vu de l'arrêté ou de la décision du juge, le préfet déclare l'utilité publique et la cessibilité sans enquête préalable ; la date de référence mentionnée à l'article 14 est celle de cet arrêté ou de cette décision.
 
 ## Livre II — Juge judiciaire et indemnisation juste, intégrale et majorée
 
@@ -156,7 +156,7 @@ Aucun acte réglementaire ne peut instituer de procédure de participation du pu
 ### Article 30 — Cohérence avec le CG3P et le Code de l'urbanisme
 *Constitution · Sécurité juridique*
 
-Les acquisitions amiables et le droit de préemption demeurent régis par le code général de la propriété des personnes publiques et par le code de l'urbanisme, notamment ses articles L. 210-1 et suivants et L. 300-1 et suivants.
+Les acquisitions amiables et le droit de préemption sont régis par les articles 10 et 11 du Code général de la propriété des personnes publiques minimal et par l'article 11 du Code de la construction et de l'urbanisme minimal.
 
 ### Article 31 — Open data annuel des expropriations prononcées en France
 *Souplesse libérale · Art. 15 DDHC ; Contrôle citoyen de l'usage de l'expropriation*

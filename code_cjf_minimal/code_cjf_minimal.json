@@ -1,18 +1,18 @@
 {
   "title": "Code des juridictions financières (CJF) minimal",
   "version": "V2.0",
-  "generated_at": "2026-12-20 21:20",
+  "generated_at": "2026-12-22 00:33",
   "before_after": {
     "old_articles": 1303,
     "new_articles": 47,
     "articles_reduction_pct": 96.39,
     "old_words": 104121,
-    "new_words": 2301,
-    "words_reduction_pct": 97.79
+    "new_words": 2477,
+    "words_reduction_pct": 97.62
   },
   "compiler_checks": {
     "status": "PASS",
-    "internal_edges": 14,
+    "internal_edges": 15,
     "broken_refs": [],
     "typos": [],
     "eu_requirements_ok": 3,
@@ -384,7 +384,7 @@
       "titre": "Responsabilité des gestionnaires publics",
       "nature": "Constitution",
       "base": "Art. 15 DDHC ; Ord. 2022-408 ; Sanction réelle des fautes graves causant un préjudice financier significatif",
-      "texte": "I. Engage sa responsabilité devant la chambre du contentieux de la Cour des comptes tout justiciable mentionné à l'article L. 131-1 du code antérieur, tel que repris par l'article 47 du présent code, qui, par une infraction aux règles relatives à l'exécution des recettes et des dépenses ou à la gestion des biens publics, commet une faute grave ayant causé un préjudice financier significatif. II. Le caractère significatif du préjudice est apprécié au regard du montant et du budget de l'entité concernée. Constitue une faute grave la méconnaissance manifeste et délibérée, ou l'omission caractérisée, d'une obligation dont le justiciable avait connaissance. III. Les membres du Gouvernement ne sont pas justiciables de la chambre. Les élus locaux ne le sont que dans les cas prévus par la loi.",
+      "texte": "I. Engage sa responsabilité devant la chambre du contentieux de la Cour des comptes tout membre du cabinet d'un ministre ou d'un exécutif local, tout agent public civil ou militaire, tout représentant, administrateur ou agent d'un organisme soumis au contrôle de la Cour des comptes ou d'une chambre régionale ou territoriale des comptes, ainsi que toute personne exerçant en fait ces fonctions, qui, par une infraction aux règles relatives à l'exécution des recettes et des dépenses ou à la gestion des biens publics, commet une faute grave ayant causé un préjudice financier significatif. II. Le caractère significatif du préjudice est apprécié au regard du montant et du budget de l'entité concernée. Constitue une faute grave la méconnaissance manifeste et délibérée, ou l'omission caractérisée, d'une obligation dont le justiciable avait connaissance. III. Les membres du Gouvernement ne sont pas justiciables de la chambre. Les élus locaux ne le sont que dans les cas prévus par la loi.",
       "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -406,7 +406,7 @@
       "titre": "Signalement automatique au procureur en cas de soupçon de délit pénal",
       "nature": "Ordre public minimal",
       "base": "Tolérance zéro contre la corruption, le favoritisme et le détournement de fonds",
-      "texte": "Tout fait susceptible de recevoir une qualification pénale (détournement de fonds publics, favoritisme, prise illégale d'intérêts) découvert lors d'un contrôle est transmis sans délai au procureur de la République. Cette transmission vaut accomplissement de l'obligation prévue à l'article 40 du code de procédure pénale. Elle s'effectue dans le respect des secrets protégés par la loi.",
+      "texte": "Tout fait susceptible de recevoir une qualification pénale (détournement de fonds publics, favoritisme, prise illégale d'intérêts) découvert lors d'un contrôle est transmis sans délai au procureur de la République. Cette transmission vaut accomplissement de l'obligation de signalement au procureur de la République qui pèse sur tout agent public. Elle s'effectue dans le respect des secrets protégés par la loi.",
       "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -428,7 +428,7 @@
       "titre": "Séparation des fonctions juridictionnelles",
       "nature": "Constitution",
       "base": "Art. 16 DDHC ; Art. 6 § 1 CEDH (Procès équitable)",
-      "texte": "Le ministère public, exerçant ses poursuites de manière indépendante, les magistrats chargés de l'instruction et les membres de la formation de jugement sont distincts. Aucun magistrat ne peut siéger dans une affaire qu'il a instruite ou dont il a connu au titre du contrôle. Les débats sont publics et la procédure est contradictoire.",
+      "texte": "Le ministère public, exerçant ses poursuites de manière indépendante, les magistrats chargés de l'instruction et les membres de la formation de jugement sont distincts. Aucun magistrat ne peut siéger dans une affaire qu'il a instruite ou dont il a connu au titre du contrôle. Les débats sont publics et la procédure est contradictoire. Le ministère public apprécie les poursuites ; il agit d'office ou sur déféré des présidents des assemblées parlementaires, des membres du Gouvernement, des juridictions financières, des procureurs de la République, du représentant de l'État, des exécutifs locaux, des commissaires aux comptes de l'organisme et, pour l'infraction prévue à l'article 20, du créancier.",
       "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -461,7 +461,7 @@
       "titre": "Sanction de l'octroi d'un avantage injustifié à autrui (copinage budgétaire)",
       "nature": "Ordre public minimal",
       "base": "Protection des deniers des contribuables",
-      "texte": "Le fait pour un gestionnaire public de procurer sciemment à autrui un avantage financier ou matériel injustifié au détriment des finances publiques est sanctionné d'une amende personnelle pouvant atteindre douze mois de rémunération. L'infraction suppose que l'auteur ait agi dans un intérêt personnel, direct ou indirect, et que l'avantage ait causé un préjudice à la personne publique.",
+      "texte": "Le fait pour un gestionnaire public de procurer sciemment à autrui un avantage financier ou matériel injustifié au détriment des finances publiques est sanctionné d'une amende personnelle pouvant atteindre douze mois de rémunération. L'infraction suppose que l'auteur ait agi dans un intérêt personnel, direct ou indirect, et que l'avantage ait causé un préjudice à la personne publique. Est passible de l'amende prévue à l'article 15, dans la limite de six mois de rémunération, toute personne, élus locaux compris, qui, sans avoir la qualité de comptable public ni agir sous son contrôle, s'ingère sciemment dans le recouvrement ou le maniement de deniers publics.",
       "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -472,7 +472,7 @@
       "titre": "Prescription claire de cinq ans",
       "nature": "Constitution",
       "base": "Sécurité juridique et non-rétroactivité in pejus",
-      "texte": "L'action se prescrit par cinq années révolues à compter du jour où les faits ont été commis. Lorsqu'ils ont été dissimulés, le délai court du jour où ils sont apparus et ont pu être constatés dans des conditions permettant l'exercice de l'action, sans pouvoir excéder douze années à compter de leur commission. Les dispositions des articles 14 à 22 ne s'appliquent qu'aux faits commis après l'entrée en vigueur du présent code. Les dispositions antérieures plus douces s'appliquent aux faits antérieurs.",
+      "texte": "L'action se prescrit par cinq années révolues à compter du jour où les faits ont été commis. Lorsqu'ils ont été dissimulés, le délai court du jour où ils sont apparus et ont pu être constatés dans des conditions permettant l'exercice de l'action, sans pouvoir excéder douze années à compter de leur commission. Les dispositions des articles 14 à 22 ne s'appliquent qu'aux faits commis après l'entrée en vigueur du présent code. Les faits antérieurs demeurent régis par les dispositions en vigueur à la date où ils ont été commis, sauf application immédiate de celles du présent code qui sont plus douces.",
       "titre_section": "Livre II — Responsabilité financière réelle des gestionnaires publics",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -529,7 +529,7 @@
       "titre": "Contrôle budgétaire rapide en cas de déficit ou violation de la règle d'or",
       "nature": "Constitution",
       "base": "Cohérence CGCT ; Rétablissement rapide de l'équilibre réel",
-      "texte": "Lorsqu'un budget local n'est pas voté en équilibre réel ou viole la règle d'or de fonctionnement, la chambre propose sous trente jours au préfet les mesures strictement nécessaires au rétablissement de l'équilibre. Les chambres sont saisies dans les conditions prévues aux articles L. 1612-1 à L. 1612-20 du code général des collectivités territoriales, le délai de proposition étant ramené à trente jours.",
+      "texte": "Lorsqu'un budget local n'est pas voté en équilibre réel ou viole la règle d'or de fonctionnement, la chambre propose sous trente jours au préfet les mesures strictement nécessaires au rétablissement de l'équilibre. Les chambres sont saisies dans les conditions prévues à l'article 39 du Code général des collectivités territoriales minimal et par les dispositions relatives au contrôle budgétaire que ce code maintient en vigueur, le délai de proposition étant de trente jours.",
       "titre_section": "Livre III — Contrôle sobre des collectivités et débureaucratisation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -698,7 +698,7 @@
       "titre": "Articulation avec les lois organiques",
       "nature": "Constitution",
       "base": "Respect de la LOLF, LOLFSS et LO HCFP",
-      "texte": "Le présent code s'applique sans préjudice de la loi organique n° 2001-692 du 1er août 2001 (LOLF), du chapitre Ier du titre III du livre Ier du code de la sécurité sociale relevant de la loi organique, et de la loi organique n° 2012-1403. Les articles 3 et 37 s'appliquent dans la limite des compétences que ces lois organiques confèrent à la Cour des comptes et au Parlement.",
+      "texte": "Le présent code s'applique sans préjudice de la loi organique n° 2001-692 du 1er août 2001 (LOLF), des dispositions organiques du code de la sécurité sociale relatives aux lois de financement de la sécurité sociale (articles LO 111-3 et suivants), et de la loi organique n° 2012-1403. Les articles 3 et 37 s'appliquent dans la limite des compétences que ces lois organiques confèrent à la Cour des comptes et au Parlement.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""
@@ -753,7 +753,7 @@
       "titre": "Concordance et renvois",
       "nature": "Constitution",
       "base": "Sécurité juridique ; Continuité ord. 2022-408 et renvois inter-codes",
-      "texte": "I. Les références faites, dans les codes et lois en vigueur, aux dispositions abrogées du code des juridictions financières s'entendent comme faites aux dispositions du présent code qui ont le même objet. Le Premier ministre publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes. II. Demeurent en vigueur, jusqu'à leur codification dans le présent code dans un délai de dix-huit mois, les dispositions de l'ordonnance n° 2022-408 relatives aux justiciables, à la composition des formations de jugement, à la Cour d'appel financière et à la procédure de sanction.",
+      "texte": "I. Les références faites, dans les codes et lois en vigueur, aux dispositions abrogées du code des juridictions financières s'entendent comme faites aux dispositions du présent code qui ont le même objet. Le Premier ministre publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes. II. Demeurent en vigueur, jusqu'à leur codification dans le présent code, qui intervient dans un délai de dix-huit mois, et sans que l'expiration de ce délai les prive d'effet, les dispositions de l'ordonnance n° 2022-408 relatives aux justiciables, à la composition des formations de jugement, à la Cour d'appel financière et à la procédure de sanction.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

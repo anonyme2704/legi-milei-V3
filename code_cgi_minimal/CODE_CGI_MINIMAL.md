@@ -1,7 +1,7 @@
 # Code général des impôts et des procédures fiscales minimal (V3.2 — 63 articles)
 
 > **Avant (LEGI — 6 codes/textes fiscaux)** : `5,176` articles (`CGI 2 030 + Annexes I–IV 2 331 + LPF 815`) · `1,135,691` mots  
-> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`4,753` mots** (`-99.58 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`5,718` mots** (`-99.5 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **loi de finances / loi ordinaire** (Art. 2, 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72-2 Const.)
 
@@ -9,7 +9,7 @@
 
 ### Article 1 — Légalité fiscale, consentement à l'impôt et clarté de la loi *(`Constitution`)*
 
-Conformément aux articles 13 et 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, seule la loi fixe l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures. Nul impôt, taxe affectée ou contribution parafiscale ne peut être perçu en dehors des impôts limitativement énumérés par le présent code et autorisés annuellement par la loi de finances. Sont seules maintenues, au titre des impositions de toutes natures non régies par le présent code, la contribution sociale généralisée et la contribution au remboursement de la dette sociale, dont l'assiette et les taux sont fixés par le code de la sécurité sociale et l'ordonnance n° 96-50 du 24 janvier 1996. Les prélèvements assis sur les revenus du patrimoine et de placement y sont régis exclusivement.
+Conformément aux articles 13 et 14 de la Déclaration des droits de l'homme et du citoyen et à l'article 34 de la Constitution, seule la loi fixe l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures. Nul impôt, taxe affectée ou contribution parafiscale ne peut être perçu en dehors des impôts limitativement énumérés par le présent code et autorisés annuellement par la loi de finances. Sont seules maintenues, au titre des impositions de toutes natures non régies par le présent code, la contribution sociale généralisée et la contribution au remboursement de la dette sociale, dont l'assiette et les taux sont fixés par le code de la sécurité sociale et l'ordonnance n° 96-50 du 24 janvier 1996. Les prélèvements assis sur les revenus du patrimoine et de placement y sont régis exclusivement. Sont également maintenues les contributions affectées aux fonds de garantie mentionnés aux articles 22 et 51 du Code des assurances minimal. Sont également perçues, dans les limites fixées par la loi, les impositions prévues par un autre code minimal, notamment les accises et le prélèvement sur les jeux, les droits de douane, l'octroi de mer, la taxe d'aménagement, la taxe de séjour, la redevance minière, les redevances de l'eau, la taxe sur les certificats d'immatriculation et les contributions de supervision financière.
 
 - **Base** : Art. 13 & 14 DDHC ; Art. 34 Constitution
 
@@ -17,7 +17,7 @@ Conformément aux articles 13 et 14 de la Déclaration des droits de l'homme et 
 
 I. — Une disposition fiscale plus rigoureuse ne s'applique pas aux revenus perçus ni aux opérations réalisées avant son entrée en vigueur, sauf motif impérieux d'intérêt général expressément énoncé par la loi.
 
-II. — Afin de garantir le caractère non confiscatoire de l'impôt au sens des articles 13 et 17 de la Déclaration des droits de l'homme et du citoyen, le total de l'impôt sur le revenu, de l'additionnel local de l'article 39 et des contributions mentionnées au dernier alinéa de l'article 1er, dus par un foyer au titre d'une année, ne peut excéder 50 % de ses revenus de cette année. Ces revenus s'entendent des revenus nets imposables, des produits soumis au prélèvement de l'article 5 et des revenus exonérés, réalisés ou encaissés, à l'exclusion des plus-values latentes.
+II. — Afin de garantir le caractère non confiscatoire de l'impôt au sens des articles 13 et 17 de la Déclaration des droits de l'homme et du citoyen, le total de l'impôt sur le revenu, de l'additionnel local de l'article 39 et de la contribution sociale généralisée et de la contribution au remboursement de la dette sociale, dus par un foyer au titre d'une année, ne peut excéder 50 % de ses revenus de cette année. Ces revenus s'entendent des revenus nets imposables, des produits soumis au prélèvement de l'article 5 et des revenus exonérés, réalisés ou encaissés, à l'exclusion des plus-values latentes.
 
 III. — L'excédent est restitué sur réclamation présentée avant le 31 décembre de la deuxième année suivant celle de la perception des revenus. Il est restitué dans un délai de trente jours, au-delà duquel il porte intérêt au taux légal, ou imputé, au choix du contribuable, sur ses impositions ou acomptes ultérieurs.
 
@@ -25,13 +25,13 @@ III. — L'excédent est restitué sur réclamation présentée avant le 31 déc
 
 ### Article 3 — Impôt sur le revenu unique, lisible et progressif par abattement *(`Constitution + Souplesse`)*
 
-Il est établi un impôt annuel unique sur le revenu net global des personnes physiques domiciliées fiscalement en France. Le revenu imposable bénéficie d'un abattement universel à la base de 15 000 euros par part de quotient familial (une part par adulte, une demi-part par enfant à charge). La fraction du revenu net global excédant cet abattement est imposée au taux proportionnel unique de 20 %, ajustable chaque année par la loi de finances, assurant une progressivité continue du taux effectif selon les facultés contributives sans effet de seuil.
+Il est établi un impôt annuel unique sur le revenu net global des personnes physiques domiciliées fiscalement en France. Le revenu imposable bénéficie d'un abattement universel à la base de 15 000 euros par part de quotient familial (une part par adulte, une demi-part par enfant à charge). La fraction du revenu net global excédant cet abattement est imposée au taux proportionnel unique de 20 %, ajustable chaque année par la loi de finances, assurant une progressivité continue du taux effectif selon les facultés contributives sans effet de seuil. Le foyer fiscal comprend le contribuable, son conjoint ou son partenaire lié par un pacte civil de solidarité, soumis à une imposition commune, et leurs enfants à charge. Est à charge l'enfant mineur ou celui qui, quel que soit son âge, est hors d'état de subvenir à ses besoins en raison d'un handicap ; en cas de résidence alternée, l'avantage est partagé par moitié.
 
 - **Base** : Art. 13 DDHC (facultés contributives) ; Abrogation des ~450 niches fiscales
 
 ### Article 4 — Détermination simple du revenu net et déduction des frais professionnels *(`Souplesse libérale`)*
 
-Les traitements, salaires, pensions et bénéfices professionnels individuels (commerciaux, non commerciaux et agricoles) sont déterminés selon une règle comptable unique de recettes encaissées diminuées des dépenses professionnelles justifiées, ou, sur option simplifiée des salariés et micro-entrepreneurs, après un abattement forfaitaire de 10 % pour frais professionnels.
+Les traitements, salaires, pensions et bénéfices professionnels individuels (commerciaux, non commerciaux et agricoles) sont déterminés selon une règle comptable unique de recettes encaissées diminuées des dépenses professionnelles justifiées, ou, sur option simplifiée des salariés et micro-entrepreneurs, après un abattement forfaitaire de 10 % pour frais professionnels. Ne sont pas imposables les pensions et la retraite mentionnées aux articles 17, 20, 21 et 22 du Code des pensions minimal. Les revenus fonciers sont déterminés selon la même règle de recettes encaissées diminuées des dépenses justifiées.
 
 - **Base** : Suppression des règles catégorielles complexes (BIC/BNC/BA unifiés)
 
@@ -55,13 +55,13 @@ L'impôt sur la fortune immobilière (IFI) ainsi que toute contribution exceptio
 
 ### Article 8 — Allègement des droits de succession, assurance-vie au décès et transmission libre d'entreprise *(`Souplesse libérale`)*
 
-Les transmissions par succession ou donation entre époux ou partenaires liés par un pacte civil de solidarité sont intégralement exonérées. En ligne directe, chaque enfant bénéficie d'un abattement de 500 000 euros par parent renouvelable tous les dix ans, la fraction excédentaire étant taxée au taux unique de 15 %. Les sommes, rentes ou valeurs versées au décès de l'assuré au titre d'un contrat d'assurance-vie suivent ce même régime de droit commun : exonération totale entre époux ou partenaires liés par un pacte civil de solidarité, abattement de 500 000 euros par bénéficiaire en ligne directe ou de 152 500 euros pour les autres bénéficiaires, et taxation de la fraction excédentaire au taux unique de 15 %, les produits capitalisés demeurant soumis en cas de rachat au prélèvement de l'article 5. La transmission à titre gratuit d'entreprises ou de titres de sociétés opérationnelles est exonérée à 100 % sous la seule condition de poursuite d'une activité économique pendant quatre ans.
+Les transmissions par succession ou donation entre époux ou partenaires liés par un pacte civil de solidarité sont intégralement exonérées. En ligne directe, chaque enfant bénéficie d'un abattement de 500 000 euros par parent renouvelable tous les dix ans, la fraction excédentaire étant taxée au taux unique de 15 %. Les sommes, rentes ou valeurs versées au décès de l'assuré au titre d'un contrat d'assurance-vie suivent ce même régime de droit commun : exonération totale entre époux ou partenaires liés par un pacte civil de solidarité, abattement de 500 000 euros par bénéficiaire en ligne directe ou de 152 500 euros pour les autres bénéficiaires, et taxation de la fraction excédentaire au taux unique de 15 %, les produits capitalisés demeurant soumis en cas de rachat au prélèvement de l'article 5. La transmission à titre gratuit d'entreprises ou de titres de sociétés opérationnelles est exonérée à 100 % sous la seule condition de poursuite d'une activité économique pendant quatre ans. L'abattement de 500 000 euros bénéficie dans les mêmes conditions aux ascendants ; les descendants d'un enfant prédécédé se partagent le sien. Les autres transmissions à titre gratuit sont taxées au même taux unique de 15 % après un abattement de 15 932 euros par bénéficiaire. Les dons et legs consentis à l'État, aux collectivités territoriales et aux organismes mentionnés à l'article 44 sont exonérés.
 
 - **Base** : Protection de l'épargne familiale, alignement simple assurance-vie et ETI/PME familiales
 
 ### Article 9 — Abrogation des niches fiscales opaques *(`Souplesse libérale`)*
 
-L'ensemble des réductions d'impôt, crédits d'impôt sectoriels, régimes de défiscalisation immobilière et abattements catégoriels dérogatoires non expressément prévus par le présent code sont abrogés au profit de l'abattement universel et du taux unique de l'article 3.
+L'ensemble des réductions d'impôt, crédits d'impôt sectoriels, régimes de défiscalisation immobilière et abattements catégoriels dérogatoires non expressément prévus par le présent code ou par un autre code minimal sont abrogés au profit de l'abattement universel et du taux unique de l'article 3.
 
 - **Base** : Lisibilité fiscale et baisse générale des taux
 
@@ -73,7 +73,7 @@ L'impôt sur le revenu est recouvré par prélèvement à la source contemporain
 
 ### Article 11 — Domicile fiscal et prévention des doubles impositions *(`International + UE`)*
 
-Sont domiciliées fiscalement en France les personnes qui y ont leur foyer ou leur lieu de séjour principal (plus de 183 jours par an). Les conventions fiscales internationales ratifiées par la France prévalent pour éliminer toute double imposition.
+Sont domiciliées fiscalement en France les personnes qui y ont leur foyer ou leur lieu de séjour principal (plus de 183 jours par an). Les conventions fiscales internationales ratifiées par la France prévalent pour éliminer toute double imposition. Les personnes domiciliées fiscalement en France sont imposables sur l'ensemble de leurs revenus ; les autres le sont, au taux de l'article 3 et sans abattement à la base, sur leurs seuls revenus de source française, sauf à justifier que le taux effectif qui résulterait de l'ensemble de leurs revenus de sources française et étrangère serait inférieur, auquel cas ce taux s'applique.
 
 - **Base** : Conventions fiscales bilatérales OCDE ; Libre circulation UE
 
@@ -87,7 +87,7 @@ L'imposition des plus-values latentes lors du transfert de domicile fiscal hors 
 
 ### Article 13 — Impôt sur les sociétés (IS) simple et compétitif à 20 % *(`Souplesse libérale`)*
 
-Les bénéfices nets réalisés en France par les sociétés de capitaux sont soumis à l'impôt sur les sociétés au taux normal unique de 20 %. Les petites et moyennes entreprises indépendantes bénéficient d'un taux réduit de 15 % sur la fraction de bénéfice inférieure ou égale à 100 000 euros. Toute contribution sociale additionnelle ou surtaxe exceptionnelle sur l'impôt sur les sociétés est abrogée.
+Les bénéfices nets réalisés en France par les sociétés de capitaux sont soumis à l'impôt sur les sociétés au taux normal unique de 20 %. Les petites et moyennes entreprises indépendantes bénéficient d'un taux réduit de 15 % sur la fraction de bénéfice inférieure ou égale à 100 000 euros. Toute contribution sociale additionnelle ou surtaxe exceptionnelle sur l'impôt sur les sociétés est abrogée. Le bénéfice net est le résultat comptable de l'exercice, corrigé des seules règles prévues par le présent code.
 
 - **Base** : Compétitivité industrielle ; Taux unique lisible
 
@@ -165,7 +165,7 @@ Les sociétés employant moins de cinquante salariés peuvent librement opter po
 
 ### Article 25 — Système commun de taxe sur la valeur ajoutée (Directive 2006/112/CE) *(`UE`)*
 
-Sont soumises à la taxe sur la valeur ajoutée (TVA) les livraisons de biens et les prestations de services effectuées à titre onéreux sur le territoire français par un assujetti agissant en tant que tel, ainsi que les acquisitions intracommunautaires et les importations de biens, conformément à la directive 2006/112/CE.
+Sont soumises à la taxe sur la valeur ajoutée (TVA) les livraisons de biens et les prestations de services effectuées à titre onéreux sur le territoire français par un assujetti agissant en tant que tel, ainsi que les acquisitions intracommunautaires et les importations de biens, conformément à la directive 2006/112/CE. Les dispositions de cette directive relatives aux opérations imposables, à leur lieu, au fait générateur, à l'exigibilité, à la base d'imposition et aux redevables s'appliquent comme dispositions du présent code.
 
 - **Base** : Art. 1er, 2 & 9 dir. 2006/112/CE (TVA)
 
@@ -194,7 +194,8 @@ I. — Sont exonérés de TVA, dans les conditions et limites prévues par le ti
 - l'enseignement scolaire, universitaire et la formation professionnelle dispensés par des organismes de droit public ou des organismes reconnus ;
 - les opérations d'assurance et de réassurance ;
 - les opérations bancaires et financières énumérées par la directive au titre des exonérations d'autres activités, paragraphe 1, points b) à g) ;
-- la location d'immeubles d'habitation, à l'exclusion des prestations d'hébergement hôtelier ou para-hôtelier.
+- l'affermage et la location d'immeubles, à l'exclusion des opérations énumérées à l'article 135, paragraphe 2, de la directive, notamment l'hébergement hôtelier ou para-hôtelier ;
+- les autres opérations que les articles 132 et 135 de la directive obligent à exonérer, notamment l'hospitalisation, l'aide sociale, la protection de l'enfance, les services postaux universels, les services sportifs, culturels et associatifs sans but lucratif et les jeux.
 
 II. — Les assujettis peuvent opter pour la taxation de la location d'immeubles professionnels, en application des dispositions de la directive relatives au droit d'option.
 
@@ -248,19 +249,19 @@ Les entreprises liées financièrement, économiquement et organisationnellement
 
 ### Article 37 — Autonomie financière locale (Art. 72-2 Constitution) *(`Constitution`)*
 
-Conformément à l'article 72-2 de la Constitution, les collectivités territoriales bénéficient de ressources fiscales propres dont elles votent librement les taux dans les limites fixées par la loi, exclusivement constituées par la taxe foncière simplifiée et la fraction additionnelle locale définies aux articles 38 et 39.
+Conformément à l'article 72-2 de la Constitution, les collectivités territoriales bénéficient de ressources fiscales propres dont elles votent librement les taux dans les limites fixées par la loi, principalement constituées par la taxe foncière simplifiée et la fraction additionnelle locale définies aux articles 38 et 39, ainsi que par les droits de mutation de l'article 40 et les impositions locales prévues par un autre code minimal.
 
 - **Base** : Art. 72-2 Constitution (ressources propres des collectivités)
 
 ### Article 38 — Taxe foncière simplifiée *(`Constitution + Souplesse`)*
 
-La taxe foncière sur les propriétés bâties et non bâties est assise sur une valeur locative simplifiée actualisée tous les trois ans à partir des prix de marché observés par secteur, dont le taux communal est voté librement chaque année dans un plafond fixé par la loi de finances.
+La taxe foncière sur les propriétés bâties et non bâties est assise sur une valeur locative simplifiée actualisée tous les trois ans à partir des prix de marché observés par secteur, dont le taux communal est voté librement chaque année dans un plafond fixé par la loi de finances. La valeur locative est le produit de la surface du bien par la valeur locative annuelle moyenne constatée au mètre carré dans le secteur pour la même catégorie de biens. La taxe est due pour l'année entière par le propriétaire ou l'usufruitier au 1er janvier. En sont exonérés les immeubles publics affectés à un service public et non productifs de revenus, ainsi que les édifices affectés à l'exercice du culte.
 
 - **Base** : Fin des valeurs locatives cadastrales de 1970 ; Assiette claire
 
 ### Article 39 — Additionnel local optionnel plafonné et suppression de la CFE *(`Constitution + Souplesse`)*
 
-La cotisation foncière des entreprises (CFE), la taxe sur les bureaux et la taxe d'aménagement sont abrogées. En contrepartie, chaque commune ou établissement public de coopération intercommunale peut voter un taux additionnel compris entre 0 % et 3 %, applicable :
+La cotisation foncière des entreprises (CFE) et la taxe sur les bureaux sont abrogées. La taxe d'aménagement est régie par le seul article 14 du Code de la construction et de l'urbanisme minimal. En contrepartie, chaque commune ou établissement public de coopération intercommunale peut voter un taux additionnel compris entre 0 % et 3 %, applicable :
 - au revenu imposable, défini à l'article 3, des personnes domiciliées sur son territoire au 1er janvier ;
 - au bénéfice imposable à l'impôt sur les sociétés, réparti entre les collectivités au prorata des valeurs locatives des établissements de l'entreprise.
 
@@ -270,13 +271,13 @@ Le produit est recouvré par l'État et reversé mensuellement. Il en résulte u
 
 ### Article 40 — Plafonnement des droits de mutation immobiliers (frais de notaire) à 2 % *(`Souplesse libérale`)*
 
-Les droits d'enregistrement et taxes de publicité foncière sur les acquisitions immobilières (DMTO) sont plafonnés à 2 % du prix de vente (0 % pour la première acquisition de résidence principale jusqu'à 300 000 euros), afin de lever le frein fiscal à la mobilité.
+Les droits d'enregistrement et taxes de publicité foncière sur les acquisitions immobilières (DMTO) sont plafonnés à 2 % du prix de vente (0 % pour la première acquisition de résidence principale jusqu'à 300 000 euros), afin de lever le frein fiscal à la mobilité. Leur taux est voté par le conseil départemental dans cette limite ; à défaut de délibération, il est de 2 %. Leur produit revient au département du lieu de situation de l'immeuble.
 
 - **Base** : Déblocage de la mobilité résidentielle et professionnelle
 
 ### Article 41 — Accises harmonisées au strict socle européen (énergie, alcool, tabac) *(`UE`)*
 
-Les droits d'accise sur les produits énergétiques, l'électricité, les alcools et les tabacs manufacturés respectent les taux minimaux et règles de circulation de la directive (UE) 2020/262, les surtaxes comportementales nationales non prévues par le droit de l'Union étant abrogées.
+Les droits d'accise sur les produits énergétiques, l'électricité, les alcools et les tabacs manufacturés sont régis par le Code des impositions sur les biens et services minimal, dans le respect des taux minimaux et des règles de circulation fixés par le droit de l'Union européenne, les surtaxes comportementales nationales non prévues par le droit de l'Union étant abrogées.
 
 - **Base** : Dir. (UE) 2020/262 (Régime général d'accise) ; Dir. 2003/96/CE (Énergie)
 
@@ -306,7 +307,7 @@ L'État publie chaque année en données ouvertes la liste exhaustive de tous le
 
 ### Article 46 — Interdiction des taxes affectées hors budget général *(`Constitution`)*
 
-Toute recette fiscale est versée au budget général de l'État ou aux budgets des collectivités territoriales ; l'affectation directe de taxes à des agences, fonds ou organismes tiers est interdite.
+Toute recette fiscale est versée au budget général de l'État ou aux budgets des collectivités territoriales ; l'affectation directe de taxes à des agences, fonds ou organismes tiers est interdite. Il n'est dérogé à cette règle que par une loi de finances ou de financement de la sécurité sociale, dans les conditions des lois organiques qui les régissent. Le présent article ne s'applique ni aux contributions maintenues par l'article 1er, ni aux contributions de supervision prévues par le Code monétaire et financier minimal.
 
 - **Base** : Art. 14 DDHC ; Art. 34 Constitution ; LOLF
 
@@ -340,17 +341,17 @@ Le contribuable peut toujours opposer à l'administration la doctrine fiscale pu
 
 ### Article 50 — Prescription fiscale unifiée à trois ans *(`Souplesse libérale`)*
 
-Le droit de reprise de l'administration fiscale s'exerce jusqu'à la fin de la troisième année suivant celle au titre de laquelle l'imposition est due, sauf en cas d'activité occulte ou de fraude pénale caractérisée où le délai est porté à six ans.
+Le droit de reprise de l'administration fiscale s'exerce jusqu'à la fin de la troisième année suivant celle au titre de laquelle l'imposition est due.
 
 La prescription est interrompue par la proposition de rectification, la déclaration ou la notification d'un procès-verbal, et suspendue pendant la durée d'une procédure d'assistance administrative internationale ou d'une procédure pénale.
 
-Le délai de six ans s'applique en cas d'activité occulte ou lorsque l'administration a déposé plainte pour fraude fiscale.
+Le délai de six ans s'applique en cas d'activité occulte ou lorsque l'administration a déposé plainte pour fraude fiscale. L'action en recouvrement se prescrit par quatre ans à compter de la mise en recouvrement.
 
 - **Base** : Fin des délais de reprise dérogatoires jusqu'à 10 ans
 
 ### Article 51 — Contrôle fiscal contradictoire et plafonné à trois mois pour les PME *(`Constitution + Souplesse`)*
 
-Toute vérification de comptabilité ou examen fiscal fait l'objet d'un avis préalable précisant les années contrôlées et le droit de se faire assister d'un conseil. La vérification sur place des entreprises réalisant moins de dix millions d'euros de chiffre d'affaires ne peut excéder trois mois, à peine de nullité de l'imposition qui en résulte. La charge de la preuve de toute rectification incombe à l'administration fiscale. Lorsque l'administration demande en cours d'instance une substitution de base légale ou de motif, elle ne peut être admise que si le contribuable n'est privé d'aucune des garanties de procédure attachées à la base ou au motif substitué, et après un débat contradictoire permettant au contribuable de présenter ses observations.
+Toute vérification de comptabilité ou examen fiscal fait l'objet d'un avis préalable précisant les années contrôlées et le droit de se faire assister d'un conseil. La vérification sur place des entreprises réalisant moins de dix millions d'euros de chiffre d'affaires ne peut excéder trois mois, à peine de nullité de l'imposition qui en résulte. Toute rectification est précédée d'une proposition motivée en droit et en fait. Le contribuable dispose de trente jours, prorogés de trente jours à sa demande, pour présenter ses observations ; leur rejet est motivé. À défaut de déclaration dans les trente jours d'une mise en demeure, ou en cas d'opposition au contrôle, l'imposition est établie d'office, sur des bases notifiées trente jours au moins avant la mise en recouvrement. La charge de la preuve de toute rectification incombe à l'administration fiscale ; en cas d'imposition d'office, elle incombe au contribuable. Lorsque l'administration demande en cours d'instance une substitution de base légale ou de motif, elle ne peut être admise que si le contribuable n'est privé d'aucune des garanties de procédure attachées à la base ou au motif substitué, et après un débat contradictoire permettant au contribuable de présenter ses observations.
 
 - **Base** : Art. 16 DDHC (droits de la défense)
 
@@ -362,7 +363,7 @@ La réclamation contentieuse assortie d'une demande de sursis de paiement suspen
 
 ### Article 53 — Protection de la vie privée et interdiction de la surveillance fiscale généralisée *(`Constitution`)*
 
-Toute visite domiciliaire ou saisie informatique fiscale requiert une autorisation préalable motivée du juge des libertés et de la détention. La collecte automatisée et indifférenciée des données publiées sur les réseaux sociaux ou des relevés bancaires de contribuables ne faisant l'objet d'aucun indice de fraude est interdite ; les éléments ainsi recueillis ne peuvent fonder aucune imposition ni sanction.
+Toute visite domiciliaire ou saisie informatique fiscale requiert une autorisation préalable motivée du juge des libertés et de la détention. L'ordonnance et le déroulement des opérations peuvent être contestés devant le premier président de la cour d'appel dans un délai de quinze jours à compter de la remise du procès-verbal. La collecte automatisée et indifférenciée des données publiées sur les réseaux sociaux ou des relevés bancaires de contribuables ne faisant l'objet d'aucun indice de fraude est interdite ; les éléments ainsi recueillis ne peuvent fonder aucune imposition ni sanction. L'administration peut demander à tout tiers, par écrit, les renseignements et documents relatifs à un contribuable ou à une opération identifiés, nécessaires à l'assiette, au contrôle ou au recouvrement de l'impôt, sous réserve du secret professionnel de l'avocat et du secret médical. Les agents sont tenus au secret professionnel sur toute information recueillie dans leurs fonctions ; seule la loi peut y déroger.
 
 - **Base** : Art. 2 DDHC (vie privée) ; Fin du fichage généralisé des réseaux sociaux
 
@@ -374,7 +375,7 @@ L'administration fiscale assure l'échange d'informations et la coopération adm
 
 ### Article 55 — Sanctions fiscales proportionnées et fin du cumul disproportionné *(`Constitution`)*
 
-Tout retard de paiement non excusé donne lieu à un intérêt de retard égal au taux légal et à une majoration de 10 %. La majoration de 40 % ne s'applique qu'en cas de manquement délibéré prouvé par l'administration, et de 80 % uniquement pour manœuvres frauduleuses caractérisées. Toute amende fiscale proportionnelle ou forfaitaire est strictement plafonnée et ne peut jamais excéder le montant des droits éludés ou de l'avantage fiscal indûment obtenu ; lorsque plusieurs amendes fiscales sanctionnent un même fait ou une même omission déclarative, seule l'amende la plus élevée est appliquée. Le cumul des sanctions fiscales et pénales ne peut jamais excéder le maximum légal le plus élevé. Est délibéré le manquement commis sciemment, la preuve incombant à l'administration. Une même personne ne peut être poursuivie pénalement pour des faits ayant donné lieu à majoration de 40 % ou de 80 % que si ces faits présentent une particulière gravité, appréciée selon le montant éludé, la nature des agissements ou les circonstances. La déclaration rectificative spontanée déposée de bonne foi avant tout contrôle ou mise en demeure entraîne la réduction de moitié des intérêts de retard et exclut toute majoration de 40 % ou de 80 % ainsi que toute poursuite pénale pour fraude fiscale au titre des faits régularisés. En cas de manœuvres frauduleuses caractérisées ayant rendu impossible le recouvrement des impositions et pénalités dues par une personne morale, le dirigeant de droit ou de fait qui en est l'auteur peut être déclaré solidairement responsable de leur paiement par décision du juge judiciaire. Les défauts et retards déclaratifs sont sanctionnés conformément à l'article 62.
+Tout retard de paiement non excusé donne lieu à un intérêt de retard égal au taux légal et à une majoration de 10 %. La majoration de 40 % ne s'applique qu'en cas de manquement délibéré prouvé par l'administration, et de 80 % uniquement pour manœuvres frauduleuses caractérisées. Toute amende fiscale proportionnelle ou forfaitaire est strictement plafonnée et ne peut jamais excéder le montant des droits éludés ou de l'avantage fiscal indûment obtenu, sauf lorsqu'elle sanctionne une obligation déclarative imposée par le droit de l'Union européenne, dans les limites de l'article 62 ; lorsque plusieurs amendes fiscales sanctionnent un même fait ou une même omission déclarative, seule l'amende la plus élevée est appliquée. Le cumul des sanctions fiscales et pénales ne peut jamais excéder le maximum légal le plus élevé. Est délibéré le manquement commis sciemment, la preuve incombant à l'administration. Une même personne ne peut être poursuivie pénalement pour des faits ayant donné lieu à majoration de 40 % ou de 80 % que si ces faits présentent une particulière gravité, appréciée selon le montant éludé, la nature des agissements ou les circonstances. La déclaration rectificative spontanée déposée de bonne foi avant tout contrôle ou mise en demeure entraîne la réduction de moitié des intérêts de retard et exclut toute majoration de 40 % ou de 80 % ainsi que toute poursuite pénale pour fraude fiscale au titre des faits régularisés. En cas de manœuvres frauduleuses caractérisées ayant rendu impossible le recouvrement des impositions et pénalités dues par une personne morale, le dirigeant de droit ou de fait qui en est l'auteur peut être déclaré solidairement responsable de leur paiement par décision du juge judiciaire. Les défauts et retards déclaratifs sont sanctionnés conformément à l'article 62. Le fait de se soustraire ou de tenter de se soustraire frauduleusement à l'établissement ou au paiement total ou partiel des impositions régies par le présent code ou par le Code des impositions sur les biens et services minimal, par omission volontaire de déclaration, dissimulation de sommes sujettes à l'impôt, organisation de son insolvabilité ou toute autre manœuvre, est puni de cinq ans d'emprisonnement et de 500 000 euros d'amende, portés à sept ans et 3 000 000 euros lorsque les faits sont commis en bande organisée ou au moyen de comptes ou d'entités interposés établis à l'étranger. L'action publique est exercée par le procureur de la République, d'office ou sur plainte de l'administration.
 
 - **Base** : Art. 8 DDHC (proportionnalité et plafonnement des amendes fiscales)
 
@@ -384,7 +385,7 @@ Le contentieux des impôts directs et des taxes sur le chiffre d'affaires relèv
 
 Le contribuable dispose d'un recours effectif contre toute décision de rejet de réclamation ou de sanction.
 
-Le contribuable ayant obtenu gain de cause se voit allouer, en application de l'article L. 761-1 du code de justice administrative ou de l'article 700 du code de procédure civile, une somme couvrant ses frais exposés dans la limite d'un barème fixé par décret en Conseil d'État. Les sommes à restituer à la suite d'un dégrèvement ou d'une décision juridictionnelle portent intérêt au taux légal à l'expiration d'un délai de trente jours.
+Le contribuable ayant obtenu gain de cause se voit allouer, dans les conditions de l'article 31 du Code de justice administrative minimal ou de l'article 37 du Code de procédure civile minimal, le remboursement de ses frais réels et raisonnables. Les sommes à restituer à la suite d'un dégrèvement ou d'une décision juridictionnelle portent intérêt au taux légal à l'expiration d'un délai de trente jours.
 
 - **Base** : Art. 16 DDHC
 
@@ -449,13 +450,16 @@ Dans le cadre d'une procédure de surendettement des particuliers ou de rétabli
 
 ### Article 63 — Maintien transitoire et continuité *(`Souverain`)*
 
-I. — Demeurent applicables, jusqu'à l'entrée en vigueur d'une loi les remplaçant et au plus tard jusqu'au 31 décembre de la troisième année suivant celle de l'entrée en vigueur du présent code, dans leur rédaction antérieure et en tant qu'ils ne sont pas contraires au présent code, les dispositions du code général des impôts et du livre des procédures fiscales relatives :
+I. — Demeurent applicables, jusqu'à l'entrée en vigueur d'une loi les remplaçant et au plus tard jusqu'au 31 décembre de la troisième année suivant celle de l'entrée en vigueur du présent code, dans leur rédaction antérieure et en tant qu'ils ne sont pas contraires au présent code, les dispositions du code général des impôts, du code des impositions sur les biens et services et du livre des procédures fiscales relatives :
 1° aux modalités d'exigibilité, de déclaration et de recouvrement de la TVA, aux taux applicables dans les collectivités régies par les articles 73 et 74 de la Constitution et à la fiscalité de ces collectivités ;
 2° au recouvrement, aux privilèges du Trésor et à la prescription de l'action en recouvrement ;
 3° aux retenues à la source sur les revenus des non-résidents ;
 4° aux organismes de placement collectif, aux revenus fonciers et aux primes versées sur les contrats d'assurance-vie avant l'entrée en vigueur du présent code ;
 5° à la transposition des directives (UE) 2016/1164, 2017/952 et 2022/2523 ;
-6° à la facturation électronique.
+6° à la facturation électronique ;
+7° à l'assistance au recouvrement et au règlement des différends fiscaux au sein de l'Union européenne.
+
+Le terme du 31 décembre ne s'applique pas aux 1°, 2°, 5° et 7°.
 
 II. — Les procédures de contrôle, de recouvrement et les instances contentieuses en cours se poursuivent selon les règles applicables à la date de leur engagement. Les créances nées avant l'entrée en vigueur restent dues.
 

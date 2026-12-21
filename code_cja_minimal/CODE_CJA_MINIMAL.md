@@ -1,6 +1,6 @@
 # CJA minimal (V3.1 — 47 articles)
 
-- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (2,111 mots)** (`-96.33 %`).
+- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (2,282 mots)** (`-96.33 %`).
 
 ## Livre I — Indépendance, organisation et séparation conseil/juge
 
@@ -17,7 +17,7 @@ Un membre du Conseil d'État ayant participé à l'élaboration ou à l'examen c
 ### Article 3 — Publicité des audiences, motivation claire et langage intelligible
 *Constitution · Art. 16 DDHC ; Décisions rédigées en français clair*
 
-Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit.
+Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret.
 
 ### Article 4 — Gratuité d'accès à la justice administrative et fin des timbres fiscaux
 *Constitution · Art. 16 DDHC ; Accès effectif au juge pour tous*
@@ -66,15 +66,15 @@ Les parties peuvent à tout moment recourir à une médiation confidentielle qui
 
 ## Livre II — Procédure rapide, lutte contre les recours abusifs et référés
 
-### Article 13 — Délai maximal de jugement de six mois au fond et soixante jours sur projets stratégiques
+### Article 13 — Délai cible de jugement : six mois au fond, soixante jours en matière d'éloignement
 *Constitution + Souplesse · Art. 16 DDHC ; Art. 6 § 1 CEDH (Délai raisonnable effectif)*
 
-Les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond, et dans un délai de soixante jours sur les permis de construire, projets industriels, énergétiques, miniers et décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile. Lorsque l'étranger est placé en rétention administrative ou maintenu en zone d'attente, le juge administratif statue à juge unique dans les délais brefs fixés par le code de l'entrée et du séjour des étrangers et du droit d'asile, qui ne peuvent excéder quatre-vingt-seize heures en rétention et soixante-douze heures en zone d'attente.
+Sous réserve des délais propres que fixent d'autres codes, notamment pour les autorisations de construire et les projets industriels, énergétiques et miniers, les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond et dans un délai de soixante jours sur les décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile. Lorsque l'étranger est placé en rétention administrative ou maintenu en zone d'attente, le juge administratif statue à juge unique dans les délais brefs fixés par le code de l'entrée et du séjour des étrangers et du droit d'asile, qui ne peuvent excéder quatre-vingt-seize heures en rétention et soixante-douze heures en zone d'attente.
 
 ### Article 14 — Intérêt à agir strict, personnel et direct (conforme Aarhus)
 *Plancher UE + Souplesse · Conv. Aarhus art. 9 ; Dir. 2011/92/UE art. 11 ; Fin du blocage systématique par des tiers sans préjudice direct*
 
-Nul ne peut contester une autorisation individuelle d'urbanisme, industrielle ou minière s'il ne justifie d'un intérêt suffisamment direct et certain, apprécié au regard de l'atteinte portée à ses conditions d'occupation, d'utilisation ou de jouissance. Une association n'est recevable que si ses statuts ont été déposés avant l'affichage ou la publication de la demande. Toutefois, pour les projets soumis à évaluation environnementale ou à autorisation environnementale, les associations agréées de protection de l'environnement et celles qui remplissent les conditions de l'article L. 142-1 du code de l'environnement sont réputées justifier d'un intérêt à agir, conformément à l'article 9 de la convention d'Aarhus et à l'article 11 de la directive 2011/92/UE.
+Nul ne peut contester une autorisation individuelle d'urbanisme, industrielle ou minière s'il ne justifie d'un intérêt suffisamment direct et certain, apprécié au regard de l'atteinte portée à ses conditions d'occupation, d'utilisation ou de jouissance. Une association n'est recevable que si ses statuts ont été déposés au moins un an avant l'affichage ou la publication de la demande. Toutefois, pour les projets soumis à évaluation environnementale ou à autorisation environnementale, les associations agréées de protection de l'environnement et celles qui remplissent les conditions de l'article 10 du Code de l'environnement minimal sont réputées justifier d'un intérêt à agir, conformément à l'article 9 de la convention d'Aarhus et à l'article 11 de la directive 2011/92/UE.
 
 ### Article 15 — Sanction financière proportionnée des recours abusifs et dilatoires
 *Souplesse libérale · Art. 16 DDHC ; Conv. Aarhus art. 9 § 4 ; Réparation du préjudice excessif*
@@ -84,17 +84,17 @@ Le juge peut infliger à l'auteur d'un recours qu'il estime abusif une amende ci
 ### Article 16 — Cristallisation rapide des moyens et régularisation en cours d'instance
 *Souplesse libérale · Éviter l'annulation totale d'un projet pour un vice de forme corrigeable*
 
-Les moyens nouveaux sont cristallisés trente jours après le premier mémoire en défense. Lorsque un vice purement formel ou partiel affecte une autorisation, le juge sursoit à statuer pour permettre sa régularisation rapide au lieu d'annuler intégralement le projet.
+Sauf délai différent fixé par la loi, aucun moyen nouveau ne peut être invoqué plus de trente jours après la communication aux parties du premier mémoire en défense. Lorsque un vice purement formel ou partiel affecte une autorisation, le juge sursoit à statuer pour permettre sa régularisation rapide au lieu d'annuler intégralement le projet.
 
 ### Article 17 — Référé-liberté en quarante-huit heures contre toute atteinte grave de l'État
 *Constitution · Art. 16 DDHC ; Protection immédiate des libertés fondamentales*
 
-Le juge des référés ordonne dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique porte une atteinte grave et manifestement illégale.
+Le juge des référés ordonne dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures.
 
 ### Article 18 — Référé-suspension rapide en quinze jours
 *Constitution · Suspension urgente en cas de doute sérieux sur la légalité*
 
-En cas d'urgence et de doute sérieux quant à la légalité d'une décision administrative, le juge des référés en suspend l'exécution dans un délai maximal de quinze jours.
+En cas d'urgence et de doute sérieux quant à la légalité d'une décision administrative, le juge des référés en suspend l'exécution dans un délai maximal de quinze jours. La demande n'est recevable que si la décision fait l'objet d'un recours en annulation ou en réformation ; la suspension prend fin au plus tard lorsqu'il est statué sur ce recours. En cas d'urgence, le juge des référés peut aussi ordonner toutes autres mesures utiles, sans faire obstacle à l'exécution d'une décision administrative. Ces ordonnances, comme celles prévues à l'article 20, sont provisoires et rendues en dernier ressort.
 
 ### Article 19 — Référés précontractuel et contractuel en commande publique (Dir. 2007/66/CE)
 *Plancher UE · Dir. 2007/66/CE (Directive Recours marchés publics)*
@@ -114,7 +114,7 @@ Le juge accorde en quinze jours une provision égale à la créance non sérieus
 ### Article 22 — Délai de recours uniforme de deux mois
 *Constitution · Sécurité juridique et lisibilité*
 
-Sauf délai plus court prévu par la loi pour les contentieux urgents, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable n'excédant pas un an, sauf circonstances particulières. Un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Lorsqu'un recours administratif préalable obligatoire est prévu par la loi, le délai de recours contentieux de deux mois ne court qu'à compter de la notification de la décision expresse rendue sur ce recours ou, à défaut de réponse dans un délai de deux mois valant décision implicite de rejet, à compter de la naissance de cette décision implicite, sous réserve de l'accusé de réception mentionnant les voies et délais de recours. Les délais se computent conformément aux règles du code de procédure civile.
+Sauf délai différent prévu par la loi, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable n'excédant pas un an, sauf circonstances particulières. Sauf disposition contraire de la loi, un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Lorsqu'un recours administratif préalable obligatoire est prévu par la loi, le délai de recours contentieux de deux mois ne court qu'à compter de la notification de la décision expresse rendue sur ce recours ou, à défaut de réponse dans un délai de deux mois valant décision implicite de rejet, à compter de la naissance de cette décision implicite, sous réserve de l'accusé de réception mentionnant les voies et délais de recours. Les délais se computent conformément aux règles du code de procédure civile.
 
 ### Article 23 — Instruction contradictoire loyale et délais stricts opposables à l'administration
 *Constitution · Égalité des armes et office du juge*
@@ -151,7 +151,7 @@ Toute condamnation pécuniaire définitive d'une personne publique est payée da
 ### Article 29 — Appel filtré et rapide devant les cours administratives d'appel
 *Constitution · Double degré de juridiction efficace sans engorgement*
 
-Les jugements au fond des tribunaux administratifs sont susceptibles d'appel dans un délai de trente jours devant la cour administrative d'appel, qui statue dans un délai cible de six mois.
+Sauf lorsqu'ils statuent en premier et dernier ressort, les jugements au fond des tribunaux administratifs sont susceptibles d'appel dans un délai de trente jours devant la cour administrative d'appel, qui statue dans un délai cible de six mois.
 
 ### Article 30 — Cassation recentrée sur l'unité du droit et procédure d'admission au Conseil d'État
 *Constitution · Filtre rapide d'admission des pourvois sérieux, avocat au Conseil d'État et aide juridictionnelle*
@@ -171,7 +171,7 @@ Tout dépassement manifestement excessif des délais raisonnables de jugement ou
 ### Article 33 — Caractère non suspensif par défaut des recours
 *Souplesse libérale · Principe du caractère non suspensif des recours administratifs*
 
-Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension ordonnée par le juge des référés, le recours dirigé contre une décision administrative n'a pas d'effet suspensif.
+Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension ordonnée par le juge des référés, le recours dirigé contre une décision administrative n'a pas d'effet suspensif. Les jugements sont exécutoires ; sauf disposition contraire de la loi ou sursis ordonné par le juge d'appel ou de cassation, l'appel et le pourvoi n'ont pas d'effet suspensif.
 
 ### Article 34 — Coordination claire avec l'ordre judiciaire (Tribunal des conflits simplifié)
 *Constitution · Fin des dénis de justice sur les questions de compétence*

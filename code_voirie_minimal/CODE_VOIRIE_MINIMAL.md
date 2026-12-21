@@ -1,6 +1,6 @@
 # Code de la voirie routière minimal (V2.2 — 41 articles)
 
-- **Remplace** : 444 articles (44,200 mots) → **41 articles (1,603 mots)** (`-90.77 %`).
+- **Remplace** : 444 articles (44,200 mots) → **41 articles (1,632 mots)** (`-90.77 %`).
 
 ## Livre I — Domaines routiers, sécurité UE et libre administration locale
 
@@ -32,12 +32,12 @@ Le plan d'alignement est approuvé par l'autorité gestionnaire après enquête 
 ### Article 6 — Droit d'accès garanti des riverains à la voie publique
 *Constitution · Liberté d'aller et venir et propriété privée*
 
-Tout propriétaire riverain dispose d'un droit d'accès, de vue et d'écoulement des eaux sur la voie publique bordant sa parcelle.
+Tout propriétaire riverain dispose d'un droit d'accès, de vue et d'écoulement des eaux sur la voie publique bordant sa parcelle. Il n'existe aucun droit d'accès direct aux autoroutes, aux routes express ni aux déviations d'agglomération.
 
 ### Article 7 — Permissions de voirie express en trente jours (fibre, 5G, énergie, bornes)
 *Plancher UE + Souplesse · Dir. (UE) 2018/1972 ; GIA 2024/1309 (silence = accord 30j sauf matières dangereuses / évaluation env.)*
 
-Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'électricité, de chaleur ou de bornes de recharge sont délivrées dans un délai de trente jours, dans le respect des principes de transparence et de non-discrimination de la directive (UE) 2018/1972. Le silence vaut accord ; il vaut toutefois rejet pour les canalisations de transport de matières dangereuses et pour les projets soumis à évaluation environnementale. Tout refus est motivé.
+Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'électricité, de chaleur ou de bornes de recharge sont délivrées dans un délai de trente jours, dans le respect des principes de transparence et de non-discrimination de la directive (UE) 2018/1972. Le silence vaut accord ; il vaut toutefois rejet pour les canalisations de transport de matières dangereuses, pour les projets soumis à évaluation environnementale et dans les cas prévus à l'article 20 du Code général de la propriété des personnes publiques minimal. Tout refus est motivé.
 
 ### Article 8 — Coordination numérique des chantiers de voirie
 *Souplesse libérale · Fin des tranchées ouvertes 3 fois par an sur la même rue*
@@ -89,7 +89,7 @@ Toute prolongation de concession autoroutière sans mise en concurrence est inte
 ### Article 17 — Open data intégral des contrats de concession, trafics et marges autoroutières
 *Constitution + Souplesse · Art. 15 DDHC ; Art. L. 311-6 CRPA ; Dir. (UE) 2016/943*
 
-Sont publiés gratuitement en open data, sous la seule réserve du secret des affaires apprécié dans les conditions de l'article L. 311-6 du code des relations entre le public et l'administration : les contrats de concession autoroutière et leurs avenants, les recettes de péage, les coûts d'entretien et les taux de rentabilité. Les clauses tarifaires et les engagements de travaux ne peuvent être occultés.
+Sont publiés gratuitement en open data, sous la seule réserve du secret des affaires protégé par l'article 22 du Code des relations entre le public et l'administration minimal : les contrats de concession autoroutière et leurs avenants, les recettes de péage, les coûts d'entretien et les taux de rentabilité. Les clauses tarifaires et les engagements de travaux ne peuvent être occultés.
 
 ### Article 18 — Généralisation du péage en flux libre transparent sans pièges à amendes
 *Souplesse libérale · Fluidité autoroutière (15 jours) ; RGPD (UE) 2016/679*

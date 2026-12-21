@@ -1,12 +1,12 @@
 # Codes minimaux français — 100 % du droit codifié réécrit (Legi-Milei V3)
 
 > **100 % des 68 codes officiels français (LEGI) réécrits « feuille blanche » et audités Red Team / Blue Team en 50 codes minimaux (`V2.0` / `V4.0`).**
-> **`159 121` articles ➔ `2 902` articles (`-98,2 %`)** · Conforme au **droit de l'UE** (ancré verbatim sur EUR-Lex CELLAR) et au **bloc de constitutionnalité** (adoptable par simple loi ordinaire, **0 révision constitutionnelle**).
+> **`159 121` articles (loi et règlement) ➔ `4 146` articles (`-97,4 %`) : `2 903` de loi et `1 243` de décret** · Conforme au **droit de l'UE** (ancré verbatim sur EUR-Lex CELLAR) et au **bloc de constitutionnalité** (adoptable par simple loi ordinaire, **0 révision constitutionnelle**).
 
 👉 **[Explorer les 50 codes minimaux en ligne (interface interactive)](https://anonyme2704.github.io/legi-milei-V3/codes-minimaux.html)**
-👉 **[📑 Tables de concordance intégrales — 50 / 50 codes (pour juristes)](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html)** *(2 902 / 2 902 articles mappés + 552 blocs abrogés)*
-👉 **[⚖️ Partie réglementaire minimale intégrale — 50 / 50 Codes de France](https://anonyme2704.github.io/legi-milei-V3/reglementaire-minimal.html)** *(97 476 articles R/D/A + Annexes CGI ➔ 1 236 articles R., -98,73 % + verrou anti-rebureaucratisation)*
-👉 **[📄 Télécharger l'édition PDF intégrale — 129 pages A4 · 1,24 Mo](https://anonyme2704.github.io/legi-milei-V3/50_CODES_MINIMAUX_FRANCE.pdf)** *(contre ~11 368 pages pour les 68 codes actuels au même format)*
+👉 **[📑 Tables de concordance intégrales — 50 / 50 codes (pour juristes)](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html)** *(2 902 / 2 903 articles mappés + 552 blocs abrogés ; tables établies sur la V10.3)*
+👉 **[⚖️ Partie réglementaire minimale intégrale — 50 / 50 Codes de France](https://anonyme2704.github.io/legi-milei-V3/reglementaire-minimal.html)** *(97 476 articles R/D/A + Annexes CGI ➔ 1 243 articles R., -98,72 % + verrou anti-rebureaucratisation)*
+👉 **[📄 Télécharger l'édition PDF intégrale — 139 pages A4 · 1,35 Mo](https://anonyme2704.github.io/legi-milei-V3/50_CODES_MINIMAUX_FRANCE.pdf)** *(contre ~10 900 pages pour les 68 codes actuels au même format)*
 👉 **[Proposer un amendement ou signaler un article manquant (Issues)](https://github.com/anonyme2704/legi-milei-V3/issues/new)** · **[Guide de contribution (`CONTRIBUTING.md`)](CONTRIBUTING.md)**
 
 ---
@@ -23,11 +23,11 @@ Plutôt que de se limiter à cocher des articles à abroger dans un mille-feuill
 | Indicateur global | Résultat |
 |---|---|
 | **Couverture LEGI** | **100 % des 68 codes** remplacés par **50 codes minimaux** |
-| **Articles** | **`159 121` ➔ `2 902` articles (`-98,2 %`)** |
+| **Articles (loi et règlement)** | **`159 121` ➔ `4 146` articles (`-97,4 %`)** : `2 903` de loi, `1 243` de décret |
 | **Audit adversarial** | **50 / 50 codes audités & patchés *cross-model*** (Red/Blue Team **Claude Opus 5.5** + contre-audit **DeepSeek V4 Pro**, 40 failles UE/CC corrigées) |
 | **Stress-Test jurisprudence** | **16 941 vraies décisions** (Cour de cassation, Cours d'appel Judilibre 2023–2026, Conseil d'État, QPC) + contre-épreuve Avant/Après sur **35 codes** (**`1 010 → 104`** lacunes, **`-89,7 %`**, taux résiduel **`1,26 %`**) |
-| **Concordance juristes** | **Tables de concordance 50 / 50 codes** ([interface filtrable](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html) : `2 902 / 2 902` art., **`98,98 %` vérifié sur LEGI** + `552` blocs abrogés) |
-| **Partie réglementaire** | **50 / 50 codes complets** ([explorateur réglementaire](https://anonyme2704.github.io/legi-milei-V3/reglementaire-minimal.html) : `97 476 → 1 236` art. R., **`-98,73 %`**, clause verrou anti-rebureaucratisation) |
+| **Concordance juristes** | **Tables de concordance 50 / 50 codes** ([interface filtrable](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html) : `2 902 / 2 903` art., **`98,98 %` vérifié sur LEGI** + `552` blocs abrogés) |
+| **Partie réglementaire** | **50 / 50 codes complets** ([explorateur réglementaire](https://anonyme2704.github.io/legi-milei-V3/reglementaire-minimal.html) : `97 476 → 1 243` art. R., **`-98,72 %`**, clause verrou anti-rebureaucratisation) |
 | **Compilateurs automatiques** | **`50 / 50` PASS** (`0` lien interne cassé, `0` coquille) |
 | **Socle UE CELLAR** | **100 % des exigences UE ancrées verbatim** sur EUR-Lex |
 | **Transparence juridique** | **Risques résiduels** (OIT, CEDH, Constitution, Aarhus) documentés code par code |
@@ -114,7 +114,7 @@ Nous recherchons activement des contributions pour :
 - **Code civil minimal** (`92` art., remplace `2 897`) — [Lire le texte](code_civil_minimal/CODE_CIVIL_MINIMAL.md)
 - **Code de procédure civile minimal** (`60` art., remplace `2 027`) — [Lire le texte](code_proc_civ_minimal/CODE_PROC_CIV_MINIMAL.md)
 - **Code des procédures civiles d'exécution minimal** (`46` art., remplace `754`) — [Lire le texte](code_proc_civ_exec_minimal/CODE_PROC_CIV_EXEC_MINIMAL.md)
-- **Code de clôture Outre-mer, Distinctions & Micro-codes** (`37` art., fusionne les 7 derniers codes : `1 108` art.) — [Lire le texte](code_cloture_minimal/CODE_CLOTURE_MINIMAL.md)
+- **Code de clôture Outre-mer, Distinctions & Micro-codes** (`38` art., fusionne les 7 derniers codes : `1 108` art.) — [Lire le texte](code_cloture_minimal/CODE_CLOTURE_MINIMAL.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # CIBS minimal (V2.1 — 47 articles)
 
-- **Remplace** : 1,500 articles (97,897 mots) → **47 articles (2,137 mots)** (`-96.87 %`).
+- **Remplace** : 1,500 articles (97,897 mots) → **47 articles (2,239 mots)** (`-96.87 %`).
 
 ## Livre I — Fin des petites taxes sectorielles et principes constitutionnels
 
@@ -156,7 +156,7 @@ Les produits du vapotage ne contenant pas de tabac, au sens de la directive 2014
 ### Article 30 — Fin des taxes affectées à la Sécurité sociale hors budget transparent
 *Constitution · Art. 14 DDHC ; Clarté fiscale totale et compensation Sécurité sociale*
 
-Les cotisations comportementales additionnelles empilées sur les alcools et tabacs sont fusionnées dans le tarif unique voté en loi de finances. La perte de recettes en résultant pour les régimes obligatoires de sécurité sociale est compensée intégralement par l'État, dans les conditions de l'article L. 131-7 du code de la sécurité sociale.
+Les cotisations comportementales additionnelles empilées sur les alcools et tabacs sont fusionnées dans le tarif unique voté en loi de finances. La perte de recettes en résultant pour les régimes obligatoires de sécurité sociale est compensée intégralement par l'État, dans les conditions fixées par la loi de financement de la sécurité sociale.
 
 ### Article 31 — Traçabilité électronique anti-contrefaçon du tabac (Dir. 2014/40/UE)
 *Plancher UE · Lutte contre les usines clandestines de cigarettes*
@@ -166,7 +166,7 @@ Les produits du tabac respectent les dispositifs européens de traçabilité afi
 ### Article 32 — Répression proportionnée de la contrebande organisée d'alcools et tabacs
 *Ordre public minimal · Répression pénale proportionnée des trafics organisés (Charte UE art. 49)*
 
-La fabrication clandestine, la détention et le transport en bande organisée de tabacs ou d'alcools de contrebande sont punis des peines prévues par le code des douanes pour la contrebande de marchandises fortement taxées. Le juge peut prononcer la confiscation des avoirs, dans les conditions de l'article 131-21 du code pénal, de façon proportionnée à la gravité des faits.
+La fabrication clandestine, la détention et le transport en bande organisée de tabacs ou d'alcools de contrebande sont punis des peines prévues au II de l'article 46 du Code des douanes minimal. Le juge peut prononcer la confiscation des avoirs, dans les conditions de l'article 13 du Code pénal minimal, de façon proportionnée à la gravité des faits.
 
 ### Article 33 — Liberté de vente à distance intra-UE conforme à la directive 2020/262
 *Plancher UE · Dir. 2020/262 art. 36 & 44 ; Guichet numérique simple pour e-commerce viticole*
@@ -210,10 +210,10 @@ Tous les agréments d'entrepositaire et exonérations acquis demeurent pleinemen
 
 Aucun décret ni arrêté ne peut créer de formalité d'accise excédant les directives européennes, sous réserve des mesures nécessaires à l'exécution des obligations de contrôle et de traçabilité résultant du droit de l'Union.
 
-### Article 41 — Recours juridictionnel unifié en soixante jours
+### Article 41 — Juridiction compétente et délai de recours
 *Constitution · Art. 16 DDHC*
 
-Tout litige relatif aux accises est tranché selon la procédure unifiée et rapide du CGI minimal.
+Tout litige relatif aux accises relève de la juridiction judiciaire, conformément à l'article 56 du Code général des impôts minimal. Elle est saisie dans les deux mois de la notification du rejet de la réclamation.
 
 ### Article 42 — Évaluation triennale de l'impact sur le pouvoir d'achat et la compétitivité
 *Souplesse libérale · Mesure de la baisse des factures d'énergie et de la fin des petites taxes*
@@ -228,7 +228,7 @@ Les règles relatives à la TVA, à l'IR et à l'IS relèvent du CGI minimal et 
 ### Article 44 — Abrogation intégrale des 1 500 articles du CIBS antérieur
 *Souplesse libérale · Simplification radicale : 1 500 articles (97 897 mots) -> 47 articles*
 
-Les 1 500 articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. Une table de concordance est publiée au Journal officiel en même temps que le présent code.
+Les 1 500 articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. Une table de concordance est publiée au Journal officiel en même temps que le présent code. Par exception, les dispositions de ce code relatives à la taxe sur la valeur ajoutée demeurent en vigueur jusqu'à l'entrée en vigueur du Code général des impôts minimal, qui les abroge sous réserve des dispositions transitoires qu'il prévoit.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application dès la prochaine loi de finances*
@@ -238,7 +238,7 @@ Le présent code entre en vigueur au 1er janvier suivant sa promulgation.
 ### Article 46 — Dispositions transitoires
 *Constitution · Sécurité juridique ; Continuité tarifaire et transfert DGDDI vers DGFiP*
 
-I. Jusqu'au premier tableau tarifaire annexé à une loi de finances en application de l'article 15, les tarifs applicables sont les minima de l'Union en vigueur au 1er janvier de l'année d'imposition ; toute modification de ces minima s'applique au 1er janvier suivant son entrée en vigueur, en cohérence avec l'article 15. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.
+I. Jusqu'au premier tableau tarifaire annexé à une loi de finances en application de l'article 15, les tarifs applicables sont les minima de l'Union en vigueur au 1er janvier de l'année d'imposition ; toute modification de ces minima s'applique au 1er janvier suivant son entrée en vigueur, en cohérence avec l'article 15. Jusqu'à ce qu'une loi de finances fixe les tarifs et prélèvements prévus aux articles 20, 27, 28 et 35, ceux en vigueur à la veille de l'entrée en vigueur du présent code demeurent applicables, sous réserve du tarif nul prévu pour les vins à l'article 27. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.
 
 ### Article 47 — Procédure, contrôle et sanctions
 *Constitution · Continuité procédurale LPF et code des douanes*

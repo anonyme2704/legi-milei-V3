@@ -195,7 +195,7 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
         "Norme européenne EN 16931 / ViDA, libre choix de plateforme interopérable ou portail public gratuit sans plateforme privée monopolistique.",
     )
 
-    # Test 7: Garanties contrôle fiscal, rescrit 30 j, JLD, sursis 50 k€ & dégrèvement 30 j (R. 23, R. 25, R. 27, R. 28, R. 29)
+    # Test 7: Garanties contrôle fiscal, rescrit 30 j, JLD, sursis 100 k€ & dégrèvement 30 j (R. 23, R. 25, R. 27, R. 28, R. 29)
     t7_23 = by_num[23]["texte"].lower()
     t7_25 = by_num[25]["texte"].lower()
     t7_27 = by_num[27]["texte"].lower()
@@ -208,19 +208,19 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
         and "débat oral et contradictoire" in t7_25
         and "juge des libertés et de la détention" in t7_27
         and "article 66 de la constitution" in t7_27
-        and "50 000 euros" in t7_28
+        and "100 000 euros" in t7_28
         and "sans aucune garantie" in t7_28
         and "remboursement automatique" in t7_29
         and "trente jours" in t7_29
     )
     add_test(
         "OP-07",
-        "Rescrit 30 j, contrôle PME 3 mois, JLD, sursis 50 k€ et dégrèvement 30 j (R. 23, R. 25, R. 27–R. 29)",
+        "Rescrit 30 j, contrôle PME 3 mois, JLD, sursis 100 k€ et dégrèvement 30 j (R. 23, R. 25, R. 27–R. 29)",
         ok7,
-        "Garanties complètes : rescrit tacite 30 j, vérification PME <= 3 mois, débat oral et contradictoire, ordonnance JLD (art. 66 C.), sursis sans garantie <= 50 k€, remboursement 30 j.",
+        "Garanties complètes : rescrit tacite 30 j, vérification PME <= 3 mois, débat oral et contradictoire, ordonnance JLD (art. 66 C.), sursis sans garantie < 100 k€ (seuil de l'article 52), remboursement 30 j.",
     )
 
-    # Test 8: Abrogation des 2 704 articles (Annexes I-IV + LPF R/D/A), extinction BOFiP 12 mois & entrée en vigueur (R. 34, R. 35)
+    # Test 8: Abrogation des 2 704 articles (Annexes I-IV + LPF R/D/A), extinction du BOFiP & entrée en vigueur (R. 34, R. 35)
     t8a = by_num[34]["texte"].lower()
     t8b = by_num[35]["texte"].lower()
     ok8 = (
@@ -228,14 +228,15 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
         and "annexes i, ii, iii et iv" in t8a
         and "livre des procédures fiscales" in t8a
         and "bofip" in t8a
-        and "douze mois" in t8a
+        and "3 de l'article r. 1" in t8a
+        and "sont abrogés à la date d'entrée en vigueur du présent code" in by_num[1]["texte"].lower()
         and "entre en vigueur" in t8b
     )
     add_test(
         "OP-08",
         "Abrogation des 2 704 articles CGI Annexes I-IV + LPF R/D/A & extinction BOFiP (R. 34, R. 35)",
         ok8,
-        "Abrogation intégrale des 2 704 articles réglementaires, extinction à 12 mois du BOFiP non consolidé et entrée en vigueur.",
+        "Abrogation intégrale des 2 704 articles réglementaires, extinction du BOFiP (R. 1, 3) et entrée en vigueur.",
     )
 
     return tests

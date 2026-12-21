@@ -1,7 +1,7 @@
 # Code de la santé publique minimal (V2.0 — 60 articles)
 
 > **Avant (LEGI)** : `13,551` articles · `1,777,037` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.54 %`) · **`3,889` mots** (`-99.78 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-99.54 %`) · **`4,776` mots** (`-99.73 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Alinéa 11 Préambule 1946 ; Art. 2, 4, 8, 14, 16, 17 DDHC ; Art. 34, 66 & 72 Const.)
 
@@ -15,25 +15,25 @@ Conformément au onzième alinéa du Préambule de 1946 et aux articles 2 et 4 d
 
 ### Article 2 — Consentement libre et éclairé obligatoire *(`Constitution`)*
 
-Aucun acte médical ni aucun traitement ne peut être pratiqué sans le consentement libre et éclairé de la personne, lequel peut être retiré à tout moment. Le médecin informe loyalement le patient des bénéfices, risques et alternatives, et respecte son refus de soins ainsi que ses directives anticipées ou sa personne de confiance.
+Aucun acte médical ni aucun traitement ne peut être pratiqué sans le consentement libre et éclairé de la personne, lequel peut être retiré à tout moment. Le médecin informe loyalement le patient des bénéfices, risques et alternatives, et respecte son refus de soins ainsi que ses directives anticipées ou sa personne de confiance. Lorsque la personne est hors d'état d'exprimer sa volonté, la personne de confiance ou, à défaut, un proche est consulté, sauf urgence ou impossibilité. Pour le mineur et le majeur protégé inapte à exprimer sa volonté, le consentement est donné par le titulaire de l'autorité parentale ou le représentant légal, l'avis de l'intéressé étant recherché ; si leur refus risque d'entraîner des conséquences graves pour sa santé, le médecin délivre les soins indispensables. Le présent article s'applique sous réserve de l'article 30.
 
 - **Base** : Inviolabilité du corps humain ; Liberté individuelle
 
 ### Article 3 — Secret médical et propriété du dossier médical numérique *(`Constitution + UE`)*
 
-I. Toute personne prise en charge par un professionnel, un établissement ou un service de santé a droit au respect de sa vie privée et au secret des informations la concernant. Ce secret ne peut être levé que dans les cas prévus par la loi. Il ne fait pas obstacle à l'échange d'informations entre professionnels de l'équipe de soins, sauf opposition du patient, aux déclarations obligatoires de maladies, aux signalements de sévices ou de privations, ni aux réquisitions judiciaires. Sa violation est punie conformément à l'article 226-13 du code pénal. II. Le patient dispose d'un accès numérique direct, gratuit et immédiat à l'intégralité de son dossier médical. Il peut le partager ou le transférer dans les conditions du règlement (UE) 2016/679 et du règlement (UE) 2025/327 relatif à l'espace européen des données de santé. III. L'hébergement de données de santé pour le compte de tiers est réservé aux hébergeurs certifiés selon un référentiel publié par l'Autorité nationale de sécurité sanitaire.
+I. Toute personne prise en charge par un professionnel, un établissement ou un service de santé a droit au respect de sa vie privée et au secret des informations la concernant. Ce secret ne peut être levé que dans les cas prévus par la loi. Il ne fait pas obstacle à l'échange d'informations entre professionnels de l'équipe de soins, sauf opposition du patient, aux déclarations obligatoires de maladies, aux signalements de sévices ou de privations, ni aux réquisitions judiciaires. Sa violation est punie conformément à l'article 39 du Code pénal minimal. II. Le patient dispose d'un accès numérique direct, gratuit et immédiat à l'intégralité de son dossier médical. Il peut le partager ou le transférer dans les conditions du règlement (UE) 2016/679 et du règlement (UE) 2025/327 relatif à l'espace européen des données de santé. III. L'hébergement de données de santé pour le compte de tiers est réservé aux hébergeurs certifiés selon un référentiel publié par l'Autorité nationale de sécurité sanitaire.
 
 - **Base** : Art. 2 DDHC ; RGPD & Espace européen des données de santé (EHDS)
 
 ### Article 4 — Menaces sanitaires graves (Règl. 2022/2371) et verrou constitutionnel anti-confinement *(`UE + Constitution`)*
 
-I. La surveillance épidémiologique et la coordination face aux menaces transfrontières graves pour la santé s'exercent conformément au règlement (UE) 2022/2371. Le ministre chargé de la santé est l'autorité nationale compétente et le point de contact au sens de ce règlement. Il arrête le plan national de prévention, de préparation et de réaction. II. Le Premier ministre ne peut prendre de mesures générales restreignant la liberté d'aller et venir, la liberté d'entreprendre ou la liberté de réunion que sur le fondement d'une loi qui les autorise expressément, pour une durée ne pouvant excéder trente jours. Sont notamment visés le confinement, la subordination de l'accès à des lieux à la présentation d'un document sanitaire et la fermeture d'établissements recevant du public. La prorogation de ces mesures ne peut être autorisée que par la loi. Elles sont strictement nécessaires, adaptées et proportionnées au risque sanitaire, et il y est mis fin sans délai lorsqu'elles ne sont plus nécessaires. Elles peuvent faire l'objet des référés prévus aux articles L. 521-1 et L. 521-2 du code de justice administrative. III. Conformément à l'article 66 de la Constitution, une mesure individuelle de quarantaine ou d'isolement interdisant toute sortie plus de douze heures par jour ne peut être prolongée au-delà de quatorze jours sans autorisation du juge des libertés et de la détention.
+I. La surveillance épidémiologique et la coordination face aux menaces transfrontières graves pour la santé s'exercent conformément au règlement (UE) 2022/2371. Le ministre chargé de la santé est l'autorité nationale compétente et le point de contact au sens de ce règlement. Il arrête le plan national de prévention, de préparation et de réaction. II. Le Premier ministre ne peut prendre de mesures générales restreignant la liberté d'aller et venir, la liberté d'entreprendre ou la liberté de réunion que sur le fondement d'une loi qui les autorise expressément, pour une durée ne pouvant excéder trente jours. Sont notamment visés le confinement, la subordination de l'accès à des lieux à la présentation d'un document sanitaire et la fermeture d'établissements recevant du public. La prorogation de ces mesures ne peut être autorisée que par la loi. Elles sont strictement nécessaires, adaptées et proportionnées au risque sanitaire, et il y est mis fin sans délai lorsqu'elles ne sont plus nécessaires. Elles peuvent faire l'objet des référés prévus aux articles 17 et 18 du Code de justice administrative minimal. III. Conformément à l'article 66 de la Constitution, une mesure individuelle de quarantaine ou d'isolement interdisant toute sortie plus de douze heures par jour ne peut être prolongée au-delà de quatorze jours sans autorisation du juge des libertés et de la détention. Cette mesure est prononcée par le préfet, sur avis médical motivé, à l'égard de la seule personne contaminée ou exposée à une maladie transmissible grave ; l'intéressé peut à tout moment en demander la mainlevée au même juge. IV. Les médecins et les laboratoires de biologie médicale déclarent sans délai à l'Autorité nationale de sécurité sanitaire les cas des maladies dont la liste est fixée par décret.
 
 - **Base** : Règlement (UE) 2022/2371 ; Art. 66 Constitution (CC 2021-824 DC)
 
 ### Article 5 — Vaccinations : liberté et transparence scientifique *(`Constitution + Souplesse`)*
 
-La vaccination repose prioritairement sur l'information scientifique transparente et le consentement éclairé. Aucune obligation vaccinale nouvelle ne peut être instituée par voie réglementaire ; les obligations vaccinales pédiatriques strictement nécessaires relèvent exclusivement de la loi et ouvrent droit à une indemnisation intégrale et rapide en cas d'effet indésirable grave imputable.
+La vaccination repose prioritairement sur l'information scientifique transparente et le consentement éclairé. Aucune obligation vaccinale nouvelle ne peut être instituée par voie réglementaire ; les obligations vaccinales strictement nécessaires des enfants et des personnes que leur activité ou leur lieu de séjour expose particulièrement relèvent exclusivement de la loi et ouvrent droit à une indemnisation intégrale et rapide en cas d'effet indésirable grave imputable. Les articles L. 3111-1 à L. 3111-6, L. 3111-9 et L. 3112-1 du code antérieur demeurent en vigueur jusqu'à l'intervention de cette loi.
 
 - **Base** : Art. 2 DDHC ; Fin des obligations vaccinales générales par décret
 
@@ -51,25 +51,25 @@ La liberté garantie à la femme d'avoir recours à une interruption volontaire 
 
 ### Article 8 — Assistance médicale à la procréation et fin de vie *(`Constitution`)*
 
-Les conditions éthiques de l'assistance médicale à la procréation, de la recherche sur l'embryon et de l'accompagnement palliatif en fin de vie (droit à la sédation profonde et continue contre les souffrances réfractaires) sont fixées exclusivement par la loi dans le respect de la dignité humaine.
+Les conditions éthiques de l'assistance médicale à la procréation, de la recherche sur l'embryon et de l'accompagnement palliatif en fin de vie (droit à la sédation profonde et continue contre les souffrances réfractaires) sont fixées exclusivement par la loi dans le respect de la dignité humaine. Par dérogation aux articles L. 1111-12-1, L. 1111-12-2 et L. 1111-12-7 du code antérieur, maintenus par l'article 61, a accès à l'aide à mourir toute personne majeure, de nationalité française ou résidant de façon stable et régulière en France, apte à manifester sa volonté de façon libre et éclairée, atteinte d'une affection grave et incurable, que celle-ci engage ou non le pronostic vital, et qui éprouve une souffrance physique ou psychique liée à cette affection qu'elle juge insupportable. Un trouble psychique ne constitue pas à lui seul une telle affection. La personne choisit de s'administrer la substance létale ou de la faire administrer par un médecin ou un infirmier. Les conditions fixées au présent article sont vérifiées selon la procédure collégiale maintenue par l'article 61 ; les délais, la clause de conscience et le contrôle a posteriori demeurent applicables. L'assurance en cas de décès, quel que soit l'organisme qui la garantit, couvre le décès résultant de l'aide à mourir ; toute clause contraire est réputée non écrite.
 
 - **Base** : Dignité humaine et autonomie de la personne
 
 ### Article 9 — Responsabilité médicale fondée sur la faute prouvée *(`Souplesse libérale`)*
 
-Hors le cas où leur responsabilité est encourue en raison d'un défaut d'un produit de santé, conformément aux articles 1245 et suivants du code civil, les professionnels et établissements de santé ne sont responsables des conséquences dommageables d'actes de prévention, de diagnostic ou de soins qu'en cas de faute. Les établissements sont responsables des dommages résultant d'infections nosocomiales, sauf s'ils rapportent la preuve d'une cause étrangère. L'aléa thérapeutique grave non fautif est indemnisé au titre de la solidarité nationale par l'Office national d'indemnisation des accidents médicaux, dans les conditions des articles L. 1142-1 à L. 1142-29 maintenus par l'article 61.
+Hors le cas où leur responsabilité est encourue en raison d'un défaut d'un produit de santé, conformément à l'article 71 du Code civil minimal, les professionnels et établissements de santé ne sont responsables des conséquences dommageables d'actes de prévention, de diagnostic ou de soins qu'en cas de faute. Les établissements sont responsables des dommages résultant d'infections nosocomiales, sauf s'ils rapportent la preuve d'une cause étrangère. L'aléa thérapeutique grave non fautif est indemnisé au titre de la solidarité nationale par l'Office national d'indemnisation des accidents médicaux, dans les conditions des articles L. 1142-1 à L. 1142-29 maintenus par l'article 61.
 
 - **Base** : Sécurité juridique des praticiens ; Solidarité nationale sur l'aléa
 
 ### Article 10 — Prévention fondée sur la science et protection des mineurs *(`Souplesse libérale`)*
 
-La vente d'alcool, de tabac et de produits nicotinés est strictement interdite aux mineurs de moins de dix-huit ans. L'étiquetage des produits du tabac applique strictement la directive 2014/40/UE sans surtransposition nationale ni restriction disproportionnée sur les produits de réduction des risques. La méconnaissance de l'interdiction de vente aux mineurs est punie de 7 500 € d'amende. Elle est constatée par les officiers et agents de police judiciaire et par les agents mentionnés à l'article L. 511-3 du code de la consommation.
+La vente d'alcool, de tabac et de produits nicotinés est strictement interdite aux mineurs de moins de dix-huit ans. L'étiquetage des produits du tabac applique strictement la directive 2014/40/UE sans surtransposition nationale ni restriction disproportionnée sur les produits de réduction des risques. La méconnaissance de l'interdiction de vente aux mineurs est punie de 7 500 € d'amende. Elle est constatée par les officiers et agents de police judiciaire et par les agents de l'autorité mentionnée à l'article 66 du Code de la consommation minimal.
 
 - **Base** : Protection des mineurs (alcool/tabac/stupéfiants) ; Fin du paternalisme réglementaire
 
 ### Article 11 — Salubrité de l'eau potable (strict socle UE) *(`UE`)*
 
-Les normes de qualité et de contrôle sanitaire des eaux destinées à la consommation humaine sont strictement alignées sur la directive (UE) 2020/2184.
+Les normes de qualité et de contrôle sanitaire des eaux destinées à la consommation humaine sont strictement alignées sur la directive (UE) 2020/2184. La personne responsable de la production ou de la distribution d'eau s'assure de sa conformité et informe sans délai le préfet, autorité compétente, et les usagers de tout dépassement. Le préfet peut restreindre ou interdire l'usage de l'eau et prononcer, après procédure contradictoire, une amende administrative de 75 000 € au plus.
 
 - **Base** : Dir. (UE) 2020/2184 (Eau destinée à la consommation humaine)
 
@@ -125,7 +125,7 @@ L'affiliation et les cotisations obligatoires aux Ordres nationaux des professio
 
 ### Article 20 — Exercice protégé des actes médicaux à haut risque *(`Constitution`)*
 
-La chirurgie, l'anesthésie, la prescription de médicaments soumis à ordonnance et les actes invasifs à risque élevé demeurent réservés aux praticiens titulaires des titres qualifiants reconnus conformément aux articles 13 à 15, sous la seule réserve de la dérogation prévue à l'article 17, toute usurpation de titre étant punie par l'article 433-17 du code pénal.
+La chirurgie, l'anesthésie, la prescription de médicaments soumis à ordonnance et les actes invasifs à risque élevé demeurent réservés aux praticiens titulaires des titres qualifiants reconnus conformément aux articles 13 à 15, sous la seule réserve de la dérogation prévue à l'article 17, toute usurpation de titre étant punie par l'article 52.
 
 - **Base** : Alinéa 11 Préambule 1946 (sécurité des patients)
 
@@ -163,19 +163,19 @@ Les Agences régionales de santé (ARS), les schémas régionaux de santé presc
 
 ### Article 26 — Suppression des autorisations administratives de lits et d'équipements lourds *(`Souplesse libérale`)*
 
-Le régime d'autorisation préalable d'activités de soins et d'équipements matériels lourds (IRM, scanners, TEP, chirurgie, maternités) fondé sur des quotas territoriaux est abrogé. Tout établissement public ou privé peut librement ouvrir des lits, installer des équipements d'imagerie ou exercer des activités de soins dès lors qu'il satisfait aux normes techniques objectives de sécurité médicale et de radioprotection (directive 2013/59/Euratom), attestées par déclaration et contrôle indépendant. La fausse déclaration ou l'exploitation non conforme aux normes déclarées est passible d'une amende administrative d'un montant maximal de 150 000 €, prononcée par l'Autorité nationale de sécurité sanitaire, sans préjudice de la suspension prévue à l'article 34 et de l'article 441-6 du code pénal.
+Le régime d'autorisation préalable d'activités de soins et d'équipements matériels lourds (IRM, scanners, TEP, chirurgie, maternités) fondé sur des quotas territoriaux est abrogé. Tout établissement public ou privé peut librement ouvrir des lits, installer des équipements d'imagerie ou exercer des activités de soins dès lors qu'il satisfait aux normes techniques objectives de sécurité médicale et de radioprotection (directive 2013/59/Euratom), attestées par déclaration et contrôle indépendant. La fausse déclaration ou l'exploitation non conforme aux normes déclarées est passible d'une amende administrative d'un montant maximal de 150 000 €, prononcée par l'Autorité nationale de sécurité sanitaire, sans préjudice de la suspension prévue à l'article 34 et de l'article 52 du Code pénal minimal.
 
 - **Base** : Fin de la pénurie organisée d'IRM, scanners, blocs opératoires et lits d'hôpitaux
 
 ### Article 27 — Autonomie complète de gestion des hôpitaux publics *(`Souplesse libérale`)*
 
-Chaque hôpital public est un établissement autonome doté d'un conseil de surveillance associant élus locaux, médecins et représentants des patients. Sa direction dispose de la pleine autonomie budgétaire, d'investissement, de partenariat public-privé et de gestion des ressources humaines, pouvant recruter des agents contractuels selon le Code du travail minimal et les rémunérer au mérite. Les fonctionnaires régis par la loi n° 86-33 du 9 janvier 1986 conservent leur statut.
+Chaque hôpital public est un établissement public de santé autonome, doté de la personnalité morale et d'un conseil de surveillance associant élus locaux, médecins et représentants des patients, qui nomme et révoque le directeur et approuve le budget et les comptes. Ses actes sont soumis au contrôle de légalité du préfet. Sa direction dispose de la pleine autonomie budgétaire, d'investissement, de partenariat public-privé et de gestion des ressources humaines, pouvant recruter des agents contractuels selon le Code du travail minimal et les rémunérer au mérite. Les fonctionnaires hospitaliers titulaires conservent leur statut dans les conditions de l'article 51 du Code général de la fonction publique minimal.
 
 - **Base** : Fin de la tutelle ministérielle/ARS ; Gouvernance au plus près des soignants
 
 ### Article 28 — Permanence des soins et urgences ouvertes au secteur privé *(`Souplesse libérale`)*
 
-La permanence des soins et l'accueil des urgences sont assurés indifféremment par les établissements publics, les cliniques privées et les maisons médicales de garde rémunérés de manière transparente et identique à service égal. Le préfet de département arrête le tableau de la permanence des soins à partir des engagements volontaires. À défaut de couverture, il fait usage du pouvoir de réquisition prévu au 4° de l'article L. 2215-1 du code général des collectivités territoriales.
+La permanence des soins et l'accueil des urgences sont assurés indifféremment par les établissements publics, les cliniques privées et les maisons médicales de garde rémunérés de manière transparente et identique à service égal. Le préfet de département arrête le tableau de la permanence des soins à partir des engagements volontaires. À défaut de couverture, il réquisitionne, par arrêté motivé, pour la durée strictement nécessaire et contre juste rétribution, les professionnels et établissements indispensables.
 
 - **Base** : Désengorgement des urgences ; Contrats transparents
 
@@ -305,7 +305,7 @@ La vente en magasin et en ligne de lunettes correctrices, lentilles et aides aud
 
 ### Article 49 — Fusion des agences sanitaires en une Autorité scientifique unique *(`Souplesse libérale`)*
 
-L'ANSM, la Haute Autorité de santé (HAS), Santé publique France, l'Agence de la biomédecine et l'Institut national du cancer sont fusionnés au sein d'une Autorité nationale de sécurité sanitaire unique, recentrée sur les seules missions scientifiques d'évaluation, de pharmacovigilance et de veille épidémiologique exigées par le droit de l'Union européenne. Elle est l'autorité nationale compétente pour l'évaluation des technologies de santé au sens du règlement (UE) 2021/2282 et exerce les compétences que lui attribuent les articles 6 et 63.
+L'ANSM, la Haute Autorité de santé (HAS), Santé publique France, l'Agence de la biomédecine et l'Institut national du cancer sont fusionnés au sein d'une Autorité nationale de sécurité sanitaire unique, établissement public de l'État indépendant dans ses avis et décisions scientifiques, à laquelle s'entendent faites les références à ces organismes et aux agences régionales de santé dans les dispositions maintenues en vigueur, recentrée sur les seules missions scientifiques d'évaluation, de pharmacovigilance et de veille épidémiologique exigées par le droit de l'Union européenne. Elle est l'autorité nationale compétente pour l'évaluation des technologies de santé au sens du règlement (UE) 2021/2282 et exerce les autres compétences que lui attribue le présent code. L'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail conserve son statut et ses missions, régis par les articles L. 1313-1 et suivants, maintenus en vigueur.
 
 - **Base** : Fusion ANSM + HAS + Santé publique France + ABM + INCa
 
@@ -323,7 +323,7 @@ Toute décision individuelle de refus d'AMM, de suspension d'activité ou de san
 
 ### Article 52 — Dépénalisation des manquements purement administratifs *(`Constitution + Souplesse`)*
 
-Les délits pénaux sanctionnant des manquements purement déclaratifs ou administratifs en matière sanitaire sont abrogés. Seuls demeurent pénalement sanctionnés, dans les conditions fixées par la loi pour chacun d'eux : l'usurpation de titre prévue à l'article 433-17 du code pénal, l'exercice illégal de la médecine à haut risque, la mise en danger délibérée des patients prévue à l'article 223-1 du code pénal, la falsification de médicaments et le trafic de stupéfiants, ainsi que les infractions expressément prévues aux articles 3, 10 et 23. Cette liste est limitative.
+Les délits pénaux sanctionnant des manquements purement déclaratifs ou administratifs en matière sanitaire sont abrogés. Seuls demeurent pénalement sanctionnés, outre la mise en danger délibérée d'autrui et le trafic de stupéfiants prévus aux articles 29 et 33 du Code pénal minimal : 1° l'usage, sans droit, du titre d'une profession de santé, puni d'un an d'emprisonnement et de 15 000 € d'amende ; 2° l'accomplissement habituel d'un acte réservé par l'article 20 sans remplir les conditions qu'il fixe, puni de deux ans d'emprisonnement et de 30 000 € d'amende ; 3° la fabrication, l'importation, l'exportation, la distribution ou la vente de médicaments falsifiés ou, hors les cas prévus à l'article 37, dépourvus d'autorisation de mise sur le marché, punie de cinq ans d'emprisonnement et de 375 000 € d'amende ; 4° les infractions prévues aux articles 3, 10, 23 et 46 et par les dispositions maintenues à l'article 61. Cette liste est limitative.
 
 - **Base** : Art. 8 DDHC (proportionnalité des peines)
 
@@ -341,7 +341,7 @@ Les fonds de commerce d'officine pharmaceutique acquis à titre onéreux avant l
 
 ### Article 55 — Suppression des comités, conseils et plans sanitaires nationaux redondants *(`Souplesse libérale`)*
 
-L'ensemble des comités consultatifs, conseils nationaux, plans nationaux réglementaires et observatoires créés par le code abrogé à l'article 59 sont dissous.
+À l'exception des comités de protection des personnes et du Comité consultatif national d'éthique, qui demeurent régis par les dispositions antérieures, l'ensemble des comités consultatifs, conseils nationaux, plans nationaux réglementaires et observatoires créés par le code abrogé à l'article 59 sont dissous.
 
 - **Base** : Simplification administrative
 
@@ -359,13 +359,13 @@ Les autorisations de mise sur le marché, essais cliniques en cours, agréments 
 
 ### Article 58 — Transition ordonnée des ARS et agences fusionnées sur dix-huit mois *(`Codification`)*
 
-Un décret en Conseil d'État organise sur dix-huit mois la dissolution des ARS et la fusion des agences sanitaires dans le strict respect des droits acquis des agents. Pendant cette période de transition, les ARS et agences existantes continuent d'exercer leurs missions, et les abrogations prévues aux articles 25, 49 et 59 prennent effet à son terme.
+Un décret en Conseil d'État organise, dans les dix-huit mois suivant l'entrée en vigueur du présent code, la dissolution des ARS et la fusion des agences sanitaires dans le strict respect des droits acquis des agents. Pendant cette période de transition, les ARS et agences existantes continuent d'exercer leurs missions, et les abrogations prévues aux articles 25, 49 et 59 prennent effet à son terme.
 
 - **Base** : Sécurité opérationnelle et droits acquis des personnels
 
 ### Article 59 — Abrogation intégrale du Code de la santé publique antérieur (13 551 articles) *(`Codification`)*
 
-À l'expiration de la période de transition prévue à l'article 58, sont abrogées l'ensemble des 13 551 articles des parties législative et réglementaire du Code de la santé publique en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes, à l'exception des dispositions maintenues par l'article 61.
+À l'expiration de la période de transition prévue à l'article 58, sont abrogées l'ensemble des 13 551 articles des parties législative et réglementaire du Code de la santé publique en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes, à l'exception des dispositions maintenues par les articles 5, 49, 55 et 61. Dès l'entrée en vigueur du présent code, les dispositions antérieures qui lui sont contraires cessent de s'appliquer, à l'exception de celles qui organisent les agences mentionnées aux articles 25 et 49.
 
 - **Base** : Abrogation des 13 551 articles du Code de la santé publique en vigueur
 
@@ -377,7 +377,7 @@ Le présent code relève intégralement du domaine de la loi ordinaire et entre 
 
 ### Article 61 — Socle législatif maintenu et ordonnance de recodification *(`Souverain`)*
 
-Par dérogation à l'article 59, demeurent en vigueur les dispositions législatives du Code de la santé publique relatives à la bioéthique et au prélèvement d'organes (titre III du livre II de la première partie), aux droits des personnes malades en fin de vie, y compris la sédation profonde et continue jusqu'au décès et la procédure collégiale qui la précède (articles L. 1110-5 à L. 1110-5-3, L. 1111-6 et L. 1111-11 à L. 1111-12), à l'assistance médicale à la procréation et à la recherche sur l'embryon (titres IV et V du livre Ier de la deuxième partie), à l'interruption de grossesse pour motif médical, aux soins psychiatriques sans consentement, à l'indemnisation des accidents médicaux (articles L. 1142-1 à L. 1142-29), à la protection des personnes participant à des recherches et à leur assurance, ainsi que les mesures de transposition de la directive 2013/59/Euratom. Le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois, les mesures de recodification de ces dispositions. Un projet de loi de ratification est déposé dans les trois mois suivant la publication de l'ordonnance.
+Par dérogation à l'article 59, demeurent en vigueur les dispositions législatives du Code de la santé publique relatives à la bioéthique, à l'examen des caractéristiques génétiques (titre III du livre Ier de la première partie), au don et à l'utilisation des éléments et produits du corps humain et à l'Établissement français du sang (livre II de la première partie), aux droits des personnes malades en fin de vie, y compris la sédation profonde et continue jusqu'au décès et la procédure collégiale qui la précède (articles L. 1110-5 à L. 1110-5-3, L. 1111-6, L. 1111-11 et L. 1111-12), à l'aide à mourir (articles L. 1111-12-1 à L. 1111-12-13), sous réserve de l'article 8, à l'assistance médicale à la procréation et à la recherche sur l'embryon (titres IV et V du livre Ier de la deuxième partie), à l'interruption volontaire de grossesse et à l'interruption pour motif médical (livre II de la deuxième partie), en tant qu'elles ne sont pas contraires à l'article 7, aux soins psychiatriques sans consentement sous réserve des délais fixés à l'article 30, à l'indemnisation des accidents médicaux (articles L. 1142-1 à L. 1142-29), à la protection des personnes participant à des recherches et à leur assurance, ainsi que les mesures de transposition de la directive 2013/59/Euratom. Le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois, les mesures de recodification de ces dispositions. Un projet de loi de ratification est déposé dans les trois mois suivant la publication de l'ordonnance.
 
 - **Base** : V2.0 Red/Blue Team
 
@@ -385,7 +385,7 @@ Par dérogation à l'article 59, demeurent en vigueur les dispositions législat
 
 ### Article 62 — Discipline professionnelle et autorité compétente (Dir. 2005/36/CE) *(`UE`)*
 
-L'Autorité nationale de sécurité sanitaire est l'autorité compétente au sens de l'article 56 de la directive 2005/36/CE pour la reconnaissance des qualifications professionnelles et la coopération administrative. La discipline professionnelle relève de juridictions disciplinaires indépendantes et impartiales instituées par la loi, présidées par un magistrat, devant lesquelles les droits de la défense sont garantis et dont les décisions sont susceptibles de recours devant le Conseil d'État.
+L'Autorité nationale de sécurité sanitaire est l'autorité compétente au sens de l'article 56 de la directive 2005/36/CE pour la reconnaissance des qualifications professionnelles et la coopération administrative. La discipline professionnelle relève, dans le ressort de chaque cour administrative d'appel, d'une chambre disciplinaire des professions de santé, présidée par un magistrat administratif et composée de deux assesseurs de la profession poursuivie tirés au sort. Elle est saisie par le patient, le procureur de la République, le préfet ou l'Autorité, et statue après débat contradictoire sur tout manquement à la probité, au secret, au consentement ou à la sécurité des soins. Elle prononce l'avertissement, le blâme, l'interdiction d'exercer pour trois ans au plus ou la radiation. Ses décisions sont susceptibles de cassation devant le Conseil d'État. Lorsque la poursuite de l'exercice expose les patients à un danger grave, le préfet suspend le praticien pour cinq mois au plus, l'entend dans les trois jours et saisit sans délai la chambre.
 
 - **Base** : V2.0 Red/Blue Team
 
@@ -393,6 +393,6 @@ L'Autorité nationale de sécurité sanitaire est l'autorité compétente au sen
 
 ### Article 63 — Autorités de l'État compétentes en matière sanitaire *(`Souverain`)*
 
-Le ministre chargé de la santé est l'autorité nationale compétente au titre du règlement (UE) 2022/2371. L'Autorité nationale de sécurité sanitaire est l'autorité compétente au titre du règlement (UE) 2024/1938 et de l'évaluation des technologies de santé. Le préfet de département représente l'État pour la mise en œuvre territoriale des mesures sanitaires, la permanence des soins et les suspensions d'urgence prévues aux articles 28 et 34.
+Le ministre chargé de la santé est l'autorité nationale compétente au titre du règlement (UE) 2022/2371. L'Autorité nationale de sécurité sanitaire est l'autorité compétente au titre du règlement (UE) 2024/1938 et de l'évaluation des technologies de santé. Le préfet de département représente l'État pour la mise en œuvre territoriale des mesures sanitaires, la permanence des soins et les suspensions d'urgence prévues aux articles 28 et 34. L'Autorité nationale de sécurité sanitaire est également l'autorité compétente pour l'application de la directive 2001/83/CE, y compris pour les autorisations de mise sur le marché, de fabrication, d'importation et de distribution en gros qu'elle prévoit, et des règlements (CE) n° 1223/2009, (UE) n° 536/2014, (UE) 2017/745 et (UE) 2017/746. Elle peut suspendre, retirer ou rappeler un produit présentant un risque et prononcer, après procédure contradictoire, une amende administrative de 150 000 € au plus, portée à 5 % du chiffre d'affaires réalisé en France si ce montant est supérieur, en cas de manquement à ces actes.
 
 - **Base** : V2.0 Red/Blue Team

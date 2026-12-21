@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Compilateur du Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.2 — 37 articles, 7 codes)."""
+"""Compilateur du Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.3 — 38 articles, 7 codes)."""
 from __future__ import annotations
 
 import html, json, pathlib, re, sys
@@ -41,10 +41,11 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.22: Règl. (UE) 2018/1139 EASA sécurité aviation & navigabilité", "2018/1139" in amap[22] and "navigabilité" in amap[22], "Socle UE EASA")
     check("Art.25, 26, 28 & 31: monnaies euro, médailles libres, Mayotte CG3P & marine", "cours légal" in amap[25] and "entièrement libres" in amap[26] and "Mayotte" in amap[28] and "pavillon français" in amap[31], "Micro-codes")
     check("Art.32 & 34: clôture & abrogation des codes résiduels (300 articles)", "article 34" in amap[32] and "300 articles" in amap[34], "Clôture 100 % LEGI")
+    check("Art.38: règle commune aux 50 codes (renvois, maintien, transpositions, dates)", all(m in amap[38] for m in ("même objet", "maintient expressément", "Union européenne", "six mois", "organique")), "Cohérence inter-codes")
     return tests
 
 def main() -> int:
-    n_expected = 37
+    n_expected = 38
     assert [a["num"] for a in ARTICLES] == list(range(1, n_expected + 1))
     amap = {a["num"]: a["texte"] for a in ARTICLES}
     broken, typos, edges, words, natures, enriched = [], [], 0, 0, Counter(), []
@@ -66,16 +67,16 @@ def main() -> int:
         ok = anc_ok and not missing; eu_anchored += int(anc_ok); eu_ok += int(ok)
         eu_details.append({**ex, "ancre_trouvee": anc_ok, "mots_manquants": missing, "ok": ok})
     tests = run_tests(amap)
-    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 6) else "FAIL"
-    payload = {"title": "Code de clôture Outre-mer, Distinctions & Micro-codes minimal", "version": "V2.2", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
+    status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES) and len(tests) == 7) else "FAIL"
+    payload = {"title": "Code de clôture Outre-mer, Distinctions & Micro-codes minimal", "version": "V2.3", "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"), "before_after": {"old_articles": OLD_ARTICLES, "new_articles": len(ARTICLES), "articles_reduction_pct": round((1 - len(ARTICLES) / OLD_ARTICLES) * 100, 2), "old_words": OLD_WORDS, "new_words": words, "words_reduction_pct": round((1 - words / OLD_WORDS) * 100, 2)}, "compiler_checks": {"status": status, "internal_edges": edges, "broken_refs": broken, "typos": typos, "eu_requirements_ok": eu_ok, "eu_requirements_total": len(EXIGENCES), "eu_anchors_verified": eu_anchored, "eu_flexibilities_used": len(SOUPLESSES), "executable_tests_passed": len(tests), "nature_breakdown": dict(natures)}, "eu_matrix": eu_details, "flexibilities": SOUPLESSES, "residual_risks": RISQUES_RESIDUELS, "tests": tests, "articles": enriched}
     (OUT_DIR / "code_cloture_minimal.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    md = [f"# Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.2 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
+    md = [f"# Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.3 — {len(ARTICLES)} articles)\n", f"- **Remplace** : {OLD_ARTICLES:,} articles ({OLD_WORDS:,} mots) → **{len(ARTICLES)} articles ({words:,} mots)** (`-{payload['before_after']['articles_reduction_pct']} %`).\n"]
     cur = None
     for a in ARTICLES:
         if a["livre"] != cur: cur = a["livre"]; md.append(f"## {cur}\n")
         md.append(f"### Article {a['num']} — {a['titre']}\n*{a['nature']} · {a['base']}*\n\n{a['texte']}\n")
     (OUT_DIR / "CODE_CLOTURE_MINIMAL.md").write_text("\n".join(md), encoding="utf-8")
-    print(f"CLOTURE: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/6 | broken={broken}")
+    print(f"CLOTURE: {status} | {OLD_ARTICLES}->{len(ARTICLES)} (-{payload['before_after']['articles_reduction_pct']}%) | {OLD_WORDS}->{words} mots | UE {eu_ok}/{len(EXIGENCES)} | Tests {len(tests)}/7 | broken={broken}")
     for e in eu_details:
         if not e["ok"]: print(f"  ECHEC {e['id']} ancre={e['ancre_trouvee']} manquants={e['mots_manquants']}")
     return 0 if status == "PASS" else 1

@@ -301,9 +301,15 @@ ARTICLES: list[dict] = [
         "nature": "Constitution",
         "base": "Art. 11 DDHC ; CC 2009-580 DC (Hadopi) & 2020-801 DC (Avia)",
         "texte": (
-            "Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, le blocage, le déréférencement ou le filtrage d'un service ou contenu illicite en ligne, ainsi que la suspension de l'accès d'un utilisateur, ne peuvent être ordonnés que par l'autorité judiciaire, dont les opérateurs exécutent sans délai les décisions et réquisitions. Hors procédure pénale, la mesure est ordonnée, à la demande de toute personne justifiant d'un intérêt ou du ministère public, par le président du tribunal judiciaire statuant selon la procédure accélérée au fond ou, en cas d'urgence, en référé ; elle est proportionnée, limitée à ce qui est strictement nécessaire pour faire cesser le dommage et prononcée pour une durée déterminée. "
-            "Par exception, l'autorité administrative désignée par décret peut adresser les injonctions de retrait ou de blocage prévues par le règlement (UE) 2021/784 et par la loi pour les seuls contenus à caractère terroriste ou pédopornographique. "
-            "Ces injonctions sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. Celle-ci peut en saisir le juge administratif, qui statue en urgence."
+            (
+                "Conformément à l'article 11 de la Déclaration des droits de l'homme et du citoyen, le blocage, le déréférencement ou le filtrage d'un service ou contenu illicite en ligne, ainsi que la suspension de l'accès d'un utilisateur, ne peuvent être ordonnés que par l'autorité judiciaire, dont les opérateurs exécutent sans délai les décisions et réquisitions. "
+                "Hors procédure pénale, la mesure est ordonnée, à la demande de toute personne justifiant d'un intérêt ou du ministère public, par le président du tribunal judiciaire statuant selon la procédure accélérée au fond ou, en cas d'urgence, en référé ; "
+                "elle est proportionnée, limitée à ce qui est strictement nécessaire pour faire cesser le dommage et prononcée pour une durée déterminée. "
+                "Par exception, l'autorité administrative désignée par décret peut adresser les injonctions de retrait ou de blocage prévues par le règlement (UE) 2021/784 et par la loi pour les seuls contenus à caractère terroriste ou pédopornographique. "
+                "Ces injonctions sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. "
+                "Celle-ci peut en saisir le juge administratif, qui statue en urgence. "
+                "Le présent article s'applique sans préjudice des mesures prévues à l'article 66 du Code de la consommation minimal en application du règlement (UE) 2017/2394."
+            )
         ),
     },
     {
@@ -348,9 +354,10 @@ ARTICLES: list[dict] = [
         "nature": "UE + Constitution",
         "base": "Art. 5 dir. 2002/58/CE (ePrivacy) ; Art. 2 DDHC",
         "texte": (
-            "La confidentialité des communications effectuées au moyen d'un réseau public de communications électroniques ainsi que des données relatives au trafic y afférentes est garantie. "
-            "Il est interdit à toute personne autre que les utilisateurs concernés d'écouter, d'intercepter, de stocker ou de surveiller ces communications sans le consentement des utilisateurs, "
-            "sauf autorisation légale strictement nécessaire et proportionnée prévue à l'article 30."
+            (
+                "La confidentialité des communications effectuées au moyen d'un réseau public de communications électroniques ainsi que des données relatives au trafic y afférentes est garantie. "
+                "Il est interdit à toute personne autre que les utilisateurs concernés d'écouter, d'intercepter, de stocker ou de surveiller ces communications sans le consentement des utilisateurs, sauf autorisation légale strictement nécessaire et proportionnée prévue à l'article 30, par le Code de procédure pénale minimal ou par le Code de la sécurité intérieure minimal."
+            )
         ),
     },
     {
@@ -372,11 +379,14 @@ ARTICLES: list[dict] = [
         "nature": "Constitution + UE",
         "base": "Art. 15 dir. 2002/58/CE ; CJUE La Quadrature du Net (2020) ; Art. 2 DDHC",
         "texte": (
-            "La conservation généralisée et indifférenciée permanente des données de trafic et de localisation est interdite. "
-            "Seules peuvent être imposées : 1° la conservation des données d'identité civile et des adresses IP attribuées à la source d'une connexion ; "
-            "2° une injonction temporaire et révisable de conservation généralisée en cas de menace grave, réelle et actuelle pour la sécurité nationale, d'une durée maximale d'un an renouvelable uniquement si la menace persiste, limitée au strict nécessaire et soumise au contrôle effectif et contraignant d'une juridiction ou d'une autorité indépendante ; "
-            "3° la conservation rapide (gel) ou ciblée sur autorisation judiciaire pour la lutte contre la criminalité grave. "
-            "Sur réquisition judiciaire prise dans le cadre d'une enquête ou d'une instruction pour la lutte contre la criminalité ou pour l'exécution d'une décision judiciaire de blocage de contenus illicites, les opérateurs communiquent sans délai, et au plus tard dans le délai fixé par l'autorité judiciaire, les données d'identification des abonnés et les données de connexion légalement conservées."
+            (
+                "La conservation généralisée et indifférenciée permanente des données de trafic et de localisation est interdite. "
+                "Seules peuvent être imposées : "
+                "1° la conservation des données d'identité civile et des adresses IP attribuées à la source d'une connexion ; "
+                "2° par décret du Premier ministre, une injonction temporaire et révisable de conservation généralisée en cas de menace grave, réelle et actuelle pour la sécurité nationale, d'une durée maximale d'un an renouvelable uniquement si la menace persiste, limitée au strict nécessaire et soumise au contrôle effectif et contraignant du Conseil d'État, saisi par tout intéressé ; "
+                "3° la conservation rapide (gel) ou ciblée sur autorisation judiciaire pour la lutte contre la criminalité grave. "
+                "Sur réquisition judiciaire prise dans le cadre d'une enquête ou d'une instruction pour la lutte contre la criminalité ou pour l'exécution d'une décision judiciaire de blocage de contenus illicites, les opérateurs communiquent sans délai, et au plus tard dans le délai fixé par l'autorité judiciaire, les données d'identification des abonnés et les données de connexion légalement conservées."
+            )
         ),
     },
     {
@@ -451,9 +461,11 @@ ARTICLES: list[dict] = [
         "nature": "UE + Souplesse",
         "base": "Art. 4 dir. 97/67/CE modifiée par dir. 2008/6/CE",
         "texte": (
-            "Le monopole légal de désignation de La Poste pour le service universel postal est abrogé. "
-            "L'État assure la fourniture du service universel soit par le libre jeu du marché, soit en désignant une ou plusieurs entreprises par appel d'offres ouvert, "
-            "transparent et non discriminatoire pour tout ou partie du territoire ou des éléments du service universel."
+            (
+                "Le monopole légal de désignation de La Poste pour le service universel postal est abrogé. "
+                "L'État assure la fourniture du service universel soit par le libre jeu du marché, soit en désignant une ou plusieurs entreprises par appel d'offres ouvert, transparent et non discriminatoire pour tout ou partie du territoire ou des éléments du service universel. "
+                "La Poste continue d'assurer le service universel, dans les conditions des articles 35 à 41, jusqu'à la prise de fonctions du prestataire désigné ou jusqu'à la décision constatant que le marché y pourvoit, et au plus tard trois ans après l'entrée en vigueur du présent code."
+            )
         ),
     },
     {
@@ -564,10 +576,16 @@ ARTICLES: list[dict] = [
         "nature": "UE + Souplesse",
         "base": "Art. 29 dir. (UE) 2018/1972 ; Art. 8 DDHC",
         "texte": (
-            "Après mise en demeure restée infructueuse, la formation restreinte de l'autorité de régulation peut prononcer une sanction pécuniaire, à l'issue d'une procédure contradictoire. "
-            "Cette formation est composée de membres n'ayant pris part ni à la mise en demeure ni aux poursuites. La sanction tient compte de la gravité et de la durée du manquement, des avantages qui en ont été tirés et de la situation de l'entreprise. "
-            "Elle est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou à 5 % en cas de récidive. Il y a récidive lorsqu'un manquement à la même obligation est commis dans les cinq ans suivant une sanction devenue définitive. "
-            "Les dispositions pénales relatives aux défauts de déclaration ou de notification sont abrogées. Demeurent punis, outre les infractions prévues par le code pénal, le fait de méconnaître les obligations des articles 24, 28, 29 et 30 — notamment le refus ou le retard injustifié d'exécuter une réquisition judiciaire de communication de données d'identification ou une décision judiciaire de blocage de contenus illicites — ou du 3° de l'article 49, dans les conditions prévues par la loi pénale."
+            (
+                "Après mise en demeure restée infructueuse, la formation restreinte de l'autorité de régulation peut prononcer une sanction pécuniaire, à l'issue d'une procédure contradictoire. "
+                "Cette formation est composée de membres n'ayant pris part ni à la mise en demeure ni aux poursuites. "
+                "La sanction tient compte de la gravité et de la durée du manquement, des avantages qui en ont été tirés et de la situation de l'entreprise. "
+                "Elle est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou à 5 % en cas de récidive. "
+                "Il y a récidive lorsqu'un manquement à la même obligation est commis dans les cinq ans suivant une sanction devenue définitive. "
+                "Les dispositions pénales relatives aux défauts de déclaration ou de notification sont abrogées. "
+                "Demeurent punis, outre les infractions prévues par le code pénal, le fait de méconnaître les obligations des articles 24, 28, 29 et 30 — notamment le refus ou le retard injustifié d'exécuter une réquisition judiciaire de communication de données d'identification ou une décision judiciaire de blocage de contenus illicites — ou des 2° et 3° de l'article 49, dans les conditions prévues par les dispositions pénales que maintient le 4° de cet article. "
+                "Est puni de six mois d'emprisonnement et de 30 000 € d'amende le fait d'utiliser une fréquence sans l'autorisation requise, de brouiller un service autorisé, ou de céder ou d'utiliser un dispositif conçu à cette fin, hors les besoins de l'ordre public, de la défense et de la sécurité nationales et du service public de la justice."
+            )
         ),
     },
     {
@@ -613,14 +631,23 @@ ARTICLES: list[dict] = [
         "nature": "Codification",
         "base": "Abrogation des 733 articles du CPCE en vigueur sous réserve de survie ANFR/sécurité",
         "texte": (
-            "Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 733 articles des parties législative et réglementaire "
-            "du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. "
-            "Demeurent en vigueur, jusqu'à leur recodification, les dispositions relatives : "
-            "1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ; "
-            "2° aux servitudes radioélectriques et à la protection des câbles sous-marins ; "
-            "3° à l'autorisation préalable des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale, ainsi qu'aux obligations des opérateurs relatives à la défense, à la sécurité publique et aux interceptions légales ; "
-            "4° aux sanctions pénales mentionnées à l'article 45 ; "
-            "5° au régime d'attribution, de gestion, de suppression ou de transfert des noms de domaine des extensions nationales ainsi qu'à l'action en revendication y afférente (anciens articles L. 45-1 et L. 45-2 du présent code) et à la procédure contradictoire d'enquête applicable aux servitudes prévues à l'article 9. Une table de concordance est publiée au Journal officiel."
+            (
+                (
+                    "Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 733 articles des parties législative et réglementaire du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. "
+                    "Demeurent en vigueur, jusqu'à leur recodification, les dispositions relatives : "
+                    "1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ; "
+                    "2° aux servitudes radioélectriques et à la protection des câbles sous-marins ; "
+                    "3° à l'autorisation préalable des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale, ainsi qu'aux obligations des opérateurs relatives à la défense, à la sécurité publique et aux interceptions légales ; "
+                    "4° aux sanctions pénales mentionnées à l'article 45 ; "
+                    "5° au régime d'attribution, de gestion, de suppression ou de transfert des noms de domaine des extensions nationales ainsi qu'à l'action en revendication y afférente (articles L. "
+                    "45 à L. "
+                    "45-8 du code abrogé) et à la procédure contradictoire d'enquête applicable aux servitudes prévues à l'article 9. "
+                    "Une table de concordance est publiée au Journal officiel. "
+                    "Demeurent également en vigueur les articles L. "
+                    "130 à L. "
+                    "135 du code antérieur relatifs à la composition, à la formation restreinte, aux garanties d'indépendance et au fonctionnement de l'Autorité de régulation."
+                )
+            )
         ),
     },
     {

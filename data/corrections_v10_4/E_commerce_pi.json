@@ -1,0 +1,1243 @@
+[
+ {
+  "id": "E_commerce_pi-01",
+  "code": "code_coj_minimal",
+  "partie": "L",
+  "article": 15,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "Renvoi circulaire : l'article 15 du Code de l'organisation judiciaire minimal renvoie au code de commerce pour la composition, l'élection et la compétence des tribunaux des activités économiques, alors que les articles 5, 6 et 120 du Code de commerce minimal renvoient au code de l'organisation judiciaire et que son article 150 y transfère les anciens articles L. 721-1 à L. 743-15. En outre, l'article 44 du Code de l'organisation judiciaire minimal, qui entre en vigueur un an plus tard, abroge l'ancien code sans réserver ces dispositions transférées, notamment celles sur les greffes.",
+  "verifie": true,
+  "preuve": "Lecture croisée : COJ minimal L15, L44, L45 (dix-huit mois) ; commerce minimal L5 § 1, L6 g, L120 § 1, L150 § 1, L151 § 1.",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 15,
+    "ancien": "sont régies par le code de commerce.",
+    "nouveau": "sont régies par les dispositions que l'article 150 du Code de commerce minimal transfère au présent code, sous réserve, pour les procédures collectives, de l'article 120 du Code de commerce minimal."
+   },
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 44,
+    "ancien": "spécialisées et d'exception non reprises au présent code,",
+    "nouveau": "spécialisées et d'exception non reprises au présent code, ainsi que des dispositions relatives aux juridictions commerciales et à leurs greffes transférées par l'article 150 du Code de commerce minimal,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-02",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 150,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le Code de commerce minimal attribue tout le contentieux au « tribunal des activités économiques » (articles 6, 120 et suivants) dès le septième mois, mais les dispositions transférées « sans modification de leur rédaction » par l'article 150 organisent des « tribunaux de commerce », et le tribunal des activités économiques n'est généralisé que par l'article 15 du Code de l'organisation judiciaire minimal, en vigueur dix-huit mois après promulgation. Aucun texte ne dit que l'un remplace l'autre : la juridiction compétente n'est pas identifiable.",
+  "verifie": true,
+  "preuve": "legi.py L721-1 et L721-3 du code de commerce (« tribunaux de commerce ») ; COJ minimal L15 et L45 ; commerce minimal L150 § 1 et L151 § 1.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 150,
+    "ancien": "les autres dans le code de l'organisation judiciaire.",
+    "nouveau": "les autres dans le code de l'organisation judiciaire. Les tribunaux de commerce exercent les attributions que le présent code confie au tribunal des activités économiques ; ils prennent cette dénomination à l'entrée en vigueur du Code de l'organisation judiciaire minimal et toute mention du tribunal de commerce s'entend alors de ce tribunal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-03",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 120,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 120, paragraphe 1, partage les procédures collectives entre le tribunal des activités économiques et le tribunal judiciaire « dans les conditions fixées par le code de l'organisation judiciaire », mais ce code ne fixe aucune répartition et son article 15 donne toutes les procédures collectives au premier. L'ancien article L. 621-2, qui fixait le critère, est abrogé et ne figure pas parmi les textes transférés par l'article 150. Le critère est à reprendre dans l'article 120.",
+  "verifie": true,
+  "preuve": "legi.py L621-2 du code de commerce : tribunal de commerce si l'activité est commerciale ou artisanale, tribunal judiciaire dans les autres cas ; COJ minimal lu en entier.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 120,
+    "ancien": "relèvent du tribunal des activités économiques ou, pour les débiteurs qui n'en relèvent pas, du tribunal judiciaire, dans les conditions fixées par le code de l'organisation judiciaire et sous réserve",
+    "nouveau": "relèvent du tribunal des activités économiques lorsque le débiteur exerce une activité commerciale ou artisanale et du tribunal judiciaire dans les autres cas, sous réserve"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-04",
+  "code": "code_commerce_minimal",
+  "partie": "R",
+  "article": 27,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article R. 27 ne règle que la demande présentée en exécution de l'obligation de l'article 123, à compter du 22 janvier 2029. Rien ne dit comment sont formées, dès l'entrée en vigueur, les demandes de sauvegarde, de redressement et de liquidation (articles 125 et 133), ni quel tribunal est territorialement compétent, ni qui transmet le jugement au teneur du registre, alors que le délai d'appel de dix jours et le délai de déclaration des créances courent de la publication (articles 125, 133 et 134).",
+  "verifie": true,
+  "preuve": "legi.py R600-1 du code de commerce (siège ou adresse de l'activité ; siège initial si transfert dans les six mois), abrogé par l'article 150 ; aucune règle équivalente dans la partie réglementaire de commerce ni dans COJ.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "R",
+    "article": 27,
+    "ajout_fin": "Dès l'entrée en vigueur du présent code, le débiteur demande l'ouverture d'une procédure par déclaration au greffe, le créancier par assignation et l'administrateur judiciaire par requête. Le tribunal compétent est celui du siège de la personne morale ou de l'adresse d'activité de l'entrepreneur ou, à défaut en France, celui du centre principal de ses intérêts ; en cas de transfert du siège dans les six mois précédant la demande, il est celui du siège initial. Le greffe transmet tout jugement d'ouverture, de conversion ou de clôture au teneur du registre dans un délai de deux jours ouvrables ; celui-ci le publie sans délai."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-05",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 125,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 125, paragraphe 5, met fin au redressement judiciaire par le jugement qui autorise la cession de l'entreprise. Or le liquidateur, la déclaration et la vérification des créances et l'ordre de répartition n'existent qu'en liquidation judiciaire (articles 133, 134 et 140). Après une cession en redressement, personne n'est donc chargé de répartir le prix entre les créanciers et les poursuites individuelles reprennent.",
+  "verifie": true,
+  "preuve": "Lecture croisée des articles 125 § 4 et 5, 133 § 2, 134, 135 § 2 et 3, 136 § 6 et 140 du Code de commerce minimal.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 125,
+    "ancien": "en application de l'article 135 ou de l'article 136.",
+    "nouveau": "en application de l'article 135 ou de l'article 136. Le jugement qui autorise la cession sans valider de plan prononce la liquidation judiciaire, pour l'établissement des créances et la répartition du prix selon les articles 134 et 140."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-06",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 119,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 2 définit l'entrepreneur en incluant l'activité agricole, mais l'article 119, paragraphe 2, réserve la liquidation judiciaire aux activités commerciales, industrielles, artisanales ou libérales. L'exploitant agricole personne physique est exclu à la fois du livre VI et du code de la consommation (article 119, paragraphe 3) : il n'a accès à aucune procédure ni à la remise de dettes exigée par la directive (UE) 2019/1023. L'article 142, paragraphe 6, comporte la même omission.",
+  "verifie": true,
+  "preuve": "legi.py L640-2 du code de commerce (activité agricole incluse) ; commerce minimal L2 § 2, L119 § 2 et 3, L142 § 6.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 119,
+    "ancien": "exerçant une activité commerciale, industrielle, artisanale ou libérale,",
+    "nouveau": "exerçant une activité commerciale, industrielle, artisanale, agricole ou libérale,"
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 142,
+    "ancien": "une activité commerciale, industrielle, artisanale ou libérale ou de l'exercer",
+    "nouveau": "une activité commerciale, industrielle, artisanale, agricole ou libérale ou de l'exercer"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-07",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 140,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Les articles 134 et 140 renvoient au code du travail pour l'établissement et le rang des créances salariales, mais le Code du travail minimal (article 55 et article R. 10) ne traite que de la garantie de paiement : il ne fixe ni rang, ni procédure d'établissement, ni subrogation. Comme l'article 140, paragraphe 3, écarte tout autre privilège, les salariés deviendraient simples créanciers chirographaires et l'institution de garantie ne récupérerait rien. Le rang du droit actuel est à écrire dans l'article 140. L'article R. 10 du Code du travail minimal vise de plus un « mandataire judiciaire » qui n'existe plus.",
+  "verifie": true,
+  "preuve": "legi.py L3253-2 et L3253-4 du code du travail (soixante derniers jours et congés payés avant toute autre créance privilégiée ; plafond d'au moins deux fois celui de la sécurité sociale) ; recherche dans travail minimal L54 à L60 et R10. Le rang intermédiaire donné au surplus est une proposition, à la place de l'ancien privilège général.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 140,
+    "ancien": "sont réglées selon le rang et la garantie que leur assure le code du travail en application de la directive 2008/94/CE.",
+    "nouveau": "sont, par dérogation au paragraphe 1, payées avant toute autre créance pour les rémunérations des soixante derniers jours de travail précédant l'ouverture et les indemnités de congés payés, dans la limite mensuelle de deux fois le plafond de la sécurité sociale ; le surplus est payé après les créances mentionnées au b) et avant les créances chirographaires. L'institution de garantie prévue à l'article 55 du Code du travail minimal est subrogée dans les droits des salariés qu'elle a payés."
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 134,
+    "ancien": "à l'exception des salariés dont les créances sont établies selon le code du travail,",
+    "nouveau": "à l'exception des salariés, dont les créances sont relevées par le liquidateur et peuvent être contestées devant la juridiction du travail,"
+   },
+   {
+    "code": "code_travail_minimal",
+    "partie": "R",
+    "article": 10,
+    "ancien": "établi par le mandataire judiciaire",
+    "nouveau": "établi par le liquidateur ou l'administrateur judiciaire"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-08",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 151,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 137, paragraphe 8, soumet aux anciennes nullités de la période suspecte tous les actes antérieurs au 22 janvier 2029, quelle que soit la date d'ouverture de la procédure. L'article 151, paragraphe 3 d), ne maintient les anciens articles L. 631-8 et L. 632-1 à L. 632-4 que pour les procédures ouvertes avant cette date. Un acte de décembre 2028 dans une procédure ouverte en février 2029 échappe alors à toute action.",
+  "verifie": true,
+  "preuve": "Lecture croisée des articles 137 § 8 et 151 § 3 d) du Code de commerce minimal.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 151,
+    "ancien": "demeurent applicables aux procédures de redressement et de liquidation judiciaires ouvertes avant cette date.",
+    "nouveau": "demeurent applicables aux actes devenus parfaits avant cette date, y compris dans les procédures ouvertes après celle-ci."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-09",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 121,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 121, paragraphe 4, fait fixer la rémunération du praticien par le tribunal, puis fait trancher toute contestation par le président de ce même tribunal : un juge seul réviserait la décision de la formation collégiale. Le recours naturel est la cour d'appel ; le président ne doit connaître que de la rémunération contractuelle du moniteur.",
+  "verifie": true,
+  "preuve": "Lecture des articles 121 § 4 et 136 § 9 (partie législative) et R. 30.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 121,
+    "ancien": "Toute contestation relative à la rémunération est tranchée par le président du tribunal, sous recours devant la cour d'appel.",
+    "nouveau": "La décision du tribunal peut être contestée devant la cour d'appel ; la contestation relative à la rémunération du moniteur est tranchée par le président du tribunal, sous recours devant la même cour."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-10",
+  "code": "code_commerce_minimal",
+  "partie": "R",
+  "article": 28,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article R. 28 désigne le « portail du justiciable » et rend son usage facultatif pour tous. Les articles 4 et R. 2 du Code de l'organisation judiciaire minimal créent un portail numérique judiciaire unique, obligatoire pour les avocats et les professionnels représentant une partie. Deux portails et deux règles s'appliqueraient aux mêmes actes.",
+  "verifie": true,
+  "preuve": "COJ minimal L4 et R2 ; commerce minimal L120 § 2 et R28.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "R",
+    "article": 28,
+    "ancien": "est le portail du justiciable placé sous la responsabilité du ministre de la justice.",
+    "nouveau": "est le portail numérique judiciaire unique prévu à l'article 4 du Code de l'organisation judiciaire minimal."
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "R",
+    "article": 28,
+    "ancien": "Le recours au portail est facultatif.",
+    "nouveau": "Le recours au portail est facultatif, sauf pour les avocats et les professionnels représentant une partie."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-11",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 150,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le registre du commerce et des sociétés, tenu par les greffes, disparaît avec l'ancien code et le registre des entreprises est confié à l'Institut national de la propriété industrielle (articles 6 et 7). Aucune disposition ne prévoit la reprise des immatriculations, inscriptions et dossiers existants. La personnalité morale est conservée, mais l'opposabilité des actes déjà publiés et la situation des sociétés immatriculées ne sont pas réglées.",
+  "verifie": true,
+  "preuve": "legi.py L123-6 du code de commerce (registre tenu par le greffier) ; recherche de « registre du commerce » et « registre national des entreprises » dans tout le Code de commerce minimal : aucune occurrence ; L150 § 2.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 150,
+    "ancien": "gardent leur effet comme stipulations statutaires.",
+    "nouveau": "gardent leur effet comme stipulations statutaires. Les immatriculations, inscriptions, dépôts et publicités régulièrement effectués avant l'entrée en vigueur du présent code valent au registre prévu à l'article 7, sans formalité ni frais ; les greffes en transfèrent les dossiers au teneur du registre."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-12",
+  "code": "code_coj_minimal",
+  "partie": "L",
+  "article": 29,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "Les articles 29 et R. 15 du Code de l'organisation judiciaire minimal font délivrer par les greffes les informations sur les entreprises, les sûretés et les procédures collectives. Ces informations sont désormais détenues par le teneur du registre des entreprises (articles 7 et 120 du Code de commerce minimal) et par le registre national unique des sûretés (article 83 du Code civil minimal), et non par les greffes.",
+  "verifie": true,
+  "preuve": "Commerce minimal L6 a, L7, L13 § 4, L120 § 3 ; civil minimal L83 ; COJ minimal L29 et R15.",
+  "corrections": [
+   {
+    "code": "code_coj_minimal",
+    "partie": "L",
+    "article": 29,
+    "ancien": "les informations publiques légales (entreprises, sûretés, procédures collectives).",
+    "nouveau": "les informations publiques légales qu'ils détiennent, sans préjudice des registres prévus aux articles 7 et 120 du Code de commerce minimal et à l'article 83 du Code civil minimal."
+   },
+   {
+    "code": "code_coj_minimal",
+    "partie": "R",
+    "article": 15,
+    "ancien": "les informations publiques légales relatives aux entreprises, aux sûretés et aux procédures collectives.",
+    "nouveau": "les informations publiques légales qu'ils détiennent."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-13",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 150,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 150 abroge l'intégralité de l'ancien code de commerce, y compris les articles L. 444-1 à L. 444-7 qui fondent les tarifs réglementés des commissaires de justice, des greffiers de tribunal de commerce et des notaires. Aucun code minimal ne les reprend, alors que l'article R. 4 du Code des procédures civiles d'exécution minimal s'y réfère expressément et que son article 7 suppose un tarif plafonné. Ces tarifs n'auraient plus de base légale.",
+  "verifie": true,
+  "preuve": "legi.py L444-1, L444-2 et L444-7 du code de commerce ; recherche de « 444-1 » dans tous les dossiers : seule occurrence dans proc_civ_exec R4.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 150,
+    "ancien": "sous réserve de l'article 149, paragraphe 2, et du présent paragraphe.",
+    "nouveau": "sous réserve de l'article 149, paragraphe 2, et du présent paragraphe. Les articles L. 444-1 à L. 444-7 (tarifs réglementés des professions du droit) et les textes pris pour leur application demeurent en vigueur, sauf pour la rémunération des praticiens de l'insolvabilité."
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "R",
+    "article": 4,
+    "ancien": "en application des articles L. 444-1 et suivants du code de commerce.",
+    "nouveau": "en application des articles L. 444-1 à L. 444-7 de l'ancien code de commerce, maintenus en vigueur par l'article 150 du Code de commerce minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-14",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 101,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 101 confie à la Haute autorité de l'audit l'agrément, les enquêtes et les sanctions, mais ne fixe ni son organe de décision, ni la nomination et la durée des mandats de ses membres. Il indique que son financement est « fixé par la loi », alors que l'article 150 abroge les cotisations qui l'assurent. Rien n'assure non plus la continuité des mandats en cours, ni pour elle ni pour l'Autorité de la concurrence. Le plus court est de maintenir les articles existants.",
+  "verifie": true,
+  "preuve": "legi.py L820-2 et L820-3 (collège, commission des sanctions, mandats de six ans) et L820-10 à L820-12 (cotisations) du code de commerce ; commerce minimal L101 § 1 et 2, L150.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 101,
+    "ancien": "Son financement, fixé par la loi, est sûr",
+    "nouveau": "Les articles L. 820-2, L. 820-3 et L. 820-10 à L. 820-12 de l'ancien code de commerce, relatifs à sa composition et à ses ressources, demeurent en vigueur en tant qu'ils ne sont pas contraires au présent article. Son financement est sûr"
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 150,
+    "ancien": "lors de l'approbation des comptes de l'exercice suivant.",
+    "nouveau": "lors de l'approbation des comptes de l'exercice suivant. Les mandats en cours des membres de la Haute autorité de l'audit et de l'Autorité de la concurrence se poursuivent jusqu'à leur terme."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-15",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 110,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 110, paragraphe 2, prévoit « un président et des membres » sans en fixer le nombre, et l'article R. 26 exige pourtant que l'appel à candidatures indique le nombre de sièges à pourvoir. La composition d'une autorité administrative indépendante relève de la loi ; l'ancien article L. 461-1, qui fixait dix-sept membres, est abrogé.",
+  "verifie": true,
+  "preuve": "legi.py L461-1 du code de commerce : collège de dix-sept membres dont un président, nommés pour cinq ans.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 110,
+    "ancien": "Le collège de l'Autorité comprend un président et des membres choisis",
+    "nouveau": "Le collège de l'Autorité comprend dix-sept membres, dont un président, choisis"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-16",
+  "code": "code_commerce_minimal",
+  "partie": "R",
+  "article": 25,
+  "type": "contradiction",
+  "gravite": "mineur",
+  "constat": "L'article R. 25 impose la publication de la déclaration annuelle de vigilance à compter du 26 juillet 2029, alors que l'article 102, paragraphe 6, ne la rend due que pour les exercices ouverts à compter du 1er janvier 2030. Le décret avance une obligation que la loi diffère.",
+  "verifie": true,
+  "preuve": "Lecture croisée de l'article 102 § 6 et de l'article R. 25.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "R",
+    "article": 25,
+    "ancien": "À compter du 26 juillet 2029, la société",
+    "nouveau": "Pour les exercices ouverts à compter du 1er janvier 2030, la société"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-17",
+  "code": "code_conso_minimal",
+  "partie": "L",
+  "article": 61,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 119, paragraphe 3, du Code de commerce minimal réserve le code de la consommation aux personnes qui ne sont pas des entrepreneurs et l'article 133, paragraphe 3, traite dans une seule liquidation les dettes professionnelles et personnelles de l'entrepreneur. L'article 61 du Code de la consommation minimal ouvre pourtant le rétablissement personnel à tout consommateur, dettes professionnelles comprises, sans exclure celui qui relève du livre VI. Deux procédures concurrentes seraient ouvertes devant deux juges.",
+  "verifie": true,
+  "preuve": "legi.py L711-3 du code de la consommation : exclusion actuelle du débiteur relevant du livre VI du code de commerce ; aucune reprise dans conso minimal (recherche « entrepreneur » : aucune occurrence).",
+  "corrections": [
+   {
+    "code": "code_conso_minimal",
+    "partie": "L",
+    "article": 61,
+    "ajout_fin": "4. Le présent article ne s'applique pas au débiteur qui relève de la liquidation judiciaire prévue au livre VI du Code de commerce minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-18",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 15,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 15, paragraphe 3, écarte l'article 1171 de l'ancien code civil (clauses abusives des contrats d'adhésion), que le Code civil minimal ne reprend pas. La phrase vise une règle disparue ; la phrase suivante, qui limite les sanctions du déséquilibre, suffit.",
+  "verifie": true,
+  "preuve": "Code civil minimal lu en entier ; legi.py art 1171 code_civil ; aucun équivalent.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 15,
+    "ancien": "L'article 1171 du code civil n'est pas applicable aux contrats conclus entre entreprises. Le déséquilibre",
+    "nouveau": "Le déséquilibre"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-19",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 19,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 19, paragraphe 1, soumet la réserve de propriété aux articles 2367 à 2372 de l'ancien code civil, qui ne sont pas repris. Le Code civil minimal ne traite la clause de réserve de propriété qu'à son article 66.",
+  "verifie": true,
+  "preuve": "Code civil minimal lu en entier ; legi.py art 2367 code_civil.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 19,
+    "ancien": "dans les conditions des articles 2367 à 2372 du code civil",
+    "nouveau": "dans les conditions de l'article 66 du Code civil minimal"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-20",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 23,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 23, paragraphe 4, renvoie aux articles 1224 à 1230 de l'ancien code civil pour la rupture sans préavis du contrat d'agence. Les équivalents sont les articles 60 et 62 du Code civil minimal ; mais l'article 60 exige une mise en demeure préalable, incompatible avec une rupture immédiate pour manquement grave, qu'il faut donc écarter.",
+  "verifie": true,
+  "preuve": "Code civil minimal lu en entier ; L60 (résolution unilatérale après mise en demeure) et L62 (force majeure).",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 23,
+    "ancien": "dans les conditions des articles 1224 à 1230 du code civil.",
+    "nouveau": "dans les conditions des articles 60 et 62 du Code civil minimal, sans mise en demeure préalable."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-21",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 106,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 106, paragraphe 1, fonde la responsabilité pour manquement au devoir de vigilance sur les articles 1240 et 1241 de l'ancien code civil. La règle figure désormais à l'article 69 du Code civil minimal, qui exige également la preuve de la faute, du dommage et du lien de causalité.",
+  "verifie": true,
+  "preuve": "Code civil minimal lu en entier ; L69.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 106,
+    "ancien": "est régie par les articles 1240 et 1241 du code civil :",
+    "nouveau": "est régie par l'article 69 du Code civil minimal :"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-22",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 117,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 117, paragraphe 2, écarte l'article 2232 de l'ancien code civil. Le délai butoir de vingt ans est repris à l'article 75 du Code civil minimal : faute de viser ce texte, le butoir s'appliquerait aux actions en réparation des pratiques anticoncurrentielles, contre la volonté du projet et l'article 10 de la directive 2014/104/UE.",
+  "verifie": true,
+  "preuve": "Code civil minimal lu en entier ; L75 ; legi.py art 2232 code_civil.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 117,
+    "ancien": "L'article 2232 du code civil ne s'applique pas.",
+    "nouveau": "Le délai butoir de vingt ans prévu à l'article 75 du Code civil minimal ne s'applique pas."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-23",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 118,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 118, paragraphe 2, et 147, paragraphe 1, réservent la violence par abus de dépendance de l'article 1143 de l'ancien code civil. L'article 54 du Code civil minimal ne vise que « la violence », sans mentionner la dépendance : le seul contrôle que le projet déclare conserver serait incertain. Il faut le rattacher à l'article 54 en le nommant.",
+  "verifie": true,
+  "preuve": "Code civil minimal lu en entier ; L54 ; legi.py art 1143 code_civil ; recherche de « dépendance » dans civil minimal : aucune occurrence.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 118,
+    "ancien": "notamment la violence par abus de dépendance prévue par l'article 1143 du code civil et la concurrence déloyale,",
+    "nouveau": "notamment la violence au sens de l'article 54 du Code civil minimal, y compris lorsqu'elle résulte de l'abus d'un état de dépendance procurant un avantage manifestement excessif, et la concurrence déloyale,"
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 147,
+    "ancien": "autre que celui que prévoit l'article 1143 du code civil.",
+    "nouveau": "autre que celui de la violence par abus d'un état de dépendance mentionnée à l'article 118."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-24",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 147,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 147, paragraphe 5, n'admet les usages que « dans les conditions de l'article 1194 du code civil », texte abrogé et sans équivalent dans le Code civil minimal. La condition doit être énoncée directement.",
+  "verifie": true,
+  "preuve": "Code civil minimal lu en entier ; legi.py art 1194 code_civil (suites données au contrat par l'équité, l'usage ou la loi).",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 147,
+    "ancien": "Les usages n'obligent que dans les conditions de l'article 1194 du code civil et des engagements internationaux de la France.",
+    "nouveau": "Les usages n'obligent que si les parties s'y sont référées ou n'ont pas écarté un usage constant de leur activité, ou si le présent code ou un engagement international de la France le prévoit."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-25",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 32 renvoie au « livre IV du code civil » et au « registre prévu par le code civil ». Le régime des sûretés figure aux articles 80 à 84 du Code civil minimal et le registre à son article 83.",
+  "verifie": true,
+  "preuve": "Code civil minimal lu en entier ; L80 à L84.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "sont régies par le livre IV du code civil et,",
+    "nouveau": "sont régies par les articles 80 à 84 du Code civil minimal et,"
+   },
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "est faite au registre prévu par le code civil.",
+    "nouveau": "est faite au registre prévu à l'article 83 du Code civil minimal."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-26",
+  "code": "code_commerce_minimal",
+  "partie": "L",
+  "article": 42,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 42, paragraphe 4, soumet les répartitions statutaires aux « règles du code civil relatives aux clauses léonines ». Ces règles (ancien article 1844-1) ne sont pas reprises dans le Code civil minimal : la limite annoncée n'existe plus. Elle doit être écrite dans l'article.",
+  "verifie": true,
+  "preuve": "Code civil minimal lu en entier ; legi.py art 1844-1 code_civil, deuxième alinéa ; recherche « léonin » : aucune occurrence dans civil minimal.",
+  "corrections": [
+   {
+    "code": "code_commerce_minimal",
+    "partie": "L",
+    "article": 42,
+    "ancien": "sous réserve des règles du code civil relatives aux clauses léonines.",
+    "nouveau": "mais non attribuer à un associé la totalité du profit ou des pertes, ni l'exclure totalement du profit ou des pertes ; la stipulation contraire est réputée non écrite."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-27",
+  "code": "code_proc_civ_exec_minimal",
+  "partie": "L",
+  "article": 46,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 46 du Code des procédures civiles d'exécution minimal renvoie à l'article L. 526-1 du code de commerce et au livre VII du code de la consommation, tous deux abrogés. La protection du patrimoine personnel de l'entrepreneur est à l'article 14 du Code de commerce minimal et la suspension des poursuites du particulier à l'article 61 du Code de la consommation minimal.",
+  "verifie": true,
+  "preuve": "Commerce minimal L14 § 4 et livre VI ; conso minimal L61 (six livres seulement).",
+  "corrections": [
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "par le livre VI du code de commerce et par le livre VII du code de la consommation",
+    "nouveau": "par le livre VI du Code de commerce minimal et par l'article 61 du Code de la consommation minimal"
+   },
+   {
+    "code": "code_proc_civ_exec_minimal",
+    "partie": "L",
+    "article": 46,
+    "ancien": "notamment l'article L. 526-1 du code de commerce",
+    "nouveau": "notamment l'article 14 du Code de commerce minimal"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par A-05"
+ },
+ {
+  "id": "E_commerce_pi-28",
+  "code": "code_mutualite_minimal",
+  "partie": "L",
+  "article": 10,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 10 et R. 9 du Code de la mutualité minimal fixent l'obligation de certification des comptes par référence aux seuils de l'article L. 612-1 du code de commerce, abrogé. Les seuils au-delà desquels le contrôle légal est obligatoire sont désormais ceux du paragraphe 2 de l'article 76 du Code de commerce minimal, par l'effet de son article 86.",
+  "verifie": true,
+  "preuve": "legi.py L612-1 du code de commerce (seuils fixés par décret) ; commerce minimal L76 § 2 et L86 § 1. Les seuils de l'article 76 sont plus élevés, comme pour les sociétés.",
+  "corrections": [
+   {
+    "code": "code_mutualite_minimal",
+    "partie": "L",
+    "article": 10,
+    "ancien": "des seuils prévus à l'article L612-1 du code de commerce",
+    "nouveau": "des trois seuils fixés au paragraphe 2 de l'article 76 du Code de commerce minimal"
+   },
+   {
+    "code": "code_mutualite_minimal",
+    "partie": "R",
+    "article": 9,
+    "ancien": "des seuils prévus à l'article L. 612-1 du code de commerce",
+    "nouveau": "des trois seuils fixés au paragraphe 2 de l'article 76 du Code de commerce minimal"
+   }
+  ],
+  "decision": "ecarte",
+  "motif_decision": "couvert par C-30"
+ },
+ {
+  "id": "E_commerce_pi-29",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 36,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Aucun article ne définit les droits que confère l'enregistrement d'un dessin ou modèle, ni ses limites, ni les causes de nullité : les articles 36 à 39 ne traitent que des conditions, de la durée, de la réparation et de l'épuisement. L'action en contrefaçon de l'article 43 ne sanctionne que les atteintes aux « droits exclusifs définis par le présent code » : elle est donc sans objet pour les dessins et modèles. Les articles 14, 16 et 18 de la directive (UE) 2024/2823 imposent ces règles.",
+  "verifie": true,
+  "preuve": "extracted/opendata/eu_pi/32024L2823, articles 14, 16 et 18 ; legi.py L512-4, L513-4 et L513-6 du code de la propriété intellectuelle.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 36,
+    "ajout_fin": "L'enregistrement confère à son titulaire le droit exclusif d'utiliser le dessin ou modèle et d'interdire à tout tiers, sans son consentement, la fabrication, l'offre, la mise sur le marché, l'importation, l'exportation, l'utilisation ou le stockage à ces fins d'un produit qui l'incorpore, ainsi que la création, la copie et le partage de fichiers permettant de le fabriquer, dans les conditions et limites des articles 16 et 18 de cette directive. Il est annulé par le tribunal judiciaire pour l'un des motifs énumérés à l'article 14 de la même directive."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-30",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 43,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "Le code ne contient aucune disposition sur les mesures techniques de protection ni sur l'information relative au régime des droits. Les articles 6 et 7 de la directive 2001/29/CE obligent à protéger juridiquement contre leur contournement, la fourniture de moyens de contournement et la suppression de ces informations. L'abrogation des articles L. 331-5 et suivants laisse un défaut de transposition.",
+  "verifie": true,
+  "preuve": "extracted/opendata/eu_pi/32001L0029, articles 6 et 7 ; legi.py L331-5, L335-3-1 et L335-3-2 ; recherche de « mesures techniques » dans tous les dossiers : aucune occurrence en ce sens.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 43,
+    "ajout_fin": "Donnent lieu aux mêmes actions, conformément aux articles 6 et 7 de la directive 2001/29/CE, le contournement en connaissance de cause d'une mesure technique efficace protégeant une œuvre autre qu'un logiciel, un objet de droit voisin ou une base de données, la fabrication, la distribution ou la fourniture de moyens principalement destinés à ce contournement, ainsi que la suppression ou la modification non autorisée, en connaissance de cause, des informations électroniques sur le régime des droits. Le juge peut ordonner au titulaire de permettre l'exercice effectif des exceptions prévues aux articles 8, 9 et 56."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-31",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 35,
+  "type": "contradiction",
+  "gravite": "bloquant",
+  "constat": "Les articles 35 et R. 14 suppriment les procédures nationales d'homologation et dispensent de toute transmission de cahier des charges. Les règlements (UE) 2024/1143 et (UE) 2023/2411 confient pourtant à l'État membre une phase nationale d'examen et d'opposition, que l'article 31 du Code rural minimal attribue à l'Institut national de l'origine et de la qualité. Tel quel, aucune demande française d'indication géographique ne pourrait être instruite, et aucune autorité n'est désignée pour les produits artisanaux et industriels.",
+  "verifie": false,
+  "preuve": "Rural minimal L31 (procédure nationale d'opposition) ; legi.py L721-3 du code de la propriété intellectuelle (instruction par l'INPI). Le texte des deux règlements n'est pas dans le corpus local : contenu de la phase nationale non vérifié à la source.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 35,
+    "ancien": "les procédures nationales redondantes d'homologation étant supprimées.",
+    "nouveau": "sans autre homologation nationale. La phase nationale prévue par ces règlements est conduite par l'Institut national de l'origine et de la qualité, dans les conditions de l'article 31 du Code rural minimal, pour les produits agricoles, les vins et les boissons spiritueuses, et par l'Institut national de la propriété industrielle pour les produits artisanaux et industriels."
+   },
+   {
+    "code": "code_pi_minimal",
+    "partie": "R",
+    "article": 14,
+    "ancien": "Aucune transmission de cahier des charges ni inscription",
+    "nouveau": "Hors la demande et le cahier des charges adressés à l'autorité désignée à l'article 35 pour la phase nationale prévue par ces règlements, aucune transmission de cahier des charges ni inscription"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-32",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 17,
+  "type": "manque",
+  "gravite": "bloquant",
+  "constat": "L'article 17 n'exclut de la brevetabilité que les méthodes de traitement chirurgical ou thérapeutique. Manquent les exclusions imposées par les articles 4 à 6 de la directive 98/44/CE : corps humain et simple découverte d'un gène, clonage humain, utilisation d'embryons, variétés végétales, races animales, procédés essentiellement biologiques et inventions contraires à l'ordre public. Manquent aussi les méthodes de diagnostic, exclues par la Convention sur le brevet européen à laquelle l'article dit s'aligner.",
+  "verifie": true,
+  "preuve": "legi.py L611-16 à L611-19 du code de la propriété intellectuelle, qui transposent ces règles ; la directive 98/44/CE n'est pas dans le corpus local.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 17,
+    "ancien": "Les méthodes de traitement chirurgical ou thérapeutique du corps humain ou animal ne sont pas brevetables.",
+    "nouveau": "Ne sont pas brevetables : 1° les méthodes de traitement chirurgical ou thérapeutique et de diagnostic appliquées au corps humain ou animal ; 2° le corps humain, aux différents stades de sa constitution et de son développement, et la simple découverte d'un de ses éléments, y compris la séquence d'un gène, seule l'application technique d'une fonction d'un tel élément pouvant être protégée ; 3° les inventions dont l'exploitation serait contraire à la dignité humaine, à l'ordre public ou aux bonnes mœurs, notamment le clonage humain, la modification de l'identité génétique germinale de l'être humain, l'utilisation d'embryons humains à des fins industrielles ou commerciales et la modification de l'identité génétique des animaux leur causant des souffrances sans utilité médicale substantielle ; 4° les variétés végétales, les races animales, les procédés essentiellement biologiques d'obtention de végétaux ou d'animaux et les produits exclusivement obtenus par ces procédés."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-33",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 38,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 38 supprime immédiatement toute protection des pièces de réparation. L'article 19, paragraphe 4, de la directive (UE) 2024/2823 oblige l'État qui protégeait ces pièces au 8 décembre 2024 à maintenir cette protection jusqu'au 9 décembre 2032 pour les dessins et modèles demandés avant le 8 décembre 2024. La France les protégeait, sauf vitrage et pièces de l'équipementier d'origine. À l'inverse, l'article 53 maintient ces titres jusqu'à leur terme, au-delà de 2032.",
+  "verifie": true,
+  "preuve": "extracted/opendata/eu_pi/32024L2823, article 19 § 4 ; legi.py L513-6, 4°, et L513-1 du code de la propriété intellectuelle (protection limitée à dix ans pour ces pièces).",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 38,
+    "ajout_fin": "Par dérogation à l'article 53, la protection reconnue à ces pièces par le droit antérieur est maintenue, dans les mêmes limites et jusqu'au 9 décembre 2032 au plus tard, pour les dessins ou modèles dont l'enregistrement a été demandé avant le 8 décembre 2024."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-34",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 48,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 48 punit la contrefaçon en bande organisée de cinq ans d'emprisonnement et 500 000 euros d'amende, tandis que l'article 54 du Code pénal minimal punit les mêmes faits de sept ans et 750 000 euros. Il renvoie en outre à l'article 132-71 de l'ancien code pénal, abrogé. La peine du Code pénal minimal est celle du droit actuel : c'est elle qu'il faut retenir.",
+  "verifie": true,
+  "preuve": "Pénal minimal L54 et L81 (2°) ; legi.py L335-2 et L615-14 du code de la propriété intellectuelle (sept ans et 750 000 euros).",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 48,
+    "ancien": "Ces peines sont portées à cinq ans d'emprisonnement et 500 000 euros d'amende lorsque l'infraction est commise en bande organisée au sens du code pénal (art. 132-71), sans préjudice",
+    "nouveau": "Lorsque l'infraction est commise en bande organisée ou porte sur des marchandises dangereuses pour la santé ou la sécurité, les peines sont celles de l'article 54 du Code pénal minimal, sans préjudice"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-35",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 54,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article 54 abroge l'ensemble de la partie réglementaire de l'ancien code à l'entrée en vigueur, alors que les articles 57 et R. 23 maintiennent les dispositions réglementaires non contraires jusqu'aux décrets d'application. Selon le texte retenu, les procédures devant l'INPI auraient ou non une base réglementaire.",
+  "verifie": true,
+  "preuve": "Lecture croisée des articles 54, 55, 57 et R. 23 du Code de la propriété intellectuelle minimal.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 54,
+    "ancien": "Sont abrogés, à la date d'entrée en vigueur du présent code,",
+    "nouveau": "Sont abrogés, à la date d'entrée en vigueur du présent code et sous réserve de l'article 57,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-36",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 18,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 18 ne prévoit ni la description suffisante de l'invention, ni les revendications qui délimitent la protection, ni la publication de la demande à dix-huit mois. L'article 24 ne permet la nullité que si les conditions de l'article 17 ne sont pas remplies : un brevet insuffisamment décrit ou étendu au-delà de la demande serait inattaquable.",
+  "verifie": true,
+  "preuve": "legi.py L612-6, L612-21 et L613-25 b) et c) du code de la propriété intellectuelle.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 18,
+    "ajout_fin": "La demande expose l'invention de façon suffisamment claire et complète pour qu'un homme du métier puisse l'exécuter ; les revendications, fondées sur la description, déterminent l'étendue de la protection. La demande est publiée dix-huit mois après son dépôt ou la date de priorité, ou plus tôt à la requête du demandeur."
+   },
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 24,
+    "ancien": "lorsque les conditions de l'article 17 ne sont pas remplies.",
+    "nouveau": "lorsque les conditions de l'article 17 ne sont pas remplies, que l'invention n'est pas suffisamment exposée ou que l'objet du brevet s'étend au-delà du contenu de la demande initiale."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-37",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 23,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "Dans l'article 23, la licence accordée par décret en cas d'urgence sanitaire ou de défense est grammaticalement soumise, comme la licence judiciaire, à trois ans de défaut d'exploitation ou à un brevet dépendant. L'article R. 10 l'accorde sur le seul motif de l'urgence : il serait illégal, et l'outil de crise inutilisable. Le point de départ des trois ans n'est pas non plus indiqué.",
+  "verifie": true,
+  "preuve": "Lecture croisée des articles 23 et R. 10 § 2 ; legi.py L613-11 (trois ans après la délivrance ou quatre ans après le dépôt) et L613-16 (licence d'office de santé sans condition de défaut d'exploitation).",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 23,
+    "ancien": " — ou par décret en cas d'urgence sanitaire ou de défense nationale avérée — ",
+    "nouveau": " "
+   },
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 23,
+    "ancien": "pendant trois ans sans excuse légitime",
+    "nouveau": "sans excuse légitime, trois ans après la délivrance du brevet et quatre ans après le dépôt de la demande,"
+   },
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 23,
+    "ajout_fin": "Une telle licence peut aussi être accordée par décret, moyennant la même indemnité et sans ces conditions, en cas d'urgence sanitaire ou de défense nationale avérée."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-38",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 28,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 28 omet des motifs que les articles 4 et 5 de la directive (UE) 2015/2436 rendent obligatoires : signe constitué exclusivement par une forme naturelle, technique ou donnant sa valeur au produit, emblèmes protégés par la convention de Paris, exclusions tirées du droit de l'Union, dépôt de mauvaise foi. Il omet aussi l'acquisition du caractère distinctif par l'usage, qui doit faire obstacle au refus et à la nullité.",
+  "verifie": true,
+  "preuve": "extracted/opendata/eu_pi/32015L2436, article 4 § 1 e), h) à l), § 2 et § 4 ; legi.py L711-2 du code de la propriété intellectuelle.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 28,
+    "ancien": "de nature à tromper le public,",
+    "nouveau": "de nature à tromper le public, constitué exclusivement par une forme ou une autre caractéristique imposée par la nature du produit, nécessaire à l'obtention d'un résultat technique ou lui donnant une valeur substantielle, exclu par le droit de l'Union ou l'article 6 ter de la convention de Paris, déposé de mauvaise foi,"
+   },
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 28,
+    "ajout_fin": "Une marque enregistrée en méconnaissance du présent article est nulle. Le défaut de caractère distinctif et le caractère descriptif ou usuel ne sont pas opposables au signe qui a acquis un caractère distinctif par l'usage."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-39",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 32,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 32 prononce la déchéance d'une marque devenue usuelle même sans fait du titulaire, contrairement à l'article 20 de la directive (UE) 2015/2436, et omet la marque devenue trompeuse. Il confie toutes les demandes à l'INPI, sans permettre au tribunal saisi d'une contrefaçon de statuer sur la demande reconventionnelle. Manquent aussi deux défenses obligatoires : la preuve d'usage de la marque antérieure de plus de cinq ans (articles 17, 44 et 46) et la forclusion par tolérance (article 9).",
+  "verifie": true,
+  "preuve": "extracted/opendata/eu_pi/32015L2436, articles 9, 17, 18, 20 et 46 ; legi.py L714-6, L716-2-3, L716-4-5 et L716-5 du code de la propriété intellectuelle.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 32,
+    "ancien": "ou lorsque la marque est devenue la désignation usuelle du produit dans le commerce.",
+    "nouveau": "ou lorsque la marque est devenue, de son fait, la désignation usuelle du produit dans le commerce ou propre à induire le public en erreur."
+   },
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 32,
+    "ajout_fin": "Le tribunal judiciaire en connaît lorsqu'elles sont formées à titre reconventionnel ou de façon connexe à une action relevant de sa compétence. Le titulaire d'une marque antérieure enregistrée depuis plus de cinq ans qui s'en prévaut dans une opposition, une demande en nullité ou une action en contrefaçon prouve, si le défendeur le demande, son usage sérieux au cours des cinq années précédentes ou de justes motifs de non-usage. Celui qui a toléré en connaissance de cause pendant cinq années consécutives l'usage d'une marque postérieure enregistrée ne peut plus agir contre elle, sauf dépôt de mauvaise foi."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-40",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 15,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 15 impose aux organismes de gestion collective les obligations de la directive 2014/26/UE sans désigner d'autorité pour les contrôler, recevoir les signalements et les sanctionner, comme l'exige l'article 36 de cette directive. Les articles R. 4 et R. 6 visent en outre un organisme « agréé », alors qu'aucun article de la loi ne prévoit d'agrément ; celui de l'article R. 6, pour la presse, n'a pas d'objet.",
+  "verifie": true,
+  "preuve": "extracted/opendata/eu_directives_codes/32014L0026, article 36 ; legi.py L327-1, L327-14 (3 % des recettes, dans la limite de 300 000 euros) et L133-2 (agrément pour le prêt public).",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 15,
+    "ajout_fin": "Le ministre chargé de la culture contrôle le respect de ces obligations et reçoit les signalements des intéressés ; après une procédure contradictoire, il peut prononcer un avertissement, une injonction ou une sanction pécuniaire d'au plus 3 % des recettes annuelles, dans la limite de 300 000 euros, sous recours de pleine juridiction. Il agrée l'organisme chargé de percevoir la rémunération du prêt public prévue à l'article 3."
+   },
+   {
+    "code": "code_pi_minimal",
+    "partie": "R",
+    "article": 6,
+    "ancien": "à l'organisme de gestion collective agréé.",
+    "nouveau": "à l'organisme de gestion collective auquel il a confié la gestion de ses droits."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-41",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 11,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 11 ne mentionne que des droits exclusifs. Il omet la rémunération équitable due aux artistes et aux producteurs pour la radiodiffusion et la communication au public des phonogrammes du commerce, imposée par l'article 8, paragraphe 2, de la directive 2006/115/CE et distincte de la redevance pour copie privée que le projet supprime. Il omet aussi le droit moral de l'artiste-interprète.",
+  "verifie": true,
+  "preuve": "legi.py L214-1 et L212-2 du code de la propriété intellectuelle ; la directive 2006/115/CE n'est pas dans le corpus local.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 11,
+    "ajout_fin": "Lorsqu'un phonogramme publié à des fins de commerce est radiodiffusé ou communiqué au public dans un lieu public, les artistes-interprètes et les producteurs ne peuvent s'y opposer mais ont droit à une rémunération équitable, versée par l'utilisateur, gérée collectivement et partagée par moitié. L'artiste-interprète a droit au respect de son nom, de sa qualité et de son interprétation ; ce droit est inaliénable, imprescriptible et transmissible à ses héritiers."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-42",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 2,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Aucun article ne dit à qui appartient l'œuvre de collaboration ou l'œuvre collective, alors que l'article 4 en fixe la durée et que l'article 5 en limite le droit moral. La présomption de qualité d'auteur au profit de celui dont le nom figure sur l'œuvre, imposée par l'article 5 de la directive 2004/48/CE pour agir en contrefaçon, manque également.",
+  "verifie": true,
+  "preuve": "extracted/opendata/eu_pi/32004L0048, article 5 ; legi.py L113-1, L113-2, L113-3 et L113-5 du code de la propriété intellectuelle.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 2,
+    "ajout_fin": "La qualité d'auteur ou de titulaire d'un droit voisin appartient, sauf preuve contraire, à celui sous le nom duquel l'œuvre ou l'objet protégé est divulgué. L'œuvre de collaboration est la propriété commune de ses coauteurs, qui exercent leurs droits d'un commun accord ; l'œuvre collective, créée à l'initiative et sous la direction d'une personne qui la divulgue sous son nom, appartient à cette personne."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-43",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 3,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "La liste des droits exclusifs de l'article 3 ne comprend pas la traduction, l'adaptation et la transformation de l'œuvre. L'article 4, paragraphe 1, b), de la directive 2009/24/CE l'impose pour les logiciels, et le droit actuel le prévoit pour toutes les œuvres. L'article 5 suppose d'ailleurs que l'auteur peut autoriser l'adaptation.",
+  "verifie": true,
+  "preuve": "extracted/opendata/eu_pi/32009L0024, article 4 § 1 b) ; legi.py L122-4 du code de la propriété intellectuelle.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 3,
+    "ancien": "3° la distribution au public de l'original ou de copies.",
+    "nouveau": "3° la distribution au public de l'original ou de copies ; 4° la traduction, l'adaptation, l'arrangement ou toute autre transformation de l'œuvre."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-44",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 6,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 6 permet à l'utilisateur légitime la copie de sauvegarde, l'observation et la décompilation, mais pas les actes nécessaires à l'utilisation normale du programme ni la correction des erreurs, prévus par l'article 5, paragraphe 1, de la directive 2009/24/CE. Il omet aussi la nullité des clauses contraires imposée par l'article 8 de cette directive.",
+  "verifie": true,
+  "preuve": "extracted/opendata/eu_pi/32009L0024, articles 5 et 8.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 6,
+    "ancien": "L'utilisateur légitime peut réaliser une copie de sauvegarde,",
+    "nouveau": "L'utilisateur légitime peut, sauf stipulation contraire, accomplir les actes nécessaires à l'utilisation du programme conformément à sa destination, y compris pour corriger des erreurs. Il peut, nonobstant toute clause contraire, qui est nulle, réaliser une copie de sauvegarde,"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-45",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 14,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 14 accorde quinze ans de protection au producteur de base de données sans indiquer le point de départ du délai ni l'effet d'un nouvel investissement substantiel. La durée est donc indéterminable, alors que l'article 10 de la directive 96/9/CE fixe ces règles.",
+  "verifie": true,
+  "preuve": "legi.py L342-5 du code de la propriété intellectuelle ; la directive 96/9/CE n'est pas dans le corpus local.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 14,
+    "ajout_fin": "Ce délai court du 1er janvier de l'année civile suivant l'achèvement de la base ou, si elle est mise à la disposition du public avant son expiration, suivant cette première mise à disposition. Un nouvel investissement substantiel ouvre un nouveau délai."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-46",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 43,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "L'article 43 fixe une prescription de cinq ans sans point de départ. Les actes de contrefaçon étant souvent continus et cachés, le délai est inapplicable sans cette précision, que le droit actuel donne pour chaque titre.",
+  "verifie": true,
+  "preuve": "legi.py L521-3 et L615-8 du code de la propriété intellectuelle.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 43,
+    "ancien": "L'action civile se prescrit par cinq ans.",
+    "nouveau": "L'action civile se prescrit par cinq ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître le dernier fait lui permettant de l'exercer."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-47",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 22,
+  "type": "manque",
+  "gravite": "important",
+  "constat": "Le titre de l'article 22 annonce la copropriété des brevets, mais le texte n'en dit rien : ni l'exploitation, ni l'action en contrefaçon, ni la licence par un seul copropriétaire ne sont réglées. L'article ne vise en outre que les brevets, si bien que la cession, la licence, le nantissement et l'opposabilité des marques et des dessins ou modèles n'ont aucune base, malgré les articles 22 à 25 de la directive (UE) 2015/2436.",
+  "verifie": true,
+  "preuve": "legi.py L613-29, L714-1 et L513-2 du code de la propriété intellectuelle ; extracted/opendata/eu_pi/32015L2436, articles 22 à 25.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 22,
+    "ajout_fin": "Le présent article s'applique aux marques et aux dessins ou modèles, dont les actes sont inscrits au registre correspondant ; la transmission de l'entreprise entière emporte, sauf convention contraire, celle de ses marques. Sauf convention contraire, chaque copropriétaire d'un brevet peut l'exploiter, agir en contrefaçon à son profit en informant les autres et concéder une licence non exclusive, à charge d'indemniser équitablement les copropriétaires qui n'exploitent pas ; la licence exclusive requiert l'accord de tous ou l'autorisation du juge."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-48",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 25,
+  "type": "droit",
+  "gravite": "mineur",
+  "constat": "L'article 25 réserve « l'interdiction du cumul de protection (art. 139 CBE) », mais cet article de la Convention laisse à chaque État le soin de fixer la règle : le renvoi est vide. Le droit actuel ne fait cesser les effets du brevet français que si le brevet européen a fait l'objet d'une dérogation à la compétence de la Juridiction unifiée du brevet.",
+  "verifie": true,
+  "preuve": "legi.py L614-13 du code de la propriété intellectuelle, I.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 25,
+    "ancien": "sous réserve de l'interdiction du cumul de protection (art. 139 CBE) et du régime transitoire",
+    "nouveau": "le brevet français couvrant la même invention cessant de produire ses effets lorsque le brevet européen, devenu définitif après le délai ou la procédure d'opposition, a fait l'objet d'une dérogation à la compétence de la Juridiction unifiée du brevet, et sous réserve du régime transitoire"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-49",
+  "code": "code_pi_minimal",
+  "partie": "R",
+  "article": 2,
+  "type": "contradiction",
+  "gravite": "important",
+  "constat": "L'article R. 2 impose de traiter les marques en quatre mois et les brevets en six mois à compter du dossier complet. Or l'article R. 9 accorde six mois pour le seul rapport de recherche, suivi de réponses de deux mois renouvelables, et l'article R. 12 cumule deux mois d'opposition et quatre mois pour statuer. Les délais de l'article R. 2 ne peuvent pas être tenus.",
+  "verifie": true,
+  "preuve": "Lecture croisée des articles R. 2, R. 9 et R. 12 du Code de la propriété intellectuelle minimal.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "R",
+    "article": 2,
+    "ancien": "Les délais de traitement des demandes d'enregistrement sont de quatre mois pour les marques et de six mois pour les brevets à compter de la réception du dossier complet.",
+    "nouveau": "La demande de marque qui ne fait l'objet d'aucune opposition est traitée dans un délai de quatre mois à compter de la réception du dossier complet ; en cas d'opposition, le délai de l'article R. 12 s'applique. Le rapport de recherche d'un brevet est établi dans le délai de l'article R. 9."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-50",
+  "code": "code_pi_minimal",
+  "partie": "L",
+  "article": 42,
+  "type": "renvoi",
+  "gravite": "mineur",
+  "constat": "L'article 42 renvoie au « livre Ier du code de commerce » pour les secrets d'affaires. Dans le Code de commerce minimal, cette matière figure au livre II, aux articles 25 à 27 ; l'article R. 18 comporte le même renvoi imprécis pour la confidentialité des pièces.",
+  "verifie": true,
+  "preuve": "Commerce minimal, livre II, L25 à L27 ; L106 § 4 confirme que l'article 27 régit la protection des pièces.",
+  "corrections": [
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 42,
+    "ancien": "telle que transposée au livre Ier du code de commerce.",
+    "nouveau": "telle que transposée aux articles 25 à 27 du Code de commerce minimal."
+   },
+   {
+    "code": "code_pi_minimal",
+    "partie": "R",
+    "article": 18,
+    "ancien": "dans les conditions prévues par le code de commerce pour l'application",
+    "nouveau": "dans les conditions prévues à l'article 27 du Code de commerce minimal pour l'application"
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-51",
+  "code": "code_defense_minimal",
+  "partie": "L",
+  "article": 20,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "Les articles 20 et R. 13 du Code de la défense minimal fixent l'indemnisation des brevets mis au secret par renvoi aux articles L. 612-9 et L. 612-10 du code de la propriété intellectuelle, abrogés et non repris. La base légale de l'interdiction de divulguer disparaît avec eux, car l'article 20 ne prévoit que l'indemnité.",
+  "verifie": true,
+  "preuve": "legi.py L612-9 et L612-10 du code de la propriété intellectuelle (interdiction cinq mois, prorogée par périodes d'un an ; indemnité fixée par le tribunal judiciaire à défaut d'accord) ; PI minimal lu en entier.",
+  "corrections": [
+   {
+    "code": "code_defense_minimal",
+    "partie": "L",
+    "article": 20,
+    "ancien": ", selon la procédure prévue aux articles L. 612-9 et L. 612-10 du code de la propriété intellectuelle.",
+    "nouveau": ", fixée à défaut d'accord amiable par le tribunal judiciaire. Une invention faisant l'objet d'une demande de brevet ne peut être divulguée ni librement exploitée avant l'autorisation du directeur général de l'Institut national de la propriété industrielle, acquise de plein droit cinq mois après le dépôt ; sur réquisition du ministre de la défense, cette interdiction est prorogée par périodes d'un an renouvelables."
+   },
+   {
+    "code": "code_defense_minimal",
+    "partie": "R",
+    "article": 13,
+    "ancien": "L'indemnisation est fixée selon la procédure des articles L. 612-9 et L. 612-10 du code de la propriété intellectuelle ; à défaut d'accord amiable, l'indemnité est fixée par le tribunal judiciaire.",
+    "nouveau": "À défaut d'accord amiable, l'indemnité est fixée par le tribunal judiciaire."
+   }
+  ],
+  "decision": "applique"
+ },
+ {
+  "id": "E_commerce_pi-52",
+  "code": "code_recherche_minimal",
+  "partie": "L",
+  "article": 18,
+  "type": "renvoi",
+  "gravite": "important",
+  "constat": "L'article 18 du Code de la recherche minimal confie la fixation de la redevance à la commission de l'article L. 615-21 du code de la propriété intellectuelle, que l'article 19 du Code de la propriété intellectuelle minimal supprime. Son article 15 renvoie à l'article L. 611-7, abrogé. L'article 57 du Code de la propriété intellectuelle minimal ne corrige les renvois que pour quatre codes, dont ni la recherche ni la défense ne font partie.",
+  "verifie": true,
+  "preuve": "PI minimal L19 et L57 ; recherche minimal L15 et L18 ; legi.py L611-7 et L615-21.",
+  "corrections": [
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 18,
+    "ancien": "par la commission prévue à l'article L. 615-21 du code de la propriété intellectuelle ;",
+    "nouveau": "par le tribunal judiciaire ;"
+   },
+   {
+    "code": "code_recherche_minimal",
+    "partie": "L",
+    "article": 15,
+    "ancien": "de l'article L. 611-7 du code de la propriété intellectuelle,",
+    "nouveau": "de l'article 19 du Code de la propriété intellectuelle minimal,"
+   },
+   {
+    "code": "code_pi_minimal",
+    "partie": "L",
+    "article": 57,
+    "ancien": "Les renvois faits par le code de commerce, le code des douanes, le code de la santé publique et le code de procédure civile à des dispositions",
+    "nouveau": "Les renvois faits par tout texte à des dispositions"
+   }
+  ],
+  "decision": "applique"
+ }
+]

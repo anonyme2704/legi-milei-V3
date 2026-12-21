@@ -1,7 +1,7 @@
 # Code général de la fonction publique (CGFP) minimal (V2.1 — 51 articles)
 
 > **Avant (LEGI)** : `4,239` articles · `298,423` mots  
-> **Après (Code minimal)** : **`51` articles** (`-98.8 %`) · **`2,819` mots** (`-99.06 %`)  
+> **Après (Code minimal)** : **`51` articles** (`-98.8 %`) · **`2,935` mots** (`-99.02 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`12/12` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 4, 6, 10, 11, 13, 14, 15, 16 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
@@ -9,7 +9,7 @@
 
 ### Article 1 — Recentrage du statut de fonctionnaire sur les seules missions régaliennes *(`Constitution + Souplesse`)*
 
-Le statut de fonctionnaire titulaire est réservé exclusivement aux emplois participant directement à l'exercice des prérogatives régaliennes de souveraineté : police nationale, administration pénitentiaire, magistrature et greffes judiciaires, diplomatie, douanes, contrôle fiscal régalien et administration préfectorale (les militaires demeurant régis par le Code de la défense). Tous les autres emplois de l'État, des collectivités territoriales, des hôpitaux publics et des établissements publics sont pourvus, pour tout nouveau recrutement, par contrat de travail régi par le Code du travail minimal. Les enseignants-chercheurs, quel que soit leur mode de recrutement, bénéficient de la garantie d'indépendance dans l'exercice de leurs fonctions d'enseignement et de recherche ; leur évaluation et leur recrutement relèvent d'instances composées majoritairement de pairs. Le statut des magistrats de l'ordre judiciaire demeure régi par l'ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique.
+Le statut de fonctionnaire titulaire est réservé exclusivement aux emplois participant directement à l'exercice des prérogatives régaliennes de souveraineté : police nationale, administration pénitentiaire, magistrature et greffes judiciaires, juridictions administratives et financières, diplomatie, douanes, contrôle fiscal régalien, inspection du travail et administration préfectorale (les militaires demeurant régis par le Code de la défense). Tous les autres emplois de l'État, des collectivités territoriales, des hôpitaux publics et des établissements publics sont pourvus, pour tout nouveau recrutement, par contrat de travail régi par le Code du travail minimal. Les enseignants-chercheurs, quel que soit leur mode de recrutement, bénéficient de la garantie d'indépendance dans l'exercice de leurs fonctions d'enseignement et de recherche ; leur évaluation et leur recrutement relèvent d'instances composées majoritairement de pairs. Le statut des magistrats de l'ordre judiciaire demeure régi par l'ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique. Les membres des juridictions administratives et financières demeurent régis par leurs statuts particuliers et conservent leurs garanties d'indépendance et d'inamovibilité.
 
 - **Base** : Art. 34 Constitution ; Art. 6 DDHC
 
@@ -125,7 +125,7 @@ Tout gestionnaire public qui commet une faute grave causant un préjudice financ
 
 ### Article 20 — Contrôle déontologique allégé du pantouflage *(`Souplesse libérale`)*
 
-Seuls les anciens dirigeants et agents ayant exercé un pouvoir de contrôle, de régulation ou de passation de marchés sur une entreprise privée sont soumis à un délai de carence de trois ans, aligné sur l'article 432-13 du code pénal, avant d'y prendre un intérêt, contrôlé par la Haute Autorité pour la transparence de la vie publique. L'avis d'incompatibilité de la Haute Autorité lie l'administration ; sa méconnaissance entraîne la résiliation du contrat irrégulièrement conclu.
+Seuls les anciens dirigeants et agents ayant exercé un pouvoir de contrôle, de régulation ou de passation de marchés sur une entreprise privée sont soumis à un délai de carence de trois ans, sous les peines de l'article 65 du Code pénal minimal, avant d'y prendre un intérêt, contrôlé par la Haute Autorité pour la transparence de la vie publique. L'avis d'incompatibilité de la Haute Autorité lie l'administration ; sa méconnaissance entraîne la résiliation du contrat irrégulièrement conclu.
 
 - **Base** : Fin de la tutelle bureaucratique hors conflits réels
 
@@ -133,7 +133,7 @@ Seuls les anciens dirigeants et agents ayant exercé un pouvoir de contrôle, de
 
 ### Article 21 — Temps de travail au socle UE (Dir. 2003/88/CE) et abrogation des régimes infra-35h *(`UE + Souplesse`)*
 
-La durée du travail effectif des agents publics est fixée librement par chaque employeur public entre trente-cinq heures et quarante heures hebdomadaires dans le respect du plafond européen moyen de quarante-huit heures par semaine et du droit minimal à quatre semaines de congés annuels payés prévus par la directive 2003/88/CE. L'ensemble des régimes dérogatoires antérieurs à 2001 accordant une durée inférieure à 1 607 heures annuelles ou des jours de congés extralégaux non justifiés par une sujétion réelle est abrogé. Tout agent bénéficie d'un repos quotidien de onze heures consécutives, d'un repos hebdomadaire de vingt-quatre heures consécutives s'ajoutant au repos quotidien, et d'une pause dès que le temps de travail quotidien excède six heures. Le plafond de quarante-huit heures s'apprécie sur une période de référence n'excédant pas quatre mois. Constitue du temps de travail toute période durant laquelle l'agent est à la disposition de l'employeur et tenu de répondre dans un délai qui restreint significativement la libre gestion de son temps, au sens de la directive 2003/88/CE.
+La durée du travail effectif des agents publics est fixée librement par chaque employeur public entre trente-cinq heures et quarante heures hebdomadaires dans le respect du plafond européen moyen de quarante-huit heures par semaine et du droit minimal à quatre semaines de congés annuels payés prévus par la directive 2003/88/CE. L'ensemble des régimes dérogatoires antérieurs à 2001 accordant une durée inférieure à 1 607 heures annuelles ou des jours de congés extralégaux non justifiés par une sujétion réelle est abrogé. Tout agent bénéficie d'un repos quotidien de onze heures consécutives, d'un repos hebdomadaire de vingt-quatre heures consécutives s'ajoutant au repos quotidien, et d'une pause dès que le temps de travail quotidien excède six heures. Le plafond de quarante-huit heures s'apprécie sur une période de référence n'excédant pas quatre mois. Constitue du temps de travail toute période durant laquelle l'agent est à la disposition de l'employeur et tenu de répondre dans un délai qui restreint significativement la libre gestion de son temps, au sens de la directive 2003/88/CE. Dans les activités de garde, de surveillance, de soins et de continuité du service, l'employeur public peut déroger au repos quotidien et hebdomadaire sous réserve d'accorder des périodes équivalentes de repos compensateur, conformément à l'article 17 de la directive 2003/88/CE.
 
 - **Base** : Art. 6 & 7 dir. 2003/88/CE ; Abrogation de tous les régimes dérogatoires pré-2001
 
@@ -185,15 +185,15 @@ L'ensemble des primes catégorielles opaques, indemnités de résidence obsolèt
 
 - **Base** : Transparence des rémunérations publiques
 
-### Article 30 — Formation professionnelle libre et compte personnel de formation unifié *(`Souplesse libérale`)*
+### Article 30 — Formation professionnelle dans les conditions du droit commun *(`Souplesse libérale`)*
 
-Les agents publics bénéficient du compte personnel de formation (CPF) de droit commun utilisable auprès de tout organisme de formation public ou privé.
+Les agents publics accèdent à la formation professionnelle dans les mêmes conditions que les salariés, auprès de tout organisme de formation public ou privé.
 
 - **Base** : Droit commun CPF
 
 ### Article 31 — Alignement des retraites publiques sur le système universel *(`Constitution`)*
 
-Pour les périodes travaillées après l'entrée en vigueur du présent code, les agents publics cotisent et acquièrent leurs droits à retraite dans le système universel à deux étages (socle répartition + compte individuel de capitalisation) du Code de la sécurité sociale minimal.
+Pour les services accomplis à compter de la date de convergence prévue à l'article 45 du Code des pensions minimal, les agents publics cotisent et acquièrent leurs droits à retraite dans le système universel à deux étages (socle répartition + compte individuel de capitalisation) du Code de la sécurité sociale minimal.
 
 - **Base** : Art. 13 DDHC ; Cohérence Code de la sécurité sociale minimal
 
@@ -201,7 +201,7 @@ Pour les périodes travaillées après l'entrée en vigueur du présent code, le
 
 ### Article 32 — Licenciement effectif pour insuffisance professionnelle ou suppression de poste *(`Constitution + Souplesse`)*
 
-Tout agent contractuel peut être licencié pour insuffisance professionnelle, faute ou suppression de poste selon les règles simples du Code du travail minimal. Tout fonctionnaire titulaire faisant l'objet de deux évaluations annuelles insuffisantes malgré un accompagnement documenté ou dont l'emploi est supprimé sans reclassement sous six mois peut être licencié par décision motivée après procédure contradictoire, moyennant une indemnité de départ et l'ouverture des droits à l'assurance chômage. L'indemnité de départ est égale à l'indemnité légale de licenciement prévue par le code du travail, calculée sur la base du traitement brut des douze derniers mois et de la durée des services effectifs.
+Tout agent contractuel peut être licencié pour insuffisance professionnelle, faute ou suppression de poste selon les règles simples du Code du travail minimal. Tout fonctionnaire titulaire faisant l'objet de deux évaluations annuelles insuffisantes malgré un accompagnement documenté ou dont l'emploi est supprimé sans reclassement sous six mois peut être licencié par décision motivée après procédure contradictoire, moyennant une indemnité de départ et l'ouverture des droits à l'assurance chômage. L'indemnité de départ est égale à l'indemnité prévue, à défaut de stipulation contractuelle, par l'article 64 du Code du travail minimal, calculée sur la base du traitement brut des douze derniers mois et de la durée des services effectifs.
 
 - **Base** : Art. 16 DDHC (procédure contradictoire) ; Fin de l'inamovibilité non régalienne
 
@@ -213,7 +213,7 @@ L'employeur public et tout agent (titulaire ou contractuel) peuvent convenir lib
 
 ### Article 34 — Libre administration des collectivités territoriales (Art. 72 Const.) *(`Constitution + Souplesse`)*
 
-Conformément à l'article 72 de la Constitution, chaque collectivité territoriale recrute librement ses personnels sous contrat de droit commun, fixe leurs rémunérations et leur temps de travail dans les limites du présent code, et choisit librement d'externaliser au secteur privé toute mission non régalienne. En cas d'externalisation d'une activité à un opérateur privé, les contrats des agents affectés à cette activité sont transférés au repreneur avec maintien de leurs droits, dans les conditions de l'article L. 1224-1 du code du travail transposant la directive 2001/23/CE.
+Conformément à l'article 72 de la Constitution, chaque collectivité territoriale recrute librement ses personnels sous contrat de droit commun, fixe leurs rémunérations et leur temps de travail dans les limites du présent code, et choisit librement d'externaliser au secteur privé toute mission non régalienne. En cas d'externalisation d'une activité à un opérateur privé, les contrats des agents affectés à cette activité sont transférés au repreneur avec maintien de leurs droits, dans les conditions de l'article 56 du Code du travail minimal transposant la directive 2001/23/CE.
 
 - **Base** : Art. 72 Constitution ; Liberté RH locale
 
@@ -263,13 +263,13 @@ Les membres du gouvernement, parlementaires et exécutifs locaux ne peuvent empl
 
 ### Article 42 — Procédure disciplinaire rapide et contradictoire *(`Constitution`)*
 
-Tout manquement aux obligations professionnelles expose l'agent à une sanction proportionnée (avertissement, exclusion temporaire sans traitement, rétrogradation ou révocation/licenciement) prononcée par l'autorité employeur après communication du dossier et entretien contradictoire avec assistance d'un conseil, sans avis préalable obligatoire d'un conseil de discipline paritaire. Aucune procédure disciplinaire ne peut être engagée au-delà d'un délai de trois ans à compter de la connaissance par l'employeur de la réalité, de la nature et de l'ampleur des faits ; ce délai est interrompu par l'engagement de poursuites pénales.
+Tout manquement aux obligations professionnelles expose l'agent à une sanction proportionnée (avertissement, exclusion temporaire sans traitement, rétrogradation ou révocation/licenciement) prononcée par l'autorité employeur après communication du dossier et entretien contradictoire avec assistance d'un conseil, sans avis préalable obligatoire d'un conseil de discipline paritaire. Aucune procédure disciplinaire ne peut être engagée au-delà d'un délai de trois ans à compter de la connaissance par l'employeur de la réalité, de la nature et de l'ampleur des faits ; ce délai est interrompu par l'engagement de poursuites pénales. Pour les agents soumis au Code du travail minimal, les sanctions, la procédure et le délai sont ceux de l'article 33 de ce code.
 
 - **Base** : Art. 16 DDHC (droits de la défense)
 
 ### Article 43 — Droit au recours juridictionnel effectif *(`Constitution`)*
 
-Les litiges individuels des agents contractuels relèvent du conseil de prud'hommes dans les conditions du Code du travail minimal ; les litiges des fonctionnaires statutaires relèvent du juge administratif dans un délai de recours de deux mois.
+Les litiges individuels des agents contractuels relèvent de la juridiction du travail compétente en application du Code du travail minimal ; les litiges des fonctionnaires statutaires relèvent du juge administratif dans un délai de recours de deux mois.
 
 - **Base** : Art. 16 DDHC ; Unification du contentieux
 
@@ -317,6 +317,6 @@ Le présent code entre en vigueur le premier jour du septième mois suivant sa p
 
 ### Article 51 — Régime transitoire des fonctionnaires titulaires *(`Constitution`)*
 
-I. Les fonctionnaires titulaires à la date d'entrée en vigueur du présent code demeurent régis, pour les positions statutaires, les congés, la mobilité, le reclassement et la discipline, par les dispositions du code général de la fonction publique et de leurs statuts particuliers dans leur rédaction antérieure, en tant qu'elles ne sont pas contraires aux articles 21 à 23, 32 et 42. II. Les droits à pension acquis avant cette date restent liquidés selon le code des pensions civiles et militaires de retraite et les règles de la CNRACL, dont les régimes sont maintenus en extinction. L'article 31 ne s'applique qu'aux périodes postérieures. III. Un décret en Conseil d'État fixe, dans un délai de six mois, la classification par métiers et niveaux prévue à l'article 3 et les équivalences avec les corps et grades antérieurs. IV. Le recours subrogatoire des personnes publiques contre le tiers responsable en cas d'accident, de décès, d'infirmité ou d'atteinte causé à leurs agents demeure expressément régi par les dispositions de l'ordonnance n° 59-76 du 7 janvier 1959 et des anciens articles L. 825-1 à L. 825-8 du code général de la fonction publique, y compris pour les instances en cours à la date d'entrée en vigueur du présent code.
+I. Les fonctionnaires titulaires à la date d'entrée en vigueur du présent code demeurent régis, pour les positions statutaires, les congés, la mobilité, le reclassement et la discipline, par les dispositions du code général de la fonction publique et de leurs statuts particuliers dans leur rédaction antérieure, en tant qu'elles ne sont pas contraires aux articles 21 à 23, 32 et 42. II. Les droits à pension acquis avant la date de convergence mentionnée à l'article 31 restent liquidés selon le code des pensions civiles et militaires de retraite et les règles de la CNRACL, dont les régimes sont maintenus en extinction. L'article 31 ne s'applique qu'aux périodes postérieures. III. Un décret en Conseil d'État fixe, dans un délai de six mois, la classification par métiers et niveaux prévue à l'article 3 et les équivalences avec les corps et grades antérieurs. IV. Le recours subrogatoire des personnes publiques contre le tiers responsable en cas d'accident, de décès, d'infirmité ou d'atteinte causé à leurs agents demeure expressément régi par les dispositions de l'ordonnance n° 59-76 du 7 janvier 1959 et des anciens articles L. 825-1 à L. 825-8 du code général de la fonction publique, y compris pour les instances en cours à la date d'entrée en vigueur du présent code.
 
 - **Base** : Sécurité juridique ; Survie du régime de gestion et des pensions des titulaires

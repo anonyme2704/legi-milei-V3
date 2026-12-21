@@ -1,6 +1,6 @@
 # CG3P minimal (V3.0 — 46 articles)
 
-- **Remplace** : 1,127 articles (107,423 mots) → **46 articles (2,220 mots)** (`-95.92 %`).
+- **Remplace** : 1,127 articles (107,423 mots) → **46 articles (2,335 mots)** (`-95.92 %`).
 
 ## Livre I — Inventaire open data, domaine public recentré et cession des biens vacants
 
@@ -99,12 +99,12 @@ La résiliation avant terme pour motif d'intérêt général d'une concession, d
 ### Article 19 — Simplification des terrasses commerciales et marchés de plein air
 *Souplesse libérale · Soutien aux restaurateurs, cafés et commerçants locaux*
 
-L'autorisation d'installer une terrasse commerciale ou un étal sur la voirie est délivrée par le maire en quinze jours (silence = accord) selon un règlement local simple et transparent. Le silence ne vaut pas accord dans les sites patrimoniaux remarquables, les abords des monuments historiques et les espaces protégés, ni lorsque l'occupation compromet la sécurité de la circulation. Tout refus est motivé. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance.
+L'autorisation d'installer une terrasse commerciale ou un étal sur la voirie est délivrée par le maire en quinze jours (silence = accord) selon un règlement local simple et transparent. Le silence ne vaut pas accord dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits, ni lorsque l'occupation compromet la sécurité de la circulation. Tout refus est motivé. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance.
 
 ### Article 20 — Délai maximal de trente jours pour les permissions de voirie (réseaux fibre/énergie)
 *Plancher UE + Souplesse · Cohérence GIA 2024/1309 et CPCE minimal*
 
-Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'énergie ou de bornes de recharge sont accordées dans un délai maximal de trente jours (silence = accord), dans le respect du règlement (UE) 2024/1309 ; tout refus est motivé et notifié dans ce délai. Le silence ne vaut pas accord dans les sites patrimoniaux remarquables, les abords des monuments historiques et les espaces protégés, ni lorsque l'occupation compromet la sécurité de la circulation. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance.
+Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'énergie ou de bornes de recharge sont accordées dans un délai maximal de trente jours (silence = accord), dans le respect du règlement (UE) 2024/1309 ; tout refus est motivé et notifié dans ce délai. Le silence ne vaut pas accord dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits, ni lorsque l'occupation compromet la sécurité de la circulation. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance. Sur le domaine public routier, le silence vaut également rejet dans les cas prévus à l'article 7 du Code de la voirie routière minimal.
 
 ### Article 21 — Liberté d'accès gratuit du public au littoral et aux chemins ruraux
 *Ordre public minimal · Préservation du passage piéton sur le rivage de la mer*
@@ -124,12 +124,12 @@ L'exploitation économique d'un bien public est soumise aux mêmes obligations f
 ### Article 24 — Protection efficace contre les occupations illicites (squats) du domaine public et privé
 *Ordre public minimal · Expulsion rapide en 48 heures : juge administratif (domaine public) / juge judiciaire (domaine privé)*
 
-Toute occupation sans droit ni titre d'un bien du domaine public ou privé d'une personne publique fait l'objet d'une évacuation rapide exécutée dans les quarante-huit heures suivant la mise en demeure, sous contrôle du juge des référés. Le juge administratif des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine public ; le juge judiciaire des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine privé.
+Toute occupation sans droit ni titre d'un bien du domaine public ou privé d'une personne publique fait l'objet d'une évacuation rapide exécutée dans les quarante-huit heures suivant la mise en demeure, sous contrôle du juge des référés. Le juge administratif des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine public, sous réserve de l'article 41 du Code de la voirie routière minimal pour le domaine public routier ; le juge judiciaire des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine privé.
 
 ### Article 25 — Simplification des contraventions de grande voirie
 *Constitution · Art. 8 DDHC ; Réparation du préjudice réel sans amende disproportionnée*
 
-Les dégradations volontaires ou négligences graves portant atteinte à l'intégrité du domaine public donnent lieu à réparation intégrale du coût des travaux et à une sanction proportionnée.
+Les dégradations volontaires ou négligences graves portant atteinte à l'intégrité du domaine public constituent des contraventions de grande voirie, constatées par les officiers et agents de police judiciaire et les agents assermentés du gestionnaire et poursuivies devant le tribunal administratif par le préfet ou l'autorité gestionnaire. Elles donnent lieu à réparation intégrale du coût des travaux et à une amende proportionnée, dont le montant ne peut excéder celui prévu pour les contraventions de la cinquième classe.
 
 ## Livre III — Gouvernance, outre-mer et débureaucratisation
 
@@ -171,7 +171,7 @@ Relèvent de la juridiction administrative les litiges relatifs aux autorisation
 ### Article 33 — Insaisissabilité des biens publics et exécution des décisions de justice
 *Constitution · Continuité des services publics et exécution des jugements (loi n° 80-539)*
 
-Les biens des personnes publiques sont insaisissables. Lorsqu'une décision juridictionnelle passée en force de chose jugée condamne une personne publique au paiement d'une somme d'argent, celle-ci est ordonnancée dans un délai de deux mois. À défaut, et si les crédits sont insuffisants, l'autorité de tutelle ou le représentant de l'État procède au mandatement d'office ou à l'inscription d'office des crédits nécessaires.
+Les biens des personnes publiques sont insaisissables. Lorsqu'une décision juridictionnelle passée en force de chose jugée condamne une personne publique au paiement d'une somme d'argent, celle-ci est payée dans un délai de trente jours. À défaut, et si les crédits sont insuffisants, l'autorité de tutelle ou le représentant de l'État procède au mandatement d'office ou à l'inscription d'office des crédits nécessaires.
 
 ### Article 34 — Publicité foncière et sécurité des actes notariés et administratifs
 *Constitution · Sécurité des titres de propriété vendus par les personnes publiques*
@@ -213,7 +213,7 @@ Aucun décret ni arrêté ne peut ajouter de formalité de mise en concurrence o
 ### Article 41 — Dépénalisation des manquements formels et sanctions pénales définies
 *Constitution · Art. 8 DDHC ; Légalité des délits et des peines*
 
-Les manquements aux obligations déclaratives, de publicité ou de forme prévues par le présent code, sans atteinte matérielle au domaine, sont punis d'une amende administrative d'un montant maximal de 1 500 euros. Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait de détruire volontairement un bien du domaine public. Encourt les mêmes peines le fait, commis en bande organisée au sens de l'article 132-71 du code pénal, de l'occuper sans titre ou de percevoir une contrepartie pour cette occupation.
+Les manquements aux obligations déclaratives, de publicité ou de forme prévues par le présent code, sans atteinte matérielle au domaine, sont punis d'une amende administrative d'un montant maximal de 1 500 euros. La destruction volontaire d'un bien du domaine public est punie des peines prévues à l'article 50 du Code pénal minimal. Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait, commis en bande organisée au sens de l'article 81 du Code pénal minimal, de l'occuper sans titre ou de percevoir une contrepartie pour cette occupation.
 
 ### Article 42 — Cohérence avec le Code de la commande publique minimal et le Code du patrimoine minimal
 *Constitution · Sécurité juridique*

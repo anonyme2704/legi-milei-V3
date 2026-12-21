@@ -1,7 +1,7 @@
 # Code des transports minimal (V2.1 — 63 articles)
 
 > **Avant (LEGI)** : `9,178` articles · `1,050,370` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.31 %`) · **`3,900` mots** (`-99.63 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-99.31 %`) · **`4,163` mots** (`-99.6 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 14, 16, 17 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
@@ -33,7 +33,7 @@ Tout monopole légal d'exploitation des réseaux de transport urbain, suburbain 
 
 ### Article 5 — Service minimum garanti en heures de pointe (conciliation constitutionnelle) *(`Constitution`)*
 
-Dans les services publics de transport terrestre et aérien de voyageurs, l'exercice du droit de grève est concilié avec la continuité du service public et la liberté d'aller et venir par une déclaration individuelle obligatoire de participation au moins quarante-huit heures à l'avance. L'opérateur organise un plan de transport adapté garantissant au minimum 50 % du trafic aux heures de pointe ; en cas d'insuffisance, des réquisitions strictement proportionnées aux postes indispensables à la sécurité et au service minimum peuvent être prononcées sous contrôle du juge des référés. Est passible d'une sanction disciplinaire, à l'exclusion de toute sanction pécuniaire, le salarié qui n'a pas informé son employeur de son intention de participer à la grève dans le délai prévu au premier alinéa.
+Dans les services publics de transport terrestre et aérien de voyageurs, l'exercice du droit de grève est concilié avec la continuité du service public et la liberté d'aller et venir par une déclaration individuelle obligatoire de participation au moins quarante-huit heures à l'avance. L'opérateur organise un plan de transport adapté garantissant au minimum 50 % du trafic aux heures de pointe ; en cas d'insuffisance, des réquisitions strictement proportionnées aux postes indispensables à la sécurité et au service minimum peuvent être prononcées, par arrêté motivé, par le préfet de département ou, pour la navigation aérienne et les services excédant le département, par le ministre chargé des transports, sous le contrôle du juge des référés. Est passible d'une sanction disciplinaire, à l'exclusion de toute sanction pécuniaire, le salarié qui n'a pas informé son employeur de son intention de participer à la grève dans le délai prévu au premier alinéa.
 
 - **Base** : Principe constitutionnel de continuité du service public (CC 79-105 DC & 2007-556 DC) ; Préambule 1946
 
@@ -131,7 +131,7 @@ Les régions peuvent librement reprendre la gestion, concéder à un opérateur 
 
 ### Article 21 — Droit commun du travail dans le secteur ferroviaire *(`Souplesse libérale`)*
 
-Les personnels des entreprises ferroviaires et du gestionnaire d'infrastructure relèvent exclusivement du Code du travail minimal et des contrats librement négociés, sans régime statutaire réglementaire dérogatoire pour les recrutements intervenant après l'entrée en vigueur du présent code. Les litiges individuels relatifs au contrat d'engagement, à la rémunération et à la rupture du contrat de travail des gens de mer et marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006), devant le conseil de prud'hommes ou le tribunal judiciaire compétent.
+Les personnels des entreprises ferroviaires et du gestionnaire d'infrastructure relèvent exclusivement du Code du travail minimal et des contrats librement négociés, sans régime statutaire réglementaire dérogatoire pour les recrutements intervenant après l'entrée en vigueur du présent code. Les litiges individuels relatifs au contrat d'engagement, à la rémunération et à la rupture du contrat de travail des gens de mer et marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006), devant la juridiction du travail compétente.
 
 - **Base** : Fin des décrets statutaires ferroviaires dérogatoires ; Renvoi Code du travail minimal
 
@@ -157,7 +157,7 @@ L'exploitation des services de fret ferroviaire et le raccordement des embranche
 
 ### Article 25 — Libéralisation intégrale des taxis et VTC (statut unique) *(`Souplesse libérale`)*
 
-La distinction réglementaire entre taxi et voiture de transport avec chauffeur (VTC), le contingentement des autorisations de stationnement (licences ADS), le monopole de la maraude, les quotas locaux et les délais d'attente imposés sont abrogés. L'activité de transport particulier de personnes est libre sur simple enregistrement électronique justifiant du permis de conduire B, d'une assurance responsabilité civile professionnelle, d'un contrôle technique à jour et d'un bulletin n° 2 du casier judiciaire vierge d'infractions incompatibles.
+La distinction réglementaire entre taxi et voiture de transport avec chauffeur (VTC), le contingentement des autorisations de stationnement (licences ADS), le monopole de la maraude, les quotas locaux et les délais d'attente imposés sont abrogés. L'activité de transport particulier de personnes est libre sur simple enregistrement électronique justifiant du permis de conduire B, d'une assurance responsabilité civile professionnelle, d'un contrôle technique à jour et d'un bulletin n° 2 du casier judiciaire vierge d'infractions incompatibles. L'enregistrement est effectué auprès du préfet de département. Sont incompatibles les condamnations à une peine d'emprisonnement pour crime, atteinte aux personnes, trafic de stupéfiants, vol, escroquerie ou délit routier. Le préfet retire l'enregistrement, après procédure contradictoire, lorsque l'une des conditions cesse d'être remplie ; en cas de danger pour les passagers, il peut le suspendre immédiatement pour trois mois au plus.
 
 - **Base** : Art. 4 DDHC ; Abrogation du numerus clausus ADS, de la maraude réservée et des quotas
 
@@ -169,7 +169,7 @@ Les tarifs des courses de transport particulier de personnes sont librement fix�
 
 ### Article 27 — Accompagnement patrimonial transitoire des licences de taxi acquises à titre onéreux *(`Constitution`)*
 
-Les titulaires d'une autorisation de stationnement délivrée avant le 1er octobre 2014 et acquise à titre onéreux perçoivent une indemnité égale au prix d'acquisition, diminué d'un quinzième par année d'exploitation écoulée, dans la limite d'un plafond fixé par la loi de finances. L'article 25 n'entre en vigueur qu'après la promulgation de cette loi de finances.
+Les titulaires d'une autorisation de stationnement délivrée avant le 1er octobre 2014 et acquise à titre onéreux perçoivent une indemnité égale au prix d'acquisition, diminué d'un quinzième par année d'exploitation écoulée, dans la limite d'un plafond fixé par la loi de finances. L'article 25 n'entre en vigueur qu'après la promulgation de cette loi de finances. Jusqu'à cette entrée en vigueur, les dispositions antérieures relatives aux taxis, aux voitures de transport avec chauffeur et au transport public particulier de personnes demeurent applicables.
 
 - **Base** : Art. 17 DDHC (sécurité patrimoniale)
 
@@ -217,7 +217,7 @@ La construction, l'exploitation et la tarification des infrastructures autorouti
 
 ### Article 35 — Circulation et déploiement des véhicules autonomes *(`UE + Souplesse`)*
 
-Tout véhicule à délégation de conduite homologué selon les normes techniques de l'Union européenne ou de la CEE-ONU peut circuler librement sur les voies ouvertes à la circulation publique, la responsabilité civile du fabricant ou de l'exploitant du système automatisé s'appliquant pendant l'activation du mode autonome. Ces dispositions s'appliquent sans préjudice de la loi n° 85-677 du 5 juillet 1985 et de l'obligation d'assurance prévue à l'article L. 211-1 du code des assurances. Les données des enregistreurs prévus par le règlement (UE) 2019/2144 sont communiquées sur demande aux organismes d'enquête et à l'autorité judiciaire.
+Tout véhicule à délégation de conduite homologué selon les normes techniques de l'Union européenne ou de la CEE-ONU peut circuler librement sur les voies ouvertes à la circulation publique, la responsabilité civile du fabricant ou de l'exploitant du système automatisé s'appliquant pendant l'activation du mode autonome. Ces dispositions s'appliquent sans préjudice de la loi n° 85-677 du 5 juillet 1985 et de l'obligation d'assurance prévue à l'article 16 du Code des assurances minimal. Les données des enregistreurs prévus par le règlement (UE) 2019/2144 sont communiquées sur demande aux organismes d'enquête et à l'autorité judiciaire.
 
 - **Base** : Règlement (UE) 2019/2144 ; Innovation mobilités
 
@@ -327,7 +327,7 @@ I. Les manquements aux obligations d'accès non discriminatoire ou de transparen
 
 II. Le fait d'exercer l'activité mentionnée à l'article 25 sans enregistrement, ou au moyen d'un enregistrement obtenu par fraude, est puni d'un an d'emprisonnement et de 15 000 € d'amende. Est puni d'un an d'emprisonnement et de 30 000 € d'amende le fait de falsifier, détériorer ou manipuler un tachygraphe, d'utiliser frauduleusement une carte de conducteur ou de commettre une infraction grave aux temps de conduite et de repos fixés par les règlements (CE) n° 561/2006 et (UE) n° 165/2014.
 
-III. Les infractions pénales du code abrogé à l'article 59 sont abrogées, à l'exception de celles maintenues par le II de cet article.
+III. Les infractions pénales du code abrogé à l'article 59 sont abrogées, à l'exception de celles que maintient le II de l'article 59.
 
 - **Base** : Art. 8 DDHC (nécessité et proportionnalité des peines)
 
@@ -372,10 +372,11 @@ Les commissions nationales et locales consultatives des transports, comités de 
 I. Le code des transports, dans ses parties législative et réglementaire, soit l'ensemble de ses 9 178 articles, est abrogé à la date d'entrée en vigueur du présent code, ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve du II et de l'article 63.
 
 II. Demeurent en vigueur jusqu'à l'entrée en vigueur de la loi qui les remplace :
-- 1° les dispositions instituant et organisant l'Autorité de régulation des transports, l'Établissement public de sécurité ferroviaire, la société SNCF et ses filiales, Voies navigables de France et Île-de-France Mobilités ;
+- 1° les dispositions instituant et organisant l'Autorité de régulation des transports, l'Établissement public de sécurité ferroviaire, la société SNCF et ses filiales, Voies navigables de France, Île-de-France Mobilités, la Régie autonome des transports parisiens, les grands ports maritimes et la société Aéroports de Paris, ainsi que la police des ports maritimes ;
 - 2° les dispositions relatives à la police des transports, notamment la répression de la fraude et les pouvoirs des agents assermentés, dont ceux de la SUGE et du GPSR ;
 - 3° les délits relatifs à la sécurité des transports, notamment l'alcoolémie des conducteurs de trains et la sûreté aéroportuaire ;
-- 4° les infractions pénales maintenues par le II de l'article 52.
+- 4° les dispositions pénales nécessaires à l'application des 1° à 3° ;
+- 5° les sanctions administratives et pénales de la sixième partie relatives à l'aviation civile et le titre III du livre V de la cinquième partie, relatif à la discipline à bord, à l'autorité du capitaine, aux infractions maritimes et aux tribunaux maritimes.
 
 III. Les pensions de retraite et régimes de protection sociale spécifiques des marins relèvent exclusivement du Code unique des pensions publiques, militaires et marins minimal ; les litiges individuels de travail des marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006) conformément à l'article 21.
 
@@ -393,7 +394,9 @@ I. Pour l'application des actes de l'Union européenne mentionnés au présent c
 - 1° l'Établissement public de sécurité ferroviaire est l'autorité nationale de sécurité au sens de la directive (UE) 2016/798 et l'autorité compétente au sens de la directive 2007/59/CE ;
 - 2° l'Autorité de régulation des transports est l'organisme de contrôle au sens de l'article 55 de la directive 2012/34/UE et l'autorité de supervision indépendante au sens de la directive 2009/12/CE ;
 - 3° le ministre chargé des transports délivre les licences d'entreprise ferroviaire et les autorisations d'exercer la profession de transporteur routier ;
-- 4° le Bureau d'enquêtes et d'analyses pour la sécurité de l'aviation civile, le Bureau d'enquêtes sur les accidents de transport terrestre et le Bureau d'enquêtes sur les événements de mer sont les organismes d'enquête au sens du règlement (UE) n° 996/2010, de la directive (UE) 2016/798 et de la directive 2009/18/CE. Ils bénéficient des garanties d'indépendance, d'accès aux preuves et de protection des enregistrements et déclarations prévues par ces actes. La communication d'éléments à l'autorité judiciaire n'intervient que dans les conditions qu'ils fixent.
+- 4° le Bureau d'enquêtes et d'analyses pour la sécurité de l'aviation civile, le Bureau d'enquêtes sur les accidents de transport terrestre et le Bureau d'enquêtes sur les événements de mer sont les organismes d'enquête au sens du règlement (UE) n° 996/2010, de la directive (UE) 2016/798 et de la directive 2009/18/CE. Ils bénéficient des garanties d'indépendance, d'accès aux preuves et de protection des enregistrements et déclarations prévues par ces actes. La communication d'éléments à l'autorité judiciaire n'intervient que dans les conditions qu'ils fixent ;
+- 5° le ministre chargé des transports, par la direction générale de l'aviation civile, est l'autorité compétente au sens des règlements (UE) 2018/1139, (CE) n° 1008/2008 et (CE) n° 300/2008 ;
+- 6° le ministre chargé de la mer est l'autorité compétente au sens de la directive 2009/16/CE et l'administration de l'État du pavillon au sens des conventions internationales. Nul ne peut servir comme marin ni armer un navire sans les titres, l'aptitude médicale, l'effectif et les certificats exigés par ces conventions et le droit de l'Union.
 
 II. Un décret désigne les organismes chargés de l'application des règlements relatifs aux droits des passagers. Les manquements à ces règlements sont passibles d'une amende administrative de 7 500 € par manquement, portée à 15 000 € en cas de réitération dans un délai d'un an. L'amende est prononcée après procédure contradictoire et est susceptible d'un recours de pleine juridiction.
 

@@ -1,6 +1,6 @@
 # Code pénal minimal (V3.1 — 84 articles)
 
-- **Remplace** : 1,213 articles (120,180 mots) → **84 articles (4,589 mots)** (`-93.08 %`).
+- **Remplace** : 1,213 articles (120,180 mots) → **84 articles (6,313 mots)** (`-93.08 %`).
 
 ## Livre I — Principes, responsabilité pénale et échelle des peines
 
@@ -22,7 +22,7 @@ Les infractions pénales sont classées suivant leur gravité en crimes, délits
 ### Article 4 — Application territoriale et compétence extraterritoriale
 *Ordre public minimal · Territoire de la République, victimes françaises et crimes graves*
 
-La loi pénale française s'applique à toute infraction commise sur le territoire de la République ainsi qu'aux crimes et délits graves commis à l'étranger par un Français ou contre une victime française.
+La loi pénale française s'applique à toute infraction commise sur le territoire de la République ainsi qu'aux crimes et délits graves commis à l'étranger par un Français ou contre une victime française. Elle s'applique également, lorsque l'auteur se trouve en France et n'est ni extradé ni remis, aux infractions pour lesquelles une convention internationale ou un acte de l'Union européenne donne compétence aux juridictions françaises, ainsi qu'à celles des articles 21, 26 et 71.
 
 ### Article 5 — Élément intentionnel et responsabilité personnelle
 *Constitution · Art. 8 & 9 DDHC ; Nul n'est responsable pénalement que de son propre fait*
@@ -32,12 +32,12 @@ Nul n'est responsable pénalement que de son propre fait. Il n'y a point de crim
 ### Article 6 — Tentative et complicité
 *Ordre public minimal · Répression identique de l'auteur, du tentateur et du complice*
 
-Est puni comme auteur celui qui tente de commettre un crime ou un délit prévu par la loi, ainsi que le complice qui sciemment en facilite la préparation, la consommation ou en provoque la commission.
+Est puni comme auteur celui qui tente de commettre un crime ou un délit prévu par la loi, ainsi que le complice qui sciemment en facilite la préparation, la consommation ou en provoque la commission. La tentative est constituée dès lors que, manifestée par un commencement d'exécution, elle n'a été suspendue ou n'a manqué son effet qu'en raison de circonstances indépendantes de la volonté de son auteur. Est exempte de peine la personne qui, ayant averti l'autorité administrative ou judiciaire, a permis d'éviter la réalisation de l'infraction tentée ou préparée. La peine privative de liberté encourue est réduite de moitié lorsque l'auteur ou le complice, en avertissant l'autorité administrative ou judiciaire, a permis de faire cesser l'infraction, d'en éviter les dommages ou d'en identifier les autres auteurs ou complices.
 
 ### Article 7 — Responsabilité pénale des personnes morales
 *Ordre public minimal · Amendes jusqu'au quintuple et confiscation pour infractions commises pour leur compte*
 
-Les personnes morales, à l'exclusion de l'État, sont pénalement responsables des infractions commises pour leur compte par leurs organes ou représentants, avec amende portée au quintuple. Lorsqu'aucune amende n'est prévue pour les personnes physiques, l'amende encourue par la personne morale est de 1 000 000 € pour un crime et de 500 000 € pour un délit. Pour les infractions des articles 51, 57 et 83, le maximum est porté, s'il est plus élevé, à 5 % du chiffre d'affaires mondial.
+Les personnes morales, à l'exclusion de l'État, sont pénalement responsables des infractions commises pour leur compte par leurs organes ou représentants, avec amende portée au quintuple. Lorsqu'aucune amende n'est prévue pour les personnes physiques, l'amende encourue par la personne morale est de 1 000 000 € pour un crime et de 500 000 € pour un délit. Pour les infractions des articles 51, 57, 58, 72 et 83, le maximum est porté, s'il est plus élevé, à 5 % du chiffre d'affaires mondial.
 
 ### Article 8 — Trouble mental et exclusion de l'intoxication volontaire
 *Ordre public minimal · L'ivresse ou la drogue volontaire n'exonère jamais le criminel*
@@ -52,7 +52,7 @@ N'est pas pénalement responsable la personne qui, devant une atteinte injustifi
 ### Article 10 — État de nécessité et contrainte irrésistible
 *Ordre public minimal · Causes objectives d'irresponsabilité*
 
-N'est pas pénalement responsable la personne qui agit sous l'empire d'une force irrésistible ou accomplit un acte nécessaire et proportionné pour sauvegarder une personne ou un bien d'un danger actuel ou imminent.
+N'est pas pénalement responsable la personne qui agit sous l'empire d'une force irrésistible ou accomplit un acte nécessaire et proportionné pour sauvegarder une personne ou un bien d'un danger actuel ou imminent. N'est pas non plus pénalement responsable la personne qui accomplit un acte prescrit ou autorisé par la loi ou le règlement, ou commandé par l'autorité légitime, sauf si cet acte est manifestement illégal.
 
 ### Article 11 — Échelle des peines criminelles (Art. 66-1 Const. respecté)
 *Constitution · Abolition constitutionnelle de la peine de mort ; Perpétuité incompressible pour crimes atroces*
@@ -62,7 +62,7 @@ Les peines criminelles sont la réclusion ou détention criminelle à perpétuit
 ### Article 12 — Échelle des peines délictuelles et contraventionnelles
 *Constitution · Lisibilité maximale des peines*
 
-Les peines délictuelles comportent l'emprisonnement jusqu'à dix ans, l'amende, le travail d'intérêt général, les jours-amendes et la confiscation ; les contraventions sont punies d'amendes de 1re à 5e classe jusqu'à 1 500 €, portés à 3 000 € en cas de récidive lorsque le règlement le prévoit. Lorsqu'elle est encourue à titre de peine complémentaire, la peine d'inéligibilité ne peut excéder dix ans en cas de condamnation pour crime et cinq ans en cas de condamnation pour délit, conformément à l'article 8 de la DDHC.
+Les peines délictuelles comportent l'emprisonnement jusqu'à dix ans, l'amende, le travail d'intérêt général, les jours-amendes et la confiscation ; les contraventions sont punies d'amendes de 1re à 5e classe jusqu'à 1 500 €, portés à 3 000 € en cas de récidive lorsque le règlement le prévoit. Lorsqu'elle est encourue à titre de peine complémentaire, la peine d'inéligibilité ne peut excéder dix ans en cas de condamnation pour crime et cinq ans en cas de condamnation pour délit, conformément à l'article 8 de la DDHC. Les jours-amendes sont prononcés pour trois cent soixante jours au plus et 1 000 euros par jour au plus, selon les ressources du condamné ; le travail d'intérêt général pour vingt à quatre cents heures, sauf refus du prévenu. Pour tout crime ou délit puni d'emprisonnement, la juridiction peut prononcer, à titre principal ou complémentaire et en rapport avec l'infraction, pour cinq ans au plus en matière délictuelle et dix ans au plus en matière criminelle : la privation des droits civiques, civils et de famille ; l'interdiction d'exercer une fonction publique ou l'activité à l'occasion de laquelle l'infraction a été commise ; l'interdiction de détenir une arme ; l'interdiction de paraître en certains lieux ou de rencontrer certaines personnes ; la suspension ou l'annulation du permis de conduire. En cas d'infraction sexuelle commise sur un mineur, elle prononce, sauf décision spécialement motivée, l'interdiction, définitive ou pour dix ans au plus, d'exercer une activité impliquant un contact habituel avec des mineurs.
 
 ### Article 13 — Confiscation systématique des avoirs criminels et interdiction du territoire
 *Ordre public minimal · Frapper les délinquants au portefeuille et éloigner les criminels étrangers*
@@ -77,12 +77,12 @@ En cas de récidive légale de crime, de délit violent ou de trafic de stupéfi
 ### Article 15 — Exécution immédiate et intégrale des peines prononcées (fin des aménagements automatiques)
 *Souplesse libérale · Fin du seuil d'impunité des peines courtes (< 6 mois / 1 an) et des remises automatiques*
 
-La peine d'emprisonnement ferme est mise à exécution sans aménagement automatique ab initio. La juridiction de jugement peut toutefois, par décision motivée, aménager la peine inférieure ou égale à un an. Le juge de l'application des peines peut accorder des réductions de peine dans la limite de trois mois par année d'incarcération, au regard de la conduite du condamné et de ses efforts d'indemnisation des victimes, appréciés selon ses ressources. La libération conditionnelle demeure régie par le Code pénitentiaire.
+La peine d'emprisonnement ferme est mise à exécution sans aménagement automatique ab initio. La juridiction de jugement peut toutefois, par décision motivée, aménager la peine inférieure ou égale à un an. Le juge de l'application des peines peut accorder des réductions de peine dans les conditions et limites de l'article 27 du Code pénitentiaire minimal ; les efforts d'indemnisation des victimes sont appréciés selon les ressources du condamné. La libération conditionnelle demeure régie par le Code pénitentiaire.
 
 ### Article 16 — Cumul réel des peines et révocation automatique du sursis
 *Ordre public minimal · Fin de la confusion systématique des peines encourageant la multi-délinquance*
 
-Les peines prononcées pour des infractions en concours s'exécutent cumulativement dans la limite du maximum légal le plus élevé majoré de moitié, sauf confusion totale ou partielle ordonnée par décision motivée. Toute condamnation à une peine privative de liberté sans sursis pour un crime ou un délit commis pendant le délai d'épreuve emporte révocation du sursis antérieur, sauf décision contraire spécialement motivée.
+Les peines prononcées pour des infractions en concours s'exécutent cumulativement dans la limite du maximum légal le plus élevé majoré de moitié, sauf confusion totale ou partielle ordonnée par décision motivée. Toute condamnation à une peine privative de liberté sans sursis pour un crime ou un délit commis pendant le délai d'épreuve emporte révocation du sursis antérieur, sauf décision contraire spécialement motivée. La juridiction peut assortir du sursis toute peine d'emprisonnement de cinq ans au plus prononcée contre une personne non condamnée à une peine privative de liberté dans les cinq années précédant les faits ; le délai d'épreuve est de cinq ans. Elle peut aussi prononcer, sans cette condition d'antécédents, un sursis probatoire comportant des obligations et interdictions déterminées, pendant un à trois ans, ou cinq ans au plus en cas de récidive. La condamnation est réputée non avenue si le sursis n'a pas été révoqué au terme du délai.
 
 ### Article 17 — Circonstances aggravantes générales claires
 *Ordre public minimal · Bande organisée, arme, vulnérabilité, dépositaire de l'autorité publique, mobile haineux*
@@ -97,7 +97,7 @@ Le produit des confiscations est affecté, par l'organisme public de gestion des
 ### Article 19 — Prescription de l'action publique et des peines
 *Constitution · Imprescriptibilité crimes contre l'humanité ; 20 ans crimes ; 6 ans délits ; report à la majorité pour mineurs*
 
-Les crimes contre l'humanité sont imprescriptibles. L'action publique se prescrit par vingt ans pour les crimes (trente ans pour terrorisme et crimes sexuels sur mineurs, à compter de la majorité de la victime), six ans pour les délits et un an pour les contraventions.
+Les crimes contre l'humanité et les crimes de guerre sont imprescriptibles. L'action publique se prescrit par vingt ans pour les crimes (trente ans pour terrorisme et crimes sexuels sur mineurs, à compter de la majorité de la victime), six ans pour les délits et un an pour les contraventions. Par dérogation à l'article 82, les délits de nature sexuelle commis sur un mineur se prescrivent par dix ans à compter de la majorité de la victime.
 
 ### Article 20 — Droit à la réhabilitation après exécution complète et probité durable
 *Constitution · Réinsertion loyale des personnes ayant payé leur dette à la société*
@@ -129,7 +129,7 @@ Le fait d'attenter à la vie d'autrui par l'emploi ou l'administration de substa
 ### Article 25 — Homicide involontaire et homicide routier
 *Ordre public minimal · 3 à 10 ans d'emprisonnement selon faute délibérée ou conduite addictive*
 
-Le fait de causer la mort d'autrui par maladresse, imprudence ou manquement à une obligation de sécurité est puni de trois ans d'emprisonnement et 45 000 euros d'amende, portés à sept ans (dix ans avec circonstances aggravantes) en cas d'homicide routier sous alcool, stupéfiants ou violation délibérée.
+Le fait de causer la mort d'autrui par maladresse, imprudence ou manquement à une obligation de sécurité est puni de trois ans d'emprisonnement et 45 000 euros d'amende, portés à sept ans (dix ans avec circonstances aggravantes) en cas d'homicide routier sous alcool, stupéfiants ou violation délibérée. Le fait de causer dans les mêmes conditions une incapacité totale de travail de plus de trois mois est puni de deux ans d'emprisonnement et de 30 000 euros d'amende, portés à trois ans et 45 000 euros lorsque l'auteur conduit un véhicule terrestre à moteur ou en cas de violation manifestement délibérée d'une obligation particulière de sécurité, et à cinq ans et 75 000 euros en cas de blessures routières commises sous alcool, stupéfiants ou par violation délibérée. La violation manifestement délibérée d'une telle obligation causant une incapacité de trois mois au plus est punie d'un an d'emprisonnement et de 15 000 euros d'amende.
 
 ### Article 26 — Tortures et actes de barbarie
 *Ordre public minimal · 15 ans à perpétuité*
@@ -139,7 +139,7 @@ Le fait de soumettre une personne à des tortures ou à des actes de barbarie es
 ### Article 27 — Violences volontaires graduées selon la gravité
 *Ordre public minimal · Graduation claire : mort sans intention (15–20 ans), mutilation (10–15 ans), ITT > 8j (3–7 ans), ITT <= 8j aggravée (3 ans)*
 
-Les violences volontaires sont punies : de quinze ans de réclusion lorsqu'elles ont entraîné la mort sans intention de la donner ; de dix ans d'emprisonnement en cas de mutilation ou infirmité permanente ; de trois ans d'emprisonnement et 45 000 euros d'amende en cas d'incapacité totale de travail supérieure à huit jours (portés à sept ans en cas de circonstance aggravante, notamment conjugale ou sur dépositaire de l'autorité publique).
+Les violences volontaires sont punies : de quinze ans de réclusion lorsqu'elles ont entraîné la mort sans intention de la donner ; de dix ans d'emprisonnement en cas de mutilation ou infirmité permanente ; de trois ans d'emprisonnement et 45 000 euros d'amende en cas d'incapacité totale de travail supérieure à huit jours (portés à sept ans en cas de circonstance aggravante, notamment conjugale ou sur dépositaire de l'autorité publique). Lorsqu'elles sont commises avec l'une des circonstances de l'article 17 et n'ont entraîné aucune incapacité de travail, ou une incapacité de huit jours au plus, elles sont punies de trois ans d'emprisonnement et de 45 000 euros d'amende, sans préjudice de l'article 62.
 
 ### Article 28 — Menaces de mort, chantage physique et harcèlement moral
 *Ordre public minimal · 2 à 5 ans d'emprisonnement*
@@ -164,7 +164,7 @@ Toute atteinte sexuelle commise sans consentement autre que le viol constitue un
 ### Article 32 — Protection pénale absolue des mineurs contre les abus sexuels (Dir. 2011/93/UE)
 *Plancher UE · Dir. 2011/93/UE (Abus sexuels et exploitation sexuelle des enfants et pédopornographie)*
 
-Conformément à la directive 2011/93/UE, est puni de vingt ans de réclusion criminelle tout acte de pénétration sexuelle ou bucco-génital commis par un majeur sur un mineur de quinze ans. Sont punis de dix ans d'emprisonnement et 150 000 € d'amende : toute autre atteinte sexuelle d'un majeur sur un mineur de quinze ans, toute autre exploitation sexuelle de mineur, la proposition sexuelle faite par voie électronique à un mineur de quinze ans (grooming), ainsi que la production, la diffusion, l'offre et l'importation d'images pédopornographiques. La détention ou la consultation habituelle de ces images de pédopornographie est punie de cinq ans d'emprisonnement et 75 000 € d'amende. Toute condamnation entraîne l'inscription au FIJAIS dans les conditions du Code de procédure pénale.
+Conformément à la directive 2011/93/UE, est puni de vingt ans de réclusion criminelle tout acte de pénétration sexuelle ou bucco-génital commis par un majeur sur un mineur de quinze ans. Sont punis de dix ans d'emprisonnement et 150 000 € d'amende : toute autre atteinte sexuelle d'un majeur sur un mineur de quinze ans, toute autre exploitation sexuelle de mineur, la proposition sexuelle faite par voie électronique à un mineur de quinze ans (grooming), ainsi que la production, la diffusion, l'offre et l'importation d'images pédopornographiques. La détention ou la consultation habituelle de ces images de pédopornographie est punie de cinq ans d'emprisonnement et 75 000 € d'amende. Toute condamnation entraîne l'inscription au FIJAIS dans les conditions du Code de procédure pénale. Est puni de cinq ans d'emprisonnement et de 75 000 euros d'amende le fait de faire assister un mineur de quinze ans à des activités ou à des abus sexuels, même sans participation de celui-ci, ainsi que l'atteinte sexuelle commise sur un mineur de plus de quinze ans par un majeur ayant sur lui une autorité de droit ou de fait ou abusant d'une position de confiance ou de l'autorité que lui confèrent ses fonctions.
 
 ### Article 33 — Trafic de stupéfiants et narco-criminalité
 *Ordre public minimal · 10 ans à perpétuité pour direction de réseau + confiscation totale*
@@ -189,22 +189,22 @@ Le proxénétisme et l'exploitation de la prostitution d'autrui sont punis de se
 ### Article 37 — Non-assistance à personne en péril et délaissement de vulnérable
 *Ordre public minimal · 5 ans d'emprisonnement*
 
-Le fait de s'abstenir volontairement de porter à une personne en péril l'assistance que, sans risque pour soi ou les tiers, on pouvait lui prêter est puni de cinq ans d'emprisonnement et 75 000 euros d'amende.
+Le fait de s'abstenir volontairement de porter à une personne en péril l'assistance que, sans risque pour soi ou les tiers, on pouvait lui prêter est puni de cinq ans d'emprisonnement et 75 000 euros d'amende. Est puni des mêmes peines le délaissement, en un lieu quelconque, d'une personne hors d'état de se protéger en raison de son âge ou de son état physique ou psychique.
 
 ### Article 38 — Violation de domicile et occupation illicite (squat)
 *Constitution · Protection absolue du domicile et de la propriété (3 ans prison, 45 000 €)*
 
-L'introduction ou le maintien dans le domicile ou le local d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte (squat) est puni de trois ans d'emprisonnement et 45 000 euros d'amende ; l'évacuation du domicile ou du local occupé est ordonnée par le préfet sur demande du propriétaire ou de l'occupant légitime, après mise en demeure d'exécuter dans un délai de vingt-quatre heures, sous le contrôle du juge administratif saisi en référé.
+L'introduction ou le maintien dans le domicile ou le local d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte (squat) est puni de trois ans d'emprisonnement et 45 000 euros d'amende ; l'évacuation des lieux est régie par l'article 29 du Code des procédures civiles d'exécution minimal.
 
 ### Article 39 — Atteintes graves à la vie privée et au secret professionnel
 *Constitution · 1 an d'emprisonnement, 45 000 €*
 
-L'enregistrement clandestin de paroles ou d'images privées, l'usurpation d'identité numérique et la violation intentionnelle du secret professionnel légal sont punis d'un an d'emprisonnement et 45 000 euros d'amende, ainsi que la diffusion, sans le consentement de la personne, d'un enregistrement ou d'une image à caractère sexuel la concernant (deux ans d'emprisonnement et 60 000 €). Le secret professionnel s'entend de celui auquel est tenue une personne en vertu de son état, de sa profession, ou d'une fonction ou mission temporaire.
+L'enregistrement clandestin de paroles ou d'images privées, l'usurpation d'identité numérique et la violation intentionnelle du secret professionnel légal sont punis d'un an d'emprisonnement et 45 000 euros d'amende, ainsi que la diffusion, sans le consentement de la personne, d'un enregistrement ou d'une image à caractère sexuel la concernant (deux ans d'emprisonnement et 60 000 €). Le secret professionnel s'entend de celui auquel est tenue une personne en vertu de son état, de sa profession, ou d'une fonction ou mission temporaire. Il n'y a pas violation du secret lorsque la loi en impose ou en autorise la révélation, ni lorsque des maltraitances, privations ou violences infligées à un mineur ou à une personne vulnérable sont signalées de bonne foi à l'autorité judiciaire, médicale ou administrative. Est puni d'un an d'emprisonnement et de 45 000 euros d'amende le fait, de mauvaise foi, d'ouvrir, de détourner ou d'intercepter des correspondances adressées à autrui, y compris électroniques. Est punie de cinq ans d'emprisonnement et de 300 000 euros d'amende la collecte de données à caractère personnel par un moyen frauduleux, déloyal ou illicite.
 
 ### Article 40 — Abandon de famille et soustraction d'enfant
 *Ordre public minimal · 2 à 3 ans d'emprisonnement*
 
-Le non-paiement délibéré d'une pension alimentaire pendant plus de deux mois et la non-représentation ou soustraction d'enfant à l'autorité parentale sont punis de deux ans d'emprisonnement.
+Le non-paiement délibéré d'une pension alimentaire pendant plus de deux mois et la non-représentation ou soustraction d'enfant à l'autorité parentale sont punis de deux ans d'emprisonnement. Le fait, pour un parent, de se soustraire sans motif légitime à ses obligations légales au point de compromettre la santé, la sécurité ou l'éducation de son enfant mineur est puni de deux ans d'emprisonnement et de 30 000 euros d'amende. La violation d'une obligation ou interdiction imposée par une ordonnance de protection est punie de trois ans d'emprisonnement et de 45 000 euros d'amende.
 
 ### Article 41 — Discriminations illicites avérées
 *Constitution · 3 ans d'emprisonnement, 45 000 €*
@@ -214,7 +214,7 @@ Le refus délibéré d'un bien, d'un service ou d'un emploi fondé sur l'origine
 ### Article 42 — Liberté d'expression (Art. 11 DDHC) et provocation directe à la violence
 *Constitution · Seule l'incitation directe à la violence, au meurtre ou à la haine caractérisée relève du pénal ; diffamation renvoyée au civil*
 
-Dans le respect de la liberté d'expression de l'article 11 de la Déclaration de 1789, la provocation publique directe à la commission d'un crime, d'un acte de terrorisme ou de violences contre des personnes est punie de cinq ans d'emprisonnement. Sont punies d'un an d'emprisonnement et 45 000 € d'amende l'incitation publique à la violence ou à la haine, ainsi que l'apologie, la négation ou la banalisation grossière publiques des crimes visés aux articles 21 et 71, lorsqu'elles visent un groupe ou une personne en raison des motifs de l'article 17 et sont de nature à inciter à la violence ou à la haine. La diffamation et l'injure demeurent régies par la loi du 29 juillet 1881 sur la liberté de la presse.
+Dans le respect de la liberté d'expression de l'article 11 de la Déclaration de 1789, la provocation publique directe à la commission d'un crime ou de violences contre des personnes est punie de cinq ans d'emprisonnement. Sont punies d'un an d'emprisonnement et 45 000 € d'amende l'incitation publique à la violence ou à la haine, ainsi que l'apologie, la négation ou la banalisation grossière publiques des crimes visés aux articles 21 et 71, lorsqu'elles visent un groupe ou une personne en raison des motifs de l'article 17 et sont de nature à inciter à la violence ou à la haine. La diffamation et l'injure demeurent régies par la loi du 29 juillet 1881 sur la liberté de la presse.
 
 ## Livre III — Crimes et délits contre les biens
 
@@ -261,17 +261,17 @@ La destruction ou dégradation volontaire du bien d'autrui ou d'un bien public e
 ### Article 51 — Cybercriminalité, intrusion et rançongiciels
 *Ordre public minimal · 3 à 10 ans (infrastructures critiques / bande organisée)*
 
-L'accès ou le maintien frauduleux dans un système de traitement automatisé de données, l'altération de données, l'entrave au fonctionnement ou le déploiement d'un rançongiciel est puni de trois à sept ans d'emprisonnement (dix ans sur infrastructure critique ou en bande organisée). Est puni de cinq ans d'emprisonnement le fait de produire, détenir, céder ou mettre à disposition, sans motif légitime, un outil ou programme conçu pour commettre ces infractions. Les peines sont respectivement de trois ans (accès), cinq ans (altération ou entrave) et sept ans (rançongiciel).
+L'accès ou le maintien frauduleux dans un système de traitement automatisé de données, l'altération de données, l'entrave au fonctionnement ou le déploiement d'un rançongiciel est puni de trois à sept ans d'emprisonnement (dix ans sur infrastructure critique ou en bande organisée). Est puni de cinq ans d'emprisonnement le fait de produire, détenir, céder ou mettre à disposition, sans motif légitime, un outil ou programme conçu pour commettre ces infractions. Les peines sont respectivement de trois ans (accès), cinq ans (altération, entrave, ou extraction, détention, reproduction, transmission ou interception frauduleuses de données) et sept ans (rançongiciel).
 
 ### Article 52 — Faux et usage de faux
 *Ordre public minimal · 3 ans privé ; 7 ans document administratif ou public*
 
-Toute altération frauduleuse de la vérité dans un écrit ou support électronique causant préjudice et son usage sont punis de trois ans d'emprisonnement et 45 000 euros d'amende (sept ans pour un document public ou d'identité).
+Toute altération frauduleuse de la vérité dans un écrit ou support électronique causant préjudice et son usage sont punis de trois ans d'emprisonnement et 45 000 euros d'amende (sept ans pour un document public ou d'identité). Le fait de se faire délivrer indûment, par fraude ou fausse déclaration, un document administratif, une allocation, une prestation ou un avantage par une personne publique ou un organisme chargé d'une mission de service public est puni de deux ans d'emprisonnement et de 30 000 euros d'amende. L'usage public et sans droit d'un titre ou diplôme réglementé, d'un uniforme, d'un insigne ou d'une décoration réglementés par l'autorité publique est puni d'un an d'emprisonnement et de 15 000 euros d'amende. L'accomplissement, sans titre, d'un acte réservé au titulaire d'une fonction publique est puni de trois ans d'emprisonnement et de 45 000 euros d'amende.
 
 ### Article 53 — Fausse monnaie et fraude aux moyens de paiement
 *Ordre public minimal · 30 ans contrefaçon monétaire ; 7 ans fraude carte/virement*
 
-La contrefaçon de monnaie est punie de trente ans de réclusion criminelle ; la falsification ou l'usage frauduleux de cartes ou instruments de paiement est puni de sept ans d'emprisonnement.
+La contrefaçon de monnaie est punie de trente ans de réclusion criminelle ; la falsification ou l'usage frauduleux de cartes ou instruments de paiement est puni de sept ans d'emprisonnement. Le transport, la mise en circulation ou la détention en vue de la mise en circulation de monnaie contrefaite ou falsifiée sont punis de dix ans d'emprisonnement et de 150 000 euros d'amende, portés à trente ans de réclusion criminelle en bande organisée ; la fabrication ou la détention sans autorisation d'instruments ou de matières spécialement destinés à la contrefaçon, de deux ans d'emprisonnement et de 30 000 euros d'amende ; la fabrication ou la vente d'objets ou d'imprimés de nature à être acceptés à la place d'une monnaie, d'un an d'emprisonnement et de 15 000 euros d'amende.
 
 ### Article 54 — Contrefaçon organisée portant atteinte à la sécurité ou en bande
 *Ordre public minimal · 7 ans prison, 750 000 €*
@@ -293,12 +293,12 @@ Les sévices graves ou actes de cruauté volontaires envers un animal domestique
 ### Article 57 — Infractions terroristes et financement du terrorisme (Dir. UE 2017/541)
 *Plancher UE · Dir. (UE) 2017/541 (Lutte contre le terrorisme) ; Perpétuité incompressible*
 
-Conformément à la directive (UE) 2017/541, constituent des actes de terrorisme les infractions graves commises intentionnellement en relation avec une entreprise visant à troubler gravement l'ordre public par l'intimidation ou la terreur, ainsi que le financement, le recrutement, l'entraînement, la provocation publique et l'association de malfaiteurs terroriste, punis jusqu'à la réclusion criminelle à perpétuité. Sont notamment incriminés le fait de recevoir un entraînement, de se déplacer ou de tenter de se déplacer à l'étranger à des fins terroristes, et l'apologie publique du terrorisme (cinq ans ; sept ans en ligne). Les victimes bénéficient de l'assistance et de l'indemnisation prévues par la loi.
+Conformément à la directive (UE) 2017/541, constituent des actes de terrorisme les crimes et les délits graves commis intentionnellement en relation avec une entreprise visant à troubler gravement l'ordre public par l'intimidation ou la terreur, ainsi que le financement, le recrutement, l'entraînement, la provocation publique et l'association de malfaiteurs terroriste. Les crimes et délits graves ainsi commis sont punis de la peine immédiatement supérieure dans l'échelle du 5° de l'article 81, et de la réclusion criminelle à perpétuité lorsqu'ils ont entraîné la mort. Le financement, le recrutement, l'entraînement donné ou reçu, le déplacement à des fins terroristes et la participation à l'association de malfaiteurs terroriste sont punis de dix ans d'emprisonnement et de 225 000 euros d'amende ; la direction d'un tel groupement est punie de trente ans de réclusion criminelle et de 500 000 euros d'amende. Sont notamment incriminés le fait de recevoir un entraînement, de se déplacer ou de tenter de se déplacer à l'étranger à des fins terroristes, ainsi que la provocation publique directe au terrorisme et son apologie publique (cinq ans d'emprisonnement ; sept ans en ligne). Les victimes bénéficient de l'assistance et de l'indemnisation prévues par la loi.
 
 ### Article 58 — Trahison, espionnage et atteintes aux intérêts fondamentaux de la Nation
 *Ordre public minimal · 15 ans à perpétuité*
 
-La livraison à une puissance étrangère de troupes, territoires, matériels ou secrets de la défense nationale, le sabotage d'infrastructures vitales et l'intelligence avec une puissance étrangère hostile sont punis de quinze ans à la réclusion criminelle à perpétuité. La violation intentionnelle des mesures restrictives de l'Union européenne est punie de cinq ans d'emprisonnement et 750 000 € d'amende, portés à l'équivalent de dix fois la valeur des fonds ou biens en cause.
+La livraison à une puissance étrangère de troupes, territoires, matériels ou secrets de la défense nationale, le sabotage d'infrastructures vitales et l'intelligence avec une puissance étrangère hostile sont punis de quinze ans de réclusion criminelle, portés à trente ans pour la livraison de matériels ou de secrets et à la perpétuité pour la livraison de troupes ou d'une partie du territoire. La violation intentionnelle des mesures restrictives de l'Union européenne est punie de cinq ans d'emprisonnement et 750 000 € d'amende, portés à l'équivalent de dix fois la valeur des fonds ou biens en cause. Hors ces cas, le fait, pour la personne dépositaire d'un secret de la défense nationale, de le détruire, détourner, reproduire ou divulguer sans autorisation, ou d'en laisser l'accès à une personne non qualifiée, est puni de sept ans d'emprisonnement et de 100 000 euros d'amende ; commis par toute autre personne, y compris par la prise de connaissance ou la possession de ce secret, il est puni de cinq ans d'emprisonnement et de 75 000 euros d'amende. L'introduction sans autorisation dans une zone protégée intéressant la défense nationale est punie de six mois d'emprisonnement et de 7 500 euros d'amende.
 
 ### Article 59 — Attentat et complot contre les institutions de la République
 *Ordre public minimal · 30 ans de réclusion*
@@ -313,17 +313,17 @@ Le fait de participer sciemment à un gang criminel, une organisation mafieuse, 
 ### Article 61 — Participation à un groupement violent, émeutes et pillages
 *Ordre public minimal · 3 à 7 ans prison + réparation solidaire des dégâts*
 
-La participation armée ou masquée à un attroupement violent, à une émeute ou à des pillages de commerces ou bâtiments publics est punie de trois à sept ans d'emprisonnement, assortie de l'obligation de réparer solidairement les destructions commises.
+La participation masquée à un attroupement violent, à une émeute ou à des pillages de commerces ou bâtiments publics est punie de trois ans d'emprisonnement, portés à sept ans, même à visage découvert, en cas de port d'une arme ou de pillage, et assortie de l'obligation de réparer solidairement les destructions commises.
 
 ### Article 62 — Rébellion, violences et menaces contre les dépositaires de l'autorité publique
 *Ordre public minimal · Protection ferme des policiers, gendarmes, pompiers, magistrats, élus et enseignants*
 
-La résistance violente (rébellion), les menaces ou violences exercées contre un policier, gendarme, militaire, pompier, magistrat, élu ou enseignant, dans l'exercice ou du fait de ses fonctions, lorsque cette qualité est apparente ou connue de l'auteur, sont punies de deux à sept ans d'emprisonnement.
+La résistance violente (rébellion), les menaces ou violences exercées contre un policier, gendarme, militaire, pompier, magistrat, élu ou enseignant, dans l'exercice ou du fait de ses fonctions, lorsque cette qualité est apparente ou connue de l'auteur, sont punies de deux ans d'emprisonnement pour la rébellion, de trois ans pour les menaces et de sept ans pour les violences, sans préjudice des peines plus fortes de l'article 27.
 
 ### Article 63 — Corruption active et passive et trafic d'influence
 *Ordre public minimal · 10 ans prison, 1 000 000 € + inéligibilité*
 
-Le fait de solliciter, agréer ou proposer indûment des offres, promesses ou avantages pour accomplir ou s'abstenir d'accomplir un acte d'une fonction publique ou judiciaire (corruption) ou user de son influence est puni de dix ans d'emprisonnement, 1 000 000 euros d'amende et inéligibilité.
+Le fait de solliciter, agréer ou proposer indûment des offres, promesses ou avantages pour accomplir ou s'abstenir d'accomplir un acte d'une fonction publique ou judiciaire (corruption) ou user de son influence est puni de dix ans d'emprisonnement, 1 000 000 euros d'amende et inéligibilité. Le présent article s'applique aux agents et élus d'un État étranger ou d'une organisation internationale. Les mêmes faits commis à l'égard ou par une personne exerçant une fonction dans une entreprise privée, pour qu'elle manque à ses obligations, sont punis de cinq ans d'emprisonnement et de 500 000 euros d'amende.
 
 ### Article 64 — Détournement de fonds publics et concussion
 *Ordre public minimal · 10 ans prison, 1 000 000 € + inéligibilité*
@@ -333,7 +333,7 @@ Le détournement de fonds publics ou de biens publics par une personne déposita
 ### Article 65 — Prise illégale d'intérêts et favoritisme caractérisés
 *Ordre public minimal · 5 ans prison, 500 000 € (exige une intention frauduleuse réelle)*
 
-Le fait pour un agent public ou élu d'octroyer sciemment un avantage injustifié dans un marché public ou de prendre un intérêt personnel contraire à l'intérêt public dans une opération qu'il surveille est puni de cinq ans d'emprisonnement et 500 000 euros d'amende.
+Le fait pour un agent public ou élu d'octroyer sciemment un avantage injustifié dans un marché public ou de prendre un intérêt personnel contraire à l'intérêt public dans une opération qu'il surveille est puni de cinq ans d'emprisonnement et 500 000 euros d'amende. Le fait, pour la personne soumise au délai de carence de l'article 20 du Code général de la fonction publique minimal, de prendre avant son terme un intérêt ou un emploi dans l'entreprise qu'elle a contrôlée ou avec laquelle elle a contracté est puni de trois ans d'emprisonnement et de 200 000 euros d'amende.
 
 ### Article 66 — Abus d'autorité et atteintes arbitraires aux libertés par un agent public
 *Constitution · Art. 7 & 15 DDHC ; Sanction des abus de pouvoir de l'État*
@@ -353,17 +353,17 @@ Le témoignage mensonger sous serment devant une juridiction et la dénonciation
 ### Article 69 — Évasion et violation des obligations de contrôle judiciaire
 *Ordre public minimal · 3 à 7 ans prison*
 
-L'évasion d'un détenu et la complicité d'évasion sont punies de trois ans d'emprisonnement (sept ans avec violence, effraction ou arme).
+L'évasion d'un détenu et la complicité d'évasion sont punies de trois ans d'emprisonnement (sept ans avec violence, effraction ou arme). Sous réserve des peines prévues par des dispositions spéciales, notamment l'article 42 du Code de la route minimal, la violation, par le condamné, des obligations ou interdictions résultant d'une peine prononcée par une juridiction pénale est punie de deux ans d'emprisonnement et de 30 000 euros d'amende. La violation des obligations du contrôle judiciaire est sanctionnée dans les conditions du Code de procédure pénale minimal.
 
 ### Article 70 — Port et trafic d'armes illégales de guerre
 *Ordre public minimal · Cohérence CSI minimal (5 à 10 ans ferme)*
 
-Le trafic, la détention et le port illégal d'armes de guerre ou d'explosifs sont punis de cinq à dix ans d'emprisonnement et 150 000 euros d'amende.
+Le trafic, la détention et le port illégal d'armes de guerre ou d'explosifs sont punis des peines prévues à l'article 29 du Code de la sécurité intérieure minimal pour les armes de catégorie A, auxquelles les explosifs sont assimilés pour l'application du présent article.
 
 ### Article 71 — Crimes et délits de guerre
 *Ordre public minimal · Conventions de Genève ; 15 ans à perpétuité*
 
-Les atteintes graves aux personnes et aux biens commises en violation des lois et coutumes de la guerre, qualifiées de crimes de guerre au sens de l'article 8 du Statut de Rome, sont punies de quinze ans à la réclusion criminelle à perpétuité.
+Les atteintes graves aux personnes et aux biens commises en violation des lois et coutumes de la guerre, qualifiées de crimes de guerre au sens de l'article 8 du Statut de Rome, sont punies de quinze ans de réclusion criminelle, portés à la réclusion criminelle à perpétuité lorsqu'elles ont entraîné la mort, une mutilation ou une infirmité permanente ou consistent en des tortures, un viol ou une réduction en esclavage. Est complice des infractions du présent article ou de l'article 21 le chef militaire ou le supérieur hiérarchique qui savait, ou, pour le chef militaire, aurait dû savoir, que des subordonnés placés sous son contrôle effectif les commettaient ou allaient les commettre et n'a pas pris les mesures nécessaires et raisonnables en son pouvoir pour les empêcher ou en saisir les autorités compétentes.
 
 ### Article 72 — Atteintes graves à l'environnement causant un préjudice sanitaire ou écologique majeur
 *Plancher UE · Pollutions graves intentionnelles (cohérence Code de l'environnement minimal)*
@@ -402,10 +402,10 @@ Les condamnations définitives antérieures demeurent exécutoires ; les infract
 
 Les incriminations d'origine européenne sont transposées avec précision et proportionnalité sans prolifération redondante, dans le respect du plancher fixé par le droit de l'Union européenne et sans extension au-delà de ses exigences.
 
-### Article 79 — Abrogation intégrale des 1 213 articles du Code pénal antérieur
+### Article 79 — Abrogation du Code pénal antérieur et dispositions maintenues
 *Souplesse libérale · Simplification rigoureuse : 1 213 articles (120 180 mots) -> 80 articles opposables (-93,4 %)*
 
-Les 1 213 articles du Code pénal antérieurement en vigueur sont abrogés et remplacés par les articles du présent code, sous réserve des dispositions transitoires de l'article 84.
+Le Code pénal antérieurement en vigueur est abrogé et remplacé par les articles du présent code, sous réserve des dispositions transitoires de l'article 84. Demeurent toutefois en vigueur, jusqu'à leur reprise par la loi, les dispositions de ce code réprimant les crimes contre l'espèce humaine, les atteintes au respect dû aux morts et les infractions en matière d'éthique biomédicale (articles 214-1 à 215-3, 225-17 à 225-18-1 et 511-1 à 511-28).
 
 ### Article 80 — Entrée en vigueur
 *Souplesse libérale · Application sous 6 mois*
@@ -417,7 +417,7 @@ Le présent code entre en vigueur six mois après sa promulgation, sous réserve
 ### Article 81 — Définitions
 *Souverain · V2.0 Red/Blue Team*
 
-Pour l'application du présent code : 1° Le délit grave est le délit puni d'au moins cinq ans d'emprisonnement. 2° La bande organisée est tout groupement formé ou entente établie, caractérisés par une organisation structurée et durable, en vue de la préparation, matérialisée par un ou plusieurs faits matériels, d'une ou plusieurs infractions. 3° La personne vulnérable est la personne dont la particulière vulnérabilité, due à l'âge, à la maladie, à l'infirmité, à une déficience ou à la grossesse, est apparente ou connue de l'auteur. 4° Le mineur est la personne âgée de moins de dix-huit ans. 5° Sauf disposition contraire, une circonstance aggravante énumérée à l'article 17 porte le maximum de la peine à l'échelon immédiatement supérieur de l'échelle suivante : 3, 5, 7, 10 ans d'emprisonnement ; 15, 20, 30 ans de réclusion ; perpétuité. 6° La récidive légale est constituée lorsqu'une personne, déjà condamnée définitivement pour un crime ou un délit, commet un crime dans un délai illimité, ou le même délit ou un délit assimilé dans les cinq ans de l'expiration ou de la prescription de la précédente peine.
+Pour l'application du présent code : 1° Le délit grave est le délit puni d'au moins cinq ans d'emprisonnement. 2° La bande organisée est tout groupement formé ou entente établie, caractérisés par une organisation structurée et durable, en vue de la préparation, matérialisée par un ou plusieurs faits matériels, d'une ou plusieurs infractions. 3° La personne vulnérable est la personne dont la particulière vulnérabilité, due à l'âge, à la maladie, à l'infirmité, à une déficience ou à la grossesse, est apparente ou connue de l'auteur. 4° Le mineur est la personne âgée de moins de dix-huit ans. 5° Sauf disposition contraire, une circonstance aggravante énumérée à l'article 17 porte le maximum de la peine à l'échelon immédiatement supérieur de l'échelle suivante : 3, 5, 7, 10 ans d'emprisonnement ; 15, 20, 30 ans de réclusion ; perpétuité. 6° La récidive légale est constituée lorsqu'une personne, déjà condamnée définitivement pour un crime ou un délit, commet un crime dans un délai illimité, ou le même délit ou un délit assimilé dans les cinq ans de l'expiration ou de la prescription de la précédente peine. 7° L'arme est tout objet conçu pour tuer ou blesser, ainsi que tout autre objet utilisé ou destiné par son porteur à tuer, blesser ou menacer. 8° Sont assimilés entre eux, au regard de la récidive : le vol, l'extorsion, le chantage, l'escroquerie et l'abus de confiance ; les délits de nature sexuelle ; les délits de violences volontaires et tout délit commis avec violences.
 
 ### Article 82 — Régime de la prescription
 *Souverain · V2.0 Red/Blue Team*
@@ -429,7 +429,7 @@ Le délai de prescription de l'action publique court du jour de la commission de
 ### Article 83 — Infractions graves contre l'environnement (Dir. (UE) 2024/1203)
 *UE · V2.0 Red/Blue Team*
 
-Conformément à la directive (UE) 2024/1203, les infractions d'atteinte grave à l'environnement prévues à l'article 72, lorsqu'elles sont commises intentionnellement ou par négligence grave, sont punies de dix ans d'emprisonnement et 1 000 000 euros d'amende, portés à vingt ans de réclusion criminelle en cas de mort ou d'atteinte irréversible à un écosystème. Les personnes morales encourent les peines de l'article 7.
+Conformément à la directive (UE) 2024/1203, les faits prévus à l'article 72 sont punis : 1° de trois ans d'emprisonnement et 500 000 euros d'amende lorsqu'ils sont commis par négligence grave, portés à cinq ans en cas de mort ; 2° de dix ans d'emprisonnement et 1 000 000 euros d'amende lorsque, commis intentionnellement, ils causent la destruction d'un écosystème ou des dommages étendus et substantiels, irréversibles ou durables, à celui-ci, à l'air, au sol ou à l'eau ; 3° de vingt ans de réclusion criminelle lorsque, commis intentionnellement, ils ont entraîné la mort. Les personnes morales encourent les peines de l'article 7.
 
 ## Livre V — Dépénalisation des délits bureaucratiques et abrogation
 

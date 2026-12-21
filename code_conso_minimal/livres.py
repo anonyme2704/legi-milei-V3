@@ -137,11 +137,21 @@ ARTICLES: list[dict] = [
       ue=["32006L0114 (Directive 2006/114/CE, art. 2, 3, 4 et 5)", "32005L0029 (art. 11 § 1)"],
       old="L. 122-1 à L. 122-7"),
     A(18, L2, T23, "Prospection non sollicitée", "ORDRE_PUBLIC_UE",
-      "1. La prospection directe par automate d'appel, télécopieur ou courrier électronique n'est permise qu'avec le consentement préalable du destinataire. Toutefois, le professionnel qui a obtenu d'un client ses coordonnées de courrier électronique dans le cadre d'une vente peut lui adresser, par courrier électronique, de la prospection pour ses propres produits ou services analogues, si le client peut s'y opposer gratuitement et simplement lors de la collecte et à chaque message.\n"
-      "2. La prospection téléphonique par une personne est libre, sous réserve du droit d'opposition du consommateur, qui peut s'inscrire gratuitement sur une liste d'opposition que les professionnels sont tenus de consulter.\n"
-      "3. Il est interdit d'émettre des messages électroniques de prospection directe en camouflant ou en dissimulant l'identité de l'émetteur, ou sans indiquer d'adresse valable à laquelle le destinataire peut demander la fin de ces communications.\n"
-      "4. Le présent article s'applique sans préjudice de l'article L. 34-5 du code des postes et des communications électroniques, qui protège aussi les personnes morales.\n"
-      "5. Lorsque des faits identiques de prospection non sollicitée sont susceptibles de donner lieu à des poursuites ou sanctions cumulées au titre du présent code et d'une autre autorité administrative ou pénale, le principe non bis in idem s'applique et, en cas de cumul légalement admis, le montant global des sanctions prononcées ne peut excéder le plafond légal le plus élevé de l'une des sanctions encourues.",
+      (
+          (
+              "1. "
+              "La prospection directe par automate d'appel, télécopieur ou courrier électronique n'est permise qu'avec le consentement préalable du destinataire. "
+              "Toutefois, le professionnel qui a obtenu d'un client ses coordonnées de courrier électronique dans le cadre d'une vente peut lui adresser, par courrier électronique, de la prospection pour ses propres produits ou services analogues, si le client peut s'y opposer gratuitement et simplement lors de la collecte et à chaque message.\n"
+              "2. "
+              "La prospection téléphonique par une personne est libre, sous réserve du droit d'opposition du consommateur, exercé gratuitement et à tout moment auprès du professionnel, qui ne peut plus l'appeler.\n"
+              "3. "
+              "Il est interdit d'émettre des messages électroniques de prospection directe en camouflant ou en dissimulant l'identité de l'émetteur, ou sans indiquer d'adresse valable à laquelle le destinataire peut demander la fin de ces communications.\n"
+              "4. "
+              "Le présent article s'applique sans préjudice de l'article 31 du Code des postes et des communications électroniques minimal.\n"
+              "5. "
+              "Lorsque des faits identiques de prospection non sollicitée sont susceptibles de donner lieu à des poursuites ou sanctions cumulées au titre du présent code et d'une autre autorité administrative ou pénale, le principe non bis in idem s'applique et, en cas de cumul légalement admis, le montant global des sanctions prononcées ne peut excéder le plafond légal le plus élevé de l'une des sanctions encourues."
+          )
+      ),
       ue=["32002L0058 (Directive 2002/58/CE, art. 13)"],
       old="L. 223-1 à L. 223-7 (Bloctel)",
       surt="Droit d'opposition (faculté de l'art. 13 § 3) plutôt que consentement préalable pour les appels par une personne ; suppression des plages horaires et quotas d'appels réglementaires."),
@@ -391,9 +401,21 @@ ARTICLES: list[dict] = [
       ue=["32023L2225 (art. 33 et 37)", "32014L0017 (art. 9 et 29)"],
       old="L. 314-25 et dispositions éparses"),
     A(61, L4, T43, "Rétablissement personnel judiciaire", "ORDRE_PUBLIC_MINIMAL",
-      "1. Le consommateur personne physique de bonne foi, manifestement incapable de faire face à l'ensemble de ses dettes non professionnelles exigibles et à échoir, ainsi qu'à ses dettes professionnelles dans les conditions de la loi n° 2022-172 du 14 février 2022, peut saisir le juge des contentieux de la protection. La bonne foi s'apprécie au regard du comportement du débiteur lors de la souscription des dettes et de la demande, indépendamment de l'existence d'un plan antérieur ou de l'évolution de la situation matrimoniale de codébiteurs.\n"
-      "2. Le juge vérifie la recevabilité de la demande. La décision de recevabilité emporte de plein droit suspension et interdiction des procédures d'exécution ainsi que des cessions de rémunération en cours, interrompt la prescription et suspend le délai de forclusion biennal prévu à l'article 51 ; sans pouvoir ordonner la vente forcée d'un bien immobilier au seul stade de l'examen de la recevabilité, le juge peut accorder un rééchelonnement ou un différé de paiement, réduire ou supprimer les intérêts, prononcer un effacement partiel des créances ou accorder priorité aux créances de logement sur les autres créances chirographaires.\n"
-      "3. Lorsque la situation du débiteur est irrémédiablement compromise, le juge prononce l'ouverture d'une procédure de rétablissement personnel, qui emporte, selon l'existence d'un actif réalisable, la liquidation de ses biens saisissables ou l'effacement direct de ses dettes non professionnelles, à l'exception des dettes alimentaires, des réparations pécuniaires dues aux victimes d'infractions et des dettes issues de manœuvres frauduleuses commises au préjudice des organismes de protection sociale. En cas de liquidation judiciaire, les créanciers qui n'ont pas déclaré leur créance dans le délai imparti peuvent demander au juge un relevé de forclusion dans un délai de six mois à compter de la publicité du jugement d'ouverture s'ils établissent que leur défaillance n'est pas due à leur fait.",
+      (
+          "1. "
+          "Le consommateur personne physique de bonne foi, manifestement incapable de faire face à l'ensemble de ses dettes non professionnelles exigibles et à échoir, ainsi qu'à ses dettes professionnelles dans les conditions de la loi n° 2022-172 du 14 février 2022, peut saisir le juge des contentieux de la protection. "
+          "La bonne foi s'apprécie au regard du comportement du débiteur lors de la souscription des dettes et de la demande, indépendamment de l'existence d'un plan antérieur ou de l'évolution de la situation matrimoniale de codébiteurs.\n"
+          "2. "
+          "Le juge vérifie la recevabilité de la demande. "
+          "Dès le dépôt de celle-ci, il peut, à la demande du débiteur, suspendre les procédures d'exécution portant sur des dettes autres qu'alimentaires. "
+          "La décision de recevabilité emporte de plein droit suspension et interdiction des procédures d'exécution ainsi que des cessions de rémunération en cours, interrompt la prescription et suspend le délai de forclusion biennal prévu à l'article 51 ; "
+          "sans pouvoir ordonner la vente forcée d'un bien immobilier au seul stade de l'examen de la recevabilité, le juge peut accorder un rééchelonnement ou un différé de paiement, réduire ou supprimer les intérêts, prononcer un effacement partiel des créances ou accorder priorité aux créances de logement sur les autres créances chirographaires.\n"
+          "3. "
+          "Lorsque la situation du débiteur est irrémédiablement compromise, le juge prononce l'ouverture d'une procédure de rétablissement personnel, qui emporte, selon l'existence d'un actif réalisable, la liquidation de ses biens saisissables ou l'effacement direct de ses dettes non professionnelles, à l'exception des dettes alimentaires, des réparations pécuniaires dues aux victimes d'infractions et des dettes issues de manœuvres frauduleuses commises au préjudice des organismes de protection sociale. "
+          "En cas de liquidation judiciaire, les créanciers qui n'ont pas déclaré leur créance dans le délai imparti peuvent demander au juge un relevé de forclusion dans un délai de six mois à compter de la publicité du jugement d'ouverture s'ils établissent que leur défaillance n'est pas due à leur fait. "
+          "4. "
+          "Le présent article ne s'applique pas au débiteur qui relève de la liquidation judiciaire prévue au livre VI du Code de commerce minimal."
+      ),
       cj=["Choix national (aucune exigence du droit de l'UE) ; cohérence avec l'effacement des dettes des entrepreneurs prévu par la directive (UE) 2019/1023, art. 20 et 21"],
       old="Livre VII (L. 711-1 et suivants, R. 711-1 et suivants), soit 302 articles",
       surt="Suppression des commissions administratives de surendettement, des plans conventionnels et des mesures imposées : une seule procédure judiciaire d'effacement (à arbitrer, voir le registre des risques)."),
@@ -445,9 +467,17 @@ ARTICLES: list[dict] = [
       old="L. 441-1 à L. 454-8 (tromperies, falsifications et leurs sanctions pénales) ; sanctions pénales des livres I et II",
       surt="Dépénalisation des manquements formels ; l'escroquerie relève du code pénal."),
     A(70, L6, T62, "Règlement extrajudiciaire des litiges", "ORDRE_PUBLIC_UE",
-      "1. L'État veille à ce que tout litige de consommation puisse être soumis à une entité de règlement extrajudiciaire des litiges satisfaisant aux exigences des articles 5 à 12 de la directive 2013/11/UE.\n"
-      "2. Sous réserve de l'obligation de participation des entreprises d'électricité et de gaz naturel au règlement extrajudiciaire des litiges avec les clients résidentiels, assurée par le médiateur national de l'énergie, aucun professionnel n'est tenu d'adhérer à une entité de règlement extrajudiciaire.\n"
-      "3. Le professionnel qui s'est engagé ou est tenu d'y recourir en informe le consommateur sur son site internet et dans ses conditions générales. Lorsqu'une réclamation n'a pu être réglée directement, tout professionnel informe le consommateur, sur un support durable, de l'entité ou des entités de règlement extrajudiciaire compétentes et lui indique s'il y aura recours.",
+      (
+          "1. "
+          "L'État veille à ce que tout litige de consommation puisse être soumis à une entité de règlement extrajudiciaire des litiges satisfaisant aux exigences des articles 5 à 12 de la directive 2013/11/UE. "
+          "L'autorité mentionnée à l'article 66 est l'autorité compétente au sens de l'article 18 de cette directive ; "
+          "elle évalue ces entités, en établit la liste et la notifie à la Commission européenne.\n"
+          "2. "
+          "Sous réserve de l'obligation de participation des entreprises d'électricité et de gaz naturel au règlement extrajudiciaire des litiges avec les clients résidentiels, assurée par le médiateur national de l'énergie, aucun professionnel n'est tenu d'adhérer à une entité de règlement extrajudiciaire.\n"
+          "3. "
+          "Le professionnel qui s'est engagé ou est tenu d'y recourir en informe le consommateur sur son site internet et dans ses conditions générales. "
+          "Lorsqu'une réclamation n'a pu être réglée directement, tout professionnel informe le consommateur, sur un support durable, de l'entité ou des entités de règlement extrajudiciaire compétentes et lui indique s'il y aura recours."
+      ),
       ue=["32013L0011 (Directive 2013/11/UE, art. 2, 5 à 13)", "32019L0944 (art. 26 § 3)", "32024L1788 (art. 25 § 3)"],
       old="L. 611-1 à L. 616-3 (médiation obligatoire et gratuite)",
       surt="Fin de l'obligation française pour chaque professionnel de garantir l'accès gratuit à un médiateur, sauf dans l'énergie où le droit de l'UE l'impose."),
@@ -483,10 +513,17 @@ ARTICLES: list[dict] = [
       old="—",
       surt="Fermeture du code : le juge ne peut ni étendre une contrainte nationale par analogie, ni présumer l'exercice d'une faculté de durcissement laissée aux États."),
     A(75, L6, T63, "Articulation avec le droit commun", "ORDRE_PUBLIC_MINIMAL",
-      "1. Les obligations d'information, de conseil et de mise en garde du professionnel envers le consommateur sont celles que prévoient la loi, le droit de l'Union et le contrat. Le juge ne peut en créer aucune autre en l'absence de texte, sauf en cas de dol.\n"
-      "2. Pour les contrats régis par le présent code, l'article 33 exclut l'application de l'article 1171 du code civil.\n"
-      "3. Pour les biens et les contenus ou services numériques régis par les titres III et IV du livre III, les recours de ces titres sont exclusifs des actions en garantie des vices cachés et en délivrance conforme du code civil, sauf en cas de dol, et sans préjudice de la réparation du préjudice prévue à l'article 76.\n"
-      "4. Aucune obligation de sécurité ou de résultat autre que celles prévues par la loi, par un acte de l'Union ou par le contrat ne peut être mise à la charge du professionnel, sans préjudice de sa responsabilité pour faute et de la responsabilité du fait des produits défectueux.",
+      (
+          "1. "
+          "Les obligations d'information, de conseil et de mise en garde du professionnel envers le consommateur sont celles que prévoient la loi, le droit de l'Union et le contrat. "
+          "Le juge ne peut en créer aucune autre en l'absence de texte, sauf en cas de dol.\n"
+          "2. "
+          "Pour les contrats régis par le présent code, le contrôle du déséquilibre entre les droits et obligations des parties résulte exclusivement de l'article 33.\n"
+          "3. "
+          "Pour les biens et les contenus ou services numériques régis par les titres III et IV du livre III, les recours de ces titres sont exclusifs des actions en garantie des vices cachés et en délivrance conforme du code civil, sauf en cas de dol, et sans préjudice de la réparation du préjudice prévue à l'article 76.\n"
+          "4. "
+          "Aucune obligation de sécurité ou de résultat autre que celles prévues par la loi, par un acte de l'Union ou par le contrat ne peut être mise à la charge du professionnel, sans préjudice de sa responsabilité pour faute et de la responsabilité du fait des produits défectueux."
+      ),
       ue=["32019L0771 (art. 3 § 6 et 7 : liberté des États quant aux recours de droit commun)", "31993L0013 (art. 8 : harmonisation minimale)"],
       cj=["Cass. ch. mixte 29 juin 2007, n° 05-21.104 (devoir de mise en garde, d'origine prétorienne)", "Cons. const. 82-144 DC (principe de responsabilité pour faute)"],
       old="Articles 1104, 1112-1, 1171, 1604 et 1641 du code civil dans leur application aux consommateurs ; devoirs de conseil, de mise en garde et obligations de sécurité d'origine jurisprudentielle",

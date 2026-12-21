@@ -1,6 +1,6 @@
 # Code du patrimoine minimal (V2.1 — 52 articles)
 
-- **Remplace** : 1,634 articles (178,752 mots) → **52 articles (2,336 mots)** (`-96.82 %`).
+- **Remplace** : 1,634 articles (178,752 mots) → **52 articles (2,679 mots)** (`-96.82 %`).
 
 ## Livre I — Liberté de propriété, fin du veto ABF et périmètres recentrés
 
@@ -12,7 +12,7 @@ Conformément aux articles 2 et 17 de la Déclaration des droits de l'homme et d
 ### Article 2 — Avis simple de l'ABF, avis conforme limité aux monuments classés et à leurs abords immédiats
 *Constitution + Souplesse · Art. 72 Const. ; Fin du droit de veto de l'Architecte des Bâtiments de France*
 
-L'avis conforme de l'Architecte des Bâtiments de France (ABF) n'est requis que pour les travaux portant directement sur un monument historique classé ou situés dans son champ de visibilité immédiat, dans un rayon maximal de cent mètres. Pour tout autre projet situé aux abords d'un monument historique ou dans un secteur patrimonial, l'avis de l'ABF est un avis simple purement consultatif, et le maire ou l'autorité compétente en matière d'urbanisme décide librement sous sa responsabilité démocratique. Par dérogation à l'article 5, l'avis, conforme ou simple, est rendu dans un délai de quinze jours à compter de la saisine et, à défaut, est réputé favorable.
+L'avis conforme de l'Architecte des Bâtiments de France (ABF) n'est requis que pour les travaux portant directement sur un monument historique classé ou situés dans son champ de visibilité immédiat, dans un rayon maximal de cent mètres. Pour tout autre projet situé dans ce même rayon, l'avis de l'ABF est un avis simple purement consultatif, et le maire ou l'autorité compétente en matière d'urbanisme décide librement sous sa responsabilité démocratique. Par dérogation à l'article 5, l'avis, conforme ou simple, est rendu dans un délai de quinze jours à compter de la saisine et, à défaut, est réputé favorable.
 
 ### Article 3 — Abrogation du rayon arbitraire de cinq cents mètres
 *Souplesse libérale · Périmètre réduit à la covisibilité directe et immédiate (< 100 m)*
@@ -32,7 +32,7 @@ Tout avis ou autorisation requis au titre du présent code est rendu dans un dé
 ### Article 6 — Classement objectif et indemnisation intégrale des servitudes lourdes
 *Constitution · Art. 17 DDHC ; Juste indemnisation des propriétaires*
 
-Le classement d'un immeuble au titre des monuments historiques repose sur des critères objectifs publiés et requiert l'accord du propriétaire ; en cas de classement d'office pour péril imminent, toute privation d'usage normal ou surcoût imposé ouvre droit à indemnisation intégrale par l'État.
+Le classement d'un immeuble au titre des monuments historiques repose sur des critères objectifs publiés et requiert l'accord du propriétaire ; en cas de classement d'office pour péril imminent, toute privation d'usage normal ou surcoût imposé ouvre droit à indemnisation intégrale par l'État. Le classement est prononcé par arrêté du ministre chargé de la culture ou, d'office, par décret en Conseil d'État. L'immeuble classé ne peut être détruit, déplacé, restauré ou modifié sans autorisation du préfet de région, sauf travaux mineurs définis à l'article 41.
 
 ### Article 7 — Déclassement simplifié des édifices sans intérêt majeur
 *Souplesse libérale · Fin du gel perpétuel de façades ordinaires*
@@ -52,12 +52,12 @@ Les fondations, associations et propriétaires privés restaurant un monument ou
 ### Article 10 — Abrogation des sites patrimoniaux remarquables (SPR) et PSMV bloquants
 *Souplesse libérale · Remplacement par un guide communal non opposable*
 
-Les plans de sauvegarde et de mise en valeur (PSMV) et servitudes impératives de sites patrimoniaux remarquables sont abrogés et remplacés, si la commune le souhaite, par un guide architectural indicatif non opposable aux permis de construire.
+Les plans de sauvegarde et de mise en valeur (PSMV) et servitudes impératives de sites patrimoniaux remarquables sont abrogés et remplacés, si la commune le souhaite, par un guide architectural indicatif non opposable aux permis de construire. Les dispositions de gabarit et d'implantation des plans de sauvegarde et de mise en valeur tenant lieu de plan local d'urbanisme demeurent toutefois applicables jusqu'à l'approbation du plan parcellaire, dans les conditions de l'article 60 du Code de la construction et de l'urbanisme minimal.
 
 ### Article 11 — Liberté des vitrines et enseignes commerciales en centre-ville
 *Souplesse libérale · Fin des prescriptions tatillonnes asphyxiant les commerces*
 
-L'aménagement des vitrines, devantures et enseignes des commerces de proximité en centre ancien s'exerce librement sur simple déclaration en mairie, dans le respect de la sécurité et de la décence.
+L'aménagement des vitrines, devantures et enseignes des commerces de proximité en centre ancien s'exerce librement sur simple déclaration en mairie, sous réserve de l'autorisation prévue pour les enseignes à l'article 11 du Code de l'environnement minimal, dans le respect de la sécurité et de la décence.
 
 ### Article 12 — Recours rapide devant le juge administratif en quarante-cinq jours
 *Constitution · Art. 16 DDHC*
@@ -74,7 +74,7 @@ Le monopole de l'Institut national de recherches archéologiques préventives (I
 ### Article 14 — Délais couperets de quarante-cinq et quatre-vingt-dix jours
 *Souplesse libérale · Fin des blocages de chantiers pendant des années*
 
-Sauf décision motivée prise en application de l'article 16, tout diagnostic archéologique prescrit est achevé dans un délai maximal de quarante-cinq jours et toute fouille préventive dans un délai maximal de quatre-vingt-dix jours. À l'expiration de ces délais, le chantier démarre de plein droit.
+Sauf décision motivée prise en application de l'article 16, tout diagnostic archéologique prescrit est achevé dans un délai maximal de quarante-cinq jours et toute fouille préventive dans un délai maximal de quatre-vingt-dix jours. À l'expiration de ces délais, le chantier démarre de plein droit. Le diagnostic est prescrit par décision motivée du préfet de région dans le délai d'instruction de l'autorisation de travaux, et la fouille dans les trente jours de la remise du rapport de diagnostic ; à défaut, l'État est réputé y avoir renoncé. Ils sont exécutés aux frais du maître d'ouvrage, sous réserve de l'article 16.
 
 ### Article 15 — Exemption des logements, PME et abrogation de la redevance (RAP)
 *Souplesse libérale · Suppression de la taxe archéologique sur la construction courante*
@@ -126,12 +126,12 @@ Conformément au règlement (CE) n° 116/2009, seule l'exportation hors du terri
 ### Article 24 — Importation de biens culturels au strict plancher du règlement (UE) 2019/880
 *Plancher UE · Règl. (UE) 2019/880 (Introduction et importation de biens culturels)*
 
-L'introduction et l'importation de biens culturels en provenance de pays tiers sont régies directement et exclusivement par le règlement (UE) 2019/880 sans aucune formalité nationale supplémentaire. Le ministre chargé de la culture délivre les licences d'importation et reçoit les déclarations prévues par le règlement (UE) 2019/880. L'administration des douanes en assure le contrôle. Les biens introduits en méconnaissance de ce règlement sont des marchandises prohibées au sens de l'article 38 du code des douanes, et les infractions sont punies par l'article 414 du code des douanes.
+L'introduction et l'importation de biens culturels en provenance de pays tiers sont régies directement et exclusivement par le règlement (UE) 2019/880 sans aucune formalité nationale supplémentaire. Le ministre chargé de la culture délivre les licences d'importation et reçoit les déclarations prévues par le règlement (UE) 2019/880. L'administration des douanes en assure le contrôle. Les biens introduits en méconnaissance de ce règlement sont des marchandises prohibées au sens de l'article 46 du Code des douanes minimal, qui punit les infractions.
 
 ### Article 25 — Encadrement strict du refus de sortie pour trésor national (douze mois max)
 *Constitution + Souplesse · Art. 17 DDHC ; Art. 36 TFUE ; Délai réduit de 30 à 12 mois avec achat obligatoire au prix du marché*
 
-Sont des trésors nationaux, au sens de l'article 36 du TFUE : les biens des collections publiques, les biens classés monuments historiques et les biens d'intérêt majeur pour le patrimoine national déclarés tels par arrêté motivé et publié du ministre chargé de la culture. Leur sortie du territoire national, y compris vers un État membre, est subordonnée à une autorisation expresse. Le refus de sortie d'un trésor national majeur ne peut excéder douze mois. Si l'État ne formule pas d'offre d'achat ferme au prix réel du marché international dans ce délai, le bien circule librement de plein droit.
+Sont des trésors nationaux, au sens de l'article 36 du TFUE : les biens des collections publiques, les biens classés monuments historiques et les biens d'intérêt majeur pour le patrimoine national déclarés tels par arrêté motivé et publié du ministre chargé de la culture. Leur sortie du territoire national, y compris vers un État membre, est subordonnée à une autorisation expresse. Pour un bien n'appartenant pas à une personne publique, le refus de sortie ne peut excéder douze mois. Si l'État ne formule pas d'offre d'achat ferme au prix réel du marché international dans ce délai, le bien circule librement de plein droit.
 
 ### Article 26 — Liberté du marché de l'art et certificats délivrés en quinze jours
 *Souplesse libérale · Compétitivité de Paris sur le marché mondial de l'art (Règl. 116/2009)*
@@ -168,12 +168,12 @@ Les musées publics fixent librement leurs tarifs, leurs horaires d'ouverture et
 ### Article 32 — Communicabilité libre et open data des archives publiques
 *Constitution · Art. 15 DDHC ; Transparence démocratique*
 
-Les archives publiques sont librement communicables de plein droit et numérisées en open data, sous la seule réserve des secrets protégés par la loi (défense nationale, sûreté de l'État et vie privée) limités au strict nécessaire.
+Les archives publiques sont librement communicables de plein droit et numérisées en open data, sous la seule réserve des secrets protégés par la loi (défense nationale, sûreté de l'État et vie privée) limités au strict nécessaire. Sont des archives publiques les documents, quel que soit leur support, qui procèdent de l'activité des personnes publiques ou d'une mission de service public, ainsi que les minutes des officiers publics. Elles sont imprescriptibles et ne peuvent être détruites sans l'accord de l'administration des archives. Les documents couverts par un secret deviennent communicables après vingt-cinq ans ; ce délai est de cinquante ans pour la défense nationale, la sûreté de l'État et la vie privée, de soixante-quinze ans pour les enquêtes judiciaires et de cent ans lorsque celles-ci concernent un mineur, et, pour le secret médical, de vingt-cinq ans après le décès.
 
 ### Article 33 — Dépôt légal numérique automatisé et gratuit
 *Souplesse libérale · Fin du dépôt papier obligatoire coûteux pour petits éditeurs*
 
-Le dépôt légal s'effectue par transmission électronique gratuite ; l'obligation de dépôt d'exemplaires papier ne s'applique plus aux ouvrages tirés à moins de cinq cents exemplaires.
+Le dépôt légal s'effectue par transmission électronique gratuite ; l'obligation de dépôt d'exemplaires papier ne s'applique plus aux ouvrages tirés à moins de cinq cents exemplaires. Il incombe aux éditeurs, producteurs et importateurs de documents mis à la disposition du public en France et s'effectue, selon la nature du document, auprès de la Bibliothèque nationale de France, du Centre national du cinéma et de l'image animée ou de l'Institut national de l'audiovisuel.
 
 ### Article 34 — Liberté des bibliothèques municipales
 *Constitution + Souplesse · Art. 72 Const.*
@@ -245,7 +245,7 @@ Aucun acte réglementaire ne peut instaurer de seuil ou de formalité d'exportat
 ### Article 47 — Sanctions pénales ciblées contre le vandalisme et le trafic illicite
 *Constitution · Protection effective du patrimoine majeur (Art. 8 DDHC)*
 
-La destruction, la dégradation ou la détérioration volontaire d'un monument historique classé ou d'un bien culturel est réprimée par l'article 322-3-1 du code pénal ; le vol de biens culturels par l'article 311-4-2 du code pénal ; le recel et le blanchiment de biens culturels par les articles 321-1 et 324-1 du code pénal ; l'exportation ou l'importation en méconnaissance des articles 23 à 25 par l'article 414 du code des douanes.
+La destruction, la dégradation ou la détérioration volontaire d'un monument historique classé ou d'un bien culturel est réprimée par l'article 50 du Code pénal minimal ; le vol de biens culturels par l'article 43 du même code ; le recel et le blanchiment de biens culturels par ses articles 48 et 49 ; l'exportation ou l'importation en méconnaissance des articles 23 à 25 par l'article 46 du Code des douanes minimal. Le fait d'exécuter sans l'autorisation prévue à l'article 6 des travaux autres que mineurs sur un immeuble classé est puni de 150 000 euros d'amende ; le juge peut ordonner la remise en état.
 
 ### Article 48 — Évaluation triennale publique
 *Souplesse libérale · Mesure des délais et des monuments sauvés*
@@ -265,7 +265,7 @@ Le présent code entre en vigueur six mois après sa promulgation.
 ### Article 51 — Coordination inter-codes
 *Constitution · Sécurité juridique ; Cohérence C. urb., C. env., CCH, CGI, C. pén., CG3P*
 
-Les renvois que font le code de l'urbanisme, le code de l'environnement, le code de la construction et de l'habitation, le code général des impôts, le code pénal et le code général de la propriété des personnes publiques à des dispositions abrogées par l'article 49 s'entendent comme faits aux dispositions correspondantes du présent code. Tout accord de l'Architecte des Bâtiments de France requis par ces codes vaut avis conforme dans les cas prévus à la première phrase de l'article 2 et avis simple dans les autres cas, dans les conditions de cet article. Les sites patrimoniaux remarquables, les plans de sauvegarde et de mise en valeur et les périmètres d'abords cessent d'être des servitudes d'utilité publique ; leur mention dans les documents d'urbanisme est réputée non écrite. Les sites classés et inscrits au titre du code de l'environnement ne sont pas affectés. Un décret en Conseil d'État assure la mise en cohérence des dispositions réglementaires dans le délai prévu à l'article 50.
+Les renvois que font le code de l'urbanisme, le code de l'environnement, le code de la construction et de l'habitation, le code général des impôts, le code pénal et le code général de la propriété des personnes publiques à des dispositions abrogées par l'article 49 s'entendent comme faits aux dispositions correspondantes du présent code. Tout accord de l'Architecte des Bâtiments de France requis par ces codes vaut avis conforme dans les cas prévus à la première phrase de l'article 2 et avis simple dans les autres cas, dans les conditions de cet article. Les sites patrimoniaux remarquables, les plans de sauvegarde et de mise en valeur et les périmètres d'abords cessent d'être des servitudes d'utilité publique ; leur mention dans les documents d'urbanisme est réputée non écrite, sous réserve des dispositions que l'article 10 maintient jusqu'à l'approbation du plan parcellaire. Les sites classés et inscrits au titre du code de l'environnement ne sont pas affectés. Un décret en Conseil d'État assure la mise en cohérence des dispositions réglementaires dans le délai prévu à l'article 50.
 
 ### Article 52 — Continuité et transition
 *Constitution · Art. 16 DDHC ; Continuité des organismes, classements et demandes pendantes*

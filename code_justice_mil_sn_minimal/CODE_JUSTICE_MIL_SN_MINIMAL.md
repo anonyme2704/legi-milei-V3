@@ -1,6 +1,6 @@
 # Code unique Justice militaire & Service national minimal (V2.0 — 40 articles)
 
-- **Remplace** : 1,254 articles (115,000 mots) → **40 articles (1,897 mots)** (`-96.81 %`).
+- **Remplace** : 1,254 articles (115,000 mots) → **40 articles (1,946 mots)** (`-96.81 %`).
 
 ## Livre I — Justice militaire : juridictions & garanties
 
@@ -12,12 +12,12 @@ La justice militaire assure la discipline, la cohésion des forces armées et la
 ### Article 2 — Juridictions spécialisées indépendantes en temps de paix
 *Constitutionnel · Art. 64 Const. & Art. 6 CEDH*
 
-En temps de paix, les infractions militaires et les infractions commises par des militaires dans l'exécution du service, en France comme à l'étranger, relèvent exclusivement des juridictions spécialisées en matière militaire. Celles-ci sont désignées aux articles 697 à 698-9 du code de procédure pénale et composées de magistrats professionnels indépendants. Ces infractions sont poursuivies par le procureur de la République près ces juridictions.
+En temps de paix, les infractions militaires et les infractions commises par des militaires dans l'exécution du service, en France comme à l'étranger, relèvent exclusivement des juridictions spécialisées en matière militaire. Celles-ci sont désignées aux articles 697 à 698-9 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal, et composées de magistrats professionnels indépendants. Ces infractions sont poursuivies par le procureur de la République près ces juridictions.
 
 ### Article 3 — Tribunaux aux armées en temps de guerre
 *Souverain · Continuité judiciaire en conflit armé*
 
-Uniquement en cas d'état de guerre déclaré conformément à l'article 35 de la Constitution, des tribunaux territoriaux des forces armées présidés par un magistrat judiciaire assisté de juges militaires peuvent être activés par décret en conseil des ministres. Leur organisation et leur procédure sont fixées par les dispositions du livre Ier, titre II, de l'ancien code de justice militaire, maintenues en vigueur à cette seule fin par l'article 39.
+Uniquement en cas d'état de guerre déclaré conformément à l'article 35 de la Constitution, des tribunaux territoriaux des forces armées présidés par un magistrat judiciaire assisté de juges militaires peuvent être activés par décret en conseil des ministres. Leur organisation et leur procédure sont fixées par les dispositions des livres Ier et II de l'ancien code de justice militaire, maintenues en vigueur à cette seule fin par l'article 39.
 
 ### Article 4 — Incompétence à l'égard des civils et des mineurs
 *Constitutionnel · Art. 6 CEDH & PFRLR mineurs*
@@ -32,17 +32,17 @@ Les juridictions spécialisées françaises sont compétentes pour toute infract
 ### Article 6 — Enquête judiciaire militaire et prévôté
 *Souverain · Gendarmerie prévôtale sous procureur*
 
-Les enquêtes relatives aux infractions militaires sont conduites sous la direction exclusive du procureur de la République spécialisé par les officiers de police judiciaire de la gendarmerie nationale et de la gendarmerie prévôtale. Lorsque l'infraction est imputée à un militaire de la gendarmerie, le procureur de la République peut confier l'enquête à tout autre service de police judiciaire. La communication d'éléments couverts par le secret de la défense nationale obéit aux articles L. 2312-1 et suivants du code de la défense.
+Les enquêtes relatives aux infractions militaires sont conduites sous la direction exclusive du procureur de la République spécialisé par les officiers de police judiciaire de la gendarmerie nationale et de la gendarmerie prévôtale. Lorsque l'infraction est imputée à un militaire de la gendarmerie, le procureur de la République peut confier l'enquête à tout autre service de police judiciaire. La communication d'éléments couverts par le secret de la défense nationale obéit à l'article 7 du Code de la défense minimal.
 
 ### Article 7 — Application du Code de procédure pénale
 *Souverain · Unité procédurale*
 
-Sous réserve des adaptations aux opérations extérieures prévues aux articles 698 à 698-9 du code de procédure pénale, le code de procédure pénale s'applique intégralement à l'enquête, à la garde à vue, à la détention provisoire et au jugement.
+Sous réserve des adaptations aux opérations extérieures prévues aux articles 698 à 698-9 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal, celui-ci s'applique intégralement à l'enquête, à la garde à vue, à la détention provisoire et au jugement.
 
 ### Article 8 — Droit à l'avocat et confidentialité (Dir. 2013/48/UE)
 *UE · Dir. 2013/48/UE, art. 3 & 4 — Art. 16 DDHC*
 
-Conformément à la directive 2013/48/UE, tout militaire suspecté ou poursuivi bénéficie dès le début de sa privation de liberté ou de son audition du droit d'accès à un avocat de son choix ou commis d'office, y compris par visioconférence sécurisée en opération extérieure, avec garantie absolue de confidentialité des entretiens. Les dérogations, l'information des tiers et des autorités consulaires, ainsi que les sanctions de la méconnaissance de ces droits, obéissent aux articles 63-1 à 63-4-5 du code de procédure pénale.
+Conformément à la directive 2013/48/UE, tout militaire suspecté ou poursuivi bénéficie dès le début de sa privation de liberté ou de son audition du droit d'accès à un avocat de son choix ou commis d'office, y compris par visioconférence sécurisée en opération extérieure, avec garantie absolue de confidentialité des entretiens. Les dérogations, l'information des tiers et des autorités consulaires, ainsi que les sanctions de la méconnaissance de ces droits, obéissent aux articles 20, 21 et 81 du Code de procédure pénale minimal.
 
 ### Article 9 — Droit des victimes et constitution de partie civile
 *Souverain · Égalité des victimes*
@@ -69,12 +69,12 @@ Le refus d'exécuter un ordre relatif au service émanant d'un supérieur agissa
 ### Article 13 — Voies de fait, outrages et abus d'autorité
 *Souverain · Respect mutuel de la hiérarchie*
 
-Les violences volontaires commises par un militaire, pendant le service ou à l'occasion du service, sur un supérieur ou un subordonné sont punies selon l'échelle suivante : trois ans d'emprisonnement lorsqu'elles ont entraîné une incapacité totale de travail inférieure ou égale à huit jours ou n'en ont entraîné aucune ; cinq ans au-delà de huit jours ; dix ans lorsqu'elles ont entraîné une mutilation ou une infirmité permanente. Le fait, pour un militaire, d'user de son autorité pour imposer à un subordonné un acte attentatoire à sa dignité est puni de trois ans d'emprisonnement. L'article 225-16-1 du code pénal est applicable.
+Les violences volontaires commises par un militaire, pendant le service ou à l'occasion du service, sur un supérieur ou un subordonné sont punies selon l'échelle suivante : trois ans d'emprisonnement lorsqu'elles ont entraîné une incapacité totale de travail inférieure ou égale à huit jours ou n'en ont entraîné aucune ; cinq ans au-delà de huit jours ; dix ans lorsqu'elles ont entraîné une mutilation ou une infirmité permanente. Le fait, pour un militaire, d'user de son autorité pour imposer à un subordonné un acte attentatoire à sa dignité est puni de trois ans d'emprisonnement.
 
 ### Article 14 — Trahison, capitulation et violation du secret de la défense
 *Souverain · Intérêts fondamentaux de la Nation*
 
-Le fait, pour un militaire, de livrer sciemment à une puissance étrangère ou à ses agents les éléments suivants est puni de trente ans de réclusion criminelle : des informations ou supports protégés au titre du secret de la défense nationale au sens de l'article 413-9 du code pénal ; des armements ou matériels militaires ; la localisation d'unités engagées. Le fait, pour un commandant, de capituler sans avoir épuisé les moyens de défense dont il disposait, ou pour un militaire d'abandonner volontairement son poste en présence de l'ennemi, est puni de vingt ans de réclusion criminelle. Les articles 411-1 à 411-11 du code pénal demeurent applicables.
+Le fait, pour un militaire, de livrer sciemment à une puissance étrangère ou à ses agents les éléments suivants est puni de trente ans de réclusion criminelle : des informations ou supports protégés au titre du secret de la défense nationale au sens de l'article 7 du Code de la défense minimal ; des armements ou matériels militaires ; la localisation d'unités engagées. Le fait, pour un commandant, de capituler sans avoir épuisé les moyens de défense dont il disposait, ou pour un militaire d'abandonner volontairement son poste en présence de l'ennemi, est puni de vingt ans de réclusion criminelle. L'article 58 du Code pénal minimal demeure applicable.
 
 ### Article 15 — Détournement d'armes et mise en danger de la force
 *Souverain · Sécurité des arsenaux*
@@ -89,7 +89,7 @@ Outre les peines du Code pénal minimal, la juridiction peut prononcer la destit
 ### Article 17 — Irresponsabilité pénale pour usage légitime de la force en opération
 *Souverain · Protection des soldats en OPEX ; Art. L. 4123-12 Code défense*
 
-N'est pas pénalement responsable le militaire qui, dans le cadre d'une opération mobilisant des capacités militaires et dans le respect des règles du droit international humanitaire, exerce des mesures de coercition ou fait usage de la force armée, ou en donne l'ordre, lorsque cela est nécessaire à l'accomplissement de sa mission. Cette cause d'irresponsabilité ne s'applique jamais aux crimes mentionnés aux articles 461-1 à 461-31 et 212-1 à 212-3 du code pénal, ni aux actes manifestement illégaux. L'article 462-7 du code pénal est applicable.
+N'est pas pénalement responsable le militaire qui, dans le cadre d'une opération mobilisant des capacités militaires et dans le respect des règles du droit international humanitaire, exerce des mesures de coercition ou fait usage de la force armée, ou en donne l'ordre, lorsque cela est nécessaire à l'accomplissement de sa mission. Cette cause d'irresponsabilité ne s'applique jamais aux crimes mentionnés aux articles 21 et 71 du Code pénal minimal, ni aux actes manifestement illégaux. La responsabilité du supérieur hiérarchique est régie par l'article 71 du Code pénal minimal.
 
 ### Article 18 — Protection fonctionnelle immédiate du militaire
 *Souverain · Soutien de la Nation aux armées*
@@ -141,7 +141,7 @@ Tout volontaire issu du service militaire volontaire, d'une préparation militai
 ### Article 27 — Service civique volontaire recentré et évalué
 *Souverain · Fin des dérives administratives*
 
-Le service civique volontaire permet aux jeunes de seize à vingt-cinq ans d'accomplir une mission d'intérêt général de six à douze mois auprès des pompiers, de la protection civile, des écoles, des hôpitaux ou d'associations agréées, sous contrôle budgétaire annuel.
+Le service civique volontaire permet aux jeunes de seize à vingt-cinq ans d'accomplir une mission d'intérêt général de six à douze mois auprès des pompiers, de la protection civile, des écoles, des hôpitaux ou d'associations agréées, sous contrôle budgétaire annuel. L'engagement n'est pas un contrat de travail. Les dispositions législatives de l'ancien code du service national relatives à l'indemnité, à la protection sociale et à la couverture des accidents des personnes engagées, ainsi qu'au volontariat international, demeurent en vigueur jusqu'à leur remplacement, par dérogation à l'article 39.
 
 ### Article 28 — Rétablissement souverain de l'appel en cas de crise grave
 *Constitutionnel · Art. 34 & 35 Constitution*
@@ -151,7 +151,7 @@ Si la défense de la Nation l'exige en cas d'agression armée ou de menace grave
 ### Article 29 — Réquisition civile de défense en temps de guerre
 *Souverain · Continuité vitale de la Nation*
 
-En cas de mobilisation ou de menace grave déclarée, les compétences techniques critiques (santé, énergie, cybersécurité, logistique) peuvent faire l'objet d'une réquisition proportionnée et justement indemnisée. La réquisition est ordonnée par l'autorité administrative dans les conditions des articles L. 2211-1 et suivants du code de la défense. Elle est susceptible de recours devant le juge administratif, y compris en référé.
+En cas de mobilisation ou de menace grave déclarée, les compétences techniques critiques (santé, énergie, cybersécurité, logistique) peuvent faire l'objet d'une réquisition proportionnée et justement indemnisée. La réquisition est ordonnée par l'autorité administrative dans les conditions de l'article 9 du Code de la défense minimal. Elle est susceptible de recours devant le juge administratif, y compris en référé.
 
 ### Article 30 — Objection de conscience encadrée en cas de mobilisation
 *Constitutionnel · Liberté de conscience (Art. 10 DDHC)*
@@ -166,7 +166,7 @@ Tout engagement accompli dans la réserve opérationnelle, le service militaire 
 ### Article 32 — Protection des salariés volontaires
 *Souverain · Sécurité de l'emploi*
 
-Aucun salarié ou étudiant ne peut être sanctionné ni licencié en raison de son engagement dans la réserve opérationnelle ou d'une convocation légale au titre de la défense nationale. Toute mesure prise en méconnaissance du présent article est nulle. Le salarié a droit à sa réintégration, et l'article L. 1132-4 du code du travail est applicable.
+Aucun salarié ou étudiant ne peut être sanctionné ni licencié en raison de son engagement dans la réserve opérationnelle ou d'une convocation légale au titre de la défense nationale. Toute mesure prise en méconnaissance du présent article est nulle. Le salarié a droit à sa réintégration.
 
 ## Livre IV — Gouvernance, transparence & dispositions finales
 

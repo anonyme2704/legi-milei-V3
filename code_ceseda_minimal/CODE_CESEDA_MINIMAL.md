@@ -1,6 +1,6 @@
 # CESEDA minimal (V2.2 — 57 articles)
 
-- **Remplace** : 2,466 articles (324,292 mots) → **57 articles (3,333 mots)** (`-97.69 %`).
+- **Remplace** : 2,466 articles (324,292 mots) → **57 articles (3,821 mots)** (`-97.69 %`).
 
 ## Livre I — Frontières Schengen, visas et contrôle souverain
 
@@ -37,7 +37,7 @@ Les transporteurs aériens, maritimes et ferroviaires vérifient avant embarquem
 ### Article 7 — Zone d'attente aux frontières et contrôle du juge judiciaire
 *Constitution · Art. 66 Const. ; Maintien encadré pour vérification et réacheminement*
 
-L'étranger non admis à entrer peut être maintenu en zone d'attente le temps strictement nécessaire à son départ ou à l'examen de sa demande d'asile à la frontière, sous contrôle du juge judiciaire au-delà de quatre jours. Le maintien en zone d'attente s'articule avec le filtrage prévu par le règlement (UE) 2024/1356 et avec la procédure à la frontière, sans que la durée totale de privation de liberté excède celle autorisée par ces règlements.
+L'étranger non admis à entrer peut être maintenu en zone d'attente le temps strictement nécessaire à son départ ou à l'examen de sa demande d'asile à la frontière, sous contrôle du juge judiciaire au-delà de quatre jours. Le maintien en zone d'attente s'articule avec le filtrage prévu par le règlement (UE) 2024/1356 et avec la procédure à la frontière, sans que la durée totale de privation de liberté excède celle autorisée par ces règlements. Le maintien est prononcé par une décision écrite et motivée de l'autorité administrative, portée sans délai à la connaissance du procureur de la République. L'étranger est informé, dans une langue qu'il comprend, qu'il peut demander l'assistance d'un interprète et d'un médecin, communiquer avec un conseil ou toute personne de son choix, demander l'asile et quitter à tout moment la zone d'attente pour une destination hors de France. En l'absence de demande d'asile, le maintien ne peut excéder vingt jours au total.
 
 ### Article 8 — Citoyens de l'Union européenne et libre circulation (Dir. 2004/38/CE)
 *Plancher UE · Cohérence CASF minimal (libre séjour UE sous réserve de ressources et d'ordre public)*
@@ -47,7 +47,7 @@ Les citoyens de l'Union européenne et leur famille bénéficient du droit de li
 ### Article 9 — Lutte pénale impitoyable contre les réseaux de passeurs
 *Ordre public minimal · Sanctions criminelles et confiscation des avoirs des passeurs*
 
-L'aide organisée à l'entrée ou au séjour irrégulier à but lucratif ou en bande organisée est punie de dix ans d'emprisonnement et de 750 000 euros d'amende ; l'aide strictement humanitaire et désintéressée demeure non pénalisée. La peine complémentaire de confiscation de tout ou partie des biens du condamné peut être prononcée dans les conditions de l'article 131-21 du code pénal.
+L'aide organisée à l'entrée ou au séjour irrégulier à but lucratif ou en bande organisée est punie de dix ans d'emprisonnement et de 750 000 euros d'amende ; l'aide strictement humanitaire et désintéressée demeure non pénalisée. La peine complémentaire de confiscation de tout ou partie des biens du condamné peut être prononcée dans les conditions de l'article 13 du Code pénal minimal.
 
 ### Article 10 — Open data trimestriel des flux migratoires, visas et éloignements
 *Souplesse libérale · Transparence démocratique totale sur les chiffres réels*
@@ -59,7 +59,7 @@ Le ministère de l'intérieur publie chaque trimestre en open data le nombre exa
 ### Article 11 — Remplacement des ~120 titres de séjour par quatre catégories lisibles
 *Souplesse libérale · Fin du maquis bureaucratique des préfectures*
 
-Les quelque cent vingt catégories de titres de séjour du code antérieur sont remplacées par quatre titres lisibles : Travail & Talents, Études & Recherche, Vie familiale et Résident de longue durée.
+Les quelque cent vingt catégories de titres de séjour du code antérieur sont remplacées par quatre titres lisibles : Travail & Talents, Études & Recherche, Vie familiale et Résident de longue durée. Le titre Vie familiale est délivré de plein droit, sauf menace pour l'ordre public : 1° au conjoint d'un Français, entré régulièrement et dont la communauté de vie n'a pas cessé ; 2° au parent d'un enfant français mineur, qui contribue à son entretien et à son éducation ; 3° à l'étranger qui réside habituellement en France depuis l'âge de treize ans au plus ; 4° au jeune majeur confié à l'aide sociale à l'enfance au plus tard à seize ans, au regard du caractère réel et sérieux de sa formation ; 5° à l'étranger dont le refus de séjour porterait une atteinte disproportionnée à la vie privée et familiale. Sauf disposition contraire, le premier titre est valable un an ; il est ensuite renouvelé pour quatre ans au plus.
 
 ### Article 12 — Carte bleue européenne et immigration de travail qualifié (Dir. UE 2021/1883)
 *Plancher UE + Souplesse · Dir. (UE) 2021/1883 (Carte bleue européenne) ; Visa travail express 15 jours*
@@ -89,7 +89,7 @@ Le regroupement familial d'un étranger résidant régulièrement depuis au moin
 ### Article 17 — Résident de longue durée (Dir. 2003/109/CE)
 *Plancher UE · Dir. 2003/109/CE ; Titre 10 ans après 5 ans de résidence régulière et intégration*
 
-Après cinq années de résidence régulière ininterrompue, d'autonomie financière, de connaissance de la langue française d'un niveau fixé par décret dans le respect de l'article 5 de la directive 2003/109/CE et d'absence de condamnation pénale grave, l'étranger peut obtenir le statut de résident de longue durée (valable dix ans) conformément à la directive 2003/109/CE.
+Après cinq années de résidence régulière ininterrompue, d'autonomie financière, de connaissance de la langue française d'un niveau fixé par décret dans le respect de l'article 5 de la directive 2003/109/CE et d'absence de condamnation pénale grave, l'étranger obtient, sauf menace pour l'ordre public ou la sécurité publique, le statut de résident de longue durée (valable dix ans) conformément à la directive 2003/109/CE.
 
 ### Article 18 — Contrat d'engagement républicain et retrait en cas de menace à l'ordre public
 *Constitution · Respect des lois de la République, laïcité et égalité femmes-hommes*
@@ -136,7 +136,7 @@ La procédure d'asile à la frontière et la procédure accélérée s'appliquen
 ### Article 26 — Décision unique rejet d'asile + obligation de quitter le territoire (OQTF)
 *Souplesse libérale · Fin du découplage absurde entre rejet OFPRA et OQTF tardive*
 
-Tout rejet définitif d'une demande d'asile vaut simultanément obligation exécutoire de quitter le territoire français (OQTF) notifiée dans le même acte.
+Sauf si l'étranger est autorisé à séjourner en France à un autre titre ou relève du II de l'article 56, et après examen de sa situation au regard de l'article 35, tout rejet définitif d'une demande d'asile vaut simultanément obligation exécutoire de quitter le territoire français (OQTF) notifiée dans le même acte.
 
 ### Article 27 — Instruction rapide OFPRA en soixante jours et juge unique CNDA
 *Souplesse libérale · Fin des procédures d'asile qui durent 2 à 3 ans*
@@ -176,7 +176,7 @@ Sans préjudice de la liste établie au niveau de l'Union en application de l'ar
 ### Article 34 — Intégration rapide des réfugiés reconnus (langue et emploi)
 *Souplesse libérale · Insertion professionnelle dès l'octroi du statut*
 
-Tout réfugié reconnu reçoit un titre pluriannuel immédiat, un accès prioritaire aux cours intensifs de français et l'autorisation de travailler sans restriction.
+Tout réfugié reconnu reçoit un titre pluriannuel immédiat, un accès prioritaire aux cours intensifs de français et l'autorisation de travailler sans restriction. Le bénéficiaire de la protection subsidiaire a les mêmes droits. Le conjoint ou partenaire dont l'union est antérieure à la demande d'asile et les enfants non mariés de l'étranger protégé le rejoignent sans que les conditions de l'article 16 leur soient opposables, sauf menace pour l'ordre public ; si l'étranger protégé est un mineur non marié, ses parents bénéficient du même droit.
 
 ## Livre IV — Éloignement effectif, rétention UE et recours unifié
 
@@ -193,7 +193,7 @@ Le placement en rétention n'est décidé qu'en cas de risque de fuite ou d'obst
 ### Article 37 — Levée des protections contre l'expulsion en cas de délinquance grave
 *Constitution + Souplesse · Expulsion effective des délinquants étrangers menaçant l'ordre public*
 
-Aucune ancienneté de séjour ni attache familiale ne fait obstacle à l'expulsion d'un étranger condamné définitivement pour crime, terrorisme, trafic de stupéfiants, violences graves ou délits réitérés, sous contrôle de proportionnalité du juge.
+Aucune ancienneté de séjour ni attache familiale ne fait obstacle à l'expulsion d'un étranger condamné définitivement pour crime, terrorisme, trafic de stupéfiants, violences graves ou délits réitérés, sous contrôle de proportionnalité du juge. L'expulsion est prononcée par décision motivée de l'autorité administrative à l'encontre de l'étranger dont la présence en France constitue une menace grave pour l'ordre public, après qu'il a été mis à même d'être entendu, sauf urgence absolue. Elle s'applique aux citoyens de l'Union européenne, aux membres de leur famille et aux résidents de longue durée dans les limites fixées par l'article 28 de la directive 2004/38/CE et l'article 12 de la directive 2003/109/CE.
 
 ### Article 38 — Unification des douze procédures contentieuses en un recours unique rapide
 *Constitution + Souplesse · Art. 16 DDHC ; Fin du maquis contentieux paralysant les tribunaux administratifs*
@@ -203,7 +203,7 @@ Les décisions relatives au séjour et à l'éloignement relèvent d'un recours 
 ### Article 39 — Assignation à résidence sécurisée avec contrôle électronique
 *Constitution · Alternative efficace à la rétention sous contrôle judiciaire*
 
-Lorsqu'un étranger soumis à éloignement présente des garanties partielles ou attend son vol, il peut être assigné à résidence avec pointage quotidien ou dispositif électronique de localisation.
+Lorsqu'un étranger soumis à éloignement présente des garanties partielles ou attend son vol, il peut être assigné à résidence avec pointage quotidien ou dispositif électronique de localisation. L'assignation, prononcée par décision motivée, ne peut excéder quarante-cinq jours, renouvelables deux fois, ou, lorsque l'éloignement ne peut être exécuté à bref délai, un an, renouvelable deux fois.
 
 ### Article 40 — Exécution immédiate des peines d'interdiction du territoire français (ITF)
 *Ordre public minimal · Lien direct entre sortie de prison et reconduite effective à la frontière*
@@ -277,10 +277,10 @@ Aux seules fins de vérifier la régularité du séjour et le droit aux prestati
 
 Tous les trois ans, la Cour des comptes publie une évaluation chiffrée du taux d'exécution des OQTF, des délais de traitement de l'asile et de l'attractivité pour les talents qualifiés.
 
-### Article 54 — Abrogation intégrale des 2 466 articles du CESEDA antérieur
+### Article 54 — Abrogation du CESEDA antérieur et dispositions maintenues
 *Souplesse libérale · Simplification radicale : 2 466 articles (324 292 mots) -> 57 articles*
 
-Les 2 466 articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-sept articles du présent code. Les mesures réglementaires d'application, notamment la liste des métiers prévue à l'article 13, le seuil salarial demeurant fixé en loi de finances, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21 et 52, sont fixées par décret en Conseil d'État.
+Les 2 466 articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont, sous réserve des dispositions maintenues par le présent article, abrogés et remplacés par les cinquante-sept articles du présent code. Les mesures réglementaires d'application, notamment la liste des métiers prévue à l'article 13, le seuil salarial demeurant fixé en loi de finances, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21 et 52, sont fixées par décret en Conseil d'État. Demeurent toutefois en vigueur, en tant qu'elles ne sont pas contraires au présent code, les dispositions qui instituent et organisent l'Office français de l'immigration et de l'intégration, l'Office français de protection des réfugiés et apatrides et la Cour nationale du droit d'asile. Demeurent également en vigueur les dispositions du code antérieur applicables à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie.
 
 ### Article 55 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*
