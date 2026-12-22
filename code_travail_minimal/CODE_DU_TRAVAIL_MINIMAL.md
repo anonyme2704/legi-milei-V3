@@ -1,7 +1,7 @@
 # Code du travail minimal (V4.2 — 106 articles)
 
 > **Avant (LEGI en vigueur)** : `11,594` articles · `1,064,774` mots (~`80.7` heures de lecture)  
-> **Après (Code minimal)** : **`100` articles** (`-99.09 %`) · **`15,107` mots** (`-98.58 %`, ~`69` minutes de lecture)  
+> **Après (Code minimal)** : **`100` articles** (`-99.09 %`) · **`15,272` mots** (`-98.57 %`, ~`69` minutes de lecture)  
 > **Conformité UE** : **`238/238` exigences satisfaites** (dont `228` ancrées mot pour mot dans le texte officiel de `30` actes de l'Union) · `35` facultés de souplesse UE exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `37/37` tests exécutables · statut **PASS**  
 > **Version V4.2** : `152` amendements depuis la V1.0 (121 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 18 corrections, 9 rattachements de concordance) — voir l'annexe A.
@@ -118,11 +118,12 @@ Pour un même travail ou un travail auquel est attribuée une valeur égale selo
 - **Plancher UE** : 32023L0970 (Directive (UE) 2023/970, art. 4, 5, 6, 7, 9 et 10) ; 32023L0970 (art. 2, 3, 8 et 17) ; 32023L0970 (art. 5 et 6)
 - **Allègement (choix national)** : Suppression de l'Index Pénicaud (seuil 50) et des quotas de cadres dirigeants ; seuils et périodicités UE exacts ; dispense des critères de progression sous 50 salariés (art. 6 § 2).
 
-#### Article 11 — Interdiction du harcèlement sexuel et du harcèlement discriminatoire *(`ORDRE_PUBLIC_UE`)* — *modifié en V3.1*
+#### Article 11 — Interdiction du harcèlement moral, sexuel et discriminatoire *(`ORDRE_PUBLIC_UE`)* — *modifié en V3.1*
 
 1. Constitue un harcèlement, assimilé à une discrimination, tout comportement non désiré lié à l'un des motifs visés à l'article 7, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne et de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant.  
 2. Constitue un harcèlement sexuel, assimilé à une discrimination, tout comportement non désiré à connotation sexuelle, s'exprimant physiquement, verbalement ou non verbalement, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne, en particulier en créant un environnement intimidant, hostile, dégradant, humiliant ou offensant.  
-3. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.
+3. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.  
+4. Aucun salarié ne doit subir les agissements répétés de harcèlement moral qui ont pour objet ou pour effet une dégradation de ses conditions de travail susceptible de porter atteinte à ses droits et à sa dignité, d'altérer sa santé physique ou mentale ou de compromettre son avenir professionnel. Nul ne peut subir de mesure défavorable pour les avoir subis, refusés ou relatés de bonne foi. L'employeur les prévient et sanctionne leur auteur. Ils sont punis comme le prévoit l'article 105.
 
 - **Plancher UE** : 32000L0078 (Directive 2000/78/CE, art. 2 § 3) ; 32006L0054 (Directive 2006/54/CE, art. 2 § 1 c-d)
 - **Constitution / Jurisprudence / OIT** : Définition exacte des directives UE mettant fin à la dérive contentieuse sur le management
@@ -587,7 +588,7 @@ Lorsque l'activité d'une entité économique employant des salariés de droit p
 
 #### Article 60 — Prescription des créances salariales *(`ORDRE_PUBLIC_MINIMAL`)* — *modifié en V3.1*
 
-1. Toute action portant sur l'exécution du contrat de travail ou le paiement d'une créance de nature salariale se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer.  
+1. Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. L'action en paiement ou en répétition du salaire se prescrit par trois ans à compter du même jour. Elle peut porter sur les sommes dues au titre des trois dernières années ou, si le contrat est rompu, des trois années précédant la rupture.  
 2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, paragraphe 2.  
 3. La réclamation écrite adressée à l'employeur, ou l'action engagée par le salarié, ses représentants, un syndicat, l'inspection du travail ou l'organisme chargé de l'égalité de traitement, suspend le délai de prescription de l'action relative à l'égalité de rémunération.
 
@@ -608,9 +609,9 @@ Lorsque l'activité d'une entité économique employant des salariés de droit p
 - **Constitution / Jurisprudence / OIT** : Inspiration directe du Code des obligations suisse (art. 335)
 - **Allègement (choix national)** : Suppression complète du formalisme piège de l'entretien préalable et des nullités/indemnités pour vice de procédure.
 
-#### Article 62 — Préavis de résiliation (règle supplétive) *(`SUPPLETIF`)*
+#### Article 62 — Préavis de résiliation *(`SUPPLETIF`)*
 
-1. La durée du préavis est librement fixée par le contrat de travail ou par accord d'entreprise.  
+1. La durée du préavis est librement fixée par le contrat de travail ou par accord d'entreprise. Toutefois, lorsque la résiliation vient de l'employeur, elle ne peut être inférieure à un mois entre six mois et deux ans d'ancienneté, ni à deux mois à compter de deux ans.  
 2. À défaut de stipulation contractuelle, le préavis réciproque est de quinze jours calendaires pour une ancienneté inférieure à six mois, d'un mois entre six mois et deux ans, et de deux mois à compter de deux ans d'ancienneté.  
 3. L'employeur peut dispenser le salarié d'exécuter son préavis moyennant le versement du salaire correspondant. Aucun préavis n'est dû en cas de faute grave ou lourde.
 
@@ -1007,7 +1008,8 @@ Les contestations portant sur les avis, propositions ou conclusions du médecin 
 2. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le travail dissimulé. Constitue un travail dissimulé le fait de se soustraire intentionnellement à la déclaration préalable à l'embauche d'un salarié, à la déclaration des salaires et cotisations aux organismes de recouvrement, ou aux obligations d'immatriculation pour une activité à but lucratif.  
 3. Est puni de cinq ans d'emprisonnement et de 15 000 euros d'amende, appliquée autant de fois qu'il y a d'étrangers concernés, l'emploi intentionnel d'un ressortissant de pays tiers en séjour irrégulier dans l'une des circonstances énumérées à l'article 9 de la directive 2009/52/CE.  
 4. Les manquements délibérés ayant directement exposé un salarié à un danger mortel ou ayant porté gravement atteinte à son intégrité physique sont réprimés conformément au code pénal minimal.  
-5. Les personnes morales encourent la responsabilité pénale prévue par le code pénal minimal ainsi que les peines d'exclusion prévues au paragraphe 4 de l'article 99.
+5. Les personnes morales encourent la responsabilité pénale prévue par le code pénal minimal ainsi que les peines d'exclusion prévues au paragraphe 4 de l'article 99.  
+6. Le harcèlement moral au travail est puni de deux ans d'emprisonnement et de 30 000 euros d'amende.
 
 - **Plancher UE** : Dir. 2009/52/CE art. 9 (sanctions pénales emploi irrégulier)
 - **Constitution / Jurisprudence / OIT** : Art. 8 DDHC (légalité des délits et des peines)
@@ -1126,7 +1128,7 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 | V3.1 | 6 | Interdiction du travail forcé et âge minimal d'admission (15 ans) | CONFORMITE_UE | Relecture : la directive 94/33 impose une autorisation individuelle préalable pour les enfants dans les activités culturelles, artistiques, sportives ou publicitaires (art. 5 § 1), et la loi doit fixer elle-même les conditions des travaux légers (art. 4 § 2 et 3) ; un simple renvoi ne suffisait pas. |
 | V3.1 | 7 | Interdiction générale des discriminations | CONFORMITE_UE | Relecture : l'exception des organisations de tendance (dir. 2000/78 art. 4 § 2) ne vaut que pour la religion ou les convictions, exige une exigence « essentielle, légitime et justifiée » et ne justifie aucune autre discrimination. |
 | V3.1 | 10 | Transparence des rémunérations (strict plancher UE) | CONFORMITE_UE | Relecture : la dispense des employeurs de moins de 50 salariés ne vise que les critères de progression (dir. 2023/970 art. 6 § 2), non les critères de fixation de la rémunération ; manquaient aussi les stipulations conventionnelles indiquées aux candidats (art. 5 § 1 b) et les offres d'emploi non sexistes (art. 5 § 3). |
-| V3.1 | 11 | Interdiction du harcèlement sexuel et du harcèlement discriminatoire | CONFORMITE_UE | Relecture : pour le harcèlement sexuel, l'atteinte à la dignité suffit, l'environnement hostile n'étant qu'un exemple (dir. 2006/54 art. 2 § 1 d) « et, en particulier ») ; la V3 exigeait les deux à la fois. |
+| V3.1 | 11 | Interdiction du harcèlement moral, sexuel et discriminatoire | CONFORMITE_UE | Relecture : pour le harcèlement sexuel, l'atteinte à la dignité suffit, l'environnement hostile n'étant qu'un exemple (dir. 2006/54 art. 2 § 1 d) « et, en particulier ») ; la V3 exigeait les deux à la fois. |
 | V3.1 | 12 | Protection des lanceurs d'alerte (seuil unique UE de 50 salariés) | CONFORMITE_UE | Relecture : le seuil de 50 salariés ne s'applique pas aux entités relevant des parties I.B et II de l'annexe de la directive 2019/1937 (art. 8 § 4) ; manquaient la personne impartiale, le suivi diligent et l'information sur le signalement externe (art. 9 § 1 c, d et g). |
 | V3.1 | 20 | Information écrite sur les conditions essentielles (plancher UE) | CONFORMITE_UE | Relecture : l'exclusion des contrats d'au plus trois heures par semaine suppose de cumuler les heures accomplies pour tous les employeurs d'une même entreprise ou d'un même groupe (dir. 2019/1152 art. 1 § 3). |
 | V3.1 | 22 | Période d'essai (plafond strict UE de 6 mois) | CONFORMITE_UE | Relecture : une période d'essai de plus de six mois n'est possible qu'« à titre exceptionnel » (dir. 2019/1152 art. 8 § 3). |
@@ -1510,7 +1512,7 @@ Types : `CONFORMITE_UE` = en deçà d'une obligation de l'Union ; `SOUPLESSE_UE`
 - ✔ **Art.65 : prochaine fenêtre de dénonciation C158 = 2035-2036** — Fenêtre calculée : 2035-11-23 → 2036-11-23
 - ✔ **Art.67 : nullité → réparation intégrale sans plafond** — Art. 18 dir. 2006/54, art. 16 § 4 dir. 2023/970
 - ✔ **Art.67 : hors nullité → ½ mois/an plafonné à 6 mois** — Barème supplétif
-- ✔ **Art.60 : égalité salariale 3 ans, autres créances 2 ans** — Art. 21 dir. 2023/970
+- ✔ **Art.60 : égalité salariale et salaire 3 ans, exécution du contrat 2 ans** — Art. 21 dir. 2023/970
 - ✔ **Art.2 : présomption de salariat renversable par la plateforme** — Art. 5 dir. 2024/2831
 - ✔ **Art.2 § 3 (V4.1) : présomption plateformes étendue à la sécurité sociale (hors pénal et fiscal)** — Art. 5 § 1 dir. 2024/2831
 - ✔ **Art.40 : la dérogation des cadres autonomes ne touche ni la définition ni la santé du travailleur de nuit** — Art. 9 et 17 § 1 dir. 2003/88

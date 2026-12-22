@@ -1,6 +1,6 @@
 # Code de l'action sociale et des familles minimal (V2.2 — 57 articles)
 
-- **Remplace** : 3,691 articles (621,984 mots) → **57 articles (4,148 mots)** (`-98.46 %` articles, `-99.33 %` mots).
+- **Remplace** : 3,691 articles (621,984 mots) → **57 articles (4,172 mots)** (`-98.46 %` articles, `-99.33 %` mots).
 - **Compilation** : `PASS` · `0` renvoi cassé · `0` coquille · `8/8` exigences UE ancrées CELLAR · `12` souplesses · `12/12` tests PASS.
 
 ## Livre I — Allocation sociale unique (ASU) et incitation au travail
@@ -45,10 +45,10 @@ Le financement de l'Allocation sociale unique est intégralement assuré par le 
 
 L'éligibilité et le montant de l'Allocation sociale unique sont vérifiés automatiquement par interconnexion sécurisée des données fiscales, sociales et de résidence effective en France. Le versement s'effectue exclusivement sur un compte bancaire domicilié dans l'espace SEPA, et toute fraude caractérisée entraîne la restitution intégrale majorée de la pénalité de 50 % prévue à l'article 45 du Code de la sécurité sociale minimal. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés et d'une analyse d'impact au sens de l'article 35 du règlement (UE) 2016/679, fixe les fichiers interconnectés, les catégories de données traitées, limitées aux seules ressources, à la composition du foyer et à la résidence, ainsi que les durées de conservation. Aucune décision défavorable ne peut être fondée exclusivement sur un traitement automatisé sans possibilité d'intervention humaine.
 
-### Article 9 — Hébergement d'urgence ciblé et contrats de résultats
+### Article 9 — Hébergement d'urgence et contrats de résultats
 *Constitution + Souplesse · Dignité humaine ; Fin des nuitées d'hôtel non maîtrisées*
 
-La mise à l'abri d'urgence des personnes sans abri en situation de détresse médicale, psychique ou climatique est assurée par des opérateurs associatifs ou privés mis en concurrence sur la base de contrats de résultats, privilégiant la réinsertion rapide plutôt que le recours coûteux aux nuitées d'hôtel.
+Toute personne sans abri en situation de détresse médicale, psychique ou sociale a accès, à tout moment, à un hébergement d'urgence qui assure dans la dignité le gîte, le couvert, l'hygiène et une première évaluation. La gestion de ces hébergements est confiée à des opérateurs associatifs ou privés mis en concurrence sur la base de contrats de résultats, qui privilégient la réinsertion rapide plutôt que le recours coûteux aux nuitées d'hôtel.
 
 ### Article 10 — Liberté des œuvres caritatives et de la solidarité civile
 *Souplesse libérale · Débureaucratisation des associations et fondations d'entraide*

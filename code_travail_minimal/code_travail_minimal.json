@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22 01:58:49",
+  "generated_at": "2026-12-22 08:43:09",
   "title": "Code du travail minimal (V4.2 — 106 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 106,
-    "words_count": 15107,
+    "words_count": 15272,
     "broken_internal_refs": 0,
     "broken_refs_detail": [],
-    "internal_edges_count": 295,
+    "internal_edges_count": 296,
     "mutual_2cycles": [
       [
         3,
@@ -95,7 +95,7 @@
       "ORDRE_PUBLIC_CONSTITUTION": 4,
       "SUPPLETIF": 15
     },
-    "ig2_restrictions_new": 15,
+    "ig2_restrictions_new": 17,
     "v2_amended_articles": 152,
     "v2_amendment_types": {
       "CONFORMITE_UE": 121,
@@ -113,10 +113,10 @@
     "new_articles": 106,
     "articles_reduction_pct": 99.09,
     "old_words": 1064774,
-    "new_words": 15107,
-    "words_reduction_pct": 98.58,
+    "new_words": 15272,
+    "words_reduction_pct": 98.57,
     "old_ig2_restrictions": 1129,
-    "new_ig2_restrictions": 15,
+    "new_ig2_restrictions": 17,
     "reading_time_old_hours": 80.7,
     "reading_time_new_minutes": 69
   },
@@ -3717,8 +3717,8 @@
         "CONFORMITE_UE"
       ],
       "motif": "L'article 21 de la directive 2023/970 impose un délai de prescription d'au moins trois ans pour les actions en égalité de rémunération. Par ailleurs, un délai relatif aux congés payés ne peut courir tant que l'employeur n'a pas mis le salarié en mesure de les prendre (CJUE C-120/21, 22 sept. 2022).",
-      "texte_v1": "Toute action portant sur l'exécution du contrat de travail ou le paiement d'une créance de nature salariale se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer.",
-      "texte_v2": "1. Toute action portant sur l'exécution du contrat de travail ou le paiement d'une créance de nature salariale se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer.\n2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, paragraphe 2.",
+      "texte_v1": "Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. L'action en paiement ou en répétition du salaire se prescrit par trois ans à compter du même jour. Elle peut porter sur les sommes dues au titre des trois dernières années ou, si le contrat est rompu, des trois années précédant la rupture.",
+      "texte_v2": "1. Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. L'action en paiement ou en répétition du salaire se prescrit par trois ans à compter du même jour. Elle peut porter sur les sommes dues au titre des trois dernières années ou, si le contrat est rompu, des trois années précédant la rupture.\n2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, paragraphe 2.",
       "texte_modifie": true,
       "version": "V2"
     },
@@ -4413,13 +4413,13 @@
     {
       "num": 11,
       "version": "V3.1",
-      "titre": "Interdiction du harcèlement sexuel et du harcèlement discriminatoire",
+      "titre": "Interdiction du harcèlement moral, sexuel et discriminatoire",
       "types": [
         "CONFORMITE_UE"
       ],
       "motif": "Relecture : pour le harcèlement sexuel, l'atteinte à la dignité suffit, l'environnement hostile n'étant qu'un exemple (dir. 2006/54 art. 2 § 1 d) « et, en particulier ») ; la V3 exigeait les deux à la fois.",
-      "texte_v1": "Est interdit et assimilé à une discrimination tout comportement non désiré, verbal, non verbal ou physique, à connotation sexuelle ou lié à l'un des motifs visés à l'article 7, ayant pour objet ou pour effet de porter atteinte à la dignité d'une personne et de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.",
-      "texte_v2": "1. Constitue un harcèlement, assimilé à une discrimination, tout comportement non désiré lié à l'un des motifs visés à l'article 7, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne et de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n2. Constitue un harcèlement sexuel, assimilé à une discrimination, tout comportement non désiré à connotation sexuelle, s'exprimant physiquement, verbalement ou non verbalement, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne, en particulier en créant un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n3. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.",
+      "texte_v1": "Est interdit et assimilé à une discrimination tout comportement non désiré, verbal, non verbal ou physique, à connotation sexuelle ou lié à l'un des motifs visés à l'article 7, ayant pour objet ou pour effet de porter atteinte à la dignité d'une personne et de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.\n4. Aucun salarié ne doit subir les agissements répétés de harcèlement moral qui ont pour objet ou pour effet une dégradation de ses conditions de travail susceptible de porter atteinte à ses droits et à sa dignité, d'altérer sa santé physique ou mentale ou de compromettre son avenir professionnel. Nul ne peut subir de mesure défavorable pour les avoir subis, refusés ou relatés de bonne foi. L'employeur les prévient et sanctionne leur auteur. Ils sont punis comme le prévoit l'article 105.",
+      "texte_v2": "1. Constitue un harcèlement, assimilé à une discrimination, tout comportement non désiré lié à l'un des motifs visés à l'article 7, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne et de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n2. Constitue un harcèlement sexuel, assimilé à une discrimination, tout comportement non désiré à connotation sexuelle, s'exprimant physiquement, verbalement ou non verbalement, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne, en particulier en créant un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n3. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.\n4. Aucun salarié ne doit subir les agissements répétés de harcèlement moral qui ont pour objet ou pour effet une dégradation de ses conditions de travail susceptible de porter atteinte à ses droits et à sa dignité, d'altérer sa santé physique ou mentale ou de compromettre son avenir professionnel. Nul ne peut subir de mesure défavorable pour les avoir subis, refusés ou relatés de bonne foi. L'employeur les prévient et sanctionne leur auteur. Ils sont punis comme le prévoit l'article 105.",
       "texte_modifie": true
     },
     {
@@ -4586,8 +4586,8 @@
         "CONFORMITE_UE"
       ],
       "motif": "Relecture : la réclamation adressée à l'employeur doit suspendre ou interrompre la prescription de l'action en égalité de rémunération (dir. 2023/970 art. 21 § 2).",
-      "texte_v1": "1. Toute action portant sur l'exécution du contrat de travail ou le paiement d'une créance de nature salariale se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer.\n2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, paragraphe 2.",
-      "texte_v2": "1. Toute action portant sur l'exécution du contrat de travail ou le paiement d'une créance de nature salariale se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer.\n2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, paragraphe 2.\n3. La réclamation écrite adressée à l'employeur, ou l'action engagée par le salarié, ses représentants, un syndicat, l'inspection du travail ou l'organisme chargé de l'égalité de traitement, suspend le délai de prescription de l'action relative à l'égalité de rémunération.",
+      "texte_v1": "1. Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. L'action en paiement ou en répétition du salaire se prescrit par trois ans à compter du même jour. Elle peut porter sur les sommes dues au titre des trois dernières années ou, si le contrat est rompu, des trois années précédant la rupture.\n2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, paragraphe 2.",
+      "texte_v2": "1. Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. L'action en paiement ou en répétition du salaire se prescrit par trois ans à compter du même jour. Elle peut porter sur les sommes dues au titre des trois dernières années ou, si le contrat est rompu, des trois années précédant la rupture.\n2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, paragraphe 2.\n3. La réclamation écrite adressée à l'employeur, ou l'action engagée par le salarié, ses représentants, un syndicat, l'inspection du travail ou l'organisme chargé de l'égalité de traitement, suspend le délai de prescription de l'action relative à l'égalité de rémunération.",
       "texte_modifie": true
     },
     {
@@ -4963,7 +4963,7 @@
       ],
       "motif": "V4.0 (T-02) — Incriminations pénales strictes (travail forcé, travail dissimulé, emploi illégal d'étrangers Dir. 2009/52, exposition délibérée à un danger mortel) évitant toute abrogation pénale accidentelle.",
       "texte_v1": "",
-      "texte_v2": "1. Le travail forcé (article 6) est réprimé dans les conditions du code pénal minimal.\n2. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le travail dissimulé. Constitue un travail dissimulé le fait de se soustraire intentionnellement à la déclaration préalable à l'embauche d'un salarié, à la déclaration des salaires et cotisations aux organismes de recouvrement, ou aux obligations d'immatriculation pour une activité à but lucratif.\n3. Est puni de cinq ans d'emprisonnement et de 15 000 euros d'amende, appliquée autant de fois qu'il y a d'étrangers concernés, l'emploi intentionnel d'un ressortissant de pays tiers en séjour irrégulier dans l'une des circonstances énumérées à l'article 9 de la directive 2009/52/CE.\n4. Les manquements délibérés ayant directement exposé un salarié à un danger mortel ou ayant porté gravement atteinte à son intégrité physique sont réprimés conformément au code pénal minimal.\n5. Les personnes morales encourent la responsabilité pénale prévue par le code pénal minimal ainsi que les peines d'exclusion prévues au paragraphe 4 de l'article 99.",
+      "texte_v2": "1. Le travail forcé (article 6) est réprimé dans les conditions du code pénal minimal.\n2. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le travail dissimulé. Constitue un travail dissimulé le fait de se soustraire intentionnellement à la déclaration préalable à l'embauche d'un salarié, à la déclaration des salaires et cotisations aux organismes de recouvrement, ou aux obligations d'immatriculation pour une activité à but lucratif.\n3. Est puni de cinq ans d'emprisonnement et de 15 000 euros d'amende, appliquée autant de fois qu'il y a d'étrangers concernés, l'emploi intentionnel d'un ressortissant de pays tiers en séjour irrégulier dans l'une des circonstances énumérées à l'article 9 de la directive 2009/52/CE.\n4. Les manquements délibérés ayant directement exposé un salarié à un danger mortel ou ayant porté gravement atteinte à son intégrité physique sont réprimés conformément au code pénal minimal.\n5. Les personnes morales encourent la responsabilité pénale prévue par le code pénal minimal ainsi que les peines d'exclusion prévues au paragraphe 4 de l'article 99.\n6. Le harcèlement moral au travail est puni de deux ans d'emprisonnement et de 30 000 euros d'amende.",
       "texte_modifie": true
     },
     {
@@ -5209,7 +5209,7 @@
       "detail": "Barème supplétif"
     },
     {
-      "name": "Art.60 : égalité salariale 3 ans, autres créances 2 ans",
+      "name": "Art.60 : égalité salariale et salaire 3 ans, exécution du contrat 2 ans",
       "passed": true,
       "detail": "Art. 21 dir. 2023/970"
     },
@@ -5601,9 +5601,9 @@
       "num": 11,
       "livre": "Livre I — Principes généraux, libertés et égalité",
       "titre_section": "Titre II — Droits fondamentaux, égalité et non-discrimination",
-      "titre": "Interdiction du harcèlement sexuel et du harcèlement discriminatoire",
+      "titre": "Interdiction du harcèlement moral, sexuel et discriminatoire",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Constitue un harcèlement, assimilé à une discrimination, tout comportement non désiré lié à l'un des motifs visés à l'article 7, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne et de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n2. Constitue un harcèlement sexuel, assimilé à une discrimination, tout comportement non désiré à connotation sexuelle, s'exprimant physiquement, verbalement ou non verbalement, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne, en particulier en créant un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n3. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.",
+      "texte": "1. Constitue un harcèlement, assimilé à une discrimination, tout comportement non désiré lié à l'un des motifs visés à l'article 7, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne et de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n2. Constitue un harcèlement sexuel, assimilé à une discrimination, tout comportement non désiré à connotation sexuelle, s'exprimant physiquement, verbalement ou non verbalement, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne, en particulier en créant un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n3. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.\n4. Aucun salarié ne doit subir les agissements répétés de harcèlement moral qui ont pour objet ou pour effet une dégradation de ses conditions de travail susceptible de porter atteinte à ses droits et à sa dignité, d'altérer sa santé physique ou mentale ou de compromettre son avenir professionnel. Nul ne peut subir de mesure défavorable pour les avoir subis, refusés ou relatés de bonne foi. L'employeur les prévient et sanctionne leur auteur. Ils sont punis comme le prévoit l'article 105.",
       "sources_ue": [
         "32000L0078 (Directive 2000/78/CE, art. 2 § 3)",
         "32006L0054 (Directive 2006/54/CE, art. 2 § 1 c-d)"
@@ -6735,7 +6735,7 @@
       "titre_section": "Titre III — Transfert d'entreprise (strict plancher UE 2001/23/CE)",
       "titre": "Prescription des créances salariales",
       "nature": "ORDRE_PUBLIC_MINIMAL",
-      "texte": "1. Toute action portant sur l'exécution du contrat de travail ou le paiement d'une créance de nature salariale se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer.\n2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, paragraphe 2.\n3. La réclamation écrite adressée à l'employeur, ou l'action engagée par le salarié, ses représentants, un syndicat, l'inspection du travail ou l'organisme chargé de l'égalité de traitement, suspend le délai de prescription de l'action relative à l'égalité de rémunération.",
+      "texte": "1. Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. L'action en paiement ou en répétition du salaire se prescrit par trois ans à compter du même jour. Elle peut porter sur les sommes dues au titre des trois dernières années ou, si le contrat est rompu, des trois années précédant la rupture.\n2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, paragraphe 2.\n3. La réclamation écrite adressée à l'employeur, ou l'action engagée par le salarié, ses représentants, un syndicat, l'inspection du travail ou l'organisme chargé de l'égalité de traitement, suspend le délai de prescription de l'action relative à l'égalité de rémunération.",
       "sources_ue": [
         "32023L0970 (Directive (UE) 2023/970, art. 21)",
         "CJUE 22 sept. 2022, LB, C-120/21"
@@ -6779,9 +6779,9 @@
       "num": 62,
       "livre": "Livre V — Rupture du contrat et licenciements collectifs",
       "titre_section": "Titre I — Rupture individuelle libre et prévisible",
-      "titre": "Préavis de résiliation (règle supplétive)",
+      "titre": "Préavis de résiliation",
       "nature": "SUPPLETIF",
-      "texte": "1. La durée du préavis est librement fixée par le contrat de travail ou par accord d'entreprise.\n2. À défaut de stipulation contractuelle, le préavis réciproque est de quinze jours calendaires pour une ancienneté inférieure à six mois, d'un mois entre six mois et deux ans, et de deux mois à compter de deux ans d'ancienneté.\n3. L'employeur peut dispenser le salarié d'exécuter son préavis moyennant le versement du salaire correspondant. Aucun préavis n'est dû en cas de faute grave ou lourde.",
+      "texte": "1. La durée du préavis est librement fixée par le contrat de travail ou par accord d'entreprise. Toutefois, lorsque la résiliation vient de l'employeur, elle ne peut être inférieure à un mois entre six mois et deux ans d'ancienneté, ni à deux mois à compter de deux ans.\n2. À défaut de stipulation contractuelle, le préavis réciproque est de quinze jours calendaires pour une ancienneté inférieure à six mois, d'un mois entre six mois et deux ans, et de deux mois à compter de deux ans d'ancienneté.\n3. L'employeur peut dispenser le salarié d'exécuter son préavis moyennant le versement du salaire correspondant. Aucun préavis n'est dû en cas de faute grave ou lourde.",
       "sources_ue": [],
       "sources_const_juris": [],
       "replaces_old": "Art. L1234-1 à L1234-8 et dizaines de préavis divergents dans les 308 conventions KALI",
@@ -7762,7 +7762,7 @@
       "titre_section": "Titre V — Interprétation, articulation avec le droit commun et dispositions finales",
       "titre": "Infractions pénales strictes",
       "nature": "ORDRE_PUBLIC_UE",
-      "texte": "1. Le travail forcé (article 6) est réprimé dans les conditions du code pénal minimal.\n2. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le travail dissimulé. Constitue un travail dissimulé le fait de se soustraire intentionnellement à la déclaration préalable à l'embauche d'un salarié, à la déclaration des salaires et cotisations aux organismes de recouvrement, ou aux obligations d'immatriculation pour une activité à but lucratif.\n3. Est puni de cinq ans d'emprisonnement et de 15 000 euros d'amende, appliquée autant de fois qu'il y a d'étrangers concernés, l'emploi intentionnel d'un ressortissant de pays tiers en séjour irrégulier dans l'une des circonstances énumérées à l'article 9 de la directive 2009/52/CE.\n4. Les manquements délibérés ayant directement exposé un salarié à un danger mortel ou ayant porté gravement atteinte à son intégrité physique sont réprimés conformément au code pénal minimal.\n5. Les personnes morales encourent la responsabilité pénale prévue par le code pénal minimal ainsi que les peines d'exclusion prévues au paragraphe 4 de l'article 99.",
+      "texte": "1. Le travail forcé (article 6) est réprimé dans les conditions du code pénal minimal.\n2. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le travail dissimulé. Constitue un travail dissimulé le fait de se soustraire intentionnellement à la déclaration préalable à l'embauche d'un salarié, à la déclaration des salaires et cotisations aux organismes de recouvrement, ou aux obligations d'immatriculation pour une activité à but lucratif.\n3. Est puni de cinq ans d'emprisonnement et de 15 000 euros d'amende, appliquée autant de fois qu'il y a d'étrangers concernés, l'emploi intentionnel d'un ressortissant de pays tiers en séjour irrégulier dans l'une des circonstances énumérées à l'article 9 de la directive 2009/52/CE.\n4. Les manquements délibérés ayant directement exposé un salarié à un danger mortel ou ayant porté gravement atteinte à son intégrité physique sont réprimés conformément au code pénal minimal.\n5. Les personnes morales encourent la responsabilité pénale prévue par le code pénal minimal ainsi que les peines d'exclusion prévues au paragraphe 4 de l'article 99.\n6. Le harcèlement moral au travail est puni de deux ans d'emprisonnement et de 30 000 euros d'amende.",
       "v3": {
         "types": [
           "CONSTITUTIONNEL",

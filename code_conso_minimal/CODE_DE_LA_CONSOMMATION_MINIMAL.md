@@ -1,7 +1,7 @@
 # Code de la consommation minimal (V3.2 — 78 articles)
 
 > **Avant (LEGI en vigueur)** : `2 092` articles · `242 738` mots (~`18,4` heures de lecture)  
-> **Après** : **`78` articles** (`-96,27 %`) · **`9 939` mots** (`-95,91 %`, ~`45` minutes de lecture)  
+> **Après** : **`78` articles** (`-96,27 %`) · **`10 007` mots** (`-95,88 %`, ~`45` minutes de lecture)  
 > **Conformité UE** : **`194/194` exigences** (dont `189` ancrées mot pour mot dans le texte officiel de `26` actes de l'Union) · `26` facultés de souplesse exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `20/20` tests exécutables · statut **PASS**
 
@@ -564,7 +564,8 @@ Constitue un prêt usuraire tout crédit à la consommation dont le taux annuel 
 
 1. Les contrats de crédit relatifs aux biens immobiliers à usage résidentiel sont régis par la directive 2014/17/UE, dont les dispositions s'appliquent comme dispositions du présent code : publicité comportant un exemple représentatif et le taux annuel effectif global, remise sans délai de la fiche d'information standardisée européenne (FISE), explications adéquates, évaluation rigoureuse de la solvabilité fondée sur les revenus et dépenses vérifiés, interdiction des ventes liées hors exceptions de l'article 12 de cette directive, prêts en devise, droit au remboursement anticipé à tout moment avec indemnité limitée au préjudice objectif du prêteur, retards de paiement et saisie. L'autorité chargée du contrôle des prêteurs les encourage à faire preuve d'une tolérance raisonnable avant d'engager une saisie.  
 2. Le consommateur dispose d'un délai de réflexion de sept jours, pendant lequel l'offre engage le prêteur ; il peut l'accepter à tout moment pendant ce délai.  
-3. Lorsque le crédit est libellé dans une monnaie autre que celle dans laquelle l'emprunteur perçoit ses revenus ou détient les actifs servant au remboursement, ou que celle de l'État membre où il résidait lors de la conclusion ou réside actuellement, l'emprunteur peut à tout moment le convertir dans l'une de ces monnaies, au choix du prêteur indiqué au contrat, au taux de change du marché applicable le jour de la demande. Le prêteur l'avertit sur un support durable au moins lorsque le montant restant dû ou les échéances varient de plus de 20 % par rapport à l'application du taux de change en vigueur lors de la conclusion.
+3. Lorsque le crédit est libellé dans une monnaie autre que celle dans laquelle l'emprunteur perçoit ses revenus ou détient les actifs servant au remboursement, ou que celle de l'État membre où il résidait lors de la conclusion ou réside actuellement, l'emprunteur peut à tout moment le convertir dans l'une de ces monnaies, au choix du prêteur indiqué au contrat, au taux de change du marché applicable le jour de la demande. Le prêteur l'avertit sur un support durable au moins lorsque le montant restant dû ou les échéances varient de plus de 20 % par rapport à l'application du taux de change en vigueur lors de la conclusion.  
+4. Lorsque l'acte de vente indique que le prix est payé à l'aide d'un prêt, il est conclu sous la condition suspensive de l'obtention de ce prêt, dont la durée ne peut être inférieure à un mois. Si le prêt n'est pas obtenu, les sommes versées d'avance sont remboursées immédiatement et intégralement. Les articles L. 313-40 à L. 313-45 du code de la consommation antérieur demeurent en vigueur.
 
 - **Droit de l'Union** : 32014L0017 (Directive 2014/17/UE, art. 11 à 28)
 - **Remplace** : L. 313-1 à L. 313-64 ; délai de réflexion de dix jours (L. 313-34)

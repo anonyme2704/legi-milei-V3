@@ -171,9 +171,7 @@ LIVRES_4_6: list[dict] = [
         "titre": "Prescription des créances salariales",
         "nature": "ORDRE_PUBLIC_MINIMAL",
         "texte": (
-            "Toute action portant sur l'exécution du contrat de travail ou le paiement d'une créance de nature "
-            "salariale se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû "
-            "connaître les faits lui permettant de l'exercer."
+            "Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. L'action en paiement ou en répétition du salaire se prescrit par trois ans à compter du même jour. Elle peut porter sur les sommes dues au titre des trois dernières années ou, si le contrat est rompu, des trois années précédant la rupture."
         ),
         "sources_ue": [],
         "sources_const_juris": ["Principe de sécurité juridique (délai raisonnable et équivalent au sens CJUE)"],
@@ -206,10 +204,10 @@ LIVRES_4_6: list[dict] = [
         "num": 62,
         "livre": "Livre V — Rupture du contrat et licenciements collectifs",
         "titre_section": "Titre I — Rupture individuelle libre et prévisible",
-        "titre": "Préavis de résiliation (règle supplétive)",
+        "titre": "Préavis de résiliation",
         "nature": "SUPPLETIF",
         "texte": (
-            "1. La durée du préavis est librement fixée par le contrat de travail ou par accord d'entreprise.\n"
+            "1. La durée du préavis est librement fixée par le contrat de travail ou par accord d'entreprise. Toutefois, lorsque la résiliation vient de l'employeur, elle ne peut être inférieure à un mois entre six mois et deux ans d'ancienneté, ni à deux mois à compter de deux ans.\n"
             "2. À défaut de stipulation contractuelle, le préavis réciproque est de quinze jours calendaires pour "
             "une ancienneté inférieure à six mois, d'un mois entre six mois et deux ans, et de deux mois à compter "
             "de deux ans d'ancienneté.\n"

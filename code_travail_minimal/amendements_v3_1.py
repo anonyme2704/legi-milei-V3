@@ -50,7 +50,7 @@ AMENDEMENTS_V31: dict[int, dict] = {
         "motif_v3": "Relecture : pour le harcèlement sexuel, l'atteinte à la dignité suffit, l'environnement hostile n'étant qu'un exemple (dir. 2006/54 art. 2 § 1 d) « et, en particulier ») ; la V3 exigeait les deux à la fois.",
         "texte": "1. Constitue un harcèlement, assimilé à une discrimination, tout comportement non désiré lié à l'un des motifs visés à l'article 7, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne et de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n"
                  "2. Constitue un harcèlement sexuel, assimilé à une discrimination, tout comportement non désiré à connotation sexuelle, s'exprimant physiquement, verbalement ou non verbalement, qui a pour objet ou pour effet de porter atteinte à la dignité d'une personne, en particulier en créant un environnement intimidant, hostile, dégradant, humiliant ou offensant.\n"
-                 "3. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.",
+                 "3. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.\n4. Aucun salarié ne doit subir les agissements répétés de harcèlement moral qui ont pour objet ou pour effet une dégradation de ses conditions de travail susceptible de porter atteinte à ses droits et à sa dignité, d'altérer sa santé physique ou mentale ou de compromettre son avenir professionnel. Nul ne peut subir de mesure défavorable pour les avoir subis, refusés ou relatés de bonne foi. L'employeur les prévient et sanctionne leur auteur. Ils sont punis comme le prévoit l'article 105.",
     },
     12: {
         "type_v3": ["CONFORMITE_UE"],

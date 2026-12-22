@@ -284,9 +284,9 @@ def run_executable_rule_tests(art: dict[int, str]) -> list[dict]:
 
     # Prescription (art. 60)
     def limitation_years(action: str) -> int:
-        return 3 if action == "egalite_remuneration" else 2
+        return 3 if action in ("egalite_remuneration", "salaire") else 2
 
-    check("Art.60 : égalité salariale 3 ans, autres créances 2 ans", limitation_years("egalite_remuneration") == 3 and limitation_years("salaire") == 2 and in_art(60, r"trois ans"), "Art. 21 dir. 2023/970")
+    check("Art.60 : égalité salariale et salaire 3 ans, exécution du contrat 2 ans", limitation_years("egalite_remuneration") == 3 and limitation_years("salaire") == 3 and limitation_years("execution") == 2 and in_art(60, r"salaire se prescrit par trois ans") and in_art(60, r"exécution du contrat de travail se prescrit par deux ans"), "Art. 21 dir. 2023/970")
 
     # Plateformes (art. 2)
     def platform_worker_is_employee(control_facts: bool, platform_proves_independence: bool) -> bool:

@@ -144,13 +144,11 @@ ARTICLES: list[dict] = [
     {
         "num": 9,
         "livre": "Livre I — Allocation sociale unique (ASU) et incitation au travail",
-        "titre": "Hébergement d'urgence ciblé et contrats de résultats",
+        "titre": "Hébergement d'urgence et contrats de résultats",
         "nature": "Constitution + Souplesse",
         "base": "Dignité humaine ; Fin des nuitées d'hôtel non maîtrisées",
         "texte": (
-            "La mise à l'abri d'urgence des personnes sans abri en situation de détresse médicale, psychique ou climatique "
-            "est assurée par des opérateurs associatifs ou privés mis en concurrence sur la base de contrats de résultats, "
-            "privilégiant la réinsertion rapide plutôt que le recours coûteux aux nuitées d'hôtel."
+            "Toute personne sans abri en situation de détresse médicale, psychique ou sociale a accès, à tout moment, à un hébergement d'urgence qui assure dans la dignité le gîte, le couvert, l'hygiène et une première évaluation. La gestion de ces hébergements est confiée à des opérateurs associatifs ou privés mis en concurrence sur la base de contrats de résultats, qui privilégient la réinsertion rapide plutôt que le recours coûteux aux nuitées d'hôtel."
         ),
     },
     {

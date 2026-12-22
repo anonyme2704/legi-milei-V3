@@ -1,15 +1,15 @@
 {
- "version": "V10.6",
+ "version": "V10.7",
  "date": "2026-12-22",
  "bilan": {
   "articles_nouveaux": 2903,
   "sans_equivalent": 527,
-  "blocs": 1855,
+  "blocs": 1863,
   "anciens_articles_de_loi": 64174,
   "sort_des_anciens_articles_de_loi": {
-   "repris": 18462,
-   "ABROGE": 32140,
-   "MAINTENU": 12482,
+   "repris": 18465,
+   "ABROGE": 32057,
+   "MAINTENU": 12562,
    "RENVOI_AUTRE_CODE": 1021,
    "TRANSFERE_DECRET": 68
   }
@@ -1485,10 +1485,10 @@
     },
     {
      "num": 9,
-     "titre": "Hébergement d'urgence ciblé et contrats de résultats",
+     "titre": "Hébergement d'urgence et contrats de résultats",
      "anciens": "L. 345-1 à L. 345-4",
      "statut": "SIMPLIFIE",
-     "obs": "Opérateurs choisis par contrats de résultats. Le droit d'accès « à tout moment » de l'article L. 345-2-2 n'est pas repris."
+     "obs": "Accès à tout moment à l'hébergement d'urgence conservé ; opérateurs choisis par contrats de résultats ; droit d'y demeurer jusqu'à une orientation non repris."
     },
     {
      "num": 10,
@@ -4511,7 +4511,7 @@
      "titre": "Détermination simple du revenu net et déduction des frais professionnels",
      "anciens": "13, 28 à 30, 34, 50-0, 63, 82 à 83, 92 à 93 A, 102 ter (Code général des impôts)",
      "statut": "SIMPLIFIE",
-     "obs": "Recettes encaissées moins dépenses justifiées pour tous les revenus, ou abattement de 10 % sur option. Catégories de revenus supprimées."
+     "obs": "Recettes encaissées moins dépenses justifiées pour tous les revenus, ou abattement de 10 % sur option. Catégories de revenus supprimées. Prestations familiales, aides au logement et aides au handicap exonérées."
     },
     {
      "num": 5,
@@ -4840,7 +4840,7 @@
      "titre": "Contrôle fiscal contradictoire et plafonné à trois mois pour les PME",
      "anciens": "L. 10 à L. 10 A, L. 12 à L. 13 G, L. 47, L. 67 à L. 76 A, L. 191 à L. 193, L. 49 à L. 61 D (Livre des procédures fiscales)",
      "statut": "SIMPLIFIE",
-     "obs": "Vérification limitée à trois mois sous 10 M€ de chiffre d'affaires, trente jours pour répondre, preuve à la charge de l'administration."
+     "obs": "Pouvoir de contrôle de l'article L. 10 conservé ; vérification limitée à trois mois sous 10 M€ de chiffre d'affaires, trente jours pour répondre, preuve à la charge de l'administration."
     },
     {
      "num": 52,
@@ -12628,10 +12628,16 @@
      "obs": "Transpose la directive (UE) 2019/882, non reprise : maintenu en vigueur par l'exception de l'article 77."
     },
     {
-     "anciens": "L. 313-19, L. 313-40 à L. 313-45",
-     "theme": "Crédit immobilier : condition suspensive d'obtention du prêt",
+     "anciens": "L. 313-19",
+     "theme": "Crédit immobilier : article L. 313-19",
      "sort": "ABROGE",
-     "obs": "Protection de l'acquéreur non reprise ; elle dépend désormais de la convention des parties."
+     "obs": "Non repris."
+    },
+    {
+     "anciens": "L. 313-40 à L. 313-45",
+     "theme": "Condition suspensive d'obtention du prêt",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 59."
     },
     {
      "anciens": "L. 313-53 à L. 313-63",
@@ -21277,7 +21283,7 @@
      "titre": "Abrogation du Code pénal antérieur et dispositions maintenues",
      "anciens": "",
      "statut": "NOUVEAU",
-     "obs": "Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 225-17 à 225-18-1, 227-12 à 227-14 et 511-1 à 511-28."
+     "obs": "Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 221-12 à 221-17, 222-14-4, 223-13 à 223-15-1, 225-17 à 225-18-1, 227-12 à 227-16, 227-17-1 à 227-21-1, 227-24 à 227-24-1, 227-28-3 et 511-1 à 511-28."
     },
     {
      "num": 80,
@@ -21457,12 +21463,18 @@
     {
      "anciens": "221-12 à 221-17",
      "theme": "Disparition forcée",
-     "sort": "ABROGE",
-     "obs": "Crime non repris comme infraction distincte."
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 79."
     },
     {
-     "anciens": "222-6-2 à 222-6-4, 222-14-1, 222-14-3 à 222-16-1",
-     "theme": "Embuscade, substances nuisibles, appels malveillants et mariage forcé",
+     "anciens": "222-14-4",
+     "theme": "Mariage forcé",
+     "sort": "MAINTENU",
+     "obs": "Maintenu en vigueur par l'article 79."
+    },
+    {
+     "anciens": "222-6-2 à 222-6-4, 222-14-1, 222-14-3, 222-14-5 à 222-16-1",
+     "theme": "Embuscade, substances nuisibles et appels malveillants",
      "sort": "ABROGE",
      "obs": "Infractions propres non reprises."
     },
@@ -21529,8 +21541,8 @@
     {
      "anciens": "223-13 à 223-15-1",
      "theme": "Provocation au suicide",
-     "sort": "ABROGE",
-     "obs": "Délit propre non repris ; l'article 28 punit le harcèlement suivi de suicide."
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 79."
     },
     {
      "anciens": "223-15-3 à 223-20",
@@ -21625,14 +21637,20 @@
     {
      "anciens": "227-15 à 227-16, 227-17-1 à 227-21-1",
      "theme": "Mise en péril des mineurs et provocations",
-     "sort": "ABROGE",
-     "obs": "Privation de soins, défaut d'instruction et provocations d'un mineur non repris ; l'article 40 garde l'abandon des obligations parentales."
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 79."
     },
     {
-     "anciens": "227-24 à 227-24-1, 227-27-2 à 227-33",
-     "theme": "Messages pornographiques vus par des mineurs et règles complémentaires",
+     "anciens": "227-27-2 à 227-28-1, 227-29 à 227-33",
+     "theme": "Mineurs : règles complémentaires",
      "sort": "ABROGE",
-     "obs": "Délit de l'article 227-24 non repris ; peines complémentaires réglées par l'article 12."
+     "obs": "Peines complémentaires réglées par l'article 12."
+    },
+    {
+     "anciens": "227-24 à 227-24-1, 227-28-3",
+     "theme": "Messages violents ou pornographiques vus par des mineurs, provocation à une infraction sexuelle",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 79."
     },
     {
      "anciens": "228-1",
@@ -27370,7 +27388,7 @@
     },
     {
      "num": 10,
-     "titre": "Prévention fondée sur la science et protection des mineurs",
+     "titre": "Prévention, protection des mineurs et de la petite enfance",
      "anciens": "L. 3342-1, L. 3342-4, L. 3512-12, L. 3512-20 à L. 3512-23, L. 3513-5, L. 3513-16 à L. 3513-18",
      "statut": "SIMPLIFIE",
      "obs": "Vente d'alcool, tabac et nicotine interdite aux mineurs, amende de 7 500 € ; étiquetage du tabac limité à la directive 2014/40."
@@ -27953,10 +27971,16 @@
      "obs": "Non repris, sauf ce qui accompagne les matières maintenues (indemnisation, corps humain, recherches), non précisé par le code."
     },
     {
-     "anciens": "L. 2111-1 à L. 2123-2, L. 2132-1 à L. 2136-1",
-     "theme": "Protection maternelle et infantile, grossesse, enfance, stérilisation",
+     "anciens": "L. 2122-6 à L. 2123-2, L. 2132-4 à L. 2136-1",
+     "theme": "Organismes, accouchement, stérilisation et autres règles sur la grossesse et l'enfance",
      "sort": "ABROGE",
-     "obs": "PMI, examens obligatoires, carnet de santé et stérilisation contraceptive non repris."
+     "obs": "Stérilisation contraceptive et règles de détail non reprises."
+    },
+    {
+     "anciens": "L. 2111-1 à L. 2112-10, L. 2122-1 à L. 2122-5, L. 2132-1 à L. 2132-3",
+     "theme": "Protection maternelle et infantile, examens de la grossesse et de l'enfant",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 10."
     },
     {
      "anciens": "L. 2131-1 à L. 2131-6",
@@ -28043,10 +28067,16 @@
      "obs": "Adaptations locales non reprises."
     },
     {
-     "anciens": "L. 3311-1 à L. 3323-6",
-     "theme": "Alcoolisme, classification, fabrication, commerce et publicité des boissons",
+     "anciens": "L. 3311-1 à L. 3323-1",
+     "theme": "Alcoolisme, classification, fabrication et commerce des boissons",
      "sort": "ABROGE",
-     "obs": "Publicité (loi Évin) et restrictions de commerce non reprises ; reste l'interdiction de vente aux mineurs (art. 10)."
+     "obs": "Restrictions de commerce non reprises ; reste l'interdiction de vente aux mineurs (art. 10)."
+    },
+    {
+     "anciens": "L. 3323-2 à L. 3323-6, L. 3351-7",
+     "theme": "Publicité pour l'alcool",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 10."
     },
     {
      "anciens": "L. 3331-1 à L. 3336-8",
@@ -28067,10 +28097,16 @@
      "obs": "Non repris ; l'article 45 écarte toute peine pour l'usage ; le trafic relève de l'article 33 du code pénal minimal."
     },
     {
-     "anciens": "L. 3511-1 à L. 3515-7",
-     "theme": "Tabac, vapotage, produits à fumer : publicité, interdiction de fumer, vente, peines",
+     "anciens": "L. 3511-1 à L. 3512-3, L. 3512-6 à L. 3512-7, L. 3512-9 à L. 3513-3, L. 3513-5-1, L. 3513-7 à L. 3514-6, L. 3515-6-1 à L. 3515-7",
+     "theme": "Tabac et vapotage : fabrication, vente et contrôles",
      "sort": "ABROGE",
-     "obs": "Hors art. 10 (mineurs, étiquetage) : publicité, interdiction de fumer ou vapoter et contrôles produits non repris."
+     "obs": "Contrôles des produits et règles de vente non repris, hors article 10."
+    },
+    {
+     "anciens": "L. 3512-4 à L. 3512-5, L. 3512-8, L. 3513-4, L. 3513-6, L. 3515-1 à L. 3515-6",
+     "theme": "Publicité pour le tabac et le vapotage, interdiction de fumer, peines",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 10."
     },
     {
      "anciens": "L. 3525-1",
@@ -28241,10 +28277,16 @@
      "obs": "Remplacés par l'art. 41 : accréditation et biologiste qualifié ; restrictions, inspections et sanctions propres non reprises."
     },
     {
-     "anciens": "L. 6311-1 à L. 6311-4, L. 6314-1 à L. 6329-1",
-     "theme": "Aide médicale urgente, transports sanitaires, permanence des soins, télémédecine, autres services de santé",
+     "anciens": "L. 6314-1 à L. 6329-1",
+     "theme": "Permanence des soins, télémédecine, autres services de santé",
      "sort": "ABROGE",
-     "obs": "Permanence (art. 28), télémédecine (art. 18), centres (art. 21) ; SAMU et agrément des transports non repris."
+     "obs": "Permanence (art. 28), télémédecine (art. 18), centres (art. 21)."
+    },
+    {
+     "anciens": "L. 6311-1 à L. 6311-4",
+     "theme": "Aide médicale urgente (SAMU)",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 28."
     },
     {
      "anciens": "L. 6312-1 à L. 6313-1",
@@ -29830,10 +29872,10 @@
     },
     {
      "num": 11,
-     "titre": "Interdiction du harcèlement sexuel et du harcèlement discriminatoire",
-     "anciens": "L. 1152-1, L. 1153-1, L. 1132-1",
+     "titre": "Interdiction du harcèlement moral, sexuel et discriminatoire",
+     "anciens": "L. 1152-1 à L. 1152-2, L. 1152-4 à L. 1152-5, L. 1153-1, L. 1132-1",
      "statut": "SIMPLIFIE",
-     "obs": "Définitions européennes du harcèlement discriminatoire et sexuel ; l'exercice normal du pouvoir de direction n'en est pas."
+     "obs": "Harcèlement discriminatoire et sexuel (définitions européennes) et harcèlement moral ; l'exercice normal du pouvoir de direction n'en est pas."
     },
     {
      "num": 12,
@@ -30176,7 +30218,7 @@
      "titre": "Prescription des créances salariales",
      "anciens": "L. 3245-1, L. 1471-1",
      "statut": "SIMPLIFIE",
-     "obs": "Deux ans pour l'exécution et le salaire (au lieu de trois pour le salaire) ; trois ans pour l'égalité de rémunération."
+     "obs": "Trois ans pour le salaire et l'égalité de rémunération, deux ans pour l'exécution du contrat."
     },
     {
      "num": 61,
@@ -30187,10 +30229,10 @@
     },
     {
      "num": 62,
-     "titre": "Préavis de résiliation (règle supplétive)",
+     "titre": "Préavis de résiliation",
      "anciens": "L. 1234-1 à L. 1234-6",
      "statut": "SIMPLIFIE",
-     "obs": "Préavis librement fixé ; à défaut quinze jours, un mois ou deux mois selon l'ancienneté, pour les deux parties."
+     "obs": "Préavis librement fixé, mais au moins un mois puis deux mois selon l'ancienneté si l'employeur rompt ; à défaut, quinze jours, un mois ou deux mois."
     },
     {
      "num": 63,
@@ -30491,7 +30533,7 @@
      "titre": "Infractions pénales strictes",
      "anciens": "L. 8221-1, L. 8221-3, L. 8221-5, L. 8224-1, L. 8256-2, L. 4741-1",
      "statut": "SIMPLIFIE",
-     "obs": "Infractions limitées au travail forcé, dissimulé, à l'emploi d'étrangers sans titre et aux mises en danger."
+     "obs": "Infractions limitées au travail forcé, dissimulé, au harcèlement moral, à l'emploi d'étrangers sans titre et aux mises en danger."
     },
     {
      "num": 106,
@@ -31193,7 +31235,7 @@
     },
     {
      "num": 38,
-     "titre": "Vente en l'état futur d'achèvement (VEFA) simplifiée",
+     "titre": "Vente en l'état futur d'achèvement et délai de rétractation de l'acquéreur",
      "anciens": "L. 261-1 à L. 261-22 (Code de la construction et de l'habitation) ; 1601-1 à 1601-4 (Code civil)",
      "statut": "SIMPLIFIE",
      "obs": "Garantie d'achèvement ou de remboursement conservée ; appels de fonds, tolérances et livraison librement convenus."
@@ -31507,10 +31549,16 @@
      "obs": "Remplacées par le régime de l'article 55."
     },
     {
-     "anciens": "L. 210-1 à L. 253-8, L. 262-1 à L. 263-3, L. 271-1 à L. 271-3, L. 281-1 à L. 291-4 (Code de la construction et de l'habitation)",
-     "theme": "Sociétés de construction, promotion, maison individuelle, baux à construction, rénovation, acquéreur",
+     "anciens": "L. 210-1 à L. 253-8, L. 262-1 à L. 263-3, L. 281-1 à L. 291-4 (Code de la construction et de l'habitation)",
+     "theme": "Sociétés de construction, promotion, maison individuelle, baux à construction, rénovation",
      "sort": "ABROGE",
-     "obs": "Statuts et contrats spéciaux non repris, dont le délai de rétractation de l'article L271-1."
+     "obs": "Statuts et contrats spéciaux non repris."
+    },
+    {
+     "anciens": "L. 271-1 à L. 271-3 (Code de la construction et de l'habitation)",
+     "theme": "Délai de rétractation de l'acquéreur d'un logement",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 38."
     },
     {
      "anciens": "L. 522-1 à L. 551-1 (Code de la construction et de l'habitation)",

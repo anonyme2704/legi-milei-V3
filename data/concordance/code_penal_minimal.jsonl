@@ -76,7 +76,7 @@
 {"art": 76, "anciens": [], "statut": "NOUVEAU", "obs": "Article de coordination avec la procédure pénale, le Code pénitentiaire et la justice des mineurs."}
 {"art": 77, "anciens": [], "statut": "NOUVEAU", "obs": "Disposition transitoire : condamnations définitives exécutées, faits antérieurs poursuivis selon la loi la plus douce."}
 {"art": 78, "anciens": [], "statut": "NOUVEAU", "obs": "Limite la transposition pénale au plancher européen ; aucun équivalent dans les anciens codes."}
-{"art": 79, "anciens": [], "statut": "NOUVEAU", "obs": "Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 225-17 à 225-18-1, 227-12 à 227-14 et 511-1 à 511-28."}
+{"art": 79, "anciens": [], "statut": "NOUVEAU", "obs": "Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 221-12 à 221-17, 222-14-4, 223-13 à 223-15-1, 225-17 à 225-18-1, 227-12 à 227-16, 227-17-1 à 227-21-1, 227-24 à 227-24-1, 227-28-3 et 511-1 à 511-28."}
 {"art": 80, "anciens": [], "statut": "NOUVEAU", "obs": "Entrée en vigueur six mois après la promulgation."}
 {"art": 81, "anciens": ["code_penal:132-8..132-10", "code_penal:132-16..132-16-4", "code_penal:132-71", "code_penal:132-75"], "statut": "FUSIONNE", "obs": "Réunit les définitions : bande organisée, arme, récidive et délits assimilés ; fixe une échelle unique d'aggravation."}
 {"art": 82, "anciens": ["code_penal:133-2..133-4", "code_proc_pen:7..9-3"], "statut": "SIMPLIFIE", "obs": "Prescription des peines : 20, 6 et 3 ans ; action publique des infractions occultes plafonnée à 12 et 30 ans."}
@@ -105,8 +105,9 @@
 {"bloc": ["code_penal:214-1..215-3"], "theme": "Crimes contre l'espèce humaine", "sort": "MAINTENU", "obs": "Maintenus en vigueur par l'article 79."}
 {"bloc": ["code_penal:221-5-1..221-5-6"], "theme": "Mandat criminel, repentis et intoxication volontaire", "sort": "ABROGE", "obs": "Non repris comme infractions distinctes ; repentis à l'article 6, intoxication à l'article 8."}
 {"bloc": ["code_penal:221-7..221-11-1", "code_penal:221-21"], "theme": "Atteintes à la vie : peines complémentaires et personnes morales", "sort": "ABROGE", "obs": "Listes de peines remplacées par les articles 7, 12 et 13."}
-{"bloc": ["code_penal:221-12..221-17"], "theme": "Disparition forcée", "sort": "ABROGE", "obs": "Crime non repris comme infraction distincte."}
-{"bloc": ["code_penal:222-6-2..222-6-4", "code_penal:222-14-1", "code_penal:222-14-3..222-16-1"], "theme": "Embuscade, substances nuisibles, appels malveillants et mariage forcé", "sort": "ABROGE", "obs": "Infractions propres non reprises."}
+{"bloc": ["code_penal:221-12..221-17"], "theme": "Disparition forcée", "sort": "MAINTENU", "obs": "Maintenus en vigueur par l'article 79."}
+{"bloc": ["code_penal:222-14-4"], "theme": "Mariage forcé", "sort": "MAINTENU", "obs": "Maintenu en vigueur par l'article 79."}
+{"bloc": ["code_penal:222-6-2..222-6-4", "code_penal:222-14-1", "code_penal:222-14-3", "code_penal:222-14-5..222-16-1"], "theme": "Embuscade, substances nuisibles et appels malveillants", "sort": "ABROGE", "obs": "Infractions propres non reprises."}
 {"bloc": ["code_penal:222-18-4", "code_penal:222-21", "code_penal:222-22-1", "code_penal:222-22-3"], "theme": "Intoxication volontaire, contrainte et inceste : règles particulières", "sort": "ABROGE", "obs": "Précisions non reprises ; l'article 30 cite l'inceste comme aggravation."}
 {"bloc": ["code_penal:222-23-2..222-23-3", "code_penal:222-26-1..222-26-2"], "theme": "Viol incestueux sur mineur et incitation au viol", "sort": "ABROGE", "obs": "Incriminations propres non reprises ; tout acte sur mineur de quinze ans relève de l'article 32."}
 {"bloc": ["code_penal:222-32", "code_penal:222-33-1..222-33-1-1", "code_penal:222-33-3"], "theme": "Exhibition sexuelle et enregistrement de violences", "sort": "ABROGE", "obs": "Exhibition, outrage sexiste délictuel et enregistrement de violences non repris."}
@@ -117,7 +118,7 @@
 {"bloc": ["code_penal:223-4..223-5", "code_penal:223-7..223-7-1"], "theme": "Entrave aux secours et délaissement aggravé", "sort": "ABROGE", "obs": "Infractions propres non reprises ; l'article 37 garde le délit de base."}
 {"bloc": ["code_penal:223-8..223-9"], "theme": "Recherche biomédicale sans consentement", "sort": "ABROGE", "obs": "Délit non repris dans le Code pénal minimal."}
 {"bloc": ["code_penal:223-10..223-11"], "theme": "Interruption de grossesse sans consentement", "sort": "ABROGE", "obs": "Délit propre non repris."}
-{"bloc": ["code_penal:223-13..223-15-1"], "theme": "Provocation au suicide", "sort": "ABROGE", "obs": "Délit propre non repris ; l'article 28 punit le harcèlement suivi de suicide."}
+{"bloc": ["code_penal:223-13..223-15-1"], "theme": "Provocation au suicide", "sort": "MAINTENU", "obs": "Maintenus en vigueur par l'article 79."}
 {"bloc": ["code_penal:223-15-3..223-20"], "theme": "Sujétion psychologique et peines complémentaires", "sort": "ABROGE", "obs": "Délit de sujétion non repris ; peines complémentaires réglées par l'article 12."}
 {"bloc": ["code_penal:224-5-1..224-10"], "theme": "Repentis, détournement d'aéronef ou de navire et fausses alertes", "sort": "ABROGE", "obs": "Piraterie non reprise comme infraction propre ; enlèvement réglé par l'article 34."}
 {"bloc": ["code_penal:225-1-1..225-1-2", "code_penal:225-3..225-4"], "theme": "Discriminations : cas particuliers et exceptions", "sort": "ABROGE", "obs": "Exceptions légales et test de discrimination non repris."}
@@ -133,8 +134,9 @@
 {"bloc": ["code_penal:226-25..226-32"], "theme": "Examen des caractéristiques génétiques", "sort": "ABROGE", "obs": "Délits non repris ; le Code de la santé publique minimal (article 61) maintient les règles, non les peines du code pénal."}
 {"bloc": ["code_penal:227-2", "code_penal:227-4..227-4-1", "code_penal:227-4-3", "code_penal:227-10..227-11"], "theme": "Famille : délaissement aggravé et enlèvements", "sort": "ABROGE", "obs": "Infractions et aggravations propres non reprises."}
 {"bloc": ["code_penal:227-12..227-14"], "theme": "Atteintes à la filiation, dont l'entremise en vue d'une gestation pour autrui", "sort": "MAINTENU", "obs": "Maintenues en vigueur par l'article 79."}
-{"bloc": ["code_penal:227-15..227-16", "code_penal:227-17-1..227-21-1"], "theme": "Mise en péril des mineurs et provocations", "sort": "ABROGE", "obs": "Privation de soins, défaut d'instruction et provocations d'un mineur non repris ; l'article 40 garde l'abandon des obligations parentales."}
-{"bloc": ["code_penal:227-24..227-24-1", "code_penal:227-27-2..227-33"], "theme": "Messages pornographiques vus par des mineurs et règles complémentaires", "sort": "ABROGE", "obs": "Délit de l'article 227-24 non repris ; peines complémentaires réglées par l'article 12."}
+{"bloc": ["code_penal:227-15..227-16", "code_penal:227-17-1..227-21-1"], "theme": "Mise en péril des mineurs et provocations", "sort": "MAINTENU", "obs": "Maintenus en vigueur par l'article 79."}
+{"bloc": ["code_penal:227-27-2..227-28-1", "code_penal:227-29..227-33"], "theme": "Mineurs : règles complémentaires", "sort": "ABROGE", "obs": "Peines complémentaires réglées par l'article 12."}
+{"bloc": ["code_penal:227-24..227-24-1", "code_penal:227-28-3"], "theme": "Messages violents ou pornographiques vus par des mineurs, provocation à une infraction sexuelle", "sort": "MAINTENU", "obs": "Maintenus en vigueur par l'article 79."}
 {"bloc": ["code_penal:228-1"], "theme": "Retrait de l'autorité parentale par le juge pénal", "sort": "ABROGE", "obs": "Règle non reprise."}
 {"bloc": ["code_penal:311-2", "code_penal:311-3-1", "code_penal:311-9-1..311-16"], "theme": "Vol : énergie, violences mortelles, immunité familiale et peines complémentaires", "sort": "ABROGE", "obs": "Amende forfaitaire du vol de faible valeur, immunité entre proches et autres cas particuliers non repris."}
 {"bloc": ["code_penal:312-8..312-9", "code_penal:312-12-1..312-15"], "theme": "Extorsion : règles complémentaires et demande de fonds sous contrainte", "sort": "ABROGE", "obs": "Dispositions non reprises."}

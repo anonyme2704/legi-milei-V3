@@ -1,7 +1,7 @@
 # Code de la santé publique minimal (V2.1 — 63 articles)
 
 > **Avant (LEGI)** : `13,668` articles · `1,806,081` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.54 %`) · **`4,881` mots** (`-99.73 %`)  
+> **Après (Code minimal)** : **`63` articles** (`-99.54 %`) · **`5,026` mots** (`-99.72 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Alinéa 11 Préambule 1946 ; Art. 2, 4, 8, 14, 16, 17 DDHC ; Art. 34, 66 & 72 Const.)
 
@@ -61,9 +61,9 @@ Hors le cas où leur responsabilité est encourue en raison d'un défaut d'un pr
 
 - **Base** : Sécurité juridique des praticiens ; Solidarité nationale sur l'aléa
 
-### Article 10 — Prévention fondée sur la science et protection des mineurs *(`Souplesse libérale`)*
+### Article 10 — Prévention, protection des mineurs et de la petite enfance *(`Souplesse libérale`)*
 
-La vente d'alcool, de tabac et de produits nicotinés est strictement interdite aux mineurs de moins de dix-huit ans. L'étiquetage des produits du tabac applique strictement la directive 2014/40/UE sans surtransposition nationale ni restriction disproportionnée sur les produits de réduction des risques. La méconnaissance de l'interdiction de vente aux mineurs est punie de 7 500 € d'amende. Elle est constatée par les officiers et agents de police judiciaire et par les agents de l'autorité mentionnée à l'article 66 du Code de la consommation minimal.
+La vente d'alcool, de tabac et de produits nicotinés est strictement interdite aux mineurs de moins de dix-huit ans. L'étiquetage des produits du tabac applique strictement la directive 2014/40/UE sans surtransposition nationale ni restriction disproportionnée sur les produits de réduction des risques. La méconnaissance de l'interdiction de vente aux mineurs est punie de 7 500 € d'amende. Elle est constatée par les officiers et agents de police judiciaire et par les agents de l'autorité mentionnée à l'article 66 du Code de la consommation minimal. La publicité pour le tabac et le vapotage est interdite et la publicité pour l'alcool est limitée. Il est interdit de fumer ou de vapoter dans les lieux et transports collectifs prévus par la loi. La protection maternelle et infantile est assurée par le département ; les examens obligatoires de la grossesse et de l'enfant sont gratuits. Demeurent en vigueur les articles L. 2111-1 à L. 2112-10, L. 2122-1 à L. 2122-5, L. 2132-1 à L. 2132-3, L. 3323-2 à L. 3323-6, L. 3351-7, L. 3512-4, L. 3512-5, L. 3512-8, L. 3513-4, L. 3513-6 et L. 3515-1 à L. 3515-6 du code antérieur.
 
 - **Base** : Protection des mineurs (alcool/tabac/stupéfiants) ; Fin du paternalisme réglementaire
 
@@ -175,7 +175,7 @@ Chaque hôpital public est un établissement public de santé autonome, doté de
 
 ### Article 28 — Permanence des soins et urgences ouvertes au secteur privé *(`Souplesse libérale`)*
 
-La permanence des soins et l'accueil des urgences sont assurés indifféremment par les établissements publics, les cliniques privées et les maisons médicales de garde rémunérés de manière transparente et identique à service égal. Le préfet de département arrête le tableau de la permanence des soins à partir des engagements volontaires. À défaut de couverture, il réquisitionne, par arrêté motivé, pour la durée strictement nécessaire et contre juste rétribution, les professionnels et établissements indispensables.
+La permanence des soins et l'accueil des urgences sont assurés indifféremment par les établissements publics, les cliniques privées et les maisons médicales de garde rémunérés de manière transparente et identique à service égal. Le préfet de département arrête le tableau de la permanence des soins à partir des engagements volontaires. À défaut de couverture, il réquisitionne, par arrêté motivé, pour la durée strictement nécessaire et contre juste rétribution, les professionnels et établissements indispensables. Le service d'aide médicale urgente des établissements de santé répond à tout appel au numéro 15 et assure à toute heure les soins d'urgence. Demeurent en vigueur les articles L. 6311-1 à L. 6311-4 du code antérieur, relatifs à l'aide médicale urgente.
 
 - **Base** : Désengorgement des urgences ; Contrats transparents
 

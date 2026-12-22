@@ -197,14 +197,13 @@ LIVRES_1_3: list[dict] = [
         "num": 11,
         "livre": "Livre I — Principes généraux, libertés et égalité",
         "titre_section": "Titre II — Droits fondamentaux, égalité et non-discrimination",
-        "titre": "Interdiction du harcèlement sexuel et du harcèlement discriminatoire",
+        "titre": "Interdiction du harcèlement moral, sexuel et discriminatoire",
         "nature": "ORDRE_PUBLIC_UE",
         "texte": (
             "Est interdit et assimilé à une discrimination tout comportement non désiré, verbal, non verbal ou physique, "
             "à connotation sexuelle ou lié à l'un des motifs visés à l'article 7, ayant pour objet ou pour effet de porter "
             "atteinte à la dignité d'une personne et de créer un environnement intimidant, hostile, dégradant, humiliant "
-            "ou offensant. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas "
-            "un harcèlement."
+            "ou offensant. L'exercice normal et proportionné du pouvoir de direction ou d'évaluation ne constitue pas un harcèlement.\n4. Aucun salarié ne doit subir les agissements répétés de harcèlement moral qui ont pour objet ou pour effet une dégradation de ses conditions de travail susceptible de porter atteinte à ses droits et à sa dignité, d'altérer sa santé physique ou mentale ou de compromettre son avenir professionnel. Nul ne peut subir de mesure défavorable pour les avoir subis, refusés ou relatés de bonne foi. L'employeur les prévient et sanctionne leur auteur. Ils sont punis comme le prévoit l'article 105."
         ),
         "sources_ue": ["32000L0078 (Directive 2000/78/CE, art. 2 § 3)", "32006L0054 (Directive 2006/54/CE, art. 2 § 1 c-d)"],
         "sources_const_juris": ["Définition exacte des directives UE mettant fin à la dérive contentieuse sur le management"],

@@ -1,4 +1,4 @@
-# Tables de concordance des 50 codes minimaux (V10.6, 2026-12-22)
+# Tables de concordance des 50 codes minimaux (V10.7, 2026-12-22)
 
 2903 articles nouveaux rapprochés des 64174 articles de loi en vigueur dans les 68 codes. Chaque ancien article de loi a un sort : repris, maintenu, transféré ou abrogé. L'existence des numéros est contrôlée sur la base LEGI ; le rapprochement de fond est indicatif et reste à relire par un juriste.
 
@@ -247,7 +247,7 @@
 | 6 | Condition de résidence régulière et socle UE d'assistance sociale | L. 111-2, L. 262-4 à L. 262-6 | Simplifié ou modifié | Délai exigé des ressortissants de pays tiers ramené de cinq ans de titre à trois ans de résidence, ou douze mois d'activité déclarée. |
 | 7 | Financement intégral de l'ASU par l'État et libération des départements | L. 262-24 à L. 262-26 | Simplifié ou modifié | Financement par le budget de l'État ; l'article L. 262-24 mettait le RSA à la charge des départements. |
 | 8 | Versement automatisé à la source et lutte anti-fraude | L. 262-16 à L. 262-22, L. 262-40 à L. 262-44, L. 262-52, L. 133-5-1 | Simplifié ou modifié | Vérification par échanges de données, compte SEPA obligatoire, pénalité de 50 % en cas de fraude. Intervention humaine garantie. |
-| 9 | Hébergement d'urgence ciblé et contrats de résultats | L. 345-1 à L. 345-4 | Simplifié ou modifié | Opérateurs choisis par contrats de résultats. Le droit d'accès « à tout moment » de l'article L. 345-2-2 n'est pas repris. |
+| 9 | Hébergement d'urgence et contrats de résultats | L. 345-1 à L. 345-4 | Simplifié ou modifié | Accès à tout moment à l'hébergement d'urgence conservé ; opérateurs choisis par contrats de résultats ; droit d'y demeurer jusqu'à une orientation non repris. |
 | 10 | Liberté des œuvres caritatives et de la solidarité civile | L. 266-1 à L. 266-2 | Simplifié ou modifié | Aide alimentaire et entraide libres, sans agrément préalable, sous réserve de l'hygiène et de l'ordre public. |
 | 11 | Caractère facultatif des CCAS et fin des aides locales redondantes | L. 123-4 à L. 123-9, L. 264-1 à L. 264-8 | Simplifié ou modifié | Centre d'action sociale facultatif partout ; il était obligatoire dès 1 500 habitants. Droit à la domiciliation conservé. |
 | 12 | Prise en compte transparente du patrimoine liquide | L. 132-1, L. 262-3 ; L. 822-5 (Code de la construction et de l'habitation) | Simplifié ou modifié | Patrimoine hors résidence principale compté au-delà d'un seuil de loi de finances. |
@@ -747,7 +747,7 @@
 | 1 | Légalité fiscale, consentement à l'impôt et clarté de la loi | — | Nouveau | Principe tiré des articles 13 et 14 de la DDHC et 34 de la Constitution. CSG et CRDS restent régies par le code de la sécurité sociale et l'ordonnance 96-50. |
 | 2 | Non-rétroactivité fiscale et bouclier anti-confiscatoire | — | Nouveau | Plafond de 50 % des revenus pour IR, additionnel local, CSG et CRDS ; excédent restitué sur réclamation. Aucun équivalent retrouvé dans l'ancien code. |
 | 3 | Impôt sur le revenu unique, lisible et progressif par abattement | 1 A, 6, 156, 193, 197 (Code général des impôts) | Simplifié ou modifié | Barème de l'article 197 remplacé par un taux unique de 20 % après abattement de 15 000 € par part. Imposition par foyer conservée. |
-| 4 | Détermination simple du revenu net et déduction des frais professionnels | 13, 28 à 30, 34, 50-0, 63, 82 à 83, 92 à 93 A, 102 ter (Code général des impôts) | Simplifié ou modifié | Recettes encaissées moins dépenses justifiées pour tous les revenus, ou abattement de 10 % sur option. Catégories de revenus supprimées. |
+| 4 | Détermination simple du revenu net et déduction des frais professionnels | 13, 28 à 30, 34, 50-0, 63, 82 à 83, 92 à 93 A, 102 ter (Code général des impôts) | Simplifié ou modifié | Recettes encaissées moins dépenses justifiées pour tous les revenus, ou abattement de 10 % sur option. Catégories de revenus supprimées. Prestations familiales, aides au logement et aides au handicap exonérées. |
 | 5 | Prélèvement forfaitaire unique (15 %) sur les revenus du capital | 117 quater, 125 A, 125-0 A, 150-0 A à 150-0 F, 200 A (Code général des impôts) | Simplifié ou modifié | Prélèvement unique de 15 % sur dividendes, intérêts et plus-values mobilières ; gains sur titres détenus plus de dix ans exonérés. |
 | 6 | Exonération de la résidence principale et des plus-values immobilières longues | 150 U à 150 VH, 200 B (Code général des impôts) | Simplifié ou modifié | Taux de 15 % ; résidence principale et biens détenus plus de quinze ans exonérés. Abattements annuels de l'article 150 VC supprimés. |
 | 7 | Abrogation de l'impôt sur la fortune immobilière (IFI) | 964 à 983, 223 sexies, 224 (Code général des impôts) | Simplifié ou modifié | Supprime l'IFI, la contribution exceptionnelle sur les hauts revenus et la contribution différentielle de l'article 224. |
@@ -794,7 +794,7 @@
 | 48 | Rescrit fiscal opposable en trente jours (silence vaut accord) | L. 80 B (Livre des procédures fiscales) | Simplifié ou modifié | Le silence de l'administration pendant trente jours vaut accord ; l'article L. 80 B lui laissait trois mois. |
 | 49 | Opposabilité unilatérale de la doctrine administrative | L. 80 A (Livre des procédures fiscales) | Simplifié ou modifié | Le contribuable peut toujours opposer la doctrine publiée ; une circulaire ne peut créer aucune obligation. La condition de bonne foi disparaît. |
 | 50 | Prescription fiscale unifiée à trois ans | L. 274 à L. 275 A, L. 168 à L. 189 (Livre des procédures fiscales) | Simplifié ou modifié | Délai de reprise de trois ans, six ans si activité occulte ou plainte pour fraude. Recouvrement prescrit par quatre ans. |
-| 51 | Contrôle fiscal contradictoire et plafonné à trois mois pour les PME | L. 10 à L. 10 A, L. 12 à L. 13 G, L. 47, L. 67 à L. 76 A, L. 191 à L. 193, L. 49 à L. 61 D (Livre des procédures fiscales) | Simplifié ou modifié | Vérification limitée à trois mois sous 10 M€ de chiffre d'affaires, trente jours pour répondre, preuve à la charge de l'administration. |
+| 51 | Contrôle fiscal contradictoire et plafonné à trois mois pour les PME | L. 10 à L. 10 A, L. 12 à L. 13 G, L. 47, L. 67 à L. 76 A, L. 191 à L. 193, L. 49 à L. 61 D (Livre des procédures fiscales) | Simplifié ou modifié | Pouvoir de contrôle de l'article L. 10 conservé ; vérification limitée à trois mois sous 10 M€ de chiffre d'affaires, trente jours pour répondre, preuve à la charge de l'administration. |
 | 52 | Sursis de paiement de plein droit et encadrement des saisies (SATD) | L. 257 à L. 257 A, L. 262, L. 277 à L. 279 (Livre des procédures fiscales) | Simplifié ou modifié | Sursis de plein droit, sans garantie sous 100 000 €. Saisie à tiers détenteur après une mise en demeure restée quinze jours sans effet. |
 | 53 | Protection de la vie privée et interdiction de la surveillance fiscale généralisée | L. 10-0 AD, L. 81 à L. 81 B, L. 82 A à L. 96 J, L. 101, L. 103 à L. 103 C, L. 16 B (Livre des procédures fiscales) | Simplifié ou modifié | Interdit la collecte indifférenciée sur les réseaux sociaux ; visite domiciliaire autorisée par le juge des libertés. |
 | 54 | Coopération administrative fiscale européenne (Directive DAC) | 1649 AC à 1649 AH, 1649 ter A à 1649 ter E (Code général des impôts) ; L. 114 à L. 114 A, L. 289 (Livre des procédures fiscales) | Simplifié ou modifié | Échange d'informations limité à la directive 2011/16/UE, sans obligation déclarative nationale supplémentaire. |
@@ -2066,7 +2066,8 @@
 | L. 312-7, L. 312-15 à L. 312-18, L. 312-27 à L. 312-43, L. 312-24 à L. 312-25 | Crédit à la consommation : offre, primes, assurance, crédit gratuit | Abrogé | Règles nationales de détail non reprises ; la directive (UE) 2023/2225 s'applique selon l'article 51. |
 | L. 312-57 à L. 312-83 | Crédit renouvelable | Abrogé | Régime propre supprimé ; soumis au régime commun des articles 51 à 58. |
 | L. 312-95, L. 314-32, L. 412-13, L. 511-25-1 | Accessibilité des produits et services aux personnes handicapées | Maintenu en vigueur | Transpose la directive (UE) 2019/882, non reprise : maintenu en vigueur par l'exception de l'article 77. |
-| L. 313-19, L. 313-40 à L. 313-45 | Crédit immobilier : condition suspensive d'obtention du prêt | Abrogé | Protection de l'acquéreur non reprise ; elle dépend désormais de la convention des parties. |
+| L. 313-19 | Crédit immobilier : article L. 313-19 | Abrogé | Non repris. |
+| L. 313-40 à L. 313-45 | Condition suspensive d'obtention du prêt | Maintenu en vigueur | Maintenus en vigueur par l'article 59. |
 | L. 313-53 à L. 313-63 | Location-vente et location avec promesse de vente d'immeubles | Abrogé | Régime propre non repris. |
 | L. 314-10 à L. 314-21, L. 314-27 à L. 314-31 | Regroupement de crédits, garantie autonome, délais de grâce, documents électroniques | Abrogé | Dispositions nationales communes non reprises. |
 | L. 315-1 à L. 315-23 | Prêt viager hypothécaire et prêt avance mutation | Abrogé | Régime propre non repris. |
@@ -3496,7 +3497,7 @@
 | 76 | Cohérence avec le CPP minimal, le Code pénitentiaire et le CJPM minimal | — | Nouveau | Article de coordination avec la procédure pénale, le Code pénitentiaire et la justice des mineurs. |
 | 77 | Continuité des poursuites et peines prononcées avant l'entrée en vigueur | — | Nouveau | Disposition transitoire : condamnations définitives exécutées, faits antérieurs poursuivis selon la loi la plus douce. |
 | 78 | Interdiction de toute surtransposition pénale UE | — | Nouveau | Limite la transposition pénale au plancher européen ; aucun équivalent dans les anciens codes. |
-| 79 | Abrogation du Code pénal antérieur et dispositions maintenues | — | Nouveau | Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 225-17 à 225-18-1, 227-12 à 227-14 et 511-1 à 511-28. |
+| 79 | Abrogation du Code pénal antérieur et dispositions maintenues | — | Nouveau | Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 221-12 à 221-17, 222-14-4, 223-13 à 223-15-1, 225-17 à 225-18-1, 227-12 à 227-16, 227-17-1 à 227-21-1, 227-24 à 227-24-1, 227-28-3 et 511-1 à 511-28. |
 | 80 | Entrée en vigueur | — | Nouveau | Entrée en vigueur six mois après la promulgation. |
 | 81 | Définitions | 132-8 à 132-10, 132-16 à 132-16-4, 132-71, 132-75 | Fusionné | Réunit les définitions : bande organisée, arme, récidive et délits assimilés ; fixe une échelle unique d'aggravation. |
 | 82 | Régime de la prescription | 133-2 à 133-4 ; 7 à 9-3 (Code de procédure pénale) | Simplifié ou modifié | Prescription des peines : 20, 6 et 3 ans ; action publique des infractions occultes plafonnée à 12 et 30 ans. |
@@ -3530,8 +3531,9 @@
 | 214-1 à 215-3 | Crimes contre l'espèce humaine | Maintenu en vigueur | Maintenus en vigueur par l'article 79. |
 | 221-5-1 à 221-5-6 | Mandat criminel, repentis et intoxication volontaire | Abrogé | Non repris comme infractions distinctes ; repentis à l'article 6, intoxication à l'article 8. |
 | 221-7 à 221-11-1, 221-21 | Atteintes à la vie : peines complémentaires et personnes morales | Abrogé | Listes de peines remplacées par les articles 7, 12 et 13. |
-| 221-12 à 221-17 | Disparition forcée | Abrogé | Crime non repris comme infraction distincte. |
-| 222-6-2 à 222-6-4, 222-14-1, 222-14-3 à 222-16-1 | Embuscade, substances nuisibles, appels malveillants et mariage forcé | Abrogé | Infractions propres non reprises. |
+| 221-12 à 221-17 | Disparition forcée | Maintenu en vigueur | Maintenus en vigueur par l'article 79. |
+| 222-14-4 | Mariage forcé | Maintenu en vigueur | Maintenu en vigueur par l'article 79. |
+| 222-6-2 à 222-6-4, 222-14-1, 222-14-3, 222-14-5 à 222-16-1 | Embuscade, substances nuisibles et appels malveillants | Abrogé | Infractions propres non reprises. |
 | 222-18-4, 222-21, 222-22-1, 222-22-3 | Intoxication volontaire, contrainte et inceste : règles particulières | Abrogé | Précisions non reprises ; l'article 30 cite l'inceste comme aggravation. |
 | 222-23-2 à 222-23-3, 222-26-1 à 222-26-2 | Viol incestueux sur mineur et incitation au viol | Abrogé | Incriminations propres non reprises ; tout acte sur mineur de quinze ans relève de l'article 32. |
 | 222-32, 222-33-1 à 222-33-1-1, 222-33-3 | Exhibition sexuelle et enregistrement de violences | Abrogé | Exhibition, outrage sexiste délictuel et enregistrement de violences non repris. |
@@ -3542,7 +3544,7 @@
 | 223-4 à 223-5, 223-7 à 223-7-1 | Entrave aux secours et délaissement aggravé | Abrogé | Infractions propres non reprises ; l'article 37 garde le délit de base. |
 | 223-8 à 223-9 | Recherche biomédicale sans consentement | Abrogé | Délit non repris dans le Code pénal minimal. |
 | 223-10 à 223-11 | Interruption de grossesse sans consentement | Abrogé | Délit propre non repris. |
-| 223-13 à 223-15-1 | Provocation au suicide | Abrogé | Délit propre non repris ; l'article 28 punit le harcèlement suivi de suicide. |
+| 223-13 à 223-15-1 | Provocation au suicide | Maintenu en vigueur | Maintenus en vigueur par l'article 79. |
 | 223-15-3 à 223-20 | Sujétion psychologique et peines complémentaires | Abrogé | Délit de sujétion non repris ; peines complémentaires réglées par l'article 12. |
 | 224-5-1 à 224-10 | Repentis, détournement d'aéronef ou de navire et fausses alertes | Abrogé | Piraterie non reprise comme infraction propre ; enlèvement réglé par l'article 34. |
 | 225-1-1 à 225-1-2, 225-3 à 225-4 | Discriminations : cas particuliers et exceptions | Abrogé | Exceptions légales et test de discrimination non repris. |
@@ -3558,8 +3560,9 @@
 | 226-25 à 226-32 | Examen des caractéristiques génétiques | Abrogé | Délits non repris ; le Code de la santé publique minimal (article 61) maintient les règles, non les peines du code pénal. |
 | 227-2, 227-4 à 227-4-1, 227-4-3, 227-10 à 227-11 | Famille : délaissement aggravé et enlèvements | Abrogé | Infractions et aggravations propres non reprises. |
 | 227-12 à 227-14 | Atteintes à la filiation, dont l'entremise en vue d'une gestation pour autrui | Maintenu en vigueur | Maintenues en vigueur par l'article 79. |
-| 227-15 à 227-16, 227-17-1 à 227-21-1 | Mise en péril des mineurs et provocations | Abrogé | Privation de soins, défaut d'instruction et provocations d'un mineur non repris ; l'article 40 garde l'abandon des obligations parentales. |
-| 227-24 à 227-24-1, 227-27-2 à 227-33 | Messages pornographiques vus par des mineurs et règles complémentaires | Abrogé | Délit de l'article 227-24 non repris ; peines complémentaires réglées par l'article 12. |
+| 227-15 à 227-16, 227-17-1 à 227-21-1 | Mise en péril des mineurs et provocations | Maintenu en vigueur | Maintenus en vigueur par l'article 79. |
+| 227-27-2 à 227-28-1, 227-29 à 227-33 | Mineurs : règles complémentaires | Abrogé | Peines complémentaires réglées par l'article 12. |
+| 227-24 à 227-24-1, 227-28-3 | Messages violents ou pornographiques vus par des mineurs, provocation à une infraction sexuelle | Maintenu en vigueur | Maintenus en vigueur par l'article 79. |
 | 228-1 | Retrait de l'autorité parentale par le juge pénal | Abrogé | Règle non reprise. |
 | 311-2, 311-3-1, 311-9-1 à 311-16 | Vol : énergie, violences mortelles, immunité familiale et peines complémentaires | Abrogé | Amende forfaitaire du vol de faible valeur, immunité entre proches et autres cas particuliers non repris. |
 | 312-8 à 312-9, 312-12-1 à 312-15 | Extorsion : règles complémentaires et demande de fonds sous contrainte | Abrogé | Dispositions non reprises. |
@@ -4502,7 +4505,7 @@
 | 7 | Liberté garantie de l'interruption volontaire de grossesse | L. 2211-1 à L. 2214-3 | Repris | IVG jusqu'à 14 semaines, interruption médicale à tout moment, clause de conscience avec obligation d'orienter ; détail maintenu par l'art. 61. |
 | 8 | Assistance médicale à la procréation et fin de vie | L. 1110-5 à L. 1110-5-3, L. 1111-12-1 à L. 1111-12-13, L. 2141-1 à L. 2151-11 ; L. 132-7 (Code des assurances) ; L. 223-9 (Code de la mutualité) | Simplifié ou modifié | Aide à mourir ouverte sans condition de pronostic vital ni de phase avancée, souffrance psychique liée à l'affection admise ; assurance décès due. |
 | 9 | Responsabilité médicale fondée sur la faute prouvée | L. 1142-1 à L. 1142-1-1, L. 1142-22-1 | Repris | Responsabilité pour faute, infections nosocomiales, aléa indemnisé par l'ONIAM ; L. 1142-1 à L. 1142-29 maintenus. Défaut de produit : code civil minimal, art. 71. |
-| 10 | Prévention fondée sur la science et protection des mineurs | L. 3342-1, L. 3342-4, L. 3512-12, L. 3512-20 à L. 3512-23, L. 3513-5, L. 3513-16 à L. 3513-18 | Simplifié ou modifié | Vente d'alcool, tabac et nicotine interdite aux mineurs, amende de 7 500 € ; étiquetage du tabac limité à la directive 2014/40. |
+| 10 | Prévention, protection des mineurs et de la petite enfance | L. 3342-1, L. 3342-4, L. 3512-12, L. 3512-20 à L. 3512-23, L. 3513-5, L. 3513-16 à L. 3513-18 | Simplifié ou modifié | Vente d'alcool, tabac et nicotine interdite aux mineurs, amende de 7 500 € ; étiquetage du tabac limité à la directive 2014/40. |
 | 11 | Salubrité de l'eau potable (strict socle UE) | L. 1321-1 à L. 1321-10, L. 1324-1 à L. 1324-4 | Simplifié ou modifié | Eau potable alignée sur la dir. 2020/2184 ; information du préfet et des usagers ; amende administrative de 75 000 € au plus. |
 | 12 | Transparence de la qualité des soins en open data | L. 6111-2, L. 6113-8 | Simplifié ou modifié | Indicateurs de qualité, infections nosocomiales, délais d'attente et tarifs de tous les établissements publiés en données ouvertes. |
 | 13 | Abrogation du numerus clausus et du numerus apertus | L. 631-1, L. 632-2, L. 633-3 (Code de l'éducation) ; L. 4383-2 | Simplifié ou modifié | Suppression de tout numerus clausus ou apertus (médecine, pharmacie, odontologie, maïeutique, soins infirmiers) ; examen national de compétences cliniques. |
@@ -4595,7 +4598,8 @@
 | L. 1522-1 à L. 1522-10, L. 1532-1 à L. 1532-4, L. 1541-4 à L. 1542-14 | Outre-mer : extension des règles sur le corps humain, la génétique et les recherches | Maintenu en vigueur | Matières maintenues par l'art. 61 ; les articles d'extension ne sont pas cités expressément. |
 | L. 1523-1 à L. 1525-19, L. 1526-1 à L. 1528-2, L. 1533-1 à L. 1536-1 | Outre-mer : santé-environnement, administration, réparation, prévention et peines | Abrogé | Non repris ; les peines ne subsistent que si elles accompagnent une disposition maintenue (art. 52, 4°). |
 | L. 1543-1 à L. 1545-4 | Outre-mer Pacifique : peines, réparation, enquêtes, dispositions communes | Abrogé | Non repris, sauf ce qui accompagne les matières maintenues (indemnisation, corps humain, recherches), non précisé par le code. |
-| L. 2111-1 à L. 2123-2, L. 2132-1 à L. 2136-1 | Protection maternelle et infantile, grossesse, enfance, stérilisation | Abrogé | PMI, examens obligatoires, carnet de santé et stérilisation contraceptive non repris. |
+| L. 2122-6 à L. 2123-2, L. 2132-4 à L. 2136-1 | Organismes, accouchement, stérilisation et autres règles sur la grossesse et l'enfance | Abrogé | Stérilisation contraceptive et règles de détail non reprises. |
+| L. 2111-1 à L. 2112-10, L. 2122-1 à L. 2122-5, L. 2132-1 à L. 2132-3 | Protection maternelle et infantile, examens de la grossesse et de l'enfant | Maintenu en vigueur | Maintenus en vigueur par l'article 10. |
 | L. 2131-1 à L. 2131-6 | Diagnostic prénatal, préimplantatoire et variations du développement génital | Maintenu en vigueur | Bioéthique (art. 61) ; titre non cité expressément, maintien à confirmer. |
 | L. 2141-1 à L. 2151-11 | Assistance médicale à la procréation et recherche sur l'embryon | Maintenu en vigueur | Titres IV et V maintenus (art. 61). |
 | L. 2161-1 à L. 2164-2 | Peines : diagnostic prénatal, procréation assistée, embryon | Maintenu en vigueur | Bioéthique (art. 61 et 52, 4°) ; titre VI non cité expressément, maintien à confirmer. |
@@ -4610,11 +4614,13 @@
 | L. 3221-1 à L. 3221-6, L. 3231-1 à L. 3232-9 | Organisation de la psychiatrie, établissements, commission départementale, obésité et nutrition | Abrogé | Politique de santé mentale et nutrition non reprises. |
 | L. 3222-1 à L. 3223-3 | Établissements et commission des soins psychiatriques sans consentement | Maintenu en vigueur | Rattachés aux soins sans consentement maintenus (art. 61), dont les unités pour malades difficiles (art. 30). |
 | L. 3241-1 à L. 3251-6 | Santé mentale à Saint-Martin et Saint-Barthélemy | Abrogé | Adaptations locales non reprises. |
-| L. 3311-1 à L. 3323-6 | Alcoolisme, classification, fabrication, commerce et publicité des boissons | Abrogé | Publicité (loi Évin) et restrictions de commerce non reprises ; reste l'interdiction de vente aux mineurs (art. 10). |
+| L. 3311-1 à L. 3323-1 | Alcoolisme, classification, fabrication et commerce des boissons | Abrogé | Restrictions de commerce non reprises ; reste l'interdiction de vente aux mineurs (art. 10). |
+| L. 3323-2 à L. 3323-6, L. 3351-7 | Publicité pour l'alcool | Maintenu en vigueur | Maintenus en vigueur par l'article 10. |
 | L. 3331-1 à L. 3336-8 | Débits de boissons : licences, quotas, ouverture, zones protégées, exploitation | Réglé par un autre code minimal | Code des activités minimal, art. 18 : licences et quotas abrogés, ouverture sur déclaration au maire. |
 | L. 3341-1 à L. 3355-8 | Ivresse publique, protection des mineurs et peines sur l'alcool | Abrogé | Hors vente aux mineurs (art. 10), non repris ; liste pénale limitative (art. 52). |
 | L. 3411-1 à L. 3425-2 | Toxicomanie : soins, réduction des risques, injonctions thérapeutiques, peines | Abrogé | Non repris ; l'article 45 écarte toute peine pour l'usage ; le trafic relève de l'article 33 du code pénal minimal. |
-| L. 3511-1 à L. 3515-7 | Tabac, vapotage, produits à fumer : publicité, interdiction de fumer, vente, peines | Abrogé | Hors art. 10 (mineurs, étiquetage) : publicité, interdiction de fumer ou vapoter et contrôles produits non repris. |
+| L. 3511-1 à L. 3512-3, L. 3512-6 à L. 3512-7, L. 3512-9 à L. 3513-3, L. 3513-5-1, L. 3513-7 à L. 3514-6, L. 3515-6-1 à L. 3515-7 | Tabac et vapotage : fabrication, vente et contrôles | Abrogé | Contrôles des produits et règles de vente non repris, hors article 10. |
+| L. 3512-4 à L. 3512-5, L. 3512-8, L. 3513-4, L. 3513-6, L. 3515-1 à L. 3515-6 | Publicité pour le tabac et le vapotage, interdiction de fumer, peines | Maintenu en vigueur | Maintenus en vigueur par l'article 10. |
 | L. 3525-1 | Lutte contre le dopage, suivi médical des sportifs | Réglé par un autre code minimal | Code des activités minimal, art. 30 (dopage) et art. 54 (code du sport, L. 232-1 à L. 232-31) ; suivi médical non repris. |
 | L. 3711-1 à L. 3711-5 | Injonction de soins et suivi socio-judiciaire : médecin coordonnateur | Abrogé | Non repris. |
 | L. 3811-2 à L. 3845-2 | Outre-mer : lutte contre les maladies et dépendances | Abrogé | Adaptations non reprises ; sort des extensions des soins sans consentement non précisé par le code. |
@@ -4643,7 +4649,8 @@
 | L. 6151-1 à L. 6156-7 | Personnels médicaux et pharmaceutiques hospitaliers, étudiants, activité libérale, dialogue social | Abrogé | Statuts non repris ; recrutement contractuel (art. 27), liberté de cumul (art. 16), droits acquis (art. 57). |
 | L. 6161-1 à L. 6163-10 | Établissements privés, centres de lutte contre le cancer, coopératives de médecins | Abrogé | Statuts particuliers non repris. |
 | L. 6211-1 à L. 6242-5 | Laboratoires de biologie médicale | Abrogé | Remplacés par l'art. 41 : accréditation et biologiste qualifié ; restrictions, inspections et sanctions propres non reprises. |
-| L. 6311-1 à L. 6311-4, L. 6314-1 à L. 6329-1 | Aide médicale urgente, transports sanitaires, permanence des soins, télémédecine, autres services de santé | Abrogé | Permanence (art. 28), télémédecine (art. 18), centres (art. 21) ; SAMU et agrément des transports non repris. |
+| L. 6314-1 à L. 6329-1 | Permanence des soins, télémédecine, autres services de santé | Abrogé | Permanence (art. 28), télémédecine (art. 18), centres (art. 21). |
+| L. 6311-1 à L. 6311-4 | Aide médicale urgente (SAMU) | Maintenu en vigueur | Maintenus en vigueur par l'article 28. |
 | L. 6312-1 à L. 6313-1 | Transports sanitaires | Réglé par un autre code minimal | Code des transports minimal, art. 36 : quotas d'ambulances et de VSL abrogés. |
 | L. 6411-1 à L. 6441-1 | Outre-mer : établissements et services de santé | Abrogé | Adaptations et agence de santé de Wallis-et-Futuna non reprises. |
 | L. 513-10-1 à L. 513-11-5 | Produits de tatouage et recueil de selles à usage thérapeutique | Abrogé | Régimes nationaux non repris. |
@@ -4905,7 +4912,7 @@
 | 8 | Aménagements raisonnables en faveur des personnes handicapées | L. 5213-6, L. 5212-1 à L. 5212-2 | Simplifié ou modifié | Aménagements raisonnables sauf charge disproportionnée ; plus de quota d'emploi ni de contribution. |
 | 9 | Égalité de rémunération entre femmes et hommes | L. 3221-1 à L. 3221-7, L. 1142-1 | Simplifié ou modifié | Égalité pour un travail de valeur égale ; comparaison possible au-delà d'un même employeur ; régimes professionnels (dir. 2006/54/CE). |
 | 10 | Transparence des rémunérations (strict plancher UE) | L. 1142-7 à L. 1142-10 | Simplifié ou modifié | Transparence de la directive (UE) 2023/970 : fourchette à l'embauche, droit à l'information, indicateurs dès 100 salariés ; index abandonné. |
-| 11 | Interdiction du harcèlement sexuel et du harcèlement discriminatoire | L. 1152-1, L. 1153-1, L. 1132-1 | Simplifié ou modifié | Définitions européennes du harcèlement discriminatoire et sexuel ; l'exercice normal du pouvoir de direction n'en est pas. |
+| 11 | Interdiction du harcèlement moral, sexuel et discriminatoire | L. 1152-1 à L. 1152-2, L. 1152-4 à L. 1152-5, L. 1153-1, L. 1132-1 | Simplifié ou modifié | Harcèlement discriminatoire et sexuel (définitions européennes) et harcèlement moral ; l'exercice normal du pouvoir de direction n'en est pas. |
 | 12 | Protection des lanceurs d'alerte (seuil unique UE de 50 salariés) | L. 1132-3-3, L. 1121-2 | Simplifié ou modifié | Canal interne dès 50 salariés, délais de 7 jours et 3 mois, interdiction des représailles, preuve à la charge de l'employeur. |
 | 13 | Charge de la preuve en matière de discrimination | L. 1134-1 à L. 1134-3, L. 1144-1 à L. 1144-3, L. 1154-1 à L. 1154-2 | Fusionné | Régime unique de preuve aménagée ; action des syndicats, représentants et associations de cinq ans avec accord du salarié. |
 | 14 | Liberté syndicale | L. 2141-1 à L. 2141-5, L. 2131-1, L. 2131-5 | Simplifié ou modifié | Liberté d'adhérer ou non ; financement par les seules cotisations, sans contribution obligatoire. |
@@ -4954,9 +4961,9 @@
 | 57 | Accords collectifs et réorganisation lors d'un transfert | L. 1224-2, L. 2261-14 | Simplifié ou modifié | Accord maintenu jusqu'à son terme ou son remplacement, un an au moins ; plus de maintien de rémunération au-delà. |
 | 58 | Souplesse maximale de reprise en procédure d'insolvabilité | L. 1224-2, L. 1224-4 | Simplifié ou modifié | Transfert non automatique en liquidation ; dettes garanties non transmises dans les autres procédures collectives. |
 | 59 | Information préalable lors d'un transfert | L. 2312-8, L. 2314-35, L. 2414-1 ; L. 23-10-1 à L. 23-10-12 (Code de commerce) | Simplifié ou modifié | Information et consultation de la directive transferts ; plus d'information préalable des salariés en vue d'une reprise de PME. |
-| 60 | Prescription des créances salariales | L. 3245-1, L. 1471-1 | Simplifié ou modifié | Deux ans pour l'exécution et le salaire (au lieu de trois pour le salaire) ; trois ans pour l'égalité de rémunération. |
+| 60 | Prescription des créances salariales | L. 3245-1, L. 1471-1 | Simplifié ou modifié | Trois ans pour le salaire et l'égalité de rémunération, deux ans pour l'exécution du contrat. |
 | 61 | Principe de résiliation unilatérale simplifiée | L. 1231-1, L. 1232-2 à L. 1232-6 | Simplifié ou modifié | Résiliation par simple notification écrite, sans entretien préalable ni délai d'attente. |
-| 62 | Préavis de résiliation (règle supplétive) | L. 1234-1 à L. 1234-6 | Simplifié ou modifié | Préavis librement fixé ; à défaut quinze jours, un mois ou deux mois selon l'ancienneté, pour les deux parties. |
+| 62 | Préavis de résiliation | L. 1234-1 à L. 1234-6 | Simplifié ou modifié | Préavis librement fixé, mais au moins un mois puis deux mois selon l'ancienneté si l'employeur rompt ; à défaut, quinze jours, un mois ou deux mois. |
 | 63 | Rupture d'un commun accord (sans homologation administrative) | L. 1237-11 à L. 1237-16 | Simplifié ou modifié | Rupture d'un commun accord par écrit, sans entretien, rétractation ni homologation. |
 | 64 | Indemnité de résiliation (règle supplétive) | L. 1234-9 à L. 1234-11 | Simplifié ou modifié | Indemnité librement fixée ; à défaut un quart de mois par année à partir de douze mois d'ancienneté. |
 | 65 | Clause de transparence internationale (Convention OIT n° 158) | L. 1232-1, L. 1233-2 à L. 1233-3, L. 1232-6, L. 1235-1 | Simplifié ou modifié | Motif sommaire tant que la convention OIT n° 158 s'applique, sans contrôle de l'opportunité. |
@@ -4999,7 +5006,7 @@
 | 102 | Conséquences civiles des manquements | L. 1235-2 | Simplifié ou modifié | Sanctions civiles limitées ; irrégularité de forme indemnisée sur preuve, un mois au plus ; pas de dommages punitifs. |
 | 103 | Abrogation de l'ancien code, transferts hors code et entrée en vigueur | — | Nouveau | Abroge l'ancien code, sauf transpositions non reprises ; transfère chômage, emploi et enseignement professionnel ; vigueur à douze mois. |
 | 104 | Amendes administratives et civiles | L. 8115-1 à L. 8115-8, L. 4751-1 à L. 4751-2, L. 1264-1 à L. 1264-3 | Fusionné | Amende administrative jusqu'à 4 000 euros par salarié, 10 000 pour les atteintes à l'égalité ; prescription de deux ans. |
-| 105 | Infractions pénales strictes | L. 8221-1, L. 8221-3, L. 8221-5, L. 8224-1, L. 8256-2, L. 4741-1 | Simplifié ou modifié | Infractions limitées au travail forcé, dissimulé, à l'emploi d'étrangers sans titre et aux mises en danger. |
+| 105 | Infractions pénales strictes | L. 8221-1, L. 8221-3, L. 8221-5, L. 8224-1, L. 8256-2, L. 4741-1 | Simplifié ou modifié | Infractions limitées au travail forcé, dissimulé, au harcèlement moral, à l'emploi d'étrangers sans titre et aux mises en danger. |
 | 106 | Valeurs de référence pour les autres législations | — | Nouveau | Valeur horaire et durée (35 h, 1 607 h) de référence pour les autres législations seulement, sans obligation entre employeur et salarié. |
 
 **Autres articles de l'ancienne loi**
@@ -5118,7 +5125,7 @@
 | 35 | Accessibilité pragmatique et logements évolutifs | L. 161-1 à L. 165-7 (Code de la construction et de l'habitation) | Simplifié ou modifié | 20 % de logements neufs accessibles, les autres évolutifs ; existant seulement si réalisable et proportionné. |
 | 36 | Sécurité incendie fondée sur les normes européennes | L. 143-1 à L. 146-1, L. 122-3, L. 122-5 à L. 122-6, L. 184-1 à L. 184-3 (Code de la construction et de l'habitation) | Simplifié ou modifié | Classes européennes EN 13501 ; déclaration pour les ERP de 5e catégorie ; fermeture après mise en demeure sauf urgence. |
 | 37 | Garantie décennale et liberté d'assurance | 1792 à 1792-7 (Code civil) ; L. 123-1 à L. 123-6 (Code de la construction et de l'habitation) ; L. 241-1, L. 242-1 (Code des assurances) | Simplifié ou modifié | Décennale maintenue ; dommages-ouvrage supprimée pour l'autoconstruction familiale, avec mention obligatoire à la revente. |
-| 38 | Vente en l'état futur d'achèvement (VEFA) simplifiée | L. 261-1 à L. 261-22 (Code de la construction et de l'habitation) ; 1601-1 à 1601-4 (Code civil) | Simplifié ou modifié | Garantie d'achèvement ou de remboursement conservée ; appels de fonds, tolérances et livraison librement convenus. |
+| 38 | Vente en l'état futur d'achèvement et délai de rétractation de l'acquéreur | L. 261-1 à L. 261-22 (Code de la construction et de l'habitation) ; 1601-1 à 1601-4 (Code civil) | Simplifié ou modifié | Garantie d'achèvement ou de remboursement conservée ; appels de fonds, tolérances et livraison librement convenus. |
 | 39 | Dossier de diagnostic numérique réduit au strict nécessaire | L. 271-4 à L. 271-6, L. 126-23 à L. 126-25 (Code de la construction et de l'habitation) | Simplifié ou modifié | Dossier limité à performance énergétique, amiante, plomb et risques ; autres diagnostics facultatifs. |
 | 40 | Liberté contractuelle du bail d'habitation | — | Nouveau | Matière de la loi n° 89-462 du 6 juillet 1989, non codifiée : durée, dépôt, révision, charges et congé deviennent librement négociés. |
 | 41 | Liberté des loyers (abrogation de l'encadrement) | — | Nouveau | Encadrement et plafonnement des loyers (loi n° 89-462, loi n° 2018-1021, non codifiées) abrogés ; loyer librement fixé. |
@@ -5171,7 +5178,8 @@
 | L. 126-1 à L. 126-17, L. 126-21 à L. 126-22, L. 126-34 à L. 126-38 (Code de la construction et de l'habitation) | Exploitation des bâtiments : ravalement, termites, équipements, divisions, carnet d'information | Abrogé | Non repris ; police des immeubles dangereux à l'article 50. |
 | L. 173-1, L. 174-2 à L. 175-2, L. 185-1 à L. 185-6 (Code de la construction et de l'habitation) | Suivi énergétique, systèmes techniques et contrôles en matière énergétique | Maintenu en vigueur | Maintenus par l'article 59 pour les seules dispositions transposant le droit de l'Union ; le reste est abrogé. |
 | L. 183-12 à L. 183-18, L. 184-4 à L. 184-9 (Code de la construction et de l'habitation) | Sanctions pénales de la construction et de l'hébergement | Abrogé | Remplacées par le régime de l'article 55. |
-| L. 210-1 à L. 253-8, L. 262-1 à L. 263-3, L. 271-1 à L. 271-3, L. 281-1 à L. 291-4 (Code de la construction et de l'habitation) | Sociétés de construction, promotion, maison individuelle, baux à construction, rénovation, acquéreur | Abrogé | Statuts et contrats spéciaux non repris, dont le délai de rétractation de l'article L271-1. |
+| L. 210-1 à L. 253-8, L. 262-1 à L. 263-3, L. 281-1 à L. 291-4 (Code de la construction et de l'habitation) | Sociétés de construction, promotion, maison individuelle, baux à construction, rénovation | Abrogé | Statuts et contrats spéciaux non repris. |
+| L. 271-1 à L. 271-3 (Code de la construction et de l'habitation) | Délai de rétractation de l'acquéreur d'un logement | Maintenu en vigueur | Maintenus en vigueur par l'article 38. |
 | L. 522-1 à L. 551-1 (Code de la construction et de l'habitation) | Lutte contre l'habitat indigne : financements et dispositions accessoires | Abrogé | Non repris ; police et relogement à l'article 50. |
 | L. 611-1 à L. 612-1, L. 614-1, L. 616, L. 621-1 à L. 622-1, L. 631-1 à L. 631-6, L. 631-11 à L. 642-28, L. 651-1, L. 651-2-1, L. 651-4 à L. 662-2, L. 651-3 (Code de la construction et de l'habitation) | Réquisition, meublés, foyers, permis de louer, résidences et sanctions | Abrogé | Non repris, y compris le délit de fausse déclaration de locaux (L651-3). |
 | L. 615-1 à L. 615-5, L. 711-1 à L. 741-4 (Code de la construction et de l'habitation) | Sauvegarde, immatriculation et entretien des copropriétés | Abrogé | Non repris ; l'article 46 régit les assemblées et le syndic. |

@@ -1,7 +1,7 @@
 # Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles)
 
 > **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `6,585` articles · `1,048,478` mots · `413` autorisations préalables  
-> **Après (Code minimal)** : **`62` articles** (`-99.06 %`) · **`5,325` mots** (`-99.49 %`)  
+> **Après (Code minimal)** : **`62` articles** (`-99.06 %`) · **`5,385` mots** (`-99.49 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `10` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté de construire, propriété et planification simplifiée
@@ -270,9 +270,9 @@ En cas de vente dans les dix ans de l'achèvement, l'acte mentionne expressémen
 
 - **Surtranspositions supprimées** : Économie directe de 3 000 à 8 000 € pour les ménages faisant construire leur maison.
 
-#### Article 38 — Vente en l'état futur d'achèvement (VEFA) simplifiée *(`SUPPLETIF`)*
+#### Article 38 — Vente en l'état futur d'achèvement et délai de rétractation de l'acquéreur *(`SUPPLETIF`)*
 
-La vente d'un immeuble à construire comporte une garantie financière d'achèvement ou de remboursement. Les échéances d'appels de fonds, les tolérances de surface et les modalités de livraison sont librement convenues au contrat.
+La vente d'un immeuble à construire comporte une garantie financière d'achèvement ou de remboursement. Les échéances d'appels de fonds, les tolérances de surface et les modalités de livraison sont librement convenues au contrat. L'acquéreur non professionnel d'un logement, à construire ou existant, peut se rétracter sans motif dans les dix jours qui suivent la notification de l'acte. Aucun versement n'est reçu avant la fin de ce délai, hors les cas prévus par la loi. Demeurent en vigueur les articles L. 271-1 à L. 271-3 du code de la construction et de l'habitation antérieur.
 
 - **Surtranspositions supprimées** : Maintien de la garantie d'achèvement tout en libérant les modalités contractuelles.
 

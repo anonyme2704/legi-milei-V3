@@ -705,9 +705,7 @@ AMENDEMENTS: dict[int, dict] = {
         "type_v2": ["CONFORMITE_UE"],
         "motif_v2": "L'article 21 de la directive 2023/970 impose un délai de prescription d'au moins trois ans pour les actions en égalité de rémunération. Par ailleurs, un délai relatif aux congés payés ne peut courir tant que l'employeur n'a pas mis le salarié en mesure de les prendre (CJUE C-120/21, 22 sept. 2022).",
         "texte": (
-            "1. Toute action portant sur l'exécution du contrat de travail ou le paiement d'une créance de nature salariale se "
-            "prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui "
-            "permettant de l'exercer.\n"
+            "1. Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. L'action en paiement ou en répétition du salaire se prescrit par trois ans à compter du même jour. Elle peut porter sur les sommes dues au titre des trois dernières années ou, si le contrat est rompu, des trois années précédant la rupture.\n"
             "2. Par exception, l'action relative à l'égalité de rémunération se prescrit par trois ans à compter du même "
             "jour, et le délai relatif au congé annuel payé ne court qu'à compter de l'information prévue à l'article 45, "
             "paragraphe 2."
