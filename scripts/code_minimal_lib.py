@@ -150,8 +150,10 @@ def mutation_test(rows: list[tuple], art_text: dict[int, str], eu_texts: dict[st
     out = {}
     for n in art_text:
         trimmed = {k: ("" if k == n else v) for k, v in art_text.items()}
-        now_ok = {r["id"] for r in check_matrix(rows, trimmed, eu_texts) if r["statut"] == "OK"}
-        out[n] = sorted(base_ok - now_ok)
+        # seules les exigences qui citent l'article n peuvent changer de résultat
+        cites = [r for r in rows if n in r[4]]
+        now_ko = {r["id"] for r in check_matrix(cites, trimmed, eu_texts) if r["statut"] != "OK"}
+        out[n] = sorted(base_ok & now_ko)
     return out
 
 

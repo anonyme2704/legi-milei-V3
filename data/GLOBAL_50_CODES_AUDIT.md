@@ -1,7 +1,7 @@
 # Audit Global Inter-Codes — 50 Codes Minimaux (100 % LEGI)
 
 - **Statut global** : **PASS** (`50/50` codes PASS · `0` lien inter-codes cassé · `6/6` preuves SymPy OK)
-- **Volume** : `164,435` → **`2,903` articles** (`-98.23 %`) · `21,421,981` → **`258,813` mots** (`-98.79 %`)
+- **Volume** : `164,435` → **`2,903` articles** (`-98.23 %`) · `21,421,981` → **`259,443` mots** (`-98.79 %`)
 - **Socle UE CELLAR** : `1,463/1,463` exigences vérifiées (`100 %`) · **`536`** tests unitaires PASS · **`264`** risques résiduels tracés
 - **Renvois inter-codes vérifiés** : `203` liens valides, `0` cassés.
 
@@ -39,5 +39,5 @@
 | 11 | Code monétaire et financier minimal (V2.2 — 62 articles) | 5,315 → 62 | ×85.7 | 54.5 | 15/15 | 45.5 |
 | 12 | Code unique Artisanat, Tourisme, Sport & Cinéma minimal (V2.2 — 56 articles) | 5,019 → 56 | ×89.6 | 66.8 | 15/15 | 45.0 |
 | 13 | Code général de la fonction publique minimal (V2.1 — 51 articles) | 4,244 → 51 | ×83.2 | 57.5 | 12/12 | 35.3 |
-| 14 | Code de commerce minimal (V2.0) | 7,283 → 151 | ×48.2 | 466.6 | 655/655 | 35.1 |
-| 15 | Code de procédure pénale minimal | 4,634 → 81 | ×57.2 | 67.5 | 6/6 | 26.5 |
+| 14 | Code de commerce minimal (V2.0) | 7,283 → 151 | ×48.2 | 466.7 | 655/655 | 35.1 |
+| 15 | Code de procédure pénale minimal | 4,634 → 81 | ×57.2 | 68.0 | 6/6 | 26.5 |

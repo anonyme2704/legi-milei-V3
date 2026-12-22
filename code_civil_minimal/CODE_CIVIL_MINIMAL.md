@@ -1,6 +1,6 @@
 # Code civil minimal (V3.1 — 92 articles)
 
-- **Remplace** : 2,900 articles (268,426 mots) → **92 articles (6,404 mots)** (`-96.83 %`).
+- **Remplace** : 2,900 articles (268,426 mots) → **92 articles (6,429 mots)** (`-96.83 %`).
 
 ## Livre I — Personnes, état civil & famille
 
@@ -122,7 +122,7 @@ Toute personne majeure peut désigner à l'avance, par mandat de protection futu
 ### Article 24 — Personnalité morale des associations et fondations
 *Constitutionnel · Liberté d'association (CC 71-44 DC)*
 
-Toute association ou fondation licite acquiert librement la pleine personnalité morale et la capacité patrimoniale par simple déclaration électronique, sans autorisation préalable de l'État. Le tribunal judiciaire prononce, à la demande du ministère public ou de tout intéressé, la dissolution de la personne morale dont l'objet ou l'activité est illicite.
+Toute association ou fondation licite acquiert librement la pleine personnalité morale et la capacité patrimoniale par simple déclaration électronique, sans autorisation préalable de l'État. Le tribunal judiciaire prononce, à la demande du ministère public ou de tout intéressé, la dissolution de la personne morale dont l'objet ou l'activité est illicite. La dissolution par décret des groupements violents ou portant atteinte à la République est régie par l'article 4 du Code de la sécurité intérieure minimal.
 
 ## Livre II — Biens, propriété privée & indivision
 

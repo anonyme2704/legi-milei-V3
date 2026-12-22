@@ -4,12 +4,14 @@
 > **`164 435` articles (loi et règlement) ➔ `4 146` articles (`-97,5 %`) : `2 903` de loi et `1 243` de décret** · Conforme au **droit de l'UE** (ancré verbatim sur EUR-Lex CELLAR) et au **bloc de constitutionnalité** (adoptable par simple loi ordinaire, **0 révision constitutionnelle**).
 
 👉 **[Explorer les 50 codes minimaux en ligne (interface interactive)](https://anonyme2704.github.io/legi-milei-V3/codes-minimaux.html)**
-👉 **[📑 Tables de concordance intégrales — 50 / 50 codes (pour juristes)](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html)** *(V10.5 : 2 903 articles nouveaux rapprochés des anciens ; les 64 174 anciens articles de loi ont chacun un sort ; [version tableur CSV](docs/concordance-anciens-articles.csv))*
+👉 **[📑 Tables de concordance intégrales — 50 / 50 codes (pour juristes)](https://anonyme2704.github.io/legi-milei-V3/concordance-50-codes.html)** *(V10.6 : 2 903 articles nouveaux rapprochés des anciens ; les 64 174 anciens articles de loi ont chacun un sort ; [version tableur CSV](docs/concordance-anciens-articles.csv))*
 👉 **[⚖️ Partie réglementaire minimale intégrale — 50 / 50 Codes de France](https://anonyme2704.github.io/legi-milei-V3/reglementaire-minimal.html)** *(98 062 articles R/D/A + Annexes CGI ➔ 1 243 articles R., -98,73 % + verrou anti-rebureaucratisation)*
 👉 **[📄 Télécharger l'édition PDF intégrale — 139 pages A4 · 1,35 Mo](https://anonyme2704.github.io/legi-milei-V3/50_CODES_MINIMAUX_FRANCE.pdf)** *(contre ~11 500 pages pour les 68 codes actuels au même format)*
 👉 **[Proposer un amendement ou signaler un article manquant (Issues)](https://github.com/anonyme2704/legi-milei-V3/issues/new)** · **[Guide de contribution (`CONTRIBUTING.md`)](CONTRIBUTING.md)**
 
 > **Rectification (V10.5, 22 décembre 2026)** : les versions précédentes annonçaient 159 121 anciens articles. L'extraction avait oublié 5 314 articles encore applicables mais dont l'abrogation est déjà programmée (dont 2 601 du seul code de procédure pénale). Le total exact à cette date est de **164 435**. Les études antérieures du dépôt (linter, axiomes, classification) portent toujours sur les 159 121 articles alors extraits.
+>
+> **Corrections (V10.6, 22 décembre 2026)** : six défauts réparés. L'outrage, l'entremise en vue d'une gestation pour autrui et la dissolution par décret des groupements violents avaient disparu ; la production de stupéfiants est de nouveau punie de vingt ans ; la cessation des paiements doit être déclarée sous quarante-cinq jours jusqu'en 2029 ; en garde à vue, l'audition ne commence plus sans l'avocat demandé. Détail : [`data/corrections_v10_6/corrections.json`](data/corrections_v10_6/corrections.json).
 
 ---
 

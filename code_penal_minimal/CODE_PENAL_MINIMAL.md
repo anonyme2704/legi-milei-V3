@@ -1,6 +1,6 @@
 # Code pénal minimal (V3.1 — 84 articles)
 
-- **Remplace** : 1,301 articles (135,135 mots) → **84 articles (6,368 mots)** (`-93.54 %`).
+- **Remplace** : 1,301 articles (135,135 mots) → **84 articles (6,670 mots)** (`-93.54 %`).
 
 ## Livre I — Principes, responsabilité pénale et échelle des peines
 
@@ -169,7 +169,7 @@ Conformément à la directive 2011/93/UE, est puni de vingt ans de réclusion cr
 ### Article 33 — Trafic de stupéfiants et narco-criminalité
 *Ordre public minimal · 10 ans à perpétuité pour direction de réseau + confiscation totale*
 
-La production, l'importation, le transport, la détention en vue de la cession et le trafic illicite de stupéfiants sont punis de dix ans d'emprisonnement et 7 500 000 euros d'amende, portés à trente ans de réclusion en bande organisée et à la perpétuité pour la direction d'un groupement de trafic, avec confiscation intégrale du patrimoine non justifié.
+La production et la fabrication illicites de stupéfiants sont punies de vingt ans de réclusion criminelle et 7 500 000 euros d'amende. L'importation, l'exportation, le transport, la détention en vue de la cession et le trafic illicite de stupéfiants sont punis de dix ans d'emprisonnement et 7 500 000 euros d'amende. Ces peines sont portées à trente ans de réclusion en bande organisée et à la perpétuité pour la direction d'un groupement de trafic, avec confiscation intégrale du patrimoine non justifié.
 
 ### Article 34 — Enlèvement et séquestration
 *Ordre public minimal · 20 ans à perpétuité*
@@ -310,15 +310,15 @@ L'attentat commis par violence contre les institutions de la République ou l'in
 
 Le fait de participer sciemment à un gang criminel, une organisation mafieuse, un réseau de narcotrafic ou un groupement ou une entente en bande organisée, au sens de l'article 81, en vue de commettre des crimes ou délits graves, constitue une infraction autonome punie de dix ans d'emprisonnement (vingt ans de réclusion pour les dirigeants et commanditaires), assortie de la confiscation intégrale des biens dont l'origine licite n'est pas justifiée et du régime carcéral de haute sécurité.
 
-### Article 61 — Participation à un groupement violent, émeutes et pillages
+### Article 61 — Participation à un groupement violent ou dissous, émeutes et pillages
 *Ordre public minimal · 3 à 7 ans prison + réparation solidaire des dégâts*
 
-La participation masquée à un attroupement violent, à une émeute ou à des pillages de commerces ou bâtiments publics est punie de trois ans d'emprisonnement, portés à sept ans, même à visage découvert, en cas de port d'une arme ou de pillage, et assortie de l'obligation de réparer solidairement les destructions commises.
+La participation masquée à un attroupement violent, à une émeute ou à des pillages de commerces ou bâtiments publics est punie de trois ans d'emprisonnement, portés à sept ans, même à visage découvert, en cas de port d'une arme ou de pillage, et assortie de l'obligation de réparer solidairement les destructions commises. La participation à un groupe de combat est punie de trois ans d'emprisonnement et 45 000 euros d'amende, son organisation de cinq ans et 75 000 euros. Le fait de participer au maintien ou à la reconstitution, ouverte ou déguisée, d'une association ou d'un groupement dissous en application de l'article 4 du Code de la sécurité intérieure minimal est puni de trois ans d'emprisonnement et 45 000 euros d'amende ; les peines sont de cinq ans et 75 000 euros lorsqu'il s'agit d'un groupe de combat, et de sept ans et 100 000 euros pour celui qui organise ce maintien ou cette reconstitution d'un groupe de combat.
 
-### Article 62 — Rébellion, violences et menaces contre les dépositaires de l'autorité publique
+### Article 62 — Rébellion, outrage, violences et menaces contre les dépositaires de l'autorité publique
 *Ordre public minimal · Protection ferme des policiers, gendarmes, pompiers, magistrats, élus et enseignants*
 
-La résistance violente (rébellion), les menaces ou violences exercées contre un policier, gendarme, militaire, pompier, magistrat, élu ou enseignant, dans l'exercice ou du fait de ses fonctions, lorsque cette qualité est apparente ou connue de l'auteur, sont punies de deux ans d'emprisonnement pour la rébellion, de trois ans pour les menaces et de sept ans pour les violences, sans préjudice des peines plus fortes de l'article 27.
+La résistance violente (rébellion), les menaces ou violences exercées contre un policier, gendarme, militaire, pompier, magistrat, élu ou enseignant, dans l'exercice ou du fait de ses fonctions, lorsque cette qualité est apparente ou connue de l'auteur, sont punies de deux ans d'emprisonnement pour la rébellion, de trois ans pour les menaces et de sept ans pour les violences, sans préjudice des peines plus fortes de l'article 27. Constituent un outrage les paroles, gestes, menaces, écrits ou images non rendus publics et les envois d'objets de nature à porter atteinte à la dignité de la personne ou au respect dû à sa fonction. Adressé à une personne dépositaire de l'autorité publique ou à un sapeur-pompier, dans l'exercice ou à l'occasion de l'exercice de ses missions, l'outrage est puni d'un an d'emprisonnement et 15 000 euros d'amende, portés à deux ans et 30 000 euros en réunion. Adressé dans les mêmes conditions à une personne chargée d'une mission de service public ou à un professionnel de santé, il est puni de 7 500 euros d'amende et d'un travail d'intérêt général ; la peine est de six mois d'emprisonnement et 7 500 euros d'amende lorsqu'il est commis en réunion, dans un établissement de santé, social, médico-social ou scolaire, au domicile du patient ou aux abords d'un établissement scolaire lors des entrées et sorties des élèves.
 
 ### Article 63 — Corruption active et passive et trafic d'influence
 *Ordre public minimal · 10 ans prison, 1 000 000 € + inéligibilité*
@@ -405,7 +405,7 @@ Les incriminations d'origine européenne sont transposées avec précision et pr
 ### Article 79 — Abrogation du Code pénal antérieur et dispositions maintenues
 *Souplesse libérale · Simplification rigoureuse : 1 301 articles (135 135 mots) -> 80 articles opposables (-93,4 %)*
 
-Le Code pénal antérieurement en vigueur est abrogé et remplacé par les articles du présent code, sous réserve des dispositions transitoires de l'article 84. Demeurent toutefois en vigueur, jusqu'à leur reprise par la loi, les dispositions de ce code réprimant les crimes contre l'espèce humaine, les atteintes au respect dû aux morts et les infractions en matière d'éthique biomédicale (articles 214-1 à 215-3, 225-17 à 225-18-1 et 511-1 à 511-28).
+Le Code pénal antérieurement en vigueur est abrogé et remplacé par les articles du présent code, sous réserve des dispositions transitoires de l'article 84. Demeurent toutefois en vigueur, jusqu'à leur reprise par la loi, les dispositions de ce code réprimant les crimes contre l'espèce humaine, les atteintes au respect dû aux morts, les atteintes à la filiation, dont l'entremise en vue d'une gestation pour autrui, et les infractions en matière d'éthique biomédicale (articles 214-1 à 215-3, 225-17 à 225-18-1, 227-12 à 227-14 et 511-1 à 511-28).
 
 ### Article 80 — Entrée en vigueur
 *Souplesse libérale · Application sous 6 mois*

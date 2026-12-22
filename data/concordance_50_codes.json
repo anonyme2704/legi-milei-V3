@@ -1,15 +1,15 @@
 {
- "version": "V10.5",
+ "version": "V10.6",
  "date": "2026-12-22",
  "bilan": {
   "articles_nouveaux": 2903,
   "sans_equivalent": 527,
-  "blocs": 1854,
+  "blocs": 1855,
   "anciens_articles_de_loi": 64174,
   "sort_des_anciens_articles_de_loi": {
-   "repris": 18455,
-   "ABROGE": 32150,
-   "MAINTENU": 12479,
+   "repris": 18462,
+   "ABROGE": 32140,
+   "MAINTENU": 12482,
    "RENVOI_AUTRE_CODE": 1021,
    "TRANSFERE_DECRET": 68
   }
@@ -10657,7 +10657,7 @@
      "titre": "Obligation de demander l'ouverture ; devoirs des dirigeants",
      "anciens": "L. 631-4, L. 640-4",
      "statut": "SIMPLIFIE",
-     "obs": "Trois mois au lieu de quarante-cinq jours pour demander l'ouverture ; obligation applicable aux personnes morales, dès le 22 janvier 2029."
+     "obs": "Trois mois au lieu de quarante-cinq jours, pour les personnes morales, dès le 22 janvier 2029 ; jusque-là, le délai de quarante-cinq jours reste applicable à tout débiteur (article 151)."
     },
     {
      "num": 124,
@@ -13713,10 +13713,10 @@
     },
     {
      "num": 4,
-     "titre": "Liberté de manifestation et tolérance zéro contre les casseurs",
-     "anciens": "L. 211-1 à L. 211-4 ; 431-9 à 431-10 (Code pénal)",
+     "titre": "Liberté de manifestation, tolérance zéro contre les casseurs et dissolution des groupements violents",
+     "anciens": "L. 211-1 à L. 211-4, L. 212-1 à L. 212-1-1 ; 431-9 à 431-10 (Code pénal)",
      "statut": "SIMPLIFIE",
-     "obs": "Déclaration à trois jours francs ; interdiction en dernier recours ; dissimulation du visage et port d'arme réprimés."
+     "obs": "Déclaration à trois jours francs ; interdiction en dernier recours ; dissimulation du visage et port d'arme réprimés ; dissolution par décret des groupements violents reprise."
     },
     {
      "num": 5,
@@ -14122,8 +14122,8 @@
      "obs": "Non repris, sauf dispositions relevant de la sécurité des grands événements (article 57)."
     },
     {
-     "anciens": "L. 212-1 à L. 214-4",
-     "theme": "Dissolution d'associations, état d'urgence, drones hostiles, moyens militaires",
+     "anciens": "L. 212-2 à L. 214-4",
+     "theme": "État d'urgence, drones hostiles, moyens militaires, suites des dissolutions",
      "sort": "ABROGE",
      "obs": "Non repris ; la loi n° 55-385 sur l'état d'urgence, non codifiée, n'est pas visée."
     },
@@ -20955,7 +20955,7 @@
      "titre": "Trafic de stupéfiants et narco-criminalité",
      "anciens": "222-34 à 222-38",
      "statut": "SIMPLIFIE",
-     "obs": "Peine unique de dix ans et 7,5 millions d'euros, trente ans en bande organisée ; la cession pour usage personnel n'est plus distinguée."
+     "obs": "Production et fabrication : vingt ans ; autres faits : dix ans et 7,5 millions d'euros ; trente ans en bande organisée ; la cession pour usage personnel n'est plus distinguée."
     },
     {
      "num": 34,
@@ -21148,17 +21148,17 @@
     },
     {
      "num": 61,
-     "titre": "Participation à un groupement violent, émeutes et pillages",
-     "anciens": "222-14-2, 431-4 à 431-5, 431-10",
+     "titre": "Participation à un groupement violent ou dissous, émeutes et pillages",
+     "anciens": "222-14-2, 431-4 à 431-5, 431-10, 431-14 à 431-17",
      "statut": "SIMPLIFIE",
-     "obs": "Participation masquée à un attroupement violent punie de trois ans ; sept ans en cas d'arme ou de pillage ; réparation solidaire."
+     "obs": "Participation masquée à un attroupement violent punie de trois ans ; sept ans en cas d'arme ou de pillage ; réparation solidaire ; groupes de combat et reconstitution de groupements dissous."
     },
     {
      "num": 62,
-     "titre": "Rébellion, violences et menaces contre les dépositaires de l'autorité publique",
-     "anciens": "433-3, 433-6 à 433-8",
+     "titre": "Rébellion, outrage, violences et menaces contre les dépositaires de l'autorité publique",
+     "anciens": "433-3, 433-6 à 433-8, 433-5",
      "statut": "FUSIONNE",
-     "obs": "Rébellion, menaces et violences contre les agents publics, élus et enseignants réunies ; l'outrage n'est pas repris."
+     "obs": "Rébellion, outrage, menaces et violences contre les agents publics, élus, enseignants et soignants réunis."
     },
     {
      "num": 63,
@@ -21277,7 +21277,7 @@
      "titre": "Abrogation du Code pénal antérieur et dispositions maintenues",
      "anciens": "",
      "statut": "NOUVEAU",
-     "obs": "Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 225-17 à 225-18-1 et 511-1 à 511-28."
+     "obs": "Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 225-17 à 225-18-1, 227-12 à 227-14 et 511-1 à 511-28."
     },
     {
      "num": 80,
@@ -21611,10 +21611,16 @@
      "obs": "Délits non repris ; le Code de la santé publique minimal (article 61) maintient les règles, non les peines du code pénal."
     },
     {
-     "anciens": "227-2, 227-4 à 227-4-1, 227-4-3, 227-10 à 227-14",
-     "theme": "Famille : délaissement aggravé, enlèvements et atteintes à la filiation",
+     "anciens": "227-2, 227-4 à 227-4-1, 227-4-3, 227-10 à 227-11",
+     "theme": "Famille : délaissement aggravé et enlèvements",
      "sort": "ABROGE",
      "obs": "Infractions et aggravations propres non reprises."
+    },
+    {
+     "anciens": "227-12 à 227-14",
+     "theme": "Atteintes à la filiation, dont l'entremise en vue d'une gestation pour autrui",
+     "sort": "MAINTENU",
+     "obs": "Maintenues en vigueur par l'article 79."
     },
     {
      "anciens": "227-15 à 227-16, 227-17-1 à 227-21-1",
@@ -21725,8 +21731,8 @@
      "obs": "Délits propres non repris ; l'article 61 ne vise que les actions violentes."
     },
     {
-     "anciens": "431-13 à 431-30",
-     "theme": "Groupes de combat, intrusion scolaire et distribution d'argent",
+     "anciens": "431-13, 431-18 à 431-30",
+     "theme": "Groupes de combat (définition et peines complémentaires), intrusion scolaire et distribution d'argent",
      "sort": "ABROGE",
      "obs": "Infractions non reprises."
     },
@@ -21743,8 +21749,8 @@
      "obs": "Négligence du dépositaire non reprise ; peines complémentaires à l'article 12."
     },
     {
-     "anciens": "433-2-1, 433-3-1 à 433-5-1, 433-9 à 433-11, 433-13",
-     "theme": "Outrage, séparatisme, provocation à la rébellion et opposition aux travaux publics",
+     "anciens": "433-2-1, 433-3-1 à 433-4, 433-5-1, 433-9 à 433-11, 433-13",
+     "theme": "Outrage à l'hymne ou au drapeau, séparatisme, provocation à la rébellion et opposition aux travaux publics",
      "sort": "ABROGE",
      "obs": "Infractions non reprises."
     },
@@ -24564,7 +24570,7 @@
      "titre": "Droit d'accès à un avocat (Dir. 2013/48/UE)",
      "anciens": "63-3-1, 63-4-2 à 63-4-2-1, 706-88",
      "statut": "SIMPLIFIE",
-     "obs": "Avocat dès le début, audition possible après 2 heures ; seul le juge des libertés diffère : 12, 48 ou 72 heures."
+     "obs": "Avocat dès le début ; pas d'audition sans l'avocat demandé, sauf renonciation ; avocat d'office après deux heures ; seul le juge des libertés diffère : 12, 48 ou 72 heures."
     },
     {
      "num": 22,

@@ -26,7 +26,7 @@ sys.path.insert(0, str(ROOT))
 from pipeline import codes as _codes  # noqa: E402
 from scripts.verify_concordance_legi import SLUG_TO_LEGI  # noqa: E402
 
-VERSION = "V10.5"
+VERSION = "V10.6"
 STATUTS = {"REPRIS": "Repris", "SIMPLIFIE": "Simplifié ou modifié", "FUSIONNE": "Fusionné", "NOUVEAU": "Nouveau"}
 SORTS = {"ABROGE": "Abrogé", "MAINTENU": "Maintenu en vigueur", "RENVOI_AUTRE_CODE": "Réglé par un autre code minimal",
          "TRANSFERE_DECRET": "Réglé par décret"}

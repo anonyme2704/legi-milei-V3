@@ -135,10 +135,7 @@ ARTICLES: list[dict] = [
           "b) du titre II du livre IV relatif à l'information en matière de durabilité, qui entre en vigueur au plus tard le 19 mars 2027 et s'applique aux exercices ouverts à compter du 1er janvier 2027, et à compter du 1er janvier 2028 pour les groupes de pays tiers ; "
           "c) du devoir de vigilance, applicable à compter du 26 juillet 2029 ; "
           "d) des articles 123, paragraphe 2, 137, 138, 139 et 143, paragraphe 2, applicables à compter du 22 janvier 2029 ; "
-          "jusqu'à cette date, aucune obligation de demander l'ouverture d'une procédure n'est applicable, et les anciens articles L. "
-          "631-8 et L. "
-          "632-1 à L. "
-          "632-4 demeurent applicables aux actes devenus parfaits avant cette date, y compris dans les procédures ouvertes après celle-ci.\n"
+          "jusqu'à cette date, le débiteur en cessation des paiements ou, s'il est une personne morale, ses dirigeants demandent l'ouverture d'un redressement ou d'une liquidation judiciaire dans les quarante-cinq jours qui suivent cette cessation, et les anciens articles L. 631-8 et L. 632-1 à L. 632-4 demeurent applicables aux actes devenus parfaits avant cette date, y compris dans les procédures ouvertes après celle-ci.\n"
           "4. "
           "Le Gouvernement présente au Parlement, tous les trois ans, un rapport qui recense les dispositions du présent code allant au-delà d'un acte de l'Union et les facultés d'allègement non encore exercées."
       ),

@@ -113,7 +113,9 @@ def appliquer(articles: list[dict], slug: str, alertes: list[str] | None = None)
     # V10.4 : corrections de fond, exprimées dans la numérotation V10.3 (après suppressions)
     out = appliquer_remplacements(out, slug, alertes, "passe4")
     # V10.5 : nombres d'articles abrogés retirés des textes
-    return appliquer_remplacements(out, slug, alertes, "passe5")
+    out = appliquer_remplacements(out, slug, alertes, "passe5")
+    # V10.6 : assistance de l'avocat en garde à vue
+    return appliquer_remplacements(out, slug, alertes, "passe6")
 
 
 def appliquer_suppressions_tardives(out: list[dict], slug: str, alertes: list[str]) -> list[dict]:
@@ -195,7 +197,7 @@ def main() -> int:
             stats["modifies"] += len(corr.get("modifs", []))
             stats["ajoutes"] += len(corr.get("ajouts", []))
             stats["supprimes"] += len(corr.get("suppressions", []))
-            c2["source_mode"] = c["source_mode"].split(" · ")[0] + " · mis en cohérence L/R (V10.5)"
+            c2["source_mode"] = c["source_mode"].split(" · ")[0] + " · mis en cohérence L/R (V10.6)"
         codes.append(c2)
 
     sys.path.insert(0, str(PROJECT_ROOT))
@@ -214,7 +216,7 @@ def main() -> int:
                  "zero_pii": not pii, "coherence_lr_v10_2": stats, "codes": codes})
     OUT_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     md = [
-        "# Partie réglementaire minimale — 50 / 50 Codes de France (V10.5 — Mise en cohérence avec la partie législative, arbitrages et revue d'ensemble)\n",
+        "# Partie réglementaire minimale — 50 / 50 Codes de France (V10.6 — Mise en cohérence avec la partie législative, arbitrages et revue d'ensemble)\n",
         f"- **Date** : {gen_at} · **Couverture** : **50 / 50 codes** · **Mise en cohérence L/R** : "
         f"{stats['codes_corriges']} codes corrigés, {stats['modifies']} articles modifiés, {stats['ajoutes']} ajoutés, "
         f"{stats['supprimes']} supprimés (sources : `data/corrections_reglementaire/`)",
@@ -228,7 +230,7 @@ def main() -> int:
         md.append(f"| **{c['title'].replace('Partie réglementaire minimale — ', '')}** | {c['old_rda']:,} | "
                   f"{len(c['articles'])} | -{r} % | {c['source_mode']} |")
     OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
-    print(f"V10.5 : {stats} | {tot_new} articles R. | {tot_words:,} mots | {'ZERO_PII_OK' if not pii else pii}")
+    print(f"V10.6 : {stats} | {tot_new} articles R. | {tot_words:,} mots | {'ZERO_PII_OK' if not pii else pii}")
     for a in alertes:
         print("ALERTE :", a)
     return 1 if (pii or alertes) else 0

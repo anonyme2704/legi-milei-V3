@@ -1,4 +1,4 @@
-# Tables de concordance des 50 codes minimaux (V10.5, 2026-12-22)
+# Tables de concordance des 50 codes minimaux (V10.6, 2026-12-22)
 
 2903 articles nouveaux rapprochés des 64174 articles de loi en vigueur dans les 68 codes. Chaque ancien article de loi a un sort : repris, maintenu, transféré ou abrogé. L'existence des numéros est contrôlée sur la base LEGI ; le rapprochement de fond est indicatif et reste à relire par un juriste.
 
@@ -1744,7 +1744,7 @@
 | 120 | Juridictions ; communication électronique ; registre | L. 610-1, L. 621-2 | Simplifié ou modifié | Compétence partagée entre TAE et tribunal judiciaire ; portail électronique unique et registre des insolvabilités tenu par l'INPI. |
 | 121 | Praticiens de l'insolvabilité | L. 811-1 à L. 811-6, L. 811-9 à L. 811-15, L. 812-1 à L. 812-4, L. 812-7 à L. 812-9, L. 814-1 à L. 814-5 | Simplifié ou modifié | Liste nationale unique, ouverte à tout professionnel qualifié ; le ministre de la justice remplace la commission nationale. |
 | 122 | Outils d'alerte précoce | L. 234-1 à L. 234-4, L. 611-1 à L. 611-2-2, L. 612-3 | Simplifié ou modifié | Outils d'alerte en ligne pour le débiteur ; la procédure d'alerte du commissaire aux comptes et la convocation par le tribunal disparaissent. |
-| 123 | Obligation de demander l'ouverture ; devoirs des dirigeants | L. 631-4, L. 640-4 | Simplifié ou modifié | Trois mois au lieu de quarante-cinq jours pour demander l'ouverture ; obligation applicable aux personnes morales, dès le 22 janvier 2029. |
+| 123 | Obligation de demander l'ouverture ; devoirs des dirigeants | L. 631-4, L. 640-4 | Simplifié ou modifié | Trois mois au lieu de quarante-cinq jours, pour les personnes morales, dès le 22 janvier 2029 ; jusque-là, le délai de quarante-cinq jours reste applicable à tout débiteur (article 151). |
 | 124 | Contrats en cours et clauses de résiliation | L. 622-13, L. 641-11-1 | Simplifié ou modifié | Maintien garanti des seuls contrats essentiels ; la clause de résiliation liée à la procédure reste privée d'effet. |
 | 125 | Accès et ouverture ; maintien du débiteur ; redressement judiciaire | L. 620-1, L. 621-1, L. 621-3, L. 622-1, L. 631-1, L. 631-5, L. 631-7, L. 631-12 | Simplifié ou modifié | Sauvegarde à la seule demande du débiteur, qui garde la gestion ; le tribunal statue en quinze jours. |
 | 126 | Suspension des poursuites individuelles | L. 622-7, L. 622-21 à L. 622-22 | Simplifié ou modifié | En sauvegarde, la suspension des poursuites n'est plus automatique : le tribunal l'ordonne à la demande du débiteur, pour quatre mois d'abord. |
@@ -2250,7 +2250,7 @@
 | 1 | Droit constitutionnel à la sûreté et primauté de la force publique | L. 111-1 à L. 111-2 | Simplifié ou modifié | Sûreté garantie par la seule force publique ; les orientations permanentes de la politique de sécurité disparaissent. |
 | 2 | Recentrage de la police et de la gendarmerie sur le terrain | L. 411-1 à L. 411-2, L. 421-1 | Simplifié ou modifié | Effectifs recentrés sur la délinquance, le narcotrafic et le terrorisme ; externalisation des tâches non régaliennes. |
 | 3 | Liberté d'armement et pouvoirs renforcés des polices municipales | L. 511-1 à L. 512-7, L. 241-2 | Simplifié ou modifié | Armement autorisé sous un mois, silence valant accord ; consultation directe de certains fichiers. |
-| 4 | Liberté de manifestation et tolérance zéro contre les casseurs | L. 211-1 à L. 211-4 ; 431-9 à 431-10 (Code pénal) | Simplifié ou modifié | Déclaration à trois jours francs ; interdiction en dernier recours ; dissimulation du visage et port d'arme réprimés. |
+| 4 | Liberté de manifestation, tolérance zéro contre les casseurs et dissolution des groupements violents | L. 211-1 à L. 211-4, L. 212-1 à L. 212-1-1 ; 431-9 à 431-10 (Code pénal) | Simplifié ou modifié | Déclaration à trois jours francs ; interdiction en dernier recours ; dissimulation du visage et port d'arme réprimés ; dissolution par décret des groupements violents reprise. |
 | 5 | Usage proportionné de la force et légitime défense des agents | L. 435-1, L. 211-9 ; 431-3 (Code pénal) | Fusionné | Usage des armes en cas d'absolue nécessité ; dispersion après deux sommations, sauf violences. |
 | 6 | Caméras-piétons généralisées pour la protection des citoyens et des agents | L. 241-1 à L. 241-3 | Simplifié ou modifié | Port de la caméra individuelle en intervention pour les policiers, gendarmes et policiers municipaux. |
 | 7 | Fermeture administrative rapide des commerces liés au narcotrafic ou blanchiment | L. 333-2 à L. 333-3 ; L. 3332-15 (Code de la santé publique) | Simplifié ou modifié | Fermeture préfectorale de six mois au plus sur procès-verbaux ; référé jugé en 48 heures. |
@@ -2314,7 +2314,7 @@
 | L. 131-1 à L. 132-16, L. 141-1 | Pouvoirs de police, prévention de la délinquance, déontologie privée et publique | Abrogé | Non repris ; les conseils locaux deviennent facultatifs (article 13). |
 | L. 152-1 à L. 158-2, L. 282-1 à L. 288-2, L. 341-1 à L. 347-2, L. 442-1 à L. 448-1, L. 542-1 à L. 546-7, L. 642-1 à L. 648-1, L. 895-1 à L. 898-1 | Applicabilité outre-mer | Maintenu en vigueur | Maintenue par l'article 57, I. |
 | L. 211-5 à L. 211-8, L. 211-10 à L. 211-18 | Rassemblements festifs, sécurité des événements sportifs et divers | Abrogé | Non repris, sauf dispositions relevant de la sécurité des grands événements (article 57). |
-| L. 212-1 à L. 214-4 | Dissolution d'associations, état d'urgence, drones hostiles, moyens militaires | Abrogé | Non repris ; la loi n° 55-385 sur l'état d'urgence, non codifiée, n'est pas visée. |
+| L. 212-2 à L. 214-4 | État d'urgence, drones hostiles, moyens militaires, suites des dissolutions | Abrogé | Non repris ; la loi n° 55-385 sur l'état d'urgence, non codifiée, n'est pas visée. |
 | L. 221-1 | Financement du terrorisme (gel des avoirs) | Réglé par un autre code minimal | Code monétaire et financier minimal, article 39. |
 | L. 222-1, L. 232-1 à L. 232-9, L. 234-1 à L. 234-4, L. 312-17 | Fichiers : accès, déplacements, navires de plaisance, consultation pour enquêtes | Maintenu en vigueur | Fichiers de police maintenus par l'article 57, I. |
 | L. 223-1 à L. 227-2, L. 229-7 | Vidéoprotection antiterroriste, sortie et retour du territoire, périmètres, lieux de culte | Abrogé | Non repris ; vidéoprotection à l'article 15, mesures individuelles à l'article 21. |
@@ -3450,7 +3450,7 @@
 | 30 | Viol et inceste | 222-23 à 222-26, 222-22 | Simplifié ou modifié | Consentement « libre et éclairé » dans la définition du viol ; vingt ans en cas d'aggravation, inceste compris. |
 | 31 | Agressions sexuelles et harcèlement sexuel | 222-22-2, 222-27 à 222-31, 222-33, 222-22 | Simplifié ou modifié | Cinq ans, dix ans en cas d'aggravation ; harcèlement sexuel puni de deux ans, sans degrés intermédiaires. |
 | 32 | Protection pénale absolue des mineurs contre les abus sexuels (Dir. 2011/93/UE) | 222-23-1, 222-29-2, 227-22 à 227-23-1, 227-25 à 227-27 | Fusionné | Vingt ans pour toute pénétration sur un mineur de quinze ans ; écart d'âge et inceste non repris ; dix ans pour les autres abus. |
-| 33 | Trafic de stupéfiants et narco-criminalité | 222-34 à 222-38 | Simplifié ou modifié | Peine unique de dix ans et 7,5 millions d'euros, trente ans en bande organisée ; la cession pour usage personnel n'est plus distinguée. |
+| 33 | Trafic de stupéfiants et narco-criminalité | 222-34 à 222-38 | Simplifié ou modifié | Production et fabrication : vingt ans ; autres faits : dix ans et 7,5 millions d'euros ; trente ans en bande organisée ; la cession pour usage personnel n'est plus distinguée. |
 | 34 | Enlèvement et séquestration | 224-1 à 224-5 | Simplifié ou modifié | Mêmes peines principales ; la réduction de peine en cas de libération rapide n'est pas reprise. |
 | 35 | Traite des êtres humains et réduction en esclavage | 224-1 A à 224-1 C, 225-4-1 à 225-4-9, 225-13 à 225-15 | Fusionné | Traite, travail forcé, servitude et esclavage réunis ; usage des services d'une victime puni de cinq ans. |
 | 36 | Proxénétisme et exploitation de la prostitution d'autrui | 225-5 à 225-9 | Simplifié ou modifié | Mêmes peines de base ; vingt ans en bande organisée ou sur mineur ; formes assimilées non détaillées. |
@@ -3478,8 +3478,8 @@
 | 58 | Trahison, espionnage et atteintes aux intérêts fondamentaux de la Nation | 411-2 à 411-9, 413-7, 413-10 à 413-11 | Fusionné | Trahison, espionnage, secret de la défense et zones protégées réunis ; ajoute la violation des sanctions européennes. |
 | 59 | Attentat et complot contre les institutions de la République | 412-1 | Simplifié ou modifié | Attentat puni de trente ans ; le complot et l'aggravation tenant à la qualité de l'auteur ne sont pas définis. |
 | 60 | Appartenance à un gang criminel ou réseau organisé (infraction autonome anti-gangs) | 450-1 à 450-1-1, 450-5 | Simplifié ou modifié | Dix ans pour tout participant et vingt ans pour les dirigeants, à la place des degrés de l'association de malfaiteurs. |
-| 61 | Participation à un groupement violent, émeutes et pillages | 222-14-2, 431-4 à 431-5, 431-10 | Simplifié ou modifié | Participation masquée à un attroupement violent punie de trois ans ; sept ans en cas d'arme ou de pillage ; réparation solidaire. |
-| 62 | Rébellion, violences et menaces contre les dépositaires de l'autorité publique | 433-3, 433-6 à 433-8 | Fusionné | Rébellion, menaces et violences contre les agents publics, élus et enseignants réunies ; l'outrage n'est pas repris. |
+| 61 | Participation à un groupement violent ou dissous, émeutes et pillages | 222-14-2, 431-4 à 431-5, 431-10, 431-14 à 431-17 | Simplifié ou modifié | Participation masquée à un attroupement violent punie de trois ans ; sept ans en cas d'arme ou de pillage ; réparation solidaire ; groupes de combat et reconstitution de groupements dissous. |
+| 62 | Rébellion, outrage, violences et menaces contre les dépositaires de l'autorité publique | 433-3, 433-6 à 433-8, 433-5 | Fusionné | Rébellion, outrage, menaces et violences contre les agents publics, élus, enseignants et soignants réunis. |
 | 63 | Corruption active et passive et trafic d'influence | 432-11, 433-1 à 433-2, 434-9 à 434-9-1, 435-1 à 435-10, 445-1 à 445-2 | Fusionné | Un seul article pour les corruptions publique, judiciaire, étrangère et privée, et le trafic d'influence. |
 | 64 | Détournement de fonds publics et concussion | 432-10, 432-15 | Simplifié ou modifié | Même peine de dix ans pour le détournement ; la concussion, citée au titre, n'est pas définie dans le texte. |
 | 65 | Prise illégale d'intérêts et favoritisme caractérisés | 432-12 à 432-14 | Fusionné | Prise illégale d'intérêts et favoritisme réunis sous cinq ans ; le favoritisme suppose un avantage donné sciemment. |
@@ -3496,7 +3496,7 @@
 | 76 | Cohérence avec le CPP minimal, le Code pénitentiaire et le CJPM minimal | — | Nouveau | Article de coordination avec la procédure pénale, le Code pénitentiaire et la justice des mineurs. |
 | 77 | Continuité des poursuites et peines prononcées avant l'entrée en vigueur | — | Nouveau | Disposition transitoire : condamnations définitives exécutées, faits antérieurs poursuivis selon la loi la plus douce. |
 | 78 | Interdiction de toute surtransposition pénale UE | — | Nouveau | Limite la transposition pénale au plancher européen ; aucun équivalent dans les anciens codes. |
-| 79 | Abrogation du Code pénal antérieur et dispositions maintenues | — | Nouveau | Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 225-17 à 225-18-1 et 511-1 à 511-28. |
+| 79 | Abrogation du Code pénal antérieur et dispositions maintenues | — | Nouveau | Abroge l'ancien code, mais garde en vigueur les articles 214-1 à 215-3, 225-17 à 225-18-1, 227-12 à 227-14 et 511-1 à 511-28. |
 | 80 | Entrée en vigueur | — | Nouveau | Entrée en vigueur six mois après la promulgation. |
 | 81 | Définitions | 132-8 à 132-10, 132-16 à 132-16-4, 132-71, 132-75 | Fusionné | Réunit les définitions : bande organisée, arme, récidive et délits assimilés ; fixe une échelle unique d'aggravation. |
 | 82 | Régime de la prescription | 133-2 à 133-4 ; 7 à 9-3 (Code de procédure pénale) | Simplifié ou modifié | Prescription des peines : 20, 6 et 3 ans ; action publique des infractions occultes plafonnée à 12 et 30 ans. |
@@ -3556,7 +3556,8 @@
 | 226-11 à 226-12 | Dénonciation calomnieuse : règles de procédure | Abrogé | Règles non reprises. |
 | 226-16 à 226-17-1, 226-18-1 à 226-24 | Infractions en matière de données personnelles | Abrogé | Délits spéciaux non repris ; seule la collecte déloyale est punie (article 39). |
 | 226-25 à 226-32 | Examen des caractéristiques génétiques | Abrogé | Délits non repris ; le Code de la santé publique minimal (article 61) maintient les règles, non les peines du code pénal. |
-| 227-2, 227-4 à 227-4-1, 227-4-3, 227-10 à 227-14 | Famille : délaissement aggravé, enlèvements et atteintes à la filiation | Abrogé | Infractions et aggravations propres non reprises. |
+| 227-2, 227-4 à 227-4-1, 227-4-3, 227-10 à 227-11 | Famille : délaissement aggravé et enlèvements | Abrogé | Infractions et aggravations propres non reprises. |
+| 227-12 à 227-14 | Atteintes à la filiation, dont l'entremise en vue d'une gestation pour autrui | Maintenu en vigueur | Maintenues en vigueur par l'article 79. |
 | 227-15 à 227-16, 227-17-1 à 227-21-1 | Mise en péril des mineurs et provocations | Abrogé | Privation de soins, défaut d'instruction et provocations d'un mineur non repris ; l'article 40 garde l'abandon des obligations parentales. |
 | 227-24 à 227-24-1, 227-27-2 à 227-33 | Messages pornographiques vus par des mineurs et règles complémentaires | Abrogé | Délit de l'article 227-24 non repris ; peines complémentaires réglées par l'article 12. |
 | 228-1 | Retrait de l'autorité parentale par le juge pénal | Abrogé | Règle non reprise. |
@@ -3575,10 +3576,10 @@
 | 414-1 à 414-9 | Atteintes à la nation : règles complémentaires | Abrogé | Aggravations, repentis et extension aux alliés non repris ; règles générales des articles 6, 7 et 12. |
 | 421-7 à 422-7 | Terrorisme : sûreté, repentis et peines complémentaires | Abrogé | Remplacés par les articles 6, 7, 11, 13 et 14. |
 | 431-1 à 431-3, 431-6 à 431-9-1, 431-11 | Entrave aux libertés, attroupements et manifestations illicites | Abrogé | Délits propres non repris ; l'article 61 ne vise que les actions violentes. |
-| 431-13 à 431-30 | Groupes de combat, intrusion scolaire et distribution d'argent | Abrogé | Infractions non reprises. |
+| 431-13, 431-18 à 431-30 | Groupes de combat (définition et peines complémentaires), intrusion scolaire et distribution d'argent | Abrogé | Infractions non reprises. |
 | 432-1 à 432-3, 432-6 à 432-7, 432-9, 432-11-1 | Abus d'autorité : autres infractions | Abrogé | Délits propres non repris ; l'article 66 couvre les atteintes arbitraires à la liberté. |
 | 432-16 à 432-18 | Détournement par négligence et peines complémentaires | Abrogé | Négligence du dépositaire non reprise ; peines complémentaires à l'article 12. |
-| 433-2-1, 433-3-1 à 433-5-1, 433-9 à 433-11, 433-13 | Outrage, séparatisme, provocation à la rébellion et opposition aux travaux publics | Abrogé | Infractions non reprises. |
+| 433-2-1, 433-3-1 à 433-4, 433-5-1, 433-9 à 433-11, 433-13 | Outrage à l'hymne ou au drapeau, séparatisme, provocation à la rébellion et opposition aux travaux publics | Abrogé | Infractions non reprises. |
 | 433-18 à 433-19, 433-21 à 433-26 | État civil, funérailles et peines complémentaires | Abrogé | Infractions non reprises. |
 | 433-20 | Bigamie | Réglé par un autre code minimal | L'interdiction est posée par l'article 9 du Code civil minimal ; la peine n'est pas reprise dans le Code pénal minimal. |
 | 434-1 à 434-3 | Non-dénonciation de crime ou de mauvais traitements | Abrogé | Délits non repris ; l'article 39 protège seulement celui qui signale. |
@@ -4045,7 +4046,7 @@
 | 18 | Enquête préliminaire unifiée et efficace | 75 à 75-2, 76 | Simplifié ou modifié | Enquête préliminaire sous la direction du procureur ; perquisition sans assentiment sur autorisation écrite du juge des libertés. |
 | 19 | Garde à vue : durées fermes (48h, 96h criminalité organisée, 144h terrorisme) | 62-2 à 63, 706-88 à 706-88-1, 706-88-3 | Simplifié ou modifié | 24 heures renouvelables ; au-delà de 48 heures, juge des libertés ; maximum 96 heures, 144 en risque terroriste imminent. |
 | 20 | Droit à l'information du suspect (Dir. 2012/13/UE) | 63-1 à 63-3, 803-6 | Simplifié ou modifié | Information écrite immédiate sur les faits et les droits : silence, proche prévenu, médecin. |
-| 21 | Droit d'accès à un avocat (Dir. 2013/48/UE) | 63-3-1, 63-4-2 à 63-4-2-1, 706-88 | Simplifié ou modifié | Avocat dès le début, audition possible après 2 heures ; seul le juge des libertés diffère : 12, 48 ou 72 heures. |
+| 21 | Droit d'accès à un avocat (Dir. 2013/48/UE) | 63-3-1, 63-4-2 à 63-4-2-1, 706-88 | Simplifié ou modifié | Avocat dès le début ; pas d'audition sans l'avocat demandé, sauf renonciation ; avocat d'office après deux heures ; seul le juge des libertés diffère : 12, 48 ou 72 heures. |
 | 22 | Contrôles et vérifications d'identité efficaces | 78-1 à 78-2-2, 78-3, 78-4 | Simplifié ou modifié | Contrôle sur soupçon, ordre public ou réquisition de 12 heures au plus ; retenue de vérification de quatre heures maximum. |
 | 23 | Perquisitions diurnes et perquisitions nocturnes anti-narcos/anti-gangs | 59, 706-89 à 706-94 | Simplifié ou modifié | Perquisitions de 6 à 21 heures ; la nuit sur ordonnance motivée en terrorisme, narcotrafic, armes et gangs. |
 | 24 | Interceptions de communications et captation de données informatiques | 100 à 100-8, 706-95, 706-95-11 à 706-95-20, 706-102-1 à 706-102-5 | Fusionné | Régime unique des écoutes, IMSI-catchers et captation : un mois renouvelable, avocats et sources exclus, information sous six mois. |
