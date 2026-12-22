@@ -1,6 +1,6 @@
 # CESEDA minimal (V2.2 — 57 articles)
 
-- **Remplace** : 2,498 articles (332,459 mots) → **57 articles (3,819 mots)** (`-97.72 %`).
+- **Remplace** : 2,498 articles (332,459 mots) → **57 articles (3,931 mots)** (`-97.72 %`).
 
 ## Livre I — Frontières Schengen, visas et contrôle souverain
 
@@ -215,10 +215,10 @@ Toute peine d'interdiction du territoire français prononcée par le juge pénal
 
 Est puni d'un an d'emprisonnement et de 3 750 euros d'amende le fait, pour un étranger : 1° de se soustraire, en connaissance de cause, à l'exécution d'une obligation de quitter le territoire ; les poursuites pénales à ce titre ne peuvent être engagées qu'à l'issue des mesures coercitives de rétention ou d'assignation à résidence, lorsque celles-ci ont pris fin sans que l'éloignement ait pu aboutir du fait de l'intéressé ; 2° ou de pénétrer sur le territoire en violation d'une interdiction de retour.
 
-### Article 42 — Prise d'empreintes biométriques obligatoire sous contrainte proportionnée
+### Article 42 — Vérification du droit au séjour et relevé d'empreintes
 *Ordre public minimal · Identification fiable des personnes en situation irrégulière*
 
-Tout étranger faisant l'objet d'une mesure d'éloignement est tenu de se soumettre au relevé de ses empreintes digitales et photographies aux fins d'identification consulaire.
+Tout étranger justifie de son droit de circuler et de séjourner lors des contrôles prévus aux articles L. 812-1 et L. 812-2 du code antérieur. S'il ne le peut pas, un officier de police judiciaire peut le retenir le temps strictement nécessaire à la vérification, sans excéder vingt-quatre heures. Le procureur de la République est informé dès le début de la retenue et peut y mettre fin. L'étranger est informé, dans une langue qu'il comprend, de ses droits à un interprète, à un avocat et à un médecin, et de celui de prévenir un proche et les autorités consulaires. Demeurent en vigueur les articles L. 812-1 à L. 813-16 du code antérieur. Tout étranger faisant l'objet d'une mesure d'éloignement est tenu de se soumettre au relevé de ses empreintes digitales et photographies aux fins d'identification consulaire.
 
 ### Article 43 — Interdiction absolue de rétention des mineurs
 *Constitution · Protection des droits de l'enfant et jurisprudence CEDH (Popov)*

@@ -1,15 +1,15 @@
 {
- "version": "V10.7",
+ "version": "V10.8",
  "date": "2026-12-22",
  "bilan": {
   "articles_nouveaux": 2903,
   "sans_equivalent": 527,
-  "blocs": 1863,
+  "blocs": 1867,
   "anciens_articles_de_loi": 64174,
   "sort_des_anciens_articles_de_loi": {
-   "repris": 18465,
-   "ABROGE": 32057,
-   "MAINTENU": 12562,
+   "repris": 18469,
+   "ABROGE": 31981,
+   "MAINTENU": 12634,
    "RENVOI_AUTRE_CODE": 1021,
    "TRANSFERE_DECRET": 68
   }
@@ -223,10 +223,10 @@
     },
     {
      "num": 29,
-     "titre": "Sécurité des équipements et assurance de responsabilité",
-     "anciens": "L. 312-5, L. 321-1 à L. 321-9, L. 322-1 à L. 322-9 (Code du sport)",
+     "titre": "Sécurité des équipements et assurance obligatoire",
+     "anciens": "L. 312-5, L. 321-1 à L. 321-9, L. 322-1 à L. 322-9, L. 331-9 à L. 331-12 (Code du sport)",
      "statut": "SIMPLIFIE",
-     "obs": "Droit commun des établissements recevant du public ; information sur l'assurance de responsabilité."
+     "obs": "Droit commun des établissements recevant du public ; assurance obligatoire conservée."
     },
     {
      "num": 30,
@@ -2558,10 +2558,10 @@
     },
     {
      "num": 42,
-     "titre": "Prise d'empreintes biométriques obligatoire sous contrainte proportionnée",
+     "titre": "Vérification du droit au séjour et relevé d'empreintes",
      "anciens": "L. 824-2, L. 813-10",
      "statut": "SIMPLIFIE",
-     "obs": "Empreintes et photographies obligatoires pour tout étranger sous mesure d'éloignement."
+     "obs": "Vérification du droit au séjour, retenue de vingt-quatre heures au plus ; empreintes et photographies obligatoires pour tout étranger sous mesure d'éloignement."
     },
     {
      "num": 43,
@@ -2785,10 +2785,16 @@
      "obs": "Remplacées par les articles 36, 39, 43, 44 et 46."
     },
     {
-     "anciens": "L. 810-1 à L. 814-1",
-     "theme": "Contrôles des titres et vérification du droit au séjour",
+     "anciens": "L. 812-1 à L. 813-16",
+     "theme": "Contrôles des titres et retenue pour vérification du droit au séjour",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 42."
+    },
+    {
+     "anciens": "L. 810-1 à L. 811-6",
+     "theme": "Contrôles des titres : autres règles",
      "sort": "ABROGE",
-     "obs": "Retenue pour vérification du droit au séjour non reprise."
+     "obs": "Règles non reprises."
     },
     {
      "anciens": "L. 820-1 à L. 824-12",
@@ -20299,7 +20305,7 @@
     },
     {
      "num": 7,
-     "titre": "Déclassement simplifié des édifices sans intérêt majeur",
+     "titre": "Déclassement simplifié des édifices et protection des objets mobiliers classés",
      "anciens": "L. 621-8, L. 621-25 à L. 621-27",
      "statut": "SIMPLIFIE",
      "obs": "Fin de l'inscription automatique ; déclassement sur demande du propriétaire, décidé sous soixante jours."
@@ -20702,8 +20708,8 @@
     {
      "anciens": "L. 622-1 à L. 622-29",
      "theme": "Objets mobiliers classés et inscrits",
-     "sort": "ABROGE",
-     "obs": "Régime non repris ; l'article 52 maintient les classements, l'article 25 définit les trésors nationaux."
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 7."
     },
     {
      "anciens": "L. 650-1 à L. 650-3",
@@ -21157,7 +21163,7 @@
      "titre": "Participation à un groupement violent ou dissous, émeutes et pillages",
      "anciens": "222-14-2, 431-4 à 431-5, 431-10, 431-14 à 431-17",
      "statut": "SIMPLIFIE",
-     "obs": "Participation masquée à un attroupement violent punie de trois ans ; sept ans en cas d'arme ou de pillage ; réparation solidaire ; groupes de combat et reconstitution de groupements dissous."
+     "obs": "Participation masquée à un attroupement violent punie de trois ans ; sept ans en cas d'arme ou de pillage ; réparation solidaire ; groupes de combat et reconstitution de groupements dissous ; l'article 79 maintient les articles 431-4 et 431-5."
     },
     {
      "num": 62,
@@ -21743,8 +21749,14 @@
      "obs": "Remplacés par les articles 6, 7, 11, 13 et 14."
     },
     {
-     "anciens": "431-1 à 431-3, 431-6 à 431-9-1, 431-11",
-     "theme": "Entrave aux libertés, attroupements et manifestations illicites",
+     "anciens": "431-3, 431-6",
+     "theme": "Attroupements : définition et provocation",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 79."
+    },
+    {
+     "anciens": "431-1 à 431-2, 431-7 à 431-9-1, 431-11",
+     "theme": "Entrave aux libertés et manifestations illicites",
      "sort": "ABROGE",
      "obs": "Délits propres non repris ; l'article 61 ne vise que les actions violentes."
     },
@@ -21767,8 +21779,14 @@
      "obs": "Négligence du dépositaire non reprise ; peines complémentaires à l'article 12."
     },
     {
-     "anciens": "433-2-1, 433-3-1 à 433-4, 433-5-1, 433-9 à 433-11, 433-13",
-     "theme": "Outrage à l'hymne ou au drapeau, séparatisme, provocation à la rébellion et opposition aux travaux publics",
+     "anciens": "433-3-1",
+     "theme": "Séparatisme contre les services publics",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 79."
+    },
+    {
+     "anciens": "433-2-1, 433-4, 433-5-1, 433-9 à 433-11, 433-13",
+     "theme": "Outrage à l'hymne ou au drapeau, provocation à la rébellion et opposition aux travaux publics",
      "sort": "ABROGE",
      "obs": "Infractions non reprises."
     },
@@ -21787,8 +21805,8 @@
     {
      "anciens": "434-1 à 434-3",
      "theme": "Non-dénonciation de crime ou de mauvais traitements",
-     "sort": "ABROGE",
-     "obs": "Délits non repris ; l'article 39 protège seulement celui qui signale."
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 79."
     },
     {
      "anciens": "434-7 à 434-8, 434-9-2, 434-11 à 434-12, 434-14, 434-15-1 à 434-26",
@@ -31235,7 +31253,7 @@
     },
     {
      "num": 38,
-     "titre": "Vente en l'état futur d'achèvement et délai de rétractation de l'acquéreur",
+     "titre": "Vente en l'état futur d'achèvement, maison individuelle et délai de rétractation",
      "anciens": "L. 261-1 à L. 261-22 (Code de la construction et de l'habitation) ; 1601-1 à 1601-4 (Code civil)",
      "statut": "SIMPLIFIE",
      "obs": "Garantie d'achèvement ou de remboursement conservée ; appels de fonds, tolérances et livraison librement convenus."
@@ -31549,8 +31567,14 @@
      "obs": "Remplacées par le régime de l'article 55."
     },
     {
-     "anciens": "L. 210-1 à L. 253-8, L. 262-1 à L. 263-3, L. 281-1 à L. 291-4 (Code de la construction et de l'habitation)",
-     "theme": "Sociétés de construction, promotion, maison individuelle, baux à construction, rénovation",
+     "anciens": "L. 230-1 à L. 232-2 (Code de la construction et de l'habitation)",
+     "theme": "Contrat de construction d'une maison individuelle",
+     "sort": "MAINTENU",
+     "obs": "Maintenus en vigueur par l'article 38."
+    },
+    {
+     "anciens": "L. 210-1 à L. 222-7, L. 241-1 à L. 253-8, L. 262-1 à L. 263-3, L. 281-1 à L. 291-4 (Code de la construction et de l'habitation)",
+     "theme": "Sociétés de construction, promotion, baux à construction, rénovation",
      "sort": "ABROGE",
      "obs": "Statuts et contrats spéciaux non repris."
     },

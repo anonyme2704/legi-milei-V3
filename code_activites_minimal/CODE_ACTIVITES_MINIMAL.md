@@ -1,7 +1,7 @@
 # Code unique des activités réglementées — Artisanat, Tourisme, Sport & Cinéma (V2.2 — 56 articles)
 
 > **Avant (LEGI — 4 codes)** : `5,019` articles (`Artisanat 392 + Tourisme 641 + Sport 1 905 + Cinéma 2 057`) · `641,719` mots  
-> **Après (Code unique minimal)** : **`56` articles** (`-98.88 %`) · **`3,741` mots** (`-99.42 %`)  
+> **Après (Code unique minimal)** : **`56` articles** (`-98.88 %`) · **`3,785` mots** (`-99.41 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 4, 8, 11, 14, 16, 17 DDHC ; PFRLR association ; Art. 34 & 72 Const.)
 
@@ -179,9 +179,9 @@ L'obligation légale de présenter un certificat médical de non-contre-indicati
 
 - **Base** : Responsabilité individuelle ; Fin de la paperasse médicale
 
-### Article 29 — Sécurité des équipements et assurance de responsabilité *(`Souplesse libérale`)*
+### Article 29 — Sécurité des équipements et assurance obligatoire *(`Souplesse libérale`)*
 
-Les établissements et enceintes sportives sont soumis au seul droit commun de la sécurité incendie et de l'hygiène des établissements recevant du public. Les organisateurs de manifestations sportives ouvertes au public informent les participants de leurs garanties d'assurance de responsabilité civile.
+Les établissements et enceintes sportives sont soumis au seul droit commun de la sécurité incendie et de l'hygiène des établissements recevant du public. Les associations, sociétés et fédérations sportives, les organisateurs de manifestations ouvertes aux licenciés et les exploitants d'établissements d'activités physiques et sportives assurent leur responsabilité civile, celle de leurs préposés et celle des pratiquants. Les organisateurs informent les participants de leurs garanties. Demeurent en vigueur les articles L. 321-1 à L. 321-9 et L. 331-9 à L. 331-12 du code du sport antérieur.
 
 - **Base** : Droit commun ERP & responsabilité civile
 

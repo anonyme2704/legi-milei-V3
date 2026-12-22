@@ -1,4 +1,4 @@
-# Tables de concordance des 50 codes minimaux (V10.7, 2026-12-22)
+# Tables de concordance des 50 codes minimaux (V10.8, 2026-12-22)
 
 2903 articles nouveaux rapprochés des 64174 articles de loi en vigueur dans les 68 codes. Chaque ancien article de loi a un sort : repris, maintenu, transféré ou abrogé. L'existence des numéros est contrôlée sur la base LEGI ; le rapprochement de fond est indicatif et reste à relire par un juriste.
 
@@ -35,7 +35,7 @@
 | 26 | Liberté des statuts des clubs et sociétés sportives | L. 121-1, L. 122-1 à L. 122-20 (Code du sport) | Simplifié ou modifié | Forme sociale libre, sans association support ni plafonds d'investissement ou de rémunération. |
 | 27 | Libéralisation de l'enseignement sportif et maintien des seules activités à haut risque | L. 212-1 à L. 212-14, L. 322-1 (Code du sport) | Simplifié ou modifié | Encadrement libre sauf six activités à risque ; incapacités pénales, contrôle pour les mineurs et interdiction préfectorale. |
 | 28 | Suppression du certificat médical obligatoire | L. 231-2 à L. 231-2-3 (Code du sport) | Simplifié ou modifié | Suppression du certificat médical obligatoire pour la licence et la compétition. |
-| 29 | Sécurité des équipements et assurance de responsabilité | L. 312-5, L. 321-1 à L. 321-9, L. 322-1 à L. 322-9 (Code du sport) | Simplifié ou modifié | Droit commun des établissements recevant du public ; information sur l'assurance de responsabilité. |
+| 29 | Sécurité des équipements et assurance obligatoire | L. 312-5, L. 321-1 à L. 321-9, L. 322-1 à L. 322-9, L. 331-9 à L. 331-12 (Code du sport) | Simplifié ou modifié | Droit commun des établissements recevant du public ; assurance obligatoire conservée. |
 | 30 | Lutte contre le dopage alignée sur le Code mondial antidopage | L. 232-5, L. 232-9 à L. 232-24-2 (Code du sport) | Simplifié ou modifié | Missions et sanctions de l'AFLD calées sur le Code mondial antidopage ; les articles L232-1 à L232-31 restent en vigueur. |
 | 31 | Agents sportifs : fin de la licence monopolistique | L. 222-7 à L. 222-22 (Code du sport) | Simplifié ou modifié | Licence d'agent sportif supprimée ; activité libre avec transparence des honoraires. |
 | 32 | Sûreté des manifestations sportives | L. 332-1 à L. 332-2, L. 332-11 à L. 332-21 (Code du sport) | Simplifié ou modifié | Interdiction judiciaire de stade de cinq ans au plus ; mesure préfectorale limitée à un mois. |
@@ -419,7 +419,7 @@
 | 39 | Assignation à résidence sécurisée avec contrôle électronique | L. 731-1 à L. 731-5, L. 732-1 à L. 732-9, L. 733-1 à L. 733-17 | Simplifié ou modifié | Assignation de 45 jours renouvelable deux fois, ou d'un an, avec pointage ou localisation électronique. |
 | 40 | Exécution immédiate des peines d'interdiction du territoire français (ITF) | L. 641-1 à L. 641-3 | Simplifié ou modifié | Interdiction du territoire exécutée à la levée d'écrou ; démarches consulaires six mois avant. |
 | 41 | Sanction pénale du maintien irrégulier après OQTF et récidive | L. 824-3, L. 824-9 à L. 824-12 | Simplifié ou modifié | Un an et 3 750 euros pour soustraction à une OQTF après échec des mesures coercitives, ou violation d'une interdiction de retour. |
-| 42 | Prise d'empreintes biométriques obligatoire sous contrainte proportionnée | L. 824-2, L. 813-10 | Simplifié ou modifié | Empreintes et photographies obligatoires pour tout étranger sous mesure d'éloignement. |
+| 42 | Vérification du droit au séjour et relevé d'empreintes | L. 824-2, L. 813-10 | Simplifié ou modifié | Vérification du droit au séjour, retenue de vingt-quatre heures au plus ; empreintes et photographies obligatoires pour tout étranger sous mesure d'éloignement. |
 | 43 | Interdiction absolue de rétention des mineurs | L. 741-5, L. 343-2 à L. 343-3 | Simplifié ou modifié | Aucun mineur en rétention ; zone d'attente du mineur isolé limitée aux cas du règlement 2024/1348. |
 | 44 | Retour volontaire aidé réservé aux départs rapides et vérifiés | L. 711-2 | Simplifié ou modifié | Aide au retour réservée aux départs sous trente jours, versée après franchissement constaté de la frontière. |
 | 45 | Visio-audience et numérisation complète du contentieux des étrangers | L. 743-7 à L. 743-8, L. 922-3 | Simplifié ou modifié | Visio-audience admise ; en rétention, consentement écrit de l'étranger sauf circonstances exceptionnelles. |
@@ -459,7 +459,8 @@
 | L. 610-1 à L. 641-3 | Décisions d'éloignement : OQTF, remise, expulsion, interdiction du territoire | Abrogé | Remplacées par les articles 35, 37, 38, 40 et 56. |
 | L. 615-1 à L. 623-1 | Remise à un autre État membre et interdiction de circulation | Abrogé | Aucun article ne reprend la remise ni l'interdiction de circulation. |
 | L. 700-1 à L. 754-8 | Exécution de l'éloignement, assignation à résidence et rétention | Abrogé | Remplacées par les articles 36, 39, 43, 44 et 46. |
-| L. 810-1 à L. 814-1 | Contrôles des titres et vérification du droit au séjour | Abrogé | Retenue pour vérification du droit au séjour non reprise. |
+| L. 812-1 à L. 813-16 | Contrôles des titres et retenue pour vérification du droit au séjour | Maintenu en vigueur | Maintenus en vigueur par l'article 42. |
+| L. 810-1 à L. 811-6 | Contrôles des titres : autres règles | Abrogé | Règles non reprises. |
 | L. 820-1 à L. 824-12 | Sanctions : entrée, séjour, aide irrégulière, obstruction | Abrogé | Seules les infractions des articles 9 et 41 sont prévues. |
 | L. 900-1 à L. 936-1 | Procédures contentieuses devant le juge administratif | Abrogé | Remplacées par le recours unique de l'article 38. |
 
@@ -3346,7 +3347,7 @@
 | 4 | Autorisation de plein droit pour rénovation énergétique et panneaux solaires | L. 621-32 | Simplifié ou modifié | Aux abords, rénovation thermique, solaire, pompes à chaleur et menuiseries ne peuvent plus être refusés au titre du patrimoine. |
 | 5 | Délai maximal de trente jours et silence vaut accord | L. 632-2 ; L. 231-1, L. 231-4 (Code des relations entre le public et l'administration) | Simplifié ou modifié | Trente jours au plus, silence valant accord, sauf exportation et décisions des articles 22, 24, 25 et 29. |
 | 6 | Classement objectif et indemnisation intégrale des servitudes lourdes | L. 621-1 à L. 621-7, L. 621-9 | Simplifié ou modifié | Critères publiés et accord du propriétaire ; classement d'office indemnisé ; travaux autorisés par le préfet de région. |
-| 7 | Déclassement simplifié des édifices sans intérêt majeur | L. 621-8, L. 621-25 à L. 621-27 | Simplifié ou modifié | Fin de l'inscription automatique ; déclassement sur demande du propriétaire, décidé sous soixante jours. |
+| 7 | Déclassement simplifié des édifices et protection des objets mobiliers classés | L. 621-8, L. 621-25 à L. 621-27 | Simplifié ou modifié | Fin de l'inscription automatique ; déclassement sur demande du propriétaire, décidé sous soixante jours. |
 | 8 | Fin du monopole des architectes en chef sur les monuments privés | L. 621-29-2, R. 621-25 à R. 621-27 | Simplifié ou modifié | Libre choix de l'architecte et des entreprises qualifiées par le propriétaire privé. |
 | 9 | Encouragement au mécénat patrimonial et aux fondations privées | — | Nouveau | Liberté d'exploitation culturelle et touristique et incitations fiscales pour les restaurateurs de monuments ouverts au public. |
 | 10 | Abrogation des sites patrimoniaux remarquables (SPR) et PSMV bloquants | L. 631-1 à L. 632-3 | Simplifié ou modifié | Sites patrimoniaux remarquables et plans de sauvegarde abrogés ; guide architectural communal facultatif et non opposable. |
@@ -3410,7 +3411,7 @@
 | L. 611-3 à L. 613-1, L. 630-1 | Patrimoine mondial et renvois relatifs aux sites naturels | Abrogé | Non repris ; les sites classés au titre de l'environnement ne sont pas affectés (article 51). |
 | L. 621-11 à L. 621-22, L. 621-29 à L. 621-29-9, L. 621-33 | Travaux d'office, expropriation, effets du classement, subventions | Abrogé | Non repris. |
 | L. 621-34 à L. 621-42 | Domaines nationaux et image des immeubles | Abrogé | Non repris. |
-| L. 622-1 à L. 622-29 | Objets mobiliers classés et inscrits | Abrogé | Régime non repris ; l'article 52 maintient les classements, l'article 25 définit les trésors nationaux. |
+| L. 622-1 à L. 622-29 | Objets mobiliers classés et inscrits | Maintenu en vigueur | Maintenus en vigueur par l'article 7. |
 | L. 650-1 à L. 650-3 | Qualité architecturale (label, nom de l'architecte) | Abrogé | Non repris. |
 | L. 710-1 à L. 780-7 | Dispositions d'outre-mer | Abrogé | Adaptations non reprises. |
 | L. 114-2-1 à L. 114-6 | Refus de restitution, police des lieux, constatation et associations parties civiles | Abrogé | Délit de non-restitution, fermeture des accès, agents habilités et renvoi à l'article 2-21 du code de procédure pénale non repris. |
@@ -3479,7 +3480,7 @@
 | 58 | Trahison, espionnage et atteintes aux intérêts fondamentaux de la Nation | 411-2 à 411-9, 413-7, 413-10 à 413-11 | Fusionné | Trahison, espionnage, secret de la défense et zones protégées réunis ; ajoute la violation des sanctions européennes. |
 | 59 | Attentat et complot contre les institutions de la République | 412-1 | Simplifié ou modifié | Attentat puni de trente ans ; le complot et l'aggravation tenant à la qualité de l'auteur ne sont pas définis. |
 | 60 | Appartenance à un gang criminel ou réseau organisé (infraction autonome anti-gangs) | 450-1 à 450-1-1, 450-5 | Simplifié ou modifié | Dix ans pour tout participant et vingt ans pour les dirigeants, à la place des degrés de l'association de malfaiteurs. |
-| 61 | Participation à un groupement violent ou dissous, émeutes et pillages | 222-14-2, 431-4 à 431-5, 431-10, 431-14 à 431-17 | Simplifié ou modifié | Participation masquée à un attroupement violent punie de trois ans ; sept ans en cas d'arme ou de pillage ; réparation solidaire ; groupes de combat et reconstitution de groupements dissous. |
+| 61 | Participation à un groupement violent ou dissous, émeutes et pillages | 222-14-2, 431-4 à 431-5, 431-10, 431-14 à 431-17 | Simplifié ou modifié | Participation masquée à un attroupement violent punie de trois ans ; sept ans en cas d'arme ou de pillage ; réparation solidaire ; groupes de combat et reconstitution de groupements dissous ; l'article 79 maintient les articles 431-4 et 431-5. |
 | 62 | Rébellion, outrage, violences et menaces contre les dépositaires de l'autorité publique | 433-3, 433-6 à 433-8, 433-5 | Fusionné | Rébellion, outrage, menaces et violences contre les agents publics, élus, enseignants et soignants réunis. |
 | 63 | Corruption active et passive et trafic d'influence | 432-11, 433-1 à 433-2, 434-9 à 434-9-1, 435-1 à 435-10, 445-1 à 445-2 | Fusionné | Un seul article pour les corruptions publique, judiciaire, étrangère et privée, et le trafic d'influence. |
 | 64 | Détournement de fonds publics et concussion | 432-10, 432-15 | Simplifié ou modifié | Même peine de dix ans pour le détournement ; la concussion, citée au titre, n'est pas définie dans le texte. |
@@ -3578,14 +3579,16 @@
 | 413-1 à 413-6, 413-8 à 413-9, 413-12 à 413-14 | Défense nationale : entraves, démoralisation et identité des agents | Abrogé | Infractions non reprises ; le secret de la défense relève de l'article 58. |
 | 414-1 à 414-9 | Atteintes à la nation : règles complémentaires | Abrogé | Aggravations, repentis et extension aux alliés non repris ; règles générales des articles 6, 7 et 12. |
 | 421-7 à 422-7 | Terrorisme : sûreté, repentis et peines complémentaires | Abrogé | Remplacés par les articles 6, 7, 11, 13 et 14. |
-| 431-1 à 431-3, 431-6 à 431-9-1, 431-11 | Entrave aux libertés, attroupements et manifestations illicites | Abrogé | Délits propres non repris ; l'article 61 ne vise que les actions violentes. |
+| 431-3, 431-6 | Attroupements : définition et provocation | Maintenu en vigueur | Maintenus en vigueur par l'article 79. |
+| 431-1 à 431-2, 431-7 à 431-9-1, 431-11 | Entrave aux libertés et manifestations illicites | Abrogé | Délits propres non repris ; l'article 61 ne vise que les actions violentes. |
 | 431-13, 431-18 à 431-30 | Groupes de combat (définition et peines complémentaires), intrusion scolaire et distribution d'argent | Abrogé | Infractions non reprises. |
 | 432-1 à 432-3, 432-6 à 432-7, 432-9, 432-11-1 | Abus d'autorité : autres infractions | Abrogé | Délits propres non repris ; l'article 66 couvre les atteintes arbitraires à la liberté. |
 | 432-16 à 432-18 | Détournement par négligence et peines complémentaires | Abrogé | Négligence du dépositaire non reprise ; peines complémentaires à l'article 12. |
-| 433-2-1, 433-3-1 à 433-4, 433-5-1, 433-9 à 433-11, 433-13 | Outrage à l'hymne ou au drapeau, séparatisme, provocation à la rébellion et opposition aux travaux publics | Abrogé | Infractions non reprises. |
+| 433-3-1 | Séparatisme contre les services publics | Maintenu en vigueur | Maintenus en vigueur par l'article 79. |
+| 433-2-1, 433-4, 433-5-1, 433-9 à 433-11, 433-13 | Outrage à l'hymne ou au drapeau, provocation à la rébellion et opposition aux travaux publics | Abrogé | Infractions non reprises. |
 | 433-18 à 433-19, 433-21 à 433-26 | État civil, funérailles et peines complémentaires | Abrogé | Infractions non reprises. |
 | 433-20 | Bigamie | Réglé par un autre code minimal | L'interdiction est posée par l'article 9 du Code civil minimal ; la peine n'est pas reprise dans le Code pénal minimal. |
-| 434-1 à 434-3 | Non-dénonciation de crime ou de mauvais traitements | Abrogé | Délits non repris ; l'article 39 protège seulement celui qui signale. |
+| 434-1 à 434-3 | Non-dénonciation de crime ou de mauvais traitements | Maintenu en vigueur | Maintenus en vigueur par l'article 79. |
 | 434-7 à 434-8, 434-9-2, 434-11 à 434-12, 434-14, 434-15-1 à 434-26 | Autres atteintes à la justice | Abrogé | Déni de justice, outrage à magistrat, bris de scellés, faux serment et infractions voisines non repris. |
 | 434-10 | Délit de fuite | Réglé par un autre code minimal | Réglé par l'article 72 du Code de la route minimal. |
 | 434-28 à 434-29, 434-31, 434-33 à 434-37, 434-42 à 434-48 | Évasion et inexécution des peines : règles complémentaires | Abrogé | Aide des surveillants, intrusion en prison et règles de cumul non reprises. |
@@ -5125,7 +5128,7 @@
 | 35 | Accessibilité pragmatique et logements évolutifs | L. 161-1 à L. 165-7 (Code de la construction et de l'habitation) | Simplifié ou modifié | 20 % de logements neufs accessibles, les autres évolutifs ; existant seulement si réalisable et proportionné. |
 | 36 | Sécurité incendie fondée sur les normes européennes | L. 143-1 à L. 146-1, L. 122-3, L. 122-5 à L. 122-6, L. 184-1 à L. 184-3 (Code de la construction et de l'habitation) | Simplifié ou modifié | Classes européennes EN 13501 ; déclaration pour les ERP de 5e catégorie ; fermeture après mise en demeure sauf urgence. |
 | 37 | Garantie décennale et liberté d'assurance | 1792 à 1792-7 (Code civil) ; L. 123-1 à L. 123-6 (Code de la construction et de l'habitation) ; L. 241-1, L. 242-1 (Code des assurances) | Simplifié ou modifié | Décennale maintenue ; dommages-ouvrage supprimée pour l'autoconstruction familiale, avec mention obligatoire à la revente. |
-| 38 | Vente en l'état futur d'achèvement et délai de rétractation de l'acquéreur | L. 261-1 à L. 261-22 (Code de la construction et de l'habitation) ; 1601-1 à 1601-4 (Code civil) | Simplifié ou modifié | Garantie d'achèvement ou de remboursement conservée ; appels de fonds, tolérances et livraison librement convenus. |
+| 38 | Vente en l'état futur d'achèvement, maison individuelle et délai de rétractation | L. 261-1 à L. 261-22 (Code de la construction et de l'habitation) ; 1601-1 à 1601-4 (Code civil) | Simplifié ou modifié | Garantie d'achèvement ou de remboursement conservée ; appels de fonds, tolérances et livraison librement convenus. |
 | 39 | Dossier de diagnostic numérique réduit au strict nécessaire | L. 271-4 à L. 271-6, L. 126-23 à L. 126-25 (Code de la construction et de l'habitation) | Simplifié ou modifié | Dossier limité à performance énergétique, amiante, plomb et risques ; autres diagnostics facultatifs. |
 | 40 | Liberté contractuelle du bail d'habitation | — | Nouveau | Matière de la loi n° 89-462 du 6 juillet 1989, non codifiée : durée, dépôt, révision, charges et congé deviennent librement négociés. |
 | 41 | Liberté des loyers (abrogation de l'encadrement) | — | Nouveau | Encadrement et plafonnement des loyers (loi n° 89-462, loi n° 2018-1021, non codifiées) abrogés ; loyer librement fixé. |
@@ -5178,7 +5181,8 @@
 | L. 126-1 à L. 126-17, L. 126-21 à L. 126-22, L. 126-34 à L. 126-38 (Code de la construction et de l'habitation) | Exploitation des bâtiments : ravalement, termites, équipements, divisions, carnet d'information | Abrogé | Non repris ; police des immeubles dangereux à l'article 50. |
 | L. 173-1, L. 174-2 à L. 175-2, L. 185-1 à L. 185-6 (Code de la construction et de l'habitation) | Suivi énergétique, systèmes techniques et contrôles en matière énergétique | Maintenu en vigueur | Maintenus par l'article 59 pour les seules dispositions transposant le droit de l'Union ; le reste est abrogé. |
 | L. 183-12 à L. 183-18, L. 184-4 à L. 184-9 (Code de la construction et de l'habitation) | Sanctions pénales de la construction et de l'hébergement | Abrogé | Remplacées par le régime de l'article 55. |
-| L. 210-1 à L. 253-8, L. 262-1 à L. 263-3, L. 281-1 à L. 291-4 (Code de la construction et de l'habitation) | Sociétés de construction, promotion, maison individuelle, baux à construction, rénovation | Abrogé | Statuts et contrats spéciaux non repris. |
+| L. 230-1 à L. 232-2 (Code de la construction et de l'habitation) | Contrat de construction d'une maison individuelle | Maintenu en vigueur | Maintenus en vigueur par l'article 38. |
+| L. 210-1 à L. 222-7, L. 241-1 à L. 253-8, L. 262-1 à L. 263-3, L. 281-1 à L. 291-4 (Code de la construction et de l'habitation) | Sociétés de construction, promotion, baux à construction, rénovation | Abrogé | Statuts et contrats spéciaux non repris. |
 | L. 271-1 à L. 271-3 (Code de la construction et de l'habitation) | Délai de rétractation de l'acquéreur d'un logement | Maintenu en vigueur | Maintenus en vigueur par l'article 38. |
 | L. 522-1 à L. 551-1 (Code de la construction et de l'habitation) | Lutte contre l'habitat indigne : financements et dispositions accessoires | Abrogé | Non repris ; police et relogement à l'article 50. |
 | L. 611-1 à L. 612-1, L. 614-1, L. 616, L. 621-1 à L. 622-1, L. 631-1 à L. 631-6, L. 631-11 à L. 642-28, L. 651-1, L. 651-2-1, L. 651-4 à L. 662-2, L. 651-3 (Code de la construction et de l'habitation) | Réquisition, meublés, foyers, permis de louer, résidences et sanctions | Abrogé | Non repris, y compris le délit de fausse déclaration de locaux (L651-3). |

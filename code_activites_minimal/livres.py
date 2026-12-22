@@ -378,12 +378,11 @@ ARTICLES: list[dict] = [
     {
         "num": 29,
         "livre": "Livre III — Sport libre, concurrence des ligues et sécurité",
-        "titre": "Sécurité des équipements et assurance de responsabilité",
+        "titre": "Sécurité des équipements et assurance obligatoire",
         "nature": "Souplesse libérale",
         "base": "Droit commun ERP & responsabilité civile",
         "texte": (
-            "Les établissements et enceintes sportives sont soumis au seul droit commun de la sécurité incendie et de l'hygiène des établissements recevant du public. "
-            "Les organisateurs de manifestations sportives ouvertes au public informent les participants de leurs garanties d'assurance de responsabilité civile."
+            "Les établissements et enceintes sportives sont soumis au seul droit commun de la sécurité incendie et de l'hygiène des établissements recevant du public. Les associations, sociétés et fédérations sportives, les organisateurs de manifestations ouvertes aux licenciés et les exploitants d'établissements d'activités physiques et sportives assurent leur responsabilité civile, celle de leurs préposés et celle des pratiquants. Les organisateurs informent les participants de leurs garanties. Demeurent en vigueur les articles L. 321-1 à L. 321-9 et L. 331-9 à L. 331-12 du code du sport antérieur."
         ),
     },
     {

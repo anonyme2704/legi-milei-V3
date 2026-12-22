@@ -1,6 +1,6 @@
 # Code pénal minimal (V3.1 — 84 articles)
 
-- **Remplace** : 1,301 articles (135,135 mots) → **84 articles (6,742 mots)** (`-93.54 %`).
+- **Remplace** : 1,301 articles (135,135 mots) → **84 articles (6,809 mots)** (`-93.54 %`).
 
 ## Livre I — Principes, responsabilité pénale et échelle des peines
 
@@ -405,7 +405,7 @@ Les incriminations d'origine européenne sont transposées avec précision et pr
 ### Article 79 — Abrogation du Code pénal antérieur et dispositions maintenues
 *Souplesse libérale · Simplification rigoureuse : 1 301 articles (135 135 mots) -> 80 articles opposables (-93,4 %)*
 
-Le Code pénal antérieurement en vigueur est abrogé et remplacé par les articles du présent code, sous réserve des dispositions transitoires de l'article 84. Demeurent toutefois en vigueur, jusqu'à leur reprise par la loi, les dispositions de ce code réprimant les crimes contre l'espèce humaine, les atteintes au respect dû aux morts, les atteintes à la filiation, dont l'entremise en vue d'une gestation pour autrui, et les infractions en matière d'éthique biomédicale (articles 214-1 à 215-3, 225-17 à 225-18-1, 227-12 à 227-14 et 511-1 à 511-28). Demeurent aussi en vigueur les dispositions réprimant la disparition forcée, les manœuvres destinées à contraindre une personne au mariage, la provocation au suicide et la mise en péril des mineurs, notamment la privation de soins ou d'aliments, les provocations adressées à un mineur et les messages violents ou pornographiques qu'un mineur peut voir (articles 221-12 à 221-17, 222-14-4, 223-13 à 223-15-1, 227-15 à 227-16, 227-17-1 à 227-21-1, 227-24 à 227-24-1 et 227-28-3).
+Le Code pénal antérieurement en vigueur est abrogé et remplacé par les articles du présent code, sous réserve des dispositions transitoires de l'article 84. Demeurent toutefois en vigueur, jusqu'à leur reprise par la loi, les dispositions de ce code réprimant les crimes contre l'espèce humaine, les atteintes au respect dû aux morts, les atteintes à la filiation, dont l'entremise en vue d'une gestation pour autrui, et les infractions en matière d'éthique biomédicale (articles 214-1 à 215-3, 225-17 à 225-18-1, 227-12 à 227-14 et 511-1 à 511-28). Demeurent aussi en vigueur les dispositions réprimant la disparition forcée, les manœuvres destinées à contraindre une personne au mariage, la provocation au suicide et la mise en péril des mineurs, notamment la privation de soins ou d'aliments, les provocations adressées à un mineur et les messages violents ou pornographiques qu'un mineur peut voir (articles 221-12 à 221-17, 222-14-4, 223-13 à 223-15-1, 227-15 à 227-16, 227-17-1 à 227-21-1, 227-24 à 227-24-1 et 227-28-3). Il en est de même des dispositions réprimant la non-dénonciation de crimes et de mauvais traitements, le séparatisme, c'est-à-dire les menaces, violences ou intimidations exercées pour obtenir une exemption aux règles d'un service public, et, sans préjudice de l'article 61, la participation à un attroupement après sommations ou avec une arme et la provocation à un attroupement armé (articles 431-3 à 431-6, 433-3-1 et 434-1 à 434-3).
 
 ### Article 80 — Entrée en vigueur
 *Souplesse libérale · Application sous 6 mois*

@@ -1,6 +1,6 @@
 # Code du patrimoine minimal (V2.1 — 52 articles)
 
-- **Remplace** : 1,637 articles (178,965 mots) → **52 articles (2,677 mots)** (`-96.82 %`).
+- **Remplace** : 1,637 articles (178,965 mots) → **52 articles (2,729 mots)** (`-96.82 %`).
 
 ## Livre I — Liberté de propriété, fin du veto ABF et périmètres recentrés
 
@@ -34,10 +34,10 @@ Tout avis ou autorisation requis au titre du présent code est rendu dans un dé
 
 Le classement d'un immeuble au titre des monuments historiques repose sur des critères objectifs publiés et requiert l'accord du propriétaire ; en cas de classement d'office pour péril imminent, toute privation d'usage normal ou surcoût imposé ouvre droit à indemnisation intégrale par l'État. Le classement est prononcé par arrêté du ministre chargé de la culture ou, d'office, par décret en Conseil d'État. L'immeuble classé ne peut être détruit, déplacé, restauré ou modifié sans autorisation du préfet de région, sauf travaux mineurs définis à l'article 41.
 
-### Article 7 — Déclassement simplifié des édifices sans intérêt majeur
+### Article 7 — Déclassement simplifié des édifices et protection des objets mobiliers classés
 *Souplesse libérale · Fin du gel perpétuel de façades ordinaires*
 
-L'inscription automatique de bâtiments ordinaires est supprimée ; tout propriétaire peut demander le déclassement d'un édifice ayant perdu son intérêt historique majeur, avec décision motivée sous soixante jours.
+L'inscription automatique de bâtiments ordinaires est supprimée ; tout propriétaire peut demander le déclassement d'un édifice ayant perdu son intérêt historique majeur, avec décision motivée sous soixante jours. Les objets mobiliers classés ne peuvent être modifiés, réparés ou restaurés sans autorisation. Ceux de l'État sont inaliénables. Leur exportation est interdite, sauf à titre temporaire. Demeurent en vigueur les articles L. 622-1 à L. 622-29 du code du patrimoine antérieur, sans que l'avis des commissions supprimées par l'article 36 soit requis.
 
 ### Article 8 — Fin du monopole des architectes en chef sur les monuments privés
 *Souplesse libérale · Libre choix de l'architecte et des artisans par le propriétaire*
