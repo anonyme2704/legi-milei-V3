@@ -1,6 +1,6 @@
 # Code de la recherche minimal (V2.0 — 46 articles)
 
-- **Remplace** : 1,027 articles (123,680 mots) → **46 articles (2,463 mots)** (`-95.52 %`).
+- **Remplace** : 1,027 articles (123,680 mots) → **46 articles (2,461 mots)** (`-95.52 %`).
 
 ## Livre I — Liberté scientifique, autonomie des laboratoires et financement direct
 
@@ -225,10 +225,10 @@ Tous les trois ans, un bilan public open data mesure le nombre de brevets exploi
 
 Les règles relatives aux diplômes, aux inventions et aux recherches impliquant la personne humaine demeurent régies respectivement par le Code de l'éducation minimal, le Code de la propriété intellectuelle minimal et le Code de la santé publique minimal et, jusqu'à leur entrée en vigueur, par les codes qu'ils remplacent.
 
-### Article 44 — Abrogation intégrale des 1 027 articles du Code de la recherche antérieur
+### Article 44 — Abrogation intégrale des articles du Code de la recherche antérieur
 *Souplesse libérale · Simplification radicale : 1 027 articles (123 680 mots) -> 46 articles*
 
-Sous réserve de l'article 46, les 1 027 articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
+Sous réserve de l'article 46, les articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*

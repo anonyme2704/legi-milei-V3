@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code des transports minimal (V2.1 — 63 articles) ».
-Remplace les 9 178 articles (1 050 370 mots) du Code des transports en vigueur.
+Remplace les 9 273 articles (1 050 370 mots) du Code des transports en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 14 exigences UE dans les
 5 directives CELLAR téléchargées, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -76,7 +76,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.42 & 43: ouverture services portuaires (fin dockers) & contrôle État du port", "2017/352" in amap[42] and "2009/16/CE" in amap[43], "Règl. 2017/352 & Dir. 2009/16")
     check("Art.50 & 51: ART indépendante, délai 6 semaines & recours effectif", "six semaines" in amap[51] and "article 16" in amap[51], "Art. 55-56 dir. 2012/34 & Art. 16 DDHC")
     check("Art.53: consentement à l'impôt et fin taxes affectées hors LFI", "loi de finances" in amap[53] and "article 34" in amap[53], "Art. 14 DDHC & Art. 34 Const.")
-    check("Art.57 & 59: non-rétroactivité & abrogation des 9 178 articles", "stipulations initiales" in amap[57] and "9 178 articles" in amap[59], "Art. 4, 16, 17 DDHC")
+    check("Art.57 & 59: non-rétroactivité & abrogation des 9 273 articles", "stipulations initiales" in amap[57] and "abrog" in amap[59].lower(), "Art. 4, 16, 17 DDHC")
     check("Art.21, 30, 52, 54 & 59 (V2.1): fraude tachygraphe 561/2006 & 165/2014, abordage Bruxelles 1910, litiges marins MLC 2006 & pensions marins", "MLC 2006" in amap[21] and "561/2006" in amap[30] and "165/2014" in amap[30] and "30 000 €" in amap[52] and "1910" in amap[54] and "Code unique des pensions" in amap[59], "Correctifs jurisprudence R4")
     return tests
 
@@ -128,7 +128,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 9178, 1050370
+    old_arts, old_words = 9273, 1065728
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

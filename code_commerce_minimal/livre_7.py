@@ -118,7 +118,7 @@ ARTICLES: list[dict] = [
       ),
       cj=["Cons. const. 98-401 DC et 2002-465 DC (maintien de l'économie des conventions légalement conclues)", "Cons. const. 80-127 DC (rétroactivité de la loi pénale plus douce)",
           "Art. 1er du protocole n° 1 à la Convention européenne des droits de l'homme (droit au renouvellement du bail en cours)"],
-      old="Code de commerce : 7 246 articles (L, R, D, A)",
+      old="Code de commerce : 7 283 articles (L, R, D, A)",
       surt="Choix national : abrogation de l'ancien code avec une clause de sauvegarde pour les contrats, les baux, les sûretés, les procédures et les mandats en cours ; les règles d'organisation des juridictions et des chambres consulaires quittent le code sans être modifiées."),
     A(151, L7, T72, "Entrée en vigueur et dates d'application différées", "ORDRE_PUBLIC_MINIMAL",
       (

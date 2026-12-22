@@ -1,6 +1,6 @@
 # Code minier minimal (V2.1 — 46 articles)
 
-- **Remplace** : 569 articles (42,641 mots) → **46 articles (2,024 mots)** (`-91.92 %`).
+- **Remplace** : 571 articles (43,735 mots) → **46 articles (2,023 mots)** (`-91.94 %`).
 
 ## Livre I — Souveraineté minière, matières critiques et permis unique
 
@@ -225,10 +225,10 @@ Les projets miniers et géothermiques sont soumis au code de l'environnement et 
 
 Toutes les demandes de titres, déclarations géothermiques et suivis s'effectuent sur un portail numérique unique.
 
-### Article 44 — Abrogation intégrale des 569 articles du Code minier antérieur
-*Souplesse libérale · Simplification radicale : 569 articles (42 641 mots) -> 46 articles*
+### Article 44 — Abrogation intégrale des articles du Code minier antérieur
+*Souplesse libérale · Simplification radicale : 571 articles (43 735 mots) -> 46 articles*
 
-Les 569 articles du Code minier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code, sous réserve des articles 1er et 46.
+Les articles du Code minier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code, sous réserve des articles 1er et 46.
 
 ### Article 45 — Entrée en vigueur et décret d'application
 *Souplesse libérale · Application rapide sous 6 mois*

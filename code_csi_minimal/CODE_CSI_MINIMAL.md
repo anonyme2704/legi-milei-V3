@@ -1,6 +1,6 @@
 # CSI minimal (V3.2 — 57 articles)
 
-- **Remplace** : 2,888 articles (411,487 mots) → **57 articles (3,794 mots)** (`-98.03 %`).
+- **Remplace** : 2,929 articles (429,004 mots) → **57 articles (3,794 mots)** (`-98.05 %`).
 
 ## Livre I — Force publique régalienne, ordre public et police municipale
 

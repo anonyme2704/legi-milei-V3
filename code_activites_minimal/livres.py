@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V2.2 — 56 articles, 5 Livres).
-Remplace les 4 995 articles (634 973 mots) des Codes de l'artisanat (392), du tourisme (641),
+Remplace les 5 019 articles (641 719 mots) des Codes de l'artisanat (392), du tourisme (641),
 du sport (1 905) et du cinéma et de l'image animée (2 057).
 100 % compatible avec le socle UE (2006/123 Services, 2005/36 Qualifications, 2018/958 Proportionnalité,
 2015/2302 Voyages à forfait, 2018/1808 SMA) et 100 % adoptable par simple loi ordinaire
@@ -689,13 +689,13 @@ ARTICLES: list[dict] = [
     {
         "num": 54,
         "livre": "Livre V — Fiscalité transparente, recours et transition",
-        "titre": "Abrogation intégrale des quatre codes sectoriels (4 995 articles)",
+        "titre": "Abrogation intégrale des quatre codes sectoriels",
         "nature": "Codification",
         "base": "Abrogation Code artisanat (392) + Tourisme (641) + Sport (1 905) + Cinéma (2 057)",
         "texte": (
             (
                 (
-                    "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 995 articles des parties législative et réglementaire du Code de l'artisanat (392 articles), du Code du tourisme (641 articles), du Code du sport (1 905 articles) et du Code du cinéma et de l'image animée (2 057 articles), ainsi que toutes dispositions réglementaires contraires. "
+                    "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code de l'artisanat, du Code du tourisme, du Code du sport et du Code du cinéma et de l'image animée, ainsi que toutes dispositions réglementaires contraires. "
                     "Demeurent toutefois en vigueur, jusqu'à leur recodification, les articles L. "
                     "232-1 à L. "
                     "232-31 du code du sport relatifs à l'Agence française de lutte contre le dopage, aux contrôles et à la procédure disciplinaire, ainsi que les articles L. "

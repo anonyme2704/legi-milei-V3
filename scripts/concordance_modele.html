@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tables de concordance des 50 codes minimaux</title>
+<style>
+  :root { --fond:#f8fafc; --carte:#fff; --texte:#0f172a; --doux:#475569; --bord:#e2e8f0; --bleu:#1d4ed8; --tete:#0f172a; --gris:#f1f5f9;
+    --vert:#166534; --vertf:#dcfce7; --rouge:#991b1b; --rougef:#fee2e2; --ambre:#92400e; --ambref:#fef3c7; --bleuf:#dbeafe; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--fond); color:var(--texte); }
+  header { background:var(--tete); color:#f8fafc; padding:22px 16px; }
+  .w { max-width:1240px; margin:0 auto; padding:0 16px; }
+  h1 { font-size:1.5rem; margin:0 0 6px; }
+  header p { margin:0 0 10px; color:#cbd5e1; max-width:80ch; }
+  header a { color:#bfdbfe; margin-right:16px; }
+  section { background:var(--carte); border:1px solid var(--bord); border-radius:10px; padding:18px; margin:18px 0; }
+  h2 { font-size:1.15rem; margin:0 0 10px; }
+  h3 { font-size:1rem; margin:22px 0 8px; }
+  .ligne { display:flex; flex-wrap:wrap; gap:10px; align-items:end; }
+  label { display:grid; gap:4px; font-size:.85rem; color:var(--doux); flex:1 1 240px; }
+  input,select { font:inherit; color:var(--texte); background:#fff; border:1px solid #94a3b8; border-radius:7px; padding:9px 10px; width:100%; min-width:0; }
+  input:focus-visible,select:focus-visible,a:focus-visible,button:focus-visible { outline:3px solid #60a5fa; outline-offset:1px; }
+  #rep { margin-top:14px; }
+  .fiche { border-left:3px solid var(--bleu); background:var(--gris); padding:10px 14px; margin:8px 0; border-radius:0 7px 7px 0; }
+  .fiche p { margin:4px 0 0; color:var(--doux); }
+  .b { display:inline-block; font-size:.76rem; font-weight:600; padding:1px 8px; border-radius:999px; white-space:nowrap; background:var(--bleuf); color:#1e40af; }
+  .REPRIS,.MAINTENU { background:var(--vertf); color:var(--vert); } .ABROGE { background:var(--rougef); color:var(--rouge); }
+  .NOUVEAU,.TRANSFERE_DECRET { background:var(--ambref); color:var(--ambre); }
+  .t { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:.88rem; min-width:760px; }
+  th,td { text-align:left; vertical-align:top; padding:7px 9px; border-bottom:1px solid var(--bord); }
+  th { background:var(--gris); color:var(--doux); font-weight:600; }
+  td:first-child { font-variant-numeric:tabular-nums; }
+  .num { white-space:nowrap; font-weight:600; } .doux { color:var(--doux); }
+  button.lien { font:inherit; border:0; background:none; color:var(--bleu); text-decoration:underline; cursor:pointer; padding:0; }
+  .note { font-size:.86rem; color:var(--doux); max-width:90ch; }
+</style>
+</head>
+<body>
+<header><div class="w">
+  <h1>Tables de concordance des 50 codes minimaux</h1>
+  <p>Que devient un article du droit actuel, et d'où vient chaque article nouveau. @@NART@@ articles nouveaux, @@NLOI@@ articles de loi en vigueur. Version @@VERSION@@ du @@JOUR@@.</p>
+  <a href="codes-minimaux.html">Lire les 50 codes</a><a href="reglementaire-minimal.html">Partie réglementaire</a><a href="concordance-anciens-articles.csv" download>Télécharger la table (CSV)</a>
+</div></header>
+<main class="w">
+<section>
+  <h2>Que devient un ancien article ?</h2>
+  <div class="ligne">
+    <label>Code actuel<select id="oc"></select></label>
+    <label>Numéro de l'article<input id="on" placeholder="ex. L. 1235-3" autocomplete="off"></label>
+  </div>
+  <div id="rep" aria-live="polite"></div>
+</section>
+<section>
+  <h2>Table par code minimal</h2>
+  <div class="ligne">
+    <label>Code minimal<select id="nc"></select></label>
+    <label>Filtrer par mot ou par numéro<input id="q" type="search" placeholder="ex. préavis"></label>
+  </div>
+  <div id="tab"></div>
+</section>
+<p class="note">Table indicative. L'existence de chaque numéro et le sort de chaque ancien article de loi sont contrôlés automatiquement sur la base LEGI. Le rapprochement de fond a été fait avec une IA à la lecture des textes, sans relecture par un juriste. « Repris » ou « simplifié » ne signifie pas que la règle ancienne est conservée en entier : l'observation indique ce qui change. Les anciens articles réglementaires ne sont cités que s'ils sont à l'origine d'un article de loi nouveau.</p>
+</main>
+<script>
+const D=@@DATA@@;
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const A={}; for(const c in D.arts) A[c]=D.arts[c].split(' ');
+const LAT=/(BIS|TER|QUATER|QUINQUIES|SEXIES|SEPTIES|OCTIES|NONIES|DECIES|UNDECIES|DUODECIES|TERDECIES|QUATERDECIES|QUINDECIES|SEXDECIES|SEPTDECIES|OCTODECIES|NOVODECIES|VICIES)/g;
+const LATX=new RegExp(LAT.source.slice(1,-1).split('|').sort((a,b)=>b.length-a.length).join('|'),'g');
+function lis(n){const m=/^(LO|L|R|D|A)(?=\d)/.exec(n),p=m?m[1]:'';return (p?p+'. ':'')+n.slice(p.length).replace(LATX,x=>' '+x.toLowerCase()+' ').replace(/(\d)([A-Z])/g,'$1 $2').replace(/\s+/g,' ').trim();}
+const pl=([c,a,b])=>a===b?lis(A[c][a]):lis(A[c][a])+' à '+lis(A[c][b]);
+function anc(L,prim){const g=new Map();for(const p of L){if(!g.has(p[0]))g.set(p[0],[]);g.get(p[0]).push(pl(p));}
+  return [...g].map(([c,v])=>esc(v.join(', '))+(prim.length===1&&prim[0]===c?'':` <span class="doux">(${esc(D.noms[c])})</span>`)).join('<br>')||'<span class="doux">aucun</span>';}
+const badge=(k,t)=>`<span class="b ${k}">${esc(t)}</span>`;
+$('oc').innerHTML=Object.keys(D.arts).sort((a,b)=>D.noms[a].localeCompare(D.noms[b],'fr')).map(c=>`<option value="${c}">${esc(D.noms[c])}</option>`).join('');
+$('nc').innerHTML=D.codes.map((c,i)=>[c[1],i]).sort((a,b)=>a[0].localeCompare(b[0],'fr')).map(([t,i])=>`<option value="${i}">${esc(t)}</option>`).join('');
+$('oc').value='code_travail';$('nc').value=D.codes.findIndex(c=>c[0]==='code_travail_minimal');
+const norm=s=>s.toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^ART(ICLE)?S?\.?\s*/,'').replace(/[\s.*]/g,'').replace(/[‐‑–—]/g,'-');
+function cherche(){
+  const c=$('oc').value,n=norm($('on').value),R=$('rep');
+  if(!n){R.innerHTML='';return;}
+  let i=A[c].indexOf(n); if(i<0&&/^\d/.test(n)) for(const p of ['L','LO']) if(i<0) i=A[c].indexOf(p+n);
+  if(i<0){const s=x=>x.replace(/-/g,''),m=A[c].filter(x=>s(x)===s(n)||s(x)==='L'+s(n)); if(m.length===1) i=A[c].indexOf(m[0]);}
+  if(i<0){const v=A[c].filter(x=>x.startsWith(n)||x.startsWith('L'+n)).slice(0,12);
+    R.innerHTML=`<p>Aucun article en vigueur sous ce numéro dans ce code.${v.length?' Voir : '+v.map(x=>`<button class="lien" data-v="${x}">${esc(lis(x))}</button>`).join(', '):''}</p>`;return;}
+  const h=[],b=[],dans=L=>L.some(p=>p[0]===c&&p[1]<=i&&i<=p[2]);
+  D.codes.map((k,ki)=>[k,ki]).sort((x,y)=>y[0][2].includes(c)-x[0][2].includes(c)).forEach(([k,ki])=>{k[4].forEach(r=>{if(dans(r[2]))h.push(`<div class="fiche"><button class="lien" data-k="${ki}">${esc(k[1])}, article ${r[0]}</button> : ${esc(r[1])} ${badge(r[3],D.statuts[r[3]])}<p>${esc(r[4])}</p></div>`);});
+    k[5].forEach(r=>{if(dans(r[0]))b.push(`<div class="fiche">${badge(r[2],D.sorts[r[2]])} <strong>${esc(r[1])}</strong> <span class="doux">(${esc(k[1])})</span><p>${esc(r[3])}</p></div>`);});});
+  const t=`<strong>${esc(D.noms[c])}, article ${esc(lis(A[c][i]))}</strong>`;
+  if(h.length||b.length){R.innerHTML=t+(h.length?h:b).join('');}
+  else{const k=D.codes.find(k=>k[2].includes(c));R.innerHTML=t+`<div class="fiche">Article réglementaire, sans correspondance article par article.<p>La partie réglementaire du ${esc(k[1])} compte ${k[3]} articles. <a href="reglementaire-minimal.html">La consulter</a></p></div>`;}
+  history.replaceState(null,'','#'+c+':'+A[c][i]);
+}
+function table(){
+  const k=D.codes[$('nc').value],q=$('q').value.trim().toLowerCase(),sel=(h)=>!q||h.replace(/<[^>]+>/g,' ').toLowerCase().includes(q);
+  const a=k[4].map(r=>`<tr><td class="num">${r[0]}</td><td>${esc(r[1])}</td><td>${anc(r[2],k[2])}</td><td>${badge(r[3],D.statuts[r[3]])}</td><td>${esc(r[4])}</td></tr>`).filter(sel);
+  const b=k[5].map(r=>`<tr><td>${anc(r[0],k[2])}</td><td>${esc(r[1])}</td><td>${badge(r[2],D.sorts[r[2]])}</td><td>${esc(r[3])}</td></tr>`).filter(sel);
+  $('tab').innerHTML=`<h3>Articles nouveaux (${a.length})</h3><div class="t"><table><thead><tr><th>Article</th><th>Intitulé</th><th>Anciens articles</th><th>Statut</th><th>Ce qui change</th></tr></thead><tbody>${a.join('')}</tbody></table></div>
+  <h3>Le reste de l'ancienne loi (${b.length})</h3><p class="note">Un article déjà cité dans la table ci-dessus suit le sort indiqué par celle-ci.</p><div class="t"><table><thead><tr><th>Anciens articles</th><th>Thème</th><th>Sort</th><th>Observation</th></tr></thead><tbody>${b.join('')}</tbody></table></div>`;
+}
+$('on').oninput=cherche;$('oc').onchange=cherche;$('nc').onchange=table;$('q').oninput=table;
+$('rep').onclick=e=>{const t=e.target;if(t.dataset.v){$('on').value=lis(t.dataset.v);cherche();}if(t.dataset.k){$('nc').value=t.dataset.k;$('q').value='';table();$('tab').scrollIntoView({behavior:'smooth'});}};
+const m=/^#(\w+):(.+)$/.exec(decodeURIComponent(location.hash));if(m&&A[m[1]]){$('oc').value=m[1];$('on').value=lis(m[2]);cherche();}
+table();
+</script>
+</body>
+</html>

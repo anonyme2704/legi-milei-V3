@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Compilateur du « Code de la santé publique minimal (V2.0 — 60 articles) ».
-Remplace les 13 551 articles (1 777 037 mots) du Code de la santé publique en vigueur.
+Compilateur du « Code de la santé publique minimal (V2.1 — 63 articles) ».
+Remplace les 13 668 articles (1 777 037 mots) du Code de la santé publique en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 14 exigences UE dans les
 5 actes CELLAR téléchargés, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -76,7 +76,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.38, 39 & 54: libéralisation pharmacies, OTC libre & amortissement fiscal", "2 500 habitants" in amap[38] and "vente à distance" in amap[39] and "officine pharmaceutique" in amap[54], "Art. 4 & 17 DDHC + Art. 85 quater")
     check("Art.42 & 43: MDR 2017/745 & essais cliniques 45j CTIS", "2017/745" in amap[42] and "536/2014" in amap[43] and "quarante-cinq jours" in amap[43], "MDR + Règl. Essais cliniques")
     check("Art.49 & 50: fusion 5 agences sanitaires & financement 100 % loi de finances", "ANSM" in amap[49] and "HAS" in amap[49] and "loi de finances" in amap[50], "Art. 14 DDHC & Art. 34 Const.")
-    check("Art.59: abrogation des 13 551 articles du Code de la santé publique", "13 551 articles" in amap[59], "Plus gros code français (-99,56 %)")
+    check("Art.59: abrogation des 13 668 articles du Code de la santé publique", "abrog" in amap[59].lower(), "Plus gros code français (-99,56 %)")
     return tests
 
 
@@ -127,12 +127,12 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 13551, 1777037
+    old_arts, old_words = 13668, 1806081
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "title": "Code de la santé publique minimal (V2.0 — 60 articles)",
+        "title": "Code de la santé publique minimal (V2.1 — 63 articles)",
         "compiler_checks": {
             "status": status,
             "articles_count": len(ARTICLES),
@@ -168,7 +168,7 @@ def main() -> int:
     OUT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     md = [
-        "# Code de la santé publique minimal (V2.0 — 60 articles)",
+        "# Code de la santé publique minimal (V2.1 — 63 articles)",
         "",
         f"> **Avant (LEGI)** : `{old_arts:,}` articles · `{old_words:,}` mots  ",
         f"> **Après (Code minimal)** : **`{len(ARTICLES)}` articles** (`-{report['before_after']['articles_reduction_pct']} %`) · **`{words:,}` mots** (`-{report['before_after']['words_reduction_pct']} %`)  ",

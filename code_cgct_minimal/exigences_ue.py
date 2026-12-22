@@ -154,7 +154,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-LOC-11",
-        "titre": "Compression historique du CGCT (6 547 → 55 articles)",
+        "titre": "Compression historique du CGCT (6 598 → 55 articles)",
         "articles": [54],
         "impact": "Réduction de -99,16 % du volume normatif (-847 000+ mots supprimés).",
     },

@@ -213,7 +213,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-ACT-12",
-        "titre": "Fusion et abrogation de 4 codes entiers (4 995 articles → 55 articles)",
+        "titre": "Fusion et abrogation de 4 codes entiers (5 019 articles → 55 articles)",
         "articles": [50, 54],
         "impact": "Réduction de -98,9 % du volume normatif sur quatre secteurs économiques majeurs.",
     },

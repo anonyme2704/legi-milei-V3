@@ -204,7 +204,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-SAN-12",
-        "titre": "Compression historique du Code de la santé publique (13 551 → 60 articles)",
+        "titre": "Compression historique du Code de la santé publique (13 668 → 60 articles)",
         "articles": [55, 59],
         "impact": "Réduction de -99,56 % du volume normatif (-1 774 000+ mots supprimés — plus gros code français !).",
     },

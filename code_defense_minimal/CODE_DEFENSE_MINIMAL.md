@@ -1,6 +1,6 @@
 # Code de la défense minimal (V2.1 — 56 articles)
 
-- **Remplace** : 3,420 articles (361,045 mots) → **56 articles (2,574 mots)** (`-98.36 %`).
+- **Remplace** : 3,435 articles (363,417 mots) → **56 articles (2,574 mots)** (`-98.37 %`).
 
 ## Livre I — Principes de défense, dissuasion et commandement constitutionnel
 

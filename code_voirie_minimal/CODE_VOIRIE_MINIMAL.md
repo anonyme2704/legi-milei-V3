@@ -1,6 +1,6 @@
 # Code de la voirie routière minimal (V2.2 — 41 articles)
 
-- **Remplace** : 444 articles (44,200 mots) → **41 articles (1,632 mots)** (`-90.77 %`).
+- **Remplace** : 446 articles (44,394 mots) → **41 articles (1,631 mots)** (`-90.81 %`).
 
 ## Livre I — Domaines routiers, sécurité UE et libre administration locale
 
@@ -198,10 +198,10 @@ Les règles de circulation relèvent du Code de la route minimal et celles de do
 
 L'État et les collectivités peuvent recourir à des concessions transparentes, attribuées conformément à la directive 2014/23/UE, pour financer des ouvrages neufs (ponts, tunnels, contournements).
 
-### Article 39 — Abrogation des 444 articles législatifs du Code de la voirie routière antérieur
-*Souplesse libérale · Simplification radicale : 444 articles (44 200 mots) -> 41 articles*
+### Article 39 — Abrogation des articles législatifs du Code de la voirie routière antérieur
+*Souplesse libérale · Simplification radicale : 446 articles (44 394 mots) -> 41 articles*
 
-Les 444 articles législatifs du Code de la voirie routière antérieur sont abrogés et remplacés par les quarante-et-un articles du présent code. Les actes réglementaires pris pour leur application, les plans d'alignement et les servitudes régulièrement établies demeurent en vigueur, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur remplacement ; une table de concordance est publiée au plus tard à la date d'entrée en vigueur. Les instances et poursuites pour contravention de grande voirie engagées avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures jusqu'à leur terme, sous réserve de l'application immédiate des dispositions répressives plus douces.
+Les articles législatifs du Code de la voirie routière antérieur sont abrogés et remplacés par les quarante-et-un articles du présent code. Les actes réglementaires pris pour leur application, les plans d'alignement et les servitudes régulièrement établies demeurent en vigueur, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur remplacement ; une table de concordance est publiée au plus tard à la date d'entrée en vigueur. Les instances et poursuites pour contravention de grande voirie engagées avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures jusqu'à leur terme, sous réserve de l'application immédiate des dispositions répressives plus douces.
 
 ### Article 40 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*

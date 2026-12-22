@@ -13,7 +13,7 @@ from code_penitentiaire_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_penitentiaire_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_penitentiaire"
-OLD_ARTICLES, OLD_WORDS = 1786, 148109
+OLD_ARTICLES, OLD_WORDS = 1869, 155194
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+Convention|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.13 & 34: transfert détenus étrangers 2008/909/JAI & reconduite directe", "2008/909/JAI" in amap[13] and "levée d'écrou" in amap[34], "Socle UE transfert")
     check("Art.15, 16 & 23: travail systématique Art. 4 CEDH, victimes prioritaires & secret avocat", "travailler" in amap[15] and "parties civiles" in amap[16] and "confidentiels" in amap[23], "Travail & droits")
     check("Art.27, 28 & 30: fin crédits auto, fin sortie 2/3 & rétention de sûreté", "dix pour cent" in amap[27] and "automatique" in amap[28] and "rétention de sûreté" in amap[30], "Exécution réelle")
-    check("Art.35, 42, 43 & 49: recours dignité, location UE, non-rétroactivité & abrogation 1 786 art.", "dignité humaine" in amap[35] and "États membres" in amap[42] and "partie législative" in amap[49], "Art. 3 CEDH & Art. 8 DDHC")
+    check("Art.35, 42, 43 & 49: recours dignité, location UE, non-rétroactivité & abrogation 1 869 art.", "dignité humaine" in amap[35] and "États membres" in amap[42] and "partie législative" in amap[49], "Art. 3 CEDH & Art. 8 DDHC")
     return tests
 
 def main() -> int:

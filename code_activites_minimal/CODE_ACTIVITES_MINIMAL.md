@@ -1,7 +1,7 @@
 # Code unique des activités réglementées — Artisanat, Tourisme, Sport & Cinéma (V2.2 — 56 articles)
 
-> **Avant (LEGI — 4 codes)** : `4,995` articles (`Artisanat 392 + Tourisme 641 + Sport 1 905 + Cinéma 2 057`) · `634,973` mots  
-> **Après (Code unique minimal)** : **`56` articles** (`-98.88 %`) · **`3,753` mots** (`-99.41 %`)  
+> **Avant (LEGI — 4 codes)** : `5,019` articles (`Artisanat 392 + Tourisme 641 + Sport 1 905 + Cinéma 2 057`) · `641,719` mots  
+> **Après (Code unique minimal)** : **`56` articles** (`-98.88 %`) · **`3,741` mots** (`-99.42 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 4, 8, 11, 14, 16, 17 DDHC ; PFRLR association ; Art. 34 & 72 Const.)
 
@@ -333,9 +333,9 @@ Un décret en Conseil d'État organise dans un délai de douze mois la liquidati
 
 - **Base** : Transition budgétaire transparente
 
-### Article 54 — Abrogation intégrale des quatre codes sectoriels (4 995 articles) *(`Codification`)*
+### Article 54 — Abrogation intégrale des quatre codes sectoriels *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 995 articles des parties législative et réglementaire du Code de l'artisanat (392 articles), du Code du tourisme (641 articles), du Code du sport (1 905 articles) et du Code du cinéma et de l'image animée (2 057 articles), ainsi que toutes dispositions réglementaires contraires. Demeurent toutefois en vigueur, jusqu'à leur recodification, les articles L. 232-1 à L. 232-31 du code du sport relatifs à l'Agence française de lutte contre le dopage, aux contrôles et à la procédure disciplinaire, ainsi que les articles L. 342-20 et suivants du code du tourisme, dans les conditions de l'article 23.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code de l'artisanat, du Code du tourisme, du Code du sport et du Code du cinéma et de l'image animée, ainsi que toutes dispositions réglementaires contraires. Demeurent toutefois en vigueur, jusqu'à leur recodification, les articles L. 232-1 à L. 232-31 du code du sport relatifs à l'Agence française de lutte contre le dopage, aux contrôles et à la procédure disciplinaire, ainsi que les articles L. 342-20 et suivants du code du tourisme, dans les conditions de l'article 23.
 
 - **Base** : Abrogation Code artisanat (392) + Tourisme (641) + Sport (1 905) + Cinéma (2 057)
 

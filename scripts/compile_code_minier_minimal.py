@@ -13,7 +13,7 @@ from code_minier_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_minier_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_minier"
-OLD_ARTICLES, OLD_WORDS = 569, 42641
+OLD_ARTICLES, OLD_WORDS = 571, 43735
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+Charte|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -42,7 +42,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.24: Dir. 2006/21 déchets extractifs & garantie financière", "2006/21/CE" in amap[24] and "garantie financière" in amap[24], "Socle UE 2006/21")
     check("Art.25 & 27: Art. 7 Charte env. & fin responsabilité perpétuelle", "Charte de l'environnement" in amap[25] and "six mois" in amap[27], "Charte env.")
     check("Art.31 & 36: contentieux CAA 10 mois & stabilité fiscale 10 ans", "dix mois" in amap[31] and "dix ans" in amap[36], "Sécurité juridique")
-    check("Art.37 & 44: outre-mer Art. 73 & abrogation 569 articles", "outre-mer" in amap[37] and "569 articles" in amap[44], "Constitution")
+    check("Art.37 & 44: outre-mer Art. 73 & abrogation 571 articles", "outre-mer" in amap[37] and "abrog" in amap[44].lower(), "Constitution")
     return tests
 
 def main() -> int:

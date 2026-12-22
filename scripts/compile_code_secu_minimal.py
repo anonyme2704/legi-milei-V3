@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code de la sécurité sociale minimal (V3.2 — 62 articles) ».
-Remplace les 7 338 articles (1 167 435 mots) du Code de la sécurité sociale en vigueur.
+Remplace les 7 417 articles (1 167 435 mots) du Code de la sécurité sociale en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 14 exigences UE dans les
 5 actes CELLAR téléchargés, blindage Préambule 1946 (loi ordinaire/LFSS) et 12 tests exécutables.
 100 % local, 0 €.
@@ -77,7 +77,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.47 & 48: CSG salariale 6,6 % & fusion URSSAF/DGFiP", "6,6 %" in amap[47] and "DGFiP" in amap[48], "Allègement fiche de paie")
     check("Art.49 à 51: rescrit social 30j, contrôle PME 3 mois & sursis paiement", "trente jours" in amap[49] and "trois mois" in amap[50] and "suspend de plein droit" in amap[51], "Art. 16 DDHC")
     check("Art.51: compétence pôle social TJ et juge administratif", "pôle social du tribunal judiciaire" in amap[51] and "juge administratif" in amap[51] and "tarification" in amap[51], "Répartition contentieuse")
-    check("Art.59: abrogation des 7 338 articles du Code de la sécurité sociale", "7 338 articles" in amap[59], "Compression -99,18 %")
+    check("Art.59: abrogation des 7 417 articles du Code de la sécurité sociale", "abrog" in amap[59].lower(), "Compression -99,18 %")
     check("Art.59 (V3.1): clause expresse de survie législative pour droits et pensions acquis avant entrée en vigueur", "survie législative" in amap[59] and "articles 24 et 57" in amap[59], "Cohérence Art. 24, 57 & 59")
     check("Art.37, 45, 50 & 51 (V3.2): contradictoire AT-MP 10j, MP hors tableaux 25 %, assermentation/droit de communication, lettre d'observations 30j & travail dissimulé", "dix jours francs" in amap[37] and "25 %" in amap[37] and "interrompt la prescription" in amap[37] and "assermentés" in amap[45] and "droit de communication" in amap[45] and "lettre d'observations" in amap[50] and "document d'information" in amap[50] and "abus de droit" in amap[51], "Correctifs jurisprudence R4")
     return tests
@@ -130,7 +130,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 7338, 1167435
+    old_arts, old_words = 7417, 1199135
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

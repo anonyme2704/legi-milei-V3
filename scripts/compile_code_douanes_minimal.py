@@ -18,7 +18,7 @@ from code_douanes_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_douanes_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_douanes"
-OLD_ARTICLES, OLD_WORDS = 1354, 111742
+OLD_ARTICLES, OLD_WORDS = 1428, 126615
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")

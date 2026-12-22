@@ -1,6 +1,6 @@
 """
 Code des assurances minimal (V2.1 — 52 articles).
-Remplace les 2 370 articles (419 431 mots, 815 contraintes privées) du Code des assurances actuel,
+Remplace les 2 389 articles (423 464 mots, 815 contraintes privées) du Code des assurances actuel,
 100 % conforme au droit de l'UE (Solvabilité II, IDD, Auto, IRRD) et au bloc de constitutionnalité
 (adoptable par simple loi ordinaire sans révision constitutionnelle).
 """
@@ -328,8 +328,8 @@ ARTICLES: list[dict] = [
     A(50, L5, "Titre I — Fermeture, sanctions et abrogation", "Abrogation de l'ancien code des assurances et entrée en vigueur", "ORDRE_PUBLIC_MINIMAL",
       "1. À l'entrée en vigueur du présent code, l'ancien code des assurances est abrogé, sous réserve des articles 45, 49 et 51.\n"
       "2. Le présent code entre en vigueur douze mois après sa promulgation.",
-      old="Intégralité du Code des assurances actuel (2 370 articles, 419 431 mots, 815 contraintes privées, 72 défauts linter)",
-      surt="Abrogation intégrale de 2 370 articles au profit d'un code unifié de 52 articles."),
+      old="Intégralité du Code des assurances actuel (2 389 articles, 423 464 mots, 815 contraintes privées, 72 défauts linter)",
+      surt="Abrogation intégrale de 2 389 articles au profit d'un code unifié de 52 articles."),
     A(51, L5, "Titre I — Fermeture, sanctions et abrogation", "Continuité inter-codes et organismes", "ORDRE_PUBLIC_MINIMAL",
       (
           "1. "

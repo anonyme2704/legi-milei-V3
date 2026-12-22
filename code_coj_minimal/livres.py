@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code de l'organisation judiciaire (COJ) minimal (V3.1 — 45 articles, 4 Livres).
-Remplace les 986 articles (120 932 mots) du COJ en vigueur.
+Remplace les 1 019 articles (123 333 mots) du COJ en vigueur.
 100 % compatible avec le socle UE (Règl. 2023/2844 Numérisation justice, Règl. 1215/2012 Bruxelles I bis)
 et 100 % adoptable par loi ordinaire (Art. 64 & 66 Const. ; Art. 16 DDHC).
 """
@@ -108,8 +108,8 @@ ARTICLES: list[dict] = [
         "Les dispositions statutaires des magistrats relevant de la loi organique en vertu de l'article 64 de la Constitution demeurent régies par celle-ci. "
         "Le ministère public est exercé près la Cour de cassation, les cours d'appel et les tribunaux judiciaires par des magistrats du parquet."
     )},
-    {"num": 44, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation ciblée du COJ antérieur et maintien des règles législatives de compétence", "nature": "Souplesse libérale", "base": "Simplification radicale : 986 articles (120 932 mots) -> 45 articles", "texte": (
-        "Sous réserve du maintien en vigueur des dispositions législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception non reprises au présent code, ainsi que des dispositions relatives aux juridictions commerciales et à leurs greffes transférées par l'article 150 du Code de commerce minimal, les 986 articles du Code de l'organisation judiciaire antérieurement en vigueur sont abrogés et remplacés par les quarante-cinq articles du présent code."
+    {"num": 44, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation ciblée du COJ antérieur et maintien des règles législatives de compétence", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 019 articles (123 333 mots) -> 45 articles", "texte": (
+        "Sous réserve du maintien en vigueur des dispositions législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception non reprises au présent code, ainsi que des dispositions relatives aux juridictions commerciales et à leurs greffes transférées par l'article 150 du Code de commerce minimal, les articles du Code de l'organisation judiciaire antérieurement en vigueur sont abrogés et remplacés par les quarante-cinq articles du présent code."
     )},
     {"num": 45, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Entrée en vigueur", "nature": "Souplesse libérale", "base": "Transition sécurisée sous 18 mois", "texte": "Le présent code entre en vigueur dix-huit mois après sa promulgation. Ses modalités d'application et de déploiement numérique sont fixées par décret en Conseil d'État."},
 ]

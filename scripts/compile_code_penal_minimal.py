@@ -13,7 +13,7 @@ from code_penal_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_penal_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_penal"
-OLD_ARTICLES, OLD_WORDS = 1213, 120180
+OLD_ARTICLES, OLD_WORDS = 1301, 135135
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|de\s+la\s+Déclaration|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.22, 23, 30 & 32: meurtre, assassinat, viol sans consentement & Dir. 2011/93 mineurs", "trente ans" in amap[22] and "préméditation" in amap[23] and "consentement" in amap[30] and "2011/93/UE" in amap[32], "Protection personnes")
     check("Art.33, 38 & 43: narcotrafic, squat 3 ans & vol/cambriolage", "stupéfiants" in amap[33] and "squat" in amap[38] and "cambriolage" in amap[43], "Atteintes biens/sécurité")
     check("Art.51, 57, 63 & 64: rançongiciels, Dir. 2017/541 terrorisme, corruption & détournement fonds", "rançongiciel" in amap[51] and "2017/541" in amap[57] and "1 000 000 euros" in amap[63] and "fonds publics" in amap[64], "Nation & probité")
-    check("Art.73, 75 & 79: dépénalisation bureaucratique, open data peines & abrogation 1 213 art.", "1789" in amap[73] and "open data" in amap[75] and "est abrogé et remplacé" in amap[79] and "éthique biomédicale" in amap[79], "Art. 8 DDHC")
+    check("Art.73, 75 & 79: dépénalisation bureaucratique, open data peines & abrogation 1 301 art.", "1789" in amap[73] and "open data" in amap[75] and "est abrogé et remplacé" in amap[79] and "éthique biomédicale" in amap[79], "Art. 8 DDHC")
     check("Art.14 & 82 (V3.0): période de sûreté simple distincte art. 11 & non-réouverture prescription acquise", "période de sûreté simple" in amap[14] and "article 11" in amap[14] and "faire revivre une action publique déjà prescrite" in amap[82], "Art. 8 DDHC & cohérence interne")
     return tests
 

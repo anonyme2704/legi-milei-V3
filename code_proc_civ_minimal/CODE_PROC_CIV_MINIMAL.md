@@ -1,6 +1,6 @@
 # Code de procédure civile minimal (V3.2 — 60 articles)
 
-- **Remplace** : 2,027 articles (195,000 mots) → **60 articles (3,230 mots)** (`-97.04 %`).
+- **Remplace** : 2,085 articles (198,682 mots) → **60 articles (3,226 mots)** (`-97.12 %`).
 
 ## Livre I — Principes directeurs, action & compétence
 
@@ -301,9 +301,9 @@ Les procédures devant le juge aux affaires familiales, le tribunal des activit�
 Le présent code s'applique aux instances introduites après son entrée en vigueur. Les instances en cours, ainsi que les recours formés contre les décisions rendues dans ces instances, demeurent régis par les dispositions antérieures jusqu'à leur terme ; les actes régulièrement accomplis conservent leur validité.
 
 ### Article 59 — Abrogation ciblée de l'ancien Code de procédure civile
-*Souverain · Abrogation des dispositions contraires (2 027 articles)*
+*Souverain · Abrogation des dispositions contraires (2 085 articles)*
 
-Les dispositions législatives contraires au présent code, issues des 2 027 articles de l'ancien code de procédure civile, sont abrogées à sa date d'entrée en vigueur. Les dispositions réglementaires du code de procédure civile demeurent applicables en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement par les décrets prévus à l'article 60.
+Les dispositions législatives contraires au présent code, issues de l'ancien code de procédure civile, sont abrogées à sa date d'entrée en vigueur. Les dispositions réglementaires du code de procédure civile demeurent applicables en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement par les décrets prévus à l'article 60.
 
 ### Article 60 — Entrée en vigueur et décrets d'application
 *Souverain · Art. 37 Const.*

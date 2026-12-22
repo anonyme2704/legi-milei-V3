@@ -1,6 +1,6 @@
 # Code des procédures civiles d'exécution minimal (V3.1 — 46 articles)
 
-- **Remplace** : 754 articles (72,000 mots) → **46 articles (2,947 mots)** (`-93.9 %`).
+- **Remplace** : 755 articles (72,520 mots) → **46 articles (2,944 mots)** (`-93.91 %`).
 
 ## Livre I — Principes, titres exécutoires & acteurs
 
@@ -226,9 +226,9 @@ Les publicités légales de ventes forcées et d'enchères s'effectuent exclusiv
 Les mesures d'exécution forcée et saisies engagées antérieurement à l'entrée en vigueur du présent code se poursuivent conformément aux actes déjà accomplis. Les articles 4 et 5 s'appliquent aux seules réquisitions de la force publique formées après l'entrée en vigueur du présent code.
 
 ### Article 44 — Abrogation de l'ancien Code des procédures civiles d'exécution
-*Souverain · Abrogation intégrale (754 articles)*
+*Souverain · Abrogation intégrale (755 articles)*
 
-L'ancien Code des procédures civiles d'exécution, comprenant 754 articles, est abrogé à la date d'entrée en vigueur du présent code.
+L'ancien Code des procédures civiles d'exécution est abrogé à la date d'entrée en vigueur du présent code.
 
 ### Article 45 — Entrée en vigueur et décrets d'application
 *Souverain · Art. 37 Const.*

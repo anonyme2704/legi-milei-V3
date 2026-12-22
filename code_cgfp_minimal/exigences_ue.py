@@ -174,7 +174,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-FP-10",
-        "titre": "Compression historique du CGFP (4 239 → 50 articles)",
+        "titre": "Compression historique du CGFP (4 244 → 50 articles)",
         "articles": [49],
         "impact": "Réduction de -98,82 % du volume normatif (-296 000+ mots supprimés).",
     },

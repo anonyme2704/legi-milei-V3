@@ -35,7 +35,7 @@ LEG_JSON = OUT_DIR / "code_travail_minimal.json"
 OUT_JSON = OUT_DIR / "reglementaire_travail_minimal.json"
 OUT_MD = OUT_DIR / "REGLEMENTAIRE_TRAVAIL_MINIMAL.md"
 
-OLD_REG_ARTICLES = 7085
+OLD_REG_ARTICLES = 7167
 REQUIRED_FIELDS = ("num", "code_num", "livre", "titre", "art_leg", "base_ue", "texte")
 PII_PATTERNS = ("nicolas", "toulon")
 
@@ -212,7 +212,7 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
         "Dématérialisation DREETS Dir. 98/59/CE (30 j) et seuils stricts UE Dir. 2023/970 (>= 100 / 250).",
     )
 
-    # Test 8: Abrogation des 7 085 articles R/D/A et extinction des circulaires (R. 44 & R. 45)
+    # Test 8: Abrogation des 7 167 articles R/D/A et extinction des circulaires (R. 44 & R. 45)
     t8a = by_num[44]["texte"].lower()
     t8b = by_num[45]["texte"].lower()
     ok8 = (
@@ -223,9 +223,9 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
     )
     add_test(
         "OP-08",
-        "Abrogation des 7 085 articles R/D/A et entrée en vigueur (R. 44, R. 45)",
+        "Abrogation des 7 167 articles R/D/A et entrée en vigueur (R. 44, R. 45)",
         ok8,
-        "Abrogation intégrale des 7 085 articles réglementaires antérieurs, extinction circulaires, entrée en vigueur à 12 mois.",
+        "Abrogation intégrale des 7 167 articles réglementaires antérieurs, extinction circulaires, entrée en vigueur à 12 mois.",
     )
 
     return tests

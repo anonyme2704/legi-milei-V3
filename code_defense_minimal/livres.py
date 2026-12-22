@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code de la défense minimal (V2.1 — 56 articles, 5 Livres).
-Remplace les 3 420 articles (361 045 mots) du Code de la défense en vigueur.
+Remplace les 3 435 articles (363 417 mots) du Code de la défense en vigueur.
 100 % compatible avec le socle UE (Dir. 2009/81/CE Marchés de défense, Dir. 2009/43/CE Transferts défense, Art. 346 TFUE)
 et 100 % adoptable par simple loi ordinaire (Art. 15, 20, 21, 34 & 35 Const. ; Art. 14 & 16 DDHC).
 """

@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22 00:36:26",
+  "generated_at": "2026-12-22 01:57:30",
   "title": "Partie réglementaire minimale du Code de l'environnement (R. 1 à R. 40)",
   "legislative_source": "code_environnement_minimal.json (63 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 40,
-    "words_count": 4297,
+    "words_count": 4294,
     "min_words_per_article": 88,
     "max_words_per_article": 180,
-    "avg_words_per_article": 107.4,
+    "avg_words_per_article": 107.3,
     "leg_refs_count": 97,
     "broken_leg_refs": [],
     "internal_r_edges_count": 34,
@@ -19,10 +19,10 @@
     "operational_tests_total": 8
   },
   "before_after": {
-    "old_reg_articles": 5011,
+    "old_reg_articles": 5020,
     "new_reg_articles": 40,
     "articles_reduction_pct": 99.2,
-    "new_words": 4297,
+    "new_words": 4294,
     "reading_time_new_minutes": 19.5
   },
   "operational_tests": [
@@ -62,9 +62,9 @@
       "detail": "Art. R. 10, R. 27, R. 28 & R. 29 : IAL en un clic, Natura 2000 contractuel, dérogation RIIPM et liste UE espèces"
     },
     {
-      "name": "T8 — Police judiciaire sous procureur, sanctions contradictoires, abrogation 5 011 art. R/D/A sous réserve des maintiens légaux, entrée en vigueur avec la loi",
+      "name": "T8 — Police judiciaire sous procureur, sanctions contradictoires, abrogation 5 020 art. R/D/A sous réserve des maintiens légaux, entrée en vigueur avec la loi",
       "passed": true,
-      "detail": "Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, sanctions contradictoires, abrogation des 5 011 articles R/D/A et maintien 24 mois (art. 59)"
+      "detail": "Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, sanctions contradictoires, abrogation des 5 020 articles R/D/A et maintien 24 mois (art. 59)"
     }
   ],
   "articles": [
@@ -414,10 +414,10 @@
       "num": 39,
       "code_num": "R. 39",
       "livre": "Livre V — Responsabilité, police, sanctions, abrogation et entrée en vigueur",
-      "titre": "Abrogation des 5 011 articles réglementaires antérieurs",
+      "titre": "Abrogation des articles réglementaires antérieurs",
       "art_leg": "Art. 19, Art. 57, Art. 59, Art. 61, Art. 63",
       "base_ue": "—",
-      "texte": "Sont abrogées les dispositions réglementaires antérieures du Code de l'environnement, soit les 5 011 articles de ses parties réglementaires (R, D et A), sous réserve de celles que les articles 19, 59, 61 et 63 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. En particulier, les mesures réglementaires nécessaires à l'application du droit de l'Union demeurent en vigueur jusqu'à l'intervention des décrets qui les remplacent, et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code. Les décisions individuelles prises sur le fondement des dispositions abrogées demeurent valables dans les conditions prévues à l'article 57."
+      "texte": "Sont abrogées les dispositions réglementaires antérieures du Code de l'environnement, soit l'ensemble de ses parties réglementaires (R, D et A), sous réserve de celles que les articles 19, 59, 61 et 63 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. En particulier, les mesures réglementaires nécessaires à l'application du droit de l'Union demeurent en vigueur jusqu'à l'intervention des décrets qui les remplacent, et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code. Les décisions individuelles prises sur le fondement des dispositions abrogées demeurent valables dans les conditions prévues à l'article 57."
     },
     {
       "num": 40,

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code de la route minimal (V2.2 — 92 articles, 6 Livres).
-Remplace les 1 141 articles (182 760 mots) du Code de la route en vigueur (-92,1 %).
+Remplace les 1 174 articles (193 810 mots) du Code de la route en vigueur (-92,1 %).
 Étoffé et blindé au regard du principe constitutionnel de légalité des délits et des peines (Art. 8 DDHC),
 de la Convention de Vienne de 1968 et des 5 actes UE ancrés dans CELLAR :
 Dir. 2006/126/CE (Permis), Dir. 2014/45/UE (Contrôle technique + exemption moto Art. 2 § 2),
@@ -145,9 +145,9 @@ ARTICLES: list[dict] = [
         "une concentration de 0,25 ou 0,40 milligramme par litre d'air expiré équivaut respectivement à 0,5 ou 0,8 gramme par litre de sang. "
         "Le refus de se soumettre aux vérifications prévues au présent article est puni des mêmes peines que la conduite en état d'ivresse."
     )},
-    {"num": 71, "livre": "Livre V — Barème légal des infractions, délits graves et garanties", "titre": "Délit de refus d'obtempérer", "nature": "Ordre public minimal", "base": "Fermeté pénale absolue et confiscation du véhicule", "texte": (
+    {"num": 71, "livre": "Livre V — Barème légal des infractions, délits graves et garanties", "titre": "Délits de refus d'obtempérer et d'entrave à la circulation", "nature": "Ordre public minimal", "base": "Fermeté pénale absolue et confiscation du véhicule", "texte": (
         "Le refus délibéré d'obtempérer à une sommation de s'arrêter émanant des forces de l'ordre est puni de deux ans d'emprisonnement, 15 000 euros d'amende, retrait de six points et confiscation du véhicule, sauf décision spécialement motivée ; "
-        "les peines sont portées à cinq ans d'emprisonnement lorsque les faits exposent autrui à un risque de mort ou de blessure grave."
+        "les peines sont portées à cinq ans d'emprisonnement lorsque les faits exposent autrui à un risque de mort ou de blessure grave. Le fait, en vue d'entraver ou de gêner la circulation, de placer un obstacle sur une voie ouverte à la circulation publique ou d'employer tout autre moyen pour y faire obstacle est puni de deux ans d'emprisonnement, 4 500 euros d'amende, retrait de six points et suspension du permis pour trois ans au plus. Ce délit n'est pas constitué par la seule participation à une manifestation régulièrement déclarée."
     )},
     {"num": 72, "livre": "Livre V — Barème légal des infractions, délits graves et garanties", "titre": "Délit de fuite après accident", "nature": "Ordre public minimal", "base": "Protection des victimes d'accidents", "texte": "Le fait pour tout conducteur sachant qu'il vient de causer un accident de ne pas s'arrêter et de tenter d'échapper à sa responsabilité est puni de trois ans d'emprisonnement, 75 000 euros d'amende, retrait de six points et confiscation du véhicule."},
     {"num": 73, "livre": "Livre V — Barème légal des infractions, délits graves et garanties", "titre": "Délit de rodéo motorisé sur la voie publique", "nature": "Ordre public minimal", "base": "Confiscation immédiate et destruction ou vente du véhicule", "texte": (
@@ -182,7 +182,7 @@ ARTICLES: list[dict] = [
     {"num": 86, "livre": "Livre VI — Transition, sécurité juridique et abrogation", "titre": "Compétence exclusive de la loi pour toute nouvelle infraction pénale routière", "nature": "Constitution", "base": "Art. 34 & 37 Const. ; Art. 8 DDHC", "texte": "Toute création d'une nouvelle incrimination routière entraînant retrait de point ou peine d'emprisonnement relève exclusivement de la loi votée par le Parlement. Les contraventions sont définies par décret en Conseil d'État dans le respect des classes et barèmes fixés au livre V."},
     {"num": 87, "livre": "Livre VI — Transition, sécurité juridique et abrogation", "titre": "Évaluation triennale open data de la sécurité routière et du coût du permis", "nature": "Souplesse libérale", "base": "Pilotage factuel des résultats réels", "texte": "Tous les trois ans, une évaluation indépendante publiée en open data mesure l'évolution de la mortalité routière, le coût moyen du permis de conduire et les délais d'obtention."},
     {"num": 88, "livre": "Livre VI — Transition, sécurité juridique et abrogation", "titre": "Mise à jour transparente de l'instruction technique de signalisation", "nature": "Souplesse libérale", "base": "Séparation claire entre loi et dessins techniques des panneaux", "texte": "Les spécifications graphiques et dimensionnelles des panneaux et marquages routiers figurent dans une instruction technique unique publiée gratuitement en open data."},
-    {"num": 89, "livre": "Livre VI — Transition, sécurité juridique et abrogation", "titre": "Abrogation intégrale des 1 141 articles du Code de la route antérieur", "nature": "Souplesse libérale", "base": "Simplification rigoureuse : 1 141 articles (182 760 mots) -> 92 articles opérationnels (-91,9 %)", "texte": "Les 1 141 articles du Code de la route antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingt-douze articles du présent code."},
+    {"num": 89, "livre": "Livre VI — Transition, sécurité juridique et abrogation", "titre": "Abrogation intégrale des articles du Code de la route antérieur", "nature": "Souplesse libérale", "base": "Simplification rigoureuse : 1 174 articles (193 810 mots) -> 92 articles opérationnels (-91,9 %)", "texte": "Les articles du Code de la route antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingt-douze articles du présent code."},
     {"num": 90, "livre": "Livre VI — Transition, sécurité juridique et abrogation", "titre": "Entrée en vigueur", "nature": "Souplesse libérale", "base": "Application rapide sous 6 mois ; SI sous 18 mois", "texte": (
         "Le présent code entre en vigueur six mois après sa promulgation. "
         "Les articles 39, 42, 47, 57, 60 et 91 entrent en vigueur à une date fixée par décret, au plus tard dix-huit mois après la promulgation. "

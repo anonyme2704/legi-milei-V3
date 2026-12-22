@@ -1,6 +1,6 @@
 # Code pénitentiaire minimal (V2.1 — 50 articles)
 
-- **Remplace** : 1,786 articles (148,109 mots) → **50 articles (2,591 mots)** (`-97.2 %`).
+- **Remplace** : 1,869 articles (155,194 mots) → **50 articles (2,591 mots)** (`-97.32 %`).
 
 ## Livre I — Exécution effective des peines, capacité carcérale et discipline
 
@@ -251,7 +251,7 @@ Le présent code s'applique sans préjudice des dispositions du Code pénal mini
 Les femmes détenues sont hébergées dans des quartiers ou établissements strictement séparés.
 
 ### Article 49 — Abrogation ciblée et table de concordance du Code pénitentiaire antérieur
-*Souplesse libérale · Simplification radicale : 1 786 articles (148 109 mots) -> 50 articles (-97,2 %)*
+*Souplesse libérale · Simplification radicale : 1 869 articles (155 194 mots) -> 50 articles (-97,2 %)*
 
 Les dispositions contraires de la partie législative du code pénitentiaire antérieurement en vigueur sont abrogées et remplacées par les cinquante articles du présent code ; leur liste figure dans une table de concordance annexée. Les dispositions non abrogées relatives au statut des personnels, à l'écrou, aux droits des personnes détenues, aux voies de recours et à l'outre-mer demeurent en vigueur. Les dispositions réglementaires restent applicables jusqu'à leur modification, en tant qu'elles ne sont pas contraires au présent code.
 

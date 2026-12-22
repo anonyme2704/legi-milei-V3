@@ -1,14 +1,14 @@
 {
   "title": "Code unique des pensions publiques, militaires & marins minimal",
   "version": "V2.0",
-  "generated_at": "2026-12-22 00:33",
+  "generated_at": "2026-12-22 01:58",
   "before_after": {
-    "old_articles": 1472,
+    "old_articles": 1476,
     "new_articles": 46,
     "articles_reduction_pct": 96.88,
-    "old_words": 199069,
-    "new_words": 2231,
-    "words_reduction_pct": 98.88
+    "old_words": 199428,
+    "new_words": 2223,
+    "words_reduction_pct": 98.89
   },
   "compiler_checks": {
     "status": "PASS",
@@ -83,7 +83,7 @@
   "flexibilities": [
     {
       "id": "FLEX-PEN-01",
-      "titre": "Fusion de 3 codes LEGI (1 472 -> 45 art.) & fin de la règle des 6 derniers mois pour les droits futurs",
+      "titre": "Fusion de 3 codes LEGI (1 476 -> 45 art.) & fin de la règle des 6 derniers mois pour les droits futurs",
       "articles": [
         1,
         2,
@@ -220,7 +220,7 @@
       "detail": "Victimes"
     },
     {
-      "name": "Art.31, 40 & 44: anti-fraude étranger, non-rétroactivité & abrogation 1 472 articles (3 codes)",
+      "name": "Art.31, 40 & 44: anti-fraude étranger, non-rétroactivité & abrogation 1 476 articles (3 codes)",
       "passed": true,
       "detail": "Sécurité juridique"
     }
@@ -706,10 +706,10 @@
     {
       "num": 44,
       "livre": "Livre IV — Budget, transition et abrogation",
-      "titre": "Abrogation intégrale des 1 472 articles des trois codes de pensions antérieurs",
+      "titre": "Abrogation intégrale des articles des trois codes de pensions antérieurs",
       "nature": "Souplesse libérale",
-      "base": "Fusion de 3 codes LEGI : 1 180 + 261 + 31 = 1 472 articles (199 069 mots) -> 46 articles",
-      "texte": "Les 1 180 articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les 261 articles du Code des pensions civiles et militaires de retraite et les 31 articles du Code des pensions de retraite des marins (soit 1 472 articles) sont intégralement abrogés et remplacés par les quarante-six articles du présent code.",
+      "base": "Fusion de 3 codes LEGI : 1 180 + 261 + 31 = 1 476 articles (199 428 mots) -> 46 articles",
+      "texte": "Les articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les articles du Code des pensions civiles et militaires de retraite et les articles du Code des pensions de retraite des marins sont intégralement abrogés et remplacés par les quarante-six articles du présent code.",
       "titre_section": "Livre IV — Budget, transition et abrogation",
       "sources_ue": [],
       "surtranspositions_supprimees": ""

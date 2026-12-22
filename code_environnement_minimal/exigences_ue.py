@@ -222,7 +222,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-ENV-12",
-        "titre": "Compression historique du Code de l'environnement (7 232 → 60 articles)",
+        "titre": "Compression historique du Code de l'environnement (7 277 → 60 articles)",
         "articles": [56, 59],
         "impact": "Réduction de -99,17 % du volume normatif (-1 090 000+ mots supprimés).",
     },

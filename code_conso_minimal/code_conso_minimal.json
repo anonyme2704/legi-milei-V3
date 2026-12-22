@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 00:33:57",
+  "generated_at": "2026-12-22 01:58:58",
   "title": "Code de la consommation minimal (V3.2)",
   "compiler_checks": {
     "status": "PASS",
@@ -57,19 +57,19 @@
     ]
   },
   "before_after": {
-    "old_articles": 1928,
+    "old_articles": 2092,
     "new_articles": 78,
-    "articles_reduction_pct": 95.95,
-    "old_words": 210806,
+    "articles_reduction_pct": 96.27,
+    "old_words": 242738,
     "new_words": 9939,
-    "words_reduction_pct": 95.29,
-    "reading_time_old_hours": 16.0,
+    "words_reduction_pct": 95.91,
+    "reading_time_old_hours": 18.4,
     "reading_time_new_minutes": 45
   },
   "inventory_old": {
     "code_slug": "code_consommation",
-    "total_articles_vigueur": 1928,
-    "total_words": 210806,
+    "total_articles_vigueur": 2092,
+    "total_words": 242738,
     "total_ig2_restrictions": 243,
     "ig2_detail": {
       "must": 161,
@@ -77,33 +77,33 @@
       "prior_auth": 9
     },
     "nature": {
-      "L": 1172,
-      "R": 575,
-      "D": 166,
-      "A": 15
+      "L": 1307,
+      "R": 591,
+      "D": 176,
+      "A": 18
     },
     "livres": [
       {
         "livre": "0",
-        "articles": 16,
-        "words": 15532,
+        "articles": 19,
+        "words": 20686,
         "must": 19,
         "must_not": 2,
         "prior_auth": 0,
         "L": 1,
         "R": 0,
         "D": 0,
-        "A": 15,
+        "A": 18,
         "intitule": "Hors livre"
       },
       {
         "livre": "1",
-        "articles": 176,
-        "words": 23686,
+        "articles": 177,
+        "words": 23818,
         "must": 16,
         "must_not": 19,
         "prior_auth": 0,
-        "L": 131,
+        "L": 132,
         "R": 21,
         "D": 24,
         "A": 0,
@@ -111,38 +111,38 @@
       },
       {
         "livre": "2",
-        "articles": 509,
-        "words": 56290,
+        "articles": 517,
+        "words": 58163,
         "must": 36,
         "must_not": 16,
         "prior_auth": 0,
-        "L": 369,
-        "R": 75,
+        "L": 375,
+        "R": 77,
         "D": 65,
         "A": 0,
         "intitule": "Livre II : FORMATION ET ÉXECUTION DES CONTRATS"
       },
       {
         "livre": "3",
-        "articles": 334,
-        "words": 29223,
+        "articles": 442,
+        "words": 48053,
         "must": 39,
         "must_not": 4,
         "prior_auth": 0,
-        "L": 239,
-        "R": 65,
-        "D": 30,
+        "L": 323,
+        "R": 79,
+        "D": 40,
         "A": 0,
         "intitule": "Livre III : CRÉDIT"
       },
       {
         "livre": "4",
-        "articles": 205,
-        "words": 26281,
+        "articles": 208,
+        "words": 26929,
         "must": 12,
         "must_not": 23,
         "prior_auth": 4,
-        "L": 111,
+        "L": 114,
         "R": 78,
         "D": 16,
         "A": 0,
@@ -150,12 +150,12 @@
       },
       {
         "livre": "5",
-        "articles": 240,
-        "words": 22669,
+        "articles": 265,
+        "words": 25495,
         "must": 12,
         "must_not": 7,
         "prior_auth": 0,
-        "L": 146,
+        "L": 171,
         "R": 90,
         "D": 4,
         "A": 0,
@@ -176,12 +176,12 @@
       },
       {
         "livre": "7",
-        "articles": 302,
-        "words": 24356,
+        "articles": 309,
+        "words": 26264,
         "must": 16,
         "must_not": 1,
         "prior_auth": 5,
-        "L": 129,
+        "L": 136,
         "R": 172,
         "D": 1,
         "A": 0,
@@ -189,18 +189,19 @@
       },
       {
         "livre": "8",
-        "articles": 64,
-        "words": 6583,
+        "articles": 73,
+        "words": 7144,
         "must": 5,
         "must_not": 0,
         "prior_auth": 0,
-        "L": 4,
+        "L": 13,
         "R": 35,
         "D": 25,
         "A": 0,
         "intitule": "Livre VIII : ASSOCIATIONS AGRÉÉES DE DÉFENSE DES CONSOMMATEURS ET INSTITUTIONS DE LA CONSOMMATION"
       }
-    ]
+    ],
+    "complement": "164 articles applicables ajoutés le 22/12/2026 (abrogation programmée), voir data/legi_articles_complement.json"
   },
   "eu_conformity_matrix": [
     {
@@ -4345,7 +4346,7 @@
       "sources_const_juris": [
         "Principe de sécurité juridique"
       ],
-      "replaces_old": "Ensemble du code (1 928 articles en vigueur)",
+      "replaces_old": "Ensemble du code (2 092 articles en vigueur)",
       "surtranspositions_supprimees": "Clause de sauvegarde : aucune transposition ne peut disparaître par l'effet de l'abrogation."
     },
     {

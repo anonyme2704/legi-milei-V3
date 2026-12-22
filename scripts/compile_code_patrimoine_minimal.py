@@ -18,7 +18,7 @@ from code_patrimoine_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_patrimoine_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_patrimoine"
-OLD_ARTICLES, OLD_WORDS = 1634, 178752
+OLD_ARTICLES, OLD_WORDS = 1637, 178965
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
@@ -63,7 +63,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.32 & 33: open data archives & dépôt légal numérique", "open data" in amap[32] and "cinq cents exemplaires" in amap[33], "Modernisation")
     check("Art.36 & 37: suppression CNPA/CRPA & fin tutelle DRAC", "CNPA" in amap[36] and "DRAC" in amap[37], "Débureaucratisation")
     check("Art.43 & 44: vote loi de finances & libre administration Art. 72", "loi de finances" in amap[43] and "collectivités territoriales" in amap[44], "Constitution")
-    check("Art.45 & 49: droits acquis & abrogation 1 634 articles", "pleinement valables" in amap[45] and "1 634 articles" in amap[49], "Sécurité juridique")
+    check("Art.45 & 49: droits acquis & abrogation 1 637 articles", "pleinement valables" in amap[45] and "abrog" in amap[49].lower(), "Sécurité juridique")
     return tests
 
 

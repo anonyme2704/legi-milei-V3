@@ -204,7 +204,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-TR-12",
-        "titre": "Compression massive du Code des transports (9 178 articles → 60 articles)",
+        "titre": "Compression massive du Code des transports (9 273 articles → 60 articles)",
         "articles": [58, 59],
         "impact": "Réduction de -99,35 % du volume normatif (-1 046 000+ mots supprimés).",
     },

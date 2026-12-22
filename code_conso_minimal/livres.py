@@ -540,7 +540,7 @@ ARTICLES: list[dict] = [
       "1. Les parties législative et réglementaire de l'ancien code de la consommation sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes, qui signale les dispositions maintenues en vigueur.\n"
       "2. Le présent code entre en vigueur six mois après sa publication ; les contrats en cours restent soumis à la loi sous l'empire de laquelle ils ont été conclus, sauf pour les dispositions d'ordre public d'origine européenne.",
       cj=["Principe de sécurité juridique"],
-      old="Ensemble du code (1 928 articles en vigueur)",
+      old="Ensemble du code (2 092 articles en vigueur)",
       surt="Clause de sauvegarde : aucune transposition ne peut disparaître par l'effet de l'abrogation."),
     A(78, L6, T63, "Dispositions transitoires et application outre-mer", "ORDRE_PUBLIC_MINIMAL",
       "1. Les plans conventionnels de redressement, les mesures imposées et les procédures de rétablissement personnel engagés avant l'entrée en vigueur du présent code poursuivent leurs effets jusqu'à leur terme selon les règles antérieures ; les dossiers en cours d'instruction devant les commissions de surendettement sont achevés dans un délai maximal de douze mois ou transférés, à la demande du débiteur, au juge des contentieux de la protection au titre de l'article 61.\n"

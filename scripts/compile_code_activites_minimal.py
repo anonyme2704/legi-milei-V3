@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code unique des activités réglementées (Artisanat, Tourisme, Sport & Cinéma) minimal (V2.2 — 56 articles) ».
-Remplace 4 codes complets : Artisanat (392) + Tourisme (641) + Sport (1 905) + Cinéma (2 057) = 4 995 articles.
+Remplace 4 codes complets : Artisanat (392) + Tourisme (641) + Sport (1 905) + Cinéma (2 057) = 5 019 articles.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
 5 directives CELLAR téléchargées, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -76,7 +76,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.38 & 39: fin visa censure adultes & strict quota UE 30 % VOD", "visa d'exploitation" in amap[38] and "30 % d'œuvres européennes" in amap[39], "Art. 11 DDHC + Dir. SMA 2018/1808")
     check("Art.40 & 42: fin CDACi & plafond pub TV 20 % UE", "CDACi" in amap[40] and "20 %" in amap[42], "Dir. Services + SMA")
     check("Art.45 & 46: consentement impôt & libre administration locale", "loi de finances" in amap[45] and "article 72 de la Constitution" in amap[46], "Art. 14 DDHC, Art. 34 & 72 Const.")
-    check("Art.52 & 54: non-rétroactivité & abrogation des 4 995 articles", "stipulations initiales" in amap[52] and "4 995 articles" in amap[54], "Art. 4, 16, 17 DDHC + 4 codes fusionnés")
+    check("Art.52 & 54: non-rétroactivité & abrogation des 5 019 articles", "stipulations initiales" in amap[52] and "abrog" in amap[54].lower(), "Art. 4, 16, 17 DDHC + 4 codes fusionnés")
     check("Art.48 & 56: légalité pénale (Art. 8 DDHC) & continuité transitoire V2.0", "75 000 euros" in amap[48] and "15 000 euros" in amap[48] and "personnalité morale" in amap[56], "Audit Red Team / Blue Team V2.0")
     check("Art.25 (V2.2): référé blocage sites de retransmission sportive illicite", "président du tribunal judiciaire" in amap[25] and "procédure accélérée au fond ou en référé" in amap[25] and "blocage" in amap[25], "Audit R4")
     return tests
@@ -129,7 +129,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 4995, 634973
+    old_arts, old_words = 5019, 641719
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

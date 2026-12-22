@@ -1,7 +1,7 @@
 # Code général des impôts et des procédures fiscales minimal (V3.2 — 63 articles)
 
-> **Avant (LEGI — 6 codes/textes fiscaux)** : `5,176` articles (`CGI 2 030 + Annexes I–IV 2 331 + LPF 815`) · `1,135,691` mots  
-> **Après (Code minimal)** : **`63` articles** (`-98.78 %`) · **`5,718` mots** (`-99.5 %`)  
+> **Avant (LEGI — 6 codes/textes fiscaux)** : `5,664` articles (`CGI 2 030 + Annexes I–IV 2 331 + LPF 815`) · `1,333,058` mots  
+> **Après (Code minimal)** : **`63` articles** (`-98.89 %`) · **`5,708` mots** (`-99.57 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **loi de finances / loi ordinaire** (Art. 2, 4, 8, 13, 14, 16, 17 DDHC ; Art. 34 & 72-2 Const.)
 
@@ -401,11 +401,11 @@ Les rescrits, agréments, déficits reportables et engagements pluriannuels vala
 
 - **Base** : Art. 4 & 16 DDHC
 
-### Article 59 — Abrogation intégrale du CGI, de ses 4 Annexes et du LPF (5 176 articles) *(`Codification`)*
+### Article 59 — Abrogation intégrale du CGI, de ses 4 Annexes et du LPF *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 5 176 articles du Code général des impôts (2 030 articles), de ses annexes I à IV (2 331 articles) et du Livre des procédures fiscales (815 articles), ainsi que toutes dispositions réglementaires contraires, sous réserve de l'article 63. Les faits, omissions et manquements fiscaux commis avant la date d'entrée en vigueur du présent code demeurent régis, pour leur constatation, leur liquidation et leur sanction, par les dispositions antérieurement applicables, sous réserve de l'application immédiate des dispositions répressives plus douces prévues aux articles 55 et 62.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles du Code général des impôts, de ses annexes I à IV et du Livre des procédures fiscales, ainsi que toutes dispositions réglementaires contraires, sous réserve de l'article 63. Les faits, omissions et manquements fiscaux commis avant la date d'entrée en vigueur du présent code demeurent régis, pour leur constatation, leur liquidation et leur sanction, par les dispositions antérieurement applicables, sous réserve de l'application immédiate des dispositions répressives plus douces prévues aux articles 55 et 62.
 
-- **Base** : Abrogation CGI (2 030) + Annexes I-IV (2 331) + LPF (815) = 5 176 articles
+- **Base** : Abrogation CGI (2 030) + Annexes I-IV (2 331) + LPF (815) = 5 664 articles
 
 ### Article 60 — Entrée en vigueur en loi de finances *(`Codification`)*
 

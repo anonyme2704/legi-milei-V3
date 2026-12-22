@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22 00:33:45",
+  "generated_at": "2026-12-22 01:58:46",
   "title": "Code général des impôts & procédures fiscales minimal (V3.2 — 63 articles)",
   "compiler_checks": {
     "status": "PASS",
     "articles_count": 63,
-    "words_count": 5718,
+    "words_count": 5708,
     "broken_internal_refs": [],
     "internal_edges_count": 19,
     "typos": [],
@@ -26,13 +26,13 @@
     }
   },
   "before_after": {
-    "old_articles": 5176,
+    "old_articles": 5664,
     "new_articles": 63,
-    "articles_reduction_pct": 98.78,
-    "old_words": 1135691,
-    "new_words": 5718,
-    "words_reduction_pct": 99.5,
-    "reading_time_old_hours": 86.0,
+    "articles_reduction_pct": 98.89,
+    "old_words": 1333058,
+    "new_words": 5708,
+    "words_reduction_pct": 99.57,
+    "reading_time_old_hours": 101.0,
     "reading_time_new_minutes": 26.0
   },
   "eu_conformity_matrix": [
@@ -408,7 +408,7 @@
     },
     {
       "id": "SP-CGI-12",
-      "titre": "Fusion et compression historique CGI + 4 Annexes + LPF (5 176 → 60 articles)",
+      "titre": "Fusion et compression historique CGI + 4 Annexes + LPF (5 664 → 60 articles)",
       "articles": [
         59
       ],
@@ -468,7 +468,7 @@
         48
       ],
       "risque": "Un délai de 30 jours pour le silence vaut accord impose une forte réactivité à la DGFiP sur les montages complexes.",
-      "option": "L'art. 48 réserve l'opposabilité aux seules demandes présentées de bonne foi et complètes ; l'allègement radical du code (60 articles au lieu de 5 176) divise par 10 la complexité d'instruction."
+      "option": "L'art. 48 réserve l'opposabilité aux seules demandes présentées de bonne foi et complètes ; l'allègement radical du code (60 articles au lieu de 5 664) divise par 10 la complexité d'instruction."
     }
   ],
   "executable_tests": [
@@ -528,7 +528,7 @@
       "detail": "Art. 2 & 16 DDHC"
     },
     {
-      "name": "Art.59: abrogation des 5 176 articles CGI + Annexes I-IV + LPF",
+      "name": "Art.59: abrogation des 5 664 articles CGI + Annexes I-IV + LPF",
       "passed": true,
       "detail": "6 codes/textes remplacés"
     },
@@ -1231,13 +1231,13 @@
     {
       "num": 59,
       "livre": "Livre V — Procédures fiscales, garanties du contribuable et transition",
-      "titre": "Abrogation intégrale du CGI, de ses 4 Annexes et du LPF (5 176 articles)",
+      "titre": "Abrogation intégrale du CGI, de ses 4 Annexes et du LPF",
       "nature": "Codification",
-      "base": "Abrogation CGI (2 030) + Annexes I-IV (2 331) + LPF (815) = 5 176 articles",
-      "texte": "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 5 176 articles du Code général des impôts (2 030 articles), de ses annexes I à IV (2 331 articles) et du Livre des procédures fiscales (815 articles), ainsi que toutes dispositions réglementaires contraires, sous réserve de l'article 63. Les faits, omissions et manquements fiscaux commis avant la date d'entrée en vigueur du présent code demeurent régis, pour leur constatation, leur liquidation et leur sanction, par les dispositions antérieurement applicables, sous réserve de l'application immédiate des dispositions répressives plus douces prévues aux articles 55 et 62.",
+      "base": "Abrogation CGI (2 030) + Annexes I-IV (2 331) + LPF (815) = 5 664 articles",
+      "texte": "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles du Code général des impôts, de ses annexes I à IV et du Livre des procédures fiscales, ainsi que toutes dispositions réglementaires contraires, sous réserve de l'article 63. Les faits, omissions et manquements fiscaux commis avant la date d'entrée en vigueur du présent code demeurent régis, pour leur constatation, leur liquidation et leur sanction, par les dispositions antérieurement applicables, sous réserve de l'application immédiate des dispositions répressives plus douces prévues aux articles 55 et 62.",
       "titre_section": "Livre V — Procédures fiscales, garanties du contribuable et transition",
       "sources_ue": [],
-      "surtranspositions_supprimees": "Abrogation CGI (2 030) + Annexes I-IV (2 331) + LPF (815) = 5 176 articles"
+      "surtranspositions_supprimees": "Abrogation CGI (2 030) + Annexes I-IV (2 331) + LPF (815) = 5 664 articles"
     },
     {
       "num": 60,

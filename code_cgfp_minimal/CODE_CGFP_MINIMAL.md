@@ -1,7 +1,7 @@
 # Code général de la fonction publique (CGFP) minimal (V2.1 — 51 articles)
 
-> **Avant (LEGI)** : `4,239` articles · `298,423` mots  
-> **Après (Code minimal)** : **`51` articles** (`-98.8 %`) · **`2,935` mots** (`-99.02 %`)  
+> **Avant (LEGI)** : `4,244` articles · `301,154` mots  
+> **Après (Code minimal)** : **`51` articles** (`-98.8 %`) · **`2,933` mots** (`-99.03 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`12/12` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 4, 6, 10, 11, 13, 14, 15, 16 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
@@ -303,11 +303,11 @@ Un décret en Conseil d'État organise dans un délai de douze mois la transform
 
 - **Base** : Transition sur 12 mois
 
-### Article 49 — Abrogation intégrale du Code général de la fonction publique antérieur (4 239 articles) *(`Codification`)*
+### Article 49 — Abrogation intégrale du Code général de la fonction publique antérieur *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 239 articles des parties législative et réglementaire du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires, sous réserve de l'article 51, du maintien du recours subrogatoire des personnes publiques contre les tiers responsables et sans préjudice des dispositions de nature organique.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires, sous réserve de l'article 51, du maintien du recours subrogatoire des personnes publiques contre les tiers responsables et sans préjudice des dispositions de nature organique.
 
-- **Base** : Abrogation des 4 239 articles du CGFP en vigueur
+- **Base** : Abrogation des 4 244 articles du CGFP en vigueur
 
 ### Article 50 — Entrée en vigueur et renvois inter-codes *(`Codification`)*
 

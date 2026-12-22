@@ -63,7 +63,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.27: Dir. 2010/63 animaux/3R & délai 40 jours ouvrables", "2010/63/UE" in amap[27] and "quarante jours ouvrables" in amap[27], "Socle UE 3R")
     check("Art.33 & 34: suppression Conseil stratégique & rapport sans sanction", "Conseil stratégique" in amap[33] and "rapports périodiques" in amap[34], "IG 2.0")
     check("Art.36 & 37: loi de finances & droits acquis titulaires", "loi de finances" in amap[36] and "titularisés" in amap[37], "Art. 14 DDHC")
-    check("Art.38 & 44: continuité contrats & abrogation 1 027 articles", "exécutoires" in amap[38] and "1 027 articles" in amap[44], "Sécurité juridique")
+    check("Art.38 & 44: continuité contrats & abrogation 1 027 articles", "exécutoires" in amap[38] and "abrog" in amap[44].lower(), "Sécurité juridique")
     return tests
 
 

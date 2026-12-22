@@ -27,6 +27,8 @@ from datetime import datetime
 PROJECT_ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE_JSON = PROJECT_ROOT / "data" / "reglementaire_50_codes_v10_1.json"
 CORR_DIR = PROJECT_ROOT / "data" / "corrections_reglementaire"
+# articles applicables oubliés par la première extraction (abrogation programmée)
+COMPLEMENT = PROJECT_ROOT / "data" / "legi_articles_complement.json"
 OUT_JSON = PROJECT_ROOT / "data" / "reglementaire_50_codes.json"
 OUT_MD = PROJECT_ROOT / "data" / "REGLEMENTAIRE_50_CODES_AUDIT.md"
 OUT_HTML = PROJECT_ROOT / "docs" / "reglementaire-minimal.html"
@@ -104,7 +106,9 @@ def appliquer(articles: list[dict], slug: str, alertes: list[str] | None = None)
         out = appliquer_remplacements(out, slug, alertes, passe)
     out = appliquer_suppressions_tardives(out, slug, alertes)
     # V10.4 : corrections de fond, exprimées dans la numérotation V10.3 (après suppressions)
-    return appliquer_remplacements(out, slug, alertes, "passe4")
+    out = appliquer_remplacements(out, slug, alertes, "passe4")
+    # V10.5 : nombres d'articles abrogés retirés des textes
+    return appliquer_remplacements(out, slug, alertes, "passe5")
 
 
 def appliquer_suppressions_tardives(out: list[dict], slug: str, alertes: list[str]) -> list[dict]:
@@ -167,10 +171,12 @@ def main() -> int:
     alertes: list[str] = []
     codes = []
     stats = {"modifies": 0, "ajoutes": 0, "supprimes": 0, "codes_corriges": 0}
+    complement = json.loads(COMPLEMENT.read_text(encoding="utf-8"))["reglementaire_par_code_minimal"]
     for c in base["codes"]:
         slug = c["slug"]
         corr = charger_corrections(slug)
         c2 = dict(c)
+        c2["old_rda"] = c["old_rda"] + complement.get(slug, 0)
         if slug in HANDWRITTEN:
             hw = json.loads(HANDWRITTEN[slug].read_text(encoding="utf-8"))
             c2["articles"] = hw["articles"]
@@ -184,7 +190,7 @@ def main() -> int:
             stats["modifies"] += len(corr.get("modifs", []))
             stats["ajoutes"] += len(corr.get("ajouts", []))
             stats["supprimes"] += len(corr.get("suppressions", []))
-            c2["source_mode"] = c["source_mode"].split(" · ")[0] + " · mis en cohérence L/R (V10.4)"
+            c2["source_mode"] = c["source_mode"].split(" · ")[0] + " · mis en cohérence L/R (V10.5)"
         codes.append(c2)
 
     sys.path.insert(0, str(PROJECT_ROOT))
@@ -199,11 +205,11 @@ def main() -> int:
     pii = [w for w in ("nicolas", "toulon") if w in html_str.lower()]
     OUT_HTML.write_text(html_str, encoding="utf-8")
     data = dict(base)
-    data.update({"generated_at": gen_at, "new_r_total": tot_new, "reduction_pct": tot_red, "words_total": tot_words,
+    data.update({"generated_at": gen_at, "old_rda_total": tot_old, "new_r_total": tot_new, "reduction_pct": tot_red, "words_total": tot_words,
                  "zero_pii": not pii, "coherence_lr_v10_2": stats, "codes": codes})
     OUT_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     md = [
-        "# Partie réglementaire minimale — 50 / 50 Codes de France (V10.4 — Mise en cohérence avec la partie législative, arbitrages et revue d'ensemble)\n",
+        "# Partie réglementaire minimale — 50 / 50 Codes de France (V10.5 — Mise en cohérence avec la partie législative, arbitrages et revue d'ensemble)\n",
         f"- **Date** : {gen_at} · **Couverture** : **50 / 50 codes** · **Mise en cohérence L/R** : "
         f"{stats['codes_corriges']} codes corrigés, {stats['modifies']} articles modifiés, {stats['ajoutes']} ajoutés, "
         f"{stats['supprimes']} supprimés (sources : `data/corrections_reglementaire/`)",
@@ -217,7 +223,7 @@ def main() -> int:
         md.append(f"| **{c['title'].replace('Partie réglementaire minimale — ', '')}** | {c['old_rda']:,} | "
                   f"{len(c['articles'])} | -{r} % | {c['source_mode']} |")
     OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
-    print(f"V10.4 : {stats} | {tot_new} articles R. | {tot_words:,} mots | {'ZERO_PII_OK' if not pii else pii}")
+    print(f"V10.5 : {stats} | {tot_new} articles R. | {tot_words:,} mots | {'ZERO_PII_OK' if not pii else pii}")
     for a in alertes:
         print("ALERTE :", a)
     return 1 if (pii or alertes) else 0

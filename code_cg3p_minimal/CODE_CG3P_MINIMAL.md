@@ -1,6 +1,6 @@
 # CG3P minimal (V3.0 — 46 articles)
 
-- **Remplace** : 1,127 articles (107,423 mots) → **46 articles (2,335 mots)** (`-95.92 %`).
+- **Remplace** : 1,132 articles (109,309 mots) → **46 articles (2,333 mots)** (`-95.94 %`).
 
 ## Livre I — Inventaire open data, domaine public recentré et cession des biens vacants
 
@@ -225,10 +225,10 @@ Les concessions de travaux ou services relèvent du Code de la commande publique
 
 Tous les trois ans, un rapport public open data mesure le montant cumulé des cessions affectées au désendettement et le nombre de logements créés sur d'anciennes friches publiques.
 
-### Article 44 — Abrogation intégrale des 1 127 articles du CG3P antérieur
-*Souplesse libérale · Simplification radicale : 1 127 articles (107 423 mots) -> 46 articles*
+### Article 44 — Abrogation intégrale des articles du CG3P antérieur
+*Souplesse libérale · Simplification radicale : 1 132 articles (109 309 mots) -> 46 articles*
 
-Les 1 127 articles du Code général de la propriété des personnes publiques antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
+Les articles du Code général de la propriété des personnes publiques antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*

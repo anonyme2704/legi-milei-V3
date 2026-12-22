@@ -1,11 +1,11 @@
 {
   "source_archive": "Freemium_legi_global_20261108-140000.tar.gz",
-  "total_articles_vigueur": 11479,
-  "total_words": 1048342,
+  "total_articles_vigueur": 11594,
+  "total_words": 1064774,
   "by_prefix": {
-    "L": 4393,
-    "D": 1528,
-    "R": 5536,
+    "L": 4426,
+    "D": 1552,
+    "R": 5594,
     "AUTRE": 22
   },
   "total_ig2_restrictions": 1129,
@@ -25,96 +25,96 @@
     {
       "partie": "1",
       "label": "Partie 1 : Les relations individuelles de travail",
-      "articles": 1680,
-      "words": 138854,
+      "articles": 1707,
+      "words": 142531,
       "must": 122,
       "must_not": 22,
       "prior_auth": 82,
-      "L": 906,
+      "L": 913,
       "R": 530,
-      "D": 244
+      "D": 264
     },
     {
       "partie": "2",
       "label": "Partie 2 : Les relations collectives de travail",
-      "articles": 1689,
-      "words": 151312,
+      "articles": 1692,
+      "words": 151949,
       "must": 111,
       "must_not": 11,
       "prior_auth": 2,
-      "L": 987,
+      "L": 988,
       "R": 559,
-      "D": 143
+      "D": 145
     },
     {
       "partie": "3",
       "label": "Partie 3 : Durée du travail, salaire, intéressement, participation et épargne salariale",
-      "articles": 1328,
-      "words": 108532,
+      "articles": 1332,
+      "words": 110046,
       "must": 67,
       "must_not": 13,
       "prior_auth": 7,
-      "L": 702,
-      "R": 367,
+      "L": 705,
+      "R": 368,
       "D": 259
     },
     {
       "partie": "4",
       "label": "Partie 4 : Santé et sécurité au travail",
-      "articles": 2578,
-      "words": 208945,
+      "articles": 2630,
+      "words": 212994,
       "must": 182,
       "must_not": 102,
       "prior_auth": 21,
       "L": 339,
-      "R": 2044,
-      "D": 195
+      "R": 2095,
+      "D": 196
     },
     {
       "partie": "5",
       "label": "Partie 5 : L'emploi",
-      "articles": 1594,
-      "words": 157377,
+      "articles": 1602,
+      "words": 158771,
       "must": 77,
       "must_not": 23,
       "prior_auth": 2,
-      "L": 473,
-      "R": 822,
+      "L": 479,
+      "R": 824,
       "D": 299
     },
     {
       "partie": "6",
       "label": "Partie 6 : La formation professionnelle tout au long de la vie",
-      "articles": 1410,
-      "words": 150469,
+      "articles": 1419,
+      "words": 154068,
       "must": 77,
       "must_not": 15,
       "prior_auth": 4,
-      "L": 507,
-      "R": 648,
-      "D": 255
+      "L": 511,
+      "R": 652,
+      "D": 256
     },
     {
       "partie": "7",
       "label": "Partie 7 : Dispositions particulières à certaines professions et activités",
-      "articles": 799,
-      "words": 62482,
+      "articles": 802,
+      "words": 62734,
       "must": 59,
       "must_not": 10,
       "prior_auth": 43,
-      "L": 320,
+      "L": 323,
       "R": 396,
       "D": 83
     },
     {
       "partie": "8",
       "label": "Partie 8 : Contrôle de l'application de la législation du travail",
-      "articles": 377,
-      "words": 35425,
+      "articles": 386,
+      "words": 36735,
       "must": 27,
       "must_not": 9,
       "prior_auth": 9,
-      "L": 158,
+      "L": 167,
       "R": 170,
       "D": 49
     },
@@ -729,5 +729,6 @@
       "articles": 29,
       "words": 2472
     }
-  ]
+  ],
+  "complement": "115 articles applicables ajoutés le 22/12/2026 (abrogation programmée), voir data/legi_articles_complement.json"
 }

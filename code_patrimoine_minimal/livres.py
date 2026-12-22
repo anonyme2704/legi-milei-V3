@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code du patrimoine minimal (V2.0 — 52 articles, 5 Livres).
-Remplace les 1 634 articles (178 752 mots) du Code du patrimoine en vigueur.
+Remplace les 1 637 articles (178 965 mots) du Code du patrimoine en vigueur.
 100 % compatible avec le socle UE (Dir. 2014/60/UE, Règl. 116/2009, Règl. 2019/880)
 et 100 % adoptable par simple loi ordinaire (Art. 2, 14, 16, 17 DDHC ; Art. 34 & 72 Const.).
 """
@@ -109,7 +109,7 @@ ARTICLES: list[dict] = [
         "le juge peut ordonner la remise en état."
     )},
     {"num": 48, "livre": "Livre V — Budget, sécurité juridique et abrogation", "titre": "Évaluation triennale publique", "nature": "Souplesse libérale", "base": "Mesure des délais et des monuments sauvés", "texte": "Tous les trois ans, un rapport public open data mesure la réduction des délais de permis de construire, le coût de l'archéologie préventive et le nombre de monuments historiques restaurés."},
-    {"num": 49, "livre": "Livre V — Budget, sécurité juridique et abrogation", "titre": "Abrogation intégrale des 1 634 articles du Code du patrimoine antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 634 articles (178 752 mots) -> 52 articles", "texte": "Les 1 634 articles du Code du patrimoine antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-deux articles du présent code."},
+    {"num": 49, "livre": "Livre V — Budget, sécurité juridique et abrogation", "titre": "Abrogation intégrale des articles du Code du patrimoine antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 637 articles (178 965 mots) -> 52 articles", "texte": "Les articles du Code du patrimoine antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-deux articles du présent code."},
     {"num": 50, "livre": "Livre V — Budget, sécurité juridique et abrogation", "titre": "Entrée en vigueur", "nature": "Souplesse libérale", "base": "Application rapide sous 6 mois", "texte": "Le présent code entre en vigueur six mois après sa promulgation."},
     {"num": 51, "livre": "Livre V — Budget, sécurité juridique et abrogation", "titre": "Coordination inter-codes", "nature": "Constitution", "base": "Sécurité juridique ; Cohérence C. urb., C. env., CCH, CGI, C. pén., CG3P", "texte": (
         "Les renvois que font le code de l'urbanisme, le code de l'environnement, le code de la construction et de l'habitation, le code général des impôts, le code pénal et le code général de la propriété des personnes publiques à des dispositions abrogées par l'article 49 s'entendent comme faits aux dispositions correspondantes du présent code. "

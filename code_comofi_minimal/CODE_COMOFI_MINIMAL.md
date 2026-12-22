@@ -1,7 +1,7 @@
 # Code monétaire et financier (COMOFI) minimal (V2.2 — 62 articles)
 
-> **Avant (LEGI)** : `5,171` articles · `909,380` mots  
-> **Après (Code minimal)** : **`62` articles** (`-98.8 %`) · **`3,382` mots** (`-99.63 %`)  
+> **Avant (LEGI)** : `5,315` articles · `980,314` mots  
+> **Après (Code minimal)** : **`62` articles** (`-98.83 %`) · **`3,382` mots** (`-99.66 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 

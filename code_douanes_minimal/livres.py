@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code des douanes minimal (V2.2 — 47 articles, 4 Livres).
-Remplace les 1 354 articles (111 742 mots) du Code des douanes en vigueur (héritage 1948, 99,1 % sanctionnateur).
+Remplace les 1 428 articles (126 615 mots) du Code des douanes en vigueur (héritage 1948, 99,1 % sanctionnateur).
 100 % compatible avec le socle UE (Règl. 952/2013 CDU, Règl. 2018/1672 Argent liquide,
 Règl. 608/2013 Contrefaçon PI) et 100 % adoptable par simple loi ordinaire
 (Art. 8, 9, 14, 16, 17 DDHC ; Art. 34 & 66 Const. ; CC 2022-1010 QPC).
@@ -88,7 +88,7 @@ ARTICLES: list[dict] = [
     {"num": 41, "livre": "Livre IV — Budget, gouvernance et abrogation", "titre": "Open data trimestriel des temps de dédouanement et saisies", "nature": "Souplesse libérale", "base": "Pilotage de la compétitivité portuaire et de l'efficacité régalienne", "texte": "L'administration publie chaque trimestre en open data les délais moyens de dédouanement par port et aéroport ainsi que le bilan des saisies de stupéfiants, armes et contrefaçons."},
     {"num": 42, "livre": "Livre IV — Budget, gouvernance et abrogation", "titre": "Évaluation triennale de la compétitivité logistique", "nature": "Souplesse libérale", "base": "Comparaison avec les grands ports européens", "texte": "Tous les trois ans, une évaluation indépendante compare la fluidité douanière des ports et aéroports français à celle de leurs principaux concurrents européens."},
     {"num": 43, "livre": "Livre IV — Budget, gouvernance et abrogation", "titre": "Cohérence avec le Code général des impôts", "nature": "Constitution", "base": "Sécurité juridique", "texte": "Les règles relatives à la TVA relèvent du Code général des impôts minimal et celles relatives aux accises du Code des impositions sur les biens et services minimal."},
-    {"num": 44, "livre": "Livre IV — Budget, gouvernance et abrogation", "titre": "Abrogation intégrale des 1 354 articles du Code des douanes antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 354 articles (111 742 mots) -> 47 articles", "texte": "Sous réserve de l'article 47, les dispositions législatives du code des douanes antérieurement en vigueur sont abrogées."},
+    {"num": 44, "livre": "Livre IV — Budget, gouvernance et abrogation", "titre": "Abrogation intégrale des articles du Code des douanes antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 428 articles (126 615 mots) -> 47 articles", "texte": "Sous réserve de l'article 47, les dispositions législatives du code des douanes antérieurement en vigueur sont abrogées."},
     {"num": 45, "livre": "Livre IV — Budget, gouvernance et abrogation", "titre": "Entrée en vigueur", "nature": "Souplesse libérale", "base": "Application sous 18 mois", "texte": "Le présent code entre en vigueur le premier jour du dix-huitième mois suivant sa promulgation."},
     {"num": 46, "livre": "Livre IV — Budget, gouvernance et abrogation", "titre": "Délits douaniers, peines et confiscation", "nature": "Constitution", "base": "Art. 8 DDHC ; Art. 34 Const. ; Légalité des délits et des peines", "texte": (
         "I. "

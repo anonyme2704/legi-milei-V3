@@ -1,6 +1,6 @@
 # Code forestier minimal (V2.1 — 46 articles)
 
-- **Remplace** : 1,367 articles (129,117 mots) → **46 articles (1,996 mots)** (`-96.63 %`).
+- **Remplace** : 1,379 articles (130,813 mots) → **46 articles (1,996 mots)** (`-96.66 %`).
 
 ## Livre I — Propriété forestière libérée et gestion sylvicole
 
@@ -226,7 +226,7 @@ Le présent code s'applique sans préjudice du code rural et de la pêche mariti
 Les communes disposent librement des recettes tirées de la gestion de leurs forêts.
 
 ### Article 44 — Abrogation du Code forestier antérieur et dispositions maintenues
-*Souplesse libérale · Simplification radicale : 1 367 articles (129 117 mots) -> 46 articles*
+*Souplesse libérale · Simplification radicale : 1 379 articles (130 813 mots) -> 46 articles*
 
 I. Les articles législatifs et réglementaires du code forestier antérieur sont abrogés, à l'exception : des articles L. 221-1 à L. 221-8 (Office national des forêts) ; des articles L. 321-1 à L. 321-12 (Centre national de la propriété forestière), sous réserve de l'article 17 ; des articles L. 341-5 à L. 341-7 (motifs de refus, mesures compensatoires et conditions de l'autorisation de défrichement), ainsi que des dispositions réglementaires prises pour l'application de ces articles, jusqu'à leur remplacement. II. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de la forêt publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
 

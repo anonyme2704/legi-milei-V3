@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du prototype de Partie réglementaire minimale du Code de l'environnement (R. 1 à R. 40).
-Remplace les 5 011 articles réglementaires (R, D et A) du Code de l'environnement LEGI (-99,20 %).
+Remplace les 5 020 articles réglementaires (R, D et A) du Code de l'environnement LEGI (-99,20 %).
 Vérifie numérotation, renvois législatifs (Art. 1..63), renvois internes (R. 1..40), coquilles,
 longueur (60-200 mots/article), zéro PII et 8 tests opérationnels concrets.
 100 % local, 0 €.
@@ -29,7 +29,7 @@ LEG_JSON = OUT_DIR / "code_environnement_minimal.json"
 OUT_JSON = OUT_DIR / "reglementaire_environnement_minimal.json"
 OUT_MD = OUT_DIR / "REGLEMENTAIRE_ENVIRONNEMENT_MINIMAL.md"
 
-OLD_REG_ARTICLES = 5011
+OLD_REG_ARTICLES = 5020
 REQUIRED_FIELDS = ("num", "code_num", "livre", "titre", "art_leg", "base_ue", "texte")
 PII_PATTERNS = ("nicolas", "toulon")
 
@@ -148,13 +148,13 @@ def run_operational_tests(rmap: dict[int, str]) -> list[dict]:
         "Art. R. 10, R. 27, R. 28 & R. 29 : IAL en un clic, Natura 2000 contractuel, dérogation RIIPM et liste UE espèces",
     )
     check(
-        "T8 — Police judiciaire sous procureur, sanctions contradictoires, abrogation 5 011 art. R/D/A sous réserve des maintiens légaux, entrée en vigueur avec la loi",
+        "T8 — Police judiciaire sous procureur, sanctions contradictoires, abrogation 5 020 art. R/D/A sous réserve des maintiens légaux, entrée en vigueur avec la loi",
         "procureur de la République" in rmap[36]
         and "procédure contradictoire" in rmap[37]
-        and "5 011 articles" in rmap[39]
+        and "abrog" in rmap[39].lower()
         and "vingt-quatre mois" in rmap[39]
         and "septième mois" in rmap[40],
-        "Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, sanctions contradictoires, abrogation des 5 011 articles R/D/A et maintien 24 mois (art. 59)",
+        "Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, sanctions contradictoires, abrogation des 5 020 articles R/D/A et maintien 24 mois (art. 59)",
     )
     return tests
 

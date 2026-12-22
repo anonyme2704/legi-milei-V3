@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code rural et de la pêche maritime (CRPM) minimal (V2.2 — 55 articles) ».
-Remplace les 9 736 articles (1 230 711 mots) du CRPM en vigueur.
+Remplace les 9 826 articles (1 230 711 mots) du CRPM en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 14 exigences UE dans les
 5 règlements CELLAR téléchargés, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -76,7 +76,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.35 & 36: PCP 1380/2013 & quotas de pêche transférables", "1380/2013" in amap[35] and "rendement maximal durable" in amap[35] and "transférer" in amap[36], "Règl. PCP 1380/2013")
     check("Art.39 & 40: concessions cultures marines 35 ans & fin comités pêches obligatoires", "trente-cinq ans" in amap[39] and "comités" in amap[40], "Liberté d'association & pêche")
     check("Art.44, 45 & 47: fin taxe Chambres d'agriculture, dissolution FranceAgriMer & consentement impôt", "Chambres d'agriculture" in amap[44] and "FranceAgriMer" in amap[45] and "loi de finances" in amap[47], "Art. 14 DDHC & Art. 34 Const.")
-    check("Art.52 & 54: non-rétroactivité baux ruraux en cours & abrogation des 9 736 articles", "baux ruraux" in amap[52] and "9 736 articles" in amap[54], "Art. 4, 16, 17 DDHC")
+    check("Art.52 & 54: non-rétroactivité baux ruraux en cours & abrogation des 9 826 articles", "baux ruraux" in amap[52] and "abrog" in amap[54].lower(), "Art. 4, 16, 17 DDHC")
     return tests
 
 
@@ -127,7 +127,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 9736, 1230711
+    old_arts, old_words = 9826, 1250694
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

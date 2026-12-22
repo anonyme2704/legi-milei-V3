@@ -159,7 +159,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-EDU-12",
-        "titre": "Compression historique du Code de l'éducation (5 017 → 55 articles)",
+        "titre": "Compression historique du Code de l'éducation (5 055 → 55 articles)",
         "articles": [54],
         "impact": "Réduction de -98,90 % du volume normatif (-641 000+ mots supprimés).",
     },

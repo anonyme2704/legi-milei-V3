@@ -1,7 +1,7 @@
 # Code de la propriété intellectuelle (CPI) minimal (V2.1 — 57 articles)
 
-> **Avant (LEGI)** : `1,891` articles · `229,820` mots  
-> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`5,796` mots** (`-97.48 %`)  
+> **Avant (LEGI)** : `1,896` articles · `231,151` mots  
+> **Après (Code minimal)** : **`57` articles** (`-96.99 %`) · **`5,794` mots** (`-97.49 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 11, 14, 16, 17 DDHC ; Art. 34 Const.)
 
@@ -335,9 +335,9 @@ Les brevets, marques, dessins et modèles, droits d'auteur et contrats de cessio
 
 ### Article 54 — Abrogation du Code de la propriété intellectuelle antérieur *(`Codification`)*
 
-Sont abrogés, à la date d'entrée en vigueur du présent code et sous réserve de l'article 57, l'ensemble des 1 891 articles des parties législative et réglementaire du Code de la propriété intellectuelle en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+Sont abrogés, à la date d'entrée en vigueur du présent code et sous réserve de l'article 57, l'ensemble des articles des parties législative et réglementaire du Code de la propriété intellectuelle en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes.
 
-- **Base** : Abrogation des 1 891 articles du CPI en vigueur
+- **Base** : Abrogation des 1 896 articles du CPI en vigueur
 
 ### Article 55 — Entrée en vigueur et décrets d'application *(`Codification`)*
 

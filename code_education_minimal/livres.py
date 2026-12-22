@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code de l'éducation minimal (V2.1 — 56 articles, 5 Livres).
-Remplace les 5 017 articles (643 566 mots) du Code de l'éducation en vigueur.
+Remplace les 5 055 articles (684 291 mots) du Code de l'éducation en vigueur.
 100 % compatible avec le socle UE (Règl. 2021/817 Erasmus+, Dir. 2016/801 Étudiants/Chercheurs,
 Dir. 2005/36 Qualifications) et 100 % adoptable par simple loi ordinaire
 (Alinéa 13 Préambule 1946 ; PFRLR liberté d'enseignement CC 77-87 DC ; PFRLR enseignants-chercheurs CC 83-165 DC ;
@@ -689,9 +689,9 @@ ARTICLES: list[dict] = [
     {
         "num": 54,
         "livre": "Livre V — Fin des rectorats prescriptifs, transparence et transition",
-        "titre": "Abrogation intégrale du Code de l'éducation antérieur (5 017 articles)",
+        "titre": "Abrogation intégrale du Code de l'éducation antérieur",
         "nature": "Codification",
-        "base": "Abrogation des 5 017 articles du Code de l'éducation en vigueur",
+        "base": "Abrogation des 5 055 articles du Code de l'éducation en vigueur",
         "texte": (
             (
                 (

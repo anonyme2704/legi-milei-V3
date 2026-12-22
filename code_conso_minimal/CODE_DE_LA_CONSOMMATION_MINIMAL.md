@@ -1,7 +1,7 @@
 # Code de la consommation minimal (V3.2 — 78 articles)
 
-> **Avant (LEGI en vigueur)** : `1 928` articles · `210 806` mots (~`16,0` heures de lecture)  
-> **Après** : **`78` articles** (`-95,95 %`) · **`9 939` mots** (`-95,29 %`, ~`45` minutes de lecture)  
+> **Avant (LEGI en vigueur)** : `2 092` articles · `242 738` mots (~`18,4` heures de lecture)  
+> **Après** : **`78` articles** (`-96,27 %`) · **`9 939` mots** (`-95,91 %`, ~`45` minutes de lecture)  
 > **Conformité UE** : **`194/194` exigences** (dont `189` ancrées mot pour mot dans le texte officiel de `26` actes de l'Union) · `26` facultés de souplesse exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `20/20` tests exécutables · statut **PASS**
 
@@ -752,7 +752,7 @@ Les associations de consommateurs se constituent librement. Sont entités qualif
 2. Le présent code entre en vigueur six mois après sa publication ; les contrats en cours restent soumis à la loi sous l'empire de laquelle ils ont été conclus, sauf pour les dispositions d'ordre public d'origine européenne.
 
 - **Constitution / jurisprudence** : Principe de sécurité juridique
-- **Remplace** : Ensemble du code (1 928 articles en vigueur)
+- **Remplace** : Ensemble du code (2 092 articles en vigueur)
 - **Allègement** : Clause de sauvegarde : aucune transposition ne peut disparaître par l'effet de l'abrogation.
 
 #### Article 78 — Dispositions transitoires et application outre-mer *(`ORDRE_PUBLIC_MINIMAL`)*

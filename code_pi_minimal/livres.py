@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code de la propriété intellectuelle (CPI) minimal (V2.1 — 57 articles, 5 Livres).
-Remplace les 1 891 articles (229 820 mots) du CPI en vigueur.
+Remplace les 1 896 articles (231 151 mots) du CPI en vigueur.
 100 % compatible avec le socle UE (2001/29 InfoSoc, 2019/790 DSM, 2009/24 Logiciels,
 2015/2436 Marques, 2024/2823 Dessins & modèles, 2004/48 Respect des droits)
 et 100 % adoptable par simple loi ordinaire (Art. 2, 4, 11, 14, 16, 17 DDHC ; Art. 34 Const.).
@@ -738,10 +738,10 @@ ARTICLES: list[dict] = [
         "livre": "Livre V — Respect des droits, gouvernance et dispositions transitoires",
         "titre": "Abrogation du Code de la propriété intellectuelle antérieur",
         "nature": "Codification",
-        "base": "Abrogation des 1 891 articles du CPI en vigueur",
+        "base": "Abrogation des 1 896 articles du CPI en vigueur",
         "texte": (
             (
-                "Sont abrogés, à la date d'entrée en vigueur du présent code et sous réserve de l'article 57, l'ensemble des 1 891 articles des parties législative et réglementaire du Code de la propriété intellectuelle en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes."
+                "Sont abrogés, à la date d'entrée en vigueur du présent code et sous réserve de l'article 57, l'ensemble des articles des parties législative et réglementaire du Code de la propriété intellectuelle en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes."
             )
         ),
     },

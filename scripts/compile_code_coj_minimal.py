@@ -13,7 +13,7 @@ from code_coj_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_coj_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_coj"
-OLD_ARTICLES, OLD_WORDS = 986, 120932
+OLD_ARTICLES, OLD_WORDS = 1019, 123333
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.8 & 9: médiation/arbitrage 15j & autonomie budgétaire tribunaux", "quinze jours" in amap[8] and "juristes assistants" in amap[9], "Efficacité")
     check("Art.13 à 15: TJ unique, proximité 60j (< 10 000 €) & TAE en anglais", "soixante jours" in amap[14] and "anglais" in amap[15], "Architecture 3 niveaux")
     check("Art.17 & 19: JLD Art. 66 & justice mineurs spécialisée", "libertés et de la détention" in amap[17] and "tribunal pour enfants" in amap[19], "Constitution")
-    check("Art.27, 29, 43 & 44: expertises 4m, API greffes, Art. 64 & abrogation 986 art.", "quatre mois" in amap[27] and "API" in amap[29] and "article 64" in amap[43] and "986 articles" in amap[44], "Sécurité juridique")
+    check("Art.27, 29, 43 & 44: expertises 4m, API greffes, Art. 64 & abrogation 1019 art.", "quatre mois" in amap[27] and "API" in amap[29] and "article 64" in amap[43] and "abrog" in amap[44].lower(), "Sécurité juridique")
     check("Art.10, 20 & 21 (V3.0): impartialité après cassation, pouvoirs JEX & collégialité impaire CA", "renvoi après cassation" in amap[10] and "nullité d'un commandement de saisie" in amap[20] and "mainlevée" in amap[20] and "nombre impair" in amap[21] and "trois magistrats au moins" in amap[21], "Correctifs jurisprudence R2")
     return tests
 

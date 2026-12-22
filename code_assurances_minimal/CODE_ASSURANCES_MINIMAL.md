@@ -1,7 +1,7 @@
 # Code des assurances minimal (V2.1 — 52 articles)
 
-> **Avant (LEGI)** : `2,370` articles · `419,431` mots · `815` contraintes privées (`77,9 %`)  
-> **Après (Code minimal)** : **`52` articles** (`-97.81 %`) · **`3,643` mots** (`-99.13 %`)  
+> **Avant (LEGI)** : `2,389` articles · `423,464` mots · `815` contraintes privées (`77,9 %`)  
+> **Après (Code minimal)** : **`52` articles** (`-97.82 %`) · **`3,643` mots** (`-99.14 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `8` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté du contrat d'assurance
@@ -370,7 +370,7 @@ Aucune disposition transposant un acte de l'Union européenne non reprise au pr�
 1. À l'entrée en vigueur du présent code, l'ancien code des assurances est abrogé, sous réserve des articles 45, 49 et 51.
 2. Le présent code entre en vigueur douze mois après sa promulgation.
 
-- **Surtranspositions supprimées** : Abrogation intégrale de 2 370 articles au profit d'un code unifié de 52 articles.
+- **Surtranspositions supprimées** : Abrogation intégrale de 2 389 articles au profit d'un code unifié de 52 articles.
 
 #### Article 51 — Continuité inter-codes et organismes *(`ORDRE_PUBLIC_MINIMAL`)*
 

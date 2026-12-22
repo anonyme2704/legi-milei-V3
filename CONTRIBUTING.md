@@ -1,6 +1,6 @@
 # Contribuer aux 50 Codes minimaux français
 
-Merci de votre intérêt ! Les **50 codes minimaux** de ce dépôt adoptent volontairement une **approche très minimaliste** (159 121 ➔ 4 146 articles, loi et règlement, `-97,4 %`) afin de poser un socle lisible, cohérent et conforme au droit de l'UE et à la Constitution.
+Merci de votre intérêt ! Les **50 codes minimaux** de ce dépôt adoptent volontairement une **approche très minimaliste** (164 435 ➔ 4 146 articles, loi et règlement, `-97,5 %`) afin de poser un socle lisible, cohérent et conforme au droit de l'UE et à la Constitution.
 
 Parce qu'un droit opérationnel doit résister à l'épreuve du terrain, **vos retours critiques, ajouts d'articles manquants et corrections juridiques sont vivement encouragés**.
 

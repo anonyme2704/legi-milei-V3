@@ -1,12 +1,12 @@
 # Partie réglementaire minimale du Code de l'urbanisme et de la construction (R. 1 à R. 40)
 
-> Généré le 2026-12-22 00:36:26 — Statut compilateur : **PASS**
+> Généré le 2026-12-22 01:57:30 — Statut compilateur : **PASS**
 
 ## Synthèse chiffrée — Réponse au risque de rebureaucratisation
 
 | Indicateur | Anciens Codes (Urbanisme + CCH LEGI R/D/A) | Partie réglementaire minimale | Variation |
 | --- | ---: | ---: | ---: |
-| Nombre d'articles réglementaires | 4 064 | 40 | **-99.02 %** |
+| Nombre d'articles réglementaires | 4 108 | 40 | **-99.03 %** |
 | Volume rédactionnel (partie R minimale) | — | 4 294 mots (moy. 107.3 mots/art.) | Lecture ~19.5 min |
 | Cohérence renvois législatifs (`Art. 1..62`) | — | 104 renvois vérifiés | **0 cassé** |
 | Cohérence renvois internes (`R. 1..40`) | — | 21 renvois vérifiés | **0 cassé** |
@@ -21,7 +21,7 @@
 - [x] **T5 — Produits de construction marquage CE (RPC), incendie/sismique/accessibilité par objectifs de résultat** — Art. R. 19, R. 21 & R. 22 : renvoi direct RPC marquage CE, équivalence de solution incendie/sismique/accessibilité
 - [x] **T6 — Performance énergétique strict plancher EPBD 2024/1275 sans RE2020 et DPE sans interdiction de louer** — Art. R. 23 & R. 25 : calendrier strict EPBD 2028/2030, abrogation surtransposition RE2020 et DPE informatif
 - [x] **T7 — Garantie décennale, VEFA simplifiée, bail libre sans encadrement et AG copropriété numérique** — Art. R. 27, R. 28, R. 29 & R. 32 : décennale sans DO particuliers, VEFA souple, bail libre et AG numérique
-- [x] **T8 — Contentieux purgé (2 mois/6 mois/abusif), visite JLD, astreinte contradictoire et abrogation 4 064 art.** — Art. R. 35 à R. 40 : cristallisation 2 mois, jugement 6 mois, amende abusif, JLD, astreinte et abrogation 4 064 art. R/D/A
+- [x] **T8 — Contentieux purgé (2 mois/6 mois/abusif), visite JLD, astreinte contradictoire et abrogation 4 108 art.** — Art. R. 35 à R. 40 : cristallisation 2 mois, jugement 6 mois, amende abusif, JLD, astreinte et abrogation 4 108 art. R/D/A
 
 ## Livre I — Dispositions générales et verrou anti-rebureaucratisation
 

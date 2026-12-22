@@ -1,7 +1,7 @@
 # Code de la commande publique minimal (V2.1 — 56 articles)
 
-> **Avant (LEGI)** : `1,790` articles · `148,890` mots  
-> **Après (Code minimal)** : **`56` articles** (`-96.87 %`) · **`4,737` mots** (`-96.82 %`)  
+> **Avant (LEGI)** : `1,811` articles · `162,723` mots  
+> **Après (Code minimal)** : **`56` articles** (`-96.91 %`) · **`4,735` mots** (`-97.09 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `10` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 6, 14, 16 DDHC ; CC 2003-473 DC & 2020-807 DC ; Art. 34 & 72 Const.)
 
@@ -335,9 +335,9 @@ Conformément à l'article 14 de la Déclaration des droits de l'homme et du cit
 
 ### Article 54 — Abrogation du Code de la commande publique antérieur *(`Codification`)*
 
-Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 1 790 articles des parties législative et réglementaire du Code de la commande publique issu de l'ordonnance n° 2018-1074 et du décret n° 2018-1075, ainsi que toutes les dispositions réglementaires contraires ou redondantes.
+Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code de la commande publique issu de l'ordonnance n° 2018-1074 et du décret n° 2018-1075, ainsi que toutes les dispositions réglementaires contraires ou redondantes.
 
-- **Base** : Abrogation des 1 790 articles du CCP (ord. 2018-1074 & décret 2018-1075)
+- **Base** : Abrogation des 1 811 articles du CCP (ord. 2018-1074 & décret 2018-1075)
 
 ### Article 55 — Entrée en vigueur et décrets d'application *(`Codification`)*
 

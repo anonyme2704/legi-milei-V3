@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code général des collectivités territoriales (CGCT) minimal (V3.3 — 57 articles, 5 Livres).
-Remplace les 6 547 articles (849 996 mots) du CGCT en vigueur.
+Remplace les 6 598 articles (863 317 mots) du CGCT en vigueur.
 100 % compatible avec le socle UE (2011/85 Cadres budgétaires, 2019/1024 Open Data, 94/80 Vote municipal UE)
 et 100 % adoptable par simple loi ordinaire sans révision constitutionnelle
 (Art. 72, 72-1, 72-2, 73, 88-3 Const. ; Art. 4, 14, 15, 16, 17 DDHC).
@@ -686,12 +686,12 @@ ARTICLES: list[dict] = [
     {
         "num": 54,
         "livre": "Livre V — Outre-mer, statuts particuliers et transition",
-        "titre": "Abrogation intégrale du Code général des collectivités territoriales antérieur (6 547 articles)",
+        "titre": "Abrogation intégrale du Code général des collectivités territoriales antérieur",
         "nature": "Codification",
-        "base": "Abrogation des 6 547 articles du CGCT en vigueur",
+        "base": "Abrogation des 6 598 articles du CGCT en vigueur",
         "texte": (
             (
-                "Les 6 547 articles du code général des collectivités territoriales antérieur sont abrogés, à l'exception des dispositions maintenues par l'article 57 et des dispositions de nature organique, qui demeurent en vigueur jusqu'à leur modification par la loi organique."
+                "Les articles du code général des collectivités territoriales antérieur sont abrogés, à l'exception des dispositions maintenues par l'article 57 et des dispositions de nature organique, qui demeurent en vigueur jusqu'à leur modification par la loi organique."
             )
         ),
     },

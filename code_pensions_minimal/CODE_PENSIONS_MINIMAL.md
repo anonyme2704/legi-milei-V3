@@ -1,6 +1,6 @@
 # Code unique des pensions publiques, militaires & marins minimal (V2.0 — 46 articles)
 
-- **Remplace 3 codes LEGI** : 1,472 articles (199,069 mots) → **46 articles (2,231 mots)** (`-96.88 %`).
+- **Remplace 3 codes LEGI** : 1,476 articles (199,428 mots) → **46 articles (2,223 mots)** (`-96.88 %`).
 
 ## Livre I — Égalité devant la retraite, convergence universelle et droits acquis
 
@@ -225,10 +225,10 @@ Tous les trois ans, la Cour des comptes publie en open data l'évaluation de la 
 
 Les règles statutaires des militaires relèvent du Code de la défense minimal et celles des agents civils du CGFP minimal.
 
-### Article 44 — Abrogation intégrale des 1 472 articles des trois codes de pensions antérieurs
-*Souplesse libérale · Fusion de 3 codes LEGI : 1 180 + 261 + 31 = 1 472 articles (199 069 mots) -> 46 articles*
+### Article 44 — Abrogation intégrale des articles des trois codes de pensions antérieurs
+*Souplesse libérale · Fusion de 3 codes LEGI : 1 180 + 261 + 31 = 1 476 articles (199 428 mots) -> 46 articles*
 
-Les 1 180 articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les 261 articles du Code des pensions civiles et militaires de retraite et les 31 articles du Code des pensions de retraite des marins (soit 1 472 articles) sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
+Les articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les articles du Code des pensions civiles et militaires de retraite et les articles du Code des pensions de retraite des marins sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Convergence au 1er janvier de la deuxième année suivant la promulgation*

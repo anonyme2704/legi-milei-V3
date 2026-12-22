@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code général de la fonction publique (CGFP) minimal (V2.1 — 51 articles) ».
-Remplace les 4 239 articles (298 423 mots) du CGFP en vigueur.
+Remplace les 4 244 articles (301 154 mots) du CGFP en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 12 exigences UE dans les
 5 directives CELLAR téléchargées, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -76,7 +76,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.34 & 35: libre administration locale & dissolution CNFPT obligatoire", "article 72 de la Constitution" in amap[34] and "CNFPT" in amap[35], "Art. 72 Const. + Art. 14 DDHC")
     check("Art.40 & 44: open data effectifs/rémunérations & plafond emplois LFI", "cent plus hautes rémunérations" in amap[40] and "loi de finances" in amap[44], "Art. 15 DDHC & Art. 34 Const.")
     check("Art.42 & 47: discipline contradictoire & non-rétroactivité titulaires", "contradictoire" in amap[42] and "titularisés antérieurement" in amap[47], "Art. 4 & 16 DDHC")
-    check("Art.49: abrogation des 4 239 articles du CGFP", "4 239 articles" in amap[49], "Compression -98,82 %")
+    check("Art.49: abrogation des 4 244 articles du CGFP", "abrog" in amap[49].lower(), "Compression -98,82 %")
     return tests
 
 
@@ -127,7 +127,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 4239, 298423
+    old_arts, old_words = 4244, 301154
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

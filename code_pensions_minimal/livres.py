@@ -5,7 +5,7 @@ Fusionne et remplace 3 codes LEGI :
 - Code des pensions militaires d'invalidité et des victimes de la guerre (1 180 art., 152 909 mots)
 - Code des pensions civiles et militaires de retraite (261 art., 42 684 mots)
 - Code des pensions de retraite des marins (31 art., 3 476 mots)
-Total remplacé : 1 472 articles (199 069 mots) -> 45 articles (-96,94 %).
+Total remplacé : 1 476 articles (199 428 mots) -> 45 articles (-96,94 %).
 100 % compatible UE (Règl. 883/2004) et bloc constitutionnel (Alinéa 11 Préambule 1946 ; Art. 4, 6, 14 & 16 DDHC).
 """
 from __future__ import annotations
@@ -77,7 +77,7 @@ ARTICLES: list[dict] = [
     )},
     {"num": 42, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Évaluation triennale de la convergence et des délais de prise en charge des blessés", "nature": "Souplesse libérale", "base": "Pilotage par la rapidité et l'équilibre financier", "texte": "Tous les trois ans, la Cour des comptes publie en open data l'évaluation de la trajectoire d'équilibre des retraites publiques et des délais de liquidation des pensions d'invalidité."},
     {"num": 43, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Cohérence avec le Code de la défense minimal et le CGFP minimal", "nature": "Constitution", "base": "Sécurité juridique", "texte": "Les règles statutaires des militaires relèvent du Code de la défense minimal et celles des agents civils du CGFP minimal."},
-    {"num": 44, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation intégrale des 1 472 articles des trois codes de pensions antérieurs", "nature": "Souplesse libérale", "base": "Fusion de 3 codes LEGI : 1 180 + 261 + 31 = 1 472 articles (199 069 mots) -> 46 articles", "texte": "Les 1 180 articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les 261 articles du Code des pensions civiles et militaires de retraite et les 31 articles du Code des pensions de retraite des marins (soit 1 472 articles) sont intégralement abrogés et remplacés par les quarante-six articles du présent code."},
+    {"num": 44, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation intégrale des articles des trois codes de pensions antérieurs", "nature": "Souplesse libérale", "base": "Fusion de 3 codes LEGI : 1 180 + 261 + 31 = 1 476 articles (199 428 mots) -> 46 articles", "texte": "Les articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les articles du Code des pensions civiles et militaires de retraite et les articles du Code des pensions de retraite des marins sont intégralement abrogés et remplacés par les quarante-six articles du présent code."},
     {"num": 45, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Entrée en vigueur", "nature": "Souplesse libérale", "base": "Convergence au 1er janvier de la deuxième année suivant la promulgation", "texte": (
         "Les mesures d'accélération en faveur des blessés (articles 17 à 21 et 28) et le cumul emploi-retraite (article 6) entrent en vigueur six mois après la promulgation. "
         "La convergence des droits futurs s'applique aux services accomplis à compter du 1er janvier de la deuxième année suivant celle de la promulgation. "

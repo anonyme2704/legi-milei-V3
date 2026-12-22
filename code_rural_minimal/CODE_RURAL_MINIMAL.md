@@ -1,7 +1,7 @@
 # Code rural et de la pêche maritime (CRPM) minimal (V2.2 — 55 articles)
 
-> **Avant (LEGI)** : `9,736` articles · `1,230,711` mots  
-> **Après (Code minimal)** : **`55` articles** (`-99.44 %`) · **`3,675` mots** (`-99.7 %`)  
+> **Avant (LEGI)** : `9,826` articles · `1,250,694` mots  
+> **Après (Code minimal)** : **`55` articles** (`-99.44 %`) · **`3,673` mots** (`-99.71 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 14, 16, 17 DDHC ; Art. 34 & 72 Const. ; Charte env. Art. 1–5)
 
@@ -333,11 +333,11 @@ Les chambres d'agriculture et les comités des pêches maritimes et des élevage
 
 - **Base** : Transition budgétaire et sociale sur 12 mois
 
-### Article 54 — Abrogation intégrale du Code rural et de la pêche maritime antérieur (9 736 articles) *(`Codification`)*
+### Article 54 — Abrogation intégrale du Code rural et de la pêche maritime antérieur *(`Codification`)*
 
-Sous réserve des articles 52 et 53, sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 9 736 articles des parties législative et réglementaire du Code rural et de la pêche maritime en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. Par exception, demeurent en vigueur le régime du bail emphytéotique rural — conférant à l'emphytéote un droit réel immobilier sur les constructions édifiées et lui transférant le bénéfice des actions en garantie décennale — ainsi que, à titre transitoire dans les conditions prévues à l'article 46, l'ensemble des dispositions relatives à la protection sociale agricole, aux caisses de mutualité sociale agricole, à leurs prestations et à leurs cotisations, jusqu'à la date de convergence fixée par le décret d'application. Demeurent également en vigueur, jusqu'à leur recodification, les dispositions instituant et organisant l'Agence de services et de paiement (articles L. 313-1 à L. 313-7) et l'Institut national de l'origine et de la qualité (articles L. 642-5 et suivants). Demeurent en vigueur les articles L. 211-11 à L. 211-28 du code antérieur relatifs aux animaux dangereux et errants.
+Sous réserve des articles 52 et 53, sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code rural et de la pêche maritime en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. Par exception, demeurent en vigueur le régime du bail emphytéotique rural — conférant à l'emphytéote un droit réel immobilier sur les constructions édifiées et lui transférant le bénéfice des actions en garantie décennale — ainsi que, à titre transitoire dans les conditions prévues à l'article 46, l'ensemble des dispositions relatives à la protection sociale agricole, aux caisses de mutualité sociale agricole, à leurs prestations et à leurs cotisations, jusqu'à la date de convergence fixée par le décret d'application. Demeurent également en vigueur, jusqu'à leur recodification, les dispositions instituant et organisant l'Agence de services et de paiement (articles L. 313-1 à L. 313-7) et l'Institut national de l'origine et de la qualité (articles L. 642-5 et suivants). Demeurent en vigueur les articles L. 211-11 à L. 211-28 du code antérieur relatifs aux animaux dangereux et errants.
 
-- **Base** : Abrogation des 9 736 articles du CRPM en vigueur ; Survie bail emphytéotique rural & MSA transitoire
+- **Base** : Abrogation des 9 826 articles du CRPM en vigueur ; Survie bail emphytéotique rural & MSA transitoire
 
 ### Article 55 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
 

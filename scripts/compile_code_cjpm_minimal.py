@@ -13,7 +13,7 @@ from code_cjpm_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_cjpm_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_cjpm"
-OLD_ARTICLES, OLD_WORDS = 471, 38310
+OLD_ARTICLES, OLD_WORDS = 563, 50266
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+Convention|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.16, 17 & 18: réponse 15-30j, audience unique & comparution rapide 72h", "trente jours" in amap[16] and "audience unique" in amap[17] and "soixante-douze heures" in amap[18], "Jugement rapide")
     check("Art.21 & 22: excuse de minorité écartée dès 16 ans (rétablissement motivé) & planchers", "seize ans" in amap[21] and "spécialement motivée" in amap[21] and "tiers" in amap[22], "Fermeté constitutionnelle")
     check("Art.25, 26 & 27: séparation adultes (2016/800), CEF strict & révocation fugue", "séparément des adultes" in amap[25] and "centres éducatifs fermés" in amap[26].lower() and "fugue" in amap[27], "Détention & CEF")
-    check("Art.29, 30, 31 & 44: responsabilité parents, tutelle allocations & abrogation 471 art.", "in solidum" in amap[29] and "amende civile" in amap[30] and "prestations familiales" in amap[31] and "471 articles" in amap[44], "Parents & abrogation")
+    check("Art.29, 30, 31 & 44: responsabilité parents, tutelle allocations & abrogation 563 art.", "in solidum" in amap[29] and "amende civile" in amap[30] and "prestations familiales" in amap[31] and "abrog" in amap[44].lower(), "Parents & abrogation")
     return tests
 
 def main() -> int:

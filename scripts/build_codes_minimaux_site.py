@@ -119,7 +119,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "activites": {
-        "tagline": "Fin des rentes corporatistes et taxes affectées sur 4 codes fusionnés (Artisanat 392 + Tourisme 641 + Sport 1 905 + Cinéma 2 057 = 4 995 art. → 55 art.) : directive Services, fin des diplômes sans risque grave, des cotisations CMA, de la chronologie des médias, des taxes CNC et du monopole fédéral sportif.",
+        "tagline": "Fin des rentes corporatistes et taxes affectées sur 4 codes fusionnés (Artisanat, Tourisme, Sport, Cinéma) : directive Services, fin des diplômes sans risque grave, des cotisations CMA, de la chronologie des médias, des taxes CNC et du monopole fédéral sportif.",
         "example": "Ex. Artisan / Restaurateur / Coach / Producteur : 0 cotisation obligatoire CMA, 0 licence IV contingentée, 0 plafond national Airbnb, 0 certificat médical sportif, 0 chronologie des médias, 0 taxe CNC, 0 visa de censure adultes ; strict plancher UE (Services, Voyages à forfait, SMA 30 % VOD).",
         "measures": [
             ("01 · Artisanat libéré & fin des cotisations CMA obligatoires", "Accès libre sans diplôme aux métiers sans risque grave (coiffure, esthétique, boulangerie), guichet unique + silence = accord 30j (dir. Services) et transformation des CMA en adhésion 100 % volontaire (art. 1–10)."),
@@ -130,7 +130,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "transports": {
-        "tagline": "Mobilité libre, concurrence totale et continuité du service (9 178 → 60 art., -99,35 %) : fin des ZFE obligatoires, libéralisation taxis/VTC (fin numerus clausus), 4e paquet ferroviaire & fin monopoles SNCF/RATP, autocars sans limite 100 km, service minimum 50 % et ouverture des ports.",
+        "tagline": "Mobilité libre, concurrence totale et continuité du service : fin des ZFE obligatoires, libéralisation taxis/VTC (fin numerus clausus), 4e paquet ferroviaire & fin monopoles SNCF/RATP, autocars sans limite 100 km, service minimum 50 % et ouverture des ports.",
         "example": "Ex. Usager / Chauffeur / Entreprise : 0 ZFE Crit'Air obligatoire, 0 licence taxi à 150 000 € (enregistrement simple + accompagnement fiscal ADS), trains & TER ouverts à la concurrence avec péages plafonnés, autocars libres < 100 km, vols intérieurs rétablis, service minimum 50 % aux heures de pointe.",
         "measures": [
             ("01 · Fin des ZFE obligatoires & liberté des vols courts", "Abrogation de l'obligation légale de ZFE Crit'Air et de l'interdiction nationale des vols intérieurs < 2h30 (règlement 1008/2008) ; respect proportionné de la qualité de l'air sans confiscation (art. 2, 37)."),
@@ -141,7 +141,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "environnement": {
-        "tagline": "Réindustrialisation, écologie scientifique et fin des surtranspositions (7 232 → 60 art., -99,17 %) : blindé Charte de l'environnement (Art. 1–7), fin des ICPE sous seuils UE, permis unique 6 mois, abrogation des ~15 filières REP AGEC/Triman, déblocage RIIPM/bassines et dissolution CNDP/OFB/ADEME.",
+        "tagline": "Réindustrialisation, écologie scientifique et fin des surtranspositions : blindé Charte de l'environnement (Art. 1–7), fin des ICPE sous seuils UE, permis unique 6 mois, abrogation des ~15 filières REP AGEC/Triman, déblocage RIIPM/bassines et dissolution CNDP/OFB/ADEME.",
         "example": "Ex. Usine / PME / Agriculteur : déclaration simple sous les seuils UE IED, permis industriel unique en 6 mois, 0 taxe REP AGEC sur jouets/bricolage/sport ni logo Triman, dérogations UE activées pour stockage d'eau et projets stratégiques, consultation électronique 30j (+ mairie Art. 7 Charte).",
         "measures": [
             ("01 · Fin du mille-feuille ICPE sous seuils UE & permis unique en 6 mois", "Seules les installations IED/SEVESO relèvent d'une autorisation (délai max 6 mois, MTD UE sans surcouche préfectorale) ; simple déclaration gratuite en dessous (art. 13–17)."),
@@ -152,7 +152,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "rural": {
-        "tagline": "Agriculture et pêche compétitives au strict plancher UE (9 736 → 55 art., -99,44 %) : zéro surtransposition phyto (EFSA), fin de la préemption SAFER et du contrôle des structures, baux ruraux libres pour l'avenir, abrogation Egalim/CVO et fin des taxes obligatoires aux Chambres d'agriculture.",
+        "tagline": "Agriculture et pêche compétitives au strict plancher UE : zéro surtransposition phyto (EFSA), fin de la préemption SAFER et du contrôle des structures, baux ruraux libres pour l'avenir, abrogation Egalim/CVO et fin des taxes obligatoires aux Chambres d'agriculture.",
         "example": "Ex. Agriculteur / Éleveur / Pêcheur : 0 interdiction phyto franco-française isolée (reconnaissance mutuelle EFSA), 0 préemption SAFER ni CDOA, 0 taxe obligatoire Chambre d'agriculture/CVO, PAC au strict BCAE UE avec droit à l'erreur, indemnisation intégrale des abattages sanitaires, quotas de pêche transférables.",
         "measures": [
             ("01 · Zéro surtransposition phyto (EFSA) & PAC au strict plancher BCAE", "Reconnaissance mutuelle accélérée (Règl. 1107/2009), fin des interdictions nationales isolées, de la séparation vente/conseil, des CEPP et des surcouches BCAE ; droit à l'erreur PAC (art. 1, 12–17)."),
@@ -163,7 +163,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "cgi": {
-        "tagline": "Fiscalité simple, lisible et pro-croissance remplaçant CGI + 4 Annexes + LPF (5 176 → 60 art., -98,84 %) : IR 20 % après abattement 15 000 €/part, IS 20 % + amortissement 100 %, fin C3S/CVAE/CFE/IFI/450 niches/200 petites taxes, TVA 2 taux + franchise 85 000 €, rescrit tacite 30j.",
+        "tagline": "Fiscalité simple, lisible et pro-croissance remplaçant CGI + 4 Annexes + LPF : IR 20 % après abattement 15 000 €/part, IS 20 % + amortissement 100 %, fin C3S/CVAE/CFE/IFI/450 niches/200 petites taxes, TVA 2 taux + franchise 85 000 €, rescrit tacite 30j.",
         "example": "Ex. Salarié / PME / Famille : 0 % d'IR jusqu'à 15 000 €/part puis 20 % (sans 450 niches), 0 C3S/CVAE/CFE/IFI, amortissement 100 % immédiat des machines/logiciels, franchise TVA jusqu'à 85 000 €, frais de notaire plafonnés à 2 %, rescrit fiscal silence=accord en 30j et contrôle PME max 3 mois.",
         "measures": [
             ("01 · IR unique 20 % après abattement 15 000 €/part & fin de 450 niches", "Progressivité réelle blindée Art. 13 DDHC sans effet de seuil, PFU capital 15 % (0 % après 10 ans), fin de l'IFI et abattement succession 500 000 €/enfant + transmission entreprise 100 % exonérée (art. 2–9)."),
@@ -174,7 +174,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "secu": {
-        "tagline": "Retraites par capitalisation, assurance maladie concurrentielle et fiche de paie libérée (7 338 → 60 art., -99,18 %) : blindé Préambule 1946, 100 % des droits acquis sanctuarisés, fin du monopole Sécu + double gestion mutuelles, fermeture des 42 régimes spéciaux, CSG salariale à 6,6 % et fusion URSSAF/DGFiP.",
+        "tagline": "Retraites par capitalisation, assurance maladie concurrentielle et fiche de paie libérée : blindé Préambule 1946, 100 % des droits acquis sanctuarisés, fin du monopole Sécu + double gestion mutuelles, fermeture des 42 régimes spéciaux, CSG salariale à 6,6 % et fusion URSSAF/DGFiP.",
         "example": "Ex. Actif / Retraité / Indépendant : 100 % des pensions/trimestres acquis garantis, compte retraite capitalisé transmissible aux héritiers (IORP II / PEPP), 1 seul assureur maladie sans sélection médicale (fin double gestion Sécu+Mutuelle), CSG salariale 6,6 %, bulletin de paie 5 lignes, cotisations en temps réel.",
         "measures": [
             ("01 · Retraite : capitalisation individuelle patrimoniale + droits acquis 100 % garantis", "Architecture 2 étages (socle universel répartition + compte individuel capitalisé transmissible aux héritiers via fonds IORP II / PEPP), transition 15 ans financée et cumul emploi-retraite libre (art. 24–36)."),
@@ -185,7 +185,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "comofi": {
-        "tagline": "Banque, crédit, épargne et crypto-actifs au strict socle UE (5 171 → 60 art., -98,84 %) : fin du plafond espèces à 1 000 € (aligné UE 10 000 €), abrogation du taux d'usure et des normes HCSF, fin du monopole Livret A / CDC, MiCA sans PSAN renforcé, garantie self-custody et abrogation de la TTF.",
+        "tagline": "Banque, crédit, épargne et crypto-actifs au strict socle UE : fin du plafond espèces à 1 000 € (aligné UE 10 000 €), abrogation du taux d'usure et des normes HCSF, fin du monopole Livret A / CDC, MiCA sans PSAN renforcé, garantie self-custody et abrogation de la TTF.",
         "example": "Ex. Emprunteur / Fintech / Épargnant : espèces libres jusqu'à 10 000 €, 0 taux d'usure ni blocage HCSF 35 %, crédit PME ouvert aux fonds privés, crypto au strict MiCA (0 PSAN renforcé, self-custody garanti), 0 TTF sur la Bourse de Paris, rescrit ACPR/AMF en 30j et garantie dépôts 100 000 €.",
         "measures": [
             ("01 · Espèces libres jusqu'à 10 000 € (AMLR) & protection du cash", "Abrogation du plafond franco-français de 1 000 € au profit du plafond UE unique de 10 000 € ; un éventuel euro numérique ne pourra jamais remplacer les espèces (art. 2, 12)."),
@@ -196,7 +196,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "sante": {
-        "tagline": "Fin des pénuries médicales et de la bureaucratie sanitaire sur le plus gros code français (13 551 → 60 art., -99,56 %) : abrogation du numerus clausus/apertus, dissolution des ARS, fin des quotas IRM/lits, hôpitaux autonomes, libéralisation des pharmacies (OTC libre), et verrou constitutionnel anti-confinement.",
+        "tagline": "Fin des pénuries médicales et de la bureaucratie sanitaire sur le plus gros code français : abrogation du numerus clausus/apertus, dissolution des ARS, fin des quotas IRM/lits, hôpitaux autonomes, libéralisation des pharmacies (OTC libre), et verrou constitutionnel anti-confinement.",
         "example": "Ex. Patient / Soignant / Hôpital : 0 quota ARS pour ouvrir un IRM/scanner ou des lits, hôpitaux publics autonomes recrutant au mérite, reconnaissance auto UE & PADHUE en 60j, médicaments OTC libres + pharmacie en ligne UE, 0 cotisation obligatoire aux Ordres, verrou anti-confinement 30j (Art. 66 Const.).",
         "measures": [
             ("01 · Fin du numerus clausus/apertus, PADHUE 60j & délégation paramédicaux", "Formation médicale libre accréditée, reconnaissance automatique des diplômes UE (2005/36), procédure PADHUE en 60j, accès direct paramédicaux et télémédecine sans plafond 20 % (art. 13–18)."),
@@ -207,7 +207,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "cgfp": {
-        "tagline": "Modernisation de l'État et performance publique (4 239 → 50 art., -98,82 %) : statut de fonctionnaire réservé au seul régalien strict, CDI de droit commun ailleurs (conforme CC 2019-790 DC), rémunération au mérite, fin des régimes infra-35h, carence maladie 3j et fin des décharges syndicales permanentes.",
+        "tagline": "Modernisation de l'État et performance publique : statut de fonctionnaire réservé au seul régalien strict, CDI de droit commun ailleurs (conforme CC 2019-790 DC), rémunération au mérite, fin des régimes infra-35h, carence maladie 3j et fin des décharges syndicales permanentes.",
         "example": "Ex. Administration / Collectivité / Agent : recrutement direct en CDI au mérite (0 corps rigide), rémunération variable liée aux résultats, 35–40h sans RTT dérogatoires pré-2001, 3 jours de carence maladie public/privé, licenciement contradictoire pour insuffisance pro, dissolution CNFPT obligatoire.",
         "measures": [
             ("01 · Statut réservé au régalien strict & CDI de droit commun ailleurs", "Police, justice, diplomatie, douanes, pénitentiaire restent sous statut ; tous les autres nouveaux recrutements relèvent du Code du travail minimal par procédure ouverte (CC 2019-790 DC, art. 1–6)."),
@@ -218,7 +218,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "cgct": {
-        "tagline": "Fin du mille-feuille territorial et libertés locales (6 547 → 55 art., -99,16 %) : 100 % compatible Art. 72 Constitution, abrogation de l'intercommunalité obligatoire (loi NOTRe), spécialisation stricte des compétences, règle d'or budgétaire, référendum local 5 %, sobriété des élus (-30 %) et open data total.",
+        "tagline": "Fin du mille-feuille territorial et libertés locales : 100 % compatible Art. 72 Constitution, abrogation de l'intercommunalité obligatoire (loi NOTRe), spécialisation stricte des compétences, règle d'or budgétaire, référendum local 5 %, sobriété des élus (-30 %) et open data total.",
         "example": "Ex. Maire / Contribuable local : libre retrait d'un EPCI imposé, 0 SRADDET/SCoT/PCAET obligatoire, 0 financement croisé opaque, règle d'or (interdiction d'emprunter pour les salaires), publication open data de chaque subvention > 5 000 €, référendum local à 5 % contre les hausses d'impôts.",
         "measures": [
             ("01 · Fin de l'EPCI obligatoire (NOTRe) & spécialisation stricte des compétences", "Chaque commune retrouve la liberté de gérer ses services ou de quitter un EPCI (préavis 12 mois) ; compétences exclusives par strate, fin des financements croisés et fusions volontaires facilitées (art. 12–15, 52)."),
@@ -229,7 +229,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "education": {
-        "tagline": "Liberté scolaire, autonomie des établissements et excellence académique (5 017 → 55 art., -98,90 %) : chèque éducation universel, abrogation de la carte scolaire, liberté IEF & écoles privées, autonomie écoles/universités, fin Parcoursup/HCERES/CNU/Qualiopi/OPCO et fin de la tutelle des 30 rectorats.",
+        "tagline": "Liberté scolaire, autonomie des établissements et excellence académique : chèque éducation universel, abrogation de la carte scolaire, liberté IEF & écoles privées, autonomie écoles/universités, fin Parcoursup/HCERES/CNU/Qualiopi/OPCO et fin de la tutelle des 30 rectorats.",
         "example": "Ex. Famille / Chef d'établissement / Université : l'argent suit l'élève (chèque éducation majoré handicap), 0 carte scolaire, recrutement direct des professeurs sans algorithme national, liberté des frais universitaires + gratuité boursiers & prêts contingents au revenu (CC 2019-809 QPC), apprentissage dès 15 ans sans Qualiopi.",
         "measures": [
             ("01 · Chèque éducation universel, fin carte scolaire & liberté IEF / écoles privées", "L'argent suit l'élève dans l'école publique autonome ou privée accréditée (majoré handicap/modestes), fin du régime d'autorisation IEF et ouverture libre sur déclaration + B2 (art. 1–8)."),
@@ -240,7 +240,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "casf": {
-        "tagline": "Solidarité efficace, primauté du travail et fin de la bureaucratie sociale (3 660 → 55 art., -98,50 %) : Allocation sociale unique plafonnée à 70 % du SMIC + 15-20h d'activité, financement national (fin asphyxie départements), ouverture libre crèches & EHPAD, chèque garde/autonomie, handicap à vie et garde-fous UE 2004/38 & 2003/109.",
+        "tagline": "Solidarité efficace, primauté du travail et fin de la bureaucratie sociale : Allocation sociale unique plafonnée à 70 % du SMIC + 15-20h d'activité, financement national (fin asphyxie départements), ouverture libre crèches & EHPAD, chèque garde/autonomie, handicap à vie et garde-fous UE 2004/38 & 2003/109.",
         "example": "Ex. Famille / Senior / Contribuable : fusion RSA/ASS/APL/prime d'activité en une ASU dégressive sans trappe à inactivité, 0 autorisation PMI pour ouvrir une crèche, 0 numerus clausus EHPAD mais open data & contrôles inopinés renforcés, droits handicap irréversibles à vie (fin dossiers MDPH tous les 2 ans).",
         "measures": [
             ("01 · Allocation sociale unique (ASU) plafonnée 70 % SMIC & 15-20h d'activité", "Fusion des 14 minima sociaux sans effet de seuil (retrait linéaire max 50 %), 15 à 20 h d'activité hebdomadaire pour les valides et financement 100 % État libérant les départements (art. 1–7)."),
@@ -251,7 +251,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "patrimoine": {
-        "tagline": "Déblocage du logement, de la rénovation et du marché de l'art (1 634 → 50 art., -96,94 %) : transformation du veto ABF en avis simple, abrogation du rayon de 500 m (< 100 m covisibilité), solaire/isolation de plein droit, fin du monopole INRAP et de la taxe RAP, strict socle UE biens culturels.",
+        "tagline": "Déblocage du logement, de la rénovation et du marché de l'art : transformation du veto ABF en avis simple, abrogation du rayon de 500 m (< 100 m covisibilité), solaire/isolation de plein droit, fin du monopole INRAP et de la taxe RAP, strict socle UE biens culturels.",
         "example": "Ex. Propriétaire / Maire / Constructeur : 0 veto ABF (le maire tranche), 0 rayon arbitraire de 500 m, panneaux solaires & fenêtres isolantes autorisés de plein droit, silence = accord 30j, diagnostic archéo 45j max & 0 taxe RAP, seuils export art alignés strictement sur Règl. 116/2009.",
         "measures": [
             ("01 · Fin du veto ABF & abrogation du rayon arbitraire de 500 m", "L'avis ABF devient purement consultatif (le maire élu décide, Art. 72 Const.), périmètre réduit à < 100 m en covisibilité directe et fin des SPR/PSMV bloquants (art. 1–3, 10–11)."),
@@ -262,7 +262,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "route": {
-        "tagline": "Code de la route opérationnel et blindé Art. 8 DDHC + Convention de Vienne (1 141 → 90 art., -92,11 %) : 26 articles de règles de circulation précises + barème complet 1re–5e classe & délits, abrogation CT moto (Art. 2 § 2 Dir. 2014/45), fin ZFE Crit'Air, 90 km/h, fin monopole auto-écoles/20h et 5 actes UE (2018/858, 96/53, 2006/126, 2014/45, 2015/413).",
+        "tagline": "Code de la route opérationnel et blindé Art. 8 DDHC + Convention de Vienne : 26 articles de règles de circulation précises + barème complet 1re–5e classe & délits, abrogation CT moto (Art. 2 § 2 Dir. 2014/45), fin ZFE Crit'Air, 90 km/h, fin monopole auto-écoles/20h et 5 actes UE (2018/858, 96/53, 2006/126, 2014/45, 2015/413).",
         "example": "Ex. Conducteur / Motard / Jeune : règles de priorité, giratoires, dépassements (1,50 m cyclistes), autoroutes, tunnels & barème exact 1re–5e classe opposables devant le juge (Art. 8 DDHC) ; 0 CT moto, 0 ZFE Crit'Air, permis candidat libre sans 20h (-50 % coût), 0 point < 10 km/h, mais confiscation auto pour rodéos/refus d'obtempérer.",
         "measures": [
             ("01 · 26 articles de circulation & barème légal complet (Art. 8 DDHC + Vienne 1968)", "Priorités, STOP, giratoires, corridor secours, feux, ligne continue, dépassement 1,50 m, autoroutes/tunnels/passages à niveau et barème précis 1re à 5e classe + délits (art. 11–36, 63–76)."),
@@ -273,7 +273,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "recherche": {
-        "tagline": "Libérer les chercheurs et la deep-tech française (1 027 → 45 art., -95,62 %) : fin de la bureaucratie ANR (dotations directes + dossiers 2 pages/45j), salaires compétitifs sans plafond, fin du monopole SATT (≥ 50 % redevances au chercheur), création libre de startups, Horizon Europe & DGA/3R sans surcouche.",
+        "tagline": "Libérer les chercheurs et la deep-tech française : fin de la bureaucratie ANR (dotations directes + dossiers 2 pages/45j), salaires compétitifs sans plafond, fin du monopole SATT (≥ 50 % redevances au chercheur), création libre de startups, Horizon Europe & DGA/3R sans surcouche.",
         "example": "Ex. Chercheur / Startup deep-tech : +30 % de temps rendu à la science (fin dossiers ANR 50 pages), 0 SATT obligatoire, >= 50 % des revenus de brevet pour l'inventeur, création libre de startup sur déclaration simple, rescrit CIR opposable en 30j (silence=accord), tutelle unique de labo.",
         "measures": [
             ("01 · Fin de la bureaucratie ANR : dotations directes & appels 2 pages / 45j", "Financement pluriannuel direct des labos sur excellence mesurée, autonomie d'achats scientifiques et fin des doubles/triples tutelles UMR (art. 1–3, 7)."),
@@ -284,7 +284,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "douanes": {
-        "tagline": "Fluidité portuaire, droit à l'erreur et recentrage régalien (1 354 → 45 art., -96,68 %) : application directe du CDU (Règl. 952/2013), abrogation de ~1 200 articles de 1948, fin de la présomption de culpabilité (99,1 % sanctionnateur), argent liquide 10 000 € uniquement hors UE et blindage CC 2022-1010 QPC.",
+        "tagline": "Fluidité portuaire, droit à l'erreur et recentrage régalien : application directe du CDU (Règl. 952/2013), abrogation de ~1 200 articles de 1948, fin de la présomption de culpabilité (99,1 % sanctionnateur), argent liquide 10 000 € uniquement hors UE et blindage CC 2022-1010 QPC.",
         "example": "Ex. PME import/export / Port : dédouanement 24h/24 & circuits verts OEA (compétitivité face à Rotterdam), 0 amende 200 % sur erreur tarifaire de bonne foi, 0 déclaration cash intra-UE, visites encadrées (CC 2022-1010 QPC) & recentrage total sur narcotrafic, armes et contrefaçon (608/2013).",
         "measures": [
             ("01 · Application directe du CDU (952/2013) & abrogation du code de 1948", "Suppression du double droit douanier franco-européen, guichet unique 24h/24, circuits verts OEA, libre représentation et autoliquidation TVA (art. 1–8)."),
@@ -295,7 +295,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "minier": {
-        "tagline": "Souveraineté minérale, lithium, géothermie et hydrogène naturel (569 → 45 art., -92,09 %) : application directe du CRMA (2024/1252, délais max 27m/15m), permis unique accéléré (6m/18m), géothermie < 200 m sur déclaration simple, 50 % de la redevance aux communes et fin de la responsabilité perpétuelle.",
+        "tagline": "Souveraineté minérale, lithium, géothermie et hydrogène naturel : application directe du CRMA (2024/1252, délais max 27m/15m), permis unique accéléré (6m/18m), géothermie < 200 m sur déclaration simple, 50 % de la redevance aux communes et fin de la responsabilité perpétuelle.",
         "example": "Ex. Projet lithium/géothermie/commune : permis unique 6 mois exploration / 18 mois extraction, 50 % de la redevance minière reversée directement à la commune d'accueil, géothermie < 200 m sur déclaration simple, garantie financière Dir. 2006/21 sans responsabilité perpétuelle après arrêt constaté.",
         "measures": [
             ("01 · Souveraineté matières critiques (CRMA 2024/1252) & permis unique 6m/18m", "Point de contact unique, intérêt public majeur pour les projets stratégiques, délais plafonnés (27m extraction / 15m recyclage) et open data géologique gratuit (art. 1–3, 9)."),
@@ -306,7 +306,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "forestier": {
-        "tagline": "Liberté sylvicole, fin du monopole ONF et protection incendie efficace (1 367 → 45 art., -96,71 %) : seuil PSG relevé de 20 à 100 ha (95 % des propriétaires libérés), communes forestières libres de leur gestionnaire, pare-feux DFCI de plein droit et strict socle UE EUDR (2023/1115) & RBUE (995/2010).",
+        "tagline": "Liberté sylvicole, fin du monopole ONF et protection incendie efficace : seuil PSG relevé de 20 à 100 ha (95 % des propriétaires libérés), communes forestières libres de leur gestionnaire, pare-feux DFCI de plein droit et strict socle UE EUDR (2023/1115) & RBUE (995/2010).",
         "example": "Ex. Propriétaire privé / Commune forestière : 0 PSG obligatoire sous 100 ha, coupes sanitaires (scolytes) libres, liberté pour les 11 000 communes forestières de quitter le monopole ONF (Art. 72 Const.), adhésion CNPF volontaire, 0 responsabilité civile pour chute naturelle d'arbre.",
         "measures": [
             ("01 · Seuil PSG relevé de 20 à 100 ha & coupes sanitaires libres", "Libération administrative de 95 % des propriétaires privés, silence = accord 60j au-delà de 100 ha, libre choix des essences climatiques et fin de la préemption forestière (art. 1–7)."),
@@ -317,7 +317,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "cg3p": {
-        "tagline": "Cession accélérée du patrimoine public vacant et fin des rentes domaniales (1 127 → 45 art., -96,01 %) : inventaire open data des 100 M m² publics, vente aux enchères au prix du marché des biens vacants > 18 mois (CC 86-207 DC), mise en concurrence UE (Dir. 2006/123 art. 12 & 2014/23) et BEA 70 ans.",
+        "tagline": "Cession accélérée du patrimoine public vacant et fin des rentes domaniales : inventaire open data des 100 M m² publics, vente aux enchères au prix du marché des biens vacants > 18 mois (CC 86-207 DC), mise en concurrence UE (Dir. 2006/123 art. 12 & 2014/23) et BEA 70 ans.",
         "example": "Ex. Contribuable / Collectivité / Entrepreneur : inventaire géolocalisé de chaque m² vacant de l'État, vente obligatoire aux enchères après 18 mois pour désendetter, droit de proposition citoyenne sur friches publiques (réponse 60j), 0 avis Domaines < 500 000 €, terrasses 15j & expulsion squats publics 48h.",
         "measures": [
             ("01 · Inventaire open data & vente obligatoire des biens vacants > 18 mois", "Mise aux enchères au prix réel du marché (blindé CC 86-207 DC) de tout bien vacant > 18 mois, produit affecté au désendettement et droit de proposition privée (art. 1–4, 7, 37)."),
@@ -328,7 +328,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "crpa": {
-        "tagline": "L'administration enfin au service des citoyens (475 → 45 art., -90,53 %) : silence vaut accord généralisé en 30 jours (fin des 1 200 exceptions), principe « une fois pour toutes » opposable (Règl. 2018/1724), open data intégral (Dir. 2019/1024), fin CADA (référé 15j) et règle « 1 norme = 2 abrogées ».",
+        "tagline": "L'administration enfin au service des citoyens : silence vaut accord généralisé en 30 jours (fin des 1 200 exceptions), principe « une fois pour toutes » opposable (Règl. 2018/1724), open data intégral (Dir. 2019/1024), fin CADA (référé 15j) et règle « 1 norme = 2 abrogées ».",
         "example": "Ex. Citoyen / PME : silence de 30j = accord avec attestation automatique, toute demande de pièce déjà détenue par l'État est nulle, rescrit opposable en 30j, circulaires non publiées absolument inopposables, codes sources/contrats de conseil en open data et clauses crépusculaires 5 ans.",
         "measures": [
             ("01 · Silence vaut accord généralisé en 30 jours (fin des 1 200 exceptions)", "Accord tacite universel à 30j avec attestation automatique opposable aux tiers ; seules la défense, la sûreté ou l'UE peuvent déroger par la loi (art. 1–2, 7)."),
@@ -339,7 +339,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "ceseda": {
-        "tagline": "Immigration choisie fluide, asile rapide à la frontière et exécution effective des OQTF (2 466 → 55 art., -97,77 %) : fusion des ~120 titres en 4 titres simples, Carte bleue UE 15j (2021/1883), Pacte Asile 2024 en 12 semaines (2024/1348), rétention alignée sur le plafond UE 18 mois (Dir. 2008/115) et recours unique.",
+        "tagline": "Immigration choisie fluide, asile rapide à la frontière et exécution effective des OQTF : fusion des ~120 titres en 4 titres simples, Carte bleue UE 15j (2021/1883), Pacte Asile 2024 en 12 semaines (2024/1348), rétention alignée sur le plafond UE 18 mois (Dir. 2008/115) et recours unique.",
         "example": "Ex. Talent qualifié / Préfecture / Justice : 4 titres clairs au lieu de 120, renouvellement garanti en 30j (fin chaos ANEF), procédure frontière 12 semaines + OQTF simultanée, 12 contentieux fusionnés en 1 recours unique jugé en 30j, conditionnalité visas/laissez-passer et open data trimestriel.",
         "measures": [
             ("01 · 4 titres de séjour simples (au lieu de ~120) & Carte bleue UE en 15j", "Travail & Talents (Dir. 2021/1883), Études & Recherche (2016/801), Famille (24 mois + ressources) et Longue durée (2003/109) ; renouvellement garanti 30j pour travailleurs légaux (art. 11–19)."),
@@ -350,7 +350,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "csi": {
-        "tagline": "Force publique recentrée sur le terrain et libertés publiques protégées (2 888 → 55 art., -98,10 %) : sécurité privée libérée en 15j (fin lourdeurs CNAPS), police municipale armée librement par le maire, vidéoprotection sur déclaration simple, armes au strict socle UE 2021/555 et protection des pompiers volontaires.",
+        "tagline": "Force publique recentrée sur le terrain et libertés publiques protégées : sécurité privée libérée en 15j (fin lourdeurs CNAPS), police municipale armée librement par le maire, vidéoprotection sur déclaration simple, armes au strict socle UE 2021/555 et protection des pompiers volontaires.",
         "example": "Ex. Maire / Entreprise / Citoyen : armement libre de la police municipale (Art. 72 Const.), vidéoprotection sur déclaration (fin commissions bloquantes, 30j max, floutage), carte pro sécurité privée en 15j, tolérance zéro armes illégales (10 ans ferme) mais fin de la paperasse sur détenteurs légaux.",
         "measures": [
             ("01 · Sécurité privée libérée (carte 15j, fin CNAPS) dans le respect Art. 12 DDHC", "Certification numérique rapide B2 pour soulager police et gendarmerie des gardes statiques, sans jamais déléguer la police judiciaire souveraine (CC 2021-817 DC, art. 1–2, 34–36)."),
@@ -361,7 +361,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "defense": {
-        "tagline": "Économie de guerre, souveraineté militaire et BITD libérée (3 420 → 55 art., -98,39 %) : achats d'armement express (Dir. 2009/81 + Art. 346 TFUE), contrats PME/drones en 60j, fin de la discrimination ESG/bancaire contre la BITD, permis usines munitions 3 mois, spécificité militaire et réserve massive.",
+        "tagline": "Économie de guerre, souveraineté militaire et BITD libérée : achats d'armement express (Dir. 2009/81 + Art. 346 TFUE), contrats PME/drones en 60j, fin de la discrimination ESG/bancaire contre la BITD, permis usines munitions 3 mois, spécificité militaire et réserve massive.",
         "example": "Ex. Startup défense / Chef de corps / Réserviste : contrats d'innovation drones/IA en 60j, paiement garanti 30j, licences UE 2009/43 en 15j, autonomie budgétaire des commandants de base, recrutement cyber/IA au prix du marché et engagement réserve en 30j avec solde exonérée.",
         "measures": [
             ("01 · Achats d'armement express (Dir. 2009/81 & Art. 346 TFUE) & PME en 60j", "Procédure négociée rapide, achats directs souverains Art. 346 TFUE, cahiers des charges courts ouverts aux startups drones/IA et paiement garanti à 30 jours (art. 12–13, 17)."),
@@ -372,7 +372,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "expropriation": {
-        "tagline": "Protection absolue de la propriété privée et infrastructures stratégiques débloquées (372 → 35 art., -90,59 %) : interdiction d'exproprier pour un promoteur privé, indemnisation au prix du marché majorée de 15 % + frais d'avocat + exonération fiscale, rétrocession 3 ans et enquête unique 30j (Dir. 2011/92).",
+        "tagline": "Protection absolue de la propriété privée et infrastructures stratégiques débloquées : interdiction d'exproprier pour un promoteur privé, indemnisation au prix du marché majorée de 15 % + frais d'avocat + exonération fiscale, rétrocession 3 ans et enquête unique 30j (Dir. 2011/92).",
         "example": "Ex. Propriétaire / Infrastructure vitale : offre amiable obligatoire avant toute contrainte, 0 expropriation pour réserve foncière ou promoteur privé, indemnité = valeur réelle + 15 % + frais d'avocat + 0 impôt plus-value, rétrocession après 3 ans sans travaux ; enquête unique 30j & purge 60j.",
         "measures": [
             ("01 · Nécessité publique stricte (Art. 17 DDHC) & fin des expropriations de convenance", "Offre amiable obligatoire au prix du marché, interdiction absolue d'exproprier au profit d'un promoteur privé ou pour réserve foncière non financée (art. 1–4, 10)."),
@@ -383,7 +383,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "cja": {
-        "tagline": "Justice administrative rapide, impartiale et anti-dilatoire (1 279 → 45 art., -96,48 %) : séparation stricte conseil/juge au Conseil d'État, délais impératifs (6 mois au fond, 60j projets stratégiques, 48h référé-liberté), amende 50 000 € + dommages-intérêts sur recours abusifs et astreinte automatique contre l'État.",
+        "tagline": "Justice administrative rapide, impartiale et anti-dilatoire : séparation stricte conseil/juge au Conseil d'État, délais impératifs (6 mois au fond, 60j projets stratégiques, 48h référé-liberté), amende 50 000 € + dommages-intérêts sur recours abusifs et astreinte automatique contre l'État.",
         "example": "Ex. Citoyen / Porteur de projet : 0 recours militant sans intérêt direct, amende jusqu'à 50 000 € + réparation du retard contre les recours dilatoires, remboursement réel des frais d'avocat quand l'État perd, paiement garanti sous 30j, procédure 100 % numérique (Règl. 2023/2844) & Dir. Recours 2007/66.",
         "measures": [
             ("01 · Séparation stricte conseil/contentieux au Conseil d'État (PFRLR & CEDH)", "Interdiction pour un conseiller ayant examiné un texte de siéger comme juge sur ce texte ; impartialité objective et langage clair (art. 1–3)."),
@@ -394,7 +394,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "coj": {
-        "tagline": "Justice judiciaire rapide, lisible et numérisée (986 → 45 art., -95,44 %) : architecture à 3 niveaux (TJ, Cour d'appel, Cassation), proximité en 60j (< 10 000 €), tribunaux des activités économiques (chambres en anglais), autonomie des tribunaux, Bruxelles I bis (1215/2012) & Règl. 2023/2844.",
+        "tagline": "Justice judiciaire rapide, lisible et numérisée : architecture à 3 niveaux (TJ, Cour d'appel, Cassation), proximité en 60j (< 10 000 €), tribunaux des activités économiques (chambres en anglais), autonomie des tribunaux, Bruxelles I bis (1215/2012) & Règl. 2023/2844.",
         "example": "Ex. Justiciable / Entreprise : litige < 10 000 € jugé en 60j sans avocat obligatoire, homologation de médiation en 15j, expertises plafonnées à 4 mois, exécution directe des jugements européens sans exequatur (1215/2012), open data gratuit des décisions et données Kbis/greffes par API.",
         "measures": [
             ("01 · Architecture lisible à 3 niveaux & justice de proximité en 60j (< 10 000 €)", "Tribunal judiciaire unique, jugement à juge unique par défaut en civil courant, TAE spécialisés avec chambres en anglais et délais ciblés à 6 mois (art. 2, 13–15, 21–22, 26)."),
@@ -405,7 +405,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "cjf": {
-        "tagline": "Cour des comptes à l'offensive sur les économies et responsabilité réelle des gestionnaires (1 303 → 45 art., -96,55 %) : chiffrage obligatoire des économies + réponse ministérielle en 90j, amendes personnelles non assurables (6–12 mois), zéro jugement politique des CRC (Art. 72) et Dir. 2011/85/UE.",
+        "tagline": "Cour des comptes à l'offensive sur les économies et responsabilité réelle des gestionnaires : chiffrage obligatoire des économies + réponse ministérielle en 90j, amendes personnelles non assurables (6–12 mois), zéro jugement politique des CRC (Art. 72) et Dir. 2011/85/UE.",
         "example": "Ex. Contribuable / Maire : chaque rapport chiffre les économies et publie son taux d'application réel, saisine citoyenne à 50 000 signatures, contrôle de toute association > 100 000 € publics, vérité sur la dette hors bilan, et fin du harcèlement CRC sur les petites communes équilibrées.",
         "measures": [
             ("01 · Économies chiffrées obligatoires & réponse ministérielle publique en 90j", "Fin des rapports qui dorment dans un tiroir : chaque audit mesure les économies réalisables et suit publiquement leur mise en œuvre (art. 1, 4–6)."),
@@ -416,7 +416,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "electoral": {
-        "tagline": "Démocratie moderne, transparente et économe (1 213 → 55 art., -95,47 %) : fin du gaspillage de propagande papier (~150 M€ économisés), procuration 100 % numérique, vote anticipé 3 jours, open data bureau par bureau dès le soir du scrutin, vote blanc comptabilisé et strict socle UE (Dir. 93/109 & 94/80).",
+        "tagline": "Démocratie moderne, transparente et économe : fin du gaspillage de propagande papier (~150 M€ économisés), procuration 100 % numérique, vote anticipé 3 jours, open data bureau par bureau dès le soir du scrutin, vote blanc comptabilisé et strict socle UE (Dir. 93/109 & 94/80).",
         "example": "Ex. Électeur / Candidat : inscription en ligne jusqu'à J-15, pièce d'identité obligatoire partout, procuration via France Identité sans commissariat, professions de foi en ligne (+ papier sur demande), open data des comptes > 1 000 € et contentieux électoral tranché en 60 jours.",
         "measures": [
             ("01 · Fin du gaspillage propagande papier (~150 M€) & modernisation du vote", "Portail officiel neutre (envoi papier gratuit sur demande), procuration 100 % numérique France Identité et vote anticipé 3 jours en mairie sous urne scellée (art. 15–16, 18–19)."),
@@ -427,7 +427,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "cibs": {
-        "tagline": "Choc de pouvoir d'achat et fin des ~50 petites taxes sectorielles (1 500 → 45 art., -97,00 %) : abrogation du malus auto CO2/poids, des taxes billets d'avion et des taxes comportementales, électricité & carburants ramenés aux stricts minima UE (Dir. 2003/96), fin de la TICPE carbone et régime accises Dir. 2020/262.",
+        "tagline": "Choc de pouvoir d'achat et fin des ~50 petites taxes sectorielles : abrogation du malus auto CO2/poids, des taxes billets d'avion et des taxes comportementales, électricité & carburants ramenés aux stricts minima UE (Dir. 2003/96), fin de la TICPE carbone et régime accises Dir. 2020/262.",
         "example": "Ex. Ménage / Usine / Vigneron : 0 malus auto jusqu'à 70 000 €, 0 taxe billet d'avion/soda/farine, électricité ramenée au strict plancher UE (exonération maximale industrie & autoconsommation), 0 capsule CRD sur les vins, réduction 50 % petits brasseurs et rescrit accise en 30j.",
         "measures": [
             ("01 · Abrogation du malus auto, des taxes avion & de ~50 petites taxes", "Suppression des malus CO2/poids, TSBA, taxes comportementales et toutes taxes affectées hors budget ; vote exprès en loi de finances obligatoire (art. 1–5, 38)."),
@@ -438,7 +438,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "mutualite": {
-        "tagline": "Complémentaires santé moins chères et transparentes (532 → 40 art., -92,48 %) : égalité stricte avec le Code des assurances (Solvabilité II 2009/138), abrogation du carcan des « contrats responsables », suppression de la surtaxe TSA (-13 %), open data obligatoire des frais de gestion et résiliation en 3 clics.",
+        "tagline": "Complémentaires santé moins chères et transparentes : égalité stricte avec le Code des assurances (Solvabilité II 2009/138), abrogation du carcan des « contrats responsables », suppression de la surtaxe TSA (-13 %), open data obligatoire des frais de gestion et résiliation en 3 clics.",
         "example": "Ex. Adhérent / Senior : liberté de choisir une garantie hospitalisation seule (2× moins chère), -13 % grâce à la fin de la TSA, publication open data du % de cotisations réellement reversé en soins, remboursement sous 5j ouvrés et résiliation en 3 clics après 12 mois.",
         "measures": [
             ("01 · Abrogation du carcan « contrats responsables » & liberté modulaire", "Fin des paniers/plafonds imposés : chaque assuré choisit librement ses garanties sans pénalité fiscale, avec interdiction de résiliation pour état de santé (art. 15–16, 26)."),
@@ -449,7 +449,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "voirie": {
-        "tagline": "Routes entretenues, autoroutes transparentes et réseaux déployés vite (444 → 40 art., -90,99 %) : fin des prolongations opaques d'autoroutes (mise en concurrence 2031–2036, Dir. 1999/62), open data des contrats/marges et ponts, permissions fibre/5G/bornes en 30j et libre gestion locale Art. 72.",
+        "tagline": "Routes entretenues, autoroutes transparentes et réseaux déployés vite : fin des prolongations opaques d'autoroutes (mise en concurrence 2031–2036, Dir. 1999/62), open data des contrats/marges et ponts, permissions fibre/5G/bornes en 30j et libre gestion locale Art. 72.",
         "example": "Ex. Automobiliste / Maire / Opérateur : open data intégral des marges autoroutières et de l'état des ponts, péage flux libre avec 15j loyaux sans pièges à amendes, concurrence sur les aires d'autoroutes, permissions de voirie fibre/bornes en 30j (silence = accord) et 0 piste cyclable forcée non financée.",
         "measures": [
             ("01 · Fin des prolongations opaques d'autoroutes & open data des marges (Dir. 1999/62)", "Mise en concurrence obligatoire ou gratuité à l'échéance (2031–2036), péages fondés sur les coûts réels et publication intégrale des contrats (art. 15–17, 21)."),
@@ -460,7 +460,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "pensions": {
-        "tagline": "Égalité privé/public, capitalisation et reconnaissance absolue des blessés militaires (3 codes fusionnés : 1 472 → 45 art., -96,94 %) : fin des 6 derniers mois pour les droits futurs civils (droits passés 100 % sanctuarisés), compte capitalisation portable, spécificité militaire & PMI en 30j, Règl. 883/2004.",
+        "tagline": "Égalité privé/public, capitalisation et reconnaissance absolue des blessés militaires (3 codes fusionnés) : fin des 6 derniers mois pour les droits futurs civils (droits passés 100 % sanctuarisés), compte capitalisation portable, spécificité militaire & PMI en 30j, Règl. 883/2004.",
         "example": "Ex. Agent public / Militaire blessé / Retraité : 100 % des droits passés cristallisés sans baisse, droits futurs sur carrière complète + primes + capitalisation portable, cumul emploi-retraite libre sans plafond, PMI définitive exonérée d'impôt instruite en 30j et soins gratuits à vie pour les blessés.",
         "measures": [
             ("01 · Fin de la règle des 6 derniers mois (droits futurs) & sanctuarisation 100 % droits passés", "Fusion des 3 codes (civils/militaires, invalidité, marins) : droits antérieurs cristallisés (Art. 4 & 16 DDHC), droits futurs alignés privé/public sur carrière complète (art. 1–2, 11, 40)."),
@@ -471,7 +471,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "penal": {
-        "tagline": "Fermeté constitutionnelle maximale et clarté pénale (1 213 → 80 art., -93,40 %) : crime autonome d'appartenance à un gang/narcotrafic (10–20 ans + confiscation totale), peines planchers graduées en récidive (CC 2007-554 DC), cumul réel des peines, exécution effective des courtes peines et légitime défense clarifiée.",
+        "tagline": "Fermeté constitutionnelle maximale et clarté pénale : crime autonome d'appartenance à un gang/narcotrafic (10–20 ans + confiscation totale), peines planchers graduées en récidive (CC 2007-554 DC), cumul réel des peines, exécution effective des courtes peines et légitime défense clarifiée.",
         "example": "Ex. Citoyen / Victime / Justice : appartenance à un gang/point de deal punie jusqu'à 20 ans + confiscation du patrimoine inexpliqué, planchers 1/2 puis 2/3 en récidive (dérogation spécialement motivée), fin de l'excuse d'ivresse volontaire, présomption de légitime défense au domicile/commerce, Dir. 2017/541 & 2011/93.",
         "measures": [
             ("01 · Crime autonome anti-gang & narcotrafic (10–20 ans + confiscation totale)", "Inspiration RICO/Salvador compatible Art. 8 DDHC : la simple appartenance active à un réseau criminel/narco est punie de 10 à 20 ans et de la confiscation des avoirs (art. 60–62)."),
@@ -482,7 +482,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "proc_pen": {
-        "tagline": "Procédure pénale rapide, efficace et blindée CEDH/UE (2 033 → 80 art., -96,06 %) : aucune nullité sans grief concret et démontré, comparution immédiate 48–72h + mandat de dépôt par principe, arsenal anti-gang complet sous JLD, cour d'assises pro anti-narco et Dir. 2013/48, 2012/13 & 2012/29.",
+        "tagline": "Procédure pénale rapide, efficace et blindée CEDH/UE : aucune nullité sans grief concret et démontré, comparution immédiate 48–72h + mandat de dépôt par principe, arsenal anti-gang complet sous JLD, cour d'assises pro anti-narco et Dir. 2013/48, 2012/13 & 2012/29.",
         "example": "Ex. Victime / Enquêteur / Avocat : 0 remise en liberté pour vice de forme mineur sans atteinte réelle à la défense, jugement en 48–72h avec mandat de dépôt par principe en récidive/violences/drogue, saisies crypto/IMSI/repentis sous contrôle JLD (Art. 66 Const.) et droits de la défense UE 100 % sanctuarisés.",
         "measures": [
             ("01 · Fin des nullités abusives : aucun vice de forme sans grief concret prouvé", "Hors violation des droits fondamentaux UE/CEDH (avocat, information, torture), aucune procédure n'est annulée sans atteinte substantielle démontrée à la défense (art. 50)."),
@@ -493,7 +493,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "penitentiaire": {
-        "tagline": "Exécution intégrale des peines, régime haute sécurité 41-bis et travail obligatoire (1 786 → 50 art., -97,20 %) : quartiers anti-narco 41-bis validés CEDH, 30 000 places express (permis 3 mois, PPP, location UE), travail obligatoire Art. 4 § 3 CEDH payant les victimes, brouillage total et transfert 2008/909/JAI.",
+        "tagline": "Exécution intégrale des peines, régime haute sécurité 41-bis et travail obligatoire : quartiers anti-narco 41-bis validés CEDH, 30 000 places express (permis 3 mois, PPP, location UE), travail obligatoire Art. 4 § 3 CEDH payant les victimes, brouillage total et transfert 2008/909/JAI.",
         "example": "Ex. Prison / Victime / Contribuable : chefs de gangs coupés de leurs réseaux (41-bis sous contrôle juge), 0 téléphone ni drone (brouillage intégral), tout détenu apte travaille (indemnisation prioritaire des victimes), fin des crédits auto & sortie 2/3, transfert systématique des détenus étrangers (2008/909/JAI).",
         "measures": [
             ("01 · Quartiers haute sécurité anti-narco/gangs (régime 41-bis validé CEDH)", "Cellule individuelle isolée, parloir hygiaphone enregistré, fouilles intégrales encadrées et contrôle périodique du juge (Enea / Provenzano c. Italie, art. 4–6)."),
@@ -504,7 +504,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "cjpm": {
-        "tagline": "Justice des mineurs rapide, ferme et blindée PFRLR & Dir. UE 2016/800 (471 → 45 art., -90,45 %) : jugement en 15–30 jours (fin des 20 procédures impunies), excuse de minorité écartée par principe dès 16 ans (rétablissement motivé CC 2002-461 DC), CEF stricts et responsabilité financière réelle des parents.",
+        "tagline": "Justice des mineurs rapide, ferme et blindée PFRLR & Dir. UE 2016/800 : jugement en 15–30 jours (fin des 20 procédures impunies), excuse de minorité écartée par principe dès 16 ans (rétablissement motivé CC 2002-461 DC), CEF stricts et responsabilité financière réelle des parents.",
         "example": "Ex. Victime / Tribunal pour enfants / Parents : réponse pénale en 15–30j (comparution rapide 72h dès 16 ans), excuse de minorité écartée par principe pour crimes/violences/narcotrafic/récidive (faculté motivée du juge), séparation stricte des adultes (2016/800), solidarité financière & tutelle allocations pour parents défaillants.",
         "measures": [
             ("01 · Réponse pénale immédiate en 15 à 30 jours & comparution rapide 72h", "Fin de la césure obligatoire (audience unique), max 2 alternatives avant jugement et défèrement en 72h dès 16 ans en flagrance/récidive (art. 16–18)."),
@@ -515,7 +515,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "civil": {
-        "tagline": "Liberté contractuelle, propriété inviolable et transmission libérée (2 897 → 90 art., -96,89 %) : réserve héréditaire ramenée à 1/3 (2/3 libres, CC 2011-159 QPC), fin de la révision judiciaire pour imprévision, baux civils libres (0 encadrement loyers), expulsion squat 48h, indivision 2/3, fiducie ouverte et 3 Règl. UE.",
+        "tagline": "Liberté contractuelle, propriété inviolable et transmission libérée : réserve héréditaire ramenée à 1/3 (2/3 libres, CC 2011-159 QPC), fin de la révision judiciaire pour imprévision, baux civils libres (0 encadrement loyers), expulsion squat 48h, indivision 2/3, fiducie ouverte et 3 Règl. UE.",
         "example": "Ex. Famille / Propriétaire / Entrepreneur : 2/3 du patrimoine transmissibles librement (dont l'entreprise), 0 réécriture judiciaire des contrats (imprévision abrogée), 0 encadrement des loyers, expulsion des squatteurs en 48h, indivision vendable aux 2/3, contrats intelligents reconnus, Successions 650/2012, Bruxelles II ter & Rome I.",
         "measures": [
             ("01 · Liberté testamentaire (2/3 libres, réserve 1/3) & transmission d'entreprise", "La réserve n'ayant pas valeur constitutionnelle (CC 2011-159 QPC), 2/3 du patrimoine deviennent libres, avec créance alimentaire pour mineurs/handicapés et pacte successoral libre (art. 41–44)."),
@@ -526,7 +526,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "proc_civ": {
-        "tagline": "Justice civile rapide, numérique et anti-dilatoire (2 027 → 60 art., -97,04 %) : fin de la postulation territoriale des avocats, zéro nullité sans grief concret, jugement sous 6 mois (proximité 60j), expertises plafonnées à 4 mois, remboursement réel des frais d'avocat, arbitrage express 15j et Règl. UE 2020/1784 & 861/2007.",
+        "tagline": "Justice civile rapide, numérique et anti-dilatoire : fin de la postulation territoriale des avocats, zéro nullité sans grief concret, jugement sous 6 mois (proximité 60j), expertises plafonnées à 4 mois, remboursement réel des frais d'avocat, arbitrage express 15j et Règl. UE 2020/1784 & 861/2007.",
         "example": "Ex. Justiciable / PME : tout avocat plaide partout en France, injonction de payer 100 % numérique en 15j, petits litiges <= 10 000 € jugés en 60j sans avocat obligatoire, exécution provisoire de plein droit, frais réels d'avocat remboursés au gagnant et exequatur arbitral en 15j.",
         "measures": [
             ("01 · Fin de la postulation territoriale & procédure 100 % numérique", "Tout avocat représente ses clients partout en France sans double avocat ; portail unique, visioconférence et signification électronique (art. 8, 12–15)."),
@@ -537,7 +537,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "proc_civ_exec": {
-        "tagline": "Exécution effective des jugements et protection du droit de propriété (754 → 45 art., -94,03 %) : concours forcé sous 15 jours avec indemnisation automatique par l'État, expulsion squats 48h sans trêve, saisie bancaire/crypto temps réel, déjudiciarisation saisie salaires et OESC UE (Règl. 655/2014).",
+        "tagline": "Exécution effective des jugements et protection du droit de propriété : concours forcé sous 15 jours avec indemnisation automatique par l'État, expulsion squats 48h sans trêve, saisie bancaire/crypto temps réel, déjudiciarisation saisie salaires et OESC UE (Règl. 655/2014).",
         "example": "Ex. Créancier / Propriétaire : concours préfectoral garanti en 15j (sinon l'État indemnise mensuellement le préjudice), saisie bancaire FICOBA & crypto instantanée, saisie des salaires directe par commissaire de justice, solde vital (SBI) sanctuarisé et saisie européenne des comptes (655/2014).",
         "measures": [
             ("01 · Concours de la force publique sous 15j & indemnisation automatique par l'État", "Met fin aux décisions de justice lettre morte (Art. 16 DDHC & Hornsby CEDH) : tout refus ou retard préfectoral indemnise mensuellement le propriétaire/créancier (art. 1, 4–5)."),
@@ -548,7 +548,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "justice_mil_sn": {
-        "tagline": "Justice militaire indépendante et fin de la bureaucratie de la conscription de 1971 (2 codes fusionnés : 1 254 → 40 art., -96,81 %) : juges indépendants en temps de paix (Art. 6 CEDH), protection opérationnelle OPEX, recensement 100 % auto, abrogation SNU obligatoire, SMV/Réserve et Dir. 2013/48.",
+        "tagline": "Justice militaire indépendante et fin de la bureaucratie de la conscription de 1971 (2 codes fusionnés) : juges indépendants en temps de paix (Art. 6 CEDH), protection opérationnelle OPEX, recensement 100 % auto, abrogation SNU obligatoire, SMV/Réserve et Dir. 2013/48.",
         "example": "Ex. Militaire / Jeune citoyen : 0 démarche de recensement en mairie (automatique à 16 ans), JDC numérique + immersion volontaire, crédits du SNU obligatoire réalloués aux armées/réserve, protection juridique opérationnelle OPEX, avocat garanti (2013/48) et mobilisation souveraine Art. 35 intacte.",
         "measures": [
             ("01 · Fusion de 2 codes & abrogation des ~600 articles obsolètes de la conscription de 1971", "Nettoyage complet d'un code fantôme suspendu depuis 1997 tout en préservant la mobilisation générale souveraine par la loi (art. 21, 28, 39)."),
@@ -559,7 +559,7 @@ HIGHLIGHTS: dict[str, dict] = {
         ],
     },
     "cloture": {
-        "tagline": "Clôture à 100 % des 68 codes de LEGI (7 codes fusionnés : 1 108 → 35 art., -96,84 %) : communes Nouvelle-Calédonie (Titre XIII Const.), Légion d'honneur sobre (0 complaisance politique), architectes libérés, aviation EASA (2018/1139), médailles libres, Mayotte CG3P & marine marchande.",
+        "tagline": "Clôture à 100 % des 68 codes de LEGI (7 codes fusionnés) : communes Nouvelle-Calédonie (Titre XIII Const.), Légion d'honneur sobre (0 complaisance politique), architectes libérés, aviation EASA (2018/1139), médailles libres, Mayotte CG3P & marine marchande.",
         "example": "Ex. Achèvement historique : les 7 derniers codes résiduels (de 1 à 808 art.) sont remplacés par 35 articles limpides ; 0 décoration pour politiques en exercice, recours architecte porté à 250 m², sécurité aérienne 100 % EASA sans surcouche et fin des micro-codes fantômes.",
         "measures": [
             ("01 · Achèvement 100 % des 68 codes de LEGI (50 codes minimaux au total)", "Remplace intégralement les 7 derniers codes résiduels (1 108 articles) dans une architecture unique, cohérente et adoptable par loi ordinaire (art. 32, 34)."),
@@ -715,7 +715,7 @@ def main() -> int:
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>50 Codes minimaux français (100 % des 68 codes LEGI remplacés) — 159 121 → 4 146 articles, loi et règlement (-97,4 %)</title>
+<title>50 Codes minimaux français (100 % des 68 codes LEGI remplacés) — 164 435 → 4 146 articles, loi et règlement (-97,5 %)</title>
 <style>
   :root {{ --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0;
            --pri:#1e3a8a; --blue:#1d4ed8; --teal:#0f766e; --amber:#b45309; --red:#b91c1c; --slate:#334155; }}
@@ -780,7 +780,7 @@ def main() -> int:
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     <a class="nav-btn" href="index.html">← Analyse V3</a>
     <a class="nav-btn" style="background:#f59e0b;border-color:#fbbf24;color:#451a03;font-weight:800" href="50_CODES_MINIMAUX_FRANCE.pdf" target="_blank" rel="noopener">📄 PDF de la partie législative (139 p. · 1,35 Mo)</a>
-    <a class="nav-btn" style="background:#7c3aed;border-color:#a78bfa;color:#f5f3ff;font-weight:700" href="concordance-50-codes.html">📑 Tables de concordance (50/50 codes · 2 902 art.)</a>
+    <a class="nav-btn" style="background:#7c3aed;border-color:#a78bfa;color:#f5f3ff;font-weight:700" href="concordance-50-codes.html">📑 Tables de concordance (50/50 codes · 2 903 art.)</a>
     <a class="nav-btn" style="background:#0f766e;border-color:#2dd4bf;color:#f0fdfa;font-weight:700" href="reglementaire-minimal.html">⚖️ Partie réglementaire (50/50 codes · 1 243 art. R.)</a>
     <a class="nav-btn" style="background:#059669;border-color:#34d399;color:#ecfdf5;font-weight:700" href="https://github.com/anonyme2704/legi-milei-V3/issues/new" target="_blank" rel="noopener">🤝 Contribuer / Enrichir un code</a>
     <a class="nav-btn" style="background:#064e3b;border-color:#10b981;color:#d1fae5" href="https://anonyme2704.github.io/compilateur-droit-fr/">🇫🇷 Compilateur FR (Apolitique)</a>

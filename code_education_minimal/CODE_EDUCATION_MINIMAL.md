@@ -1,7 +1,7 @@
 # Code de l'éducation minimal (V2.1 — 56 articles)
 
-> **Avant (LEGI)** : `5,017` articles · `643,566` mots  
-> **Après (Code minimal)** : **`56` articles** (`-98.88 %`) · **`3,392` mots** (`-99.47 %`)  
+> **Avant (LEGI)** : `5,055` articles · `684,291` mots  
+> **Après (Code minimal)** : **`56` articles** (`-98.89 %`) · **`3,392` mots** (`-99.5 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`9/9` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Alinéa 13 Préambule 1946 ; PFRLR liberté d'enseignement & enseignants-chercheurs ; CC 2019-809 QPC ; Art. 34 & 72 Const.)
 
@@ -333,11 +333,11 @@ Un décret en Conseil d'État organise sur vingt-quatre mois (deux rentrées sco
 
 - **Base** : Transition fluide sur deux rentrées scolaires
 
-### Article 54 — Abrogation intégrale du Code de l'éducation antérieur (5 017 articles) *(`Codification`)*
+### Article 54 — Abrogation intégrale du Code de l'éducation antérieur *(`Codification`)*
 
 Sous réserve des articles 13 et 56, sont abrogées la partie législative du code de l'éducation et les dispositions réglementaires prises pour son application. Ne sont pas abrogées les dispositions relatives à l'enseignement professionnel initial transférées par l'article 103 du Code du travail minimal.
 
-- **Base** : Abrogation des 5 017 articles du Code de l'éducation en vigueur
+- **Base** : Abrogation des 5 055 articles du Code de l'éducation en vigueur
 
 ### Article 55 — Entrée en vigueur *(`Codification`)*
 

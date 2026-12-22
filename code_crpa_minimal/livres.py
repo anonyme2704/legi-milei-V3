@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code des relations entre le public et l'administration (CRPA) minimal (V2.2 — 45 articles, 4 Livres).
-Remplace les 475 articles (44 211 mots) du CRPA en vigueur.
+Remplace les 476 articles (44 351 mots) du CRPA en vigueur.
 100 % compatible avec le socle UE (Dir. 2019/1024 Open Data, Règl. 2018/1724 Portail numérique unique / Once-Only)
 et 100 % adoptable par simple loi ordinaire (Art. 4, 15 & 16 DDHC ; Art. 34 Const.).
 """

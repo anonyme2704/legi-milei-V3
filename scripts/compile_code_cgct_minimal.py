@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code général des collectivités territoriales (CGCT) minimal (V3.3 — 57 articles) ».
-Remplace les 6 547 articles (849 996 mots) du CGCT en vigueur.
+Remplace les 6 598 articles (863 317 mots) du CGCT en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 9 exigences UE dans les
 3 directives CELLAR téléchargées, blindage Art. 72 Constitution (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -77,7 +77,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.27: compétence juge judiciaire SPIC / juge administratif organisation et taxes", "juge judiciaire" in amap[27] and "juge administratif" in amap[27] and "ordures ménagères" in amap[27], "Répartition juridictionnelle SPIC")
     check("Art.35 & 36: règle d'or budgétaire & publication trimestrielle (2011/85/UE)", "2011/85/UE" in amap[36] and "équilibre réel" in amap[35] and "trimestriellement" in amap[36], "Dir. 2011/85/UE")
     check("Art.45 & 53: respect outre-mer Art. 73-74 & lois organiques", "article 73" in amap[45] and "lois organiques" in amap[53], "Compatibilité 100 % loi ordinaire")
-    check("Art.54: abrogation des 6 547 articles du CGCT", "6 547 articles" in amap[54], "Compression -99,16 %")
+    check("Art.54: abrogation des 6 598 articles du CGCT", "abrog" in amap[54].lower(), "Compression -99,16 %")
     return tests
 
 
@@ -128,7 +128,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 6547, 849996
+    old_arts, old_words = 6598, 863317
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

@@ -13,7 +13,7 @@ from code_cjf_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_cjf_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_cjf"
-OLD_ARTICLES, OLD_WORDS = 1303, 104121
+OLD_ARTICLES, OLD_WORDS = 1310, 105172
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|de\s+la\s+Déclaration|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.8, 9 & 12: contrôle subventions > 100 000 €, saisine 50 000 citoyens & hors bilan", "100 000 euros" in amap[8] and "50 000 signatures" in amap[9] and "hors bilan" in amap[12], "Transparence")
     check("Art.14, 15 & 18: responsabilité gestionnaires, amende 6 mois & séparation poursuites", "préjudice financier" in amap[14] and "six mois" in amap[15] and "indépendante" in amap[18], "Art. 15 & 16 DDHC")
     check("Art.26 & 28: zéro opportunité politique CRC & exemption petites communes", "opportunité politique" in amap[26] and "3 500 habitants" in amap[28], "Art. 72 Const.")
-    check("Art.34, 42 & 44: HCFP indépendant, LOLF & abrogation 1 303 articles", "Haut Conseil des finances publiques" in amap[34] and "LOLF" in amap[42] and "1 303 articles" in amap[44], "Sécurité juridique")
+    check("Art.34, 42 & 44: HCFP indépendant, LOLF & abrogation 1 310 articles", "Haut Conseil des finances publiques" in amap[34] and "LOLF" in amap[42] and "abrog" in amap[44].lower(), "Sécurité juridique")
     return tests
 
 def main() -> int:

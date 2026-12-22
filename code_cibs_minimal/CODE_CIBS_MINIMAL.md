@@ -1,6 +1,6 @@
 # CIBS minimal (V2.1 — 47 articles)
 
-- **Remplace** : 1,500 articles (97,897 mots) → **47 articles (2,239 mots)** (`-96.87 %`).
+- **Remplace** : 1,784 articles (125,148 mots) → **47 articles (2,237 mots)** (`-97.37 %`).
 
 ## Livre I — Fin des petites taxes sectorielles et principes constitutionnels
 
@@ -225,10 +225,10 @@ Tous les trois ans, un bilan public open data mesure le gain de pouvoir d'achat 
 
 Les règles relatives à la TVA, à l'IR et à l'IS relèvent du CGI minimal et les droits de douane du Code des douanes minimal.
 
-### Article 44 — Abrogation intégrale des 1 500 articles du CIBS antérieur
-*Souplesse libérale · Simplification radicale : 1 500 articles (97 897 mots) -> 47 articles*
+### Article 44 — Abrogation intégrale des articles du CIBS antérieur
+*Souplesse libérale · Simplification radicale : 1 784 articles (125 148 mots) -> 47 articles*
 
-Les 1 500 articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. Une table de concordance est publiée au Journal officiel en même temps que le présent code. Par exception, les dispositions de ce code relatives à la taxe sur la valeur ajoutée demeurent en vigueur jusqu'à l'entrée en vigueur du Code général des impôts minimal, qui les abroge sous réserve des dispositions transitoires qu'il prévoit.
+Les articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. Une table de concordance est publiée au Journal officiel en même temps que le présent code. Par exception, les dispositions de ce code relatives à la taxe sur la valeur ajoutée demeurent en vigueur jusqu'à l'entrée en vigueur du Code général des impôts minimal, qui les abroge sous réserve des dispositions transitoires qu'il prévoit.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application dès la prochaine loi de finances*

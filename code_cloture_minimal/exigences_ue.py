@@ -8,7 +8,7 @@ EXIGENCES: list[dict] = [
 ]
 
 SOUPLESSES: list[dict] = [
-    {"id": "FLEX-CLOT-01", "titre": "Clôture à 100 % des 68 codes de LEGI (fusion des 7 derniers codes : 1 108 → 35 art., -96,8 %)", "articles": [34, 35], "impact": "Met fin aux micro-codes fantômes de 1 à 48 articles et aux doublons obsolètes."},
+    {"id": "FLEX-CLOT-01", "titre": "Clôture à 100 % des 68 codes de LEGI (fusion des 7 derniers codes : 1 156 → 35 art., -96,8 %)", "articles": [34, 35], "impact": "Met fin aux micro-codes fantômes de 1 à 48 articles et aux doublons obsolètes."},
     {"id": "FLEX-CLOT-02", "titre": "Communes de Nouvelle-Calédonie modernisées dans le strict respect du Titre XIII Constitution", "articles": [1, 2, 3, 6], "impact": "Remplace 808 articles datés de 1977 par la libre administration, la règle d'or et l'open data."},
     {"id": "FLEX-CLOT-03", "titre": "Légion d'honneur & Ordre du Mérite : fin des décorations de complaisance & open data des nominations", "articles": [9, 10, 11, 13], "impact": "Réserve les distinctions aux mérites exceptionnels, interdit de décorer les responsables politiques en exercice."},
     {"id": "FLEX-CLOT-04", "titre": "Architecture libéralisée : fin des restrictions anticoncurrentielles de déontologie corporatiste", "articles": [16, 17, 18], "impact": "Libre publicité loyale, honoraires libres, reconnaissance automatique des diplômes UE (2005/36)."},

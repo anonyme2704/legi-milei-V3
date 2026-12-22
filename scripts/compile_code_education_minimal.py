@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code de l'éducation minimal (V2.1 — 56 articles) ».
-Remplace les 5 017 articles (643 566 mots) du Code de l'éducation en vigueur.
+Remplace les 5 055 articles (684 291 mots) du Code de l'éducation en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 9 exigences UE dans les
 3 actes CELLAR téléchargés, blindage Préambule 1946 + PFRLR (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -128,7 +128,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 5017, 643566
+    old_arts, old_words = 5055, 684291
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

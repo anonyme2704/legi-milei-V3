@@ -1,6 +1,6 @@
 # CJA minimal (V3.1 — 47 articles)
 
-- **Remplace** : 1,279 articles (110,350 mots) → **47 articles (2,282 mots)** (`-96.33 %`).
+- **Remplace** : 1,280 articles (110,497 mots) → **47 articles (2,278 mots)** (`-96.33 %`).
 
 ## Livre I — Indépendance, organisation et séparation conseil/juge
 
@@ -226,9 +226,9 @@ Jusqu'à l'entrée en vigueur des codes simplifiés des relations entre le publi
 Tous les trois ans, un bilan indépendant évalue la réduction des délais de jugement et l'efficacité de la lutte contre les recours abusifs.
 
 ### Article 44 — Abrogation de la partie législative du CJA antérieur
-*Souplesse libérale · Simplification radicale : 1 279 articles (110 350 mots) -> 47 articles*
+*Souplesse libérale · Simplification radicale : 1 280 articles (110 497 mots) -> 47 articles*
 
-Sous réserve de l'article 46, la partie législative des 1 279 articles du code de justice administrative est abrogée et remplacée par le présent code. La partie réglementaire demeure en vigueur jusqu'à l'intervention du décret prévu à l'article 47, en tant qu'elle n'est pas contraire au présent code.
+Sous réserve de l'article 46, la partie législative du code de justice administrative est abrogée et remplacée par le présent code. La partie réglementaire demeure en vigueur jusqu'à l'intervention du décret prévu à l'article 47, en tant qu'elle n'est pas contraire au présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*

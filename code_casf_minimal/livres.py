@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code de l'action sociale et des familles minimal (V2.2 — 57 articles, 5 Livres).
-Remplace les 3 660 articles (610 634 mots) du CASF en vigueur.
+Remplace les 3 691 articles (621 984 mots) du CASF en vigueur.
 100 % compatible avec le socle UE (Dir. 2004/38/CE, Dir. 2003/109/CE, Dir. 2019/882 Accessibilité,
 Dir. 2024/2841 Carte européenne du handicap) et 100 % adoptable par simple loi ordinaire
 (Alinéas 10 & 11 Préambule 1946 ; Art. 66, 72 & 72-2 Const. ; Art. 4, 14 & 16 DDHC).
@@ -687,11 +687,11 @@ ARTICLES: list[dict] = [
     {
         "num": 54,
         "livre": "Livre V — Budget, droits acquis, transition et abrogation",
-        "titre": "Abrogation intégrale des 3 660 articles du CASF antérieur",
+        "titre": "Abrogation intégrale des articles du CASF antérieur",
         "nature": "Souplesse libérale",
-        "base": "Simplification radicale : 3 660 articles (610 634 mots) -> 57 articles",
+        "base": "Simplification radicale : 3 691 articles (621 984 mots) -> 57 articles",
         "texte": (
-            "Sous réserve de l'article 56, les 3 660 articles du code de l'action sociale et des familles antérieur sont abrogés. "
+            "Sous réserve de l'article 56, les articles du code de l'action sociale et des familles antérieur sont abrogés. "
             "Les références faites à ces dispositions par d'autres textes s'entendent des dispositions correspondantes du présent code. "
             "Le ministre chargé de l'action sociale publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes."
         ),

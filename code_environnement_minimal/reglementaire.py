@@ -1,6 +1,6 @@
 """
 Prototype de Partie réglementaire minimale du Code de l'environnement (R. 1 à R. 40).
-Remplace les 5 011 articles réglementaires (R, D et A) du Code de l'environnement LEGI (-99,20 %).
+Remplace les 5 020 articles réglementaires (R, D et A) du Code de l'environnement LEGI (-99,20 %).
 Conçu comme verrou anti-rebureaucratisation opérationnel de la partie législative minimale (63 articles).
 """
 from __future__ import annotations

@@ -226,7 +226,7 @@ AMENDEMENTS_V3: dict[int, dict] = {
                  "3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs.",
         "sources_ue": [],
         "sources_const_juris": ["Principe de sécurité juridique (période transitoire d'adaptation de 12 mois)"],
-        "replaces_old": "Ensemble de l'ancien code (11 479 articles en vigueur)",
-        "surtranspositions_supprimees": "Abrogation des 11 479 articles actuels, avec clause de sauvegarde des transpositions non reprises.",
+        "replaces_old": "Ensemble de l'ancien code (11 594 articles en vigueur)",
+        "surtranspositions_supprimees": "Abrogation des 11 594 articles actuels, avec clause de sauvegarde des transpositions non reprises.",
     },
 }

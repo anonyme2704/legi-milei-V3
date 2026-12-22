@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 00:36:25",
+  "generated_at": "2026-12-22 02:01:26",
   "title": "Code de commerce minimal (V2.0)",
   "compiler_checks": {
     "status": "PASS",
@@ -81,19 +81,19 @@
     ]
   },
   "before_after": {
-    "old_articles": 7246,
+    "old_articles": 7283,
     "new_articles": 151,
-    "articles_reduction_pct": 97.92,
-    "old_words": 997809,
+    "articles_reduction_pct": 97.93,
+    "old_words": 1017710,
     "new_words": 70450,
-    "words_reduction_pct": 92.94,
-    "reading_time_old_hours": 75.6,
+    "words_reduction_pct": 93.08,
+    "reading_time_old_hours": 77.1,
     "reading_time_new_minutes": 320
   },
   "inventory_old": {
     "code_slug": "code_commerce",
-    "total_articles_vigueur": 7246,
-    "total_words": 997809,
+    "total_articles_vigueur": 7283,
+    "total_words": 1017710,
     "total_ig2_restrictions": 1533,
     "ig2_detail": {
       "must": 1296,
@@ -101,33 +101,33 @@
       "prior_auth": 73
     },
     "nature": {
-      "L": 2765,
+      "L": 2801,
       "R": 3367,
       "D": 247,
-      "A": 867
+      "A": 868
     },
     "livres": [
       {
         "livre": "0",
-        "articles": 35,
-        "words": 35828,
+        "articles": 36,
+        "words": 45504,
         "must": 24,
         "must_not": 5,
         "prior_auth": 2,
         "L": 0,
         "R": 0,
         "D": 0,
-        "A": 35,
+        "A": 36,
         "intitule": "Hors livre"
       },
       {
         "livre": "1",
-        "articles": 997,
-        "words": 121795,
+        "articles": 1000,
+        "words": 122486,
         "must": 213,
         "must_not": 13,
         "prior_auth": 8,
-        "L": 360,
+        "L": 363,
         "R": 479,
         "D": 25,
         "A": 133,
@@ -135,12 +135,12 @@
       },
       {
         "livre": "2",
-        "articles": 1450,
-        "words": 174806,
+        "articles": 1464,
+        "words": 178286,
         "must": 284,
         "must_not": 37,
         "prior_auth": 10,
-        "L": 878,
+        "L": 892,
         "R": 536,
         "D": 23,
         "A": 13,
@@ -148,12 +148,12 @@
       },
       {
         "livre": "3",
-        "articles": 236,
-        "words": 28237,
+        "articles": 237,
+        "words": 28451,
         "must": 46,
         "must_not": 12,
         "prior_auth": 11,
-        "L": 66,
+        "L": 67,
         "R": 122,
         "D": 0,
         "A": 48,
@@ -161,12 +161,12 @@
       },
       {
         "livre": "4",
-        "articles": 639,
-        "words": 91402,
+        "articles": 647,
+        "words": 95441,
         "must": 61,
         "must_not": 13,
         "prior_auth": 6,
-        "L": 169,
+        "L": 177,
         "R": 215,
         "D": 27,
         "A": 228,
@@ -174,12 +174,12 @@
       },
       {
         "livre": "5",
-        "articles": 285,
-        "words": 32041,
+        "articles": 286,
+        "words": 32145,
         "must": 122,
         "must_not": 5,
         "prior_auth": 1,
-        "L": 165,
+        "L": 166,
         "R": 103,
         "D": 5,
         "A": 12,
@@ -187,12 +187,12 @@
       },
       {
         "livre": "6",
-        "articles": 999,
-        "words": 110421,
+        "articles": 1000,
+        "words": 110922,
         "must": 139,
         "must_not": 5,
         "prior_auth": 16,
-        "L": 393,
+        "L": 394,
         "R": 554,
         "D": 20,
         "A": 32,
@@ -213,12 +213,12 @@
       },
       {
         "livre": "8",
-        "articles": 1088,
-        "words": 216792,
+        "articles": 1092,
+        "words": 217380,
         "must": 252,
         "must_not": 47,
         "prior_auth": 9,
-        "L": 239,
+        "L": 243,
         "R": 558,
         "D": 81,
         "A": 210,
@@ -226,18 +226,19 @@
       },
       {
         "livre": "9",
-        "articles": 458,
-        "words": 49851,
+        "articles": 462,
+        "words": 50459,
         "must": 15,
         "must_not": 1,
         "prior_auth": 0,
-        "L": 316,
+        "L": 320,
         "R": 126,
         "D": 16,
         "A": 0,
         "intitule": "LIVRE IX : Dispositions relatives à l'outre-mer."
       }
-    ]
+    ],
+    "complement": "37 articles applicables ajoutés le 22/12/2026 (abrogation programmée), voir data/legi_articles_complement.json"
   },
   "eu_conformity_matrix": [
     {
@@ -14346,7 +14347,7 @@
         "Cons. const. 80-127 DC (rétroactivité de la loi pénale plus douce)",
         "Art. 1er du protocole n° 1 à la Convention européenne des droits de l'homme (droit au renouvellement du bail en cours)"
       ],
-      "replaces_old": "Code de commerce : 7 246 articles (L, R, D, A)",
+      "replaces_old": "Code de commerce : 7 283 articles (L, R, D, A)",
       "surtranspositions_supprimees": "Choix national : abrogation de l'ancien code avec une clause de sauvegarde pour les contrats, les baux, les sûretés, les procédures et les mandats en cours ; les règles d'organisation des juridictions et des chambres consulaires quittent le code sans être modifiées."
     },
     {

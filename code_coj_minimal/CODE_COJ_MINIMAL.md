@@ -1,6 +1,6 @@
 # COJ minimal (V3.1 — 45 articles)
 
-- **Remplace** : 986 articles (120,932 mots) → **45 articles (2,633 mots)** (`-95.44 %`).
+- **Remplace** : 1,019 articles (123,333 mots) → **45 articles (2,632 mots)** (`-95.58 %`).
 
 ## Livre I — Principes constitutionnels, indépendance et accessibilité
 
@@ -226,9 +226,9 @@ Les règles de procédure civile et pénale s'articulent directement avec l'orga
 Les dispositions statutaires des magistrats relevant de la loi organique en vertu de l'article 64 de la Constitution demeurent régies par celle-ci. Le ministère public est exercé près la Cour de cassation, les cours d'appel et les tribunaux judiciaires par des magistrats du parquet.
 
 ### Article 44 — Abrogation ciblée du COJ antérieur et maintien des règles législatives de compétence
-*Souplesse libérale · Simplification radicale : 986 articles (120 932 mots) -> 45 articles*
+*Souplesse libérale · Simplification radicale : 1 019 articles (123 333 mots) -> 45 articles*
 
-Sous réserve du maintien en vigueur des dispositions législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception non reprises au présent code, ainsi que des dispositions relatives aux juridictions commerciales et à leurs greffes transférées par l'article 150 du Code de commerce minimal, les 986 articles du Code de l'organisation judiciaire antérieurement en vigueur sont abrogés et remplacés par les quarante-cinq articles du présent code.
+Sous réserve du maintien en vigueur des dispositions législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception non reprises au présent code, ainsi que des dispositions relatives aux juridictions commerciales et à leurs greffes transférées par l'article 150 du Code de commerce minimal, les articles du Code de l'organisation judiciaire antérieurement en vigueur sont abrogés et remplacés par les quarante-cinq articles du présent code.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Transition sécurisée sous 18 mois*

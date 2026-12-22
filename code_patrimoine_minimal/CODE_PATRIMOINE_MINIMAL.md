@@ -1,6 +1,6 @@
 # Code du patrimoine minimal (V2.1 — 52 articles)
 
-- **Remplace** : 1,634 articles (178,752 mots) → **52 articles (2,679 mots)** (`-96.82 %`).
+- **Remplace** : 1,637 articles (178,965 mots) → **52 articles (2,677 mots)** (`-96.82 %`).
 
 ## Livre I — Liberté de propriété, fin du veto ABF et périmètres recentrés
 
@@ -252,10 +252,10 @@ La destruction, la dégradation ou la détérioration volontaire d'un monument h
 
 Tous les trois ans, un rapport public open data mesure la réduction des délais de permis de construire, le coût de l'archéologie préventive et le nombre de monuments historiques restaurés.
 
-### Article 49 — Abrogation intégrale des 1 634 articles du Code du patrimoine antérieur
-*Souplesse libérale · Simplification radicale : 1 634 articles (178 752 mots) -> 52 articles*
+### Article 49 — Abrogation intégrale des articles du Code du patrimoine antérieur
+*Souplesse libérale · Simplification radicale : 1 637 articles (178 965 mots) -> 52 articles*
 
-Les 1 634 articles du Code du patrimoine antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-deux articles du présent code.
+Les articles du Code du patrimoine antérieurement en vigueur sont intégralement abrogés et remplacés par les cinquante-deux articles du présent code.
 
 ### Article 50 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*

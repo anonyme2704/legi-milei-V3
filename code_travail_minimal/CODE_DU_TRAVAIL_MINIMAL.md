@@ -1,7 +1,7 @@
 # Code du travail minimal (V4.2 — 106 articles)
 
-> **Avant (LEGI en vigueur)** : `11,479` articles · `1,048,342` mots (~`79.4` heures de lecture)  
-> **Après (Code minimal)** : **`100` articles** (`-99.08 %`) · **`15,107` mots** (`-98.56 %`, ~`69` minutes de lecture)  
+> **Avant (LEGI en vigueur)** : `11,594` articles · `1,064,774` mots (~`80.7` heures de lecture)  
+> **Après (Code minimal)** : **`100` articles** (`-99.09 %`) · **`15,107` mots** (`-98.58 %`, ~`69` minutes de lecture)  
 > **Conformité UE** : **`238/238` exigences satisfaites** (dont `228` ancrées mot pour mot dans le texte officiel de `30` actes de l'Union) · `35` facultés de souplesse UE exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `37/37` tests exécutables · statut **PASS**  
 > **Version V4.2** : `152` amendements depuis la V1.0 (121 mises en conformité UE, 12 allègements permis par l'UE, 3 clauses de fermeture, 18 corrections, 9 rattachements de concordance) — voir l'annexe A.
@@ -987,7 +987,7 @@ Les contestations portant sur les avis, propositions ou conclusions du médecin 
 3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs. 4. À cette date, les conseils de prud'hommes sont supprimés ; les instances en cours devant eux sont transférées en l'état à la chambre sociale du tribunal judiciaire compétent mentionnée à l'article 98.
 
 - **Constitution / Jurisprudence / OIT** : Principe de sécurité juridique (période transitoire d'adaptation de 12 mois)
-- **Allègement (choix national)** : Abrogation des 11 479 articles actuels, avec clause de sauvegarde des transpositions non reprises.
+- **Allègement (choix national)** : Abrogation des 11 594 articles actuels, avec clause de sauvegarde des transpositions non reprises.
 
 #### Article 104 — Amendes administratives et civiles *(`ORDRE_PUBLIC_CONSTITUTION`)* — *ajouté en V3.0*
 

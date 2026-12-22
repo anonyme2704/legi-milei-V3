@@ -1,6 +1,6 @@
 # Code de la mutualité minimal (V2.2 — 42 articles)
 
-- **Remplace** : 532 articles (93,340 mots) → **42 articles (1,885 mots)** (`-92.11 %`).
+- **Remplace** : 533 articles (94,485 mots) → **42 articles (1,884 mots)** (`-92.12 %`).
 
 ## Livre I — Liberté mutualiste, gouvernance et transparence des frais
 
@@ -198,10 +198,10 @@ Les règles techniques d'assurance relèvent du Code des assurances minimal et c
 
 Les mutuelles d'entraide bénévoles de proximité bénéficient d'une comptabilité simplifiée.
 
-### Article 39 — Abrogation intégrale des 532 articles du Code de la mutualité antérieur
-*Souplesse libérale · Simplification radicale : 532 articles (93 340 mots) -> 42 articles*
+### Article 39 — Abrogation intégrale des articles du Code de la mutualité antérieur
+*Souplesse libérale · Simplification radicale : 533 articles (94 485 mots) -> 42 articles*
 
-Sous réserve de l'article 42, les 532 articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-deux articles du présent code. Les instances contentieuses et litiges contractuels engagés avant la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur règlement définitif.
+Sous réserve de l'article 42, les articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-deux articles du présent code. Les instances contentieuses et litiges contractuels engagés avant la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur règlement définitif.
 
 ### Article 40 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*

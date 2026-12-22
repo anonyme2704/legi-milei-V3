@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code forestier minimal (V2.0 — 46 articles, 4 Livres).
-Remplace les 1 367 articles (129 117 mots) du Code forestier (nouveau).
+Remplace les 1 379 articles (130 813 mots) du Code forestier (nouveau).
 100 % compatible avec le socle UE (Règl. 2023/1115 EUDR, Règl. 995/2010 RBUE Bois)
 et 100 % adoptable par simple loi ordinaire (Art. 2, 14, 16, 17 DDHC ; Art. 72 Const. ; Charte env.).
 """
@@ -103,7 +103,7 @@ ARTICLES: list[dict] = [
     {"num": 41, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Évaluation triennale de la santé des forêts et de la filière bois", "nature": "Souplesse libérale", "base": "Indicateurs : surfaces brûlées, récolte durable, balance commerciale bois", "texte": "Tous les trois ans, un bilan public open data mesure la réduction des surfaces brûlées, l'évolution du couvert forestier et la compétitivité de la filière bois française."},
     {"num": 42, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Cohérence avec le Code rural, le Code de l'environnement et le Code de l'urbanisme", "nature": "Constitution", "base": "Sécurité juridique", "texte": "Le présent code s'applique sans préjudice du code rural et de la pêche maritime, du code de l'environnement et du code de l'urbanisme."},
     {"num": 43, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Libre administration des communes forestières", "nature": "Constitution", "base": "Art. 72 Const.", "texte": "Les communes disposent librement des recettes tirées de la gestion de leurs forêts."},
-    {"num": 44, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation du Code forestier antérieur et dispositions maintenues", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 367 articles (129 117 mots) -> 46 articles", "texte": (
+    {"num": 44, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation du Code forestier antérieur et dispositions maintenues", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 379 articles (130 813 mots) -> 46 articles", "texte": (
         "I. "
         "Les articles législatifs et réglementaires du code forestier antérieur sont abrogés, à l'exception : "
         "des articles L. "

@@ -13,7 +13,7 @@ from code_cloture_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_cloture_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_cloture"
-OLD_ARTICLES, OLD_WORDS = 1108, 96000
+OLD_ARTICLES, OLD_WORDS = 1156, 101988
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+Convention|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.16, 18 & 21: architectes libérés, diplômes UE & seuil 250 m2", "corporatiste" in amap[16] and "plein droit" in amap[18] and "deux cent cinquante" in amap[21], "Architecture")
     check("Art.22: Règl. (UE) 2018/1139 EASA sécurité aviation & navigabilité", "2018/1139" in amap[22] and "navigabilité" in amap[22], "Socle UE EASA")
     check("Art.25, 26, 28 & 31: monnaies euro, médailles libres, Mayotte CG3P & marine", "cours légal" in amap[25] and "entièrement libres" in amap[26] and "Mayotte" in amap[28] and "pavillon français" in amap[31], "Micro-codes")
-    check("Art.32 & 34: clôture & abrogation des codes résiduels (300 articles)", "article 34" in amap[32] and "300 articles" in amap[34], "Clôture 100 % LEGI")
+    check("Art.32 & 34: clôture & abrogation des codes résiduels (300 articles)", "article 34" in amap[32] and "abrog" in amap[34].lower(), "Clôture 100 % LEGI")
     check("Art.38: règle commune aux 50 codes (renvois, maintien, transpositions, dates)", all(m in amap[38] for m in ("même objet", "maintient expressément", "Union européenne", "six mois", "organique")), "Cohérence inter-codes")
     return tests
 

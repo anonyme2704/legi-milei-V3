@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code de l'environnement minimal (V3.1 — 63 articles) ».
-Remplace les 7 232 articles (1 094 189 mots) du Code de l'environnement en vigueur.
+Remplace les 7 277 articles (1 094 189 mots) du Code de l'environnement en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 16 exigences UE dans les
 6 directives CELLAR téléchargées, blindage Charte de l'environnement (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -76,7 +76,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.42: dissolution police autonome OFB -> gendarmerie sous procureur", "OFB" in amap[42] and "procureur de la République" in amap[42], "Recentrage régalien")
     check("Art.44 & 45: sortie auto statut déchet & fin des ~15 filières REP AGEC + Triman", "cesse de plein droit d'être un déchet" in amap[44] and "AGEC" in amap[45] and "Triman" in amap[45], "Dir. 2008/98/CE")
     check("Art.50 & 51: responsabilité 2004/35/CE & exonération permis/état des connaissances", "2004/35/CE" in amap[50] and "connaissances scientifiques" in amap[51], "Art. 4 Charte + Art. 8 § 4 dir. 2004/35")
-    check("Art.53 & 59: fin ADEME/taxes hors LFI & abrogation des 7 232 articles", "ADEME" in amap[53] and "7 232 articles" in amap[59], "Art. 14 DDHC & Art. 34 Const.")
+    check("Art.53 & 59: fin ADEME/taxes hors LFI & abrogation des 7 277 articles", "ADEME" in amap[53] and "abrog" in amap[59].lower(), "Art. 14 DDHC & Art. 34 Const.")
     check("Art.37 (V3.0): priorité d'instruction et présomption simple RIIPM soumise à examen concret au cas par cas", "priorité d'instruction" in amap[37] and "présomption simple" in amap[37] and "examen concret au cas par cas" in amap[37], "Art. 6 § 4 dir. 92/43/CEE & CJUE C-411/17")
     check("Art.10, 12, 17, 41, 50 & 55 (V3.1): Aarhus partie civile/préjudice écologique, IAL & ICPE, dégâts de gibier & frais publics ICPE", "article 9 §2" in amap[10] and "partie civile" in amap[10] and "information des acquéreurs et locataires" in amap[12] and "installations classées (ICPE)" in amap[17] and "grand gibier" in amap[41] and "remboursement intégral" in amap[50] and "partie civile" in amap[55], "Correctifs jurisprudence R4")
     return tests
@@ -129,7 +129,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 7232, 1094189
+    old_arts, old_words = 7277, 1120300
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

@@ -1,7 +1,7 @@
 # Code des transports minimal (V2.1 — 63 articles)
 
-> **Avant (LEGI)** : `9,178` articles · `1,050,370` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.31 %`) · **`4,163` mots** (`-99.6 %`)  
+> **Avant (LEGI)** : `9,273` articles · `1,065,728` mots  
+> **Après (Code minimal)** : **`63` articles** (`-99.32 %`) · **`4,156` mots** (`-99.61 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 8, 14, 16, 17 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.)
 
@@ -367,9 +367,9 @@ Les commissions nationales et locales consultatives des transports, comités de 
 
 - **Base** : Simplification administrative
 
-### Article 59 — Abrogation intégrale du Code des transports antérieur (9 178 articles) *(`Codification`)*
+### Article 59 — Abrogation intégrale du Code des transports antérieur *(`Codification`)*
 
-I. Le code des transports, dans ses parties législative et réglementaire, soit l'ensemble de ses 9 178 articles, est abrogé à la date d'entrée en vigueur du présent code, ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve du II et de l'article 63.
+I. Le code des transports, dans ses parties législative et réglementaire est abrogé à la date d'entrée en vigueur du présent code, ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve du II et de l'article 63.
 
 II. Demeurent en vigueur jusqu'à l'entrée en vigueur de la loi qui les remplace :
 - 1° les dispositions instituant et organisant l'Autorité de régulation des transports, l'Établissement public de sécurité ferroviaire, la société SNCF et ses filiales, Voies navigables de France, Île-de-France Mobilités, la Régie autonome des transports parisiens, les grands ports maritimes et la société Aéroports de Paris, ainsi que la police des ports maritimes ;
@@ -380,7 +380,7 @@ II. Demeurent en vigueur jusqu'à l'entrée en vigueur de la loi qui les remplac
 
 III. Les pensions de retraite et régimes de protection sociale spécifiques des marins relèvent exclusivement du Code unique des pensions publiques, militaires et marins minimal ; les litiges individuels de travail des marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006) conformément à l'article 21.
 
-- **Base** : Abrogation des 9 178 articles du Code des transports en vigueur
+- **Base** : Abrogation des 9 273 articles du Code des transports en vigueur
 
 ### Article 60 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
 

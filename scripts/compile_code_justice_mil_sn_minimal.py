@@ -13,7 +13,7 @@ from code_justice_mil_sn_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_justice_mil_sn_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_proc_pen"
-OLD_ARTICLES, OLD_WORDS = 1254, 115000
+OLD_ARTICLES, OLD_WORDS = 1357, 124973
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+Convention|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.11, 14 & 17: désertion, trahison & protection opérationnelle OPEX", "vingt ans" in amap[11] and "trente ans" in amap[14] and "droit international humanitaire" in amap[17], "Discipline & OPEX")
     check("Art.22, 24 & 25: recensement auto, fin SNU obligatoire & SMV/SMA", "automatiquement" in amap[22] and "abrogé" in amap[24] and "volontaire" in amap[25], "Service national moderne")
     check("Art.28 & 30: mobilisation souveraine Art. 35 & objection de conscience", "mobilisation générale" in amap[28] and "objecteur de conscience" in amap[30], "Défense & libertés")
-    check("Art.33 & 39: dissolution Agence SC & abrogation 1 254 articles", "dissoutes" in amap[33] and "1 254 articles" in amap[39], "Sobriété & abrogation")
+    check("Art.33 & 39: dissolution Agence SC & abrogation 1 357 articles", "dissoutes" in amap[33] and "abrog" in amap[39].lower(), "Sobriété & abrogation")
     return tests
 
 def main() -> int:

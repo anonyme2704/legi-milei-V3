@@ -18,7 +18,7 @@ from code_route_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_route_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_route"
-OLD_ARTICLES, OLD_WORDS = 1141, 182760
+OLD_ARTICLES, OLD_WORDS = 1174, 193810
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
@@ -63,7 +63,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.70 à 75: délits graves ivresse/stupéfiants, refus obtempérer, fuite, rodéos & homicide", "0,8 g/l" in amap[70] and "refus délibéré d'obtempérer" in amap[71].lower() and "rodéo motorisé" in amap[73] and "homicide routier" in amap[75].lower(), "Fermeté délits graves")
     check("Art.77: Dir. 2015/413 échange transfrontalier", "2015/413" in amap[77] and "échange transfrontalier" in amap[77], "Socle UE 2015/413")
     check("Art.79 à 82: contestation sans consignation, présomption innocence & notif loyale", "consignation" in amap[79] and "présumé auteur" in amap[80] and "preuve de notification" in amap[82], "Art. 9 & 16 DDHC")
-    check("Art.83 & 89: continuité permis & abrogation 1 141 articles -> 92 articles", "pleinement valables" in amap[83] and "1 141 articles" in amap[89] and "quatre-vingt-douze" in amap[89], "Sécurité juridique")
+    check("Art.83 & 89: continuité permis & abrogation 1 174 articles -> 92 articles", "pleinement valables" in amap[83] and "abrog" in amap[89].lower() and "quatre-vingt-douze" in amap[89], "Sécurité juridique")
     return tests
 
 

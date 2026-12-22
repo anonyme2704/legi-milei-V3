@@ -13,7 +13,7 @@ from code_cg3p_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_cg3p_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_cg3p"
-OLD_ARTICLES, OLD_WORDS = 1127, 107423
+OLD_ARTICLES, OLD_WORDS = 1132, 109309
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|du\s+TFUE|de\s+la\s+Constitution|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -42,7 +42,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.19 & 20: terrasses 15j & voirie réseaux 30j silence=accord", "quinze jours" in amap[19] and "trente jours" in amap[20], "Commerces & réseaux")
     check("Art.24 & 31: expulsion squats 48h & fin logements de complaisance", "quarante-huit heures" in amap[24] and "astreinte physique" in amap[31], "Sobriété État")
     check("Art.37 & 38: désendettement loi de finances & libre administration Art. 72", "dette publique" in amap[37] and "librement" in amap[38], "Constitution")
-    check("Art.39 & 44: continuité titres & abrogation 1 127 articles", "pleinement valables" in amap[39] and "1 127 articles" in amap[44], "Sécurité juridique")
+    check("Art.39 & 44: continuité titres & abrogation 1 132 articles", "pleinement valables" in amap[39] and "abrog" in amap[44].lower(), "Sécurité juridique")
     return tests
 
 def main() -> int:

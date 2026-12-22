@@ -1,3 +1,5 @@
+> **Périmé** : ce rapport portait sur les tables de la V10.3, remplacées en V10.5 par `data/concordance/` et `scripts/construire_concordance.py`.
+
 # Vérification déterministe des 50 tables de concordance contre LEGI (159 121 articles)
 
 - **Date** : 2026-12-16 22:54 · **Coût API** : `0 €` (100 % déterministe sur `db/legi_articles_index.json`)

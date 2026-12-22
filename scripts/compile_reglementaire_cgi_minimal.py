@@ -36,7 +36,7 @@ LEG_JSON = OUT_DIR / "code_cgi_minimal.json"
 OUT_JSON = OUT_DIR / "reglementaire_cgi_minimal.json"
 OUT_MD = OUT_DIR / "REGLEMENTAIRE_CGI_MINIMAL.md"
 
-OLD_REG_ARTICLES = 2704
+OLD_REG_ARTICLES = 2710
 REQUIRED_FIELDS = ("num", "code_num", "livre", "titre", "art_leg", "base_ue", "texte")
 PII_PATTERNS = ("nicolas", "toulon")
 
@@ -220,7 +220,7 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
         "Garanties complètes : rescrit tacite 30 j, vérification PME <= 3 mois, débat oral et contradictoire, ordonnance JLD (art. 66 C.), sursis sans garantie < 100 k€ (seuil de l'article 52), remboursement 30 j.",
     )
 
-    # Test 8: Abrogation des 2 704 articles (Annexes I-IV + LPF R/D/A), extinction du BOFiP & entrée en vigueur (R. 34, R. 35)
+    # Test 8: Abrogation des 2 710 articles (Annexes I-IV + LPF R/D/A), extinction du BOFiP & entrée en vigueur (R. 34, R. 35)
     t8a = by_num[34]["texte"].lower()
     t8b = by_num[35]["texte"].lower()
     ok8 = (
@@ -234,9 +234,9 @@ def run_operational_tests(by_num: dict[int, dict]) -> list[dict]:
     )
     add_test(
         "OP-08",
-        "Abrogation des 2 704 articles CGI Annexes I-IV + LPF R/D/A & extinction BOFiP (R. 34, R. 35)",
+        "Abrogation des 2 710 articles CGI Annexes I-IV + LPF R/D/A & extinction BOFiP (R. 34, R. 35)",
         ok8,
-        "Abrogation intégrale des 2 704 articles réglementaires, extinction du BOFiP (R. 1, 3) et entrée en vigueur.",
+        "Abrogation intégrale des 2 710 articles réglementaires, extinction du BOFiP (R. 1, 3) et entrée en vigueur.",
     )
 
     return tests

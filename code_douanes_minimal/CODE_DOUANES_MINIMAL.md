@@ -1,6 +1,6 @@
 # Code des douanes minimal (V2.2 — 47 articles)
 
-- **Remplace** : 1,354 articles (111,742 mots) → **47 articles (2,663 mots)** (`-96.53 %`).
+- **Remplace** : 1,428 articles (126,615 mots) → **47 articles (2,663 mots)** (`-96.71 %`).
 
 ## Livre I — Application directe du Code des douanes de l'Union et fluidité des échanges
 
@@ -225,8 +225,8 @@ Tous les trois ans, une évaluation indépendante compare la fluidité douanièr
 
 Les règles relatives à la TVA relèvent du Code général des impôts minimal et celles relatives aux accises du Code des impositions sur les biens et services minimal.
 
-### Article 44 — Abrogation intégrale des 1 354 articles du Code des douanes antérieur
-*Souplesse libérale · Simplification radicale : 1 354 articles (111 742 mots) -> 47 articles*
+### Article 44 — Abrogation intégrale des articles du Code des douanes antérieur
+*Souplesse libérale · Simplification radicale : 1 428 articles (126 615 mots) -> 47 articles*
 
 Sous réserve de l'article 47, les dispositions législatives du code des douanes antérieurement en vigueur sont abrogées.
 

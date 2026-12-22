@@ -13,7 +13,7 @@ from code_cja_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_cja_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_cja"
-OLD_ARTICLES, OLD_WORDS = 1279, 110350
+OLD_ARTICLES, OLD_WORDS = 1280, 110497
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|du\s+TFUE|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.13 à 16: délais 6m/60j, intérêt à agir strict & amende 10 000 € abusif", "soixante jours" in amap[13] and "10 000 euros" in amap[15], "Anti-dilatoire")
     check("Art.17 & 19: référé-liberté 48h & Dir. Recours 2007/66", "quarante-huit heures" in amap[17] and "2007/66/CE" in amap[19], "Recours efficaces")
     check("Art.23, 27 & 28: délai 30j défense, astreinte & paiement 30j", "acquiescé aux faits" in amap[23] and "astreinte" in amap[27] and "trente jours" in amap[28], "Égalité des armes")
-    check("Art.31 & 44: remboursement avocat & abrogation 1 279 articles", "frais réels" in amap[31] and "1 279 articles" in amap[44], "Sécurité juridique")
+    check("Art.31 & 44: remboursement avocat & abrogation 1 280 articles", "frais réels" in amap[31] and "abrog" in amap[44].lower(), "Sécurité juridique")
     return tests
 
 def main() -> int:

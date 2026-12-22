@@ -204,7 +204,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-RUR-12",
-        "titre": "Compression historique du Code rural et de la pêche maritime (9 736 → 55 articles)",
+        "titre": "Compression historique du Code rural et de la pêche maritime (9 826 → 55 articles)",
         "articles": [51, 54],
         "impact": "Réduction de -99,44 % du volume normatif (-1 227 000+ mots supprimés).",
     },

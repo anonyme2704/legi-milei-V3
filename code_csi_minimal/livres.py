@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code de la sécurité intérieure (CSI) minimal (V3.2 — 57 articles, 5 Livres).
-Remplace les 2 888 articles (411 487 mots) du CSI en vigueur.
+Remplace les 2 929 articles (429 004 mots) du CSI en vigueur.
 100 % compatible avec le socle UE (Dir. 2021/555 Armes, Dir. 2016/680 Police-Justice)
 et 100 % adoptable par simple loi ordinaire (Art. 2, 11, 12, 16 DDHC ; Art. 66 & 72 Const. ; CC 2021-817 DC).
 """

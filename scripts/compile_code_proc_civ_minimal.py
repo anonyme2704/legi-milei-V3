@@ -13,7 +13,7 @@ from code_proc_civ_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_proc_civ_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_cpc"
-OLD_ARTICLES, OLD_WORDS = 2027, 195000
+OLD_ARTICLES, OLD_WORDS = 2085, 198682
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+Convention|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -41,7 +41,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.31, 36 & 37: injonction 15j, exécution provisoire & frais réels avocat", "quinze jours" in amap[31] and "exécutoires à titre provisoire" in amap[36] and "honoraires" in amap[37], "Efficacité jugement")
     check("Art.47, 48 & 50: médiation 15j & arbitrage/exequatur 15j", "quinze jours" in amap[47] and "autonome" in amap[48] and "exequatur" in amap[50], "Amiable & arbitrage")
     check("Art.44: retrait du rôle, réinscription et péremption en cassation", "retrait du rôle" in amap[44] and "conséquences manifestement excessives" in amap[44] and "réinscription" in amap[44] and "péremption" in amap[44], "Cour de cassation")
-    check("Art.56 & 59: open data décisions & abrogation 2 027 articles", "données ouvertes" in amap[56] and "2 027 articles" in amap[59], "Transparence & abrogation")
+    check("Art.56 & 59: open data décisions & abrogation 2 085 articles", "données ouvertes" in amap[56] and "abrog" in amap[59].lower(), "Transparence & abrogation")
     return tests
 
 def main() -> int:

@@ -1,6 +1,6 @@
 # Code unique Justice militaire & Service national minimal (V2.0 — 40 articles)
 
-- **Remplace** : 1,254 articles (115,000 mots) → **40 articles (1,946 mots)** (`-96.81 %`).
+- **Remplace** : 1,357 articles (124,973 mots) → **40 articles (1,936 mots)** (`-97.05 %`).
 
 ## Livre I — Justice militaire : juridictions & garanties
 
@@ -201,9 +201,9 @@ Les dispositions pénales plus sévères du présent code ne s'appliquent qu'aux
 Les procédures judiciaires militaires et les contrats de volontariat ou de service civique en cours se poursuivent jusqu'à leur terme sans interruption. Les procédures en cours demeurent régies par les règles de compétence et de procédure applicables à la date de leur engagement, sous réserve de l'article 37 et de l'application immédiate des lois de procédure plus favorables.
 
 ### Article 39 — Abrogation des anciens Codes de justice militaire et du service national
-*Souverain · Abrogation intégrale (634 + 620 = 1 254 articles)*
+*Souverain · Abrogation intégrale (634 + 620 = 1 357 articles)*
 
-L'ancien Code de justice militaire (634 articles) et l'ancien Code du service national (620 articles), soit 1 254 articles au total, sont abrogés à la date d'entrée en vigueur du présent code. Par dérogation, les dispositions de l'ancien code de justice militaire relatives aux juridictions et à la procédure du temps de guerre demeurent en vigueur jusqu'à l'intervention d'une loi les remplaçant.
+L'ancien Code de justice militaire et l'ancien Code du service national, sont abrogés à la date d'entrée en vigueur du présent code. Par dérogation, les dispositions de l'ancien code de justice militaire relatives aux juridictions et à la procédure du temps de guerre demeurent en vigueur jusqu'à l'intervention d'une loi les remplaçant.
 
 ### Article 40 — Entrée en vigueur et décret unique d'application
 *Souverain · Sobriété réglementaire*

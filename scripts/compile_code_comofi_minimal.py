@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code monétaire et financier (COMOFI) minimal (V2.2 — 62 articles) ».
-Remplace les 5 171 articles (909 380 mots) du COMOFI en vigueur.
+Remplace les 5 315 articles (980 314 mots) du COMOFI en vigueur.
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
 6 actes CELLAR téléchargés, blindage constitutionnel (loi ordinaire) et 12 tests exécutables.
 100 % local, 0 €.
@@ -128,7 +128,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 5171, 909380
+    old_arts, old_words = 5315, 980314
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

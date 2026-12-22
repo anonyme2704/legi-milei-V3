@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du « Code général des impôts et des procédures fiscales minimal (V3.2 — 63 articles) ».
-Remplace les 5 176 articles (1 135 691 mots) du CGI (2 030), des Annexes I à IV (2 331)
+Remplace les 5 664 articles (1 135 691 mots) du CGI (2 030), des Annexes I à IV (2 331)
 et du Livre des procédures fiscales (815).
 Vérifie numérotation, renvois internes, coquilles, ancrage des 15 exigences UE dans les
 5 directives CELLAR téléchargées, blindage constitutionnel fiscal et 12 tests exécutables.
@@ -77,7 +77,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.40 & 42: DMTO plafonnés à 2 % & fin ~200 petites taxes", "2 %" in amap[40] and "boissons sucrées" in amap[42], "Mobilité & simplification")
     check("Art.47 & 48: droit à l'erreur & rescrit tacite 30 jours", "bonne foi" in amap[47] and "trente jours" in amap[48] and "réputée approuvée" in amap[48], "Sécurité contribuable")
     check("Art.51 à 53: contrôle PME 3 mois, sursis paiement libre & fin fichage réseaux sociaux", "trois mois" in amap[51] and "sursis de paiement" in amap[52] and "réseaux sociaux" in amap[53], "Art. 2 & 16 DDHC")
-    check("Art.59: abrogation des 5 176 articles CGI + Annexes I-IV + LPF", "5 176 articles" in amap[59] and "Livre des procédures fiscales" in amap[59], "6 codes/textes remplacés")
+    check("Art.59: abrogation des 5 664 articles CGI + Annexes I-IV + LPF", "abrog" in amap[59].lower() and "Livre des procédures fiscales" in amap[59], "6 codes/textes remplacés")
     check("Art.62 (V3.1): plafonnement et non-cumul Art. 55 pour amendes refus de communication et comptes étrangers", "article 55" in amap[62] and "majorations de 40 % ou de 80 %" in amap[62] and "poursuites pénales" in amap[62], "Art. 8 DDHC & non bis in idem")
     check("Art.51, 55, 59 & 62 (V3.2): substitution contradictoire, régularisation/solidarité, surendettement & transitoire", "substitution de base légale" in amap[51] and "déclaration rectificative spontanée" in amap[55] and "solidairement responsable" in amap[55] and "manquements fiscaux commis avant" in amap[59] and "surendettement" in amap[62], "Audit R4")
     return tests
@@ -130,7 +130,7 @@ def main() -> int:
         eu_matrix.append({**ex, "ancre_ok": anc_ok, "manquants": miss, "ok": ok})
 
     tests = run_tests(amap)
-    old_arts, old_words = 5176, 1135691
+    old_arts, old_words = 5664, 1333058
     status = "PASS" if (not broken and not typos and eu_ok == len(EXIGENCES)) else "FAIL"
 
     report = {

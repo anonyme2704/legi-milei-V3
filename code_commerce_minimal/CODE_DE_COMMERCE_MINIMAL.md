@@ -1,7 +1,7 @@
 # Code de commerce minimal (V2.0 — 151 articles)
 
-> **Avant (LEGI en vigueur)** : `7 246` articles · `997 809` mots (~`75,6` heures de lecture)  
-> **Après** : **`151` articles** (`-97,92 %`) · **`70 450` mots** (`-92,94 %`, ~`320` minutes de lecture)  
+> **Avant (LEGI en vigueur)** : `7 283` articles · `1 017 710` mots (~`77,1` heures de lecture)  
+> **Après** : **`151` articles** (`-97,93 %`) · **`70 450` mots** (`-93,08 %`, ~`320` minutes de lecture)  
 > **Conformité UE** : **`655/655` exigences** (dont `652` ancrées mot pour mot dans le texte officiel de `36` actes de l'Union) · `231` facultés de souplesse exploitées  
 > **Compilateur** : `0` renvoi interne cassé · `0` coquille · `30/30` tests exécutables · statut **PASS**
 
@@ -2014,7 +2014,7 @@ h) « le ministre de la justice » : autorité de surveillance des praticiens de
 8. Les articles 147 et 148 ne s'appliquent qu'aux faits générateurs et aux actes postérieurs à l'entrée en vigueur du présent code. Les actions fondées sur des faits antérieurs, y compris les instances en cours, demeurent régies par les règles légales et jurisprudentielles applicables à la date de ces faits.
 
 - **Constitution / jurisprudence** : Cons. const. 98-401 DC et 2002-465 DC (maintien de l'économie des conventions légalement conclues) ; Cons. const. 80-127 DC (rétroactivité de la loi pénale plus douce) ; Art. 1er du protocole n° 1 à la Convention européenne des droits de l'homme (droit au renouvellement du bail en cours)
-- **Remplace** : Code de commerce : 7 246 articles (L, R, D, A)
+- **Remplace** : Code de commerce : 7 283 articles (L, R, D, A)
 - **Allègement** : Choix national : abrogation de l'ancien code avec une clause de sauvegarde pour les contrats, les baux, les sûretés, les procédures et les mandats en cours ; les règles d'organisation des juridictions et des chambres consulaires quittent le code sans être modifiées.
 
 #### Article 151 — Entrée en vigueur et dates d'application différées *(`ORDRE_PUBLIC_MINIMAL`)*

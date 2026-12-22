@@ -1,7 +1,7 @@
 # Code des postes et des communications électroniques (CPCE) minimal (V3.2 — 51 articles)
 
-> **Avant (LEGI)** : `733` articles · `148,759` mots  
-> **Après (Code minimal)** : **`51` articles** (`-93.04 %`) · **`3,924` mots** (`-97.36 %`)  
+> **Avant (LEGI)** : `736` articles · `151,553` mots  
+> **Après (Code minimal)** : **`51` articles** (`-93.07 %`) · **`3,923` mots** (`-97.41 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `9` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 2, 4, 11, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -305,9 +305,9 @@ Aucune disposition réglementaire ne peut ajouter de formalité déclarative, de
 
 ### Article 49 — Abrogation du Code des postes et des communications électroniques antérieur et clauses de survie *(`Codification`)*
 
-Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 733 articles des parties législative et réglementaire du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. Demeurent en vigueur, jusqu'à leur recodification, les dispositions relatives : 1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ; 2° aux servitudes radioélectriques et à la protection des câbles sous-marins ; 3° à l'autorisation préalable des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale, ainsi qu'aux obligations des opérateurs relatives à la défense, à la sécurité publique et aux interceptions légales ; 4° aux sanctions pénales mentionnées à l'article 45 ; 5° au régime d'attribution, de gestion, de suppression ou de transfert des noms de domaine des extensions nationales ainsi qu'à l'action en revendication y afférente (articles L. 45 à L. 45-8 du code abrogé) et à la procédure contradictoire d'enquête applicable aux servitudes prévues à l'article 9. Une table de concordance est publiée au Journal officiel. Demeurent également en vigueur les articles L. 130 à L. 135 du code antérieur relatifs à la composition, à la formation restreinte, aux garanties d'indépendance et au fonctionnement de l'Autorité de régulation.
+Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. Demeurent en vigueur, jusqu'à leur recodification, les dispositions relatives : 1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ; 2° aux servitudes radioélectriques et à la protection des câbles sous-marins ; 3° à l'autorisation préalable des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale, ainsi qu'aux obligations des opérateurs relatives à la défense, à la sécurité publique et aux interceptions légales ; 4° aux sanctions pénales mentionnées à l'article 45 ; 5° au régime d'attribution, de gestion, de suppression ou de transfert des noms de domaine des extensions nationales ainsi qu'à l'action en revendication y afférente (articles L. 45 à L. 45-8 du code abrogé) et à la procédure contradictoire d'enquête applicable aux servitudes prévues à l'article 9. Une table de concordance est publiée au Journal officiel. Demeurent également en vigueur les articles L. 130 à L. 135 du code antérieur relatifs à la composition, à la formation restreinte, aux garanties d'indépendance et au fonctionnement de l'Autorité de régulation.
 
-- **Base** : Abrogation des 733 articles du CPCE en vigueur sous réserve de survie ANFR/sécurité
+- **Base** : Abrogation des 736 articles du CPCE en vigueur sous réserve de survie ANFR/sécurité
 
 ### Article 50 — Entrée en vigueur *(`Codification`)*
 

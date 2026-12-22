@@ -340,6 +340,7 @@ function applyFilter() {{
 
 
 def main() -> int:
+    raise SystemExit("Remplacé par scripts/construire_concordance.py (V10.5) : ce script écraserait les tables actuelles.")
     api_key = os.getenv("DEEPSEEK_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("DEEPSEEK_API_KEY manquante dans .env")

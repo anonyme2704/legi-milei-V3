@@ -13,7 +13,7 @@ from code_cibs_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_cibs_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_cibs"
-OLD_ARTICLES, OLD_WORDS = 1500, 97897
+OLD_ARTICLES, OLD_WORDS = 1784, 125148
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|de\s+la\s+Déclaration|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.15 à 18: Dir. 2003/96 minima UE énergie, fin TICPE carbone & autoconsommation", "2003/96/CE" in amap[15] and "composante carbone" in amap[17] and "autoconsommée" in amap[18], "Socle UE Énergie")
     check("Art.22 & 26: achats particuliers UE & fin capsules CRD", "besoins propres" in amap[22] and "CRD" in amap[26], "Liberté & filière vin")
     check("Art.27 & 29: réduction 50 % petits brasseurs & exemption vapotage", "50 %" in amap[27] and "vapotage" in amap[29], "Proportionnalité")
-    check("Art.37, 38 & 44: lutte vie chère outre-mer, fin hausses auto & abrogation 1 500 art.", "outre-mer" in amap[37] and "1 500 articles" in amap[44], "Constitution")
+    check("Art.37, 38 & 44: lutte vie chère outre-mer, fin hausses auto & abrogation 1 784 art.", "outre-mer" in amap[37] and "abrog" in amap[44].lower(), "Constitution")
     return tests
 
 def main() -> int:

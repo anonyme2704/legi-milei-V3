@@ -1,6 +1,6 @@
 # Code de l'action sociale et des familles minimal (V2.2 — 57 articles)
 
-- **Remplace** : 3,660 articles (610,634 mots) → **57 articles (4,150 mots)** (`-98.44 %` articles, `-99.32 %` mots).
+- **Remplace** : 3,691 articles (621,984 mots) → **57 articles (4,148 mots)** (`-98.46 %` articles, `-99.33 %` mots).
 - **Compilation** : `PASS` · `0` renvoi cassé · `0` coquille · `8/8` exigences UE ancrées CELLAR · `12` souplesses · `12/12` tests PASS.
 
 ## Livre I — Allocation sociale unique (ASU) et incitation au travail
@@ -278,10 +278,10 @@ Tous les trois ans, la Cour des comptes publie en open data une évaluation mesu
 
 Les manquements purement déclaratifs ou formels sans préjudice pour les personnes accueillies relèvent exclusivement de mises en demeure et sanctions administratives proportionnées, l'amende administrative ne pouvant être prononcée qu'après une mise en demeure restée sans effet ni excéder 3 000 euros pour une personne physique et 15 000 euros pour une personne morale ; les peines pénales sont réservées aux maltraitances, mises en danger et fraudes organisées. Est purement formel le manquement à une obligation de déclaration, de publication ou de transmission qui n'affecte ni la sécurité, ni la santé, ni les droits des personnes accueillies.
 
-### Article 54 — Abrogation intégrale des 3 660 articles du CASF antérieur
-*Souplesse libérale · Simplification radicale : 3 660 articles (610 634 mots) -> 57 articles*
+### Article 54 — Abrogation intégrale des articles du CASF antérieur
+*Souplesse libérale · Simplification radicale : 3 691 articles (621 984 mots) -> 57 articles*
 
-Sous réserve de l'article 56, les 3 660 articles du code de l'action sociale et des familles antérieur sont abrogés. Les références faites à ces dispositions par d'autres textes s'entendent des dispositions correspondantes du présent code. Le ministre chargé de l'action sociale publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
+Sous réserve de l'article 56, les articles du code de l'action sociale et des familles antérieur sont abrogés. Les références faites à ces dispositions par d'autres textes s'entendent des dispositions correspondantes du présent code. Le ministre chargé de l'action sociale publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
 
 ### Article 55 — Entrée en vigueur échelonnée
 *Souplesse libérale · Déploiement rapide des libertés d'ouverture (6 mois) et transition ASU (12-24 mois)*

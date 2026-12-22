@@ -1,6 +1,6 @@
 """
 Code de l'énergie minimal (V2.2 — 51 articles).
-Remplace les 3 219 articles (467 086 mots) du Code de l'énergie actuel au strict plancher UE.
+Remplace les 3 226 articles (468 011 mots) du Code de l'énergie actuel au strict plancher UE.
 """
 from __future__ import annotations
 
@@ -308,7 +308,7 @@ ARTICLES: list[dict] = [
     A(50, L5, "Titre I — Fermeture, sanctions et abrogation", "Abrogation de l'ancien code de l'énergie et entrée en vigueur", "ORDRE_PUBLIC_MINIMAL",
       (
           "1. "
-          "À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'énergie (3 219 articles) est abrogé, sous réserve des articles 17 et 49.\n"
+          "À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'énergie est abrogé, sous réserve des articles 17 et 49.\n"
           "2. "
           "Le présent code entre en vigueur douze mois après sa promulgation. "
           "Les contrats d'achat ou de complément de rémunération régulièrement conclus, ainsi que les lauréats désignés d'appels d'offres, demeurent régis par les dispositions antérieures jusqu'à leur terme, sans reconduction. "
@@ -319,8 +319,8 @@ ARTICLES: list[dict] = [
           "Les litiges et instances nés de faits, d'actes, de délibérations de la Commission de régulation de l'énergie ou de manquements antérieurs à l'entrée en vigueur du présent code sont instruits et jugés selon les dispositions légales et réglementaires applicables à la date des faits. "
           "Les demandes d'autorisation, de déclaration ou de raccordement déposées avant l'entrée en vigueur du présent code sont instruites selon les règles applicables à la date de leur dépôt, sauf si le demandeur opte pour celles du présent code."
       ),
-      old="Intégralité du Code de l'énergie actuel (3 219 articles, 467 086 mots, 31 renvois UE abrogés, 108 défauts linter)",
-      surt="Abrogation intégrale de 3 219 articles (dont 31 renvois à des textes UE abrogés) au profit d'un code unifié de 51 articles."),
+      old="Intégralité du Code de l'énergie actuel (3 226 articles, 468 011 mots, 31 renvois UE abrogés, 108 défauts linter)",
+      surt="Abrogation intégrale de 3 226 articles (dont 31 renvois à des textes UE abrogés) au profit d'un code unifié de 51 articles."),
     A(51, L5, "Titre I — Fermeture, sanctions et abrogation", "Obligations de résultat européennes (RED III et EED)", "ORDRE_PUBLIC_UE",
       (
           (

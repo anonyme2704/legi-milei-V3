@@ -1,6 +1,6 @@
 # Code civil minimal (V3.1 — 92 articles)
 
-- **Remplace** : 2,897 articles (268,000 mots) → **92 articles (6,408 mots)** (`-96.82 %`).
+- **Remplace** : 2,900 articles (268,426 mots) → **92 articles (6,404 mots)** (`-96.83 %`).
 
 ## Livre I — Personnes, état civil & famille
 
@@ -453,9 +453,9 @@ Les contrats conclus, les régimes matrimoniaux des époux mariés et les succes
 Les décisions civiles des juridictions judiciaires sont mises gratuitement à la disposition du public dans les conditions prévues à l'article 6 du Code de l'organisation judiciaire minimal.
 
 ### Article 89 — Abrogation de l'ancien Code civil
-*Souverain · Abrogation intégrale (2 897 articles)*
+*Souverain · Abrogation intégrale (2 900 articles)*
 
-L'ancien Code civil, comprenant 2 897 articles, ainsi que les lois non codifiées sur l'encadrement des loyers et les baux civils contraires au présent code, sont abrogés à la date d'entrée en vigueur du présent code. Les dispositions légales et réglementaires faisant référence aux articles abrogés s'entendent comme visant les articles correspondants du présent code, selon la table de concordance prévue à l'article 92.
+L'ancien Code civil ainsi que les lois non codifiées sur l'encadrement des loyers et les baux civils contraires au présent code, sont abrogés à la date d'entrée en vigueur du présent code. Les dispositions légales et réglementaires faisant référence aux articles abrogés s'entendent comme visant les articles correspondants du présent code, selon la table de concordance prévue à l'article 92.
 
 ### Article 90 — Entrée en vigueur et sobriété réglementaire
 *Souverain · Simplicité durable*

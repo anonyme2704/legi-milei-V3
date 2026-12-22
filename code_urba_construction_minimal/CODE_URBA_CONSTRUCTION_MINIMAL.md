@@ -1,7 +1,7 @@
 # Code minimal de la construction et de l'urbanisme (V2.1 — 62 articles)
 
-> **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `6,513` articles · `1,030,567` mots · `413` autorisations préalables  
-> **Après (Code minimal)** : **`62` articles** (`-99.05 %`) · **`5,331` mots** (`-99.48 %`)  
+> **Avant (LEGI : Code de l'urbanisme + Code de la construction et de l'habitation)** : `6,585` articles · `1,048,478` mots · `413` autorisations préalables  
+> **Après (Code minimal)** : **`62` articles** (`-99.06 %`) · **`5,325` mots** (`-99.49 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`15/15` exigences UE ancrées** · `10` facultés UE · `10/10` tests PASS
 
 ## Livre I — Liberté de construire, propriété et planification simplifiée
@@ -429,11 +429,11 @@ Les dispositions du droit national transposant un acte de l'Union européenne et
 
 #### Article 60 — Abrogation des anciens codes et entrée en vigueur *(`ORDRE_PUBLIC_MINIMAL`)*
 
-1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'urbanisme (2 450 articles) et de l'ancien code de la construction et de l'habitation (4 063 articles) est abrogé, à l'exclusion des dispositions de transposition visées à l'article 59 et de celles mentionnées au 4.
+1. À l'entrée en vigueur du présent code, l'ensemble des parties législative et réglementaire de l'ancien code de l'urbanisme et de l'ancien code de la construction et de l'habitation est abrogé, à l'exclusion des dispositions de transposition visées à l'article 59 et de celles mentionnées au 4.
 2. Le présent code entre en vigueur douze mois après sa promulgation, à l'exception des articles 40 à 44, qui entrent en vigueur à la même date que le Code civil minimal. Les baux et autorisations antérieurs demeurent régis par la loi en vigueur lors de leur conclusion ou délivrance, sauf accord des parties ou dispositions immédiatement applicables de l'article 31.
 3. Les plans locaux d'urbanisme et documents en tenant lieu demeurent applicables, dans leurs seules dispositions de gabarit, d'implantation, de risques et de protection environnementale, jusqu'à l'approbation du plan parcellaire de la commune et au plus tard à l'expiration d'un délai de vingt-quatre mois suivant l'entrée en vigueur du présent code. 4. Demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code et jusqu'à leur recodification, les dispositions des anciens codes relatives au statut, au financement, aux plafonds de ressources et au contrôle des organismes de logement social, ainsi qu'aux établissements publics et agences qu'ils instituent.
 
-- **Surtranspositions supprimées** : Abrogation intégrale de 6 513 articles et 413 autorisations préalables au profit d'un code unifié de 60 articles.
+- **Surtranspositions supprimées** : Abrogation intégrale de 6 585 articles et 413 autorisations préalables au profit d'un code unifié de 60 articles.
 
 ## Livre III — Règles techniques de construction : sécurité et plancher UE
 

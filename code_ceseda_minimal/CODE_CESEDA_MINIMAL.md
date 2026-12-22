@@ -1,6 +1,6 @@
 # CESEDA minimal (V2.2 — 57 articles)
 
-- **Remplace** : 2,466 articles (324,292 mots) → **57 articles (3,821 mots)** (`-97.69 %`).
+- **Remplace** : 2,498 articles (332,459 mots) → **57 articles (3,819 mots)** (`-97.72 %`).
 
 ## Livre I — Frontières Schengen, visas et contrôle souverain
 
@@ -278,9 +278,9 @@ Aux seules fins de vérifier la régularité du séjour et le droit aux prestati
 Tous les trois ans, la Cour des comptes publie une évaluation chiffrée du taux d'exécution des OQTF, des délais de traitement de l'asile et de l'attractivité pour les talents qualifiés.
 
 ### Article 54 — Abrogation du CESEDA antérieur et dispositions maintenues
-*Souplesse libérale · Simplification radicale : 2 466 articles (324 292 mots) -> 57 articles*
+*Souplesse libérale · Simplification radicale : 2 498 articles (332 459 mots) -> 57 articles*
 
-Les 2 466 articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont, sous réserve des dispositions maintenues par le présent article, abrogés et remplacés par les cinquante-sept articles du présent code. Les mesures réglementaires d'application, notamment la liste des métiers prévue à l'article 13, le seuil salarial demeurant fixé en loi de finances, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21 et 52, sont fixées par décret en Conseil d'État. Demeurent toutefois en vigueur, en tant qu'elles ne sont pas contraires au présent code, les dispositions qui instituent et organisent l'Office français de l'immigration et de l'intégration, l'Office français de protection des réfugiés et apatrides et la Cour nationale du droit d'asile. Demeurent également en vigueur les dispositions du code antérieur applicables à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie.
+Les articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont, sous réserve des dispositions maintenues par le présent article, abrogés et remplacés par les cinquante-sept articles du présent code. Les mesures réglementaires d'application, notamment la liste des métiers prévue à l'article 13, le seuil salarial demeurant fixé en loi de finances, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21 et 52, sont fixées par décret en Conseil d'État. Demeurent toutefois en vigueur, en tant qu'elles ne sont pas contraires au présent code, les dispositions qui instituent et organisent l'Office français de l'immigration et de l'intégration, l'Office français de protection des réfugiés et apatrides et la Cour nationale du droit d'asile. Demeurent également en vigueur les dispositions du code antérieur applicables à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie.
 
 ### Article 55 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*

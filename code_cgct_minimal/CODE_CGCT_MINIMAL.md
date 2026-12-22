@@ -1,7 +1,7 @@
 # Code général des collectivités territoriales (CGCT) minimal (V3.3 — 57 articles)
 
-> **Avant (LEGI)** : `6,547` articles · `849,996` mots  
-> **Après (Code minimal)** : **`57` articles** (`-99.13 %`) · **`3,979` mots** (`-99.53 %`)  
+> **Avant (LEGI)** : `6,598` articles · `863,317` mots  
+> **Après (Code minimal)** : **`57` articles** (`-99.14 %`) · **`3,977` mots** (`-99.54 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`9/9` exigences UE ancrées** · `11` facultés libérales · `13/13` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Art. 72, 72-1, 72-2, 73, 74, 88-3 Const. ; Art. 4, 14, 15, 16, 17 DDHC)
 
@@ -333,11 +333,11 @@ Le présent code s'applique dans le strict respect des lois organiques en vigueu
 
 - **Base** : Art. 34, 72-2 & 74 Constitution
 
-### Article 54 — Abrogation intégrale du Code général des collectivités territoriales antérieur (6 547 articles) *(`Codification`)*
+### Article 54 — Abrogation intégrale du Code général des collectivités territoriales antérieur *(`Codification`)*
 
-Les 6 547 articles du code général des collectivités territoriales antérieur sont abrogés, à l'exception des dispositions maintenues par l'article 57 et des dispositions de nature organique, qui demeurent en vigueur jusqu'à leur modification par la loi organique.
+Les articles du code général des collectivités territoriales antérieur sont abrogés, à l'exception des dispositions maintenues par l'article 57 et des dispositions de nature organique, qui demeurent en vigueur jusqu'à leur modification par la loi organique.
 
-- **Base** : Abrogation des 6 547 articles du CGCT en vigueur
+- **Base** : Abrogation des 6 598 articles du CGCT en vigueur
 
 ### Article 55 — Répartition organique et ordinaire et entrée en vigueur *(`Codification`)*
 

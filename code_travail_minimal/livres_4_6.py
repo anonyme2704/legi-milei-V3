@@ -891,7 +891,7 @@ LIVRES_4_6: list[dict] = [
         "nature": "ORDRE_PUBLIC_MINIMAL",
         "texte": (
             "1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire "
-            "de l'ancien code du travail (11 479 articles) est abrogé.\n"
+            "de l'ancien code du travail (11 594 articles) est abrogé.\n"
             "2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux "
             "services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres "
             "de protection sociale et d'éducation.\n"
@@ -900,7 +900,7 @@ LIVRES_4_6: list[dict] = [
         ),
         "sources_ue": [],
         "sources_const_juris": ["Principe de sécurité juridique (période transitoire d'adaptation de 12 mois)"],
-        "replaces_old": "Intégralité des Parties 1 à 8 (11 479 articles, 1 048 342 mots) dont Parties 5 (Emploi), 6 (Formation) et 7 (Statuts spéciaux : journalistes, VRP, artistes, concierges, mannequins...)",
-        "surtranspositions_supprimees": "Abrogation propre et intégrale des 11 479 articles actuels et suppression des régimes corporatistes de la Partie 7.",
+        "replaces_old": "Intégralité des Parties 1 à 8 (11 594 articles, 1 064 774 mots) dont Parties 5 (Emploi), 6 (Formation) et 7 (Statuts spéciaux : journalistes, VRP, artistes, concierges, mannequins...)",
+        "surtranspositions_supprimees": "Abrogation propre et intégrale des 11 594 articles actuels et suppression des régimes corporatistes de la Partie 7.",
     },
 ]

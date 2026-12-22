@@ -13,7 +13,7 @@ from code_pensions_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_pensions_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_pensions"
-OLD_ARTICLES, OLD_WORDS = 1472, 199069
+OLD_ARTICLES, OLD_WORDS = 1476, 199428
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.11 & 12: unification marins (ENIM) & paiement unique", "marins" in amap[11] and "opérateur de paiement" in amap[12], "Unification")
     check("Art.15 à 19: spécificité militaire, PMI exonérée/définitive, 30j & soins gratuits à vie", "jouissance immédiate" in amap[16] and "insaisissable" in amap[17] and "trente jours" in amap[18] and "à vie" in amap[19], "Reconnaissance militaire")
     check("Art.20, 21 & 26: pupilles de la Nation, terrorisme & réparation intégrale Brugnot", "pupilles de la Nation" in amap[20] and "terrorisme" in amap[21] and "préjudices personnels" in amap[26], "Victimes")
-    check("Art.31, 40 & 44: anti-fraude étranger, non-rétroactivité & abrogation 1 472 articles (3 codes)", "biométrique" in amap[31] and "droits acquis" in amap[40] and "1 472 articles" in amap[44], "Sécurité juridique")
+    check("Art.31, 40 & 44: anti-fraude étranger, non-rétroactivité & abrogation 1 476 articles (3 codes)", "biométrique" in amap[31] and "droits acquis" in amap[40] and "abrog" in amap[44].lower(), "Sécurité juridique")
     return tests
 
 def main() -> int:

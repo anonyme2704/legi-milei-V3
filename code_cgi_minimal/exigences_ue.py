@@ -213,7 +213,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-CGI-12",
-        "titre": "Fusion et compression historique CGI + 4 Annexes + LPF (5 176 → 60 articles)",
+        "titre": "Fusion et compression historique CGI + 4 Annexes + LPF (5 664 → 60 articles)",
         "articles": [59],
         "impact": "Réduction de -98,84 % du volume normatif fiscal (-1 132 000+ mots supprimés).",
     },
@@ -272,7 +272,7 @@ RISQUES: list[dict] = [
             "Un délai de 30 jours pour le silence vaut accord impose une forte réactivité à la DGFiP sur les montages complexes."
         ),
         "option": (
-            "L'art. 48 réserve l'opposabilité aux seules demandes présentées de bonne foi et complètes ; l'allègement radical du code (60 articles au lieu de 5 176) divise par 10 la complexité d'instruction."
+            "L'art. 48 réserve l'opposabilité aux seules demandes présentées de bonne foi et complètes ; l'allègement radical du code (60 articles au lieu de 5 664) divise par 10 la complexité d'instruction."
         ),
     },
 ]

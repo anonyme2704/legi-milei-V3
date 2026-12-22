@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code des juridictions financières (CJF) minimal (V2.0 — 47 articles, 4 Livres).
-Remplace les 1 303 articles (104 121 mots) du CJF en vigueur.
+Remplace les 1 310 articles (105 172 mots) du CJF en vigueur.
 100 % compatible avec le socle UE (Dir. 2011/85/UE Cadres budgétaires)
 et 100 % adoptable par loi ordinaire (Art. 47-2 & 72 Const. ; Art. 14 & 15 DDHC).
 """
@@ -93,7 +93,7 @@ ARTICLES: list[dict] = [
         "Les articles 3 et 37 s'appliquent dans la limite des compétences que ces lois organiques confèrent à la Cour des comptes et au Parlement."
     )},
     {"num": 43, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Dématérialisation complète des échanges avec les collectivités", "nature": "Souplesse libérale", "base": "Zéro papier", "texte": "Tous les échanges de pièces, observations et réponses s'effectuent sur une plateforme numérique sécurisée."},
-    {"num": 44, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation de la partie législative du CJF antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 303 articles (104 121 mots) -> 47 articles", "texte": "Sous réserve de l'article 47, les 1 303 articles des dispositions législatives du code des juridictions financières antérieur sont abrogés. Les dispositions de nature organique et réglementaire sont maintenues jusqu'à leur modification par les autorités compétentes."},
+    {"num": 44, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation de la partie législative du CJF antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 310 articles (105 172 mots) -> 47 articles", "texte": "Sous réserve de l'article 47, les dispositions législatives du code des juridictions financières antérieur sont abrogés. Les dispositions de nature organique et réglementaire sont maintenues jusqu'à leur modification par les autorités compétentes."},
     {"num": 45, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Entrée en vigueur", "nature": "Souplesse libérale", "base": "Application rapide sous 6 mois", "texte": "Le présent code entre en vigueur six mois après sa promulgation. Les textes réglementaires pris pour l'application du code antérieur demeurent en vigueur jusqu'à leur remplacement, en tant qu'ils ne sont pas contraires au présent code."},
     {"num": 46, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Domaine organique", "nature": "Constitution", "base": "Art. 46, 47, 47-1, 47-2 & 74 Constitution", "texte": "Les dispositions du présent code qui affectent une matière réservée à la loi organique par les articles 47, 47-1, 47-2 et 74 de la Constitution ne sont applicables qu'après l'entrée en vigueur d'une loi organique ayant le même objet."},
     {"num": 47, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Concordance et renvois", "nature": "Constitution", "base": "Sécurité juridique ; Continuité ord. 2022-408 et renvois inter-codes", "texte": (

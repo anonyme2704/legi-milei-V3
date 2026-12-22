@@ -1,6 +1,6 @@
 # Code de clôture Outre-mer, Distinctions & Micro-codes minimal (V2.3 — 38 articles)
 
-- **Remplace** : 1,108 articles (96,000 mots) → **38 articles (2,224 mots)** (`-96.57 %`).
+- **Remplace** : 1,156 articles (101,988 mots) → **38 articles (2,207 mots)** (`-96.71 %`).
 
 ## Livre I — Communes de Nouvelle-Calédonie (808 art. remplacés)
 
@@ -178,7 +178,7 @@ Les titres de propriété, distinctions déjà décernées, qualifications profe
 ### Article 34 — Abrogation des codes résiduels
 *Souverain · Abrogation (300 articles sur 6 codes ; CCNC maintenu sous réserve)*
 
-Sont abrogés à la date d'entrée en vigueur du présent code : le Code de la Légion d'honneur, de la Médaille militaire et de l'Ordre national du Mérite (230 articles), le Code de déontologie des architectes (48 articles), les dispositions du Code de l'aviation civile non reprises au code des transports (12 articles), le Code des instruments monétaires et des médailles (6 articles), le Code du domaine de l'État à Mayotte (3 articles) et le Code disciplinaire et pénal de la marine marchande (1 article), soit 300 articles au total. Cette abrogation n'affecte en rien l'application sans discontinuité des dispositions législatives et réglementaires relatives à la sécurité aérienne, aux aérodromes et au personnel navigant reprises dans le Code des transports minimal, ni celle des textes réglementaires correspondants, qui demeurent applicables jusqu'à leur abrogation expresse.
+Sont abrogés à la date d'entrée en vigueur du présent code : le Code de la Légion d'honneur, de la Médaille militaire et de l'Ordre national du Mérite, le Code de déontologie des architectes, les dispositions du Code de l'aviation civile non reprises au code des transports, le Code des instruments monétaires et des médailles, le Code du domaine de l'État à Mayotte et le Code disciplinaire et pénal de la marine marchande. Cette abrogation n'affecte en rien l'application sans discontinuité des dispositions législatives et réglementaires relatives à la sécurité aérienne, aux aérodromes et au personnel navigant reprises dans le Code des transports minimal, ni celle des textes réglementaires correspondants, qui demeurent applicables jusqu'à leur abrogation expresse.
 
 ### Article 35 — Entrée en vigueur et décret d'application
 *Souverain · Clôture définitive*

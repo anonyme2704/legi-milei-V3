@@ -13,7 +13,7 @@ from code_defense_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_defense_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_defense"
-OLD_ARTICLES, OLD_WORDS = 3420, 361045
+OLD_ARTICLES, OLD_WORDS = 3435, 363417
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|du\s+TFUE|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)

@@ -1,6 +1,6 @@
 """
 Prototype de Partie réglementaire minimale du Code de l'urbanisme et de la construction (R. 1 à R. 40).
-Remplace les 4 064 articles réglementaires (R, D et A) du Code de l'urbanisme et du Code de la
+Remplace les 4 108 articles réglementaires (R, D et A) du Code de l'urbanisme et du Code de la
 construction et de l'habitation LEGI (-99,02 %), en application stricte de la partie législative
 minimale (Art. 1 à Art. 62) et du plancher du droit de l'Union européenne.
 """

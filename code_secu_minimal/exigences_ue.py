@@ -204,7 +204,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-SECU-12",
-        "titre": "Compression historique du Code de la sécurité sociale (7 338 → 60 articles)",
+        "titre": "Compression historique du Code de la sécurité sociale (7 417 → 60 articles)",
         "articles": [59],
         "impact": "Réduction de -99,18 % du volume normatif (-1 164 000+ mots supprimés).",
     },

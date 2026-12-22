@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code général de la fonction publique (CGFP) minimal (V2.1 — 51 articles, 5 Livres).
-Remplace les 4 239 articles (298 423 mots) du CGFP en vigueur.
+Remplace les 4 244 articles (301 154 mots) du CGFP en vigueur.
 100 % compatible avec le socle UE (2003/88 Temps de travail, 1999/70 CDD, 2019/1152 Transparence,
 2000/78 Égalité emploi, 2019/1937 Lanceurs d'alerte)
 et 100 % adoptable par simple loi ordinaire (Art. 4, 6, 13, 14, 16 DDHC ; Préambule 1946 ; Art. 34 & 72 Const.).
@@ -592,11 +592,11 @@ ARTICLES: list[dict] = [
     {
         "num": 49,
         "livre": "Livre V — Discipline, recours, finances publiques et transition",
-        "titre": "Abrogation intégrale du Code général de la fonction publique antérieur (4 239 articles)",
+        "titre": "Abrogation intégrale du Code général de la fonction publique antérieur",
         "nature": "Codification",
-        "base": "Abrogation des 4 239 articles du CGFP en vigueur",
+        "base": "Abrogation des 4 244 articles du CGFP en vigueur",
         "texte": (
-            "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 4 239 articles des parties législative et réglementaire "
+            "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire "
             "du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires, sous réserve de l'article 51, du maintien du recours subrogatoire des personnes publiques contre les tiers responsables et sans préjudice des dispositions de nature organique."
         ),
     },

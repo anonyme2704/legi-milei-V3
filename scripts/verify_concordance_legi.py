@@ -98,6 +98,7 @@ def extract_prefix(norm_tok: str) -> str:
 
 
 def main() -> int:
+    raise SystemExit("Remplacé par scripts/construire_concordance.py (V10.5) : ce script écraserait les tables actuelles.")
     legi = json.loads(LEGI_INDEX.read_text(encoding="utf-8"))["by_code"]
     # Build normalized sets per LEGI code + global set
     legi_norm: dict[str, set[str]] = {}

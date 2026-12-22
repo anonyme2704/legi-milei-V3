@@ -1,12 +1,12 @@
 # Partie réglementaire minimale du Code général des impôts & procédures fiscales (R. 1 à R. 35)
 
-> Généré automatiquement le 2026-12-22 00:36:26 — Statut compilateur : **PASS**
+> Généré automatiquement le 2026-12-22 01:57:30 — Statut compilateur : **PASS**
 
 ## Synthèse comparative
 
 | Indicateur | Ancien CGI Annexes I–IV + LPF (R/D/A) | Partie réglementaire minimale | Variation |
 |---|---:|---:|---:|
-| Nombre d'articles réglementaires | 2 704 | 35 | **-98.71 %** |
+| Nombre d'articles réglementaires | 2 710 | 35 | **-98.71 %** |
 | Nombre de mots (partie réglementaire) | — | 3 975 | **~113.6 mots/art.** |
 | Renvois législatifs vérifiés (`Art. 1..63`) | — | 78 (0 cassé) | **100 % valides** |
 | Renvois internes vérifiés (`R. 1..35`) | — | 33 (0 cassé) | **100 % valides** |
@@ -23,7 +23,7 @@
 | `OP-05` | TVA : déclaration unique, franchise PME 85 k€ et remboursement 30 j (R. 15, R. 16) | **PASS** | Déclaration périodique unique mensuelle/trimestrielle, franchise PME Dir. 2020/285 (85 k€) et remboursement automatique sous 30 j avec intérêts moratoires. |
 | `OP-06` | Facturation électronique interopérable EN 16931 / ViDA sans monopole (R. 17) | **PASS** | Norme européenne EN 16931 / ViDA, libre choix de plateforme interopérable ou portail public gratuit sans plateforme privée monopolistique. |
 | `OP-07` | Rescrit 30 j, contrôle PME 3 mois, JLD, sursis 100 k€ et dégrèvement 30 j (R. 23, R. 25, R. 27–R. 29) | **PASS** | Garanties complètes : rescrit tacite 30 j, vérification PME <= 3 mois, débat oral et contradictoire, ordonnance JLD (art. 66 C.), sursis sans garantie < 100 k€ (seuil de l'article 52), remboursement 30 j. |
-| `OP-08` | Abrogation des 2 704 articles CGI Annexes I-IV + LPF R/D/A & extinction BOFiP (R. 34, R. 35) | **PASS** | Abrogation intégrale des 2 704 articles réglementaires, extinction du BOFiP (R. 1, 3) et entrée en vigueur. |
+| `OP-08` | Abrogation des 2 710 articles CGI Annexes I-IV + LPF R/D/A & extinction BOFiP (R. 34, R. 35) | **PASS** | Abrogation intégrale des 2 710 articles réglementaires, extinction du BOFiP (R. 1, 3) et entrée en vigueur. |
 
 ---
 
@@ -204,7 +204,7 @@
 
 1. Conformément à l'article 58, les rescrits, agréments, déficits reportables et engagements pluriannuels valablement souscrits avant l'entrée en vigueur du présent code demeurent reconnus sur le portail prévu à l'article R. 2 jusqu'à leur terme, sans nouvelle demande de renouvellement. 2. Les procédures de contrôle, de recouvrement et les instances contentieuses engagées avant la date d'entrée en vigueur se poursuivent selon les règles antérieures, sous réserve de l'application immédiate des dispositions répressives plus douces mentionnées à l'article 59. 3. La table de concordance indicative prévue au III de l'article 63 est diffusée en données ouvertes sur le portail prévu à l'article R. 2.
 
-#### Article R. 34 — Abrogation intégrale des Annexes I à IV du CGI et de la partie réglementaire du LPF (2 704 articles)
+#### Article R. 34 — Abrogation intégrale des Annexes I à IV du CGI et de la partie réglementaire du LPF
 *Base législative : Art. 59, Art. 63 · Référence : — · 113 mots*
 
 1. Sont abrogés, à la date d'entrée en vigueur du présent code, les deux mille sept cent quatre articles réglementaires composant les annexes I, II, III et IV du code général des impôts et la partie réglementaire du livre des procédures fiscales, sous réserve de ceux que l'article 63 maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article. 2. Les commentaires et instructions publiés au BOFiP suivent le régime du 3 de l'article R. 1. 3. Conformément à l'article 59, les faits et manquements commis avant l'entrée en vigueur du présent code demeurent régis par les dispositions antérieurement applicables, sous réserve des dispositions répressives plus douces.

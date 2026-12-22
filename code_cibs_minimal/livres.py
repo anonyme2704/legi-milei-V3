@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code des impositions sur les biens et services (CIBS) minimal (V2.1 — 47 articles, 4 Livres).
-Remplace les 1 500 articles (97 897 mots) du CIBS en vigueur.
+Remplace les 1 784 articles (125 148 mots) du CIBS en vigueur.
 100 % compatible avec le socle UE (Dir. 2020/262 Régime général d'accise, Dir. 2003/96/CE Énergie)
 et 100 % adoptable par loi ordinaire / loi de finances (Art. 13, 14 & 16 DDHC ; Art. 34 Const.).
 """
@@ -64,8 +64,8 @@ ARTICLES: list[dict] = [
     )},
     {"num": 42, "livre": "Livre IV — Outre-mer, transition et abrogation", "titre": "Évaluation triennale de l'impact sur le pouvoir d'achat et la compétitivité", "nature": "Souplesse libérale", "base": "Mesure de la baisse des factures d'énergie et de la fin des petites taxes", "texte": "Tous les trois ans, un bilan public open data mesure le gain de pouvoir d'achat des ménages et de compétitivité industrielle résultant de l'allègement des accises."},
     {"num": 43, "livre": "Livre IV — Outre-mer, transition et abrogation", "titre": "Cohérence avec le CGI minimal et le Code des douanes minimal", "nature": "Constitution", "base": "Sécurité juridique", "texte": "Les règles relatives à la TVA, à l'IR et à l'IS relèvent du CGI minimal et les droits de douane du Code des douanes minimal."},
-    {"num": 44, "livre": "Livre IV — Outre-mer, transition et abrogation", "titre": "Abrogation intégrale des 1 500 articles du CIBS antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 500 articles (97 897 mots) -> 47 articles", "texte": (
-        "Les 1 500 articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. "
+    {"num": 44, "livre": "Livre IV — Outre-mer, transition et abrogation", "titre": "Abrogation intégrale des articles du CIBS antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 784 articles (125 148 mots) -> 47 articles", "texte": (
+        "Les articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. "
         "Une table de concordance est publiée au Journal officiel en même temps que le présent code. "
         "Par exception, les dispositions de ce code relatives à la taxe sur la valeur ajoutée demeurent en vigueur jusqu'à l'entrée en vigueur du Code général des impôts minimal, qui les abroge sous réserve des dispositions transitoires qu'il prévoit."
     )},

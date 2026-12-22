@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code de la commande publique minimal (V2.1 — 56 articles, 5 Livres).
-Remplace les 1 790 articles (148 890 mots) du Code de la commande publique en vigueur.
+Remplace les 1 811 articles (162 723 mots) du Code de la commande publique en vigueur.
 100 % compatible avec le socle UE (2014/24, 2014/25, 2014/23, 2009/81, 2007/66, 2014/55)
 et 100 % adoptable par simple loi ordinaire (Art. 6, 14, 16 DDHC ; Art. 34, 72 Const.).
 """
@@ -707,9 +707,9 @@ ARTICLES: list[dict] = [
         "livre": "Livre V — Recours, gouvernance et dispositions transitoires",
         "titre": "Abrogation du Code de la commande publique antérieur",
         "nature": "Codification",
-        "base": "Abrogation des 1 790 articles du CCP (ord. 2018-1074 & décret 2018-1075)",
+        "base": "Abrogation des 1 811 articles du CCP (ord. 2018-1074 & décret 2018-1075)",
         "texte": (
-            "Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 1 790 articles des parties législative et réglementaire du Code de la commande publique "
+            "Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code de la commande publique "
             "issu de l'ordonnance n° 2018-1074 et du décret n° 2018-1075, ainsi que toutes les dispositions réglementaires contraires ou redondantes."
         ),
     },

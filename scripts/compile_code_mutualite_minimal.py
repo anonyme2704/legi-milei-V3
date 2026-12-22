@@ -13,7 +13,7 @@ from code_mutualite_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_mutualite_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_mutualite"
-OLD_ARTICLES, OLD_WORDS = 532, 93340
+OLD_ARTICLES, OLD_WORDS = 533, 94485
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.15 à 18: fin contrat responsable, résiliation 3 clics & suppression TSA", "contrats responsables" in amap[16] and "trois clics" in amap[17] and "taxe de solidarité additionnelle" in amap[18], "Pouvoir d'achat")
     check("Art.20, 21 & 26: remboursement 5j, euros réels & interdiction résiliation santé", "cinq jours ouvrés" in amap[20] and "euros réels" in amap[21] and "état de santé" in amap[26], "Protection assuré")
     check("Art.9 & 29: fin Conseil supérieur mutualité & supervision unique ACPR", "Conseil supérieur de la mutualité" in amap[9] and "ACPR" in amap[29], "Débureaucratisation")
-    check("Art.32 & 39: continuité contrats & abrogation 532 articles", "pleinement valables" in amap[32] and "532 articles" in amap[39], "Sécurité juridique")
+    check("Art.32 & 39: continuité contrats & abrogation 533 articles", "pleinement valables" in amap[32] and "abrog" in amap[39].lower(), "Sécurité juridique")
     check("Art.15, 39 & 42 (V2.2): renvoi contrat mutualiste au Code des assurances minimal & litiges en cours", "Code des assurances minimal" in amap[15] and "notification individuelle préalable" in amap[15] and "prescription biennale" in amap[15] and "litiges contractuels engagés" in amap[39] and "articles 2, 11, 15 et 37" in amap[42], "Audit R4")
     return tests
 

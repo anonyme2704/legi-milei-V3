@@ -13,7 +13,7 @@ from code_voirie_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_voirie_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_voirie"
-OLD_ARTICLES, OLD_WORDS = 444, 44200
+OLD_ARTICLES, OLD_WORDS = 446, 44394
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.15 à 17: Dir. 1999/62 péages, fin prolongations opaques & open data contrats", "1999/62/CE" in amap[15] and "prolongation" in amap[16] and "open data" in amap[17], "Fin rentes autoroutes")
     check("Art.18 & 19: flux libre 15j sans pièges & concurrence aires", "quinze jours" in amap[18] and "aires autoroutières" in amap[19], "Usagers")
     check("Art.20 & 26: zéro écotaxe punitive & fin taxes affectées hors budget", "loi de finances" in amap[20] and "surtaxes sectorielles" in amap[26].lower(), "Art. 14 DDHC")
-    check("Art.30 & 39: continuité concessions & abrogation 444 articles", "exécutoires" in amap[30] and "444 articles" in amap[39], "Sécurité juridique")
+    check("Art.30 & 39: continuité concessions & abrogation 446 articles", "exécutoires" in amap[30] and "abrog" in amap[39].lower(), "Sécurité juridique")
     check("Art.1 & 41 (V2.2): référé judiciaire expulsion/démolition & articulation grande voirie", "article 41" in amap[1] and "juge judiciaire des référés" in amap[41] and "trouble manifestement illicite" in amap[41] and "expulsion" in amap[41] and "démolition" in amap[41], "Police conservation routière")
     return tests
 

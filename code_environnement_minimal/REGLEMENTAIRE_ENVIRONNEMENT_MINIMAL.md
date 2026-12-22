@@ -1,13 +1,13 @@
 # Partie réglementaire minimale du Code de l'environnement (R. 1 à R. 40)
 
-> Généré le 2026-12-22 00:36:26 — Statut compilateur : **PASS**
+> Généré le 2026-12-22 01:57:30 — Statut compilateur : **PASS**
 
 ## Synthèse chiffrée — Réponse au risque de rebureaucratisation
 
 | Indicateur | Ancien Code (LEGI R/D/A) | Partie réglementaire minimale | Variation |
 | --- | ---: | ---: | ---: |
-| Nombre d'articles réglementaires | 5 011 | 40 | **-99.20 %** |
-| Volume rédactionnel (partie R minimale) | — | 4 297 mots (moy. 107.4 mots/art.) | Lecture ~19.5 min |
+| Nombre d'articles réglementaires | 5 020 | 40 | **-99.20 %** |
+| Volume rédactionnel (partie R minimale) | — | 4 294 mots (moy. 107.3 mots/art.) | Lecture ~19.5 min |
 | Cohérence renvois législatifs (`Art. 1..63`) | — | 97 renvois vérifiés | **0 cassé** |
 | Cohérence renvois internes (`R. 1..40`) | — | 34 renvois vérifiés | **0 cassé** |
 | Tests opérationnels exécutés | — | 8/8 | **100 % PASS** |
@@ -21,7 +21,7 @@
 - [x] **T5 — Seveso III, remise en état simplifiée, autocontrôle numérisé et sûreté nucléaire** — Art. R. 15, R. 16, R. 17 & R. 19 : Seveso III, friches industrielles, autosurveillance numérique et continuité nucléaire
 - [x] **T6 — Eau DCE 2000/60, Air 2024/2881 sans ZFE/PCAET, Déchets 2008/98 et fin AGEC/Triman** — Art. R. 20, R. 24, R. 31 & R. 32 : seuils UE directs Eau/Air/Déchets et suppression des surcouches nationales
 - [x] **T7 — Natura 2000, espèces protégées avec instruction prioritaire RIIPM et IAL numérique unique** — Art. R. 10, R. 27, R. 28 & R. 29 : IAL en un clic, Natura 2000 contractuel, dérogation RIIPM et liste UE espèces
-- [x] **T8 — Police judiciaire sous procureur, sanctions contradictoires, abrogation 5 011 art. R/D/A sous réserve des maintiens légaux, entrée en vigueur avec la loi** — Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, sanctions contradictoires, abrogation des 5 011 articles R/D/A et maintien 24 mois (art. 59)
+- [x] **T8 — Police judiciaire sous procureur, sanctions contradictoires, abrogation 5 020 art. R/D/A sous réserve des maintiens légaux, entrée en vigueur avec la loi** — Art. R. 36, R. 37, R. 39 & R. 40 : recentrage régalien, sanctions contradictoires, abrogation des 5 020 articles R/D/A et maintien 24 mois (art. 59)
 
 ## Livre I — Verrou anti-rebureaucratisation, guichet unique, EIE et information
 
@@ -223,10 +223,10 @@ Hors urgence caractérisée pour la santé ou la sécurité, toute mise en demeu
 
 Pour l'application de l'article 58, dans un délai de douze mois à compter de l'entrée en vigueur du présent code : 1° les missions de participation du public de la CNDP sont transférées au ministre chargé de l'environnement ; 2° les missions de police judiciaire de l'OFB sont transférées à la gendarmerie nationale et à la police nationale, ses missions scientifiques au Muséum national d'histoire naturelle et à l'INRAE ; 3° les missions de l'ADEME sont transférées au ministre chargé de l'environnement et de l'énergie. Les agents suivent les missions transférées ; les fonctionnaires sont affectés ou détachés dans les services d'accueil et les contractuels conservent les clauses de leur contrat, avec maintien de leur rémunération et de leur ancienneté. Un arrêté conjoint des ministres chargés du budget et de l'environnement fixe le seul calendrier opérationnel. Les budgets des agences de l'eau sont intégrés au budget général de l'État conformément à l'article 30. La table de concordance indicative prévue à l'article 63 est reprise au répertoire de l'article R. 2.
 
-### Article R. 39 — Abrogation des 5 011 articles réglementaires antérieurs
+### Article R. 39 — Abrogation des articles réglementaires antérieurs
 *Renvoi législatif : Art. 19, Art. 57, Art. 59, Art. 61, Art. 63 | Base / objectif : —*
 
-Sont abrogées les dispositions réglementaires antérieures du Code de l'environnement, soit les 5 011 articles de ses parties réglementaires (R, D et A), sous réserve de celles que les articles 19, 59, 61 et 63 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. En particulier, les mesures réglementaires nécessaires à l'application du droit de l'Union demeurent en vigueur jusqu'à l'intervention des décrets qui les remplacent, et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code. Les décisions individuelles prises sur le fondement des dispositions abrogées demeurent valables dans les conditions prévues à l'article 57.
+Sont abrogées les dispositions réglementaires antérieures du Code de l'environnement, soit l'ensemble de ses parties réglementaires (R, D et A), sous réserve de celles que les articles 19, 59, 61 et 63 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. En particulier, les mesures réglementaires nécessaires à l'application du droit de l'Union demeurent en vigueur jusqu'à l'intervention des décrets qui les remplacent, et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code. Les décisions individuelles prises sur le fondement des dispositions abrogées demeurent valables dans les conditions prévues à l'article 57.
 
 ### Article R. 40 — Entrée en vigueur, continuité des titres et audit quinquennal anti-inflation
 *Renvoi législatif : Art. 57, Art. 59, Art. 60 | Base / objectif : Anti-bureaucratie ; Sécurité juridique*

@@ -1,6 +1,6 @@
 # CRPA minimal (V2.2 — 45 articles)
 
-- **Remplace** : 475 articles (44,211 mots) → **45 articles (2,191 mots)** (`-90.53 %`).
+- **Remplace** : 476 articles (44,351 mots) → **45 articles (2,191 mots)** (`-90.55 %`).
 
 ## Livre I — Droits des citoyens, silence vaut accord et Dites-le nous une fois
 

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code électoral minimal (V3.1 — 55 articles, 5 Livres).
-Remplace les 1 213 articles (135 185 mots) du Code électoral en vigueur.
+Remplace les 1 250 articles (140 299 mots) du Code électoral en vigueur.
 100 % compatible avec le socle UE (Dir. 93/109/CE Parlement européen, Dir. 94/80/CE Municipales)
 et 100 % adoptable par loi ordinaire (Art. 3, 4, 24, 25, 59, 72 & 88-3 Const. ; Art. 6 & 11 DDHC).
 """
@@ -133,7 +133,7 @@ ARTICLES: list[dict] = [
     {"num": 51, "livre": "Livre V — Budget, transition et abrogation", "titre": "Stabilité du droit électoral : interdiction de modifier le mode de scrutin dans l'année précédant le vote", "nature": "Constitution + Souplesse", "base": "Loyauté démocratique (recommandation Commission de Venise)", "texte": "Aucune modification substantielle du mode de scrutin ou du découpage électoral ne peut entrer en vigueur dans les douze mois précédant l'élection concernée."},
     {"num": 52, "livre": "Livre V — Budget, transition et abrogation", "titre": "Évaluation triennale de la participation et du coût des scrutins", "nature": "Souplesse libérale", "base": "Suivi des économies de propagande et de la participation électorale", "texte": "Tous les trois ans, un bilan open data mesure l'évolution de la participation, les économies réalisées sur la propagande papier et les délais du contentieux électoral."},
     {"num": 53, "livre": "Livre V — Budget, transition et abrogation", "titre": "Cohérence avec le CGCT minimal et le CJA minimal", "nature": "Constitution", "base": "Sécurité juridique", "texte": "Les règles d'organisation des conseils locaux relèvent du CGCT minimal et le contentieux administratif du CJA minimal."},
-    {"num": 54, "livre": "Livre V — Budget, transition et abrogation", "titre": "Abrogation du Code électoral antérieur (hors dispositions organiques)", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 213 articles (135 185 mots) -> 55 articles", "texte": (
+    {"num": 54, "livre": "Livre V — Budget, transition et abrogation", "titre": "Abrogation du Code électoral antérieur (hors dispositions organiques)", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 250 articles (140 299 mots) -> 55 articles", "texte": (
         "Les dispositions législatives et réglementaires du code électoral antérieur sont abrogées, à l'exception des dispositions de nature organique, qui demeurent en vigueur dans les conditions de l'article 12. "
         "Demeurent également en vigueur, en tant qu'elles ne sont pas contraires au présent code et jusqu'à leur recodification, les dispositions relatives à la convocation des électeurs, au dépôt et à l'enregistrement des candidatures, aux circonscriptions, à l'effectif et à l'attribution des sièges, au remplacement des élus, à la composition des collèges électoraux, aux inéligibilités et incompatibilités applicables aux mandats locaux, à l'élection des conseillers communautaires, à la Commission nationale des comptes de campagne et des financements politiques et à l'application outre-mer."
     )},

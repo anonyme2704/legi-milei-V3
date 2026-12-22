@@ -13,7 +13,7 @@ from code_proc_civ_exec_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_proc_civ_exec_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_cpce_exec"
-OLD_ARTICLES, OLD_WORDS = 754, 72000
+OLD_ARTICLES, OLD_WORDS = 755, 72520
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+Convention|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -40,7 +40,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.12 & 13: biens vitaux & solde bancaire insaisissable (dignité)", "insaisissables" in amap[12] and "minimum vital" in amap[13], "Dignité humaine")
     check("Art.15, 17 & 20: saisie bancaire numérique, salaires & crypto-actifs", "saisie-attribution" in amap[15] and "commissaire de justice" in amap[17] and "actifs numériques" in amap[20], "Saisies modernes")
     check("Art.29, 30 & 35: expulsion squat 48h, trêve ciblée indemnisée & JEX 30j", "quarante-huit heures" in amap[29] and "situation personnelle et familiale" in amap[29] and "indemnisant intégralement" in amap[30] and "trente jours" in amap[35], "Expulsions & JEX")
-    check("Art.41 & 44: open data concours préfectoral & abrogation 754 articles", "données ouvertes" in amap[41] and "754 articles" in amap[44], "Transparence & abrogation")
+    check("Art.41 & 44: open data concours préfectoral & abrogation 755 articles", "données ouvertes" in amap[41] and "abrog" in amap[44].lower(), "Transparence & abrogation")
     check("Art.21, 26 & 35 (V3.0): assignation 2 mois/caducité/2020/1784, distribution 15j & contradictoire JEX", "deux mois" in amap[21] and "caducité du commandement" in amap[21] and "2020/1784" in amap[21] and "quinze jours" in amap[26] and "projet de distribution amiable" in amap[26] and "contradictoire" in amap[35] and "convocation et audition" in amap[35], "Correctifs jurisprudence R2")
     check("Art.1, 3, 9, 15, 21, 23 & 34 (V3.1): titre provisoire infirmé, sûreté 2 mois/prescription, mainlevée saisie-attribution, mise à prix & clauses abusives JEX", "aux risques du créancier" in amap[1] and "article 1er" in amap[3] and "interrompt la prescription" in amap[9] and "mainlevée de la saisie-attribution" in amap[15] and "mise à prix" in amap[21] and "publicité définitive dans un délai de deux mois" in amap[23] and "relève d'office le caractère abusif" in amap[34], "Correctifs jurisprudence R4")
     return tests

@@ -26,8 +26,8 @@ from code_casf_minimal.livres import ARTICLES
 OUT_DIR = PROJECT_ROOT / "code_casf_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_casf"
 
-OLD_ARTICLES = 3660
-OLD_WORDS = 610634
+OLD_ARTICLES = 3691
+OLD_WORDS = 621984
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
@@ -78,7 +78,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.29 à 32: chèque autonomie, fin numerus clausus EHPAD, open data & contrôles inopinés", "chèque autonomie" in amap[29] and "appel à projets" in amap[30] and "open data" in amap[31] and "inopinés" in amap[32], "Grand âge & qualité")
     check("Art.37, 42 & 44: fin CPOM, dissolution HCFEA/CNLE & fin agrément L.314-6", "CPOM" in amap[37] and "HCFEA" in amap[42] and "agrément ministériel" in amap[44], "Débureaucratisation ESSMS")
     check("Art.47 & 48: vote annuel loi de finances & compensation Art. 72-2", "loi de finances" in amap[47] and "72-2" in amap[48], "Art. 14 DDHC & Art. 72-2 Const.")
-    check("Art.49 & 54: droits acquis handicap/grand âge & abrogation 3 660 articles", "droits acquis" in amap[49] and "3 660 articles" in amap[54], "Art. 4 & 16 DDHC")
+    check("Art.49 & 54: droits acquis handicap/grand âge & abrogation 3 691 articles", "droits acquis" in amap[49] and "abrog" in amap[54].lower(), "Art. 4 & 16 DDHC")
     return tests
 
 

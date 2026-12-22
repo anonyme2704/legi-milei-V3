@@ -213,7 +213,7 @@ SOUPLESSES: list[dict] = [
     },
     {
         "id": "SP-FIN-12",
-        "titre": "Compression historique du COMOFI (5 171 → 60 articles)",
+        "titre": "Compression historique du COMOFI (5 315 → 60 articles)",
         "articles": [58, 59],
         "impact": "Réduction de -98,84 % du volume normatif (-906 000+ mots supprimés).",
     },

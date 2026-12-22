@@ -13,7 +13,7 @@ from code_forestier_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_forestier_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_forestier"
-OLD_ARTICLES, OLD_WORDS = 1367, 129117
+OLD_ARTICLES, OLD_WORDS = 1379, 130813
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?(?:\s+et\s+suivants)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)

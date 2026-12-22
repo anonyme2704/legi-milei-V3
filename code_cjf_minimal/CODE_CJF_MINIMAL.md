@@ -1,6 +1,6 @@
 # CJF minimal (V2.0 — 47 articles)
 
-- **Remplace** : 1,303 articles (104,121 mots) → **47 articles (2,477 mots)** (`-96.39 %`).
+- **Remplace** : 1,310 articles (105,172 mots) → **47 articles (2,473 mots)** (`-96.41 %`).
 
 ## Livre I — Missions constitutionnelles, audits indépendants et open data
 
@@ -226,9 +226,9 @@ Le présent code s'applique sans préjudice de la loi organique n° 2001-692 du 
 Tous les échanges de pièces, observations et réponses s'effectuent sur une plateforme numérique sécurisée.
 
 ### Article 44 — Abrogation de la partie législative du CJF antérieur
-*Souplesse libérale · Simplification radicale : 1 303 articles (104 121 mots) -> 47 articles*
+*Souplesse libérale · Simplification radicale : 1 310 articles (105 172 mots) -> 47 articles*
 
-Sous réserve de l'article 47, les 1 303 articles des dispositions législatives du code des juridictions financières antérieur sont abrogés. Les dispositions de nature organique et réglementaire sont maintenues jusqu'à leur modification par les autorités compétentes.
+Sous réserve de l'article 47, les dispositions législatives du code des juridictions financières antérieur sont abrogés. Les dispositions de nature organique et réglementaire sont maintenues jusqu'à leur modification par les autorités compétentes.
 
 ### Article 45 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois*

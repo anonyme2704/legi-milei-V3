@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code pénitentiaire minimal (V2.1 — 50 articles, 4 Livres).
-Remplace les 1 786 articles (148 109 mots) du Code pénitentiaire en vigueur (-97,20 %).
+Remplace les 1 869 articles (155 194 mots) du Code pénitentiaire en vigueur (-97,20 %).
 Fermeté maximale anti-narcos (quartiers haute sécurité inspirés du 41-bis italien validé par la CEDH,
 construction accélérée de 30 000 places, brouillage total, travail pénitentiaire systématique Art. 4 § 3 CEDH,
 transfert des détenus étrangers Décision-cadre 2008/909/JAI) dans le respect strict Art. 3 CEDH & Art. 66 Const.
@@ -82,7 +82,7 @@ ARTICLES: list[dict] = [
         "le condamné peut faire appel dans les mêmes conditions que le procureur de la République et, pour les jugements, dans un délai de dix jours."
     )},
     {"num": 48, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Dignité et protection des femmes détenues et détenus vulnérables", "nature": "Constitution", "base": "Quartiers strictement séparés", "texte": "Les femmes détenues sont hébergées dans des quartiers ou établissements strictement séparés."},
-    {"num": 49, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation ciblée et table de concordance du Code pénitentiaire antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 786 articles (148 109 mots) -> 50 articles (-97,2 %)", "texte": (
+    {"num": 49, "livre": "Livre IV — Budget, transition et abrogation", "titre": "Abrogation ciblée et table de concordance du Code pénitentiaire antérieur", "nature": "Souplesse libérale", "base": "Simplification radicale : 1 869 articles (155 194 mots) -> 50 articles (-97,2 %)", "texte": (
         "Les dispositions contraires de la partie législative du code pénitentiaire antérieurement en vigueur sont abrogées et remplacées par les cinquante articles du présent code ; "
         "leur liste figure dans une table de concordance annexée. "
         "Les dispositions non abrogées relatives au statut des personnels, à l'écrou, aux droits des personnes détenues, aux voies de recours et à l'outre-mer demeurent en vigueur. "

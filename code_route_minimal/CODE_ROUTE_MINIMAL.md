@@ -1,6 +1,6 @@
 # Code de la route minimal (V2.2 — 92 articles)
 
-- **Remplace** : 1,141 articles (182,760 mots) → **92 articles (5,030 mots)** (`-91.94 %`).
+- **Remplace** : 1,174 articles (193,810 mots) → **92 articles (5,096 mots)** (`-92.16 %`).
 
 - **Compilation** : `PASS` · `0` renvoi cassé · `0` coquille · `10/10` exigences UE (5 actes CELLAR) · `12/12` tests PASS.
 
@@ -364,10 +364,10 @@ Lorsque plusieurs contraventions entraînant retrait de points sont commises sim
 
 La conduite avec une alcoolémie égale ou supérieure à 0,8 g/l de sang ou après usage de stupéfiants constitue un délit puni de deux ans d'emprisonnement, 4 500 euros d'amende, retrait de six points, suspension ou annulation du permis et confiscation du véhicule en cas de récidive. Les officiers et agents de police judiciaire procèdent aux épreuves de dépistage salivaire ou aux prélèvements salivaires ou sanguins destinés à établir l'usage de stupéfiants ; en cas de dépistage positif ou d'impossibilité d'y procéder, la vérification est effectuée par analyse biologique en laboratoire agréé, et le conducteur bénéficie de plein droit d'un examen technique ou d'une contre-expertise contradictoire sur un second prélèvement conservé, dont il est expressément informé. Les mêmes agents soumettent tout conducteur au dépistage de l'imprégnation alcoolique et, si celui-ci est positif, refusé ou impossible, à une vérification par éthylomètre homologué ou analyse de sang ; une concentration de 0,25 ou 0,40 milligramme par litre d'air expiré équivaut respectivement à 0,5 ou 0,8 gramme par litre de sang. Le refus de se soumettre aux vérifications prévues au présent article est puni des mêmes peines que la conduite en état d'ivresse.
 
-### Article 71 — Délit de refus d'obtempérer
+### Article 71 — Délits de refus d'obtempérer et d'entrave à la circulation
 *Ordre public minimal · Fermeté pénale absolue et confiscation du véhicule*
 
-Le refus délibéré d'obtempérer à une sommation de s'arrêter émanant des forces de l'ordre est puni de deux ans d'emprisonnement, 15 000 euros d'amende, retrait de six points et confiscation du véhicule, sauf décision spécialement motivée ; les peines sont portées à cinq ans d'emprisonnement lorsque les faits exposent autrui à un risque de mort ou de blessure grave.
+Le refus délibéré d'obtempérer à une sommation de s'arrêter émanant des forces de l'ordre est puni de deux ans d'emprisonnement, 15 000 euros d'amende, retrait de six points et confiscation du véhicule, sauf décision spécialement motivée ; les peines sont portées à cinq ans d'emprisonnement lorsque les faits exposent autrui à un risque de mort ou de blessure grave. Le fait, en vue d'entraver ou de gêner la circulation, de placer un obstacle sur une voie ouverte à la circulation publique ou d'employer tout autre moyen pour y faire obstacle est puni de deux ans d'emprisonnement, 4 500 euros d'amende, retrait de six points et suspension du permis pour trois ans au plus. Ce délit n'est pas constitué par la seule participation à une manifestation régulièrement déclarée.
 
 ### Article 72 — Délit de fuite après accident
 *Ordre public minimal · Protection des victimes d'accidents*
@@ -456,10 +456,10 @@ Tous les trois ans, une évaluation indépendante publiée en open data mesure l
 
 Les spécifications graphiques et dimensionnelles des panneaux et marquages routiers figurent dans une instruction technique unique publiée gratuitement en open data.
 
-### Article 89 — Abrogation intégrale des 1 141 articles du Code de la route antérieur
-*Souplesse libérale · Simplification rigoureuse : 1 141 articles (182 760 mots) -> 92 articles opérationnels (-91,9 %)*
+### Article 89 — Abrogation intégrale des articles du Code de la route antérieur
+*Souplesse libérale · Simplification rigoureuse : 1 174 articles (193 810 mots) -> 92 articles opérationnels (-91,9 %)*
 
-Les 1 141 articles du Code de la route antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingt-douze articles du présent code.
+Les articles du Code de la route antérieurement en vigueur sont intégralement abrogés et remplacés par les quatre-vingt-douze articles du présent code.
 
 ### Article 90 — Entrée en vigueur
 *Souplesse libérale · Application rapide sous 6 mois ; SI sous 18 mois*

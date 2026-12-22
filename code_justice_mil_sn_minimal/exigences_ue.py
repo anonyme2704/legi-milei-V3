@@ -8,7 +8,7 @@ EXIGENCES: list[dict] = [
 ]
 
 SOUPLESSES: list[dict] = [
-    {"id": "FLEX-JMIL-01", "titre": "Fusion de 2 codes (1 254 → 40 art., -96,8 %) & abrogation des 600 articles obsolètes de la conscription de 1971", "articles": [21, 39], "impact": "Nettoyage intégral d'un code fantôme suspendu depuis 1997 tout en préservant la capacité souveraine de mobilisation."},
+    {"id": "FLEX-JMIL-01", "titre": "Fusion de 2 codes (1 357 → 40 art., -96,8 %) & abrogation des 600 articles obsolètes de la conscription de 1971", "articles": [21, 39], "impact": "Nettoyage intégral d'un code fantôme suspendu depuis 1997 tout en préservant la capacité souveraine de mobilisation."},
     {"id": "FLEX-JMIL-02", "titre": "Juridictions spécialisées indépendantes en temps de paix & tribunaux aux armées uniquement en temps de guerre", "articles": [2, 3, 4], "impact": "Garantie pleine d'impartialité (Art. 6 CEDH) sans justice d'exception en temps de paix."},
     {"id": "FLEX-JMIL-03", "titre": "Protection juridique opérationnelle des militaires en OPEX et missions intérieures", "articles": [17, 18], "impact": "Sécurise l'usage légitime de la force dans le respect strict des règles d'engagement et du droit international humanitaire."},
     {"id": "FLEX-JMIL-04", "titre": "Recensement citoyen 100 % automatique (zéro démarche en mairie) & JDC numérique", "articles": [22, 23], "impact": "Supprime une formalité administrative archaïque pour 800 000 jeunes par an."},

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code monétaire et financier (COMOFI) minimal (V2.2 — 62 articles, 5 Livres).
-Remplace les 5 171 articles (909 380 mots) du COMOFI en vigueur.
+Remplace les 5 315 articles (980 314 mots) du COMOFI en vigueur.
 100 % compatible avec le socle UE (2013/36 CRD, 2014/65 MiFID II, 2015/2366 DSP2,
 2014/49 DGSD, Règl. 2023/1114 MiCA, Règl. 2024/1624 AMLR)
 et 100 % adoptable par simple loi ordinaire (Art. 2, 4, 8, 14, 16, 17 DDHC ; Art. 34 Const.).

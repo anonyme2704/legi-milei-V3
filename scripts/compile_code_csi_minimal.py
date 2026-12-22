@@ -13,7 +13,7 @@ from code_csi_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_csi_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_csi"
-OLD_ARTICLES, OLD_WORDS = 2888, 411487
+OLD_ARTICLES, OLD_WORDS = 2929, 429004
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|de\s+la\s+Déclaration|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)

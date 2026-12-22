@@ -1,7 +1,7 @@
 # Code de l'environnement minimal (V3.1 — 63 articles)
 
-> **Avant (LEGI)** : `7,232` articles · `1,094,189` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.13 %`) · **`5,077` mots** (`-99.54 %`)  
+> **Avant (LEGI)** : `7,277` articles · `1,120,300` mots  
+> **Après (Code minimal)** : **`63` articles** (`-99.13 %`) · **`5,075` mots** (`-99.55 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`16/16` exigences UE ancrées** · `12` facultés libérales · `14/14` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Charte de l'environnement Art. 1–7 ; CC 2016-737 DC & 2011-183 QPC ; Art. 4, 8, 14, 16, 17 DDHC ; Art. 34 & 72 Const.)
 
@@ -363,11 +363,11 @@ Un décret en Conseil d'État organise dans un délai de douze mois le transfert
 
 - **Base** : Transition budgétaire transparente
 
-### Article 59 — Abrogation intégrale du Code de l'environnement antérieur (7 232 articles) *(`Codification`)*
+### Article 59 — Abrogation intégrale du Code de l'environnement antérieur *(`Codification`)*
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 7 232 articles des parties législative et réglementaire du Code de l'environnement en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve des articles 19, 40, 42, 61 et 63. Les dispositions législatives et réglementaires nécessaires à l'application du droit de l'Union et non reprises au présent code demeurent en vigueur jusqu'à l'intervention des textes qui les remplacent, au plus tard vingt-quatre mois après l'entrée en vigueur.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code de l'environnement en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve des articles 19, 40, 42, 61 et 63. Les dispositions législatives et réglementaires nécessaires à l'application du droit de l'Union et non reprises au présent code demeurent en vigueur jusqu'à l'intervention des textes qui les remplacent, au plus tard vingt-quatre mois après l'entrée en vigueur.
 
-- **Base** : Abrogation des 7 232 articles du Code de l'environnement en vigueur
+- **Base** : Abrogation des 7 277 articles du Code de l'environnement en vigueur
 
 ### Article 60 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
 

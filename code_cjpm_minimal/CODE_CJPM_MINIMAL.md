@@ -1,6 +1,6 @@
 # Code de la justice pénale des mineurs minimal (V2.2 — 45 articles)
 
-- **Remplace** : 471 articles (38,310 mots) → **45 articles (3,197 mots)** (`-90.45 %`).
+- **Remplace** : 563 articles (50,266 mots) → **45 articles (3,227 mots)** (`-92.01 %`).
 
 ## Livre I — Principes, responsabilité pénale & juridictions spécialisées
 
@@ -52,7 +52,7 @@ Les audiences des juridictions pour mineurs se tiennent en publicité restreinte
 ### Article 10 — Articulation avec le Code pénal et la procédure pénale
 *Souverain · Unité du bloc pénal*
 
-Sous réserve des règles propres au présent code, le code pénal, le code de procédure pénale et le code pénitentiaire, dans leur rédaction en vigueur, s'appliquent aux mineurs. Les mesures d'assistance éducative demeurent régies par l'article 16 du Code civil minimal.
+Sous réserve des règles propres au présent code, le code pénal, le code de procédure pénale et le code pénitentiaire, dans leur rédaction en vigueur, s'appliquent aux mineurs. Toutefois, aucun mineur ne peut être poursuivi par citation directe, par comparution immédiate ou différée, ni par comparution sur reconnaissance préalable de culpabilité ; l'article 18 est seul applicable à sa comparution rapide. Les mesures d'assistance éducative demeurent régies par l'article 16 du Code civil minimal.
 
 ## Livre II — Enquête, garanties UE 2016/800 & jugement rapide
 
@@ -226,9 +226,9 @@ Chaque structure accueillant des mineurs délinquants fait l'objet d'une évalua
 Les dispositions du présent code instituant des peines plus sévères ou modifiant le régime d'atténuation de la responsabilité pénale ne s'appliquent qu'aux infractions commises postérieurement à son entrée en vigueur. Les règles de procédure et de jugement rapide s'appliquent immédiatement.
 
 ### Article 44 — Abrogation de l'ancien Code de la justice pénale des mineurs
-*Souverain · Abrogation intégrale (471 articles)*
+*Souverain · Abrogation intégrale (563 articles)*
 
-L'ancien Code de la justice pénale des mineurs, comprenant 471 articles, est abrogé à la date d'entrée en vigueur du présent code. Les procédures en cours se poursuivent devant les juridictions spécialisées compétentes sans annulation des actes régulièrement accomplis.
+L'ancien Code de la justice pénale des mineurs est abrogé à la date d'entrée en vigueur du présent code. Les procédures en cours se poursuivent devant les juridictions spécialisées compétentes sans annulation des actes régulièrement accomplis.
 
 ### Article 45 — Entrée en vigueur et décret unique d'application
 *Souverain · Simplicité réglementaire*

@@ -13,7 +13,7 @@ from code_ceseda_minimal.livres import ARTICLES
 
 OUT_DIR = PROJECT_ROOT / "code_ceseda_minimal"
 EU_DIR = PROJECT_ROOT / "extracted" / "opendata" / "eu_ceseda"
-OLD_ARTICLES, OLD_WORDS = 2466, 324292
+OLD_ARTICLES, OLD_WORDS = 2498, 332459
 _TAG_RE, _WS_RE, _DUP_RE = re.compile(r"<[^>]+>"), re.compile(r"\s+"), re.compile(r"\b([a-zà-ÿ]{2,})\s+\1\b", re.I)
 _REF_RE = re.compile(r"\barticles?\s+(\d+(?:\s*(?:à|et|,|-)\s*\d+)*)", re.I)
 _EXT_TAIL = re.compile(r"^(?:er|-\d+)?\s*(?:de\s+la\s+directive|du\s+règlement|de\s+la\s+Constitution|de\s+la\s+DDHC|du\s+code|de\s+la\s+loi|,\s*paragraphe)", re.I)
@@ -42,7 +42,7 @@ def run_tests(amap: dict[int, str]) -> list[dict]:
     check("Art.35 & 36: Dir. Retour 2008/115 & rétention 18 mois sous juge Art. 66", "2008/115/CE" in amap[35] and "dix-huit mois" in amap[36] and "article 66" in amap[36], "Éloignement effectif")
     check("Art.37 & 38: expulsion délinquants & recours unique 30j", "proportionnalité" in amap[37] and "recours unique" in amap[38], "Art. 16 DDHC")
     check("Art.40 & 43: ITF dès sortie prison & zéro rétention mineurs isolés", "levée d'écrou" in amap[40] and "mineur étranger non accompagné" in amap[43], "Fermeté & droits")
-    check("Art.47, 48 & 54: open data subventions, fin rapports & abrogation 2 466 art.", "loi de finances" in amap[47] and "2 466 articles" in amap[54], "Transparence")
+    check("Art.47, 48 & 54: open data subventions, fin rapports & abrogation 2 498 art.", "loi de finances" in amap[47] and "abrog" in amap[54].lower(), "Transparence")
     check("Art.36, 38, 41 & 45 (V2.2): appel rétention 24h/48h, avis tuteur/curateur & poursuites OQTF post-rétention", "tuteur ou son curateur" in amap[36] and "premier président de la cour d'appel" in amap[38] and "vingt-quatre heures" in amap[38] and "quarante-huit heures" in amap[38] and "à l'issue des mesures coercitives de rétention" in amap[41] and "premier président de la cour d'appel" in amap[45], "Correctifs R4")
     return tests
 

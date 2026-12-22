@@ -1,12 +1,12 @@
 # Partie réglementaire minimale du Code du travail (R. 1 à R. 45)
 
-> Généré automatiquement le 2026-12-22 00:36:26 — Statut compilateur : **PASS**
+> Généré automatiquement le 2026-12-22 01:57:30 — Statut compilateur : **PASS**
 
 ## Synthèse comparative
 
 | Indicateur | Ancien Code du travail (LEGI R/D/A) | Partie réglementaire minimale | Variation |
 |---|---:|---:|---:|
-| Nombre d'articles réglementaires | 7 085 | 45 | **-99.36 %** |
+| Nombre d'articles réglementaires | 7 167 | 45 | **-99.37 %** |
 | Nombre de mots (partie réglementaire) | — | 5 102 | **~113.4 mots/art.** |
 | Renvois législatifs vérifiés (`Art. 1..106`) | — | 105 (0 cassé) | **100 % valides** |
 | Renvois internes vérifiés (`R. 1..45`) | — | 16 (0 cassé) | **100 % valides** |
@@ -23,7 +23,7 @@
 | `OP-05` | DUERP simplifié d'une page pour PME < 50 salariés (R. 20) | **PASS** | Fiche d'une page sous 50 salariés, dispense de formalisme lourd et de dépôt portail. |
 | `OP-06` | Renvoi direct VLEP UE sans recopie et visite médicale ciblée (R. 21, R. 25) | **PASS** | Application directe des VLEP/annexes UE + visite d'embauche réservée aux postes à risques (médecin ou infirmier). |
 | `OP-07` | Notification DREETS 30 j sans PSE et reporting salarial >= 100/250 (R. 32, R. 33) | **PASS** | Dématérialisation DREETS Dir. 98/59/CE (30 j) et seuils stricts UE Dir. 2023/970 (>= 100 / 250). |
-| `OP-08` | Abrogation des 7 085 articles R/D/A et entrée en vigueur (R. 44, R. 45) | **PASS** | Abrogation intégrale des 7 085 articles réglementaires antérieurs, extinction circulaires, entrée en vigueur à 12 mois. |
+| `OP-08` | Abrogation des 7 167 articles R/D/A et entrée en vigueur (R. 44, R. 45) | **PASS** | Abrogation intégrale des 7 167 articles réglementaires antérieurs, extinction circulaires, entrée en vigueur à 12 mois. |
 
 ---
 
@@ -258,7 +258,7 @@
 
 1. Les dispositions réglementaires relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial, qui relèvent des régimes propres mentionnés à l'article 103, paragraphe 2, sont transférées à droit constant vers les parties réglementaires du code de la sécurité sociale et du code de l'éducation. 2. Ce transfert ne rétablit aucune obligation déclarative, aucun registre ni aucun seuil d'effectif supprimé par le présent code.
 
-#### Article R. 44 — Abrogation des 7 085 articles réglementaires antérieurs et sort des circulaires
+#### Article R. 44 — Abrogation des articles réglementaires antérieurs et sort des circulaires
 *Base législative : Art. 93, Art. 103 · Référence : — · 92 mots*
 
 1. Sont abrogées les dispositions réglementaires antérieures du code du travail, soit sept mille quatre-vingt-cinq articles (R., D. et A.), sous réserve de celles que l'article 103, paragraphe 1, maintient en vigueur, qui demeurent applicables jusqu'à leur reprise, et des transferts prévus à l'article R. 43. 2. Les arrêtés, instructions et circulaires pris pour l'application de l'ancien code sont abrogés dans les conditions prévues à l'article R. 1, paragraphe 3 ; les arrêtés d'extension demeurent régis par l'article 93, paragraphe 2. 3. Ces abrogations sont sans effet sur les décisions individuelles prises antérieurement.

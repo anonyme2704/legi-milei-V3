@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 00:33:47",
+  "generated_at": "2026-12-22 01:58:49",
   "title": "Code du travail minimal (V4.2 — 106 articles)",
   "compiler_checks": {
     "status": "PASS",
@@ -109,15 +109,15 @@
     }
   },
   "before_after": {
-    "old_articles": 11479,
+    "old_articles": 11594,
     "new_articles": 106,
-    "articles_reduction_pct": 99.08,
-    "old_words": 1048342,
+    "articles_reduction_pct": 99.09,
+    "old_words": 1064774,
     "new_words": 15107,
-    "words_reduction_pct": 98.56,
+    "words_reduction_pct": 98.58,
     "old_ig2_restrictions": 1129,
     "new_ig2_restrictions": 15,
-    "reading_time_old_hours": 79.4,
+    "reading_time_old_hours": 80.7,
     "reading_time_new_minutes": 69
   },
   "eu_conformity_matrix": [
@@ -4334,7 +4334,7 @@
         "FERMETURE"
       ],
       "motif": "Clause de fermeture (pilote consommation) : le juge ne peut étendre une contrainte nationale par analogie ni présumer l'exercice d'une faculté de durcissement ; règle de lecture des renvois aux directives. L'ancien article 100 (abrogation) devient l'article 103.",
-      "texte_v1": "1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire de l'ancien code du travail (11 479 articles) est abrogé.\n2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation.\n3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs.",
+      "texte_v1": "1. À l'entrée en vigueur du présent code, l'ensemble des huit parties législative et réglementaire de l'ancien code du travail (11 594 articles) est abrogé.\n2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation.\n3. Le présent code entre en vigueur douze mois après sa promulgation afin de permettre aux entreprises et aux salariés d'adapter librement leurs contrats et accords collectifs.",
       "texte_v2": "1. Les dispositions du présent code qui transposent un acte de l'Union s'interprètent conformément à cet acte et à la jurisprudence de la Cour de justice de l'Union européenne.\n2. Les autres dispositions qui restreignent la liberté contractuelle ou la liberté d'entreprendre sont d'interprétation stricte. Elles ne peuvent être étendues par analogie à des situations qu'elles ne visent pas.\n3. Lorsqu'un acte de l'Union auquel renvoie le présent code permet aux États membres d'imposer des obligations supplémentaires ou plus strictes, cette faculté n'est pas exercée, sauf disposition expresse du présent code.\n4. Lorsque le présent code rend applicables des dispositions d'un acte de l'Union comme dispositions du présent code, les obligations que ces dispositions demandent aux États membres de mettre à la charge des employeurs s'imposent directement à ceux-ci, et les droits qu'elles demandent de reconnaître aux salariés leur sont directement reconnus. En cas de divergence entre un article du présent code et la disposition de l'Union qu'il transpose, celle-ci prévaut.",
       "texte_modifie": true
     },
@@ -5277,8 +5277,8 @@
   "concordance_8_parties": [
     {
       "partie_actuelle": "Partie 1 — Relations individuelles de travail",
-      "old_articles": 1680,
-      "old_words": 138854,
+      "old_articles": 1707,
+      "old_words": 142531,
       "new_articles_range": "Art. 1–13, 16–36, 56–76",
       "new_articles_count": 51,
       "destination": "Refondu & simplifié (Livres I, II, IV et V)",
@@ -5286,8 +5286,8 @@
     },
     {
       "partie_actuelle": "Partie 2 — Relations collectives de travail",
-      "old_articles": 1689,
-      "old_words": 151312,
+      "old_articles": 1692,
+      "old_words": 151949,
       "new_articles_range": "Art. 3, 14–15, 85–95",
       "new_articles_count": 14,
       "destination": "Refondu au strict plancher UE ≥ 50 salariés (Livre VI)",
@@ -5295,8 +5295,8 @@
     },
     {
       "partie_actuelle": "Partie 3 — Durée du travail, salaire, épargne salariale",
-      "old_articles": 1328,
-      "old_words": 108532,
+      "old_articles": 1332,
+      "old_words": 110046,
       "new_articles_range": "Art. 37–55, 60",
       "new_articles_count": 20,
       "destination": "Refondu au strict plancher 2003/88/CE + liberté salariale (Livres III & IV)",
@@ -5304,8 +5304,8 @@
     },
     {
       "partie_actuelle": "Partie 4 — Santé et sécurité au travail",
-      "old_articles": 2578,
-      "old_words": 208945,
+      "old_articles": 2630,
+      "old_words": 212994,
       "new_articles_range": "Art. 77–84",
       "new_articles_count": 8,
       "destination": "Principes directive-cadre 89/391/CEE + renvoi dynamique normes UE/ISO",
@@ -5313,8 +5313,8 @@
     },
     {
       "partie_actuelle": "Partie 5 — L'emploi (France Travail, chômage, quotas OETH)",
-      "old_articles": 1594,
-      "old_words": 157377,
+      "old_articles": 1602,
+      "old_words": 158771,
       "new_articles_range": "Art. 8, 103 (hors code)",
       "new_articles_count": 1,
       "destination": "Transféré hors code (protection sociale) & suppression quotas/aides",
@@ -5322,8 +5322,8 @@
     },
     {
       "partie_actuelle": "Partie 6 — Formation professionnelle (CPF, OPCO, Qualiopi)",
-      "old_articles": 1410,
-      "old_words": 150469,
+      "old_articles": 1419,
+      "old_words": 154068,
       "new_articles_range": "Art. 25, 103 (hors code)",
       "new_articles_count": 1,
       "destination": "Abrogé (bureaucratie OPCO/entretiens) ; formation obligatoire UE maintenue (Art. 25)",
@@ -5331,8 +5331,8 @@
     },
     {
       "partie_actuelle": "Partie 7 — Statuts particuliers (journalistes, VRP, artistes, concierges...)",
-      "old_articles": 799,
-      "old_words": 62482,
+      "old_articles": 802,
+      "old_words": 62734,
       "new_articles_range": "Art. 2, 103 (droit commun)",
       "new_articles_count": 1,
       "destination": "Abrogé — retour au droit commun contractuel",
@@ -5340,8 +5340,8 @@
     },
     {
       "partie_actuelle": "Partie 8 — Contrôle, inspection et sanctions (+ Annexes)",
-      "old_articles": 401,
-      "old_words": 70371,
+      "old_articles": 410,
+      "old_words": 71681,
       "new_articles_range": "Art. 96–103 (et 17–18)",
       "new_articles_count": 4,
       "destination": "Recentrage sécurité/fraude + droit à l'erreur + dépénalisation",
@@ -7706,8 +7706,8 @@
       "sources_const_juris": [
         "Principe de sécurité juridique (période transitoire d'adaptation de 12 mois)"
       ],
-      "replaces_old": "Ensemble de l'ancien code (11 479 articles en vigueur)",
-      "surtranspositions_supprimees": "Abrogation des 11 479 articles actuels, avec clause de sauvegarde des transpositions non reprises.",
+      "replaces_old": "Ensemble de l'ancien code (11 594 articles en vigueur)",
+      "surtranspositions_supprimees": "Abrogation des 11 594 articles actuels, avec clause de sauvegarde des transpositions non reprises.",
       "livre": "Livre VI — Santé-sécurité, représentation (>= 50), négociation et contentieux",
       "titre_section": "Titre V — Interprétation, articulation avec le droit commun et dispositions finales",
       "titre": "Abrogation de l'ancien code, transferts hors code et entrée en vigueur",

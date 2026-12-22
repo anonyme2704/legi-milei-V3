@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compilateur du prototype de Partie réglementaire minimale du Code de l'urbanisme et de la construction (R. 1 à R. 40).
-Remplace les 4 064 articles réglementaires (R, D et A) du Code de l'urbanisme et du CCH LEGI (-99,02 %).
+Remplace les 4 108 articles réglementaires (R, D et A) du Code de l'urbanisme et du CCH LEGI (-99,02 %).
 Vérifie numérotation, renvois législatifs (Art. 1..62), renvois internes (R. 1..40), coquilles,
 longueur (60-140 mots/article), zéro PII et 8 tests opérationnels concrets.
 100 % local, 0 €.
@@ -29,7 +29,7 @@ LEG_JSON = OUT_DIR / "code_urba_construction_minimal.json"
 OUT_JSON = OUT_DIR / "reglementaire_urba_minimal.json"
 OUT_MD = OUT_DIR / "REGLEMENTAIRE_URBA_MINIMAL.md"
 
-OLD_REG_ARTICLES = 4064
+OLD_REG_ARTICLES = 4108
 REQUIRED_FIELDS = ("num", "code_num", "livre", "titre", "art_leg", "base_ue", "texte")
 PII_PATTERNS = ("nicolas", "toulon")
 
@@ -147,7 +147,7 @@ def run_operational_tests(rmap: dict[int, str]) -> list[dict]:
         "Art. R. 27, R. 28, R. 29 & R. 32 : décennale sans DO particuliers, VEFA souple, bail libre et AG numérique",
     )
     check(
-        "T8 — Contentieux purgé (2 mois/6 mois/abusif), visite JLD, astreinte contradictoire et abrogation 4 064 art.",
+        "T8 — Contentieux purgé (2 mois/6 mois/abusif), visite JLD, astreinte contradictoire et abrogation 4 108 art.",
         "cristallisation des moyens" in rmap[35]
         and "six mois" in rmap[35]
         and "amende civile" in rmap[36]
@@ -156,7 +156,7 @@ def run_operational_tests(rmap: dict[int, str]) -> list[dict]:
         and "l'ensemble des dispositions réglementaires" in rmap[39]
         and "douze mois" in rmap[39]
         and "douze mois" in rmap[40],
-        "Art. R. 35 à R. 40 : cristallisation 2 mois, jugement 6 mois, amende abusif, JLD, astreinte et abrogation 4 064 art. R/D/A",
+        "Art. R. 35 à R. 40 : cristallisation 2 mois, jugement 6 mois, amende abusif, JLD, astreinte et abrogation 4 108 art. R/D/A",
     )
     return tests
 

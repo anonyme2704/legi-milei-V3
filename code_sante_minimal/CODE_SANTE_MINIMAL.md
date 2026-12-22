@@ -1,7 +1,7 @@
-# Code de la santé publique minimal (V2.0 — 60 articles)
+# Code de la santé publique minimal (V2.1 — 63 articles)
 
-> **Avant (LEGI)** : `13,551` articles · `1,777,037` mots  
-> **Après (Code minimal)** : **`63` articles** (`-99.54 %`) · **`4,776` mots** (`-99.73 %`)  
+> **Avant (LEGI)** : `13,668` articles · `1,806,081` mots  
+> **Après (Code minimal)** : **`63` articles** (`-99.54 %`) · **`4,881` mots** (`-99.73 %`)  
 > **Compilateur** : `PASS` · `0` lien cassé · `0` coquille · **`14/14` exigences UE ancrées** · `12` facultés libérales · `12/12` tests PASS  
 > **Compatibilité constitutionnelle** : 100 % adoptable par **simple loi ordinaire** (Alinéa 11 Préambule 1946 ; Art. 2, 4, 8, 14, 16, 17 DDHC ; Art. 34, 66 & 72 Const.)
 
@@ -279,7 +279,7 @@ La sécurité, l'étiquetage et la mise sur le marché des produits cosmétiques
 
 ### Article 45 — Stupéfiants et substances vénéneuses : contrôle strict et usage médical encadré *(`International`)*
 
-La fabrication, le commerce et la détention de substances stupéfiantes demeurent interdits hors autorisation médicale ou scientifique stricte conformément aux conventions internationales, la prescription médicale de médicaments dérivés autorisés par l'EMA étant libre.
+La fabrication, le commerce et la détention de substances stupéfiantes demeurent interdits hors autorisation médicale ou scientifique stricte conformément aux conventions internationales, la prescription médicale de médicaments dérivés autorisés par l'EMA étant libre. L'usage de ces substances et la détention des seules quantités destinées à la consommation personnelle ne sont pas punis pénalement ; les substances découvertes sont saisies et détruites. Cette règle ne fait pas obstacle à la répression du trafic prévue à l'article 33 du Code pénal minimal, à celle de la conduite après usage de stupéfiants prévue à l'article 70 du Code de la route minimal, ni aux règles de sécurité et de discipline applicables au travail.
 
 - **Base** : Conventions ONU 1961/1971 ; Usage médical sur prescription
 
@@ -363,11 +363,11 @@ Un décret en Conseil d'État organise, dans les dix-huit mois suivant l'entrée
 
 - **Base** : Sécurité opérationnelle et droits acquis des personnels
 
-### Article 59 — Abrogation intégrale du Code de la santé publique antérieur (13 551 articles) *(`Codification`)*
+### Article 59 — Abrogation intégrale du Code de la santé publique antérieur *(`Codification`)*
 
-À l'expiration de la période de transition prévue à l'article 58, sont abrogées l'ensemble des 13 551 articles des parties législative et réglementaire du Code de la santé publique en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes, à l'exception des dispositions maintenues par les articles 5, 49, 55 et 61. Dès l'entrée en vigueur du présent code, les dispositions antérieures qui lui sont contraires cessent de s'appliquer, à l'exception de celles qui organisent les agences mentionnées aux articles 25 et 49.
+À l'expiration de la période de transition prévue à l'article 58, sont abrogées l'ensemble des articles des parties législative et réglementaire du Code de la santé publique en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes, à l'exception des dispositions maintenues par les articles 5, 49, 55 et 61. Dès l'entrée en vigueur du présent code, les dispositions antérieures qui lui sont contraires cessent de s'appliquer, à l'exception de celles qui organisent les agences mentionnées aux articles 25 et 49.
 
-- **Base** : Abrogation des 13 551 articles du Code de la santé publique en vigueur
+- **Base** : Abrogation des 13 668 articles du Code de la santé publique en vigueur
 
 ### Article 60 — Entrée en vigueur et caractère de loi ordinaire *(`Codification`)*
 
@@ -377,7 +377,7 @@ Le présent code relève intégralement du domaine de la loi ordinaire et entre 
 
 ### Article 61 — Socle législatif maintenu et ordonnance de recodification *(`Souverain`)*
 
-Par dérogation à l'article 59, demeurent en vigueur les dispositions législatives du Code de la santé publique relatives à la bioéthique, à l'examen des caractéristiques génétiques (titre III du livre Ier de la première partie), au don et à l'utilisation des éléments et produits du corps humain et à l'Établissement français du sang (livre II de la première partie), aux droits des personnes malades en fin de vie, y compris la sédation profonde et continue jusqu'au décès et la procédure collégiale qui la précède (articles L. 1110-5 à L. 1110-5-3, L. 1111-6, L. 1111-11 et L. 1111-12), à l'aide à mourir (articles L. 1111-12-1 à L. 1111-12-13), sous réserve de l'article 8, à l'assistance médicale à la procréation et à la recherche sur l'embryon (titres IV et V du livre Ier de la deuxième partie), à l'interruption volontaire de grossesse et à l'interruption pour motif médical (livre II de la deuxième partie), en tant qu'elles ne sont pas contraires à l'article 7, aux soins psychiatriques sans consentement sous réserve des délais fixés à l'article 30, à l'indemnisation des accidents médicaux (articles L. 1142-1 à L. 1142-29), à la protection des personnes participant à des recherches et à leur assurance, ainsi que les mesures de transposition de la directive 2013/59/Euratom. Le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois, les mesures de recodification de ces dispositions. Un projet de loi de ratification est déposé dans les trois mois suivant la publication de l'ordonnance.
+Par dérogation à l'article 59, demeurent en vigueur les dispositions législatives du Code de la santé publique relatives à la bioéthique, à l'examen des caractéristiques génétiques (titre III du livre Ier de la première partie), au don et à l'utilisation des éléments et produits du corps humain et à l'Établissement français du sang (livre II de la première partie), aux droits des personnes malades en fin de vie, y compris la sédation profonde et continue jusqu'au décès et la procédure collégiale qui la précède (articles L. 1110-5 à L. 1110-5-3, L. 1111-6, L. 1111-11 et L. 1111-12), à l'aide à mourir (articles L. 1111-12-1 à L. 1111-12-13), sous réserve de l'article 8, à l'assistance médicale à la procréation et à la recherche sur l'embryon (titres IV et V du livre Ier de la deuxième partie), à l'interruption volontaire de grossesse et à l'interruption pour motif médical (livre II de la deuxième partie), en tant qu'elles ne sont pas contraires à l'article 7, aux soins psychiatriques sans consentement sous réserve des délais fixés à l'article 30, à l'indemnisation des accidents médicaux (articles L. 1142-1 à L. 1142-29), à l'indemnisation des victimes contaminées par le virus de l'immunodéficience humaine à la suite d'une transfusion ou d'une injection de produits dérivés du sang (articles L. 3122-1 à L. 3122-6), à la protection des personnes participant à des recherches et à leur assurance, ainsi que les mesures de transposition de la directive 2013/59/Euratom. Le Gouvernement est autorisé à prendre par ordonnance, dans un délai de douze mois, les mesures de recodification de ces dispositions. Un projet de loi de ratification est déposé dans les trois mois suivant la publication de l'ordonnance.
 
 - **Base** : V2.0 Red/Blue Team
 

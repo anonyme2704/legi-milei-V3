@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Code des postes et des communications électroniques (CPCE) minimal (V3.2 — 51 articles, 5 Livres).
-Remplace les 733 articles (148 759 mots) du CPCE en vigueur.
+Remplace les 736 articles (151 553 mots) du CPCE en vigueur.
 100 % compatible avec le socle UE (2018/1972 CCEE, 2002/58 ePrivacy, 97/67 & 2008/6 Postes,
 règlements 2024/1309 GIA, 2015/2120 Internet ouvert, 2022/612 Roaming)
 et 100 % adoptable par simple loi ordinaire (Art. 2, 4, 11, 14, 16, 17 DDHC ; Art. 34, 72 Const.).
@@ -629,11 +629,11 @@ ARTICLES: list[dict] = [
         "livre": "Livre V — Régulateur, recours, fiscalité et dispositions transitoires",
         "titre": "Abrogation du Code des postes et des communications électroniques antérieur et clauses de survie",
         "nature": "Codification",
-        "base": "Abrogation des 733 articles du CPCE en vigueur sous réserve de survie ANFR/sécurité",
+        "base": "Abrogation des 736 articles du CPCE en vigueur sous réserve de survie ANFR/sécurité",
         "texte": (
             (
                 (
-                    "Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des 733 articles des parties législative et réglementaire du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. "
+                    "Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. "
                     "Demeurent en vigueur, jusqu'à leur recodification, les dispositions relatives : "
                     "1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ; "
                     "2° aux servitudes radioélectriques et à la protection des câbles sous-marins ; "

@@ -9,7 +9,7 @@ EXIGENCES: list[dict] = [
 ]
 
 SOUPLESSES: list[dict] = [
-    {"id": "FLEX-PEN-01", "titre": "Fusion de 3 codes LEGI (1 472 -> 45 art.) & fin de la règle des 6 derniers mois pour les droits futurs", "articles": [1, 2, 11, 44], "impact": "Égalité privé/public sur l'ensemble de la carrière (primes incluses) tout en sanctuarisant 100 % des droits passés."},
+    {"id": "FLEX-PEN-01", "titre": "Fusion de 3 codes LEGI (1 476 -> 45 art.) & fin de la règle des 6 derniers mois pour les droits futurs", "articles": [1, 2, 11, 44], "impact": "Égalité privé/public sur l'ensemble de la carrière (primes incluses) tout en sanctuarisant 100 % des droits passés."},
     {"id": "FLEX-PEN-02", "titre": "Compte individuel de capitalisation portable (PEPP/IORP II) ouvert à tous les agents publics", "articles": [3, 7], "impact": "Fin du monopole RAFP et portabilité complète entre public et privé."},
     {"id": "FLEX-PEN-03", "titre": "Vérité budgétaire : fin de la cotisation employeur fictive de 74 % de l'État", "articles": [4, 32], "impact": "Transparence actuarielle totale en loi de finances."},
     {"id": "FLEX-PEN-04", "titre": "Cumul emploi-retraite 100 % libre sans plafond & liquidation automatisée en 30 jours", "articles": [6, 8], "impact": "Incitation directe au travail des seniors et zéro rupture de revenu."},

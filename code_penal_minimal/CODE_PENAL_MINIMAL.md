@@ -1,6 +1,6 @@
 # Code pénal minimal (V3.1 — 84 articles)
 
-- **Remplace** : 1,213 articles (120,180 mots) → **84 articles (6,313 mots)** (`-93.08 %`).
+- **Remplace** : 1,301 articles (135,135 mots) → **84 articles (6,368 mots)** (`-93.54 %`).
 
 ## Livre I — Principes, responsabilité pénale et échelle des peines
 
@@ -42,7 +42,7 @@ Les personnes morales, à l'exclusion de l'État, sont pénalement responsables 
 ### Article 8 — Trouble mental et exclusion de l'intoxication volontaire
 *Ordre public minimal · L'ivresse ou la drogue volontaire n'exonère jamais le criminel*
 
-N'est pas pénalement responsable la personne atteinte au moment des faits d'un trouble psychique ayant aboli son discernement, sauf lorsque cette abolition résulte de la consommation volontaire de substances psychoactives ou d'alcool.
+N'est pas pénalement responsable la personne atteinte au moment des faits d'un trouble psychique ayant aboli son discernement, sauf lorsque cette abolition résulte de la consommation volontaire de substances psychoactives ou d'alcool. La personne dont ce trouble a seulement altéré le discernement demeure punissable. La peine privative de liberté encourue est alors réduite du tiers ou, en cas de crime puni de la perpétuité, ramenée à trente ans, sauf décision spécialement motivée en matière délictuelle. Cette réduction est exclue lorsque l'altération résulte de la même consommation volontaire.
 
 ### Article 9 — Légitime défense clarifiée et présomption de défense du domicile
 *Constitution + Souplesse · Droit naturel de se défendre et de défendre sa famille face à une agression*
@@ -403,7 +403,7 @@ Les condamnations définitives antérieures demeurent exécutoires ; les infract
 Les incriminations d'origine européenne sont transposées avec précision et proportionnalité sans prolifération redondante, dans le respect du plancher fixé par le droit de l'Union européenne et sans extension au-delà de ses exigences.
 
 ### Article 79 — Abrogation du Code pénal antérieur et dispositions maintenues
-*Souplesse libérale · Simplification rigoureuse : 1 213 articles (120 180 mots) -> 80 articles opposables (-93,4 %)*
+*Souplesse libérale · Simplification rigoureuse : 1 301 articles (135 135 mots) -> 80 articles opposables (-93,4 %)*
 
 Le Code pénal antérieurement en vigueur est abrogé et remplacé par les articles du présent code, sous réserve des dispositions transitoires de l'article 84. Demeurent toutefois en vigueur, jusqu'à leur reprise par la loi, les dispositions de ce code réprimant les crimes contre l'espèce humaine, les atteintes au respect dû aux morts et les infractions en matière d'éthique biomédicale (articles 214-1 à 215-3, 225-17 à 225-18-1 et 511-1 à 511-28).
 

@@ -106,8 +106,7 @@ ARTICLES: list[dict] = [
         "nature": "Souverain",
         "base": "Unité du bloc pénal",
         "texte": (
-            "Sous réserve des règles propres au présent code, le code pénal, le code de procédure pénale et le code pénitentiaire, dans leur rédaction en vigueur, s'appliquent aux mineurs. "
-            "Les mesures d'assistance éducative demeurent régies par l'article 16 du Code civil minimal."
+            "Sous réserve des règles propres au présent code, le code pénal, le code de procédure pénale et le code pénitentiaire, dans leur rédaction en vigueur, s'appliquent aux mineurs. Toutefois, aucun mineur ne peut être poursuivi par citation directe, par comparution immédiate ou différée, ni par comparution sur reconnaissance préalable de culpabilité ; l'article 18 est seul applicable à sa comparution rapide. Les mesures d'assistance éducative demeurent régies par l'article 16 du Code civil minimal."
         ),
     },
 
@@ -418,8 +417,8 @@ ARTICLES: list[dict] = [
         "livre": "Livre IV — Suivi, casier, gouvernance & dispositions finales",
         "titre": "Abrogation de l'ancien Code de la justice pénale des mineurs",
         "nature": "Souverain",
-        "base": "Abrogation intégrale (471 articles)",
-        "texte": "L'ancien Code de la justice pénale des mineurs, comprenant 471 articles, est abrogé à la date d'entrée en vigueur du présent code. Les procédures en cours se poursuivent devant les juridictions spécialisées compétentes sans annulation des actes régulièrement accomplis.",
+        "base": "Abrogation intégrale (563 articles)",
+        "texte": "L'ancien Code de la justice pénale des mineurs est abrogé à la date d'entrée en vigueur du présent code. Les procédures en cours se poursuivent devant les juridictions spécialisées compétentes sans annulation des actes régulièrement accomplis.",
     },
     {
         "num": 45,

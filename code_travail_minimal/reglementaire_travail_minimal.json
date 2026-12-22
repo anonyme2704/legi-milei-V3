@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 00:36:26",
+  "generated_at": "2026-12-22 01:57:30",
   "title": "Partie réglementaire minimale du Code du travail (R. 1 à R. 45)",
   "compiler_checks": {
     "status": "PASS",
@@ -18,9 +18,9 @@
     "errors": []
   },
   "before_after": {
-    "old_reg_articles": 7085,
+    "old_reg_articles": 7167,
     "new_reg_articles": 45,
-    "articles_reduction_pct": 99.36
+    "articles_reduction_pct": 99.37
   },
   "operational_tests": [
     {
@@ -67,9 +67,9 @@
     },
     {
       "id": "OP-08",
-      "label": "Abrogation des 7 085 articles R/D/A et entrée en vigueur (R. 44, R. 45)",
+      "label": "Abrogation des 7 167 articles R/D/A et entrée en vigueur (R. 44, R. 45)",
       "passed": true,
-      "detail": "Abrogation intégrale des 7 085 articles réglementaires antérieurs, extinction circulaires, entrée en vigueur à 12 mois."
+      "detail": "Abrogation intégrale des 7 167 articles réglementaires antérieurs, extinction circulaires, entrée en vigueur à 12 mois."
     }
   ],
   "articles": [
@@ -762,7 +762,7 @@
       "num": 44,
       "code_num": "R. 44",
       "livre": "Livre VII — Dispositions transitoires, abrogations et entrée en vigueur",
-      "titre": "Abrogation des 7 085 articles réglementaires antérieurs et sort des circulaires",
+      "titre": "Abrogation des articles réglementaires antérieurs et sort des circulaires",
       "art_leg": "Art. 93, Art. 103",
       "base_ue": "—",
       "texte": "1. Sont abrogées les dispositions réglementaires antérieures du code du travail, soit sept mille quatre-vingt-cinq articles (R., D. et A.), sous réserve de celles que l'article 103, paragraphe 1, maintient en vigueur, qui demeurent applicables jusqu'à leur reprise, et des transferts prévus à l'article R. 43. 2. Les arrêtés, instructions et circulaires pris pour l'application de l'ancien code sont abrogés dans les conditions prévues à l'article R. 1, paragraphe 3 ; les arrêtés d'extension demeurent régis par l'article 93, paragraphe 2. 3. Ces abrogations sont sans effet sur les décisions individuelles prises antérieurement.",
