@@ -11,6 +11,11 @@ Contrôles déterministes sur 100 % des 50 codes :
 - Sorties : `data/reglementaire_50_codes.json`, `data/REGLEMENTAIRE_50_CODES_AUDIT.md`, `docs/reglementaire-minimal.html`
 """
 from __future__ import annotations
+import pathlib as _pathlib
+import sys as _sys
+
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent))
+from donnees_personnelles import MOTS  # noqa: E402
 
 import html
 import json
@@ -407,7 +412,7 @@ def main() -> int:
 
     # Global PII verification
     html_str = build_unified_html(ordered, gen_at)
-    pii_hits = [w for w in ("nicolas", "toulon") if w in html_str.lower()]
+    pii_hits = [w for w in MOTS if w in html_str.lower()]
 
     OUT_HTML.write_text(html_str, encoding="utf-8")
     OUT_JSON.write_text(

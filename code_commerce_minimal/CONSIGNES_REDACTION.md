@@ -93,7 +93,7 @@ Les rédacteurs peuvent y renvoyer.
   concerné ou en les signalant pour l'art. 151 dans le compte rendu.
 
 ## Contrôle avant de rendre
-Lancer, depuis la racine du dépôt (`C:\Users\Nicol\Documents\SCA Toulon\legi-milei-v2`) :
+Lancer, depuis la racine du dépôt :
 `PYTHONIOENCODING=utf-8 python scripts/check_livre_commerce.py code_commerce_minimal.livre_<n> code_commerce_minimal.exigences_livre_<n> <premier> <dernier>`
 Corriger jusqu'à « erreurs : 0 ». Ne modifier aucun autre fichier que les quatre fichiers du livre.
 

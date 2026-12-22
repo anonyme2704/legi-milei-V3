@@ -7,6 +7,11 @@ longueur (60-140 mots/article), zéro PII et 8 tests opérationnels concrets.
 100 % local, 0 €.
 """
 from __future__ import annotations
+import pathlib as _pathlib
+import sys as _sys
+
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent))
+from donnees_personnelles import MOTS  # noqa: E402
 
 from collections import OrderedDict
 from datetime import datetime
@@ -31,7 +36,7 @@ OUT_MD = OUT_DIR / "REGLEMENTAIRE_URBA_MINIMAL.md"
 
 OLD_REG_ARTICLES = 4108
 REQUIRED_FIELDS = ("num", "code_num", "livre", "titre", "art_leg", "base_ue", "texte")
-PII_PATTERNS = ("nicolas", "toulon")
+PII_PATTERNS = MOTS
 
 _ART_LEG_FIELD_RE = re.compile(r"\bArt\.\s*(\d+)\b")
 _R_REF_RE = re.compile(r"\bR\.\s*(\d+)\b")

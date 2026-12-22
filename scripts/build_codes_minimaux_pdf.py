@@ -1,6 +1,11 @@
 # -*- coding: utf-8 -*-
 """Génère l'édition PDF compacte (A4 2 colonnes façon Dalloz/JO) des 50 Codes minimaux français (100 % LEGI)."""
 from __future__ import annotations
+import pathlib as _pathlib
+import sys as _sys
+
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent))
+from donnees_personnelles import MOTS  # noqa: E402
 
 import json
 import pathlib
@@ -282,7 +287,7 @@ def main() -> int:
     pages = len(pdf)
     full_txt = "\n".join(p.get_text("text") for p in pdf).lower()
     pdf.close()
-    pii = [w for w in ("nicolas", "toulon") if w in full_txt]
+    pii = [w for w in MOTS if w in full_txt]
     size_kb = OUT_PDF.stat().st_size / 1024
     est_old_pages = round(pages * (tot_old_w / max(1, tot_new_w)))
     print(f"PDF OK -> {OUT_PDF}")

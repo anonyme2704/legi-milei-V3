@@ -6,7 +6,7 @@ Vérifie :
 1. Numérotation stricte 1..35 et intégrité des champs.
 2. 100 % des références législatives (art_leg + renvois textuels Art. X) existent dans code_cgi_minimal.json.
 3. 100 % des renvois internes (R. X) existent dans 1..35.
-4. 0 PII (nicolas, toulon) et 0 coquille (mots dupliqués).
+4. 0 donnée personnelle et 0 coquille (mots dupliqués).
 5. Plage de mots 60–140 mots par article.
 6. 8 tests opérationnels concrets couvrant le verrou anti-rebureaucratisation et les règles clés.
 
@@ -15,6 +15,11 @@ Génère :
 - code_cgi_minimal/REGLEMENTAIRE_CGI_MINIMAL.md
 """
 from __future__ import annotations
+import pathlib as _pathlib
+import sys as _sys
+
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent))
+from donnees_personnelles import MOTS  # noqa: E402
 
 from datetime import datetime
 import json
@@ -38,7 +43,7 @@ OUT_MD = OUT_DIR / "REGLEMENTAIRE_CGI_MINIMAL.md"
 
 OLD_REG_ARTICLES = 2710
 REQUIRED_FIELDS = ("num", "code_num", "livre", "titre", "art_leg", "base_ue", "texte")
-PII_PATTERNS = ("nicolas", "toulon")
+PII_PATTERNS = MOTS
 
 _R_REF_RE = re.compile(r"\bR\.\s*(\d+)\b")
 _ART_LEG_FIELD_RE = re.compile(r"\bArt\.\s*(\d+)\b")

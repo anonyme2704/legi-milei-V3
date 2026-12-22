@@ -16,6 +16,11 @@ Format d'un fichier de corrections : {"modifs": [{"num", "texte", "titre"?, "art
 Les numéros visent la numérotation V10.1 ; les articles sont renumérotés et les renvois « R. N » mis à jour.
 """
 from __future__ import annotations
+import pathlib as _pathlib
+import sys as _sys
+
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent))
+from donnees_personnelles import MOTS  # noqa: E402
 
 import copy
 import json
@@ -202,7 +207,7 @@ def main() -> int:
     tot_words = sum(sum(len(a["texte"].split()) for a in c["articles"]) for c in codes)
     tot_red = round(100.0 * (1.0 - tot_new / max(1, tot_old)), 2)
     html_str = build_unified_html(codes, gen_at)
-    pii = [w for w in ("nicolas", "toulon") if w in html_str.lower()]
+    pii = [w for w in MOTS if w in html_str.lower()]
     OUT_HTML.write_text(html_str, encoding="utf-8")
     data = dict(base)
     data.update({"generated_at": gen_at, "old_rda_total": tot_old, "new_r_total": tot_new, "reduction_pct": tot_red, "words_total": tot_words,

@@ -7,6 +7,11 @@
 3. Régénère `docs/reglementaire-minimal.html`, `data/reglementaire_50_codes.json` et `data/REGLEMENTAIRE_50_CODES_AUDIT.md`.
 """
 from __future__ import annotations
+import pathlib as _pathlib
+import sys as _sys
+
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent))
+from donnees_personnelles import MOTS  # noqa: E402
 
 import json
 import os
@@ -153,7 +158,7 @@ def main() -> int:
     tot_red = round(100.0 * (1.0 - tot_new / max(1, tot_old)), 2)
 
     html_str = build_unified_html(ordered, gen_at)
-    pii_hits = [w for w in ("nicolas", "toulon") if w in html_str.lower()]
+    pii_hits = [w for w in MOTS if w in html_str.lower()]
     OUT_HTML.write_text(html_str, encoding="utf-8")
 
     data.update({

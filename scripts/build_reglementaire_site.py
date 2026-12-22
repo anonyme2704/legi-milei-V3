@@ -4,6 +4,11 @@ de Partie réglementaire minimale (Code de l'environnement R. 1–40 + Code du t
 avec doctrine anti-rebureaucratisation, statistiques Avant/Après et recherche instantanée (zéro PII).
 """
 from __future__ import annotations
+import pathlib as _pathlib
+import sys as _sys
+
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent))
+from donnees_personnelles import MOTS  # noqa: E402
 
 import html
 import json
@@ -194,7 +199,7 @@ function filterCards() {{
 </html>"""
     OUT_HTML.write_text(page, encoding="utf-8")
     low = page.lower()
-    pii = [w for w in ("nicolas", "toulon") if w in low]
+    pii = [w for w in MOTS if w in low]
     print(f"REGLEMENTAIRE HTML OK -> {OUT_HTML} ({len(page)//1024} Ko) | {tot_old}->{tot_new} (-{tot_red}%) | {'ZERO_PII_OK' if not pii else pii}")
     return 0
 
